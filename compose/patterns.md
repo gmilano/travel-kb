@@ -11927,3 +11927,93 @@ licencias**: `NOM-012-TUR-2016` (norma turística mexicana), `NR-28` (norma labo
 `CVE-2025-52940` (una vulnerabilidad), `DS-3053` y `W-2` (formularios). 🔑 **Es `89-D7` de `retail` y `97-D2`
 otra vez: detectar algo por su forma admite todo lo que tiene esa forma.** **La lista se auditó a mano antes de
 publicarse y el número que vale —6— es el que sobrevivió a la auditoría, no el que devolvió la sonda.**
+
+## Patrón 131 — **«Una huella se calcula sobre los bytes TAL COMO SE SIRVEN»**: cómo se re-comprueba una afirmación de integridad sin fabricar el fallo que se busca
+
+**Problema que resuelve.** `98-D7` publicó que una huella sha256 de esta KB no reproducía, y la 99 midió que
+**sí reproduce**: la diferencia era que el re-chequeo hacía `rstrip()` del contenido antes de hashear, y el
+fichero termina en **dos saltos de línea**. 🔑 **El hash existe precisamente para no tener que confiar en
+ninguna interpretación del contenido; normalizar antes de hashear destruye la única propiedad por la que se
+publica.** Y el daño no fue un número mal: fue **una acusación publicada contra un dato correcto**.
+
+**Receta, con los ficheros exactos.**
+
+```
+1. DESCARGA CRUDA, A FICHERO, EN BINARIO
+   curl -s -o f.bin -w '%{http_code}' https://raw.githubusercontent.com/{slug}/{rama}/{ruta}
+   🔴 `curl -sI` es 403 en este entorno (21 pasadas). Y NUNCA `r.stdout` de texto:
+      el modo texto convierte saltos y te cambia el tamaño sin avisar.
+2. MIDE SOBRE LOS BYTES, SIN TOCARLOS
+   b = open('f.bin','rb').read()      # NO .strip(), NO .decode(), NO splitlines
+   len(b), hashlib.sha256(b).hexdigest()[:12]
+3. COMPARA LAS DOS MITADES: tamaño Y hash. Si una cuadra y la otra no, el defecto
+   es del INSTRUMENTO, no del fichero -- un cambio real mueve las dos.
+4. SI NO CUADRA, ENUMERA LAS TRANSFORMACIONES CANDIDATAS Y PRUÉBALAS:
+   rstrip() · CRLF->LF · quitar BOM · quitar el último byte
+   🔑 `rstrip()` dio 1.871 B / `d4a5559ce0ab`, byte-exacto a lo que la 98 publicó:
+      eso IDENTIFICA el mecanismo en vez de dejarlo en «no se puede decidir».
+5. PUBLICA RUTA Y RAMA junto a la huella (obligación 117) o no es re-comprobable.
+```
+
+**Qué NO hacer.** No cerrar el dilema en *{cambió el fichero}* vs *{estaba mal la medida vieja}*: la 98 lo
+planteó así y la respuesta era **una tercera opción, que estaba mal la medida NUEVA.** 🔴 **Cuando dos ramas
+agotan un dilema, sospechar de la rama que no se escribió: el instrumento que pregunta.**
+
+## Patrón 132 — **«La columna de licencia es prosa, no un campo»**: cómo se cuenta lo que una tabla declara sin inventar el denominador
+
+**Problema.** La nominación 1 de la 98 pedía *«cuántas familias publicadas quedan sin resolver, bar: 0»*. La
+medida dio **525 celdas sin resolver**, y el bar era inalcanzable **no por el lector, sino porque «familia
+publicada» nunca se definió.** 🔑 **Es el hallazgo de `retail` `89` en otra industria: un residuo que no se
+puede clasificar suele ser un problema de PERTENENCIA, no de clasificación.**
+
+**Receta.**
+
+```
+1. CANDIDATOS POR POSICIÓN, NUNCA POR FORMA          (98-D6, 99-D1)
+   celda de una columna cuya CABECERA dice licencia, EN UNA TABLA DE VERDAD:
+   exige FILA SEPARADORA debajo de la cabecera -- sin eso detectas cabeceras en
+   filas de datos y la columna sale desplazada (`0`, `Sí`, `license_spdx_id`).
+2. QUITA EL METADATO DE LECTURA, QUE NO ES PARTE DEL IDENTIFICADOR
+   `MIT, 1.089 B sha256 1c9416eae30e` -> `MIT`      (99-D3)
+   `Apache-2.0 canónica` -> `Apache-2.0`
+3. PARTE EL RESIDUO POR DUEÑO, y que cada parte diga de quién es el defecto:
+   AUSENCIA no leída        -> del LECTOR      (arréglalo: es barato)
+   FAMILIA DESNUDA          -> de la PUBLICACIÓN (NO lo arregles: ver abajo)
+   prosa / cifras / slugs   -> del EXTRACTOR   (acótalo)
+4. NO PONGAS UN BAR DE CONCENTRACIÓN SOBRE UN RESIDUO CON CLASE RESIDUAL.
+```
+
+🔴 **Y la parte que cuesta: `Apache` a secas NO SE RESUELVE.** GPL-2.0 y GPL-3.0 son incompatibles y
+`-only`/`-or-later` cambia quién relicencia. **Márcalo `INFRAESPECIFICADA:` y devuélvele el defecto a quien
+publicó la fila.** Un lector que adivina la versión convierte una pregunta abierta en un dato falso.
+
+## Patrón 133 — **«El operador también tiene idioma»**: cómo se añade vocabulario en castellano sin convertir la prosa en expresiones
+
+**Problema.** La deuda de idioma de esta flota se venía midiendo en las FAMILIAS (`PROPIETARIO`,
+`TODOS LOS DERECHOS RESERVADOS`). Esta pasada la encuentra **en el OPERADOR**: `MIT o Apache-2.0` —10 celdas—
+es una **disyunción** (el licenciatario elige ⇒ **amplía** lo utilizable) y el parser, que sólo partía por
+`OR|AND|WITH`, la leía `DESCONOCIDO`. 🔴 **El sentido del error es el caro: una opción permisiva, invisible.**
+
+**Receta, y la trampa que trae.**
+
+```
+1. TRADUCE EL OPERADOR AL TOKEN SPDX, no reimplementes el parser:
+   r'\s+(?:o|ó)\s+' -> ' OR '      r'\s+y\s+' -> ' AND '
+2. 🔴 GUARDA OBLIGATORIA, o fabricas ruido (99-D4):
+   `y`/`o` son las conjunciones MÁS COMUNES del castellano. Sin guarda:
+     'AUSENTE y sin concesión en README'      -> CONJUNCIÓN   (es prosa)
+     '«Apache-2.0» CON §§6, 8 y 9 ALTERADOS'  -> parte UNA LISTA DE NÚMEROS
+   ⇒ acepta el operador SÓLO si TODOS los operandos resuelven a una clase de
+     licencia. Si uno es prosa, la celda es prosa.
+3. PLIEGA LOS ACENTOS, NO LOS BORRES (99-D2):
+   re.sub(r'[^a-z0-9]+','',s) convierte 'concesión' en 'concesin' y
+   'canónica' en 'cannica' -> DOS formas normales para LA MISMA PALABRA.
+   unicodedata.normalize('NFKD', s) y quita las combinantes.
+   🔴 En un corpus con deuda declarada en castellano y portugués, este bug sesga
+      TODA medición de idioma hacia `DESCONOCIDO`, y el sesgo PARECE un 404.
+4. DECLARA LO QUE LA GUARDA CUESTA: 'LGPL-3.0 o Comercial de pago' es una
+   licencia DUAL real y la guarda la rechaza. 4 celdas de coste, 13 recuperadas.
+```
+
+🔑 **La lección de tipo, que esta KB lleva cinco pasadas pagando: estrechar crea el falso negativo simétrico.
+No se resuelve eligiendo bando — se resuelve MIDIENDO las dos direcciones y publicando el coste.**

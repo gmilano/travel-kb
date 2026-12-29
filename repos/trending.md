@@ -13,6 +13,80 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 99: **la API de GitHub no se EQUIVOCA: se CALLA** — 16 de 16 aciertos donde afirma, 0 discrepancias, 7 silencios; y el único repo nuevo del mes declaraba en `LICENCE`, la grafía británica
+
+### 🥇🥇 `99-P5` REFUTADA, y la refutación corrige el relato de esta propia KB
+
+Sellé que el `license.spdx_id` de la API **discreparía** de la familia leída de los bytes en **≥1** de los
+repositorios con huella re-comprobada. **Medido sobre 23 repositorios:**
+
+| estado | n | qué significa |
+|---|---|---|
+| **COINCIDE** | **16** | la API afirma y acierta |
+| **LA API NO AFIRMA** | **7** | `NOASSERTION` (4), sin item en `search` (2), error de la API (1) |
+| **DISCREPA** | **0** | 🔴 **ninguna** |
+
+🔑 **La 98 escribió *«el campo `license` de la API sobre `98-M6`: 5 de 5 MAL»* y `retail` `89` lo registró
+«equivocado en la dirección permisiva». Sobre este estrato el modo de fallo es OTRO: la API es CIEGA, no
+mentirosa.** Y la ceguera es cara igual pero de forma distinta: **tres de los siete silencios
+—[slasert/DarkPatternGuard](https://github.com/slasert/DarkPatternGuard),
+[muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) y
+[rok/ssim](https://github.com/rok/ssim)— llevan en sus bytes un título MIT o GPL perfectamente canónico.**
+⚠️ **Se declara el alcance: 23 repositorios de los que esta KB ya tenía huella, no el corpus entero.**
+**Y los dos `riege` son el caso inverso que la 98 encontró y que aquí se confirma: `UPL-1.0` por la API y
+`UPL-1.0` por el título.**
+
+### 🔴 El defecto más peligroso de la pasada fue MÍO, y apuntaba hacia donde esta KB ya cree
+
+`99-D6`: la primera versión del instrumento dejó un bucle muerto que hacía `api.pop(slug)` **sobre el propio
+diccionario de respuestas y lo vaciaba**. Imprimió **«DISCREPAN 23 de 23»**. 🔑 **Una cifra dramática,
+verosímil, completamente falsa — y en la dirección que CONFIRMA el prejuicio de esta KB sobre la API.**
+**Un fallo que concuerda con lo que ya se cree es el que menos preguntas recibe**, y éste sólo cayó porque
+23 de 23 es demasiado redondo. 🔴 **Y un segundo, `99-D7`:** detectaba la familia barriendo **el cuerpo entero
+a primera coincidencia**, y los textos de licencia **citan otras licencias** — el apéndice de compatibilidad de
+la EUPL-1.2 lista GPL/AGPL/LGPL/MPL/EPL, así que `eurocontrol/pybada` salía **GPL**. **Esta KB YA TIENE un
+lector por TÍTULO (`pasada78_licencia_por_titulo.py`) y escribí uno peor teniendo el bueno: `Patrón 130`
+otra vez, y van tres pasadas.**
+
+### 🆕 El único repositorio nuevo que sobrevivió al `grep`: `unseen1980/awesome-travel`
+
+De **12 candidatos** devueltos por las ocho consultas, **11 ya estaban publicados aquí** (comprobado con
+`grep` ANTES de escribir fila: `flyai` 96 coincidencias, `alibaba-flyai/flyai-skill` 53, `TelivityAI/haip` 46,
+`wander-agent` 29, `otaip` 29, `michaelpersonal/trip-optimizer` 25, `Yuntu` 21, `pydevcasts/travelai` 20,
+`zero-to-mastery/travel-guide` 15, `Danceiny/gotry` 15, `RajveerSingh-24/ai_travel_agent` 14).
+
+| Repo | Licencia (leída por bytes) | ★ | `pushed_at` | Qué es, y qué NO |
+|---|---|---|---|---|
+| [unseen1980/awesome-travel](https://github.com/unseen1980/awesome-travel) | **MIT** — `master/LICENCE`, **1.077 B, sha256 `7eabcc6d4b52`**, «Copyright (c) 2022 Christos Koutsiaris» | **421** | 2026-12-03 | Índice curado de APIs y recursos para construir una app de viaje. 🔴 **Es DOCUMENTACIÓN, no código ejecutable** — mismo caso que `ddoeppner/awesome-one-record`. Se publica como índice, no como base |
+
+🔴 **Y trae la lección que esta KB compró y vuelve a pagar: `LICENCE`, LA GRAFÍA BRITÁNICA, en `master`.**
+Las tres primeras grafías dieron 404; **apareció en el intento 20 de 38** (19 grafías × 2 ramas). **Una sonda
+de 3 grafías habría publicado «sin concesión» sobre un MIT perfectamente válido de 421★.** Es `89-D9` de
+`retail` y `98-D9` de aquí, **tercera repetición**. 🥇 **Y en este caso la API acertaba (`MIT`) y una sonda
+estrecha propia habría fallado: segundo caso en 23 pasadas en que el mejor de los dos canales es la API.**
+
+### 🔑 Nominación 3 de la 98, medida: **el arreglo de `98-D3` sigue SIN un solo caso que lo ejercite**
+
+Barrido el estrato `99-M2` = **105 repositorios** × 9 manifiestos × 2 ramas:
+
+| magnitud | valor |
+|---|---|
+| repos con **≥1** manifiesto legible | **65 de 105** |
+| repos con **≥2** manifiestos | 🔴 **3** (`99-P3` sellaba ≥8: **REFUTADA**) |
+| de ésos, con **licencias que discrepan** tras normalizar | 🔴 **0** (`99-P3b`: **REFUTADA**) |
+
+| repo | manifiestos | qué declara cada uno |
+|---|---|---|
+| [Danceiny/gotry](https://github.com/Danceiny/gotry) | `package.json` + `pyproject.toml` | **MIT** · *(sin campo)* |
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | `package.json` + `pyproject.toml` | *(sin campo)* · **Apache-2.0** |
+| [jpatokal/openflights](https://github.com/jpatokal/openflights) | `package.json` + `composer.json` | *(sin campo)* · **AGPL-3.0-only** |
+
+🔑 **El arreglo del `break` sigue siendo una HIPÓTESIS, pero ahora es una hipótesis CON DENOMINADOR, y el
+porqué se ve: cuando un repo trae dos manifiestos, sólo UNO lleva el campo de licencia.** **En los tres casos,
+exactamente uno declara.** 🔴 **Para que el `break` importara haría falta un repo donde los dos declaren, y en
+105 no hay ninguno.** **Dos pasadas afirmando que el arreglo hacía falta; ésta mide que, sobre este estrato,
+no tiene a qué aplicarse.**
+
 ## 2026-12-29 — pasada 98: **8 de 13 «licencias múltiples» eran UNA licencia escrita dos veces** — el recuento cae de 13 a 5 al normalizar, y la API de GitHub falla en 5 de 5 sobre los que quedan
 
 > Barrido del estrato **COMPLETO** `98-M2` = **105 repositorios** (≥5 ficheros de contenido lo citan, **sin

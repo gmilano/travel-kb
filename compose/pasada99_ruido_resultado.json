@@ -1,0 +1,19 @@
+{
+ "serie": 39,
+ "campo_flota": 23,
+ "maximo_leido": 38,
+ "agujas": {
+  "licensecheck": {
+   "total_count": 113,
+   "pagina": 30,
+   "fuertes": [],
+   "debiles": []
+  },
+  "licencia": {
+   "total_count": 4364,
+   "pagina": 30,
+   "fuertes": [],
+   "debiles": []
+  }
+ }
+}

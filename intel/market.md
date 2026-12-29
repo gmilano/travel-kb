@@ -3947,6 +3947,40 @@ que un agente automatiza primero.
 - 🔴 **Y la consulta regional no devolvió ni un repositorio por decimoquinta vez.** El sustrato de código de
   esta región ya está en `repos/foundations.md` y **no se renueva por esta vía.** Se declara, no se rellena.
 
+### Añadido pasada 99 (2026-12-29) — **la región sigue midiéndose en PRENSA, y esta pasada lo que aporta es de INVENTARIO: la API que la describe es CIEGA, no mentirosa**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios, decimosexta pasada consecutiva**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| uso de AI generativa en planificación, 2023 → 2025 | **se triplicó**, liderado por millennials | Deloitte |
+| reservas referidas por AI sobre el volumen de los mayores actores | **< 1–2 %** | Skift |
+| previsión de billetes aéreos reservados por agentes a dos años | **15–50 %** | Phocuswright 2026 — ⚠️ **proyección, no resultado medido** |
+| 🆕 reserva hotelera agéntica en pruebas reales | **Google, EE. UU., agosto de 2026** | prensa sectorial |
+| 🆕 volumen de pedidos asistidos por AI | **Trip.com, ~+400 % interanual** | ídem — ⚠️ **cifra de la propia compañía** |
+| marco federal de AI | **recomendaciones legislativas de la Casa Blanca, marzo de 2026** | — |
+| foco declarado del regulador | **no discriminación en PRECIO, ASIENTO y PRIORIZACIÓN DE ATENCIÓN** | prensa sectorial — ⚠️ **[sin verificar]** |
+
+🔑 **Lo nuevo de esta pasada para la región no es una cifra de adopción: es que el canal con el que se INVENTARÍA
+el software de esta región tiene un modo de fallo medido.** Sobre 23 repositorios con huella re-comprobada, el
+`license.spdx_id` de la API **acierta 16 de 16 donde afirma y NO AFIRMA 7 veces — con 0 discrepancias.**
+🔴 **Para un engagement eso cambia la pregunta de diligencia: no es «¿miente la API?» sino «¿cuántos de mis
+candidatos caen en su silencio?»** — y tres de los siete silencios llevan un título MIT o GPL canónico **en sus
+propios bytes**.
+
+📌 **Lo accionable para un engagement en esta región:**
+- 🥇 **Si el escrutinio cae sobre precio/asiento/atención, la pregunta de arquitectura sigue siendo la
+  TRAZABILIDAD de la decisión**, no la del modelo. Sin cambios respecto a la 98: **la cifra no se ha movido y se
+  dice que no se ha movido.**
+- 🥇 **Y una regla de diligencia barata que esta pasada mide:** **nunca cerrar «sin licencia» con menos de ~19
+  grafías × 2 ramas.** `unseen1980/awesome-travel` (421★) declara MIT en **`LICENCE`**, la grafía británica, y
+  apareció **en el intento 20 de 38**.
+- 🔴 **HUECO DECLARADO, Y ES EL PROPIO DE ESTA PASADA:** el plano es de **huellas e integridad**, y **una huella
+  sha256 no trae código de país.** De las **26** afirmaciones re-comprobadas, **ninguna** se puede asignar a esta
+  región por su licencia ni por su huella. **Lo que esta pasada aporta aquí es de inventario, no regional, y
+  sirve igual en las cuatro.**
+- 🔴 **La consulta regional no devolvió ni un repositorio por decimosexta vez.** Se declara, no se rellena.
+
 ### EMEA
 
 #### Añadido pasada 77 (2026-12-18) — la región tiene a la vez al ADVERSARIO y al ECOSISTEMA, y el emisor de la norma escondió la norma
@@ -8152,6 +8186,38 @@ mismo panel.**
 - 🔴 **Hueco declarado:** la fragmentación de 54 países sigue sin abaratarse, y el plano de esta pasada **no
   reparte por región** (ver el hueco declarado en North America).
 
+### Añadido pasada 99 (2026-12-29) — **la región donde el PR corto cambia otra vez, y esta vez es la GRAFÍA del fichero**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa, cero repositorios**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| viajeros EMEA que usan AI para planificar — **serie de dos puntos** | **>50 % hoy, desde 26 % hace dos años** (~22.000 adultos, 11 mercados) | Marriott Bonvoy, *Ticket to Travel 2026* |
+| 🆕 franja 18–24 | **>70 % la usa «todo el tiempo»** para planificar | ídem |
+| barreras citadas por hoteleros | privacidad/seguridad **46 %** · coste **42 %** · integración con heredados **40 %** | ídem |
+| financiación de startups de AI de viaje en Europa, 9M 2026 | **158 M USD**, **>20 %** del capital riesgo europeo revelado | Skift |
+| 🆕 ejecutivos que declaran uso agéntico **generalizado** | **2 %**, contra **61 %+** experimentando o escalando | prensa sectorial — ⚠️ **encuesta, no censo** |
+| regulación | **EU AI Act camino de aplicación plena**; soberanía del dato e idioma como restricción operativa | — |
+
+🔑 **La serie EMEA ya tiene dos puntos y esta pasada le añade el corte de edad**, que es lo que convierte «más
+de la mitad» en algo accionable: **la adopción no está repartida, está concentrada en 18–24.** Y el contraste
+que la región ofrece sola: **2 % de uso agéntico generalizado contra >50 % de uso para planificar** — *el
+agente planifica; el humano todavía paga*, undécima confirmación.
+
+📌 **Lo accionable:**
+- 🥇 **El PR corto de esta región cambia por cuarta pasada y ahora es el más barato de todos: ESCRIBIR BIEN LA
+  GRAFÍA DEL FICHERO.** `LICENCE` es **la grafía británica y europea**, y esta pasada vuelve a medir que una
+  sonda estrecha la pierde: **`unseen1980/awesome-travel` sólo apareció en el intento 20 de 38.**
+  🔴 **`eurocontrol/pybada` —EUROCONTROL, una agencia europea— publica `LICENCE.txt`, no `LICENSE`.** Un
+  inventario que sólo prueba la grafía estadounidense **declara ausente a media Europa.**
+- 🔴 **Y un aviso técnico que esta región paga más que ninguna:** el apéndice de compatibilidad de la
+  **EUPL-1.2 CITA GPL/AGPL/LGPL/MPL/EPL**, así que **un lector que detecte la familia barriendo el cuerpo lee
+  la EUPL como GPL** (`99-D7`, medido sobre `eurocontrol/pybada`). **Hay que leer el TÍTULO, no el cuerpo** —
+  y la EUPL es la licencia europea por excelencia, así que el error cae justo aquí.
+- 🔴 **HUECO DECLARADO:** el plano de esta pasada es de integridad y **no tiene atribución regional**; de las 26
+  huellas, **ninguna** se asigna a EMEA por su licencia. Lo europeo de arriba sale de la **grafía** y de la
+  **EUPL**, no de un corte regional del plano.
+
 ### APAC
 
 #### Añadido pasada 77 (2026-12-18) — la MISMA señal produce software de CREDENCIAL aquí y software de CAPTURA en inglés
@@ -11930,6 +11996,40 @@ hoja de ruta, no su contenido.**
 - 🔴 **Hueco declarado, quinta pasada:** no hay reglas de AI **específicas de APAC** en las fuentes alcanzables
   desde este entorno, sólo **casos de aplicación**. **No se rellena con el AI Act, que es de otra
   jurisdicción.**
+
+### Añadido pasada 99 (2026-12-29) — **la región con los números de adopción más altos del mundo y, otra vez, sin un solo repositorio por la vía regional**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada; **prensa y encuestas, cero repositorios**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| viajeros APAC que usan AI para planificar | **64 %** | Booking.com (Laura Houldsworth), abril 2026 |
+| lectura alternativa, otra metodología | **53 %** planifica con AI, pero **89 % quiere la última palabra** en la reserva de hotel | Agoda, *2027 Asia Travel Pulse* (3.300+ viajeros, 11 mercados) |
+| tercera lectura | **casi la mitad** usa AI para investigar destino | Visa, *Global Travel Intentions 2026* (17.000+ encuestados APAC) |
+| 🆕 **lado de la OFERTA, que es el que importa para un estudio** | **79 % de los negocios de viaje de APAC ya usa AI; 97 % prevé usarla** | Expedia Group, *Future of APAC Travel 2026* |
+| cómo se usa | **para VALIDAR opciones conocidas**, no para descubrir | dentsu, Q1 2026 |
+| regulación | 🔴 **nada sustantivo**: la única fuente es una opinión de que la gobernanza va *«fragmentada e inconsistente, por detrás de la curva de adopción»* | ⚠️ **[sin verificar]** |
+
+🔑 **El dato que esta pasada añade y que ninguna otra región tiene: el 79 % es del lado de la OFERTA.** Las tres
+cifras de demanda (64 / 53 / ~50 %) miden viajeros; **la de Expedia mide negocios, y es la que dice si hay
+comprador.** 🔴 **Y el 89 % de Agoda es el techo, no el suelo: la región que más usa AI para planificar es la
+que más explícitamente se reserva la decisión de reservar.**
+
+📌 **Lo accionable:**
+- 🥇 **Si el 79 % de la oferta ya usa AI y el 89 % de la demanda quiere la última palabra, el producto vendible
+  no es el que reserva: es el que PREPARA la reserva y la deja firmada por el humano.** Coincide con el patrón
+  base del vertical y lo refuerza con cifras de 2026.
+- 🔴 **HUECO REGULATORIO DECLARADO, Y ES EL MÁS GRANDE DE LAS CUATRO REGIONES:** la consulta no devolvió **ni
+  una** norma, jurisdicción ni texto primario — sólo una opinión de prensa. **Las otras tres regiones tienen al
+  menos un instrumento nombrado (EU AI Act, recomendaciones de la Casa Blanca); APAC no tiene ninguno aquí.**
+  **Se escribe el cero en vez de dejar el silencio, que se parece demasiado a cobertura.**
+- 🔴 **Cero repositorios por la vía regional, decimosexta pasada.** El sustrato de código de esta región ya está
+  en `repos/foundations.md` y **no se renueva por esta vía.**
+- 🔴 **DEUDA DE IDIOMA, DUODÉCIMA PASADA DE FLOTA:** el censo mundial tiene **1.539 feeds japoneses** y esta KB
+  **no ha medido una sola vez en japonés, coreano, tailandés, vietnamita ni indonesio.** 🔑 **Y esta pasada
+  demuestra que la deuda de idioma no es cosmética: `99-D2` midió que el normalizador BORRABA los acentos en
+  vez de plegarlos, sesgando hacia `DESCONOCIDO` todo término acentuado. Un alfabeto no latino no se arregla
+  plegando: se arregla midiendo, y aquí no se ha medido.**
 
 ### LATAM
 
@@ -16028,6 +16128,55 @@ capa humana.** Se publica porque contradice la dirección de las otras tres regi
 - 🔴 **LA NOMINACIÓN 7 DE LA 96 (un artefacto CON atribución regional para LATAM) SIGUE SIN TOCARSE, TERCERA
   PASADA, Y SIN EXCUSA NUEVA.** El plano de esta pasada es de licencias y **las licencias no tienen país**.
   **Mientras no se mida otro artefacto, LATAM se contesta con prensa y con los dos repos de arriba.**
+
+### Añadido pasada 99 (2026-12-29) — **la región cuyo IDIOMA resultó ser un defecto del instrumento, medido al byte**
+
+**Lo medido por las fuentes de esta pasada** (consulta regional obligada, **corrida en castellano y portugués**):
+
+| qué | cifra | fuente |
+|---|---|---|
+| viajeros que ya usaron AI en alguna parte del viaje | **69 %** | Booking.com, citado por prensa sectorial argentina |
+| inversión anual declarada en AI, personalización y automatización | **100 M USD/año** | **Despegar** — ⚠️ **cifra de la propia compañía** |
+| conversaciones mensuales de su asistente **SOFIA** | **>1 millón/mes** | ídem — ⚠️ **[sin verificar]**, titular de prensa |
+| mercado de AI en turismo | **>1.200 M USD en 2026** | IndustryArc vía Viajala — ⚠️ **estimación de tercero** |
+| aportación prevista de la AI al PIB regional | **5 % para 2030** | UN Tourism (Natalia Bayona) — ⚠️ **previsión** |
+| 🆕 programa público con AI | **Colombia, Chile, Perú y Ecuador: cursos por WhatsApp para guías y pequeños vendedores** | UN Tourism |
+| regulación | 🔴 **cero**: ninguna fuente de esta pasada aborda regulación de AI en turismo en la región | — |
+
+🥇🥇🥇 **LO QUE ESTA PASADA APORTA A LATAM NO ES PRENSA: ES UN DEFECTO MEDIDO EN EL INSTRUMENTO, Y ES EL MÁS
+CARO DE LA PASADA.** `99-D2`: el normalizador de licencias que esta KB arrastra desde la 98 hacía
+`re.sub(r'[^a-z0-9]+','',s)` sobre los valores — lo que **BORRA los acentos en vez de plegarlos**:
+
+| valor publicado | «forma normal» que producía | la misma palabra sin tilde |
+|---|---|---|
+| `SIN CONCESIÓN` | `sinconcesin` | `sinconcesion` |
+| `canónica` | `cannica` | `canonica` |
+| `Ningún fichero de licencia` | `ningnficherodelicencia` | `ningunficherodelicencia` |
+
+🔑 **Dos formas normales distintas para LA MISMA PALABRA, y la tilde es exactamente lo que distingue al
+castellano y al portugués del inglés.** 🔴 **Consecuencia medida: TODO término acentuado caía en `DESCONOCIDO`,
+y el sesgo PARECE un fallo de descarga** — que es justo lo que la 98 advirtió que pasaría y lo que nadie
+comprobó. **Arreglado plegando con NFKD; la ausencia legible pasó de 53 a 505 celdas.**
+🔑 **Y la lección de tipo: la deuda de idioma de esta flota no vivía en la lista de palabras —la 98 ya había
+añadido `PROPIETARIO` y `TODOS LOS DERECHOS RESERVADOS`— sino en la FUNCIÓN QUE COMPARA. Añadir vocabulario
+castellano a un comparador que mutila las tildes no arregla nada, y durante una pasada entera pareció
+arreglado.**
+
+📌 **Lo accionable para un engagement en esta región:**
+- 🥇 **El primer test de cualquier pipeline de licencias que toque LATAM es un término ACENTUADO.** Si
+  `SIN CONCESIÓN` y `sin concesion` no dan el mismo resultado, **la medición regional entera está sesgada y
+  parece un problema de red.** Es un test de una línea.
+- 🥇 **Y la segunda mitad de la deuda, también medida aquí: el OPERADOR.** `MIT o Apache-2.0` es una
+  **disyunción** que AMPLÍA lo utilizable, y el parser sólo entendía `OR`. **La `o` castellana valía 13 celdas**
+  y el sentido del error era el caro: **una opción permisiva, invisible.**
+- 🔴 **Y la contramedida trajo su propio falso positivo, declarado** (`99-D4`): partir por `y`/`o` convirtió
+  prosa en expresiones —*«AUSENTE y sin concesión en README»*— y **partió una lista de números**: *«§§6, 8 y 9
+  ALTERADOS»*. **La guarda exige que TODOS los operandos resuelvan a una licencia. Cuesta 4 celdas y se dice.**
+- 🔴 **HUECO REGULATORIO DECLARADO, SEGUNDA PASADA:** cero fuentes sobre regulación de AI en turismo en la
+  región. **Habría que ir a protección de datos y consumo por país; no se hizo y se dice que no se hizo.**
+- 🔴 **La nominación 7 de la 96 (un artefacto CON atribución regional para LATAM) sigue abierta, CUARTA
+  pasada.** El plano de ésta es de huellas y **una huella no tiene país**. **Mientras no se mida otro artefacto,
+  LATAM se contesta con prensa y con el defecto de idioma de arriba — que, al menos, es código.**
 
 ## Posicionamiento Globant
 
@@ -21591,3 +21740,88 @@ cadena suelta `pasada 98` (`93-D7`), que se declaró en **1** aparición antes d
 hizo ésta. Valores **tras** la inserción de la 98, declarados MEDIDOS: **562 · 3922 · 8093 · 11842 · 15900**.
 📌 **Medido esta pasada: declaradas DESPUÉS de la propia inserción, el desfase contra lo que la 97 dejó escrito
 es 0 en las cinco.** La 97 ya lo había encontrado y esta pasada lo confirma por segunda vez.
+
+## Market size — addendum de la pasada 99 (el PERMISO, y lo que cuesta no saber leerlo)
+
+> Esta KB sostiene desde la 92 que **la serie, no la fotografía**, es lo defendible. Esta pasada no añade
+> demanda: añade **el estado del PERMISO sobre el software que un estudio usaría**, medido en celdas.
+
+| magnitud del PERMISO en este corpus | valor | nota |
+|---|---|---|
+| celdas bajo una columna de licencia (620 tablas) | **3.579** | detectadas por POSICIÓN, no por forma |
+| de ellas, un identificador que el lector resuelve | **2.454** = 68,6 % | — |
+| de ellas, **declaración explícita de AUSENCIA** | **505** = 14,1 % | 🔴 antes archivadas junto a «no lo leí» |
+| de ellas, **familia sin versión** (`Apache`, `GPL`, `EUPL`) | **95** = 2,7 % | 🔴 **no firmable**: defecto de la fila |
+| ilegibles tras sembrar el lector | **525** = 14,7 % | desde **1.106** (−52,5 %) |
+
+🔑 **La cifra de mercado que esta pasada puede defender no es un tamaño: es que el 14,1 % del sustrato que esta
+KB cita declara AUSENCIA DE PERMISO de forma explícita, y hasta hoy no se distinguía de «no verificado».**
+Para un estudio esa distinción **es la diferencia entre descartar un candidato y ponerlo en la cola de
+diligencia** — y son 505 celdas.
+
+## Huecos declarados de la pasada 99
+
+- 🔴 **El plano principal NO TIENE ATRIBUCIÓN REGIONAL, y se selló ANTES de medir: una huella sha256 no trae
+  código de país** (como el SPDX en la 98 y el `REUSE.toml` en la 97). **TERCERA pasada consecutiva.** De las
+  **26** afirmaciones re-comprobadas, **0 se asignan a una región por su licencia o su huella.**
+- 🔴 **APAC se queda sin una sola fuente regulatoria sustantiva**: las otras tres regiones tienen al menos un
+  instrumento nombrado (EU AI Act · recomendaciones de la Casa Blanca, marzo 2026); **APAC sólo tiene una
+  opinión de prensa.** **LATAM: cero, segunda pasada.**
+- 🔴 **Cero repositorios por las cuatro consultas regionales, decimosexta pasada consecutiva.** **El único
+  repositorio nuevo de la pasada salió de una consulta GLOBAL** (`99-P4b` REFUTADA).
+- 🔴 **DEUDA DE IDIOMA NO LATINO, duodécima pasada:** 1.539 feeds japoneses en el censo mundial y **ni una
+  medición en japonés, coreano, tailandés, vietnamita o indonesio.** 🔑 **Y esta pasada muestra que la deuda no
+  es cosmética: `99-D2` midió que el comparador BORRABA las tildes. Un alfabeto no latino no se arregla
+  plegando acentos — habría que medirlo, y no se ha medido.**
+- ⚠️ **Toda cifra de adopción de esta pasada es de ENCUESTA o de PRENSA**, y las de compañía (Despegar 100 M
+  USD/año, SOFIA >1 M conversaciones/mes, Trip.com +400 %) **se marcan como propias de la compañía.**
+
+## Pasada 99 (2026-12-29) — lectura cruzada de regiones
+
+| | North America | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| adopción (demanda) | triplicada 2023→2025 | **>50 %**, desde 26 % hace 2 años | **64 %** / 53 % / ~50 % | **69 %** |
+| adopción (OFERTA) | — | 2 % agéntico generalizado | 🥇 **79 % de los negocios** | — |
+| reserva real por AI | **<1–2 %** | — | **89 % quiere la última palabra** | — |
+| instrumento regulatorio nombrado | recomendaciones Casa Blanca (3/2026) | **EU AI Act** | 🔴 **ninguno** | 🔴 **ninguno** |
+| repositorios nuevos por consulta regional | **0** | **0** | **0** | **0** |
+| 🆕 lo que la pasada aporta a la región | el modo de fallo del canal de inventario (**ceguera, no error**) | **la GRAFÍA** (`LICENCE`) y la trampa EUPL→GPL | el **79 % de oferta** y el hueco regulatorio más grande | 🥇 **un defecto de idioma MEDIDO AL BYTE en el propio instrumento** |
+
+🔑 **La ley regional de esta flota se confirma por novena vez: la consulta regional no produce código.** Las
+cuatro dieron **0** por decimosexta pasada. **Lo que sí produjo esta vez fue releer el artefacto propio** —el
+censo de la columna de licencia y las huellas ya publicadas— **quinta pasada consecutiva en que ese canal es el
+más productivo.** 🥇 **Y por primera vez LATAM es la región con el hallazgo más fuerte de la pasada, y es de
+CÓDIGO, no de prensa: la tilde.**
+
+### 🔧 Higiene de esta pasada
+
+🔴 **`99-D8`, defecto de mi propio insertador, cazado al leer su salida:** comparé las cinco fronteras contra el
+puntero de la 98 **desalineadas** (metí el inicio del bloque en vez del fin), e imprimí desfases de **miles de
+líneas** que no significaban nada. **Realineado y recalculado.**
+
+🥇 **Y el recálculo correcto dice algo que vale: EL PUNTERO DE LA 98 ESTABA MAL, Y SE SABE POR QUÉ.**
+
+| frontera | la 98 declaró «tras su inserción» | medido ANTES de la mía | medido DESPUÉS de la mía |
+|---|---|---|---|
+| `### North America` | 562 | **562** | 562 |
+| `### EMEA` | 3.922 | **3.950** (+28) | 3.984 |
+| `### APAC` | 8.093 | **8.155** (+62) | 8.221 |
+| `### LATAM` | 11.842 | **11.934** (+92) | 12.034 |
+| fin del bloque | 15.900 | **16.031** (+131) | 16.181 |
+
+🔑 **El desfase es CUMULATIVO y acumula exactamente lo que la 98 insertó en cada región** (28 + 34 + 30 + 39 =
+**131**, y su commit añadió 182 líneas = 131 regionales + 51 al final). **Es decir: la 98 midió las fronteras
+ANTES de su propia escritura y las publicó como "MEDIDAS tras la inserción", y por eso pudo declarar un desfase
+de «0 en las cinco» contra la 97 — comparaba pre-inserción contra pre-inserción.** 🔴 **`92-D5` tenía razón por
+una razón más concreta de lo que la propia regla dice: el puntero no es que envejezca, es que se escribe desde
+una medida tomada antes de escribir.**
+
+## Regional-insert pointer — pasada 100
+
+🔴 **ESTE PUNTERO NO SE USA PARA ESTIMAR: se usa para COMPROBAR EL DESFASE y poder declararlo** (`92-D5`). La
+100 debe **volver a medir las cinco fronteras en el fichero vivo** dentro de su propio insertador.
+**Valores medidos DESPUÉS de la inserción de la 99, con el fin del bloque como quinta frontera (no el inicio:
+ése fue `99-D8`): 562 · 3984 · 8221 · 12034 · 16181.**
+📌 **Y la advertencia que esta pasada compró: si la 100 mide sus fronteras antes de escribir y las publica como
+«tras la inserción», el desfase que la 101 encuentre será exactamente la suma de lo que la 100 insertó.
+MÍDANSE DESPUÉS.**

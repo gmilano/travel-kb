@@ -7254,3 +7254,43 @@ incompletitudes esconden la licencia MÁS PERMISIVA del repositorio**.
 🥇 **Y la inversión que hay que declarar: sobre los dos `riege`, la API acertó (`UPL-1.0`) y el lector de esta
 KB estuvo CIEGO.** Primer caso en 22 pasadas en que, de los dos canales, el mejor es la API.
 📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, tercera pasada.**
+
+## 🔍 Pasada 99 (2026-12-29) — **el estrato, medido entero: 65 de 105 declaran en manifiesto y sólo 3 traen dos**
+
+> Nominación 3 de la 98: *«un arreglo sin caso que lo pruebe es una hipótesis»*. Barridos los **105** slugs del
+> estrato `99-M2` (citados por ≥5 de los 8 ficheros) × **9 manifiestos** × **2 ramas**.
+
+| magnitud | valor | contra lo sellado |
+|---|---|---|
+| repos con ≥1 manifiesto legible | **65 de 105** (61,9 %) | — |
+| repos con **≥2** manifiestos | **3** | `99-P3` sellaba **≥8** ⇒ 🔴 **REFUTADA** |
+| de ésos, con licencias que **discrepan** tras normalizar | **0** | `99-P3b` ⇒ 🔴 **REFUTADA** |
+
+🔑 **Y el porqué se ve, que vale más que la cifra: cuando un repositorio trae dos manifiestos, sólo UNO lleva
+el campo de licencia.** En los tres casos exactamente uno declara y el otro lo deja vacío. 🔴 **Para que el
+`break` que la 98 quitó del locus 2 importase haría falta un repo donde LOS DOS declaren, y en 105 no hay
+ninguno.** El arreglo se queda, pero **se declara como lo que es: correcto y sin ejercitar.**
+
+### 🔴 El estrato ≥4 ficheros, y la cifra heredada que SÍ reproduce
+
+**Obligación 116** (la 98 nació de una cifra de nominación que no reproducía). La nominación 5 de la 98 dice
+que *«el escalón de 4 ficheros añade 131»*. **Medido con la misma definición de cita: `99-M2` = 105 (≥5),
+`99-M3` = 236 (≥4), diferencia = 131, exacto.** 📌 **Se declara porque esta vez reproduce.**
+
+| identificador | definición | valor |
+|---|---|---|
+| `99-M1` | slugs `github.com/owner/repo` distintos en los 8 ficheros | **1.712** |
+| `99-M2` | estrato ≥5 de los 8 ficheros, sin tope de tamaño | **105** |
+| `99-M3` | estrato ≥4 de los 8 ficheros, sin tope | **236** |
+| `99-M4` | afirmaciones de huella auditadas (19 canal 1 + 7 canal 2) | **26** |
+
+### 📌 Límites de fuente medidos en esta pasada
+
+✅ **FUNCIONA:** `raw.githubusercontent.com` · `git ls-remote --symref` · `gh api search/repositories`
+(devuelve `license.spdx_id`, `stargazers_count`, `pushed_at`) · `WebSearch` (las 8 consultas).
+🔴 **NO FUNCIONA:** `curl -sI` (**403, vigesimoprimera pasada** — se usa `curl -s -o … -w '%{http_code}'`) ·
+`gh api repos/{slug}` (403 para repos ajenos).
+🔴 **`gh api search/repositories` devuelve SIN ITEM para repositorios que existen y `ls-remote` resuelve**
+(`slasert/DarkPatternGuard`, `rok/ssim`): **la ausencia en el índice de búsqueda no es ausencia del
+repositorio**, que es lo que `89-P3`/`retail` ya midió por la vía del renombrado.
+📌 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`: presupuéstese, cuarta pasada.**

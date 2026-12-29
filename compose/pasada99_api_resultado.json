@@ -1,0 +1,186 @@
+[
+ {
+  "slug": "ramonvanschaik/ssim",
+  "api": "GPL-3.0",
+  "bytes": "GPL",
+  "estado": "COINCIDE",
+  "ruta": "master/LICENSE",
+  "titulo": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 "
+ },
+ {
+  "slug": "riege/one-record-converter",
+  "api": "UPL-1.0",
+  "bytes": "UPL-1.0",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE.md",
+  "titulo": "Copyright (c) 2021 Riege Software International GmbH, https://www.rieg"
+ },
+ {
+  "slug": "riege/cargoxml-jaxb",
+  "api": "UPL-1.0",
+  "bytes": "UPL-1.0",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "Copyright (c) 2021 Riege Software International GmbH, https://www.rieg"
+ },
+ {
+  "slug": "IATA-Cargo/ONE-Record",
+  "api": "MIT",
+  "bytes": "MIT",
+  "estado": "COINCIDE",
+  "ruta": "master/LICENSE",
+  "titulo": "MIT License Copyright (c) 2025 IATA-Cargo Permission is hereby granted"
+ },
+ {
+  "slug": "lambda-twelve/one-record",
+  "api": "Apache-2.0",
+  "bytes": "Apache-2.0",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "Apache License Version 2.0, January 2004 http://www.apache.org/license"
+ },
+ {
+  "slug": "IATA-Cargo/one-record-server-java",
+  "api": "MIT",
+  "bytes": "MIT",
+  "estado": "COINCIDE",
+  "ruta": "master/LICENSE",
+  "titulo": "MIT License Copyright (c) 2020 IATA-Cargo Permission is hereby granted"
+ },
+ {
+  "slug": "ddoeppner/awesome-one-record",
+  "api": "CC0-1.0",
+  "bytes": "CC0-1.0",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "Creative Commons Legal Code CC0 1.0 Universal CREATIVE COMMONS CORPORA"
+ },
+ {
+  "slug": "prathammukewar/delay-pay",
+  "api": "MIT",
+  "bytes": "MIT",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "MIT License Copyright (c) 2026 Pratham Mukewar Permission is hereby gr"
+ },
+ {
+  "slug": "romebkkk/vuelo-reclama",
+  "api": "MIT",
+  "bytes": "MIT",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "MIT License Copyright (c) 2026 DataFlow Elegance Permission is hereby "
+ },
+ {
+  "slug": "jmrplens/phonometry",
+  "api": "MIT",
+  "bytes": "MIT",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "MIT License Copyright (c) 2020-2026 José Manuel Requena Plens Permissi"
+ },
+ {
+  "slug": "AircraftNoiseModeling/aircraft-noise",
+  "api": "GPL-3.0",
+  "bytes": "GPL",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 "
+ },
+ {
+  "slug": "eurocontrol/pybada",
+  "api": "ERROR_API",
+  "bytes": "EUPL",
+  "estado": "LA_API_NO_AFIRMA",
+  "ruta": "main/LICENCE.txt",
+  "titulo": "EUROPEAN UNION PUBLIC LICENCE v. 1.2 EUPL © the European Union 2007, 2"
+ },
+ {
+  "slug": "openscope/openscope",
+  "api": "NOASSERTION",
+  "bytes": "MIT",
+  "estado": "LA_API_NO_AFIRMA",
+  "ruta": "master/LICENSE.md",
+  "titulo": "All the files in this repository are licensed under the MIT License, u"
+ },
+ {
+  "slug": "stefan-mcf/shopify-revenue-leak-auditor",
+  "api": "MIT",
+  "bytes": "MIT",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "MIT License Copyright (c) 2026 Stefan McFeeters Permission is hereby g"
+ },
+ {
+  "slug": "slasert/DarkPatternGuard",
+  "api": "SIN_ITEM",
+  "bytes": "MIT",
+  "estado": "LA_API_NO_AFIRMA",
+  "ruta": "main/LICENSE",
+  "titulo": "MIT License Copyright (c) 2026 DarkPatternGuard contributors Permissio"
+ },
+ {
+  "slug": "rok/ssim",
+  "api": "SIN_ITEM",
+  "bytes": "GPL",
+  "estado": "LA_API_NO_AFIRMA",
+  "ruta": "main/LICENSE",
+  "titulo": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 "
+ },
+ {
+  "slug": "Kamra-PMS/kamra-pms",
+  "api": "Apache-2.0",
+  "bytes": "Apache-2.0",
+  "estado": "COINCIDE",
+  "ruta": "main/license.txt",
+  "titulo": "Apache License Version 2.0, January 2004 http://www.apache.org/license"
+ },
+ {
+  "slug": "TelivityAI/haip",
+  "api": "Apache-2.0",
+  "bytes": "Apache-2.0",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "Apache License Version 2.0, January 2004 http://www.apache.org/license"
+ },
+ {
+  "slug": "n8n-io/n8n",
+  "api": "NOASSERTION",
+  "bytes": "SIN_TITULO_RECONOCIDO",
+  "estado": "LA_API_NO_AFIRMA",
+  "ruta": "master/LICENSE.md",
+  "titulo": "License Portions of this software are licensed as follows: Content of "
+ },
+ {
+  "slug": "stuartemiddleton/floraguard_crawler",
+  "api": "CC-BY-4.0",
+  "bytes": "CC-BY",
+  "estado": "COINCIDE",
+  "ruta": "main/LICENSE",
+  "titulo": "Attribution 4.0 International Creative Commons Corporation (\"Creative "
+ },
+ {
+  "slug": "Chezhira/vat-reconciliation-engine",
+  "api": "NOASSERTION",
+  "bytes": "SIN_TITULO_RECONOCIDO",
+  "estado": "LA_API_NO_AFIRMA",
+  "ruta": "main/LICENSE.md",
+  "titulo": "License Notice This portfolio project is provided for educational and "
+ },
+ {
+  "slug": "muneeb-io/skycargo-oss",
+  "api": "NOASSERTION",
+  "bytes": "MIT",
+  "estado": "LA_API_NO_AFIRMA",
+  "ruta": "main/LICENSE",
+  "titulo": "MIT License Copyright (c) 2026 SkyCargo OSS contributors Permission is"
+ },
+ {
+  "slug": "russellporter/openskimap.org",
+  "api": "Apache-2.0",
+  "bytes": "Apache-2.0",
+  "estado": "COINCIDE",
+  "ruta": "master/LICENSE",
+  "titulo": "Apache License Version 2.0, January 2004 http://www.apache.org/license"
+ }
+]

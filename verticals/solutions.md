@@ -4315,3 +4315,35 @@ antes de suponer que heredan la licencia del repositorio.** Medido sobre `98-M2`
 [jpatokal/openflights](https://github.com/jpatokal/openflights) separa datos y código por fichero en la
 dirección que AMPLÍA lo utilizable** (datos `ODbL-1.0` bajo código `AGPL-3.0-only`). **Suponer herencia cuesta
 un dataset de 1.693★ que sí se puede usar.**
+
+## 🏭 Pasada 99 (2026-12-29) — **la columna «Licencia» de estas tablas no es un campo: es PROSA, y se midió**
+
+> Censo completo de **620 tablas** con columna de licencia en los 8 ficheros ⇒ **3.579 celdas**, **509 valores
+> distintos**. 🔴 **Detectadas por POSICIÓN** (cabecera con separadora debajo), **no por forma** (`98-D6`).
+
+| clase del valor publicado | valores | celdas |
+|---|---|---|
+| identificador de licencia que el lector resuelve | **84** | **2.454** |
+| **declaración de AUSENCIA** (`NINGUNA`, `SIN CONCESIÓN`, …) | **46** | **505** |
+| **familia DESNUDA, sin versión** (`Apache`, `GPL`, `EUPL`) | **11** | **95** |
+| prosa, cifras, slugs y celdas que no declaran licencia | **368** | **525** |
+
+🔑 **Para una plataforma vertical esto es lo accionable: el 14,1 % de las celdas de licencia de esta KB son
+declaraciones de AUSENCIA, y hasta esta pasada se archivaban junto a «no lo leí».** Para un estudio
+**«no hay permiso» y «no lo comprobé» son respuestas OPUESTAS**: la primera cierra la puerta, la segunda es una
+tarea. **Ahora se distinguen** (`AUSENCIA:NINGUNA` contra `DESCONOCIDO:`).
+
+### 🔴 Y lo que NO se arregla, a propósito: **`Apache` a secas no es una licencia**
+
+**95 celdas** publican una familia **sin versión**: `Apache` (44), `GPL` (16), `EUPL` (14), `AGPL` (5),
+`MPL` (4), `BSD` (4), `CC BY` (4). 🔑 **El lector tiene RAZÓN al negarse a resolverlas, y el defecto está en la
+PUBLICACIÓN, no en el lector:** GPL-2.0 y GPL-3.0 son **incompatibles entre sí**, y `-only` contra
+`-or-later` **cambia quién puede relicenciar**. Se marcan `INFRAESPECIFICADA:` **en vez de adivinar una
+versión**. 🔴 **Para una plataforma que se va a customizar, «Apache» sin versión no permite firmar nada.**
+
+### 📌 La regla de la 97 y la 98, confirmada otra vez sobre el plano de ésta
+
+Cuando una plataforma trae **datos o padrones** junto al código, hay que mirar si tienen fichero propio. Esta
+pasada lo vuelve a tocar por el lado de la grafía: **[unseen1980/awesome-travel](https://github.com/unseen1980/awesome-travel)**
+(421★, índice de APIs de viaje) **declara MIT en `LICENCE` —grafía británica— y en ninguna de las otras 18
+grafías probadas.** 🔴 **Suponer ausencia tras 3 sondas habría descartado un índice de proveedores usable.**

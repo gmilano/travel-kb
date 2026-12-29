@@ -14,6 +14,71 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 99: **la huella que la 98 declaró rota REPRODUCE — y el fallo era `rstrip()` de dos saltos de línea**: 26 de 26 huellas publicadas se re-comprueban al byte
+
+> **Serie de ruido #39** (`compose/pasada99_serie_ruido.py`). 🔴 **El id se DERIVA en código, no se lee del
+> campo de flota:** `rotation.json` dice `travel: 23`, el máximo **de la serie VIVA** leído en los ficheros es
+> **#38** ⇒ se publica **#39**. **Undécima pasada de flota en que el campo va por debajo.**
+> 🔑 **Y esta vez la regla de flota necesitó un refinamiento que cuesta declarar** (`99-D5`): aplicada
+> literal —*«el máximo LEÍDO EN LOS FICHEROS»*— mi primera versión leyó **#238** y habría saltado la serie de
+> #39 a **#239**. No por la numeración abandonada de la pasada 77, sino porque **leyó una FRASE QUE ADVIERTE
+> sobre ella** (*«la serie de ruido salió #238 y es de una numeración ABANDONADA»*) **como si fuera el dato
+> contra el que advierte.** Es `96-D10`/`95-D8`: **un chequeo de vocabulario no distingue cometer un error de
+> denunciarlo.** Anclado ahora en la FORMA DE PUBLICACIÓN del rótulo vivo y acotado por *una por pasada*.
+
+### 🥇🥇🥇 Lo que esta pasada retira de la KB: **`98-D7` era un defecto del RE-CHEQUEO, no del fichero**
+
+La 98 publicó, como primera re-comprobación de una huella en la historia de esta KB, que
+`agents/top.md:1944-1945` afirmaba **1.873 B / sha256 `a217930c3503`** para los dos ficheros de `riege` y que
+«medido hoy» daban **1.871 B / `d4a5559ce0ab`**. Y declaró honestamente que *«no se puede decidir desde aquí si
+el fichero cambió o si la medida anterior estaba mal»*.
+
+**Medido hoy, por bytes, con la ruta y la rama que la propia fila publica:**
+
+| qué | valor |
+|---|---|
+| `riege/one-record-converter` → `main/LICENSE.md` | **1.873 B · sha256 `a217930c3503`** ✅ **reproduce** |
+| `riege/cargoxml-jaxb` → `main/LICENSE` | **1.873 B · sha256 `a217930c3503`** ✅ **reproduce** |
+| el fichero termina en | `…S IN THE SOFTWARE.\n\n` (**dos saltos finales**) |
+| `rstrip()` del contenido y vuelto a medir | **1.871 B · sha256 `d4a5559ce0ab`** ⇐ **la cifra exacta de la 98** |
+
+🔑 **El mecanismo queda identificado al byte: el re-chequeo de la 98 recortó los blancos finales antes de
+calcular el hash.** El fichero no ha cambiado, la huella publicada era y es correcta, y **la medida que falló
+fue la que denunciaba el fallo.** 🔴 **La 98 planteó el dilema como {cambió el fichero} vs {estaba mal la medida
+vieja} y la respuesta es una TERCERA opción que ninguna de las dos ramas nombraba: estaba mal la medida NUEVA.**
+⇒ `Patrón 131`. **Una huella se calcula sobre LOS BYTES TAL COMO SE SIRVEN; cualquier normalización previa
+—`strip`, modo texto, conversión de saltos— destruye la única propiedad por la que existe un hash.**
+
+**Y el resultado completo de la nominación 2 de la 98:** de las **26** afirmaciones de huella auditadas
+(19 por enlace `github.com/…`, 7 por slug en prosa), **reproducen las 26 = 100,0 %**, bytes Y hash.
+`n_min` sellado antes de tocar la red: **18**. **No falló ninguna.**
+
+| repositorio | ruta real | bytes | sha256-12 |
+|---|---|---|---|
+| [riege/one-record-converter](https://github.com/riege/one-record-converter) | `main/LICENSE.md` | 1.873 | `a217930c3503` |
+| [IATA-Cargo/ONE-Record](https://github.com/IATA-Cargo/ONE-Record) | `master/LICENSE` | 1.067 | `ab47bc573d9e` |
+| [eurocontrol/pybada](https://github.com/eurocontrol/pybada) | `main/LICENCE.txt` | 13.826 | `469bc06528d4` |
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | `main/license.txt` | 11.358 | `cfc7749b96f6` |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | `master/LICENSE.md` | 4.445 | `d2f621f59aa4` |
+| [russellporter/openskimap.org](https://github.com/russellporter/openskimap.org) | `master/LICENSE` | 11.357 | `c71d239df917` |
+
+📌 **Las 20 restantes están en `compose/pasada99_huellas_resultado.json`, con ruta, rama e intentos.**
+
+### 🔴 `99-P1c` quedó INPUNTUABLE, y la condición estaba declarada ANTES
+
+Sellé que las afirmaciones **sin ruta publicada** reproducirían MENOS que las que sí la traen, **y declaré en
+el sobre que podía quedar impuntuable si el barrido de grafías resolvía la ruta en todas.** Medido:
+**17/17 con ruta y 9/9 sin ruta, 100 % las dos.** 🔑 **La condición de impuntuabilidad se escribió antes y se
+cumplió tal cual; es la primera vez que esta KB declara una y acierta en declararla.**
+**Coste real del barrido:** `ramonvanschaik/ssim` e `IATA-Cargo/one-record-server-java` necesitaron **21
+intentos** cada uno y `Kamra-PMS/kamra-pms` **9** — las demás, 1 o 2.
+
+### ⚠️ `yealexchen/flyai`, vigésima medición
+
+La consulta global volvió a devolver que `flyai` *«is fully open source under the MIT license»*. **Sigue sin
+fichero de concesión: ni una de las 38 sondas (19 grafías × 2 ramas) resuelve.** 🔴 **Sexto locus, sexta pasada,
+misma respuesta: el README no es vinculante y el agregador no lo comprueba.**
+
 ## 2026-12-29 — pasada 98: **el normalizador que arregla el recuento ajeno no sabía leer SEIS familias que estas mismas tablas publican** — 13 «múltiples» caen a 5, y 8 de las 13 eran una licencia escrita dos veces
 
 > **Serie de ruido #38** (`compose/pasada98_serie_ruido.py`). 🔴 **El id se DERIVA en código, no se lee del

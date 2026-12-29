@@ -7136,3 +7136,43 @@ implementar — era un DATO YA PUBLICADO, con huella sha256, que el instrumento 
 La consulta global devolvió otra vez que `flyai` *«lists the license as MIT»*. **Medido hoy: está en `98-M3`
 (existe, `ls-remote` resuelve) y FUERA de `98-M4` (no resolvió concesión en 34 rutas).** 🔴 **Quinto locus,
 quinta pasada, misma respuesta.** El README no es vinculante y el agregador no lo comprueba.
+
+## 🥇🥇🥇 Pasada 99 (2026-12-29) — **las 26 huellas publicadas reproducen, y la que la 98 dio por rota era un fallo del RE-CHEQUEO**
+
+> **Nominación 2 de la pasada 98, cumplida.** `n_min` sellado **antes** del primer byte de red: **18**.
+> **Medido: 26 de 26 = 100,0 %**, comparando **bytes Y los 12 primeros hex del sha256**, con la ruta y la rama
+> que cada fila publica, y barriendo 19 grafías × 2 ramas donde la fila no publica ruta.
+
+🔴 **LO QUE SE RETIRA DE ESTA KB.** Las filas de `riege` de este mismo fichero (líneas ~1944-1945) publican
+**1.873 B / `a217930c3503`**. La 98 midió «1.871 B / `d4a5559ce0ab`» y lo publicó como **la primera huella de
+esta KB que no reproduce**. **Medido hoy: 1.873 B / `a217930c3503`, exactamente lo publicado.** El fichero
+termina en **dos saltos de línea** y **`rstrip()` del contenido da 1.871 B / `d4a5559ce0ab`, al byte y al hash
+la cifra de la 98.** 🔑 **El fichero nunca cambió; la medida que falló fue la que denunciaba el fallo.** Las dos
+filas de `riege` **quedan confirmadas tal como estaban publicadas** y `98-D7` queda **retirado**. ⇒ `Patrón 131`.
+
+### 🔴 Obligación 117, que esta pasada propone y se aplica a sí misma
+
+**UNA HUELLA SE PUBLICA CON LA RUTA Y LA RAMA QUE LA PRODUJERON, O NO ES RE-COMPROBABLE.** De las 26
+afirmaciones, **17 traen ruta y 9 no**; **ninguna de las 26 traía rama.** Las dos de `riege` sólo se pudieron
+re-comprobar **porque sí traían `main/LICENSE.md` y `main/LICENSE`** — sin eso, un fallo no distingue «el
+fichero cambió» de «miré el fichero equivocado». **Las filas nuevas de esta pasada traen ruta Y rama.**
+
+### 🆕 La fila nueva de la pasada (una, y se dice que es una)
+
+De los **12 candidatos** de las ocho consultas obligadas, **11 ya estaban publicados** (`grep` antes de
+escribir, no después). Queda **uno**:
+
+| Agente / artefacto | Repo | Licencia (leída por bytes, con ruta y rama) | ★ | `pushed_at` | Rol real |
+|---|---|---|---|---|---|
+| awesome-travel | [`unseen1980/awesome-travel`](https://github.com/unseen1980/awesome-travel) | **MIT** — `master/LICENCE` (**grafía británica**), 1.077 B, sha256 `7eabcc6d4b52`, «Copyright (c) 2022 Christos Koutsiaris» | **421** | 2026-12-03 | Índice curado de APIs y recursos de viaje. 🔴 **Documentación, no código**: se cita como mapa de proveedores, **no** como base sobre la que construir |
+
+🔴 **Apareció en el intento 20 de 38.** Las grafías `LICENSE`, `LICENSE.md` y `license` dan 404 en las dos
+ramas: **una sonda de 3 grafías habría publicado «sin concesión» sobre un MIT válido de 421★.**
+
+### 📌 Lo que esta pasada NO escribe, y por qué
+
+🔴 **Cero filas de relleno.** Las ocho consultas obligadas no devolvieron ningún otro repositorio de travel que
+no estuviera ya aquí. **Las 4 regionales: 0, decimosexta pasada consecutiva.** Las 4 globales: **1**, el de
+arriba — **`99-P4b` REFUTADA**, y es la primera vez en tres pasadas que el canal global produce.
+⚠️ **`yealexchen/flyai` vuelve por vigésima vez** con el mismo *«MIT»* de README: **38 sondas, 0 concesiones.**
+**No se le cambia la fila.**
