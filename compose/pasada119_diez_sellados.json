@@ -1,0 +1,24 @@
+{
+ "_que_es": "Etapa 2 del sello de 119-P1. Los 10 adaptadores que el PROPIO scorecard de TelivityAI/otaip declara cubiertos por el camino del dinero, extraidos ANTES de abrir un solo fichero de test. Commit propio, para que el orden lo audite git log.",
+ "repositorio": "TelivityAI/otaip",
+ "HEAD_del_clon": "1be0d6fe7b58b63ba4198b04db4936df67c1d94b",
+ "fuente_literal": "docs/engineering/PRODUCTION_DOD_SCORECARD.md:13 y :15",
+ "cita_13": "Covered money-path surfaces: Connect `createAdapter` (TripPro/Sabre/Travelport+/Navitaire/Amadeus/Verteil/Accelya/HAIP), Duffel (`packages/adapters/duffel/`), Hotelbeds (`packages/adapters/hotelbeds/`), orchestrator live approvals, MCP mutation tools in live mode.",
+ "cita_15": "10 distribution adapters (8 Connect + 2 standalone), 3,643 passing tests (19 skipped)",
+ "LOS_DIEZ_SELLADOS": {
+  "connect_8": ["trippro", "sabre", "travelport", "navitaire", "amadeus", "verteil", "accelya", "haip"],
+  "standalone_2": ["duffel", "hotelbeds"]
+ },
+ "censo_de_directorios_SIN_ABRIR_TESTS": {
+  "packages/adapters": ["apaleo", "beds24", "booking-demand", "channex", "cloudbeds", "duffel", "expedia-rapid", "hostaway", "hotelbeds", "mews", "nuitee-liteapi", "opera-cloud", "priceline", "ratehawk", "siteminder"],
+  "packages/connect/src/suppliers": ["accelya", "airgateway", "amadeus", "haip", "kyte", "mystifly", "navitaire", "pkfare", "sabre", "travelport", "trippro", "verteil"],
+  "excluidos_del_censo_de_suppliers_y_por_que": ["_template (plantilla, no es proveedor)", "index.ts (no es directorio)"],
+  "cardinal": 27,
+  "coincide_con_el_README": "si -- README.md:5 y :75 dicen 27"
+ },
+ "LOS_17_COMPLEMENTO_DERIVADOS_AQUI": ["airgateway", "kyte", "mystifly", "pkfare", "apaleo", "beds24", "booking-demand", "channex", "cloudbeds", "expedia-rapid", "hostaway", "mews", "nuitee-liteapi", "opera-cloud", "priceline", "ratehawk", "siteminder"],
+ "cardinal_del_complemento": 17,
+ "TERCERA_CIFRA_YA_VISTA_AL_SELLAR": "README.md:107 declara `701 adapter tests passing (17 skipped: 3 Duffel, 14 Hotelbeds)` -- un tercer recuento, de TESTS y no de adaptadores. Se anota aqui para que no se presente despues como hallazgo de esta pasada: estaba a la vista antes de abrir nada.",
+ "CUARTO_CANAL_DECLARADO_NO_ABIERTO_TODAVIA": "docs/architecture/ADAPTER_STATUS.md existe y es, por su nombre, una AUTODECLARACION por adaptador. NO se ha abierto al escribir este fichero. Si al abrirlo contradice al scorecard, la contradiccion es un hallazgo de la 119 y no una correccion de la cota.",
+ "lo_que_NO_se_ha_leido_al_cerrar_esta_etapa": ["ningun fichero *.test.ts", "ningun __tests__/", "ADAPTER_STATUS.md", "docs/adapters/*"]
+}
