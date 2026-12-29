@@ -1,0 +1,458 @@
+{
+ "control_negativo_operador_116_P1a": {
+  "aguja_de_control": "gtfs",
+  "total_count": 7864,
+  "cabe_entero": false,
+  "capta": true,
+  "fuertes": 25,
+  "el_operador_PUEDE_devolver_el_valor_que_falsa": true
+ },
+ "por_aguja": {
+  "Transmodel": {
+   "total_count": 40,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": false,
+   "fuertes": [],
+   "n_fuertes": 0,
+   "debiles_IMPRESOS_no_contados": [
+    {
+     "slug": "napcore-tools/web-awesome_napcore_tools",
+     "stars": 8,
+     "lic_api": "MIT",
+     "desc": "A public catalogue of mobility data tools for European transport systems",
+     "via": "descripcion"
+    }
+   ],
+   "n_debiles": 1,
+   "regla_acierta": true
+  },
+  "railML": {
+   "total_count": 46,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": true,
+   "fuertes": [
+    {
+     "slug": "finnishtransportagency/infra2railml",
+     "stars": 11,
+     "lic_api": "EUPL-1.2",
+     "desc": "A command-line tool for converting selected data sets from the Finnish Railway Infrastructrure API to railML v"
+    },
+    {
+     "slug": "pedrordgs/RailML-Utilities",
+     "stars": 15,
+     "lic_api": null,
+     "desc": "railML validation tool"
+    },
+    {
+     "slug": "SebAlbert/osm2railML",
+     "stars": 5,
+     "lic_api": "NOASSERTION",
+     "desc": "Utility for creating railML infrastructure data from OpenStreetMap data"
+    },
+    {
+     "slug": "songyuxiang/railML",
+     "stars": 3,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "ebosscha/RailML-Neural",
+     "stars": 3,
+     "lic_api": null,
+     "desc": "RailML Editor / Neural Network Analysis"
+    },
+    {
+     "slug": "rigosk/railml",
+     "stars": 2,
+     "lic_api": null,
+     "desc": "Online app for reading .railml files"
+    },
+    {
+     "slug": "brookman/railml-viewer",
+     "stars": 3,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "tomjamesis/RailML",
+     "stars": 2,
+     "lic_api": "Apache-2.0",
+     "desc": "Full stack for various version of the open standard RailML data exchange file"
+    },
+    {
+     "slug": "fuzzysolutions/RailQGIS",
+     "stars": 3,
+     "lic_api": null,
+     "desc": "A RailML Import/Export Plugin for QGIS"
+    },
+    {
+     "slug": "Moritz-Schmidt/dtakt-railml2netzgrafik",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "Deutschlandtakt RailML to SBB Netzgrafikeditor converter"
+    },
+    {
+     "slug": "scrudden/railml",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "This is a project that creates classes using jaxb from the railml schema."
+    },
+    {
+     "slug": "navintomm/railml",
+     "stars": 0,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "chrhaeuslerDE/RailML",
+     "stars": 1,
+     "lic_api": null,
+     "desc": "RailML example files"
+    },
+    {
+     "slug": "atilli/RailMLViewer",
+     "stars": 1,
+     "lic_api": "GPL-3.0",
+     "desc": "App to view RailML data"
+    },
+    {
+     "slug": "trafikverket/railML-implementation-ertms-interlocking",
+     "stars": 1,
+     "lic_api": null,
+     "desc": "ERTMS Interlocking railML Implementation"
+    },
+    {
+     "slug": "GICSAFePhD/RailML",
+     "stars": 0,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "mayeguas/RailMLDrawer",
+     "stars": 1,
+     "lic_api": null,
+     "desc": "Tool to draw railway topology and railml exporter file"
+    },
+    {
+     "slug": "keepsky/Railml_simulator",
+     "stars": 0,
+     "lic_api": "MIT",
+     "desc": ""
+    },
+    {
+     "slug": "mayeguas/RailML_Reader",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "Project with EXE and DLL to read a RailML File"
+    },
+    {
+     "slug": "jdehotin/RailML",
+     "stars": 0,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "RailMLearning/railmlearning.github.io",
+     "stars": 0,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "crahmig/railML3",
+     "stars": 1,
+     "lic_api": null,
+     "desc": "Development of the new railML 3 version"
+    },
+    {
+     "slug": "adriSM07/railMLdashboard",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "Repository for develop TFM of master Visual Anlaytics & Big Data in UNIR"
+    },
+    {
+     "slug": "keepsky/Railml_editor",
+     "stars": 0,
+     "lic_api": "MIT",
+     "desc": ""
+    },
+    {
+     "slug": "simulate-digital-rail/railml-exporter",
+     "stars": 0,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "Matdata-eu/raillML-to-ERA",
+     "stars": 5,
+     "lic_api": "Apache-2.0",
+     "desc": "Demonstrating a possible pipeline for converting railML 3.2 infrastructure data to the ERA (European Railway A"
+    },
+    {
+     "slug": "stefan-panescu/py-qt-railml-cad",
+     "stars": 0,
+     "lic_api": "MIT",
+     "desc": ""
+    },
+    {
+     "slug": "sesam-community/railml-elements",
+     "stars": 1,
+     "lic_api": "Apache-2.0",
+     "desc": "Extract elements from a bunch of railML files"
+    },
+    {
+     "slug": "trafikverket/railML-docs",
+     "stars": 1,
+     "lic_api": null,
+     "desc": ""
+    },
+    {
+     "slug": "ksubramaniamst/RailML__to_DLD",
+     "stars": 0,
+     "lic_api": null,
+     "desc": ""
+    }
+   ],
+   "n_fuertes": 30,
+   "debiles_IMPRESOS_no_contados": [],
+   "n_debiles": 0,
+   "regla_acierta": false
+  },
+  "NAPTAN": {
+   "total_count": 64,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": true,
+   "fuertes": [
+    {
+     "slug": "passengerteam/bus-stop-checker",
+     "stars": 8,
+     "lic_api": "Apache-2.0",
+     "desc": "A project to visualise confidence in NaPTAN open data for national public transport."
+    }
+   ],
+   "n_fuertes": 1,
+   "debiles_IMPRESOS_no_contados": [
+    {
+     "slug": "department-for-transport-public/Open_NaPTAN",
+     "stars": 29,
+     "lic_api": "MIT",
+     "desc": "A collection of methods for checking the validity of entries into the Naptan dataset and displaying Naptan geo",
+     "via": "descripcion"
+    },
+    {
+     "slug": "Danielleoptibus/NaptanApi",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "Public API for Naptan UK stops",
+     "via": "owner"
+    },
+    {
+     "slug": "bustimes/naptan",
+     "stars": 1,
+     "lic_api": null,
+     "desc": "international public transport access node viewer",
+     "via": "owner"
+    },
+    {
+     "slug": "odileeds/NAPTAN",
+     "stars": 1,
+     "lic_api": null,
+     "desc": "Geography for all the bus stops. ",
+     "via": "descripcion"
+    },
+    {
+     "slug": "jamtista/naptan-station-filter",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "List of GB train stations from NaPTAN",
+     "via": "descripcion"
+    }
+   ],
+   "n_debiles": 5,
+   "regla_acierta": false
+  },
+  "AODB": {
+   "total_count": 78,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": true,
+   "fuertes": [
+    {
+     "slug": "pgfernandez/AirportSystems",
+     "stars": 7,
+     "lic_api": null,
+     "desc": "Little demo of airport systems, AODB, BHS and DCS developed in my website www.aeriaa.com"
+    },
+    {
+     "slug": "odemirhan/OPT-AODB-airport.sdb",
+     "stars": 2,
+     "lic_api": null,
+     "desc": "Airport Obstacle DB creation based on Navblue DB"
+    },
+    {
+     "slug": "manojnarayan/flightgrid-aodb-local",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "manojnarayan/flightgrid-aodb-Hyd"
+    }
+   ],
+   "n_fuertes": 3,
+   "debiles_IMPRESOS_no_contados": [],
+   "n_debiles": 0,
+   "regla_acierta": false
+  },
+  "IATCI": {
+   "total_count": 2,
+   "devueltos": 2,
+   "cabe_entero_tc_le_30": true,
+   "CAPTA": false,
+   "fuertes": [],
+   "n_fuertes": 0,
+   "debiles_IMPRESOS_no_contados": [
+    {
+     "slug": "cnzhh/iatci",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "iatci website by travelsky",
+     "via": "descripcion"
+    }
+   ],
+   "n_debiles": 1,
+   "regla_acierta": false
+  },
+  "OTDS": {
+   "total_count": 328,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": true,
+   "fuertes": [
+    {
+     "slug": "rickys-port/ubiquitous-train",
+     "stars": 0,
+     "lic_api": null,
+     "desc": "OTD"
+    }
+   ],
+   "n_fuertes": 1,
+   "debiles_IMPRESOS_no_contados": [
+    {
+     "slug": "snowfall-travel/python-otds",
+     "stars": 0,
+     "lic_api": "BSD-2-Clause",
+     "desc": "OTDS parser for Python",
+     "via": "owner"
+    }
+   ],
+   "n_debiles": 1,
+   "regla_acierta": false
+  },
+  "ACARS": {
+   "total_count": 821,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": true,
+   "fuertes": [
+    {
+     "slug": "Ysurac/FlightAirMap",
+     "stars": 629,
+     "lic_api": "AGPL-3.0",
+     "desc": "Open source project displaying live aircrafts, ships or trackers on 2D/3D map. Browse through the data based o"
+    }
+   ],
+   "n_fuertes": 1,
+   "debiles_IMPRESOS_no_contados": [
+    {
+     "slug": "barryballantines/BarrysBlackBox",
+     "stars": 7,
+     "lic_api": null,
+     "desc": "Barry's BlackBox - an ACARS client for FlightGear",
+     "via": "descripcion"
+    }
+   ],
+   "n_debiles": 1,
+   "regla_acierta": false
+  },
+  "OCPP": {
+   "total_count": 2004,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": true,
+   "fuertes": [
+    {
+     "slug": "SAP/e-mobility-charging-stations-simulator",
+     "stars": 236,
+     "lic_api": "Apache-2.0",
+     "desc": "OCPP-J charging stations simulator"
+    }
+   ],
+   "n_fuertes": 1,
+   "debiles_IMPRESOS_no_contados": [
+    {
+     "slug": "mobilityhouse/ocpp",
+     "stars": 1057,
+     "lic_api": "MIT",
+     "desc": "Python implementation of the Open Charge Point Protocol (OCPP).",
+     "via": "owner"
+    },
+    {
+     "slug": "sap-labs-france/ev-simulator",
+     "stars": 39,
+     "lic_api": null,
+     "desc": "e-Mobility OCPP-J Charging Stations simulator ",
+     "via": "descripcion"
+    }
+   ],
+   "n_debiles": 2,
+   "regla_acierta": false
+  },
+  "LOCODE": {
+   "total_count": 175,
+   "devueltos": 30,
+   "cabe_entero_tc_le_30": false,
+   "CAPTA": false,
+   "fuertes": [],
+   "n_fuertes": 0,
+   "debiles_IMPRESOS_no_contados": [
+    {
+     "slug": "Peyutron/LocoDec-Arduino",
+     "stars": 2,
+     "lic_api": null,
+     "desc": "Arduino sketch para decodificador de locomotoras DCC. Compatible con la librería NmraDcc. Control de marcha, d",
+     "via": "descripcion"
+    }
+   ],
+   "n_debiles": 1,
+   "regla_acierta": true
+  },
+  "SKDUPD": {
+   "total_count": 1,
+   "devueltos": 1,
+   "cabe_entero_tc_le_30": true,
+   "CAPTA": true,
+   "fuertes": [
+    {
+     "slug": "UICrail/EDIFACT_to_GTFS_with_attributes",
+     "stars": 1,
+     "lic_api": null,
+     "desc": "Bidirectional converter between **EDIFACT SKDUPD** (UIC/MERITS railway schedule format) and **GTFS** (General "
+    }
+   ],
+   "n_fuertes": 1,
+   "debiles_IMPRESOS_no_contados": [],
+   "n_debiles": 0,
+   "regla_acierta": true
+  }
+ },
+ "resumen": {
+  "agujas": 10,
+  "medibles": 10,
+  "cuantas_CAPTAN": 7,
+  "aciertos_de_la_REGLA_tc_le_30": 3,
+  "clase_MAYORITARIA": "ninguna capta",
+  "aciertos_de_la_MAYORITARIA": 3,
+  "cota_sellada": ">= 9 de 10; 8 es EMPATE => REFUTADA",
+  "margen": 0
+ }
+}

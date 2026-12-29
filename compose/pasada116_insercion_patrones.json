@@ -1,0 +1,16 @@
+{
+ "lineas_antes": 14067,
+ "lineas_despues": 14237,
+ "anadidas": 170,
+ "borradas": 0,
+ "maximo_antes": 202,
+ "maximo_despues": 208,
+ "cabeceras_de_patron_nuevas": [
+  "203",
+  "204",
+  "205",
+  "206",
+  "207",
+  "208"
+ ]
+}

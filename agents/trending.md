@@ -14,6 +14,122 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 116: 🥇🥇🥇 **la cota sellada cambió de veredicto por un defecto de MI PROPIO lector, no por el dato: 35,3 % → 52,9 %, y más de la MITAD de lo que la API archiva como `NOASSERTION` lleva concesión permisiva legible en el fichero**
+
+**Serie de ruido #56**. Diez agujas **nunca sondeadas** (`Transmodel`, `railML`, `NAPTAN`, `AODB`,
+`IATCI`, `OTDS`, `ACARS`, `OCPP`, `LOCODE`, `SKDUPD`), con la intersección contra las **60** ya
+sondeadas por las pasadas 111–115 **comprobada en código**. 🔴 **El id NO se lee del campo de flota:
+`rotation.json` dice `travel: 23` y el máximo ETIQUETADO en los ficheros es `#55` ⇒ se publica desde
+`max(23, 55) + 1`. Vigesimoctava pasada en que el campo miente, y siempre POR DEBAJO (33 ids).**
+
+### 1. 🥇🥇🥇 El hallazgo, y es contra mí: **un veredicto sellado que se dio la vuelta al arreglar el instrumento**
+
+`116-P2` selló *«de los slugs con `license.spdx_id = NOASSERTION`, **≥ 40 %** publica un fichero que
+SÍ resuelve a familia permisiva»*. Primera medida sobre **34** slugs: **35,3 % ⇒ REFUTADA**. Pero
+**18 de 34 filas volvieron con fichero y SIN familia**, y eso no se aceptó como ausencia: se abrió
+el fichero.
+
+🔴 **`116-D2`: mi lector exigía la forma LARGA de Apache-2.0** (`Version 2.0, January 2004`, cadena
+que sólo aparece en el texto completo de 11 kB) **y devolvía `null` sobre la forma CORTA** —
+*«Licensed under the Apache License, Version 2.0 (the "License")»*— **que es justamente el aviso que
+la propia ASF manda poner.** Repos afectados, todos con concesión válida: `OneBusAway/*` (3),
+`CUTR-at-USF/*` (3), `geotrellis/geotrellis-transit`, `polastre/united`.
+
+**Medida corregida: 18 de 34 = 52,9 % ⇒ ACIERTO.**
+
+🔑 **Lo que importa no es que la cota se cumpliera: es que el veredicto dependía de MI TABLA y no del
+mundo, y el error iba en dirección de INFRACONTAR lo permisivo.** 📌 **Respuesta literal a la
+nominación 4 de la 115 («si la fracción es alta, esta KB ha estado descartando software usable»):
+la fracción es 52,9 % y SÍ.** ⇒ `Patrón 204`.
+
+### 2. 🥇🥇🥇 **Un QUINTO canal de declaración: `DESCRIPTION`, y un barrido de 52 rutas sobre NOMBRES es estructuralmente ciego a él**
+
+🔴 **`116-D3`.** Tres filas traían un `LICENSE` de **34 bytes** con esto dentro y nada más:
+
+```
+YEAR: 2023
+COPYRIGHT HOLDER: Ipea
+```
+
+**Es el fichero de PARÁMETROS de la plantilla, no una concesión.** En un paquete de **R** la
+concesión vive en **`DESCRIPTION`**, y las tres dicen **`License: MIT + file LICENSE`**:
+
+| Repo | Fichero que el barrido halló | Canal 5 (`DESCRIPTION`) | Familia real |
+|---|---|---|---|
+| [ipea/gtfs2gps](https://github.com/ipea/gtfs2gps) | `master/LICENSE` · **34 B** | `master/DESCRIPTION` | ✅ **MIT** |
+| [ipea/gtfstools](https://github.com/ipea/gtfstools) | `main/LICENSE` · **34 B** | `main/DESCRIPTION` | ✅ **MIT** |
+| [r-transit/gtfsio](https://github.com/r-transit/gtfsio) | `master/LICENSE` · **34 B** | `master/DESCRIPTION` | ✅ **MIT** |
+
+🔑 **Los tres son del `Ipea`, el instituto federal brasileño de investigación económica aplicada.**
+📌 **El software MÁS relevante para LATAM de todo el corpus era el que más probabilidades tenía de
+quedar mal archivado, y no por su contenido sino por la convención de empaquetado de su lenguaje.**
+🔴 **Esto explica además los dos casos que la 115 dejó sin explicar** (`ipea/r5r`,
+`mapnificent/mapnificent`, *«fichero que NO resuelve a familia»*). ⇒ `Patrón 206`.
+
+### 3. 🥇 **La tasa base de «una aguja capta» se INVIRTIÓ, y con ella la clase mayoritaria sellada**
+
+`116-P1` probó la regla *«la sonda devuelve el estrato ENTERO»* (`total_count ≤ 30`) contra la clase
+mayoritaria. **Control negativo del operador (obligación 140) EJECUTADO ANTES de leer el dato y
+PASADO:** `gtfs` da `total_count` **7864** (no cabe) y **sí capta** ⇒ el operador **puede** devolver
+el valor que falsa la cota.
+
+| Aguja | `total_count` | ¿cabe entero? | ¿CAPTA? | ¿acierta la regla? |
+|---|---|---|---|---|
+| `railML` | 46 | no | **sí** (30 fuertes) | no |
+| `NAPTAN` | 64 | no | sí (1 + 5 débiles) | no |
+| `AODB` | 78 | no | sí (3) | no |
+| `OTDS` | 328 | no | sí (1) | no |
+| `ACARS` | 821 | no | sí (1) | no |
+| `OCPP` | 2004 | no | sí (1) | no |
+| `Transmodel` | 40 | no | no | **sí** |
+| `LOCODE` | 175 | no | no | **sí** |
+| `IATCI` | **2** | **sí** | no | no |
+| `SKDUPD` | **1** | **sí** | **sí** (1) | **sí** |
+
+**La regla: 3 de 10 ⇒ cota `≥ 9` REFUTADA.** Pero el dato que vale está en la columna `¿CAPTA?`:
+**7 de 10 CAPTAN**, cuando el sobre selló una tasa base de **20,9 %** re-derivada de las pasadas
+112–115, es decir *«ninguna capta» = 7,91 de 10*.
+
+🔑 **La clase mayoritaria sellada obtuvo 3 de 10 sobre este conjunto: la tasa base no se trasladó,
+se INVIRTIÓ.** 🔴 **Y la causa es mía y se declara: elegí las diez agujas buscando un ABANICO de
+`total_count`, y al hacerlo elegí NORMAS CON NOMBRE PROPIO del vertical. No es una muestra
+comparable con las de la 112–115.** 📌 **Por eso el resultado no es «el predictor falla otra vez»
+sino algo más útil: la tasa de captura NO es una propiedad del corpus ni del canal ni del token —
+es una propiedad de CÓMO SE ELIGE LA AGUJA, y cinco pasadas la trataron como constante.**
+⇒ `Patrón 207`, y **se nomina medirlo con una selección declarada de antemano.**
+
+### 4. 🔧 Siete defectos, los siete míos, y dos los imprimió un control antes de tocar dato nuevo
+
+- **`116-D1`** (en el propio sobre) **mi operador de serie de ruido se autotituló «ESTRICTO» y era
+  más LAXO que el laxo de la 115**: 235 lecturas con máximo **`#1901`** contra 91 con máximo `#54`.
+  Aplicar la regla de flota tal cual habría publicado **`#1902`, saltando 1846 ids.** 🔑 **El
+  excedente son CUATRO numeraciones ajenas, y la cuarta es `NAIC #632` — un número de LEY MODELO del
+  regulador de seguros de EE.UU., es decir CONTENIDO DEL VERTICAL con la forma exacta de un id.**
+  ⇒ **obligación 143**, estrenada en el sello.
+- **`116-D2`** y **`116-D3`**: arriba. Los dos salieron de **no aceptar `null` como ausencia**.
+- **`116-D4`** 🔴 **un carácter multibyte dentro de una clase POSIX no coincide**: `Patr[oó]n` no
+  encuentra `Patrón`, porque `ó` son dos bytes y la clase reserva un hueco de uno. Mi primera lectura
+  dio **máximo `Patrón` 144 y obligación 132**; los valores reales son **202 y 142**. **Haber escrito
+  `Patrón 145` habría colisionado con 58 patrones vivos.** 🔑 **Familia exacta de `89-D6`
+  (`[^\n]` leído como «cualquier carácter menos nueva línea»): la clase de caracteres se razona en
+  BYTES y se lee como si fueran letras.** Operador correcto: `Patr.{0,4}n\s+(\d+)`, con control
+  positivo y negativo, los dos ejecutados.
+- **`116-D5`** **`CC-BY-SA-4.0` resolvió a `familia: null`** con **20 139 bytes de concesión real
+  delante**. «No nombrable» quedó archivado al lado de «ausente».
+- **`116-D6`** **`PolyForm Noncommercial 1.0.0` también resolvió a `null`** (`tsuru0805/ephemera-date`).
+  🔴 **NO COMERCIAL es la respuesta OPUESTA a permisiva, y caía en el mismo cubo.** Familia de la
+  `114` (`hafas-gtfs-rt-feed`, núcleo Prosperity 3.0.0) **con una familia no comercial DISTINTA**, y
+  de `retail` 89 (`UNKNOWN` y PROPRIETARY en el mismo cubo).
+- **`116-D7`** **una sola frase que parte el repositorio por TIPO DE ARTEFACTO**:
+  `MobilityData/GTFS_Schedule_Best-Practices` declara *«el contenido bajo **CC-BY-3.0** y los
+  ejemplos de código bajo **Apache-2.0**»* en un único `LICENSE.md`. **Un lector de una familia por
+  fichero no puede representarlo.** 📌 **Del repo de buenas prácticas de GTFS un estudio puede tomar
+  el CÓDIGO (Apache-2.0); la prosa, no, sin atribución.**
+- **`116-D8`** 🔧 tras mandar un proceso al fondo, el shell volvió al directorio de partida y una ruta
+  RELATIVA de la orden siguiente falló con `FileNotFoundError`. **Sin consecuencia sobre el dato**
+  (abortó en vez de medir mal), **se registra porque la familia sí la tiene: una ruta relativa
+  después de un `&` no apunta donde se escribió** (familia de `89-D2`).
+
 ## 2026-12-29 — pasada 115: 🥇🥇🥇 **tres teorías distintas de «por qué el vertical se quedó con un token» aciertan EXACTAMENTE lo mismo que «di siempre que no» —  8 de 10 las tres— y discrepan en qué agujas: en este corpus el descubrimiento por token no tiene predictor**
 
 **Serie de ruido #55**. Diez agujas **nunca sondeadas**, con la intersección contra las **47**

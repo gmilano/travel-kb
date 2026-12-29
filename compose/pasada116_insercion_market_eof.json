@@ -1,0 +1,49 @@
+{
+ "puntero_115_publicado": [
+  562,
+  4417,
+  9197,
+  13480,
+  18205
+ ],
+ "puntero_medido_en_HEAD": [
+  562,
+  4417,
+  9197,
+  13480,
+  18205
+ ],
+ "desfase_116_P5": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "desfase_es_cero": true,
+ "medido_tras_append_con_marcador": [
+  562,
+  4447,
+  9268,
+  13590,
+  18368
+ ],
+ "re_medido_tras_sustituir": [
+  562,
+  4447,
+  9268,
+  13590,
+  18368
+ ],
+ "coinciden": true,
+ "lineas_antes": 25215,
+ "lineas_despues": 25284,
+ "lineas_tras_sustituir_iguales": true,
+ "puntero_117": [
+  562,
+  4447,
+  9268,
+  13590,
+  18368
+ ]
+}

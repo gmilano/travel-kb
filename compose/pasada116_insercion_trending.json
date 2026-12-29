@@ -1,0 +1,24 @@
+{
+ "agents/trending.md": {
+  "linea_objetivo": 17,
+  "lineas_antes": 6298,
+  "lineas_despues": 6414,
+  "anadidas": 116,
+  "borradas": 0,
+  "cabeceras_116_y_115_ahora_en": [
+   17,
+   133
+  ]
+ },
+ "repos/trending.md": {
+  "linea_objetivo": 16,
+  "lineas_antes": 7472,
+  "lineas_despues": 7514,
+  "anadidas": 42,
+  "borradas": 0,
+  "cabeceras_116_y_115_ahora_en": [
+   16,
+   58
+  ]
+ }
+}

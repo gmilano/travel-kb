@@ -8036,3 +8036,38 @@ International: `ACRIS`, `ACRIS_Seamless_Travel`) **y uno es `ITxPT/S03`, la cuen
 asociación ITxPT.** ⇒ `Patrón 173`, **séptima pasada**: el organismo de norma del vertical publica y
 no concede. **Ahora van tres organismos que conceden (UIC/OSDM, IATA-Cargo/ONE-Record, MobilityData)
 contra cuatro que no (HTNG, VDV, ACI, ITxPT).**
+
+
+## Agentes nuevos — pasada 116 (2026-12-29): el estrato que llega con la concesión LEÍDA, y la fila que la API habría hecho descartar
+
+> **Toda fila de abajo:** existencia por `git ls-remote`, estrellas y `pushed_at` por
+> `search/repositories`, **y licencia leída del fichero en 52 rutas** (26 nombres × 2 ramas),
+> nunca del badge ni del campo `license` de la API. **Cero filas de ejemplo.**
+
+| Agente / skill | Repo | Licencia (LEÍDA) | Ruta · bytes | ★ | Push | Qué es, y por qué importa |
+|---|---|---|---|---|---|---|
+| **`flyai` de Fliggy** | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** | `main/LICENSE` · 1070 B | **1322** | 2026-11-30 | **La skill de reserva de viaje de Fliggy (grupo Alibaba) publicada como producto para terceros.** 🔑 **El actor regional no publica un canal: publica la CAPA DE AGENTE para que otro la monte** |
+| **Yuntu** | [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | ✅ **MIT** | `main/LICENSE` · 1066 B | 54 | 2026-11-23 | Motor de planificación con **ruteo determinista, POIs verificados y generación anclada en hechos** (Python). 📌 **Es la arquitectura que esta KB lleva recomendando: el LLM redacta, el solver decide** |
+| Travel Guide (ZTM) | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** | `main/LICENSE` · 1072 B | 120 | 2026-12-24 | Guía de actividades por destino (TypeScript). ⚠️ **Proyecto de COMUNIDAD DE APRENDIZAJE, no de producto: útil como UI de partida, no como motor** |
+| Trip Optimizer | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN concesión en 52 rutas** (la API también dice `null`) | — | 36 | 2026-04-02 | Optimiza planes con patrón *autoresearch*. 🔴 **NO USABLE en un entregable: se publica la fila para que nadie la vuelva a buscar, con el motivo al lado** |
+
+🔑 **Los tres primeros son los únicos repositorios de AGENTE genuinamente nuevos que las ocho
+consultas obligadas produjeron esta pasada, y los tres vienen de la mitad GLOBAL del canal.** Las
+cuatro consultas regionales dieron **0** (decimosexta pasada consecutiva, ver
+`verticals/solutions.md`).
+
+📌 **Y la lección de `retail` 89 aplicada aquí en vez de citada:** las búsquedas globales también
+devolvieron agentes de propósito general con licencia verificada (OpenHands, browser-use, CrewAI,
+Agno). **No son de viaje y NO se escriben en esta tabla.** Padding con concesión verificada sigue
+siendo padding.
+
+### 🔴 La fila que la API habría hecho descartar, y van dos independientes
+
+| Repo | Dice la **API** | Dice el **FICHERO** | Ruta · bytes | Consecuencia |
+|---|---|---|---|---|
+| [pedrordgs/RailML-Utilities](https://github.com/pedrordgs/RailML-Utilities) | `None` | ✅ **MIT** | `master/LICENSE` · 1072 B | **Es el repo MÁS ESTRELLADO del estrato railML (15★) y la API lo deja sin licencia** |
+| [SebAlbert/osm2railML](https://github.com/SebAlbert/osm2railML) | `NOASSERTION` | 🔴 **GPL-3.0** | `master/LICENSE` · 32 892 B | La API oculta un copyleft FUERTE: el error va en dirección **permisiva** |
+
+🔑 **Las dos discrepancias van en direcciones OPUESTAS y por eso ninguna regla de «fíate de la API»
+sirve:** una haría descartar software usable, la otra haría **embarcar GPL-3.0 en un entregable
+creyéndolo sin licencia.** ⇒ `Patrón 204`.

@@ -1,0 +1,20 @@
+{
+ "agents/top.md": {
+  "lineas_antes": 8038,
+  "lineas_despues": 8073,
+  "anadidas": 35,
+  "borradas": 0
+ },
+ "repos/foundations.md": {
+  "lineas_antes": 8315,
+  "lineas_despues": 8381,
+  "anadidas": 66,
+  "borradas": 0
+ },
+ "verticals/solutions.md": {
+  "lineas_antes": 4903,
+  "lineas_despues": 4952,
+  "anadidas": 49,
+  "borradas": 0
+ }
+}

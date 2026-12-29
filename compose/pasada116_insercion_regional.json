@@ -1,0 +1,35 @@
+{
+ "por_region": {
+  "North America": {
+   "linea_cabecera": 562,
+   "linea_siguiente": "#### Añadido pasada 116 (2026-12-29) — el suelo del cierre l",
+   "abre_con_116": true
+  },
+  "EMEA": {
+   "linea_cabecera": 4447,
+   "linea_siguiente": "#### Añadido pasada 116 (2026-12-29) — la región donde el có",
+   "abre_con_116": true
+  },
+  "APAC": {
+   "linea_cabecera": 9268,
+   "linea_siguiente": "#### Añadido pasada 116 (2026-12-29) — la *skill* del actor ",
+   "abre_con_116": true
+  },
+  "LATAM": {
+   "linea_cabecera": 13590,
+   "linea_siguiente": "#### Añadido pasada 116 (2026-12-29) — la región aporta CÓDI",
+   "abre_con_116": true
+  }
+ },
+ "control_operador_116_D9": {
+  "menciones_de_'### EMEA'_EN_PROSA": 13,
+  "cabeceras_reales_ancladas_a_linea": 1,
+  "la_subcadena_habria_contado": 14,
+  "por_eso_se_ancla_a_linea": true
+ },
+ "cabeceras_opportunities_by_region": 1,
+ "secciones_Global": 0,
+ "bloques_116": 4,
+ "lineas": 25215,
+ "TODO_OK": true
+}

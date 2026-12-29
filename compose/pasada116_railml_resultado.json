@@ -1,0 +1,339 @@
+{
+ "filas": [
+  {
+   "slug": "finnishtransportagency/infra2railml",
+   "existe": true,
+   "stars": 11,
+   "pushed": "2023-12-15T20:30:08Z",
+   "lang": "JavaScript",
+   "lic_API": "EUPL-1.2",
+   "desc": "A command-line tool for converting selected data sets from the Finnish Railway Infrastructrure API to railML v",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 13958,
+     "familia": "EUPL"
+    }
+   ],
+   "familias_LEIDAS": [
+    "EUPL"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": true
+  },
+  {
+   "slug": "pedrordgs/RailML-Utilities",
+   "existe": true,
+   "stars": 15,
+   "pushed": "2021-06-23T15:53:42Z",
+   "lang": "Python",
+   "lic_API": null,
+   "desc": "railML validation tool",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1072,
+     "familia": "MIT"
+    }
+   ],
+   "familias_LEIDAS": [
+    "MIT"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "SebAlbert/osm2railML",
+   "existe": true,
+   "stars": 5,
+   "pushed": "2017-03-24T21:10:34Z",
+   "lang": "Java",
+   "lic_API": "NOASSERTION",
+   "desc": "Utility for creating railML infrastructure data from OpenStreetMap data",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 32892,
+     "familia": "GPL-3.0"
+    }
+   ],
+   "familias_LEIDAS": [
+    "GPL-3.0"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "tomjamesis/RailML",
+   "existe": true,
+   "stars": 2,
+   "pushed": "2022-12-08T11:39:35Z",
+   "lang": "C#",
+   "lic_API": "Apache-2.0",
+   "desc": "Full stack for various version of the open standard RailML data exchange file",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0"
+    }
+   ],
+   "familias_LEIDAS": [
+    "Apache-2.0"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "Matdata-eu/raillML-to-ERA",
+   "existe": true,
+   "stars": 5,
+   "pushed": "2026-03-06T10:27:54Z",
+   "lang": "Python",
+   "lic_API": "Apache-2.0",
+   "desc": "Demonstrating a possible pipeline for converting railML 3.2 infrastructure data to the ERA (European Railway A",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0"
+    }
+   ],
+   "familias_LEIDAS": [
+    "Apache-2.0"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "sesam-community/railml-elements",
+   "existe": true,
+   "stars": 1,
+   "pushed": "2023-07-17T06:10:34Z",
+   "lang": "Python",
+   "lic_API": "Apache-2.0",
+   "desc": "Extract elements from a bunch of railML files",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0"
+    }
+   ],
+   "familias_LEIDAS": [
+    "Apache-2.0"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "keepsky/Railml_simulator",
+   "existe": true,
+   "stars": 0,
+   "pushed": "2026-01-29T08:17:50Z",
+   "lang": "C#",
+   "lic_API": "MIT",
+   "desc": "",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1072,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1072,
+     "familia": "MIT"
+    }
+   ],
+   "familias_LEIDAS": [
+    "MIT"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "keepsky/Railml_editor",
+   "existe": true,
+   "stars": 0,
+   "pushed": "2026-03-19T04:02:18Z",
+   "lang": "C#",
+   "lic_API": "MIT",
+   "desc": "",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1067,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1067,
+     "familia": "MIT"
+    }
+   ],
+   "familias_LEIDAS": [
+    "MIT"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "stefan-panescu/py-qt-railml-cad",
+   "existe": true,
+   "stars": 0,
+   "pushed": "2026-10-29T15:35:23Z",
+   "lang": "Python",
+   "lic_API": "MIT",
+   "desc": "",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE.md",
+     "bytes": 1065,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE.md",
+     "bytes": 1065,
+     "familia": "MIT"
+    }
+   ],
+   "familias_LEIDAS": [
+    "MIT"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "atilli/RailMLViewer",
+   "existe": true,
+   "stars": 1,
+   "pushed": "2022-02-22T14:55:53Z",
+   "lang": "C#",
+   "lic_API": "GPL-3.0",
+   "desc": "App to view RailML data",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 35147,
+     "familia": "GPL-3.0"
+    }
+   ],
+   "familias_LEIDAS": [
+    "GPL-3.0"
+   ],
+   "sin_concesion_en_52_rutas": false,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "trafikverket/railML-implementation-ertms-interlocking",
+   "existe": true,
+   "stars": 1,
+   "pushed": "2026-11-13T13:46:39Z",
+   "lang": null,
+   "lic_API": null,
+   "desc": "ERTMS Interlocking railML Implementation",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias_LEIDAS": [],
+   "sin_concesion_en_52_rutas": true,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "trafikverket/railML-docs",
+   "existe": true,
+   "stars": 1,
+   "pushed": "2026-12-10T13:46:43Z",
+   "lang": "CSS",
+   "lic_API": null,
+   "desc": "",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias_LEIDAS": [],
+   "sin_concesion_en_52_rutas": true,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "fuzzysolutions/RailQGIS",
+   "existe": true,
+   "stars": 3,
+   "pushed": "2017-09-05T14:35:17Z",
+   "lang": "JavaScript",
+   "lic_API": null,
+   "desc": "A RailML Import/Export Plugin for QGIS",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias_LEIDAS": [],
+   "sin_concesion_en_52_rutas": true,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "simulate-digital-rail/railml-exporter",
+   "existe": true,
+   "stars": 0,
+   "pushed": "2025-11-06T13:10:10Z",
+   "lang": "Python",
+   "lic_API": null,
+   "desc": "",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias_LEIDAS": [],
+   "sin_concesion_en_52_rutas": true,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "Moritz-Schmidt/dtakt-railml2netzgrafik",
+   "existe": true,
+   "stars": 0,
+   "pushed": "2025-06-20T12:28:00Z",
+   "lang": null,
+   "lic_API": null,
+   "desc": "Deutschlandtakt RailML to SBB Netzgrafikeditor converter",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias_LEIDAS": [],
+   "sin_concesion_en_52_rutas": true,
+   "DISCREPA_API_vs_FICHERO": false
+  },
+  {
+   "slug": "crahmig/railML3",
+   "existe": true,
+   "stars": 1,
+   "pushed": "2014-12-15T09:14:31Z",
+   "lang": null,
+   "lic_API": null,
+   "desc": "Development of the new railML 3 version",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias_LEIDAS": [],
+   "sin_concesion_en_52_rutas": true,
+   "DISCREPA_API_vs_FICHERO": false
+  }
+ ],
+ "resumen": {
+  "sondeados": 16,
+  "existen": 16,
+  "con_concesion_LEIDA": 10,
+  "PERMISIVOS": 7,
+  "copyleft_o_EUPL": 3,
+  "SIN_concesion_en_52_rutas": 6,
+  "discrepancias_API_vs_fichero": [
+   "finnishtransportagency/infra2railml"
+  ]
+ }
+}

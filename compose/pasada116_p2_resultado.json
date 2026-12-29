@@ -1,0 +1,682 @@
+{
+ "fase1_por_consulta": {
+  "gtfs": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 12
+  },
+  "railml": {
+   "devueltos": 46,
+   "NOASSERTION_nuevos": 7
+  },
+  "airline": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 4
+  },
+  "hotel booking": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 6
+  },
+  "itinerary": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 3
+  },
+  "transit feed": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 13
+  },
+  "flight search": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 3
+  },
+  "airport": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 11
+  },
+  "travel agency": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 1
+  },
+  "netex": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 5
+  },
+  "siri transit": {
+   "devueltos": 40,
+   "NOASSERTION_nuevos": 5
+  },
+  "aviation": {
+   "devueltos": 100,
+   "NOASSERTION_nuevos": 12
+  }
+ },
+ "NOASSERTION_distintos": 82,
+ "filas": [
+  {
+   "slug": "OneBusAway/onebusaway-gtfs-modules",
+   "stars": 149,
+   "desc": "A Java-based library for reading, writing, and transforming public transit data in the GTF",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE.txt",
+     "bytes": 547,
+     "familia": null
+    },
+    {
+     "ruta": "master/LICENSE.txt",
+     "bytes": 547,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "CUTR-at-USF/gtfs-realtime-validator",
+   "stars": 99,
+   "desc": "Java-based tool that validates General Transit Feed Specification (GTFS)-realtime feeds. S",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 620,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "OneBusAway/onebusaway-gtfs-realtime-visualizer",
+   "stars": 67,
+   "desc": "A visualizer for GTFS-realtime transit data.",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE.txt",
+     "bytes": 547,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "public-transport/gtfs-via-postgres",
+   "stars": 146,
+   "desc": "Analyse GTFS Schedule data by importing it into a PostgreSQL database.",
+   "n_ficheros": 4,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 385,
+     "familia": null
+    },
+    {
+     "ruta": "main/LICENSE-APACHE",
+     "bytes": 10776,
+     "familia": "Apache-2.0"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 385,
+     "familia": null
+    },
+    {
+     "ruta": "master/LICENSE-APACHE",
+     "bytes": 10776,
+     "familia": "Apache-2.0"
+    }
+   ],
+   "familias": [
+    "Apache-2.0"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "mapnificent/mapnificent",
+   "stars": 408,
+   "desc": "Mapnificent shows you areas you can reach with public transport in a given time.",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 726,
+     "familia": "AGPL-3.0"
+    }
+   ],
+   "familias": [
+    "AGPL-3.0"
+   ],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "CUTR-at-USF/gtfs-osm-sync",
+   "stars": 97,
+   "desc": "Synchronizes public transportation data in GTFS format with OpenStreetMap.org",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 624,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "matsim-org/GTFS2MATSim",
+   "stars": 16,
+   "desc": "A GTFS to MATSim converter, maintained by the Berlin team.",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 787,
+     "familia": "GPL-2.0"
+    },
+    {
+     "ruta": "master/COPYING",
+     "bytes": 18464,
+     "familia": "GPL-2.0"
+    }
+   ],
+   "familias": [
+    "GPL-2.0"
+   ],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "ipea/gtfs2gps",
+   "stars": 85,
+   "desc": " Convert GTFS data into a data.table with GPS-like records in R",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 34,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "OneBusAway/onebusaway-gtfs-realtime-api",
+   "stars": 25,
+   "desc": "Java classes generated for GTFS-realtime extensions.",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE.txt",
+     "bytes": 1134,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "geotrellis/geotrellis-transit",
+   "stars": 40,
+   "desc": "API and libraries for generating travelsheds from OSM & GTFS data",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 647,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "ipea/gtfstools",
+   "stars": 58,
+   "desc": "General Transit Feed Specification (GTFS) Editing and Analysing Tools",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 34,
+     "familia": null
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 34,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "CUTR-at-USF/gtfsrdb",
+   "stars": 42,
+   "desc": "GTFSrDB is a tool to archive gtfs-realtime data to a database.",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 564,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "SebAlbert/osm2railML",
+   "stars": 5,
+   "desc": "Utility for creating railML infrastructure data from OpenStreetMap data",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 32892,
+     "familia": "GPL-3.0"
+    }
+   ],
+   "familias": [
+    "GPL-3.0"
+   ],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "Matdata-eu/slides-topology-assisted-positioning",
+   "stars": 0,
+   "desc": "Slidev talk on topology-assisted positioning in RailTopoModel and railML 3: linear positio",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1878,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1878,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "Matdata-eu/slides-topology-from-scratch",
+   "stars": 0,
+   "desc": "Topology from scratch: where to start building a railway micro topology, what a node is, w",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1878,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1878,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "Matdata-eu/slides-iswc2026",
+   "stars": 0,
+   "desc": "Building the Norwegian Railway Knowledge Graph: a production railway infrastructure knowle",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1944,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1944,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "Matdata-eu/slides-webinar-era-2026",
+   "stars": 0,
+   "desc": "Slides for the ERA webinar \"Don't miss the ontology train!\" (3 Dec 2026): one railway know",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1944,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1944,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "Matdata-eu/slides-railway-meso-macro-topology",
+   "stars": 0,
+   "desc": "Dots and lines: operational points, primary locations and sections of line on a mesoscopic",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1898,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1898,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "Matdata-eu/slides-cdl2026",
+   "stars": 0,
+   "desc": "Slides for ‘Building the Norwegian Railway Knowledge Graph, where the Semantic Web stack r",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1944,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1944,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "openairlinetycoon/AirlineTycoon",
+   "stars": 56,
+   "desc": "Source code of Airline Tycoon based on the GOG source code release",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "polastre/united",
+   "stars": 56,
+   "desc": "A tool to find upgrade availability on United Airlines.",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 596,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "soaring-symbols/soaring-symbols",
+   "stars": 80,
+   "desc": "Curated airline logos, icons and tail designs in SVG, with monochrome variants, brand colo",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1708,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1708,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "benhamner/crowdflower-airline-twitter-sentiment",
+   "stars": 14,
+   "desc": "",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE.md",
+     "bytes": 1163,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "franknyarkoh/bookings",
+   "stars": 59,
+   "desc": "Hotel Management App for Erpnext",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "ccordenier/tapestry5-hotel-booking",
+   "stars": 60,
+   "desc": "Seam like 'Hotel booking' demonstration Web application for Tapestry 5",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE.txt",
+     "bytes": 538,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "arnobt78/Hotel-Booking-Management-System--React-MERN-FullStack",
+   "stars": 46,
+   "desc": "A comprehensive, production-ready hotel booking platform built with the MERN stack (MongoD",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1336,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1336,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "wp-hotelier/wp-hotelier",
+   "stars": 24,
+   "desc": "Manage your hotel bookings with WordPress. ",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/license.txt",
+     "bytes": 35879,
+     "familia": "GPL-3.0"
+    },
+    {
+     "ruta": "master/license.txt",
+     "bytes": 35879,
+     "familia": "GPL-3.0"
+    }
+   ],
+   "familias": [
+    "GPL-3.0"
+   ],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "LetsFG/LetsFG",
+   "stars": 2357,
+   "desc": "LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book ",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 2173,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 2173,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "arnobt78/Hotel-Booking-Landing-Page--React-Frontend",
+   "stars": 27,
+   "desc": "A frontend-only hotel booking landing page built for learning and instruction. It demonstr",
+   "n_ficheros": 2,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 1306,
+     "familia": "MIT"
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1306,
+     "familia": "MIT"
+    }
+   ],
+   "familias": [
+    "MIT"
+   ],
+   "PERMISIVA": true
+  },
+  {
+   "slug": "KDE/itinerary",
+   "stars": 70,
+   "desc": "Itinerary and boarding pass management application",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "hofstra/itinerary",
+   "stars": 9,
+   "desc": "Web based mapping tools for humanities teaching and research",
+   "n_ficheros": 0,
+   "rutas": [],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "tsuru0805/ephemera-date",
+   "stars": 45,
+   "desc": "约会纸品：你的小机写一次约会，寄成一封火漆信；当天每一站到点才揭晓，结束收进纪念盒。可嵌入网页 + 在线试玩。",
+   "n_ficheros": 4,
+   "rutas": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 4602,
+     "familia": null
+    },
+    {
+     "ruta": "main/NOTICE",
+     "bytes": 3536,
+     "familia": null
+    },
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 4602,
+     "familia": null
+    },
+    {
+     "ruta": "master/NOTICE",
+     "bytes": 3536,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "MobilityData/GTFS_Schedule_Best-Practices",
+   "stars": 33,
+   "desc": "Best Practices for structuring General Transit Feed Specification Schedule data",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE.md",
+     "bytes": 275,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  },
+  {
+   "slug": "r-transit/gtfsio",
+   "stars": 19,
+   "desc": "Read and Write General Transit Feed Specification (GTFS)",
+   "n_ficheros": 1,
+   "rutas": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 34,
+     "familia": null
+    }
+   ],
+   "familias": [],
+   "PERMISIVA": false
+  }
+ ],
+ "resumen": {
+  "denominador_sondeado": 34,
+  "con_al_menos_un_fichero": 30,
+  "resuelven_a_PERMISIVA": 12,
+  "fraccion_permisiva": 35.3,
+  "sin_fichero_en_52_rutas": 4,
+  "cota_sellada": ">= 40 %, denominador puntuable >= 10",
+  "PUNTUABLE": true
+ }
+}

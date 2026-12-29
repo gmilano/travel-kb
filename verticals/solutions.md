@@ -4901,3 +4901,52 @@ REFERENCIA DE CONFORMIDAD, no como base de producto: se lee para cumplir la norm
   fuente)** — ninguna MIT/Apache verificable y ninguna nueva respecto de QloApps/Odoo.
 - 🔴 **`*.europa.eu` sigue inalcanzable desde este entorno: DUODÉCIMA pasada.** También
   `camara.leg.br`, `senado.leg.br` y `www.phocuswright.com`. **Declarado, no omitido.**
+
+
+## Pasada 116 (2026-12-29) — el organismo que sí publica, la licencia que no es de software, y lo que esta pasada NO halló
+
+### 🔴 `UICrail`: 26 repositorios, CERO permisivos, y 16 bajo una licencia de CONTENIDO
+
+La 113 estableció que **la UIC concede OSDM bajo Apache-2.0** y la registró como *«el primer
+organismo de norma del vertical que concede»*. Esta pasada mide **la cuenta entera** y el resultado
+obliga a matizar esa frase:
+
+| Licencia que declara la API | Repos | Ejemplos |
+|---|---|---|
+| **`CC-BY-SA-4.0`** | **16** | `SemanticRSM`, `RSM-Topology`, `RSM-OPE`, `CDM-RSM`, `RSM-GEO`, `RSM-LRS`, `CDM-Signalling` |
+| `EUPL-1.2` | 2 | `CDM-MOTIONAL`, `OntoRailAppUserWiki` |
+| `null` (sin concesión) | 6 | **`EDIFACT_to_GTFS_with_attributes`**, `SFERA-public`, `FRMCSSandbox`, `RSM`, `IRSe50405` |
+| `NOASSERTION` | 1 | `CDM-EULYNX` (versión OWL del modelo de señalización EULYNX) |
+| ✅ **MIT / Apache-2.0 / BSD / ISC** | 🔴 **0** | **ninguno** |
+
+**Verificado leyendo el fichero, no el badge:** `UICrail/SemanticRSM` → `main/LICENSE`, **20 139 B**,
+primera línea *«Attribution-ShareAlike 4.0 International»*; `UICrail/CDM-MOTIONAL` → `main/LICENSE`,
+**13 800 B**, *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»*.
+
+🔑 **`CC-BY-SA-4.0` no es una licencia de software: es una licencia de CONTENIDO, y lleva
+ShareAlike.** Lo que está bajo ella son **ontologías** (topología de vía, operaciones de tren,
+señalización, referenciación lineal ISO 19148) — exactamente el tipo de artefacto que un estudio
+**embebe** en un entregable. 📌 **Un modelo semántico con ShareAlike no se «usa»: se hereda.**
+🔴 **Antes de meter una ontología RSM en una entrega hay que leer esa cláusula, porque Creative
+Commons no fue escrita para código y no resuelve patentes ni distribución de binarios.**
+
+⇒ **El marcador correcto de `Patrón 173` no es «el organismo concede o no concede», es
+POR REPOSITORIO:** la misma UIC concede Apache-2.0 en OSDM, CC-BY-SA en sus ontologías y **nada** en
+su conversor EDIFACT↔GTFS. ⇒ `Patrón 205`.
+
+### Lo que esta pasada NO halló, y lo dice (obligación 82)
+
+- 🔴 **Ninguna plataforma vertical nueva de hotel o agencia: DECIMOSEXTA pasada consecutiva.** La
+  consulta global `open source platform travel ERP CRM MIT Apache` devolvió **exactamente lo de
+  siempre**: **Icaro (GPLv2)**, **Travilo** (licencia no declarada en la fuente), **`travelcrm`** (sin
+  licencia en la fuente) y **PHPTravels** (producto comercial de pago). **Ninguna MIT/Apache
+  verificable y ninguna nueva respecto de QloApps/Odoo.** Lo permisivo que devolvió es **genérico, no
+  de viaje**: Huly (Apache-2.0), Krayin (MIT), Apache OFBiz (Apache-2.0).
+- 🔴 **Las CUATRO consultas regionales devolvieron 0 repositorios nuevos verificados: DECIMOSEXTA
+  pasada consecutiva.** Se declara con el número delante para que **no parezca cobertura**.
+- 🔴 **El directorio sectorial `aiagentsdirectory.com/category/travel` publica literalmente
+  «0 agentes, 0 gratuitos, 0 open source»**: es una página PLANTILLA sin datos. 📌 **Una fuente que
+  devuelve ceros no es una medida de que no haya nada; es una fuente vacía, y se distingue.**
+- 🔴 **`*.europa.eu` (DECIMOTERCERA pasada), `camara.leg.br`, `senado.leg.br` y
+  `www.phocuswright.com` siguen inalcanzables desde este entorno de ingesta.** Declarado, no omitido.
+- 🔴 **La licencia propia de `gmilano/travel-kb`: CUADRAGÉSIMA CUARTA pasada sin concesión.**

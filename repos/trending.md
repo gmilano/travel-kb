@@ -13,6 +13,48 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 116: 🥇🥇 **el puente `EDIFACT → norma global` que la 115 declaró INEXISTENTE existe, lo publica la propia UIC, y no se puede usar por tres bloqueos independientes — el hueco era de NOMBRE**
+
+La 115 cerró su censo de puentes con *«**EDIFACT/PADIS** → NDC: **1** candidato, consulta de cierre
+`padis ndc converter`, `total_count` **0**»* y lo dio por hueco estructural. **Esta pasada lo
+encuentra al primer resultado de una sola aguja.**
+
+| Repo | ★ | Creado | Push | Concesión (52 rutas) | Qué hace |
+|---|---|---|---|---|---|
+| [UICrail/EDIFACT_to_GTFS_with_attributes](https://github.com/UICrail/EDIFACT_to_GTFS_with_attributes) | 1 | 2026-06-15 | 2026-06-29 | 🔴 **SIN concesión** (API: `null`) | **`EDIFACT SKDUPD` ↔ `GTFS` BIDIRECCIONAL** (Python), con atributos ASD/SER preservados en `trip_od_attributes.txt` |
+
+🔑 **El hueco era de nomenclatura por partida doble: la consulta de cierre usó el nombre del
+SUBCONJUNTO (`PADIS`) y la norma global EQUIVOCADA (`NDC`).** El mensaje de horario ferroviario se
+llama **`SKDUPD`** y su norma global es **GTFS**. `total_count` de la aguja `SKDUPD`: **1**.
+
+🔴 **Los tres bloqueos, medidos, que mantienen en pie la conclusión OPERATIVA de la 115:**
+**(1)** sin concesión en 52 rutas; **(2) su dependencia documentada no existe** — el README manda
+`pip install merits` y **PyPI devuelve `404`** para `merits` (MERITS es la base de horarios de la UIC,
+producto de socios); **(3)** 1★ y un único push desde junio de 2026.
+📌 **«Existe, lo publica el organismo y no se puede usar» es más fuerte en una propuesta que «no
+existe», porque nombra al dueño de la decisión.** ⇒ `Patrón 203`.
+
+### 🥇🥇 El estrato `railML` entero, 115 pasadas sin publicar
+
+La aguja `railML` devolvió **30 fuertes de 30** sobre `total_count` **46**. **16 sondeados con la
+concesión leída del fichero:** **7 permisivos** (4 MIT + 3 Apache-2.0, los tres con el mismo fichero
+de 11 357 B), **3 copyleft/EUPL**, **6 SIN concesión en 52 rutas**. La tabla completa, con ruta y
+bytes de cada concesión, está en `repos/foundations.md`.
+
+🔴 **Dos de los seis sin concesión son de `trafikverket`, la administración ferroviaria sueca** —uno
+de ellos el repo de DOCUMENTACIÓN del estándar, con push del **2026-12-10**. ⇒ `Patrón 173`,
+**OCTAVA pasada**; el marcador va **3 organismos que conceden contra 5 que no**.
+📌 **Lo usable de este estrato lo publican el integrador y el individuo, no quien mantiene la norma.**
+
+### 🔴 `UICrail`, la cuenta entera: 26 repositorios y CERO permisivos
+
+**16 bajo `CC-BY-SA-4.0`** —una licencia de **CONTENIDO, con ShareAlike**, puesta sobre
+**ontologías** de topología de vía, operaciones y señalización—, 2 EUPL-1.2, 6 sin concesión, 1
+`NOASSERTION`, **0 MIT/Apache/BSD/ISC**. Leído del fichero: `SemanticRSM` → `main/LICENSE`,
+**20 139 B**, *«Attribution-ShareAlike 4.0 International»*.
+🔑 **La misma UIC concede Apache-2.0 en OSDM, ShareAlike en sus ontologías y nada en su conversor: el
+marcador de `Patrón 173` hay que llevarlo POR REPOSITORIO, no por organismo.** ⇒ `Patrón 205`.
+
 ## 2026-12-29 — pasada 115: 🥇🥇 **el puente NORMA NACIONAL → NORMA GLOBAL, censado: 4 de 8 normas lo tienen con la concesión leída — y las cuatro que faltan son, TODAS, del plano AÉREO o del plano VIAL, ninguna del ferroviario-urbano**
 
 La 114 se tropezó con dos puentes (`TransXChange`→GTFS, VDV→GTFS-RT) y su nominación 5 lo llamó

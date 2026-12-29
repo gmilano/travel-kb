@@ -8313,3 +8313,69 @@ horario aéreo se sabe **leer** —cinco parsers MIT de SSIM: `sthonnard/ssimpar
 dice MIT), no publica fichero de concesión en 52 rutas**; igual `entur/damu`. ⇒ `Patrón 202`.
 **NeTEx es la norma que la UE empuja en los NAP: el puente más exigido es el único cuyo suelo es
 copyleft.**
+
+
+## Estrato railML — pasada 116 (2026-12-29): el formato de intercambio ferroviario europeo, 115 pasadas sin publicar
+
+> La aguja `railML` devolvió **30 fuertes de 30 devueltos** sobre un `total_count` de **46**: el
+> estrato cabe casi entero en una sonda. **16 sondeados con la concesión leída del fichero en 52
+> rutas.** Es el estrato que cierra el hueco `NeTEx`/`railML` que la 115 dejó abierto.
+
+| Repo | Licencia (LEÍDA) | Ruta · bytes | ★ | Push | Qué hace | ¿Base para AI? |
+|---|---|---|---|---|---|---|
+| [pedrordgs/RailML-Utilities](https://github.com/pedrordgs/RailML-Utilities) | ✅ **MIT** 🔴 *(la API dice `None`)* | `master/LICENSE` · 1072 B | 15 | 2021-06-23 | Validador de railML | **sí, sin condiciones**; 66 meses sin push |
+| [tomjamesis/RailML](https://github.com/tomjamesis/RailML) | ✅ **Apache-2.0** | `master/LICENSE` · 11 357 B | 2 | 2022-12-08 | Pila completa para varias versiones del estándar | **sí, con patente** |
+| [Matdata-eu/raillML-to-ERA](https://github.com/Matdata-eu/raillML-to-ERA) | ✅ **Apache-2.0** | `main/LICENSE` · 11 357 B | 5 | 2026-03-06 | **railML 3 → el registro de infraestructura de la ERA** (la agencia ferroviaria europea) | **sí, con patente** — y es el puente a norma de la UE |
+| [sesam-community/railml-elements](https://github.com/sesam-community/railml-elements) | ✅ **Apache-2.0** | `master/LICENSE` · 11 357 B | 1 | 2023-07-17 | Extrae elementos de lotes de ficheros railML | **sí, con patente** |
+| [keepsky/Railml_simulator](https://github.com/keepsky/Railml_simulator) | ✅ **MIT** | `main/LICENSE` · 1072 B | 0 | 2026-01-29 | Simulador sobre railML | **sí, sin condiciones** |
+| [keepsky/Railml_editor](https://github.com/keepsky/Railml_editor) | ✅ **MIT** | `main/LICENSE` · 1067 B | 0 | 2026-03-19 | Editor de railML | **sí, sin condiciones** |
+| [stefan-panescu/py-qt-railml-cad](https://github.com/stefan-panescu/py-qt-railml-cad) | ✅ **MIT** | `main/LICENSE.md` · 1065 B | 0 | 2026-10-29 | CAD de topología en PyQt | **sí, sin condiciones** |
+| [finnishtransportagency/infra2railml](https://github.com/finnishtransportagency/infra2railml) | 🔴 **EUPL-1.2** | `master/LICENSE` · 13 958 B | 11 | 2023-12-15 | Infraestructura finlandesa → railML (**agencia nacional**) | sí, **pero EUPL-1.2** |
+| [SebAlbert/osm2railML](https://github.com/SebAlbert/osm2railML) | 🔴 **GPL-3.0** *(la API dice `NOASSERTION`)* | `master/LICENSE` · 32 892 B | 5 | 2017-03-24 | OpenStreetMap → infraestructura railML | sí, **copyleft fuerte** |
+| [atilli/RailMLViewer](https://github.com/atilli/RailMLViewer) | 🔴 **GPL-3.0** | `master/LICENSE` · 35 147 B | 1 | 2022-02-22 | Visor de datos railML | sí, **copyleft fuerte** |
+
+### 🔴 Los seis del mismo estrato que NO conceden, medidos en 52 rutas cada uno
+
+| Repo | ★ | Push | Quién lo publica |
+|---|---|---|---|
+| [trafikverket/railML-implementation-ertms-interlocking](https://github.com/trafikverket/railML-implementation-ertms-interlocking) | 1 | **2026-11-13** | 🔴 **Trafikverket, la ADMINISTRACIÓN FERROVIARIA SUECA** |
+| [trafikverket/railML-docs](https://github.com/trafikverket/railML-docs) | 1 | **2026-12-10** | 🔴 **Trafikverket** — y es el repo de DOCUMENTACIÓN del estándar |
+| [fuzzysolutions/RailQGIS](https://github.com/fuzzysolutions/RailQGIS) | 3 | 2017-09-05 | Plugin de import/export para QGIS |
+| [simulate-digital-rail/railml-exporter](https://github.com/simulate-digital-rail/railml-exporter) | 0 | 2025-11-06 | Proyecto académico alemán |
+| [Moritz-Schmidt/dtakt-railml2netzgrafik](https://github.com/Moritz-Schmidt/dtakt-railml2netzgrafik) | 0 | 2025-06-20 | **Deutschlandtakt → editor de netgraph de SBB** |
+| [crahmig/railML3](https://github.com/crahmig/railML3) | 1 | 2014-12-15 | Desarrollo de la versión 3 del estándar |
+
+🔑 **`Patrón 173`, OCTAVA pasada, y esta vez con las dos de la autoridad sueca, una de ellas con push
+de hace diecinueve días.** El marcador queda **3 organismos que conceden** (UIC/OSDM Apache-2.0,
+IATA-Cargo/ONE-Record MIT, MobilityData) **contra 5 que no** (HTNG, VDV, ACI, ITxPT, **Trafikverket**).
+
+📌 **Lectura de vertical, y contradice la intuición:** de los 16, **7 son permisivos con la concesión
+leída** y los tres `Apache-2.0` comparten el mismo fichero de **11 357 B** — pero **los que mantienen
+el estándar (Trafikverket, crahmig/railML3) son justo los que no conceden.** **Lo usable lo publican
+el integrador y el individuo; la autoridad publica y no otorga.**
+
+## 🔴 El puente EDIFACT → norma global EXISTE, y la 115 lo declaró inexistente por un problema de NOMBRE
+
+La 115 cerró el censo de puentes con *«**EDIFACT/PADIS** → NDC: **1** candidato examinado, consulta de
+cierre `padis ndc converter`, `total_count` **0**»* y concluyó que el puente no existe. **Existe.**
+
+| Repo | Licencia (LEÍDA, 52 rutas) | ★ | Creado | Push | Qué hace |
+|---|---|---|---|---|---|
+| [UICrail/EDIFACT_to_GTFS_with_attributes](https://github.com/UICrail/EDIFACT_to_GTFS_with_attributes) | 🔴 **SIN concesión en 52 rutas** (API: `null`) | 1 | 2026-06-15 | 2026-06-29 | **Conversor BIDIRECCIONAL `EDIFACT SKDUPD` ↔ `GTFS`** (Python), **de la cuenta propia de la UIC**, con preservación de atributos ASD/SER en `trip_od_attributes.txt` |
+
+🔑 **El hueco era de NOMENCLATURA, por partida doble:** la consulta de cierre usó el nombre del
+**subconjunto** EDIFACT (`PADIS`) y la **norma global equivocada** (`NDC`). El mensaje de horario
+ferroviario se llama **`SKDUPD`** y su norma global es **`GTFS`, no NDC**. La aguja `SKDUPD`
+—`total_count` **1**— lo devuelve en el primer resultado.
+
+🔴 **Y aun así, la conclusión OPERATIVA de la 115 sobrevive entera, por tres bloqueos independientes
+y los tres medidos:**
+1. **No publica concesión en 52 rutas** y la API dice `null`.
+2. **Su dependencia documentada no es instalable:** el README manda `pip install merits`, y
+   **`https://pypi.org/pypi/merits/json` devuelve `404 Not Found`** (MERITS es la base de horarios
+   de la UIC, producto de socios).
+3. **1 estrella y un solo push** desde su creación en junio de 2026.
+
+📌 **Para una propuesta eso se dice así y no de otra manera: «el conversor existe, lo publica el
+propio organismo, y no se puede usar» — que es MÁS fuerte que «no existe», porque nombra al dueño de
+la decisión.** ⇒ `Patrón 203`.
