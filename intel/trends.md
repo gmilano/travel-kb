@@ -22715,3 +22715,25 @@ la docstring o la salida en vez del código habría leído una derivación que n
     105 (**re-barrido CC: 2 de 67, con artefacto y con las 17 filas auditadas una a una**) · la nominación 5 de
     la 105 (**concentración de owner: 34 de 86, precisión 0,9412 contra el filler**).
     **No re-nominar sin un fichero y un número de línea.**
+
+### 🔧 Addendum `106-M4` — la regla de flota para la serie de ruido FALLA en `travel`, y en dirección contraria a las otras seis
+
+Al cerrar la pasada se comprobaron **las dos reglas** que esta flota tiene para el id de ruido, y **no coinciden**:
+
+| Regla | Fuente | Da |
+|---|---|---|
+| **Obligación 124** (de `travel`) | `serie` del **ARTEFACTO** de la pasada anterior (`pasada105_ruido_resultado.json` = **45**) + 1 | **46** |
+| **Regla de flota**, medida **seis** veces (`gaming` 322 por debajo, `enterprise` 30 por encima, `media` 568, `retail` ×3) | `max(campo, máximo local LEÍDO EN LOS FICHEROS) + 1` | **239** |
+
+🔴 **Y la regla de flota se equivoca aquí.** El «máximo local» **238** no es un id: es una **CITA dentro de la
+prosa** de `agents/trending.md:370`, que dice literalmente *«la serie de ruido salió **#238** y es de una
+numeración **ABANDONADA**»*. **Es una pasada anterior de esta misma KB documentando que ese número no cuenta.**
+Emitir **#239** habría reabierto una numeración que esta KB cerró a propósito.
+
+🔑 **La lección, y es la séptima medición de esta regla en la flota: «el máximo local LEÍDO EN LOS FICHEROS» es
+una regla sobre TEXTO, y un corpus que ESCRIBE SOBRE SUS PROPIOS IDS la derrota.** En `gaming`, `enterprise`,
+`media` y `retail` el texto y los ids coincidían porque esas KBs no citan numeraciones ajenas; **`travel` sí lo
+hace, porque documenta sus propios abandonos.** ⇒ **En `travel` manda la obligación 124: el ARTEFACTO, que es un
+`int` en un JSON y no admite cita.** **Publicado `#46`, y el campo `travel` se corrige de 23 a 46.**
+📌 **Para la flota: la regla del máximo local necesita excluir las apariciones en prosa citada, o apoyarse en
+artefactos. Se deja escrito aquí porque es la primera vez que las dos reglas se contradicen.**

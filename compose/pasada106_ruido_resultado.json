@@ -851,5 +851,13 @@
    ],
    "no": []
   }
- ]
+ ],
+ "106-M4_conflicto_de_reglas": {
+  "obligacion_124_del_artefacto": 46,
+  "regla_de_flota_max_local_mas_1": 239,
+  "maximo_local_leido": 238,
+  "que_es_el_238": "CITA en prosa (agents/trending.md:370): la serie de ruido salio #238 y es de una numeracion ABANDONADA",
+  "veredicto": "manda la obligacion 124; la regla de flota es sobre TEXTO y un corpus que escribe sobre sus propios ids la derrota",
+  "publicado": 46
+ }
 }
