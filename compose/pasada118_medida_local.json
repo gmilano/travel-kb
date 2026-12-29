@@ -1,0 +1,423 @@
+{
+ "CERO_RED": true,
+ "slugs_distintos": 1977,
+ "slugs_distintos_minuscula": 1972,
+ "difieren_solo_en_caja": 5,
+ "filas_de_tabla_que_citan_slug": 4187,
+ "por_fichero": {
+  "agents/top.md": 967,
+  "agents/trending.md": 466,
+  "repos/foundations.md": 1028,
+  "repos/trending.md": 634,
+  "verticals/solutions.md": 324,
+  "intel/market.md": 285,
+  "intel/trends.md": 171,
+  "compose/patterns.md": 463
+ },
+ "patron_maximo": 212,
+ "patron_siguiente": 213,
+ "patrones_distintos": 197,
+ "control_patron_positivo_espera_[212,143]": [
+  "212",
+  "143"
+ ],
+ "control_patron_negativo_espera_vacio": [],
+ "obligacion_maxima": 143,
+ "SERIE_DE_RUIDO": {
+  "operador": "Serie de ruido\\s+#(\\d+)  -- ANCLADO EN LA ETIQUETA (obligacion 143)",
+  "control_positivo_espera_57": [
+   "57"
+  ],
+  "control_negativo_espera_vacio": [],
+  "lecturas_etiquetadas": 43,
+  "maximo_etiquetado": 57,
+  "serie": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   29,
+   30,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "huecos": [
+   25,
+   26,
+   27,
+   28,
+   31
+  ],
+  "campo_flota_travel": 23,
+  "ids_por_encima_del_campo_de_flota": 34,
+  "ID_DE_ESTA_PASADA": 58,
+  "regla": "max(campo_flota, maximo ETIQUETADO leido en los ficheros) + 1",
+  "apariciones_previas_del_id_debe_ser_0": 0,
+  "operador_de_MARCA_lecturas": 238,
+  "operador_de_MARCA_maximo": 1902,
+  "CARDINAL_DEL_EXCEDENTE_DE_LA_MARCA": 195
+ },
+ "MARKET": {
+  "cabecera_opportunities_lineas": [
+   560
+  ],
+  "cabeceras_region_lineas": {
+   "North America": [
+    562
+   ],
+   "EMEA": [
+    4482
+   ],
+   "APAC": [
+    9336
+   ],
+   "LATAM": [
+    13692
+   ],
+   "Global": []
+  },
+  "control_116_D9_subcadena_###_EMEA": 19,
+  "PUNTERO_EN_HEAD": {
+   "North America": 562,
+   "EMEA": 4482,
+   "APAC": 9336,
+   "LATAM": 13692,
+   "Posicionamiento Globant": 18517
+  },
+  "PUNTERO_EN_EL_CLON": {
+   "North America": 562,
+   "EMEA": 4482,
+   "APAC": 9336,
+   "LATAM": 13692,
+   "Posicionamiento Globant": 18517
+  },
+  "desfase_HEAD_vs_clon": {
+   "North America": 0,
+   "EMEA": 0,
+   "APAC": 0,
+   "LATAM": 0,
+   "Posicionamiento Globant": 0
+  }
+ },
+ "NOMINACION_3_filas_que_siguen_declarando_ausencia": {
+  "control_operador_positivo": true,
+  "control_operador_negativo": false,
+  "control_117_D3_prosa_en_celda_de_descripcion_casa": true,
+  "filas": 24,
+  "ficheros_afectados": [
+   "agents/top.md",
+   "agents/trending.md",
+   "intel/market.md",
+   "repos/foundations.md",
+   "repos/trending.md",
+   "verticals/solutions.md"
+  ],
+  "cardinal_de_ficheros_afectados": 6,
+  "por_slug": {
+   "MobilityData/gbfs": 3,
+   "Y-66/Traveler": 1,
+   "amith-vp/indian-railway-mcp": 3,
+   "bgyuds72/haji-umroh": 2,
+   "iUltimateLP/ArduinoIBIS": 2,
+   "llathrop/Dive_Service_Management": 2,
+   "mgoberfield/GIFTs": 1,
+   "michaelpersonal/trip-optimizer": 10
+  },
+  "detalle": [
+   {
+    "fichero": "agents/top.md",
+    "linea": 1855,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **sin licencia** | 36★ / 2f | 2026-04-02 | Optimiza planes con patrón *autoresearch*; **no tomable** |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 5434,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | 🔴 **ninguna** | North America (US) | optimiza planes con el patrón *autoresearch*. 🔴 **SIN LICENCIA ⇒ NO IMPORTAR** |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 6177,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** | 36 | 2026-04-02 | Optimizador de planes — **sin concesión: no incorporable** |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 7439,
+    "slugs": [
+     "amith-vp/indian-railway-mcp"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| **indian-railway-mcp** | `github.com/amith-vp/indian-railway-mcp` | ⚠️ **MIT, pero SÓLO en `package.json`** — **no hay fichero de licencia** | — | — | Servidor MCP de ferrocarril indio. **Entró por la nominación 4, no por el barrido CJK:** esta KB lo tenía marcado «sin concesión» y **su manifiesto sí concede** (`Patrón 144`) |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 7726,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«autoresearch itinerary optimizer»*, 36★ | **SIN concesión** en 20 × 2 · **ya está en 6 ficheros** | ⬜ ya inventariado, sin licencia |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8052,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| Trip Optimizer | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN concesión en 52 rutas** (la API también dice `null`) | — | 36 | 2026-04-02 | Optimiza planes con patrón *autoresearch*. 🔴 **NO USABLE en un entregable: se publica la fila para que nadie la vuelva a buscar, con el motivo al lado** |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8104,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| 🥇 [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«SIN LICENCIA ⇒ NO IMPORTAR»*, en **4 filas**, una de ellas **de la pasada 116** | ✅ **MIT** en `master/package.json` · 1116 B | **restrictiva: se descartó software usable** |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8105,
+    "slugs": [
+     "Y-66/Traveler"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [Y-66/Traveler](https://github.com/Y-66/Traveler) | sin concesión | ✅ **MIT** en `master/pyproject.toml` · 1505 B (`{ text = \"MIT\" }`) | restrictiva |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8106,
+    "slugs": [
+     "amith-vp/indian-railway-mcp"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) | sin concesión | ✅ **MIT** en `main/package.json` · 888 B | restrictiva |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8107,
+    "slugs": [
+     "llathrop/Dive_Service_Management"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [llathrop/Dive_Service_Management](https://github.com/llathrop/Dive_Service_Management) | sin concesión | ✅ **MIT** en `master/pyproject.toml` · 1343 B | restrictiva |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8108,
+    "slugs": [
+     "bgyuds72/haji-umroh"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | sin concesión | ✅ **MIT** en `main/license.txt` · 1114 B (**grafía en minúscula**) | restrictiva |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8109,
+    "slugs": [
+     "iUltimateLP/ArduinoIBIS"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | sin concesión | ✅ **MIT** en `main/LICENSE` · 1073 B | restrictiva |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8110,
+    "slugs": [
+     "mgoberfield/GIFTs"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| 🔴 [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | sin concesión | 🔴 **GPL-3.0** en `master/LICENSE.md` · 711 B **y** `master/COPYING` · 32 473 B | 🔴 **PERMISIVA: se habría embarcado GPL-3.0 creyéndolo sin licencia** |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8111,
+    "slugs": [
+     "MobilityData/gbfs"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| 🔴 [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | sin concesión | 🔴 **CC-BY-3.0** en `master/LICENSE` · 19 467 B | **licencia de CONTENIDO sobre una ESPECIFICACIÓN: no es software permisivo** |"
+   },
+   {
+    "fichero": "agents/trending.md",
+    "linea": 1399,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 36★, ya publicado en **7 ficheros**: *«sin licencia ⇒ NO IMPORTAR»* |"
+   },
+   {
+    "fichero": "agents/trending.md",
+    "linea": 1973,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **NOASSERTION** | 36 | 2026-04-02 | Sin concesión |"
+   },
+   {
+    "fichero": "agents/trending.md",
+    "linea": 2573,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| trip-optimizer | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **36** | 🔴 **ninguna** | optimiza planes con el patrón autoresearch — **no importable, sin licencia** |"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 3557,
+    "slugs": [
+     "bgyuds72/haji-umroh"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | Badge MIT **falso**: la licencia es la de CodeIgniter/BCIT. Sin concesión del autor (modo 39.º). |"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 5260,
+    "slugs": [
+     "MobilityData/gbfs"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **CC BY 3.0**, 19.467 B `e6bc9e9c4747` | 933 | La especificación. **Obra creativa, no código: atribuir y derivar, SIN concesión de patente** |"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 7164,
+    "slugs": [
+     "MobilityData/gbfs"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | 🥇 **`CC-BY-3.0`** — *corregido desde «fichero sin concesión legible»* | **933** | 2026-12-17 | **La especificación GBFS**, base del plano de micromovilidad | **Sí** — incorporable con atribución. 🔴 La API dice `NOASSERTION` |"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 227,
+    "slugs": [
+     "iUltimateLP/ArduinoIBIS"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| **VDV 301** (IBIS-IP) | el bus de datos **a bordo** del vehículo | [`iUltimateLP/ArduinoIBIS`](https://github.com/iUltimateLP/ArduinoIBIS) **MIT** · [`CatoLynx/pyIBISv2`](https://github.com/CatoLynx/pyIBISv2) *(sin concesión)* |"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 2609,
+    "slugs": [
+     "llathrop/Dive_Service_Management"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [`llathrop/Dive_Service_Management`](https://github.com/llathrop/Dive_Service_Management) | 🔴 **SIN LICENCIA** (4 ramas × 13 nombres) | 1 | 2026-05-30 | Clientes, órdenes de servicio e inventario para centros de buceo. **Vivo, pertinente y sin concesión de uso.** |"
+   },
+   {
+    "fichero": "intel/market.md",
+    "linea": 13712,
+    "slugs": [
+     "michaelpersonal/trip-optimizer"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«SIN LICENCIA ⇒ NO IMPORTAR»* en 4 filas | ✅ **MIT** | `master/package.json` · 1116 B |"
+   },
+   {
+    "fichero": "intel/market.md",
+    "linea": 13713,
+    "slugs": [
+     "amith-vp/indian-railway-mcp"
+    ],
+    "ya_marcada_como_corregida": false,
+    "texto": "| [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) | sin concesión | ✅ **MIT** | `main/package.json` · 888 B |"
+   }
+  ]
+ },
+ "presencia_previa_de_los_objetivos": {
+  "TelivityAI/otaip": {
+   "agents/top.md": 19,
+   "agents/trending.md": 15,
+   "repos/foundations.md": 4,
+   "repos/trending.md": 3,
+   "verticals/solutions.md": 9,
+   "intel/market.md": 4,
+   "intel/trends.md": 12,
+   "compose/patterns.md": 5
+  },
+  "felixsastre/typeb-reader": {
+   "agents/trending.md": 4,
+   "repos/foundations.md": 4,
+   "repos/trending.md": 4,
+   "intel/trends.md": 3,
+   "compose/patterns.md": 3
+  },
+  "felixsastre/typeb-reader-ex": {
+   "agents/trending.md": 2,
+   "repos/foundations.md": 2,
+   "repos/trending.md": 2,
+   "intel/trends.md": 1,
+   "compose/patterns.md": 1
+  }
+ },
+ "lineas_de_prepend_MEDIDAS": {
+  "agents/trending.md": 17,
+  "repos/trending.md": 16
+ },
+ "menciones_familias_no_comerciales": {
+  "PolyForm": 124,
+  "Prosperity": 9,
+  "BUSL": 5,
+  "Business Source": 4,
+  "Elastic License": 26,
+  "SSPL": 5,
+  "Commons Clause": 8,
+  "Fair Source": 0,
+  "Functional Source": 0,
+  "Source-Available": 13,
+  "CC-BY": 404
+ }
+}
