@@ -1,0 +1,1828 @@
+{
+ "n": 219,
+ "slugs": {
+  "0chu0/Triply-travel-planner": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7337",
+    "agents/trending.md:1525"
+   ]
+  },
+  "1012ayush/hospitality-cms": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "verticals/solutions.md:4598"
+   ]
+  },
+  "ARYA-RAY-0/stayledger": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2024"
+   ]
+  },
+  "Aadya2007/AI-Airport-Gate-Optimization-Simulator": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1877"
+   ]
+  },
+  "AccessMap/accessmap": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:797"
+   ]
+  },
+  "AccessMap/accessmap-webapp": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:797"
+   ]
+  },
+  "Adrianaalonso/p1_heur-stica": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1874"
+   ]
+  },
+  "AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2517",
+    "intel/market.md:2206"
+   ]
+  },
+  "AntonyM71/ski-altitude-explorer": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3265"
+   ]
+  },
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7338",
+    "agents/trending.md:1526"
+   ]
+  },
+  "BISONNL/NeTEx-NL": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6742",
+    "repos/trending.md:1975"
+   ]
+  },
+  "Badfishdivers/dchq-core": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:2610"
+   ]
+  },
+  "Baptiste-Sys32/Lift-Co": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3266"
+   ]
+  },
+  "Benjamin-de-Pourquery/glint-host-registry": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/trending.md:2143",
+    "intel/market.md:9206"
+   ]
+  },
+  "Bouyagui-diakite/CargoFlow": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:1382"
+   ]
+  },
+  "CD-debug/aurora-crm": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2023"
+   ]
+  },
+  "CMSgov/hospital-price-transparency": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:2604"
+   ]
+  },
+  "CSID-DGU/ASCP": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1170"
+   ]
+  },
+  "CatoLynx/pyIBISv2": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:8244",
+    "repos/trending.md:565"
+   ]
+  },
+  "Crunchospitality/tip-out-truth": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2954",
+    "repos/trending.md:5942"
+   ]
+  },
+  "Cyb3rlinx/reclaim": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:2992"
+   ]
+  },
+  "Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:18521"
+   ]
+  },
+  "EawagPHH/QMRA_Legionella": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2916",
+    "compose/patterns.md:4722"
+   ]
+  },
+  "ErikRFerreira/dive-shop-management": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:2611"
+   ]
+  },
+  "Experience-Team/dnsw": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4210"
+   ]
+  },
+  "Freelane/ndc-17.2": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "compose/patterns.md:7367"
+   ]
+  },
+  "GHBhaumika/tourism-accommodation-grading-ml": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4213"
+   ]
+  },
+  "GRCDEV/ANCM": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5535"
+   ]
+  },
+  "GZCIM/ibge-mcp-server": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:18399"
+   ]
+  },
+  "Gaku1205/hakata-lost-found-auction": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3618",
+    "agents/trending.md:4764"
+   ]
+  },
+  "Haohao-end/Ctrip-Style-AI-Travel-Assistant": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:317"
+   ]
+  },
+  "ICD-API/electronic-death-certificate-format": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3097"
+   ]
+  },
+  "Isaacsan02/tip-pool-calculator": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2960"
+   ]
+  },
+  "Jayashini/FiremeX": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2915",
+    "agents/trending.md:5295"
+   ]
+  },
+  "Jens-Horstmann/Buhlmann-ZHL-16": {
+   "frases": [
+    "sin concesi",
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4586",
+    "agents/top.md:4586"
+   ]
+  },
+  "JourniOne-ai/JourniOne-Planning-Skills": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:320"
+   ]
+  },
+  "JuicyKebab/amiowedcompensation": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2114"
+   ]
+  },
+  "Junior2099/Travel-authorization": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2760"
+   ]
+  },
+  "Kentaro1043/koudaisai2025-grafana": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:2562"
+   ]
+  },
+  "Kinglong84/TachoVision-Pro": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:3922"
+   ]
+  },
+  "KoDesigns/open-apis": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:7834"
+   ]
+  },
+  "LAX0509/prospeccion-datos-abiertos": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6414",
+    "agents/trending.md:2189"
+   ]
+  },
+  "LemanSachs29/FAIRTIP-API": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2958"
+   ]
+  },
+  "Lex-van-Os/Beltline": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1066",
+    "repos/trending.md:7539"
+   ]
+  },
+  "MENTZSchweiz/ojp-osdm-calculator": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:8174"
+   ]
+  },
+  "MariachiMES/UACTracker3000": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2755"
+   ]
+  },
+  "MobilityData/gbfs": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7062",
+    "agents/top.md:8111"
+   ]
+  },
+  "NguyenNhat4/Travel-Recommend-System": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4209"
+   ]
+  },
+  "Nicksantos698/api-cadastur-ma": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6368"
+   ]
+  },
+  "OAI/sig-travel": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:3211"
+   ]
+  },
+  "ODATANO/NIGHTPASS": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:2046"
+   ]
+  },
+  "OpenTestBed/itb-plugin-hcert-decoder": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "compose/patterns.md:6566"
+   ]
+  },
+  "OpenTravel/opentravel-specifications": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6687"
+   ]
+  },
+  "PAC0119/staywisee": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:6912",
+    "repos/trending.md:7891"
+   ]
+  },
+  "ParameswarKanuparthi/Baggage-Tracking-using-IoT": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1110"
+   ]
+  },
+  "PawsibleTransportation/Furflight-Pet-Transport": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5475"
+   ]
+  },
+  "SEMICeu/STR-AP": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/trending.md:2142",
+    "repos/foundations.md:6639"
+   ]
+  },
+  "SGO-88/DG-AI-Checker": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:1566"
+   ]
+  },
+  "Sagitaurus3/JOYWASI-PER-TRAVEL": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/trending.md:1462",
+    "intel/market.md:19489"
+   ]
+  },
+  "Sangeetha1106/pet-transport": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5474"
+   ]
+  },
+  "SayamAlt/Fake-Reviews-Detection": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:485",
+    "repos/foundations.md:879"
+   ]
+  },
+  "SebAlbert/osm2railML": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "compose/patterns.md:14117"
+   ]
+  },
+  "Shravannaik285/SafeguradPro": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2860"
+   ]
+  },
+  "TLeconte/acarsdec": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:6069"
+   ]
+  },
+  "TaskarCenterAtUW/AccessMap": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:7614"
+   ]
+  },
+  "TaskarCenterAtUW/workspaces-backend": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:267"
+   ]
+  },
+  "TaskarCenterAtUW/workspaces-frontend": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:267"
+   ]
+  },
+  "TransmodelEcosystem/NeTEx-Profile-EPIP": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6743",
+    "repos/trending.md:1974"
+   ]
+  },
+  "UICrail/EDIFACT_to_GTFS_with_attributes": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:8364",
+    "repos/trending.md:414"
+   ]
+  },
+  "Y-66/Traveler": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7477",
+    "agents/top.md:8105"
+   ]
+  },
+  "aatudoz/Digital-Travel-Credential-PKI-Simulation": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7604"
+   ]
+  },
+  "airservicesaustralia/APAC-IWXXM-Registry": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:13390"
+   ]
+  },
+  "aisstream/aisstream": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:5755",
+    "verticals/solutions.md:3482"
+   ]
+  },
+  "aisstream/example": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:5757"
+   ]
+  },
+  "aleccaputo/ski-lift": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3269"
+   ]
+  },
+  "ali384744/unaccompanied_minors_backend": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2761"
+   ]
+  },
+  "alibaba-flyai/flyai": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4487",
+    "agents/trending.md:4084"
+   ]
+  },
+  "alibaba-flyai/flyai-skill": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:8090"
+   ]
+  },
+  "ameetra/tip_pooling": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2957",
+    "repos/trending.md:5944"
+   ]
+  },
+  "amith-vp/indian-railway-mcp": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7439",
+    "agents/top.md:8106"
+   ]
+  },
+  "andersonor124/AnimalRelocation": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5470"
+   ]
+  },
+  "andredarcie/awesome-gtfs": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:3472"
+   ]
+  },
+  "andreshenao14/RNT_Colombia": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/trending.md:2118"
+   ]
+  },
+  "andya901/generic-ota-hotel-api-service": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "verticals/solutions.md:4837"
+   ]
+  },
+  "anhthuanhp/huyens-hotels-stays": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4211"
+   ]
+  },
+  "ankushsharma838/pawport": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5473"
+   ]
+  },
+  "anthonyrodrigues443/checkout-auditor": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "compose/patterns.md:4209"
+   ]
+  },
+  "arjunprabhulal/adk-python-mcp-client": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7545",
+    "agents/trending.md:1327"
+   ]
+  },
+  "ashokolarov/GateOptimization": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1875"
+   ]
+  },
+  "atlasforcn/startup-luggage-guardian": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:6913",
+    "repos/trending.md:7892"
+   ]
+  },
+  "audreeedale/Fire-Equipment-Inspection": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2859"
+   ]
+  },
+  "auroradsm-dev/mypettravel": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5469"
+   ]
+  },
+  "avclqyz/visor-chile-alerta": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1749"
+   ]
+  },
+  "awilson12/legionella_models": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2917",
+    "compose/patterns.md:4723"
+   ]
+  },
+  "baptistemrsl22/airport-ground-operations-optimization": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1873"
+   ]
+  },
+  "bchhaglani/Baggage-tracking": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1109"
+   ]
+  },
+  "beachlifeindeathwill-byte/ifc-compliance-rag": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2909"
+   ]
+  },
+  "bgyuds72/haji-umroh": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:8108",
+    "repos/foundations.md:3557"
+   ]
+  },
+  "bi85/Oddata-VO": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:16241"
+   ]
+  },
+  "blchoy/iwxxm-java": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:5692"
+   ]
+  },
+  "blip456/openskimap-planner": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3264"
+   ]
+  },
+  "branliu0/flight-calculator": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:655"
+   ]
+  },
+  "browoz/weatherradar-mcp": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:5529"
+   ]
+  },
+  "canicboban-source/Tacho-Command": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3965",
+    "agents/trending.md:4423"
+   ]
+  },
+  "ciaranmccormick/transidate": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:8186"
+   ]
+  },
+  "contextsprite/plugin-transitous": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6740",
+    "agents/trending.md:1974"
+   ]
+  },
+  "danpiz/MilhasAlerta": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/trending.md:1463",
+    "intel/market.md:19490"
+   ]
+  },
+  "datasets/airport-codes": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:2978"
+   ]
+  },
+  "devsharmacodes/UAC-Care-System": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2758"
+   ]
+  },
+  "digomes87/SkyPulse": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2117"
+   ]
+  },
+  "dinesh2432/AI_Powered_Tourism_Website": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6741",
+    "agents/trending.md:1959"
+   ]
+  },
+  "documenso/documenso": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:2510"
+   ]
+  },
+  "docusealco/docuseal": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:2509"
+   ]
+  },
+  "drazen-citrus/tourist-guides-registry": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/trending.md:2191"
+   ]
+  },
+  "dsantana77/Master_Cadastur-vs-CNPJ": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6369",
+    "repos/foundations.md:6484"
+   ]
+  },
+  "eduard0vieira/award-tool": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:6425"
+   ]
+  },
+  "eduardowanderleyde/turismo-brasil-lakehouse": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6367",
+    "repos/foundations.md:6485"
+   ]
+  },
+  "ernstdevreede/GeoWeb-TacImport": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:8541"
+   ]
+  },
+  "esakrissa/hotels_mcp_server": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7475"
+   ]
+  },
+  "espocrm/espocrm": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:2511"
+   ]
+  },
+  "etalab/netex-france-formation": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6741",
+    "repos/trending.md:1977"
+   ]
+  },
+  "etalab/transport-profil-netex-fr": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6740",
+    "repos/foundations.md:8980"
+   ]
+  },
+  "fabianodin23-lab/senapred-monitor": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1749"
+   ]
+  },
+  "farrel/RCAP": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1767",
+    "repos/trending.md:7160"
+   ]
+  },
+  "ggearheart/recgov-lottery": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3575"
+   ]
+  },
+  "groundcobra009/hourei-mcp-server": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:3747"
+   ]
+  },
+  "gt-health/SmartHubVRDRExport": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3098"
+   ]
+  },
+  "haxitas/koukuu-quiz": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:2563"
+   ]
+  },
+  "hmatthias25/TruckSimDispatcher": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3956"
+   ]
+  },
+  "howl-anderson/ATIS_dataset": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:7546"
+   ]
+  },
+  "iLanis-agent/delaypay": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2115"
+   ]
+  },
+  "iUltimateLP/ArduinoIBIS": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:8109",
+    "repos/trending.md:565"
+   ]
+  },
+  "iZiTTMarvin/OpenTravelQA": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7904"
+   ]
+  },
+  "iatacodes/airlabs-co-api-spec": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/trends.md:11561"
+   ]
+  },
+  "iremotenotary1/family-travel-consent-resources": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2759"
+   ]
+  },
+  "ivanaguirre171017-prog/tippool": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2961"
+   ]
+  },
+  "ivanzlu/logihub-ai": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "verticals/solutions.md:3746"
+   ]
+  },
+  "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6069",
+    "repos/foundations.md:6267"
+   ]
+  },
+  "jamintrinidad92-stack/trinidad-litigation": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:16861"
+   ]
+  },
+  "jeevanpingali/ndc-xsd-162": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "compose/patterns.md:7366"
+   ]
+  },
+  "jerramirez1/proyectornt": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/trending.md:2117"
+   ]
+  },
+  "juanjoseaguilarte/propinas": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2962"
+   ]
+  },
+  "junzis/aircraft-db": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:4765"
+   ]
+  },
+  "jvde-github/AIS-catcher": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:3481"
+   ]
+  },
+  "kanderson06/flight-award-tracker": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5504"
+   ]
+  },
+  "kavgan/OpinRank": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:7574"
+   ]
+  },
+  "kevle1/smartraveller-api": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1321",
+    "agents/trending.md:6269"
+   ]
+  },
+  "kissge/elaws-history": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:3748",
+    "compose/patterns.md:5943"
+   ]
+  },
+  "klaschukk/flightpunctuality.online": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2118"
+   ]
+  },
+  "kpaeye/Firesafetrack": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2858",
+    "agents/trending.md:5293"
+   ]
+  },
+  "kylechoidev/truestars-vn": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4208"
+   ]
+  },
+  "llathrop/Dive_Service_Management": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:8107"
+   ]
+  },
+  "locupleto/mcp-youtube-history": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:5873",
+    "agents/trending.md:2471"
+   ]
+  },
+  "lwhb/lawhub": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:3749"
+   ]
+  },
+  "magnusdv/dvir": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3092"
+   ]
+  },
+  "maicen/bim-guard": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2907",
+    "agents/trending.md:5297"
+   ]
+  },
+  "mangobanaani/metarmcp": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:5528"
+   ]
+  },
+  "markswendsen-code/mcp-delta": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:623",
+    "agents/trending.md:6598"
+   ]
+  },
+  "martincito306/rnt-turismo-bi": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6413",
+    "agents/trending.md:2188"
+   ]
+  },
+  "megumi-ben/marco-polo.skill": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:5939",
+    "intel/trends.md:15851"
+   ]
+  },
+  "mgoberfield/GIFTs": {
+   "frases": [
+    "sin concesi",
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:7063",
+    "agents/top.md:8110"
+   ]
+  },
+  "michaelpersonal/trip-optimizer": {
+   "frases": [
+    "sin concesi",
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:6488",
+    "agents/top.md:6632"
+   ]
+  },
+  "mikey92/gate-check": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:1561",
+    "agents/trending.md:6065"
+   ]
+  },
+  "ministryofjustice/Tipstaff": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "compose/patterns.md:5131"
+   ]
+  },
+  "minutenotary/travel-consent-letter": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2750",
+    "agents/trending.md:5327"
+   ]
+  },
+  "muhammad7hadii/flight-emissions-app": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:656"
+   ]
+  },
+  "nicocha/CSCA-masterlist": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:2112"
+   ]
+  },
+  "noi-techpark/transmodel-api": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6707"
+   ]
+  },
+  "nordeim/wellfond-bms": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:2309"
+   ]
+  },
+  "oeg-upm/transmodel-ontology": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6744",
+    "repos/foundations.md:7851"
+   ]
+  },
+  "oliverjohnstone/npm-buhlmann-ZH-L16": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4587"
+   ]
+  },
+  "openTdataCH/ojp-nova": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:2736",
+    "intel/trends.md:14399"
+   ]
+  },
+  "paolaphuerta/Tip-Management-System-": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2959"
+   ]
+  },
+  "peculater/cliniccases-compose": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:1824"
+   ]
+  },
+  "pedrordgs/RailML-Utilities": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:8068"
+   ]
+  },
+  "pefp96-web/fire-safety-tools": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2856",
+    "agents/trending.md:5292"
+   ]
+  },
+  "philbob500/transitous-cli": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6927",
+    "repos/trending.md:1738"
+   ]
+  },
+  "prhost/fnrh-sdk": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6415",
+    "agents/trending.md:2190"
+   ]
+  },
+  "public-transport/european-transport-feeds": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:6745",
+    "repos/trending.md:1965"
+   ]
+  },
+  "public-transport/transitous": {
+   "frases": [
+    "sin concesi",
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:5611",
+    "repos/foundations.md:6700"
+   ]
+  },
+  "qandos-git/AFRD-arabic-fake-reviews-dataset": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:7550"
+   ]
+  },
+  "ranieto/archivo-senapred": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1749"
+   ]
+  },
+  "reachosen/No_Surprises_Act_idr": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3397"
+   ]
+  },
+  "reibuehl/AnimalRFIDTagReader": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:6377"
+   ]
+  },
+  "remidb1910-max/aviation-mcp": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4121"
+   ]
+  },
+  "ritikarawlani/smart-icvp-tests": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4051"
+   ]
+  },
+  "rszarf-1/eurostat-asylum-minors-dashboard": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2757"
+   ]
+  },
+  "rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1876"
+   ]
+  },
+  "sLikitha7/airport-slot-allocation": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1871"
+   ]
+  },
+  "sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:2753",
+    "agents/trending.md:5330"
+   ]
+  },
+  "satou-aaaaa/otoshimono-kimari": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:3617",
+    "agents/trending.md:4763"
+   ]
+  },
+  "sebasarcilap-svg/RNT_Final_prediccion": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/trending.md:2116"
+   ]
+  },
+  "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/trending.md:2115"
+   ]
+  },
+  "shadowdragon9494/Gates-Optimization": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:1872"
+   ]
+  },
+  "shoon94parkk-del/mileway-award-monitor": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5503",
+    "repos/trending.md:6426"
+   ]
+  },
+  "skanditravels/SKANDI-TRAVELS": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:4212"
+   ]
+  },
+  "songhan89/sigmet-wiw2-astra": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:13391"
+   ]
+  },
+  "songyouwei/ABSA-PyTorch": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/trending.md:7568"
+   ]
+  },
+  "spatineo/iwxxm-sx-modelling": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:8542"
+   ]
+  },
+  "sv18/arinc424": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:5226"
+   ]
+  },
+  "tchophel/fds": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "verticals/solutions.md:2267"
+   ]
+  },
+  "tdenof/nusuk-packages": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:3542"
+   ]
+  },
+  "tg12/phantomtide": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:1529"
+   ]
+  },
+  "theinfinityway/csca": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:2115"
+   ]
+  },
+  "traines-source/db-hafas-gtfs-stops-mapping": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:8230"
+   ]
+  },
+  "traveltime-dev/traveltime-openapi-specification": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:5328",
+    "repos/trending.md:3212"
+   ]
+  },
+  "tule2236/Airbnb-Dynamic-Pricing-Optimization": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:745"
+   ]
+  },
+  "urbanis/gbfs-paris-scooters-analysis": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:5469"
+   ]
+  },
+  "vladvuc/sds-extract": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "repos/foundations.md:2049"
+   ]
+  },
+  "vxwong/spain-visa-monitor": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "intel/market.md:5212"
+   ]
+  },
+  "weiran-aitech/shift_schedule": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "repos/foundations.md:1563"
+   ]
+  },
+  "wiseman/osm-mcp": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/top.md:5008"
+   ]
+  },
+  "wmo-im/BUFR4": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:3318"
+   ]
+  },
+  "wmo-im/iwxxm": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "verticals/solutions.md:3318",
+    "intel/trends.md:13626"
+   ]
+  },
+  "wmo-im/iwxxm-translation": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "compose/patterns.md:9362",
+    "intel/trends.md:13626"
+   ]
+  },
+  "wyw14/cry-117": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "intel/market.md:12018"
+   ]
+  },
+  "yealexchen/flyai": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:6489",
+    "agents/top.md:6586"
+   ]
+  },
+  "yichunfu5-prog/travel-agent": {
+   "frases": [
+    "sin concesi"
+   ],
+   "donde": [
+    "agents/top.md:7336",
+    "agents/trending.md:1524"
+   ]
+  },
+  "zxcg770/PetFly": {
+   "frases": [
+    "sin licencia"
+   ],
+   "donde": [
+    "agents/trending.md:5471"
+   ]
+  }
+ }
+}

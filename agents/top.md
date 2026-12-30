@@ -8558,3 +8558,69 @@ Ver `repos/foundations.md` y `verticals/solutions.md` de esta pasada. **28 de 30
 concesión legible sin bajar un solo blob de código**; **2 no** (`moizkamran/ExcursioX`, sin fichero
 de concesión en la raíz, y `Gribadan/RentTools`, que ha desaparecido). **9 de 30 (30 %) tienen la
 rama por defecto FUERA de `main`/`master`** — ver `Patrón 238`.
+
+---
+
+## 🔁 Pasada 125 (2026-12-30) — **cero filas nuevas por TERCERA pasada consecutiva, y esta vez el canal se midió en vez de describirse**
+
+> **Serie de ruido #65.** Publicada desde `max(campo de flota 23, máximo local leído 64) + 1`
+> — **novena vez en la flota que leer el campo solo habría re-emitido ids ya usados** (42 por debajo).
+
+### Las ocho consultas obligadas, y qué devolvieron
+
+Se corrieron **las ocho**: cuatro globales y una por región (North America, EMEA, APAC, LATAM),
+con el año **calculado** (`date -u +%Y` = 2026), nunca escrito a mano.
+
+| canal | repositorios devueltos | **nuevos para este corpus** |
+|---|---|---|
+| 4 consultas **globales** | 9 slugs nombrables | **0 de dominio travel** |
+| 4 consultas **regionales** | **0** | **0** |
+
+**Los 9 slugs que la consulta global devolvió, comprobados UNO A UNO contra el corpus**
+(`grep -ril` sobre los ocho ficheros, no a ojo):
+
+| slug | ficheros del corpus que YA lo citan | ¿nuevo? |
+|---|---|---|
+| `yealexchen/flyai` | **12** | no |
+| `alibaba-flyai/flyai-skill` | **10** | no |
+| `carlyrichmond/context-engineering-ai-agent` | **8** | no |
+| `hcengineering/platform` | **8** | no |
+| `apache/ofbiz-framework` | **7** | no |
+| `RajveerSingh-24/ai_travel_agent` | **4** | no |
+| `krayin/laravel-crm` | **3** | no |
+| `Shubhamsaboo/awesome-llm-apps` | 1 | no — **y no es de travel** |
+| `aneelv75/github-trending` | **0** | **sí — y NO es de travel** (es un rastreador de trending) |
+
+⇒ **`125-P5` REFUTADA en 0** (la cota pedía **≥ 2** repositorios nuevos con licencia leída de
+fichero **y** dominio travel; se selló **ALTA a propósito para poder fallar**).
+⇒ **`125-P4` ACIERTO en 0**: las cuatro consultas regionales no devolvieron **ni un repositorio**,
+sólo prensa sectorial y casas de análisis — **undécima saturación regional consecutiva**.
+
+🔑 **Tercera pasada seguida con los dos canales agotados a la vez** (123, 124, 125). **El único slug
+«nuevo» de las ocho consultas es un rastreador de GitHub trending, no un proyecto de viaje.**
+**Padding con licencia verificada sigue siendo padding** — lección de `retail` pasada 89, aplicada
+aquí por **cuarta** vez. **Cero filas nuevas en esta tabla, y se dice en vez de callarse.**
+
+### 🟢 Lo que esta pasada SÍ añade: una fila CORREGIDA, no una fila nueva
+
+| slug | lo que el corpus publicaba | lo que esta pasada MIDIÓ | canal |
+|---|---|---|---|
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `LGPL-3.0` | ✅ **`LGPL-3.0` CONFIRMADA** — la raíz de `main` trae **`LICENSE` (GPL-3.0) + `LICENSE.LESSER` (LGPL-3.0) + `NOTICE.md`** | `tree:0` sin `head -1`, 3 blobs leídos |
+
+⇒ **`125-P3` ACIERTO.** La **única** discrepancia que la pasada 124 publicó sobre 30 slugs
+(`cambia = SI`) **era un fallo de INSTRUMENTO y no de dato**: su `head -1` tomó `LICENSE` y nunca
+vio `LICENSE.LESSER`, que es **el fichero que concede**. 🔴 **La fila publicada era correcta todo el
+tiempo** y queda **retractada la sospecha**, no la fila. Ver `Patrón 237`, confirmado aquí con el
+instrumento corregido.
+
+### 🔴 Y una advertencia sobre un repo YA publicado, que un pliego no debe pasar por alto
+
+[`TelivityAI/haip`](https://github.com/TelivityAI/haip) (Apache-2.0, 73★, `pushed_at`
+2026-12-24) trae en su raíz un segundo fichero, **`THIRD_PARTY_LICENSES`**, y **no es una
+concesión**: es una **atribución de modelos**. Dice literalmente que *«no se redistribuyen pesos de
+modelo de terceros en este repositorio»* y que **el modelo se distribuye aparte como un GGUF que se
+carga en Ollama**, con atribución a **Gemma 4 E4B (Google DeepMind, Apache-2.0)** y **Qwen 3.5-4B
+(Alibaba)**.
+🔑 **Para un encargo esto es material: el código es Apache-2.0, pero el MODELO no viaja en el
+repositorio y su cadena de licencias es OTRA.** Un inventario que sólo lea `LICENSE` publica
+«Apache-2.0» y **no ve que falta el artefacto que hace funcionar al producto.**

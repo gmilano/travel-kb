@@ -15295,6 +15295,13 @@ corpus de la flota tiene ya las dos mitades medidas:
 🔴 **Corolario de caja, cobrado dos veces:** `Kamra-PMS/kamra-pms` concede en **`license.txt`
 MINÚSCULA**. Las 21 grafías de `lector_concesion_v2.py` incluyen `LICENSE.txt` y **son sensibles a
 la caja**. `122-D4` ya anotó esto mismo y **no se arregló**; ha vuelto a costar una fila.
+> 🔴 **RETRACTADO EN LA PASADA 125 (`125-M1`, `Patrón 240`), CERO RED.** Este corolario es
+> **FALSO en sus dos mitades**: `lector_concesion_v2.py` tiene **36 grafías, no 21**, e **incluye
+> `license.txt` en minúscula** — `122-D4` **SÍ se arregló en la pasada 122**. Las «21 grafías»
+> son la **transcripción a mano** del comentario de `pasada124_canal_tree0.sh`, que perdió **14 de
+> las 36**. ⇒ `Kamra-PMS/kamra-pms` **no** es una fila perdida por caja: es un **FALSO POSITIVO**
+> del instrumento de la 124. **El texto de arriba se conserva, no se borra, para que la cadena de
+> propagación quede legible.**
 
 ---
 
@@ -15360,3 +15367,163 @@ gh api -X GET search/repositories -f q="repo:$S" --jq '.total_count'
 | *«es un `.template`, no es una concesión»* | **1.074 B de MIT íntegra**, y el único grant del repo (`Patrón 239`) |
 | *«el buscador da 422, el repo murió»* | **422 también es un renombrado.** Hace falta el `raw` (`Receta P124-2`) |
 | *«los 10 candidatos de la búsqueda son hallazgos»* | **Los 10 ya estaban en el corpus.** El buscador está devolviendo este mismo KB |
+
+---
+
+## Patrón 240 — una transcripción a mano se convierte en PATRÓN PUBLICADO, y luego en NOMINACIÓN
+
+**Qué es.** Un instrumento nuevo **re-implementa a mano** una lista o una regla que ya vive en un
+módulo del propio repositorio. La transcripción pierde entradas. El resultado de ese instrumento se
+publica. Y en la pasada siguiente **el error transcrito se cita como propiedad del módulo**, no del
+instrumento, hasta que alguien **abre el módulo**.
+
+**Instancia cobrada (pasada 125, CERO RED).** Medido con `compose/pasada125_grafias.py`, que extrae
+**las dos listas de sus propios ficheros** y no transcribe ninguna:
+
+| artefacto | qué afirma | qué es verdad |
+|---|---|---|
+| comentario de `pasada124_canal_tree0.sh` | *«Las **21** grafías EXACTAS **leídas de** `lector_concesion_v2.py`»* | 🔴 **su propia lista tiene 22**, `v2` tiene **36**, y **14 de las 36 faltan** |
+| `Patrón 239`, corolario final | *«Las 21 grafías de `lector_concesion_v2.py` … **son sensibles a la caja**. `122-D4` … **no se arregló**»* | 🔴 **`122-D4` SÍ se arregló en la 122**: `v2` trae `license`, `license.md`, `license.txt`, `licence`, `licence.md`, `licence.txt`, `License`, `License.md`, `License.txt`, `Licence`, `Licence.txt` |
+| nominación 2 para la 125 | *«ARREGLAR LA CAJA en `lector_concesion_v2.py` … ha vuelto a costar una fila»* | 🔴 **no hay nada que arreglar en `v2`**; la fila la perdió **el script de la 124** |
+
+**11 de las 14 grafías perdidas son exactamente las variantes de caja que la 122 añadió para
+arreglar `122-D4`.** El script las perdió, su comentario dijo haberlas leído, y el patrón las dio
+por ausentes del módulo.
+
+🔴 **Consecuencia aritmética, fila a fila.** El script marcó `fuera_de_21 = SI` en **2 de 30**:
+`Kamra-PMS/kamra-pms` → `license.txt`, que **SÍ está en `v2`** ⇒ **FALSO POSITIVO**; y
+`TaskarCenterAtUW/workspaces-backend` → `LICENSE.template`, verdadero. **El número real es 1 de 30.**
+`124-P3` pedía ≥ 3, se declaró REFUTADA *«a una fila del bar»* y **estaba a dos.**
+
+**Cómo se detecta.** **Extraer la lista del módulo en TIEMPO DE EJECUCIÓN**, nunca copiarla:
+```bash
+GRAFIAS="$(python3 -I -c "
+import re; s=open('compose/lector_concesion_v2.py',encoding='utf-8').read()
+m=re.search(r'NOMBRES = \[(.*?)\]',s,re.S)
+print('\n'.join(re.findall(r'\"([^\"]+)\"',m.group(1))))")"
+```
+**Y si un comentario dice «leídas de X», comprobar la cardinalidad contra X antes de creerlo.**
+
+🔑 **La ley, que es más grande que el caso:** el error no se propagó por ser sutil, sino porque
+**cada artefacto citaba al anterior en vez de a la fuente**. Comentario → patrón publicado →
+nominación: **tres niveles de autoridad creciente sobre una lista que nadie volvió a abrir.**
+**Una nominación que nombra un fichero sin abrirlo hereda el error del que la escribió.**
+**Tercera vez en seis pasadas que esta KB nomina arreglar algo que ya estaba arreglado** (121, 124, 125).
+
+## Patrón 241 — contar la composición protege del DENOMINADOR, no de la TASA
+
+**Qué es.** La regla *«cuenta la composición del conjunto antes de poner un número en el bar»*
+(`123-M1`, aplicada en la 124 y en la 125) **sólo arregla la mitad del problema**. Un bar necesita
+**un denominador** y **una tasa**. Contar la composición fija el denominador. **La tasa se sigue
+suponiendo, y una tasa supuesta sobre un denominador correcto falla igual de fuerte.**
+
+**Instancia cobrada (pasada 125).** `125-M2` contó bien: denominador **28 y no 30** (se excluyeron
+los dos slugs que *no pueden* tener más de un fichero). Luego **dedujo las convenciones de fichero a
+partir de la familia de licencia** y llamó a eso «19 de 28 estructuralmente plausibles». Medido:
+
+| convención supuesta | se cumplió | realidad |
+|---|---|---|
+| GNU: la LGPL se distribuye como `COPYING` + `COPYING.LESSER` | **0 de 2** | `odoo` → `LICENSE` + `COPYRIGHT`; `OpenTripPlanner` → **sólo `LICENSE`** |
+| Apache: `LICENSE` + `NOTICE` | **2 de 7** | sólo `mustangproject` y (en otra grafía) `haip` |
+| **total** | **5 de 28** | contra **19** supuestos y un bar de **≥ 8** |
+
+**`125-P1` REFUTADA (5 contra ≥ 8) y `125-P2` REFUTADA (1 contra ≥ 2).** Las dos por la misma causa.
+
+🔑 **La distinción operativa:** *«hay 12 repos de familia GNU»* es una **MEDIDA** (salió de contar
+filas). *«los repos GNU traen dos ficheros»* es una **CONVENCIÓN RECORDADA**, y en este estrato es
+falsa en **12 de 12**. **Un bar sólo está fundado si la TASA también salió de contar algo.**
+**Si la tasa no se puede medir sin gastar el presupuesto que el bar iba a autorizar, el honesto es
+sellar un bar EXPLORATORIO y decirlo, no vestir un recuerdo de composición.**
+
+## Patrón 242 — un estrato elegido por estar BIEN DOCUMENTADO no es representativo en el eje de la rama
+
+**Qué es.** `Patrón 238` midió *«la rama por defecto fuera de `main`/`master` … es el **30 %** de un
+estrato insignia»* y de ahí la 124 dedujo que *«toda conclusión de "no tiene licencia" tomada
+probando sólo `main` y `master` es sospechosa»*. **Medido sobre la población que esa frase acusa, el
+efecto es veinte veces menor.**
+
+| población | fuera de `main`/`master` | % |
+|---|---|---|
+| **30 filas insignia** (`Patrón 238`, pasada 124) | 9 | **30,0 %** |
+| **219 filas archivadas SIN CONCESIÓN / SIN LICENCIA** (pasada 125, 216 resuelven) | **4** | **1,85 %** |
+
+**Por qué difieren, que es el patrón.** El estrato insignia se congeló como *«filas de tabla con
+slug y licencia en la misma línea, las 30 primeras»* — es decir, **las filas MEJOR DOCUMENTADAS**,
+que son los **proyectos grandes**, y los proyectos grandes **viven en ramas de release**: `20.0`,
+`19.0`, `dev-2.x`, `develop`, `beta`. **La cola larga de repositorios pequeños vive en `main`.**
+⇒ **El criterio que seleccionó el estrato está CORRELACIONADO con la variable medida.**
+
+🔑 **Y los CUATRO casos se re-sondearon en su rama verdadera** —`etalab/transport-profil-netex-fr@v2.4`,
+`TaskarCenterAtUW/workspaces-frontend@develop`, `CSID-DGU/ASCP@turkish` y `wyw14/cry-117@bug2_green`—
+y **ninguno tiene fichero de concesión en la raíz de esa rama** ⇒ **0 de 216 veredictos de ausencia
+quedan invalidados por la rama.**
+🔴 **Sub-hallazgo: en la cola larga la rama rara NO es de release.** `turkish` es una rama de
+**idioma** y `bug2_green` una de **depuración**, dejadas por defecto **por descuido**. La familia de
+VERSIÓN (`19.0`, `20.0`) es un fenómeno **del estrato insignia**. **El mismo síntoma tiene dos
+causas distintas según el tamaño del proyecto.** `Patrón 238` **no se retracta: se le pone ámbito.**
+Sigue siendo cierto que hay que resolver la rama antes de clonar; **deja de ser cierto que el corpus
+tenga un 30 % de veredictos de ausencia en duda.**
+
+**Regla.** **Antes de generalizar un porcentaje, preguntar por qué entraron ESOS miembros al
+estrato.** Si el criterio de entrada se parece a la variable medida, el porcentaje describe el
+criterio y no el mundo.
+
+---
+
+### `Receta P125-1` — leer la concesión de un repositorio **sin bajar código**, con la cardinalidad incluida
+
+**Para qué.** Resolver «¿qué licencia tiene este repo?» cuando la respuesta puede ser **más de una**.
+**Coste: 1 `ls-remote` + 1 clon sin blobs + N blobs de ≤ 8 líneas.** Instrumento completo en
+`compose/pasada125_cardinalidad.sh`.
+
+```bash
+S="GIScience/openrouteservice"
+# 1) LA RAMA PRIMERO, siempre (Patron 238). Nunca adivinar main/master.
+RAMA="$(git ls-remote --symref "https://github.com/$S" HEAD \
+        | sed -n 's|^ref: refs/heads/\([^\t ]*\).*|\1|p')"
+# 2) arbol sin blobs, en directorio nuevo y vacio
+D="$(mktemp -d)"
+git clone -q --filter=tree:0 --no-checkout --depth 1 --branch "$RAMA" \
+    "https://github.com/$S" "$D"
+# 3) TODAS las candidatas de la raiz -- SIN head -1 (Patron 237)
+git -C "$D" ls-tree HEAD --name-only \
+  | grep -iE '^(.*licen[cs]e.*|copying.*|notice.*|unlicen[cs]e.*|copyright.*)$'
+# => LICENSE, LICENSE.LESSER, NOTICE.md   <-- cardinalidad 3
+# 4) titulo de cada una, a demanda
+for R in LICENSE LICENSE.LESSER; do echo "== $R"; git -C "$D" show "HEAD:$R" | head -3; done
+rm -rf "$D"
+```
+🔴 **Si el conteo del paso 3 es > 1, la celda no puede cerrarse sin decir CUÁL se eligió.**
+🔴 **Y antes de comparar familias, separar las que NO CONCEDEN** (`NOTICE`, `COPYRIGHT`,
+`THIRD_PARTY_LICENSES`): incluirlas convierte `AGPL + NOTICE` en «dos familias» y **despeja un bar
+sin significar nada** (medido: bruto 2 contra concesiones 1).
+
+### `Receta P125-2` — comprobar la PREMISA de una nominación antes de gastar la pasada en ella
+
+**Para qué.** Tres de las últimas seis pasadas de esta KB nominaron arreglar algo **ya arreglado**.
+El cheque cuesta **cero red** y **un minuto**.
+
+```bash
+# 1) Si la nominacion nombra un FICHERO, abrelo. Si nombra una LISTA, cuentala.
+python3 -I -c "
+import re; s=open('compose/lector_concesion_v2.py',encoding='utf-8').read()
+m=re.search(r'NOMBRES = \[(.*?)\]',s,re.S); L=re.findall(r'\"([^\"]+)\"',m.group(1))
+print(len(L), 'grafias'); print('license.txt' in L)"
+# 2) Compara contra lo que el instrumento ACUSADO declara tener
+grep -n 'grafias EXACTAS' compose/pasada124_canal_tree0.sh
+# 3) Si no cuadran, el defecto esta en el INSTRUMENTO, no en el modulo.
+```
+🔑 **Regla: una nominación hereda la autoridad del artefacto que la escribió, no la del módulo que
+acusa.** Antes de ejecutarla, **leer el módulo, no la nominación.**
+
+### `Receta P125-3` — 🔴 Lo que NO conviene prometer, versión pasada 125
+
+| No prometer | Por qué, medido en la 125 |
+|---|---|
+| *«contamos la composición, el bar está fundado»* | **Fija el denominador, no la tasa.** Dos cotas refutadas con el denominador correcto (`Patrón 241`) |
+| *«los repos GNU traen `COPYING` + `COPYING.LESSER`»* | **0 de 2 LGPL de este estrato.** `odoo` trae `COPYRIGHT`; `OpenTripPlanner`, nada |
+| *«los Apache traen `NOTICE`»* | **2 de 7** |
+| *«el 30 % de los "sin licencia" puede estar mal por la rama»* | **1,5 % sobre las 67 filas reales**, y **0 veredictos invalidados** (`Patrón 242`) |
+| *«la API de GitHub es un segundo canal»* | **7 de 9 coinciden, 2 son `NOASSERTION`, 1 es INCORRECTA** — y falla **en los mismos repos** que el `head -1` (`Patrón 237`) |
+| *«`122-D4` sigue sin arreglar»* | **Está arreglado desde la 122.** Lo roto es el script de la 124 (`Patrón 240`) |
+| *«es un `THIRD_PARTY_LICENSES`, dirá la licencia»* | **Es atribución de MODELOS**, y en `haip` dice que **los pesos no viajan en el repo** |

@@ -5446,3 +5446,52 @@ verificación, no el 0.
 QloApps (OSL-3.0 núcleo + AFL-3.0 módulos)»* y el de **2918** sigue publicando *«Módulo de ficha de
 destino y motor de reserva»*. **La marca los encabeza con la retractación; no reescribe la frase.**
 Reescribir 197 bloques es trabajo de otra pasada y **se nomina, no se simula.**
+
+---
+
+## 🔁 Pasada 125 (2026-12-30) — **el hueco de la plataforma vertical, declarado en vez de rellenado**
+
+> **Serie de ruido #65.** La consulta obligada `open source platform travel ERP CRM MIT Apache` se
+> corrió entera. **Lo que devolvió es un hueco, y un hueco informado es información.**
+
+### 🔴 No hay ERP/CRM **específico de viaje** bajo MIT, Apache 2.0 ni BSD
+
+La consulta devolvió **cuatro** candidatos de dominio travel y **ninguno sirve a un estudio**:
+
+| candidato | qué es | por qué NO entra como fila |
+|---|---|---|
+| **Travilo** (SourceForge) | booking + ticketing + finanzas + gestión B2B de agentes + CRM | 🔴 **no publica licencia** en la ficha. **Sin concesión nombrada no hay fila** |
+| **PHPTravels** | CRM de viaje «con código fuente incluido» | 🔴 **producto COMERCIAL por tramos de pago.** *Source-available*, **no open source** |
+| **ICARO** (SourceForge) | herramienta para agencia de viaje | **GPLv2** — copyleft fuerte, **fuera del foco MIT/Apache/BSD** |
+| **TravelCRM** (PyPI) | CRM en Pyramid para agencias | **no declara licencia** en la ficha del paquete |
+
+⇒ **El patrón del vertical se sostiene, por enésima pasada: lo permisivo es GENÉRICO y lo
+específico de viaje es COPYLEFT o CERRADO.** Lo permisivo que devolvió la consulta
+—`krayin/laravel-crm` (MIT), `hcengineering/platform` (Huly, Apache-2.0),
+`apache/ofbiz-framework` (Apache-2.0)— **no es de viaje**, y **los tres ya están en este corpus**.
+⚠️ **Las licencias de esta tabla provienen de FICHAS DE DIRECTORIO, no de lectura de fichero de
+concesión**, y van etiquetadas como tales: **este corpus no las publica como filas verificadas.**
+
+### 🟢 Lo que sí quedó verificado por lectura de fichero esta pasada, sobre filas YA publicadas
+
+| plataforma | concesión REAL, leída | consecuencia para un encargo |
+|---|---|---|
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) (14.738★, rama **`develop`**) | **`LICENSE.md` → OSL-3.0** | núcleo OSL-3.0; **los módulos son otra cosa** — ver `Patrón 233` y `Receta P123-1` |
+| [`odoo/odoo`](https://github.com/odoo/odoo) (56.757★, rama **`20.0`**) | **`LICENSE` → LGPL** + un **`COPYRIGHT`** que no concede | LGPL: **enlazable**, pero la API de GitHub dice `NOASSERTION` y un inventario automático lo deja en blanco |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) (2.812★, rama **`dev-2.x`**) | **`LICENSE` → LGPL**, fichero único | idem: **`NOASSERTION` en la API** |
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) (2.020★) | **`LICENSE` GPL + `LICENSE.LESSER` LGPL + `NOTICE.md`** | 🟢 **LGPL-3.0 CONFIRMADA.** La API dice `GPL-3.0` y **descalificaría de más** |
+| [`ZUGFeRD/mustangproject`](https://github.com/ZUGFeRD/mustangproject) (535★, rama **`master`**) | **`LICENSE` → Apache-2.0** + `NOTICE` | **facturación electrónica alemana, Apache-2.0**: el tramo fiscal EMEA sí es permisivo |
+| [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/workspaces-backend) (4★) | **`LICENSE.template` → MIT íntegra** | **sigue siendo medio stack**: el [frontend](https://github.com/TaskarCenterAtUW/workspaces-frontend) no tiene licencia |
+
+🔑 **Tres de las seis plataformas insignia de este vertical NO viven en `main` ni en `master`**
+(`develop`, `20.0`, `dev-2.x`). **Un `git clone` sin `--branch` resuelto por `ls-remote --symref`
+trae otra cosa de la que el pliego dice.**
+
+### 🔴 Advertencia de composición para un pliego, nueva y concreta
+
+[`TelivityAI/haip`](https://github.com/TelivityAI/haip) (Apache-2.0, 73★) es **código Apache-2.0 sin
+el modelo dentro**. Su `THIRD_PARTY_LICENSES` dice que **no redistribuye pesos** y que el modelo
+**se entrega aparte como GGUF para Ollama**, derivado de **Gemma 4 E4B** (Google DeepMind) y
+**Qwen 3.5-4B** (Alibaba). ⇒ **Componer sobre `haip` es aceptar DOS cadenas de licencia, y la del
+modelo no está en el repositorio.** Un inventario que lea sólo `LICENSE` publica «Apache-2.0
+limpio» y **no ve que el artefacto que hace funcionar al producto viaja por otro canal.**

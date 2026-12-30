@@ -561,6 +561,26 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 
 ### North America
 
+#### Añadido pasada 125 (2026-12-30) — North America: **la pasada que NO trae cifra nueva, y lo dice en vez de reescribir la vieja con otras palabras**
+
+- 🔴 **RE-CONFIRMACIÓN EXPLÍCITA, NO HALLAZGO.** Las consultas de esta pasada devolvieron para esta
+  región **las mismas cuatro cifras que la 124 ya publicó**, de las mismas fuentes: reservas
+  referidas por AI **por debajo del 1–2 %** (Skift, MEDIDA), proyección de **15–50 % de billetes
+  aéreos en dos años** (Phocuswright, PRONÓSTICO), uso de Gen AI en planificación **triplicado
+  2023→2025** (Deloitte) y **reserva hotelera agentic de Google en pruebas vivas en EE. UU. desde
+  agosto de 2026**. 🔑 **No se reescriben con otras palabras para aparentar novedad: se marcan como
+  re-confirmadas y se deja la redacción de la 124 como la canónica.**
+- **Lo único que esta pasada añade sobre la región, y es de tono, no de dato:** el cierre de
+  **The Phocuswright Conference 2026** se resumió en tres ejes — **crecimiento B2B**, **reserva por
+  AI** y **presión sobre el viaje a EE. UU.** El tercero es un viento de cara de DEMANDA, no de
+  tecnología, y esta KB no lo tenía anotado junto a los otros dos.
+- 🔴 **Hueco declarado, segundo ciclo consecutivo sin cerrar:** **cero repositorios** de esta región
+  en las consultas obligadas (**undécima saturación**, `125-P4`), y **sigue sin mirarse** el estado
+  de las normas estatales de AI (California, Colorado) frente al marco federal propuesto en marzo de
+  2026. **La 124 lo declaró como hueco y la 125 no lo cerró: se repite el aviso en vez de dejarlo
+  caer.**
+
+
 #### Añadido pasada 124 (2026-12-30) — North America: **la horquilla más ancha que esta KB ha publicado sobre un mismo hecho — 15–50 % frente a «menos del 1–2 %» — y las dos cifras son del mismo trimestre**
 
 - 🔴 **DOS cifras sobre la misma pregunta, separadas por un orden de magnitud y medio.** Phocuswright
@@ -4688,6 +4708,42 @@ pasada halló **un solo puente norteamericano** (`OneBusAway/onebusaway-gtfs-rea
 Apache-2.0, **56 meses sin push**) frente a **siete europeos**.
 
 ### EMEA
+
+#### Añadido pasada 125 (2026-12-30) — EMEA: **la región con el dato de adopción más duro de esta pasada, y el único tramo del mercado donde el dinero se puede contar**
+
+- 🥇 **ADOPCIÓN, con muestra y marcos nombrados:** el informe **Marriott Bonvoy 2026 para EMEA**,
+  sobre **más de 22.000 adultos en 11 mercados**, mide que **más de la mitad de los viajeros de EMEA
+  ya ha usado AI** para planificar o investigar un viaje, y que **el 50 % está dispuesto a usarla
+  para reservar alojamiento**. 🔑 **Es la cifra de DISPOSICIÓN A RESERVAR más alta que esta KB tiene
+  registrada en cualquier región, y contrasta de frente con el < 1–2 % de reservas efectivas de
+  North America.** ⚠️ Investigación de proveedor (una cadena hotelera): etiquetada.
+- **Y la adopción ya no es sólo joven:** **29 % de los viajeros de 55–64 años** usaron AI este año,
+  **desde el 18 % en 2024**. **La franja que más crece es la que la industria daba por perdida.**
+- 💶 **EL TRAMO DONDE EL DINERO SE PUEDE CONTAR:** las startups europeas de AI aplicada a viaje
+  levantaron **158 M$ en los tres primeros trimestres de 2026**, **más del 20 % de toda la
+  financiación de riesgo europea divulgada del año** en el sector. 🔑 **Una de cada cinco monedas de
+  capital riesgo europeo con destino declarado fue a AI de viaje.**
+- 🔴 **REGULACIÓN — ES EL DIFERENCIAL DE LA REGIÓN Y VA EN DIRECCIÓN OPUESTA A NORTH AMERICA:** el
+  **Reglamento Europeo de AI (EU AI Act)** entra en **plena aplicación**. Mientras el marco federal
+  propuesto en EE. UU. apunta a **desregular y unificar**, el europeo impone **marco integral de
+  confianza y equidad** sobre un **mercado de viaje fragmentado**. ⇒ **EMEA es donde la AI de viaje
+  tiene que demostrar que funciona ATRAVESANDO FRONTERAS Y BAJO NORMA**, que es exactamente el
+  encargo que un estudio puede vender aquí y no en NA.
+- **Despliegues nombrables de esta pasada:** **Finnair**, primera aerolínea del mundo en crear un
+  **Native Order** sobre **Nevio** · **Accor** desplegando el **G3 Revenue Management System** de
+  **IDeaS** en su cartera global.
+- 🔴 **Y el freno, con números:** entre propietarios hoteleros los mayores obstáculos a más AI son
+  **privacidad y seguridad del dato (46 %)**, **coste (42 %)** e **integración con sistemas legados
+  (40 %)**. 🔑 **Dos de los tres frenos son de INGENIERÍA DE INTEGRACIÓN, no de modelo** — y ésa es
+  la forma del encargo.
+- 🟢 **Lo que esta región sí aporta en código, verificado por lectura de fichero esta pasada:**
+  [`ZUGFeRD/mustangproject`](https://github.com/ZUGFeRD/mustangproject) (**Apache-2.0** leída en
+  `LICENSE`, 535★, rama **`master`**) — facturación electrónica alemana. **El tramo fiscal de EMEA es
+  permisivo**, al contrario que el núcleo de ruteo (LGPL) y la capa de sector público (EUPL).
+- 🔴 **Hueco declarado:** **cero repositorios nuevos** de esta región en las consultas obligadas
+  (`125-P4`), y **no se encontró ni una acción de ENFORCEMENT concreta** de un regulador europeo
+  contra AI de viaje: sólo el marco. **La ausencia de sanciones es información y se escribe.**
+
 
 #### Añadido pasada 124 (2026-12-30) — EMEA: **la primera cifra de esta KB que mide el FRENO en vez del interés, y los tres frenos son de ingeniería, no de mercado**
 
@@ -9791,6 +9847,42 @@ copyleft.** ⇒ `Patrón 202`.
 
 ### APAC
 
+#### Añadido pasada 125 (2026-12-30) — APAC: **la única región con una SANCIÓN REGULATORIA medible, y la única donde la adopción EMPRESARIAL supera a la del viajero**
+
+- 🔴 **LA SANCIÓN, QUE ES EL DATO REGULATORIO MÁS DURO DE TODA LA PASADA EN CUALQUIER REGIÓN:** el
+  regulador de mercado de **China multó a Trip.com Group con 763 M$ por infracciones antimonopolio**
+  (julio de 2026). 🔑 **Mientras EMEA tiene marco sin sanciones y North America tiene dirección
+  desreguladora, APAC tiene una multa cobrada de tres cifras en millones — y no es sobre AI, es
+  sobre POSICIÓN DE MERCADO de la plataforma que distribuye la AI.** **El riesgo regulatorio de la
+  región entra por la puerta de la competencia, no por la del modelo.**
+- 🥇 **LA INVERSIÓN QUE DISTINGUE A LA REGIÓN: aquí la empresa va POR DELANTE del viajero.**
+  **Booking.com** mide **64 % de viajeros de APAC** usando AI al planificar o durante el viaje
+  (abril 2026). Pero el informe **Future of APAC Travel 2026 de Expedia Group** mide **79 % de las
+  EMPRESAS de viaje usando AI hoy** y **97 % con planes de usarla**. 🔑 **Es la única región de esta
+  KB donde la adopción del lado de la oferta supera a la del lado de la demanda.** En EMEA y LATAM
+  el viajero va delante.
+- **Y los obstáculos que ese mismo informe nombra son, otra vez, de integración:** **sistemas
+  legados**, **descubribilidad a través de buscadores y plataformas de AI**, y **contenido
+  localizado**. 🔴 **«Descubribilidad en plataformas de AI» es un obstáculo que no aparece en ninguna
+  otra región de este fichero, y es el que más se parece a un encargo de ingeniería nuevo.**
+- **Actores, y la dirección del flujo:** las **OTA chinas** se posicionan para **exportar sus
+  plataformas mobile-first con reserva por AI, y APAC es su primer destino** (Phocuswright). Los
+  **superapps** entran en viaje apalancando **frecuencia de uso para reforzar lealtad**. **Fliggy**
+  lanzó la skill **`flyai`**, que deja **incrustar reserva de viaje dentro de agentes de AI**.
+  **HBX Group** se plantea como **plataforma-ecosistema** para que los actores regionales equilibren
+  frente a los gigantes globales.
+- **Lectura de madurez:** Phocuswright describe el uso de AI en APAC como **«más una progresión
+  natural»** que en Occidente — coherente con una región donde el canal ya era móvil y de superapp
+  antes de la AI.
+- 🔴 **Hueco declarado, y es el mismo que la 124:** **cero repositorios nuevos** de esta región en
+  las consultas obligadas (`125-P4`). **La consulta regional de APAC nombró `flyai` pero NO devolvió
+  su repositorio**; el slug (`yealexchen/flyai`, `alibaba-flyai/flyai-skill`) salió del canal
+  **global**, y **ya estaba en el corpus en 12 y 10 ficheros respectivamente**. 🔑 **La prensa
+  regional nombra proyectos sin enlazarlos: el canal regional produce PISTAS, no filas.**
+  **Y sigue sin mirarse** la norma de AI o de dato personal **país por país** (China, India, Japón,
+  Singapur): la cobertura regulatoria de APAC en esta KB es **una multa y ningún marco**.
+
+
 #### Añadido pasada 124 (2026-12-30) — APAC: **la región donde el lado de la OFERTA va por delante del de la demanda — 79 % de empresas contra 64 % de viajeros — y es la única con una plataforma que vende la capacidad agentic como producto**
 
 - 🥇 **La inversión de la asimetría habitual.** Informe de Expedia para APAC 2026: **el 79 % de las
@@ -14376,6 +14468,47 @@ plano aéreo —donde APAC pesa más— es precisamente el que **no tiene ni un 
 (`ssim ndc` y `padis ndc converter` ⇒ `total_count` **0** los dos).
 
 ### LATAM
+
+#### Añadido pasada 125 (2026-12-30) — LATAM: **el Estado como OPERADOR de AI de viaje, que es un comprador distinto al de las otras tres regiones**
+
+- 🥇 **EL HALLAZGO REGIONAL: aquí quien despliega AI turística es el SECTOR PÚBLICO, con nombre y
+  fecha.** El **Ministerio de Comercio Exterior y Turismo de Perú** y su agencia de promoción
+  incorporaron un **asistente virtual de viaje con AI al sitio oficial `Peru.travel` el 7 de abril
+  de 2026**, presentado como **el primer asistente conversacional de AI oficial sobre una plataforma
+  nacional de turismo en Sudamérica**. La **app oficial de viaje de Chile** incluye también
+  asistente con AI e información personalizada. 🔑 **En NA el comprador es la OTA y el buscador; en
+  EMEA, la aerolínea y la cadena bajo norma; en APAC, la plataforma y el superapp. **En LATAM hay un
+  comprador que las otras tres no tienen: el ESTADO como operador de producto.** Eso cambia el
+  pliego — ciclo de compra pública, requisitos de accesibilidad e idioma, y una contraparte que
+  publica.
+- 📊 **Tamaño, con la serie que esta KB usa para la región:** AI en turismo de América Latina
+  **~93,7 M$ en 2024** → **~372,6 M$ en 2029**, **CAGR 25,9 %** (MarketsandMarkets). Despliegues
+  predominantes: **chatbots, motores de recomendación y reserva automatizada** en hoteles, agencias
+  y turoperadores. ⚠️ Casa de análisis: etiquetada.
+- **Familiaridad declarada, con la etiqueta puesta:** un estudio **patrocinado por Booking.com**
+  sitúa a **América Latina a la cabeza mundial en familiaridad con AI, con un 89 %**.
+  ⚠️ **Investigación de proveedor y patrocinada: NO se publica como medida.** Contrasta con el
+  **< 1–2 % de reservas referidas por AI** que Skift mide en los mayores operadores: **la brecha
+  familiaridad→reserva es aquí la más ancha de las cuatro regiones.**
+- **Actores privados:** **Rappi** empuja estrategia de viaje sobre **lealtad, personalización y AI**
+  — el patrón superapp de APAC, replicado en la región. **Civitatis** publica sobre confianza
+  AI-más-humano en viaje.
+- 🔴 **Y el freno, dicho por la prensa económica de la región y no por un proveedor:** *«la IA cambia
+  los viajes pero las empresas arrastran sistemas rezagados»* (Expansión, México, octubre de 2026).
+  **Mismo freno de integración que EMEA (40 %) y APAC (sistemas legados): es el obstáculo universal
+  de esta pasada, en las cuatro regiones.**
+- 🟢 **Lo que la región aporta en código, ya publicado y re-verificado esta pasada:**
+  [`OCA/l10n-brazil`](https://github.com/OCA/l10n-brazil) y
+  [`OCA/l10n-mexico`](https://github.com/OCA/l10n-mexico) — **AGPL-3.0**, ramas por defecto **`19.0`**,
+  es decir **fuera de `main` y de `master`** (`Patrón 238`). **Un clon sin `--branch` resuelto por
+  `ls-remote --symref` trae otra cosa.**
+- 🔴 **HUECO DECLARADO, Y ES EL MÁS GRANDE DE LAS CUATRO REGIONES:** **cero repositorios nuevos**
+  (`125-P4`) **y NINGUNA regulación de AI específica de América Latina** apareció en la consulta.
+  La única referencia normativa que devolvió fue **el EU AI Act**, que no aplica aquí. 🔑 **Esto es
+  un hueco de BÚSQUEDA, no necesariamente del mundo: harían falta consultas país por país (Brasil
+  —PL 2338—, México, Chile) para saber si la ausencia es real.** **Se dice en vez de callarse, y se
+  nomina.**
+
 
 #### Añadido pasada 124 (2026-12-30) — LATAM: **la región sigue sin UNA SOLA norma de AI de viaje nombrada — undécima pasada consecutiva — y la cifra en la que es primera del mundo vuelve a ser la más blanda que existe**
 
@@ -26861,3 +26994,82 @@ punteros son válidos para `intel/market.md`, que se APENDA. Un puntero `fichero
 cualquiera de los dos `trending.md` **CADUCA DENTRO DE LA PROPIA PASADA que lo escribe**, porque
 esos dos ficheros se PREPENDAN — **esta pasada les metió 27 y 35 líneas por arriba**.
 **No se escriban punteros de línea hacia ficheros que se prependan.**
+
+---
+
+## Pasada 125 (2026-12-30) — lectura cruzada de regiones
+
+> **Serie de ruido #65.** Cuatro consultas regionales corridas enteras. **Cero repositorios**
+> (`125-P4`, **undécima saturación regional consecutiva**). Lo que sigue sale de **prensa sectorial
+> y casas de análisis**, y va etiquetado como tal.
+
+### 🥇 El comprador de referencia es DISTINTO en cada región, y esta pasada lo deja nombrado
+
+Es la lectura más reutilizable de la pasada, porque **cambia a quién se le vende**:
+
+| región | quién despliega | palanca regulatoria | estado medido |
+|---|---|---|---|
+| **North America** | **OTA y buscador** (Google, Booking, Expedia, United, Hilton, Airbnb) | 🟢 **desreguladora** — marco federal único propuesto, marzo 2026 | pleito vivo en **PRECIO**, no en modelo |
+| **EMEA** | **aerolínea y cadena** (Finnair/Nevio, Accor/IDeaS) | 🔴 **EU AI Act en plena aplicación** | **marco sin sanciones** encontradas |
+| **APAC** | **plataforma y superapp** (OTA chinas, Fliggy, HBX) | 🔴 **antimonopolio con multa cobrada**: **763 M$ a Trip.com** | **sanción sin marco** de AI encontrado |
+| **LATAM** | 🥇 **el ESTADO como operador** (`Peru.travel`, app oficial de Chile) + superapp (Rappi) | ⬜ **ninguna norma de AI específica** apareció | **ni marco ni sanción** — hueco de búsqueda declarado |
+
+🔑 **EMEA y APAC son simétricos e inversos: EMEA tiene marco y ninguna sanción; APAC tiene una multa
+de tres cifras en millones y ningún marco de AI.** Un estudio que venda «cumplimiento» en APAC está
+vendiendo el riesgo equivocado: **allí el riesgo entra por POSICIÓN DE MERCADO de la plataforma que
+distribuye la AI, no por el modelo.**
+
+### 🥇 La única región donde la OFERTA va por delante de la DEMANDA
+
+| región | adopción del VIAJERO | adopción de la EMPRESA |
+|---|---|---|
+| **APAC** | 64 % (Booking.com) | 🟢 **79 % hoy, 97 % con planes** (Expedia Group) |
+| **EMEA** | > 50 % ya ha usado AI; **50 % dispuesto a RESERVAR** (Marriott, 22.000 adultos / 11 mercados) | no medida esta pasada |
+| **LATAM** | 89 % de familiaridad ⚠️ (patrocinado por proveedor) | no medida esta pasada |
+| **North America** | planificación **triplicada** 2023→2025 (Deloitte) | no medida esta pasada |
+
+⇒ **APAC es la única donde el lado de la oferta supera al del viajero.** En las otras tres el
+viajero va delante, **y ahí es donde vive la brecha**.
+
+### 🔴 La brecha PLANIFICAR → RESERVAR, ahora comparable entre regiones
+
+Puesta una al lado de otra, la asimetría es el activo de este fichero:
+
+- **Declaran usar / conocer AI:** **91 %** global (Klook, vía secundaria) · **89 %** LATAM
+  (⚠️ patrocinado) · **64 %** APAC · **> 50 %** EMEA.
+- **Reservas efectivamente referidas por AI:** **< 1–2 %** del volumen en los mayores operadores
+  (Skift, **MEDIDA**).
+- **Disposición declarada a reservar:** **50 %** en EMEA — **la más alta registrada por esta KB.**
+
+🔑 **Dos órdenes de magnitud entre declarar y reservar, y la brecha más ancha es LATAM** (89 %
+familiaridad contra < 1–2 % de reserva). **La regla de este fichero se mantiene: la medida y el
+pronóstico se publican juntos y etiquetados, porque separados cada uno vende un pliego distinto.**
+
+### 🔑 El obstáculo es el MISMO en las cuatro regiones, y no es el modelo
+
+| región | obstáculo nombrado por la fuente |
+|---|---|
+| EMEA | **integración con sistemas legados 40 %**, privacidad/seguridad 46 %, coste 42 % |
+| APAC | **sistemas legados**, descubribilidad en plataformas de AI, contenido localizado |
+| LATAM | *«las empresas arrastran sistemas rezagados»* (Expansión, México, oct. 2026) |
+| North America | *«sistemas conectados y datos fiables»* como ventaja competitiva (Destination 2026) |
+
+⇒ **En las cuatro regiones el cuello de botella declarado es INGENIERÍA DE INTEGRACIÓN, no
+capacidad de modelo.** 🔑 **Es la forma del encargo, y es la misma en todas partes: el
+diferenciador regional está en el COMPRADOR y en la NORMA, no en el problema técnico.**
+
+### 🔧 Huecos declarados de esta pasada, por región
+
+- **North America:** sigue sin mirarse el estado de las **normas estatales** (California, Colorado)
+  frente al marco federal propuesto. **Declarado como hueco por la 124 y NO cerrado por la 125.**
+- **EMEA:** **ninguna acción de enforcement concreta** de un regulador europeo contra AI de viaje
+  apareció; sólo el marco. **La ausencia de sanciones es información.**
+- **APAC:** **una multa y ningún marco** — falta la norma de AI y de dato personal **país por país**
+  (China, India, Japón, Singapur).
+- **LATAM:** 🔴 **el hueco más grande.** Ninguna norma de AI de la región apareció; la única
+  referencia normativa devuelta fue el **EU AI Act**, que **no aplica aquí**. Harían falta consultas
+  **país por país** (Brasil **PL 2338**, México, Chile). **Es un hueco de BÚSQUEDA y no
+  necesariamente del mundo: se nomina en vez de darse por cerrado.**
+- **Las cuatro:** **cero repositorios nuevos**, `125-P4`. **El canal regional produce PISTAS, no
+  filas** — la consulta de APAC **nombró `flyai` sin enlazarlo**, y el slug salió del canal global,
+  donde **ya estaba en el corpus**.

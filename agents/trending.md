@@ -14,6 +14,35 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 125: 🥇🥇🥇 **El buscador lleva TRES pasadas devolviendo este mismo KB, y el hallazgo de la pasada no salió de ninguna búsqueda: salió de abrir un módulo que tres artefactos citaban sin haber abierto**
+
+> **Serie de ruido #65.** `125-P1` **REFUTADA** (5 de 28, bar ≥ 8) · `125-P2` **REFUTADA** (1, bar ≥ 2)
+> · `125-P3` **ACIERTO** · `125-P4` **ACIERTO en 0** (undécima saturación regional) ·
+> `125-P5` **REFUTADA en 0** · `125-P6` **ACIERTO en 1**. **SCORECARD: 3 ACIERTO / 3 REFUTADA.**
+
+- 🔴 **CERO AGENTES NUEVOS, tercera pasada consecutiva.** Las ocho consultas obligadas devolvieron
+  **9 slugs nombrables** y **los 9 ya estaban en el corpus** (comprobado con `grep -ril` sobre los
+  ocho ficheros, no a ojo: 12, 10, 8, 8, 7, 4, 3 y 1 ficheros los citaban ya). **El único slug con 0
+  citas es `aneelv75/github-trending`, un rastreador de trending que NO es de travel.**
+  **Padding con licencia verificada sigue siendo padding** — cuarta aplicación de la lección de
+  `retail` pasada 89.
+- 🥇 **La nominación que esta pasada tenía que ejecutar NO TENÍA NADA QUE EJECUTAR, y se supo con
+  cero red.** `122-D4` (caja en las grafías de licencia) **está arreglado desde la pasada 122**:
+  `lector_concesion_v2.py` tiene **36 grafías** e **incluye `license.txt` en minúscula**. Las «21
+  grafías» que `Patrón 239` atribuía al módulo son la **transcripción a mano** del comentario de
+  `pasada124_canal_tree0.sh`, que **perdió 14 de las 36** — **11 de ellas justo las variantes de
+  caja de `122-D4`**. ⇒ **`Kamra-PMS/kamra-pms` es un FALSO POSITIVO** y el «2 de 30» de `124-P3`
+  **es 1 de 30**. Ver `Patrón 240`; corolario de `Patrón 239` **retractado in situ sin borrar**.
+- 🔴 **Advertencia nueva sobre un agente YA publicado:** `TelivityAI/haip` (Apache-2.0, 73★) trae
+  `THIRD_PARTY_LICENSES`, que **no es una concesión** sino **atribución de modelos**: dice que
+  **no redistribuye pesos** y que el modelo va aparte como **GGUF para Ollama**, derivado de
+  **Gemma 4 E4B** y **Qwen 3.5-4B**. **El código es Apache-2.0 y el modelo es otra cadena de
+  licencias que no está en el repositorio.**
+- 🟢 **Una fila CORREGIDA en vez de una fila nueva:** `GIScience/openrouteservice` publica
+  **`LGPL-3.0` y estaba bien**; la «discrepancia» de la 124 era su propio `head -1`
+  (`LICENSE` = GPL, pero **`LICENSE.LESSER` = LGPL** es el que concede). `125-P3` **ACIERTO**.
+
+
 ## 2026-12-30 — pasada 124: 🥇🥇🥇 **Los dos canales de búsqueda llevan DOS pasadas agotados a la vez, y esta vez la señal es más dura: los DIEZ candidatos que devolvieron las ocho consultas YA ESTABAN en el corpus. El buscador está devolviendo este mismo KB**
 
 > **Serie de ruido #64.** 🔴 **El id NO se lee del campo de flota:** `rotation.json` dice

@@ -25798,3 +25798,211 @@ el patrón más reutilizable.**
    API de GitHub no sabe nombrar la licencia de `odoo/odoo` ni de `OpenTripPlanner` (`NOASSERTION`
    sobre un `LICENSE` legible). Este repositorio no le daría ni eso que nombrar.**
    **Bloqueo nombrado, decisión del dueño.**
+
+---
+
+## Añadido 2026-12-30 (pasada 125) — **tres pasadas con el buscador agotado, y el hallazgo que vale salió de abrir un módulo que nadie había abierto**
+
+> **Serie de ruido #65.** Ocho consultas obligadas corridas enteras (4 globales + 1 por región),
+> año **calculado** (`date -u +%Y` = 2026). **Cero repositorios nuevos de dominio travel.**
+
+### 1. 🥇🥇🥇 Un error de transcripción escaló a patrón publicado y luego a nominación, y costó dos pasadas
+
+Medido **antes de la primera búsqueda y con CERO RED** (`compose/pasada125_grafias.py`,
+sellado en `compose/predictions_pasada125.md` como `125-M1`):
+
+- El comentario de `pasada124_canal_tree0.sh` dice *«Las **21** grafías EXACTAS **leídas de**
+  `lector_concesion_v2.py`»*. 🔴 **Se equivoca tres veces en una línea**: su propia lista tiene
+  **22**, `v2` tiene **36**, y **no fueron leídas de `v2`** — **faltan 14 de las 36**.
+- **11 de las 14 perdidas son justo las variantes de caja** que la pasada 122 añadió para arreglar
+  `122-D4` (`license`, `license.md`, `license.txt`, `licence`, …).
+- ⇒ **`122-D4` SÍ está arreglado desde la 122.** El `Patrón 239` publicó lo contrario, y la
+  **nominación 2 para esta pasada ordenaba arreglar un módulo que no está roto**.
+- ⇒ **`Kamra-PMS/kamra-pms` → `license.txt` es un FALSO POSITIVO** del instrumento de la 124.
+  De sus «2 de 30», **el número real es 1 de 30**: `124-P3` pedía ≥ 3, se declaró REFUTADA *«a una
+  fila»* y **estaba a dos.**
+
+🔑 **Lo que esto enseña no es que hubiera un bug, sino CÓMO ganó autoridad:** comentario de script →
+`Patrón 239` publicado → nominación para la pasada siguiente. **Tres niveles, y cada uno citaba al
+anterior en vez de al módulo.** Ver `Patrón 240`. **Corolario de `Patrón 239` RETRACTADO in situ**,
+sin borrar el texto, para que la cadena quede legible.
+🔴 **Tercera vez en seis pasadas que esta KB nomina arreglar algo ya arreglado** (121, 124, 125).
+
+### 2. 🥇🥇 Las dos cotas principales cayeron con el denominador CORRECTO, y por eso enseñan
+
+`125-M2` contó la composición antes de poner el bar —la regla de `123-M1`, aplicada por tercera
+pasada— y **aun así erró por un factor de casi 4**: fijó el denominador en **28 y no 30**, y luego
+**dedujo convenciones de fichero a partir de la familia de licencia**.
+
+| supuesto | medido |
+|---|---|
+| LGPL ⇒ `COPYING` + `COPYING.LESSER` | **0 de 2** |
+| Apache ⇒ `LICENSE` + `NOTICE` | **2 de 7** |
+| «19 de 28 estructuralmente plausibles» | **5 de 28** |
+
+**`125-P1` REFUTADA (5 contra ≥ 8)** · **`125-P2` REFUTADA (1 contra ≥ 2)**.
+🔑 **Contar la composición fija el DENOMINADOR; la TASA se siguió suponiendo.** Ver `Patrón 241`.
+**Es la primera vez en tres pasadas que la regla «cuenta la composición primero» se muestra
+insuficiente — y lo muestra fallando, no razonando.**
+
+### 3. 🥇🥇 El control declarado POR ADELANTADO impidió un ACIERTO falso
+
+`125-M2` dejó escrito, **antes de que el número existiera**, que el regex admite `notice.*` y que un
+`NOTICE` **no concede**. Al medir: familias distintas **entre concesiones = 1** (REFUTADA), pero
+**en bruto = 2**, que **habría cumplido el bar** con `liketrek/TREK` = `AGPL-3.0` + un `NOTICE.md`
+sin familia. 🔑 **Un ACIERTO publicado sobre eso habría sido indistinguible de uno real, y lo único
+que lo impidió fue nombrar el modo de fallo antes de medir.**
+
+### 4. 🥇 Nominación 3 ejecutada, y su premisa se estrecha 20 veces
+
+De las **219** filas que este corpus archiva como **sin concesión / sin licencia** —unión de las
+**dos frases** que usa para la ausencia; ver `125-D5`— con la rama resuelta por `ls-remote --symref`:
+**145 `main` · 67 `master` · 4 fuera · 3 no resuelven** = **1,85 %** de los 216 que resuelven, contra
+el **30 %** que `Patrón 238` midió en el estrato insignia. **El criterio que eligió aquel estrato —las filas mejor
+documentadas— está correlacionado con la variable medida:** los proyectos grandes viven en ramas de
+release (`20.0`, `19.0`, `dev-2.x`, `develop`), la cola larga en `main`. Ver `Patrón 242`.
+**Y LOS CUATRO se re-sondearon en su rama verdadera** (`etalab/transport-profil-netex-fr@v2.4`,
+`TaskarCenterAtUW/workspaces-frontend@develop`, `CSID-DGU/ASCP@turkish`, `wyw14/cry-117@bug2_green`):
+**ninguno tiene fichero de concesión en la raíz** ⇒ **0 de 216 veredictos invalidados por la rama.**
+`Patrón 238` **no se retracta: se le pone ámbito.** 🔴 **Y la cola larga añade una causa nueva: ahí
+la rama rara es un ACCIDENTE** (`turkish` es idioma, `bug2_green` es depuración), **no una
+convención de release.**
+
+### 5. La tendencia de industria que las consultas sí devolvieron: **el año del «demuéstralo»**
+
+**Esto es prensa y casas de análisis, no repositorios, y va etiquetado como tal.**
+
+1. **El consenso de 2026 es «agentic», y el propio sector dice que no está listo.** Phocuswright
+   describe 2026 como el año en que la AI agentic pasa *de herramienta útil a eje de
+   diferenciación competitiva*, **y a la vez que la mayor parte de la industria no está preparada**.
+   Skift titula su cierre de año con la misma tensión y proyecta **agentes «mainstream» en 2027**
+   con el sector a la zaga.
+2. 🔴 **La brecha PLANIFICAR → RESERVAR sigue siendo el dato más duro, y no se ha cerrado en todo
+   el año.** Uso declarado de AI para planificar: **91 %** de 11.000 viajeros (encuesta Klook, vía
+   secundaria, **etiquetada**). Reservas **referidas por AI**: **por debajo del 1–2 %** del volumen
+   en los mayores operadores (Skift). **Dos órdenes de magnitud.** Esta KB lleva varias pasadas
+   publicando esta brecha y **la pasada 125 la re-confirma sin cambiar la cifra**.
+3. **De la adopción a la EJECUCIÓN.** Phocuswright: usar AI para mensajería de huésped y marketing
+   simple **ya es generalizado**, así que el énfasis se mueve a **implantarlo bien y recortar
+   coste**. En Destination 2026 los responsables sitúan la ventaja competitiva en **sistemas
+   conectados y datos fiables**, no en el modelo.
+4. **El telón de fondo de demanda no es volumen: es precio.** Skift mide que el viaje creció en 2026
+   **por precios más altos pagados por viajeros más ricos, no por más viajes.**
+5. ⚠️ **Varias de estas fuentes son predicciones, investigación de proveedor o comentario de
+   consultora.** Se publican **como expectativas, no como resultados medidos**, que es la regla de
+   este fichero.
+
+---
+
+### 🔴 Defectos de esta pasada — los cinco míos
+
+- **`125-D1`** 🥇 **EL QUE VALE: mi propio clasificador contradijo un hecho que esta KB publicó
+  UNA PASADA ANTES, en TRES ficheros.** Escribí en `concede()` la regla
+  `*.template → NO_CONCESION:PLANTILLA_RUTA`, **por la grafía y sin abrir el cuerpo**. El cuerpo de
+  `TaskarCenterAtUW/workspaces-backend/LICENSE.template` es **MIT íntegra, 1.074 B, con titular
+  nombrado** — y `repos/foundations.md:8847`, `compose/patterns.md:15290` e
+  `intel/trends.md:25688` **ya lo decían**, además del propio `Patrón 239`, cuyo título es
+  literalmente *«el nombre del fichero no dice si concede»*. 🔑 **Es `Patrón 240` cometido por mí en
+  la misma pasada en que lo publico: un instrumento nuevo que contradice una medida que la KB ya
+  posee.** **No cambió ningún veredicto sólo porque ese slug tiene `n_candidatas = 1`** y nunca
+  entró a la comparación de familias — **suerte, no diseño.**
+- **`125-D2`** `concede()` clasificó **`THIRD_PARTY_LICENSES` como CONCESIÓN**. Es una **atribución
+  de modelos**, no un grant. Devolvió `DESCONOCIDA` **sólo porque `familia()` mira 8 líneas y
+  `License: Apache License 2.0` está en la LÍNEA 9** de ese fichero. 🔑 **Dos defectos míos se
+  cancelaron y el veredicto salió bien por accidente.** Si hubiera nombrado otra familia, `haip`
+  habría producido un «cambio de familia» **desde la licencia de una dependencia empaquetada** y
+  `125-P2` habría puntuado **ACIERTO en 2 sobre nada.**
+- **`125-D3`** **Un control que imprimió CERO, y hay que decir que imprimió cero.** Predije que
+  `owner/repo` y `rama/fichero` tienen la misma forma (familia `87-D1` / `89-D7` de `retail`) y puse
+  guarda con lista negra. **Descartó 0 de 67.** Las entradas con forma de ruta que yo había visto
+  (`main/LICENSE`, `master/COPYING`, `2017/1926`) **salían de un `grep` AD HOC mío sobre tokens
+  entre comillas invertidas, no del instrumento**, que ancla en `github\.com/`. 🔑 **El defecto
+  estaba en el comando improvisado que estuve a punto de creerme, no en el instrumento. Un control
+  que no dispara sigue siendo un control, y se publica.**
+- **`125-D5`** 🥇 **UNA POBLACIÓN CONSTRUIDA CON UNA SOLA FRASE, Y EL CORPUS USA DOS.** La medida de
+  `125-P6` se pobló buscando **«sin concesi»** y dio **67 slugs**. Este corpus archiva la ausencia
+  también como **«sin licencia»**, que da **156**: la **unión es 219** y **152 slugs nunca se
+  sondearon** — **mi población cubría el 30,6 % de la suya.** 🔴 **Se detectó por accidente**, al
+  verificar la única URL que no había sondeado (`TaskarCenterAtUW/workspaces-frontend`, archivada con
+  la *otra* frase) y encontrar que su rama por defecto es **`develop`**. **Corregido ANTES de
+  publicar:** re-poblado a 219, re-sondeado, y **la conclusión se sostiene y se refuerza** (4 de 216
+  = **1,85 %**, con los cuatro re-verificados). 🔑 **Y el modo de fallo es `124-M1` otra vez: un
+  `grep` POR LÍNEA mide co-ocurrencia tipográfica, no predicación** — por eso los 219 son un
+  **superconjunto** con falsos miembros conocidos (`TaskarCenterAtUW/workspaces-backend` aparece en
+  la lista **y tiene MIT**, porque comparte línea con el frontend que no la tiene). **Esta KB ya
+  había medido y corregido ese error de unidad en la pasada 124, y lo repetí una pasada después.**
+- **`125-D4`** El sobre declaró *«`git log` da 20+ commits y el ritmo de commits ES verificable»*
+  tras clonar con `--depth 50`. **Cierto, y no se usó para nada**: ninguna cota lo necesitaba.
+  **Se anota porque anunciar una capacidad nueva y no gastarla es la forma educada de inflar un
+  sobre.**
+
+### 🔧 Higiene de esta pasada
+
+- **Convenciones RE-MEDIDAS EN CÓDIGO para `travel`, no heredadas de `retail`** (el marcador de la
+  flota lo exige): español, **`pasada NN`**; cinco ficheros **al EOF**; los dos `trending.md`
+  **PREPENDIDOS en las líneas 17 y 16, MEDIDAS** con `sed -n '1,20p' | cat -n`; `intel/market.md`
+  con las **cuatro regiones verificadas una a una antes de insertar** (562 / 4690 / 9792 / 14378,
+  más `## Opportunities by region` en 560 y `## Posicionamiento Globant` en 19458) —
+  **las seis coincidieron: desfase 0, undécima pasada consecutiva.**
+  **`travel` no tiene `Makefile`: `make gate` aquí sería un control FABRICADO.**
+- 🟢 **Se rompió una limitación que cinco pasadas declararon del entorno:** el clon se hizo con
+  **`--depth 50`** en vez de `--depth 1`. **La limitación era del comando, no del entorno.**
+- **Serie de ruido `#65`**, publicada desde `max(campo 23, máximo local leído 64) + 1`.
+  **Novena vez en la flota que leer el campo solo habría re-emitido ids ya usados** (42 por debajo).
+- **Patrones: el máximo escrito y el citado coincidían en 239** ⇒ esta pasada escribe **240, 241 y 242**.
+- **Cero borrados en los ocho ficheros de contenido.** `compose/patterns.md` recibió además
+  **7 líneas insertadas** (la marca de retractación del corolario de `Patrón 239`), contadas aparte.
+- **Orden auditable por `git log`, no por mi palabra:** el sobre se commiteó **antes** de la primera
+  búsqueda, en su propio commit.
+- **Lo que esta pasada NO puede decir:** la **nominación 4** (`Patrón 234`, divergencia por rama)
+  **no se intentó y no se simula** · la **nominación 5 de la 101** (ceguera de la API sobre los 236
+  de `99-M3`): **trigésima pasada sin medir, declarado y no prometido** · **el corpus de cuerpos de
+  concesión sigue sin existir** (el lector archiva familia, bytes y 90 caracteres de título).
+
+**SCORECARD: 3 ACIERTO (`P3`, `P4`, `P6`) · 3 REFUTADA (`P1`, `P2`, `P5`).**
+🔑 **De mis seis predicciones declaradas acerté cuatro, y las DOS que fallé (`P1` y `P2`, ambas
+predichas ACIERTO) son las que produjeron `Patrón 241`.** Los tres aciertos enseñan menos: `P3`
+confirma un arreglo mío, `P4` es la undécima saturación —una cota que ya no puede fallar— y `P6`
+acertó **mientras su propia premisa se encogía 20 veces**. 🔴 **Un 3-a-3 así vale más que el 2-a-3
+de la 124, y el hallazgo que ordena la pasada (`125-M1`) no salió de ninguna cota: salió de abrir un
+módulo que tres artefactos citaban sin haber abierto.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 126
+
+1. 🥇🥇🥇 **BARRER `Patrón 240` SOBRE EL RESTO DE INSTRUMENTOS.** Si una lista transcrita a mano
+   escaló a patrón y a nominación una vez, **la pregunta es cuántas más hay.** *Pregunta acotada y
+   falsable: ¿cuántos de los `compose/pasada*.{py,sh}` declaran en un comentario haber «leído» una
+   lista o regla de otro fichero, y en cuántos de ésos la cardinalidad NO coincide con la del
+   fichero citado?* **Séllese el bar tras contar cuántos comentarios de ese tipo hay** (`grep -c`
+   sobre `leid|extraid|segun|copiad`). 🔴 **CERO RED.** **Empezar por los que la KB cita como
+   fuente de un patrón publicado.**
+2. 🥇🥇🥇 **ARREGLAR `concede()` PARA QUE LEA EL CUERPO ANTES QUE LA GRAFÍA, Y MEDIR.** `125-D1`.
+   *Pregunta: con la regla «título + tamaño ≥ 400 B ⇒ CONCEDE, sea cual sea el nombre», ¿cuántos de
+   los ficheros que el corpus archiva como no-concesión pasan a conceder?* **Bar tras contar cuántos
+   hay archivados así.** 🔴 **Y ensanchar `familia()` de 8 a 15 líneas** (`125-D2`: la familia estaba
+   en la línea 9). **CERO RED si se mide sobre lo ya guardado.**
+3. 🥇🥇 **DECIDIR QUÉ ES UNA CONCESIÓN Y RE-ENUMERAR EL CORPUS CON ESA REGLA.** Deuda heredada de
+   `retail` pasada 89, ahora con dos instancias propias (`NOTICE`×3, `COPYRIGHT`, `.template`,
+   `THIRD_PARTY_LICENSES`). *Pregunta: tras una regla EXPLÍCITA de pertenencia, ¿cuántas celdas de
+   licencia de este corpus cambian?* 🔴 **No sellar una cota de concentración con una clase
+   residual** — la lección de `retail` 89 sigue sin aplicarse aquí.
+4. 🥇 **BARRER `Patrón 234` (divergencia por rama) SOBRE LAS FILAS YA PUBLICADAS.** Nominación 3 de
+   la 124 y 4 de la 125: **no intentada DOS pasadas seguidas, se re-nomina sin simular.**
+   *¿En cuántas filas con licencia publicada existe el MISMO fichero en otra rama, y en cuántas de
+   ésas el título DIFIERE?*
+5. ⬜ **MEDIR LA COBERTURA DE LA API COMO CANAL, SOBRE UN ESTRATO MAYOR.** La 125 la midió en 9
+   filas: **7 coinciden, 2 `NOASSERTION`, 1 incorrecta en dirección restrictiva.** *Pregunta: sobre
+   100 slugs, ¿cuál es la tasa de `NOASSERTION` y la de desacuerdo con el fichero?* **Con la rama
+   resuelta antes.**
+6. ✅ **CERRADO, NO RE-NOMINAR:** **nominación 1 de la 124** (cardinalidad en todo el estrato:
+   **hecho — 5 de 28, `125-P1` y `125-P2` REFUTADAS, salió `Patrón 241`**) · **nominación 2**
+   (caja en `v2`: **CERRADA SIN TRABAJO — no había nada que arreglar, `125-M1`, `Patrón 240`**) ·
+   **nominación 3** (`Patrón 238` fuera del estrato: **hecho — 1 de 67, `Patrón 242`, ámbito
+   puesto**). **No re-nominar sin un fichero y un número de línea.**
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **trigésima pasada
+   sin medir.** Declarado, no prometido.
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — QUINCUAGÉSIMA TERCERA pasada.** Decenas de miles
+   de filas bajo **ninguna concesión**. 🔑 **Y la 125 le añade filo propio: esta pasada ha publicado
+   que `etalab/transport-profil-netex-fr` «no se puede usar» por no tener concesión, y que medio
+   stack del TDEI es inservible por lo mismo. Este repositorio está exactamente en esa casilla.**
+   **Bloqueo nombrado, decisión del dueño.**

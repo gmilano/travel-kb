@@ -8895,3 +8895,129 @@ portugués** — incluidos los cuatro repositorios de facturación de LATAM/EMEA
 dominio hispano/lusófono y conceden en inglés igualmente**. ⇒ **El sesgo que la flota lleva cuatro
 pasadas nominando NO se observa aquí.** No está cerrado —este estrato no es el corpus— pero
 **por primera vez tiene una medida en `travel` en vez de una herencia de `retail`.**
+
+---
+
+## 🔁 Pasada 125 (2026-12-30) — **la cardinalidad de concesión, medida en TODO el estrato: 5 de 28, no 19**
+
+> **Serie de ruido #65.** Nominación 1 de la 124, ejecutada: se quitó el `head -1` de
+> `pasada124_canal_tree0.sh` y se leyeron **TODAS** las candidatas de la raíz.
+> Instrumento: `compose/pasada125_cardinalidad.sh` · Artefactos:
+> `compose/pasada125_cardinalidad.tsv`, `compose/pasada125_score.json`.
+> **Coste: 30 `ls-remote --symref` + 28 clones `--filter=tree:0 --no-checkout`. Cero blobs de código.**
+
+### El reparto de cardinalidad, completo
+
+| nº de ficheros con forma de concesión en la raíz | slugs |
+|---|---|
+| **1** | **23** |
+| **2** | **4** — `liketrek/TREK`, `odoo/odoo`, `TelivityAI/haip`, `ZUGFeRD/mustangproject` |
+| **3** | **1** — `GIScience/openrouteservice` |
+| 0 (sin concesión en raíz) | 1 — `moizkamran/ExcursioX` |
+| no resuelve | 1 — `Gribadan/RentTools` |
+
+⇒ **`125-P1` REFUTADA: 5 de 28**, contra un bar sellado en **≥ 8**.
+⇒ **`125-P2` REFUTADA: 1**, contra un bar sellado en **≥ 2** — y el único es
+`GIScience/openrouteservice` (`GPL` + `LGPL`), **el caso que esta KB ya tenía escrito**.
+
+### 🥇 Por qué fallaron las dos cotas, que es lo que vale de la pasada
+
+El sobre contó la composición antes de poner el bar (`125-M2`: 12 de familia GNU + 7 Apache-2.0 =
+**19 «estructuralmente plausibles»**) y **aun así erró por un factor de casi 4**. El motivo está
+medido fila a fila:
+
+| convención que el sobre dio por buena | se cumplió en | ficheros reales |
+|---|---|---|
+| GNU: `COPYING` + `COPYING.LESSER` junto a la GPL | **0 de 2** LGPL (`odoo`, `OpenTripPlanner`) | `odoo` trae `LICENSE` + **`COPYRIGHT`**; `OpenTripPlanner` trae **sólo `LICENSE`** |
+| Apache: `LICENSE` + `NOTICE` | **2 de 7** | sólo `ZUGFeRD/mustangproject` (`NOTICE`) y `TelivityAI/haip` (`THIRD_PARTY_LICENSES`) |
+
+🔑 **El denominador era correcto (28, no 30: se excluyeron los dos que no pueden tener «más de uno»)
+y la TASA aplicada a ese denominador estaba inventada.** Contar la composición **protege de un
+denominador equivocado y no protege de una tasa supuesta.** Ver `Patrón 241`. **Es la primera vez en
+tres pasadas que la regla «cuenta la composición primero» se muestra insuficiente, y lo muestra
+fallando, no razonando.**
+
+### 🟢 El control que el sobre declaró POR ADELANTADO, y que evitó un ACIERTO falso
+
+`125-M2` dejó escrito, **antes de que el número existiera**, que el regex de candidatas admite
+`notice.*` y que **un `NOTICE` no concede nada**. Medido:
+
+| cuenta | resultado | veredicto |
+|---|---|---|
+| familias distintas **sólo entre CONCESIONES** | **1** | `125-P2` **REFUTADA** |
+| familias distintas **en bruto**, incluyendo no-concesiones | **2** | 🔴 **habría CUMPLIDO el bar** |
+
+🔴 **La cuenta bruta despeja la cota y no significa nada**: el segundo «cambio de familia» sería
+`liketrek/TREK` = `AGPL-3.0` + un `NOTICE.md` sin familia. **Un ACIERTO publicado sobre eso habría
+sido indistinguible de uno real.** **Lo único que lo impidió fue declarar el modo de fallo antes de
+medir** — lección de `retail` pasada 89 (21 de 38 miembros del residuo no eran concesiones),
+aplicada **antes** de que produjera el número.
+
+**No-concesiones halladas y clasificadas:** `NOTICE` ×3 · `COPYRIGHT` ×1 · ruta `*.template` ×1
+(🔴 **esta última mal clasificada por mí — ver `125-D1`**).
+
+### 🔵 Nominación 3 ejecutada: `Patrón 238` FUERA del estrato insignia — y se estrecha
+
+Se extrajeron **sin red** los slugs que este corpus archiva como **sin concesión**
+y se resolvió la rama por defecto con `ls-remote --symref` **antes de nada**.
+🔴 **La primera versión de esta medida se hizo sobre 67 candidatos y estaba MAL POBLADA** — ver
+`125-D5`: el corpus archiva la ausencia con **dos frases distintas** («sin concesión» → 67 slugs,
+«sin licencia» → 156) y el instrumento sólo buscaba la primera. **La unión son 219**, y es sobre esa
+población —**3,3× mayor**— sobre la que se publica:
+
+| rama por defecto | n | % de los que resuelven |
+|---|---|---|
+| `main` | **145** | 67,1 % |
+| `master` | **67** | 31,0 % |
+| **fuera de `main`/`master`** | **4** | **1,85 %** |
+| no resuelven | 3 | — |
+
+⇒ **`125-P6` ACIERTO en 1** (bar ≥ 1) — **y el hallazgo invierte la premisa de la nominación.**
+La nominación 3 decía: *«el 30 % medido aquí implica que toda conclusión de "no tiene licencia"
+tomada probando sólo `main` y `master` es sospechosa»*. **Sobre la población real el efecto es del
+1,85 %: dieciséis veces menor.** Ver `Patrón 242`.
+
+**Y LOS CUATRO casos se re-sondearon en su rama verdadera, que es lo que la nominación pedía:**
+
+| slug | rama por defecto | ficheros de concesión en la raíz de ESA rama | veredicto del corpus |
+|---|---|---|---|
+| [`etalab/transport-profil-netex-fr`](https://github.com/etalab/transport-profil-netex-fr) | **`v2.4`** | **0** | 🔴 **SOSTENIDO** |
+| [`TaskarCenterAtUW/workspaces-frontend`](https://github.com/TaskarCenterAtUW/workspaces-frontend) | **`develop`** | **0** | 🔴 **SOSTENIDO** |
+| [`CSID-DGU/ASCP`](https://github.com/CSID-DGU/ASCP) | **`turkish`** | **0** | 🔴 **SOSTENIDO** |
+| [`wyw14/cry-117`](https://github.com/wyw14/cry-117) | **`bug2_green`** | **0** | 🔴 **SOSTENIDO** |
+
+🔑 **0 de 216 veredictos de «sin concesión» quedan invalidados por la rama** — medido ahora sobre
+una población **3,2× mayor** que la de la primera versión.
+🔑 **Y las ramas de la cola larga no son de release:** `turkish` es una rama de IDIOMA y
+`bug2_green` una rama de DEPURACIÓN, **dejadas como rama por defecto por descuido**. La familia de
+VERSIÓN (`19.0`, `20.0`) que `Patrón 238` encontró es un fenómeno del estrato insignia; **aquí abajo
+el `main` ausente es un accidente, no una convención.** El perfil **NeTEx
+nacional francés**, publicado por el Estado francés (27★, `pushed_at` 2026-12-29), **sigue sin
+concesión en su rama por defecto real**, que no es `main`. **Tercer canal independiente que lo
+confirma** tras `121-P1b`: la ausencia es **real y no estructural**, y **no se puede usar**.
+
+### 🔬 La API de GitHub contra la lectura de fichero, 9 filas y 3 canales
+
+`Patrón 237` (pasada 124) dejó dicho que la API y el lector *«fallaron igual»*. Esta pasada **mide
+la cobertura de ese canal** en vez de describirla:
+
+| slug | API `license` | ficheros leídos en la raíz | publicado | lectura |
+|---|---|---|---|---|
+| `Qloapps/QloApps` | `OSL-3.0` | `LICENSE.md` → OSL-3.0 | OSL-3.0 | ✅ coinciden |
+| `liketrek/TREK` | `AGPL-3.0` | `LICENSE` → AGPL-3.0 | AGPL-3.0 | ✅ coinciden |
+| `TelivityAI/haip` | `Apache-2.0` | `LICENSE` → Apache-2.0 | Apache-2.0 | ✅ coinciden |
+| `ZUGFeRD/mustangproject` | `Apache-2.0` | `LICENSE` → Apache-2.0 | Apache-2.0 | ✅ coinciden |
+| `TaskarCenterAtUW/workspaces-backend` | **`MIT`** | **`LICENSE.template`** → MIT | MIT | 🟢 **la API ACIERTA sobre un `.template`** |
+| `odoo/odoo` | 🔴 **`NOASSERTION`** | `LICENSE` → LGPL | LGPL-3.0 | API **ciega**, fichero acierta |
+| `opentripplanner/OpenTripPlanner` | 🔴 **`NOASSERTION`** | `LICENSE` → LGPL | LGPL-3.0 | API **ciega**, fichero acierta |
+| `GIScience/openrouteservice` | 🔴 **`GPL-3.0`** | `LICENSE` → GPL **+ `LICENSE.LESSER` → LGPL** | **LGPL-3.0** | 🔴 **API y `head -1` fallan IGUAL** |
+| `etalab/transport-profil-netex-fr` | **vacío** | **ninguno** | SIN CONCESIÓN | ✅ tercer canal confirma |
+
+🔑 **Dos lecturas nuevas que `Patrón 237` no tenía:**
+1. 🟢 **La API NO decide por la grafía del fichero:** nombra `MIT` leyendo un **`LICENSE.template`**,
+   la misma grafía que mi propio clasificador rechazó (`125-D1`). **En esa fila la API es mejor
+   instrumento que el mío.**
+2. 🔴 **Donde la API se equivoca, se equivoca en la dirección RESTRICTIVA:** devuelve `GPL-3.0`
+   donde se concede **LGPL-3.0**. Para un estudio ese sentido es el «seguro» (se sobre-cumple),
+   **pero descalificaría como GPL una dependencia que es LGPL y sí se podía enlazar.**
+   **7 de 9 coinciden; 2 de 9 son `NOASSERTION`; 1 de 9 es incorrecta.**

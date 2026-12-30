@@ -1,0 +1,243 @@
+{
+ "n_candidatos": 67,
+ "candidatos": {
+  "0chu0/Triply-travel-planner": [
+   "agents/top.md:7337",
+   "agents/trending.md:1496"
+  ],
+  "1012ayush/hospitality-cms": [
+   "verticals/solutions.md:4598"
+  ],
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": [
+   "agents/top.md:7338",
+   "agents/trending.md:1497"
+  ],
+  "BISONNL/NeTEx-NL": [
+   "repos/foundations.md:6742",
+   "repos/trending.md:1941"
+  ],
+  "Benjamin-de-Pourquery/glint-host-registry": [
+   "agents/trending.md:2114",
+   "intel/market.md:9150"
+  ],
+  "CatoLynx/pyIBISv2": [
+   "repos/foundations.md:8244",
+   "repos/trending.md:531"
+  ],
+  "Jens-Horstmann/Buhlmann-ZHL-16": [
+   "agents/top.md:4586"
+  ],
+  "Kinglong84/TachoVision-Pro": [
+   "agents/top.md:3922"
+  ],
+  "KoDesigns/open-apis": [
+   "repos/foundations.md:7834"
+  ],
+  "LAX0509/prospeccion-datos-abiertos": [
+   "agents/top.md:6414",
+   "agents/trending.md:2160"
+  ],
+  "MENTZSchweiz/ojp-osdm-calculator": [
+   "repos/foundations.md:8174"
+  ],
+  "MobilityData/gbfs": [
+   "agents/top.md:7062",
+   "agents/top.md:8111"
+  ],
+  "Nicksantos698/api-cadastur-ma": [
+   "agents/top.md:6368"
+  ],
+  "ODATANO/NIGHTPASS": [
+   "repos/foundations.md:2046"
+  ],
+  "OpenTravel/opentravel-specifications": [
+   "repos/foundations.md:6687"
+  ],
+  "SEMICeu/STR-AP": [
+   "agents/trending.md:2113",
+   "repos/foundations.md:6639"
+  ],
+  "SGO-88/DG-AI-Checker": [
+   "agents/top.md:1566"
+  ],
+  "Sagitaurus3/JOYWASI-PER-TRAVEL": [
+   "agents/trending.md:1433",
+   "intel/market.md:19356"
+  ],
+  "TransmodelEcosystem/NeTEx-Profile-EPIP": [
+   "repos/foundations.md:6743",
+   "repos/trending.md:1940"
+  ],
+  "UICrail/EDIFACT_to_GTFS_with_attributes": [
+   "repos/foundations.md:8364",
+   "repos/trending.md:380"
+  ],
+  "Y-66/Traveler": [
+   "agents/top.md:7477",
+   "agents/top.md:8105"
+  ],
+  "aatudoz/Digital-Travel-Credential-PKI-Simulation": [
+   "agents/top.md:7604"
+  ],
+  "aisstream/aisstream": [
+   "agents/top.md:5755",
+   "verticals/solutions.md:3482"
+  ],
+  "aisstream/example": [
+   "agents/top.md:5757"
+  ],
+  "alibaba-flyai/flyai-skill": [
+   "agents/top.md:8090"
+  ],
+  "amith-vp/indian-railway-mcp": [
+   "agents/top.md:7439",
+   "agents/top.md:8106"
+  ],
+  "andreshenao14/RNT_Colombia": [
+   "repos/trending.md:2084"
+  ],
+  "andya901/generic-ota-hotel-api-service": [
+   "verticals/solutions.md:4837"
+  ],
+  "arjunprabhulal/adk-python-mcp-client": [
+   "agents/top.md:7545",
+   "agents/trending.md:1298"
+  ],
+  "bgyuds72/haji-umroh": [
+   "agents/top.md:8108",
+   "repos/foundations.md:3557"
+  ],
+  "ciaranmccormick/transidate": [
+   "repos/foundations.md:8186"
+  ],
+  "contextsprite/plugin-transitous": [
+   "agents/top.md:6740",
+   "agents/trending.md:1945"
+  ],
+  "danpiz/MilhasAlerta": [
+   "agents/trending.md:1434",
+   "intel/market.md:19357"
+  ],
+  "dinesh2432/AI_Powered_Tourism_Website": [
+   "agents/top.md:6741",
+   "agents/trending.md:1930"
+  ],
+  "drazen-citrus/tourist-guides-registry": [
+   "agents/trending.md:2162"
+  ],
+  "dsantana77/Master_Cadastur-vs-CNPJ": [
+   "agents/top.md:6369",
+   "repos/foundations.md:6484"
+  ],
+  "eduardowanderleyde/turismo-brasil-lakehouse": [
+   "agents/top.md:6367",
+   "repos/foundations.md:6485"
+  ],
+  "esakrissa/hotels_mcp_server": [
+   "agents/top.md:7475"
+  ],
+  "etalab/netex-france-formation": [
+   "repos/foundations.md:6741",
+   "repos/trending.md:1943"
+  ],
+  "etalab/transport-profil-netex-fr": [
+   "repos/foundations.md:6740",
+   "repos/trending.md:1933"
+  ],
+  "howl-anderson/ATIS_dataset": [
+   "repos/foundations.md:7546"
+  ],
+  "iUltimateLP/ArduinoIBIS": [
+   "agents/top.md:8109",
+   "repos/trending.md:531"
+  ],
+  "iZiTTMarvin/OpenTravelQA": [
+   "agents/top.md:7904"
+  ],
+  "ivanzlu/logihub-ai": [
+   "verticals/solutions.md:3746"
+  ],
+  "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer": [
+   "agents/top.md:6069",
+   "repos/foundations.md:6267"
+  ],
+  "jerramirez1/proyectornt": [
+   "repos/trending.md:2083"
+  ],
+  "llathrop/Dive_Service_Management": [
+   "agents/top.md:8107"
+  ],
+  "martincito306/rnt-turismo-bi": [
+   "agents/top.md:6413",
+   "agents/trending.md:2159"
+  ],
+  "mgoberfield/GIFTs": [
+   "agents/top.md:7063",
+   "agents/top.md:8110"
+  ],
+  "michaelpersonal/trip-optimizer": [
+   "agents/top.md:6488",
+   "agents/top.md:6632"
+  ],
+  "mikey92/gate-check": [
+   "agents/top.md:1561",
+   "agents/trending.md:6036"
+  ],
+  "noi-techpark/transmodel-api": [
+   "repos/foundations.md:6707"
+  ],
+  "oeg-upm/transmodel-ontology": [
+   "repos/foundations.md:6744",
+   "repos/foundations.md:7851"
+  ],
+  "philbob500/transitous-cli": [
+   "repos/foundations.md:6927",
+   "repos/trending.md:1704"
+  ],
+  "prhost/fnrh-sdk": [
+   "agents/top.md:6415",
+   "agents/trending.md:2161"
+  ],
+  "public-transport/european-transport-feeds": [
+   "repos/foundations.md:6745",
+   "repos/trending.md:1931"
+  ],
+  "public-transport/transitous": [
+   "repos/foundations.md:6700",
+   "verticals/solutions.md:3918"
+  ],
+  "qandos-git/AFRD-arabic-fake-reviews-dataset": [
+   "repos/foundations.md:7550"
+  ],
+  "sebasarcilap-svg/RNT_Final_prediccion": [
+   "repos/trending.md:2082"
+  ],
+  "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo": [
+   "repos/trending.md:2081"
+  ],
+  "tchophel/fds": [
+   "verticals/solutions.md:2267"
+  ],
+  "tg12/phantomtide": [
+   "agents/top.md:1529"
+  ],
+  "traines-source/db-hafas-gtfs-stops-mapping": [
+   "repos/foundations.md:8230"
+  ],
+  "vladvuc/sds-extract": [
+   "repos/foundations.md:2049"
+  ],
+  "vxwong/spain-visa-monitor": [
+   "intel/market.md:5156"
+  ],
+  "yealexchen/flyai": [
+   "agents/top.md:6489",
+   "agents/top.md:6586"
+  ],
+  "yichunfu5-prog/travel-agent": [
+   "agents/top.md:7336",
+   "agents/trending.md:1495"
+  ]
+ },
+ "DESCARTADOS_por_forma_ambigua": {}
+}

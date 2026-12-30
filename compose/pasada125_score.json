@@ -1,0 +1,86 @@
+{
+ "n_slugs_en_estrato": 30,
+ "estados_que_no_pueden_tener_mas_de_uno": {
+  "moizkamran/ExcursioX": "SIN_CONCESION_EN_RAIZ",
+  "Gribadan/RentTools": "NO_RESUELVE"
+ },
+ "denominador_vivo": 28,
+ "125-P1": {
+  "bar": ">= 8 de 28 con n_candidatas >= 2",
+  "medido": 5,
+  "detalle": {
+   "liketrek/TREK": 2,
+   "odoo/odoo": 2,
+   "TelivityAI/haip": 2,
+   "GIScience/openrouteservice": 3,
+   "ZUGFeRD/mustangproject": 2
+  },
+  "veredicto": "REFUTADA"
+ },
+ "125-P2": {
+  "bar": ">= 2 slugs con familias DISTINTAS contando solo CONCESIONES",
+  "medido_concesiones": 1,
+  "detalle_concesiones": {
+   "GIScience/openrouteservice": [
+    "GPL",
+    "LGPL"
+   ]
+  },
+  "control_cuenta_BRUTA_con_no_concesiones": 2,
+  "veredicto": "REFUTADA"
+ },
+ "125-P3": {
+  "filas": [
+   {
+    "ruta": "LICENSE",
+    "concede": "CONCESION",
+    "familia": "GPL"
+   },
+   {
+    "ruta": "LICENSE.LESSER",
+    "concede": "CONCESION",
+    "familia": "LGPL"
+   },
+   {
+    "ruta": "NOTICE.md",
+    "concede": "NO_CONCESION:NOTICE",
+    "familia": "-"
+   }
+  ],
+  "familias_de_concesion": [
+   "GPL",
+   "LGPL"
+  ],
+  "LGPL_presente": true,
+  "publicada": "LGPL-3.0",
+  "veredicto": "ACIERTO"
+ },
+ "no_concesiones_por_motivo": {
+  "NOTICE": 3,
+  "COPYRIGHT": 1,
+  "PLANTILLA_RUTA": 1
+ },
+ "rutas_fuera_de_las_36_grafias": [
+  {
+   "slug": "liketrek/TREK",
+   "ruta": "NOTICE.md"
+  },
+  {
+   "slug": "TelivityAI/haip",
+   "ruta": "THIRD_PARTY_LICENSES"
+  },
+  {
+   "slug": "GIScience/openrouteservice",
+   "ruta": "NOTICE.md"
+  },
+  {
+   "slug": "TaskarCenterAtUW/workspaces-backend",
+   "ruta": "LICENSE.template"
+  }
+ ],
+ "reparto_n_candidatas": {
+  "1": 23,
+  "2": 4,
+  "3": 1
+ }
+}

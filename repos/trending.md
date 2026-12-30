@@ -13,6 +13,42 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 125: 🥇🥇🥇 **Dos cotas refutadas con el denominador CORRECTO: contar la composición fija el denominador y NO fija la tasa — y un 30 % que acusaba al corpus entero resulta ser 1,85 % sobre la población que acusaba**
+
+> **Serie de ruido #65.** Nominaciones 1 y 3 de la 124, **ejecutadas**; nominación 2,
+> **cerrada sin trabajo** porque no había nada que arreglar (`125-M1`).
+> Instrumentos: `compose/pasada125_cardinalidad.sh`, `compose/pasada125_sinconcesion.py`,
+> `compose/pasada125_grafias.py`. **Cero blobs de código descargados.**
+
+- 🥇 **CARDINALIDAD DE CONCESIÓN, estrato entero (28 vivos de 30):** **23 con un fichero · 4 con dos
+  · 1 con tres**. ⇒ **5 de 28**, contra un bar de **≥ 8**: `125-P1` **REFUTADA**. Y familias que
+  difieren **contando sólo concesiones: 1** (`openrouteservice` = `GPL` + `LGPL`), contra **≥ 2**:
+  `125-P2` **REFUTADA**.
+- 🔑 **Por qué fallaron, que es lo que vale:** el sobre contó bien el **denominador** (28, no 30) y
+  luego **dedujo convenciones de fichero desde la familia de licencia**. Medido: la convención GNU
+  `COPYING` + `COPYING.LESSER` se cumple en **0 de 2** LGPL (`odoo` trae `LICENSE` + `COPYRIGHT`;
+  `OpenTripPlanner`, sólo `LICENSE`) y la Apache `LICENSE` + `NOTICE` en **2 de 7**.
+  **Una tasa supuesta sobre un denominador correcto falla igual de fuerte** → `Patrón 241`.
+- 🟢 **El control declarado ANTES de medir evitó un ACIERTO falso:** familias distintas en **bruto =
+  2** (habría despejado el bar) contra **concesiones = 1**. El segundo era `liketrek/TREK` =
+  `AGPL-3.0` + un `NOTICE.md` sin familia. **Nombrar el modo de fallo antes del número fue lo único
+  que lo impidió.**
+- 🥇 **`Patrón 238` FUERA del estrato insignia: 4 de 216 (1,85 %), no 30 %.** De las filas que el
+  corpus archiva como **sin concesión / sin licencia** —**219 slugs**, unión de las **dos frases**
+  que esta KB usa para la ausencia (`125-D5`: la primera versión de la medida usó sólo una y se
+  quedó en 67)— con rama resuelta por `ls-remote --symref`: **145 `main` · 67 `master` · 4 fuera ·
+  3 no resuelven**. **Los cuatro re-sondeados en su rama verdadera: 0 ficheros de concesión** ⇒
+  **0 de 216 veredictos invalidados por la rama.** 🔴 **Y aquí abajo la rama rara no es de release:
+  `turkish` (idioma) y `bug2_green` (depuración), dejadas por descuido.** El 30 % describía **el criterio que eligió el estrato**
+  —las filas mejor documentadas, que son proyectos grandes en ramas de release— **y no el mundo**
+  → `Patrón 242`. **`Patrón 238` no se retracta: se le pone ámbito.**
+- 🔬 **La API de GitHub como canal, medida en 9 filas y 3 canales: 7 coinciden · 2 `NOASSERTION`
+  (`odoo`, `OpenTripPlanner`) · 1 INCORRECTA** (`openrouteservice` → `GPL-3.0` donde se concede
+  `LGPL-3.0`). 🟢 **Y nombra `MIT` leyendo un `LICENSE.template`**, la grafía que **mi propio
+  clasificador rechazó** (`125-D1`): **en esa fila la API es mejor instrumento que el mío.**
+  🔴 **Donde se equivoca, se equivoca en dirección RESTRICTIVA.**
+
+
 ## 2026-12-30 — pasada 124: 🥇🥇🥇 **El 30 % de un estrato insignia no vive en `main` ni en `master` — y un repositorio con DOS ficheros de concesión de familias distintas hizo que mi lector y la API de GitHub se equivocaran IGUAL, que es la peor forma de coincidir**
 
 > **Serie de ruido #64.** `124-P1` **ACIERTO** (4 → 0, con las otras tres clases intactas) ·
