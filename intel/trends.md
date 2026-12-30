@@ -28582,3 +28582,23 @@ accionable y nombrado: `frappe/erpnext` (`develop`, 5 celdas), `TransmodelEcosys
    puede leer las KBs de las otras once industrias (`gh api repos/{slug}` → 403). Queda ABIERTA en su
    forma original, y lo que esta pasada hizo en su lugar —5 grafías nuevas × 1.730 repos— salió 0 de
    8.650.**
+
+### 🔴 Apéndice de la 141 — el bloqueo de rotación, MEDIDO otra vez y con el número delante
+
+La 136 dejó escrito que *«el ref que se lee no es el ref que se escribe»* y la 138 lo midió tras siete
+pasadas. **La 141 lo vuelve a medir, y ahora con los dos valores a la vista:**
+
+| ref de `gmilano/globant-kb` | `next` | `last_industry` | `last_updated` |
+|---|---|---|---|
+| **`origin/main`** (rama por defecto; **la que un clon nuevo lee**) | **6** | **retail** | 2026-12-28 |
+| `claude/ecstatic-mccarthy-o7j1k0` (**la única a la que esta sesión puede empujar**) | **7** | **travel** | 2026-12-30 |
+
+**Esta sesión tiene prohibido empujar a ninguna otra rama**, y el remoto tiene **cientos** de ramas
+`claude/ecstatic-mccarthy-*`, una por sesión. 🔑 **El avance de la rotación se escribe en una rama que
+el siguiente clon no lee, así que la pasada 142 leerá `next: 6` y volverá a procesar `travel` en vez
+de `technology`, salvo que alguien integre la rama en `main`.**
+
+**No es un defecto de esta pasada ni se puede arreglar desde dentro de ella:** es permiso de escritura,
+y la decisión es del dueño del repositorio. **El bloqueo queda nombrado con su medición al lado, que es
+lo único que una pasada puede hacer con él.** ⇒ **Nominación 9 para la 142**, y la más barata de todas:
+**integrar `claude/ecstatic-mccarthy-o7j1k0` en `main`**, o dar a la tarea programada una rama fija.
