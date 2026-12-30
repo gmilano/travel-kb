@@ -1,0 +1,463 @@
+control                      familia      CONCEDE   veredicto
+CONTROL + : MIT integro      MIT          True      OK
+CONTROL - : NOTICE Apache    Apache-2.0   False     OK
+
+LOS DOS CONTROLES: PASAN
+
+{
+ "servidos": 24,
+ "no_servidos": [],
+ "NO_CONCEDEN": [
+  "BUSL",
+  "EPL-2.0",
+  "Elastic",
+  "ODbL"
+ ],
+ "n_NO_CONCEDEN": 4,
+ "NUEVAS_sin_contar_las_ya_declaradas": [
+  "BUSL",
+  "Elastic",
+  "ODbL"
+ ],
+ "n_NUEVAS": 3,
+ "ya_declaradas_por_la_129": [
+  "EPL-2.0"
+ ],
+ "NO_RECONOCEN_SU_PROPIA_FAMILIA": [
+  "BSD-2",
+  "BSD-3",
+  "Unlicense"
+ ],
+ "BAR_130_P1": ">= 4 de 24 NO CONCEDEN, con EPL-2.0 dentro => >= 3 NUEVAS",
+ "VEREDICTO": "ACIERTO",
+ "filas": [
+  {
+   "familia": "EPL-2.0",
+   "spdx": "EPL-2.0",
+   "http": "cache",
+   "bytes": 14020,
+   "CONCEDE": false,
+   "verbos": [],
+   "n_verbos": 0,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "EPL-2.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "EUPL-1.2",
+   "spdx": "EUPL-1.2",
+   "http": "cache",
+   "bytes": 13792,
+   "CONCEDE": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "n_verbos": 3,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "EUPL-1.2",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "OSL-3.0",
+   "spdx": "OSL-3.0",
+   "http": "cache",
+   "bytes": 10319,
+   "CONCEDE": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "OSL-3.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "AFL-3.0",
+   "spdx": "AFL-3.0",
+   "http": "cache",
+   "bytes": 10334,
+   "CONCEDE": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "AFL-3.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "MPL-2.0",
+   "spdx": "MPL-2.0",
+   "http": "cache",
+   "bytes": 16727,
+   "CONCEDE": true,
+   "verbos": [
+    "MPL: «hereby granted … by each Contributor»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "n_verbos": 2,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "MPL-2.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "LGPL-3.0",
+   "spdx": "LGPL-3.0-only",
+   "http": "cache",
+   "bytes": 42098,
+   "CONCEDE": true,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "LGPL-3.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "LGPL-2.1",
+   "spdx": "LGPL-2.1-only",
+   "http": "cache",
+   "bytes": 26001,
+   "CONCEDE": true,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "LGPL-2.1",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "LGPL",
+   "spdx": "LGPL-2.0-only",
+   "http": "cache",
+   "bytes": 24877,
+   "CONCEDE": true,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "LGPL",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": true
+  },
+  {
+   "familia": "AGPL-3.0",
+   "spdx": "AGPL-3.0-only",
+   "http": "cache",
+   "bytes": 34020,
+   "CONCEDE": true,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "AGPL-3.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "GPL-3.0",
+   "spdx": "GPL-3.0-only",
+   "http": "cache",
+   "bytes": 34674,
+   "CONCEDE": true,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "GPL-3.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "GPL-2.0",
+   "spdx": "GPL-2.0-only",
+   "http": "cache",
+   "bytes": 17337,
+   "CONCEDE": true,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "GPL-2.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "GPL",
+   "spdx": "GPL-1.0-only",
+   "http": "cache",
+   "bytes": 12235,
+   "CONCEDE": true,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "GPL",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": true
+  },
+  {
+   "familia": "Apache-2.0",
+   "spdx": "Apache-2.0",
+   "http": "cache",
+   "bytes": 10280,
+   "CONCEDE": true,
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ],
+   "n_verbos": 1,
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "Apache-2.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "MIT",
+   "spdx": "MIT",
+   "http": "cache",
+   "bytes": 1078,
+   "CONCEDE": true,
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "MIT",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "BSD-3",
+   "spdx": "BSD-3-Clause",
+   "http": "cache",
+   "bytes": 1460,
+   "CONCEDE": true,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": null,
+   "via": "NINGUNO",
+   "RECONOCE_SU_PROPIA_FAMILIA": false,
+   "paraguas": false
+  },
+  {
+   "familia": "BSD-2",
+   "spdx": "BSD-2-Clause",
+   "http": "cache",
+   "bytes": 1267,
+   "CONCEDE": true,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": null,
+   "via": "NINGUNO",
+   "RECONOCE_SU_PROPIA_FAMILIA": false,
+   "paraguas": false
+  },
+  {
+   "familia": "ISC",
+   "spdx": "ISC",
+   "http": "cache",
+   "bytes": 737,
+   "CONCEDE": true,
+   "verbos": [
+    "ISC: «Permission to use, copy, modify»"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "ISC",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "CC-BY-SA-4.0",
+   "spdx": "CC-BY-SA-4.0",
+   "http": "cache",
+   "bytes": 18375,
+   "CONCEDE": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "n_verbos": 3,
+   "punteros": [
+    "«is licensed under the …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "CC-BY-SA-4.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "CC-BY-4.0",
+   "spdx": "CC-BY-4.0",
+   "http": "cache",
+   "bytes": 17023,
+   "CONCEDE": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "n_verbos": 3,
+   "punteros": [
+    "«is licensed under the …»"
+   ],
+   "niegan": [],
+   "familia_RECONOCIDA": "CC-BY-4.0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "CC0",
+   "spdx": "CC0-1.0",
+   "http": "cache",
+   "bytes": 7048,
+   "CONCEDE": true,
+   "verbos": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "CC0",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "ODbL",
+   "spdx": "ODbL-1.0",
+   "http": "cache",
+   "bytes": 25289,
+   "CONCEDE": false,
+   "verbos": [],
+   "n_verbos": 0,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "ODbL",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "Unlicense",
+   "spdx": "Unlicense",
+   "http": "cache",
+   "bytes": 1211,
+   "CONCEDE": true,
+   "verbos": [
+    "Unlicense: dedicacion al dominio publico"
+   ],
+   "n_verbos": 1,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": null,
+   "via": "NINGUNO",
+   "RECONOCE_SU_PROPIA_FAMILIA": false,
+   "paraguas": false
+  },
+  {
+   "familia": "BUSL",
+   "spdx": "BUSL-1.1",
+   "http": "cache",
+   "bytes": 3424,
+   "CONCEDE": false,
+   "verbos": [],
+   "n_verbos": 0,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "BUSL",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  },
+  {
+   "familia": "Elastic",
+   "spdx": "Elastic-2.0",
+   "http": "cache",
+   "bytes": 3802,
+   "CONCEDE": false,
+   "verbos": [],
+   "n_verbos": 0,
+   "punteros": [],
+   "niegan": [],
+   "familia_RECONOCIDA": "Elastic",
+   "via": "TITULO",
+   "RECONOCE_SU_PROPIA_FAMILIA": true,
+   "paraguas": false
+  }
+ ]
+}

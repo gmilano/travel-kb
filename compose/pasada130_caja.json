@@ -1,0 +1,364 @@
+{
+ "medidas": 24,
+ "RECUPERADAS_SOLO_ANADIENDO_re_I": [
+  "BUSL",
+  "EPL-2.0",
+  "Elastic"
+ ],
+ "n": 3,
+ "SIGUEN_SIN_CONCEDER_con_re_I": [
+  "ODbL"
+ ],
+ "TEXTO_CANONICO_NO_CONTIENE_SU_PROPIO_NOMBRE": [
+  "BSD-2",
+  "BSD-3",
+  "GPL-2.0",
+  "GPL-3.0",
+  "LGPL-2.1",
+  "Unlicense"
+ ],
+ "interseccion_verbo_y_nombre": [],
+ "filas": [
+  {
+   "familia": "EPL-2.0",
+   "spdx": "EPL-2.0",
+   "v4_CONCEDE": false,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": true,
+   "verbos_v4": [],
+   "verbos_con_reI": [
+    "MPL: «hereby granted … by each Contributor»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "EUPL-1.2",
+   "spdx": "EUPL-1.2",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "verbos_con_reI": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "OSL-3.0",
+   "spdx": "OSL-3.0",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "verbos_con_reI": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "AFL-3.0",
+   "spdx": "AFL-3.0",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "verbos_con_reI": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "MPL-2.0",
+   "spdx": "MPL-2.0",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "MPL: «hereby granted … by each Contributor»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "verbos_con_reI": [
+    "MPL: «hereby granted … by each Contributor»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "LGPL-3.0",
+   "spdx": "LGPL-3.0-only",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbos_con_reI": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "LGPL-2.1",
+   "spdx": "LGPL-2.1-only",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbos_con_reI": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "texto_nombra_su_familia": false
+  },
+  {
+   "familia": "LGPL",
+   "spdx": "LGPL-2.0-only",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbos_con_reI": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "AGPL-3.0",
+   "spdx": "AGPL-3.0-only",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbos_con_reI": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "GPL-3.0",
+   "spdx": "GPL-3.0-only",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbos_con_reI": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "texto_nombra_su_familia": false
+  },
+  {
+   "familia": "GPL-2.0",
+   "spdx": "GPL-2.0-only",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbos_con_reI": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "texto_nombra_su_familia": false
+  },
+  {
+   "familia": "GPL",
+   "spdx": "GPL-1.0-only",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbos_con_reI": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "Apache-2.0",
+   "spdx": "Apache-2.0",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ],
+   "verbos_con_reI": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "MPL: «hereby granted … by each Contributor»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "MIT",
+   "spdx": "MIT",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "verbos_con_reI": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "BSD-3",
+   "spdx": "BSD-3-Clause",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "verbos_con_reI": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "texto_nombra_su_familia": false
+  },
+  {
+   "familia": "BSD-2",
+   "spdx": "BSD-2-Clause",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "verbos_con_reI": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "texto_nombra_su_familia": false
+  },
+  {
+   "familia": "ISC",
+   "spdx": "ISC",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "ISC: «Permission to use, copy, modify»"
+   ],
+   "verbos_con_reI": [
+    "ISC: «Permission to use, copy, modify»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "CC-BY-SA-4.0",
+   "spdx": "CC-BY-SA-4.0",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "verbos_con_reI": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "CC-BY-4.0",
+   "spdx": "CC-BY-4.0",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "verbos_con_reI": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "CC0",
+   "spdx": "CC0-1.0",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ],
+   "verbos_con_reI": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "ODbL",
+   "spdx": "ODbL-1.0",
+   "v4_CONCEDE": false,
+   "con_reI_CONCEDE": false,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [],
+   "verbos_con_reI": [],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "Unlicense",
+   "spdx": "Unlicense",
+   "v4_CONCEDE": true,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": false,
+   "verbos_v4": [
+    "Unlicense: dedicacion al dominio publico"
+   ],
+   "verbos_con_reI": [
+    "Unlicense: dedicacion al dominio publico"
+   ],
+   "texto_nombra_su_familia": false
+  },
+  {
+   "familia": "BUSL",
+   "spdx": "BUSL-1.1",
+   "v4_CONCEDE": false,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": true,
+   "verbos_v4": [],
+   "verbos_con_reI": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "texto_nombra_su_familia": true
+  },
+  {
+   "familia": "Elastic",
+   "spdx": "Elastic-2.0",
+   "v4_CONCEDE": false,
+   "con_reI_CONCEDE": true,
+   "RECUPERADA_SOLO_POR_LA_CAJA": true,
+   "verbos_v4": [],
+   "verbos_con_reI": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "texto_nombra_su_familia": true
+  }
+ ]
+}

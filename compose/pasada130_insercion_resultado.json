@@ -1,0 +1,58 @@
+{
+ "agents/top.md": {
+  "ancla": "EOF (línea 8935)",
+  "lineas_antes": 8935,
+  "lineas_bloque": 54,
+  "lineas_despues": 8989,
+  "lineas_perdidas": 0
+ },
+ "repos/foundations.md": {
+  "ancla": "EOF (línea 9238)",
+  "lineas_antes": 9238,
+  "lineas_bloque": 49,
+  "lineas_despues": 9287,
+  "lineas_perdidas": 0
+ },
+ "verticals/solutions.md": {
+  "ancla": "EOF (línea 5639)",
+  "lineas_antes": 5639,
+  "lineas_bloque": 28,
+  "lineas_despues": 5667,
+  "lineas_perdidas": 0
+ },
+ "intel/market.md": {
+  "ancla": "EOF (línea 27920)",
+  "lineas_antes": 27920,
+  "lineas_bloque": 127,
+  "lineas_despues": 28047,
+  "lineas_perdidas": 0
+ },
+ "intel/trends.md": {
+  "ancla": "EOF (línea 26644)",
+  "lineas_antes": 26644,
+  "lineas_bloque": 141,
+  "lineas_despues": 26785,
+  "lineas_perdidas": 0
+ },
+ "compose/patterns.md": {
+  "ancla": "EOF (línea 16065)",
+  "lineas_antes": 16065,
+  "lineas_bloque": 156,
+  "lineas_despues": 16221,
+  "lineas_perdidas": 0
+ },
+ "agents/trending.md": {
+  "ancla": "línea 17 (primera cabecera '## 2026-')",
+  "lineas_antes": 7136,
+  "lineas_bloque": 95,
+  "lineas_despues": 7231,
+  "lineas_perdidas": 0
+ },
+ "repos/trending.md": {
+  "ancla": "línea 16 (primera cabecera '## 2026-')",
+  "lineas_antes": 8097,
+  "lineas_bloque": 49,
+  "lineas_despues": 8146,
+  "lineas_perdidas": 0
+ }
+}

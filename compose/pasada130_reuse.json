@@ -1,0 +1,115 @@
+control                      familia      CONCEDE   veredicto
+CONTROL + : MIT integro      MIT          True      OK
+CONTROL - : NOTICE Apache    Apache-2.0   False     OK
+
+LOS DOS CONTROLES: PASAN
+
+{
+ "barridos": 97,
+ "peticiones": 1158,
+ "rutas_por_repo": [
+  "REUSE.toml",
+  ".reuse/dep5",
+  "LICENSES/CC0-1.0.txt",
+  "LICENSES/MIT.txt",
+  "LICENSES/Apache-2.0.txt",
+  "LICENSES/AGPL-3.0-only.txt"
+ ],
+ "ramas": [
+  "main",
+  "master"
+ ],
+ "CON_ARTEFACTO_REUSE": [
+  "public-transport/transitous"
+ ],
+ "NUEVOS_sin_contar_transitous": [],
+ "n_NUEVOS": 0,
+ "BAR_130_P2": ">= 2 repositorios nuevos con artefacto REUSE servido en 200",
+ "VEREDICTO": "REFUTADA",
+ "detalle_hallazgos": [
+  {
+   "slug": "public-transport/transitous",
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": null,
+     "via_familia": "NINGUNO",
+     "CONCEDE": false,
+     "verbos": [],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 807,
+     "titulo": "version = 1 · SPDX-PackageName = \"Transitous\"",
+     "ruta": "REUSE.toml@main"
+    },
+    {
+     "familia_NOMBRADA": "CC0",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 7048,
+     "titulo": "Creative Commons Legal Code · CC0 1.0 Universal",
+     "ruta": "LICENSES/CC0-1.0.txt@main"
+    },
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 1078,
+     "titulo": "MIT License · Copyright (c) <year> <copyright holders>",
+     "ruta": "LICENSES/MIT.txt@main"
+    },
+    {
+     "familia_NOMBRADA": "Apache-2.0",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "Apache §2: «each Contributor (hereby) grants»"
+     ],
+     "punteros": [
+      "«You may obtain a copy of the License at»",
+      "«except in compliance with the License»"
+     ],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 11357,
+     "titulo": "Apache License · Version 2.0, January 2004",
+     "ruta": "LICENSES/Apache-2.0.txt@main"
+    },
+    {
+     "familia_NOMBRADA": "AGPL-3.0",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "GPL/AGPL/LGPL: articulado operativo"
+     ],
+     "punteros": [
+      "«under the terms of the GNU …»"
+     ],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 34020,
+     "titulo": "GNU AFFERO GENERAL PUBLIC LICENSE · Version 3, 19 November 2007",
+     "ruta": "LICENSES/AGPL-3.0-only.txt@main"
+    }
+   ],
+   "probadas": 6,
+   "codigos": {
+    "200": 5,
+    "404": 1
+   },
+   "CONCEDE_POR_REUSE": true
+  }
+ ]
+}

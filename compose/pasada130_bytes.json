@@ -1,0 +1,306 @@
+{
+ "prueba_sha256": {
+  "canonico_bytes": 7048,
+  "canonico_sha12": "a2010f343487",
+  "recortado_bytes": 7047,
+  "recortado_sha12": "6d489af62926",
+  "reproduce_huella_7048": true,
+  "reproduce_huella_7047": true,
+  "el_discriminante_es_un_salto_final": true
+ },
+ "OCURRENCIAS_de_7.047": 45,
+ "CELDAS_DE_TABLA_con_7.047": 20,
+ "menciones_fuera_de_tabla": 25,
+ "la_nominacion_decia": 19,
+ "coincide_con_19": {
+  "por_ocurrencia": false,
+  "por_celda": false
+ },
+ "por_fichero": {
+  "agents/top.md": {
+   "ocurrencias": 2,
+   "celdas_de_tabla": 2
+  },
+  "agents/trending.md": {
+   "ocurrencias": 5,
+   "celdas_de_tabla": 3
+  },
+  "repos/foundations.md": {
+   "ocurrencias": 10,
+   "celdas_de_tabla": 4
+  },
+  "repos/trending.md": {
+   "ocurrencias": 9,
+   "celdas_de_tabla": 5
+  },
+  "verticals/solutions.md": {
+   "ocurrencias": 2,
+   "celdas_de_tabla": 2
+  },
+  "intel/market.md": {
+   "ocurrencias": 2,
+   "celdas_de_tabla": 1
+  },
+  "intel/trends.md": {
+   "ocurrencias": 9,
+   "celdas_de_tabla": 1
+  },
+  "compose/patterns.md": {
+   "ocurrencias": 6,
+   "celdas_de_tabla": 2
+  }
+ },
+ "BAR_130_P3": ">= 80 % de las celdas corresponden al canonico menos el salto",
+ "detalle": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 4817,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5560,
+   "celda": "✅ `LICENSE`, 7.047 B / `6d489af62926`"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 128,
+   "celda": "NO_ES_TABLA: de esta KB llevan **`7.047 B` 19 veces y `7.048 B` 38 veces** para el MISMO cuerpo canónico —",
+   "en_tabla": false
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2963,
+   "celda": "**CC0-1.0** (`LICENSE`, 7.047 B / `6d489af62926`)"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3996,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3997,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4010,
+   "celda": "NO_ES_TABLA: comparten un `LICENSE` CC0-1.0 BYTE-IDÉNTICO de 7.047 B / `6d489af62926`.** CC0, como GPL, **no",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4761,
+   "celda": "**CC0-1.0** (`LICENSE` 7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4763,
+   "celda": "**CC0-1.0** (`LICENSE.txt` 7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4778,
+   "celda": "NO_ES_TABLA: nombre de fichero (`LICENSE` frente a `LICENSE.txt`)**— comparten un blob **BYTE-IDÉNTICO de 7.047 B",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4856,
+   "celda": "**CC0-1.0** — `LICENSE` **7.048 B** (cuerpo sin el salto final: 7.047 B / `6d489af62926`; blob íntegro: `a2010"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4889,
+   "celda": "NO_ES_TABLA: distintas para contenido demostrablemente idéntico**: la 55 escribió **7.047 B**, yo mido **7.048 B**.",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4893,
+   "celda": "NO_ES_TABLA: - `$(git cat-file -p …)` → **7.047 B**, `sha256₁₂` = **`6d489af62926`** — porque **la sustitución de",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6925,
+   "celda": "**CC0-1.0** (`LICENSE`, **7.047 B**)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9211,
+   "celda": "NO_ES_TABLA: ### 🥇🥇 `129-P2` — `128-D6` RESUELTO: **7.048 B es la cifra, y 7.047 mide un cuerpo recortado**",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9218,
+   "celda": "NO_ES_TABLA: (**7.048 B**); **sin** él = `6d489af62926` (**7.047 B**).",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9223,
+   "celda": "NO_ES_TABLA: KB que diga **7.047 B** midió el cuerpo **sin su último byte** — no se equivoca de licencia, se",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 16,
+   "celda": "NO_ES_TABLA: ## 2026-12-30 — pasada 129: 🥇🥇🥇 **`7.047` y `7.048` eran el mismo cuerpo CC0 y el discriminante es un byte: el",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 25,
+   "celda": "NO_ES_TABLA: KB publica **`7.047 B` (19 veces)** y **`7.048 B` (38 veces)** para el mismo texto, sin resolver cuál",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 31,
+   "celda": "**7.047**"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 35,
+   "celda": "NO_ES_TABLA: publicación canónica mide **7.048 B**. 🔑 **Luego `7.048` es la cifra y `7.047` mide un cuerpo",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1929,
+   "celda": "**CC0-1.0** (7.047 B)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3850,
+   "celda": "**CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926`"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3860,
+   "celda": "NO_ES_TABLA: - `$(git cat-file -p …)` → **7.047 B**; `sha256₁₂` → **`6d489af62926`**",
+   "en_tabla": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3897,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3901,
+   "celda": "**CC0-1.0** (7.047 B, byte-idéntico al anterior)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2754,
+   "celda": "✅ **CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2755,
+   "celda": "✅ **CC0-1.0** (7.047 B)"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 3888,
+   "celda": "[`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-m"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 22489,
+   "celda": "NO_ES_TABLA: **identidad byte a byte de dos CC0 sin relación (7.047 B / `6d489af62926`)**; las **cuatro",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8387,
+   "celda": "NO_ES_TABLA: contenido demostrablemente idéntico**: la 55 escribió **7.047 B**, yo medí **7.048 B**. Lo reproduje sobre",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8391,
+   "celda": "NO_ES_TABLA: - `$(git cat-file -p …)` → **7.047 B**; `sha256₁₂` → **`6d489af62926`**",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 13989,
+   "celda": "CC0-1.0, 7.047 B / `6d489af62926`"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22784,
+   "celda": "NO_ES_TABLA: varía ±2 B por el salto de línea final** (CC0: 7.048 ×19 y 7.047 ×16; GPL-3.0: 35.149 ×38, 35.148 ×14,",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 26426,
+   "celda": "NO_ES_TABLA: **`128-D6`** las celdas de esta KB llevan **`7.047 B` (19 veces)** y **`7.048 B` (38 veces)** para el",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 26428,
+   "celda": "NO_ES_TABLA: con él, 7.047 sin él). **Familia de `127-D8`, ahora dentro del dato publicado, y sin resolver cuál de",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 26478,
+   "celda": "NO_ES_TABLA: 4. 🥇 **RESOLVER `128-D6`: ¿7.047 o 7.048?** Las celdas de esta KB llevan las dos cifras para el",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 26615,
+   "celda": "NO_ES_TABLA: 3. 🥇🥇 **NORMALIZAR LAS CELDAS DE `7.047 B` A `7.048 B`** — `129-P2` dejó la convención resuelta y",
+   "en_tabla": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 26631,
+   "celda": "NO_ES_TABLA: **nominación 4** (`128-D6`, 7.047 vs 7.048: **RESUELTA — un cuerpo, dos convenciones, canónica",
+   "en_tabla": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8092,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8096,
+   "celda": "**CC0-1.0** (7.047 B)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8195,
+   "celda": "NO_ES_TABLA: una familia que `retail` no probó: **dos CC0 sin relación comparten blob byte-idéntico (7.047 B /",
+   "en_tabla": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12967,
+   "celda": "NO_ES_TABLA: - **dentro de una familia el tamaño varía ±2 B** por el salto de línea final (CC0 7.048 ×19 y 7.047 ×16;",
+   "en_tabla": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 15999,
+   "celda": "NO_ES_TABLA: huellas que esta KB publica — `a2010f343487`/**7.048 B** con salto final, `6d489af62926`/**7.047 B**",
+   "en_tabla": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 16002,
+   "celda": "NO_ES_TABLA: 🔑 **Una celda que dice `7.047 B` no se equivoca de licencia: se equivoca de unidad.** Y como las",
+   "en_tabla": false
+  }
+ ]
+}

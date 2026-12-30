@@ -1,0 +1,20 @@
+{
+ "agents/trending.md": 17,
+ "repos/trending.md": 16,
+ "market:## Opportunities by region": 560,
+ "market:### North America": 562,
+ "market:### EMEA": 4847,
+ "market:### APAC": 10154,
+ "market:### LATAM": 14938,
+ "market:### Global EXISTE": false,
+ "lineas": {
+  "agents/top.md": 8935,
+  "agents/trending.md": 7136,
+  "repos/foundations.md": 9238,
+  "repos/trending.md": 8097,
+  "verticals/solutions.md": 5639,
+  "intel/market.md": 27920,
+  "intel/trends.md": 26644,
+  "compose/patterns.md": 16065
+ }
+}

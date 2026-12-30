@@ -1,0 +1,277 @@
+control                      familia      CONCEDE   veredicto
+CONTROL + : MIT integro      MIT          True      OK
+CONTROL - : NOTICE Apache    Apache-2.0   False     OK
+
+LOS DOS CONTROLES: PASAN
+
+{
+ "candidatos": 12,
+ "n_CONCEDEN": 10,
+ "BAR_130_P5": ">= 6 filas nuevas con concesion LEIDA del fichero",
+ "VEREDICTO": "ACIERTO",
+ "resultados": [
+  {
+   "slug": "letsfg/LetsFG",
+   "n_ramas": 38,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 2173,
+     "titulo": "MIT License · Copyright (c) 2026 LetsFG (MENTAL BALANCE sp. z o.o.)",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "Spoofkapoof/travel-mcp-server",
+   "n_ramas": 1,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 1080,
+     "titulo": "MIT License · Copyright (c) 2025 Travel MCP Contributors",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "virajmishra1/wander-agent",
+   "n_ramas": 2,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 1069,
+     "titulo": "MIT License · Copyright (c) 2026 Viraj Mishra",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "danatoku/travelcrm-suite",
+   "n_ramas": 1,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [],
+   "estado": "SIN_FICHERO_EN_19_GRAFIAS"
+  },
+  {
+   "slug": "RajveerSingh-24/ai_travel_agent",
+   "n_ramas": 1,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 1070,
+     "titulo": "MIT License · Copyright (c) 2026 Rajveer Singh",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "carlyrichmond/context-engineering-ai-agent",
+   "n_ramas": 4,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "Apache-2.0",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "Apache §2: «each Contributor (hereby) grants»"
+     ],
+     "punteros": [
+      "«You may obtain a copy of the License at»",
+      "«except in compliance with the License»"
+     ],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 11357,
+     "titulo": "Apache License · Version 2.0, January 2004",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "TelivityAI/otaip",
+   "n_ramas": 16,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "Apache-2.0",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "Apache §2: «each Contributor (hereby) grants»"
+     ],
+     "punteros": [
+      "«You may obtain a copy of the License at»",
+      "«except in compliance with the License»"
+     ],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 11357,
+     "titulo": "Apache License · Version 2.0, January 2004",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "Shubhamsaboo/awesome-llm-apps",
+   "n_ramas": 14,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "Apache-2.0",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "Apache §2: «each Contributor (hereby) grants»"
+     ],
+     "punteros": [
+      "«You may obtain a copy of the License at»",
+      "«except in compliance with the License»"
+     ],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 11357,
+     "titulo": "Apache License · Version 2.0, January 2004",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "browser-use/browser-use",
+   "n_ramas": 711,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 1069,
+     "titulo": "MIT License · Copyright (c) 2024 Gregor Zunic",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "All-Hands-AI/OpenHands",
+   "n_ramas": 1759,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 1096,
+     "titulo": "The MIT License (MIT) · Copyright © 2025 OpenHands contributors",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  },
+  {
+   "slug": "mcp-server-airbnb/mcp-server-airbnb",
+   "estado": "LS_REMOTE_FALLA",
+   "detalle": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+  },
+  {
+   "slug": "openbnb-org/mcp-server-airbnb",
+   "n_ramas": 9,
+   "ramas_probadas": [
+    "main"
+   ],
+   "hallazgos": [
+    {
+     "familia_NOMBRADA": "MIT",
+     "via_familia": "TITULO",
+     "CONCEDE": true,
+     "verbos": [
+      "MIT/ISC: «Permission is hereby granted»"
+     ],
+     "punteros": [],
+     "niegan": [],
+     "AGREGA_terceros": false,
+     "bytes": 1065,
+     "titulo": "MIT License · Copyright (c) 2025 Altmatter",
+     "ruta": "LICENSE@main"
+    }
+   ],
+   "estado": "CONCEDE"
+  }
+ ]
+}

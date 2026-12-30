@@ -1,0 +1,452 @@
+{
+ "POBLACION": [
+  "1214443427/mcp-travel-agent-port",
+  "1216-dev/TravelAI",
+  "AdamLaurie/RFIDIOt",
+  "AlchemyGeek/NavLog2FMS",
+  "Badfishdivers/dchq-core",
+  "Bouyagui-diakite/CargoFlow",
+  "CMSgov/hospital-price-transparency",
+  "Cyb3rlinx/reclaim",
+  "DATEX-II-EU/Extensions",
+  "DPK516/TripMate-AI-Using-MCP",
+  "E3V3A/JMRTD",
+  "Esri/nautical-chart-symbols",
+  "GPL/LGPL",
+  "GRCDEV/ANCM",
+  "ITxPT/S03",
+  "J-King-Dottie/australian-public-data-mcp",
+  "Kinglong84/TachoVision-Pro",
+  "LacunaSoftware/PkiSuiteSamples",
+  "M5Csoftware/ita-web-frontend",
+  "MadeByMars/alaska-awards",
+  "MarioRubioDev/partesviajeros",
+  "MikkoParkkola/trvl",
+  "MinisteroTurismo/OpenData",
+  "NitinTiwari/TravelAgent",
+  "OAI/sig-travel",
+  "OpenBankingUK/read-write-api-specs",
+  "PawsibleTransportation/Furflight-Pet-Transport",
+  "Project-OSRM/osrm-backend",
+  "RWTH-i5-IDSG/ticketserver",
+  "RuterNo/ota-schemas",
+  "Sangeetha1106/pet-transport",
+  "USDA/RIDB",
+  "UrbanAnalyst/gtfsrouter",
+  "Vols40/561_2006_expert",
+  "XPablo-97/ses-hospedajes",
+  "abdelrhmanhesham1/gate-buddy-backend",
+  "adamfisher/IATA.BarCodedBoardingPass",
+  "andersonor124/AnimalRelocation",
+  "anirudhatalmale6-alt/air-cargo-lms",
+  "ankushsharma838/pawport",
+  "arcward/edx12",
+  "auroradsm-dev/mypettravel",
+  "buynov/member-data-portability-api-macos",
+  "datasets/airport-codes",
+  "dcm4che/dcm4chee-arc-light",
+  "demoiselle/signer",
+  "der-On/flight-plan-converter",
+  "eduard0vieira/award-tool",
+  "fab-codes/trip-assistant",
+  "gestion-alojamiento/hospederias",
+  "ggearheart/recgov-lottery",
+  "gs-ysingh/travel-mcp-server",
+  "iata/standards",
+  "ivanzlu/logihub-ai",
+  "javirs200/fmsConverter",
+  "kanderson06/flight-award-tracker",
+  "llathrop/Dive_Service_Management",
+  "locupleto/mcp-youtube-history",
+  "mariow/aviation-weather-mcp",
+  "michaelpersonal/trip-optimizer",
+  "moizkamran/ExcursioX",
+  "mr-cn/fliggy-mcp",
+  "nanbouking/WeLibAppt",
+  "nanbouking/WeTravel",
+  "nicocha/CSCA-masterlist",
+  "openraildata/kafka-client-rdm-darwin",
+  "opentraveldata/opentraveldata",
+  "polachok/atpco-types",
+  "ppiova/TravelMCP",
+  "prakashsanker/flights-mcp-server",
+  "public-transport/transitous",
+  "pventon/ICAO-ATS-and-OLDI-Message-Parser",
+  "raghavc25/travel-mcp-server",
+  "rats-ry/HamTetra",
+  "rbmr/linkedin-tools",
+  "reachosen/No_Surprises_Act_idr",
+  "reibuehl/AnimalRFIDTagReader",
+  "riolaf05/google-data-portability-api-wrapper",
+  "rmccrystal/recreation-gov-bot",
+  "sdmx-twg/sdmx-json",
+  "sdmx-twg/sdmx-rest",
+  "shoon94parkk-del/mileway-award-monitor",
+  "shuji-bonji/s1000d-stack",
+  "skanderk/driver-breaks",
+  "syrex1013/TetraEar",
+  "tanayshah11/travel-mcp-server",
+  "terenty-rezman/falcon7x_fms_flight_plans",
+  "theinfinityway/csca",
+  "tilltnet/mobilityfeed",
+  "traveltime-dev/traveltime-openapi-specification",
+  "wcampbell0x2a/asterix-rs",
+  "webrender/campsite-checker",
+  "wiedehopf/tar1090-db",
+  "wiseman/osm-mcp",
+  "wmo-im/iwxxm",
+  "wmo-im/iwxxm-translation",
+  "yealexchen/flyai",
+  "zxcg770/PetFly"
+ ],
+ "n_POBLACION": 98,
+ "filas_de_ausencia_por_fichero": {
+  "agents/top.md": 69,
+  "agents/trending.md": 10,
+  "repos/foundations.md": 32,
+  "repos/trending.md": 17,
+  "verticals/solutions.md": 13,
+  "intel/market.md": 4,
+  "intel/trends.md": 6,
+  "compose/patterns.md": 3
+ },
+ "procedencia": {
+  "1214443427/mcp-travel-agent-port": [
+   "agents/top.md",
+   "agents/trending.md"
+  ],
+  "1216-dev/TravelAI": [
+   "agents/top.md"
+  ],
+  "AdamLaurie/RFIDIOt": [
+   "compose/patterns.md",
+   "repos/trending.md"
+  ],
+  "AlchemyGeek/NavLog2FMS": [
+   "agents/top.md"
+  ],
+  "Badfishdivers/dchq-core": [
+   "verticals/solutions.md"
+  ],
+  "Bouyagui-diakite/CargoFlow": [
+   "verticals/solutions.md"
+  ],
+  "CMSgov/hospital-price-transparency": [
+   "intel/market.md",
+   "repos/foundations.md"
+  ],
+  "Cyb3rlinx/reclaim": [
+   "agents/top.md"
+  ],
+  "DATEX-II-EU/Extensions": [
+   "verticals/solutions.md"
+  ],
+  "DPK516/TripMate-AI-Using-MCP": [
+   "agents/top.md",
+   "agents/trending.md"
+  ],
+  "E3V3A/JMRTD": [
+   "repos/trending.md"
+  ],
+  "Esri/nautical-chart-symbols": [
+   "repos/foundations.md"
+  ],
+  "GPL/LGPL": [
+   "repos/foundations.md"
+  ],
+  "GRCDEV/ANCM": [
+   "repos/trending.md"
+  ],
+  "ITxPT/S03": [
+   "verticals/solutions.md"
+  ],
+  "J-King-Dottie/australian-public-data-mcp": [
+   "agents/trending.md",
+   "intel/market.md",
+   "intel/trends.md"
+  ],
+  "Kinglong84/TachoVision-Pro": [
+   "agents/top.md"
+  ],
+  "LacunaSoftware/PkiSuiteSamples": [
+   "repos/foundations.md"
+  ],
+  "M5Csoftware/ita-web-frontend": [
+   "verticals/solutions.md"
+  ],
+  "MadeByMars/alaska-awards": [
+   "agents/top.md",
+   "repos/foundations.md"
+  ],
+  "MarioRubioDev/partesviajeros": [
+   "agents/top.md"
+  ],
+  "MikkoParkkola/trvl": [
+   "agents/top.md"
+  ],
+  "MinisteroTurismo/OpenData": [
+   "intel/trends.md",
+   "repos/foundations.md",
+   "repos/trending.md"
+  ],
+  "NitinTiwari/TravelAgent": [
+   "agents/top.md",
+   "agents/trending.md"
+  ],
+  "OAI/sig-travel": [
+   "repos/foundations.md"
+  ],
+  "OpenBankingUK/read-write-api-specs": [
+   "repos/foundations.md"
+  ],
+  "PawsibleTransportation/Furflight-Pet-Transport": [
+   "agents/top.md"
+  ],
+  "Project-OSRM/osrm-backend": [
+   "repos/foundations.md"
+  ],
+  "RWTH-i5-IDSG/ticketserver": [
+   "repos/trending.md"
+  ],
+  "RuterNo/ota-schemas": [
+   "verticals/solutions.md"
+  ],
+  "Sangeetha1106/pet-transport": [
+   "agents/top.md"
+  ],
+  "USDA/RIDB": [
+   "agents/top.md",
+   "intel/market.md",
+   "repos/foundations.md"
+  ],
+  "UrbanAnalyst/gtfsrouter": [
+   "agents/top.md",
+   "repos/trending.md"
+  ],
+  "Vols40/561_2006_expert": [
+   "agents/top.md"
+  ],
+  "XPablo-97/ses-hospedajes": [
+   "agents/top.md"
+  ],
+  "abdelrhmanhesham1/gate-buddy-backend": [
+   "agents/top.md"
+  ],
+  "adamfisher/IATA.BarCodedBoardingPass": [
+   "agents/top.md"
+  ],
+  "andersonor124/AnimalRelocation": [
+   "agents/top.md"
+  ],
+  "anirudhatalmale6-alt/air-cargo-lms": [
+   "verticals/solutions.md"
+  ],
+  "ankushsharma838/pawport": [
+   "agents/top.md"
+  ],
+  "arcward/edx12": [
+   "repos/foundations.md"
+  ],
+  "auroradsm-dev/mypettravel": [
+   "agents/top.md"
+  ],
+  "buynov/member-data-portability-api-macos": [
+   "agents/top.md"
+  ],
+  "datasets/airport-codes": [
+   "agents/top.md",
+   "agents/trending.md",
+   "repos/foundations.md"
+  ],
+  "dcm4che/dcm4chee-arc-light": [
+   "verticals/solutions.md"
+  ],
+  "demoiselle/signer": [
+   "repos/foundations.md"
+  ],
+  "der-On/flight-plan-converter": [
+   "agents/top.md"
+  ],
+  "eduard0vieira/award-tool": [
+   "agents/top.md",
+   "repos/foundations.md"
+  ],
+  "fab-codes/trip-assistant": [
+   "agents/top.md"
+  ],
+  "gestion-alojamiento/hospederias": [
+   "agents/top.md"
+  ],
+  "ggearheart/recgov-lottery": [
+   "agents/top.md"
+  ],
+  "gs-ysingh/travel-mcp-server": [
+   "agents/top.md",
+   "repos/trending.md"
+  ],
+  "iata/standards": [
+   "agents/top.md",
+   "repos/foundations.md"
+  ],
+  "ivanzlu/logihub-ai": [
+   "verticals/solutions.md"
+  ],
+  "javirs200/fmsConverter": [
+   "agents/top.md"
+  ],
+  "kanderson06/flight-award-tracker": [
+   "agents/top.md",
+   "repos/foundations.md"
+  ],
+  "llathrop/Dive_Service_Management": [
+   "verticals/solutions.md"
+  ],
+  "locupleto/mcp-youtube-history": [
+   "agents/top.md"
+  ],
+  "mariow/aviation-weather-mcp": [
+   "agents/top.md"
+  ],
+  "michaelpersonal/trip-optimizer": [
+   "agents/top.md",
+   "repos/trending.md"
+  ],
+  "moizkamran/ExcursioX": [
+   "repos/foundations.md",
+   "verticals/solutions.md"
+  ],
+  "mr-cn/fliggy-mcp": [
+   "agents/top.md",
+   "intel/trends.md"
+  ],
+  "nanbouking/WeLibAppt": [
+   "agents/top.md",
+   "repos/foundations.md"
+  ],
+  "nanbouking/WeTravel": [
+   "agents/top.md",
+   "repos/foundations.md"
+  ],
+  "nicocha/CSCA-masterlist": [
+   "repos/trending.md"
+  ],
+  "openraildata/kafka-client-rdm-darwin": [
+   "agents/top.md"
+  ],
+  "opentraveldata/opentraveldata": [
+   "repos/trending.md"
+  ],
+  "polachok/atpco-types": [
+   "repos/foundations.md"
+  ],
+  "ppiova/TravelMCP": [
+   "agents/top.md",
+   "agents/trending.md"
+  ],
+  "prakashsanker/flights-mcp-server": [
+   "agents/top.md",
+   "agents/trending.md",
+   "repos/trending.md"
+  ],
+  "public-transport/transitous": [
+   "verticals/solutions.md"
+  ],
+  "pventon/ICAO-ATS-and-OLDI-Message-Parser": [
+   "repos/foundations.md",
+   "verticals/solutions.md"
+  ],
+  "raghavc25/travel-mcp-server": [
+   "agents/top.md",
+   "agents/trending.md"
+  ],
+  "rats-ry/HamTetra": [
+   "repos/trending.md"
+  ],
+  "rbmr/linkedin-tools": [
+   "agents/top.md"
+  ],
+  "reachosen/No_Surprises_Act_idr": [
+   "agents/top.md"
+  ],
+  "reibuehl/AnimalRFIDTagReader": [
+   "repos/foundations.md"
+  ],
+  "riolaf05/google-data-portability-api-wrapper": [
+   "agents/top.md"
+  ],
+  "rmccrystal/recreation-gov-bot": [
+   "agents/top.md"
+  ],
+  "sdmx-twg/sdmx-json": [
+   "repos/foundations.md"
+  ],
+  "sdmx-twg/sdmx-rest": [
+   "intel/trends.md",
+   "repos/foundations.md"
+  ],
+  "shoon94parkk-del/mileway-award-monitor": [
+   "agents/top.md",
+   "repos/foundations.md"
+  ],
+  "shuji-bonji/s1000d-stack": [
+   "agents/top.md"
+  ],
+  "skanderk/driver-breaks": [
+   "agents/top.md"
+  ],
+  "syrex1013/TetraEar": [
+   "repos/trending.md"
+  ],
+  "tanayshah11/travel-mcp-server": [
+   "agents/top.md",
+   "agents/trending.md",
+   "repos/trending.md"
+  ],
+  "terenty-rezman/falcon7x_fms_flight_plans": [
+   "agents/top.md"
+  ],
+  "theinfinityway/csca": [
+   "repos/trending.md"
+  ],
+  "tilltnet/mobilityfeed": [
+   "agents/top.md",
+   "repos/trending.md"
+  ],
+  "traveltime-dev/traveltime-openapi-specification": [
+   "intel/trends.md",
+   "repos/foundations.md"
+  ],
+  "wcampbell0x2a/asterix-rs": [
+   "compose/patterns.md",
+   "repos/foundations.md"
+  ],
+  "webrender/campsite-checker": [
+   "agents/top.md"
+  ],
+  "wiedehopf/tar1090-db": [
+   "agents/top.md",
+   "agents/trending.md",
+   "repos/foundations.md"
+  ],
+  "wiseman/osm-mcp": [
+   "agents/top.md"
+  ],
+  "wmo-im/iwxxm": [
+   "repos/foundations.md",
+   "repos/trending.md"
+  ],
+  "wmo-im/iwxxm-translation": [
+   "repos/foundations.md"
+  ],
+  "yealexchen/flyai": [
+   "agents/top.md",
+   "compose/patterns.md",
+   "intel/market.md",
+   "intel/trends.md",
+   "repos/foundations.md"
+  ],
+  "zxcg770/PetFly": [
+   "agents/top.md"
+  ]
+ }
+}
