@@ -1,0 +1,20 @@
+[
+ {
+  "borrado": "KXHXK_fieldpilot__master__README.md",
+  "hermano": "KXHXK_fieldpilot__main__README.md",
+  "rama_real": "main",
+  "sha": "0fc35fa27f14"
+ },
+ {
+  "borrado": "SebaVarshini_AI_Travel_Itinerary__master__README.md",
+  "hermano": "SebaVarshini_AI_Travel_Itinerary__main__README.md",
+  "rama_real": "main",
+  "sha": "0218c2583c6c"
+ },
+ {
+  "borrado": "poznan-ai-transit_ztm-mcp-server__master__README.md",
+  "hermano": "poznan-ai-transit_ztm-mcp-server__main__README.md",
+  "rama_real": "main",
+  "sha": "ca4c6e6961fc"
+ }
+]

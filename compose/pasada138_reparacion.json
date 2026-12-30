@@ -1,0 +1,366 @@
+{
+ "borrados": 34,
+ "renombrados_intactos": 20,
+ "renombrados_con_contenido_sustituido": 10,
+ "problemas": [
+  {
+   "caso": "COLISION al renombrar",
+   "malo": "etalab_transport-profil-netex-fr__master__README.md",
+   "bueno": "etalab_transport-profil-netex-fr__v2.4__README.md"
+  }
+ ],
+ "nombres_antes": 405,
+ "nombres_despues": 371,
+ "ficheros_en_disco_despues": 384,
+ "contenidos_distintos_antes": 324,
+ "contenidos_distintos_despues": 324,
+ "contenidos_perdidos": 9,
+ "detalle": {
+  "borrados": [
+   {
+    "borrado": "1012ayush_hospitality-cms__master__README.md",
+    "hermano": "1012ayush_hospitality-cms__main__README.md",
+    "sha": "b06500982c5a"
+   },
+   {
+    "borrado": "Ashwinikumar1_NavigoAI_Voice_Agent_ADk__master__README.md",
+    "hermano": "Ashwinikumar1_NavigoAI_Voice_Agent_ADk__main__README.md",
+    "sha": "555a71bcede0"
+   },
+   {
+    "borrado": "Benjamin-de-Pourquery_glint-host-registry__master__README.md",
+    "hermano": "Benjamin-de-Pourquery_glint-host-registry__main__README.md",
+    "sha": "b40e79708ff2"
+   },
+   {
+    "borrado": "GIScience_openrouteservice__master__README.md",
+    "hermano": "GIScience_openrouteservice__main__README.md",
+    "sha": "5f1e2d07d002"
+   },
+   {
+    "borrado": "LAX0509_prospeccion-datos-abiertos__master__README.md",
+    "hermano": "LAX0509_prospeccion-datos-abiertos__main__README.md",
+    "sha": "1a88564631a0"
+   },
+   {
+    "borrado": "MENTZSchweiz_ojp-osdm-calculator__master__README.md",
+    "hermano": "MENTZSchweiz_ojp-osdm-calculator__main__README.md",
+    "sha": "00e2a80df016"
+   },
+   {
+    "borrado": "OpenTravel_opentravel-specifications__master__README.md",
+    "hermano": "OpenTravel_opentravel-specifications__main__README.md",
+    "sha": "3c5ec8cacbfd"
+   },
+   {
+    "borrado": "SEMICeu_STR-AP__master__README.md",
+    "hermano": "SEMICeu_STR-AP__main__README.md",
+    "sha": "cb87d79a0164"
+   },
+   {
+    "borrado": "aisstream_aisstream__master__README.md",
+    "hermano": "aisstream_aisstream__main__README.md",
+    "sha": "6aeaf5ffa94b"
+   },
+   {
+    "borrado": "aisstream_example__master__README.md",
+    "hermano": "aisstream_example__main__README.md",
+    "sha": "5e5a607c5654"
+   },
+   {
+    "borrado": "arjunprabhulal_adk-python-mcp-client__master__README.md",
+    "hermano": "arjunprabhulal_adk-python-mcp-client__main__README.md",
+    "sha": "bbc8f4e2a778"
+   },
+   {
+    "borrado": "ciaranmccormick_transidate__master__README.md",
+    "hermano": "ciaranmccormick_transidate__main__README.md",
+    "sha": "a2245e4cf907"
+   },
+   {
+    "borrado": "contextsprite_plugin-transitous__master__README.md",
+    "hermano": "contextsprite_plugin-transitous__main__README.md",
+    "sha": "068bfd48c84e"
+   },
+   {
+    "borrado": "danpiz_MilhasAlerta__master__README.md",
+    "hermano": "danpiz_MilhasAlerta__main__README.md",
+    "sha": "1bf8772c2f87"
+   },
+   {
+    "borrado": "dinesh2432_AI_Powered_Tourism_Website__master__README.md",
+    "hermano": "dinesh2432_AI_Powered_Tourism_Website__main__README.md",
+    "sha": "d401d35d4c77"
+   },
+   {
+    "borrado": "drazen-citrus_tourist-guides-registry__master__README.md",
+    "hermano": "drazen-citrus_tourist-guides-registry__main__README.md",
+    "sha": "d8b15dfcda5b"
+   },
+   {
+    "borrado": "dsantana77_Master_Cadastur-vs-CNPJ__master__README.md",
+    "hermano": "dsantana77_Master_Cadastur-vs-CNPJ__main__README.md",
+    "sha": "bd53a7a92c5a"
+   },
+   {
+    "borrado": "eduardowanderleyde_turismo-brasil-lakehouse__master__README.md",
+    "hermano": "eduardowanderleyde_turismo-brasil-lakehouse__main__README.md",
+    "sha": "7a31883273e0"
+   },
+   {
+    "borrado": "esakrissa_hotels_mcp_server__master__README.md",
+    "hermano": "esakrissa_hotels_mcp_server__main__README.md",
+    "sha": "feaa3e95a134"
+   },
+   {
+    "borrado": "iZiTTMarvin_OpenTravelQA__master__README.md",
+    "hermano": "iZiTTMarvin_OpenTravelQA__main__README.md",
+    "sha": "706bcdccda00"
+   },
+   {
+    "borrado": "jacoco-jambo_unofficial-eudi-hub-de-transparency-api-viewer__master__README.md",
+    "hermano": "jacoco-jambo_unofficial-eudi-hub-de-transparency-api-viewer__main__README.md",
+    "sha": "30ba39ef9a52"
+   },
+   {
+    "borrado": "jerramirez1_proyectornt__master__README.md",
+    "hermano": "jerramirez1_proyectornt__main__README.md",
+    "sha": "5119c042e201"
+   },
+   {
+    "borrado": "martincito306_rnt-turismo-bi__master__README.md",
+    "hermano": "martincito306_rnt-turismo-bi__main__README.md",
+    "sha": "f9addbfe06a2"
+   },
+   {
+    "borrado": "megumi-ben_marco-polo.skill__master__README.md",
+    "hermano": "megumi-ben_marco-polo.skill__main__README.md",
+    "sha": "d076d6400e68"
+   },
+   {
+    "borrado": "nbellocam_travel-agent__master__README.md",
+    "hermano": "nbellocam_travel-agent__main__README.md",
+    "sha": "c1e3f3c90d3e"
+   },
+   {
+    "borrado": "noi-techpark_transmodel-api__master__README.md",
+    "hermano": "noi-techpark_transmodel-api__main__README.md",
+    "sha": "031e0c7c72c9"
+   },
+   {
+    "borrado": "odoo_odoo__master__LICENSE",
+    "hermano": "odoo_odoo__20.0__LICENSE",
+    "sha": "abc09dad5f84"
+   },
+   {
+    "borrado": "opentripplanner_OpenTripPlanner__master__LICENSE",
+    "hermano": "opentripplanner_OpenTripPlanner__dev-2.x__LICENSE",
+    "sha": "c06d1c949652"
+   },
+   {
+    "borrado": "prhost_fnrh-sdk__master__README.md",
+    "hermano": "prhost_fnrh-sdk__main__README.md",
+    "sha": "35dacd62f1ae"
+   },
+   {
+    "borrado": "public-transport_transitous__master__README.md",
+    "hermano": "public-transport_transitous__main__README.md",
+    "sha": "08047861dfde"
+   },
+   {
+    "borrado": "qandos-git_AFRD-arabic-fake-reviews-dataset__master__README.md",
+    "hermano": "qandos-git_AFRD-arabic-fake-reviews-dataset__main__README.md",
+    "sha": "cc6b3a2d8aa9"
+   },
+   {
+    "borrado": "shouzhuoshouzhuo_FloatTrip__master__README.md",
+    "hermano": "shouzhuoshouzhuo_FloatTrip__main__README.md",
+    "sha": "a3253504e9fa"
+   },
+   {
+    "borrado": "yealexchen_flyai__master__README.md",
+    "hermano": "yealexchen_flyai__main__README.md",
+    "sha": "0d392aec8123"
+   },
+   {
+    "borrado": "yichunfu5-prog_travel-agent__master__README.md",
+    "hermano": "yichunfu5-prog_travel-agent__main__README.md",
+    "sha": "1419563df341"
+   }
+  ],
+  "renombrados": [
+   {
+    "de": "NOAA-EMC_NCEPLIBS-bufr__master__LICENSE.md",
+    "a": "NOAA-EMC_NCEPLIBS-bufr__develop__LICENSE.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "NOAA-EMC_NCEPLIBS-bufr__master__README.md",
+    "a": "NOAA-EMC_NCEPLIBS-bufr__develop__README.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "OpenTripPlanner_OpenTripPlanner__master__LICENSE",
+    "a": "OpenTripPlanner_OpenTripPlanner__dev-2.x__LICENSE",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "bis-med-it_pysdmx__main__LICENSE",
+    "a": "bis-med-it_pysdmx__develop__LICENSE",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "egite_E-s-VRS-Database-Updater__master__LICENSE.txt",
+    "a": "egite_E-s-VRS-Database-Updater__python-port__LICENSE.txt",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "etalab_transport-profil-netex-fr__main__README.md",
+    "a": "etalab_transport-profil-netex-fr__v2.4__README.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "headwaymaps_headway__master__README.md",
+    "a": "headwaymaps_headway__main__README.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "odoo_odoo__master__README.md",
+    "a": "odoo_odoo__20.0__README.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "oijauregui_ehdsimaging-r4__master__LICENSE",
+    "a": "oijauregui_ehdsimaging-r4__design-consid-multiversion__LICENSE",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "oijauregui_ehdsimaging-r5__master__LICENSE",
+    "a": "oijauregui_ehdsimaging-r5__design-consid-multiversion__LICENSE",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "openimis_openimis-be_py__main__LICENSE.md",
+    "a": "openimis_openimis-be_py__develop__LICENSE.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "openimis_openimis-dist_dkr__main__LICENSE.md",
+    "a": "openimis_openimis-dist_dkr__develop__LICENSE.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "openimis_openimis-fe_js__main__LICENSE.md",
+    "a": "openimis_openimis-fe_js__develop__LICENSE.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "openscope_openscope__master__LICENSE.md",
+    "a": "openscope_openscope__develop__LICENSE.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "usdot-jpo-ode_wzdx__main__LICENSE",
+    "a": "usdot-jpo-ode_wzdx__develop__LICENSE",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "ushahidi_platform__main__LICENSE.md",
+    "a": "ushahidi_platform__develop__LICENSE.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "ushahidi_platform__main__README.md",
+    "a": "ushahidi_platform__develop__README.md",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "wiedehopf_readsb__master__COPYING",
+    "a": "wiedehopf_readsb__dev__COPYING",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "wiedehopf_readsb__master__LICENSE",
+    "a": "wiedehopf_readsb__dev__LICENSE",
+    "contenido": "identico, intacto"
+   },
+   {
+    "de": "wiedehopf_readsb__master__README.md",
+    "a": "wiedehopf_readsb__dev__README.md",
+    "contenido": "identico, intacto"
+   }
+  ],
+  "sustituidos": [
+   {
+    "de": "OpenTripPlanner_OpenTripPlanner__master__README.md",
+    "a": "OpenTripPlanner_OpenTripPlanner__dev-2.x__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 4386,
+    "sha_nuevo": "4c4b940305bf"
+   },
+   {
+    "de": "medusajs_medusa__master__LICENSE",
+    "a": "medusajs_medusa__develop__LICENSE",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 1402,
+    "sha_nuevo": "cf67cc556c17"
+   },
+   {
+    "de": "medusajs_medusa__master__README.md",
+    "a": "medusajs_medusa__develop__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 6010,
+    "sha_nuevo": "64b383011b0c"
+   },
+   {
+    "de": "novuhq_novu__main__LICENSE",
+    "a": "novuhq_novu__next__LICENSE-MIT",
+    "motivo": "NO EXISTE EN LA RAMA REAL",
+    "bytes_nuevos": 1076,
+    "sha_nuevo": "2a9fe38f8e0f"
+   },
+   {
+    "de": "novuhq_novu__main__README.md",
+    "a": "novuhq_novu__next__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 18452,
+    "sha_nuevo": "1e3f2e1690ac"
+   },
+   {
+    "de": "openimis_openimis-be_py__main__README.md",
+    "a": "openimis_openimis-be_py__develop__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 38660,
+    "sha_nuevo": "3b3e741e7b99"
+   },
+   {
+    "de": "openimis_openimis-dist_dkr__main__README.md",
+    "a": "openimis_openimis-dist_dkr__develop__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 1392,
+    "sha_nuevo": "cb3f72510aab"
+   },
+   {
+    "de": "openimis_openimis-fe_js__main__README.md",
+    "a": "openimis_openimis-fe_js__develop__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 21764,
+    "sha_nuevo": "9b638b974b91"
+   },
+   {
+    "de": "openscope_openscope__master__README.md",
+    "a": "openscope_openscope__develop__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 3748,
+    "sha_nuevo": "d6895a9798eb"
+   },
+   {
+    "de": "opentripplanner_OpenTripPlanner__master__README.md",
+    "a": "opentripplanner_OpenTripPlanner__dev-2.x__README.md",
+    "motivo": "DIFIERE",
+    "bytes_nuevos": 4386,
+    "sha_nuevo": "4c4b940305bf"
+   }
+  ]
+ }
+}

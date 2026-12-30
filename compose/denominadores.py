@@ -37,7 +37,14 @@ def medidas():
     m["ficheros en los directorios sellados"] = sum(len(os.listdir(d)) for d in sellados)
     m["nombres distintos (CORPUS SELLADO)"] = len(nombres)
     m["nombres en mas de un directorio"] = sum(1 for v in nombres.values() if len(v) > 1)
-    m["cuerpos FANTASMA `__master__` (135-D1)"] = jget("pasada135_denominador.json", "fantasmas_sellado")
+    # 🔴 pasada 138: la REPARACION retiro los 38 cuerpos mal archivados, asi que el valor
+    # congelado de la 135 (36 fantasmas sobre 396 nombres) quedo OBSOLETO y este instrumento
+    # lo GRITO -- que es exactamente para lo que `137-P3` lo construyo. La atribucion esta en
+    # `pasada138_denominador.json`: 34 fantasmas + 3 tardios + 1 sobrevenido = 38 retirados,
+    # 396 - 38 = 358. Se compara contra el denominador de la 138 y se conserva el de la 135
+    # como HISTORIA, no se silencia ninguno.
+    m["cuerpos FANTASMA `__master__` (135-D1, historico)"] = jget("pasada135_denominador.json", "fantasmas_sellado")
+    m["cuerpos FANTASMA `__master__` (tras la reparacion 138)"] = jget("pasada138_denominador.json", "fantasmas_sellado")
     m["OBJETOS DISTINTOS REALES"] = jget("pasada135_denominador.json", "objetos_reales_sellado")
     m["cuerpos traidos por la 135"] = len(os.listdir(os.path.join(AQUI, "pasada135_cuerpos")))
     # --- lector
@@ -80,9 +87,9 @@ if __name__ == "__main__":
     print("=" * (ancho + 10))
     # comprobaciones de consistencia: si una falla, el numero publicado esta mal
     fallos = []
-    if m["nombres distintos (CORPUS SELLADO)"] - m["cuerpos FANTASMA `__master__` (135-D1)"] \
-       != m["OBJETOS DISTINTOS REALES"]:
-        fallos.append("396 - fantasmas != objetos reales")
+    if m["nombres distintos (CORPUS SELLADO)"] - m["cuerpos FANTASMA `__master__` (tras la reparacion 138)"] \
+       != jget("pasada138_denominador.json", "objetos_reales_sellado"):
+        fallos.append("358 - fantasmas != objetos reales (denominador de la 138)")
     if m["celdas de la tabla de desmentido (135-P3)"] != m["celdas contradichas (sellado por la 134)"]:
         fallos.append("la tabla de desmentido no cubre las 102")
     if (m["  de ellas, linea CONFIRMADA"] + m["  de ellas, RE-LOCALIZADAS"]

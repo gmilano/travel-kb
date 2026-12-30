@@ -1,0 +1,117 @@
+{
+ "prediccion": 2,
+ "bar": "[0,4] ACIERTO; >=5 REFUTADA",
+ "medido_con_concesion": 1,
+ "confirman_familia": 1,
+ "grafias_por_repo": 18,
+ "controles": [
+  [
+   "pos_existe",
+   true
+  ],
+  [
+   "pos_texto",
+   true
+  ],
+  [
+   "neg_no_existe",
+   true
+  ],
+  [
+   "pos_familia_mit",
+   true
+  ],
+  [
+   "neg_familia_readme",
+   true
+  ]
+ ],
+ "filas": [
+  {
+   "prefijo": "Y-66_Traveler",
+   "slug": "Y-66/Traveler",
+   "rama_real": "master",
+   "familia_publicada": "MIT",
+   "grafias_probadas": 18,
+   "encontradas": [],
+   "familia_leida": null,
+   "coincide": null
+  },
+  {
+   "prefijo": "ZeroPass_dmrtd",
+   "slug": "ZeroPass/dmrtd",
+   "rama_real": "master",
+   "familia_publicada": "LGPL",
+   "grafias_probadas": 18,
+   "encontradas": [],
+   "familia_leida": null,
+   "coincide": null
+  },
+  {
+   "prefijo": "andya901_generic-ota-hotel-api-service",
+   "slug": "andya901/generic-ota-hotel-api-service",
+   "rama_real": "master",
+   "familia_publicada": "MIT",
+   "grafias_probadas": 18,
+   "encontradas": [],
+   "familia_leida": null,
+   "coincide": null
+  },
+  {
+   "prefijo": "drazen-citrus_tourist-guides-registry",
+   "slug": "drazen-citrus/tourist-guides-registry",
+   "rama_real": "main",
+   "familia_publicada": "MIT",
+   "grafias_probadas": 18,
+   "encontradas": [],
+   "familia_leida": null,
+   "coincide": null
+  },
+  {
+   "prefijo": "komoot_photon",
+   "slug": "komoot/photon",
+   "rama_real": "master",
+   "familia_publicada": "Apache-2.0",
+   "grafias_probadas": 18,
+   "encontradas": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 11357,
+     "familia": "Apache-2.0"
+    }
+   ],
+   "familia_leida": "Apache-2.0",
+   "coincide": true
+  },
+  {
+   "prefijo": "moizkamran_ExcursioX",
+   "slug": "moizkamran/ExcursioX",
+   "rama_real": "developMain",
+   "familia_publicada": "MIT",
+   "grafias_probadas": 18,
+   "encontradas": [],
+   "familia_leida": null,
+   "coincide": null
+  },
+  {
+   "prefijo": "noi-techpark_transmodel-api",
+   "slug": "noi-techpark/transmodel-api",
+   "rama_real": "main",
+   "familia_publicada": "AGPL-3.0",
+   "grafias_probadas": 18,
+   "encontradas": [],
+   "familia_leida": null,
+   "coincide": null
+  },
+  {
+   "prefijo": "yealexchen_flyai",
+   "slug": "yealexchen/flyai",
+   "rama_real": "main",
+   "familia_publicada": "MIT",
+   "grafias_probadas": 18,
+   "encontradas": [],
+   "familia_leida": null,
+   "coincide": null
+  }
+ ]
+}

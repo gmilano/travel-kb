@@ -1,0 +1,75 @@
+{
+ "controles": {
+  "pos": true,
+  "neg": true
+ },
+ "rutas": [
+  "LICENSES/AGPL-3.0-or-later.txt",
+  "LICENSES/CC0-1.0.txt",
+  "LICENSES/MIT.txt",
+  "LICENSES/Apache-2.0.txt",
+  "LICENSES/LGPL-3.0-or-later.txt",
+  "LICENSES/GPL-3.0-or-later.txt",
+  "LICENSE/LICENSE",
+  "docs/LICENSE",
+  ".reuse/dep5",
+  "REUSE.toml",
+  "LICENSES/LGPL-2.1-or-later.txt",
+  "LICENSES/BSD-3-Clause.txt"
+ ],
+ "filas": [
+  {
+   "slug": "Y-66/Traveler",
+   "rama": "master",
+   "familia_publicada": "MIT",
+   "rutas_probadas": 12,
+   "encontradas": []
+  },
+  {
+   "slug": "ZeroPass/dmrtd",
+   "rama": "master",
+   "familia_publicada": "LGPL",
+   "rutas_probadas": 12,
+   "encontradas": []
+  },
+  {
+   "slug": "andya901/generic-ota-hotel-api-service",
+   "rama": "master",
+   "familia_publicada": "MIT",
+   "rutas_probadas": 12,
+   "encontradas": []
+  },
+  {
+   "slug": "drazen-citrus/tourist-guides-registry",
+   "rama": "main",
+   "familia_publicada": "MIT",
+   "rutas_probadas": 12,
+   "encontradas": []
+  },
+  {
+   "slug": "moizkamran/ExcursioX",
+   "rama": "developMain",
+   "familia_publicada": "MIT",
+   "rutas_probadas": 12,
+   "encontradas": []
+  },
+  {
+   "slug": "noi-techpark/transmodel-api",
+   "rama": "main",
+   "familia_publicada": "AGPL-3.0",
+   "rutas_probadas": 12,
+   "encontradas": [
+    "LICENSES/AGPL-3.0-or-later.txt",
+    "LICENSES/CC0-1.0.txt",
+    "REUSE.toml"
+   ]
+  },
+  {
+   "slug": "yealexchen/flyai",
+   "rama": "main",
+   "familia_publicada": "MIT",
+   "rutas_probadas": 12,
+   "encontradas": []
+  }
+ ]
+}

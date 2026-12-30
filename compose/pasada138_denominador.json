@@ -1,0 +1,19 @@
+{
+ "nombres_corpus_sellado": 358,
+ "fantasmas_sellado": 0,
+ "objetos_reales_sellado": 358,
+ "heredado_de_135": {
+  "nombres": 396,
+  "fantasmas": 36,
+  "objetos_reales": 360
+ },
+ "atribucion_del_delta": {
+  "fantasma_hermano_identico": 34,
+  "fantasma_tardio_slug_resuelto": 3,
+  "fantasma_sobrevenido_por_convergencia": 1,
+  "renombrados_conservando_cuerpo": 20,
+  "renombrados_sustituyendo_cuerpo": 10,
+  "nombres_retirados_netos": 38
+ },
+ "comprobacion": "396 - 38 = 358 == nombres_corpus_sellado"
+}

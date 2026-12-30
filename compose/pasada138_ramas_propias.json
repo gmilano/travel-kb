@@ -1,0 +1,505 @@
+{
+ "prediccion": 2,
+ "bar": "[1,6] ACIERTO; 0 REFUTADA; >=7 REFUTADA",
+ "poblacion": 25,
+ "cambian": 3,
+ "con_alcance_partido": 1,
+ "sin_concesion_en_su_rama": 2,
+ "controles": [
+  [
+   "pos_200",
+   true
+  ],
+  [
+   "neg_404",
+   true
+  ],
+  [
+   "pos_mit",
+   true
+  ],
+  [
+   "neg_vacio",
+   true
+  ],
+  [
+   "neg_corto",
+   true
+  ]
+ ],
+ "filas": [
+  {
+   "slug": "Kamra-PMS/kamra-pms",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "Apache-2.0"
+   ],
+   "familia_en_su_rama": "Apache-2.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "license.txt",
+     "bytes": 11358,
+     "familia": "Apache-2.0",
+     "sha": "cfc7749b96f6"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "NOAA-EMC/NCEPLIBS-bufr",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "LGPL"
+   ],
+   "familia_en_su_rama": "LGPL",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.md",
+     "bytes": 996,
+     "familia": "LGPL",
+     "sha": "198774739272"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "OCA/l10n-brazil",
+   "rama_real": "19.0",
+   "familia_archivada": [
+    "AGPL-3.0"
+   ],
+   "familia_en_su_rama": "AGPL-3.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "sha": "0d96a4ff68ad"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "OCA/l10n-mexico",
+   "rama_real": "19.0",
+   "familia_archivada": [
+    "AGPL-3.0"
+   ],
+   "familia_en_su_rama": "AGPL-3.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 34523,
+     "familia": "AGPL-3.0",
+     "sha": "0d96a4ff68ad"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "OpenTripPlanner/OpenTripPlanner",
+   "rama_real": "dev-2.x",
+   "familia_archivada": [
+    "Apache-2.0"
+   ],
+   "familia_en_su_rama": "Apache-2.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 2195,
+     "familia": "Apache-2.0",
+     "sha": "c06d1c949652"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "Qloapps/QloApps",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "OSL-3.0"
+   ],
+   "familia_en_su_rama": "OSL-3.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.md",
+     "bytes": 10365,
+     "familia": "OSL-3.0",
+     "sha": "6cec3dc6871d"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "bis-med-it/pysdmx",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "Apache-2.0"
+   ],
+   "familia_en_su_rama": "Apache-2.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 649,
+     "familia": "Apache-2.0",
+     "sha": "dd74cd0cfb6f"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "rama_real": "python-port",
+   "familia_archivada": [
+    "CC"
+   ],
+   "familia_en_su_rama": "CC",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.txt",
+     "bytes": 7048,
+     "familia": "CC",
+     "sha": "a2010f343487"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "etalab/transport-profil-netex-fr",
+   "rama_real": "v2.4",
+   "familia_archivada": [],
+   "familia_en_su_rama": null,
+   "ficheros_en_su_rama": [],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": "SIN CONCESION en su rama por defecto"
+  },
+  {
+   "slug": "hove-io/navitia",
+   "rama_real": "dev",
+   "familia_archivada": [
+    "AGPL-3.0"
+   ],
+   "familia_en_su_rama": "AGPL-3.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "COPYING",
+     "bytes": 34520,
+     "familia": "AGPL-3.0",
+     "sha": "57c8ff33c9c0"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "medusajs/medusa",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "MIT"
+   ],
+   "familia_en_su_rama": "MIT",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 1402,
+     "familia": "MIT",
+     "sha": "cf67cc556c17"
+    }
+   ],
+   "ficheros_de_alcance": [
+    "ENTERPRISE-LICENSE.md"
+   ],
+   "grafias_probadas": 18,
+   "cambio": "ALCANCE PARTIDO: la concesion esta RECORTADA en su propia rama"
+  },
+  {
+   "slug": "moizkamran/ExcursioX",
+   "rama_real": "developMain",
+   "familia_archivada": [],
+   "familia_en_su_rama": null,
+   "ficheros_en_su_rama": [],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": "SIN CONCESION en su rama por defecto"
+  },
+  {
+   "slug": "novuhq/novu",
+   "rama_real": "next",
+   "familia_archivada": [
+    "MIT"
+   ],
+   "familia_en_su_rama": "MIT",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE-MIT",
+     "bytes": 1076,
+     "familia": "MIT",
+     "sha": "2a9fe38f8e0f"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "odoo/odoo",
+   "rama_real": "20.0",
+   "familia_archivada": [
+    "AGPL-3.0",
+    "OTRA"
+   ],
+   "familia_en_su_rama": "AGPL-3.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 43529,
+     "familia": "AGPL-3.0",
+     "sha": "abc09dad5f84"
+    },
+    {
+     "fichero": "COPYRIGHT",
+     "bytes": 433,
+     "familia": "OTRA",
+     "sha": "86e49232d216"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "rama_real": "design-consid-multiversion",
+   "familia_archivada": [
+    "CC"
+   ],
+   "familia_en_su_rama": "CC",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 7048,
+     "familia": "CC",
+     "sha": "a2010f343487"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "rama_real": "design-consid-multiversion",
+   "familia_archivada": [
+    "CC"
+   ],
+   "familia_en_su_rama": "CC",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 7048,
+     "familia": "CC",
+     "sha": "a2010f343487"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "openimis/openimis-be_py",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "OTRA"
+   ],
+   "familia_en_su_rama": null,
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.md",
+     "bytes": 1852,
+     "familia": "OTRA",
+     "sha": "aaff36f690e0"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "openimis/openimis-dist_dkr",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "OTRA"
+   ],
+   "familia_en_su_rama": null,
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.md",
+     "bytes": 1852,
+     "familia": "OTRA",
+     "sha": "aaff36f690e0"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "openimis/openimis-fe_js",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "OTRA"
+   ],
+   "familia_en_su_rama": null,
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.md",
+     "bytes": 1852,
+     "familia": "OTRA",
+     "sha": "aaff36f690e0"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "openscope/openscope",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "MIT"
+   ],
+   "familia_en_su_rama": "MIT",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.md",
+     "bytes": 1184,
+     "familia": "MIT",
+     "sha": "8747989c477b"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "rama_real": "dev-2.x",
+   "familia_archivada": [
+    "Apache-2.0"
+   ],
+   "familia_en_su_rama": "Apache-2.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 2195,
+     "familia": "Apache-2.0",
+     "sha": "c06d1c949652"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "sozialhelden/wheelmap-frontend",
+   "rama_real": "beta",
+   "familia_archivada": [
+    "MIT"
+   ],
+   "familia_en_su_rama": "MIT",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 1075,
+     "familia": "MIT",
+     "sha": "f7b18818799d"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "CC"
+   ],
+   "familia_en_su_rama": "CC",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 7048,
+     "familia": "CC",
+     "sha": "a2010f343487"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "ushahidi/platform",
+   "rama_real": "develop",
+   "familia_archivada": [
+    "AGPL-3.0"
+   ],
+   "familia_en_su_rama": "AGPL-3.0",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE.md",
+     "bytes": 2382,
+     "familia": "AGPL-3.0",
+     "sha": "bf52494f24b2"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  },
+  {
+   "slug": "wiedehopf/readsb",
+   "rama_real": "dev",
+   "familia_archivada": [
+    "AGPL-3.0",
+    "BSD"
+   ],
+   "familia_en_su_rama": "BSD",
+   "ficheros_en_su_rama": [
+    {
+     "fichero": "LICENSE",
+     "bytes": 2155,
+     "familia": "BSD",
+     "sha": "6892704e22c3"
+    },
+    {
+     "fichero": "COPYING",
+     "bytes": 35149,
+     "familia": "AGPL-3.0",
+     "sha": "3972dc9744f6"
+    }
+   ],
+   "ficheros_de_alcance": [],
+   "grafias_probadas": 18,
+   "cambio": null
+  }
+ ]
+}
