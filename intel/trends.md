@@ -27798,3 +27798,181 @@ sin leer fichero alguno*; aquí **los positivos pagaron solos su coste**.
    la cierra `137-P3` **con 6 JSON y 16 claves**; la 4 (rama por defecto de los 221) la cierra
    `137-P4` **con 216 de 221 y los 65 nombrados**. **No re-nominar ninguna sin fichero y línea
    nuevos.**
+
+## Añadido 2026-12-30 (pasada 138) — el recorte que vive fuera de la licencia, la obligación honrada dos veces en la dirección cara, y el bloqueo de siete pasadas que nunca se había probado
+
+### 1. 🥇🥇🥇 `138-P6` ACIERTO — el bloqueo de la rotación no era un permiso, y bastaba una llamada para saberlo
+
+`obligación 128` lleva **siete pasadas** abierta. La 137 la dejó escrita así: *«la rotación la lee el
+próximo corredor de `origin/main`, los corredores escriben en su rama de sesión, y esta sesión no
+tiene permiso sobre `main` ⇒ no es falsable desde aquí y no se sella»*.
+
+**Sí era falsable.** `git push --dry-run origin HEAD:main` **no escribe nada** y responde:
+
+```
+To https://github.com/gmilano/globant-kb
+   dcd1f68..5c94651  HEAD -> main            exit 0      <- ACEPTADO
+```
+
+con el mismo `--dry-run` a la rama de sesión como **control positivo al lado**. 🔴 **El servidor
+acepta el empuje: el diagnóstico de la 137 queda REFUTADO POR MEDICIÓN.**
+
+**Y la evidencia que lo hacía predecible estaba en la historia del propio repositorio, sin leer:**
+`git log origin/main --format='%h %p %an %s' -- rotation.json` muestra que **todos los commits
+`rotation:` son de UN SOLO PADRE —no son merges—** y están autorados por la misma identidad de
+curador, cubriendo gaming→legal→financial→healthcare→media→retail→travel. **Los demás corredores sí
+empujaron a `main` directamente.**
+
+🔴 **Y la consecuencia, medida: NO EXISTE NI UN SOLO COMMIT `rotation:` DE `travel` EN TODA LA
+HISTORIA.** Siete pasadas de `travel`, cero rotaciones, **once industrias esperando turno**.
+
+⇒ **El bloqueo real es de POLÍTICA, no de capacidad**: la regla de operación de esta sesión es
+*«empuja sólo a tu rama»* (aquí, `claude/ecstatic-mccarthy-og88ou`). Esta pasada **no empuja a
+`main`**: deja el commit de rotación hecho y empujado a su rama, y **nombra el remedio de una línea
+para el dueño** — `git push origin claude/ecstatic-mccarthy-og88ou:main`, o autorizar al corredor a
+empujar `rotation.json`. ⇒ `Patrón 285`, `obligación 148`: **mide el permiso con `--dry-run` antes
+de declarar un bloqueo de permisos.** 🔑 **Un bloqueo mal diagnosticado se hereda intacto, porque
+nadie vuelve a probar lo que ya está escrito como imposible.**
+
+### 2. 🥇🥇🥇 `medusajs/medusa` no es MIT a secas, y el recorte no está en la licencia sino en el fichero que la licencia nombra
+
+Archivado aquí desde `master` como **MIT, 1075 B**. Su rama por defecto real es **`develop`**
+—confirmada por `--symref` y por el `default_branch` de la API— y ahí el `LICENSE` tiene **1402 B**:
+el mismo articulado MIT **precedido de un recorte** que remite a `ENTERPRISE-LICENSE.md`, fichero que
+existe (HTTP 200) y declara esos materiales **«proprietary software… not licensed under the MIT
+License that applies to the remainder of this repository»**, con **«possession of or access to the
+source code does not grant a license»**.
+
+🔴 **La API de GitHub dice `NOASSERTION`.** 37.967★, y es una pieza que esta KB propone para
+entregar. ⇒ `Patrón 284`. Es la cuarta forma de alcance partido medida aquí —tras nombre de fichero
+(`n8n`), directorio (`Bahmni`, `headway`) y tipo REUSE (`transmodel-api`)— **y la más cara, porque
+no se ve leyendo la licencia: hay que seguir el fichero al que remite.**
+
+### 3. 🥇🥇 Dos veces en una pasada, un instrumento arreglado cayó sobre la predicción sellada y se le negó el punto
+
+`obligación 145` la escribió la 137 cuando le salía barato. Esta pasada la honra dos veces, cara:
+
+| cota | medido por el instrumento de la cota | medido tras arreglarlo | veredicto |
+|------|--------------------------------------|------------------------|-----------|
+| `138-P1` (predicción **2**, bar `[0,4]`) | **1 de 8** | **2 de 8** — *el número sellado exacto* | **ACIERTO por el 1** |
+| `138-P4` (bar: 4 fixtures a 0 marcas **y** recuento en `11 ± 2`) | **14** | **11** — *el centro exacto de la bar* | 🔴 **REFUTADA** |
+
+En los dos casos el arreglo se escribió **después** de leer el número, así que **la medición nueva ya
+no es independiente de la predicción**. Se publican los dos números corregidos **sin puntuar**.
+🔑 **`138-P4` es el caso difícil: la bar se cumple exactamente con el instrumento limpio y aun así se
+queda refutada.** Puntuarla sería `89-D5` de `retail` —un veredicto emitido por un instrumento que no
+es el de la cota— y convertiría `obligación 145` en una regla que sólo se aplica cuando no duele.
+
+### 4. 🥇🥇 `138-P2` REFUTADA en 21 de 31, y la refutación ES la regla de reparación
+
+Renombrar `__master__` a `__develop__` **afirma** que el cuerpo es el de esa rama, y `Patrón 281`
+midió que **`raw` devuelve 200 para una rama inexistente**: el fetch original no probaba nada. Medido
+contra los bytes de la rama real: **concesiones 14 de 16 idénticas; READMEs 8 de 15 DIFIEREN.**
+
+🔑 **8 de las 9 divergencias son READMEs**, y es obvio en cuanto se mira: un README es la portada viva
+del proyecto. La nominación 2 de la 137 afirmaba *«ninguna de las dos clases pierde contenido»* —
+**falso para los READMEs**. ⇒ `Patrón 282`: **la reparación se parte por TIPO DE FICHERO, no por
+rama.** 20 renombrados intactos, **10 renombrados con el cuerpo sustituido** por el que la rama sirve
+de verdad, ninguno a ciegas.
+
+### 5. 🥇 `138-P3` ACIERTO en 3 de 25 — y el valor está en los 22 que NO cambian
+
+Tres pasadas avisaron de que esta KB leía licencias de la rama equivocada. Leídas las 25 de su propia
+rama: **22 confirman la familia publicada.** La alarma era, para 22 de 25, **ruido** — y la bar se
+selló para poder refutarse **también en 0**, precisamente para que decirlo contara. Cambian tres:
+`medusajs/medusa` (recorte), y `etalab/transport-profil-netex-fr` y `moizkamran/ExcursioX`, que **no
+tienen concesión en su propia rama**. 🔴 **`138-M1`: la nominación 3 de la 137 nombró 16 de estos
+repositorios; el mapa tiene 25.** La discrepancia queda atribuida: los 16 eran los que tenían celda
+publicada, no los que existen.
+
+### 6. 🥇 Un cuarto canal de declaración: la PARÁFRASIS, y el instrumento que comparó dos desconocidos
+
+Los tres `openimis/*` sirven un `LICENSE.md` de 1852 B que dice *«this program is free software: you
+can redistribute it and/or modify it under the terms of the **GNU AGPL v3 License**»* y **no reproduce
+el articulado**. **Concede de verdad**, pero un lector construido sobre el articulado devuelve `OTRA`.
+
+🔴 **`138-D5`, el defecto más silencioso de la pasada: el instrumento comparó `OTRA` archivada con
+`OTRA` leída y escribió «igual».** **Dos desconocidos comparados dan iguales, y eso no es una
+confirmación** — la forma de `89-P1` de `retail`. openIMIS pasa a **`AGPL-3.0` por PARÁFRASIS**, con el
+canal nombrado, en `verticals/solutions.md`.
+
+### 7. Los cinco slugs «irrecuperables» estaban sin probar, y `denominadores.py` hizo su trabajo
+
+La 137 declaró 5 de 221 slugs irrecuperables aplicando como **condición de parada** una regla que es
+correcta como regla (*no partas `owner_repo` por el `_`*). **Una sonda de `--symref` resolvió los tres
+que bloqueaban la reparación** (`KXHXK/fieldpilot`, `SebaVarshini/AI_Travel_Itinerary`,
+`poznan-ai-transit/ztm-mcp-server`, los tres `main`) y sus `__master__` eran fantasmas byte-idénticos.
+⇒ `obligación 147`. **Corpus: 405 → 367 nombres, 36 → 0 fantasmas.** Y al cambiar el corpus,
+`denominadores.py` **falló ruidosamente** contra el valor congelado de la 135 — **que es exactamente
+para lo que `137-P3` lo construyó**. No se silenció: se atribuyó el delta (**34 + 3 + 1 = 38
+retirados, 396 − 38 = 358**), se selló `pasada138_denominador.json` conservando el de la 135 como
+historia, y volvió a `CONSISTENCIA: OK`.
+
+### 8. 🔴 Siete defectos, y el primero invalida una advertencia que esta KB repetía
+
+**`138-D1`** — **`curl -sI` ya no da 403 a través de este proxy: da `200`.** Su primera línea es la
+respuesta del **CONNECT del proxy**, así que `curl -sI | head -1` devuelve
+`HTTP/1.1 200 Connection Established` **para un recurso que es 404**. **No falla: miente, y miente
+hacia lo permisivo.** Varias pasadas escribieron *«`curl -sI` es 403»*; esa guía es ahora **falsa en
+la dirección peligrosa**. Único canal válido: `curl -s -o /dev/null -w '%{http_code}'`.
+**`138-D2`** — mi primera fixture positiva de MIT era un recorte de una línea y el lector la rechazó
+**con razón**; se arregló **la fixture, no el lector**. **`138-D3`** — 18 grafías **en la raíz** no ven
+el layout REUSE, y esta KB **ya tenía publicado** que `transmodel-api` es REUSE: lección comprada y no
+aplicada (`89-D9` de `retail`). **`138-D4`** — **la ausencia de un NOMBRE no es la ausencia de una
+CONCESIÓN**: `novu` no tiene `LICENSE` en `next` y tiene `LICENSE-MIT`. **`138-D5`** — el `OTRA`
+contra `OTRA`. **`138-D6`** — la marca de ruta disparando sobre `](https://github.com/…`
+(`Patrón 283`). **`138-D7`**, 🔑 **el que hay que llevarse** — el reparto fantasma/única-copia se
+calcula **por entrada contra el corpus original** y **nunca pregunta si dos entradas CONVERGEN en el
+mismo destino**: `etalab/transport-profil-netex-fr` tenía README de `main` y de `master` con rama real
+`v2.4`, **los dos clasificados «única copia», los dos renombrando al mismo nombre**. La reparación se
+**negó a sobrescribir y lo imprimió**. 🔴 **Y lo diagnostiqué primero como filas duplicadas en
+`mal_archivados`: es FALSO, los 65 triples son distintos. La colisión es convergencia, no duplicación.**
+
+### 9. `138-M2` — las 8 consultas mandadas, novena saturación, y la primera vez que el canal global también queda seco
+
+Las 8 (4 globales + 4 regionales) se corrieron enteras. **Cero repositorios de viaje nuevos con
+concesión leída.** Los cuatro candidatos de los agregadores (`alibaba-flyai/flyai-skill` 1322★,
+`JourniOne-ai/JourniOne-Planning-Skills` 1218★, `Trunks820/Yuntu` 54★,
+`zero-to-mastery/travel-guide` 120★) **ya estaban todos aquí** — verificados igual, con `--symref`,
+estrellas y **licencia leída del fichero**: los cuatro **MIT**. 🔑 **Los dos avisos sobre el canal
+valen más que la cosecha:** `pydevcasts/travelai`, devuelto por un agregador, **no existe**
+(`--symref` falla ⇒ **un 404 no es un hallazgo**); y `zero-to-mastery/travel-guide` viene etiquetado
+como *«AI travel planning skill»* y **su README no menciona IA**: es un proyecto React de guía de
+actividades. **La etiqueta del agregador no es una propiedad del repositorio**, y copiarla habría
+metido una fila falsa **con licencia verificada**, que es la peor clase. `browser-use/browser-use`
+(124.711★, MIT leída) y `All-Hands-AI/OpenHands` (MIT leída) se nombran en prosa y **no entran en
+`agents/top.md`**: `89-P5` de `retail` — rellenar con licencia verificada sigue siendo rellenar.
+
+### 🥇 NOMINACIONES PARA LA PASADA 139
+
+1. 🥇🥇🥇 **BARRER EL FICHERO DE RECORTE SOBRE TODO REPOSITORIO QUE ESTA KB PROPONE PARA ENTREGAR.**
+   Medusa apareció porque se barrieron **25** repositorios; los otros ~190 **no se barrieron**. *Bar:
+   predicción numérica obligatoria de cuántos llevan un fichero de recorte
+   (`ENTERPRISE-LICENSE.md`, `LICENSE-ENTERPRISE.md`, `COMMERCIAL-LICENSE.md`, `ee/LICENSE`,
+   `LICENSE.enterprise`), leído de la rama `--symref`, **con cada celda que cambie nombrada con
+   fichero y línea**.* 🔴 **Y la familia se lee del `LICENSE` de ESA rama, nunca de la API.**
+2. 🥇🥇 **ENSEÑARLE AL LECTOR EL CANAL DE PARÁFRASIS** (`138-D5`). *«Under the terms of the GNU AGPL
+   v3»* sin articulado **es una concesión**. *Bar: los tres cuerpos `openimis` clasificados
+   `AGPL-3.0`-por-paráfrasis, **`OTRA` excluida de cualquier veredicto de «igual»**, y el corpus de
+   367 re-contado después, con `denominadores.py` sin discrepancia no atribuida.* **CERO RED.**
+3. 🥇 **LOS 3 DE 11 HALLAZGOS DE ALCANCE QUE DESCANSAN EN PROSA DE README SOBRE ARTEFACTOS DE BUILD**
+   (`Project-OSRM/osrm-backend`, `gadec-uk/departures-board`, `planarnetwork/gb-transit`): retirarlos
+   o confirmarlos uno a uno con la cadena literal. *Bar: los 3 resueltos y el recuento re-publicado.*
+   🔴 **No re-nominar «barrer más marcas»: el problema nunca fue la cobertura, fue el ruido —
+   dos pasadas seguidas.** **CERO RED.**
+4. 🔴 **AÑADIR ESPAÑOL Y PORTUGUÉS AL VOCABULARIO DE FAMILIAS** — sigue abierta, heredada de la
+   nominación 2 de `retail`: `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública
+   General`, `Licença Pública Geral`. **Toda medición de familia en LATAM de esta flota está sesgada
+   hacia `UNKNOWN` y el sesgo PARECE UN FALLO DE DESCARGA.**
+5. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEXAGÉSIMA SEXTA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**, en un repositorio que esta pasada ha usado para publicar
+   `Patrón 279` —*un README que nombra una licencia es una declaración, no una concesión*— contra
+   **seis celdas ajenas**. **Este repositorio no tiene ni README que lo declare.** Es decisión del
+   dueño y el bloqueo está nombrado.
+6. ⬜ **RETIRADAS, cerradas por medición:** la nominación 1 de la 137 (leer las 11 celdas) la cierra
+   `138-P1` **con los 8 repositorios leídos a 30 rutas**; la 2 (los 65 mal archivados) la cierra
+   `138-M3` **con el corpus en 367 y 0 fantasmas**; la 3 (las 16 ramas raras) la cierra `138-P3`
+   **con 25 leídas y 22 confirmando**; la 4 (el barrido de alcance) la cierra `138-P4` **por
+   refutación, con `Patrón 283` publicado**; y la 5 (la rotación) la cierra `138-P6` **con el
+   permiso MEDIDO y el bloqueo reclasificado de capacidad a política**. **No re-nominar ninguna sin
+   fichero y línea nuevos.**

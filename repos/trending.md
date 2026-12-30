@@ -13,6 +13,74 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 138: 🥇🥇 **El corpus de cuerpos de esta KB baja de 405 a 367 nombres y de 36 fantasmas a 0 — y la reparación se partió por TIPO DE FICHERO, no por rama, porque renombrar un README afirma algo que la rama no dice**
+
+> **Serie de ruido #78** (publicación canónica en `agents/trending.md`).
+
+`138-M3` ejecutó la reparación que la 137 nominó: **38 cuerpos retirados y 30 renombrados a su
+rama real.** El corpus pasa de **405 a 367 nombres** (de **419 a 380 ficheros**), los directorios
+sellados de **396 a 358**, y los **fantasmas `main`/`master` de 36 a 0**.
+
+**Pero el reparto de la 137 no sobrevivió intacto a la medición.** `138-P2` selló *«de los 31
+cuerpos única copia, 28 son byte-idénticos al mismo fichero traído de la rama por defecto real»*
+y midió **21 de 31** ⇒ **REFUTADA por 3**. Y el desglose, impreso antes de aceptar el número
+(`obligación 146`), explica el resultado entero:
+
+| tipo de cuerpo | idéntico | difiere | ausente |
+|----------------|----------|---------|---------|
+| **concesión** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`) | **14** | 1 | 1 |
+| **`README.md`** | 7 | **8** | 0 |
+
+🔑 **8 de las 9 divergencias son READMEs.** Un README cambia entre ramas —es la portada viva del
+proyecto—; un fichero de concesión, casi nunca. La nominación 2 de la 137 decía *«ninguna de las
+dos clases pierde contenido»*: **eso es falso para los READMEs, y medirlo costó 31 peticiones.**
+
+⇒ `Patrón 282`: **la reparación se parte por TIPO DE FICHERO.** Los 20 idénticos se renombraron
+intactos; los **10 restantes se renombraron Y se sustituyó el cuerpo por el que la rama real sirve
+de verdad**, para que nombre y contenido digan lo mismo. **Ninguno se renombró a ciegas**, y el
+listado de los 10 está en `compose/pasada138_reparacion.json`.
+
+### 🔴 `138-D7` — una partición de dos clases necesitaba una tercera, y lo dijo una colisión
+
+`etalab/transport-profil-netex-fr` tiene archivados **un `README.md` de `main` y otro de `master`**,
+y su rama real es **`v2.4`**. Ninguno de los dos tenía hermano bajo `v2.4`, así que **la 137 clasificó
+los dos como «única copia»** — y los dos renombran **al mismo nombre**. El segundo colisionó.
+
+**La reparación se negó a sobrescribir y lo imprimió**, que es lo que había que hacer. Resuelto
+después comprobando que los dos cuerpos eran byte-idénticos entre sí: el sobrante es un **fantasma
+sobrevenido** y se borró. 🔑 **El reparto fantasma/única-copia se calcula POR ENTRADA contra el
+corpus ORIGINAL y nunca pregunta si dos entradas CONVERGEN en el mismo destino.** 1 de 31 convergía.
+
+🔴 **Y una corrección a mi propio primer diagnóstico, porque quedó escrita en el instrumento antes
+de medirla:** lo atribuí a filas duplicadas en `mal_archivados` y **es falso — los 65 triples son
+distintos.** La colisión es convergencia, no duplicación.
+
+### 🥇 Los cinco slugs «irrecuperables» nunca lo fueron: estaban SIN PROBAR
+
+La 137 declaró **5 de 221 slugs irrecuperables** porque la regla es *no partas `owner_repo` por el
+`_`, recupera el slug de las URL ya publicadas* — **correcta como regla, aplicada como condición de
+parada.** Tres de esos cinco tenían pareja `main`/`master` y bloqueaban la reparación.
+
+**Una sonda de `git ls-remote --symref` por repositorio resolvió los tres:**
+
+| slug candidato | rama por defecto REAL | su cuerpo `__master__` |
+|----------------|-----------------------|------------------------|
+| [`KXHXK/fieldpilot`](https://github.com/KXHXK/fieldpilot) | `main` | fantasma byte-idéntico ⇒ borrado |
+| [`SebaVarshini/AI_Travel_Itinerary`](https://github.com/SebaVarshini/AI_Travel_Itinerary) | `main` | fantasma byte-idéntico ⇒ borrado |
+| [`poznan-ai-transit/ztm-mcp-server`](https://github.com/poznan-ai-transit/ztm-mcp-server) | `main` | fantasma byte-idéntico ⇒ borrado |
+
+⇒ **`obligación 147`: un slug candidato se PRUEBA contra la red; nunca se adivina y nunca se declara
+irrecuperable sin una sonda.** Cuesta una llamada. Lo declarado cuatro pasadas seguidas se cerró con tres.
+
+### 🔧 Y `denominadores.py` gritó, que es exactamente para lo que la 137 lo construyó
+
+Al cambiar el corpus, el instrumento de consistencia **falló ruidosamente**: comparaba el recuento
+vivo contra el valor **congelado** de la 135 (36 fantasmas sobre 396 nombres). **No se silenció.**
+Se atribuyó el delta fichero a fichero —**34 fantasmas + 3 tardíos + 1 sobrevenido = 38 retirados,
+396 − 38 = 358**— se selló el denominador nuevo en `compose/pasada138_denominador.json` conservando
+el de la 135 **como historia**, y el instrumento vuelve a decir `CONSISTENCIA: OK`.
+
+
 ## 2026-12-30 — pasada 137: 🥇🥇 **La rama por defecto de 16 repositorios de esta KB es `develop`, `dev-2.x` o `next`, y la licencia que el estudio usaría se leyó de `main` o de `master`, que no es donde el proyecto vive**
 
 > **Serie de ruido #77** (publicación canónica en `agents/trending.md`).

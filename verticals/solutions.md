@@ -5993,3 +5993,63 @@ medidas hasta hoy en `travel` son **por nombre de fichero** (`n8n`: `.ee.`), **p
 mal. Se deja escrito **de qué rama se leyó cada una**, que es lo que permitía descubrirlo y lo que
 esta KB no venía registrando. **Para openIMIS y Medusa la lectura pendiente es sobre `develop`**,
 que es donde esos proyectos trabajan.
+
+## Pasada 138 (2026-12-30) — Medusa deja de ser «MIT» en esta tabla, y openIMIS deja de ser «sin familia»
+
+Las dos verticales que esta pasada toca son las dos que `138-P3` encontró leyendo la licencia de
+**la rama en la que el proyecto trabaja de verdad**, no de `master`.
+
+### 🔴 Medusa: la frontera de la licencia se ha metido DENTRO del repositorio
+
+| plataforma | lo que esta KB publicaba | lo que dice su rama por defecto | consecuencia para una propuesta |
+|------------|--------------------------|----------------------------------|---------------------------------|
+| **Medusa** — [`medusajs/medusa`](https://github.com/medusajs/medusa), 37.967★ | `MIT` (leída de `master`, 1075 B) | **`develop`**: `MIT` **recortada**, 1402 B, más **`ENTERPRISE-LICENSE.md`** | **El core sigue siendo MIT y sigue sirviendo.** Lo que cambia es que **hay materiales de Enterprise Edition que son propietarios**, que **no** están bajo MIT y que **requieren acuerdo comercial con MedusaJS, Inc.** Antes de meter Medusa en un entregable hay que **identificar qué módulos del alcance son Enterprise Materials**, porque esa lista vive en `ENTERPRISE-LICENSE.md` y no en el `LICENSE`. |
+
+Literal de `ENTERPRISE-LICENSE.md`, en `develop`:
+
+> *«The Enterprise Edition materials identified below (the "Enterprise Materials") are **proprietary
+> software**. They are not licensed under the MIT License that applies to the remainder of this
+> repository. … **Possession of or access to the source code does not grant a license.**»*
+
+🔴 **Y lo que haría fallar la comprobación si se hiciera por el camino corto: la API de GitHub
+devuelve `NOASSERTION`** para este repositorio. Un estudio que mire el badge no ve el recorte;
+un estudio que lea `master` tampoco. **Sólo lo ve quien lee el `LICENSE` de `develop`.**
+
+Es la **tercera forma de alcance partido** que esta KB mide, y la más cara de las tres porque no se
+ve en el texto de la licencia sino en **otro fichero que la licencia nombra**:
+
+1. **por nombre de fichero** — `n8n` (`.ee.` en el nombre),
+2. **por directorio** — `Bahmni` (`ui/app/`), `headwaymaps/headway` (`clients/`),
+3. **por tipo REUSE** — `noi-techpark/transmodel-api` (`SPDX-FileCopyrightText`, código AGPL-3.0 y
+   documentación CC0-1.0) — **confirmado esta pasada leyendo `LICENSES/` de verdad**,
+4. **por FICHERO DE RECORTE que la propia concesión invoca** — `medusajs/medusa`
+   (`ENTERPRISE-LICENSE.md`). ⇒ `Patrón 284`.
+
+### ✅ openIMIS: era una concesión, no una ausencia
+
+Los tres repositorios de **openIMIS** figuraban con familia **`OTRA`** —es decir, en el cajón de
+«hay fichero pero no sabemos qué concede»—. Leído de su rama real `develop`, el `LICENSE.md` de
+1852 bytes dice:
+
+> *«This program is free software: you can redistribute it and/or modify it under the terms of the
+> **GNU AGPL v3 License** as published by the Free Software Foundation, version 3 of the License.»*
+
+**Nombra la familia y no reproduce su articulado.** Es una concesión válida; lo que falla es el
+lector, que busca el articulado. ⇒ **openIMIS queda como `AGPL-3.0` POR PARÁFRASIS**, declarado así
+—con el canal nombrado— y no como `OTRA`.
+
+| plataforma | repos | familia | canal de la evidencia |
+|------------|-------|---------|------------------------|
+| **openIMIS** | [`openimis-be_py`](https://github.com/openimis/openimis-be_py) · [`openimis-fe_js`](https://github.com/openimis/openimis-fe_js) · [`openimis-dist_dkr`](https://github.com/openimis/openimis-dist_dkr) | **`AGPL-3.0` por PARÁFRASIS** | `LICENSE.md` (1852 B) de la rama **`develop`**, leído el 2026-12-30 |
+
+🔑 **Para una propuesta, AGPL-3.0 es el dato que cambia la arquitectura** (copyleft de red: si se
+ofrece como servicio, el fuente modificado se publica), y tenerlo archivado como «no sabemos» es
+peor que no tenerlo, porque parece un hueco de investigación cuando es un hueco de lectura.
+
+### ✅ Y las confirmaciones que no cambian nada, que también hay que escribir
+
+**QloApps** (`OSL-3.0`, rama `develop`), **Kamra PMS** (`Apache-2.0`, rama `develop`), **Odoo**
+(`AGPL-3.0` en la rama `20.0` — la serie publicada, no `master`) y **Ushahidi** (`AGPL-3.0`, rama
+`develop`) **confirman su licencia leída de su propia rama.** La nominación 3 de la 137 decía que
+había que re-leerlas porque *«son piezas que esta KB propone para entregar»*: están re-leídas y
+**están bien**. La única que movía era Medusa.

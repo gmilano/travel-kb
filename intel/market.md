@@ -29267,3 +29267,178 @@ esa integración no espera a ETIAS.
   `gh api search/repositories`, `raw.githubusercontent.com`, **`git ls-remote --symref` (216/216)**.
   **`curl -sI` → 403 (decimonovena pasada)**; `gh api repos/{slug}` → 403;
   `curl https://github.com/{slug}` → 403.
+
+## Market size — pasada 138 addendum: el canal de dominio oficial produce 5, pero sólo 2 son normas, y la palabra «norma» era la que no estaba definida
+
+`138-P5` selló **≥ 5 normas citables NUEVAS** (no publicadas ya en este fichero) por el canal de
+dominio oficial restringido. **Medido: 5 ⇒ ACIERTO — y es el ACIERTO más flojo de la pasada**, por
+una razón que hay que escribir entera.
+
+**De los cinco instrumentos nuevos, sólo DOS son normas vinculantes:**
+
+| instrumento NUEVO en esta KB | región | ¿vinculante? |
+|------------------------------|--------|--------------|
+| **Decreto nº 13.197/2026** (Brasil, publicado el **2026-12-07**), que reglamenta la **Lei Geral do Turismo (Lei nº 11.771/2008)** | LATAM | ✅ **sí** |
+| **Corrigendum al Reglamento (UE) 2024/1028**, CELEX **`32024R1028R(01)`**, de **2026-09-22** | EMEA | ✅ **sí** |
+| **Guía del 観光庁 / MLIT de Japón** sobre uso apropiado de IA generativa en destinos y en la industria turística | APAC | ⬜ guía, no norma |
+| **Salvaguardas de transparencia algorítmica del servicio «AI Kokkok»** de la Korea Tourism Organisation, documentadas en **OECD Tourism Trends and Policies 2026** | APAC | ⬜ estándar auto-impuesto |
+| **OECD Tourism Trends and Policies 2026** como fuente de política turística comparada | Global | ⬜ informe |
+
+🔑 **El hallazgo de método vale más que los cinco:** esta KB cita el **Reglamento (UE) 2024/1028
+dieciséis veces en este fichero** y **nunca había notado que tiene un corrigendum**. Un reglamento
+corregido se cita por el consolidado, no por el original, y **el canal que trae la norma no trae
+sus correcciones salvo que se le pregunte por ellas**.
+
+🔴 **Y el defecto de la cota, que es mío:** la bar decía «normas citables» y **no definía «norma»**.
+Con la lectura literal de la bar son 5 y es ACIERTO; con una lectura estricta son 2 y sería
+REFUTADA. **Se puntúa como se selló —5, ACIERTO— y se deja escrito que la bar era mala.**
+⇒ **`obligación 149`: define «norma» (vinculante / guía / estándar auto-impuesto) ANTES de volver
+a usar esta bar.** Una bar cuya palabra clave se define después de medir no distingue nada.
+
+## Opportunities by region — pasada 138 (2026-12-30): el precio personalizado se convierte en el frente regulatorio real, y no es «la ley de IA» en ninguna región
+
+### North America
+
+**Lo que se mueve.** El frente **no es una norma de IA**: es **precio personalizado**. La **FTC
+abrió el 2026-10-28 una investigación bajo la Sección 6(b)** con órdenes a **Delta, United,
+JetBlue, Lyft, Uber, DoorDash, Instacart, Target y Walmart**, pidiendo datos sobre si los precios
+varían de una persona a otra según participación en programas de fidelidad o **análisis algorítmico
+de datos personales**. En paralelo, el **Quinto Circuito anuló la Ancillary Fee Rule el 2026-02-03**
+y el **DOT publicó el 2026-07-02 la final rule «Increasing Flexibility on Disclosure of Airline
+Ancillary Fees»**, que restablece el marco de divulgación anterior a 2024 — es decir, **el canal de
+transparencia de tarifas se ha RELAJADO mientras el de precio personalizado se ENDURECE**. La Casa
+Blanca publicó en marzo de 2026 recomendaciones legislativas para un marco federal de IA.
+
+**La asimetría que importa para una propuesta.** La adopción por el viajero es alta y la adopción
+transaccional es baja: Deloitte sitúa en **cerca de un cuarto** los viajeros que usan IA generativa
+para planificar (**triplicado entre 2023 y 2025**), mientras las reservas referidas por IA siguen
+**por debajo del 1–2 % del volumen** en los mayores actores. Phocuswright 2026 recogió la previsión
+de que los agentes podrían reservar **entre el 15 % y el 50 %** de los billetes aéreos en dos años:
+**contradice el dato actual y conviene citarla como previsión, no como base**.
+
+**Oportunidad concreta.** Auditoría de **precio personalizado y no-discriminación** sobre el motor
+de pricing de una aerolínea u OTA: trazabilidad de qué señales entran en el precio, qué atributos
+son proxy de clase protegida, y registro de la decisión. **Es trabajo que la orden 6(b) convierte en
+urgente y que no depende de que exista una ley de IA.**
+
+### EMEA
+
+**Lo que se mueve.** **El Reglamento (UE) 2024/1028 de alquileres de corta duración es aplicable
+desde el 2026-05-20** — y **tiene corrigendum de 2026-09-22**, nuevo en esta KB. Las plataformas
+comparten **datos mensuales** de estancias y noches con las autoridades a través de un **Single
+Digital Entry Point** por Estado miembro, con régimen aligerado para las pequeñas: **menos de 4.250
+anuncios de media mensual en el trimestre anterior ⇒ reporte trimestral y envío manual**. Es
+**opt-in para el Estado miembro**, pero quien monte registro de STR o pida datos **tiene que hacerlo
+por esta vía**. Encima, el **AI Act camino de aplicación plena**.
+
+**Adopción.** El informe EMEA de Marriott Bonvoy (**22.000 adultos, 11 mercados**) da **más de la
+mitad** de viajeros EMEA que ya han usado IA para planificar o investigar, y **50 %** abiertos a
+reservar alojamiento con ella; el tramo **55–64 pasa del 18 % (2024) al 29 %**. Las barreras las
+declaran los hoteleros: **privacidad y seguridad del dato 46 %, coste 42 %, integración con sistemas
+heredados 40 %**. La inversión acompaña: **158 M$ levantados por startups europeas de travel AI en
+los tres primeros trimestres de 2026, más del 20 % del venture europeo divulgado del año.**
+
+**Oportunidad concreta.** **El conector al Single Digital Entry Point** y el expediente de
+trazabilidad que lo acompaña: es trabajo obligatorio, con fecha pasada, y el umbral de 4.250
+anuncios **crea dos productos distintos** (mensual automatizado para grandes, trimestral asistido
+para pequeñas). Segundo frente, ya nombrado por esta KB y vigente: **visibilidad de los hoteles
+independientes en respuestas de IA**, que arriesgan ser invisibles antes incluso de competir.
+
+### APAC
+
+**Lo que se mueve — y el hueco de cinco pasadas se estrecha.** Esta KB venía declarando *«no se
+encontró regulación APAC por país más allá de China y Corea»*. **Esta pasada añade dos
+instrumentos, ninguno vinculante pero los dos citables:** la **guía del 観光庁 (Japan Tourism
+Agency, MLIT)** sobre uso apropiado de IA generativa en destinos y en la industria turística
+—centrada en privacidad, en **mantener datos personales fuera del entrenamiento** y en comprobar
+topónimos alucinados y rutas imposibles—, y las **salvaguardas de transparencia y equidad
+algorítmica del recomendador «AI Kokkok» de la Korea Tourism Organisation** (excluye contenido
+recién visto, prueba los modelos con A/B testing), documentadas en **OECD Tourism Trends and
+Policies 2026**. **Singapur va por programa, no por norma:** AI Playbook for Tourism y Tcube CoE del
+STB, más el piloto con **Mafengwo** de abril de 2026. En aplicación de la ley, lo que hay sigue
+siendo **la multa de 763 M$ del regulador chino a Trip.com Group por prácticas antimonopolio**.
+
+**Adopción, la más alta de las cuatro regiones.** Booking.com: **64 %** de viajeros APAC usan IA.
+Expedia 2026 APAC: **79 % de las empresas de viaje ya la usan y el 97 % planea usarla**. Agoda:
+**cerca del 63 %** de viajeros asiáticos probablemente la usen en su próximo viaje. Por país
+(Marriott): **China 81 %, Arabia Saudí 76 %, India 71 %, EAU 64 %**. Trip.com reporta **alrededor de
++400 % interanual** en volumen de pedidos asistidos por IA.
+
+**Oportunidad concreta.** **Cumplimiento por GUÍA, no por norma**: un expediente que demuestre que
+los datos personales no entran al entrenamiento y que los topónimos y rutas se verifican contra una
+fuente autoritativa **es exactamente lo que pide la guía japonesa**, y es el mismo artefacto que
+sirve para un contrato privado. Segundo frente: **integración con el stack de superapps y OTAs
+chinas** (Fliggy publica su skill `flyai` bajo MIT — ver `agents/top.md`), que es donde la región
+tiene su interfaz de viajero.
+
+### LATAM
+
+**Lo que se mueve.** **Brasil publicó el 2026-12-07 el Decreto nº 13.197/2026**, que reglamenta la
+**Lei Geral do Turismo (Lei nº 11.771/2008)**: fija criterios para los prestadores de servicios
+turísticos, **actualiza los procedimientos de registro en CADASTUR** y define parámetros de
+fiscalización y sanción. El registro **sigue siendo gratuito** y el certificado **válido dos años**;
+**cada actividad efectivamente ejercida exige su propio registro**, aun cuando sea actividad
+secundaria del CNPJ; el prestador **puede subsanar pendencias antes del rechazo**; y **CADASTUR no
+sustituye los permisos y licencias de otros órganos**. Se suma a la **FNRH digital** que esta KB ya
+registra (portaria del MTur, adaptación hasta el 2026-04-20, operación técnica de SERPRO).
+**Gobierno primero, otra vez:** el ministerio de turismo de **Perú** y PromPerú incorporaron un
+**asistente virtual con IA al sitio oficial Peru.travel en abril de 2026**, y **Chile** opera una app
+nacional de viaje con funciones de IA.
+
+**Adopción y tamaño.** Un estudio patrocinado por Booking.com sitúa a **Latinoamérica a la cabeza
+mundial en familiaridad con IA, 89 %**. MarketsandMarkets proyecta el mercado de IA en turismo de
+LATAM de **93,7 M$ (2024) a 372,6 M$ (2029), CAGR 25,9 %** — **informe de proveedor, cítese con
+cautela**. En el lado privado, **Rappi** empuja fidelización, personalización e IA en su oferta de
+viaje y **Civitatis** sigue activa en la región. Y el freno está medido por la prensa económica
+mexicana: **la IA cambia el viaje mientras las empresas arrastran sistemas rezagados.**
+
+**Oportunidad concreta.** **La capa de cumplimiento documental brasileña es el entregable más
+concreto de la región**, y ahora tiene dos piezas que encajan: **FNRH digital** (dato de huésped
+hacia el sistema federal vía SERPRO) y **CADASTUR bajo el decreto nuevo** (registro por actividad,
+subsanación, sanción). Un PMS o un motor de reserva que resuelva las dos **se vende por obligación
+legal, no por promesa de IA** — y la IA entra después, encima, como asistente de subsanación y de
+clasificación de actividad.
+
+## Pasada 138 (2026-12-30) — lectura cruzada de regiones
+
+1. **El frente regulatorio real de esta pasada no es «la ley de IA» en ninguna de las cuatro
+   regiones: es el PRECIO.** NA lo ataca por **investigación de precio personalizado** (FTC 6(b),
+   2026-10-28) mientras **relaja** la divulgación de tarifas accesorias (DOT, 2026-07-02, tras la
+   anulación del Quinto Circuito del 2026-02-03). EMEA lo ataca por **obligación de datos**
+   (2024/1028 aplicable desde el 2026-05-20, con corrigendum). APAC, por **aplicación de
+   competencia** (763 M$ a Trip.com). LATAM, por **registro y fiscalización** (Decreto 13.197/2026,
+   FNRH). **Cuatro palancas distintas sobre el mismo problema, y ninguna se llama «IA».**
+2. **La asimetría planificar/reservar se mantiene idéntica en las cuatro regiones y es el dato que
+   más propuestas desalinea**: adopción de viajero del **64 % (APAC)**, **>50 % (EMEA)**, **89 % de
+   familiaridad (LATAM)**, **~25 % de uso (NA)** — contra **menos del 1–2 % de reservas referidas
+   por IA** en los mayores actores. **Quien venda «agente que reserva» vende contra el dato; quien
+   venda «agente que planifica y entrega al canal existente» vende con él.**
+3. 🔴 **Huecos declarados, porque un hueco declarado es información y un silencio parece cobertura:**
+   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro
+   regiones** — novena pasada consecutiva. **No se encontró nada sobre México** (ni iniciativas del
+   Congreso de la Unión ni publicaciones del DOF), pese a buscarlo con dominios oficiales
+   restringidos: **es el mismo hueco que la 137 declaró y sigue abierto.** **No se encontró norma
+   APAC por país**, aunque el hueco se estrecha con la guía japonesa y las salvaguardas coreanas,
+   que **son guía y estándar auto-impuesto, no norma** (ver `obligación 149`).
+4. **El canal regional vuelve a no producir repositorios, y esta vez el global tampoco.** Las 8
+   consultas mandadas se corrieron enteras (4 globales + 4 regionales) y **no devolvieron ni un
+   repositorio de viaje nuevo con concesión leída** — **novena saturación consecutiva**, y la
+   primera en la que **también el canal global queda seco** (la 137 había cosechado dos por ahí).
+   Esta pasada **NO lo selló como cota** (`Patrón 276`); el detalle está en `138-M2`, en
+   `agents/trending.md`, con los dos avisos sobre el canal que valen más que la cosecha: **un
+   repositorio devuelto por un agregador que no existe, y otro al que el agregador llama «AI travel
+   planning skill» cuyo README no menciona IA.**
+
+### 🔧 Higiene de esta pasada
+
+**Las cuatro regiones se consultaron con las 8 consultas mandadas, y además con dominios oficiales
+restringidos** (`eur-lex.europa.eu`/`ec.europa.eu`, `federalregister.gov`/`transportation.gov`/`ftc.gov`,
+`gov.br`/`planalto.gov.br`, y `gov.sg`/`mlit.go.jp`/`gov.au`/`kcc.go.kr` para APAC). **Ninguna región
+se da por cubierta por silencio.** Cada instrumento nuevo se comprobó contra este fichero antes de
+llamarlo nuevo: `13.197` → 0 menciones previas, `32024R1028R` → 0, `観光庁` → 0, `Kokkok` → 0,
+`OECD Tourism Trends` → 0; mientras que `2024/1028` → **16**, `FNRH` → **15**, `Cadastur` → **41** y
+`6(b)` → **4** ya estaban, y **no se cuentan como cosecha**. 🔴 **Las cifras de adopción provienen en
+su mayoría de prensa sectorial y de estudios patrocinados (Marriott, Booking.com, Expedia, Skift,
+Phocuswright) y las de tamaño de mercado, de un informe de proveedor: son FUENTE SECUNDARIA y así se
+citan.** La previsión de Phocuswright (15–50 % de billetes aéreos en dos años) **contradice el dato
+de reservas actual y se publica como previsión, no como base de cálculo.**

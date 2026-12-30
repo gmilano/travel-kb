@@ -17235,3 +17235,157 @@ git ls-remote --symref https://github.com/OWNER/REPO HEAD   # funciona desde est
 **Lo que cuesta si no se hace:** la licencia de `medusajs/medusa`, de los tres `openimis`, de
 `ushahidi/platform` y de `wiedehopf/readsb` **se leyó de una rama que no es la que el proyecto
 declara** — y son piezas que esta KB propone para entregar.
+
+## Patrón 282 — Una reparación de nombres se parte por TIPO DE FICHERO, no por rama: renombrar un README afirma algo que la rama no dice
+
+**El problema.** Un corpus archiva cuerpos como `owner_repo__rama__FICHERO`. Cuando la rama del
+nombre no es la rama por defecto real, la tentación es renombrar en bloque. **Renombrar
+`__master__` a `__develop__` AFIRMA que ese cuerpo es el que sirve `develop`** — y `Patrón 281` ya
+midió que **el alias de `raw` devuelve 200 para una rama que no existe**, así que el fetch original
+no prueba nada.
+
+**Medido sobre los 31 cuerpos «única copia» de `travel`** (`138-P2`, predicción sellada 28,
+bar `[24, 31]`, **medido 21 ⇒ REFUTADA por 3**):
+
+| tipo de cuerpo | idéntico a la rama real | difiere | ausente |
+|----------------|-------------------------|---------|---------|
+| concesión (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`) | **14** | 1 | 1 |
+| `README.md` | 7 | **8** | 0 |
+
+🔑 **8 de las 9 divergencias son READMEs.** Un README es la portada viva del proyecto y cambia entre
+ramas; un fichero de concesión casi nunca cambia. **La refutación no dice que el corpus esté mal:
+dice que la reparación necesita dos tratamientos distintos.**
+
+**La receta.**
+
+```bash
+# 1. la rama por defecto REAL, una sonda por repositorio
+git ls-remote --symref https://github.com/OWNER/REPO HEAD
+# 2. ¿es el cuerpo archivado el de esa rama? compara BYTES, no cabeceras
+curl -s "https://raw.githubusercontent.com/OWNER/REPO/RAMA/FICHERO" | sha256sum
+sha256sum corpus/OWNER_REPO__ramavieja__FICHERO
+```
+
+1. **Idéntico** ⇒ renombra y no toques el cuerpo.
+2. **Difiere** ⇒ renombra **y sustituye el cuerpo** por el que la rama sirve de verdad, para que
+   nombre y contenido digan lo mismo. **Deja escrito que lo sustituiste** (aquí, 10 de 30).
+3. **Ausente bajo ese nombre** ⇒ 🔴 **no concluyas ausencia**: barre grafías antes (`Patrón 279`,
+   `138-D4` — `novuhq/novu` no tiene `LICENSE` en `next` y tiene `LICENSE-MIT`).
+4. 🔴 **Y antes de renombrar nada, comprueba si dos entradas CONVERGEN en el mismo destino.** El
+   reparto fantasma/única-copia se calcula por entrada contra el corpus original y **no pregunta
+   eso**: `etalab/transport-profil-netex-fr` tenía un README de `main` y otro de `master`, rama real
+   `v2.4`, ninguno con hermano bajo `v2.4` ⇒ **los dos clasificados «única copia», los dos
+   renombrando al mismo nombre.** Una partición de dos clases necesitaba una tercera.
+
+**Lo que cuesta si no se hace:** se renombra un cuerpo al nombre de una rama que sirve otra cosa, y
+a partir de ahí **el nombre del fichero miente con toda la autoridad de un dato verificado**.
+
+## Patrón 283 — Un barrido de alcance escrito contra la prosa cuenta SINTAXIS MARKDOWN: `](https://github.com/owner/repo` es un token con forma de ruta
+
+**La 137 descontó el ARTICULADO de las licencias estándar** (*«copies or substantial portions of the
+Software»*, la cláusula NOTICE de Apache) y dejó el recuento en 14. **Dejó en pie la sintaxis de
+enlace.** La marca de alcance «por ruta» exige un token con forma de ruta cerca de palabras como
+`code`, `files`, `folder` o `directory` — y **`](https://github.com/novuhq/novu/blob/main/...` es un
+token con forma de ruta**. La cadena *«Code of Conduct](https://github.com/novuhq/novu…»* casa entera.
+
+**Medido (`138-P4`):** recuento **14**; descontando la forma `](http` baja a **11**, y los **3
+retirados** son exactamente eso:
+
+| retirado | la cadena que disparaba |
+|----------|-------------------------|
+| `novuhq/novu` | `Code of Conduct](https://github.com/novuhq/n…` |
+| `openmobilityfoundation/mobility-data-specification` | `CODE OF CONDUCT](https://github.com/openmobi…` |
+| `billpwchan/flyprint` | `code](https://github.com/billpwchan/flyprint…` |
+
+**El control que lo habría evitado desde el principio.** Las **cuatro fixtures negativas de
+articulado ÍNTEGRO** —MIT (2079 B), Apache-2.0 (11.358 B), LGPL-3.0 (7648 B) y OSL-3.0 (10.365 B),
+**sacadas del propio corpus, cero red**— dan **0 marcas que cuenten**, y **tres de las cuatro
+disparan `excluding` a secas**, que es justo por lo que la 137 decidió que `excluding` no cuenta
+sola. **Esa regla queda ahora confirmada contra textos completos, no contra recortes.** Pero
+**ninguna de las cuatro contiene Markdown**, así que ninguna podía cazar este fallo:
+
+```python
+ENLACE_MD = re.compile(r'\]\(\s*https?://', re.I)   # negativo que faltaba
+# control negativo mínimo, y va CON uno positivo al lado (89-D2 de retail):
+#   "See our [Code of Conduct](https://github.com/acme/repo/...) first."  -> 0 marcas
+#   "All code in the clients/ folder is under Apache-2.0."                -> {ruta}
+```
+
+🔴 **Y la regla que queda por encima del parche:** `138-P4` **conserva REFUTADA** aunque el número
+limpio (**11**) caiga en el centro exacto de la bar sellada (`11 ± 2`), porque el descuento se
+escribió **después** de leer el 14. Es `obligación 145` / `Patrón 280`, aplicada en la dirección cara.
+
+🔑 **Y lo que el 11 todavía no es:** de esos 11, **sólo 8 tienen su evidencia en un cuerpo de
+concesión**; 3 descansan enteramente en prosa de README sobre artefactos de build
+(`Project-OSRM/osrm-backend` y sus `berlin-latest.osrm.*`, `gadec-uk/departures-board` y sus `.bin`,
+`planarnetwork/gb-transit` y su `src/`). **El alcance partido de verdad es más pequeño que 11.**
+
+## Patrón 284 — El recorte no está en la licencia: está en el fichero que la licencia nombra, y en la rama en la que el proyecto trabaja
+
+**La forma.** Un repositorio sirve un `LICENSE` permisivo íntegro. Delante del articulado hay **una
+frase** que remite a **otro fichero**, y ese otro fichero declara propietaria una parte del
+repositorio. **Ni el badge, ni la API, ni el nombre de la familia cambian.** Sólo cambian unos
+cientos de bytes al principio del `LICENSE` **de la rama por defecto**.
+
+**El caso medido:** [`medusajs/medusa`](https://github.com/medusajs/medusa), 37.967★.
+
+| canal | lo que dice |
+|-------|-------------|
+| `LICENSE` en `master` (lo archivado aquí) | **MIT a secas, 1075 bytes** |
+| `LICENSE` en `develop` (**la rama por defecto REAL**) | **MIT, 1402 bytes**, precedida de *«Except for the Enterprise Edition materials identified in ENTERPRISE-LICENSE.md…»* |
+| `ENTERPRISE-LICENSE.md` en `develop` (HTTP 200) | *«…are **proprietary software**. They are not licensed under the MIT License… **Possession of or access to the source code does not grant a license.**»* |
+| `gh api search/repositories` → `license.spdx_id` | 🔴 **`NOASSERTION`** |
+| `default_branch` de la API | **`develop`** — coincide con `--symref`, y **ésa es la comprobación barata** |
+
+**La receta.**
+
+```bash
+SLUG=medusajs/medusa
+RAMA=$(git ls-remote --symref https://github.com/$SLUG HEAD | sed -n 's#^ref: refs/heads/\(.*\)\tHEAD#\1#p')
+# 1. la concesión, de SU rama
+curl -s "https://raw.githubusercontent.com/$SLUG/$RAMA/LICENSE" | head -8
+# 2. los ficheros de RECORTE, que la concesión invoca pero no contiene
+for f in ENTERPRISE-LICENSE.md LICENSE-ENTERPRISE.md COMMERCIAL-LICENSE.md ee/LICENSE LICENSE.enterprise; do
+  printf '%-26s %s\n' "$f" "$(curl -s -o /dev/null -w '%{http_code}' "https://raw.githubusercontent.com/$SLUG/$RAMA/$f")"
+done
+```
+
+🔴 **Nunca con `curl -sI`**: a través del proxy de este entorno **su primera línea es la respuesta
+del CONNECT y vale `200` para un recurso que es `404`** (`138-D1`). **No falla: miente, y miente
+hacia lo permisivo.** Usa siempre `curl -s -o /dev/null -w '%{http_code}'`.
+
+**Para componer:** un core MIT con materiales Enterprise propietarios **sigue siendo utilizable** —
+lo que deja de ser cierto es *«todo el repositorio es MIT»*. La acción concreta antes de entregar es
+**cruzar la lista de `ENTERPRISE-LICENSE.md` contra los módulos del alcance del proyecto**, y es una
+lectura de un fichero, no una consulta a legales.
+
+## Patrón 285 — Antes de declarar un bloqueo de permisos, mídelo con `--dry-run`: cuesta una llamada y no escribe nada
+
+**La forma.** Un corredor automático no consigue que su cambio llegue a `main` y escribe *«esta
+sesión no tiene permiso sobre `main`»*. **Eso es una hipótesis sobre el servidor, y es falsable.**
+
+**Medido (`138-P6`, `obligación 128`, séptima pasada que la arrastra):**
+
+```bash
+git push --dry-run origin HEAD:main     # NO escribe nada
+# -> To https://github.com/gmilano/globant-kb
+#       dcd1f68..5c94651  HEAD -> main          exit 0   <- ACEPTADO
+git push --dry-run origin HEAD:mi-rama-de-sesion   # control POSITIVO al lado
+# -> * [new branch]  HEAD -> mi-rama-de-sesion   exit 0
+```
+
+**El servidor acepta el empuje.** El diagnóstico de la 137 queda **refutado por medición**.
+
+**La evidencia que lo hacía predecible y que nadie había leído:** `git log origin/main --format='%h %p %an %s' -- rotation.json` muestra que **todos los commits de rotación son de UN SOLO PADRE**
+—no son merges— y están autorados por la misma identidad de curador. **Los otros corredores sí
+empujaron a `main` directamente.**
+
+1. **Distingue CAPACIDAD de POLÍTICA.** Aquí el bloqueo real es la regla de operación de la sesión
+   (*«empuja sólo a tu rama»*), no un permiso del servidor. **Son cosas distintas y el remedio es
+   distinto:** una se arregla pidiendo permiso, la otra no se arregla.
+2. **Mira quién SÍ lo consiguió antes de concluir que es imposible.** La historia del propio
+   repositorio tenía la respuesta.
+3. 🔴 **Y no sueltes la consecuencia:** `travel` se corrió **siete veces** y **no existe ni un solo
+   commit `rotation:` de `travel` en toda la historia**, mientras once industrias esperaban turno.
+   **Un bloqueo mal diagnosticado se hereda intacto de pasada en pasada**, porque nadie vuelve a
+   probar lo que ya está escrito como imposible.

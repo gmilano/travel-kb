@@ -14,6 +14,73 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 138: 🥇🥇🥇 **`medusajs/medusa` no es MIT a secas en la rama en la que Medusa desarrolla: su `LICENSE` de `develop` lleva 327 bytes más que el de `master`, y esos bytes dicen que la Enterprise Edition es software propietario**
+
+> **Serie de ruido #78.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 77) + 1`.
+> 🔴 El campo `travel` de `rotation.json` seguía en **23** y el máximo local publicado era **77**:
+> iba **54 ids por debajo**, **vigésima cuarta** pasada consecutiva. Corregido a **78** en esta
+> pasada. Y comprobado otra vez antes de publicar: el `grep -o 'ruido #[0-9]*'` ingenuo devuelve
+> **241**, que es la cabeza de `Censo de ruido` —**otra serie con la misma forma tipográfica**—.
+> La forma que identifica la serie viva es `Serie de ruido #NN`.
+
+Esta KB archivó `medusajs/medusa` desde `master` como **MIT a secas, 1075 bytes**. Su rama por
+defecto real es **`develop`** —confirmada por `git ls-remote --symref` **y** por el campo
+`default_branch` de la API— y ahí el `LICENSE` tiene **1402 bytes**: el mismo articulado MIT
+**precedido de un recorte**.
+
+```
+Except for the Enterprise Edition materials identified in
+ENTERPRISE-LICENSE.md, the repository is licensed under the MIT License below.
+The Enterprise Edition materials are not licensed under the MIT License and
+are governed by ENTERPRISE-LICENSE.md and, where applicable, a separate
+commercial agreement with MedusaJS, Inc.
+```
+
+`ENTERPRISE-LICENSE.md` existe (HTTP 200) y dice, literal: *«The Enterprise Edition materials
+identified below (the "Enterprise Materials") are **proprietary software**. They are not licensed
+under the MIT License that applies to the remainder of this repository»*, y que **poseer el código
+fuente no concede licencia**.
+
+🔴 **La API de GitHub dice `NOASSERTION`.** El dato que un estudio necesita —que hay un plano
+propietario dentro de un repositorio de 37.967 estrellas que esta KB propone para entregar— **no
+está en ningún badge, ni en ninguna consulta de mercado: está en el `LICENSE` de la rama correcta.**
+
+⇒ `Patrón 284`. Es la familia de `P89-4` de `retail` (`open-mercato`: core MIT y cuatro paquetes
+`Enterprise Module License`) y de `Patrón 279` de esta KB: **la frontera de la licencia se ha
+metido dentro del repositorio, y se lee en la rama por defecto, no en `master`.**
+
+### 🔧 Las 8 consultas mandadas: novena saturación, y ahora también la global
+
+Las **8 consultas obligatorias** (4 globales + 4 regionales) se corrieron enteras. Cosecha de
+repositorios de viaje **nuevos con concesión leída: cero** —novena saturación consecutiva—. Lo
+nuevo es que **esta vez tampoco produjo nada el canal GLOBAL**, que en la 137 sí había dado dos.
+
+Los cuatro candidatos que devolvieron los agregadores **ya estaban todos en esta KB** (verificados
+igual, por disciplina, con `--symref` + estrellas + **licencia leída del fichero**):
+
+| candidato | ★ | rama real | licencia LEÍDA | ¿nuevo aquí? |
+|-----------|---|-----------|----------------|--------------|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | 1322 | `main` | **MIT** (`LICENSE`) | no — 118 menciones |
+| [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | 1218 | `main` | **MIT** (`LICENSE`) | no — 12 menciones |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | 54 | `main` | **MIT** (`LICENSE`) | no — 66 menciones |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | 120 | `master` | **MIT** (`LICENSE`) | no — 40 menciones |
+
+🔴 **Y dos avisos sobre el canal, que valen más que la cosecha:**
+
+1. **`pydevcasts/travelai`, devuelto por un agregador, NO EXISTE**: `git ls-remote --symref` falla
+   contra él. **Un 404 no es un hallazgo**, y la barra lo paró antes de llegar a una tabla.
+2. **`zero-to-mastery/travel-guide` viene etiquetado por el agregador como «AI travel planning
+   skill» y su README no menciona IA en ninguna parte**: es un proyecto React que sugiere
+   actividades y da población, capital y moneda de varios países. **La etiqueta del agregador no
+   es una propiedad del repositorio**, y copiarla habría metido una fila falsa con licencia
+   verificada —que es la peor clase de fila falsa, porque pasa todos los controles menos el de leer.
+
+**Lo que sí quedó verificado y NO se publica como fila de travel:** `browser-use/browser-use`
+(**124.711★**, MIT leída) y `All-Hands-AI/OpenHands` (MIT leída). **Son el sustrato general, no
+agentes de viaje**, y meterlos en `agents/top.md` sería `89-P5` de `retail`: **rellenar con una
+licencia verificada sigue siendo rellenar.** Se nombran aquí, en prosa, que es donde valen.
+
+
 ## 2026-12-30 — pasada 137: 🥇🥇🥇 **Las 49 coincidencias de «alcance partido» eran UNA sola cadena: el aviso de permiso de la MIT. Un barrido de alcance escrito contra la prosa cuenta el ARTICULADO de las dos licencias más comunes de esta KB**
 
 > **Serie de ruido #77.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 76) + 1`.

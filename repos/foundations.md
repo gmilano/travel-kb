@@ -9962,3 +9962,73 @@ por repositorio.
 primer `_`: **ni el owner ni el repo tienen prohibido llevar `_`**
 (`Matdata-eu_slides-telematics-xsd-source-issues`), y partir por el primero habría **inventado
 slugs**. Los 9 quedan atribuidos; **0 cuerpos sin repo**.
+
+## Pasada 138 (2026-12-30) — 22 de 25 ramas raras confirman su licencia, y las 3 que no son las que hay que tocar
+
+Tres pasadas seguidas avisaron de que esta KB leía licencias de `main` o de `master` en
+repositorios que desarrollan en otra rama. `138-P3` fue a comprobarlo: **los 25 repositorios cuya
+rama por defecto no es `main` ni `master`, leídos de SU rama**, con 18 grafías de concesión más 5
+ficheros de recorte, y la familia sacada del articulado.
+
+**Predicción sellada: 2 cambian. Medido: 3. Bar `[1, 6]` ⇒ ACIERTO.**
+
+🔑 **Y el resultado que más vale es el negativo: 22 de 25 CONFIRMAN la familia publicada.** La
+alarma de tres pasadas era, para 22 de 25, **ruido** — y decirlo así cierra la línea en vez de
+dejarla abierta otra pasada más. **La bar se selló para poder refutarse también en 0**, que habría
+significado que la alarma era ruido entera.
+
+| repositorio | rama real | familia archivada | leída de SU rama | cambio |
+|-------------|-----------|-------------------|------------------|--------|
+| [`medusajs/medusa`](https://github.com/medusajs/medusa) | **`develop`** | `MIT` | `MIT` **+ `ENTERPRISE-LICENSE.md`** | 🔴 **ALCANCE PARTIDO** — ver abajo |
+| [`etalab/transport-profil-netex-fr`](https://github.com/etalab/transport-profil-netex-fr) | **`v2.4`** | — | ninguna en 18 grafías | 🔴 **sin concesión en su rama** |
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | **`developMain`** | — | ninguna en 18 grafías | 🔴 **sin concesión en su rama** |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `develop` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | `develop` | `OSL-3.0` | `OSL-3.0` | ✅ confirma |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | `dev-2.x` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | `20.0` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | `dev` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
+| [`ushahidi/platform`](https://github.com/ushahidi/platform) | `develop` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
+| [`openscope/openscope`](https://github.com/openscope/openscope) | `develop` | `MIT` | `MIT` | ✅ confirma |
+| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) | `develop` | `CC` | `CC` | ✅ confirma |
+| [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) | `develop` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
+| [`NOAA-EMC/NCEPLIBS-bufr`](https://github.com/NOAA-EMC/NCEPLIBS-bufr) | `develop` | `LGPL` | `LGPL` | ✅ confirma |
+| [`OCA/l10n-brazil`](https://github.com/OCA/l10n-brazil) · [`OCA/l10n-mexico`](https://github.com/OCA/l10n-mexico) | `19.0` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirman |
+| [`sozialhelden/wheelmap-frontend`](https://github.com/sozialhelden/wheelmap-frontend) | `beta` | `MIT` | `MIT` | ✅ confirma |
+| [`novuhq/novu`](https://github.com/novuhq/novu) | `next` | `MIT` | `MIT` (**`LICENSE-MIT`**) | ✅ confirma — ver `138-D4` |
+
+*(Faltan de la tabla los tres `openimis/*`, los dos `oijauregui/ehdsimaging-*`,
+`egite/E-s-VRS-Database-Updater`, `wiedehopf/readsb` y `opentripplanner/OpenTripPlanner`, el
+duplicado por mayúsculas: los nueve confirman y están en `compose/pasada138_ramas_propias.json`.)*
+
+### 🔴 La celda que hay que cambiar: `medusajs/medusa` no es MIT a secas
+
+El `LICENSE` de `develop` tiene **1402 bytes**; el archivado desde `master`, **1075**. Los 327 de
+diferencia son un **recorte antepuesto al articulado MIT**: *«Except for the Enterprise Edition
+materials identified in ENTERPRISE-LICENSE.md…»*. Y `ENTERPRISE-LICENSE.md` (HTTP 200 en `develop`)
+dice que esos materiales **«are proprietary software… not licensed under the MIT License that
+applies to the remainder of this repository»** y que **poseer el código no concede licencia**.
+
+**La API de GitHub dice `NOASSERTION`.** 37.967★. ⇒ `Patrón 284`.
+
+### 🔴 `138-D4` — la ausencia de un NOMBRE no es la ausencia de una CONCESIÓN
+
+`novuhq/novu` **no tiene `LICENSE` en `next`** (HTTP 404 comprobado con
+`curl -s -o /dev/null -w '%{http_code}'`). Una comprobación de un solo nombre habría publicado
+*«novu no tiene concesión en su rama real»*. **Tiene `LICENSE-MIT`, 1076 bytes, MIT íntegra**, y lo
+encontró el barrido de 18 grafías. Es la forma de `89-D9` de `retail` y de `Patrón 279`: **un canal
+que pregunta por un nombre no puede responder sobre una concesión.**
+
+### 🔴 Y dos grants en la misma rama, con familias distintas
+
+[`wiedehopf/readsb`](https://github.com/wiedehopf/readsb), rama real `dev`, sirve **`LICENSE`
+(BSD, 2155 B) y `COPYING` (AGPL-3.0, 35.149 B) a la vez**. El instrumento se quedó con el primero.
+**Ninguno de los dos nombres es una marca de «alcance», así que el barrido no lo señala**: hacen
+falta dos grants en la misma rama para verlo, y aquí están. **Cuál gobierna no se decide leyendo
+un fichero, sino los dos y las cabeceras del código**; queda nombrado, no resuelto.
+
+### 🔧 Estado del corpus tras la reparación `138-M3`
+
+**367 nombres** (antes 405) · **380 ficheros en disco** (antes 419) · **358 nombres en los
+directorios sellados** (antes 396) · **0 fantasmas `main`/`master`** (antes 36) · `denominadores.py`
+dice **`CONSISTENCIA: OK`** contra el denominador nuevo de `compose/pasada138_denominador.json`,
+que conserva el de la 135 como historia.

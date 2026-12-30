@@ -9452,3 +9452,66 @@ de sus dependencias.** ⇒ `Patrón 278`, `Patrón 279`.
 Apache-2.0 de verdad. Lo que se afirma —y es lo accionable— es que **esta KB nunca ha leído su
 fichero de concesión**, y que una fila fundacional con esa evidencia debería decirlo. **Nombrarlas
 cuesta cero red; arreglarlas son 11 peticiones.**
+
+## Pasada 138 (2026-12-30) — los seis repositorios cuya licencia esta KB publicaba y que no tienen fichero de concesión en ninguna parte
+
+La 137 marcó **11 celdas** que descansaban sólo en una mención de README y nominó leerlas. Son
+**8 repositorios distintos** —tres aportan dos cuerpos (`main` y `master`), que es la misma
+duplicación que arregló `138-M3`—, así que las «11 celdas» eran **8 preguntas**.
+
+`138-P1` las leyó: **18 grafías de nombre de concesión × la rama por defecto REAL** (tomada de
+`--symref`, no supuesta), y después **12 rutas más de layout REUSE**. **Cero badges, cero API.**
+
+| repositorio | rama real | familia publicada | ¿concesión en 30 rutas? | veredicto |
+|-------------|-----------|-------------------|-------------------------|-----------|
+| [`komoot/photon`](https://github.com/komoot/photon) | `master` | `Apache-2.0` | ✅ **`LICENSE`** | **CONFIRMA Apache-2.0** — fila FUNDACIONAL, ya no descansa en un README |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | `main` | `AGPL-3.0` + `CC0-1.0` | ✅ **`LICENSES/AGPL-3.0-or-later.txt`, `LICENSES/CC0-1.0.txt`, `REUSE.toml`** | **CONFIRMA las dos** — y confirma que es REUSE de verdad |
+| [`Y-66/Traveler`](https://github.com/Y-66/Traveler) | `master` | `MIT` | ❌ ninguna de 30 | **sólo declaración de README** |
+| [`ZeroPass/dmrtd`](https://github.com/ZeroPass/dmrtd) | `master` | `LGPL` | ❌ ninguna de 30 | **sólo declaración de README** |
+| [`andya901/generic-ota-hotel-api-service`](https://github.com/andya901/generic-ota-hotel-api-service) | `master` | `MIT` | ❌ ninguna de 30 | **sólo declaración de README** |
+| [`drazen-citrus/tourist-guides-registry`](https://github.com/drazen-citrus/tourist-guides-registry) | `main` | `MIT` | ❌ ninguna de 30 | **sólo declaración de README** |
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | `developMain` | `MIT` | ❌ ninguna de 30 | **sólo declaración de README** |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | `main` | `MIT` | ❌ ninguna de 30 | **sólo declaración de README** |
+
+🔑 **Seis de ocho no tienen concesión en ninguna parte que se haya sabido mirar.** No se afirma que
+sus licencias sean falsas: se afirma —y es lo accionable— que **lo único que las sostiene es una
+frase en un README**, que es `Patrón 279`. Para un estudio, eso **no es una concesión** y hay que
+pedirla antes de construir encima.
+
+**Y las dos que confirman son las dos que más importaban**: `komoot/photon` es una fila fundacional
+de ruteo/geocoding, y `transmodel-api` es la pieza REUSE con código y documentación bajo licencias
+distintas. **Las dos dejan de ser «mención» y pasan a ser «fichero leído».**
+
+### 🔴 `138-D3` — 18 grafías EN LA RAÍZ no ven el layout REUSE, y esta KB ya lo sabía
+
+El primer barrido probó **18 grafías en la raíz** y devolvió **1 de 8**. `transmodel-api` quedó
+fuera **porque REUSE no pone la concesión en la raíz: la pone en `LICENSES/`** — y esta KB **ya lo
+tenía publicado**, en `verticals/solutions.md`, cuando describió su alcance *«por tipo REUSE
+(`SPDX-FileCopyrightText`, código AGPL-3.0 y documentación CC0-1.0)»*. **La lección estaba comprada
+y no se aplicó**, que es exactamente la forma de `89-D9` de `retail` (*«esta KB ha barrido 12, 15,
+26, 41 y 45 grafías en pasadas anteriores; la lección se compró y luego no se aplicó porque cuatro
+grafías es rápido»*).
+
+🔴 **Y la consecuencia de método, que es la que se lleva la pasada:** con las 12 rutas REUSE el
+número sube a **2 de 8 — exactamente el número sellado**. **No se puntúa.** `obligación 145`, escrita
+por la 137: *cuando un arreglo del instrumento mueve el resultado hacia la predicción, el número
+nuevo se publica SIN PUNTUAR y la cota conserva su veredicto original*. `138-P1` **conserva ACIERTO
+por el 1**, que ya caía dentro de `[0, 4]`, **no por el 2**. El instrumento corregido se escribió
+**después** de leer el 1, así que su medición ya no es independiente de la predicción.
+
+### 🔧 Un cuarto canal de declaración, medido: la PARÁFRASIS
+
+Los tres repositorios de **openIMIS** (`openimis-be_py`, `openimis-fe_js`, `openimis-dist_dkr`)
+sirven un `LICENSE.md` de **1852 bytes** en su rama real `develop` que dice:
+
+> *«This program is free software: you can redistribute it and/or modify it under the terms of the
+> **GNU AGPL v3 License** as published by the Free Software Foundation, version 3 of the License.»*
+
+…y **no reproduce el articulado de la AGPL en ninguna parte**. Es una **concesión de verdad** —
+concede— pero un lector de familias construido sobre el articulado devuelve `OTRA`.
+
+🔴 **`138-D5`, y es el defecto más silencioso de la pasada: el instrumento comparó `OTRA` con `OTRA`
+y escribió «igual».** **Dos desconocidos comparados dan iguales y eso no es una confirmación.** Es
+la forma de `89-P1` de `retail` (una clase residual garantiza concentración y el falsador no llega a
+dispararse). ⇒ nominación 2 para la 139: **enseñarle al lector el canal de PARÁFRASIS y excluir
+`OTRA` de cualquier veredicto de «igual»**.

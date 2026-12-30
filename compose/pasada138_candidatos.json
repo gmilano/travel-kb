@@ -1,0 +1,94 @@
+{
+ "consultas_mandadas": 8,
+ "candidatos": 8,
+ "filas": [
+  {
+   "slug": "zero-to-mastery/travel-guide",
+   "existe": true,
+   "rama_real": "master",
+   "stars": 120,
+   "pushed_at": "2026-12-24T08:24:42Z",
+   "licencia_API_tercero": "MIT",
+   "licencia_LEIDA": "MIT",
+   "fichero_leido": "LICENSE",
+   "grafias_probadas": 10
+  },
+  {
+   "slug": "alibaba-flyai/flyai-skill",
+   "existe": true,
+   "rama_real": "main",
+   "stars": 1322,
+   "pushed_at": "2026-11-30T02:23:27Z",
+   "licencia_API_tercero": "MIT",
+   "licencia_LEIDA": "MIT",
+   "fichero_leido": "LICENSE",
+   "grafias_probadas": 10
+  },
+  {
+   "slug": "JourniOne-ai/JourniOne-Planning-Skills",
+   "existe": true,
+   "rama_real": "main",
+   "stars": 1218,
+   "pushed_at": "2026-11-25T09:24:52Z",
+   "licencia_API_tercero": "MIT",
+   "licencia_LEIDA": "MIT",
+   "fichero_leido": "LICENSE",
+   "grafias_probadas": 10
+  },
+  {
+   "slug": "pydevcasts/travelai",
+   "existe": false,
+   "rama_real": null,
+   "stars": null,
+   "pushed_at": null,
+   "licencia_API_tercero": null,
+   "licencia_LEIDA": null,
+   "fichero_leido": null,
+   "grafias_probadas": 10
+  },
+  {
+   "slug": "Trunks820/Yuntu",
+   "existe": true,
+   "rama_real": "main",
+   "stars": 54,
+   "pushed_at": "2026-11-23T09:53:52Z",
+   "licencia_API_tercero": "MIT",
+   "licencia_LEIDA": "MIT",
+   "fichero_leido": "LICENSE",
+   "grafias_probadas": 10
+  },
+  {
+   "slug": "michaelpersonal/trip-optimizer",
+   "existe": true,
+   "rama_real": "master",
+   "stars": 36,
+   "pushed_at": "2026-04-02T00:51:46Z",
+   "licencia_API_tercero": null,
+   "licencia_LEIDA": null,
+   "fichero_leido": null,
+   "grafias_probadas": 10
+  },
+  {
+   "slug": "browser-use/browser-use",
+   "existe": true,
+   "rama_real": "main",
+   "stars": 124711,
+   "pushed_at": "2026-12-28T19:28:53Z",
+   "licencia_API_tercero": "MIT",
+   "licencia_LEIDA": "MIT",
+   "fichero_leido": "LICENSE",
+   "grafias_probadas": 10
+  },
+  {
+   "slug": "All-Hands-AI/OpenHands",
+   "existe": true,
+   "rama_real": "main",
+   "stars": null,
+   "pushed_at": null,
+   "licencia_API_tercero": null,
+   "licencia_LEIDA": "MIT",
+   "fichero_leido": "LICENSE",
+   "grafias_probadas": 10
+  }
+ ]
+}
