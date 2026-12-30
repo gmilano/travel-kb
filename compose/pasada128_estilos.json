@@ -1,0 +1,553 @@
+{
+ "estilos_representados": [
+  "E1_permiso_impersonal",
+  "E2_concesion_licenciante",
+  "E3_articulado_numerado"
+ ],
+ "n_estilos_representados": 3,
+ "estilos_ausentes": [
+  "E4_dedicacion"
+ ],
+ "filas_por_estilo": {
+  "E1_permiso_impersonal": [
+   "Felix-au/SyncZen-Cloud",
+   "peeraseepat-cell/open-hotel-pms",
+   "sozialhelden/wheelmap-frontend",
+   "adamf/jetway",
+   "adamf/wholesky",
+   "AxelUser/carry-fit",
+   "ZUGFeRD/mustangproject",
+   "open-condo-software/condo",
+   "TaskarCenterAtUW/workspaces-backend"
+  ],
+  "E2_concesion_licenciante": [
+   "Qloapps/QloApps",
+   "Kamra-PMS/kamra-pms",
+   "TelivityAI/haip",
+   "headwaymaps/headway",
+   "ZUGFeRD/mustangproject",
+   "wmixvideo/nfe",
+   "senatroxx/OpenKos"
+  ],
+  "E3_articulado_numerado": [
+   "liketrek/TREK",
+   "odoo/odoo",
+   "Kamra-PMS/kamra-pms",
+   "TelivityAI/haip",
+   "headwaymaps/headway",
+   "jpatokal/openflights",
+   "digital-druid/hoteldruid",
+   "hove-io/navitia",
+   "enroute-mobi/ara",
+   "GIScience/openrouteservice",
+   "GIScience/openrouteservice",
+   "ZUGFeRD/mustangproject",
+   "wmixvideo/nfe",
+   "OCA/l10n-brazil",
+   "OCA/l10n-mexico",
+   "automationsmanufaktur-labs/open-invoice-germany",
+   "Speicherstadt/belegt",
+   "senatroxx/OpenKos"
+  ],
+  "E4_dedicacion": []
+ },
+ "por_fila": [
+  {
+   "slug": "Qloapps/QloApps",
+   "rama": "develop",
+   "ruta": "LICENSE.md",
+   "clase_125": "CONCESION",
+   "familia_125": "OSL-3.0",
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "estilos": [
+    "E2_concesion_licenciante"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "liketrek/TREK",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "odoo/odoo",
+   "rama": "20.0",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "LGPL",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "Kamra-PMS/kamra-pms",
+   "rama": "develop",
+   "ruta": "license.txt",
+   "clase_125": "CONCESION",
+   "familia_125": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E2_concesion_licenciante",
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 2,
+   "via": "RED"
+  },
+  {
+   "slug": "TelivityAI/haip",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E2_concesion_licenciante",
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 2,
+   "via": "RED"
+  },
+  {
+   "slug": "TelivityAI/haip",
+   "rama": "main",
+   "ruta": "THIRD_PARTY_LICENSES",
+   "clase_125": "CONCESION",
+   "familia_125": "DESCONOCIDA",
+   "verbos": [],
+   "estilos": [],
+   "n_verbos": 0,
+   "via": "RED"
+  },
+  {
+   "slug": "headwaymaps/headway",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E2_concesion_licenciante",
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 2,
+   "via": "RED"
+  },
+  {
+   "slug": "jpatokal/openflights",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "Felix-au/SyncZen-Cloud",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "MIT",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "peeraseepat-cell/open-hotel-pms",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "MIT",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "digital-druid/hoteldruid",
+   "rama": "master",
+   "ruta": "COPYING",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "OneBusAway/onebusaway-application-modules",
+   "rama": "main",
+   "ruta": "LICENSE.txt",
+   "clase_125": "CONCESION",
+   "familia_125": "Apache-2.0",
+   "verbos": [],
+   "estilos": [],
+   "n_verbos": 0,
+   "via": "RED"
+  },
+  {
+   "slug": "hove-io/navitia",
+   "rama": "dev",
+   "ruta": "COPYING",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "rama": "dev-2.x",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "LGPL",
+   "verbos": [],
+   "estilos": [],
+   "n_verbos": 0,
+   "via": "RED"
+  },
+  {
+   "slug": "enroute-mobi/ara",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "GIScience/openrouteservice",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "GPL",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "GIScience/openrouteservice",
+   "rama": "main",
+   "ruta": "LICENSE.LESSER",
+   "clase_125": "CONCESION",
+   "familia_125": "LGPL",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "sozialhelden/wheelmap-frontend",
+   "rama": "beta",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "MIT",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "adamf/jetway",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "MIT",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "adamf/wholesky",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "MIT",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "AxelUser/carry-fit",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "MIT",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "ZUGFeRD/mustangproject",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "Apache-2.0",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»",
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal",
+    "E2_concesion_licenciante",
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 3,
+   "via": "RED"
+  },
+  {
+   "slug": "wmixvideo/nfe",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E2_concesion_licenciante",
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 2,
+   "via": "RED"
+  },
+  {
+   "slug": "OCA/l10n-brazil",
+   "rama": "19.0",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "OCA/l10n-mexico",
+   "rama": "19.0",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "automationsmanufaktur-labs/open-invoice-germany",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "Speicherstadt/belegt",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "AGPL-3.0",
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "open-condo-software/condo",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "MIT",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "senatroxx/OpenKos",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "clase_125": "CONCESION",
+   "familia_125": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos": [
+    "E2_concesion_licenciante",
+    "E3_articulado_numerado"
+   ],
+   "n_verbos": 2,
+   "via": "RED"
+  },
+  {
+   "slug": "liketrek/TREK",
+   "rama": "main",
+   "ruta": "NOTICE.md",
+   "clase_125": "NO_CONCESION:NOTICE",
+   "familia_125": "-",
+   "verbos": [],
+   "estilos": [],
+   "n_verbos": 0,
+   "via": "RED"
+  },
+  {
+   "slug": "odoo/odoo",
+   "rama": "20.0",
+   "ruta": "COPYRIGHT",
+   "clase_125": "NO_CONCESION:COPYRIGHT",
+   "familia_125": "-",
+   "verbos": [],
+   "estilos": [],
+   "n_verbos": 0,
+   "via": "RED"
+  },
+  {
+   "slug": "GIScience/openrouteservice",
+   "rama": "main",
+   "ruta": "NOTICE.md",
+   "clase_125": "NO_CONCESION:NOTICE",
+   "familia_125": "-",
+   "verbos": [],
+   "estilos": [],
+   "n_verbos": 0,
+   "via": "RED"
+  },
+  {
+   "slug": "TaskarCenterAtUW/workspaces-backend",
+   "rama": "main",
+   "ruta": "LICENSE.template",
+   "clase_125": "NO_CONCESION:PLANTILLA_RUTA",
+   "familia_125": "-",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos": [
+    "E1_permiso_impersonal"
+   ],
+   "n_verbos": 1,
+   "via": "RED"
+  },
+  {
+   "slug": "ZUGFeRD/mustangproject",
+   "rama": "master",
+   "ruta": "NOTICE",
+   "clase_125": "NO_CONCESION:NOTICE",
+   "familia_125": "-",
+   "verbos": [],
+   "estilos": [],
+   "n_verbos": 0,
+   "via": "RED"
+  }
+ ],
+ "fallo_de_red": []
+}
