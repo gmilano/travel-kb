@@ -1,0 +1,408 @@
+{
+ "AVISO": "CERO TESTS EJECUTADOS. Todo recuento de casos es ESTATICO.",
+ "repositorio": "TelivityAI/otaip",
+ "HEAD": "ref: refs/heads/main",
+ "HEAD_de_la_119": "1be0d6fe7b58b63ba4198b04db4936df67c1d94b",
+ "CONTROLES": {
+  "filas_standalone": 15,
+  "filas_connect": 12,
+  "suman_27": true,
+  "enlazadas_por_directorio": 27,
+  "sin_enlazar": [],
+  "positivo_siteminder_es_Pending": true,
+  "negativo_mews_no_es_Pending": true,
+  "positivo_todos_los_dirs_existen": true,
+  "negativo_dir_inventado_no_existe": true,
+  "ENLAZA_LAS_27": true
+ },
+ "COTA_120_P2": {
+  "enunciado": ">= 15 de los 20 con `Book` IMPLEMENTADA (no Pending)",
+  "medido": 19,
+  "pendientes": [
+   "siteminder"
+  ],
+  "VEREDICTO": "ACIERTO"
+ },
+ "COTA_120_P2a": {
+  "enunciado": ">= 1 de los 20 AUSENTE del fichero",
+  "medido": 0,
+  "quienes": [],
+  "VEREDICTO": "REFUTADA",
+  "por_que": "la 119 leyo 12 `TCK verified` + 2 `Pending` = 14 celdas y de ahi se infirio cobertura parcial; el fichero tiene DOS tablas de adaptador (15 standalone + 12 connect = 27) y las 14 celdas eran de UNA COLUMNA, no del catalogo"
+ },
+ "re_medida_de_los_cardinales_de_la_119": {
+  "ocurrencias_de_TCK_verified": 12,
+  "celdas_Book_Pending_en_standalone": 1
+ },
+ "TABLA_adaptador_x_capacidad_x_ensayo": [
+  {
+   "adaptador": "accelya",
+   "EN_EL_FICHERO": true,
+   "tabla": "Connect",
+   "nombre_de_pantalla": "Accelya FLX (NDC)",
+   "BOOK": "Yes (`OrderCreate`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/connect/src/suppliers/accelya",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 2,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/connect/src/suppliers/accelya/__tests__/accelya.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "airgateway",
+   "EN_EL_FICHERO": true,
+   "tabla": "Connect",
+   "nombre_de_pantalla": "AirGateway (NDC v1.2)",
+   "BOOK": "Yes (`OrderCreate`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/connect/src/suppliers/airgateway",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 8,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/connect/src/suppliers/airgateway/__tests__/airgateway.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "apaleo",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Apaleo PMS",
+   "BOOK": "Yes (`POST /booking/v1/bookings`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/apaleo",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/apaleo/src/__tests__/apaleo.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "beds24",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Beds24",
+   "BOOK": "Yes (`POST /bookings`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/beds24",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/beds24/src/__tests__/beds24.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "booking-demand",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Booking.com Demand",
+   "BOOK": "Yes (`/orders/create`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/booking-demand",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/booking-demand/src/__tests__/booking-demand.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "channex",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Channex.io",
+   "BOOK": "Yes (`POST /bookings`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/channex",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/channex/src/__tests__/channex.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "cloudbeds",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Cloudbeds",
+   "BOOK": "Yes (`POST /postReservation`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/cloudbeds",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/cloudbeds/src/__tests__/cloudbeds.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "expedia-rapid",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Expedia Rapid",
+   "BOOK": "Yes (`POST /itineraries`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/expedia-rapid",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 5,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/expedia-rapid/src/__tests__/expedia-rapid.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "hostaway",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Hostaway",
+   "BOOK": "Yes (`POST /reservations`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/hostaway",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/hostaway/src/__tests__/hostaway.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "kyte",
+   "EN_EL_FICHERO": true,
+   "tabla": "Connect",
+   "nombre_de_pantalla": "Kyte (API v3)",
+   "BOOK": "Yes (`flights/book`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/connect/src/suppliers/kyte",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 6,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/connect/src/suppliers/kyte/__tests__/kyte.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "mews",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Mews",
+   "BOOK": "Yes (`reservations/add`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/mews",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 5,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/adapters/mews/src/__tests__/mews.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "mystifly",
+   "EN_EL_FICHERO": true,
+   "tabla": "Connect",
+   "nombre_de_pantalla": "Mystifly (OnePoint REST v1)",
+   "BOOK": "Yes",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/connect/src/suppliers/mystifly",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 6,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/connect/src/suppliers/mystifly/__tests__/mystifly.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "nuitee-liteapi",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Nuitee / LiteAPI",
+   "BOOK": "Yes (`rates/book`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/nuitee-liteapi",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/nuitee-liteapi/src/__tests__/nuitee-liteapi.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "opera-cloud",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Oracle OPERA Cloud",
+   "BOOK": "Yes (`POST /reservations`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/opera-cloud",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/opera-cloud/src/__tests__/opera-cloud.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "pkfare",
+   "EN_EL_FICHERO": true,
+   "tabla": "Connect",
+   "nombre_de_pantalla": "PKFARE (Buyer API)",
+   "BOOK": "Yes (`preciseBooking_V8`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/connect/src/suppliers/pkfare",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 6,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/connect/src/suppliers/pkfare/__tests__/pkfare.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "priceline",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "Priceline Partner Network",
+   "BOOK": "Yes (`getExpress.Book` Direct Billing)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/priceline",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/priceline/src/__tests__/priceline.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "ratehawk",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "RateHawk / ETG",
+   "BOOK": "Yes (`booking/form` + `finish`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/adapters/ratehawk",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/ratehawk/src/__tests__/ratehawk.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "siteminder",
+   "EN_EL_FICHERO": true,
+   "tabla": "Standalone",
+   "nombre_de_pantalla": "SiteMinder Channels Plus",
+   "BOOK": "Pending (`POST /properties/{uuid}/reservations`)",
+   "BOOK_IMPLEMENTADA": false,
+   "ENSAYO": {
+    "dir": "packages/adapters/siteminder",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": true,
+    "rutas": [
+     "packages/adapters/siteminder/src/__tests__/siteminder.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "travelport",
+   "EN_EL_FICHERO": true,
+   "tabla": "Connect",
+   "nombre_de_pantalla": "Travelport+ (GDS)",
+   "BOOK": "Yes",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/connect/src/suppliers/travelport",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 3,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/connect/src/suppliers/travelport/__tests__/travelport.test.ts"
+    ]
+   }
+  },
+  {
+   "adaptador": "verteil",
+   "EN_EL_FICHERO": true,
+   "tabla": "Connect",
+   "nombre_de_pantalla": "Verteil (NDC)",
+   "BOOK": "Yes (`OrderCreate`)",
+   "BOOK_IMPLEMENTADA": true,
+   "ENSAYO": {
+    "dir": "packages/connect/src/suppliers/verteil",
+    "ficheros_de_test": 1,
+    "casos_estaticos": 2,
+    "invoca_TCK": true,
+    "nombra_money_path": false,
+    "rutas": [
+     "packages/connect/src/suppliers/verteil/__tests__/verteil.test.ts"
+    ]
+   }
+  }
+ ],
+ "los_7_con_money_path_propio": [
+  "amadeus",
+  "duffel",
+  "haip",
+  "hotelbeds",
+  "navitaire",
+  "sabre",
+  "trippro"
+ ]
+}

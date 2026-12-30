@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -8520,3 +8520,85 @@ Eso es, con precio y con edición, la partida de compra que `Patrón 213` pedía
 y el trabajo es pequeño —la 118 midió que una gramática equivalente (`ssm.hcl`) son ~40 líneas de
 HCL—. **Lo caro no es programarlo: es tener derecho a leer el formato.**
 
+---
+
+## Pasada 120 (2026-12-30) — 🥇🥇🥇 la corrección que esta KB tenía nominada habría convertido una INFLACIÓN en una CEGUERA: sondear `main` pierde 12 de 56 repositorios, y `master` —la rama que se daba por heredada— cubre 55
+
+> **Serie de ruido #60.** Instrumentos: `compose/pasada120_alias.py` (56 llamadas a `ls-remote`),
+> `compose/pasada120_direccion_alias.json` (34 sondas `raw` con control en los dos sentidos).
+> **Cero estimaciones: todo lo de abajo es un código HTTP o un nombre de rama leído.**
+
+`Patrón 219` (pasada 119) estableció que **`master` es un alias asimétrico de `main`** y que, por
+tanto, las cifras de esta KB del tipo *«ausente en N rutas»* cuentan dos rutas donde hay una. **La
+nominación 1 para esta pasada pedía medir cuánta inflación era, y proponía la corrección: *«sondéese
+`HEAD` en vez del producto cartesiano»*.** Esto es lo medido.
+
+### Primera mitad, CERO RED: las 17 afirmaciones publicadas usan, las 17, un denominador PAR
+
+`120-M2`. Anclando el operador en la etiqueta semántica (*«ausente / sin ningún fichero … en N
+rutas»*), esta KB tiene **17 afirmaciones de ausencia** publicadas, con
+**N ∈ {10 (×3), 12 (×3), 52 (×7), 54 (×1), 62 (×3)}**. **Los cinco valores son pares** y cada uno
+factoriza como *nombres × 2 ramas*: **5×2, 6×2, 26×2, 27×2, 31×2**.
+🔑 **La paridad es la FIRMA del producto cartesiano: el 100 % de las cifras de ruta publicadas por
+esta KB llevan la dimensión de rama dentro.**
+🔴 **Y el operador de MARCA tipográfica (`\b\d{1,3} rutas\b`) devuelve 172 donde la etiqueta devuelve
+17** — diez veces más, porque `44 rutas` (×40) y `52 rutas` (×43) son filas de tabla y prosa de
+itinerarios. **Contar por la marca habría inflado esta misma nominación en un orden de magnitud
+(obligación 143, cobrándose por segunda pasada).**
+
+### Segunda mitad, con `ls-remote`: el reparto real de los 56
+
+| Clase | Cuántos de 56 | Lectura |
+|---|---|---|
+| **`main` sí, `master` no** | **43** (76,8 %) | el denominador verdadero de su ausencia es **N/2 exacto** |
+| **`master` sí, `main` no** | **12** (21,4 %) | 🔴 **invisibles para una sonda de sólo `main`** |
+| **las dos como cabezas distintas** | **0** | **ninguno de los 56** |
+| **ni `main` ni `master`** | **1** | `etalab/transport-profil-netex-fr` |
+
+**Los 56 resolvieron (`NO_RESUELVE` = 0).** Controles antes de usar el recuento: un repo vivo
+devuelve ramas con `main` dentro ✅; un slug inventado **falla** ✅.
+
+🥇 **55 de 56 tienen EXACTAMENTE UNA de las dos ramas, y CERO tienen las dos.** ⇒ para estos
+repositorios el factor 2 no es una aproximación: **es exacto**, y las tres afirmaciones de «62 rutas»
+de esta KB describen **31 rutas reales**. `120-P1b` se selló prediciendo ≥ 1 con ambas y **quedó
+REFUTADA en 0** — *esa* refutación es la que hace la corrección aplicable sin excepciones.
+
+### 🔴 El hallazgo que da la vuelta a la corrección nominada: la DIRECCIÓN del alias, medida
+
+`120-M4`, sobre los 12 `master-only` más 5 `main-only` de control, con `README.md` como sonda:
+
+| Muestra | `raw/main/README.md` | `raw/master/README.md` |
+|---|---|---|
+| los **12** `master-only` | **404 — los 12** | **200 — los 12** |
+| **5** `main-only` de control | **200 — los 5** | **200 — los 5** ⇐ **el alias** |
+
+🔑 **`master` se sirve como alias de `main`; `main` NO se sirve como alias de `master`.** Confirmado
+en los dos sentidos, sobre 17 repositorios, con un decimoctavo independiente: `sugeerth/agentic_data`
+no tiene `master` entre sus cuatro cabezas y `raw .../master/LICENSE` devuelve **200** con el mismo
+contenido que `main`.
+
+🔴 **Consecuencia directa sobre la nominación 1, y es lo contrario de lo que proponía:** una sonda de
+**sólo `main`** devuelve **404 en los 12 `master-only`**, y **un 404 es indistinguible de «no tiene
+fichero de concesión»**. ⇒ **la corrección propuesta no arregla la inflación: la convierte en
+ceguera sobre el 21,4 % del censo, que es el error más caro de los dos.**
+
+📌 **Cobertura medida de cada sonda de UNA sola rama, sobre los 56:**
+
+| Sonda | Cubre | Por qué |
+|---|---|---|
+| sólo `main` | **43 / 56** | no alcanza a los `master-only` |
+| **sólo `master`** | **55 / 56** | **cubre los `main-only` POR ALIAS y los `master-only` por ser su rama** |
+| `HEAD` / `ls-remote --heads` | **56 / 56** | único que alcanza a `etalab`, que no tiene ninguna de las dos |
+
+⇒ `Patrón 220`. **Si hay que elegir UNA rama, es `master`, no `main`** — y esta KB lleva 120 pasadas
+sondeando las dos y publicando el doble.
+
+### 🔑 El caso que ninguna sonda de rama alcanza, y es software de un Estado
+
+[`etalab/transport-profil-netex-fr`](https://github.com/etalab/transport-profil-netex-fr) — el perfil
+NeTEx francés, de **Etalab**, la agencia de datos abiertos del Estado francés — tiene **12 cabezas**
+(`v2.4`, `v2.5-wip`, `profil_structure`, `fares_update_faq`, `explode_tarifs`, …) y **ni `main` ni
+`master`**. 🔴 **El producto cartesiano de 62 rutas de esta KB no leyó UN SOLO BYTE de su árbol, y el
+resultado se archivó como «ausente en 62 rutas».** **Para ese repositorio la cifra no estaba inflada:
+era vacía.** 📌 **Y es el repositorio más relevante para EMEA del censo**, porque un perfil NeTEx
+nacional es exactamente la pieza que un encargo europeo de datos de transporte necesita citar.

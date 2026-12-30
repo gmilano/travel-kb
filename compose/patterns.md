@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -14687,3 +14687,125 @@ pasadas anteriores NO se ha medido aquí — se declara, no se estima.**
 📌 **La corrección es barata: sondear `HEAD` en vez de `main`+`master`, o resolver las ramas con
 `git ls-remote --heads` antes de construir el producto cartesiano.**
 
+## Patrón 220 — Si hay que sondear UNA sola rama, es `master`, no `main`, y está medido en los dos sentidos
+
+**Medido en la pasada 120** sobre los 56 slugs del censo de ausencias, con `git ls-remote --heads`
+como oráculo y `raw.githubusercontent.com` como sonda, control en los dos sentidos:
+
+| Sonda de una sola rama | Cobertura medida | Mecanismo |
+|---|---|---|
+| sólo `main` | **43 / 56** | los 12 `master-only` dan **404**, y un 404 **es indistinguible de «sin fichero»** |
+| **sólo `master`** | **55 / 56** | cubre los `main-only` **POR ALIAS** y los `master-only` **por ser su rama** |
+| `HEAD` / `ls-remote --heads` | **56 / 56** | lo único que alcanza a un repo sin ninguna de las dos |
+
+**La dirección, con control:** los 12 `master-only` → `main` **404 ×12**, `master` **200 ×12**; los 5
+`main-only` de control → **200 en LAS DOS**. ⇒ **`master` se sirve como alias de `main`; `main` NO se
+sirve como alias de `master`.**
+
+🔴 **Por qué importa más que la inflación que viene a corregir:** `Patrón 219` denunció que el
+producto cartesiano infla el denominador, y la corrección intuitiva —*«sondea `main`»*— **cambia una
+inflación MEDIBLE por una ceguera SILENCIOSA sobre el 21,4 % del censo.** Una cifra inflada se
+detecta dividiendo; un 404 leído como ausencia de concesión **no se detecta nunca**.
+
+📌 **Regla operativa:** resolver ramas con `ls-remote --heads` antes de construir rutas. Si eso no
+cabe en el presupuesto de peticiones, **sondear `master`** y declarar la cobertura como 55/56, nunca
+`main`.
+
+## Patrón 221 — `ls-remote` es el oráculo de ramas; `raw` no lo es
+
+Un **200** de `raw.githubusercontent.com/<slug>/<rama>/<fichero>` **no prueba que `<rama>` exista**.
+Caso medido en la 120: `sugeerth/agentic_data` tiene cuatro cabezas
+(`cleanup/deslop-accuracy`, `feat/v2-real-multi-agent`, `main`, `refactor/solid-kiss`) y **ninguna es
+`master`**, pero `raw .../master/LICENSE` devuelve **200** con el mismo cuerpo MIT que `main`.
+
+🔑 **Dos preguntas distintas que esta KB venía respondiendo con un solo operador:** *«¿existe la
+rama?»* la contesta `ls-remote`; *«¿se sirve este contenido bajo este nombre?»* la contesta `raw`.
+**Confundirlas fabrica ramas que no existen y, en la dirección contraria, ausencias que no son.**
+
+## Patrón 222 — Una cota de AUSENCIA debe nombrar por qué mitad puede ser refutada
+
+**Cometido en la 120 y reconocido en su marcador.** `120-P4` se selló como *«no existe repositorio
+abierto que CRUCE los dominios citados por un asistente con el log de referrers»*. Se encontraron
+**cinco repositorios MIT** que miden referidos de asistente — **la mitad poblada del espacio** — y
+**la cota salió ACIERTO igual**, porque ninguno hace el cruce.
+
+🔴 **Una cota cuyo enunciado contiene una conjunción (`A` **y** `B`) es casi irrefutable cuando `B`
+es raro, y acierta mientras `A` se llena de software usable.** **Es la misma forma que la cota con
+clase residual de `retail`-89: el veredicto no puede fallar y por eso no mide.**
+
+📌 **Regla:** toda cota de inexistencia declara, **antes de medir**, (1) qué hallazgo la refutaría
+entero, y (2) **qué hallazgo la dejaría en pie pero la volvería poco informativa** — y se compromete
+a publicar el segundo con el mismo énfasis que el primero.
+
+## Patrón 223 — El umbral de homónimos mide ESPECIFICIDAD DEL NOMBRE, no parentesco
+
+**Medido en la 120** contra las 8 filas que la 119 leyó a mano (`compose/pasada120_umbral.json`,
+cero red). Reparto de homónimos: **1, 3, 3, 5, 8, 11, 15, 27**. Con umbral **≤ 3**, **5 de 8 quedan
+rechazadas** — y lo que rechaza es exactamente lo que había que rechazar: `aisstream/example`
+(**27 homónimos**, cuyos «hermanos que conceden» eran `golang/example`, `go-gl/example` y
+`metarhia/Example`), `tchophel/fds` (11), `mikey92/gate-check` (15).
+
+🔴 **Pero el umbral no mide parentesco: mide cuán genérico es el nombre.** El contraejemplo está
+entre los admitidos: **`KoDesigns/open-apis` pasa con 3 homónimos** y sus tres «hermanos» son
+`phaticusthiccy/Open-APIs`, `haxtheweb/open-apis` y `rizxyu/Open-APIs` — **un nombre genérico que no
+llegó al umbral**. En el extremo limpio, `public-transport/transitous` tiene **1** homónimo
+(`udondan/transitous`) y ahí el parentesco es plausible.
+
+📌 **Regla:** el umbral se usa como **filtro de descarte barato, nunca como evidencia de hermandad**.
+Un candidato admitido sigue necesitando una lectura: nombre específico del vertical, o nada.
+
+## Receta P120-1 — Medir el `< 2 %` de reservas referidas por AI, con sustrato MIT ya existente y construyendo SÓLO el probe de citación (CORRIGE el alcance de `Receta P119-2`)
+
+**Qué cambia respecto de la 119:** la 119 presupuestó *«construir un medidor de referrals»*. **Ya
+existe y es MIT.** Lo que no existe es la otra mitad.
+
+```
+[1. Clasificación del referrer — NO SE CONSTRUYE, SE TOMA]
+    anikolaidis01/ai-referrals        (MIT, dataset VERSIONADO de hosts de asistente + regex GA4)
+    maxaeo/ai-referral-rules          (MIT, captura aperturas de navegador embebido SIN referrer)
+          ↓  clasifica el clic que YA llegó
+[2. Lectura del log / export]
+    NadiaM22/ai-referral-tracker      (MIT, GA4 CSV o access-log crudo, desglose por motor)
+    LucasFerrazSEO/ai-referrer-report (MIT, sesiones + CONVERSIONES por landing page)
+          ↓  convierte el clic en sesión y en conversión
+[3. 🔴 PROBE DE CITACIÓN — ESTO ES LO ÚNICO QUE SE CONSTRUYE]
+    N consultas de hotel/destino x M asistentes -> qué DOMINIOS cita cada respuesta
+          ↓  se cruza por dominio con la salida de [2]
+[4. Entregable: citado-pero-no-referido vs referido-pero-no-citado]
+```
+
+**Por qué el cruce es el entregable y no un extra:** [1]+[2] responden *«cuánto tráfico llegó»*;
+sólo el cruce responde *«aparecemos y no nos hacen clic»* vs *«no aparecemos»*, **que son dos
+inversiones opuestas**. 🔴 **Y la magnitud a medir está acotada por `intel/market.md` de esta pasada:
+`< 1–2 %` del volumen en los mayores actores, igual en Norteamérica y en LATAM.** **Un 1–2 % no se
+detecta sin instrumentar: es la justificación del encargo.**
+
+🔴 **Avisos que van en la propuesta, no en una nota al pie:** los cuatro repos de [1] y [2] tienen
+**0, 1, 0 y 2 estrellas** y **ninguno es de travel** — **se usan como SUSTRATO leído, no como
+dependencia de proveedor**, y el dataset de hosts hay que fijarlo por versión porque es el que más
+caro sale mantener a mano. **Licencia MIT leída del fichero en los cinco** (`agents/top.md`).
+
+## Receta P120-2 — Citar el camino del dinero de `otaip` con la tabla de capacidades delante (CIERRA la nominación 2 de la 119)
+
+**No se cita el cardinal: se cita la tabla.** `verticals/solutions.md` de la 120 publica los **20
+adaptadores × capacidad × ensayo**, medidos sobre `1be0d6f`, el mismo árbol que leyó la 119.
+
+```
+[Los 27 adaptadores]  = 15 Standalone + 12 Connect   (ADAPTER_STATUS.md, DOS tablas)
+          ↓
+[Reserva implementada] 19 de los 20 con `Book: Yes`
+          ↓
+[La única puerta]      siteminder/Book = `Pending` -> "partner tokenization",
+                       WSDLs pmsXchange/SiteConnect PARTNER-GATED
+          ↓
+[Ensayo]               los 20 invocan el TCK del proyecto; 12 nombran money-path,
+                       y los 8 que no son los 7 de Connect (aire: GDS/NDC) + mews
+```
+
+📌 **La frase para la propuesta:** *«27 adaptadores, los 27 con ensayo propio y bajo el kit de
+conformidad del proyecto; 19 de 20 con reserva implementada; UNA capacidad pendiente que no se
+desbloquea programando —se desbloquea con tokenización de socio— y la madurez la declara el propio
+repositorio: library / sandbox-tested with mocks, not supplier-certified in CI.»*
+🔑 **La estructura que la tabla revela y el cardinal escondía: el ensayo del camino del dinero vive
+en el alojamiento standalone, no en el aire.** **Si el encargo es aéreo (GDS/NDC), el camino del
+dinero es trabajo a presupuestar; si es de alojamiento, ya está.**

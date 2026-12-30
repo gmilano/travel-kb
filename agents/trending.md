@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,43 @@ updated: 2026-12-29
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-30 — pasada 120: 🥇🥇 **el hueco que la 119 dejó como entregable NO estaba vacío: cinco repositorios MIT miden referidos de asistente, los cinco nuevos para este corpus. `120-P4` acertó igual, y que acertara es el hallazgo: la cota tenía una conjunción dentro y la mitad poblada no podía refutarla**
+
+> **Serie de ruido #60** (`compose/pasada120_direccion_alias.json`). 🔴 **El id NO se lee del campo de
+> flota: `rotation.json` dice `travel: 23` y el máximo ETIQUETADO en los ficheros es `#59` ⇒ se
+> publica desde `max(23, 59) + 1 = 60`. Quinta vez en la flota que el campo habría re-emitido ids ya
+> usados (36 por debajo).**
+
+Los cinco, con **licencia LEÍDA DEL FICHERO** y existencia por `git ls-remote` — **la tabla completa
+con `pushed_at` y qué mide cada uno está en `agents/top.md` de esta pasada**:
+
+| Repo | Licencia (leída) | ★ | ¿Hace el cruce citación × referrer? |
+|---|---|---|---|
+| [LucasFerrazSEO/ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report) | **MIT** (1069 B) | 0 | ❌ |
+| [anikolaidis01/ai-referrals](https://github.com/anikolaidis01/ai-referrals) | **MIT** (1070 B) | 0 | ❌ |
+| [maxaeo/ai-referral-rules](https://github.com/maxaeo/ai-referral-rules) | **MIT** (1064 B) | 1 | ❌ |
+| [NadiaM22/ai-referral-tracker](https://github.com/NadiaM22/ai-referral-tracker) | **MIT** (1070 B) | 0 | ❌ |
+| [Mantasaur/AI-referral-detector](https://github.com/Mantasaur/AI-referral-detector) | **MIT** (1066 B) | 2 | ❌ |
+
+🔴 **No se escriben en la tabla principal de agentes y se dice por qué: 0–2 estrellas, ninguno de
+travel, y la 119 ya dejó escrito que «padding con una licencia verificada attached sigue siendo
+padding».** Se publican como **sustrato de `Receta P120-1`**, con su tamaño delante.
+
+🔑 **Lo que de verdad enseñó esta cota:** se selló como *«no existe repositorio que mida referidos
+**Y** cruce dominios citados»*. **Una cota con conjunción, cuando la segunda mitad es rara, no puede
+fallar** — y salió ACIERTO mientras la primera mitad resultaba estar poblada y con licencia usable.
+⇒ `Patrón 222`. **El entregable se encoge y mejora: ya no es «construir un medidor», es «construir el
+probe de citación y enchufarlo».**
+
+### 🔴 La fila de esta KB que hay que releer: `yealexchen/flyai` declara MIT y no concede MIT
+
+Citada en **12 ficheros** de este repositorio (ocho de contenido más sobres y marcadores). `search/repositories` devuelve **422**
+—que **no es ausencia**, `ls-remote` da `main` y `raw` da 200— y **no hay fichero de concesión en
+4 rutas × 2 ramas**. Su README declara MIT **dos veces**: en prosa y bajo `## License`, cuyo cuerpo
+entero es la palabra `MIT`. **QUINTO canal de autodeclaración catalogado por esta KB, y no concede.**
+
+---
 
 ## 2026-12-29 — pasada 119: 🥇🥇🥇 **la cifra que esta KB manda citar en una propuesta —«17 adaptadores que existen pero no están probados»— es FALSA, y se descubre contando: los 27 adaptadores de `otaip` tienen test propio y los 17 «sin probar» INVOCAN EL KIT DE CONFORMIDAD del propio proyecto. Lo que el scorecard mide no es «probado», es «cubierto por el camino del dinero», y son cosas distintas**
 

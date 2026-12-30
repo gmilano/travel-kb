@@ -1,0 +1,78 @@
+{
+ "CERO_RED": true,
+ "por_fichero": {
+  "agents/top.md": {
+   "anadidas": 61,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "agents/trending.md": {
+   "anadidas": 38,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "repos/foundations.md": {
+   "anadidas": 83,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "repos/trending.md": {
+   "anadidas": 32,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "verticals/solutions.md": {
+   "anadidas": 73,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "intel/market.md": {
+   "anadidas": 193,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "intel/trends.md": {
+   "anadidas": 93,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "compose/patterns.md": {
+   "anadidas": 123,
+   "borradas": 1,
+   "lineas_borradas": [
+    "updated: 2026-12-29"
+   ],
+   "solo_es_la_fecha_del_frontmatter": true
+  }
+ },
+ "total_anadidas": 696,
+ "TOTAL_BORRADAS": 8,
+ "BORRADAS_QUE_SON_CONTENIDO": 0,
+ "criterio": "la unica linea borrada por fichero puede ser `updated:` del frontmatter, que esta pasada esta OBLIGADA a cambiar (120-D6)",
+ "PUERTA": "ABIERTA",
+ "incidencias": [],
+ "control_el_operador_ve_el_commit_del_sello": true,
+ "control_positivo_frontmatter_pasa_espera_True": true,
+ "control_negativo_cabecera_real_NO_pasa_espera_False": false
+}

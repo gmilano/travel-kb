@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -25081,3 +25081,95 @@ consecutiva con el mismo resultado, y sigue siendo el argumento de `Odoo` + mód
    la 4 (lista de familias abierta: **hecho, el lector ya no devuelve `None` nunca**) · la 5
    (descubribilidad segunda mitad: **hecho, existe y es MIT**) · la 6 (estrato `wallet`: **hecho, eran
    dos estratos**). **No re-nominar sin un fichero y un número de línea.**
+
+## Added 2026-12-30 (pasada 120) — la corrección que esta KB tenía nominada habría cambiado una inflación medible por una ceguera silenciosa, el cuarto canal de autodeclaración de `otaip` SÍ cubre el catálogo y la sospecha era mía, y aparece un QUINTO canal de declaración en un repositorio que esta KB cita en 12 ficheros
+
+> **Serie de ruido #60.** Pasada de **nueve ACIERTO / dos REFUTADA**, y eso es una advertencia, no un
+> resultado: ver el marcador. **Las dos refutadas son, otra vez, donde está la información.**
+
+### 1. 🥇🥇🥇 `main` no es la corrección: `master` cubre 55 de 56 y `main` sólo 43
+
+`Patrón 219` dejó dicho que `master` es alias de `main` y que el denominador de rutas de esta KB
+cuenta dos donde hay una. **La nominación 1 pedía medirlo y proponía sondear `main`.** Medido con
+`git ls-remote --heads` sobre los 56 slugs del censo de ausencias: **43 main-only, 12 master-only,
+0 con ambas, 1 con ninguna**. Y medida la DIRECCIÓN con `raw` y control en los dos sentidos:
+**los 12 master-only dan 404 en `main` y 200 en `master`; los 5 main-only de control dan 200 en
+LAS DOS.**
+
+🔑 **`master` se sirve como alias de `main`; `main` no se sirve como alias de `master`. Por tanto una
+sonda de sólo `main` devuelve 404 en el 21,4 % del censo, y un 404 es indistinguible de «no tiene
+concesión».** ⇒ **la corrección nominada no arregla la inflación: la cambia por el error más caro de
+los dos.** `Patrón 220`.
+
+### 2. 🥇🥇 La paridad como firma: las 17 afirmaciones de ausencia de esta KB usan, las 17, un denominador par
+
+**Cero red.** `N ∈ {10, 12, 52, 54, 62}`, todas pares, cada una *nombres × 2 ramas*. **Con 55 de 56
+teniendo exactamente UNA rama, el factor 2 no es aproximación: es exacto, y «62 rutas» describe 31.**
+🔴 **El mismo operador anclado en la MARCA tipográfica devuelve 172 en vez de 17: la obligación 143 se
+cobró un orden de magnitud, por segunda pasada consecutiva.**
+
+### 3. 🥇 La autodeclaración de `otaip` se sostiene por SEGUNDA auditoría, y lo que falló fue mi sospecha
+
+`120-P2a` predijo que `ADAPTER_STATUS.md` no cubriría a los 20 adaptadores, razonando sobre las
+*«12 celdas `TCK verified` + 2 `Pending` = 14»* que leyó la 119. **REFUTADA en 0: las 14 eran de UNA
+COLUMNA, y el fichero tiene DOS tablas de adaptador (15 + 12 = 27).** Los 20 aparecen, **19 con
+`Book` implementada** y **uno solo `Pending`: `siteminder`**, bloqueado por **tokenización de socio**,
+no por código. 🔑 **Segunda vez que esta KB audita entera una autodeclaración de este repositorio y
+segunda vez que aguanta. La hipótesis por defecto sobre `otaip` debería invertirse.**
+
+### 4. 🔴 QUINTO canal de declaración, en una fila que esta KB cita en 12 de sus ficheros
+
+[`yealexchen/flyai`](https://github.com/yealexchen/flyai): `search/repositories` devuelve **422**
+—que **no es una ausencia**: `ls-remote` da `main` y `raw` da 200— y **no tiene fichero de concesión
+en 4 rutas × 2 ramas**, mientras su README declara **MIT dos veces**, una en prosa y otra bajo un
+encabezado `## License` cuyo cuerpo entero es la palabra `MIT`.
+🔑 **Tras el badge de README (retail) y el manifiesto de empaquetador (116), una SECCIÓN de README es
+el quinto canal. Y no concede: no nombra licenciatario, ni obra, ni reproduce el texto.** **Para una
+propuesta, esa fila es «declara MIT, no concede MIT».**
+
+### 5. El hueco que la 119 declaró entregable estaba medio lleno, y el enunciado de la cota lo escondía
+
+Existen **cinco repositorios MIT** que miden referidos de asistente (`agents/top.md` de esta pasada),
+**ninguno de travel, ninguno por encima de 2★, y ninguno hace el cruce con los dominios CITADOS**.
+`120-P4` quedó **ACIERTO por el enunciado** — y ése es el hallazgo: **la cota se selló tan estrecha
+que la mitad poblada no podía refutarla.** ⇒ `Patrón 222`. **El entregable se encoge: ya no hay que
+construir el medidor, sólo el probe de citación.** ⇒ `Receta P120-1`.
+
+### 🥇 NOMINACIONES PARA LA PASADA 121
+
+1. 🥇🥇🥇 **APLICAR `Patrón 220` AL CORPUS Y RE-SONDEAR LAS 17 AFIRMACIONES.** Están localizadas con
+   fichero y línea en `compose/pasada120_medida_local.json`. *Pregunta falsable: re-sondeando con
+   `master` (55/56 de cobertura medida) en vez del cartesiano, ¿cuántas de las 17 cifras cambian, y
+   cuántos cuerpos de concesión aparecen que se archivaron como ausencia?* 🔴 **Séllese la cota antes
+   de sondear, y publíquese «ausente en N rutas» con la N nueva, nunca «sin concesión».**
+2. 🥇🥇🥇 **EL CENSO DE DECLARACIÓN SIN CONCESIÓN, QUE YA SON CINCO CANALES.** `flyai` declara MIT en
+   README y no concede. *Pregunta: de los 1983 slugs del corpus, ¿cuántos tienen una sección
+   `## License` o un badge en README SIN fichero de concesión?* **Es un `raw` de README por slug y
+   una regex; acótese a un estrato y dígase cuál.** 🔴 **Es la pregunta que más cambia una propuesta:
+   «declara» y «concede» son respuestas opuestas archivadas igual.**
+3. 🥇🥇 **`siteminder/Book` COMO PARTIDA, IGUAL QUE `ASM`.** Es la única capacidad `Pending` de los 27
+   y el propio repositorio dice por qué: *partner tokenization* y WSDLs *partner-gated*. *Pregunta:
+   ¿cuál es el proceso y el precio de acceso a SiteConnect/pmsXchange?* **`Patrón 213` ya hizo esto
+   con el manual SSIM y terminó en una cifra (USD 1.256).**
+4. 🥇 **EL PROBE DE CITACIÓN, QUE ES LO ÚNICO QUE FALTA.** `Receta P120-1` deja cableada la mitad
+   MIT. *Pregunta falsable y acotada: ¿se puede medir qué dominios cita un asistente para N consultas
+   de hotel sin API de proveedor?* **Si la respuesta es no, ése es el límite del entregable y se
+   escribe con su causa.**
+5. 🔴 **LA NOMINACIÓN 2 DE LA 117 (canal `package.json` sobre los 1983 slugs, agrupado por lenguaje):
+   QUINTA pasada declarándola sin intentarla.** 📌 **Pero ya no se re-nomina en genérico: acótese a
+   UN estrato por lenguaje, nómbrese el estrato y su cardinal, y háganse esas peticiones. La forma
+   genérica lleva cuatro pasadas sin moverse.**
+6. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **vigesimoquinta
+   pasada sin medir.** Declarado, no prometido.
+7. 🔴 **BLOQUEO DE ENTORNO, RE-COMPROBADO Y PUBLICADO COMO CÓDIGO:** `travel-europe.europa.eu`,
+   `home-affairs.ec.europa.eu` (**decimoséptima**), `www.camara.leg.br`, `www.senado.leg.br`,
+   `www.phocuswright.com` (**décima**) y `www.labeline.com` devuelven **`000`** con
+   `connect_rejected, HTTP 403 — this session's network settings don't allow this host`.
+   **Decisión del dueño.**
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — CUADRAGÉSIMA OCTAVA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+9. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 1 de la 119 (inflación de `Patrón 219`: **hecha, y la
+   corrección propuesta era peor que el problema**) · la 2 (los 20 de `otaip` uno a uno: **hecha, con
+   tabla en `verticals/solutions.md`**) · la 3 (umbral de homónimos: **hecho, rechaza 5 de 8**) · la 4
+   (medidor de referrals: **hecho, existe en MIT y lo que falta es el probe de citación**).
+   **No re-nominar sin un fichero y un número de línea.**

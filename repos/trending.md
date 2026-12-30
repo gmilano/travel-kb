@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,37 @@ updated: 2026-12-29
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-30 — pasada 120: 🥇🥇🥇 **`ls-remote` sobre los 56 slugs del censo de ausencias: 43 main-only, 12 master-only, CERO con ambas. La corrección que esta KB tenía nominada —sondear `main`— habría dejado ciegos a 12 de 56, y un 404 es indistinguible de «sin concesión»**
+
+> **Serie de ruido #60** (`compose/pasada120_alias.py`, `compose/pasada120_direccion_alias.json`).
+> Mismo id que la sección hermana de `agents/trending.md`: **una pasada, un id.**
+> **Controles antes de usar el recuento:** repo vivo devuelve ramas con `main` dentro ✅, slug
+> inventado **falla** ✅. **Los 56 resolvieron; `NO_RESUELVE` = 0.**
+
+| Clase | de 56 | Consecuencia |
+|---|---|---|
+| `main` sí, `master` no | **43** (76,8 %) | denominador verdadero = **N/2 exacto** |
+| `master` sí, `main` no | **12** (21,4 %) | 🔴 **404 ante una sonda de sólo `main`** |
+| ambas como cabezas distintas | **0** | el factor 2 **no tiene excepciones** aquí |
+| ni `main` ni `master` | **1** | `etalab/transport-profil-netex-fr`, **12 cabezas** |
+
+**Dirección del alias, medida con control en los dos sentidos:** los 12 `master-only` → `main` **404
+×12** / `master` **200 ×12**; 5 `main-only` de control → **200 en LAS DOS**. ⇒ **`master` se sirve
+como alias de `main`; `main` NO se sirve como alias de `master`.** ⇒ `Patrón 220`:
+**sólo `main` cubre 43/56, sólo `master` cubre 55/56, `ls-remote` cubre 56/56.**
+
+🔑 **Y `raw` no es oráculo de ramas:** `sugeerth/agentic_data` (**MIT leído**, 1★, nuevo para el
+corpus) tiene cuatro cabezas y **ninguna es `master`**, pero `raw .../master/LICENSE` devuelve **200**
+con el mismo cuerpo. ⇒ `Patrón 221`.
+
+🔴 **El repositorio que ninguna sonda de rama de esta KB alcanzó nunca:**
+[`etalab/transport-profil-netex-fr`](https://github.com/etalab/transport-profil-netex-fr) — perfil
+**NeTEx** nacional francés, de la agencia de datos abiertos del Estado — **12 cabezas de rama, ni
+`main` ni `master`**. **El cartesiano de 62 rutas no leyó un byte de su árbol y se archivó como
+«ausente en 62 rutas»: ahí la cifra no estaba inflada, estaba vacía.**
+
+---
 
 ## 2026-12-29 — pasada 119: 🥇🥇 **la segunda mitad de la descubribilidad EXISTE y es MIT —tres repositorios que miden lo que un asistente RESPONDE, no la adherencia a una lista— así que `119-P4` queda REFUTADA; pero ninguno mide REFERRALS y ninguno es de travel, y ahí sigue el entregable**
 

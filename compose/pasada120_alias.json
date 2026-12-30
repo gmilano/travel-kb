@@ -1,0 +1,635 @@
+{
+ "repositorio_de_origen_del_censo": "compose/pasada117_p1_resultado.json (ARTEFACTO)",
+ "CONTROLES": {
+  "positivo_repo_vivo_trae_ramas": true,
+  "negativo_repo_inventado_falla": true,
+  "error_del_negativo": "fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ "denominador_sellado": 56,
+ "resueltos_por_ls_remote": 56,
+ "reparto": {
+  "MAIN_ONLY": 43,
+  "MASTER_ONLY": 12,
+  "AMBAS": 0,
+  "NI_MAIN_NI_MASTER": 1,
+  "NO_RESUELVE": 0
+ },
+ "COTA_120_P1": {
+  "enunciado": ">= 40 de los 56 seran main-only",
+  "medido": 43,
+  "VEREDICTO": "ACIERTO",
+  "fraccion_sobre_el_denominador_sellado": 76.8,
+  "fraccion_sobre_los_RESUELTOS": 76.8
+ },
+ "COTA_120_P1a": {
+  "enunciado": ">= 1 sera master-only => sondear `main` introduce una ceguera NUEVA",
+  "medido": 12,
+  "quienes": [
+   "0chu0/Triply-travel-planner",
+   "BISONNL/NeTEx-NL",
+   "CatoLynx/pyIBISv2",
+   "Jens-Horstmann/Buhlmann-ZHL-16",
+   "Kinglong84/TachoVision-Pro",
+   "KoDesigns/open-apis",
+   "TransmodelEcosystem/NeTEx-Profile-EPIP",
+   "andya901/generic-ota-hotel-api-service",
+   "howl-anderson/ATIS_dataset",
+   "oeg-upm/transmodel-ontology",
+   "philbob500/transitous-cli",
+   "traines-source/db-hafas-gtfs-stops-mapping"
+  ],
+  "VEREDICTO": "ACIERTO"
+ },
+ "COTA_120_P1b": {
+  "enunciado": ">= 1 tendra AMBAS => la inflacion no se corrige dividiendo por 2 en todas partes",
+  "medido": 0,
+  "quienes": [],
+  "VEREDICTO": "REFUTADA"
+ },
+ "MAIN_ONLY": [
+  "1012ayush/hospitality-cms",
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+  "Benjamin-de-Pourquery/glint-host-registry",
+  "LAX0509/prospeccion-datos-abiertos",
+  "MENTZSchweiz/ojp-osdm-calculator",
+  "Nicksantos698/api-cadastur-ma",
+  "ODATANO/NIGHTPASS",
+  "OpenTravel/opentravel-specifications",
+  "SEMICeu/STR-AP",
+  "SGO-88/DG-AI-Checker",
+  "Sagitaurus3/JOYWASI-PER-TRAVEL",
+  "UICrail/EDIFACT_to_GTFS_with_attributes",
+  "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+  "aisstream/aisstream",
+  "aisstream/example",
+  "andreshenao14/RNT_Colombia",
+  "arjunprabhulal/adk-python-mcp-client",
+  "ciaranmccormick/transidate",
+  "danpiz/MilhasAlerta",
+  "dinesh2432/AI_Powered_Tourism_Website",
+  "drazen-citrus/tourist-guides-registry",
+  "dsantana77/Master_Cadastur-vs-CNPJ",
+  "eduardowanderleyde/turismo-brasil-lakehouse",
+  "esakrissa/hotels_mcp_server",
+  "etalab/netex-france-formation",
+  "iZiTTMarvin/OpenTravelQA",
+  "ivanzlu/logihub-ai",
+  "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+  "jerramirez1/proyectornt",
+  "martincito306/rnt-turismo-bi",
+  "mikey92/gate-check",
+  "noi-techpark/transmodel-api",
+  "prhost/fnrh-sdk",
+  "public-transport/european-transport-feeds",
+  "public-transport/transitous",
+  "qandos-git/AFRD-arabic-fake-reviews-dataset",
+  "sebasarcilap-svg/RNT_Final_prediccion",
+  "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+  "tchophel/fds",
+  "tg12/phantomtide",
+  "vladvuc/sds-extract",
+  "yealexchen/flyai",
+  "yichunfu5-prog/travel-agent"
+ ],
+ "MASTER_ONLY": [
+  "0chu0/Triply-travel-planner",
+  "BISONNL/NeTEx-NL",
+  "CatoLynx/pyIBISv2",
+  "Jens-Horstmann/Buhlmann-ZHL-16",
+  "Kinglong84/TachoVision-Pro",
+  "KoDesigns/open-apis",
+  "TransmodelEcosystem/NeTEx-Profile-EPIP",
+  "andya901/generic-ota-hotel-api-service",
+  "howl-anderson/ATIS_dataset",
+  "oeg-upm/transmodel-ontology",
+  "philbob500/transitous-cli",
+  "traines-source/db-hafas-gtfs-stops-mapping"
+ ],
+ "AMBAS": [],
+ "NI_MAIN_NI_MASTER": [
+  "etalab/transport-profil-netex-fr"
+ ],
+ "NO_RESUELVE": [],
+ "AVISO": "Esto mide la DIMENSION DE RAMA del denominador, no la ausencia de concesion. Toda ausencia de esta KB se sigue publicando como «ausente en N rutas».",
+ "filas": [
+  {
+   "slug": "0chu0/Triply-travel-planner",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "1012ayush/hospitality-cms",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "BISONNL/NeTEx-NL",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 9,
+   "ramas": [
+    "flex-review-9292",
+    "flexvervoer",
+    "master",
+    "ntx_2",
+    "schematron",
+    "schematron_fixes",
+    "schematron_fixes_20261010",
+    "transportadministrationzone-met-gebiedsbeschrijving",
+    "voorstel-ppt2.0"
+   ]
+  },
+  {
+   "slug": "Benjamin-de-Pourquery/glint-host-registry",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 92,
+   "ramas": [
+    "chore/landing-copy-align-eu",
+    "chore/update-landing-faq",
+    "cursor/add-agents-and-brief-docs-27a4",
+    "cursor/amsterdam-str-registration-9dab",
+    "cursor/andalucia-vut-registration-2f62",
+    "cursor/austria-vienna-str-compliance-babf",
+    "cursor/auth-green-affordances-bbe8",
+    "cursor/auth-ui-polish-bbe8",
+    "cursor/authority-mirror-mvp-6244",
+    "cursor/bordeaux-slice-aa52",
+    "cursor/cap-guard-mvp-4d07",
+    "cursor/compliance-evidence-pack-mvp-9921",
+    "...(92)"
+   ]
+  },
+  {
+   "slug": "CatoLynx/pyIBISv2",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "Jens-Horstmann/Buhlmann-ZHL-16",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 2,
+   "ramas": [
+    "TimerShit#noideawhatimdoing",
+    "master"
+   ]
+  },
+  {
+   "slug": "Kinglong84/TachoVision-Pro",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "KoDesigns/open-apis",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "LAX0509/prospeccion-datos-abiertos",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "MENTZSchweiz/ojp-osdm-calculator",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "Nicksantos698/api-cadastur-ma",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "ODATANO/NIGHTPASS",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "OpenTravel/opentravel-specifications",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 7,
+   "ramas": [
+    "codex/modeler-specification-intake",
+    "main",
+    "release/ota2-2026a-notes",
+    "release/ota2-2026a-package",
+    "release/ota2-2026a-package-clean",
+    "reorganize-specification-releases",
+    "staging/codelist-2026-11-24"
+   ]
+  },
+  {
+   "slug": "SEMICeu/STR-AP",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "SGO-88/DG-AI-Checker",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 2,
+   "ramas": [
+    "gh-pages",
+    "main"
+   ]
+  },
+  {
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "UICrail/EDIFACT_to_GTFS_with_attributes",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "aisstream/aisstream",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "aisstream/example",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "andreshenao14/RNT_Colombia",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "andya901/generic-ota-hotel-api-service",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "arjunprabhulal/adk-python-mcp-client",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "ciaranmccormick/transidate",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 10,
+   "ramas": [
+    "dependabot/pip/cryptography-41.0.6",
+    "dependabot/pip/pip-23.3",
+    "develop",
+    "feature/add-xpath-command",
+    "feature/fix-github-actions",
+    "feature/github-workflow-updates",
+    "feature/package-upgrades-2023-01-18",
+    "feature/schema-configuration-file",
+    "main",
+    "release/v0.3.0"
+   ]
+  },
+  {
+   "slug": "danpiz/MilhasAlerta",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "dinesh2432/AI_Powered_Tourism_Website",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "drazen-citrus/tourist-guides-registry",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "dsantana77/Master_Cadastur-vs-CNPJ",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "esakrissa/hotels_mcp_server",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "etalab/netex-france-formation",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 4,
+   "ramas": [
+    "AGIR",
+    "THT5",
+    "Worldline",
+    "main"
+   ]
+  },
+  {
+   "slug": "etalab/transport-profil-netex-fr",
+   "CLASE": "NI_MAIN_NI_MASTER",
+   "n_ramas": 12,
+   "ramas": [
+    "a11y_accessibilite",
+    "ajout_accessspace",
+    "explode_domaine",
+    "explode_exigences_tab",
+    "explode_parkings",
+    "explode_tarifs",
+    "fares_fse_topo_cas4",
+    "fares_update_faq",
+    "netex-nouveaux-modes",
+    "profil_structure",
+    "v2.4",
+    "v2.5-wip"
+   ]
+  },
+  {
+   "slug": "howl-anderson/ATIS_dataset",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "iZiTTMarvin/OpenTravelQA",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "ivanzlu/logihub-ai",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "jerramirez1/proyectornt",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 2,
+   "ramas": [
+    "jerramirez1-patch-1",
+    "main"
+   ]
+  },
+  {
+   "slug": "martincito306/rnt-turismo-bi",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "mikey92/gate-check",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "noi-techpark/transmodel-api",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 5,
+   "ramas": [
+    "Issue_Templates",
+    "add-code-of-conduct",
+    "dependabot/go_modules/src/go_modules-dd7da38a6b",
+    "main",
+    "prod"
+   ]
+  },
+  {
+   "slug": "oeg-upm/transmodel-ontology",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 2,
+   "ramas": [
+    "flowsta",
+    "master"
+   ]
+  },
+  {
+   "slug": "philbob500/transitous-cli",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "prhost/fnrh-sdk",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "public-transport/european-transport-feeds",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "public-transport/transitous",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 154,
+   "ramas": [
+    "ai-policy",
+    "carl/morocco",
+    "code-of-conduct",
+    "delfi-drop-shapes",
+    "imprint",
+    "main",
+    "motis-config-remove-ignore-errors",
+    "naolib-proxy",
+    "stm",
+    "stops-limit",
+    "tweak-containerfile",
+    "usage-policy",
+    "...(154)"
+   ]
+  },
+  {
+   "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "sebasarcilap-svg/RNT_Final_prediccion",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "tchophel/fds",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "tg12/phantomtide",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+   "CLASE": "MASTER_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "master"
+   ]
+  },
+  {
+   "slug": "vladvuc/sds-extract",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 2,
+   "ramas": [
+    "fix/code-review",
+    "main"
+   ]
+  },
+  {
+   "slug": "yealexchen/flyai",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 1,
+   "ramas": [
+    "main"
+   ]
+  },
+  {
+   "slug": "yichunfu5-prog/travel-agent",
+   "CLASE": "MAIN_ONLY",
+   "n_ramas": 2,
+   "ramas": [
+    "frontend-backend-new",
+    "main"
+   ]
+  }
+ ]
+}

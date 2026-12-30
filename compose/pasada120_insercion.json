@@ -1,0 +1,92 @@
+{
+ "CERO_RED": true,
+ "pasada": 120,
+ "fecha": "2026-12-30",
+ "acciones": [
+  {
+   "fichero": "agents/top.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 8288,
+   "lineas_anadidas": 61
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 8522,
+   "lineas_anadidas": 83
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 5041,
+   "lineas_anadidas": 73
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 14689,
+   "lineas_anadidas": 123
+  },
+  {
+   "fichero": "intel/trends.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 25083,
+   "lineas_anadidas": 92
+  },
+  {
+   "fichero": "agents/trending.md",
+   "modo": "PREPEND",
+   "linea_de_insercion_MEDIDA": 17,
+   "lineas_antes": 6710,
+   "lineas_anadidas": 37
+  },
+  {
+   "fichero": "repos/trending.md",
+   "modo": "PREPEND",
+   "linea_de_insercion_MEDIDA": 16,
+   "lineas_antes": 7677,
+   "lineas_anadidas": 31
+  },
+  {
+   "fichero": "intel/market.md",
+   "modo": "4_INSERCIONES_REGIONALES_mas_EOF",
+   "cabeceras_halladas_ancladas_a_linea": {
+    "North America": 562,
+    "EMEA": 4544,
+    "APAC": 9472,
+    "LATAM": 13892
+   },
+   "lineas_anadidas_por_region": {
+    "LATAM": 37,
+    "APAC": 30,
+    "EMEA": 39,
+    "North America": 28
+   },
+   "lineas_anadidas_EOF": 47
+  }
+ ],
+ "PRE_VUELO": {
+  "bloques_exigidos": 12,
+  "faltan": 0
+ },
+ "frontmatter_actualizado_en": 8,
+ "PUNTERO_PARA_LA_121": {
+  "North America": 562,
+  "EMEA": 4572,
+  "APAC": 9539,
+  "LATAM": 13989,
+  "Posicionamiento Globant": 18917
+ },
+ "control_116_D9_subcadena_###_EMEA": 22,
+ "cabeceras_###_EMEA_ancladas_a_linea": 1,
+ "lineas_por_fichero_TRAS_el_append": {
+  "agents/top.md": 8348,
+  "repos/foundations.md": 8604,
+  "verticals/solutions.md": 5113,
+  "compose/patterns.md": 14811,
+  "intel/trends.md": 25175,
+  "agents/trending.md": 6747,
+  "repos/trending.md": 7708,
+  "intel/market.md": 26007
+ }
+}

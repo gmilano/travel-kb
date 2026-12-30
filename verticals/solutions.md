@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -5039,3 +5039,75 @@ plataformas de la tabla de arriba se recomienda como «certificada contra el pro
 caso de `otaip` **el propio repositorio lo dice antes que nosotros**. 📌 **En una propuesta eso no es
 un pero: es el alcance.**
 
+---
+
+## Pasada 120 (2026-12-30) — 🥇🥇🥇 los 20 adaptadores de `otaip` que `Receta P119-1` manda citar, UNO A UNO y con su capacidad: el anexo de propuesta que la nominación 2 pedía
+
+> **Serie de ruido #60.** Instrumento: `compose/pasada120_capacidad.py` sobre el clon
+> `TelivityAI/otaip` @ **`1be0d6f`** — **el MISMO `HEAD` que midió la 119**, así que las dos pasadas
+> hablan del mismo árbol. 🔴 **CERO TESTS EJECUTADOS: todo recuento de casos es ESTÁTICO** (`it(` /
+> `test(` contados por expresión regular, no por corrida).
+> **Los 20 nombres estaban SELLADOS en `compose/predictions_pasada120.md` antes de abrir el árbol**,
+> porque así fue exactamente como la 119 descubrió que la cifra anterior («17 sin probar») era falsa.
+
+`Receta P119-1` ordena citar en una propuesta **«20 adaptadores sin ensayo de camino del dinero
+propio»**. Hasta hoy esa cifra se conocía **sólo por su cardinal**. Aquí están los 20, con la columna
+`Book` leída de `docs/architecture/ADAPTER_STATUS.md` y el árbol cruzado encima:
+
+| # | Adaptador | Tabla del fichero | `Book` declarado | Invoca el TCK | Nombra `money-path` | Ficheros de test | Casos (estáticos) |
+|---|---|---|---|---|---|---|---|
+| 1 | `accelya` | Connect | Yes (`OrderCreate`) | ✅ | — | 1 | 2 |
+| 2 | `airgateway` | Connect | Yes (`OrderCreate`) | ✅ | — | 1 | 8 |
+| 3 | `apaleo` | Standalone | Yes (`POST /booking/v1/bookings`) | ✅ | ✅ | 1 | 3 |
+| 4 | `beds24` | Standalone | Yes (`POST /bookings`) | ✅ | ✅ | 1 | 3 |
+| 5 | `booking-demand` | Standalone | Yes (`/orders/create`) | ✅ | ✅ | 1 | 3 |
+| 6 | `channex` | Standalone | Yes (`POST /bookings`) | ✅ | ✅ | 1 | 3 |
+| 7 | `cloudbeds` | Standalone | Yes (`POST /postReservation`) | ✅ | ✅ | 1 | 3 |
+| 8 | `expedia-rapid` | Standalone | Yes (`POST /itineraries`) | ✅ | ✅ | 1 | 5 |
+| 9 | `hostaway` | Standalone | Yes (`POST /reservations`) | ✅ | ✅ | 1 | 3 |
+| 10 | `kyte` | Connect | Yes (`flights/book`) | ✅ | — | 1 | 6 |
+| 11 | `mews` | Standalone | Yes (`reservations/add`) | ✅ | — | 1 | 5 |
+| 12 | `mystifly` | Connect | Yes | ✅ | — | 1 | 6 |
+| 13 | `nuitee-liteapi` | Standalone | Yes (`rates/book`) | ✅ | ✅ | 1 | 3 |
+| 14 | `opera-cloud` | Standalone | Yes (`POST /reservations`) | ✅ | ✅ | 1 | 3 |
+| 15 | `pkfare` | Connect | Yes (`preciseBooking_V8`) | ✅ | — | 1 | 6 |
+| 16 | `priceline` | Standalone | Yes (`getExpress.Book` Direct Billing) | ✅ | ✅ | 1 | 3 |
+| 17 | `ratehawk` | Standalone | Yes (`booking/form` + `finish`) | ✅ | ✅ | 1 | 3 |
+| 18 | `siteminder` | Standalone | 🔴 **Pending (`POST /properties/{uuid}/reservations`)** | ✅ | ✅ | 1 | 3 |
+| 19 | `travelport` | Connect | Yes | ✅ | — | 1 | 3 |
+| 20 | `verteil` | Connect | Yes (`OrderCreate`) | ✅ | — | 1 | 2 |
+
+**Los 7 con `money-path` propio, para cerrar el catálogo de 27:** `amadeus` · `booking-connectivity` ·
+`ean` · `hotelbeds` · `sabre` · `tbo` · `webbeds`.
+
+### Lo que la tabla dice y la cifra sola no decía
+
+- 🥇 **19 de los 20 tienen `Book` IMPLEMENTADA.** El **único** `Pending` es
+  **`siteminder`** (`POST /properties/{uuid}/reservations`), y el propio fichero explica por qué:
+  *«stops at `createPendingReservation` pending partner tokenization; pmsXchange/SiteConnect WSDLs
+  partner-gated»*. 🔑 **No es deuda de código: es una PUERTA DE SOCIO, igual que el `ASM` de la 119
+  resultó ser una partida de compra.** `120-P2` **ACIERTO** (cota: ≥ 15).
+- 🔴 **`120-P2a` REFUTADA en 0: el fichero cubre a los 27, no a 14.** La cota se selló sobre la
+  lectura de la 119 (*«12 celdas `TCK verified` + 2 `Pending` = 14»*) infiriendo cobertura parcial.
+  **Las 14 eran de UNA COLUMNA (`Status`), no del catálogo:** `ADAPTER_STATUS.md` tiene **DOS tablas
+  de adaptador** — **15 Standalone + 12 Connect = 27** — y los 20 aparecen en ellas. **La
+  autodeclaración se sostiene por segunda auditoría consecutiva, y la sospecha era mía.**
+- 📌 **El reparto de `money-path` no es ruido, es estructura:** **12 de los 20 lo nombran y 8 no**, y
+  los 8 son **los 7 de la tabla Connect más `mews`**. ⇒ **el ensayo del camino del dinero vive en los
+  adaptadores de alojamiento standalone; los de aire (GDS/NDC) no lo tienen, y `mews` es el único
+  standalone que falta.** 🔴 **Operador declarado: el mío cuenta la CADENA `money-path` en el
+  fichero de test; el de la 119 contaba un ENSAYO PROPIO de camino del dinero. Son preguntas
+  distintas y la distancia entre 12 y 7 es exactamente esa — no se publica como corrección de la
+  119.**
+- **76 casos estáticos** en los 20, **1 fichero de test por adaptador**, y **los 20 invocan el TCK**
+  (lo que reproduce el hallazgo central de la 119: lo que el scorecard llama «cubierto» es cobertura
+  del camino del dinero, no existencia de ensayo).
+
+### 📌 Cómo se cita esto en una propuesta (corrige el alcance, no la recomendación)
+
+**«27 adaptadores, 27 con ensayo propio, 27 bajo el kit de conformidad del proyecto, 19 de 20 con
+reserva implementada, y UNA capacidad pendiente —`siteminder/Book`— que no se desbloquea
+programando: se desbloquea con tokenización de socio.»**
+🔴 **Y la frase de madurez sigue siendo del propio repositorio, no nuestra:**
+*«library / sandbox-tested with mocks — not supplier-certified in CI»*. **En una propuesta eso no es
+un pero: es el alcance.**

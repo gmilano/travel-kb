@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -8286,3 +8286,63 @@ contra el proveedor real.**
 | [skhrvg/iata-ssim](https://github.com/skhrvg/iata-ssim) | MIT (1.063 B), **2★**, *«sólo cap. 7»* | **MIT** confirmado en `master/LICENSE`; **3★**; `pushed_at` **2026-05-14**. **Su módulo `ASM` sigue declarado «planned», no implementado** |
 | [adamf/jetway](https://github.com/adamf/jetway) | 72.163 líneas de Go | **MIT** leído de `main/LICENSE` (*«Copyright (c) 2026 Adam Fletcher»*); **21★**; `pushed_at` **2026-12-27** |
 
+---
+
+## Pasada 120 (2026-12-30) — 🥇🥇 el hueco que la 119 declaró entregable NO está vacío: cinco repositorios MIT miden referidos de asistente. Ninguno es de travel, ninguno pasa de 2★, y **ninguno hace el cruce** — así que `120-P4` acierta por el enunciado y el hallazgo es que el enunciado era estrecho
+
+> **Serie de ruido #60** (`compose/pasada120_direccion_alias.json`). 🔴 **El id NO se lee del campo de
+> flota: `rotation.json` dice `travel: 23` y el máximo ETIQUETADO en los ficheros es `#59` ⇒ se
+> publica desde `max(23, 59) + 1`. Leer el campo solo habría re-emitido 36 ids ya en uso. Quinta vez
+> en la flota.**
+> **Concesión LEÍDA DEL FICHERO en las cinco filas.** Existencia por `git ls-remote`, estrellas y
+> `pushed_at` por `search/repositories`. **Cero filas de ejemplo.**
+
+`119-P4` se selló así: *«NO existe ningún repositorio abierto que mida RESPUESTAS DE ASISTENTE o
+REFERRALS»*, y la 119 lo dio por medio acertado dejando **los referrals como el entregable**.
+`120-P4` volvió a sellarlo, esta vez con el cruce dentro del enunciado. **Lo que hay es esto:**
+
+| Repo | Licencia (leída) | ★ | `pushed_at` | Qué mide exactamente | ¿Hace el CRUCE? |
+|---|---|---|---|---|---|
+| [LucasFerrazSEO/ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report) | **MIT** (`main/LICENSE`, 1069 B, *«Copyright (c) 2026 Lucas Ferraz»*) | 0 | 2026-12-22 | CLI sobre export de GA4: sesiones y conversiones por asistente y por landing page | ❌ sólo el clic que llega |
+| [anikolaidis01/ai-referrals](https://github.com/anikolaidis01/ai-referrals) | **MIT** (`main/LICENSE`, 1070 B) | 0 | 2026-12-10 | **Dataset versionado de hosts referrer de asistente** + regex de channel-group de GA4 + lector de access-log; se publica como paquete npm | ❌ sólo el clic que llega |
+| [maxaeo/ai-referral-rules](https://github.com/maxaeo/ai-referral-rules) | **MIT** (`main/LICENSE`, 1064 B) | 1 | 2026-12-09 | Reglas sobre logs existentes; **captura aperturas de navegador embebido que llegan SIN referrer** (el caso que los demás archivan como tráfico directo) | ❌ sólo el clic que llega |
+| [NadiaM22/ai-referral-tracker](https://github.com/NadiaM22/ai-referral-tracker) | **MIT** (`main/LICENSE`, 1070 B) | 0 | 2026-08-11 | Lee export CSV de GA4 **o access-log crudo** y desglosa por motor | ❌ sólo el clic que llega |
+| [Mantasaur/AI-referral-detector](https://github.com/Mantasaur/AI-referral-detector) | **MIT** (`main/LICENSE`, 1066 B) | 2 | 2026-03-03 | Script de navegador: lee `document.referrer`, lo casa contra dominios de asistente y emite evento | ❌ sólo el clic que llega |
+
+🔑 **Las cinco son MIT con el fichero leído, las cinco son NUEVAS para este corpus (0 apariciones en
+los ocho ficheros), y las cinco resuelven la MISMA mitad: el referrer que ya llegó.** **Ninguna lee
+qué DOMINIOS CITA el asistente**, que es la otra mitad y la que decide si un hotel aparece siquiera.
+
+🔴 **Por eso NO se escriben como agentes recomendados y no se añaden a la tabla principal de esta
+KB.** Cero, cero, uno, cero y dos estrellas; ninguno es de travel; y la 119 ya midió que *«padding con
+una licencia verificada attached sigue siendo padding»*. **Se publican como SUSTRATO de
+`Receta P120-1`, con su tamaño a la vista, no como recomendación.**
+
+📌 **Lo que esto le hace al entregable:** la 119 presupuestaba *«construir un medidor de referrals»*.
+**Ya no hay que construirlo: hay que construir SÓLO el probe de citación y enchufarlo al clasificador
+MIT que ya existe** — y el dataset de hosts de `anikolaidis01/ai-referrals` es la pieza que más caro
+sale mantener a mano. ⇒ `Receta P120-1`.
+
+### 🔧 Filas de esta KB re-medidas (no reescritas: anotadas aquí con su fecha)
+
+| Repo | Lo que decía la KB | Medido el 2026-12-30 |
+|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | Apache-2.0, 27 adaptadores | **Apache-2.0**; **50★**; `pushed_at` **2026-12-29**. `HEAD` = `1be0d6f`, **el MISMO que clonó la 119** ⇒ las dos pasadas miden el mismo árbol y son comparables |
+| [skhrvg/iata-ssim](https://github.com/skhrvg/iata-ssim) | MIT, 3★ | **MIT**; **3★**; `pushed_at` **2026-05-14** — **sin cambio en 7 meses** |
+| [adamf/jetway](https://github.com/adamf/jetway) | MIT, 21★ | **MIT**; **21★**; `pushed_at` **2026-12-27** |
+| [Trunks820/Yuntu](https://github.com/Trunks820/Yuntu) | — | **MIT** según API; **54★**; `pushed_at` **2026-11-23** |
+| [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | — | **MIT** según API; **1322★**; `pushed_at` **2026-11-30** — **el repo de travel con más estrellas del corpus** |
+
+### 🔴 `120-D2` y el QUINTO canal de declaración, los dos sobre la misma fila: `yealexchen/flyai`
+
+`search/repositories` devuelve **HTTP 422** para `repo:yealexchen/flyai`
+(*«the resources do not exist or you do not have permission»*). **Eso NO es una ausencia** — misma
+familia que `117-D`: `git ls-remote` devuelve **`main`** y `raw .../main/README.md` devuelve **200**.
+**El repositorio está vivo y esta KB lo cita en 12 de sus ficheros.**
+
+🔑 **Y al abrirlo aparece el quinto canal de autodeclaración de esta KB:** `flyai` **no tiene fichero
+de concesión** — `LICENSE` y `LICENSE.md` dan **404 en `main` y en `master`** — pero su README declara
+MIT **dos veces**: en prosa (línea 35, *«FlyAI is fully open source under the MIT license»*) y bajo un
+encabezado `## License` (línea 97, el cuerpo entero es la palabra **`MIT`**).
+🔴 **Una sección `## License` de README no es una concesión: no nombra al licenciatario, no nombra la
+obra y no reproduce el texto. Para una propuesta, esta fila es «declara MIT, no concede MIT».**

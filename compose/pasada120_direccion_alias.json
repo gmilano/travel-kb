@@ -1,0 +1,118 @@
+{
+ "AVISO": "ls-remote es el ORACULO de ramas; raw NO lo es (120-D3).",
+ "master_only": [
+  {
+   "slug": "0chu0/Triply-travel-planner",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "BISONNL/NeTEx-NL",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "CatoLynx/pyIBISv2",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "Jens-Horstmann/Buhlmann-ZHL-16",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "Kinglong84/TachoVision-Pro",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "KoDesigns/open-apis",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "andya901/generic-ota-hotel-api-service",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "howl-anderson/ATIS_dataset",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "oeg-upm/transmodel-ontology",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "philbob500/transitous-cli",
+   "raw_main": "404",
+   "raw_master": "200"
+  },
+  {
+   "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+   "raw_main": "404",
+   "raw_master": "200"
+  }
+ ],
+ "main_only_control": [
+  {
+   "slug": "1012ayush/hospitality-cms",
+   "raw_main": "200",
+   "raw_master": "200"
+  },
+  {
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+   "raw_main": "200",
+   "raw_master": "200"
+  },
+  {
+   "slug": "Benjamin-de-Pourquery/glint-host-registry",
+   "raw_main": "200",
+   "raw_master": "200"
+  },
+  {
+   "slug": "LAX0509/prospeccion-datos-abiertos",
+   "raw_main": "200",
+   "raw_master": "200"
+  },
+  {
+   "slug": "MENTZSchweiz/ojp-osdm-calculator",
+   "raw_main": "200",
+   "raw_master": "200"
+  }
+ ],
+ "extra": [
+  {
+   "slug": "sugeerth/agentic_data",
+   "ramas_ls_remote": [
+    "cleanup/deslop-accuracy",
+    "feat/v2-real-multi-agent",
+    "main",
+    "refactor/solid-kiss"
+   ],
+   "master_es_cabeza": false,
+   "raw_master_LICENSE": "200"
+  }
+ ],
+ "LECTURA": {
+  "master_only_con_main_404": 12,
+  "master_only_con_master_200": 12,
+  "main_only_con_master_200_ALIAS": 5,
+  "main_only_con_main_200": 5,
+  "COBERTURA_DE_UNA_SONDA_DE_UNA_SOLA_RAMA": {
+   "solo_main": 43,
+   "solo_master": 55,
+   "denominador": 56,
+   "nota": "master cubre los main-only POR ALIAS y los master-only POR SER SU RAMA; main no cubre a los master-only en absoluto. El unico que ninguna de las dos cubre es etalab/transport-profil-netex-fr, que no tiene ni main ni master."
+  },
+  "DIRECCION": "master se sirve como alias de main; main NO se sirve como alias de master."
+ }
+}

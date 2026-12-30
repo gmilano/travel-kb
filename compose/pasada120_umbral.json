@@ -1,0 +1,162 @@
+{
+ "CERO_RED": true,
+ "fuente": "compose/pasada119_hermanos.json (ARTEFACTO de la 119)",
+ "UMBRAL": 3,
+ "control_positivo_admite_1_espera_True": true,
+ "control_negativo_rechaza_99_espera_False": true,
+ "denominador": 8,
+ "reparto_de_homonimos": [
+  1,
+  3,
+  3,
+  5,
+  8,
+  11,
+  15,
+  27
+ ],
+ "COTA_120_P3": {
+  "enunciado": ">= 4 de las 8 RECHAZADAS por el umbral <= 3 homonimos",
+  "rechazadas": 5,
+  "quienes": [
+   "0chu0/Triply-travel-planner",
+   "aisstream/example",
+   "mikey92/gate-check",
+   "tchophel/fds",
+   "yichunfu5-prog/travel-agent"
+  ],
+  "VEREDICTO": "ACIERTO"
+ },
+ "COTA_120_P3a": {
+  "enunciado": ">= 1 fila con EXACTAMENTE 1 homonimo",
+  "cuantas": 1,
+  "quienes": [
+   "public-transport/transitous"
+  ],
+  "VEREDICTO": "ACIERTO"
+ },
+ "admitidas_por_el_umbral": [
+  "KoDesigns/open-apis",
+  "howl-anderson/ATIS_dataset",
+  "public-transport/transitous"
+ ],
+ "filas": [
+  {
+   "slug_del_censo": "0chu0/Triply-travel-planner",
+   "homonimos": 5,
+   "hermanos_que_conceden": 1,
+   "ADMITIDO_POR_EL_UMBRAL": false,
+   "hermanos_concedentes_nombrados": [
+    "arinjadhav/Triply-Travel-Planner"
+   ],
+   "estrellas_de_los_hermanos": {
+    "ganga-giri/Triply-Travel-Planner": 0,
+    "duashah110/triply-travel-planner": 0,
+    "arinjadhav/Triply-Travel-Planner": 0
+   }
+  },
+  {
+   "slug_del_censo": "KoDesigns/open-apis",
+   "homonimos": 3,
+   "hermanos_que_conceden": 3,
+   "ADMITIDO_POR_EL_UMBRAL": true,
+   "hermanos_concedentes_nombrados": [
+    "phaticusthiccy/Open-APIs",
+    "haxtheweb/open-apis",
+    "rizxyu/Open-APIs"
+   ],
+   "estrellas_de_los_hermanos": {
+    "phaticusthiccy/Open-APIs": 61,
+    "haxtheweb/open-apis": 1,
+    "rizxyu/Open-APIs": 0
+   }
+  },
+  {
+   "slug_del_censo": "aisstream/example",
+   "homonimos": 27,
+   "hermanos_que_conceden": 3,
+   "ADMITIDO_POR_EL_UMBRAL": false,
+   "hermanos_concedentes_nombrados": [
+    "golang/example",
+    "go-gl/example",
+    "metarhia/Example"
+   ],
+   "estrellas_de_los_hermanos": {
+    "golang/example": 2987,
+    "go-gl/example": 231,
+    "metarhia/Example": 209
+   }
+  },
+  {
+   "slug_del_censo": "howl-anderson/ATIS_dataset",
+   "homonimos": 3,
+   "hermanos_que_conceden": 1,
+   "ADMITIDO_POR_EL_UMBRAL": true,
+   "hermanos_concedentes_nombrados": [
+    "bebound/atis_dataset"
+   ],
+   "estrellas_de_los_hermanos": {
+    "Trevoewu/ATIS_Dataset": 0,
+    "bebound/atis_dataset": 0,
+    "Xnsam/Atis_dataset": 0
+   }
+  },
+  {
+   "slug_del_censo": "mikey92/gate-check",
+   "homonimos": 15,
+   "hermanos_que_conceden": 3,
+   "ADMITIDO_POR_EL_UMBRAL": false,
+   "hermanos_concedentes_nombrados": [
+    "Vibherpunk/gate-check",
+    "strake-dev/gate-check",
+    "Manjunadh86/gate-check"
+   ],
+   "estrellas_de_los_hermanos": {
+    "Vibherpunk/gate-check": 1,
+    "strake-dev/gate-check": 1,
+    "Manjunadh86/gate-check": 0
+   }
+  },
+  {
+   "slug_del_censo": "public-transport/transitous",
+   "homonimos": 1,
+   "hermanos_que_conceden": 1,
+   "ADMITIDO_POR_EL_UMBRAL": true,
+   "hermanos_concedentes_nombrados": [
+    "udondan/transitous"
+   ],
+   "estrellas_de_los_hermanos": {
+    "udondan/transitous": 1
+   }
+  },
+  {
+   "slug_del_censo": "tchophel/fds",
+   "homonimos": 11,
+   "hermanos_que_conceden": 1,
+   "ADMITIDO_POR_EL_UMBRAL": false,
+   "hermanos_concedentes_nombrados": [
+    "DagsHub/fds"
+   ],
+   "estrellas_de_los_hermanos": {
+    "firemodels/fds": 934,
+    "DagsHub/fds": 393,
+    "yamoo9/FDS": 37
+   }
+  },
+  {
+   "slug_del_censo": "yichunfu5-prog/travel-agent",
+   "homonimos": 8,
+   "hermanos_que_conceden": 2,
+   "ADMITIDO_POR_EL_UMBRAL": false,
+   "hermanos_concedentes_nombrados": [
+    "Prism-Shadow/travel-agent",
+    "zjrlalala/travel-agent"
+   ],
+   "estrellas_de_los_hermanos": {
+    "Prism-Shadow/travel-agent": 53,
+    "zjrlalala/travel-agent": 30,
+    "ArturDragunov/travel-agent": 20
+   }
+  }
+ ]
+}
