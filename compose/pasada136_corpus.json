@@ -1,0 +1,55 @@
+{
+ "SELLADA": {
+  "dirs": 5,
+  "ficheros": 408,
+  "nombres": 396,
+  "pares_main_master": 36,
+  "objetos_reales": 360
+ },
+ "ANCHA": {
+  "dirs": 6,
+  "ficheros": 419,
+  "nombres": 405,
+  "pares_main_master": 36,
+  "objetos_reales": 369
+ },
+ "delta_nombres": 9,
+ "delta_pares": 0,
+ "delta_atribuido_fichero_a_fichero": [
+  "Azure-Samples_azure-ai-travel-agents__main__LICENSE.md",
+  "Azure-Samples_azure-ai-travel-agents__main__README.md",
+  "IamWarlock_opentravel-crm__main__LICENSE",
+  "IamWarlock_opentravel-crm__main__README.md",
+  "borski_travel-hacking-toolkit__main__LICENSE",
+  "borski_travel-hacking-toolkit__main__README.md",
+  "cgarza880615_erp-agencia-viajes__main__LICENSE.md",
+  "cgarza880615_erp-agencia-viajes__main__README.md",
+  "moizkamran_ExcursioX__developMain__README.md"
+ ],
+ "fantasmas135_json": {
+  "nombres_corpus": 415,
+  "cuerpos_fantasma": 46,
+  "objetos_distintos_reales": 369
+ },
+ "fantasmas135_no_presentes_en_el_arbol": [
+  "Azure-Samples_azure-ai-travel-agents__master__LICENSE.md",
+  "Azure-Samples_azure-ai-travel-agents__master__README.md",
+  "IamWarlock_opentravel-crm__master__LICENSE",
+  "IamWarlock_opentravel-crm__master__README.md",
+  "LetsFG_LetsFG__master__LICENSE",
+  "LetsFG_LetsFG__master__README.md",
+  "borski_travel-hacking-toolkit__master__LICENSE",
+  "borski_travel-hacking-toolkit__master__README.md",
+  "cgarza880615_erp-agencia-viajes__master__LICENSE.md",
+  "cgarza880615_erp-agencia-viajes__master__README.md"
+ ],
+ "SIN_EXPLICAR": 0,
+ "consistencia": {
+  "SELLADA: nombres - pares == objetos": true,
+  "ANCHA: nombres - pares == objetos": true,
+  "delta de nombres == len(lista atribuida)": true,
+  "ANCHA - SELLADA == delta de nombres": true,
+  "fantasmas.json y el arbol COINCIDEN en objetos reales": true,
+  "el exceso de fantasmas.json esta ATRIBUIDO": true
+ }
+}

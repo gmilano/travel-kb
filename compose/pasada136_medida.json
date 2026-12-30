@@ -1,0 +1,486 @@
+{
+ "n_cuerpos": 405,
+ "con_familia_v6": 191,
+ "con_familia_v8": 200,
+ "CONCEDEN_v6": 152,
+ "CONCEDEN_v8": 160,
+ "REGRESIONES_de_familia": 0,
+ "detalle_regresiones": [],
+ "REFINAS": 12,
+ "detalle_refinas": [
+  {
+   "cuerpo": "GIScience_openrouteservice__main__LICENSE",
+   "v6": "GPL-3.0",
+   "v8": "GPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "GIScience_openrouteservice__main__LICENSE.LESSER",
+   "v6": "LGPL-3.0",
+   "v8": "LGPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "spdx_license-list-data__main__text_GPL-3.0-only.txt",
+   "v6": "GPL-3.0",
+   "v8": "GPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "spdx_license-list-data__main__text_LGPL-3.0-only.txt",
+   "v6": "LGPL-3.0",
+   "v8": "LGPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "Jxck-S_plane-notify__main__LICENSE",
+   "v6": "Elastic",
+   "v8": "Elastic-2.0",
+   "via_v8": "PROCEDENCIA"
+  },
+  {
+   "cuerpo": "SauloCruz_TipPool__main__LICENSE",
+   "v6": "Elastic",
+   "v8": "Elastic-2.0",
+   "via_v8": "CABECERA"
+  },
+  {
+   "cuerpo": "TadaSoftware_PyNFe__main__LICENSE",
+   "v6": "LGPL-3.0",
+   "v8": "LGPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "cotletdev_omio-api-mcp-server__main__LICENSE",
+   "v6": "Elastic",
+   "v8": "Elastic-2.0",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "ledgersmb_LedgerSMB__master__LICENSE",
+   "v6": "GPL-2.0",
+   "v8": "GPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "mgoberfield_GIFTs__master__COPYING",
+   "v6": "GPL-3.0",
+   "v8": "GPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "muchaisam_Tours-Travel__main__LICENSE",
+   "v6": "GPL-3.0",
+   "v8": "GPL",
+   "via_v8": "TITULO"
+  },
+  {
+   "cuerpo": "wiedehopf_readsb__master__COPYING",
+   "v6": "GPL-3.0",
+   "v8": "GPL",
+   "via_v8": "TITULO"
+  }
+ ],
+ "los_9": [
+  {
+   "cuerpo": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "via": "MENCIONADA",
+   "CONCEDE": true,
+   "SPDX": "PolyForm-Noncommercial-1.0.0",
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": []
+  },
+  {
+   "cuerpo": "Jxck-S_plane-notify__main__LICENSE",
+   "familia": "Elastic-2.0",
+   "via": "PROCEDENCIA",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": [
+    "reserva CUALIFICADA (no niega)"
+   ]
+  },
+  {
+   "cuerpo": "MikkoParkkola_trvl__main__LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": []
+  },
+  {
+   "cuerpo": "SauloCruz_TipPool__main__LICENSE",
+   "familia": "Elastic-2.0",
+   "via": "CABECERA",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": []
+  },
+  {
+   "cuerpo": "abenassi_argentina-data-mcp__master__LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": [
+    "«All rights reserved» DESNUDA"
+   ]
+  },
+  {
+   "cuerpo": "cotletdev_omio-api-mcp-server__main__LICENSE",
+   "familia": "Elastic-2.0",
+   "via": "TITULO",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": []
+  },
+  {
+   "cuerpo": "jeangnc_us-visa-bot__main__LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": []
+  },
+  {
+   "cuerpo": "mater1996_travel-planning__main__LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": []
+  },
+  {
+   "cuerpo": "n8n-io_n8n__master__LICENSE.md",
+   "familia": "Sustainable-Use",
+   "via": "CABECERA",
+   "CONCEDE": true,
+   "SPDX": null,
+   "NO_FACTURABLE": true,
+   "atribuye_OSL_AFL": false,
+   "verbos": [
+    "source-available: «the licensor grants you»"
+   ],
+   "niegan": []
+  }
+ ],
+ "los_9_con_familia": 9,
+ "los_9_atribuyen_OSL_AFL": 0,
+ "no_facturables_total": 19,
+ "P2_reserva_CUALIFICADA": [
+  {
+   "cuerpo": "Jxck-S_plane-notify__main__LICENSE",
+   "CONCEDE": true,
+   "familia": "Elastic-2.0"
+  }
+ ],
+ "P2_reserva_DESNUDA": 16,
+ "P2_numerador_ARS_y_concede": 11,
+ "P2_detalle": [
+  {
+   "cuerpo": "Jxck-S_plane-notify__main__LICENSE",
+   "CONCEDE": true,
+   "familia": "Elastic-2.0"
+  },
+  {
+   "cuerpo": "ZUGFeRD_mustangproject__master__LICENSE",
+   "CONCEDE": true,
+   "familia": "Apache-2.0"
+  },
+  {
+   "cuerpo": "phpvms_phpvms__main__LICENSE",
+   "CONCEDE": true,
+   "familia": null
+  },
+  {
+   "cuerpo": "Project-OSRM_osrm-backend__master__LICENSE.TXT",
+   "CONCEDE": true,
+   "familia": null
+  },
+  {
+   "cuerpo": "abenassi_argentina-data-mcp__master__LICENSE",
+   "CONCEDE": true,
+   "familia": "PolyForm-Noncommercial-1.0.0"
+  },
+  {
+   "cuerpo": "contentauth_c2pa-rs__main__LICENSE-MIT",
+   "CONCEDE": true,
+   "familia": "MIT"
+  },
+  {
+   "cuerpo": "ledger_ledger__main__LICENSE.md",
+   "CONCEDE": true,
+   "familia": null
+  },
+  {
+   "cuerpo": "python-metar_python-metar__main__LICENSE",
+   "CONCEDE": true,
+   "familia": null
+  },
+  {
+   "cuerpo": "ryersondmp_sa11y__master__LICENSE.md",
+   "CONCEDE": true,
+   "familia": "GPL"
+  },
+  {
+   "cuerpo": "sfomuseum_go-bcbp__main__LICENSE",
+   "CONCEDE": true,
+   "familia": null
+  },
+  {
+   "cuerpo": "wiedehopf_readsb__master__LICENSE",
+   "CONCEDE": true,
+   "familia": null
+  }
+ ],
+ "spdx_con_linea": 9,
+ "spdx_solo_lo_nombra": [
+  "public-transport_transitous__main__README.md",
+  "public-transport_transitous__master__README.md"
+ ],
+ "spdx_discrepa": [
+  {
+   "cuerpo": "noi-techpark_transmodel-api__main__README.md",
+   "SPDX": "CC0-1.0",
+   "familia": "AGPL-3.0"
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__master__README.md",
+   "SPDX": "CC0-1.0",
+   "familia": "AGPL-3.0"
+  }
+ ],
+ "via_MENCIONADA": 38,
+ "detalle_mencionadas": [
+  {
+   "cuerpo": "liketrek_TREK_NOTICE.md",
+   "familia": "ODbL",
+   "titulo": "# Third-party data & attributions · TREK bundles and uses third-party "
+  },
+  {
+   "cuerpo": "TelivityAI_haip_THIRD_PARTY_LICENSES",
+   "familia": "MIT",
+   "titulo": "No third-party model weights are redistributed in this repository. HAI"
+  },
+  {
+   "cuerpo": "TelivityAI_haip__main__THIRD_PARTY_LICENSES",
+   "familia": "MIT",
+   "titulo": "No third-party model weights are redistributed in this repository. HAI"
+  },
+  {
+   "cuerpo": "headwaymaps_headway__master__README.md",
+   "familia": "AGPL-3.0",
+   "titulo": "# <p align=center>Headway</p> · <p align=center>"
+  },
+  {
+   "cuerpo": "komoot_photon__master__README.md",
+   "familia": "Apache-2.0",
+   "titulo": "# About photon · [![Continuous Integration](https://github.com/komoot/"
+  },
+  {
+   "cuerpo": "liketrek_TREK__main__NOTICE.md",
+   "familia": "ODbL",
+   "titulo": "# Third-party data & attributions · TREK bundles and uses third-party "
+  },
+  {
+   "cuerpo": "valhalla_valhalla__master__README.md",
+   "familia": "MIT",
+   "titulo": "██▒   █▓ ▄▄▄       ██▓     ██░ ██  ▄▄▄       ██▓     ██▓    ▄▄▄ · ▓██░"
+  },
+  {
+   "cuerpo": "billpwchan_flyprint__main__README.md",
+   "familia": "MIT",
+   "titulo": "<div align=\"center\"> · <img src=\"docs/assets/mark.svg\" width=\"76\" alt="
+  },
+  {
+   "cuerpo": "huizhi2026new_huitravel-mcp__main__README.md",
+   "familia": "MIT",
+   "titulo": "# HuiTravel MCP · [中文说明](./README.zh-CN.md) | [English](./README.en.md"
+  },
+  {
+   "cuerpo": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+   "familia": "MIT",
+   "titulo": "Questo repository usa due licenze. · 1. Script (cartella green-claims-"
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator-cli__main__README.md",
+   "familia": "CC0",
+   "titulo": "# Hospital Price Transparency CLI Validator · [![Version](https://img."
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator__main__README.md",
+   "familia": "CC0",
+   "titulo": "# Hospital Price Transparency Validator · [![Version](https://img.shie"
+  },
+  {
+   "cuerpo": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "titulo": "Postos PT — EV charging network analysis (Portugal) · Copyright (c) 20"
+  },
+  {
+   "cuerpo": "SebAlbert_osm2railML__master__LICENSE",
+   "familia": "GPL",
+   "titulo": "The source code in this repository is licensed under the GNU GPL · ver"
+  },
+  {
+   "cuerpo": "Y-66_Traveler__master__README.md",
+   "familia": "MIT",
+   "titulo": "# 🌍 Agno-Based Travel Planning Agent System / 基于Agno的旅游规划智能体 · [![Engl"
+  },
+  {
+   "cuerpo": "ZeroPass_dmrtd__master__README.md",
+   "familia": "LGPL",
+   "titulo": "## Dart library for ICAO Machine Readable Travel Documents standard - "
+  },
+  {
+   "cuerpo": "andya901_generic-ota-hotel-api-service__master__README.md",
+   "familia": "MIT",
+   "titulo": "Installation · ============"
+  },
+  {
+   "cuerpo": "apljacob_travel-agent__main__README.md",
+   "familia": "CC-BY-NC-4.0",
+   "titulo": "# Travel Agent · A [Claude Code](https://claude.com/claude-code) skill"
+  },
+  {
+   "cuerpo": "cascadiacollections_citibike.php__master__README.md",
+   "familia": "MIT",
+   "titulo": "[![Build Status](https://travis-ci.org/KevinTCoughlin/citibike.php.png"
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__main__README.md",
+   "familia": "MIT",
+   "titulo": "<p align=\"center\"><a href=\"https://laravel.com\" target=\"_blank\"><img s"
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__master__README.md",
+   "familia": "MIT",
+   "titulo": "<p align=\"center\"><a href=\"https://laravel.com\" target=\"_blank\"><img s"
+  },
+  {
+   "cuerpo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__main__README.md",
+   "familia": "CC-BY-4.0",
+   "titulo": "# The European Digital Identity Wallet · ![Digital Identity for all Eu"
+  },
+  {
+   "cuerpo": "gotify_server__master__README.md",
+   "familia": "MIT",
+   "titulo": "<p align=\"center\"> · <a href=\"https://github.com/gotify/logo\">"
+  },
+  {
+   "cuerpo": "hsdn_metar-taf__master__README.md",
+   "familia": "GPL",
+   "titulo": "## HSDN METAR/TAF Parser Class · This script is a PHP library which al"
+  },
+  {
+   "cuerpo": "kelvinn_capparselib__master__LICENSE",
+   "familia": "MPL-1.1",
+   "titulo": "MOZILLA PUBLIC LICENSE · Version 1.1"
+  },
+  {
+   "cuerpo": "legalize-dev_legalize-eu__main__README.md",
+   "familia": "CC0",
+   "titulo": "# legalize-eu · European Union legislation in Markdown, version-contro"
+  },
+  {
+   "cuerpo": "lexifina_european-union-law__main__LICENSE",
+   "familia": "CC0",
+   "titulo": "The legal texts are acts of the European Union as published by the Pub"
+  },
+  {
+   "cuerpo": "mater1996_travel-planning__main__README.md",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "titulo": "# Travel Planning Plugin · 面向 Codex 的旅行研究与行程交付插件。它会先比较路线并让用户确认，再按需查询地图"
+  },
+  {
+   "cuerpo": "medusajs_medusa__master__README.md",
+   "familia": "MIT",
+   "titulo": "<p align=\"center\"> · <a href=\"https://www.medusajs.com\">"
+  },
+  {
+   "cuerpo": "n8n-io_n8n__master__README.md",
+   "familia": "Sustainable-Use",
+   "titulo": "![Banner image](https://raw.githubusercontent.com/n8n-io/n8n/master/as"
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__main__README.md",
+   "familia": "AGPL-3.0",
+   "titulo": "<!-- · SPDX-FileCopyrightText: NOI Techpark <digital@noi.bz.it>"
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__master__README.md",
+   "familia": "AGPL-3.0",
+   "titulo": "<!-- · SPDX-FileCopyrightText: NOI Techpark <digital@noi.bz.it>"
+  },
+  {
+   "cuerpo": "openscope_openscope__master__README.md",
+   "familia": "MIT",
+   "titulo": "[![openScope Current Release](https://img.shields.io/github/v/release/"
+  },
+  {
+   "cuerpo": "swlines_CIFReader__master__LICENCE",
+   "familia": "GPL",
+   "titulo": "All files with exception of those listed below are under GPL v3. Files"
+  },
+  {
+   "cuerpo": "yealexchen_flyai__main__README.md",
+   "familia": "MIT",
+   "titulo": "# FlyAI · An open-source, AI-powered personal travel assistant built o"
+  },
+  {
+   "cuerpo": "yealexchen_flyai__master__README.md",
+   "familia": "MIT",
+   "titulo": "# FlyAI · An open-source, AI-powered personal travel assistant built o"
+  },
+  {
+   "cuerpo": "IamWarlock_opentravel-crm__main__README.md",
+   "familia": "MIT",
+   "titulo": "# OpenTravel CRM · An open-source CRM and business management platform"
+  },
+  {
+   "cuerpo": "moizkamran_ExcursioX__developMain__README.md",
+   "familia": "MIT",
+   "titulo": "![Banner](https://i.ibb.co/NszfZFN/Excursio-X-Banner.png) · # Excursio"
+  }
+ ]
+}
