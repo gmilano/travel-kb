@@ -1,0 +1,103 @@
+{
+ "controles_pasados": 5,
+ "dirs": [
+  [
+   "pasada126_cuerpos",
+   5
+  ],
+  [
+   "pasada127_cuerpos",
+   4
+  ],
+  [
+   "pasada128_cuerpos",
+   81
+  ],
+  [
+   "pasada132_cuerpos",
+   21
+  ],
+  [
+   "pasada133_cuerpos",
+   297
+  ],
+  [
+   "pasada135_cuerpos",
+   11
+  ]
+ ],
+ "ficheros_en_disco": 419,
+ "nombres_distintos": 405,
+ "prefijos_forma_nueva": 221,
+ "nombres_sin_forma_nueva": [
+  "GIScience_openrouteservice_NOTICE.md",
+  "OneBusAway_onebusaway-application-modules_LICENSE.txt",
+  "Qloapps_QloApps_LICENSE.md",
+  "TaskarCenterAtUW_workspaces-backend_LICENSE.template",
+  "TelivityAI_haip_THIRD_PARTY_LICENSES",
+  "ZUGFeRD_mustangproject_NOTICE",
+  "liketrek_TREK_NOTICE.md",
+  "odoo_odoo_COPYRIGHT",
+  "opentripplanner_OpenTripPlanner_LICENSE"
+ ],
+ "slugs_mapa": 216,
+ "slugs_mapa_lower": 215,
+ "mal_archivados": 65,
+ "particion_137": {
+  "fantasma_hermano_existe": 34,
+  "unica_copia": 31
+ },
+ "fantasma_byte_identicos": 34,
+ "fantasma_divergentes": [],
+ "no_main_ni_master": {
+  "n": 25,
+  "repos": [
+   "Kamra-PMS/kamra-pms",
+   "NOAA-EMC/NCEPLIBS-bufr",
+   "OCA/l10n-brazil",
+   "OCA/l10n-mexico",
+   "OpenTripPlanner/OpenTripPlanner",
+   "Qloapps/QloApps",
+   "bis-med-it/pysdmx",
+   "egite/E-s-VRS-Database-Updater",
+   "etalab/transport-profil-netex-fr",
+   "hove-io/navitia",
+   "medusajs/medusa",
+   "moizkamran/ExcursioX",
+   "novuhq/novu",
+   "odoo/odoo",
+   "oijauregui/ehdsimaging-r4",
+   "oijauregui/ehdsimaging-r5",
+   "openimis/openimis-be_py",
+   "openimis/openimis-dist_dkr",
+   "openimis/openimis-fe_js",
+   "openscope/openscope",
+   "opentripplanner/OpenTripPlanner",
+   "sozialhelden/wheelmap-frontend",
+   "usdot-jpo-ode/wzdx",
+   "ushahidi/platform",
+   "wiedehopf/readsb"
+  ]
+ },
+ "p1_cuerpos": 11,
+ "p1_repos": [
+  "Y-66_Traveler",
+  "ZeroPass_dmrtd",
+  "andya901_generic-ota-hotel-api-service",
+  "drazen-citrus_tourist-guides-registry",
+  "komoot_photon",
+  "moizkamran_ExcursioX",
+  "noi-techpark_transmodel-api",
+  "yealexchen_flyai"
+ ],
+ "p1_familia_publicada": {
+  "Y-66_Traveler": "MIT",
+  "ZeroPass_dmrtd": "LGPL",
+  "andya901_generic-ota-hotel-api-service": "MIT",
+  "drazen-citrus_tourist-guides-registry": "MIT",
+  "komoot_photon": "Apache-2.0",
+  "moizkamran_ExcursioX": "MIT",
+  "noi-techpark_transmodel-api": "AGPL-3.0",
+  "yealexchen_flyai": "MIT"
+ }
+}
