@@ -1,0 +1,989 @@
+{
+ "slugs": {
+  "CMSgov/hpt-validator": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 3481,
+     "n_celdas": 6,
+     "celda_licencia": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge**",
+     "idx": 1,
+     "fila": "| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge** | 10 | 2026-11-05 | CLI del validador del fichero legible por máquina de transparencia de precios hospitalarios de CMS. **Lo publica EL REGULADOR.** | **North America** |"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 8829,
+     "n_celdas": 5,
+     "celda_licencia": "**Primera persona** — *«we waive … through the CC0»*",
+     "idx": 0,
+     "fila": "| **Primera persona** — *«we waive … through the CC0»* | `CMSgov/hpt-validator` | 1.369 | NO | ✅ |"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 5046,
+     "n_celdas": 3,
+     "celda_licencia": "**dominio público EE.UU. + renuncia CC0**, 1.369 B, sha `1dc3471d9b8b`, **idéntico en los tres**",
+     "idx": 2,
+     "fila": "| **CMS** (regulador federal de EE.UU.) | [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) + `hpt-validator-cli` + `hpt-tool` | **dominio público EE.UU. + renuncia CC0**, 1.369 B, sha `1dc3471d9b8b`, **idéntico en los tres** |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 3646,
+     "n_celdas": 6,
+     "celda_licencia": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. API: `NOASSERTION` (**falso negativo**)",
+     "idx": 1,
+     "fila": "| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. API: `NOASSERTION` (**falso negativo**) | 5 / 14 | 574 KB · 2026-12-03 | ★★ **CLONADO: 127 ficheros, TypeScript, v2.6.1.** Contiene **cuatro esquemas JSON versionados** (`src/schemas/v2.0.0.json`, `v2.1.0`, `v2.2.0`, `v3.0.0`), `src/alert-s"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 3648,
+     "n_celdas": 6,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | igual: 1.369 B, sha `1dc3471d9b8b` | 10 / 9 | 292 KB · 2026-11-05 | El validador como CLI: **lo componible en una tubería o en un agente.** | **North America** |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 44,
+     "n_celdas": 6,
+     "celda_licencia": "CC0 (1ª persona)",
+     "idx": 3,
+     "fila": "| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) · [`-cli`](https://github.com/CMSgov/hpt-validator-cli) | main | 1.369 | CC0 (1ª persona) | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 5449,
+     "n_celdas": 6,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| `CMSgov/hpt-validator` | **1.369** | 1.368 | **1** | `1dc3471d9b8b` | `d644ff265a66` |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 2710,
+     "n_celdas": 2,
+     "celda_licencia": "**CLONADO: 127 ficheros**, TypeScript v2.6.1, **4 esquemas JSON** (v2.0.0, v2.1.0, v2.2.0, v3.0.0), esquemas de alerta, validadores CSV+JSON, `test/fixtures/`. Dominio público EE.UU. + CC0, 1.369 B sha `1dc3471d9b8b`.",
+     "idx": 1,
+     "fila": "| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | **CLONADO: 127 ficheros**, TypeScript v2.6.1, **4 esquemas JSON** (v2.0.0, v2.1.0, v2.2.0, v3.0.0), esquemas de alerta, validadores CSV+JSON, `test/fixtures/`. Dominio público EE.UU. + CC0, 1.369 B sha `1dc3471d9b8b`. |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 2711,
+     "n_celdas": 2,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| `CMSgov/hpt-tool` · `CMSgov/hpt-validator-cli` | 20 ★ y 10 ★; mismo fichero de licencia, mismo sha. |"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 15853,
+     "n_celdas": 5,
+     "celda_licencia": "*«we **waive** copyright and related rights … through the CC0»*",
+     "idx": 2,
+     "fila": "| 3 | **Primera persona** (1.369 B) | *«we **waive** copyright and related rights … through the CC0»* | `CMSgov/hpt-validator` | → **21** |"
+    }
+   ],
+   "menciones_no_tabla": 6
+  },
+  "CMSgov/hpt-validator-cli": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 3481,
+     "n_celdas": 6,
+     "celda_licencia": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge**",
+     "idx": 1,
+     "fila": "| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge** | 10 | 2026-11-05 | CLI del validador del fichero legible por máquina de transparencia de precios hospitalarios de CMS. **Lo publica EL REGULADOR.** | **North America** |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 3648,
+     "n_celdas": 6,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | igual: 1.369 B, sha `1dc3471d9b8b` | 10 / 9 | 292 KB · 2026-11-05 | El validador como CLI: **lo componible en una tubería o en un agente.** | **North America** |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 44,
+     "n_celdas": 6,
+     "celda_licencia": "CC0 (1ª persona)",
+     "idx": 3,
+     "fila": "| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) · [`-cli`](https://github.com/CMSgov/hpt-validator-cli) | main | 1.369 | CC0 (1ª persona) | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 2711,
+     "n_celdas": 2,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| `CMSgov/hpt-tool` · `CMSgov/hpt-validator-cli` | 20 ★ y 10 ★; mismo fichero de licencia, mismo sha. |"
+    }
+   ],
+   "menciones_no_tabla": 1
+  },
+  "MobilityData/awesome-transit": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 330,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** (`LICENSE.md`, 6974B)",
+     "idx": 1,
+     "fila": "| [MobilityData/awesome-transit](https://github.com/MobilityData/awesome-transit) | **CC0-1.0** (`LICENSE.md`, 6974B) | 1870 | 2026-11-18 | El catálogo de referencia del ecosistema de transporte. | Sí, sin condiciones — CC0 es dominio público |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 3470,
+     "n_celdas": 4,
+     "celda_licencia": "CC0-1.0",
+     "idx": 2,
+     "fila": "| https://github.com/MobilityData/awesome-transit | 1.873★ / 283f | CC0-1.0 | catálogo de APIs, datasets y software de tránsito |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 5610,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0**",
+     "idx": 2,
+     "fila": "| [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) | **1.880** | **CC0-1.0** | — | `master` | el índice del vertical: APIs, datasets, software y research de transporte |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 41,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) | master | 6.974 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 2802,
+     "n_celdas": 7,
+     "celda_licencia": "**CC0-1.0**",
+     "idx": 2,
+     "fila": "| **awesome-transit** | [MobilityData/awesome-transit](https://github.com/MobilityData/awesome-transit) | **CC0-1.0** | **1.879** | — | Listado comunitario de APIs, apps, *datasets* e investigación de tránsito. Punto de entrada al vertical | Global |"
+    }
+   ],
+   "menciones_no_tabla": 6
+  },
+  "Traewelling/transitous-licenses": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6866,
+     "n_celdas": 5,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [`licenses.json`](https://github.com/Traewelling/transitous-licenses) | **44** | 2026-02-27 → **2026-12-28** | 🥇 **`spdx` O `custom_license`, ambos con `url`** — el único de los cuatro que **exige que toda ficha resuelva a una concesión** | ✅ **SÍ**, `validate.yml` en CI, con **plantilla de PR dedicada a licencias** |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6894,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DOMINIO PÚBLICO**",
+     "idx": 2,
+     "fila": "| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | **232 fuentes GTFS mapeadas a su concesión**, con 45 licencias propietarias definidas, validador en CI y plantilla de PR | **CC0-1.0** (7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DOMINIO PÚBLICO** | 5 | **2026-12-28** |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6904,
+     "n_celdas": 3,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| **`Traewelling/transitous-licenses`** | **`spdx` O `custom_license`** | 🥇 **232/232 = 100,00 %** |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 7091,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** — `main:LICENSE`, 7.048 B",
+     "idx": 2,
+     "fila": "| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | 5 | **CC0-1.0** — `main:LICENSE`, 7.048 B | 2026-12-29 | Censo de licencias de feeds, dominio público |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 30,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`Traewelling/transitous-licenses`](https://github.com/Traewelling/transitous-licenses) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 1977,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO**; el índice coincide",
+     "idx": 2,
+     "fila": "| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | **capa de anulación manual del detector de licencias de Träwelling**: `licenses.json` mapea fuentes GTFS a su concesión, con validador en CI y **plantilla de PR dedicada a añadir una licencia** (`.github/PULL_REQUEST_TEMPLATE/license_template.md`) | **CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase B"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 1986,
+     "n_celdas": 3,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| **`Traewelling/transitous-licenses`** | **`spdx` O `custom_license`, ambos con `url`** | 🥇 **232/232 = 100,00 % — CERO huecos** |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 4043,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO: los datos se toman enteros, sin atribución**",
+     "idx": 2,
+     "fila": "| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | Capa de anulación de licencias para datos GTFS: `licenses.json` con 232 fuentes y 45 licencias propietarias definidas, validador en CI y plantilla de PR dedicada | **CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO: los datos se toman enteros, sin atribuci"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5585,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** en el de licencias; 🔴 **sin fichero localizable** en `transitous`",
+     "idx": 2,
+     "fila": "| [`public-transport/transitous`](https://github.com/public-transport/transitous) + [`Traewelling/transitous-licenses`](https://github.com/Traewelling/transitous-licenses) | **Agregación GTFS multi-país** y el inventario de licencias de cada *feed* | **CC0-1.0** en el de licencias; 🔴 **sin fichero localizable** en `transitous` |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 4483,
+     "n_celdas": 4,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| `Traewelling/transitous-licenses` (CC0-1.0, **clase BASE DE DATOS**) | **78** | 🔴 **1/78 = 1,28 %** | 🔴🔴 **77/78 = 98,72 %** |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 9682,
+     "n_celdas": 4,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| `Traewelling/transitous-licenses` (CC0-1.0, **clase BASE DE DATOS**) | **135** | **20/135 = 14,81 %** | **118/135 = 87,41 %** |"
+    }
+   ],
+   "menciones_no_tabla": 15
+  },
+  "Traewelling/transitous-wikidata-operator-matching": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6895,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**",
+     "idx": 2,
+     "fila": "| [Traewelling/transitous-wikidata-operator-matching](https://github.com/Traewelling/transitous-wikidata-operator-matching) | emparejamiento de operadores contra Wikidata, la capa de identidad que falta debajo | **CC0-1.0** (7.048 B, alta 2025-04-14) — **clase BASE DE DATOS** | 4 | 2026-12-23 |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 31,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`Traewelling/transitous-wikidata-operator-matching`](https://github.com/Traewelling/transitous-wikidata-operator-matching) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 1978,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**; el índice coincide",
+     "idx": 2,
+     "fila": "| [Traewelling/transitous-wikidata-operator-matching](https://github.com/Traewelling/transitous-wikidata-operator-matching) | emparejamiento de operadores de transporte contra Wikidata | **CC0-1.0** (`LICENSE` 7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**; el índice coincide | 4 | 2026-12-23 |"
+    }
+   ],
+   "menciones_no_tabla": 0
+  },
+  "WSDOT/wzdx.models": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 5805,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0**, 7.048 B / `a2010f343487` — 🥇 **byte-idéntica a la de USDOT**",
+     "idx": 2,
+     "fila": "| [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **Washington State DOT** (agencia estatal) | **CC0-1.0**, 7.048 B / `a2010f343487` — 🥇 **byte-idéntica a la de USDOT** | 2022-05-19 → **2026-10-29**, 102 commits | Clases y constructores para **producir** *feeds* WZDx. Una agencia estatal construyendo sobre la federal, con la misma licencia literal |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 28,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5583,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (7.048 B)",
+     "idx": 2,
+     "fila": "| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) + [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | Especificación y modelos de **obra en calzada** (Work Zone Data Exchange) — afectación de ruta en NA | **CC0-1.0** (7.048 B) |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 3892,
+     "n_celdas": 4,
+     "celda_licencia": "CC0-1.0, 7.048 B / `a2010f343487` (byte-idéntica a la federal)",
+     "idx": 2,
+     "fila": "| [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **Washington State DOT** | CC0-1.0, 7.048 B / `a2010f343487` (byte-idéntica a la federal) | 2022-05-19 → **2026-10-29**, 102 commits |"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 14435,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0, 7.048 B / `a2010f343487`**",
+     "idx": 1,
+     "fila": "| `usdot-jpo-ode/wzdx` ⟷ [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **CC0-1.0, 7.048 B / `a2010f343487`** | agencia federal ⟷ agencia estatal |"
+    }
+   ],
+   "menciones_no_tabla": 5
+  },
+  "ddoeppner/awesome-one-record": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 1949,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** (7.048 B, sha256 `a2010f343487`)",
+     "idx": 2,
+     "fila": "| awesome-one-record | [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** (7.048 B, sha256 `a2010f343487`) | 12 | — (`pushed_at` 2025-03-11) | Índice de recursos. **Es documentación, no código** |"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 6296,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** · 7.048 B · huella `3de3b5118df8`",
+     "idx": 2,
+     "fila": "| **Índice del estándar** | [ddoeppner/awesome-one-record](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** · 7.048 B · huella `3de3b5118df8` | 12 | 2025-03-11 | Índice curado del ecosistema ONE Record. **CC0 = dominio público:** se puede copiar entero a un entregable sin atribuir. |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 2363,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** 7.048 B `a2010f343487`",
+     "idx": 1,
+     "fila": "| [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** 7.048 B `a2010f343487` | 12 | 2 | 2025-03-11 | Índice |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 35,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 1500,
+     "n_celdas": 5,
+     "celda_licencia": "**MIT** — `master/LICENCE`, **1.077 B, sha256 `7eabcc6d4b52`**, «Copyright (c) 2022 Christos Koutsiaris»",
+     "idx": 1,
+     "fila": "| [unseen1980/awesome-travel](https://github.com/unseen1980/awesome-travel) | **MIT** — `master/LICENCE`, **1.077 B, sha256 `7eabcc6d4b52`**, «Copyright (c) 2022 Christos Koutsiaris» | **421** | 2026-12-03 | Índice curado de APIs y recursos para construir una app de viaje. 🔴 **Es DOCUMENTACIÓN, no código ejecutable** — mismo caso que `ddoeppner/awesome-one-record`. Se publica como índice, no como "
+    }
+   ],
+   "menciones_no_tabla": 0
+  },
+  "egite/E-s-VRS-Database-Updater": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 4817,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** (7.047 B `6d489af62926`)",
+     "idx": 1,
+     "fila": "| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B `6d489af62926`) | 7 | — | **2026-12-02** | 🥇 **El único MULTIRREGULADOR:** actualiza con FAA + CCAR + NZ CAA + **CASA** |"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 3933,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7.047 B `6d489af62926`)",
+     "idx": 1,
+     "fila": "| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B `6d489af62926`) | 7 | 2026-12-02 | El único multirregulador: FAA + CCAR + NZ CAA + CASA |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 4763,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (`LICENSE.txt` 7.047 B `6d489af62926`)",
+     "idx": 1,
+     "fila": "| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (`LICENSE.txt` 7.047 B `6d489af62926`) | 7 | 2026-12-02 | **Único multirregulador:** FAA + CCAR + NZ CAA + CASA en una sola base |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 39,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater) | master | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 3858,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7.047 B, byte-idéntico al anterior)",
+     "idx": 1,
+     "fila": "| [egite/E-s-VRS-Database-Updater](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B, byte-idéntico al anterior) | 7 | 2026-12-02 | Único multirregulador: FAA + CCAR + NZ CAA + CASA |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 2755,
+     "n_celdas": 6,
+     "celda_licencia": "✅ **CC0-1.0** (7.047 B)",
+     "idx": 2,
+     "fila": "| **Virtual Radar Server (ecosistema)** | [`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater) | ✅ **CC0-1.0** (7.047 B) | 7 | 2026-12-02 | El actualizador multirregulador (FAA + CCAR + NZ CAA + CASA). **Es el único artefacto del plano que toca APAC** |"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 8096,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (7.047 B)",
+     "idx": 1,
+     "fila": "| [`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater) | **CC0-1.0** (7.047 B) | **La única pieza multirreguladora:** FAA + CCAR + NZ CAA + CASA |"
+    }
+   ],
+   "menciones_no_tabla": 4
+  },
+  "itsleeds/openraildata": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 4856,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** — `LICENSE` **7.048 B** (cuerpo sin el salto final: 7.047 B / `6d489af62926`; blob íntegro: `a2010f343487`)",
+     "idx": 1,
+     "fila": "| [itsleeds/openraildata](https://github.com/itsleeds/openraildata) | **CC0-1.0** — `LICENSE` **7.048 B** (cuerpo sin el salto final: 7.047 B / `6d489af62926`; blob íntegro: `a2010f343487`) | **5** | 2025-12-05 | Código **y** dato geográfico de líneas y estaciones para investigación | EMEA |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 33,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`itsleeds/openraildata`](https://github.com/itsleeds/openraildata) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 3807,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926`",
+     "idx": 1,
+     "fila": "| [itsleeds/openraildata](https://github.com/itsleeds/openraildata) | **CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926` | **5** | 2025-12-05 | 🔴 **Mismo cuerpo que el CC0 que la 55 leyó en `vradarserver/standing-data`, y las dos pasadas publican longitudes distintas** |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5587,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (7.048 B)",
+     "idx": 2,
+     "fila": "| [`itsleeds/openraildata`](https://github.com/itsleeds/openraildata) | Datos de **ferrocarril británico** | **CC0-1.0** (7.048 B) |"
+    }
+   ],
+   "menciones_no_tabla": 6
+  },
+  "jalbertbowden/usda-aphis-data": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6374,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** (insignia)",
+     "idx": 2,
+     "fila": "| [`jalbertbowden/usda-aphis-data`](https://github.com/jalbertbowden/usda-aphis-data) | 3 | **CC0-1.0** (insignia) | — | 2016-01-22 | volcado histórico de datos del APHIS |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 43,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`jalbertbowden/usda-aphis-data`](https://github.com/jalbertbowden/usda-aphis-data) | master | 6.555 | CC0 | 🔴 NO | ✅ |"
+    }
+   ],
+   "menciones_no_tabla": 0
+  },
+  "mak4lab/aphis-pet-travel-data": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6372,
+     "n_celdas": 6,
+     "celda_licencia": "⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotocol/vrp-spec`, `vradarserver/standing-data`): **la guardia de tamaño de esta KB lo habría cazado sin red**",
+     "idx": 2,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotoc"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 7718,
+     "n_celdas": 4,
+     "celda_licencia": "`CC-BY (Creative Commons)`",
+     "idx": 1,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | `CC-BY (Creative Commons)` | **CC0** · 7.048 B · `a2010f343487` · `main/LICENSE` | `repos/foundations.md` |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 34,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5588,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (7.048 B)",
+     "idx": 2,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | Requisitos de **viaje con animales** por país | **CC0-1.0** (7.048 B) |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 4189,
+     "n_celdas": 5,
+     "celda_licencia": "**CC-BY (Creative Commons), 7.048 B**, `sha12 a2010f343487` — **NO es MIT y el instrumento lo dejó SOLO**",
+     "idx": 2,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | **CC-BY (Creative Commons), 7.048 B**, `sha12 a2010f343487` — **NO es MIT y el instrumento lo dejó SOLO** | 2023-12-21 | Datos de viaje de mascota del APHIS |"
+    }
+   ],
+   "menciones_no_tabla": 8
+  },
+  "oijauregui/ehdsimaging-r4": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 3665,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos)",
+     "idx": 1,
+     "fila": "| [`oijauregui/ehdsimaging-r4`](https://github.com/oijauregui/ehdsimaging-r4) · [`-r5`](https://github.com/oijauregui/ehdsimaging-r5) | **CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos) | 0 | 2026-11-30 | Guías de implementación de **imagen** para eHDSI, en R4 y R5. **Autor individual, 0 estrellas, licencia impecable. La imagen es justo lo que un segundo diagnóstico transfronterizo n"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 40,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`oijauregui/ehdsimaging-r4`](https://github.com/oijauregui/ehdsimaging-r4) · [`-r5`](https://github.com/oijauregui/ehdsimaging-r5) | master | 7.048 | CC0 | 🔴 NO | ✅ |"
+    }
+   ],
+   "menciones_no_tabla": 1
+  },
+  "oijauregui/ehdsimaging-r5": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 3665,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos)",
+     "idx": 1,
+     "fila": "| [`oijauregui/ehdsimaging-r4`](https://github.com/oijauregui/ehdsimaging-r4) · [`-r5`](https://github.com/oijauregui/ehdsimaging-r5) | **CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos) | 0 | 2026-11-30 | Guías de implementación de **imagen** para eHDSI, en R4 y R5. **Autor individual, 0 estrellas, licencia impecable. La imagen es justo lo que un segundo diagnóstico transfronterizo n"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 40,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`oijauregui/ehdsimaging-r4`](https://github.com/oijauregui/ehdsimaging-r4) · [`-r5`](https://github.com/oijauregui/ehdsimaging-r5) | master | 7.048 | CC0 | 🔴 NO | ✅ |"
+    }
+   ],
+   "menciones_no_tabla": 0
+  },
+  "optgeo/mmx-gtfs": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6925,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** (`LICENSE`, **7.047 B**)",
+     "idx": 1,
+     "fila": "| [`optgeo/mmx-gtfs`](https://github.com/optgeo/mmx-gtfs) | **CC0-1.0** (`LICENSE`, **7.047 B**) | 1★ | 2024-05-02 | Exploración del catálogo como datos. **31 meses sin push: se cita como precedente, no como dependencia** | ⚠️ **referencia, no base** |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 32,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`optgeo/mmx-gtfs`](https://github.com/optgeo/mmx-gtfs) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 1886,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7.047 B)",
+     "idx": 1,
+     "fila": "| [`optgeo/mmx-gtfs`](https://github.com/optgeo/mmx-gtfs) | **CC0-1.0** (7.047 B) | 1 | 2024-05-02 | **31 meses sin push** |"
+    }
+   ],
+   "menciones_no_tabla": 3
+  },
+  "osama-ata/Awesome-AECO": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 2918,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7 048 B, `a2010f343487`)",
+     "idx": 1,
+     "fila": "| [`osama-ata/Awesome-AECO`](https://github.com/osama-ata/Awesome-AECO) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Lista curada AECO (BIM, IFC, gemelos digitales). **Vivo por `ls-remote`, 422 en `search/repositories`.** CC0 es dedicación al dominio público: la lista es dato reutilizable, no código. |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 3153,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7 048 B, `a2010f343487`)",
+     "idx": 1,
+     "fila": "| [`osama-ata/Awesome-AECO`](https://github.com/osama-ata/Awesome-AECO) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Índice curado de herramientas AECO. **CC0 = dominio público**, así que la lista se puede incorporar como dato. Vivo por `ls-remote`, **422 en `search/repositories`**. |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 38,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`osama-ata/Awesome-AECO`](https://github.com/osama-ata/Awesome-AECO) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    }
+   ],
+   "menciones_no_tabla": 1
+  },
+  "quankiquanki/skytrax-reviews-dataset": {
+   "filas": [
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 7548,
+     "n_celdas": 5,
+     "celda_licencia": "✅ **CC0** · 6.556 B · `6a1ee543e528` · `master/LICENSE`",
+     "idx": 2,
+     "fila": "| **Skytrax reviews** | `github.com/quankiquanki/skytrax-reviews-dataset` | ✅ **CC0** · 6.556 B · `6a1ee543e528` · `master/LICENSE` | Reseñas de **aerolínea, aeropuerto, asiento y lounge** de Skytrax. **CC0 = dominio público**: es el corpus de reseñas de aviación más usable que hay en este estrato | Global |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 42,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`quankiquanki/skytrax-reviews-dataset`](https://github.com/quankiquanki/skytrax-reviews-dataset) | master | 6.556 | CC0 | 🔴 NO | ✅ |"
+    }
+   ],
+   "menciones_no_tabla": 0
+  },
+  "uscensusbureau/us-census-bureau-data-api-mcp": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 5560,
+     "n_celdas": 7,
+     "celda_licencia": "**CC0-1.0**",
+     "idx": 3,
+     "fila": "| **US Census Data API MCP** | [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | **109** | **CC0-1.0** | ✅ `LICENSE`, 7.047 B / `6d489af62926` | 🥇 el API de datos del censo de EE. UU. para asistentes. **Lo firma la agencia**, y en dominio público | North America |"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 2899,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (`LICENSE`, 7.047 B / `6d489af62926`)",
+     "idx": 2,
+     "fila": "| [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | **109** | **CC0-1.0** (`LICENSE`, 7.047 B / `6d489af62926`) | 🥇 **el U.S. Census Bureau, la agencia misma** | North America |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6372,
+     "n_celdas": 6,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotoc"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 37,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "intel/market.md",
+     "linea": 3856,
+     "n_celdas": 3,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| Agente firmado por la agencia | [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp), **109★, CC0-1.0** (blob leído, 7.047 B / `6d489af62926`) | `git cat-file` |"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 13989,
+     "n_celdas": 5,
+     "celda_licencia": "CC0-1.0, 7.047 B / `6d489af62926`",
+     "idx": 4,
+     "fila": "| **North America** | [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | **109** | 🥇 **el Census Bureau, la agencia** | CC0-1.0, 7.047 B / `6d489af62926` |"
+    }
+   ],
+   "menciones_no_tabla": 1
+  },
+  "usdot-jpo-ode/wzdx": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 8827,
+     "n_celdas": 5,
+     "celda_licencia": "**Largo** — texto íntegro del CC0",
+     "idx": 0,
+     "fila": "| **Largo** — texto íntegro del CC0 | `usdot-jpo-ode/wzdx` | 7.048 | NO | ✅ |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 5803,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0**, 7.048 B / `a2010f343487`",
+     "idx": 2,
+     "fila": "| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) | 🥇 **USDOT / Joint Program Office** | **CC0-1.0**, 7.048 B / `a2010f343487` | 2018-12-03 → 2024-11-12, **1.605 commits**, **113★**, rama por defecto **`develop`** | **La especificación MISMA publicada como repositorio y en dominio público.** Es el ancla sobre la que creció todo el ecosistema de obras de North America |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6372,
+     "n_celdas": 6,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotoc"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 27,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 3370,
+     "n_celdas": 4,
+     "celda_licencia": "**CC0-1.0**, 7.048 B / `a2010f343487`",
+     "idx": 2,
+     "fila": "| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) — **WZDx** (USDOT) | la **especificación** de intercambio de datos de obras, publicada como repositorio, **113★**, 1.605 commits | **CC0-1.0**, 7.048 B / `a2010f343487` | 🥇 **dominio público: se puede copiar el esquema dentro de un producto cerrado sin obligación alguna.** Es la base más libre del vertical |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5583,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (7.048 B)",
+     "idx": 2,
+     "fila": "| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) + [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | Especificación y modelos de **obra en calzada** (Work Zone Data Exchange) — afectación de ruta en NA | **CC0-1.0** (7.048 B) |"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 14413,
+     "n_celdas": 4,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| **North America** | 🥇 **la especificación MISMA**, [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx), **CC0-1.0** (7.048 B / `a2010f343487`) | **2018-12-03 — PRIMERO.** El tercero más antiguo de los 39 del token es 2020-03-14 | ✅ **vivo**: dos DOT estatales produciendo (**869** y **102** commits), consultora y voluntarios encima |"
+    },
+    {
+     "fichero": "intel/trends.md",
+     "linea": 14435,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0, 7.048 B / `a2010f343487`**",
+     "idx": 1,
+     "fila": "| `usdot-jpo-ode/wzdx` ⟷ [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **CC0-1.0, 7.048 B / `a2010f343487`** | agencia federal ⟷ agencia estatal |"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 15851,
+     "n_celdas": 5,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| 1 | **Largo** (texto íntegro, 7.048 B) | *«…irrevocably and unconditionally **waives**»* | `usdot-jpo-ode/wzdx` | 0 → **18** |"
+    }
+   ],
+   "menciones_no_tabla": 11
+  },
+  "vacationrentalprotocol/vrp-spec": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 1029,
+     "n_celdas": 6,
+     "celda_licencia": "**CC0-1.0** la spec (`LICENSE`, 7.048 B) + **Apache-2.0** el código (`LICENSE-CODE`, 11.358 B)",
+     "idx": 2,
+     "fila": "| **Vacation Rental Protocol (VRP)** | [`vacationrentalprotocol/vrp-spec`](https://github.com/vacationrentalprotocol/vrp-spec) | **CC0-1.0** la spec (`LICENSE`, 7.048 B) + **Apache-2.0** el código (`LICENSE-CODE`, 11.358 B) | 5★ | **2026-11-27** | Oferta de estadía **firmada criptográficamente** y verificable contra la clave pública del dominio del anfitrión: `/.well-known/vacation-rental.json`, J"
+    },
+    {
+     "fichero": "agents/trending.md",
+     "linea": 6551,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (spec) + **Apache-2.0** (código)",
+     "idx": 1,
+     "fila": "| `vacationrentalprotocol/vrp-spec` | **CC0-1.0** (spec) + **Apache-2.0** (código) | 5★ | **2026-11-27** | **Vivo**. Spec, esquemas JSON, contextos JSON-LD, borradores IETF y `skills/` |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 1490,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** spec (7.048 B) + **Apache-2.0** código (11.358 B)",
+     "idx": 1,
+     "fila": "| [`vacationrentalprotocol/vrp-spec`](https://github.com/vacationrentalprotocol/vrp-spec) | **CC0-1.0** spec (7.048 B) + **Apache-2.0** código (11.358 B) | 5★ | `main` / **2026-11-27** | La base. Oferta de estadía firmada (Ed25519, `did:web`, JWKS en `/.well-known/vacation-rental.json`), esquemas JSON versionados, contextos JSON-LD, y la atestación `vrpRegulatoryRegistration` que modela el número "
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6372,
+     "n_celdas": 6,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotoc"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 36,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`vacationrentalprotocol/vrp-spec`](https://github.com/vacationrentalprotocol/vrp-spec) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    }
+   ],
+   "menciones_no_tabla": 2
+  },
+  "vradarserver/standing-data": {
+   "filas": [
+    {
+     "fichero": "agents/trending.md",
+     "linea": 3932,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7.047 B `6d489af62926`)",
+     "idx": 1,
+     "fila": "| [vradarserver/standing-data](https://github.com/vradarserver/standing-data) | **CC0-1.0** (7.047 B `6d489af62926`) | 91 | **2026-12-13** | 🥇 **El espejo comunitario:** 2.967 ficheros CSV fragmentados por prefijo ICAO |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 4761,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (`LICENSE` 7.047 B `6d489af62926`)",
+     "idx": 1,
+     "fila": "| [vradarserver/standing-data](https://github.com/vradarserver/standing-data) | **CC0-1.0** (`LICENSE` 7.047 B `6d489af62926`) | **91** | **2026-12-13** | 🥇 **El cimiento real.** 2.967 ficheros: `aircraft/schema-01/` fragmentado por prefijo ICAO, más `airlines`, `airports`, `routes`, `registration-prefixes`, `code-blocks`, `countries`, `model-type` |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 6372,
+     "n_celdas": 6,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotoc"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 29,
+     "n_celdas": 6,
+     "celda_licencia": "CC0",
+     "idx": 3,
+     "fila": "| [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | main | 7.048 | CC0 | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 3807,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926`",
+     "idx": 1,
+     "fila": "| [itsleeds/openraildata](https://github.com/itsleeds/openraildata) | **CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926` | **5** | 2025-12-05 | 🔴 **Mismo cuerpo que el CC0 que la 55 leyó en `vradarserver/standing-data`, y las dos pasadas publican longitudes distintas** |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 3854,
+     "n_celdas": 5,
+     "celda_licencia": "**CC0-1.0** (7.047 B `6d489af62926`)",
+     "idx": 1,
+     "fila": "| [vradarserver/standing-data](https://github.com/vradarserver/standing-data) | **CC0-1.0** (7.047 B `6d489af62926`) | **91** | **2026-12-13 (ayer)** | 🥇 **El cimiento del plano, y lo mantiene la comunidad, no un regulador.** 2.967 ficheros CSV fragmentados por prefijo ICAO |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 2754,
+     "n_celdas": 6,
+     "celda_licencia": "✅ **CC0-1.0** (7.047 B `6d489af62926`)",
+     "idx": 2,
+     "fila": "| **standing-data (VRS)** | [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | ✅ **CC0-1.0** (7.047 B `6d489af62926`) | 91 | **2026-12-13** | 🥇 **La capa de datos del padrón, sin ninguna restricción.** Aeronaves, aerolíneas, aeropuertos, rutas, prefijos de matrícula. **No es un sistema: es el padrón ya fragmentado y versionado** |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5584,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (7.048 B)",
+     "idx": 2,
+     "fila": "| [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | **Aeronaves, aerolíneas, aeropuertos y rutas** — padrón de referencia para aviación | **CC0-1.0** (7.048 B) |"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 8092,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (7.047 B `6d489af62926`)",
+     "idx": 1,
+     "fila": "| [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | **CC0-1.0** (7.047 B `6d489af62926`) | **La base.** 2.967 CSV fragmentados por prefijo ICAO + aerolíneas, aeropuertos, rutas, prefijos de matrícula, países |"
+    }
+   ],
+   "menciones_no_tabla": 10
+  },
+  "y8y-hq/llms-txt-for-hotels": {
+   "filas": [
+    {
+     "fichero": "agents/top.md",
+     "linea": 160,
+     "n_celdas": 5,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| [y8y-hq/llms-txt-for-hotels](https://github.com/y8y-hq/llms-txt-for-hotels) | **sin archivo de licencia** | **0** | 2026-09-13 | Plantilla de `llms.txt` para hoteles y alojamiento corto, con ejemplos JSON-LD de `Hotel` y `VacationRental`. |"
+    },
+    {
+     "fichero": "agents/top.md",
+     "linea": 8828,
+     "n_celdas": 5,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| **Corto** — aviso oficial de una línea | `y8y-hq/llms-txt-for-hotels` | 181 | NO | ✅ |"
+    },
+    {
+     "fichero": "repos/foundations.md",
+     "linea": 8433,
+     "n_celdas": 6,
+     "celda_licencia": "🥇 **CC0-1.0** · `main/LICENSE` **181 B** · *«y8y has waived all copyright»*",
+     "idx": 1,
+     "fila": "| [y8y-hq/llms-txt-for-hotels](https://github.com/y8y-hq/llms-txt-for-hotels) | 🥇 **CC0-1.0** · `main/LICENSE` **181 B** · *«y8y has waived all copyright»* | 0 | 2026-09-13 | Plantilla `llms.txt` para hoteles y alojamiento de estancia corta, con ejemplos JSON-LD de `Hotel` y `VacationRental` | Plantilla, no código — **y es dominio público** |"
+    },
+    {
+     "fichero": "repos/trending.md",
+     "linea": 45,
+     "n_celdas": 6,
+     "celda_licencia": "CC0 (corto)",
+     "idx": 3,
+     "fila": "| [`y8y-hq/llms-txt-for-hotels`](https://github.com/y8y-hq/llms-txt-for-hotels) | main | 181 | CC0 (corto) | 🔴 NO | ✅ |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5021,
+     "n_celdas": 6,
+     "celda_licencia": "🥇 **CC0-1.0** · `main/LICENSE` **181 B**",
+     "idx": 2,
+     "fila": "| **Plantilla `llms.txt` de hotel** | [y8y-hq/llms-txt-for-hotels](https://github.com/y8y-hq/llms-txt-for-hotels) | 🥇 **CC0-1.0** · `main/LICENSE` **181 B** | 0 | Markdown | Punto de partida **de dominio público** para el manifiesto, con ejemplos de `Hotel` y `VacationRental` |"
+    },
+    {
+     "fichero": "verticals/solutions.md",
+     "linea": 5589,
+     "n_celdas": 3,
+     "celda_licencia": "**CC0-1.0** (aviso corto, 181 B)",
+     "idx": 2,
+     "fila": "| [`y8y-hq/llms-txt-for-hotels`](https://github.com/y8y-hq/llms-txt-for-hotels) | `llms.txt` para hotelería — **visibilidad del hotel independiente ante un agente** | **CC0-1.0** (aviso corto, 181 B) |"
+    },
+    {
+     "fichero": "compose/patterns.md",
+     "linea": 15852,
+     "n_celdas": 5,
+     "celda_licencia": null,
+     "idx": null,
+     "fila": "| 2 | **Corto** (aviso oficial, 181 B) | *«has **waived** all copyright and related or neighboring rights»* | `y8y-hq/llms-txt-for-hotels` | → **19** |"
+    }
+   ],
+   "menciones_no_tabla": 4
+  }
+ },
+ "resumen": {
+  "n_slugs": 21,
+  "slugs_con_al_menos_una_fila_de_tabla": 21,
+  "slugs_SIN_NINGUNA_fila_de_tabla": 0,
+  "total_filas_de_tabla": 109,
+  "total_filas_con_celda_de_licencia_detectada": 89,
+  "total_filas_SIN_celda_de_licencia_detectada": 20
+ }
+}
