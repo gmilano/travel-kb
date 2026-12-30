@@ -1,0 +1,11 @@
+=== CONTROLES DE 142-P6 (misma función resuelve) ===
+POS1 odoo/odoo                -> 20.0                  (esperado 20.0)
+POS2 public-transport/transitous -> main  (esperado main)
+NEG1 gmilano/no-existe-142-p6 -> NOEXISTE   (esperado NOEXISTE)
+NEG2 fictional-org/nada-142   -> NOEXISTE     (esperado NOEXISTE)
+
+poblacion con rama registrada por la 139: 236
+RESUELTOS: 236
+=== CAMBIAN RESPECTO DE LO QUE REGISTRO LA 139 ===
+(ninguno)
+TOTAL QUE CAMBIAN: 0

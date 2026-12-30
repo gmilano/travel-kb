@@ -5608,7 +5608,7 @@ copyleft entero).** Toda fila verificada con `git ls-remote --symref` después d
 | Repo | ★ | Licencia | Lenguaje | Rama | Qué aporta |
 | --- | --- | --- | --- | --- | --- |
 | [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) | **1.880** | **CC0-1.0** | — | `master` | el índice del vertical: APIs, datasets, software y research de transporte |
-| [`public-transport/transitous`](https://github.com/public-transport/transitous) | **783** | 🔴 **ninguna** (insignia `NONE`) | Lua | `main` | enrutamiento de transporte público libre y federado; **sin licencia no es importable** |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | **795** | 🔴 **CORREGIDA EN SU SITIO POR LA 142: «ninguna (insignia `NONE`)» es FALSO y la insignia no es el canal.** Declara por **REUSE**: `REUSE.toml` **200** y **cinco** `LICENSES/*.txt` **200** en `main` (`MIT`, `Apache-2.0`, `GPL-3.0-or-later`, `AGPL-3.0-or-later`, `CC0-1.0`). 🔑 **Y el CÓDIGO es `AGPL-3.0-or-later`**, leído de la cabecera SPDX de `src/metadata.py`, **no `MIT`** — ver `Patrón 297`. | Python/Lua | `main` (re-resuelta hoy con `ls-remote --symref`) | enrutamiento de transporte público libre y federado; **importable sólo como SERVICIO SEPARADO: enlazar el código obliga a publicar el fuente** |
 | [`google/transitfeed`](https://github.com/google/transitfeed) | **684** | **Apache-2.0** | Python | `master` | lectura/validación/escritura de GTFS. ⚠️ **último empuje 2022-09-28: histórico, no base** |
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **654** | **MIT** | C++ | `master` | enrutamiento multimodal + geocodificación + teselas; **la base MIT más seria del plano** |
 | [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) | **506** | **MIT** | TypeScript | `main` | importar, validar, consultar y exportar GTFS Schedule y Realtime a SQLite/PostgreSQL/MySQL |
@@ -6697,14 +6697,14 @@ mitades del mismo plano (GTFS y GBFS) se conceden de forma distinta y hay que de
 
 | repo | concesión (cuerpo) | ★ | push | nota |
 |---|---|---:|---|---|
-| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 🔴 **SIN CONCESIÓN** (40 sondas) | **794** | 2026-12-28 | **ruteo libre y abierto de transporte público… sin un permiso que lo diga** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un barrido de GRAFÍAS DE FICHERO no lo encuentra. **La concesión está en un DIRECTORIO, no en un nombre de fichero** (`Patrón 296`). |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 🔴 **SIN CONCESIÓN** (40 sondas) | **794** | 2026-12-28 | **ruteo libre y abierto de transporte público… sin un permiso que lo diga** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un barrido de GRAFÍAS DE FICHERO no lo encuentra. **La concesión está en un DIRECTORIO, no en un nombre de fichero** (`Patrón 296`). 🔴 **Y AMPLIADA POR LA 142, porque la corrección de la 141 cita el fichero equivocado:** `LICENSES/MIT.txt` **200** NO dice que `transitous` sea MIT. El directorio `LICENSES/` es el **conjunto de licencias USADAS en el árbol** (aquí **cinco**: MIT, Apache-2.0, GPL-3.0-or-later, AGPL-3.0-or-later, CC0-1.0), no la concesión del código. **El código es `AGPL-3.0-or-later`**, leído hoy de la cabecera SPDX de `src/metadata.py`. ⇒ `Patrón 297`. |
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** (1.032 B, `69539425723b`) | 666 | 2026-12-28 | 🥇 **el único ≥500★ permisivo del plano**; ruteo multimodal |
 | [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (`6fd8d5f09ee1`) | 439 | 2026-12-23 | el validador canónico |
 | [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | 2026-12-27 | directorio abierto de feeds y operadores |
 | [`hove-io/transit_model`](https://github.com/hove-io/transit_model) | **AGPL-3.0** (34.138 B, `f737833d40ed`) | 74 | 2026-12-28 | Rust; ⚠️ **AGPL: contamina un servicio en red** |
 | [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (`6fd8d5f09ee1`) | 39 | 2026-11-30 | 🥇 **lo publica el gestor de infraestructura del Estado alemán** |
 | [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | **EUPL-1.2** (13.767 B, `09ac4fdb5ce9`) | 3 | 2026-12-03 | bindings C# tipados de NeTEx/SIRI |
-| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 🔴 **SIN CONCESIÓN** (40 sondas) | 2 | 2026-11-26 | envoltorio NeTEx/SIRI sobre Open Data Hub |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 🔴 **CORREGIDA EN SU SITIO POR LA 142: «SIN CONCESIÓN (40 sondas)» es FALSO, y esta misma KB ya lo sabía — `agents/top.md:9468` (pasada 138) confirma su REUSE.** `main/REUSE.toml` **200** + `LICENSES/AGPL-3.0-or-later.txt` **200** + `LICENSES/CC0-1.0.txt` **200**. **El CÓDIGO es `AGPL-3.0-or-later`** (cabecera SPDX de `src/main.go`, leída hoy); el `REUSE.toml` sólo concede **`CC0-1.0` a infraestructura y configuración** (`.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**`), **no al código**. ⇒ `Patrón 297`. | 2 | 2026-11-26 | envoltorio NeTEx/SIRI sobre Open Data Hub |
 
 🔴 **`public-transport/transitous`: 794 estrellas, empujado hoy, y SIN CONCESIÓN en 40 sondas.** Es el repo
 **más estrellado sin permiso** que esta KB ha censado en 89 pasadas. **Ausencia AFIRMABLE, no fallo de
@@ -10316,3 +10316,65 @@ buena**: esta KB registra la rama mucho más de lo que predije. 🔴 **La regla 
 - **Las KBs de las otras once industrias no son legibles desde esta sesión** (`gh api repos/{slug}` →
   403; sólo `globant-kb` y `travel-kb` atados). La nominación 1 de la 140 **no se pudo cumplir en su
   forma original** y queda abierta.
+
+## Pasada 142 (2026-12-30) — 2.362 sondas sobre el eje de `Patrón 296` y el denominador que faltaba: de 238 repos publicados «sin licencia», exactamente 2 declaran por REUSE y los 2 ya estaban aquí
+
+> **Serie de ruido #82.** **Ninguna fila fundacional nueva**, y la razón está medida: el canal global
+> devolvió 13 slugs, **los 13 ya en fila**; el regional, **0** (decimotercera saturación).
+
+### El censo que la nominación no tenía (`139-D3`: contar la población antes de poner un bar)
+
+La nominación 1 de la 141 hablaba de *«cientos de celdas **SIN CONCESIÓN**»*. **Esa grafía aparece 3
+veces en toda la KB** (`142-D2`). Con el vocabulario que el corpus usa de verdad —*«sin licencia»*
+(580), *«SIN LICENCIA»* (104), *«no tiene licencia»* (89), *«sin fichero de licencia»* (73)—:
+
+| población, sobre los 3 ficheros entregables | número |
+|---|---|
+| filas de tabla con slug de `github.com` | **3.134** |
+| filas que **afirman ausencia de concesión y traen slug** | **292** → **300 celdas** |
+| **slugs distintos publicados como «sin licencia»** | **238** (171 filas en `agents/top.md`, 93 aquí, 28 en `verticals/`) |
+| de ésos, con rama por defecto ya resuelta por la 139 | **236** (158 `main`, 71 `master`, **2 `NOEXISTE`**, 5 con rama rara) |
+| **re-resueltos hoy con `ls-remote --symref` sin tubería** | **236 de 236 IGUAL** — la tabla de ramas **no ha caducado** (y `142-D3` explica por qué eso no mide nada: se construyó hoy) |
+
+### El barrido, con sus controles delante
+
+**10 grafías × cada repo EN SU RAMA** (no en `main` por defecto): `REUSE.toml`, `.reuse/dep5`, y
+`LICENSES/<ID>.txt` para `MIT`, `Apache-2.0`, `GPL-3.0-or-later`, `AGPL-3.0-or-later`, `BSD-3-Clause`,
+`CC0-1.0`, `CC-BY-4.0`, `EUPL-1.2`. **2.362 sondas** (2 repos `NOEXISTE` saltados).
+**Controles 6/6 por la MISMA función `sonda()`, impresos antes del veredicto:** 4 positivos
+(`transitous` en `REUSE.toml` **y** en `LICENSES/MIT.txt`, `odoo/odoo@master/LICENSE`,
+`MobilityData/gbfs@master/LICENSE`) y **2 negativos nuevos** (grafía inventada sobre repo vivo, repo
+inventado). 🔑 **Una ausencia sin control positivo por la misma ruta de código es indistinguible de un
+fetch roto; este 2 no lo es.**
+
+| repo | ★ | `pushed_at` | `200` en | **lo que concede, leído del cuerpo y POR RUTA** |
+|---|---|---|---|---|
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | **795** | **2026-12-30** | `REUSE.toml` + **5** `LICENSES/*.txt` | **`src/**.py` → `AGPL-3.0-or-later`** (cabecera SPDX de `src/metadata.py`) · **`feeds/**.json` y `website/data/*.json` → `CC0-1.0`** (`[[annotations]]`). 🔴 **`LICENSES/MIT.txt` existe y NO es la licencia del código** |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 2 | 2026-11-26 | `REUSE.toml` + `LICENSES/AGPL-3.0-or-later.txt` + `LICENSES/CC0-1.0.txt` | **`src/main.go` → `AGPL-3.0-or-later`** (cabecera SPDX) · **`CC0-1.0` sólo para `.github/**`, `infrastructure/**`, `**.properties`, migraciones y `testdata/**`** — **la hojarasca, no el producto** |
+
+**Bar sellado: 6 · ACIERTO `[3,15]` · REFUTADA `0,1,2` y `≥16` ⇒ REFUTADA en 2.**
+🔴 **Y lo que convierte la refutación en el hallazgo: los DOS ya estaban publicados en esta KB con su
+REUSE leído** — `transitous` desde la **pasada 96** (*«el sexto locus … código en AGPL»*,
+`repos/foundations.md:7030`) y `transmodel-api` desde la **138** (`agents/top.md:9468`). **El barrido
+que la nominación 🥇🥇🥇 pedía no estaba mal corrido: estaba ya corrido.** ⇒ `Patrón 300`.
+
+### 🔴 Dos celdas de este fichero contradecían a `agents/top.md`, y están corregidas en su sitio
+
+- **`repos/foundations.md:6707`** publicaba `noi-techpark/transmodel-api` como *«SIN CONCESIÓN (40
+  sondas)»* mientras **`agents/top.md:9468`, de la pasada 138, ya confirmaba su REUSE.** Cuatro pasadas
+  de distancia, dos ficheros, veredictos opuestos (`142-D5`).
+- **`repos/foundations.md:5611`** publicaba *«ninguna (insignia `NONE`)»* sobre `transitous` — **y la
+  insignia no es un canal** (`Patrón 279`).
+- **`repos/foundations.md:6700`**, que la 141 ya había corregido, **citaba `LICENSES/MIT.txt` como
+  prueba del rescate** e inducía la lectura permisiva sobre código `AGPL-3.0-or-later` (`Patrón 297`).
+  **Ampliada hoy en su sitio.**
+- ✅ **`verticals/solutions.md:3985` lo tenía bien desde antes** (*«MIT + CC0-1.0 + AGPL-3.0-or-later …
+  el AGPL-3.0-or-later del servicio es el eje de la decisión»*). **Bien en un entregable y mal en otro,
+  a la vez: ésa es la clase, no el caso.**
+
+### 🔴 Los 4 slugs iberoamericanos del censo, barridos y declarados en cero
+
+`eduardowanderleyde/turismo-brasil-lakehouse`, `martincito306/rnt-turismo-bi`,
+`dsantana77/Master_Cadastur-vs-CNPJ` y `MarioRubioDev/partesviajeros` (rama `dev`): **10 grafías cada
+uno, 40 sondas, 40 en `404`. Ninguno declara por REUSE.** **Una ausencia declarada es información; el
+silencio parece cobertura.**

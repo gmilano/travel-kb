@@ -6226,3 +6226,45 @@ operadores, **GPLv2** — copyleft, no permisiva), **Travilo** y **TravelCRM** (
 en la fuente**). **Nada verificable bajo MIT/Apache/BSD ⇒ 0 filas nuevas.** El hueco que esta KB
 lleva registrando —*«no existe un ERP de travel open source y permisivo»*— **sigue abierto y hoy se
 vuelve a medir, no a suponer.**
+
+## Pasada 142 (2026-12-30) — ninguna plataforma vertical nueva, y la columna que falta no es una columna: es una FILA POR RUTA
+
+> **Serie de ruido #82.** La consulta obligada `open source platform travel ERP CRM MIT Apache`
+> devolvió **0 plataformas verticales de travel bajo licencia permisiva verificable**, y se dice:
+> `Travilo` y `travelcrm` **no publican licencia** en los resultados, `iCaro` es **GPLv2** (copyleft),
+> `ERPNext` es **GPLv3**, y las páginas de PHPTravels son **material comercial de proveedor** que
+> menciona MIT/Apache en general sin que ningún repositorio concreto lo acredite. **Ninguna fila
+> nueva**, cuarta pasada seguida.
+
+### 🥇🥇 La corrección estructural de esta pasada: una celda por repositorio NO PUEDE representar un árbol SPDX
+
+Este fichero ya tenía, en `verticals/solutions.md:3985`, **la única celda de toda la KB que leyó bien
+`transitous`**: *«MIT + CC0-1.0 + AGPL-3.0-or-later (REUSE) … el AGPL-3.0-or-later del servicio es el
+eje de la decisión … las FICHAS de feed son CC0-1.0: la lista se puede tomar entera y sin
+condiciones»*. **Mientras tanto `repos/foundations.md` publicaba «sin licencia» del mismo slug.**
+
+🔑 **Lo que la 142 añade no es una corrección a esa celda: es la razón por la que acertó.** Acertó
+porque **partió el slug por RUTA**. Los dos únicos repositorios de los 238 que declaran por el eje de
+`Patrón 296` **conceden cosas distintas a ficheros distintos del mismo repositorio**:
+
+| plataforma / pieza | ruta dentro del repo | licencia | canal | **¿entregable white-label?** |
+|---|---|---|---|---|
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) — **catálogo de *feeds*** | `feeds/**.json`, `website/data/*.json` | **CC0-1.0** | `REUSE.toml`, bloque `[[annotations]]` con su `path` | ✅ **SÍ, entero y sin atribución.** Es dominio público efectivo |
+| el mismo slug — **motor de ruteo** | `src/**.py` | **AGPL-3.0-or-later** | cabecera `# SPDX-License-Identifier:` de `src/metadata.py` | 🔴 **NO.** Copyleft de red: ofrecerlo como SaaS obliga a publicar el fuente modificado |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) — **envoltorio NeTEx/SIRI** | `src/main.go` | **AGPL-3.0-or-later** | cabecera `// SPDX-License-Identifier:` | 🔴 **NO**, por la misma razón |
+| el mismo slug — **CI y configuración** | `.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**` | **CC0-1.0** | `REUSE.toml` | ⚠️ **Irrelevante para el encargo: es la hojarasca.** 🔴 **Leer esta cláusula sin leer su `path` publica la licencia del CI como si fuera la del producto** |
+
+🔴 **El aviso de propuesta, y es nuevo:** un cliente que pide *«el catálogo de feeds de transporte
+público europeo»* y uno que pide *«el motor de ruteo»* **reciben respuestas de licencia OPUESTAS sobre
+el mismo slug**. Una tabla con **una celda por repositorio les da la misma respuesta a los dos**, y una
+de las dos está mal. ⇒ **`Receta P142-3`**, que es el formato de entrega: **una fila por ruta.**
+
+### ⬜ Lo que la consulta de plataformas devolvió y por qué no es fila
+
+| candidato | por qué no entra |
+|---|---|
+| `Travilo` (SourceForge) | booking + ticketing + finanzas + CRM, **licencia no publicada en los resultados**. **Sin licencia leída no hay fila** |
+| `travelcrm` (PyPI, Pyramid) | CRM para agencias, **licencia no publicada en el snippet**. Sin fichero leído, no hay fila |
+| `iCaro` (SourceForge) | **GPLv2**. Copyleft fuerte: no es base para un entregable propietario del cliente |
+| `frappe/erpnext` | **GPLv3**, y **ya está en fila** en esta KB (10 celdas). No es vertical de travel |
+| páginas de **PHPTravels** | **material comercial de proveedor** que menciona MIT/GPL/Apache *en general*; vende además un escalón comercial. **Una mención genérica en una página de marketing no es una concesión** |

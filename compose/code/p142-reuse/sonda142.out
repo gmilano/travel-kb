@@ -1,0 +1,23 @@
+=== CONTROLES DE 142-P1 (misma ruta de codigo que el barrido) ===
+POS1 transitous@main/REUSE.toml      = 200   (esperado 200 — el caso que midio la 141)
+POS2 transitous@main/LICENSES/MIT.txt= 200   (esperado 200)
+POS3 odoo/odoo@master/LICENSE        = 200   (esperado 200)
+POS4 MobilityData/gbfs@master/LICENSE= 200   (esperado 200)
+NEG1 transitous grafia inventada     = 404   (esperado 404)
+NEG2 repo inventado                  = 404   (esperado 404)
+CONTROLES: 6/6
+
+poblacion: 238 slugs
+SONDAS CORRIDAS: 2360
+=== 200 (grafia x repo) ===
+noi-techpark/transmodel-api	main	REUSE.toml
+noi-techpark/transmodel-api	main	LICENSES/AGPL-3.0-or-later.txt
+noi-techpark/transmodel-api	main	LICENSES/CC0-1.0.txt
+public-transport/transitous	main	REUSE.toml
+public-transport/transitous	main	LICENSES/MIT.txt
+public-transport/transitous	main	LICENSES/Apache-2.0.txt
+public-transport/transitous	main	LICENSES/GPL-3.0-or-later.txt
+public-transport/transitous	main	LICENSES/AGPL-3.0-or-later.txt
+public-transport/transitous	main	LICENSES/CC0-1.0.txt
+=== REPOS DISTINTOS CON AL MENOS UN 200 ===
+2

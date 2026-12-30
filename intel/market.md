@@ -29926,3 +29926,170 @@ vivas. En un pliego, esa celda sola descalifica la propuesta o la gana.**
 - **`region` del *frontmatter* se deja en `Global`**, que es el valor correcto para un fichero que
   cubre las cuatro: el vocabulario cerrado es **North America · EMEA · APAC · LATAM · Global** y este
   fichero no es de ninguna de las cuatro en exclusiva. **Cuatro `###` regionales, ningún `### Global`.**
+
+## Tamaño de mercado — addendum de la pasada 142 (2026-12-30)
+
+**No se añade ninguna cifra nueva de tamaño, y se dice por qué.** Las cuatro consultas globales y las
+cuatro regionales de esta pasada devolvieron, en materia de tamaño: el **93,7 M USD (2024) → 372,6 M
+USD (2029)** de *AI in Tourism* para LATAM (MarketsandMarkets, **fuente secundaria de proveedor**, ya
+citada en pasadas anteriores) y una horquilla de adopción que **se contradice consigo misma** y que
+la 140 ya había ensanchado. **No se promedia, no se convierte en base de cálculo y no se reemite como
+si fuera medición propia.**
+
+🔴 **La contradicción de la 139/140 sigue abierta y la 142 la deja igual de abierta, con los dos
+extremos delante:** para *«reservar con un agente»* conviven **«por debajo del 1–2 % del volumen en
+los mayores actores»** (Skift, que además se niega explícitamente a respaldar un porcentaje) y
+**«15–50 % de los billetes de avión en dos años»** (cobertura de The Phocuswright Conference 2026,
+que es un **pronóstico**, no una medición). **Son el mismo acto y difieren en un factor de 25.**
+🔑 **Para una propuesta: el número que se cite decide el caso de negocio, así que se cita el acto
+—planificar, comparar, reservar, pagar— y no el porcentaje.**
+
+## Oportunidades por región — pasada 142 (2026-12-30): las cuatro consultas regionales devolvieron CERO repositorios por decimotercera vez, y lo que sí devolvieron cambia el ENTREGABLE, no la tecnología
+
+> **Medición previa, con sus controles (4/4):** las 4 consultas regionales devolvieron **0 slugs de
+> `github.com`** — prensa sectorial, informes de analista y PDFs de proveedor. **Decimotercera
+> saturación consecutiva del canal regional** (`142-P4` ACIERTO). **Esto NO quiere decir que no pase
+> nada en las regiones: quiere decir que lo que pasa no llega como repositorio.** Y es lo que
+> justifica que esta sección se escriba desde prensa fechada y no desde tablas de repos.
+
+### North America
+
+- **Adopción, con la discrepancia delante.** Deloitte mide que el uso de AI generativa en
+  planificación de viaje **se triplicó de 2023 a 2025**, liderado por *millennials*. Skift sitúa las
+  reservas referidas por AI **por debajo del 1–2 % del volumen** en los mayores actores **y se niega
+  explícitamente a respaldar un porcentaje**. 🔑 **Planificar está adoptado; reservar no.** Es la
+  misma frontera que esta KB publica desde la primera pasada y sigue sin moverse.
+- **Regulación: el movimiento de 2026 es de marco, no de sector.** La Casa Blanca publicó en **marzo
+  de 2026** recomendaciones legislativas para un **marco federal único de AI**, que apuntan a
+  **preempción** del mosaico estatal. **Y se declara la ausencia: en las consultas de esta pasada no
+  apareció NI UNA norma de AI de viajes promulgada en North America.** Lo que sí aparece como foco de
+  las autoridades es **la discriminación en precio, asignación de asiento y prioridad de atención**.
+- **Actores con fecha:** **Google** pasó la reserva hotelera agéntica a **pruebas en vivo en EE. UU.
+  en agosto de 2026**. **Frontier Airlines** amplió su despliegue analítico **AVIATAR** en diciembre
+  de 2025. El cartel de The Phocuswright Conference 2026 (United, Hilton, Airbnb, Priceline, Expedia
+  Group, Google) dice quién se sienta en la mesa.
+- 🥇 **La oportunidad, y es la de siempre dicha con el hallazgo de esta pasada:** el comprador compra
+  **responsabilidad**, y la higiene de licencia aquí es **diligencia interna**, no entregable. **Pero
+  `142-P1` acaba de medir que un repositorio de 795★ empujado hoy declara `AGPL-3.0-or-later` en una
+  cabecera SPDX y `license: null` en la API.** Un *due diligence* de NA construido sobre el campo de
+  la API **no vería el copyleft de red** del componente de ruteo que acabaría dentro de un SaaS.
+- 🔴 **Ausencia declarada:** cero repositorios nuevos; cero normas de AI de viajes promulgadas en la
+  región en estos resultados; cero fuentes primarias (todo prensa sectorial e informes de analista).
+
+### EMEA
+
+- **Adopción, de la encuesta más grande que devolvió la consulta.** El informe EMEA 2026 de **Marriott
+  Bonvoy** (más de **22.000 adultos en 11 mercados**, **fuente de parte interesada**) da **más de la
+  mitad** usando AI para planificar o investigar y un **50 %** dispuesto a usarla **para reservar
+  alojamiento en el futuro** — *en el futuro*, que es otra vez la misma frontera. Simon-Kucher
+  (global): **42 %** en planificación de itinerario, **33 %** en traducción.
+- **Las barreras del lado del operador están medidas y son de INTEGRACIÓN, no de modelo:** privacidad
+  y seguridad del dato **46 %**, coste **42 %**, **dificultad de integrar AI con sistemas legados
+  40 %**. 🔑 **Tres de las tres son de arquitectura, y ninguna es de calidad del modelo.**
+- **Inversión:** las startups europeas de AI de viajes levantaron **158 M USD en los tres primeros
+  trimestres de 2026**, **más del 20 % de la financiación europea de riesgo divulgada del vertical**
+  (Skift, fuente secundaria).
+- **Regulación: es la región donde la regulación ES el producto.** El **AI Act** entra en aplicación
+  plena y la Comisión ha emitido **directrices de transparencia**. Skift encuadra el problema como
+  **mercado fragmentado**: la misma capacidad tiene que cumplir en varias jurisdicciones a la vez.
+- 🥇 **La oportunidad concreta de esta pasada, y es nueva en la forma:** **el entregable EMEA es el
+  inventario SPDX del árbol, no el listado de licencias.** `142-P1` midió dos proyectos europeos de
+  transporte público (**`transitous`**, Alemania/comunidad, y **`noi-techpark/transmodel-api`**,
+  Bolzano) que declaran **por REUSE con cabecera SPDX por fichero** y cuyo **código es
+  `AGPL-3.0-or-later`** mientras sus **datos son `CC0-1.0`**. **Un cliente EMEA que quiera el catálogo
+  de *feeds* puede tomarlo entero y sin condiciones; si enlaza el código, publica el fuente del
+  servicio.** Esa frase, con la cabecera citada, **es facturable** — ver `Receta P142-3`.
+- 🔴 **Ausencia declarada:** cero repositorios nuevos; **cero acciones de ejecución contra proveedores
+  de AI de viajes en EMEA** en estos resultados; **cero acceso a los dominios oficiales de la UE desde
+  este entorno** (limitación de la sesión, no del mercado).
+
+### APAC
+
+- **Es la región con la adopción más alta medida, y de los dos lados.** **64 %** de los viajeros APAC
+  usando AI (Booking.com), **63 %** de los viajeros asiáticos esperando usarla en su próximo viaje
+  (perspectiva Agoda 2026), y del lado empresa el informe APAC de Expedia da **79 % de las empresas de
+  viajes ya usando AI y 97 % con planes de hacerlo** (las tres son **fuentes de parte interesada** y
+  ninguna es auditada).
+- **El actor que importa para un estudio es el punto de enchufe, no la OTA:** **Fliggy** publicó la
+  *skill* **`flyai`** para que un desarrollador añada reserva de viaje a un agente. 🔴 **Y esta pasada
+  lo midió por fichero: [`yealexchen/flyai`](https://github.com/yealexchen/flyai) —que esta KB cita en
+  162 celdas— declara MIT en su README (*«fully open source under the MIT license»*, `## License →
+  MIT`) y NO TIENE FICHERO DE CONCESIÓN en cinco grafías.** Por `Patrón 279` **eso no concede nada**.
+  **El punto de enchufe de la región más adoptada del mundo no trae permiso de uso escrito.**
+- **Regulación: el regulador que pesa es el de PLATAFORMA, no el de AI.** El resultado regulatorio más
+  nítido de las consultas es la **multa antimonopolio a Trip.com** por las autoridades chinas. **Y se
+  declara la ausencia, por segunda pasada consecutiva: cero marco de AI de viajes en APAC en estos
+  resultados**; lo que aparece es **diversidad regulatoria entre mercados** como presión, no una norma.
+- 🥇 **La oportunidad:** el comprador compra **interfaz** (superapp, OTA china exportando hacia fuera).
+  El riesgo que el estudio tiene que nombrar antes de firmar **no es el modelo: es que la pieza de
+  integración más usada de la región no tenga concesión escrita.**
+- 🔴 **Ausencia declarada:** cero repositorios nuevos; cero marco regulatorio de AI de viajes
+  específico de APAC; cero fichero de concesión en el `flyai` de la *skill* de Fliggy.
+
+### LATAM
+
+- **Adopción: la región lidera en FAMILIARIDAD y eso no es lo mismo que uso.** Un estudio patrocinado
+  por Booking.com (**fuente de parte interesada, marcada**) da **89 % de familiaridad con la AI**, la
+  más alta del mundo. Skift observa que la planificación de viaje en la región **se apoya mucho en
+  buscador**, lo que crea las condiciones para una adopción rápida del descubrimiento conducido por AI.
+  🔑 **Familiaridad 89 % y reserva agéntica ~0 % es exactamente la misma brecha de las otras tres
+  regiones, con el extremo de arriba más alto.**
+- **Tamaño:** **93,7 M USD (2024) → 372,6 M USD (2029)** para *AI in Tourism* en LATAM
+  (MarketsandMarkets, **proveedor, fuente secundaria**, no se usa como base de cálculo).
+- **Los actores son GOBIERNOS, y es lo que distingue a la región.** **MINCETUR y PROMPERÚ** integraron
+  un **asistente de viaje con AI en la propia plataforma oficial `Peru.travel`**; la **app nacional de
+  viaje de Chile** incorpora asistente; **Rappi** empuja viajes con fidelización y personalización;
+  **Civitatis** publica sobre confianza *«AI-powered, human-led»*. 🔑 **Es la única región donde el
+  comprador de referencia es un organismo público, y por eso la licencia es REQUISITO DE PLIEGO.**
+- **Regulación: ausencia declarada, por tercera pasada consecutiva.** **Cero regulación de AI de
+  viajes específica de LATAM** en las consultas de esta pasada. Lo único regulatorio que apareció fue
+  una mención de pasada al AI Act europeo. **Un pliego peruano o chileno de 2027 se escribirá, hoy,
+  sin una norma sectorial que lo guíe — y eso traslada el peso a los pliegos de contratación.**
+- 🥇 **La oportunidad, afilada por el hallazgo de esta pasada:** en un pliego público, **«MIT» tomado
+  de un README no sobrevive a una revisión jurídica.** `142-P1` midió que **cuatro de los cinco
+  conflictos de licencia resueltos hoy se resolvían CONTRA la celda que afirmaba familia**, porque la
+  familia venía de un README y no de un fichero. **Entregar el árbol SPDX con la cabecera citada,
+  fichero por fichero, es el entregable LATAM de esta pasada** — `Receta P142-1` y `Receta P142-3`.
+- 🔴 **Ausencia declarada:** cero repositorios nuevos; cero regulación sectorial; **cero fichero de
+  concesión** en `eduardowanderleyde/turismo-brasil-lakehouse`, `martincito306/rnt-turismo-bi`,
+  `dsantana77/Master_Cadastur-vs-CNPJ` y `MarioRubioDev/partesviajeros`, los cuatro slugs
+  iberoamericanos del censo de 238, **ninguno de los cuales declara por REUSE** (barridos hoy, 10
+  grafías cada uno, 40 sondas en `404`).
+
+## Pasada 142 (2026-12-30) — lectura cruzada entre regiones
+
+**Las cuatro regiones compran la misma capacidad y la diferencia está en QUIÉN pregunta por la
+licencia:** en **North America** la pregunta la hace el departamento jurídico del cliente *después* de
+firmar (diligencia interna); en **EMEA** la hace el **AI Act y el integrador del legado**, a la vez;
+en **APAC** **no la hace nadie** —y por eso el punto de enchufe más usado de la región no tiene
+fichero de concesión—; en **LATAM** la hace **un pliego público, por escrito y antes de firmar**.
+
+🔑 **La consecuencia operativa de esta pasada es una y es nueva: el entregable de higiene ya no es una
+tabla de licencias, es un ÁRBOL SPDX.** Los dos únicos repositorios de los 238 que declaran por el eje
+de `Patrón 296` **conceden cosas distintas a ficheros distintos del mismo repositorio** —código
+`AGPL-3.0-or-later`, datos y configuración `CC0-1.0`—, y **una tabla con una celda por repositorio no
+puede representar eso**. Un cliente EMEA que pida *«el catálogo de feeds»* y un cliente que pida *«el
+motor de ruteo»* reciben **respuestas de licencia opuestas sobre el mismo slug**.
+
+🔴 **Y el aviso que vale para las cuatro regiones, medido hoy seis veces seguidas:** `license.spdx_id`
+de la API de GitHub devolvió **`null`** para los dos repositorios REUSE y **`NOASSERTION`** para
+`odoo/odoo`, cuyo cuerpo dice `LGPL-3.0`. **Una diligencia de licencia construida sobre ese campo
+devuelve «sin determinar» precisamente en los casos que más importan.**
+
+### 🔧 Higiene de esta pasada
+
+- **8 consultas obligadas, corridas enteras, año CALCULADO (`date +%Y` → 2026), no fijado.** Canal
+  regional: **0 repositorios nuevos** (decimotercera saturación, `142-P4` ACIERTO, 4/4 controles).
+  Canal global: **13 slugs, los 13 YA en fila** (`142-P5` ACIERTO).
+- **Toda cifra de esta sección lleva su fuente y su sesgo.** Las de parte interesada van marcadas
+  (Marriott Bonvoy, Booking.com, Agoda, Expedia, MarketsandMarkets); **no se promedia ninguna** y
+  ninguna es base de cálculo. **La contradicción 1–2 % / 15–50 % se publica como contradicción.**
+- 🔴 **Ausencias declaradas, no omitidas:** 0 repositorios en las 4 consultas regionales; **0 norma de
+  AI de viajes promulgada en North America**; **0 acción de ejecución en EMEA**; **0 marco de AI de
+  viajes en APAC**; **0 regulación de AI de viajes específica de LATAM** (tercera pasada seguida);
+  0 plataforma vertical de travel nueva bajo licencia permisiva verificable; **0 fichero de concesión
+  en los 4 slugs iberoamericanos del censo**; **0 acceso a las KBs de las otras once industrias desde
+  esta sesión** (`gh api repos/{slug}` → 403, cuarta pasada que lo declara en vez de omitirlo).
+- **`region` del *frontmatter* se deja en `Global`**: vocabulario cerrado **North America · EMEA ·
+  APAC · LATAM · Global**, y este fichero cubre las cuatro sin ser de ninguna en exclusiva.
+  **Cuatro `###` regionales, ningún `### Global`.**

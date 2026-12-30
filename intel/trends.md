@@ -28602,3 +28602,165 @@ de `technology`, salvo que alguien integre la rama en `main`.**
 y la decisión es del dueño del repositorio. **El bloqueo queda nombrado con su medición al lado, que es
 lo único que una pasada puede hacer con él.** ⇒ **Nominación 9 para la 142**, y la más barata de todas:
 **integrar `claude/ecstatic-mccarthy-o7j1k0` en `main`**, o dar a la tarea programada una rama fija.
+
+## Añadido 2026-12-30 (pasada 142) — el directorio de licencias no es la concesión, el mismo canal descubierto por tercera vez, y la regla de contradicción que no podía ver el par más caro
+
+> **Serie de ruido #82.** Sobre sellado en `8758f8e` **antes de la primera búsqueda y antes de correr
+> un solo instrumento de medición**; marcador en `compose/predictions_pasada142_scored.md`, commit
+> aparte. **El sobre no se anotó.** **3 ACIERTO — 3 REFUTADA**, y las dos cosas que más valen salieron
+> de una refutación y de un control positivo que falló.
+
+### 1. 🥇🥇🥇 `LICENSES/MIT.txt` prueba que MIT se usa en el árbol, no que el proyecto sea MIT — y la corrección de ayer cita justo ese fichero
+
+La 141 rescató la celda *«`transitous`: SIN CONCESIÓN en 40 sondas»* y la corrigió **citando
+`LICENSES/MIT.txt` (200)**. Leído hoy un nivel más abajo:
+
+- `main/REUSE.toml` → **200**; `LICENSES/` → **cinco** cuerpos en 200 (`MIT`, `Apache-2.0`,
+  `GPL-3.0-or-later`, `AGPL-3.0-or-later`, `CC0-1.0`).
+- **`src/metadata.py` → `# SPDX-License-Identifier: AGPL-3.0-or-later`.**
+- `REUSE.toml` concede **`CC0-1.0`** a `feeds/**.json` y `website/data/*.json` — **los datos**.
+
+🔑 **Un directorio `LICENSES/` es el CONJUNTO de licencias que el árbol USA; la concesión del código
+está en la cabecera SPDX de cada fichero.** ⇒ **`Patrón 297`**. **Y la dirección del error es
+PERMISIVA**, la peligrosa: la 141 midió el primer error restrictivo de esta flota y la 142 mide su
+inverso **sobre el mismo repositorio que la 141 acababa de rescatar**.
+
+✅ **Una sola celda de esta KB lo tenía bien todo el tiempo:** `verticals/solutions.md:3985` ya decía
+*«MIT + CC0-1.0 + AGPL-3.0-or-later … el AGPL-3.0-or-later del servicio es el eje de la decisión»*.
+🔴 **Bien en el entregable de plataformas y mal en el de fundacionales, simultáneamente** — que es la
+clase que la sección 3 mide.
+
+### 2. 🥇🥇🥇 El mismo canal, descubierto TRES veces, con el número bajando
+
+| pasada | cómo lo llamó | dónde |
+|---|---|---|
+| **96** (2026-12-29) | *«el **SEXTO locus** … la concesión está **POR FICHERO**»*, y ya decía *«datos CC0-1.0, código AGPL»* | `repos/foundations.md:7030`, `intel/trends.md:20432` |
+| **129** | `Patrón 252`, tabla de 3 rutas, **ya leyendo `src/fetch.py` → AGPL-3.0-or-later** | `agents/top.md:8870`–`8903` |
+| **141** | **`Patrón 296`**, *«el **quinto** canal … el primero que no es un fichero»* | `repos/trending.md` |
+
+🔑 **La 96 lo llamó sexto y la 141 lo llamó quinto, 45 pasadas después: una secuencia global de
+patrones numera igual de bien lo nuevo y lo repetido, así que NO DETECTA un re-descubrimiento.**
+⇒ **`Patrón 300`**. **Y la nominación 1 de la 141 —la 🥇🥇🥇, «el hallazgo más barato de verificar»—
+mandó a esta pasada a descubrirlo por cuarta vez.** 2.362 sondas, 2 repositorios, **los dos ya en esta
+KB con su REUSE leído**. **El barrido no estaba mal corrido: estaba ya corrido.**
+
+### 3. 🥇🥇 La regla de `141-P1` no podía ver el par (ausencia, familia)
+
+`141-P1` selló: se contradicen **si y sólo si ambos conjuntos de familias son NO VACÍOS**. **Una celda
+de ausencia tiene el conjunto vacío** ⇒ el par (ausencia, familia) **estaba excluido por la propia
+definición**. ⇒ **`Patrón 299`**. Censo cruzado de hoy (CERO RED, **no es cota, no se puntúa**):
+**178** slugs con ausencia pura, **1.409** con familia afirmada, **11 con las dos cosas** y **los 11
+con las dos caras en ficheros DISTINTOS**. Resueltos leyendo el fichero:
+
+- **1 da la razón a la familia:** `JourniOne-ai/JourniOne-Planning-Skills` **sí tiene** `main/LICENSE`
+  → `MIT License · Copyright (c) 2026 JourniOne`. 🔑 **La celda de ausencia era CIERTA el 2026-11-23**
+  y el proyecto añadió el fichero después. **No era un error: era una celda sin fecha.**
+- **4 dan la razón a la ausencia, y las 4 por la misma causa:** `yealexchen/flyai` (**15 celdas MIT**),
+  `michaelpersonal/trip-optimizer` (**25 celdas MIT**), `tanayshah11/travel-mcp-server` (2) y
+  🔴 `prakashsanker/flights-mcp-server` (**3 celdas MIT y su README NO MENCIONA LICENCIA NI UNA VEZ**).
+  Los tres primeros declaran MIT **en el README**, y por `Patrón 279` **eso no concede nada**.
+- **2 son artefactos del instrumento** (`142-D4`), ver abajo.
+
+🔑 **El modo de fallo dominante de esta KB no es declarar ausencia de más: es publicar `MIT` desde un
+README.** ⇒ **`Receta P142-1`**.
+
+### 4. 🔴 El ancla de un umbral puede estar en el ENCABEZADO, y dos geometrías han fallado ya
+
+`141-D3` midió que la ventana de ±160 caracteres deja fuera *«up to 100 active listings»* de
+`repull-channel-manager`. El sobre de la 142 selló el cambio a **ancla de FRASE**. **Falla igual.**
+La razón, leída del cuerpo: el umbral vive en una **viñeta** cuya frase no contiene ninguna palabra de
+licencia, y el ancla está en el **encabezado markdown que gobierna la lista**
+(`## You can use the Repull Channel Manager FREE if you are…`). 🔑 **Dos geometrías de ancla —ventana
+de caracteres y frase— fallan sobre el mismo cuerpo porque el ancla no está en el texto vecino: está
+en el ENCABEZADO que lo gobierna.** ⇒ **`Patrón 298`**. **Es la misma lección que `Patrón 296`: el eje
+estaba equivocado, no el tamaño.** El arreglo correcto —ancla con alcance de encabezado— **se nomina
+para la 143 con bar, y NO se aplica ni se anuncia sin puntuar** (`obligación 145`).
+
+### 5. ⬜ Lo que los dos canales de búsqueda devolvieron, por decimotercera vez
+
+**Canal regional: 0 repositorios** (`142-P4` ACIERTO, 4/4 controles). **Canal global: 13 slugs, los 13
+ya en fila** (`142-P5` ACIERTO). **Cero filas nuevas de agente, fundacional o plataforma, cuarta pasada
+seguida, y se dice en vez de rellenar.** `OTAIP` (*«open core, Apache-2.0, operaciones de travel»*)
+**no trae slug en ningún resultado y no se escribe fila sin slug verificado.**
+
+### 6. 🔴 Seis defectos, dos impresos por un control antes de tocar un dato
+
+- **`142-D1`** — 🥇 **el sellado POSITIVO que FALLÓ:** el cuerpo real de `repull-channel-manager` debía
+  dar `5_UMBRAL_DE_USO` con el ancla de frase y dio `0_SIN_FORMA`. **No se arregló para re-puntuar:
+  arreglarlo después de ver el resultado es mover el bar.** Se publica como está y el arreglo va a
+  nominación. ⇒ `Patrón 298`.
+- **`142-D2`** — **lo imprimió el censo antes de sellar:** la nominación 1 de la 141 habla de
+  *«cientos de celdas **SIN CONCESIÓN**»* y **esa grafía aparece 3 veces en toda la KB**. El
+  vocabulario real es *«sin licencia»* (580), *«SIN LICENCIA»* (104), *«no tiene licencia»* (89),
+  *«sin fichero de licencia»* (73). 🔑 **Una nominación que nombra una cadena que el corpus no usa
+  habría devuelto 3 y habría parecido que no hay población.** La población real: **238 slugs / 300
+  celdas**.
+- **`142-D3`** — 🔴 **defecto de SOBRE: `142-P6` predijo la caducidad de una tabla de HORAS.**
+  `ramas_1742.tsv` la construyó la 139 y **las pasadas 136–141 están todas fechadas 2026-12-30**. Un
+  **0** estaba prácticamente garantizado. **La cota no midió caducidad: midió la edad de un fichero
+  construido hoy.** Lo que sí acredita es que `142-P1` corrió sobre refs vigentes (236/236 IGUAL,
+  4/4 controles, 5 ramas raras reproducidas).
+- **`142-D4`** — **el instrumento heredado llama «familia» a una ausencia:** la regex `FAM` copiada
+  literal de la 140 (y por la 141) casa **`SIN CONCESIÓN`** y **`NO USAR`** como si fueran familias de
+  licencia. **2 de los 11 choques cruzados son artefactos suyos** (`Jens-Horstmann/Buhlmann-ZHL-16`,
+  `satou-aaaaa/otoshimono-kimari`). 🔴 **Y los 19 de `141-P1` se midieron con esa misma regex: pueden
+  contener el mismo artefacto y nadie lo ha comprobado.**
+- **`142-D5`** — **la KB sabe la respuesta en un fichero y publica lo contrario en otro:**
+  `agents/top.md:9468` (pasada **138**) confirma el REUSE de `noi-techpark/transmodel-api`, y
+  `repos/foundations.md:6707` seguía publicando *«SIN CONCESIÓN (40 sondas)»*. **Cuatro pasadas de
+  distancia, dos ficheros, veredictos opuestos.** Corregido en su sitio hoy.
+- **`142-D6`** — el `REUSE.toml` de `transmodel-api` **anota `LICENSE.md` en su lista de rutas y ese
+  fichero devuelve `404`**: el manifiesto describe un fichero que el repositorio no sirve. **Un
+  manifiesto REUSE tampoco es una verdad verificada; es otra declaración que hay que comprobar.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 143
+
+1. 🥇🥇🥇 **CONVERTIR LAS 300 CELDAS DE AUSENCIA EN CELDAS FECHADAS, Y MEDIR CUÁNTAS HAN CADUCADO.**
+   `JourniOne` demuestra el modo de fallo: una celda de ausencia **sin fecha** se lee como un hecho
+   permanente y era cierta el día que se escribió. *Bar: de los 238 slugs del censo, predicción
+   numérica de cuántos tienen HOY un fichero de concesión en las 5 grafías canónicas, con controles
+   positivos y negativos por la misma ruta de código, y la fecha de la celda al lado.* 🔴 **Población
+   ya contada (238/300): no hay que volver a contarla.** **Es el barrido más barato que queda y el
+   único que mueve celdas de verdad.**
+2. 🥇🥇🥇 **AUDITAR LOS 19 DE `141-P1` CON LA REGEX `FAM` ARREGLADA** (`142-D4`). `SIN CONCESIÓN` y
+   `NO USAR` no son familias de licencia. *Bar: cuántos de los 19 sobreviven cuando se retiran del
+   vocabulario, sellado antes de correr.* **CERO RED.**
+3. 🥇🥇 **EL ANCLA CON ALCANCE DE ENCABEZADO** (`142-D1`, `Patrón 298`). El umbral de
+   `repull-channel-manager` está gobernado por `## … FREE if you are…`. *Bar: con el ancla que acepta
+   el encabezado markdown que gobierna la viñeta, coincidencia sellada ANTES de correr sobre los
+   mismos 8.* 🔴 **Ni el 4 de la 141 ni el 5 de la 142 son línea base: los dos están puntuados.**
+4. 🥇 **LA CABECERA SPDX POR FICHERO COMO CANAL PROPIO, CON SU POBLACIÓN** (`Patrón 297`). Esta pasada
+   la leyó **a mano en 2 repositorios**. *Bar: cuántos de los 238 traen `SPDX-License-Identifier` en la
+   cabecera de su fichero de entrada, y en cuántos la familia DIFIERE de la que publica su celda.*
+5. 🔴 **MEDIR SI UN PATRÓN YA ESTÁ PUBLICADO ANTES DE NUMERARLO** (`Patrón 300`). Tres pasadas
+   numeraron el mismo canal. No es una cota: es una regla de redacción, **y se aplica desde la 143**.
+6. 🔴 **CORREGIR EL PROMPT DE INGESTA — CUARTA pasada consecutiva: manda `curl -sI` y ese comando
+   devuelve `200` en su primera línea para toda URL, incluidas las 404.** Re-verificado hoy antes de
+   sellar. **Afecta a las doce industrias.** Decisión del dueño del prompt.
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEPTUAGÉSIMA pasada.** Decenas de miles de filas
+   bajo **ninguna concesión**, en el repositorio que hoy publica `Patrón 297` contra la declaración de
+   licencia de terceros y corrige cuatro celdas propias. Decisión del dueño; el bloqueo está nombrado.
+8. ⬜ **RETIRADAS, cerradas por medición:** la **nominación 1 de la 141** (barrer `REUSE.toml` y
+   `LICENSES/`) la cierra `142-P1` **por refutación en 2, y con el hallazgo de que ya estaba corrida
+   desde la 96**. La **nominación 3** (canal de tabla bilingüe) la cierra `142-P3` **con ACIERTO y
+   ganancia 6 sobre un denominador de 26**. 🔴 **La nominación 2 (cuerpos reales en los controles) se
+   CUMPLIÓ —los 10 entraron— y DESTAPÓ `142-D1`: el cuerpo real falla con las dos geometrías de ancla.
+   No se cierra; se transforma en la nominación 3 de arriba.** 🔴 **La nominación 1 de la 140 (canal de
+   negación sobre TODA la flota) sigue ABIERTA: esta sesión no puede leer las KBs de las otras once
+   industrias (`gh api repos/{slug}` → 403), cuarta pasada que lo declara.**
+
+### 🔴 Apéndice de la 142 — el bloqueo de rotación, medido por tercera pasada consecutiva
+
+La 136 lo escribió, la 138 lo midió tras siete pasadas, la 141 lo midió con los dos valores delante.
+**La 142 lo vuelve a medir y el valor no ha cambiado:**
+
+| ref de `gmilano/globant-kb` | `next` | `last_industry` | `last_updated` |
+|---|---|---|---|
+| **`origin/main`** (rama por defecto; **la que un clon nuevo lee**) | **6** | **retail** | 2026-12-28 |
+| `claude/ecstatic-mccarthy-17867a` (**la única a la que esta sesión puede empujar**) | **7** | **travel** | 2026-12-30 |
+
+🔑 **`next: 6` es `travel`, así que la 141 y la 142 han procesado la MISMA industria, y la 143 volverá
+a procesarla**, porque el avance se escribe en una rama que el siguiente clon no lee y el remoto tiene
+cientos de ramas `claude/ecstatic-mccarthy-*`, una por sesión. **No es un defecto de esta pasada ni se
+puede arreglar desde dentro de ella: es permiso de escritura.** ⇒ **Nominación 9, la más barata de
+todas: integrar la rama en `main`, o dar a la tarea programada una rama fija.**

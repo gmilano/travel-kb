@@ -317,7 +317,7 @@ son las vigentes.
 | [Haohao-end/Ctrip-Style-AI-Travel-Assistant](https://github.com/Haohao-end/Ctrip-Style-AI-Travel-Assistant) | Ciclos anteriores de esta KB lo listaron como "MIT, ~540★" | **58★ y SIN archivo de licencia.** Sin licencia no hay permiso de uso. |
 | [amadeus4dev/amadeus-python](https://github.com/amadeus4dev/amadeus-python) | SDK oficial MIT, 262★ | **ARCHIVADO** (`archived: true`), último push 2025-03-11. Sigue siendo la mejor referencia de esquema de la Self-Service API de Amadeus, pero no es una dependencia viva. |
 | ksjhk/hotel-reseller (94★ al 2026-11-23, creado 2026-10) | "Plataforma abierta de API de reserva hotelera" | Sin licencia. Solo documentación de API. |
-| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **1189★** creado el 2026-09-16 — uno de los repos de travel de crecimiento más rápido del año, con README en 7 idiomas (incluido español) | **SIN ARCHIVO DE LICENCIA** en `main` ni en `master` (probadas las 6 rutas habituales el 2026-11-23). Sin licencia no hay permiso de uso, por muchas estrellas que tenga. **Es la trampa más grande del vertical en este momento.** |
+| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **1189★** creado el 2026-09-16 — uno de los repos de travel de crecimiento más rápido del año, con README en 7 idiomas (incluido español) | ✅ **CORREGIDA EN SU SITIO POR LA 142: la celda decía «SIN ARCHIVO DE LICENCIA … la trampa más grande del vertical» y HOY ES FALSA.** `main/LICENSE` devuelve **`200`** y su cuerpo abre **`MIT License` · `Copyright (c) 2026 JourniOne`** (leído el 2026-12-30 con `curl -s -o /dev/null -w '%{http_code}'`, nunca con `curl -sI`). 🔑 **La celda original NO era un error: era CIERTA el 2026-11-23 y el proyecto añadió el fichero después.** Es el caso que obliga a fechar toda celda de ausencia — ver `Receta P142-2`. |
 | [tananaev/passport-reader](https://github.com/tananaev/passport-reader) | El lector NFC de pasaporte para Android más estrellado (458★), vivo (push 2026-11-01) | **SIN ARCHIVO DE LICENCIA.** El segmento de identidad tiene piso permisivo, pero no por este camino: en Android hay que construir sobre JMRTD o portar desde NFCPassportReader. |
 | [ZeroPass/dmrtd](https://github.com/ZeroPass/dmrtd) | Librería Dart/Flutter para pasaporte biométrico, 98★; GitHub la muestra como `NOASSERTION` | **SIN ARCHIVO DE LICENCIA.** Aquí `NOASSERTION` sí significaba ausencia — al revés que en `valhalla`, donde escondía un MIT real. El flag no es un veredicto en ninguna de las dos direcciones: **hay que abrir el archivo**. |
 | [Arg0s1080/mrz](https://github.com/Arg0s1080/mrz) | Generador y validador de MRZ, 395★, aparece primero en toda búsqueda de MRZ | **GPL-3.0** (`LICENSE`, 35147B leídos). Funciona perfecto como herramienta separada; embebido en un producto de cliente, contamina. Las alternativas permisivas son `PassportEye` (MIT) y `fastmrz` (Apache-2.0). |
@@ -9761,3 +9761,46 @@ del CUERPO del fichero de concesión en la rama que devuelve `git ls-remote --sy
 `license` de la API (equivocado 4 veces en esta flota, las 4 hacia lo permisivo) ni de una insignia
 (`Patrón 279`). `curl -sI` NO se usó: devuelve `200 Connection Established` para toda URL, incluidas
 las 404 — re-medido hoy, tercera pasada consecutiva.*
+
+## Pasada 142 (2026-12-30) — cero filas nuevas por cuarta pasada seguida, y las cinco celdas de licencia que se resolvieron leyendo el fichero
+
+> **Serie de ruido #82.** Las 8 consultas obligadas, corridas enteras, año **calculado** (2026).
+> **Canal regional: 0 slugs** (decimotercera saturación). **Canal global: 13 slugs, los 13 ya en fila.**
+> **Ninguna fila de agente nueva, y se dice en vez de rellenar.**
+
+### 🥇🥇🥇 Las cinco celdas de la clase que `141-P1` no podía ver, resueltas leyendo el fichero
+
+`Patrón 299`: la regla de `141-P1` exigía **dos conjuntos de familias no vacíos**, así que el par
+**(ausencia, familia)** estaba excluido por definición. Censo de hoy: **11 slugs tienen las dos caras**
+y **los 11 las tienen en ficheros DISTINTOS**. Cinco resueltos a mano, con rama resuelta por
+`ls-remote --symref` y código HTTP real por `%{http_code}`:
+
+| agente | lo que esta KB publica | medido el 2026-12-30 | veredicto |
+|---|---|---|---|
+| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | ausencia en `agents/top.md:320` (*«la trampa más grande del vertical»*) **vs** `MIT` en 6 celdas | **`main/LICENSE` → `200`**, cuerpo: `MIT License` · `Copyright (c) 2026 JourniOne` | ✅ **MIT REAL.** La celda de ausencia era **cierta el 2026-11-23** y el proyecto añadió el fichero después. **Corregida en su sitio.** ⇒ `Receta P142-2` |
+| [yealexchen/flyai](https://github.com/yealexchen/flyai) | **`MIT` en 15 celdas** (162 menciones en la KB) **vs** ausencia en 2 | **NINGÚN fichero** en `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `REUSE.toml` sobre `main`. README: *«fully open source under the MIT license»* + `## License → MIT` | 🔴 **DECLARACIÓN DE README, NO CONCESIÓN** (`Patrón 279`). Es la *skill* de enchufe de Fliggy, la pieza más citada de APAC, **y no trae permiso de uso escrito** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | **`MIT` en 25 celdas** — el slug más citado del censo de ausencias | **NINGÚN fichero** en 5 grafías sobre `master`. README: `## License → MIT` | 🔴 **DECLARACIÓN DE README, NO CONCESIÓN** |
+| [tanayshah11/travel-mcp-server](https://github.com/tanayshah11/travel-mcp-server) | `MIT` en 2 celdas **vs** ausencia en 2 | **NINGÚN fichero** en 5 grafías sobre `main`. README: `## License → MIT` | 🔴 **DECLARACIÓN DE README, NO CONCESIÓN** |
+| [prakashsanker/flights-mcp-server](https://github.com/prakashsanker/flights-mcp-server) | **`MIT` en 3 celdas** **vs** ausencia en 2 | **NINGÚN fichero** en 5 grafías sobre `master`, **y el README NO MENCIONA LICENCIA NI UNA SOLA VEZ** | 🔴🔴 **EL PEOR DE LOS CINCO: una familia publicada sin NINGÚN canal detrás.** Ni fichero, ni README, ni insignia |
+
+🔑 **Cuatro de cinco se resuelven CONTRA la celda que afirmaba familia.** El modo de fallo dominante de
+esta KB **no es declarar ausencia de más: es publicar `MIT` desde un README.** ⇒ `Receta P142-1`.
+🔴 **No se reescriben las 45 celdas de `MIT` de los cuatro repos en esta pasada: se nombra la causa,
+se dan los cinco casos con fichero y línea, y la re-escritura va a nominación con bar.** Reescribir 45
+celdas a ojo, sin un instrumento con controles, es exactamente lo que `139-D3` prohíbe.
+
+### ⬜ Agentes nuevos: CERO, y los 13 slugs que los canales devolvieron
+
+Las cuatro consultas globales devolvieron **13 slugs** y **los 13 están ya en fila**: `yealexchen/flyai`
+(162 celdas), `michaelpersonal/trip-optimizer` (67), `Trunks820/Yuntu` (64), `pydevcasts/travelai` (56),
+`mater1996/travel-planning` (31), `virajmishra1/wander-agent` (27),
+`JourniOne-ai/JourniOne-Planning-Skills` (12), `frappe/erpnext` (10), `All-Hands-AI/OpenHands` (9),
+`browser-use/browser-use` (7), `imcody/ASP.NET-MVC-Customer-Billing-Management` (6),
+`FoundationAgents/MetaGPT` (4), `aneelv75/github-trending` (2). **Controles de presencia 4/4** (2
+positivos en la KB, 2 slugs inventados en 0).
+
+🔴 **`OTAIP`** —citado por la consulta global como *«plataforma open core de agentes para operaciones
+de travel, Apache-2.0»*— **no trae slug de `github.com` en ningún resultado. No se escribe fila sin
+slug verificado**, y se dice en vez de omitirlo.
+🔴 **`Trunks820/Yuntu` y `mater1996/travel-planning`** los devolvió Trendshift como *trending* y **ya
+están en fila desde pasadas anteriores**: el canal global no trae novedad, trae recirculación.

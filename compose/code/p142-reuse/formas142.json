@@ -1,0 +1,92 @@
+{
+ "controles_fallan": 4,
+ "coincidencia_142": 5,
+ "mano_139": {
+  "medusajs/medusa": "1_RESTRICTIVO_open_core",
+  "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core",
+  "MRJonam91/eu261-claim": "2_RELICENCIA_dual_offer",
+  "alexgoldhoorn/legal-eta": "2_RELICENCIA_dual_offer",
+  "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+  "aks129/HealthClawGuardrails": "4_ANUNCIO_DE_INTENCION",
+  "ivannikolovbg/repull-channel-manager": "5_UMBRAL_DE_USO",
+  "MRJonam91/OpenBureaucracy": "6_PARTIDO_POR_TIPO_DE_ARTEFACTO"
+ },
+ "filas": [
+  {
+   "repo": "MRJonam91/OpenBureaucracy",
+   "fichero": "LICENSING.md",
+   "forma142": "6_PARTIDO_POR_TIPO_DE_ARTEFACTO",
+   "forma141": "0_SIN_FORMA",
+   "evidencia": "TABLA-BILINGUE: | Codice sorgente / Source code | Apache-2.0 | [LICENSE](LICENSE"
+  },
+  {
+   "repo": "MRJonam91/eu261-claim",
+   "fichero": "COMMERCIAL-LICENSE.md",
+   "forma142": "2_RELICENCIA_dual_offer",
+   "forma141": "2_RELICENCIA_dual_offer",
+   "evidencia": "commercial license is available"
+  },
+  {
+   "repo": "MRJonam91/eu261-claim",
+   "fichero": "LICENSING.md",
+   "forma142": "6_PARTIDO_POR_TIPO_DE_ARTEFACTO",
+   "forma141": "0_SIN_FORMA",
+   "evidencia": "TABLA-BILINGUE: | Codice sorgente / Source code | AGPL-3.0-only | [LICENSE](LICE"
+  },
+  {
+   "repo": "MikkoParkkola/trvl",
+   "fichero": "COMMERCIAL.md",
+   "forma142": "3_NO_COMERCIAL_CON_TARIFA",
+   "forma141": "3_NO_COMERCIAL_CON_TARIFA",
+   "evidencia": "noncommercial + USD 1"
+  },
+  {
+   "repo": "MikkoParkkola/trvl",
+   "fichero": "LICENSING.md",
+   "forma142": "3_NO_COMERCIAL_CON_TARIFA",
+   "forma141": "3_NO_COMERCIAL_CON_TARIFA",
+   "evidencia": "PolyForm Noncommercial + USD 1"
+  },
+  {
+   "repo": "aks129/HealthClawGuardrails",
+   "fichero": "LICENSING.md",
+   "forma142": "0_SIN_FORMA",
+   "forma141": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "alexgoldhoorn/legal-eta",
+   "fichero": "COMMERCIAL-LICENSE.md",
+   "forma142": "0_SIN_FORMA",
+   "forma141": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "ivannikolovbg/repull-channel-manager",
+   "fichero": "COMMERCIAL.md",
+   "forma142": "0_SIN_FORMA",
+   "forma141": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "medusajs/medusa",
+   "fichero": "ENTERPRISE-LICENSE.md",
+   "forma142": "1_RESTRICTIVO_open_core",
+   "forma141": "1_RESTRICTIVO_open_core",
+   "evidencia": "modules/ + Enterprise Edition"
+  },
+  {
+   "repo": "sensepraxis/fangmanle-ai-native-pms",
+   "fichero": "LICENSING.md",
+   "forma142": "1_RESTRICTIVO_open_core",
+   "forma141": "1_RESTRICTIVO_open_core",
+   "evidencia": "src/commercial + Business Source"
+  }
+ ],
+ "p3": {
+  "denominador": 26,
+  "ancla141": 0,
+  "bilingue": 6,
+  "ganancia": 6
+ }
+}

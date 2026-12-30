@@ -17842,3 +17842,152 @@ factura.**
 crecimiento récord de reservas brutas de 2025 vino del TIPO DE CAMBIO, no de más viajeros**
 (Phocuswright, fuente secundaria). **Un business case construido sobre el crecimiento bruto de la
 región está construido sobre una divisa.**
+
+## Patrón 297 — Un directorio `LICENSES/` es un CONJUNTO DE LICENCIAS USADAS, no una CONCESIÓN
+
+**Medido en la 142 sobre `public-transport/transitous` (795★, empujado hoy) y
+`noi-techpark/transmodel-api`.**
+
+`LICENSES/MIT.txt` devolviendo `200` prueba que **algún** fichero del árbol es MIT —típicamente un
+fragmento vendorizado—, **no** que el proyecto conceda MIT. En `transitous` conviven **cinco** cuerpos
+(`MIT`, `Apache-2.0`, `GPL-3.0-or-later`, `AGPL-3.0-or-later`, `CC0-1.0`) y **el código es
+`AGPL-3.0-or-later`**, leído de `# SPDX-License-Identifier:` en la cabecera de `src/metadata.py`.
+
+```
+# lo que NO se puede concluir
+LICENSES/MIT.txt -> 200          ⇏  el proyecto es MIT
+REUSE.toml       -> 200          ⇏  el REUSE.toml concede el código
+
+# lo que sí concluye
+cabecera SPDX del fichero de entrada  ->  la licencia de ESE fichero
+bloque [[annotations]] con path = …   ->  la licencia de ESAS rutas, y sólo de ésas
+```
+
+🔴 **El caso que lo hace caro:** el `REUSE.toml` de `transmodel-api` **sí** trae una cláusula
+(`SPDX-License-Identifier = "CC0-1.0"`) y su `path` cubre **`.github/**`, `infrastructure/**`,
+`**.properties`, migraciones y `testdata/**`** — **la hojarasca, no el producto**. El código es
+`AGPL-3.0-or-later` (`src/main.go`). **Leer la cláusula sin leer su `path` publica la licencia de los
+ficheros de CI como si fuera la del producto.**
+
+## Patrón 298 — El ancla de una regla de umbral puede estar en el ENCABEZADO que gobierna la viñeta
+
+**Medido en la 142 (`142-D1`), después de que DOS geometrías fallaran sobre el mismo cuerpo.**
+
+`ivannikolovbg/repull-channel-manager` escribe su umbral en una viñeta:
+
+> `- A vacation-rental host running your own listings … — up to **100 active listings**.`
+
+La frase **no contiene ninguna palabra de licencia**. El ancla está en el encabezado que gobierna la
+lista: `## You can use the Repull Channel Manager FREE if you are…`.
+
+| geometría del ancla | pasada | resultado sobre este cuerpo |
+|---|---|---|
+| ventana de ±160 caracteres | 141 (`141-D3`) | **falla** |
+| misma FRASE (`.` `;` `:` salto, celda) | 142 (`142-D1`) | **falla igual** |
+| alcance del ENCABEZADO markdown | — | **nominado para la 143, con bar, sin aplicar** |
+
+🔑 **Es `Patrón 296` otra vez con otra ropa: el eje estaba equivocado, no el tamaño.** Ensanchar la
+ventana no arregla una regla cuyo contexto vive en otra estructura del documento.
+
+## Patrón 299 — Una regla de contradicción que exige dos conjuntos NO VACÍOS es ciega al par (ausencia, familia)
+
+**Medido en la 142 contra la regla sellada de `141-P1`.**
+
+```
+# la regla de 141-P1
+contradicen(a, b)  ⟺  FAM(a) ≠ ∅  ∧  FAM(b) ≠ ∅  ∧  FAM(a) ∩ FAM(b) = ∅
+
+# la celda que importa
+"🔴 SIN CONCESIÓN (40 sondas)"   ->  FAM = ∅   ->  NUNCA entra
+```
+
+**Censo de la 142:** 178 slugs con celda de ausencia pura, 1.409 con familia afirmada, **11 con las
+dos cosas y los 11 cruzando ficheros**. **Ninguno de los 11 podía estar entre los 19 de `141-P1`.**
+🔑 **El par (ausencia, familia) es el más caro de los dos, porque un «sin licencia» falso excluye del
+entregable un repo usable y un «MIT» falso mete en el entregable uno que no lo es.**
+
+## Patrón 300 — Una secuencia global de patrones no detecta un re-descubrimiento
+
+**Medido en la 142 sobre esta propia KB.** El canal de declaración por REUSE / cabecera SPDX se
+publicó aquí **tres veces**: como *«el **sexto** locus»* (pasada 96), como `Patrón 252` (129) y como
+*«el **quinto** canal … el primero que no es un fichero»* (`Patrón 296`, 141). **El número bajó de
+seis a cinco en 45 pasadas.** Y la nominación 🥇🥇🥇 de la 141 envió a la 142 a descubrirlo por cuarta
+vez: **2.362 sondas, 2 repositorios, los dos ya publicados en esta KB con su REUSE leído.**
+
+🔑 **Un contador que sólo sube certifica novedad sin comprobarla.** Antes de numerar un patrón, hay que
+`grep` el corpus por el **fenómeno**, no por el número.
+
+## Receta P142-1 — Antes de escribir una familia de licencia en una celda: ¿de qué CANAL salió?
+
+**Porque el modo de fallo dominante de esta KB, medido en la 142, no es declarar ausencia de más: es
+publicar `MIT` desde un README.** De los cinco conflictos resueltos hoy, **cuatro se resolvieron
+CONTRA la celda que afirmaba familia.**
+
+```
+1. git ls-remote --symref https://github.com/OWNER/REPO HEAD     # SIN tubería: el rc es de git
+     -> la rama por defecto REAL (odoo/odoo es `20.0`, no `main`)
+2. curl -s -o /dev/null -w '%{http_code}'  …/RAMA/LICENSE        # NUNCA curl -sI (devuelve 200 sobre un 404)
+     200 -> leer el CUERPO, no el nombre del fichero
+     404 -> seguir al paso 3 ANTES de escribir «sin licencia»
+3. REUSE.toml  +  LICENSES/<ID>.txt  +  cabecera SPDX del fuente  (Patrón 296, Patrón 297)
+     y si sale algo: ¿QUÉ RUTAS cubre cada cláusula? (el path del [[annotations]])
+4. ¿La familia viene SÓLO del README o de una insignia?
+     -> Patrón 279: NO CONCEDE NADA. La celda dice «declara MIT en README, SIN FICHERO».
+5. El campo `license` de la API NO se usa: 6 medidas de esta flota, 6 inservibles
+     (`null` en los dos repos REUSE, `NOASSERTION` en el LGPL de odoo/odoo).
+6. La celda cita: RAMA + CANAL + BYTES o la frase literal + LA FECHA DE LECTURA.
+```
+
+🔴 **Casos reales con los que se puede probar esta receta:**
+`yealexchen/flyai` (**15 celdas MIT**, README lo dice, **ningún fichero**),
+`michaelpersonal/trip-optimizer` (**25 celdas MIT**, igual),
+`prakashsanker/flights-mcp-server` (**3 celdas MIT y el README no menciona licencia ni una vez**).
+
+## Receta P142-2 — Una celda de ausencia SIN FECHA se lee como un hecho permanente y caduca sola
+
+**El caso que la obliga:** `agents/top.md:320` publicaba
+*«`JourniOne-ai/JourniOne-Planning-Skills`: **SIN ARCHIVO DE LICENCIA** … **es la trampa más grande del
+vertical en este momento**»* — **1.189★**, probado el **2026-11-23**. Medido hoy: `main/LICENSE`
+devuelve **`200`** y su cuerpo abre **`MIT License · Copyright (c) 2026 JourniOne`**.
+
+🔑 **La celda no era un error: era CIERTA el día que se escribió.** Lo que falla es que una ausencia
+sin fecha se lee como una propiedad del repositorio y no como una observación.
+
+```
+# formato obligado de una celda de ausencia, desde la 142
+«SIN FICHERO DE CONCESIÓN en N grafías × RAMA, leído el YYYY-MM-DD»
+                                            ^^^^^^^^^^^^^^^^^^^^^^
+# y en la propuesta al cliente, además:
+«re-verificar antes de firmar: una ausencia de licencia es el estado MÁS volátil de un repo joven»
+```
+
+**Un repo creado hace meses y en crecimiento rápido es exactamente donde una ausencia caduca**: los
+proyectos añaden el `LICENSE` cuando empiezan a recibir atención.
+
+## Receta P142-3 — Entregar un ÁRBOL SPDX, no una tabla de licencias (el entregable EMEA/LATAM de esta pasada)
+
+**Porque los dos únicos repositorios de los 238 que declaran por el eje de `Patrón 296` conceden cosas
+distintas a ficheros distintos del mismo repositorio, y una tabla con una celda por repositorio no
+puede representar eso.**
+
+Ejemplo real, listo para pegar en una propuesta, **con las dos caras del mismo slug**:
+
+| slug | ruta | licencia | canal leído | qué significa para el encargo |
+|---|---|---|---|---|
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | `feeds/**.json`, `website/data/*.json` | **CC0-1.0** | `REUSE.toml`, bloque `[[annotations]]` | ✅ **el catálogo de *feeds* GTFS se toma ENTERO y sin atribución** |
+| el mismo slug | `src/**.py` | **AGPL-3.0-or-later** | cabecera `# SPDX-License-Identifier:` de `src/metadata.py` | 🔴 **si el motor se ofrece como SaaS al cliente, el fuente modificado se publica** |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | `.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**` | **CC0-1.0** | `REUSE.toml` | ⚠️ **es la hojarasca: CI y configuración, no el producto** |
+| el mismo slug | `src/main.go` | **AGPL-3.0-or-later** | cabecera `// SPDX-License-Identifier:` | 🔴 **el envoltorio NeTEx/SIRI es copyleft de red** |
+
+**Cómo se arma, y es el mismo comando para cualquier repo:**
+
+```
+1. curl …/RAMA/REUSE.toml              -> leer CADA [[annotations]]: su `path` ES el alcance
+2. curl …/RAMA/LICENSES/<ID>.txt       -> inventario de familias USADAS (no la concesión)
+3. curl …/RAMA/<fichero de entrada>    -> cabecera SPDX = la licencia de ESE fichero
+4. una FILA POR RUTA, no por repositorio
+```
+
+🔑 **El valor comercial está en el paso 4.** Un cliente que pide *«el catálogo de feeds»* y uno que
+pide *«el motor de ruteo»* reciben **respuestas de licencia opuestas sobre el mismo slug**, y una
+tabla de una celda por repositorio **le da la misma respuesta a los dos**.

@@ -13,6 +13,63 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 142: 🥇🥇 **2.362 sondas sobre el eje que `Patrón 296` abrió devolvieron 2 repositorios, y los DOS ya estaban en esta KB con su REUSE leído — el barrido que la nominación pedía no estaba mal corrido, estaba ya corrido**
+
+> **Serie de ruido #82** (publicación canónica en `agents/trending.md`).
+
+**Las ocho consultas obligadas, corridas enteras.** Año **calculado**: **2026**.
+**Canal regional: 0 repositorios nuevos (decimotercera saturación).**
+**Canal global: 13 slugs, los 13 ya en fila.** **Ni una fila fundacional nueva, y se dice en vez de rellenar.**
+
+### 🥇🥇 `142-P1` — el barrido completo, con su denominador y sus controles delante
+
+| qué | número |
+|---|---|
+| slugs que esta KB publica como **sin concesión** en los 3 entregables | **238** (sobre **300 celdas** / 292 filas) |
+| grafías del eje `Patrón 296` barridas, **cada repo en SU rama** | **10** (`REUSE.toml`, `.reuse/dep5`, y `LICENSES/<ID>.txt` × 8) |
+| sondas corridas | **2.362** (2 repos `NOEXISTE` saltados = 20 sondas) |
+| **controles por la MISMA función `sonda()`, impresos ANTES del veredicto** | **6/6** — 4 POSITIVOS (`transitous` en `REUSE.toml` **y** en `LICENSES/MIT.txt`, `odoo/odoo@master/LICENSE`, `MobilityData/gbfs@master/LICENSE`) y 2 NEGATIVOS NUEVOS (grafía inventada sobre repo vivo, repo inventado) |
+| **repositorios con al menos un `200`** | **2** |
+
+**Bar sellado: 6 · ACIERTO `[3,15]` · REFUTADA `0,1,2` y `≥16` ⇒ `142-P1` REFUTADA en 2.**
+🔑 **Y el 2 está ACREDITADO:** una ausencia sin control positivo por la misma ruta de código es
+indistinguible de un fetch roto, y ésta no lo es.
+
+| repo | `pushed_at` | ★ | qué devolvió `200` | **¿qué concede, leído del cuerpo?** |
+|---|---|---|---|---|
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | **2026-12-30** | 795 | `REUSE.toml` + **5** `LICENSES/*.txt` | **código `AGPL-3.0-or-later`** (cabecera SPDX de `src/metadata.py`); **datos `CC0-1.0`** (`REUSE.toml`: `feeds/**.json`, `website/data/*.json`). **`MIT` está en el directorio y NO es la licencia del código** |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 2026-11-26 | 2 | `REUSE.toml` + `LICENSES/AGPL-3.0-or-later.txt` + `LICENSES/CC0-1.0.txt` | **código `AGPL-3.0-or-later`** (cabecera SPDX de `src/main.go`); el `REUSE.toml` sólo concede **`CC0-1.0` a infraestructura y configuración** (`.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**`) |
+
+🔴 **La trampa sellada SÍ se pisó, y por eso estaba sellada: el `REUSE.toml` de `transmodel-api`
+contiene una cláusula de licencia (`CC0-1.0`) que NO cubre el código.** Contarlo como «concede
+CC0-1.0» habría publicado la licencia de los ficheros de CI como si fuera la del producto.
+**El `REUSE.toml` anota además `LICENSE.md` en su lista de rutas y ese fichero devuelve `404`**
+(`142-D6`): el manifiesto describe un fichero que el repositorio no sirve.
+
+### 🥇 El campo `license` de la API, sexta vez inservible — y esta vez de acuerdo con el eje roto
+
+`gh api search/repositories` devuelve **`license: null`** para **los dos**, incluido un repositorio
+de **795★ empujado hoy** que declara cinco familias en cinco cuerpos servidos con `200`.
+🔑 **No se equivoca de licencia: NO VE el canal**, exactamente como `Patrón 252` midió en la 129.
+Y hoy devolvió además **`NOASSERTION` para `odoo/odoo`**, cuyo cuerpo dice `LGPL-3.0` en cuatro refs.
+**Sexta medición de la flota y la sexta en contra: el campo no es un instrumento.**
+
+### 🔴 `142-P6` — la tabla de ramas NO ha caducado, y la cota estaba mal diseñada
+
+Se re-resolvieron **los 236 slugs** del censo con `git ls-remote --symref … HEAD` **SIN TUBERÍA**
+(una tubería descarta el código de salida de `git`). **Controles 4/4** (`odoo/odoo` → `20.0`,
+`transitous` → `main`, dos repos inventados → `NOEXISTE`).
+**Resultado: 236 de 236 IGUAL, incluidas las 5 ramas raras (`turkish`, `dev`, `develop`, `v2.4`,
+`developMain`) y los 2 `NOEXISTE`. CERO cambios.** Bar sellado: 5 · ACIERTO `[1,20]` · REFUTADA `0`
+y `≥21` ⇒ **REFUTADA en 0**.
+
+🔴 **Y la refutación es culpa del sobre, no del mundo (`142-D3`): `ramas_1742.tsv` la construyó la
+pasada 139, y las pasadas 136 a 141 están TODAS fechadas 2026-12-30.** La cota predijo la caducidad
+de una tabla de **horas**. **Un 0 estaba prácticamente garantizado y la cota no midió caducidad: midió
+la edad de un fichero construido hoy.** Lo único que sí acredita —y para eso valía— es que
+**`142-P1` corrió sobre refs vigentes**, así que sus `404` significan «no hay REUSE» y no «esa rama ya
+no existe».
+
 ## 2026-12-30 — pasada 141: 🥇🥇 **Un barrido de 40 grafías de fichero devolvió «SIN CONCESIÓN» sobre un repositorio que SÍ declara licencia: `transitous` la declara por REUSE, en un DIRECTORIO (`LICENSES/`) y un `REUSE.toml`, y ningún barrido de NOMBRES DE FICHERO puede encontrar eso**
 
 > **Serie de ruido #81** (publicación canónica en `agents/trending.md`).

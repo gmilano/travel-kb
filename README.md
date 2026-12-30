@@ -10,6 +10,35 @@ updated: 2026-12-30
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
+## Estado al 2026-12-30 (pasada 142)
+
+> 🔴 **LO PRIMERO, Y CORRIGE A LA PASADA DE AYER: `LICENSES/MIT.txt` NO DICE QUE EL PROYECTO SEA MIT.**
+> La 141 rescató la celda *«`public-transport/transitous`: SIN CONCESIÓN»* y la corrigió citando
+> `LICENSES/MIT.txt` (200). Leído un nivel más abajo, **el código de `transitous` (795★, empujado hoy)
+> es `AGPL-3.0-or-later`**, en la cabecera SPDX de `src/metadata.py`; el `MIT` del directorio es de
+> algún fichero del árbol. **Un directorio `LICENSES/` es el CONJUNTO de licencias que el árbol USA,
+> no la concesión del código.** ⇒ `Patrón 297`.
+> ⚠️ **Y la dirección del error es PERMISIVA**, la peligrosa: la 141 midió el primer error restrictivo
+> de esta flota y la 142 mide su inverso sobre el mismo repositorio.
+>
+> 🔴 **Lo segundo, para una propuesta: el entregable de licencia es un ÁRBOL SPDX, no una tabla.**
+> Los dos repositorios REUSE del vertical **conceden cosas distintas a rutas distintas del mismo
+> slug**: `feeds/**.json` → `CC0-1.0` (se toma entero), `src/**` → `AGPL-3.0-or-later` (SaaS obliga a
+> publicar el fuente). **Una celda por repositorio le da la misma respuesta a dos clientes que piden
+> cosas opuestas.** Usar **`Receta P142-3`**: una fila por RUTA.
+>
+> 🔴 **Lo tercero, y es el modo de fallo dominante de esta KB, medido: no declaramos ausencia de más,
+> publicamos `MIT` desde un README.** De los 5 conflictos resueltos hoy, **4 se resolvieron CONTRA la
+> celda que afirmaba familia**: `yealexchen/flyai` (15 celdas MIT), `michaelpersonal/trip-optimizer`
+> (25), `tanayshah11/travel-mcp-server` (2) **no tienen fichero de concesión en 5 grafías**, y
+> `prakashsanker/flights-mcp-server` (3 celdas MIT) **ni siquiera menciona licencia en su README**.
+> Ver **`Receta P142-1`**.
+>
+> ⚠️ **Y una celda de ausencia SIN FECHA caduca sola:** `JourniOne-ai/JourniOne-Planning-Skills`
+> (1.189★) estaba publicado aquí como *«la trampa más grande del vertical»* y **hoy `main/LICENSE`
+> devuelve `200` con `MIT License`**. La celda era **cierta el 2026-11-23**. ⇒ **`Receta P142-2`**:
+> toda celda de ausencia lleva su fecha de lectura.
+
 ## Estado al 2026-12-30 (pasada 140)
 
 > 🔴 **LO PRIMERO, MEDIDO EN LA PASADA 140 Y CONTRA UN DENOMINADOR: el sesgo LATAM de licencias que
@@ -197,8 +226,8 @@ travel-kb/
 │                 #   pago, visibilidad, plano terrestre + brechas medidas
 ├── verticals/     # Plataformas reales customizables con AI (QloApps, Odoo, HAIP, Kamra)
 ├── intel/         # Mercado y tendencias, con oportunidades por región
-└── compose/       # recetas + patrones concretos con repos nombrados (hasta `Patrón 294`
-│                 #   y `Receta P140-3`), instrumentos y sobres de predicciones por pasada
+└── compose/       # recetas + patrones concretos con repos nombrados (hasta `Patrón 300`
+│                 #   y `Receta P142-3`), instrumentos y sobres de predicciones por pasada
 ```
 
 ## Uso

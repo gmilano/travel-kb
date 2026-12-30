@@ -14,6 +14,101 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 142: 🥇🥇🥇 **`LICENSES/MIT.txt` no dice que el proyecto sea MIT: el código de `transitous` (795★) es `AGPL-3.0-or-later` en la cabecera SPDX de su propio fuente, y la corrección que la 141 escribió ayer cita precisamente el fichero que induce la lectura permisiva**
+
+> **Serie de ruido #82.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 81) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, que es el contador de `retail`: `noise_series_semantics`
+> prohíbe leerlo como global. Duodécima pasada seguida publicando desde la serie propia.
+
+**Las ocho consultas obligadas del prompt, corridas enteras.** Año **calculado**, no fijado: **2026**.
+**Canal regional: 0 repositorios nuevos (decimotercera saturación, `142-P4` ACIERTO, 4/4 controles).**
+**Canal global: 13 slugs, los 13 YA en fila de esta KB (`142-P5` ACIERTO).**
+**Ni una fila de agente nueva, y se dice en vez de rellenar — cuarta pasada seguida.**
+
+### 🥇🥇🥇 1. El fichero que la 141 citó es el que induce el error
+
+La 141 corrigió, con razón, la celda que decía *«`transitous`: SIN CONCESIÓN en 40 sondas»*. La
+corrigió **citando `LICENSES/MIT.txt` (200)** y selló `Patrón 296`: *«la concesión vive en un
+DIRECTORIO»*. **Hoy, leyendo un nivel más abajo, el cuadro es otro:**
+
+| qué se midió hoy | resultado |
+|---|---|
+| `main/REUSE.toml` | **200** |
+| `LICENSES/` en `main` | **cinco cuerpos en 200**: `MIT`, `Apache-2.0`, `GPL-3.0-or-later`, `AGPL-3.0-or-later`, `CC0-1.0` |
+| cabecera SPDX de `src/metadata.py` | **`# SPDX-License-Identifier: AGPL-3.0-or-later`** |
+| `gh api search/repositories` → `license.spdx_id` | **`null`** |
+
+🔑 **Un directorio `LICENSES/` es el CONJUNTO DE LICENCIAS QUE EL ÁRBOL USA, no la concesión del
+código.** `LICENSES/MIT.txt` prueba que **algún** fichero del árbol es MIT —muy probablemente un
+fragmento vendorizado—, **no** que el proyecto lo sea. **Lo único que dice qué cubre el código es la
+cabecera SPDX por fichero.** ⇒ **`Patrón 297`**.
+
+🔴 **Y la dirección del error importa: ésta es PERMISIVA.** La 141 midió el primer error restrictivo
+de esta flota (`AGPL` publicado donde era `LGPL`, sobre `odoo/odoo`) y escribió que *«lo restrictivo
+no es el error seguro»*. **La 142 mide el inverso sobre el repo que la 141 acababa de rescatar: una
+lectura que sugiere MIT sobre código AGPL-3.0-or-later de red.** Para un estudio son decisiones
+opuestas: un SaaS construido sobre ese código **obliga a publicar el fuente**.
+
+✅ **La única celda de esta KB que lo tenía bien es `verticals/solutions.md:3985`**, que ya publicaba
+*«MIT + CC0-1.0 + AGPL-3.0-or-later … el AGPL-3.0-or-later del servicio es el eje de la decisión»*.
+**Estaba bien en el entregable de plataformas y mal en el de fundacionales, a la vez.**
+
+### 🥇🥇🥇 2. Esta KB ha descubierto el mismo canal TRES VECES y la 142 fue enviada a descubrirlo una cuarta
+
+La nominación 1 de la 141 —🥇🥇🥇, *«el hallazgo más barato de verificar y el que más celdas puede
+mover»*— mandaba barrer `REUSE.toml` y `LICENSES/` sobre los 1.742. Se barrió. **Y el censo de este
+repositorio dice que el canal ya estaba publicado aquí tres veces, con tres numeraciones distintas:**
+
+| pasada | cómo lo numeró | dónde está escrito |
+|---|---|---|
+| **96** (2026-12-29) | *«el **SEXTO locus**, y éste sí es nuevo: la concesión no está en un sitio, está **POR FICHERO**»* — y ya decía *«datos en CC0-1.0 y **código en AGPL**»* | `repos/foundations.md:7030`, `intel/trends.md:20432` (tendencia 728) |
+| **129** (2026-12-30) | `Patrón 252`, con la tabla de 3 rutas y **ya leyendo `src/fetch.py` → `AGPL-3.0-or-later`** | `agents/top.md:8870`–`8903` |
+| **141** (2026-12-30) | **`Patrón 296`**, *«el **quinto** canal de declaración y el primero que no es un fichero»* | `repos/trending.md:16` |
+
+🔑 **La 96 lo llamó el sexto locus; la 141 lo llamó el quinto canal, 45 pasadas después, y el número
+bajó.** Una secuencia global de patrones **no detecta un re-descubrimiento**: numera igual de bien lo
+nuevo y lo repetido. ⇒ **`Patrón 300`**.
+
+🔴 **Consecuencia medida, no supuesta: `142-P1` gastó 2.362 sondas y devolvió 2 repositorios, y los
+DOS ya estaban en esta KB con su declaración REUSE leída** (`transitous` desde la 96, `transmodel-api`
+desde la 138). **El barrido no estaba mal corrido: estaba ya corrido.**
+
+### 🥇🥇 3. La regla de contradicción de la 141 es CIEGA al par más caro, por construcción
+
+`141-P1` definió: dos celdas se contradicen **si y sólo si ambos conjuntos de familias son NO VACÍOS
+y su intersección es vacía**. **Una celda que dice «sin licencia» tiene el conjunto VACÍO.** Luego el
+par **(ausencia, familia)** —el que acaba de costar cuatro correcciones— **no podía entrar en sus 19
+ni aunque estuviera delante.** ⇒ **`Patrón 299`**.
+
+**Censo cruzado corrido hoy (CERO RED, y no es una cota: no se puntúa).** Sobre los 8 ficheros:
+**178 slugs tienen al menos una celda de ausencia pura** y **1.409 tienen al menos una celda que
+afirma familia**; **11 tienen LAS DOS COSAS**, y **los 11 con las dos caras en FICHEROS DISTINTOS**.
+Resueltos a mano, leyendo el fichero de concesión en la rama que resuelve `ls-remote --symref`:
+
+| slug | la KB dice | medido hoy | a quién da la razón |
+|---|---|---|---|
+| [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | ausencia (`agents/top.md:320`, *«la trampa más grande del vertical»*) **vs** MIT en 6 celdas | `main/LICENSE` **200** → **`MIT License` · `Copyright (c) 2026 JourniOne`** | **a la familia.** La celda de ausencia era **CIERTA el 2026-11-23**: el proyecto añadió el fichero después |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | ausencia en 2 celdas **vs** **MIT en 15** | **NINGÚN fichero de concesión** en 5 grafías; el README dice *«fully open source under the MIT license»* y `## License → MIT` | **a la ausencia.** Es una declaración de README y por `Patrón 279` **no concede nada** |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | ausencia en 1 celda **vs** **MIT en 25** (el slug más citado del censo) | **NINGÚN fichero** en 5 grafías; README `## License → MIT` | **a la ausencia** |
+| [`tanayshah11/travel-mcp-server`](https://github.com/tanayshah11/travel-mcp-server) | ausencia en 2 **vs** MIT en 2 | **NINGÚN fichero**; README `## License → MIT` | **a la ausencia** |
+| [`prakashsanker/flights-mcp-server`](https://github.com/prakashsanker/flights-mcp-server) | ausencia en 2 **vs** **MIT en 3** | **NINGÚN fichero y el README NO MENCIONA LICENCIA NI UNA VEZ** | 🔴 **a la ausencia, y es el peor de los cinco: una familia publicada SIN NINGÚN CANAL detrás** |
+
+🔑 **Cuatro de cinco se resuelven CONTRA la celda de familia, no contra la de ausencia.** El modo de
+fallo dominante de esta KB **no es declarar ausencia de más: es publicar `MIT` desde un README.**
+⇒ **`Receta P142-1`**.
+
+### ⬜ Agentes nuevos: CERO, y la razón está medida
+
+Los 13 slugs que devolvieron las cuatro consultas globales están **los 13** ya en fila
+(`yealexchen/flyai` 162 celdas, `michaelpersonal/trip-optimizer` 67, `Trunks820/Yuntu` 64,
+`pydevcasts/travelai` 56, `virajmishra1/wander-agent` 27, `mater1996/travel-planning` 31,
+`JourniOne-ai/JourniOne-Planning-Skills` 12, `frappe/erpnext` 10, `All-Hands-AI/OpenHands` 9,
+`browser-use/browser-use` 7, `imcody/ASP.NET-MVC-Customer-Billing-Management` 6,
+`FoundationAgents/MetaGPT` 4, `aneelv75/github-trending` 2). **Las cuatro consultas regionales
+devolvieron CERO slugs de `github.com`**: prensa sectorial, informes de analista y PDFs de proveedor.
+**`OTAIP`**, citado por la consulta global 1 como *«plataforma de agentes open core para operaciones
+de travel, Apache-2.0»*, **no trae slug en ningún resultado y no se escribe fila sin slug verificado.**
+
 ## 2026-12-30 — pasada 141: 🥇🥇🥇 **La celda más cara de esta KB decía `AGPL-3.0` sobre `odoo/odoo@20.0` porque el articulado de la LGPL NOMBRA a la Affero GPL tres veces en su propia sección 13 — y es el PRIMER error de esta flota en dirección RESTRICTIVA, justo el que habría tirado la única recomendación de ERP que esta KB sostiene**
 
 > **Serie de ruido #81.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 80) + 1`.
