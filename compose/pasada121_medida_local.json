@@ -1,0 +1,386 @@
+{
+ "CERO_RED": true,
+ "pasada": 121,
+ "slugs_distintos": 1988,
+ "slugs_distintos_minuscula": 1983,
+ "difieren_solo_en_caja": 5,
+ "filas_de_tabla_que_citan_slug": 4236,
+ "por_fichero": {
+  "agents/top.md": 973,
+  "agents/trending.md": 473,
+  "repos/foundations.md": 1032,
+  "repos/trending.md": 640,
+  "verticals/solutions.md": 331,
+  "intel/market.md": 286,
+  "intel/trends.md": 180,
+  "compose/patterns.md": 463
+ },
+ "lineas_por_fichero": {
+  "agents/top.md": 8348,
+  "agents/trending.md": 6747,
+  "repos/foundations.md": 8604,
+  "repos/trending.md": 7708,
+  "verticals/solutions.md": 5113,
+  "intel/market.md": 26018,
+  "intel/trends.md": 25175,
+  "compose/patterns.md": 14811
+ },
+ "patron_maximo": 223,
+ "patron_siguiente": 224,
+ "patrones_distintos": 208,
+ "receta_maxima": "P120-2",
+ "recetas_distintas": 10,
+ "control_patron_positivo_espera_[223,143]": [
+  "223",
+  "143"
+ ],
+ "control_patron_negativo_espera_vacio": [],
+ "obligacion_maxima": 143,
+ "obligacion_siguiente": 144,
+ "SERIE_DE_RUIDO": {
+  "operador": "Serie de ruido\\s+\\*{0,2}#(\\d+) -- ANCLADO EN LA ETIQUETA (obligacion 143)",
+  "control_positivo_espera_60": [
+   "60"
+  ],
+  "control_negativo_espera_vacio": [],
+  "lecturas_etiquetadas": 46,
+  "maximo_etiquetado": 60,
+  "serie": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   29,
+   30,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ],
+  "huecos": [
+   25,
+   26,
+   27,
+   28,
+   31
+  ],
+  "campo_flota_travel": 23,
+  "ids_por_encima_del_campo_de_flota": 37,
+  "ID_DE_ESTA_PASADA": 61,
+  "regla": "max(campo_flota, maximo ETIQUETADO leido en los ficheros) + 1",
+  "apariciones_previas_del_id_debe_ser_0": 0,
+  "operador_de_MARCA_maximo": 1902,
+  "CARDINAL_DEL_EXCEDENTE_DE_LA_MARCA": 195
+ },
+ "MARKET": {
+  "PUNTERO_PUBLICADO_POR_LA_120": {
+   "North America": 562,
+   "EMEA": 4572,
+   "APAC": 9539,
+   "LATAM": 13989,
+   "Posicionamiento Globant": 18917
+  },
+  "PUNTERO_EN_HEAD": {
+   "North America": 562,
+   "EMEA": 4572,
+   "APAC": 9539,
+   "LATAM": 13989,
+   "Posicionamiento Globant": 18917
+  },
+  "PUNTERO_EN_EL_CLON": {
+   "North America": 562,
+   "EMEA": 4572,
+   "APAC": 9539,
+   "LATAM": 13989,
+   "Posicionamiento Globant": 18917
+  },
+  "desfase_120_vs_HEAD": {
+   "North America": 0,
+   "EMEA": 0,
+   "APAC": 0,
+   "LATAM": 0,
+   "Posicionamiento Globant": 0
+  },
+  "control_116_D9_subcadena_###_EMEA": 24,
+  "cabeceras_###_EMEA_ancladas_a_linea": 1
+ },
+ "NOMINACION_1_censo_de_AFIRMACIONES_DE_AUSENCIA": {
+  "control_positivo_1_espera_True": true,
+  "control_positivo_2_espera_True": true,
+  "control_negativo_espera_False": false,
+  "afirmaciones_publicadas": 20,
+  "valores_de_N_usados_con_etiqueta": {
+   "10": 3,
+   "12": 3,
+   "52": 7,
+   "54": 1,
+   "62": 6
+  },
+  "TODAS_LAS_N_SON_PARES": true,
+  "marca_tipografica_N_rutas_sin_etiqueta": {
+   "0": 1,
+   "2": 4,
+   "3": 4,
+   "4": 3,
+   "5": 1,
+   "6": 1,
+   "8": 4,
+   "10": 18,
+   "12": 12,
+   "17": 2,
+   "21": 4,
+   "24": 1,
+   "30": 2,
+   "31": 1,
+   "32": 1,
+   "34": 12,
+   "44": 41,
+   "52": 44,
+   "54": 8,
+   "62": 17,
+   "149": 1,
+   "171": 1,
+   "312": 1
+  },
+  "EXCEDENTE_DE_LA_MARCA": 164,
+  "detalle": [
+   {
+    "fichero": "agents/top.md",
+    "linea": 8031,
+    "N": 52,
+    "texto": "| 🔴 **SIN ningún fichero en 52 rutas** | **11 de 22 (50,0 %)** |"
+   },
+   {
+    "fichero": "agents/top.md",
+    "linea": 8052,
+    "N": 52,
+    "texto": "| Trip Optimizer | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | ✅ **MIT en `master/package.json` · 1116 B**; 🔴 sin fichero de con"
+   },
+   {
+    "fichero": "agents/trending.md",
+    "linea": 265,
+    "N": 62,
+    "texto": "los **65 slugs** que esta KB tiene escritos como ausencia, sondeados en **62 rutas cada uno (4030"
+   },
+   {
+    "fichero": "agents/trending.md",
+    "linea": 543,
+    "N": 52,
+    "texto": "(`ipea/r5r`, `mapnificent/mapnificent`) y **11 SIN NINGÚN fichero en 52 rutas** — entre ellos los"
+   },
+   {
+    "fichero": "agents/trending.md",
+    "linea": 2164,
+    "N": 10,
+    "texto": "(HEAD `214bfcc`), **HTTP 422 en `search/repositories`**, **sin fichero de concesión en 10 rutas × 2"
+   },
+   {
+    "fichero": "repos/foundations.md",
+    "linea": 8602,
+    "N": 62,
+    "texto": "resultado se archivó como «ausente en 62 rutas».** **Para ese repositorio la cifra no estaba inflada:"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 43,
+    "N": 62,
+    "texto": "«ausente en 62 rutas»: ahí la cifra no estaba inflada, estaba vacía.**"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 374,
+    "N": 54,
+    "texto": "| **VDV KA** | el **billete electrónico** | [`RWTH-i5-IDSG/ticketserver`](https://github.com/RWTH-i5-IDSG/ticketserver) *(Apache-2.0 según la API, **sin fichero de conces"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 2354,
+    "N": 12,
+    "texto": "| [`syrex1013/TetraEar`](https://github.com/syrex1013/TetraEar) | **SIN FICHERO en 12 rutas, ambas cajas** | 128 | decodificación + voz | **sin ubicar** |"
+   },
+   {
+    "fichero": "repos/trending.md",
+    "linea": 2355,
+    "N": 12,
+    "texto": "| [`rats-ry/HamTetra`](https://github.com/rats-ry/HamTetra) | **SIN FICHERO en 12 rutas** | 83 | repetidor DMO / estación TMO | **sin ubicar** (`G77-4`) |"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 4879,
+    "N": 52,
+    "texto": "| Esquemas OTA de backoffice | [RuterNo/ota-schemas](https://github.com/RuterNo/ota-schemas) | 🔴 **sin fichero en 52 rutas** | 1 | — | Mensajes over-the-air entre PTA bac"
+   },
+   {
+    "fichero": "verticals/solutions.md",
+    "linea": 4880,
+    "N": 52,
+    "texto": "| Especificación de arquitectura | [ITxPT/S03](https://github.com/ITxPT/S03) | 🔴 **sin fichero en 52 rutas** | 4 | — | La **cuenta oficial de la asociación**, y no conced"
+   },
+   {
+    "fichero": "intel/market.md",
+    "linea": 4607,
+    "N": 62,
+    "texto": "de su árbol** y lo archivaron como *«ausente en 62 rutas»*. **Ver `repos/foundations.md` de esta"
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 15335,
+    "N": 12,
+    "texto": "**`TLeconte/acarsdec` (384★, fila 1 del token `acars`)**: insignia **`none`**, **sin fichero en 12 rutas y en"
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 16534,
+    "N": 10,
+    "texto": "**sin fichero de concesión en 10 rutas × 2 ramas** · `package.json` **sin `license` y con"
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 24238,
+    "N": 52,
+    "texto": "| 🔴 **SIN NINGÚN fichero en 52 rutas** | **43** | **28,7 %** |"
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 24946,
+    "N": 62,
+    "texto": "🔴 **Toda cifra de esta KB del tipo «ausente en 62 rutas» está inflada en la dimensión de rama. El"
+   },
+   {
+    "fichero": "intel/trends.md",
+    "linea": 24958,
+    "N": 10,
+    "texto": "**«ausente en 10 rutas»**, NO «sin concesión». La 117 sondeó 62 rutas; esta pasada sondeó 10, y con"
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 13939,
+    "N": 52,
+    "texto": "| 🔴 **SIN ningún fichero en 52 rutas** | **43** | **28,7 %** |"
+   },
+   {
+    "fichero": "compose/patterns.md",
+    "linea": 14684,
+    "N": 62,
+    "texto": "«ausente en 62 rutas» está inflada en la dimensión de rama, y el tamaño de esa inflación en las"
+   }
+  ],
+  "RUTAS_POR_SLUG_DECLARADO_POR_LA_117": 62,
+  "rutas_halladas_distintas_en_el_artefacto_117": 7,
+  "ramas_nombradas_en_las_rutas_HALLADAS": {},
+  "denominador_a_sondear_por_121_P1": 56,
+  "censo_117_completo": 65
+ },
+ "NOMINACION_2_ESTRATO_de_declaracion_SIN_concesion": {
+  "coherencia_56_y_ramas_cuadran_con_el_censo": true,
+  "ESTRATO_nombrado": "los 56 del censo de ausencias de la 117 (artefacto pasada117_p1_resultado.json)",
+  "cardinal_del_estrato": 56,
+  "de_los_56_con_ALGUN_fichero_hallado_en_117": 0,
+  "quienes_con_fichero": [],
+  "reparto_de_rama": {
+   "MAIN_ONLY": 43,
+   "MASTER_ONLY": 12,
+   "NI_MAIN_NI_MASTER": [
+    "etalab/transport-profil-netex-fr"
+   ]
+  }
+ },
+ "NOMINACION_5_tasa_base_del_canal_de_manifiesto": {
+  "de_los_56_con_manifiesto_hallado": 0,
+  "quienes": [],
+  "de_esos_los_que_produjeron_familia": 0,
+  "AVISO": "la 120 dijo «11 de los 56 tenian manifiesto SIN campo license». Este instrumento RE-DERIVA la cifra del artefacto en vez de heredarla."
+ },
+ "huella_previa_de_los_objetivos": {
+  "siteminder": {
+   "agents/top.md": 2,
+   "agents/trending.md": 1,
+   "verticals/solutions.md": 3,
+   "intel/trends.md": 4,
+   "compose/patterns.md": 2
+  },
+  "pmsXchange": {
+   "verticals/solutions.md": 1,
+   "intel/trends.md": 1,
+   "compose/patterns.md": 1
+  },
+  "SiteConnect": {
+   "verticals/solutions.md": 1,
+   "intel/trends.md": 1,
+   "compose/patterns.md": 1
+  },
+  "etalab/transport-profil-netex-fr": {
+   "repos/foundations.md": 5,
+   "repos/trending.md": 5,
+   "intel/market.md": 5,
+   "intel/trends.md": 1
+  },
+  "flyai": {
+   "agents/top.md": 166,
+   "agents/trending.md": 78,
+   "repos/foundations.md": 24,
+   "repos/trending.md": 26,
+   "verticals/solutions.md": 12,
+   "intel/market.md": 151,
+   "intel/trends.md": 86,
+   "compose/patterns.md": 19
+  },
+  "package.json": {
+   "agents/top.md": 40,
+   "agents/trending.md": 17,
+   "repos/foundations.md": 14,
+   "repos/trending.md": 23,
+   "verticals/solutions.md": 1,
+   "intel/market.md": 12,
+   "intel/trends.md": 41,
+   "compose/patterns.md": 28
+  },
+  "ADAPTER_STATUS": {
+   "agents/top.md": 1,
+   "agents/trending.md": 1,
+   "verticals/solutions.md": 3,
+   "intel/trends.md": 3,
+   "compose/patterns.md": 2
+  }
+ },
+ "lineas_de_prepend_MEDIDAS": {
+  "agents/trending.md": 17,
+  "repos/trending.md": 16
+ }
+}
