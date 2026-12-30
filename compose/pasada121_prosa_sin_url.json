@@ -1,0 +1,405 @@
+{
+ "CERO_RED": true,
+ "CONTROLES": {
+  "positivo_espera_3": [
+   "Huly",
+   "Krayin",
+   "Apache OFBiz"
+  ],
+  "negativo_sin_licencia_espera_vacio": [],
+  "negativo_licencia_sin_nombre_espera_vacio": []
+ },
+ "criterio": "nombre propio + «(LICENCIA)» en una linea SIN `github.com/...`. Si la linea trae URL, el operador de slugs ya la cubre y no se cuenta.",
+ "AFIRMACIONES_DE_LICENCIA_SIN_URL": 41,
+ "nombres_distintos": 28,
+ "los_tres_que_abrieron_la_clase": {
+  "Huly": [
+   "verticals/solutions.md:4944"
+  ],
+  "Krayin": [
+   "verticals/solutions.md:4944"
+  ],
+  "Apache OFBiz": [
+   "verticals/solutions.md:4944"
+  ]
+ },
+ "top_por_nombre": {
+  "The MIT License": [
+   "agents/top.md:5391",
+   "agents/trending.md:2811",
+   "repos/foundations.md:5575",
+   "repos/trending.md:2204",
+   "intel/trends.md:12937",
+   "intel/trends.md:16083",
+   "compose/patterns.md:10087"
+  ],
+  "UIC": [
+   "repos/trending.md:389",
+   "compose/patterns.md:14051",
+   "compose/patterns.md:14066"
+  ],
+  "Frappe HRMS": [
+   "repos/foundations.md:3233",
+   "verticals/solutions.md:1698"
+  ],
+  "Server": [
+   "verticals/solutions.md:875",
+   "compose/patterns.md:2339"
+  ],
+  "OFBiz": [
+   "verticals/solutions.md:1196",
+   "compose/patterns.md:3315"
+  ],
+  "QloApps": [
+   "verticals/solutions.md:1238",
+   "intel/market.md:23109"
+  ],
+  "Icaro": [
+   "verticals/solutions.md:4900",
+   "verticals/solutions.md:4941"
+  ],
+  "COVID": [
+   "agents/top.md:1203"
+  ],
+  "DIGO": [
+   "agents/trending.md:460"
+  ],
+  "Copyleft": [
+   "repos/foundations.md:4702"
+  ],
+  "IATA-Cargo": [
+   "repos/trending.md:389"
+  ],
+  "Elegir Kamra": [
+   "verticals/solutions.md:1238"
+  ],
+  "Dolibarr": [
+   "verticals/solutions.md:1698"
+  ],
+  "Caro": [
+   "verticals/solutions.md:1996"
+  ],
+  "Huly": [
+   "verticals/solutions.md:4944"
+  ],
+  "Krayin": [
+   "verticals/solutions.md:4944"
+  ],
+  "Apache OFBiz": [
+   "verticals/solutions.md:4944"
+  ],
+  "OTP": [
+   "intel/market.md:5139"
+  ],
+  "ERPNext": [
+   "intel/market.md:19138"
+  ],
+  "Fleetbase": [
+   "intel/market.md:19138"
+  ],
+  "Kamra": [
+   "intel/trends.md:88"
+  ],
+  "MapLibre GL JS": [
+   "intel/trends.md:4603"
+  ],
+  "COPYLEFT": [
+   "intel/trends.md:9160"
+  ],
+  "IsItSafeToTravel": [
+   "compose/patterns.md:2059"
+  ],
+  "Verlustmeldung": [
+   "compose/patterns.md:5953"
+  ]
+ },
+ "detalle": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 1203,
+   "nombre": "COVID",
+   "licencia_afirmada": "GPL-3.0",
+   "texto": "`fatigue risk management` es un paper de biología sobre pérdida de olfato por COVID (GPL-3.0), y"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5391,
+   "nombre": "The MIT License",
+   "licencia_afirmada": "MIT",
+   "texto": "blob es **MIT íntegra**; el encabezado dice *«The MIT License (MIT)»* en vez de *«MIT License»*, que es lo"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 460,
+   "nombre": "DIGO",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "el CÓDIGO (Apache-2.0); la prosa, no, sin atribución.**"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 2811,
+   "nombre": "The MIT License",
+   "licencia_afirmada": "MIT",
+   "texto": "*«The MIT License (MIT)»*. **Las tres causas piden respuestas distintas** (prohibición expresa en la 67, aviso"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3233,
+   "nombre": "Frappe HRMS",
+   "licencia_afirmada": "GPL-3.0",
+   "texto": "el esqueleto **no puede ser** Frappe HRMS (GPL-3.0) ni Kimai (AGPL-3.0, alcanza el servicio). La"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4702,
+   "nombre": "Copyleft",
+   "licencia_afirmada": "GPL-3.0",
+   "texto": "| Copyleft (GPL-3.0) | **1 / 30** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5575,
+   "nombre": "The MIT License",
+   "licencia_afirmada": "MIT",
+   "texto": "**La causa en el caso permisivo es una sola línea:** el fichero empieza `The MIT License (MIT)` y luego"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 389,
+   "nombre": "UIC",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "medida: UIC (Apache-2.0) e IATA-Cargo (MIT) sí conceden.**"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 389,
+   "nombre": "IATA-Cargo",
+   "licencia_afirmada": "MIT",
+   "texto": "medida: UIC (Apache-2.0) e IATA-Cargo (MIT) sí conceden.**"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2204,
+   "nombre": "The MIT License",
+   "licencia_afirmada": "MIT",
+   "texto": "- **+2 palabras** (`BlinkTagInc/node-gtfs`, **167**): la línea de título dice `The MIT License (MIT)` en vez de"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 875,
+   "nombre": "Server",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "Dato del buque           →  Signal K Server (Apache-2.0) como hub"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1196,
+   "nombre": "OFBiz",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "La base utilizable es **OFBiz (Apache-2.0) + las librerías UPL-1.0 de riege**, y la capa AI va encima"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1238,
+   "nombre": "Elegir Kamra",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "4. **Elegir Kamra (Apache-2.0) y no QloApps (OSL-3.0)** si el entregable va a contener código propio"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1238,
+   "nombre": "QloApps",
+   "licencia_afirmada": "OSL-3.0",
+   "texto": "4. **Elegir Kamra (Apache-2.0) y no QloApps (OSL-3.0)** si el entregable va a contener código propio"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1698,
+   "nombre": "Frappe HRMS",
+   "licencia_afirmada": "GPL-3.0",
+   "texto": "archivo), ni ERPNext/Frappe HRMS (GPL-3.0), ni Dolibarr (GPL-3.0). Declaro el alcance con precisión:"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1698,
+   "nombre": "Dolibarr",
+   "licencia_afirmada": "GPL-3.0",
+   "texto": "archivo), ni ERPNext/Frappe HRMS (GPL-3.0), ni Dolibarr (GPL-3.0). Declaro el alcance con precisión:"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1996,
+   "nombre": "Caro",
+   "licencia_afirmada": "GPLv2",
+   "texto": "Búsquedas del lado vertical travel: `travel CRM open source` devuelve iCaro (GPLv2), Travilo y"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4900,
+   "nombre": "Icaro",
+   "licencia_afirmada": "GPLv2",
+   "texto": "**Icaro (GPLv2), Travilo (licencia no declarada en la fuente), `travelcrm` (sin licencia en la"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4941,
+   "nombre": "Icaro",
+   "licencia_afirmada": "GPLv2",
+   "texto": "siempre**: **Icaro (GPLv2)**, **Travilo** (licencia no declarada en la fuente), **`travelcrm`** (sin"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4944,
+   "nombre": "Huly",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "de viaje**: Huly (Apache-2.0), Krayin (MIT), Apache OFBiz (Apache-2.0)."
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4944,
+   "nombre": "Krayin",
+   "licencia_afirmada": "MIT",
+   "texto": "de viaje**: Huly (Apache-2.0), Krayin (MIT), Apache OFBiz (Apache-2.0)."
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4944,
+   "nombre": "Apache OFBiz",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "de viaje**: Huly (Apache-2.0), Krayin (MIT), Apache OFBiz (Apache-2.0)."
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 5139,
+   "nombre": "OTP",
+   "licencia_afirmada": "LGPL",
+   "texto": "del planeta y su capa agentic no existe. Con `motis` (MIT) y OTP (LGPL) las piezas están."
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 19138,
+   "nombre": "ERPNext",
+   "licencia_afirmada": "GPL-3.0",
+   "texto": "entregará ERPNext (GPL-3.0) o Fleetbase (AGPL-3.0) y lo descubrirá en la auditoría del cliente.**"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 19138,
+   "nombre": "Fleetbase",
+   "licencia_afirmada": "AGPL-3.0",
+   "texto": "entregará ERPNext (GPL-3.0) o Fleetbase (AGPL-3.0) y lo descubrirá en la auditoría del cliente.**"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 23109,
+   "nombre": "QloApps",
+   "licencia_afirmada": "OSL-3.0",
+   "texto": "- **`G82-7`** **No se midió si QloApps (OSL-3.0) tiene excepción de licencia para módulos**, que es la"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 88,
+   "nombre": "Kamra",
+   "licencia_afirmada": "AGPL-3.0",
+   "texto": "(OSL-3.0 core / AFL-3.0 módulos, 14.5k★), Kamra (AGPL-3.0). Lo permisivo son las piezas de"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 4603,
+   "nombre": "MapLibre GL JS",
+   "licencia_afirmada": "BSD-3-Clause",
+   "texto": "MapLibre GL JS (BSD-3-Clause) y teselas del GSI, y declara explícitamente: *«The repository's GPL"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9160,
+   "nombre": "COPYLEFT",
+   "licencia_afirmada": "OSL-3.0",
+   "texto": "- **#152 — `hotel PMS open source` = 25, y el primero (`QloApps`, 14.629★) es COPYLEFT (OSL-3.0).**"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 12937,
+   "nombre": "The MIT License",
+   "licencia_afirmada": "MIT",
+   "texto": "**La causa en el caso permisivo es UNA LÍNEA:** el fichero abre `The MIT License (MIT)` y sigue"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 16083,
+   "nombre": "The MIT License",
+   "licencia_afirmada": "MIT",
+   "texto": "(`The MIT License (MIT)`, `node-gtfs`, cosmética); **+163 palabras** = texto añadido (`LetsFG`, sustantivo)."
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 2059,
+   "nombre": "IsItSafeToTravel",
+   "licencia_afirmada": "MIT",
+   "texto": "+ RiccardoDominici/IsItSafeToTravel (MIT) <- puntaje país"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 2339,
+   "nombre": "Server",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "│                             ├─→ Signal K Server (Apache-2.0)           │"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 3315,
+   "nombre": "OFBiz",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "**Cómo se arma:** OFBiz (Apache-2.0) como maestro de envíos → `cargoxml-jaxb` para el XFWB entrante →"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 5953,
+   "nombre": "Verlustmeldung",
+   "licencia_afirmada": "MIT",
+   "texto": "[clip-retrieval]  embeddings + knn  -----> candidatos de Verlustmeldung    (MIT)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9611,
+   "nombre": "ModeS",
+   "licencia_afirmada": "GPL-3.0",
+   "texto": "└── telemetría ────  pyModeS (GPL-3.0) | opensky-api (GPL-3.0)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 10087,
+   "nombre": "The MIT License",
+   "licencia_afirmada": "MIT",
+   "texto": "1. **165 palabras** (o 167 con el título `The MIT License (MIT)`) ⇒ MIT canónica. Seguir."
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 14042,
+   "nombre": "Gna.Iata",
+   "licencia_afirmada": "MIT",
+   "texto": "Avionworx/Gna.Iata        (MIT)  — leer, validar, parsear y GENERAR SSIM (.NET)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 14051,
+   "nombre": "ONE-Record",
+   "licencia_afirmada": "MIT",
+   "texto": "IATA-Cargo/ONE-Record (MIT)  ·  OSDM de la UIC (Apache-2.0)  — las dos normas que SÍ conceden"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 14051,
+   "nombre": "UIC",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "IATA-Cargo/ONE-Record (MIT)  ·  OSDM de la UIC (Apache-2.0)  — las dos normas que SÍ conceden"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 14066,
+   "nombre": "UIC",
+   "licencia_afirmada": "Apache-2.0",
+   "texto": "**OSDM** de la UIC (Apache-2.0)— y conviene contrastarlas en la propuesta: **el organismo aéreo de"
+  }
+ ]
+}

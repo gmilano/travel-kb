@@ -5111,3 +5111,72 @@ programando: se desbloquea con tokenización de socio.»**
 🔴 **Y la frase de madurez sigue siendo del propio repositorio, no nuestra:**
 *«library / sandbox-tested with mocks — not supplier-certified in CI»*. **En una propuesta eso no es
 un pero: es el alcance.**
+
+---
+
+## Pasada 121 (2026-12-30) — 🔴🔴🔴 **CORRECCIÓN: esta KB publica `Huly (Apache-2.0)` y el fichero de concesión dice `Eclipse Public License v2.0`**
+
+> **Serie de ruido #61.** Corrección sobre `verticals/solutions.md:4944`, escrita por una pasada
+> anterior de este mismo fichero. **Dirección del error: PERMISIVA.**
+
+### La fila, el error y la causa
+
+`verticals/solutions.md:4944` dice, cerrando el apartado de lo que una pasada no halló:
+
+> *«Lo permisivo que devolvió es **genérico, no de viaje**: Huly (Apache-2.0), Krayin (MIT),
+> Apache OFBiz (Apache-2.0).»*
+
+**Verificadas las tres leyendo el fichero de concesión:**
+
+| Producto | Repo | Licencia **publicada por esta KB** | Licencia **LEÍDA del fichero** | Veredicto |
+|---|---|---|---|---|
+| Huly | [`hcengineering/platform`](https://github.com/hcengineering/platform) | `Apache-2.0` | 🔴 **`EPL-2.0`** — `main:LICENSE`, 14.197 B, línea 1 *«Eclipse Public License - v 2.0»* | ❌ **MAL, y en dirección permisiva** |
+| Krayin | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | `MIT` | ✅ **`MIT`** — `master:LICENSE`, 1.078 B | ✅ correcta |
+| Apache OFBiz | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | `Apache-2.0` | ✅ **`Apache-2.0`** — `LICENSE`, 11.906 B (rama por defecto **`trunk`**) | ✅ correcta |
+
+🔑 **2 de 3 correctas y la que falla es la de 28.409★** — la más grande de las tres por un factor de
+24 frente a Krayin y de 24 frente a OFBiz, y por tanto la que más probablemente acabe en una
+propuesta.
+
+### 🔴 Por qué ninguna de las 121 pasadas lo detectó: la clase `Patrón 227`
+
+Las tres están nombradas **EN PROSA**, con la licencia **pegada entre paréntesis**, y **sin una sola
+URL de `github.com`**. El operador de corpus de esta KB exige `github.com/owner/repo` para admitir un
+slug. ⇒ **estas tres afirmaciones de licencia nunca entraron en ningún denominador, y por eso
+ninguna pasada de verificación las tocó.**
+
+**Medido con `compose/pasada121_prosa_sin_url.py` (cero red), controles en los dos sentidos:**
+
+| Medida | Valor |
+|---|---|
+| Afirmaciones `Nombre (LICENCIA)` en línea **sin** URL de github | **41** |
+| Nombres distintos | **28** |
+| 🔴 De las 41, **ruido del operador** al leerlas a mano | **11** (7× la frase *«The MIT License»*, más `COVID`, `Copyleft`, `Server`, `Caro`) |
+| ⇒ **afirmaciones reales de producto + licencia sin verificar** | **~30 sobre ~17 productos** |
+
+**Se publica el 41 CON su fracción de ruido en la misma tabla, en lugar de publicar 41 a secas.**
+Entre los ~17: `QloApps`, `Kamra`, `Dolibarr`, `ERPNext`, `Frappe HRMS`, `Fleetbase`, `Icaro`,
+`MapLibre GL JS`, `OTP`, `UIC`. 🔴 **Ninguno de ellos ha sido verificado por el canal de fichero en
+esta KB, porque el operador no los ve.**
+
+⇒ `Patrón 227`. ⇒ `Receta P121-2`.
+
+### 🔧 Y la causa técnica del error de Huly es de MI lector, no de la API — primera vez en esta KB
+
+| Canal | Qué dijo sobre Huly |
+|---|---|
+| Blog de la consulta global | **`Apache-2.0`** ❌ |
+| Esta KB (`solutions.md:4944`) | **`Apache-2.0`** ❌ — **coincide con el blog equivocado** |
+| `gh api search/repositories` | **`EPL-2.0`** ✅ |
+| Fichero `main:LICENSE`, leído | **`EPL-2.0`** ✅ (verdad) |
+| 🔴 **Mi propio lector de familias** | **`GPL-2.0`** ❌ |
+
+**Mi lector falló porque el texto de la EPL-2.0 NOMBRA a la GPL en su propia definición**
+(línea 57: *«"Secondary License" means either the GNU General Public License, Version 2.0…»*), y mi
+lista cerrada de familias **no tenía entrada para `EPL`**, así que la referencia cruzada se llevó el
+veredicto. 🔑 **Es el ESPEJO exacto de lo que esta KB ya había medido en `intel/trends.md:15691`
+—el apéndice de la EUPL es una lista de otras licencias y nombra la Eclipse Public License— y el
+espejo se cobró la pieza de 28.409★ dos pasadas después.** ⇒ `Patrón 226`.
+🔴 **Y es la PRIMERA vez en esta KB que el campo `license` de la API acierta donde el lector de
+fichero falla. La regla «la API es afirmación de tercero» sigue valiendo; lo que se añade es que el
+lector propio TAMBIÉN lo es cuando su lista de familias está cerrada.**

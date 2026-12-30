@@ -13,6 +13,34 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 121: 🥇🥇🥇 **1.430 peticiones sobre la rama canónica devuelven CERO cuerpos nuevos: la corrección que esta KB llevaba dos pasadas nominando no tenía nada que corregir, y se sabía leyendo el módulo. Y aparece una rama por defecto que no es `main` NI `master`: `trunk`, en Apache OFBiz**
+
+> **Serie de ruido #61.** `121-P1` **ACIERTO en 0 de 1.430** (0 errores de transporte);
+> `121-P1b` **REFUTADA en 0 de 312**.
+
+**Lo nuevo de esta semana en la capa de repos e infraestructura:**
+
+1. 🥇🥇🥇 **`62 = 2 × (26 + 5) = 2 × 31`, leído en `compose/lector_concesion_mod.py`.** El producto
+   cartesiano de la 117 **sondeó las dos ramas para los 31 nombres**, así que la rama correcta de
+   cada slug **estaba dentro por construcción**. ⇒ **la inflación de `Patrón 219` es real y NO
+   produjo ceguera.** Confirmado con red: **55 × 26 = 1.430 peticiones, 0 cuerpos.**
+   ⇒ `Patrón 224`. 🔴 **La nominación la escribió esta KB esperando lo contrario.**
+2. 🔴 **`etalab/transport-profil-netex-fr`: 12 cabezas, 312 peticiones, CERO concesión.** Las 12
+   cabezas vivas **coinciden exactamente** con las que selló la 120, y `README.md` da **200** en la
+   primera ⇒ **el árbol es legible y la ausencia es REAL, no estructural.** **El perfil NeTEx
+   nacional del Estado francés no publica concesión en ninguna de sus 12 ramas.**
+3. 🔴 **`Patrón 228` — la rama por defecto de [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework)
+   es `trunk`.** Ni `main` ni `master`. **`Patrón 220` recomendaba elegir `master`; para OFBiz las
+   dos fallan**, igual que para `etalab`. ⇒ **la dimensión de rama no es binaria, y los dos casos
+   son los repositorios más institucionales del corpus.** (Apache-2.0 leído, 11.906 B, **1.192★**,
+   push 2026-12-26.)
+4. 📌 **Trampa de transporte medida al pasar:** `curl -s .../LICENSE | head -1` imprimió
+   literalmente **`404: Not Found`** para OFBiz y Krayin en `main`. **El cuerpo del 404 entra en una
+   tabla como si fuera una licencia.** Con `-o /dev/null -w '%{http_code}'` no pasa.
+5. 🔴 **El canal de manifiesto está VACÍO en este estrato — quinta pasada nominándolo, primera
+   midiéndolo.** De los **11** slugs de los 56 con manifiesto (21 cuerpos), **0 tienen clave
+   `license`**. `121-P5` **ACIERTO en 0 de 11**. ⇒ **la nominación se CIERRA para este estrato.**
+
 ## 2026-12-30 — pasada 120: 🥇🥇🥇 **`ls-remote` sobre los 56 slugs del censo de ausencias: 43 main-only, 12 master-only, CERO con ambas. La corrección que esta KB tenía nominada —sondear `main`— habría dejado ciegos a 12 de 56, y un 404 es indistinguible de «sin concesión»**
 
 > **Serie de ruido #60** (`compose/pasada120_alias.py`, `compose/pasada120_direccion_alias.json`).

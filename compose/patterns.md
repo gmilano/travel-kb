@@ -14809,3 +14809,152 @@ repositorio: library / sandbox-tested with mocks, not supplier-certified in CI.�
 🔑 **La estructura que la tabla revela y el cardinal escondía: el ensayo del camino del dinero vive
 en el alojamiento standalone, no en el aire.** **Si el encargo es aéreo (GDS/NDC), el camino del
 dinero es trabajo a presupuestar; si es de alojamiento, ya está.**
+
+---
+
+## Patrón 224 — una KB que denuncia una cifra inflada la sigue emitiendo mientras explica por qué está inflada
+
+**Medido:** el operador anclado a etiqueta (obligación 143) que la 120 corrió devolviendo **17**
+afirmaciones de *«ausente en N rutas»* devuelve hoy **20**. `N ∈ {10 ×3, 12 ×3, 52 ×7, 54 ×1,
+62 ×6}`. **Las tres nuevas son `62` y las escribió la propia pasada 120, en el acto de demostrar
+que 62 describe 31.**
+
+**Regla:** cuando una pasada corrige una unidad de medida, la corrección **no basta con explicarla
+en prosa**: hay que **re-escribir las afirmaciones existentes** o la prosa nueva **engrosa** el censo
+que denuncia. **Operativamente:** al cerrar una pasada que cambia un denominador, contar las
+afirmaciones ANTES y DESPUÉS del propio append y publicar las dos cifras.
+
+**Corolario medido esta pasada:** la inflación de `Patrón 219` era real **pero no produjo ceguera**
+— `62 = 2 × (26 + 5)` y el cartesiano cubría ambas ramas para los 31 nombres, verificado con
+**1.430 peticiones y 0 cuerpos**. ⇒ **«inflado» y «ciego» son defectos distintos y esta KB los
+confundió durante dos pasadas.**
+
+---
+
+## Patrón 225 — la regla declarada y la regla implementada, con el mismo veredicto
+
+**Caso:** `compose/pasada121_resondeo.py` (v1) declaraba en su docstring *«UNA SOLA RAMA por slug,
+la que `pasada120_alias.json` MIDIÓ»* e implementaba `RAMA[slug][0]`, que es **la primera
+alfabéticamente**.
+
+- Para los **42** slugs de una sola rama, las dos reglas coinciden.
+- Para los **14 que tienen más de una (25,0 % del censo)**, no: el sondeo salió a `gh-pages`, a
+  `dependabot/pip/cryptography-41.0.6`, a `chore/landing-copy-align-eu` y a
+  **`TimerShit#noideawhatimdoing`**.
+- 🔑 **El veredicto fue el MISMO (ACIERTO en 0) con las dos reglas, y por eso era invisible.**
+
+**Regla:** cuando un instrumento selecciona un elemento de una colección, **el criterio de selección
+se escribe como código, no como prosa del docstring**, y se imprime junto al resultado
+(`rama_CANONICA` + `rama_que_sondeo_la_v1` + `la_v1_sondeo_la_rama_equivocada`). **Un acierto que
+sobrevive a dos reglas distintas no es evidencia de ninguna de las dos.**
+
+---
+
+## Patrón 226 — una lista cerrada de familias leyendo una licencia que NOMBRA otra licencia
+
+**Caso:** `hcengineering/platform` (Huly, **28.409★**). Su `main:LICENSE` (14.197 B) es la
+**Eclipse Public License v2.0**. Mi lector devolvió **`GPL-2.0`** porque:
+
+1. la lista cerrada **no tenía entrada para `EPL`**, y
+2. el texto de la EPL **define** *«"Secondary License" means either the GNU General Public License,
+   Version 2.0…»* en su línea 57.
+
+**Es el espejo de `intel/trends.md:15691`**, donde esta KB ya midió que **el apéndice de la EUPL es
+una lista de otras licencias** y nombra la Eclipse Public License. **La lección estaba comprada y el
+espejo se cobró la pieza de 28.409★.**
+
+**Regla, en dos mitades:**
+- **(a)** antes de aceptar una familia, comprobar que el nombre halló su **LÍNEA DE TÍTULO** (líneas
+  1–3), no una mención en el cuerpo.
+- **(b)** resolver primero las familias **con título propio** (`EPL`, `EUPL`, `MPL`, `OSL`,
+  `PolyForm`) y sólo después las que se reconocen por texto de cuerpo.
+
+🔴 **Y la inversión de regla que trae esta pasada: por PRIMERA vez el campo `license` de la API
+acertó donde el lector de fichero falló.** La API dijo `EPL-2.0` (verdad); el lector propio dijo
+`GPL-2.0`. **«La API es afirmación de tercero» sigue valiendo; lo que se añade es que un lector con
+lista cerrada también lo es.**
+
+---
+
+## Patrón 227 — la recomendación nombrada en PROSA, con licencia y sin URL, que ningún operador ve
+
+**Caso que abre la clase:** `verticals/solutions.md:4944` recomienda *«Huly (Apache-2.0), Krayin
+(MIT), Apache OFBiz (Apache-2.0)»*. **Huly es `EPL-2.0`.** Las tres están nombradas en prosa, con la
+licencia entre paréntesis y **sin una sola URL de `github.com`** ⇒ el operador de corpus (que exige
+`github.com/owner/repo`) **nunca las admitió en un denominador**, y por eso **ninguna de las 121
+pasadas las verificó**.
+
+**Tamaño de la clase, medido sin red:** **41** afirmaciones `Nombre (LICENCIA)` en líneas sin URL,
+**28 nombres distintos**; leídas a mano, **11 son ruido del operador** (7× la frase *«The MIT
+License»*, más `COVID`, `Copyleft`, `Server`, `Caro`) ⇒ **~30 afirmaciones reales sobre ~17
+productos**, entre ellos `QloApps`, `Kamra`, `Dolibarr`, `ERPNext`, `Frappe HRMS`, `Fleetbase`,
+`Icaro`, `MapLibre GL JS`, `OTP`, `UIC`.
+
+**Regla:** **toda mención de producto que lleve licencia pegada lleva URL**, o la licencia no se
+escribe. **Y el barrido de verificación de una KB debe correr sobre `Nombre (LICENCIA)` además de
+sobre slugs**, porque la afirmación más peligrosa es la que ningún denominador contiene.
+
+---
+
+## Patrón 228 — la rama por defecto que no es `main` NI `master`
+
+**Dos casos, los dos institucionales:** `apache/ofbiz-framework` → **`trunk`**;
+`etalab/transport-profil-netex-fr` → **12 cabezas y ninguna canónica**.
+
+🔴 **`Patrón 220` concluyó «si hay que elegir UNA rama, es `master`». Para estos dos las dos
+fallan**, y el cartesiano de 62 rutas tampoco los alcanzaba. **La dimensión de rama no es binaria.**
+
+**Regla:** antes de declarar ausencia sobre un repositorio, **resolver su rama por defecto con
+`ls-remote` y sondear ESA**; si no hay `main` ni `master`, sondear **todas** las cabezas y decir
+cuántas. **Para `etalab` eso dio 312 peticiones y 0 cuerpos: la ausencia resultó REAL, y ahora se
+puede afirmar.**
+
+---
+
+## Receta P121-1 — medidor de visibilidad de hotel independiente, completo y permisivo
+
+**El entregable que esta KB viene acotando desde la 119 ya no tiene hueco de herramienta.**
+
+```
+[Mitad CITACIÓN — qué dominios cita el asistente]
+   AutomateLab-tech/citation-intelligence     MIT (main:LICENSE 1.068 B, 8★)
+   · MCP server self-hosted, claves propias, sin telemetría
+   · 12 herramientas sobre Perplexity / Claude / ChatGPT / Gemini / Bing / Google AI Overviews
+   · panel de consultas guardadas + comparación de snapshots  ⇒ serie temporal
+          ↓  consultas = las del padrón de la unidad ("hotel en <ciudad>", "dónde dormir en …")
+[Mitad REFERRALS — qué clics llegan de verdad]
+   los 5 repos MIT de la Receta P120-1 + utm_source=chatgpt.com y dominios de asistente
+          ↓
+[Cruce]  dominio citado  ×  referrer recibido
+   · CITADO y con referrer   -> visible y convierte
+   · CITADO sin referrer     -> visible y NO convierte  (el caso caro)
+   · NO citado               -> invisible: el problema es de datos, no de web
+          ↓
+[Capa de datos de la unidad]  ficha estructurada + número de registro (Reg. (UE) 2024/1028,
+   CIN italiano, Local Law 18 NY, STRA NSW, padrón CDMX, Ley 6255 CABA)
+```
+
+🔴 **Lo que NO conviene prometer:** `citation-intelligence` tiene **8★ y seis meses**, y la
+recuperación de citas **de Claude** no está verificada por esta KB. **Se audita el repositorio antes
+de presupuestar sobre él.** 📌 **Y el cruce mide correlación, no atribución: un referrer ausente
+puede ser política del navegador, no ausencia de clic** (medido como límite por las propias fuentes
+del canal).
+
+---
+
+## Receta P121-2 — verificar una plataforma ANTES de citarla en una propuesta
+
+**Disparador:** cualquier frase de propuesta con la forma `Producto (Licencia)`.
+
+```
+1. ¿hay URL?            no -> la licencia NO se escribe hasta tenerla (Patrón 227)
+2. ls-remote --heads    -> rama por defecto REAL; si no hay main ni master, TODAS (Patrón 228)
+3. search/repositories  -> stars, pushed_at, license.spdx_id   [afirmación de TERCERO]
+4. raw .../LICENSE      -> familia LEÍDA, y se exige que el nombre esté en la LÍNEA DE TÍTULO
+                           (Patrón 226: la EPL nombra la GPL; la EUPL nombra la EPL)
+5. si 3 y 4 discrepan   -> se publican LAS DOS y se dice cuál se usó  (Huly: API acertó, lector no)
+6. si no hay fichero    -> README: sección / badge / prosa -> «declara X, NO concede X»
+```
+
+**Coste medido esta pasada: 14 candidatos, 12 existentes, 2 inexistentes, 1 discrepancia
+API-vs-fichero y 1 corrección publicada sobre una fila de 28.409★.**

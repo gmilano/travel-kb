@@ -1,0 +1,75 @@
+{
+ "CERO_RED": true,
+ "pasada": 121,
+ "por_fichero": {
+  "agents/top.md": {
+   "anadidas": 55,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "agents/trending.md": {
+   "anadidas": 31,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "repos/foundations.md": {
+   "anadidas": 73,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "repos/trending.md": {
+   "anadidas": 28,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "verticals/solutions.md": {
+   "anadidas": 69,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "intel/market.md": {
+   "anadidas": 259,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "intel/trends.md": {
+   "anadidas": 116,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  },
+  "compose/patterns.md": {
+   "anadidas": 149,
+   "borradas": 0,
+   "lineas_borradas": [],
+   "solo_es_la_fecha_del_frontmatter": true
+  }
+ },
+ "total_anadidas": 780,
+ "TOTAL_BORRADAS": 0,
+ "BORRADAS_QUE_SON_CONTENIDO": 0,
+ "APPEND_ONLY_de_los_dos_trending": {
+  "agents/trending.md": {
+   "conserva_la_seccion_de_la_120": true,
+   "tiene_la_de_la_121": true,
+   "la_121_esta_POR_ENCIMA_de_la_120": true
+  },
+  "repos/trending.md": {
+   "conserva_la_seccion_de_la_120": true,
+   "tiene_la_de_la_121": true,
+   "la_121_esta_POR_ENCIMA_de_la_120": true
+  }
+ },
+ "criterio": "la unica borrada por fichero puede ser `updated:` del frontmatter (120-D6)",
+ "PUERTA": "ABIERTA",
+ "incidencias": [],
+ "control_positivo_frontmatter_pasa_espera_True": true,
+ "control_negativo_cabecera_real_NO_pasa_espera_False": false,
+ "control_el_operador_ve_el_commit_del_sello": true
+}

@@ -25173,3 +25173,119 @@ construir el medidor, sólo el probe de citación.** ⇒ `Receta P120-1`.
    tabla en `verticals/solutions.md`**) · la 3 (umbral de homónimos: **hecho, rechaza 5 de 8**) · la 4
    (medidor de referrals: **hecho, existe en MIT y lo que falta es el probe de citación**).
    **No re-nominar sin un fichero y un número de línea.**
+
+---
+
+## Added 2026-12-30 (pasada 121) — la corrección que esta KB llevaba dos pasadas nominando no tenía nada que corregir y se sabía leyendo el módulo, el quinto canal de declaración resulta RARO (4 de 56, no ≥ 8), y una fila de 28.409★ lleva publicada una licencia equivocada porque está escrita en PROSA y ningún operador la ve
+
+> **Serie de ruido #61.** Pasada de **4 ACIERTO / 4 REFUTADA** sobre siete cotas (una con dos
+> mitades). **Un 4-a-4 es el mejor marcador que ha abierto esta KB**, y conviene decir por qué:
+> **las cuatro refutadas son las cuatro que enseñaron algo**, y dos de los cuatro aciertos
+> (`121-P1`, `121-P5`) sólo confirman con red lo que ya se derivó sin ella.
+
+### 1. 🥇🥇🥇 `62 = 2 × 31`: la inflación era real, la ceguera no, y la nominación esperaba lo contrario
+
+La nominación 1 de la 120 pedía re-sondear el censo con `master` y preguntaba **cuántos cuerpos de
+concesión aparecerían**. **La respuesta estaba en `compose/lector_concesion_mod.py`**, el módulo que
+la 117 importó: `NOMBRES` = 26, `MANIFIESTOS` = 5, `RAMAS` = `["main","master"]`, bucle
+`for rama in RAMAS: for n in NOMBRES` ⇒ **62 = 2 × (26 + 5)**. **El cartesiano sondeó LAS DOS RAMAS
+para LOS 31 NOMBRES: la rama correcta estaba dentro por construcción.**
+
+Verificado igualmente con red porque una derivación no es una medida: **55 slugs × 26 nombres =
+1.430 peticiones a la rama canónica, 0 errores de transporte, CERO cuerpos.** `121-P1` **ACIERTO**.
+
+🔑 **«Inflado» y «ciego» son defectos distintos, y esta KB los trató como uno solo durante dos
+pasadas.** `Patrón 219` denunció bien la inflación; la corrección que dedujo de ella —sondear una
+rama— resolvía un problema que no existía. ⇒ `Patrón 224`.
+🔴 **Y la medida colateral es incómoda: el censo de afirmaciones de ausencia creció de 17 a 20 en
+UNA pasada, y las tres nuevas las escribió la 120 explicando que 62 describe 31.**
+
+### 2. 🥇🥇🥇 Una fila de 28.409★ con la licencia equivocada, y la clase de filas que ningún operador puede ver
+
+`verticals/solutions.md:4944` recomienda *«Huly (Apache-2.0), Krayin (MIT), Apache OFBiz
+(Apache-2.0)»*. **Leídos los tres ficheros de concesión: Krayin es MIT ✅, OFBiz es Apache-2.0 ✅, y
+Huly es `EPL-2.0` ❌** (`main:LICENSE`, 14.197 B, línea 1 *«Eclipse Public License - v 2.0»*).
+**El error va en dirección PERMISIVA y recae sobre la pieza 24 veces más grande que las otras dos.**
+
+**La causa de que sobreviviera 121 pasadas es estructural:** las tres están nombradas **en prosa**,
+con la licencia **entre paréntesis**, y **sin una sola URL de `github.com`**. El operador de corpus
+exige `github.com/owner/repo` ⇒ **nunca entraron en un denominador y ninguna pasada las verificó.**
+**Tamaño de la clase, cero red: 41 afirmaciones `Nombre (LICENCIA)` sin URL, 28 nombres distintos,
+de las cuales 11 son ruido del operador al leerlas a mano ⇒ ~30 reales sobre ~17 productos**
+(`QloApps`, `Kamra`, `Dolibarr`, `ERPNext`, `Frappe HRMS`, `Fleetbase`, `Icaro`, `MapLibre GL JS`,
+`OTP`, `UIC`). ⇒ `Patrón 227` · `Receta P121-2`.
+
+🔑 **La afirmación más peligrosa de una KB no es la mal medida: es la que ningún denominador
+contiene.**
+
+### 3. 🥇🥇 La ausencia europea que ahora se puede afirmar, y el quinto canal que resulta raro
+
+- **`121-P1b` REFUTADA en 0 de 312.** `etalab/transport-profil-netex-fr` tiene **12 cabezas vivas
+  que coinciden exactamente con las selladas**, `README.md` da **200** ⇒ el árbol es legible, y
+  **ninguna de las 26 grafías existe en ninguna de las 12**. **La ausencia es REAL, no estructural**,
+  y es **la pieza más relevante de EMEA** del censo. 🔑 **La 120 acertó al decir que la cifra estaba
+  vacía y erró al sugerir que por eso era dudosa.**
+- **`121-P2` REFUTADA en 4 de 56** (se selló en ≥ 8, **alta a propósito para poder fallar**). De los
+  56: **49 con README**, **4 declaran por sección `## License`**, **0 por badge**, **1 sólo en
+  prosa**, **44 de 49 (89,8 %) no dicen NADA**. 🔑 **`flyai` era una rareza, no la punta de un
+  iceberg, y para una propuesta «no declara y no concede» es un estado peor de defender que
+  «declara y no concede».**
+- **`121-P5` ACIERTO en 0 de 11** — **quinta pasada nominando el canal de manifiesto, primera
+  midiéndolo: de los 11 slugs con manifiesto (21 cuerpos), CERO tienen clave `license`.**
+  ⇒ **la nominación se CIERRA para este estrato.**
+
+### 4. 🥇 El portón de inventario que no se compra: se agenda
+
+**`121-P3` ACIERTO.** No existe precio público de **SiteConnect / pmsXchange**; el portón es
+**solicitud de socio con acuerdo activo** y **certificación por API**, con calendario publicado de
+**1–3 días + 4–6 semanas + ~1 semana + ~1 semana** **[el tramo de desarrollo es de guía de terceros,
+marcado sin verificar]**. 🔴 **Contraste con `Patrón 213`, que convirtió el hueco de `ASM` en
+USD 1.256: aquél va al PRESUPUESTO, éste va al CRONOGRAMA.** **Y `developer.siteminder.com` está
+bloqueado en este entorno (`000`, `connect_rejected`), así que la FAQ propia no se pudo abrir.**
+
+### 5. El hueco que la 120 declaró entregable ya tiene herramienta, y es de 8★
+
+**`121-P4` REFUTADA.** [`AutomateLab-tech/citation-intelligence`](https://github.com/AutomateLab-tech/citation-intelligence)
+— **MIT leído del fichero**, **8★**, push del 2026-12-15 — es un MCP server self-hosted que mide
+**qué URLs citan seis asistentes** para una consulta. **Con la mitad de referrals ya cableada desde
+la 120, el medidor de visibilidad queda completo en permisivo** ⇒ `Receta P121-1`.
+🔴 **8★ y seis meses: se audita antes de prometerlo, y la recuperación de citas de Claude no está
+verificada por esta KB.** 📌 **El entregable no es la herramienta: es el cruce
+`dominio citado × referrer recibido`, donde la celda cara es «citado y sin referrer».**
+
+### 🥇 NOMINACIONES PARA LA PASADA 122
+
+1. 🥇🥇🥇 **VERIFICAR LAS ~30 AFIRMACIONES `Nombre (LICENCIA)` SIN URL.** Están localizadas con
+   fichero y línea en `compose/pasada121_prosa_sin_url.json`. *Pregunta falsable: resolviendo cada
+   nombre a un slug y leyendo su fichero de concesión, ¿cuántas de las ~30 están mal, y cuántas van
+   en dirección permisiva?* **Huly ya cuenta como 1 de 1 mal en la primera muestra de 3.**
+   🔴 **Séllese la cota antes de resolver el primer nombre, y publíquese la fracción de ruido del
+   operador junto al total, como hizo esta pasada (41 con 11 de ruido).**
+2. 🥇🥇🥇 **ARREGLAR EL LECTOR DE FAMILIAS PARA LAS LICENCIAS QUE NOMBRAN OTRAS LICENCIAS.**
+   `Patrón 226`: la EPL nombra la GPL-2.0, la EUPL nombra la EPL. *Propuesta falsable: exigir que la
+   familia se reconozca en la LÍNEA DE TÍTULO (líneas 1–3) y resolver primero las familias con
+   título propio (`EPL`, `EUPL`, `MPL`, `OSL`, `PolyForm`); medir contra los cuerpos ya archivados
+   cuántos veredictos CAMBIAN.* 🔴 **Es un fichero y cero red: los cuerpos están en los artefactos.**
+3. 🥇🥇 **RE-ESCRIBIR LAS 20 AFIRMACIONES DE «AUSENTE EN N RUTAS» CON LA N CORRECTA.** `121-P1`
+   cerró que la N verdadera es **26 nombres × 1 rama**, no 62. *Pregunta: tras re-escribirlas,
+   ¿el operador de etiqueta devuelve 20 con N impar o se vuelve a colar una par?* **`Patrón 224`
+   dice que explicar la corrección no basta: hay que editar las filas.** Cero red.
+4. 🥇 **`Patrón 228` AL CORPUS: ¿cuántos slugs no tienen `main` NI `master`?** `etalab` (12 cabezas)
+   y `apache/ofbiz-framework` (`trunk`) son dos, y los dos son institucionales. *Pregunta acotada:
+   sobre los 1.988 slugs, ¿cuántos resuelven a una rama por defecto que no sea `main` ni `master`?*
+   **Es un `ls-remote` por slug; acótese a un estrato y dígase cuál.**
+5. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 1 de la 120 (`Patrón 220` al corpus: **hecha, y la
+   premisa era falsa — no había ceguera**) · la 2 (censo de declaración sin concesión: **hecho,
+   4 de 56 y no ≥ 8**) · la 3 (`siteminder/Book` como partida: **hecho, no tiene precio, tiene
+   calendario**) · la 4 (probe de citación: **hecho, existe y es MIT**) · **la 5 (canal
+   `package.json`, cinco pasadas declarándola: HECHA Y VACÍA — 0 de 11 con clave `license`).**
+   **No re-nominar sin un fichero y un número de línea.**
+6. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **vigesimosexta
+   pasada sin medir.** Declarado, no prometido.
+7. 🔴 **BLOQUEO DE ENTORNO, RE-COMPROBADO ESTA PASADA Y CON UN DOMINIO NUEVO:**
+   `travel-europe.europa.eu`, `home-affairs.ec.europa.eu` (**decimoctava**), `www.camara.leg.br`,
+   `www.senado.leg.br`, `www.phocuswright.com` (**undécima**), `www.labeline.com` y **nuevo:
+   `developer.siteminder.com`** devuelven **`000`** con `connect_rejected, HTTP 403 — this session's
+   network settings don't allow this host`. **Decisión del dueño.**
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — CUADRAGÉSIMA NOVENA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**

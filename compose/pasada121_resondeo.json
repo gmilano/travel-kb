@@ -1,0 +1,1225 @@
+{
+ "CONTROLES_DEL_OPERADOR": {
+  "positivo_concesion_conocida": "200",
+  "negativo_ruta_inventada": "404",
+  "negativo_repo_inventado": "404",
+  "P2_seccion_positivo": true,
+  "P2_seccion_negativo": false,
+  "P2_badge_positivo": true,
+  "P2_badge_negativo": false,
+  "P5_pkg_positivo": true,
+  "P5_pkg_negativo": false,
+  "P5_pyp_positivo": true,
+  "P5_pyp_negativo": false
+ },
+ "121_P1": {
+  "cota": "aparecen 0 cuerpos de concesion al re-sondear los 55 con la rama MEDIDA",
+  "poblacion": 56,
+  "nombres_sondeados": 26,
+  "peticiones": 1456,
+  "errores_de_transporte": 0,
+  "umbral_de_NO_PUNTUABLE_5pc": 72.8,
+  "CUERPOS_HALLADOS_TOTAL": 0,
+  "slugs_con_cuerpo": [],
+  "VEREDICTO": "ACIERTO",
+  "filas": [
+   {
+    "slug": "0chu0/Triply-travel-planner",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "1012ayush/hospitality-cms",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "BISONNL/NeTEx-NL",
+    "rama_medida": "flex-review-9292",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "Benjamin-de-Pourquery/glint-host-registry",
+    "rama_medida": "chore/landing-copy-align-eu",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "CatoLynx/pyIBISv2",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "Jens-Horstmann/Buhlmann-ZHL-16",
+    "rama_medida": "TimerShit#noideawhatimdoing",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "Kinglong84/TachoVision-Pro",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "KoDesigns/open-apis",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "LAX0509/prospeccion-datos-abiertos",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "MENTZSchweiz/ojp-osdm-calculator",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "Nicksantos698/api-cadastur-ma",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "ODATANO/NIGHTPASS",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "OpenTravel/opentravel-specifications",
+    "rama_medida": "codex/modeler-specification-intake",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "SEMICeu/STR-AP",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "SGO-88/DG-AI-Checker",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+    "rama_medida": "gh-pages",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "UICrail/EDIFACT_to_GTFS_with_attributes",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "aisstream/aisstream",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "aisstream/example",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "andreshenao14/RNT_Colombia",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "andya901/generic-ota-hotel-api-service",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "arjunprabhulal/adk-python-mcp-client",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "ciaranmccormick/transidate",
+    "rama_medida": "dependabot/pip/cryptography-41.0.6",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "danpiz/MilhasAlerta",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "dinesh2432/AI_Powered_Tourism_Website",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "drazen-citrus/tourist-guides-registry",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "dsantana77/Master_Cadastur-vs-CNPJ",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "esakrissa/hotels_mcp_server",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "etalab/netex-france-formation",
+    "rama_medida": "AGIR",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "etalab/transport-profil-netex-fr",
+    "rama_medida": "a11y_accessibilite",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "howl-anderson/ATIS_dataset",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "iZiTTMarvin/OpenTravelQA",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "ivanzlu/logihub-ai",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "jerramirez1/proyectornt",
+    "rama_medida": "jerramirez1-patch-1",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "martincito306/rnt-turismo-bi",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "mikey92/gate-check",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "noi-techpark/transmodel-api",
+    "rama_medida": "Issue_Templates",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "oeg-upm/transmodel-ontology",
+    "rama_medida": "flowsta",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "philbob500/transitous-cli",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "prhost/fnrh-sdk",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "public-transport/european-transport-feeds",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "public-transport/transitous",
+    "rama_medida": "ai-policy",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "sebasarcilap-svg/RNT_Final_prediccion",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "tchophel/fds",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "tg12/phantomtide",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+    "rama_medida": "master",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "vladvuc/sds-extract",
+    "rama_medida": "fix/code-review",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "yealexchen/flyai",
+    "rama_medida": "main",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   },
+   {
+    "slug": "yichunfu5-prog/travel-agent",
+    "rama_medida": "frontend-backend-new",
+    "rutas_sondeadas": 26,
+    "CUERPOS_HALLADOS": [],
+    "errores_de_transporte": 0
+   }
+  ]
+ },
+ "121_P1b": {
+  "slug": null,
+  "cota": "sondeando sus cabezas REALES aparece >= 1 cuerpo de concesion",
+  "VEREDICTO": "REFUTADA"
+ },
+ "121_P2": {
+  "cota": ">= 8 de los 56 declaran licencia en README sin tener fichero de concesion",
+  "denominador": 56,
+  "con_README": 48,
+  "DECLARAN": 4,
+  "quienes_declaran": [
+   "drazen-citrus/tourist-guides-registry",
+   "esakrissa/hotels_mcp_server",
+   "noi-techpark/transmodel-api",
+   "yealexchen/flyai"
+  ],
+  "solo_seccion": [
+   "drazen-citrus/tourist-guides-registry",
+   "esakrissa/hotels_mcp_server",
+   "noi-techpark/transmodel-api",
+   "yealexchen/flyai"
+  ],
+  "solo_badge": [],
+  "ambos": [],
+  "VEREDICTO": "REFUTADA",
+  "filas": [
+   {
+    "slug": "0chu0/Triply-travel-planner",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 34139,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "1012ayush/hospitality-cms",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 975,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 12744,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "BISONNL/NeTEx-NL",
+    "rama_medida": "flex-review-9292",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 420,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "Benjamin-de-Pourquery/glint-host-registry",
+    "rama_medida": "chore/landing-copy-align-eu",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 6236,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "CatoLynx/pyIBISv2",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 86,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "Jens-Horstmann/Buhlmann-ZHL-16",
+    "rama_medida": "TimerShit#noideawhatimdoing",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "Kinglong84/TachoVision-Pro",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 16908,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "KoDesigns/open-apis",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 5623,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "LAX0509/prospeccion-datos-abiertos",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2240,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "MENTZSchweiz/ojp-osdm-calculator",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2280,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "Nicksantos698/api-cadastur-ma",
+    "rama_medida": "main",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "ODATANO/NIGHTPASS",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 11628,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "OpenTravel/opentravel-specifications",
+    "rama_medida": "codex/modeler-specification-intake",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2095,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "SEMICeu/STR-AP",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 5421,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "SGO-88/DG-AI-Checker",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 3620,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+    "rama_medida": "gh-pages",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 1688,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "UICrail/EDIFACT_to_GTFS_with_attributes",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 6115,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 1692,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "aisstream/aisstream",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 610,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "aisstream/example",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2623,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "andreshenao14/RNT_Colombia",
+    "rama_medida": "main",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "andya901/generic-ota-hotel-api-service",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 857,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "arjunprabhulal/adk-python-mcp-client",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 15860,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "ciaranmccormick/transidate",
+    "rama_medida": "dependabot/pip/cryptography-41.0.6",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 3400,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "danpiz/MilhasAlerta",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 10615,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "dinesh2432/AI_Powered_Tourism_Website",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 6401,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "drazen-citrus/tourist-guides-registry",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 3911,
+    "SECCION_LICENCIA": true,
+    "BADGE_LICENCIA": false,
+    "DECLARA": true,
+    "cuerpo_de_la_seccion": "The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).",
+    "badge_hallado": []
+   },
+   {
+    "slug": "dsantana77/Master_Cadastur-vs-CNPJ",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 9832,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2722,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "esakrissa/hotels_mcp_server",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2875,
+    "SECCION_LICENCIA": true,
+    "BADGE_LICENCIA": false,
+    "DECLARA": true,
+    "cuerpo_de_la_seccion": "MIT © Esa Krissa 2025",
+    "badge_hallado": []
+   },
+   {
+    "slug": "etalab/netex-france-formation",
+    "rama_medida": "AGIR",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "etalab/transport-profil-netex-fr",
+    "rama_medida": "a11y_accessibilite",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2850,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "howl-anderson/ATIS_dataset",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 3805,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "iZiTTMarvin/OpenTravelQA",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 2015,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "ivanzlu/logihub-ai",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 82,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 5376,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "jerramirez1/proyectornt",
+    "rama_medida": "jerramirez1-patch-1",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 343,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "martincito306/rnt-turismo-bi",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 7356,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "mikey92/gate-check",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 6174,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "noi-techpark/transmodel-api",
+    "rama_medida": "Issue_Templates",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 4440,
+    "SECCION_LICENCIA": true,
+    "BADGE_LICENCIA": false,
+    "DECLARA": true,
+    "cuerpo_de_la_seccion": "The code in this project is licensed under the GNU AFFERO GENERAL PUBLIC LICENSE Version 3 license.  \n\nFor detailed licensing information, please refer to the [REUSE](https://reu",
+    "badge_hallado": []
+   },
+   {
+    "slug": "oeg-upm/transmodel-ontology",
+    "rama_medida": "flowsta",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 1471,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "philbob500/transitous-cli",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 417,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "prhost/fnrh-sdk",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 663,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "public-transport/european-transport-feeds",
+    "rama_medida": "main",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "public-transport/transitous",
+    "rama_medida": "ai-policy",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 1269,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 1977,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "sebasarcilap-svg/RNT_Final_prediccion",
+    "rama_medida": "main",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+    "rama_medida": "main",
+    "README_http": "404",
+    "tiene_README": false
+   },
+   {
+    "slug": "tchophel/fds",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 27650,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "tg12/phantomtide",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 24621,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+    "rama_medida": "master",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 9149,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "vladvuc/sds-extract",
+    "rama_medida": "fix/code-review",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 13372,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   },
+   {
+    "slug": "yealexchen/flyai",
+    "rama_medida": "main",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 4720,
+    "SECCION_LICENCIA": true,
+    "BADGE_LICENCIA": false,
+    "DECLARA": true,
+    "cuerpo_de_la_seccion": "MIT",
+    "badge_hallado": []
+   },
+   {
+    "slug": "yichunfu5-prog/travel-agent",
+    "rama_medida": "frontend-backend-new",
+    "README_http": "200",
+    "tiene_README": true,
+    "bytes": 14153,
+    "SECCION_LICENCIA": false,
+    "BADGE_LICENCIA": false,
+    "DECLARA": false,
+    "cuerpo_de_la_seccion": null,
+    "badge_hallado": []
+   }
+  ]
+ },
+ "121_P5": {
+  "cota": "<= 2 de los 11 tienen clave `license` en su manifiesto",
+  "denominador": 11,
+  "CON_CLAVE": 0,
+  "quienes": [],
+  "VEREDICTO": "ACIERTO",
+  "filas": [
+   {
+    "slug": "0chu0/Triply-travel-planner",
+    "rama_medida": "master",
+    "manifiestos": [
+     {
+      "fichero": "pyproject.toml",
+      "bytes": 1291,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "1012ayush/hospitality-cms",
+    "rama_medida": "main",
+    "manifiestos": [
+     {
+      "fichero": "package.json",
+      "bytes": 938,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "Benjamin-de-Pourquery/glint-host-registry",
+    "rama_medida": "chore/landing-copy-align-eu",
+    "manifiestos": [
+     {
+      "fichero": "package.json",
+      "bytes": 3354,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "ODATANO/NIGHTPASS",
+    "rama_medida": "main",
+    "manifiestos": [
+     {
+      "fichero": "package.json",
+      "bytes": 3419,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "ciaranmccormick/transidate",
+    "rama_medida": "dependabot/pip/cryptography-41.0.6",
+    "manifiestos": [
+     {
+      "fichero": "pyproject.toml",
+      "bytes": 1033,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "drazen-citrus/tourist-guides-registry",
+    "rama_medida": "main",
+    "manifiestos": [
+     {
+      "fichero": "package.json",
+      "bytes": 414,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+    "rama_medida": "main",
+    "manifiestos": [
+     {
+      "fichero": "pyproject.toml",
+      "bytes": 797,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "esakrissa/hotels_mcp_server",
+    "rama_medida": "main",
+    "manifiestos": [
+     {
+      "fichero": "pyproject.toml",
+      "bytes": 163,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "tchophel/fds",
+    "rama_medida": "main",
+    "manifiestos": [
+     {
+      "fichero": "package.json",
+      "bytes": 1705,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "vladvuc/sds-extract",
+    "rama_medida": "fix/code-review",
+    "manifiestos": [
+     {
+      "fichero": "pyproject.toml",
+      "bytes": 1477,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   },
+   {
+    "slug": "yealexchen/flyai",
+    "rama_medida": "main",
+    "manifiestos": [
+     {
+      "fichero": "package.json",
+      "bytes": 699,
+      "TIENE_CLAVE_LICENSE": false,
+      "valor": null
+     }
+    ],
+    "ALGUNA_CLAVE": false
+   }
+  ]
+ },
+ "AVISO_OBLIGADO": "ausencia aqui = «ausente en 26 rutas» (26 nombres x 1 rama MEDIDA), NUNCA «sin concesion». La 117 sondeo 62 = 2 x (26+5)."
+}

@@ -1,0 +1,319 @@
+{
+ "CONTROLES_DEL_LECTOR": {
+  "positivo_MIT": "MIT",
+  "positivo_Apache": "Apache-2.0",
+  "negativo_prosa": null,
+  "negativo_vacio": null
+ },
+ "corpus_al_verificar": 1983,
+ "candidatos": 14,
+ "EXISTEN": 12,
+ "NO_EXISTEN": [
+  "pydevcasts/travelai",
+  "pixelcove-co/citation-tracker"
+ ],
+ "NUEVOS_no_en_el_corpus": [
+  "AutomateLab-tech/citation-intelligence",
+  "citestamp/mcp",
+  "hcengineering/platform",
+  "krayin/laravel-crm"
+ ],
+ "con_fichero_de_concesion": 11,
+ "DISCREPAN_API_vs_FICHERO": [
+  "hcengineering/platform"
+ ],
+ "filas": [
+  {
+   "slug": "zero-to-mastery/travel-guide",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 15,
+   "rama": "master",
+   "API": {
+    "api_license": "MIT",
+    "created": "2018-01-13T21:01:48Z",
+    "desc": "\"A travel guide to suggest activities  you can do once you arrive to a  certain destination. Or you can just  browse destinations and check  out the different available activities.\"",
+    "pushed": "2026-12-24T08:24:42Z",
+    "stars": 120
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1072,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "alibaba-flyai/flyai-skill",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 2,
+   "rama": "main",
+   "API": {
+    "api_license": "MIT",
+    "created": "2026-03-19T19:11:14Z",
+    "desc": "fly ai agent skill",
+    "pushed": "2026-11-30T02:23:27Z",
+    "stars": 1322
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1070,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "Trunks820/Yuntu",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 2,
+   "rama": "main",
+   "API": {
+    "api_license": "MIT",
+    "created": "2026-08-18T16:43:56Z",
+    "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation.",
+    "pushed": "2026-11-23T09:53:52Z",
+    "stars": 54
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1066,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "mater1996/travel-planning",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 1,
+   "rama": "main",
+   "API": {
+    "api_license": "NOASSERTION",
+    "created": "2026-09-21T07:44:55Z",
+    "desc": "travel planning",
+    "pushed": "2026-10-08T02:44:17Z",
+    "stars": 354
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 4626,
+     "FAMILIA_LEIDA": null
+    }
+   ],
+   "LICENCIA_LEIDA": null,
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "RajveerSingh-24/ai_travel_agent",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 1,
+   "rama": "main",
+   "API": {
+    "api_license": "MIT",
+    "created": "2026-08-14T08:20:21Z",
+    "desc": null,
+    "pushed": "2026-09-01T12:08:42Z",
+    "stars": 7
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1070,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "virajmishra1/wander-agent",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 2,
+   "rama": "main",
+   "API": {
+    "api_license": "MIT",
+    "created": "2026-01-20T21:25:25Z",
+    "desc": "Your AI's personal travel agent — 66 tools, zero API keys. Flights (incl. fares airlines hide), hotels, visas, weather, points & miles, via MCP.",
+    "pushed": "2026-10-04T23:00:50Z",
+    "stars": 11
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1069,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "pydevcasts/travelai",
+   "YA_EN_EL_CORPUS": false,
+   "EXISTE": false,
+   "n_cabezas": 0,
+   "nota": "ls-remote no devuelve cabezas: NO SE PUBLICA"
+  },
+  {
+   "slug": "michaelpersonal/trip-optimizer",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 1,
+   "rama": "master",
+   "API": {
+    "api_license": null,
+    "created": "2026-03-15T16:17:29Z",
+    "desc": "Autonomously optimize travel plans using the autoresearch pattern",
+    "pushed": "2026-04-02T00:51:46Z",
+    "stars": 36
+   },
+   "FICHEROS_DE_CONCESION": [],
+   "LICENCIA_LEIDA": null,
+   "SIN_FICHERO_declara_en_README": true,
+   "declaracion_en_README": "MIT",
+   "AVISO": "ausente en 26 rutas de la rama master; DECLARA no es CONCEDE",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "AutomateLab-tech/citation-intelligence",
+   "YA_EN_EL_CORPUS": false,
+   "EXISTE": true,
+   "n_cabezas": 1,
+   "rama": "main",
+   "API": {
+    "api_license": "MIT",
+    "created": "2026-05-21T13:49:41Z",
+    "desc": "MCP server for measuring LLM citation visibility across Perplexity, Claude, ChatGPT, Gemini, Bing, and Google AI Overviews. 12 tools, BYO keys, self-hosted, no telemetry.",
+    "pushed": "2026-12-15T13:47:43Z",
+    "stars": 8
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1068,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "pixelcove-co/citation-tracker",
+   "YA_EN_EL_CORPUS": false,
+   "EXISTE": false,
+   "n_cabezas": 0,
+   "nota": "ls-remote no devuelve cabezas: NO SE PUBLICA"
+  },
+  {
+   "slug": "citestamp/mcp",
+   "YA_EN_EL_CORPUS": false,
+   "EXISTE": true,
+   "n_cabezas": 1,
+   "rama": "main",
+   "API": {
+    "api_license": "MIT",
+    "created": "2026-07-14T13:27:21Z",
+    "desc": "Hosted MCP server for CiteStamp: seven read-only tools over a CC0 citation graph. What supports, refutes, or cites a paper, and which references do not resolve or are marked retracted. No key required. Endpoint: https://mcp.citestamp.com/mcp",
+    "pushed": "2026-12-25T07:44:27Z",
+    "stars": 0
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1080,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "apache/ofbiz-framework",
+   "YA_EN_EL_CORPUS": true,
+   "EXISTE": true,
+   "n_cabezas": 44,
+   "rama": "OFBIZ-13456-remove-applications",
+   "API": {
+    "api_license": "Apache-2.0",
+    "created": "2017-02-13T08:00:07Z",
+    "desc": "Apache OFBiz is an open source ERP. It includes business applications for accounting, orders, purchasing, inventory and warehouse management, manufacturing and CRM, on a framework for building enterprise solutions.",
+    "pushed": "2026-12-26T13:35:18Z",
+    "stars": 1192
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 11906,
+     "FAMILIA_LEIDA": "Apache-2.0"
+    },
+    {
+     "ruta": "NOTICE",
+     "bytes": 166,
+     "FAMILIA_LEIDA": null
+    }
+   ],
+   "LICENCIA_LEIDA": "Apache-2.0",
+   "API_vs_FICHERO_DISCREPAN": false
+  },
+  {
+   "slug": "hcengineering/platform",
+   "YA_EN_EL_CORPUS": false,
+   "EXISTE": true,
+   "n_cabezas": 68,
+   "rama": "main",
+   "API": {
+    "api_license": "EPL-2.0",
+    "created": "2021-08-02T19:39:23Z",
+    "desc": "Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+    "pushed": "2026-11-09T14:14:12Z",
+    "stars": 28409
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 14197,
+     "FAMILIA_LEIDA": "GPL-2.0"
+    }
+   ],
+   "LICENCIA_LEIDA": "GPL-2.0",
+   "API_vs_FICHERO_DISCREPAN": true
+  },
+  {
+   "slug": "krayin/laravel-crm",
+   "YA_EN_EL_CORPUS": false,
+   "EXISTE": true,
+   "n_cabezas": 5,
+   "rama": "master",
+   "API": {
+    "api_license": "MIT",
+    "created": "2021-06-05T14:18:48Z",
+    "desc": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
+    "pushed": "2026-12-28T07:53:13Z",
+    "stars": 24458
+   },
+   "FICHEROS_DE_CONCESION": [
+    {
+     "ruta": "LICENSE",
+     "bytes": 1078,
+     "FAMILIA_LEIDA": "MIT"
+    }
+   ],
+   "LICENCIA_LEIDA": "MIT",
+   "API_vs_FICHERO_DISCREPAN": false
+  }
+ ]
+}

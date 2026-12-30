@@ -8346,3 +8346,58 @@ MIT **dos veces**: en prosa (línea 35, *«FlyAI is fully open source under the 
 encabezado `## License` (línea 97, el cuerpo entero es la palabra **`MIT`**).
 🔴 **Una sección `## License` de README no es una concesión: no nombra al licenciatario, no nombra la
 obra y no reproduce el texto. Para una propuesta, esta fila es «declara MIT, no concede MIT».**
+
+---
+
+## Pasada 121 (2026-12-30) — el quinto canal medido sobre un estrato nombrado: **declara 4 de 56, no 8**, y el padrón de los que NO dicen nada es lo que hay que citar
+
+> **Serie de ruido #61.** `121-P2` se selló en **≥ 8 de 56** y midió **4**. **REFUTADA, y la
+> refutación es el dato**: el canal que la 120 descubrió en una fila es **raro**, no sistemático.
+
+### El censo de DECLARACIÓN SIN CONCESIÓN, sobre los 56 del censo de ausencias
+
+**Población nombrada, no cardinal:** los **56** slugs del censo de la 117. **Ninguno tiene fichero de
+concesión** (re-derivado del artefacto). Sonda: `README.md` en la **rama canónica** de cada uno.
+
+| Medida | Valor | Nota |
+|---|---|---|
+| Tienen `README.md` | **49 de 56** | 7 no tienen README en su rama canónica |
+| Declaran por **sección** `## License` | **4** | las cuatro de abajo |
+| Declaran por **badge** de licencia | **0** | 🔴 **cero: el canal badge que retail halló NO aparece aquí** |
+| Declaran sólo en **prosa** | **1** | `andya901/generic-ota-hotel-api-service` |
+| **No dicen NADA sobre licencia** | **44 de 49 (89,8 %)** | **ésta es la mayoría y es la respuesta** |
+
+| Slug | Canal | Cuerpo de la declaración | ¿Concede? |
+|---|---|---|---|
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | sección `## License` | la palabra `MIT` | 🔴 **no** — 26 rutas en 404 |
+| [`drazen-citrus/tourist-guides-registry`](https://github.com/drazen-citrus/tourist-guides-registry) | sección `## License` | — | 🔴 **no** |
+| [`esakrissa/hotels_mcp_server`](https://github.com/esakrissa/hotels_mcp_server) | sección `## License` | — | 🔴 **no** |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | sección `## License` | — | 🔴 **no** |
+| [`andya901/generic-ota-hotel-api-service`](https://github.com/andya901/generic-ota-hotel-api-service) | **sólo prosa** | *«under the MIT»* | 🔴 **no** |
+
+🔑 **Para una propuesta las cinco filas son «declara X, no concede X», y las otras 44 son
+«no declara y no concede», que es un estado DISTINTO y peor de defender.** 🔴 **La cota se selló
+alta (≥ 8) justamente para poder fallar, y falló: el `flyai` de la 120 era una rareza, no la punta
+de un iceberg.**
+
+### El agente que cierra el entregable de visibilidad — y refuta `121-P4`
+
+`121-P4` se selló en **`0` repositorios abiertos** que midan qué dominios cita un asistente.
+**REFUTADA.**
+
+| Agente | Repo | Licencia (**leída del fichero**) | Stars | Último push | Qué hace |
+|---|---|---|---|---|---|
+| Citation Intelligence | [`AutomateLab-tech/citation-intelligence`](https://github.com/AutomateLab-tech/citation-intelligence) | **MIT** — `main:LICENSE`, 1.068 B, *«Copyright (c) 2026 automatelab»* | **8** | 2026-12-15 | **MCP server que mide qué URLs citan Perplexity, Claude, ChatGPT, Gemini, Bing y Google AI Overviews para una consulta.** 12 herramientas, claves propias, self-hosted, sin telemetría |
+| CiteStamp MCP | [`citestamp/mcp`](https://github.com/citestamp/mcp) | **MIT** — `main:LICENSE` | **0** | 2026-12-25 | Comprueba citas contra un grafo de citación (**detección de cita alucinada, NO medición de visibilidad**) |
+
+🔑 **El entregable de visibilidad de esta KB ya no tiene hueco de herramienta: la mitad de
+referrals era MIT desde la 120 y la mitad de CITACIÓN es MIT desde hoy.** ⇒ `Receta P121-1`.
+🔴 **Pero el repositorio tiene 8★ y seis meses: es una pieza que se AUDITA antes de prometerla,
+no una que se cita en una propuesta por su existencia.** **Y `citestamp/mcp` contesta otra
+pregunta —si una cita es falsa— y se publica aquí para que no se confunda con la primera.**
+
+### 🔴 Dos candidatos que las consultas devolvieron y NO EXISTEN
+
+`pydevcasts/travelai` y `pixelcove-co/citation-tracker`: **`git ls-remote` no devuelve ninguna
+cabeza.** **Un 404 no es un hallazgo y no se publica como fila.** Se nombran aquí para que la
+próxima pasada no vuelva a gastar las peticiones.

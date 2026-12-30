@@ -8602,3 +8602,76 @@ NeTEx francés, de **Etalab**, la agencia de datos abiertos del Estado francés 
 resultado se archivó como «ausente en 62 rutas».** **Para ese repositorio la cifra no estaba inflada:
 era vacía.** 📌 **Y es el repositorio más relevante para EMEA del censo**, porque un perfil NeTEx
 nacional es exactamente la pieza que un encargo europeo de datos de transporte necesita citar.
+
+---
+
+## Pasada 121 (2026-12-30) — 🥇🥇🥇 la corrección que esta KB llevaba dos pasadas nominando **no tenía nada que corregir**: 1.430 peticiones sobre la rama canónica devuelven **CERO** cuerpos nuevos
+
+> **Serie de ruido #61.** `121-P1` **ACIERTO en 0 de 1.430**, con **0 errores de transporte**.
+
+### Lo que se midió, y por qué el resultado estaba decidido antes de sondear
+
+La nominación 1 de la 120 pedía *«re-sondear con `master` en vez del cartesiano»* y preguntaba
+*«¿cuántos cuerpos de concesión aparecen que se archivaron como ausencia?»*.
+**La respuesta se obtiene leyendo `compose/lector_concesion_mod.py`, que es el módulo que la 117
+importó**, y no hace falta una sola petición:
+
+```
+NOMBRES     = 26 grafías de fichero de concesión
+MANIFIESTOS = 5
+RAMAS       = ["main", "master"]
+bucle       = for rama in RAMAS: for n in NOMBRES
+⇒ 62 = 2 × (26 + 5) = 2 × 31
+```
+
+🔑 **El producto cartesiano sondeó LAS DOS RAMAS para LOS 31 NOMBRES. Por tanto la rama correcta
+de cada slug estaba dentro de las 62 rutas POR CONSTRUCCIÓN.** ⇒ **la inflación que `Patrón 219`
+denunció es REAL (62 describe 31 sondas útiles) pero NO PRODUJO CEGUERA.**
+🔴 **Y eso invierte la premisa con la que esta KB escribió su propia nominación: no pueden
+aparecer cuerpos por cambio de rama, y la pasada 120 la redactó esperando que aparecieran.**
+
+**Verificado igualmente con red**, porque una derivación no es una medida: **55 slugs × 26 nombres
+= 1.430 peticiones** a la rama **canónica** (`main` para los 43 `MAIN_ONLY`, `master` para los 12
+`MASTER_ONLY`). **0 cuerpos. 0 errores de transporte.** Controles del operador en los dos sentidos
+antes de leer el veredicto: concesión conocida → `200`; ruta inventada → `404`; repositorio
+inventado → `404`; rama rara de repositorio vivo → `200`.
+
+⇒ **Toda afirmación de ausencia de este censo se re-escribe como «ausente en 26 rutas», no en 62, y
+sigue sin poder escribirse como «sin concesión».** ⇒ `Patrón 224`.
+
+### 🔴 `121-P1b` REFUTADA, y la refutación es el hallazgo más duro para EMEA
+
+[`etalab/transport-profil-netex-fr`](https://github.com/etalab/transport-profil-netex-fr) — el
+perfil **NeTEx francés de Etalab**, la agencia de datos abiertos del Estado francés — **no tiene
+`main` ni `master`**: tiene **12 cabezas** (`v2.4`, `v2.5-wip`, `profil_structure`,
+`fares_update_faq`, `explode_tarifs`, `a11y_accessibilite`, …). La 120 lo archivó como
+*«ausente en 62 rutas»* y advirtió que para él la cifra **no estaba inflada: estaba vacía**.
+
+**Se selló que sondeando sus cabezas REALES aparecería ≥ 1 cuerpo. Se sondearon las 12 cabezas ×
+26 nombres = 312 peticiones. Aparecieron CERO.**
+
+| Control | Resultado |
+|---|---|
+| Cabezas selladas por la 120 | **12** |
+| Cabezas vivas hoy | **12** — **coinciden exactamente** |
+| `README.md` en la primera cabeza | **`200`** ⇒ el árbol **es legible**, no es un fallo de acceso |
+| Cuerpos de concesión en 312 rutas | **0** |
+
+🔑 **La ausencia de este repositorio es REAL, no estructural.** La 120 tenía razón en que las 62
+rutas no habían leído un byte de su árbol, y se equivocaba al sugerir que por eso la ausencia era
+dudosa: **leído el árbol entero por sus 12 cabezas, el perfil NeTEx nacional de un Estado europeo
+no publica concesión en ninguna.** 📌 **Para un encargo europeo de datos de transporte eso es
+exactamente lo que hay que decir, y ahora se puede decir con 312 peticiones detrás.**
+
+### 🔴 `Patrón 228`: una rama por defecto que no es `main` NI `master` — y es de Apache
+
+[`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) (**Apache-2.0** leído del
+fichero, `LICENSE` 11.906 B, **1.192★**, push de 2026-12-26) **no tiene `main` ni `master`: su rama
+por defecto es `trunk`.** 🔴 **`Patrón 220` dijo «si hay que elegir UNA rama, es `master`». Para
+OFBiz las dos fallan**, y el cartesiano de 62 rutas de esta KB **tampoco** lo habría alcanzado.
+⇒ **la dimensión de rama no es binaria; `etalab` (12 cabezas, ninguna canónica) y `ofbiz` (`trunk`)
+son la misma clase y suman 2 de los repositorios más institucionales del corpus.**
+
+📌 **Trampa de lectura, medida al pasar:** `curl -s .../main/LICENSE | head -1` devolvió literalmente
+**`404: Not Found`** para OFBiz y Krayin — **el cuerpo del 404 se imprime como si fuera contenido**.
+Sin `-o /dev/null -w '%{http_code}'` esa línea entra en una tabla como si fuera una licencia.

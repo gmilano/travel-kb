@@ -14,6 +14,37 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 121: 🥇🥇 **El hueco del probe de citación se cerró y lo cerró un MCP de 8★: `AutomateLab-tech/citation-intelligence` (MIT, leído del fichero) mide qué URLs citan seis asistentes. `121-P4` REFUTADA — y el estrato de «declara pero no concede» resulta RARO, 4 de 56 y no ≥ 8**
+
+> **Serie de ruido #61.** Dos cotas de agentes, **las dos REFUTADAS**, y en las dos la refutación
+> vale más que el acierto habría valido.
+
+**Lo nuevo de esta semana en la capa de agentes de travel:**
+
+1. 🥇🥇 **El medidor de citación EXISTE y es MIT.**
+   [`AutomateLab-tech/citation-intelligence`](https://github.com/AutomateLab-tech/citation-intelligence)
+   — **MIT leído de `main:LICENSE` (1.068 B)**, **8★**, creado el 2026-05-21, push del 2026-12-15.
+   MCP server self-hosted, 12 herramientas, claves propias, sin telemetría; mide **qué URLs citan
+   Perplexity, Claude, ChatGPT, Gemini, Bing y Google AI Overviews** para una consulta dada.
+   🔑 **Con la mitad de referrals ya cableada desde la 120, el entregable de visibilidad de hotel
+   independiente queda COMPLETO en open source permisivo.** ⇒ `Receta P121-1`.
+   🔴 **8★ y seis meses de vida: se audita antes de prometerlo.**
+2. **Pieza vecina que NO es lo mismo y se separa para que no se confunda:**
+   [`citestamp/mcp`](https://github.com/citestamp/mcp) (**MIT**, **0★**, push del 2026-12-25)
+   comprueba si una cita es **alucinada**; no mide visibilidad.
+3. 🔴 **El quinto canal de declaración es raro, no sistemático.** Medido sobre los **56** del censo
+   de ausencias: **49 tienen README**, **4 declaran por sección `## License`**, **0 por badge**,
+   **1 sólo en prosa**, y **44 de 49 (89,8 %) no dicen NADA**. **La cota se selló en ≥ 8 para poder
+   fallar y falló.** Los cinco: `yealexchen/flyai`, `drazen-citrus/tourist-guides-registry`,
+   `esakrissa/hotels_mcp_server`, `noi-techpark/transmodel-api` y
+   `andya901/generic-ota-hotel-api-service` (prosa).
+4. 🔴 **Dos candidatos de las consultas NO EXISTEN:** `pydevcasts/travelai` y
+   `pixelcove-co/citation-tracker` — `ls-remote` sin cabezas. **No se publican como filas.**
+5. **Agentes de viaje re-verificados, sin novedad de licencia:** `alibaba-flyai/flyai-skill`
+   (MIT, **1.322★**, push 2026-11-30), `zero-to-mastery/travel-guide` (MIT, 120★),
+   `Trunks820/Yuntu` (MIT, 54★), `virajmishra1/wander-agent` (MIT, 11★),
+   `RajveerSingh-24/ai_travel_agent` (MIT, 7★). **Ya estaban los cinco en el corpus.**
+
 ## 2026-12-30 — pasada 120: 🥇🥇 **el hueco que la 119 dejó como entregable NO estaba vacío: cinco repositorios MIT miden referidos de asistente, los cinco nuevos para este corpus. `120-P4` acertó igual, y que acertara es el hallazgo: la cota tenía una conjunción dentro y la mitad poblada no podía refutarla**
 
 > **Serie de ruido #60** (`compose/pasada120_direccion_alias.json`). 🔴 **El id NO se lee del campo de
