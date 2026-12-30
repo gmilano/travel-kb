@@ -1,0 +1,244 @@
+{
+ "COTA_119_P2a": {
+  "enunciado": ">= 1 de los 56 con hermano bajo OTRO dueno que SI concede",
+  "denominador": 56,
+  "SLUGS_CON_HERMANO_QUE_CONCEDE": 8,
+  "slugs_con_ALGUN_hermano_de_mismo_nombre": 15,
+  "VEREDICTO": "ACIERTO",
+  "fuente_del_recuento": "corrida completa de los 56 (pasada119_hermanos.log, 58 lineas)"
+ },
+ "detalle_de_los_8": [
+  {
+   "slug_del_censo": "0chu0/Triply-travel-planner",
+   "hermanos_mismo_nombre_otro_dueno": 5,
+   "HERMANOS_QUE_CONCEDEN": 1,
+   "detalle": [
+    {
+     "slug": "ganga-giri/Triply-Travel-Planner",
+     "estrellas": 0,
+     "familia_LEIDA": null,
+     "clase": "SIN FICHERO",
+     "ruta": null,
+     "spdx_API": "null"
+    },
+    {
+     "slug": "duashah110/triply-travel-planner",
+     "estrellas": 0,
+     "familia_LEIDA": null,
+     "clase": "FAMILIA DESCONOCIDA",
+     "ruta": "HEAD/package.json",
+     "spdx_API": "null"
+    },
+    {
+     "slug": "arinjadhav/Triply-Travel-Planner",
+     "estrellas": 0,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    }
+   ]
+  },
+  {
+   "slug_del_censo": "KoDesigns/open-apis",
+   "hermanos_mismo_nombre_otro_dueno": 3,
+   "HERMANOS_QUE_CONCEDEN": 3,
+   "detalle": [
+    {
+     "slug": "phaticusthiccy/Open-APIs",
+     "estrellas": 61,
+     "familia_LEIDA": "GNU",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/package.json",
+     "spdx_API": "GPL-3.0"
+    },
+    {
+     "slug": "haxtheweb/open-apis",
+     "estrellas": 1,
+     "familia_LEIDA": "Apache-2.0",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE.md",
+     "spdx_API": "Apache-2.0"
+    },
+    {
+     "slug": "rizxyu/Open-APIs",
+     "estrellas": 0,
+     "familia_LEIDA": "GNU",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/package.json",
+     "spdx_API": "GPL-3.0"
+    }
+   ]
+  },
+  {
+   "slug_del_censo": "aisstream/example",
+   "hermanos_mismo_nombre_otro_dueno": 27,
+   "HERMANOS_QUE_CONCEDEN": 3,
+   "detalle": [
+    {
+     "slug": "golang/example",
+     "estrellas": 2987,
+     "familia_LEIDA": "BSD-3-Clause",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "BSD-3-Clause"
+    },
+    {
+     "slug": "go-gl/example",
+     "estrellas": 231,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    },
+    {
+     "slug": "metarhia/Example",
+     "estrellas": 209,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    }
+   ]
+  },
+  {
+   "slug_del_censo": "howl-anderson/ATIS_dataset",
+   "hermanos_mismo_nombre_otro_dueno": 3,
+   "HERMANOS_QUE_CONCEDEN": 1,
+   "detalle": [
+    {
+     "slug": "Trevoewu/ATIS_Dataset",
+     "estrellas": 0,
+     "familia_LEIDA": null,
+     "clase": "SIN FICHERO",
+     "ruta": null,
+     "spdx_API": "null"
+    },
+    {
+     "slug": "bebound/atis_dataset",
+     "estrellas": 0,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    },
+    {
+     "slug": "Xnsam/Atis_dataset",
+     "estrellas": 0,
+     "familia_LEIDA": null,
+     "clase": "SIN FICHERO",
+     "ruta": null,
+     "spdx_API": "null"
+    }
+   ]
+  },
+  {
+   "slug_del_censo": "mikey92/gate-check",
+   "hermanos_mismo_nombre_otro_dueno": 15,
+   "HERMANOS_QUE_CONCEDEN": 3,
+   "detalle": [
+    {
+     "slug": "Vibherpunk/gate-check",
+     "estrellas": 1,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    },
+    {
+     "slug": "strake-dev/gate-check",
+     "estrellas": 1,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    },
+    {
+     "slug": "Manjunadh86/gate-check",
+     "estrellas": 0,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    }
+   ]
+  },
+  {
+   "slug_del_censo": "public-transport/transitous",
+   "hermanos_mismo_nombre_otro_dueno": 1,
+   "HERMANOS_QUE_CONCEDEN": 1,
+   "detalle": [
+    {
+     "slug": "udondan/transitous",
+     "estrellas": 1,
+     "familia_LEIDA": "Apache-2.0",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "Apache-2.0"
+    }
+   ]
+  },
+  {
+   "slug_del_censo": "tchophel/fds",
+   "hermanos_mismo_nombre_otro_dueno": 11,
+   "HERMANOS_QUE_CONCEDEN": 1,
+   "detalle": [
+    {
+     "slug": "firemodels/fds",
+     "estrellas": 934,
+     "familia_LEIDA": null,
+     "clase": "FAMILIA DESCONOCIDA",
+     "ruta": "HEAD/LICENSE.md",
+     "spdx_API": "NOASSERTION"
+    },
+    {
+     "slug": "DagsHub/fds",
+     "estrellas": 393,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    },
+    {
+     "slug": "yamoo9/FDS",
+     "estrellas": 37,
+     "familia_LEIDA": null,
+     "clase": "SIN FICHERO",
+     "ruta": null,
+     "spdx_API": "null"
+    }
+   ]
+  },
+  {
+   "slug_del_censo": "yichunfu5-prog/travel-agent",
+   "hermanos_mismo_nombre_otro_dueno": 8,
+   "HERMANOS_QUE_CONCEDEN": 2,
+   "detalle": [
+    {
+     "slug": "Prism-Shadow/travel-agent",
+     "estrellas": 53,
+     "familia_LEIDA": "Apache-2.0",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "Apache-2.0"
+    },
+    {
+     "slug": "zjrlalala/travel-agent",
+     "estrellas": 30,
+     "familia_LEIDA": "MIT",
+     "clase": "FAMILIA",
+     "ruta": "HEAD/LICENSE",
+     "spdx_API": "MIT"
+    },
+    {
+     "slug": "ArturDragunov/travel-agent",
+     "estrellas": 20,
+     "familia_LEIDA": null,
+     "clase": "SIN FICHERO",
+     "ruta": null,
+     "spdx_API": "null"
+    }
+   ]
+  }
+ ]
+}

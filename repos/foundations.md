@@ -8488,3 +8488,35 @@ antes de darlos por perdidos.**
 adaptadores existen, 10 están probados contra fallo inyectado, y lo que el propio repositorio declara
 *deployer-owned* —app de producto, credenciales de proveedor/PSP y la infraestructura Postgres/Redis
 viva— es exactamente el alcance de un encargo de estudio.**
+
+
+## Pasada 119 (2026-12-29) — `ASM` deja de ser un hueco de código y pasa a tener PRECIO: USD 1.256
+
+`Patrón 213` (pasada 118) concluyó que el hueco de `ASM` es de **acceso a la norma**. `119-P6` lo
+convirtió en una pregunta de compra y la respuesta tiene cifra.
+
+| Qué | Dato | Fuente |
+|---|---|---|
+| Manual SSIM, **36.ª edición**, impreso | **USD 1.256,00** (código `IATA9179-36`) | catálogo de distribuidor |
+| Manual SSIM, 36.ª edición, **digital** | **USD 1.055,00** (código `IATA6179-36`) | catálogo de distribuidor **y** IATA Store (1.055,00 USD) |
+| Vigencia de la 36.ª edición | **1 de marzo de 2026 → 28 de febrero de 2027** | ídem |
+
+🔴 **`119-P6` ACIERTO: no existe publicación abierta y autoritativa del subconjunto `ASM`.** Y los
+dos únicos repositorios que lo tocan **lo declaran ellos mismos**:
+
+| Repo | Licencia (LEÍDA) | ★ | Qué dice de `ASM` |
+|---|---|---|---|
+| [skhrvg/iata-ssim](https://github.com/skhrvg/iata-ssim) | **MIT** (`master/LICENSE`) | 3 | cubre el **capítulo 7** (Schedule Data Set, ficheros `.ssim`); **el módulo `ASM` figura como «planned»** |
+| [adamf/jetway](https://github.com/adamf/jetway) | **MIT** (`main/LICENSE`) | 21 | `pkg/ssim` cubre SSM y ASM **como perfil extensible**, y su documentación dice que **las especificaciones son de pago y no se compraron**: está construido sobre el vocabulario público |
+
+🥇 **El hallazgo concreto, y es más barato de contar que de creer: las fuentes públicas ni siquiera
+coinciden en QUÉ CAPÍTULO define `ASM`.** La página oficial de IATA sitúa la mensajería en el
+**capítulo 4** (*Standard Schedules Message Procedure*); OAG escribe que el **capítulo 7** cubre
+SSM/ASM; y la documentación de los parsers lo sitúa en el **capítulo 5**. 🔑 **Tres números para la
+misma pregunta en fuentes públicas: no se puede ni localizar la especificación sin comprar el manual.
+Eso es, con precio y con edición, la partida de compra que `Patrón 213` pedía nombrar.**
+
+📌 **Para una propuesta:** la línea de `ASM` se presupuesta como **USD 1.055 de norma + el trabajo**,
+y el trabajo es pequeño —la 118 midió que una gramática equivalente (`ssm.hcl`) son ~40 líneas de
+HCL—. **Lo caro no es programarlo: es tener derecho a leer el formato.**
+

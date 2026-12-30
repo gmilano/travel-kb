@@ -14537,3 +14537,153 @@ agentes sin cobertura, y las tres piezas que el propio proyecto nombra como suya
 🔴 **Lo que NO se puede decir, y hay que resistirse porque suena bien:** *«3643 tests pasando»*. Esta
 pasada **contó 3722 llamadas `it`/`test` de forma estática y NO ejecutó un solo test** — es código
 descargado y se lee, no se corre. **La cifra es compatible con la declarada; no está reproducida.**
+
+
+## Patrón 216 — «No tiene test» y «no tiene ensayo del camino del dinero» son dos cosas, y confundirlas le atribuye a un tercero una carencia que no tiene
+
+**Medido en la pasada 119 sobre el clon `1be0d6f` de `TelivityAI/otaip`:** el *scorecard* del
+proyecto nombra **10** adaptadores como *«covered money-path surfaces»*; el README dice **27**. La
+pasada 118 restó y escribió **17 «que existen pero no están probados»**, y `Receta P118-2` mandó
+citar esa frase en una propuesta.
+
+**Al abrir los 228 ficheros de test:** **27 de 27 adaptadores tienen fichero de test propio**, y
+**17 de 17 de los supuestamente «no probados» invocan `runAdapterTck` / `runLodgingAdapterTck`**,
+el kit de conformidad del propio proyecto. **Cero adaptadores con sólo un test genérico.**
+
+**La regla:** cuando un proyecto publica dos cifras, la diferencia **no es una carencia**: es que las
+dos cifras **miden predicados distintos**. Antes de restar, hay que nombrar el predicado de cada una.
+Aquí: *«existe el directorio»* (27) frente a *«está cubierto por los ensayos del camino del dinero»*
+(10) frente a *«tiene algún test»* (27) frente a *«tiene ensayo money-path propio»* (**7**).
+
+🔴 **La cifra que una propuesta puede defender es «20 adaptadores sin ensayo de camino del dinero
+propio».** Y la frase que de verdad acota el encargo la da un cuarto canal,
+`docs/architecture/ADAPTER_STATUS.md`: ***«not supplier-certified in CI»***.
+
+🔑 **Corolario de coste: la resta se hizo en la 118 y se publicó como partida de trabajo. Una resta
+entre predicados distintos produce un número con la forma correcta y el significado equivocado, y
+ningún control de licencia, de existencia ni de URL lo habría detectado — sólo abrir los ficheros.**
+
+## Patrón 217 — Un recall alto de `search/repositories` puede ser casamiento de NOMBRE, no recuperación semántica
+
+`Patrón 192` (pasada 114) dice que las agujas que son **nombre de objeto** del vertical recuperan por
+encima del 50 % y las palabras genéricas recuperan cero. La pasada 119 lo puso a prueba fuera de su
+muestra, sobre el estrato `wallet` (20 miembros), con siete tokens de objeto sellados de antemano:
+**recuperó 12 de 20 = 60,0 %** ⇒ `119-P5` ACIERTO.
+
+🔴 **Y al desglosar el acierto, se cae casi entero: 10 de los 12 recuperados llevan el token EN EL
+NOMBRE del repositorio.** Sólo **2 de 20 = 10 %** se recuperaron **sin** que el token estuviera en su
+nombre (`a-sit-plus/wallet-relying-party` y `procivis/one-core`).
+
+| Token sellado | Recupera | De ellos, con el token en el NOMBRE |
+|---|---|---|
+| `eudi` | **10** | **10** |
+| `openid4vp` | 5 | 0 |
+| `mdl` | 2 | 0 |
+| `mdoc` · `sd-jwt` · `pid issuer` · `iso 18013-5` | 1 cada uno | 0 · 0 · 1 · 0 |
+
+**La regla:** antes de atribuirle a la API una capacidad de recuperación **semántica**, réstale los
+aciertos en que el token es **subcadena del nombre**. `eudi` no recuperó diez repositorios de
+identidad digital: recuperó los diez repositorios **llamados `eudi-*`**.
+
+🔑 **`Patrón 192` sobrevive con un enunciado más estrecho y más útil: lo que separa a una aguja buena
+de una mala no es ser «nombre de objeto», es APARECER EN LOS NOMBRES. Y eso se puede comprobar antes
+de gastar la consulta.**
+
+## Patrón 218 — Una palabra que nombra DOS objetos no es un estrato, y su recall no se puede interpretar
+
+El estrato `wallet` llevaba **ocho pasadas** nominado como *«0 de 17, la mejor nominación sin tocar»*.
+Al medirlo, **los 8 miembros que ningún token de identidad recuperó resultaron ser todos del OTRO
+sentido de la palabra**: `passkit`, `php-pkpass`, `passlet`, `fosswallet`, `passes-android` —
+contenedores de **pases de Apple/Google Wallet**, no carteras de identidad digital.
+
+**Un solo token del segundo sentido, `pkpass`, recupera 5 de esos 8.** Recall combinado de los dos
+sentidos: **17 de 20 = 85 %**, frente al 60 % de los tokens de un solo sentido y al 0 % de la palabra
+genérica.
+
+**La regla:** antes de medir el recall de un estrato, comprobar que **el estrato es uno**. Un término
+que agrupa dos objetos distintos (identidad digital / contenedor de pases) produce un recall bajo que
+**parece una limitación del canal y es una definición mal hecha del conjunto**.
+
+🔑 **Y el aviso que esta KB se debe a sí misma: «sin medir» no es «no medible». Dos de las tres
+mitades de esta nominación —el tamaño real del estrato (20, no 17) y su ambigüedad— costaban una
+regex y cero red, y se declararon pendientes ocho veces.**
+
+## Receta P119-1 — Poner el camino del dinero de `otaip` en una propuesta, con la cifra que aguanta una auditoría (CORRIGE a `Receta P118-2`)
+
+🔴 **`Receta P118-2` queda SUPERSEDIDA en su cifra central.** No se borra —es append-only y su
+historia importa— pero **no se debe citar como estaba.**
+
+**Lo que NO se puede decir** (y suena bien, que es lo peligroso):
+> ~~*«entregamos los 17 adaptadores que existen pero no están probados y los 13 agentes sin
+> cobertura»*~~ — **los 17 tienen test propio y los 17 invocan el kit de conformidad.**
+
+**Lo que sí se puede decir, con fichero y número al lado:**
+
+> *«La plataforma declara 8/8 en sus propios criterios de aptitud del camino del dinero. De sus **27**
+> adaptadores de distribución, **27 tienen test propio** y **20 invocan su kit de conformidad
+> (`runAdapterTck`)**; **7** tienen ensayo `money-path` propio, de modo que **20 carecen de ensayo del
+> camino del dinero específico**. Su propia documentación de arquitectura los clasifica como
+> **«library / sandbox-tested with mocks — not supplier-certified in CI»**, con **2 capacidades
+> `Pending`** (el `Book` de SiteMinder). **Nuestro alcance es la certificación contra sandbox del
+> proveedor con credenciales vivas, los 20 ensayos de camino del dinero que faltan, y las tres piezas
+> que el proyecto declara `deployer-owned`: app de producto, credenciales de proveedor/PSP e
+> infraestructura Postgres/Redis.»*
+
+**Cómo se verifica, por si el cliente lo pide:** `git clone --depth 1 https://github.com/TelivityAI/otaip`,
+luego `ls packages/adapters` (15) y `ls packages/connect/src/suppliers` (12 + plantilla), y
+`grep -rl "runAdapterTck\|runLodgingAdapterTck" --include="*.test.ts" .` (20).
+🔴 **No se cita ningún número de tests «pasando»: esta pasada contó 734 llamadas `it`/`test` de forma
+ESTÁTICA y no ejecutó ninguna.**
+
+## Receta P119-2 — Medir la descubribilidad de un hotel en respuestas de asistente, con sustrato MIT, y construir sólo la mitad que falta
+
+**Las piezas, todas con la concesión LEÍDA del fichero:**
+
+```
+[Censo de adherencia a schema.org]   Ospivia (pasada 118, MIT, 0★)   -- ¿está la ficha marcada?
+          ↓
+[Medidor de RESPUESTA del asistente] oneglanse/oneglanse (MIT, 287★) -- ¿la nombra el asistente?
+          +                          ansvisor/ansvisor   (MIT, 288★)    ¿cómo la describe?
+          +                          nibzard/llm-answer-watcher (MIT)   ¿qué dominios cita?
+          ↓
+[Medidor de REFERRAL]                🔴 NO EXISTE -- ES EL ENTREGABLE
+          ↓
+[Atribución]                         analítica propia del hotel (GA4/Matomo) + UTM por asistente
+```
+
+**Cómo se enchufa:** `oneglanse` lanza los prompts contra **las UI reales** (no las APIs) y devuelve,
+por consulta, si la marca aparece, su descripción y los **dominios citados**. Ese último campo es la
+bisagra: **se cruza con el log de referrers del propio hotel** para pasar de *«el asistente me
+nombra»* a *«el asistente me trae tráfico»*. **El cruce no existe en ninguno de los tres repos y es
+exactamente la pieza que un estudio entrega.**
+
+🔴 **Dos avisos de diligencia antes de recomendarlo a un cliente:**
+1. **Ninguno de los tres es de travel.** Son herramientas de marketing genéricas: el catálogo de
+   prompts, las entidades y la noción de competidor hay que construirlos para hotelería.
+2. **`ansvisor` tiene titular de copyright CORPORATIVO** (*«Copyright (c) 2026 Empler AI Inc.»*) y se
+   presenta como alternativa abierta a productos de pago. **MIT leído y titular corporativo no se
+   contradicen, pero la pregunta de mantenimiento a tres años es distinta que con un proyecto de
+   comunidad.**
+
+## Patrón 219 — `master` es ALIAS de `main`, y el denominador de rutas de esta KB cuenta dos donde hay una
+
+**Medido en la pasada 119 con controles en los dos sentidos:**
+
+| Repositorio | Ramas reales (`git ls-remote --heads`) | `raw/main/…` | `raw/master/…` | `raw/<rama inventada>/…` |
+|---|---|---|---|---|
+| `yealexchen/flyai` | **sólo `main`** | **200** | **200** | **404** |
+| `esakrissa/hotels_mcp_server` | **sólo `main`** | **200** | **200** | **404** |
+| `llathrop/Dive_Service_Management` | `master` (+2) | **404** | **200** | **404** |
+
+🔑 **No es un *fallback* general a la rama por defecto —una rama inventada da 404— sino un ALIAS
+ASIMÉTRICO: `master` se sirve como alias de `main`, y `main` NO se sirve como alias de `master`.**
+
+🔴 **Consecuencia para esta KB:** todas sus sondas cuentan `main` y `master` como **dos rutas
+independientes**. Para un repositorio *main-only* **son una**. En el re-sondeo de la 119, **21 cuerpos
+hallados eran 11 ficheros distintos: 10 contados dos veces.** ⇒ **toda cifra de esta KB del tipo
+«ausente en 62 rutas» está inflada en la dimensión de rama, y el tamaño de esa inflación en las
+pasadas anteriores NO se ha medido aquí — se declara, no se estima.**
+
+📌 **La corrección es barata: sondear `HEAD` en vez de `main`+`master`, o resolver las ramas con
+`git ls-remote --heads` antes de construir el producto cartesiano.**
+

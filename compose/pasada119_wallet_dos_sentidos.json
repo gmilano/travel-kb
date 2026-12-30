@@ -1,0 +1,68 @@
+{
+ "FUERA_DEL_SELLO": "estos 4 tokens NO estaban en el sobre; NO puntuan 119-P5. Se publican como MEDIDA.",
+ "los_8_que_ningun_token_sellado_recupero": [
+  "alvinbaena/passkit",
+  "eu-digital-identity-wallet/av-app-android-wallet-ui",
+  "google-wallet/identity-reference-implementation",
+  "italia/iam-proxy-italia-wallet-instance-demo",
+  "oscartrevio/passlet",
+  "seineeloquenz/fosswallet",
+  "tschoffelen/php-pkpass",
+  "tutu-wallet/passes-android"
+ ],
+ "recuperados_por_el_SEGUNDO_SENTIDO": {
+  "cuantos": 5,
+  "quienes": [
+   "alvinbaena/passkit",
+   "oscartrevio/passlet",
+   "seineeloquenz/fosswallet",
+   "tschoffelen/php-pkpass",
+   "tutu-wallet/passes-android"
+  ]
+ },
+ "siguen_sin_recuperar": [
+  "eu-digital-identity-wallet/av-app-android-wallet-ui",
+  "google-wallet/identity-reference-implementation",
+  "italia/iam-proxy-italia-wallet-instance-demo"
+ ],
+ "por_token": {
+  "pkpass": {
+   "devueltos": 200,
+   "recupera_de_los_8": 5,
+   "quienes": [
+    "alvinbaena/passkit",
+    "oscartrevio/passlet",
+    "seineeloquenz/fosswallet",
+    "tschoffelen/php-pkpass",
+    "tutu-wallet/passes-android"
+   ],
+   "error": null
+  },
+  "passkit": {
+   "devueltos": 200,
+   "recupera_de_los_8": 2,
+   "quienes": [
+    "alvinbaena/passkit",
+    "oscartrevio/passlet"
+   ],
+   "error": null
+  },
+  "apple wallet pass": {
+   "devueltos": 200,
+   "recupera_de_los_8": 2,
+   "quienes": [
+    "alvinbaena/passkit",
+    "oscartrevio/passlet"
+   ],
+   "error": null
+  },
+  "google wallet pass": {
+   "devueltos": 165,
+   "recupera_de_los_8": 1,
+   "quienes": [
+    "oscartrevio/passlet"
+   ],
+   "error": null
+  }
+ }
+}

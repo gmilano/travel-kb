@@ -1,0 +1,177 @@
+{
+ "COTA_119_P3": {
+  "enunciado": ">= 1 concesion REAL que la lista CERRADA de 16 no sabra nombrar",
+  "cuerpos_leidos_y_comparados": 10,
+  "LA_CERRADA_FALLA_DONDE_LA_ABIERTA_ACIERTA": 5,
+  "quienes": [
+   {
+    "slug": "phaticusthiccy/Open-APIs",
+    "abierta": {
+     "clase": "FAMILIA",
+     "familia": "GNU"
+    },
+    "cerrada": null,
+    "primeros_120B": "{   \"name\": \"@phaticusthiccy/open-apis\",   \"version\": \"1.8.5\",   \"description\": \"Public API Tools. Completely Unlimited "
+   },
+   {
+    "slug": "rizxyu/Open-APIs",
+    "abierta": {
+     "clase": "FAMILIA",
+     "familia": "GNU"
+    },
+    "cerrada": null,
+    "primeros_120B": "{   \"name\": \"@saipulanuar/open-apis\",   \"version\": \"1.8.5\",   \"description\": \"Public API Tools. Completely Unlimited Fre"
+   },
+   {
+    "slug": "haxtheweb/open-apis",
+    "abierta": {
+     "clase": "FAMILIA",
+     "familia": "Apache-2.0"
+    },
+    "cerrada": null,
+    "primeros_120B": "                     Apache License                            Version 2.0, January 2004                         http://"
+   },
+   {
+    "slug": "golang/example",
+    "abierta": {
+     "clase": "FAMILIA",
+     "familia": "BSD-3-Clause"
+    },
+    "cerrada": null,
+    "primeros_120B": "Copyright 2009 The Go Authors.  Redistribution and use in source and binary forms, with or without modification, are per"
+   },
+   {
+    "slug": "udondan/transitous",
+    "abierta": {
+     "clase": "FAMILIA",
+     "familia": "Apache-2.0"
+    },
+    "cerrada": null,
+    "primeros_120B": "                                 Apache License                            Version 2.0, January 2004                    "
+   }
+  ],
+  "VEREDICTO": "ACIERTO"
+ },
+ "detalle": [
+  {
+   "slug": "phaticusthiccy/Open-APIs",
+   "ruta": "HEAD/package.json",
+   "bytes": 2266,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "GNU"
+   },
+   "LISTA_CERRADA_16": null,
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": true,
+   "primeros_120B": "{   \"name\": \"@phaticusthiccy/open-apis\",   \"version\": \"1.8.5\",   \"description\": \"Public API Tools. Completely Unlimited "
+  },
+  {
+   "slug": "rizxyu/Open-APIs",
+   "ruta": "HEAD/package.json",
+   "bytes": 2251,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "GNU"
+   },
+   "LISTA_CERRADA_16": null,
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": true,
+   "primeros_120B": "{   \"name\": \"@saipulanuar/open-apis\",   \"version\": \"1.8.5\",   \"description\": \"Public API Tools. Completely Unlimited Fre"
+  },
+  {
+   "slug": "haxtheweb/open-apis",
+   "ruta": "HEAD/LICENSE.md",
+   "bytes": 11351,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "Apache-2.0"
+   },
+   "LISTA_CERRADA_16": null,
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": true,
+   "primeros_120B": "                     Apache License                            Version 2.0, January 2004                         http://"
+  },
+  {
+   "slug": "golang/example",
+   "ruta": "HEAD/LICENSE",
+   "bytes": 1453,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "BSD-3-Clause"
+   },
+   "LISTA_CERRADA_16": null,
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": true,
+   "primeros_120B": "Copyright 2009 The Go Authors.  Redistribution and use in source and binary forms, with or without modification, are per"
+  },
+  {
+   "slug": "oneglanse/oneglanse",
+   "ruta": "main/LICENSE",
+   "bytes": 1071,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "MIT"
+   },
+   "LISTA_CERRADA_16": "MIT",
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": false,
+   "primeros_120B": "MIT License  Copyright (c) 2025 Aryaman Todkar  Permission is hereby granted, free of charge, to any person obtaining a "
+  },
+  {
+   "slug": "ansvisor/ansvisor",
+   "ruta": "main/LICENSE",
+   "bytes": 1071,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "MIT"
+   },
+   "LISTA_CERRADA_16": "MIT",
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": false,
+   "primeros_120B": "MIT License  Copyright (c) 2026 Empler AI Inc.  Permission is hereby granted, free of charge, to any person obtaining a "
+  },
+  {
+   "slug": "adamf/jetway",
+   "ruta": "main/LICENSE",
+   "bytes": 1070,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "MIT"
+   },
+   "LISTA_CERRADA_16": "MIT",
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": false,
+   "primeros_120B": "MIT License  Copyright (c) 2026 Adam Fletcher  Permission is hereby granted, free of charge, to any person obtaining a c"
+  },
+  {
+   "slug": "skhrvg/iata-ssim",
+   "ruta": "master/LICENSE",
+   "bytes": 1063,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "MIT"
+   },
+   "LISTA_CERRADA_16": "MIT",
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": false,
+   "primeros_120B": "MIT License  Copyright (c) 2026 skhrvg  Permission is hereby granted, free of charge, to any person obtaining a copy of "
+  },
+  {
+   "slug": "udondan/transitous",
+   "ruta": "HEAD/LICENSE",
+   "bytes": 11357,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "Apache-2.0"
+   },
+   "LISTA_CERRADA_16": null,
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": true,
+   "primeros_120B": "                                 Apache License                            Version 2.0, January 2004                    "
+  },
+  {
+   "slug": "DagsHub/fds",
+   "ruta": "HEAD/LICENSE",
+   "bytes": 1073,
+   "LECTOR_ABIERTO": {
+    "clase": "FAMILIA",
+    "familia": "MIT"
+   },
+   "LISTA_CERRADA_16": "MIT",
+   "LA_CERRADA_FALLA_Y_LA_ABIERTA_NO": false,
+   "primeros_120B": "MIT License  Copyright (c) 2021 furious-flemingo  Permission is hereby granted, free of charge, to any person obtaining "
+  }
+ ]
+}

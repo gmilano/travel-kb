@@ -1,0 +1,26 @@
+{
+ "fronteras_antes": {
+  "North America": 562,
+  "EMEA": 4515,
+  "APAC": 9412,
+  "LATAM": 13806,
+  "Posicionamiento Globant": 18666
+ },
+ "fronteras_despues": {
+  "North America": 562,
+  "EMEA": 4544,
+  "APAC": 9472,
+  "LATAM": 13892,
+  "Posicionamiento Globant": 18783
+ },
+ "lineas_antes": 25700,
+ "lineas_despues": 25817,
+ "borradas": 0,
+ "bloques_119": 4,
+ "secciones_Global": 0,
+ "cabeceras_opportunities_by_region": 1,
+ "control_116_D9": {
+  "subcadena_###_EMEA": 21,
+  "cabeceras_ANCLADAS_A_LINEA": 1
+ }
+}

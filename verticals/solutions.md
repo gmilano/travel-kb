@@ -5011,3 +5011,31 @@ plataforma sobre la que montar un producto.**
 - 🔴 [`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite), publicada por la 117
   con su ausencia al lado, **sigue sin concesión** y sigue siendo **no recomendable**. **No se
   re-sondeó esta pasada: declarado, no medido.**
+
+
+### 🔧 Pasada 119 (2026-12-29) — la capa que le falta al vertical no es un PMS: es el medidor de visibilidad, y existe en MIT
+
+`119-P4` buscaba un repositorio abierto que midiera **lo que un asistente RESPONDE** (y no la
+adherencia a una lista de entidades `schema.org`, que es lo que la 118 midió con Ospivia). **Existe,
+y son tres** — ver `repos/trending.md` de esta misma pasada para las filas con licencia leída:
+[`oneglanse/oneglanse`](https://github.com/oneglanse/oneglanse) (MIT, 287★),
+[`ansvisor/ansvisor`](https://github.com/ansvisor/ansvisor) (MIT, 288★) y
+[`nibzard/llm-answer-watcher`](https://github.com/nibzard/llm-answer-watcher) (MIT, 10★).
+
+🔴 **Ninguno es una plataforma vertical y por eso no entran en la tabla de arriba.** Se dejan aquí
+porque cambian el ALCANCE de un encargo hotelero: hasta la 118, «descubribilidad» en esta KB era
+*auditar el marcado de la ficha*; desde la 119 hay sustrato MIT para **medir el resultado** —si el
+asistente nombra al hotel, cómo lo describe y qué dominios cita— sin construir el medidor.
+
+**Lo que sigue sin existir, y es la mitad de la cota que sobrevivió:** **ninguno mide REFERRALS**
+—tráfico efectivamente llegado desde el asistente—. ⇒ `Receta P119-2` cablea las dos mitades y dice
+cuál hay que construir.
+
+### 🔴 Nota de madurez que afecta a toda recomendación de esta KB que cite `otaip`
+
+`docs/architecture/ADAPTER_STATUS.md` del propio proyecto declara sus 27 adaptadores como
+***library / sandbox-tested with mocks — not supplier-certified in CI***. **Ninguna de las
+plataformas de la tabla de arriba se recomienda como «certificada contra el proveedor»**, y en el
+caso de `otaip` **el propio repositorio lo dice antes que nosotros**. 📌 **En una propuesta eso no es
+un pero: es el alcance.**
+

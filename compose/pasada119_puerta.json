@@ -1,0 +1,137 @@
+{
+ "VEREDICTO": "PASA",
+ "fallos": [],
+ "por_fichero": {
+  "agents/top.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 8288,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  },
+  "agents/trending.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 6710,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  },
+  "repos/foundations.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 8522,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  },
+  "repos/trending.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 7677,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  },
+  "verticals/solutions.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 5041,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  },
+  "intel/market.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 25826,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  },
+  "intel/trends.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 25083,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  },
+  "compose/patterns.md": {
+   "frontmatter_linea_5": true,
+   "campos": {
+    "industry": "travel",
+    "region": "Global",
+    "updated": "2026-12-29"
+   },
+   "region_cerrada": true,
+   "lineas": 14689,
+   "borradas": 0,
+   "filas_de_plantilla": 0,
+   "detalle_plantilla": [],
+   "slugs_de_ejemplo_en_fila_de_tabla": 0
+  }
+ },
+ "MARKET": {
+  "opportunities_by_region": 1,
+  "secciones_Global": 0,
+  "bloques_119": 4,
+  "cabeceras_por_region": {
+   "North America": 1,
+   "EMEA": 1,
+   "APAC": 1,
+   "LATAM": 1
+  },
+  "control_116_D9_subcadena_EMEA": 22
+ },
+ "sello_commit": "28737ea",
+ "sello_anotado": false,
+ "etapa2_commit": "a55566f",
+ "etapa2_anotada": false,
+ "apariciones_de_Serie_de_ruido_#59": 3,
+ "maximo_etiquetado_tras_la_pasada": 59,
+ "por_que_cero_borrados_SI_aplica": "esta pasada NO reescribe filas existentes: solo appendea y prependea (118-D5)"
+}

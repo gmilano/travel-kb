@@ -1,0 +1,24 @@
+[
+ {
+  "fichero": "intel/market.md",
+  "lineas_antes": 25817,
+  "lineas_despues": 25826,
+  "borradas": 0
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "lineas_antes": 14539,
+  "lineas_despues": 14689,
+  "borradas": 0
+ },
+ {
+  "fichero": "intel/trends.md",
+  "lineas_antes": 24894,
+  "lineas_despues": 25083,
+  "borradas": 0
+ },
+ {
+  "patron_maximo_tras_el_append": 219,
+  "recetas_P119": 2
+ }
+]

@@ -1,0 +1,386 @@
+{
+ "repositorio": "TelivityAI/otaip",
+ "HEAD": "1be0d6fe7b58b63ba4198b04db4936df67c1d94b",
+ "CONTROLES_DEL_OPERADOR": {
+  "positivo_sabre_en_una_cadena": true,
+  "positivo_travelport_con_mas": true,
+  "positivo_guion_bajo_vs_guion": true,
+  "negativo_inventado": false,
+  "negativo_subcadena_beds24_en_cloudbeds": false,
+  "negativo_subcadena_mews_en_palabra": false
+ },
+ "ficheros_de_test_enumerados": 228,
+ "de_ellos_ensayos_del_camino_del_dinero_o_TCK": 11,
+ "lista_money": [
+  "packages/adapters/duffel/src/__tests__/money-path.test.ts",
+  "packages/adapters/hotelbeds/src/__tests__/money-path.test.ts",
+  "packages/connect/src/suppliers/amadeus/__tests__/cancel-money-path.test.ts",
+  "packages/connect/src/suppliers/amadeus/__tests__/create-booking-money-path.test.ts",
+  "packages/connect/src/suppliers/haip/__tests__/money-path.test.ts",
+  "packages/connect/src/suppliers/navitaire/__tests__/money-path.test.ts",
+  "packages/connect/src/suppliers/sabre/__tests__/money-path.test.ts",
+  "packages/connect/src/suppliers/trippro/__tests__/money-path.test.ts",
+  "packages/connect/src/tck/__tests__/tck.test.ts",
+  "packages/connect/src/tck/__tests__/vertical-tck.test.ts",
+  "packages/core/src/money-path/__tests__/money-path-executor.test.ts"
+ ],
+ "COTA_119_P1": {
+  "enunciado": "de los 17, >= 12 no tendran NI UN test que los nombre",
+  "sin_ningun_test_que_los_nombre": 0,
+  "quienes": [],
+  "VEREDICTO": "REFUTADA"
+ },
+ "COTA_119_P1a": {
+  "enunciado": ">= 8 de los 10 del scorecard nombrados en ensayos del camino del dinero",
+  "cuantos": 7,
+  "quienes": [
+   "amadeus",
+   "duffel",
+   "haip",
+   "hotelbeds",
+   "navitaire",
+   "sabre",
+   "trippro"
+  ],
+  "los_que_NO": [
+   "accelya",
+   "travelport",
+   "verteil"
+  ],
+  "VEREDICTO": "REFUTADA"
+ },
+ "COTA_119_P1b": {
+  "enunciado": "existira >= 1 adaptador fuera de los 10 que SI tiene test propio",
+  "cuantos": 17,
+  "quienes": [
+   "airgateway",
+   "apaleo",
+   "beds24",
+   "booking-demand",
+   "channex",
+   "cloudbeds",
+   "expedia-rapid",
+   "hostaway",
+   "kyte",
+   "mews",
+   "mystifly",
+   "nuitee-liteapi",
+   "opera-cloud",
+   "pkfare",
+   "priceline",
+   "ratehawk",
+   "siteminder"
+  ],
+  "VEREDICTO": "ACIERTO"
+ },
+ "sin_test_propio_entre_los_17": {
+  "cuantos": 0,
+  "quienes": []
+ },
+ "TABLA_adaptador_x_cobertura": {
+  "apaleo": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/apaleo/src/__tests__/apaleo.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "beds24": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/beds24/src/__tests__/beds24.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "booking-demand": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/booking-demand/src/__tests__/booking-demand.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "channex": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/channex/src/__tests__/channex.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "cloudbeds": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/cloudbeds/src/__tests__/cloudbeds.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "duffel": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 5,
+   "ficheros_propios": [
+    "packages/adapters/duffel/src/__tests__/cars.test.ts",
+    "packages/adapters/duffel/src/__tests__/duffel-adapter.test.ts",
+    "packages/adapters/duffel/src/__tests__/duffel-e2e.test.ts",
+    "packages/adapters/duffel/src/__tests__/money-path.test.ts",
+    "packages/adapters/duffel/src/__tests__/order-bridge.test.ts"
+   ],
+   "nombrado_en_test": 20,
+   "nombrado_en_ensayo_camino_del_dinero": 2,
+   "ejemplos_money": [
+    "packages/adapters/duffel/src/__tests__/money-path.test.ts",
+    "packages/core/src/money-path/__tests__/money-path-executor.test.ts"
+   ]
+  },
+  "expedia-rapid": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/expedia-rapid/src/__tests__/expedia-rapid.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "hostaway": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/hostaway/src/__tests__/hostaway.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "hotelbeds": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 12,
+   "ficheros_propios": [
+    "packages/adapters/hotelbeds/src/__tests__/activities-adapter.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/activities-integration.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/auth.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/dq-fixtures.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/field-mapper.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/hotelbeds-adapter.test.ts"
+   ],
+   "nombrado_en_test": 16,
+   "nombrado_en_ensayo_camino_del_dinero": 1,
+   "ejemplos_money": [
+    "packages/adapters/hotelbeds/src/__tests__/money-path.test.ts"
+   ]
+  },
+  "mews": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/mews/src/__tests__/mews.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "nuitee-liteapi": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/nuitee-liteapi/src/__tests__/nuitee-liteapi.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "opera-cloud": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/opera-cloud/src/__tests__/opera-cloud.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "priceline": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/priceline/src/__tests__/priceline.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "ratehawk": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/ratehawk/src/__tests__/ratehawk.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "siteminder": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/adapters/siteminder/src/__tests__/siteminder.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "accelya": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/accelya/__tests__/accelya.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "airgateway": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/airgateway/__tests__/airgateway.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "amadeus": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 3,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/amadeus/__tests__/amadeus.test.ts",
+    "packages/connect/src/suppliers/amadeus/__tests__/cancel-money-path.test.ts",
+    "packages/connect/src/suppliers/amadeus/__tests__/create-booking-money-path.test.ts"
+   ],
+   "nombrado_en_test": 24,
+   "nombrado_en_ensayo_camino_del_dinero": 2,
+   "ejemplos_money": [
+    "packages/connect/src/suppliers/amadeus/__tests__/cancel-money-path.test.ts",
+    "packages/connect/src/suppliers/amadeus/__tests__/create-booking-money-path.test.ts"
+   ]
+  },
+  "haip": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 4,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/haip/__tests__/haip-adapter.test.ts",
+    "packages/connect/src/suppliers/haip/__tests__/haip-config.test.ts",
+    "packages/connect/src/suppliers/haip/__tests__/haip-mapper.test.ts",
+    "packages/connect/src/suppliers/haip/__tests__/money-path.test.ts"
+   ],
+   "nombrado_en_test": 6,
+   "nombrado_en_ensayo_camino_del_dinero": 1,
+   "ejemplos_money": [
+    "packages/connect/src/suppliers/haip/__tests__/money-path.test.ts"
+   ]
+  },
+  "kyte": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/kyte/__tests__/kyte.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "mystifly": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/mystifly/__tests__/mystifly.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "navitaire": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 3,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/navitaire/__tests__/money-path.test.ts",
+    "packages/connect/src/suppliers/navitaire/__tests__/navitaire.test.ts",
+    "packages/connect/src/suppliers/navitaire/__tests__/order-operations.test.ts"
+   ],
+   "nombrado_en_test": 4,
+   "nombrado_en_ensayo_camino_del_dinero": 1,
+   "ejemplos_money": [
+    "packages/connect/src/suppliers/navitaire/__tests__/money-path.test.ts"
+   ]
+  },
+  "pkfare": {
+   "en_los_10_del_scorecard": false,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/pkfare/__tests__/pkfare.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "sabre": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 2,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/sabre/__tests__/money-path.test.ts",
+    "packages/connect/src/suppliers/sabre/__tests__/sabre.test.ts"
+   ],
+   "nombrado_en_test": 15,
+   "nombrado_en_ensayo_camino_del_dinero": 1,
+   "ejemplos_money": [
+    "packages/connect/src/suppliers/sabre/__tests__/money-path.test.ts"
+   ]
+  },
+  "travelport": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/travelport/__tests__/travelport.test.ts"
+   ],
+   "nombrado_en_test": 5,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  },
+  "trippro": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 2,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/trippro/__tests__/money-path.test.ts",
+    "packages/connect/src/suppliers/trippro/__tests__/trippro.test.ts"
+   ],
+   "nombrado_en_test": 5,
+   "nombrado_en_ensayo_camino_del_dinero": 1,
+   "ejemplos_money": [
+    "packages/connect/src/suppliers/trippro/__tests__/money-path.test.ts"
+   ]
+  },
+  "verteil": {
+   "en_los_10_del_scorecard": true,
+   "test_propio": 1,
+   "ficheros_propios": [
+    "packages/connect/src/suppliers/verteil/__tests__/verteil.test.ts"
+   ],
+   "nombrado_en_test": 1,
+   "nombrado_en_ensayo_camino_del_dinero": 0,
+   "ejemplos_money": []
+  }
+ }
+}

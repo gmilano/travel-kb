@@ -1,0 +1,500 @@
+{
+ "repositorio": "TelivityAI/otaip",
+ "HEAD": "1be0d6fe7b58b63ba4198b04db4936df67c1d94b",
+ "AVISO": "CERO TESTS EJECUTADOS. Todo recuento de casos es ESTATICO.",
+ "CONTROLES": {
+  "tck_positivo": true,
+  "tck_positivo_lodging": true,
+  "tck_negativo_mencion_en_prosa": false,
+  "caso_positivo": true,
+  "caso_negativo_await_it": false
+ },
+ "ficheros_de_test_en_el_arbol": 228,
+ "119_D1_declarado": "la v1 midio el TCK por el NOMBRE del fichero y dio 7 de 10; el TCK se invoca DESDE EL TEST PROPIO de cada adaptador, asi que el canal del nombre es mas estrecho que la cota. Familia de 89-D5.",
+ "TODOS_LOS_27_TIENEN_TEST_PROPIO": true,
+ "adaptadores_con_ensayo_money_path_PROPIO": {
+  "cuantos": 7,
+  "quienes": [
+   "amadeus",
+   "duffel",
+   "haip",
+   "hotelbeds",
+   "navitaire",
+   "sabre",
+   "trippro"
+  ]
+ },
+ "adaptadores_que_LLAMAN_AL_TCK": {
+  "cuantos": 20,
+  "quienes": [
+   "accelya",
+   "airgateway",
+   "apaleo",
+   "beds24",
+   "booking-demand",
+   "channex",
+   "cloudbeds",
+   "expedia-rapid",
+   "hostaway",
+   "kyte",
+   "mews",
+   "mystifly",
+   "nuitee-liteapi",
+   "opera-cloud",
+   "pkfare",
+   "priceline",
+   "ratehawk",
+   "siteminder",
+   "travelport",
+   "verteil"
+  ]
+ },
+ "union_cubierto_por_money_path_o_TCK": {
+  "cuantos": 27,
+  "quienes": [
+   "accelya",
+   "airgateway",
+   "amadeus",
+   "apaleo",
+   "beds24",
+   "booking-demand",
+   "channex",
+   "cloudbeds",
+   "duffel",
+   "expedia-rapid",
+   "haip",
+   "hostaway",
+   "hotelbeds",
+   "kyte",
+   "mews",
+   "mystifly",
+   "navitaire",
+   "nuitee-liteapi",
+   "opera-cloud",
+   "pkfare",
+   "priceline",
+   "ratehawk",
+   "sabre",
+   "siteminder",
+   "travelport",
+   "trippro",
+   "verteil"
+  ]
+ },
+ "sin_money_path_NI_TCK_solo_test_generico": {
+  "cuantos": 0,
+  "quienes": []
+ },
+ "COTA_119_P1_RE_MEDIDA": {
+  "enunciado": ">= 12 de los 17 sin NI UN test que los nombre",
+  "de_los_17_sin_test_propio": 0,
+  "VEREDICTO": "REFUTADA",
+  "por_que": "los 17 tienen test propio; ademas 17 de los 17 LLAMAN AL KIT DE CONFORMIDAD",
+  "de_los_17_llaman_al_TCK": {
+   "cuantos": 17,
+   "quienes": [
+    "airgateway",
+    "apaleo",
+    "beds24",
+    "booking-demand",
+    "channex",
+    "cloudbeds",
+    "expedia-rapid",
+    "hostaway",
+    "kyte",
+    "mews",
+    "mystifly",
+    "nuitee-liteapi",
+    "opera-cloud",
+    "pkfare",
+    "priceline",
+    "ratehawk",
+    "siteminder"
+   ]
+  }
+ },
+ "COTA_119_P1a_RE_MEDIDA_CON_EL_CANAL_CORRECTO": {
+  "enunciado": ">= 8 de los 10 del scorecard cubiertos por money-path propio o TCK",
+  "cuantos": 10,
+  "quienes": [
+   "accelya",
+   "amadeus",
+   "duffel",
+   "haip",
+   "hotelbeds",
+   "navitaire",
+   "sabre",
+   "travelport",
+   "trippro",
+   "verteil"
+  ],
+  "los_que_solo_tienen_test_generico": [],
+  "VEREDICTO": "ACIERTO"
+ },
+ "casos_estaticos_totales": 734,
+ "TABLA": {
+  "apaleo": {
+   "directorio": "packages/adapters/apaleo",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/apaleo/src/__tests__/apaleo.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "beds24": {
+   "directorio": "packages/adapters/beds24",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/beds24/src/__tests__/beds24.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "booking-demand": {
+   "directorio": "packages/adapters/booking-demand",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/booking-demand/src/__tests__/booking-demand.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "channex": {
+   "directorio": "packages/adapters/channex",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/channex/src/__tests__/channex.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "cloudbeds": {
+   "directorio": "packages/adapters/cloudbeds",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/cloudbeds/src/__tests__/cloudbeds.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "duffel": {
+   "directorio": "packages/adapters/duffel",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 5,
+   "rutas": [
+    "packages/adapters/duffel/src/__tests__/cars.test.ts",
+    "packages/adapters/duffel/src/__tests__/duffel-adapter.test.ts",
+    "packages/adapters/duffel/src/__tests__/duffel-e2e.test.ts",
+    "packages/adapters/duffel/src/__tests__/money-path.test.ts",
+    "packages/adapters/duffel/src/__tests__/order-bridge.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": true,
+   "ruta_money_path": [
+    "packages/adapters/duffel/src/__tests__/money-path.test.ts"
+   ],
+   "LLAMA_AL_TCK_desde_su_propio_test": false,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 72
+  },
+  "expedia-rapid": {
+   "directorio": "packages/adapters/expedia-rapid",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/expedia-rapid/src/__tests__/expedia-rapid.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 5
+  },
+  "hostaway": {
+   "directorio": "packages/adapters/hostaway",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/hostaway/src/__tests__/hostaway.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "hotelbeds": {
+   "directorio": "packages/adapters/hotelbeds",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 12,
+   "rutas": [
+    "packages/adapters/hotelbeds/src/__tests__/activities-adapter.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/activities-integration.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/auth.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/dq-fixtures.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/field-mapper.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/hotelbeds-adapter.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/integration.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/mock-activities-transfers.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/mock-hotelbeds-adapter.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/money-path.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/transfers-adapter.test.ts",
+    "packages/adapters/hotelbeds/src/__tests__/transfers-integration.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": true,
+   "ruta_money_path": [
+    "packages/adapters/hotelbeds/src/__tests__/money-path.test.ts"
+   ],
+   "LLAMA_AL_TCK_desde_su_propio_test": false,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 129
+  },
+  "mews": {
+   "directorio": "packages/adapters/mews",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/mews/src/__tests__/mews.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 5
+  },
+  "nuitee-liteapi": {
+   "directorio": "packages/adapters/nuitee-liteapi",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/nuitee-liteapi/src/__tests__/nuitee-liteapi.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "opera-cloud": {
+   "directorio": "packages/adapters/opera-cloud",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/opera-cloud/src/__tests__/opera-cloud.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "priceline": {
+   "directorio": "packages/adapters/priceline",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/priceline/src/__tests__/priceline.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "ratehawk": {
+   "directorio": "packages/adapters/ratehawk",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/ratehawk/src/__tests__/ratehawk.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "siteminder": {
+   "directorio": "packages/adapters/siteminder",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/adapters/siteminder/src/__tests__/siteminder.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "accelya": {
+   "directorio": "packages/connect/src/suppliers/accelya",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/connect/src/suppliers/accelya/__tests__/accelya.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 2
+  },
+  "airgateway": {
+   "directorio": "packages/connect/src/suppliers/airgateway",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/connect/src/suppliers/airgateway/__tests__/airgateway.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 8
+  },
+  "amadeus": {
+   "directorio": "packages/connect/src/suppliers/amadeus",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 3,
+   "rutas": [
+    "packages/connect/src/suppliers/amadeus/__tests__/amadeus.test.ts",
+    "packages/connect/src/suppliers/amadeus/__tests__/cancel-money-path.test.ts",
+    "packages/connect/src/suppliers/amadeus/__tests__/create-booking-money-path.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": true,
+   "ruta_money_path": [
+    "packages/connect/src/suppliers/amadeus/__tests__/cancel-money-path.test.ts",
+    "packages/connect/src/suppliers/amadeus/__tests__/create-booking-money-path.test.ts"
+   ],
+   "LLAMA_AL_TCK_desde_su_propio_test": false,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 87
+  },
+  "haip": {
+   "directorio": "packages/connect/src/suppliers/haip",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 4,
+   "rutas": [
+    "packages/connect/src/suppliers/haip/__tests__/haip-adapter.test.ts",
+    "packages/connect/src/suppliers/haip/__tests__/haip-config.test.ts",
+    "packages/connect/src/suppliers/haip/__tests__/haip-mapper.test.ts",
+    "packages/connect/src/suppliers/haip/__tests__/money-path.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": true,
+   "ruta_money_path": [
+    "packages/connect/src/suppliers/haip/__tests__/money-path.test.ts"
+   ],
+   "LLAMA_AL_TCK_desde_su_propio_test": false,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 65
+  },
+  "kyte": {
+   "directorio": "packages/connect/src/suppliers/kyte",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/connect/src/suppliers/kyte/__tests__/kyte.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 6
+  },
+  "mystifly": {
+   "directorio": "packages/connect/src/suppliers/mystifly",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/connect/src/suppliers/mystifly/__tests__/mystifly.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 6
+  },
+  "navitaire": {
+   "directorio": "packages/connect/src/suppliers/navitaire",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 3,
+   "rutas": [
+    "packages/connect/src/suppliers/navitaire/__tests__/money-path.test.ts",
+    "packages/connect/src/suppliers/navitaire/__tests__/navitaire.test.ts",
+    "packages/connect/src/suppliers/navitaire/__tests__/order-operations.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": true,
+   "ruta_money_path": [
+    "packages/connect/src/suppliers/navitaire/__tests__/money-path.test.ts"
+   ],
+   "LLAMA_AL_TCK_desde_su_propio_test": false,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 125
+  },
+  "pkfare": {
+   "directorio": "packages/connect/src/suppliers/pkfare",
+   "en_los_10_del_scorecard": false,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/connect/src/suppliers/pkfare/__tests__/pkfare.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 6
+  },
+  "sabre": {
+   "directorio": "packages/connect/src/suppliers/sabre",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 2,
+   "rutas": [
+    "packages/connect/src/suppliers/sabre/__tests__/money-path.test.ts",
+    "packages/connect/src/suppliers/sabre/__tests__/sabre.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": true,
+   "ruta_money_path": [
+    "packages/connect/src/suppliers/sabre/__tests__/money-path.test.ts"
+   ],
+   "LLAMA_AL_TCK_desde_su_propio_test": false,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 104
+  },
+  "travelport": {
+   "directorio": "packages/connect/src/suppliers/travelport",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/connect/src/suppliers/travelport/__tests__/travelport.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 3
+  },
+  "trippro": {
+   "directorio": "packages/connect/src/suppliers/trippro",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 2,
+   "rutas": [
+    "packages/connect/src/suppliers/trippro/__tests__/money-path.test.ts",
+    "packages/connect/src/suppliers/trippro/__tests__/trippro.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": true,
+   "ruta_money_path": [
+    "packages/connect/src/suppliers/trippro/__tests__/money-path.test.ts"
+   ],
+   "LLAMA_AL_TCK_desde_su_propio_test": false,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 76
+  },
+  "verteil": {
+   "directorio": "packages/connect/src/suppliers/verteil",
+   "en_los_10_del_scorecard": true,
+   "ficheros_de_test_propios": 1,
+   "rutas": [
+    "packages/connect/src/suppliers/verteil/__tests__/verteil.test.ts"
+   ],
+   "tiene_ensayo_money_path_PROPIO": false,
+   "ruta_money_path": [],
+   "LLAMA_AL_TCK_desde_su_propio_test": true,
+   "llamadas_it_test_ESTATICAS_no_ejecutadas": 2
+  }
+ }
+}

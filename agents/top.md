@@ -8223,3 +8223,66 @@ estropeado la tabla de correcciones de la 117 y la fila de `pyIBISv2`.** 🔑 **
 se corrió ANTES de tocar un byte y está en el sello: el mismo patrón casa la ausencia escrita en la
 celda de DESCRIPCIÓN. Es `117-D3` reproducido sobre mi instrumento, y por eso la reescritura fue
 selectiva y a mano.**
+
+
+## Pasada 119 (2026-12-29) — 🥇🥇🥇 la tabla adaptador × cobertura de `otaip`, y la corrección de una cifra que esta KB mandaba citar
+
+> **Serie de ruido #59.** Medido sobre el clon `1be0d6f` de
+> [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) (Apache-2.0, 50★).
+> 🔴 **CERO TESTS EJECUTADOS: todos los recuentos de casos son ESTÁTICOS.**
+
+`Receta P118-2` manda poner en una propuesta *«entregamos los **17 adaptadores que existen pero no
+están probados**»*. **Esta pasada abrió los 228 ficheros de test del árbol y la frase no se sostiene.**
+
+| Adaptador | Familia | ¿en los 10 del scorecard? | Test propio | Invoca el TCK | `money-path` propio |
+|---|---|---|---|---|---|
+| `sabre` | Connect (GDS) | ✅ | ✅ | — | ✅ |
+| `amadeus` | Connect | ✅ | ✅ | — | ✅ (×2: `create-booking`, `cancel`) |
+| `travelport` | Connect (GDS) | ✅ | ✅ | ✅ | — |
+| `navitaire` | Connect (LCC) | ✅ | ✅ | — | ✅ |
+| `trippro` | Connect (Mondee) | ✅ | ✅ | — | ✅ |
+| `verteil` | Connect (NDC) | ✅ | ✅ | ✅ | — |
+| `accelya` | Connect (FLX NDC) | ✅ | ✅ | ✅ | — |
+| `haip` | Connect | ✅ | ✅ | — | ✅ |
+| `duffel` | standalone | ✅ | ✅ | — | ✅ |
+| `hotelbeds` | standalone | ✅ | ✅ | — | ✅ |
+| `airgateway` | Connect (NDC v1.2) | ❌ | ✅ | ✅ | — |
+| `mystifly` | Connect (OnePoint) | ❌ | ✅ | ✅ | — |
+| `pkfare` | Connect (Buyer API) | ❌ | ✅ | ✅ | — |
+| `kyte` | Connect | ❌ | ✅ | ✅ | — |
+| `apaleo` | standalone (PMS) | ❌ | ✅ | ✅ | — |
+| `beds24` | standalone (PMS/VR) | ❌ | ✅ | ✅ | — |
+| `booking-demand` | standalone | ❌ | ✅ | ✅ | — |
+| `channex` | standalone (channel mgr) | ❌ | ✅ | ✅ | — |
+| `cloudbeds` | standalone (PMS) | ❌ | ✅ | ✅ | — |
+| `expedia-rapid` | standalone | ❌ | ✅ | ✅ | — |
+| `hostaway` | standalone (VR) | ❌ | ✅ | ✅ | — |
+| `mews` | standalone (PMS) | ❌ | ✅ | ✅ | — |
+| `nuitee-liteapi` | standalone | ❌ | ✅ | ✅ | — |
+| `opera-cloud` | standalone (Oracle) | ❌ | ✅ | ✅ | — |
+| `priceline` | standalone (PPN) | ❌ | ✅ | ✅ | — |
+| `ratehawk` | standalone (ETG) | ❌ | ✅ | ✅ | — |
+| `siteminder` | standalone (channel mgr) | ❌ | ✅ | ✅ | — |
+
+**Los recuentos, para que nadie tenga que contar la tabla:** **27 de 27 con test propio** · **20
+invocan el kit de conformidad** · **7 tienen ensayo `money-path` propio** · **unión = 27 de 27** ·
+**0 con sólo un test genérico**.
+
+🔑 **La partición que el scorecard sugiere —10 cubiertos, 17 sin probar— NO EXISTE en el árbol.** Lo
+que separa a los 10 de los 17 **no es tener test**: es tener **ensayo del camino del dinero**, y de
+los 10 sólo **7** lo tienen —`travelport`, `verteil` y `accelya` entran por el TCK, no por un
+`money-path`—. ⇒ **la cifra correcta para una propuesta es «20 adaptadores sin ensayo de camino del
+dinero propio», no «17 sin probar».** ⇒ `Receta P119-1`.
+
+🔴 **Y la frase que de verdad hay que citar la da el cuarto canal, `docs/architecture/ADAPTER_STATUS.md`:**
+*«Maturity: library / sandbox-tested with mocks — **not supplier-certified in CI**»*, con **12 celdas
+`TCK verified`** y **2 `Pending`** (el `Book` de `siteminder`). **Ninguno de los 27 está certificado
+contra el proveedor real.**
+
+### 🔧 Dos filas de esta KB, re-medidas (no reescritas: anotadas aquí con su fecha)
+
+| Repo | Lo que decía la KB | Medido el 2026-12-29 |
+|---|---|---|
+| [skhrvg/iata-ssim](https://github.com/skhrvg/iata-ssim) | MIT (1.063 B), **2★**, *«sólo cap. 7»* | **MIT** confirmado en `master/LICENSE`; **3★**; `pushed_at` **2026-05-14**. **Su módulo `ASM` sigue declarado «planned», no implementado** |
+| [adamf/jetway](https://github.com/adamf/jetway) | 72.163 líneas de Go | **MIT** leído de `main/LICENSE` (*«Copyright (c) 2026 Adam Fletcher»*); **21★**; `pushed_at` **2026-12-27** |
+

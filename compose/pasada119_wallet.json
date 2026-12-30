@@ -1,0 +1,172 @@
+{
+ "COTA_119_P5": {
+  "enunciado": ">= 10 de los 20 miembros del estrato, con tokens de OBJETO",
+  "denominador": 20,
+  "RECUPERADOS": 12,
+  "VEREDICTO": "ACIERTO",
+  "porcentaje": 60.0
+ },
+ "COTA_119_P5a": {
+  "enunciado": ">= 1 del estrato NO recuperable por ningun token de objeto",
+  "NO_RECUPERADOS": [
+   "alvinbaena/passkit",
+   "eu-digital-identity-wallet/av-app-android-wallet-ui",
+   "google-wallet/identity-reference-implementation",
+   "italia/iam-proxy-italia-wallet-instance-demo",
+   "oscartrevio/passlet",
+   "seineeloquenz/fosswallet",
+   "tschoffelen/php-pkpass",
+   "tutu-wallet/passes-android"
+  ],
+  "cuantos": 8,
+  "VEREDICTO": "ACIERTO"
+ },
+ "CONTROL_DEL_CANAL": {
+  "positivo_espera_1": 1,
+  "error_pos": null,
+  "negativo_espera_0": 0,
+  "error_neg": null
+ },
+ "comparacion_con_la_palabra_generica": "la aguja `wallet` dio 0 de 17 en la pasada 114",
+ "por_token": {
+  "openid4vp": {
+   "total_devuelto": 168,
+   "error": null,
+   "recupera_del_estrato": 5,
+   "quienes": [
+    "a-sit-plus/wallet-relying-party",
+    "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+    "eu-digital-identity-wallet/eudi-lib-ios-wallet-kit",
+    "eu-digital-identity-wallet/eudi-srv-verifier-endpoint",
+    "procivis/one-core"
+   ]
+  },
+  "mdoc": {
+   "total_devuelto": 200,
+   "error": null,
+   "recupera_del_estrato": 1,
+   "quienes": [
+    "procivis/one-core"
+   ]
+  },
+  "mdl": {
+   "total_devuelto": 200,
+   "error": null,
+   "recupera_del_estrato": 2,
+   "quienes": [
+    "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+    "eu-digital-identity-wallet/eudi-srv-pid-issuer"
+   ]
+  },
+  "sd-jwt": {
+   "total_devuelto": 200,
+   "error": null,
+   "recupera_del_estrato": 1,
+   "quienes": [
+    "procivis/one-core"
+   ]
+  },
+  "eudi": {
+   "total_devuelto": 200,
+   "error": null,
+   "recupera_del_estrato": 10,
+   "quienes": [
+    "eu-digital-identity-wallet/eudi-app-android-wallet-ui",
+    "eu-digital-identity-wallet/eudi-app-ios-wallet-ui",
+    "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+    "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+    "eu-digital-identity-wallet/eudi-lib-ios-wallet-kit",
+    "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt",
+    "eu-digital-identity-wallet/eudi-srv-pid-issuer",
+    "eu-digital-identity-wallet/eudi-srv-verifier-endpoint",
+    "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py",
+    "ewc-consortium/eudi-wallet-rfcs"
+   ]
+  },
+  "pid issuer": {
+   "total_devuelto": 69,
+   "error": null,
+   "recupera_del_estrato": 1,
+   "quienes": [
+    "eu-digital-identity-wallet/eudi-srv-pid-issuer"
+   ]
+  },
+  "iso 18013-5": {
+   "total_devuelto": 53,
+   "error": null,
+   "recupera_del_estrato": 1,
+   "quienes": [
+    "procivis/one-core"
+   ]
+  }
+ },
+ "recuperados_y_por_que_token": {
+  "a-sit-plus/wallet-relying-party": [
+   "openid4vp"
+  ],
+  "eu-digital-identity-wallet/eudi-lib-android-wallet-core": [
+   "openid4vp",
+   "mdl",
+   "eudi"
+  ],
+  "eu-digital-identity-wallet/eudi-lib-ios-wallet-kit": [
+   "openid4vp",
+   "eudi"
+  ],
+  "eu-digital-identity-wallet/eudi-srv-verifier-endpoint": [
+   "openid4vp",
+   "eudi"
+  ],
+  "procivis/one-core": [
+   "openid4vp",
+   "mdoc",
+   "sd-jwt",
+   "iso 18013-5"
+  ],
+  "eu-digital-identity-wallet/eudi-srv-pid-issuer": [
+   "mdl",
+   "eudi",
+   "pid issuer"
+  ],
+  "eu-digital-identity-wallet/eudi-app-android-wallet-ui": [
+   "eudi"
+  ],
+  "eu-digital-identity-wallet/eudi-app-ios-wallet-ui": [
+   "eudi"
+  ],
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework": [
+   "eudi"
+  ],
+  "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt": [
+   "eudi"
+  ],
+  "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py": [
+   "eudi"
+  ],
+  "ewc-consortium/eudi-wallet-rfcs": [
+   "eudi"
+  ]
+ },
+ "estrato": [
+  "EWC-consortium/eudi-wallet-rfcs",
+  "SeineEloquenz/fosswallet",
+  "a-sit-plus/wallet-relying-party",
+  "alvinbaena/passkit",
+  "eu-digital-identity-wallet/av-app-android-wallet-ui",
+  "eu-digital-identity-wallet/eudi-app-android-wallet-ui",
+  "eu-digital-identity-wallet/eudi-app-ios-wallet-ui",
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework",
+  "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+  "eu-digital-identity-wallet/eudi-lib-ios-wallet-kit",
+  "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt",
+  "eu-digital-identity-wallet/eudi-srv-pid-issuer",
+  "eu-digital-identity-wallet/eudi-srv-verifier-endpoint",
+  "eu-digital-identity-wallet/eudi-srv-web-relyingparty-registration-py",
+  "google-wallet/identity-reference-implementation",
+  "italia/iam-proxy-italia-wallet-instance-demo",
+  "oscartrevio/passlet",
+  "procivis/one-core",
+  "tschoffelen/php-pkpass",
+  "tutu-wallet/passes-android"
+ ]
+}

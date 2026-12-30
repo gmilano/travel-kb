@@ -14,6 +14,51 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 119: 🥇🥇🥇 **la cifra que esta KB manda citar en una propuesta —«17 adaptadores que existen pero no están probados»— es FALSA, y se descubre contando: los 27 adaptadores de `otaip` tienen test propio y los 17 «sin probar» INVOCAN EL KIT DE CONFORMIDAD del propio proyecto. Lo que el scorecard mide no es «probado», es «cubierto por el camino del dinero», y son cosas distintas**
+
+> **Serie de ruido #59** (`compose/pasada119_cobertura_v2.py`). 🔴 **El id NO se lee del campo de
+> flota: `rotation.json` dice `travel: 23` y el máximo ETIQUETADO en los ficheros es `#58` ⇒ se
+> publica desde `max(23, 58) + 1 = 59`.** Leer el campo solo habría re-emitido 35 ids ya usados.
+
+### 🥇🥇🥇 `119-P1` — **REFUTADA en 0 de 17, y la refutación es el hallazgo**
+
+La cota decía: *«de los 17 adaptadores que el scorecard de [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip)
+no nombra, ≥ 12 no tendrán NI UN test que los nombre»*. **Medido sobre el clon (`1be0d6f`): 0.**
+
+| Operador | Resultado |
+|---|---|
+| De los 27 adaptadores, ¿cuántos tienen fichero de test propio? | **27 de 27** |
+| De los **17** que el scorecard no nombra, ¿cuántos sin test propio? | **0** |
+| De los **17**, ¿cuántos **invocan `runAdapterTck` / `runLodgingAdapterTck`** desde su propio test? | **17 de 17** |
+| ¿Cuántos de los 27 tienen un ensayo `money-path` **propio**? | **7** (`amadeus`, `duffel`, `haip`, `hotelbeds`, `navitaire`, `sabre`, `trippro`) |
+| Unión «cubierto por `money-path` propio **o** TCK» | **27 de 27** |
+| Adaptadores con **sólo** un test genérico, sin TCK ni `money-path` | **0** |
+
+🔑 **La frase que `Receta P118-2` manda poner en una propuesta —*«entregamos los 17 adaptadores que
+existen pero no están probados»*— es FALSA sobre el árbol, y es falsa en la dirección más cara: le
+atribuye a un tercero una carencia que no tiene.** Lo que los 10 del scorecard significan es
+**«cubiertos por los ensayos del camino del dinero»**, y lo que a los otros 17 les falta **no es
+test, es ensayo de camino del dinero**. ⇒ **`Patrón 216` y `Receta P119-1` corrigen la receta.**
+
+### 🥇 El cuarto canal de autodeclaración, abierto DESPUÉS de sellar: y es el único que dice la verdad útil
+
+`docs/architecture/ADAPTER_STATUS.md` —declarado en el sello como *«existe y no se ha abierto»*— no
+contradice al scorecard: **lo completa, y con la frase que una propuesta sí puede citar**:
+
+> *«Maturity: **library** / sandbox-tested with mocks — **not supplier-certified in CI**.»*
+
+**12 celdas dicen `TCK verified`** y **2 dicen `Pending`** (el `Book` de **SiteMinder** es una de
+ellas). 🔑 **Ninguno de los 27 está certificado contra el proveedor real. Ésa —y no un recuento de
+adaptadores— es la partida de trabajo: certificación contra sandbox del proveedor, con credenciales
+vivas, que es exactamente lo que el repositorio declara `deployer-owned`.**
+
+### 🔧 Lo que esta pasada NO hizo, y se dice
+
+**No se ejecutó un solo test.** Las **734** llamadas `it`/`test` contadas sobre los directorios de
+adaptador son un recuento **ESTÁTICO**. La 118 ya publicó esta misma advertencia con otra cifra
+(3722 sobre el árbol entero); se repite porque la tentación de escribir *«N tests pasando»* reaparece
+en cada pasada que clona un repositorio.
+
 ## 2026-12-29 — pasada 118: 🥇🥇🥇 **la primera autodeclaración que esta KB audita entera SE SOSTIENE —27 de 27 adaptadores y 77 de 77 agentes existen donde su manifiesto dice— y la contradicción no estaba entre el repositorio y el árbol, sino entre el README y el SCORECARD DE INGENIERÍA DEL PROPIO REPOSITORIO: 27 frente a 10, y las dos cifras son ciertas porque miden cosas distintas**
 
 > **Serie de ruido #58** (`compose/pasada118_medida_local.py`). 🔴 **El id NO se lee del campo de

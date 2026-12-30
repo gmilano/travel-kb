@@ -1,0 +1,22 @@
+[
+ {
+  "fichero": "agents/trending.md",
+  "frontera_antes": 17,
+  "primera_cabecera_fechada_despues": 17,
+  "lineas_antes": 6665,
+  "lineas_despues": 6710,
+  "borradas": 0,
+  "abre_con_la_119": true,
+  "secciones_fechadas_totales": 121
+ },
+ {
+  "fichero": "repos/trending.md",
+  "frontera_antes": 16,
+  "primera_cabecera_fechada_despues": 16,
+  "lineas_antes": 7636,
+  "lineas_despues": 7677,
+  "borradas": 0,
+  "abre_con_la_119": true,
+  "secciones_fechadas_totales": 121
+ }
+]

@@ -1,0 +1,1432 @@
+{
+ "COTA_119_P2": {
+  "enunciado": "<= 3 de los 56 tendran concesion legible hoy",
+  "denominador": 56,
+  "CONCEDEN_HOY": 0,
+  "quienes": [],
+  "VEREDICTO": "ACIERTO"
+ },
+ "peticiones": 560,
+ "rutas_por_slug": 10,
+ "AVISO_OBLIGADO_DEL_SOBRE": "ausencia aqui = «ausente en 10 rutas», NUNCA «sin concesion». La 117 sondeo 62 rutas.",
+ "clase_FAMILIA_DESCONOCIDA": {
+  "cuantas": 21,
+  "detalle": [
+   {
+    "slug": "0chu0/Triply-travel-planner",
+    "ruta": "master/pyproject.toml",
+    "primeros_200B": "[project]\nname = \"langgraph-travel-planner\"\nversion = \"1.11.5\"\nrequires-python = \">=3.13\"\n\ndependencies = [\n    # 这里保留你所有的依赖包列表\n    \"dashscope==1.25.4\",\n    \"psycopg[binary,pool]==3.3.2\",\n    \"asyncpg"
+   },
+   {
+    "slug": "1012ayush/hospitality-cms",
+    "ruta": "main/package.json",
+    "primeros_200B": "{\n  \"name\": \"hotel-channel-manager\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@9.14.2\",\n  \"engines\": {\n    \"node\": \">=20 <21\",\n    \"pnpm\": \">=9\"\n  },\n  \"scripts\": {\n    \"build\": \"turbo run build\",\n"
+   },
+   {
+    "slug": "1012ayush/hospitality-cms",
+    "ruta": "master/package.json",
+    "primeros_200B": "{\n  \"name\": \"hotel-channel-manager\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@9.14.2\",\n  \"engines\": {\n    \"node\": \">=20 <21\",\n    \"pnpm\": \">=9\"\n  },\n  \"scripts\": {\n    \"build\": \"turbo run build\",\n"
+   },
+   {
+    "slug": "Benjamin-de-Pourquery/glint-host-registry",
+    "ruta": "main/package.json",
+    "primeros_200B": "{\n  \"name\": \"glint-host-registry\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev -p 4311\",\n    \"build\": \"prisma generate && next build\",\n    \"start\": \"next start -p 4311"
+   },
+   {
+    "slug": "Benjamin-de-Pourquery/glint-host-registry",
+    "ruta": "master/package.json",
+    "primeros_200B": "{\n  \"name\": \"glint-host-registry\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev -p 4311\",\n    \"build\": \"prisma generate && next build\",\n    \"start\": \"next start -p 4311"
+   },
+   {
+    "slug": "ODATANO/NIGHTPASS",
+    "ruta": "main/package.json",
+    "primeros_200B": "{\n  \"name\": \"@odatano/passport\",\n  \"version\": \"0.1.0\",\n  \"description\": \"NIGHTPASS is a Digital Product Passport consumer app on Midnight (ZK): EU battery passports and component passports for safety-"
+   },
+   {
+    "slug": "ODATANO/NIGHTPASS",
+    "ruta": "master/package.json",
+    "primeros_200B": "{\n  \"name\": \"@odatano/passport\",\n  \"version\": \"0.1.0\",\n  \"description\": \"NIGHTPASS is a Digital Product Passport consumer app on Midnight (ZK): EU battery passports and component passports for safety-"
+   },
+   {
+    "slug": "ciaranmccormick/transidate",
+    "ruta": "main/pyproject.toml",
+    "primeros_200B": "[tool.poetry]\nname = \"transidate\"\nversion = \"0.4.0\"\ndescription = \"Commandline tool for XML transit data validation.\"\nauthors = [\"Ciaran McCormick <ciaran@ciaranmccormick.com>\"]\nreadme = \"README.md\"\n\n"
+   },
+   {
+    "slug": "ciaranmccormick/transidate",
+    "ruta": "master/pyproject.toml",
+    "primeros_200B": "[tool.poetry]\nname = \"transidate\"\nversion = \"0.4.0\"\ndescription = \"Commandline tool for XML transit data validation.\"\nauthors = [\"Ciaran McCormick <ciaran@ciaranmccormick.com>\"]\nreadme = \"README.md\"\n\n"
+   },
+   {
+    "slug": "drazen-citrus/tourist-guides-registry",
+    "ruta": "main/package.json",
+    "primeros_200B": "{\n    \"$schema\": \"https://www.schemastore.org/package.json\",\n    \"private\": true,\n    \"type\": \"module\",\n    \"scripts\": {\n        \"build\": \"vite build\",\n        \"dev\": \"vite\"\n    },\n    \"devDependencie"
+   },
+   {
+    "slug": "drazen-citrus/tourist-guides-registry",
+    "ruta": "master/package.json",
+    "primeros_200B": "{\n    \"$schema\": \"https://www.schemastore.org/package.json\",\n    \"private\": true,\n    \"type\": \"module\",\n    \"scripts\": {\n        \"build\": \"vite build\",\n        \"dev\": \"vite\"\n    },\n    \"devDependencie"
+   },
+   {
+    "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+    "ruta": "main/pyproject.toml",
+    "primeros_200B": "[project]\nname = \"brasil-turismo-lakehouse\"\nversion = \"0.1.0\"\ndescription = \"Data Lakehouse Medallion (ANAC + Cadastur + IBGE) para analise de conectividade aerea e turismo no Brasil\"\nreadme = \"README"
+   },
+   {
+    "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+    "ruta": "master/pyproject.toml",
+    "primeros_200B": "[project]\nname = \"brasil-turismo-lakehouse\"\nversion = \"0.1.0\"\ndescription = \"Data Lakehouse Medallion (ANAC + Cadastur + IBGE) para analise de conectividade aerea e turismo no Brasil\"\nreadme = \"README"
+   },
+   {
+    "slug": "esakrissa/hotels_mcp_server",
+    "ruta": "main/pyproject.toml",
+    "primeros_200B": "[project]\nname = \"hotels-mcp-server\"\nversion = \"0.1.0\"\ndescription = \"Add your description here\"\nreadme = \"README.md\"\nrequires-python = \">=3.12\"\ndependencies = []\n"
+   },
+   {
+    "slug": "esakrissa/hotels_mcp_server",
+    "ruta": "master/pyproject.toml",
+    "primeros_200B": "[project]\nname = \"hotels-mcp-server\"\nversion = \"0.1.0\"\ndescription = \"Add your description here\"\nreadme = \"README.md\"\nrequires-python = \">=3.12\"\ndependencies = []\n"
+   },
+   {
+    "slug": "tchophel/fds",
+    "ruta": "main/package.json",
+    "primeros_200B": "{\n  \"name\": \"transport-management\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"engines\": {\n    \"node\": \">=22.18\"\n  },\n  \"scripts\": {\n    \"dev\": \"node scripts/check-tsconfigs.mjs && turbo run dev\",\n  "
+   },
+   {
+    "slug": "tchophel/fds",
+    "ruta": "master/package.json",
+    "primeros_200B": "{\n  \"name\": \"transport-management\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"engines\": {\n    \"node\": \">=22.18\"\n  },\n  \"scripts\": {\n    \"dev\": \"node scripts/check-tsconfigs.mjs && turbo run dev\",\n  "
+   },
+   {
+    "slug": "vladvuc/sds-extract",
+    "ruta": "main/pyproject.toml",
+    "primeros_200B": "[project]\nname = \"sds-extract\"\nversion = \"0.1.1\"\ndescription = \"Extract trade name, revision date and hazard statements from Safety Data Sheets with a local LLM\"\nreadme = \"README.md\"\nrequires-python ="
+   },
+   {
+    "slug": "vladvuc/sds-extract",
+    "ruta": "master/pyproject.toml",
+    "primeros_200B": "[project]\nname = \"sds-extract\"\nversion = \"0.1.1\"\ndescription = \"Extract trade name, revision date and hazard statements from Safety Data Sheets with a local LLM\"\nreadme = \"README.md\"\nrequires-python ="
+   },
+   {
+    "slug": "yealexchen/flyai",
+    "ruta": "main/package.json",
+    "primeros_200B": "{\n  \"name\": \"flyai\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev\",\n    \"build\": \"next build\",\n    \"start\": \"next start\",\n    \"lint\": \"eslint\"\n  },\n  \"dependencies\": {\n"
+   },
+   {
+    "slug": "yealexchen/flyai",
+    "ruta": "master/package.json",
+    "primeros_200B": "{\n  \"name\": \"flyai\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev\",\n    \"build\": \"next build\",\n    \"start\": \"next start\",\n    \"lint\": \"eslint\"\n  },\n  \"dependencies\": {\n"
+   }
+  ]
+ },
+ "clase_NO_CONCEDE": {
+  "cuantas": 0,
+  "detalle": []
+ },
+ "clase_VACIO": {
+  "cuantas": 0,
+  "detalle": []
+ },
+ "filas": [
+  {
+   "slug": "0chu0/Triply-travel-planner",
+   "ficheros_hallados_en_10_rutas": 1,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 1335,
+     "primeros_200B": "[project]\nname = \"langgraph-travel-planner\"\nversion = \"1.11.5\"\nrequires-python = \">=3.13\"\n\ndependencies = [\n    # 这里保留你所有的依赖包列表\n    \"dashscope==1.25.4\",\n    \"psycopg[binary,pool]==3.3.2\",\n    \"asyncpg",
+     "ruta": "master/pyproject.toml"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 200
+   }
+  },
+  {
+   "slug": "1012ayush/hospitality-cms",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 938,
+     "primeros_200B": "{\n  \"name\": \"hotel-channel-manager\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@9.14.2\",\n  \"engines\": {\n    \"node\": \">=20 <21\",\n    \"pnpm\": \">=9\"\n  },\n  \"scripts\": {\n    \"build\": \"turbo run build\",\n",
+     "ruta": "main/package.json"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 938,
+     "primeros_200B": "{\n  \"name\": \"hotel-channel-manager\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@9.14.2\",\n  \"engines\": {\n    \"node\": \">=20 <21\",\n    \"pnpm\": \">=9\"\n  },\n  \"scripts\": {\n    \"build\": \"turbo run build\",\n",
+     "ruta": "master/package.json"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 200,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 200,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "BISONNL/NeTEx-NL",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "Benjamin-de-Pourquery/glint-host-registry",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 5256,
+     "primeros_200B": "{\n  \"name\": \"glint-host-registry\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev -p 4311\",\n    \"build\": \"prisma generate && next build\",\n    \"start\": \"next start -p 4311",
+     "ruta": "main/package.json"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 5256,
+     "primeros_200B": "{\n  \"name\": \"glint-host-registry\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev -p 4311\",\n    \"build\": \"prisma generate && next build\",\n    \"start\": \"next start -p 4311",
+     "ruta": "master/package.json"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 200,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 200,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "CatoLynx/pyIBISv2",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "Jens-Horstmann/Buhlmann-ZHL-16",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "Kinglong84/TachoVision-Pro",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "KoDesigns/open-apis",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "LAX0509/prospeccion-datos-abiertos",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "MENTZSchweiz/ojp-osdm-calculator",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "Nicksantos698/api-cadastur-ma",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "ODATANO/NIGHTPASS",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 3419,
+     "primeros_200B": "{\n  \"name\": \"@odatano/passport\",\n  \"version\": \"0.1.0\",\n  \"description\": \"NIGHTPASS is a Digital Product Passport consumer app on Midnight (ZK): EU battery passports and component passports for safety-",
+     "ruta": "main/package.json"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 3419,
+     "primeros_200B": "{\n  \"name\": \"@odatano/passport\",\n  \"version\": \"0.1.0\",\n  \"description\": \"NIGHTPASS is a Digital Product Passport consumer app on Midnight (ZK): EU battery passports and component passports for safety-",
+     "ruta": "master/package.json"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 200,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 200,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "OpenTravel/opentravel-specifications",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "SEMICeu/STR-AP",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "SGO-88/DG-AI-Checker",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "Sagitaurus3/JOYWASI-PER-TRAVEL",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "TransmodelEcosystem/NeTEx-Profile-EPIP",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "UICrail/EDIFACT_to_GTFS_with_attributes",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "aisstream/aisstream",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "aisstream/example",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "andreshenao14/RNT_Colombia",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "andya901/generic-ota-hotel-api-service",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "arjunprabhulal/adk-python-mcp-client",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "ciaranmccormick/transidate",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 1033,
+     "primeros_200B": "[tool.poetry]\nname = \"transidate\"\nversion = \"0.4.0\"\ndescription = \"Commandline tool for XML transit data validation.\"\nauthors = [\"Ciaran McCormick <ciaran@ciaranmccormick.com>\"]\nreadme = \"README.md\"\n\n",
+     "ruta": "main/pyproject.toml"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 1033,
+     "primeros_200B": "[tool.poetry]\nname = \"transidate\"\nversion = \"0.4.0\"\ndescription = \"Commandline tool for XML transit data validation.\"\nauthors = [\"Ciaran McCormick <ciaran@ciaranmccormick.com>\"]\nreadme = \"README.md\"\n\n",
+     "ruta": "master/pyproject.toml"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 200,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 200
+   }
+  },
+  {
+   "slug": "danpiz/MilhasAlerta",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "dinesh2432/AI_Powered_Tourism_Website",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "drazen-citrus/tourist-guides-registry",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 414,
+     "primeros_200B": "{\n    \"$schema\": \"https://www.schemastore.org/package.json\",\n    \"private\": true,\n    \"type\": \"module\",\n    \"scripts\": {\n        \"build\": \"vite build\",\n        \"dev\": \"vite\"\n    },\n    \"devDependencie",
+     "ruta": "main/package.json"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 414,
+     "primeros_200B": "{\n    \"$schema\": \"https://www.schemastore.org/package.json\",\n    \"private\": true,\n    \"type\": \"module\",\n    \"scripts\": {\n        \"build\": \"vite build\",\n        \"dev\": \"vite\"\n    },\n    \"devDependencie",
+     "ruta": "master/package.json"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 200,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 200,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "dsantana77/Master_Cadastur-vs-CNPJ",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 797,
+     "primeros_200B": "[project]\nname = \"brasil-turismo-lakehouse\"\nversion = \"0.1.0\"\ndescription = \"Data Lakehouse Medallion (ANAC + Cadastur + IBGE) para analise de conectividade aerea e turismo no Brasil\"\nreadme = \"README",
+     "ruta": "main/pyproject.toml"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 797,
+     "primeros_200B": "[project]\nname = \"brasil-turismo-lakehouse\"\nversion = \"0.1.0\"\ndescription = \"Data Lakehouse Medallion (ANAC + Cadastur + IBGE) para analise de conectividade aerea e turismo no Brasil\"\nreadme = \"README",
+     "ruta": "master/pyproject.toml"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 200,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 200
+   }
+  },
+  {
+   "slug": "esakrissa/hotels_mcp_server",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 163,
+     "primeros_200B": "[project]\nname = \"hotels-mcp-server\"\nversion = \"0.1.0\"\ndescription = \"Add your description here\"\nreadme = \"README.md\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+     "ruta": "main/pyproject.toml"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 163,
+     "primeros_200B": "[project]\nname = \"hotels-mcp-server\"\nversion = \"0.1.0\"\ndescription = \"Add your description here\"\nreadme = \"README.md\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+     "ruta": "master/pyproject.toml"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 200,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 200
+   }
+  },
+  {
+   "slug": "etalab/netex-france-formation",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "etalab/transport-profil-netex-fr",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "howl-anderson/ATIS_dataset",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "iZiTTMarvin/OpenTravelQA",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "ivanzlu/logihub-ai",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "jerramirez1/proyectornt",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "martincito306/rnt-turismo-bi",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "mikey92/gate-check",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "noi-techpark/transmodel-api",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "oeg-upm/transmodel-ontology",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "philbob500/transitous-cli",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "prhost/fnrh-sdk",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "public-transport/european-transport-feeds",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "public-transport/transitous",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "sebasarcilap-svg/RNT_Final_prediccion",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "tchophel/fds",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 1705,
+     "primeros_200B": "{\n  \"name\": \"transport-management\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"engines\": {\n    \"node\": \">=22.18\"\n  },\n  \"scripts\": {\n    \"dev\": \"node scripts/check-tsconfigs.mjs && turbo run dev\",\n  ",
+     "ruta": "main/package.json"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 1705,
+     "primeros_200B": "{\n  \"name\": \"transport-management\",\n  \"private\": true,\n  \"version\": \"1.0.0\",\n  \"engines\": {\n    \"node\": \">=22.18\"\n  },\n  \"scripts\": {\n    \"dev\": \"node scripts/check-tsconfigs.mjs && turbo run dev\",\n  ",
+     "ruta": "master/package.json"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 200,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 200,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "tg12/phantomtide",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "traines-source/db-hafas-gtfs-stops-mapping",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "vladvuc/sds-extract",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 1477,
+     "primeros_200B": "[project]\nname = \"sds-extract\"\nversion = \"0.1.1\"\ndescription = \"Extract trade name, revision date and hazard statements from Safety Data Sheets with a local LLM\"\nreadme = \"README.md\"\nrequires-python =",
+     "ruta": "main/pyproject.toml"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 1477,
+     "primeros_200B": "[project]\nname = \"sds-extract\"\nversion = \"0.1.1\"\ndescription = \"Extract trade name, revision date and hazard statements from Safety Data Sheets with a local LLM\"\nreadme = \"README.md\"\nrequires-python =",
+     "ruta": "master/pyproject.toml"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 200,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 200
+   }
+  },
+  {
+   "slug": "yealexchen/flyai",
+   "ficheros_hallados_en_10_rutas": 2,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [
+    "FAMILIA DESCONOCIDA"
+   ],
+   "detalle": [
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 699,
+     "primeros_200B": "{\n  \"name\": \"flyai\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev\",\n    \"build\": \"next build\",\n    \"start\": \"next start\",\n    \"lint\": \"eslint\"\n  },\n  \"dependencies\": {\n",
+     "ruta": "main/package.json"
+    },
+    {
+     "clase": "FAMILIA DESCONOCIDA",
+     "familia": null,
+     "bytes": 699,
+     "primeros_200B": "{\n  \"name\": \"flyai\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"next dev\",\n    \"build\": \"next build\",\n    \"start\": \"next start\",\n    \"lint\": \"eslint\"\n  },\n  \"dependencies\": {\n",
+     "ruta": "master/package.json"
+    }
+   ],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 200,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 200,
+    "master/pyproject.toml": 404
+   }
+  },
+  {
+   "slug": "yichunfu5-prog/travel-agent",
+   "ficheros_hallados_en_10_rutas": 0,
+   "CONCEDE_HOY": false,
+   "familias": [],
+   "clases": [],
+   "detalle": [],
+   "codigos": {
+    "main/LICENSE": 404,
+    "main/LICENSE.md": 404,
+    "main/LICENSE.txt": 404,
+    "main/package.json": 404,
+    "main/pyproject.toml": 404,
+    "master/LICENSE": 404,
+    "master/LICENSE.md": 404,
+    "master/LICENSE.txt": 404,
+    "master/package.json": 404,
+    "master/pyproject.toml": 404
+   }
+  }
+ ]
+}

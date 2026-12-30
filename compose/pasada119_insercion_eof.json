@@ -1,0 +1,23 @@
+[
+ {
+  "fichero": "agents/top.md",
+  "lineas_antes": 8225,
+  "lineas_despues": 8288,
+  "borradas": 0,
+  "filas_de_plantilla": 0
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "lineas_antes": 8490,
+  "lineas_despues": 8522,
+  "borradas": 0,
+  "filas_de_plantilla": 0
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "lineas_antes": 5013,
+  "lineas_despues": 5041,
+  "borradas": 0,
+  "filas_de_plantilla": 0
+ }
+]

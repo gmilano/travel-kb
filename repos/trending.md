@@ -13,6 +13,47 @@ updated: 2026-12-29
 
 
 
+## 2026-12-29 — pasada 119: 🥇🥇 **la segunda mitad de la descubribilidad EXISTE y es MIT —tres repositorios que miden lo que un asistente RESPONDE, no la adherencia a una lista— así que `119-P4` queda REFUTADA; pero ninguno mide REFERRALS y ninguno es de travel, y ahí sigue el entregable**
+
+> **Serie de ruido #59** (`compose/pasada119_wallet.py`, `pasada119_resondeo.py`). Mismo id que la
+> sección hermana de `agents/trending.md`: **una pasada, un id.**
+
+### `119-P4` — **REFUTADA**, y la refutación se lee con cuidado porque la cota tenía dos mitades
+
+La cota: *«NO existe ningún repositorio abierto que mida RESPUESTAS DE ASISTENTE **o** REFERRALS»*.
+**La primera mitad cae; la segunda no.**
+
+| Repo | Licencia (LEÍDA del fichero) | ★ | Último push | Qué mide |
+|---|---|---|---|---|
+| [oneglanse/oneglanse](https://github.com/oneglanse/oneglanse) | **MIT** (`main/LICENSE`, *«Copyright (c) 2025 Aryaman Todkar»*) | **287** | 2026-11-13 | Lanza prompts contra **las UI reales** de ChatGPT, Perplexity, Gemini, Claude y AI Overview y registra si la marca aparece, cómo se la describe y **qué dominios se citan** |
+| [ansvisor/ansvisor](https://github.com/ansvisor/ansvisor) | **MIT** (`main/LICENSE`, *«Copyright (c) 2026 **Empler AI Inc.**»*) | **288** | **2026-12-29** | Analítica de AEO/GEO: visibilidad en respuestas, menciones de marca, volúmenes de prompt |
+| [nibzard/llm-answer-watcher](https://github.com/nibzard/llm-answer-watcher) | **MIT** (`main/LICENSE`) | 10 | 2025-11-11 | CLI que pregunta a varios modelos y extrae menciones y posición de ranking |
+
+🔑 **Lo que miden es MENCIÓN y CITA, no CLIC.** Ninguno de los tres mide **referrals** —tráfico
+llegado desde el asistente—, que es la mitad de la cota que sobrevive. 🔴 **Y ninguno de los tres es
+de travel:** son herramientas de marketing genéricas. ⇒ **el entregable del vertical no es construir
+el medidor, es INSTANCIARLO para hotel/OTA y enchufarle la analítica propia.** ⇒ `Receta P119-2`.
+
+📌 **`ansvisor` se empujó HOY, a las 21:34 UTC, dos horas antes de esta pasada** — y su titular de
+copyright es una **empresa** (`Empler AI Inc.`) que se presenta como *«alternativa open source a
+Profound, Peec AI y Searchable»*. **MIT leído del fichero y titular corporativo no se contradicen,
+pero sí cambian la pregunta de diligencia: quién mantiene esto si cambia la estrategia del vendedor.**
+
+### 🔴 `Patrón 89-3` (la firma de RENOMBRADO) se reproduce en `travel` por primera vez
+
+El resultado de búsqueda traía la URL **`github.com/aryamantodkar/oneglanse`** y el título
+**`oneglanse/oneglanse`**. **No son dos repositorios: es uno renombrado.**
+
+| Canal | `aryamantodkar/oneglanse` | `oneglanse/oneglanse` |
+|---|---|---|
+| `raw.githubusercontent.com/.../main/README.md` | **200** | **200** |
+| `gh api search/repositories -f q=repo:...` | **HTTP 422** | **200**, 287★, MIT |
+
+🔑 **`raw` sigue un renombrado; el índice de búsqueda no.** La fila publicada arriba usa el nombre
+**canónico**. **Si se hubiera copiado la URL del buscador, esta KB habría publicado un dueño que ya
+no existe** — exactamente el defecto que `Patrón 89-3` describió en `retail` y que aquí no se había
+comprobado nunca.
+
 ## 2026-12-29 — pasada 118: 🥇🥇🥇 **el sustrato de la DESCUBRIBILIDAD existe, es MIT, y trae la primera medición reproducible que esta KB tiene de esa tendencia —44 hoteles italianos auditados, 77 % sin entidad `Hotel`/`LodgingBusiness`— pero el repositorio entero tiene 0 ★: la capa que la prensa llama decisiva no tiene todavía adopción de ninguna clase**
 
 ### 🥇 `118-P4` — la descubribilidad, convertida en medida: **ACIERTO, 3 repositorios del vertical** (cota `≥ 1`)
