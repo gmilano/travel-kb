@@ -1,0 +1,60 @@
+{
+ "directorios_de_cuerpos": [
+  "pasada126_cuerpos",
+  "pasada127_cuerpos",
+  "pasada128_cuerpos",
+  "pasada132_cuerpos",
+  "pasada133_cuerpos",
+  "pasada135_cuerpos"
+ ],
+ "n_directorios": 6,
+ "n_ficheros": 419,
+ "n_nombres_distintos": 405,
+ "n_nombres_en_mas_de_un_directorio": 14,
+ "n_slugs_distintos_por_convenio_de_nombre": 230,
+ "pares_main_master": 36,
+ "por_tipo_de_fichero": {
+  "README.md": 209,
+  "LICENSE": 138,
+  "LICENSE.md": 26,
+  "LICENSE.txt": 5,
+  "NOTICE": 5,
+  "COPYING": 5,
+  "NOTICE.md": 2,
+  "LICENSE-MIT": 2,
+  "LICENCE": 2,
+  "LICENSE.LESSER": 1,
+  "license.txt": 1,
+  "LICENSE.template": 1,
+  "THIRD_PARTY_LICENSES": 1,
+  "COPYRIGHT": 1,
+  "text_AGPL-3.0-only.txt": 1,
+  "text_Apache-2.0.txt": 1,
+  "text_BSD-3-Clause.txt": 1,
+  "text_CC0-1.0.txt": 1,
+  "text_GPL-3.0-only.txt": 1,
+  "text_ISC.txt": 1,
+  "text_LGPL-3.0-only.txt": 1,
+  "text_MIT.txt": 1,
+  "text_MPL-2.0.txt": 1,
+  "text_Unlicense.txt": 1,
+  "LICENSE.TXT": 1
+ },
+ "por_rama": {
+  "main": 242,
+  "master": 158,
+  "develop": 2,
+  "19.0": 2,
+  "20.0": 2,
+  "dev": 1,
+  "dev-2.x": 1,
+  "beta": 1,
+  "developMain": 1
+ },
+ "ADVERTENCIA_slug": "el convenio `owner_repo__rama__fichero` usa `_` como separador de owner/repo y `_` tambien aparece DENTRO de nombres reales; el slug derivado del nombre de fichero es una APROXIMACION y no se usa como clave de ninguna cota sin verificar",
+ "NO_MEDIDO_AQUI": [
+  "via_familia de los cuerpos (lo pregunta 137-P1)",
+  "marcas de alcance (lo pregunta 137-P2)",
+  "cualquier cifra de concesion o licencia"
+ ]
+}
