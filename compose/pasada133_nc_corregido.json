@@ -1,0 +1,27 @@
+{
+ "n_cuerpos": 378,
+ "n_sin_nombre": 16,
+ "n_no_comercial_corregido": 4,
+ "no_comerciales": [
+  {
+   "cuerpo": "ClickHouse_adsb.exposed__main__LICENSE",
+   "por": "NonCommercial",
+   "primera_linea": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
+  },
+  {
+   "cuerpo": "Hsuant_LifeLens__main__LICENSE",
+   "por": "NonCommercial",
+   "primera_linea": "CC BY-NC 4.0 License"
+  },
+  {
+   "cuerpo": "chris-dworschak_acled.api__master__LICENSE.md",
+   "por": "NonCommercial",
+   "primera_linea": "Attribution-NonCommercial 4.0 International"
+  },
+  {
+   "cuerpo": "tbsalling_aismessages__master__LICENSE",
+   "por": "NonCommercial",
+   "primera_linea": "Attribution-NonCommercial-ShareAlike 4.0 International"
+  }
+ ]
+}

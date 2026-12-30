@@ -1,0 +1,346 @@
+{
+ "atlas-doc/atlas-flight-booking-skill": {
+  "probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 11357,
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "Apache §2: «each Contributor (hereby) grants»"
+    ],
+    "verbos_sinS": [
+     "Apache §2: «each Contributor (hereby) grants»"
+    ],
+    "niega_conS": [],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "NOTICE",
+    "bytes": 55,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 6052,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "CONCEDE:Apache-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "mantrabrain/yatra": {
+  "probadas": 30,
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "bytes": 14325,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "muchaisam/Tours-Travel": {
+  "probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 35149,
+    "familia": "GPL-3.0",
+    "via": "TITULO",
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "verbos_sinS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": [],
+    "punteros": [
+     "«under the terms of the GNU …»"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 11159,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL-3.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "KXHXK/fieldpilot": {
+  "probadas": 30,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 13257,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "bytes": 13257,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "TracksideTransport/gtfs-mcp": {
+  "probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1062,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "verbos_sinS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": [],
+    "punteros": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 25900,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "poznan-ai-transit/ztm-mcp-server": {
+  "probadas": 30,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 7044,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "bytes": 7044,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "stayingapi/hotel-mcp": {
+  "probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1067,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "verbos_sinS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": [],
+    "punteros": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 4763,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "cleven12/tanzania-tourism-cms": {
+  "probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1063,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "verbos_sinS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": [],
+    "punteros": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 222,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "MissiaL/travel-search-ru-mcp": {
+  "probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1064,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "verbos_sinS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": [],
+    "punteros": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 8140,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "verbos_sinS": [],
+    "niega_conS": [],
+    "punteros": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ }
+}

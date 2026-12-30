@@ -14,6 +14,58 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 133: 🥇🥇🥇 **Cuatro licencias Creative Commons NO COMERCIALES estaban archivadas como «concede» sin nombre de familia, y la causa es que la tabla del lector no tiene ni una entrada NonCommercial**
+
+> **Serie de ruido #73.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 72) + 1` —
+> **el campo va 50 ids por debajo, decimonovena pasada consecutiva.** 🔴 Y la trampa de esta serie
+> sigue viva: el máximo CRUDO de un `grep` da `#241`, de la banda **ABANDONADA** `#198`–`#241`
+> (`94-D3`); publicar desde ahí rompería la serie viva saltando 170 ids (`132-D3`).
+> **Publicada UNA sola vez, en este fichero.**
+
+### Lo nuevo esta semana, en agentes y *skills*
+
+**5 repositorios nuevos con la concesión LEÍDA del fichero** (`133-P5`, bar ≥ 2). Verificación:
+existencia por `git ls-remote --exit-code`, metadatos por `gh api search/repositories`
+**con espacios, nunca con `+`** (`132-D2`), licencia **abriendo el fichero**.
+🔴 **Ninguna fila usa el campo `license` de la API.** Tabla completa en `agents/top.md`.
+
+| Nuevo | Licencia (leída) | ★ | Región | Qué es |
+|---|---|---|---|---|
+| [`atlas-doc/atlas-flight-booking-skill`](https://github.com/atlas-doc/atlas-flight-booking-skill) | **Apache-2.0** (11.357 B) | 15 | Global | *skill* de búsqueda y reserva de vuelo para agentes |
+| [`MissiaL/travel-search-ru-mcp`](https://github.com/MissiaL/travel-search-ru-mcp) | **MIT** (1.064 B) | 2 | EMEA | MCP remoto de búsqueda de viaje |
+| [`TracksideTransport/gtfs-mcp`](https://github.com/TracksideTransport/gtfs-mcp) | **MIT** (1.062 B) | 0 | Global | MCP de GTFS estático y GTFS-Realtime |
+| [`cleven12/tanzania-tourism-cms`](https://github.com/cleven12/tanzania-tourism-cms) | **MIT** (1.063 B) | 1 | EMEA | CMS Strapi v5 para operador turístico |
+| [`muchaisam/Tours-Travel`](https://github.com/muchaisam/Tours-Travel) | ⚠️ **GPL-3.0** (35.149 B) | 37 | EMEA | plataforma Laravel de reserva con Stripe |
+
+🔴 **Un sexto candidato concedía y NO se cuenta como nuevo: `stayingapi/hotel-mcp` ya estaba
+publicado** en `agents/top.md:1045` (entonces 2★ / 2026-07-21; hoy 3★ / 2026-12-26).
+**Se dice en vez de inflar el número a 6.**
+
+### 🥇 El hallazgo: *skills* de viaje bajo licencias que prohíben facturar
+
+De los **16 cuerpos que CONCEDEN sin que el lector nombre familia**, **4 son Creative Commons
+NonCommercial** y dos más del residuo son **PolyForm Noncommercial**. Uno de los PolyForm,
+[`mater1996/travel-planning`](https://github.com/mater1996/travel-planning), **apareció recomendado
+en una de las búsquedas obligadas de esta misma pasada** como «proyecto Python de planificación de
+viaje».
+
+🔑 **El riesgo de `Patrón 266` no era sólo que un repo de «travel» no fuera de viaje: es que SEA de
+viaje, tenga estrellas, lo recomiende un recopilatorio y su fichero prohíba el uso comercial.**
+🔴 **Y el lector lo presentaba como «concede».** ⇒ `Patrón 269`.
+
+### Canal regional: decimonovena saturación, esta vez CON control positivo
+
+| Canal | Resultado |
+|---|---|
+| **CONTROL +** (`language:python stars:>50000`) | ✅ devuelve filas — **el canal funciona** |
+| **CONTROL −** (término inexistente) | ✅ `total_count=0` — **el cero significa algo** |
+| REGIONAL (NA · EMEA) | **0 filas** |
+| REGIONAL (APAC · LATAM) | **6 filas, todas ≤ 1★, ninguna publicable** |
+| GLOBAL | **5 repositorios nuevos publicados** |
+
+🔑 **`132-D2` obligaba a no declarar saturación sin un control positivo en la misma corrida y con la
+misma sintaxis. Se corrió, y por eso esta vez el 0 es un dato y no una `+` mal puesta.**
+
 ## 2026-12-30 — pasada 132: 🥇🥇🥇 **El lector de producción declaraba SIN CONCESIÓN un BSD-3-Clause verbatim, y encima disparaba su negación: el veredicto era el INVERSO del correcto. La causa es un salto de línea, y los 24 textos canónicos NO PUEDEN verlo**
 
 > **Serie de ruido #72.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 71) + 1` —

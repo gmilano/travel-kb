@@ -1,0 +1,108 @@
+{
+ "n_cuerpos": 396,
+ "n_afectados": 12,
+ "afectados": [
+  {
+   "cuerpo": "OpenTripPlanner_OpenTripPlanner__master__LICENSE",
+   "familia_nombrada": "LGPL",
+   "bytes": 2195,
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»",
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "TaskarCenterAtUW_AccessMap__main__LICENSE",
+   "familia_nombrada": "GPL",
+   "bytes": 698,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "hsdn_metar-taf__master__LICENSE",
+   "familia_nombrada": "GPL",
+   "bytes": 731,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "hsdn_metar-taf__master__README.md",
+   "familia_nombrada": "GPL",
+   "bytes": 2186,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "mgoberfield_GIFTs__master__LICENSE.md",
+   "familia_nombrada": "GPL",
+   "bytes": 711,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "openimis_openimis-be_py__main__LICENSE.md",
+   "familia_nombrada": null,
+   "bytes": 1852,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "openimis_openimis-dist_dkr__main__LICENSE.md",
+   "familia_nombrada": null,
+   "bytes": 1852,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "openimis_openimis-fe_js__main__LICENSE.md",
+   "familia_nombrada": null,
+   "bytes": 1852,
+   "punteros": [
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "opentripplanner_OpenTripPlanner_LICENSE",
+   "familia_nombrada": "LGPL",
+   "bytes": 2195,
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»",
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "opentripplanner_OpenTripPlanner__dev-2.x__LICENSE",
+   "familia_nombrada": "LGPL",
+   "bytes": 2195,
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»",
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "opentripplanner_OpenTripPlanner__master__LICENSE",
+   "familia_nombrada": "LGPL",
+   "bytes": 2195,
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»",
+    "«under the terms of the GNU …»"
+   ]
+  },
+  {
+   "cuerpo": "ushahidi_platform__main__LICENSE.md",
+   "familia_nombrada": "AGPL-3.0",
+   "bytes": 2382,
+   "punteros": []
+  }
+ ]
+}

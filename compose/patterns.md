@@ -16490,3 +16490,176 @@ lector leía al revés, 1 no-viaje descartado por dominio.**
 🔑 **El punto de la receta es el aviso, no la lista:** las dos piezas que un equipo apurado tomaría
 para la capa de ruteo —porque tienen 122★ y 40★ y resuelven justo eso— **no tienen licencia que
 compatibilizar porque no tienen licencia.**
+
+## Pasada 133 (2026-12-30) — patrones 269-272 y recetas P133-1..3
+
+> Sobre sellado en `8bfe2e5` antes de la primera búsqueda. **4 ACIERTO · 2 REFUTADA · 1 CONTROL.**
+> **Los cuatro patrones salen de las DOS cotas que CAYERON**, no de las cuatro que acertaron.
+
+## Patrón 269 — Una falsa CONCESIÓN sin familia es peor que una falsa ausencia, porque invita a usar
+
+Un lector de licencias puede fallar en dos direcciones y **no son simétricas**:
+
+| Dirección | Ejemplo medido | Consecuencia |
+|---|---|---|
+| dice «sin concesión» sobre una permisiva | `phpvms` BSD-3 (`132-D1`), `aixm/browser` BSD-3 (`133-P2`) | **falsa alarma: RETRASA el uso** |
+| dice «concede», sin nombrar familia, sobre una restrictiva | 4 Creative Commons **NonCommercial** de 16 cuerpos (`133`) | 🔴 **falsa tranquilidad: INVITA a usar** |
+
+La causa medida es una tabla, no un algoritmo: `lector_concesion_v5.py` tiene entradas para
+`Attribution 4.0` y `Attribution-ShareAlike 4.0` y **ninguna para NonCommercial**, mientras el verbo
+genérico de CC (*«Licensor hereby grants You»*) sí dispara. Resultado: **concede + familia `None`**.
+
+🔑 **Un estudio que lee «concede» y no ve familia asume permisiva.** Para `CC BY-NC` esa suposición
+es la factura.
+
+*Regla: `CONCEDE` con familia `None` NO es un veredicto utilizable — es una excepción que se
+escala. Un pipeline de licencias debe fallar RUIDOSAMENTE ahí, nunca publicar la concesión a secas.*
+
+---
+
+## Patrón 270 — Una rejilla de grafías que varía el NOMBRE y no la EXTENSIÓN no prueba ausencia
+
+`Project-OSRM/osrm-backend` sobrevivió a **15 grafías × 2 ramas = 30 sondas** y se publicó como
+*sin concesión localizable*. Tiene **`LICENSE.TXT`**: `raw.githubusercontent.com` **distingue
+mayúsculas**, y las 15 grafías variaban `LICENSE`/`LICENCE`/`COPYING`/`license`/`License` —
+**el nombre— sin tocar nunca la extensión**.
+
+| sonda | código |
+|---|---|
+| `master/LICENSE.TXT` | **200** |
+| `master/LICENSE.txt` | 404 |
+
+🔴 **Esta KB ya había pagado dos veces la misma lección** (`LICENCE` británico, `COPYING@master`) y
+la rejilla seguía en 15 **porque 15 parecen muchas.** El número de grafías es una medida de
+esfuerzo, no de cobertura: **lo que cuenta es qué EJE se varía.**
+
+*Regla: una sonda de ficheros enumera el producto cartesiano de los ejes que importan —nombre,
+extensión, CAJA de ambos, rama— o declara qué eje dejó fijo. «15 grafías» sin decir cuáles no es
+una cobertura.*
+
+---
+
+## Patrón 271 — Una tabla de verbos escrita contra el texto ÍNTEGRO no ve las formas CORTAS, que es como el mundo publica
+
+La FSF publica en *«How to Apply These Terms to Your New Programs»* un aviso corto para pegar en el
+proyecto: *«This program is free software: you can redistribute it and/or modify it under the terms
+of the GNU … Public License»*. **Es una concesión.** El lector de esta KB lo archiva como PUNTERO
+porque su tabla sólo contiene el **articulado** de la licencia completa.
+
+Medido sobre 396 cuerpos: **12 cuerpos = 8 repositorios distintos** (`opentripplanner/OpenTripPlanner`,
+`ushahidi/platform`, `TaskarCenterAtUW/AccessMap`, `hsdn/metar-taf`, `mgoberfield/GIFTs`,
+`openimis/openimis-be_py`, `openimis-dist_dkr`, `openimis-fe_js`).
+
+🔑 **Ocho repositorios contra el UNO del salto de línea que la 132 arregló.** Mismo defecto de
+fondo, ocho veces el tamaño: **se validó el instrumento contra los textos canónicos y el mundo
+publica resúmenes.** Es `Patrón 267` (un corpus que contiene su propio conjunto de validación) visto
+desde el otro lado: **no basta con sacar los canónicos de la población; hay que meter las formas
+que los canónicos no tienen.**
+
+*Regla: para cada familia, la tabla de verbos necesita DOS entradas —el articulado íntegro y la
+forma corta que el emisor publica para pegar— y el autotest necesita un ejemplar de cada una.*
+
+---
+
+## Patrón 272 — El residuo de un clasificador de licencias es el sumidero de lo restrictivo, no el ruido
+
+`133-P3` selló *«tras una regla de pertenencia, el residuo cae por debajo de 3»* y midió **6**.
+Los seis, abiertos uno por uno: **2 PolyForm Noncommercial · 1 Sustainable Use License con módulos
+`.ee.` excluidos · 1 puntero a términos de Visa · 1 doble W3C por tipo de fichero · 1 concesión
+del Gobierno de EE. UU. válida sólo FUERA de Estados Unidos.**
+
+**Ninguno es un repositorio sin licenciar. Cuatro de seis son inutilizables para un entregable de
+cliente.**
+
+🔑 **Lo que no cabe en SPDX no es basura: es precisamente lo que un abogado tendría que leer.**
+Una métrica que premia un residuo pequeño **premia esconderlo**. 🔴 **Si la cota hubiera salido 2,
+el informe habría dicho «residuo resuelto» y se habrían ido con él dos PolyForm Noncommercial y un
+módulo Enterprise.**
+
+*Regla: el residuo de un clasificador de licencias se MIDE y se LEE, nunca se minimiza. Y una cota
+sobre su tamaño se sella sólo junto a una cota sobre su CONTENIDO.*
+
+---
+
+### 🧪 Receta P133-1 — Puerta de licencia que falla ruidosamente en los tres casos que importan
+
+**Para qué:** antes de meter cualquier repo en un entregable, separar *puedo usarlo* de *tengo que
+preguntar*. **Los tres casos medidos en esta KB que una puerta ingenua deja pasar.**
+
+**Piezas:** `compose/lector_concesion_v5.py` (lectura por VERBO) ·
+`compose/pasada133_nc_corregido.py` (detector NO COMERCIAL con sus dos controles) ·
+`compose/pasada133_gpl_corto.py` (aviso corto de la FSF) · `git ls-remote --exit-code` (existencia).
+
+**Cableado, en este orden:**
+
+1. **Existencia** con `git ls-remote --exit-code https://github.com/<slug> HEAD`. **No** con
+   `curl github.com/<slug>` (403 universal, `131-D2`) **ni** con `gh api repos/{slug}` (403).
+2. **Traer el fichero** con la rejilla `raw.githubusercontent.com`, variando **nombre, extensión y
+   CAJA DE LA EXTENSIÓN** y las dos ramas (`Patrón 270`: `LICENSE.TXT` ≠ `LICENSE.txt`).
+3. **Leer el VERBO**, no el título (`Patrón 243`). Añadir la forma corta de la FSF al conjunto de
+   verbos (`Patrón 271`).
+4. **TRES SALIDAS, y la tercera es la que salva el encargo:**
+   - `CONCEDE` **con familia nombrada y permisiva** → adelante.
+   - `SIN CONCESIÓN` → parar.
+   - 🔴 `CONCEDE` **con familia `None`** → **ESCALAR, nunca tratar como permisiva** (`Patrón 269`).
+     **Es la rama donde aparecieron las 4 CC BY-NC.**
+5. **Marcar NO COMERCIAL** exigiendo que el término **RESTRINJA**: el Unlicense enumera
+   *«commercial or non-commercial»* como propósitos **permitidos** y un `grep` ingenuo lo marca
+   como restrictivo (`133-D2`, cometido y corregido en esta pasada).
+
+**Control obligatorio:** un MIT íntegro CONCEDE y un `NOTICE` de Apache NO CONCEDE, impresos en cada
+corrida. **Una aserción negativa sin una positiva al lado no es un control** (`89-D2` de `retail`).
+
+---
+
+### 🧪 Receta P133-2 — Agente de reserva a Europa que no promete lo que no existe
+
+**Para qué:** un agente que reserve viaje a Europa tiene **dos relojes regulatorios** y sólo uno es
+de IA. **Leído de la Comisión, no de prensa** (`Patrón 268`).
+
+**Los dos relojes:**
+
+| Reloj | Estado al 2026-12-30 | Qué obliga en el producto |
+|---|---|---|
+| **Art. 50 del Reglamento de IA** | **vigente desde 2026-08-02**; transitorio de marcado **vencido el 2026-12-02** | el agente **revela que es IA** y **por cuenta de quién actúa** |
+| **Frontera: EES / ETIAS** | **EES operativo en todo Schengen desde 2026-04-10** · **ETIAS «not in operation»** | el flujo cuenta con **biometría en frontera** y **NO promete trámite ETIAS** |
+
+**Cableado:** `Receta P132-1` (divulgación de agencia) como capa de salida del agente +
+**una comprobación de frontera en el itinerario**: si el destino es Schengen y el viajero es
+exento de visado, el agente informa de **EES** (imagen facial y huellas en el cruce, sin trámite
+previo) y **calla sobre ETIAS**.
+
+🔴 **Lo que NO se puede construir hoy:** cualquier paso de *«tramitamos tu ETIAS»*. La Comisión dice
+**«no applications are collected at this point»**, la ventana publicada (Q4 2026) **cierra mañana**
+y el compromiso de avisar *«several months prior»* **no se ha ejecutado**.
+🔑 **Es una inferencia a partir de tres datos oficiales, no un anuncio — y así se le dice al
+cliente.**
+
+---
+
+### 🧪 Receta P133-3 — Auditar las filas que una KB ya publicó, sin reescribir ninguna
+
+**Para qué:** esta pasada midió que **51 de 151 repositorios** publicados como *sin concesión* en
+realidad conceden (**33,8 %**). **Cómo medirlo sin romper la regla de cero borrados.**
+
+**Piezas:** `scratchpad/enum.py` (enumera filas con marcador de no-concesión **y** slug) ·
+`compose/pasada133_concesiones.py` (releer de la red) ·
+`compose/pasada133_rehace.py` (reconstruir desde cuerpos cacheados, **cero red**).
+
+**Cableado:**
+
+1. **Enumerar el denominador ANTES de sellar la cota.** Enumerar no es medir: 289 filas, 151 slugs
+   distintos, contado sin abrir un solo cuerpo.
+2. **Auditar la lista por FORMA**: un valor con forma `owner/repo` puede ser `dir/fichero.tsv`
+   (`89-D7` de `retail`). Aquí: 0 falsos positivos, **comprobado con script y no a ojo**.
+3. **Releer y separar las causas con DOS cotas, no una.** Una cota «¿cuántas filas están mal?» no
+   distingue *nunca se leyó el fichero* de *el lector falló*. **La segunda cota corre la MISMA lista
+   de patrones con y sin la bandera que se quiere evaluar**: la diferencia es atribuible a esa
+   bandera y a nada más. Medido: **51 mal, de los cuales 1 por `re.S`.**
+4. 🔴 **CONTAR Y PARAR.** `128-P1`: se cuenta antes de tocar una celda. **Reescribir filas
+   publicadas choca con la regla de cero borrados y es decisión del dueño, no del corredor.**
+
+**Defecto a no repetir** (`133-D1`, cometido aquí): el instrumento escribía **un nombre de fichero
+fijo**, así que una segunda invocación con otra lista **destruyó en silencio el resultado de la
+primera**. **El nombre de salida deriva ahora de la lista de entrada.** 🔑 **Lo que lo salvó no fue
+un control: fue que los cuerpos quedaban cacheados y se pudo reconstruir sin red.**

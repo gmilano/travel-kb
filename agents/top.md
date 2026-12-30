@@ -9086,3 +9086,68 @@ con la familia Creative Commons. Falló la predicción, y la razón es de dos le
 🔑 **La preposición «to» es el discriminante, y por eso el patrón nuevo dispara sobre `ODbL-1.0` y
 sobre 0 de los otros 23 textos canónicos.** Predije una colisión y no la hubo; **lo que el sobre
 acertó fue el sitio donde mirar, no el resultado.**
+
+## Pasada 133 (2026-12-30) — cinco agentes nuevos con la concesión LEÍDA, y cuatro licencias NO COMERCIALES que esta KB publicaba como «concede» sin nombre
+
+> Sobre sellado en `8bfe2e5` **antes de la primera búsqueda** (`git diff 8bfe2e5 -- compose/predictions_pasada133.md` = vacío).
+> Filas verificadas con `compose/pasada133_concesiones.py`: existencia por `git ls-remote --exit-code`,
+> estrellas y fechas por `gh api search/repositories` **con espacios, nunca con `+`** (`132-D2`), y
+> **licencia LEYENDO el fichero** con `compose/lector_concesion_v5.py`.
+> 🔴 **Ninguna fila usa el campo `license` de la API.** Los dos controles del lector (MIT íntegro
+> CONCEDE · `NOTICE` de Apache NO CONCEDE) **se imprimieron y pasaron** antes de cada corrida.
+
+### Las cinco filas nuevas
+
+Las ocho búsquedas obligadas se corrieron **globalmente y una vez por región**. Se verificaron
+**9 candidatos**; 6 conceden con el fichero leído, pero **uno (`stayingapi/hotel-mcp`) YA ESTABA
+publicado** en este mismo fichero (línea 1045) y por tanto **no cuenta como nuevo**:
+**5 filas nuevas**, no 6.
+
+| Agente / herramienta | Repo | Licencia (leída del fichero) | ★ | Último push | Región | Para qué sirve en un encargo |
+|---|---|---|---|---|---|---|
+| atlas-flight-booking-skill | [`atlas-doc/atlas-flight-booking-skill`](https://github.com/atlas-doc/atlas-flight-booking-skill) | **Apache-2.0** ✅ (11.357 B) | 15 | 🔴 2026-08-11 | Global | *skill* de búsqueda y reserva de vuelo para agentes; se autoinstala |
+| Tours-Travel | [`muchaisam/Tours-Travel`](https://github.com/muchaisam/Tours-Travel) | **GPL-3.0** ⚠️ (35.149 B) | 37 | 🔴 2026-05-08 | EMEA | plataforma Laravel de reserva con Stripe y gestión de destinos (autor keniano) |
+| gtfs-mcp | [`TracksideTransport/gtfs-mcp`](https://github.com/TracksideTransport/gtfs-mcp) | **MIT** ✅ (1.062 B) | 0 | 2026-11-27 | Global | servidor MCP para que un agente explore feeds **GTFS estático y GTFS-Realtime** |
+| tanzania-tourism-cms | [`cleven12/tanzania-tourism-cms`](https://github.com/cleven12/tanzania-tourism-cms) | **MIT** ✅ (1.063 B) | 1 | 🔴 2026-10-05 | EMEA | CMS Strapi v5 para **operadores turísticos de Tanzania** y agencias de viaje |
+| travel-search-ru-mcp | [`MissiaL/travel-search-ru-mcp`](https://github.com/MissiaL/travel-search-ru-mcp) | **MIT** ✅ (1.064 B) | 2 | 2026-11-29 | EMEA | MCP remoto de búsqueda de viaje (Rusia), integrable en varios clientes |
+
+⚠️ **`Tours-Travel` es GPL-3.0 y se marca, no se esconde:** enlazar su código obliga a liberar el
+derivado bajo la misma licencia. **Es utilizable como referencia de dominio, no como base de un
+entregable cerrado de cliente.**
+🔴 **Tres filas llevan marca roja en su propia fecha de push** (`atlas-flight-booking-skill`
+4,5 meses, `Tours-Travel` 7,5 meses, `tanzania-tourism-cms` 2,5 meses). **Se publican porque su
+concesión es real y leída, y se marcan para que nadie las confunda con una base viva.**
+🔑 **`gtfs-mcp` entra con 0★ y eso es deliberado: la concesión y el dominio mandan, no las
+estrellas** (`Patrón 266`).
+
+### 🥇🥇🥇 La clase peligrosa: CONCEDE sin familia, y cuatro de ellas son NO COMERCIALES
+
+`133-P3` y `133-P4` cayeron, y al abrir lo que dejaron apareció algo que **ninguna cota mencionaba**.
+Medido con `compose/pasada133_concede_sin_nombre.py` y corregido con
+`compose/pasada133_nc_corregido.py` sobre **378 cuerpos cacheados, cero red**:
+
+**16 cuerpos CONCEDEN y el lector NO SABE NOMBRAR su familia.** De esos 16, **4 son licencias
+Creative Commons NO COMERCIALES**:
+
+| Repo | Fichero leído | Lo que dice su primera línea | Qué publica hoy esta KB |
+|---|---|---|---|
+| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | `main/LICENSE` (16.696 B) | *Creative Commons Attribution-**NonCommercial**-ShareAlike 4.0* | «concede», familia **sin nombre** |
+| [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | `master/LICENSE` (20.276 B) | *Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», familia **sin nombre** |
+| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | `master/LICENSE.md` (17.501 B) | *Attribution-**NonCommercial** 4.0 International* | «concede», familia **sin nombre** |
+| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `main/LICENSE` (1.817 B) | *CC BY-**NC** 4.0 License* | «concede», familia **sin nombre** |
+
+🔑 **La causa es exacta y está en una tabla: `lector_concesion_v5.py` tiene entradas para
+`Attribution 4.0` y `Attribution-ShareAlike 4.0`, y NINGUNA para la familia NonCommercial.**
+El verbo de concesión de Creative Commons (*«Licensor hereby grants You»*) **sí dispara**, así que
+el fichero sale como **concede + familia `None`**.
+
+🥇 **Es el GEMELO INVERSO de `132-D1`, y el peligroso de los dos.** La 132 encontró al lector
+diciendo *«sin concesión»* sobre un BSD permisivo: **falsa alarma, conservadora — sólo retrasa.**
+Esta pasada lo encuentra diciendo *«concede»*, sin nombre, sobre cuatro licencias que **prohíben el
+uso comercial**: **falsa tranquilidad — invita a usar.** 🔴 **Para un estudio que entrega a
+clientes, CC BY-NC es exactamente lo que no se puede tocar, y estaba archivado con la misma etiqueta
+que un MIT sin título.** ⇒ `Patrón 269`.
+
+**Lo que NO se hace aquí, dicho antes:** no se reescribe ninguna de esas celdas. `128-P1` manda
+**contar antes de tocar**, y reescribir filas publicadas choca con la regla de cero borrados de esta
+KB. **Queda contado y nominado, no ejecutado.**

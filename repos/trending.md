@@ -13,6 +13,84 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 133: 🥇🥇 **Una extensión en MAYÚSCULAS dejó a OSRM publicado como «sin licencia» tras 30 sondas, y ocho repositorios conceden con el aviso corto que redacta la propia FSF**
+
+> Medido con `compose/pasada133_concesiones.py` (red) y `compose/pasada133_gpl_corto.py` (cero red).
+> Sobre sellado en `8bfe2e5` antes de la primera búsqueda. Controles del lector impresos y pasando.
+
+### Un tercio de las filas «sin concesión» de esta KB estaban mal
+
+`133-P1` pedía **≥ 5** y midió **51 de 151 repositorios (33,8 %)**. Población enumerada antes de
+sellar: **289 filas publicadas** con marcador de no-concesión **y** slug ⇒ **151 slugs distintos**.
+
+| Infra / plataforma recuperada | Licencia leída del fichero | Qué es |
+|---|---|---|
+| [`valhalla/valhalla`](https://github.com/valhalla/valhalla) | **MIT** | motor de ruteo multimodal |
+| [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | **MPL-2.0** | núcleo OpenMRS |
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | **GPL-3.0** (35.150 B) | motor de ruteo sobre OSM |
+| [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** (1.070 B) | planificador multimodal |
+| [`openmobilityfoundation/mobility-data-specification`](https://github.com/openmobilityfoundation/mobility-data-specification) | **CC-BY-4.0** | especificación MDS |
+| [`schwehr/libais`](https://github.com/schwehr/libais) | **Apache-2.0** | decodificador AIS |
+| [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | **GPL-3.0** | receptor ADS-B |
+| [`aixm/browser`](https://github.com/aixm/browser) | **BSD-3** (1.700 B) | navegador de esquema AIXM |
+
+**`aixm/browser` es el caso de `133-P2`:** sólo se lee como concesión **con `re.S`**. Con `phpvms`
+de la 132 son **dos instancias, las dos BSD-3**. 🔴 **Sellé «predigo 0» y salió 1: la cota es
+ACIERTO y mi predicción fue errónea. Se puntúa el resultado.**
+
+### 🥇🥇 `LICENSE.TXT` — la grafía número 16
+
+[`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend), motor de ruteo de
+referencia, se publicaba como **sin concesión localizable** tras **15 grafías × 2 ramas**.
+
+| sonda | código |
+|---|---|
+| `master/LICENSE.TXT` | **200** ✅ |
+| `master/LICENSE.txt` | 404 |
+| `main/LICENSE.TXT` · `master/COPYING.TXT` · `master/LICENCE.TXT` · `master/License.txt` | 404 |
+
+🔑 **`raw.githubusercontent.com` distingue mayúsculas y las 15 grafías variaban el NOMBRE, nunca la
+EXTENSIÓN.** Y el fichero recuperado es un **BSD de 1.297 B sin línea de título**, así que entra
+directo en la clase «concede sin familia». **Encontrarlo no termina el trabajo; nombrarlo sí.**
+⇒ `Patrón 270`.
+
+### 🥇🥇 Ocho repositorios con el aviso corto de la FSF archivados como PUNTERO
+
+`opentripplanner/OpenTripPlanner` trae un `LICENSE` de 2.195 B con el texto literal de *«How to
+Apply These Terms»*: **eso concede**. La tabla de verbos del lector sólo tiene el articulado
+íntegro. **12 cuerpos = 8 repositorios distintos:**
+
+| Repositorio | Familia que nombra | Bytes |
+|---|---|---|
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | LGPL | 2.195 |
+| [`ushahidi/platform`](https://github.com/ushahidi/platform) | AGPL-3.0 | 2.382 |
+| [`TaskarCenterAtUW/AccessMap`](https://github.com/TaskarCenterAtUW/AccessMap) | GPL | 698 |
+| [`hsdn/metar-taf`](https://github.com/hsdn/metar-taf) | GPL | 731 |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | GPL | 711 |
+| [`openimis/openimis-be_py`](https://github.com/openimis/openimis-be_py) | ninguna | 1.852 |
+| [`openimis/openimis-dist_dkr`](https://github.com/openimis/openimis-dist_dkr) | ninguna | 1.852 |
+| [`openimis/openimis-fe_js`](https://github.com/openimis/openimis-fe_js) | ninguna | 1.852 |
+
+🔴 **Ocho contra el uno del salto de línea de la 132: la clase es OCHO VECES mayor que la que ya se
+arregló.** ⇒ `Patrón 271`.
+🔴 **`133-D5`, contabilidad mía: «12 cuerpos» NO son 12 repositorios.** OTP aparece **cuatro veces**
+porque el corpus guarda el mismo objeto bajo **tres convenciones de nombre** —`owner_repo__rama__fichero`,
+`owner_repo_fichero` y una **variante de caja en el owner**— y `hsdn/metar-taf` dos (LICENSE+README).
+**Publicar 12 como repositorios habría inflado el hallazgo un 50 %.**
+
+### Lo que sigue SIN concesión localizable tras releerlo
+
+**100 de los 151.** 🔴 **Esa cifra sale de la rejilla de 15 grafías, que esta misma pasada acaba de
+demostrar incompleta: es un TECHO, no un recuento.** Los cuatro que se nombran abajo sí se
+re-probaron con la rejilla **extendida a 20 grafías × 2 ramas** (añadiendo `LICENSE.TXT`,
+`LICENSE.MD`, `LICENCE.TXT`, `COPYING.TXT`, `README.MD`) y **siguen sin devolver nada**:
+[`planarnetwork/raptor`](https://github.com/planarnetwork/raptor) (122★),
+[`planarnetwork/gb-transit`](https://github.com/planarnetwork/gb-transit),
+[`public-transport/transitous`](https://github.com/public-transport/transitous),
+[`yealexchen/flyai`](https://github.com/yealexchen/flyai). 🔴 **De `flyai`, una búsqueda de esta
+misma pasada afirmaba «MIT»: el fichero no lo dice en 30 sondas.** **Tercero asertando contra
+fichero leído: gana el fichero** (`132`).
+
 ## 2026-12-30 — pasada 132: 🥇🥇 **El residuo `familia: None` de esta KB está explicado al 100 % y NO contiene ni un solo fallo de clasificación: 2 son el propio conjunto de validación y 7 no son concesiones**
 
 > Verificado con `compose/pasada132_p2p3.py` y `compose/pasada132_censo.py`. **Cero red: todos los

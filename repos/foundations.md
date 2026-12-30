@@ -9388,3 +9388,124 @@ El censo de esta pasada (`compose/pasada132_p2p3.py`) encontró que los cuerpos 
 repositorios no tengan licencia —la tienen, y este fichero la publica desde pasadas anteriores—;
 dice que el CUERPO que esta KB archivó para ellos no es su concesión.** ⇒ es un fallo de
 **pertenencia al corpus**, y está contado entero en `repos/trending.md` de hoy.
+
+## Pasada 133 (2026-12-30) — una extensión en MAYÚSCULAS dejó a OSRM sin licencia, y ocho repositorios conceden con el aviso que publica la propia FSF
+
+> Medido con `compose/pasada133_concesiones.py` (red) y `compose/pasada133_gpl_corto.py` (cero red).
+> Controles del lector impresos y **PASANDO** en cada corrida.
+
+### 🥇🥇 Un tercio de las filas «sin concesión» de esta KB estaban mal: 51 de 151
+
+`133-P1` pedía **≥ 5** y midió **51**. Población enumerada **antes de sellar**: las **289 filas de
+tabla publicadas** que llevan un marcador de no-concesión (`NOASSERTION`, `SIN CONCESIÓN`,
+`SIN_CONCESION_LOCALIZABLE`) **y** un slug citan **151 repositorios distintos**. Al releer el
+fichero con la rejilla de 15 grafías × 2 ramas, **51 de 151 (33,8 %) CONCEDEN**.
+
+| Familia recuperada | Filas | | Familia recuperada | Filas |
+|---|---|---|---|---|
+| MIT | 17 | | CC-BY-4.0 | 3 |
+| **sin nombre** (ver `agents/top.md`) | 8 | | Apache-2.0 | 3 |
+| GPL | 5 | | LGPL-3.0 | 2 |
+| MPL-2.0 | 3 | | BSD-3 | 2 |
+| CC0 | 3 | | EUPL-1.2 | 1 |
+| GPL-3.0 | 3 | | GPL-2.0 | 1 |
+
+🔑 **El sobre predijo que la cota se cumpliría «por la razón menos interesante» —porque nunca se
+leyó el fichero, no por el salto de línea de `132-D1`— y por eso selló `133-P2` aparte.**
+**Acertó: de los 51, exactamente 1 es atribuible al arreglo `re.S`.**
+
+### `133-P2`: el arreglo de la 132 SÍ era una clase, y yo predije que no
+
+**Sellé «predigo que CAE: saldrá 0». Midió 1, el bar era ≥ 1: la cota es ACIERTO y mi predicción
+fue ERRÓNEA.** El caso es [`aixm/browser`](https://github.com/aixm/browser): `main/LICENSE`,
+1.700 B, **BSD-3**, que `re.M` solo lee como `SIN_CONCESION` y `re.M | re.S` lee como **CONCEDE**.
+Con `phpvms/phpvms` de la 132 son **dos instancias, las dos BSD-3**.
+🔑 **Se puntúa el resultado, no la predicción** — la misma disciplina que la 132 aplicó contra sí
+misma en `132-P2`. **Decirlo al revés sería rescatar mi predicción a costa del marcador.**
+
+🔴 **Corrección a algo que yo mismo escribí en el sobre de esta pasada:** describí `132-D1` como un
+veredicto *«inverso»* porque la negación «All rights reserved» disparaba. **Leyendo
+`lector_concesion_v5.py:164`, `concede()` devuelve `bool(v)` y la lista de negaciones se calcula
+pero NO se aplica.** El veredicto inverso fue real en `v3`/`v4`; **en `v5` el fallo era una falsa
+ausencia, no una inversión.** ⇒ `133-D3`.
+
+### 🥇🥇🥇 `133-D4`: la grafía número 16 es la misma palabra en MAYÚSCULAS
+
+[`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) — uno de los dos
+motores de ruteo de referencia del mundo — sobrevivió a **30 sondas** (15 grafías × 2 ramas) sin
+que apareciera su licencia, y esta KB lo publicaba como **sin concesión localizable**.
+
+**Tiene `LICENSE.TXT`. Con la extensión en MAYÚSCULAS.** Medido:
+
+| Sonda | Código |
+|---|---|
+| `master/LICENSE.TXT` | **200** ✅ |
+| `master/LICENSE.txt` | 404 |
+| `main/LICENSE.TXT` | 404 |
+| `master/COPYING.TXT` · `master/LICENCE.TXT` · `master/License.txt` | 404 |
+
+🔑 **`raw.githubusercontent.com` distingue mayúsculas de minúsculas, y las 15 grafías de esta KB
+varían el NOMBRE (`LICENSE`/`LICENCE`/`COPYING`, `license`/`License`) pero nunca la EXTENSIÓN.**
+🔴 **Es `89-D9` de `retail` otra vez —«una sonda de pocas grafías como prueba de ausencia»— y esta
+KB ya lo había pagado con `LICENCE` británico y `COPYING@master`. La lección estaba comprada y aun
+así la rejilla llevaba 15 grafías porque 15 parecen muchas.** ⇒ `Patrón 270`.
+
+**Y lo que trae dentro añade un segundo filo:** el fichero es un **BSD de 1.297 B sin línea de
+título** — empieza en `Copyright (c) 2017, Project OSRM contributors`. El lector lo lee
+**CONCEDE con familia `None`**, es decir, entra directo en la clase de `Patrón 269`.
+**Encontrar el fichero no termina el trabajo: nombrarlo sí.**
+
+### 🥇🥇 `133-P4` REFUTADA (2 de 4), y la refutación vale más que la cota
+
+El bar pedía que los 4 repos de README del residuo nombraran familia desde un fichero de concesión
+real **en ≥ 3 de 4**. Midió **2**:
+
+| Repo | Veredicto al releer | Qué pasó |
+|---|---|---|
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | **GPL-3.0** ✅ (35.150 B) | el barrido de su día simplemente no lo encontró |
+| [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** ✅ (1.070 B) | ídem |
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | 🔴 sin concesión | **extensión en mayúsculas** (`133-D4`, arriba) |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | 🔴 nombra LGPL, no concede | **aviso corto de la FSF** (abajo) |
+
+**El sobre selló que «si sale < 3, la noticia es mucho mayor que la cota: significaría que la
+rejilla falla sobre proyectos de primera línea». Salió 2, y la noticia es exactamente ésa:
+las dos ausencias son DOS DEFECTOS DISTINTOS del instrumento, no dos repos sin licencia.**
+
+### 🥇🥇 `133-D5` / `Patrón 271`: ocho repositorios conceden con el aviso que publica la propia FSF
+
+`opentripplanner/OpenTripPlanner` trae un `LICENSE` de 2.195 B que dice:
+
+> *«This program is free software: you can redistribute it and/or modify it under the terms of the
+> GNU Lesser General Public License as published by the Free Software Foundation, either version 3
+> of the License, or (at your option) any later version.»*
+
+**Eso ES una concesión** — es literalmente el texto que la FSF publica en *«How to Apply These
+Terms to Your New Programs»*. El lector lo archiva como **PUNTERO** porque su tabla de verbos sólo
+contiene el **articulado de la GPL íntegra**, no el aviso corto.
+
+Medido sobre **396 cuerpos cacheados, cero red**, con control positivo y negativo impresos:
+**12 cuerpos** traen el aviso corto y el lector dice que no conceden. Esos 12 cuerpos son
+**8 repositorios distintos**:
+
+| Repositorio | Familia que nombra | Bytes |
+|---|---|---|
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | LGPL | 2.195 |
+| [`ushahidi/platform`](https://github.com/ushahidi/platform) | AGPL-3.0 | 2.382 |
+| [`TaskarCenterAtUW/AccessMap`](https://github.com/TaskarCenterAtUW/AccessMap) | GPL | 698 |
+| [`hsdn/metar-taf`](https://github.com/hsdn/metar-taf) | GPL | 731 |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | GPL | 711 |
+| [`openimis/openimis-be_py`](https://github.com/openimis/openimis-be_py) | **ninguna** | 1.852 |
+| [`openimis/openimis-dist_dkr`](https://github.com/openimis/openimis-dist_dkr) | **ninguna** | 1.852 |
+| [`openimis/openimis-fe_js`](https://github.com/openimis/openimis-fe_js) | **ninguna** | 1.852 |
+
+🔑 **Ocho repositorios contra uno: la clase del aviso corto es OCHO VECES el tamaño de la clase del
+salto de línea que la 132 arregló**, y las dos son el mismo defecto de fondo — **una tabla de verbos
+escrita contra el texto íntegro de las licencias, cuando el mundo publica sus formas cortas.**
+
+🔴 **`133-D5` (contabilidad, mío): «12 cuerpos» NO son 12 repositorios.** `OpenTripPlanner` aparece
+**cuatro veces** porque este corpus guarda el mismo objeto bajo **tres convenciones de nombre a la
+vez** —`owner_repo__rama__fichero`, `owner_repo_fichero` y una **variante de caja en el owner**
+(`OpenTripPlanner_…` junto a `opentripplanner_…`)— y `hsdn/metar-taf` dos veces (LICENSE + README).
+**Publicar 12 como si fueran 12 repositorios habría inflado el hallazgo un 50 %.** Es la familia de
+`89-D4` de `retail` (un recuento de contenido duplicado leído como doble conteo) **y lo único que lo
+atrapó fue mirar QUÉ eran los duplicados.**

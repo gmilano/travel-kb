@@ -1,0 +1,4391 @@
+{
+ "0chu0_Triply-travel-planner": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 57080,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "0lucamarangon-qhse_green-claims-it": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 2082,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5317,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "1012ayush_hospitality-cms": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 977,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 977,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Ashwinikumar1_NavigoAI_Voice_Agent_ADk": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 12909,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 12909,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "BISONNL_NeTEx-NL": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 420,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Bahmni_openmrs-module-bahmniapps": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MPL-2.0",
+    "via": "TITULO",
+    "bytes": 18072,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MPL: «hereby granted … by each Contributor»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "NOTICE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 389,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5615,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MPL-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Benjamin-de-Pourquery_glint-host-registry": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 7111,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 7111,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "CIA-Oceanix_GeoTrackNet": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 385,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6367,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "CMSgov_hpt-validator-cli": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": "CC0",
+    "via": "TITULO",
+    "bytes": 1369,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "CC0 primera persona: «we waive … through the CC0»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "CC0",
+    "via": "CUERPO",
+    "bytes": 4844,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:CC0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "CMSgov_hpt-validator": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": "CC0",
+    "via": "TITULO",
+    "bytes": 1369,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "CC0 primera persona: «we waive … through the CC0»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "CC0",
+    "via": "CUERPO",
+    "bytes": 1444,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:CC0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "CUTR-at-USF_GTFS-OSM-Sync": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 624,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4659,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "CUTR-at-USF_gtfs-realtime-validator": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 620,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 476,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "CarregaErvilhas_nap-dashboard": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6495,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 14362,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ClickHouse_adsb.exposed": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 16696,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 44771,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "EyeVisionsNL_AIS-catcher-VTS-rijnmond-blok-layer": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "GPL-3.0",
+    "via": "TITULO",
+    "bytes": 35188,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3933,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL-3.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "GIScience_openrouteservice": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "GPL-3.0",
+    "via": "TITULO",
+    "bytes": 35150,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 8358,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL-3.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "HL7_davinci-pas": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 167,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 77,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "HL7_fhir-ips": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 167,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 129,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Hsuant_LifeLens": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1817,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 21084,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Jxck-S_plane-notify": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "Elastic",
+    "via": "TITULO",
+    "bytes": 12453,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6627,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "KDE_itinerary": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1823,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "LAX0509_prospeccion-datos-abiertos": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2293,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2293,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "LetsFG_LetsFG": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 2173,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 14642,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "MENTZSchweiz_ojp-osdm-calculator": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2280,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2280,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Matdata-eu_slides-telematics-xsd-source-issues": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1878,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2391,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "MikkoParkkola_trvl": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4623,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 38878,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "MobilityData_gbfs": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 19467,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 18914,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "NOAA-EMC_NCEPLIBS-bufr": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": "LGPL",
+    "via": "TITULO",
+    "bytes": 996,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5692,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "NOAA-MDL_iwxxm-us-modelling": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 526,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5388,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "OneBusAway_onebusaway-gtfs-realtime-from-siri-cli": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.txt",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 547,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 977,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "OpenTravel_opentravel-specifications": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2097,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2097,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "OpenTripPlanner_OpenTripPlanner": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "LGPL",
+    "via": "TITULO",
+    "bytes": 2195,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4462,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Project-OSRM_osrm-backend": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10639,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "RCushmaniii_expat-driver-license-prep": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 767,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 8561,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "SEMICeu_STR-AP": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5427,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5427,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "SauloCruz_TipPool": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "Elastic",
+    "via": "TITULO",
+    "bytes": 3889,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 17872,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "SebAlbert_osm2railML": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "GPL",
+    "via": "CUERPO",
+    "bytes": 32892,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 438,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "SuperQuentin_UnitSportSwitzerland": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1248,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 32014,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "TadaSoftware_PyNFe": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "LGPL-3.0",
+    "via": "TITULO",
+    "bytes": 7854,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6162,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:LGPL-3.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "TaskarCenterAtUW_AccessMap": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "GPL",
+    "via": "TITULO",
+    "bytes": 698,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10741,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "TransmodelEcosystem_NeTEx-Profile-EPIP": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1688,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "Y-66_Traveler": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 11075,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ZeroPass_dmrtd": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "LGPL",
+    "via": "CUERPO",
+    "bytes": 4716,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ZhenyuanPAN822_medbill-remedy-workbench": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1320,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9395,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "abenassi_argentina-data-mcp": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4905,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 7196,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "aisstream_aisstream": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 610,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 610,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "aisstream_example": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2623,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2623,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "aixm_browser": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "BSD-3",
+    "via": "TITULO",
+    "bytes": 1700,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": true,
+    "verbos_conS": [
+     "BSD: «Redistribution and use … are permitted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5703,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:BSD-3",
+  "ATRIBUIBLE_A_reS": true
+ },
+ "andya901_generic-ota-hotel-api-service": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 857,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "apljacob_travel-agent": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1607,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6864,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "arielff3_br-health-kit": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1596,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 8071,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "arjunprabhulal_adk-python-mcp-client": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 15984,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 15984,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "bis-med-it_pysdmx": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 649,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "cascadiacollections_citibike.php": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1093,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 3050,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "chris-dworschak_acled.api": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 17501,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC0 corto: «has waived all copyright and related rights»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6603,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ciaranmccormick_transidate": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3400,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3400,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "contentauth_c2pa-rs": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE-MIT",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1083,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9742,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "contextsprite_plugin-transitous": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1339,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1339,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "cotletdev_omio-api-mcp-server": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "Elastic",
+    "via": "TITULO",
+    "bytes": 3860,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 28984,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "cran_ssimparser": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 47,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "plantilla de GitHub (YEAR/COPYRIGHT HOLDER)"
+    ]
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 12102,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "danpiz_MilhasAlerta": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10971,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10971,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "dinesh2432_AI_Powered_Tourism_Website": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6622,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 6622,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "drazen-citrus_tourist-guides-registry": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 3911,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 3911,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "dsantana77_Master_Cadastur-vs-CNPJ": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9832,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9832,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "eduardowanderleyde_turismo-brasil-lakehouse": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2729,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2729,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "efphe_ZaK": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 467,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "entur_osm-to-netex": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.txt",
+    "familia": "EUPL-1.2",
+    "via": "TITULO",
+    "bytes": 13793,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 426,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:EUPL-1.2",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "esakrissa_hotels_mcp_server": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2876,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2876,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "etalab_transport-profil-netex-fr": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2892,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2892,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENCE",
+    "familia": "CC-BY-4.0",
+    "via": "TITULO",
+    "bytes": 249,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "CC-BY-4.0",
+    "via": "CUERPO",
+    "bytes": 5109,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "gadec-uk_departures-board": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 225,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 28388,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "gotify_server": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1216,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 3002,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "gpgoodman_ridb-normalizer": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 458,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2890,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "howl-anderson_ATIS_dataset": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4163,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "hsdn_metar-taf": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "GPL",
+    "via": "TITULO",
+    "bytes": 731,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "GPL",
+    "via": "CUERPO",
+    "bytes": 2186,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "hyperknot_openfreemap": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": "BSD-3",
+    "via": "TITULO",
+    "bytes": 4118,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 13004,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:BSD-3",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "iZiTTMarvin_OpenTravelQA": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3193,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3193,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ilostat_Rilostat": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 62,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "plantilla de GitHub (YEAR/COPYRIGHT HOLDER)"
+    ]
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10643,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "interline-io_transitland-lib": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "GPL",
+    "via": "TITULO",
+    "bytes": 35434,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9295,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ivannikolovbg_repull-channel-manager": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 11134,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "NOTICE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 301,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10079,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "jacoco-jambo_unofficial-eudi-hub-de-transparency-api-viewer": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5402,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5402,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "jeangnc_us-visa-bot": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4550,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 23050,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "jembi_openhim-core-js": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MPL-2.0",
+    "via": "TITULO",
+    "bytes": 16726,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MPL: «hereby granted … by each Contributor»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9244,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MPL-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "jerramirez1_proyectornt": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 344,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 344,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "judsonmitchell_ClinicCases": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2599,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "kelvinn_capparselib": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 25755,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4079,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "kish210_airload": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3458,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 30362,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ledger_ledger": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1492,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "BSD: «Redistribution and use … are permitted»"
+    ],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9845,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ledgersmb_LedgerSMB": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "GPL-2.0",
+    "via": "TITULO",
+    "bytes": 12339,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 8132,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "legalize-dev_legalize-eu": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 768,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "CC0",
+    "via": "CUERPO",
+    "bytes": 4863,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "lexifina_european-union-law": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "CC0",
+    "via": "CUERPO",
+    "bytes": 2320,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "CC0 corto: «has waived all copyright and related rights»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 64562,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:CC0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "lyestarzalt_x-dispatch": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1416,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9197,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "markchweya_sdmx-data-mcp": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 880,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 9912,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "martincito306_rnt-turismo-bi": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 7475,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 7475,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "mater1996_travel-planning": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4626,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 11803,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "mborsetti_airportsdata": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1191,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "medusajs_medusa": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1075,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 3859,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "megumi-ben_marco-polo.skill": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 19384,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 19384,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "mgoberfield_GIFTs": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "COPYING",
+    "familia": "GPL-3.0",
+    "via": "TITULO",
+    "bytes": 32473,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": "GPL",
+    "via": "TITULO",
+    "bytes": 711,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 8243,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL-3.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "michaelpersonal_trip-optimizer": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 7144,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "motis-project_motis": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1070,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5806,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "muneeb-io_skycargo-oss": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1338,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 24562,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "n8n-io_n8n": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4445,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3996,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "nbellocam_travel-agent": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 8170,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 8170,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "nick-knowles_NeTEx-XML": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": "GPL",
+    "via": "TITULO",
+    "bytes": 32732,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1603,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "noi-techpark_transmodel-api": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "AGPL-3.0",
+    "via": "CUERPO",
+    "bytes": 4764,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "AGPL-3.0",
+    "via": "CUERPO",
+    "bytes": 4764,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "novuhq_novu": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1070,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 11267,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "odoo_odoo": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "LGPL-3.0",
+    "via": "TITULO",
+    "bytes": 43529,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2044,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:LGPL-3.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "oeg-upm_transmodel-ontology": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1764,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "openimis_openimis-be_py": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1852,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 48047,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "openimis_openimis-dist_dkr": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1852,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4902,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "openimis_openimis-fe_js": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1852,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 13873,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "openmobilityfoundation_mobility-data-specification": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "CC-BY-4.0",
+    "via": "TITULO",
+    "bytes": 14527,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 26863,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:CC-BY-4.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "openmrs_openmrs-core": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "MPL-2.0",
+    "via": "TITULO",
+    "bytes": 18199,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MPL: «hereby granted … by each Contributor»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 17145,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MPL-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "openscope_openscope": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1184,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 3789,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "openstr-protocol_protocol": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 9761,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "Apache §2: «each Contributor (hereby) grants»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 15531,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:Apache-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "opentripplanner_OpenTripPlanner": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "LGPL",
+    "via": "TITULO",
+    "bytes": 2195,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 4462,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "phax_phive-rules": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 12021,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "Apache §2: «each Contributor (hereby) grants»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 117797,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:Apache-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "philbob500_transitous-cli": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 417,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "planarnetwork_gb-transit": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 11618,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "planarnetwork_raptor": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 11848,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "prhost_fnrh-sdk": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 670,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 670,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "public-transport_transitous": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1269,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1269,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "python-metar_python-metar": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1088,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "BSD: «Redistribution and use … are permitted»"
+    ],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 7747,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "qandos-git_AFRD-arabic-fake-reviews-dataset": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1989,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1989,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "realtimetrains_nr-reference-data": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "CC-BY-4.0",
+    "via": "TITULO",
+    "bytes": 14526,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1357,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:CC-BY-4.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "rmickel81_SES-Hospedajes-API": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "CC-BY-4.0",
+    "via": "TITULO",
+    "bytes": 19124,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC0 corto: «has waived all copyright and related rights»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5777,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:CC-BY-4.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "rneubauer_apx": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1277,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 11352,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ropensci_rcites": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 82,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": [
+     "plantilla de GitHub (YEAR/COPYRIGHT HOLDER)"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5388,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ryersondmp_sa11y": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": "GPL",
+    "via": "TITULO",
+    "bytes": 21244,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»",
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2872,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "sansastra_Anomaly-Detection": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1076,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 488,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "schwehr_libais": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 9732,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "Apache §2: «each Contributor (hereby) grants»"
+    ],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:Apache-2.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "sebastienrousseau_camt053": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 200,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "LICENSE-MIT",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1075,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "Apache-2.0",
+    "via": "TITULO",
+    "bytes": 22974,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "sfomuseum_go-bcbp": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 1689,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "BSD: «Redistribution and use … are permitted»"
+    ],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2416,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "shouzhuoshouzhuo_FloatTrip": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10605,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 10605,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "swlines_CIFReader": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENCE",
+    "familia": "GPL",
+    "via": "CUERPO",
+    "bytes": 32607,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "tbsalling_aismessages": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 20276,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "CC0 corto: «has waived all copyright and related rights»",
+     "CC: «Licensor hereby grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 13084,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "tsegers_opendeco": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 939,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3873,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:None",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "ushahidi_platform": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": "AGPL-3.0",
+    "via": "TITULO",
+    "bytes": 2382,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 3368,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "valhalla_valhalla": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "COPYING",
+    "familia": "MIT",
+    "via": "TITULO",
+    "bytes": 1135,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 44,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 14936,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "visa_trusted-agent-protocol": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 398,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 5752,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "w3c_baggage": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 341,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2267,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "wiedehopf_readsb": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "COPYING",
+    "familia": "GPL-3.0",
+    "via": "TITULO",
+    "bytes": 35149,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 2155,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "BSD: «Redistribution and use … are permitted»"
+    ],
+    "niega_conS": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 32918,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL-3.0",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "wiedehopf_tar1090": {
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "familia": "GPL",
+    "via": "TITULO",
+    "bytes": 18339,
+    "CONCEDE_conS": true,
+    "CONCEDE_sinS": true,
+    "DELTA_reS": false,
+    "verbos_conS": [
+     "GPL/AGPL/LGPL: articulado operativo"
+    ],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 21241,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "CONCEDE:GPL",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "yealexchen_flyai": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 4815,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": "MIT",
+    "via": "CUERPO",
+    "bytes": 4815,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ },
+ "yichunfu5-prog_travel-agent": {
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 21870,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "familia": null,
+    "via": "NINGUNO",
+    "bytes": 21870,
+    "CONCEDE_conS": false,
+    "CONCEDE_sinS": false,
+    "DELTA_reS": false,
+    "verbos_conS": [],
+    "niega_conS": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE",
+  "ATRIBUIBLE_A_reS": false
+ }
+}

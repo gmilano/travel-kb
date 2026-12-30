@@ -28342,3 +28342,193 @@ Las cabeceras `### <Región>` preexistentes **no se tocaron**: este bloque se es
 añade sus propias cuatro. **`### Global` sigue sin existir en este fichero y no se creó.**
 **Ninguna oportunidad se escribió sólo para LATAM.** **0 variantes fuera del vocabulario cerrado**
 (`Latam`, `Europe`, `Brazil`… medidas en 0 antes y después).
+
+## Market size — pasada 133 addendum: los DOS dominios que la 132 dejó pendientes responden, y traen la frontera digital europea
+
+> Investigado globalmente y luego **una vez por región** el 2026-12-30. Convención de evidencia del
+> fichero: cada cifra lleva su fuente, y lo que sólo aparece en material de proveedor se marca
+> **[sin verificar]** en vez de presentarse como dato.
+
+### `133-P6` ACIERTO a 2 de 2: `Patrón 268` generaliza
+
+La nominación 4 de la 132 pedía probar el canal de búsqueda restringida contra los **dos** dominios
+que esta KB declaraba inalcanzables y que la 132 **no** re-probó. Medido:
+
+| Dominio | `WebFetch` directo (histórico) | **`WebSearch` con `allowed_domains`** |
+|---|---|---|
+| `travel-europe.europa.eu` | 🔴 declarado inalcanzable **9 pasadas** | ✅ **devuelve sus páginas** |
+| `home-affairs.ec.europa.eu` | 🔴 declarado inalcanzable **9 pasadas** | ✅ **devuelve sus páginas** |
+
+🔑 **El sobre no supo predecir esta cota y lo dijo en vez de fingir una predicción.** Temía que los
+dominios respondieran y **no tuvieran nada que decir** sobre agentes de IA — «la cota se cumpliría y
+no enseñaría nada, igual que `132-P1`». **Las dos preguntas se separan, como el sobre se obligó:
+¿responde el canal? SÍ, 2 de 2 (es lo que se selló). ¿Aporta la fuente? TAMBIÉN** — y lo que aporta
+está abajo. **`Patrón 268` ya no es una anécdota de dos dominios: son cuatro de cuatro.**
+
+### 🥇 La frontera digital europea, leída de la Comisión y no de la prensa
+
+| Sistema | Estado oficial al 2026-12-30 | Fuente |
+|---|---|---|
+| **EES** (Entry/Exit System) | **plenamente operativo en todo Schengen desde el 2026-04-10**; sustituye el sellado de pasaporte por imagen facial y huellas | `home-affairs.ec.europa.eu` |
+| **ETIAS** | 🔴 **«currently not in operation; no applications are collected at this point»**, con lanzamiento planificado para **el último trimestre de 2026** y tasa de **20 EUR** | `home-affairs.ec.europa.eu` · `travel-europe.europa.eu` |
+
+🔴 **Inferencia, marcada como tal:** hoy es **2026-12-30**, el trimestre planificado **cierra
+mañana**, la Comisión se compromete a anunciar la fecha *«several months prior to its launch»* y
+**no hay anuncio**. **De esas tres cosas se sigue que ETIAS no arranca dentro de su ventana
+publicada.** No es un dato de la Comisión: **es una deducción a partir de tres datos suyos, y se
+publica como deducción.** 🔑 **Un documento de la Comisión sobre Chipre da una cuarta fecha —
+`Q2 2027`— y se publica la discrepancia en vez de elegir una** (`131`: una fuente leída en un
+instante no distingue *dato viejo* de *dato falso*).
+
+**Por qué le importa a un encargo:** un agente que reserve viaje a Europa **ya** tiene que contar con
+EES en el cruce de frontera, y **todavía no** puede prometer trámite ETIAS. **Un producto que hoy
+muestre «ETIAS tramitado» está vendiendo algo que no existe.**
+
+---
+
+## Opportunities by region — pasada 133 (2026-12-30): la adopción declarada por las empresas va muy por delante de la reserva real, en las cuatro regiones
+
+🔴 **Nota de higiene, declarada antes de escribir:** este bloque se escribe **al EOF** y añade sus
+propias cuatro cabeceras `### <Región>`. **Con esto el fichero pasa a CUATRO cabeceras
+`## Opportunities by region` y 20 de región**, cuando la regla de flota pide **una**.
+**No se consolida porque consolidar exige BORRAR y `travel` lleva 133 pasadas con cero borrados:
+sigue NOMINADO como la decisión de dueño que es** (`132-M4`, tercera pasada consecutiva).
+`### Global` **sigue sin existir en este fichero y no se crea.** **Ninguna oportunidad se escribe
+sólo para LATAM.**
+
+### North America
+
+**La brecha entre intención y reserva es el dato de la región.** Skift mide las reservas referidas
+por IA **por debajo del 1-2 % del volumen** en los mayores actores, y advierte explícitamente que
+*quien cite un porcentaje concreto de cuota de viaje por IA está adivinando*. En la misma
+conferencia (Phocuswright 2026), ponentes proyectaron que los agentes podrían reservar **entre el
+15 % y el 50 % de los billetes aéreos en dos años**: **es un pronóstico, no una medición, y se
+etiqueta así.** Deloitte sí mide una base real: el uso de IA generativa para planificar viaje
+**se triplicó entre 2023 y 2025**, liderado por *millennials*. Google llevó la reserva hotelera
+agéntica a **pruebas en vivo en EE. UU. en agosto de 2026**.
+
+**Regulación: la región sigue sin obligación de transparencia.** En marzo de 2026 la Casa Blanca
+publicó recomendaciones legislativas para un marco nacional de IA, de orientación **desreguladora**
+para el despliegue. 🔴 **Lo que una fuente sectorial describe como foco de las autoridades
+norteamericanas —no discriminación en precio, asignación de asiento y prioridad de atención— no se
+pudo confirmar en fuente primaria y queda [sin verificar].**
+
+**Oportunidad:** con **cero** obligación de divulgación y una brecha de reserva del 98 %, lo
+vendible aquí **no es cumplimiento sino conversión**: instrumentar el embudo del agente para
+*medir* dónde se cae entre recomendación y reserva. **Es la única región donde la pieza de
+transparencia se vende como confianza y no como obligación.**
+
+### EMEA
+
+**La región con el dato de consumidor más sólido de las cuatro.** El informe EMEA 2026 de Marriott
+Bonvoy encuestó a **más de 22.000 adultos en 11 mercados**: **más de la mitad** ya ha usado IA para
+planificar o investigar vacaciones y **el 50 % está dispuesto a usarla para reservar alojamiento**.
+La adopción sube en los tramos mayores: **29 % de los de 55-64 años**, frente al **18 % en 2024**.
+
+**Y la contradicción del lado empresa, que es la oportunidad.** Una fuente sectorial sitúa en
+**más del 61 %** las empresas de viaje que experimentan o escalan IA agéntica, mientras **sólo el
+2 %** de los directivos dice que está en uso generalizado. Las barreras que declaran los hoteleros:
+**privacidad y seguridad del dato 46 %, coste 42 %, integración con sistemas heredados 40 %**.
+Inversión: las *startups* europeas de IA para viaje levantaron **158 M USD en los tres primeros
+trimestres de 2026**, **más del 20 %** de la financiación de riesgo europea revelada del año.
+
+**Regulación: es la única región con obligación exigible HOY** — art. 50 del Reglamento de IA, que
+cubre explícitamente a los agentes que reservan y les exige decir por cuenta de quién actúan
+(vigente desde el **2026-08-02**, transitorio de marcado vencido el **2026-12-02**, establecido en
+la 132 leyendo a la Comisión). **Y ahora, encima, la capa de frontera: EES operativo desde
+2026-04-10 y ETIAS sin arrancar.**
+
+**Oportunidad:** el hueco entre *61 % experimentando* y *2 % en producción* **es exactamente el
+hueco de la integración con el sistema heredado**, que es el 40 % que ellos mismos declaran.
+**Un encargo que conecte un agente a un PMS o un GDS existente, con el art. 50 cumplido desde el
+diseño y EES contemplado en el flujo de frontera, ataca la barrera declarada y la obligación legal
+con la misma pieza.**
+
+### APAC
+
+**La región de mayor adopción declarada, y la de peor cobertura regulatoria medida.**
+Booking.com sitúa en **64 %** los viajeros de la región que usan herramientas de IA al planificar o
+durante el viaje. El informe *Future of APAC Travel 2026* de Expedia mide el lado empresa:
+**79 % de las empresas de viaje de APAC usa IA hoy y 97 % planea usarla**. Phocuswright, con otra
+metodología, da **39 %** de viajeros usando IA para investigación y planificación: **las cifras
+varían por fuente y método de encuesta, y se publican las tres en vez de elegir la más alta.**
+Trip.com reporta que el volumen de pedidos asistidos por IA creció **~400 % interanual**.
+
+**Actores:** las OTA chinas se posicionan para exportar su modelo *mobile-first* a la región;
+**Fliggy publicó una *skill* de viaje que permite a un desarrollador empotrar reserva dentro de un
+agente** — el mismo patrón de *skill* que esta KB viene publicando en `agents/top.md`.
+
+🔴 **Regulación: el hueco se escribe, no se calla.** La búsqueda regional devolvió **una sola
+medida concreta y no es de IA**: una sanción antimonopolio del regulador chino a Trip.com Group
+(**~763 M USD** [sin verificar]), sin que las fuentes digan que la IA interviniera. **No se
+encontró ni una norma de IA aplicable al sector viaje en China, Singapur, Japón, India o Corea por
+esta vía.** **Esto es una ausencia de cobertura de la búsqueda, NO evidencia de que no exista
+regulación** — la 131 y la 132 sí fecharon India (**2027-05-13**) y Corea por otros canales.
+**Pendiente: consulta por país, no por región.**
+
+**Oportunidad:** con 79 % de empresas declarando uso y la reserva real todavía baja, **el encargo
+rentable es el mismo que en EMEA pero sin la palanca legal**: integración con el sistema que ya
+existe. **La *skill* de Fliggy es la vía de distribución más corta de las cuatro regiones.**
+
+### LATAM
+
+**Lo que está medido.** Un estudio patrocinado por Booking.com sitúa a los encuestados
+latinoamericanos como **los más familiarizados con la IA del mundo: 89 %**. Skift señala que la
+fuerte dependencia regional de la búsqueda **acelera la adopción del descubrimiento por IA**, y a la
+vez mide las reservas referidas por IA **por debajo del 1-2 %** en los grandes actores: **la misma
+brecha que en Norteamérica, con mayor familiaridad declarada.** Una casa de análisis estima el
+mercado de IA en turismo de la región en **93,7 M USD (2024) → 372,6 M USD (2029)**
+**[sin verificar: estimación de proveedor]**.
+
+**Actores, y aquí el sector público va por delante.** **Perú es el que más lejos ha llegado:
+MINCETUR y PROMPERÚ incorporaron un asistente virtual con IA a la plataforma oficial `Peru.travel`
+en abril de 2026.** Chile tiene una app de viaje con IA y Argentina un planificador de itinerario.
+En lo comercial, **Rappi** empuja una estrategia de viaje apoyada en fidelización, personalización
+e IA, y **Civitatis** posiciona tours con IA y guía humano.
+
+🔴 **Regulación: la búsqueda regional NO devolvió prácticamente nada, y eso se escribe.** La única
+referencia regulatoria que apareció fue **el Reglamento de IA europeo**, que no aplica aquí.
+**Lo que esta KB sí tiene sobre LATAM no vino de esta búsqueda sino de pasadas anteriores:**
+Chile **Ley 21.719 postergada al 2027-10-15 por la Ley 21.855** (131-132, leído de LeyChile/BCN),
+y Brasil y México con derechos de revisión y oposición **ya vigentes**. 🔑 **Un hueco de búsqueda
+regional no es un hueco regulatorio: es un hueco de canal, y confundirlos es exactamente lo que
+`Patrón 268` acaba de costar nueve pasadas en Europa.**
+
+🔴 **Y una ausencia del canal de repositorios, declarada:** de los **5 repositorios nuevos**
+publicados esta pasada, **3 se sitúan en EMEA, 2 son globales y NINGUNO es de LATAM.**
+Las dos consultas regionales de LATAM devolvieron **3 filas de 0★** (dos `case-study` y un
+`latio-travel-sync` con último push en **mayo de 2025**). **No hay hallazgo LATAM este ciclo y se
+dice, en vez de dejar que el silencio parezca cobertura.**
+
+**Oportunidad:** **89 % de familiaridad y <2 % de reserva es la mayor brecha declarada de las cuatro
+regiones.** Y el comprador tiene nombre: **el sector público.** Perú ya puso un asistente en su
+plataforma oficial; **Chile y Argentina tienen pieza pero no plataforma integrada.** Un encargo de
+*oficina nacional de turismo* —asistente sobre catálogo oficial, con la obligación chilena de
+2027-10-15 ya contemplada— **es la oportunidad más concreta y menos disputada de este bloque.**
+
+---
+
+## Pasada 133 (2026-12-30) — lectura cruzada de regiones
+
+**Las cuatro regiones comparten UNA brecha y la nombran distinto.** Norteamérica la mide
+(<1-2 % de reserva), EMEA la confiesa (61 % experimentando / 2 % en producción), APAC la tapa con
+intención declarada (79 % usa / 97 % planea) y LATAM la exhibe (89 % de familiaridad / <2 % de
+reserva). 🔑 **Nadie tiene un problema de interés y todos tienen el mismo problema de integración**
+— y las empresas de EMEA ya dijeron cuál es: **40 %, sistemas heredados.**
+
+**Lo que cambia respecto de la lectura de la 132:** la 132 cerró con que las cuatro regiones piden
+*el mismo deber con cuatro nombres y cuatro calendarios*. **Esta pasada añade una segunda capa que
+sólo EMEA tiene: la frontera.** EES operativo y ETIAS sin fecha no son cumplimiento de IA — son
+**una dependencia dura de producto** para cualquier agente que reserve viaje a Europa.
+**Un encargo EMEA tiene hoy DOS relojes (art. 50 vencido, ETIAS sin arrancar) y los otros tres
+tienen uno o ninguno.**
+
+### 🔧 Higiene de esta pasada
+
+Las cabeceras `### <Región>` preexistentes **no se tocaron**: este bloque se escribió **al EOF** y
+añade sus propias cuatro. **`### Global` sigue sin existir en este fichero y no se creó**
+(`grep -c` = 0, medido antes y después). **Ninguna oportunidad se escribió sólo para LATAM, y la
+ausencia de hallazgos LATAM en el canal de repositorios se declaró explícitamente.**
+**0 variantes fuera del vocabulario cerrado** (`Latam`, `Europe`, `Brazil`, `Asia`… medidas en 0
+antes y después). **Toda cifra de proveedor va marcada [sin verificar]; toda inferencia va marcada
+como inferencia.**

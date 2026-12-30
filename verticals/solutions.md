@@ -5735,3 +5735,69 @@ encuentre en `verticals/` y lo tome por lo que no es.** **Dominio primero, licen
 defecto `develop`, **190★ y push del 2026-12-30** — comprobado hoy). **Y sigue vigente la
 corrección de la pasada 123: los 24 módulos hoteleros de QloApps traen un EULA comercial de Webkul
 que PROHÍBE las obras derivadas, y CERO de ellos son AFL-3.0.**
+
+## Pasada 133 (2026-12-30) — el residuo que una cota quería hacer pequeño es donde viven las licencias que un estudio NO puede usar
+
+> Medido con `compose/pasada133_membresia.py` (**cero red**, 352 cuerpos) y verificado abriendo
+> los seis ficheros uno por uno. Sobre sellado en `8bfe2e5`.
+
+### `133-P3` REFUTADA (6, el bar era < 3) — y la refutación es el hallazgo
+
+La nominación 2 de la 132 pedía una **regla de pertenencia** del corpus de cuerpos, con el bar de
+dejar el residuo `familia: None` **por debajo de 3**. La regla se escribió **sin nombrar ni un
+fichero**, como el sobre se obligó:
+
+| Regla | Enunciado |
+|---|---|
+| **R1 pertenencia** | un cuerpo pertenece al corpus de concesiones si su **NOMBRE promete una concesión**; un nombre de documentación no la promete |
+| **R2 población** | un cuerpo del repositorio que esta KB usa como **conjunto de validación** no es población de medida (`Patrón 267`) |
+| **R3 clases** | dentro del corpus: `CONCESION` · `PUNTERO` (nombra y no otorga) · `PROCEDENCIA` · `RESIDUO` |
+
+Resultado sobre 352 cuerpos: **CONCESION 99 · PUNTERO 34 · PROCEDENCIA 17 · RESIDUO 6 ·
+NO_MIEMBRO 186 · VALIDACION 10.**
+
+**El residuo quedó en 6 y la cota cae. Pero los 6 tienen TODOS una licencia** — ninguno es un
+repositorio sin licenciar:
+
+| Repo | Qué es realmente su `LICENSE` | ¿Puede un estudio construir encima? |
+|---|---|---|
+| [`jeangnc/us-visa-bot`](https://github.com/jeangnc/us-visa-bot) | **PolyForm Noncommercial 1.0.0** (4.550 B) | 🔴 **NO — prohíbe uso comercial** |
+| [`mater1996/travel-planning`](https://github.com/mater1996/travel-planning) | **PolyForm Noncommercial 1.0.0** (4.626 B) | 🔴 **NO — prohíbe uso comercial** |
+| [`n8n-io/n8n`](https://github.com/n8n-io/n8n) | **Sustainable Use License**, y los ficheros con `.ee.` en el nombre **quedan FUERA** de ella | 🔴 **Con cuidado — el núcleo sí, los módulos `.ee.` exigen licencia Enterprise** |
+| [`visa/trusted-agent-protocol`](https://github.com/visa/trusted-agent-protocol) | **no es una licencia**: remite a los *Visa Developer Center Terms of Use* (398 B) | 🔴 **Indeterminado — hay que leer unos términos externos** |
+| [`w3c/baggage`](https://github.com/w3c/baggage) | **DOS licencias por tipo de fichero**: W3C Software and Document License para los *reports*, **W3C 3-clause BSD** para los tests | ⚠️ **Sí, pero depende de QUÉ fichero se copie** |
+| [`NOAA-MDL/iwxxm-us-modelling`](https://github.com/NOAA-MDL/iwxxm-us-modelling) | obra del Gobierno de EE. UU. (17 U.S.C. §105): **concede licencia de uso sólo FUERA de Estados Unidos** | ⚠️ **Sí, con un límite GEOGRÁFICO en la propia concesión** |
+
+🥇🥇🥇 **Éste es el resultado que importa de toda la pasada: una cota que pedía «haz el residuo
+pequeño» estaba pidiendo esconder cuatro licencias que prohíben exactamente lo que un estudio hace.**
+Si `133-P3` hubiera salido 2, el informe habría dicho *«residuo resuelto»* y **dos PolyForm
+Noncommercial, un módulo Enterprise y un puntero a términos de Visa se habrían ido con él.**
+⇒ `Patrón 272`. 🔑 **El residuo de un clasificador de licencias no es ruido: es donde se acumula
+todo lo que no cabe en SPDX, y lo que no cabe en SPDX suele ser lo restrictivo.**
+
+🔴 **`mater1996/travel-planning` apareció en una de las búsquedas obligadas de ESTA pasada**, citado
+por un recopilatorio como *«proyecto Python de planificación de viaje»*. **Un recopilatorio lo
+recomienda; su fichero dice PolyForm Noncommercial.** `Patrón 266` otra vez, en su forma más cara:
+**el riesgo no es sólo que el repo no sea de viaje, es que sea de viaje y no se pueda usar.**
+
+### `NOAA-MDL/iwxxm-us-modelling`: una concesión con frontera
+
+> *«The Department of Commerce hereby **grants to Recipient** a royalty-free, nonexclusive license to
+> use, copy, and create derivative works of the Software **outside of the United States**.»*
+
+El lector no la nombra, y la razón es fina: la 132 añadió el patrón de ODbL
+*«grants **to** You a worldwide, royalty-free, non-exclusive»* y **este texto dice `Recipient`, no
+`You`, y NO dice `worldwide` — porque la concesión excluye EE. UU.** 🔑 **La palabra que falta en
+el patrón es justamente la que lleva la restricción legal.** Para un encargo de aviación
+meteorológica en Norteamérica, **esta licencia es la que menos sirve, y es la que peor se lee.**
+
+### Una vertical nueva, medida: CMS de operador turístico
+
+| Plataforma | Repo | Licencia (leída) | ★ | Región | Qué resuelve |
+|---|---|---|---|---|---|
+| tanzania-tourism-cms | [`cleven12/tanzania-tourism-cms`](https://github.com/cleven12/tanzania-tourism-cms) | **MIT** ✅ (1.063 B) | 1 | EMEA | **Strapi v5** preconfigurado para operadores turísticos y agencias (Tanzania): catálogo de tours, reservas, contenidos |
+
+**Por qué entra aun con 1★:** es el patrón que esta sección busca —**una plataforma estándar
+(Strapi) con el modelo de datos del vertical ya hecho**, igual que Odoo para ERP u OpenMRS para
+salud— y su concesión es MIT leída del fichero. 🔴 **Y se marca lo que es: 1★ y push de hace
+2,5 meses. Es un punto de partida de modelado, no una base mantenida.**

@@ -1,0 +1,161 @@
+{
+ "n_cuerpos": 378,
+ "n_concede_sin_nombre": 16,
+ "n_no_comercial": 5,
+ "filas": [
+  {
+   "cuerpo": "ClickHouse_adsb.exposed__main__LICENSE",
+   "bytes": 16696,
+   "primera_linea": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+   "NO_COMERCIAL": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ]
+  },
+  {
+   "cuerpo": "Hsuant_LifeLens__main__LICENSE",
+   "bytes": 1817,
+   "primera_linea": "CC BY-NC 4.0 License",
+   "NO_COMERCIAL": true,
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ]
+  },
+  {
+   "cuerpo": "MobilityData_gbfs__master__LICENSE",
+   "bytes": 19467,
+   "primera_linea": "Creative Commons Legal Code",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ]
+  },
+  {
+   "cuerpo": "Project-OSRM_osrm-backend__master__LICENSE.TXT",
+   "bytes": 1297,
+   "primera_linea": "Copyright (c) 2017, Project OSRM contributors",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  },
+  {
+   "cuerpo": "chris-dworschak_acled.api__master__LICENSE.md",
+   "bytes": 17501,
+   "primera_linea": "Attribution-NonCommercial 4.0 International",
+   "NO_COMERCIAL": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC0 corto: «has waived all copyright and related rights»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ]
+  },
+  {
+   "cuerpo": "judsonmitchell_ClinicCases__master__README.md",
+   "bytes": 2599,
+   "primera_linea": "# ClinicCases",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ]
+  },
+  {
+   "cuerpo": "kelvinn_capparselib__master__LICENSE",
+   "bytes": 25755,
+   "primera_linea": "MOZILLA PUBLIC LICENSE",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ]
+  },
+  {
+   "cuerpo": "ledger_ledger__main__LICENSE.md",
+   "bytes": 1492,
+   "primera_linea": "Copyright (c) 2003-2025, John Wiegley.  All rights reserved.",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  },
+  {
+   "cuerpo": "phpvms_phpvms__main__LICENSE",
+   "bytes": 1508,
+   "primera_linea": "Copyright (c) 2024, phpvms - http://www.phpvms.net",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  },
+  {
+   "cuerpo": "python-metar_python-metar__main__LICENSE",
+   "bytes": 1088,
+   "primera_linea": "Copyright (c) 2004-2018, Tom Pollard",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  },
+  {
+   "cuerpo": "sfomuseum_go-bcbp__main__LICENSE",
+   "bytes": 1689,
+   "primera_linea": "Copyright (c) 2025, City and County of San Francisco, acting by and through its",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  },
+  {
+   "cuerpo": "spdx_license-list-data__main__text_BSD-3-Clause.txt",
+   "bytes": 1460,
+   "primera_linea": "Copyright (c) <year> <owner>.",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  },
+  {
+   "cuerpo": "spdx_license-list-data__main__text_Unlicense.txt",
+   "bytes": 1211,
+   "primera_linea": "This is free and unencumbered software released into the public domain.",
+   "NO_COMERCIAL": true,
+   "verbos": [
+    "Unlicense: dedicacion al dominio publico"
+   ]
+  },
+  {
+   "cuerpo": "tbsalling_aismessages__master__LICENSE",
+   "bytes": 20276,
+   "primera_linea": "Attribution-NonCommercial-ShareAlike 4.0 International",
+   "NO_COMERCIAL": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»",
+    "CC0 corto: «has waived all copyright and related rights»",
+    "CC: «Licensor hereby grants You»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ]
+  },
+  {
+   "cuerpo": "tsegers_opendeco__main__LICENSE",
+   "bytes": 939,
+   "primera_linea": "MIT No Attribution Licence",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ]
+  },
+  {
+   "cuerpo": "wiedehopf_readsb__master__LICENSE",
+   "bytes": 2155,
+   "primera_linea": "This version of readsb is licensed under the GPL, v3 or any later version.",
+   "NO_COMERCIAL": false,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  }
+ ]
+}

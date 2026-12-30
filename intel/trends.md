@@ -27021,3 +27021,124 @@ cripto con palabras de viaje y citan un suceso real fechado para darse verosimil
    ruteo (`raptor`, 122★, y `gb-transit`) como NO USABLES tras 30 sondas cada uno, y este
    repositorio sobreviviría exactamente a las mismas 30 sondas con el mismo resultado.**
    **Bloqueo nombrado, decisión del dueño.**
+
+## Añadido 2026-12-30 (pasada 133) — dos cotas cayeron y las dos refutaciones valen más que las cuatro que acertaron: el residuo que se pedía encoger es donde viven las licencias que prohíben el uso comercial
+
+> Sobre sellado en `8bfe2e5` **antes de la primera búsqueda**. Marcador en
+> `compose/predictions_pasada133_scored.md`. **4 ACIERTO · 2 REFUTADA · 1 CONTROL excluido.**
+
+### 1. Una cota que pide «haz el residuo pequeño» pide esconder lo restrictivo
+
+`133-P3` selló que, tras una regla de pertenencia explícita, el residuo `familia: None` caería
+**por debajo de 3**. Midió **6** y cae. **Pero los seis tienen licencia**: dos **PolyForm
+Noncommercial**, un **Sustainable Use License** con los módulos `.ee.` fuera, un puntero a los
+**términos de Visa**, un **doble W3C** por tipo de fichero y una concesión del Gobierno de EE. UU.
+**válida sólo fuera de Estados Unidos**.
+
+🔑 **Cuatro de los seis son inutilizables para un entregable de cliente, y la cota pedía reducir
+precisamente el cubo donde estaban.** Si hubiera salido 2, el informe diría *«residuo resuelto»*.
+🔴 **El residuo de un clasificador de licencias no es ruido: es el sumidero de todo lo que no cabe
+en SPDX, y lo que no cabe en SPDX tiende a ser lo restrictivo.** ⇒ `Patrón 272`.
+
+### 2. El error peligroso no es decir «sin licencia»: es decir «concede» sin nombre
+
+La 132 encontró al lector archivando un **BSD-3 permisivo** como `SIN_CONCESION`. Esta pasada
+encuentra lo contrario: **16 cuerpos de 378 CONCEDEN con familia `None`, y 4 son Creative Commons
+NO COMERCIALES** (`ClickHouse/adsb.exposed`, `tbsalling/aismessages`, `chris-dworschak/acled.api`,
+`Hsuant/LifeLens`).
+
+La causa cabe en una línea: **la tabla de familias tiene `Attribution 4.0` y
+`Attribution-ShareAlike 4.0`, y ninguna entrada para NonCommercial.** El verbo de CC
+(*«Licensor hereby grants You»*) sí dispara ⇒ **concede + sin familia.**
+
+🔑 **Los dos fallos son espejo y NO son equivalentes: una falsa ausencia sólo RETRASA; una falsa
+concesión INVITA A USAR.** 🔴 **Un estudio que lea «concede» sin familia asumirá que es permisiva.
+Para CC BY-NC esa suposición es exactamente la cara.** ⇒ `Patrón 269`.
+
+### 3. La grafía 16 era la misma palabra en mayúsculas, y la lección ya estaba comprada
+
+`Project-OSRM/osrm-backend` —motor de ruteo de referencia— se publicaba como **sin concesión
+localizable** tras **30 sondas**. Tiene **`LICENSE.TXT`**, y `raw.githubusercontent.com` distingue
+mayúsculas: `LICENSE.txt` da **404**, `LICENSE.TXT` da **200**.
+
+🔴 **Las 15 grafías de esta KB varían el NOMBRE y nunca la EXTENSIÓN.** Es `89-D9` de `retail` otra
+vez, y esta KB ya había pagado el `LICENCE` británico y el `COPYING@master`. **La lección estaba
+comprada y la rejilla seguía en 15 porque 15 parecen muchas.** ⇒ `Patrón 270`.
+
+### 4. Ocho repositorios conceden con el aviso que redacta la propia FSF
+
+`opentripplanner/OpenTripPlanner` trae un `LICENSE` que dice *«This program is free software: you
+can redistribute it and/or modify it under the terms of the GNU Lesser General Public License»* —
+el texto literal de *«How to Apply These Terms»*. El lector lo llama **PUNTERO** porque su tabla de
+verbos sólo tiene el **articulado de la licencia íntegra**.
+
+Medido sobre 396 cuerpos: **12 cuerpos = 8 repositorios distintos** (OTP, `ushahidi/platform`,
+`TaskarCenterAtUW/AccessMap`, `hsdn/metar-taf`, `mgoberfield/GIFTs` y tres de `openimis`).
+🔑 **Ocho contra uno: la clase del aviso corto es OCHO VECES la del salto de línea que la 132
+arregló.** Las dos son el mismo defecto de fondo — **una tabla escrita contra el texto íntegro,
+cuando el mundo publica formas cortas.** ⇒ `Patrón 271`.
+
+### 5. `Patrón 268` generaliza: cuatro dominios de cuatro
+
+Los dos dominios que la 132 dejó pendientes (`travel-europe.europa.eu`,
+`home-affairs.ec.europa.eu`) **responden a `WebSearch` con `allowed_domains`** tras **nueve pasadas
+declarados inalcanzables**. Y traen contenido con consecuencia: **EES plenamente operativo en
+Schengen desde el 2026-04-10; ETIAS «currently not in operation»** con ventana publicada que
+**cierra mañana**. 🔑 **Un límite de fuente atribuido al dominio cuando es del canal no bloquea la
+medición: la desvía y la deja pareciendo completa.**
+
+### 6. Lo que midió el canal de repositorios, con sus controles
+
+**Control positivo y negativo en la misma corrida y con la misma sintaxis** (`132-D2`): el positivo
+devolvió filas, el negativo devolvió 0. **Por eso un 0 de esta corrida significa algo.**
+El canal **regional** devolvió **6 filas** (APAC 3, LATAM 3), **todas de ≤ 1★**, ninguna publicable:
+**decimonovena pasada sin un solo repositorio nuevo por esa vía.** El canal **global** sí produjo:
+**5 repositorios nuevos con la concesión leída del fichero** (`133-P5`, bar ≥ 2).
+
+---
+
+### 🥇 NOMINACIONES PARA LA PASADA 134
+
+1. 🥇🥇🥇 **AÑADIR LA FAMILIA NONCOMMERCIAL A LA TABLA DEL LECTOR, Y RE-CLASIFICAR LOS 16.**
+   `Patrón 269`: 16 cuerpos conceden sin familia y **4 son CC BY-NC**. *Bar: tras añadir entradas
+   para `NonCommercial` (y `Attribution 3.0`, `MPL 1.1`, `MIT No Attribution`), los cuerpos
+   `CONCEDE + familia None` caen por debajo de 8, **con los 4 NC nombrados**, y el autotest sigue
+   pasando con los dos controles.* **CERO RED: los 378 cuerpos están cacheados.**
+   🔴 **Es la nominación más barata y la de mayor consecuencia de las siete: no requiere red, no
+   requiere borrar nada, y lo que arregla es una falsa tranquilidad sobre licencias que prohíben
+   facturar.**
+2. 🥇🥇🥇 **AÑADIR EL VERBO DEL AVISO CORTO DE LA FSF, Y MEDIR EL DELTA SOBRE LOS 8.**
+   `Patrón 271`. *Bar: con el patrón `is free software[:;,]? you can redistribute it and/or modify`
+   añadido a `VERBO_OTORGA`, los 8 repositorios pasan a CONCEDE **sin una sola regresión sobre los
+   99 que hoy ya conceden**, verificado con el conjunto completo.* **CERO RED.**
+   🔴 **Y medir si `openimis` (3 repos, mismo fichero de 1.852 B, familia `None`) nombra familia o
+   no: si no, es otra entrada de tabla, no otro verbo.**
+3. 🥇🥇 **BARRER LA EXTENSIÓN EN MAYÚSCULAS SOBRE TODOS LOS SLUGS «SIN CONCESIÓN» QUE QUEDAN.**
+   `Patrón 270`: `LICENSE.TXT` recuperó a OSRM. Tras esta pasada quedan **100 de los 151 sin
+   concesión localizable**. *Bar: añadiendo `LICENSE.TXT`, `LICENCE.TXT`, `COPYING.TXT`,
+   `LICENSE.MD`, `README.MD` a la rejilla (16-20 grafías × 2 ramas), ≥ 3 de los 100 recuperan
+   concesión.* 🔴 **REQUIERE RED y el coste se dice antes: ~100 slugs × 10 sondas nuevas = ~1.000
+   peticiones.**
+4. 🥇 **CONTAR CUÁNTAS DE LAS 289 FILAS PUBLICADAS CORRESPONDEN A LOS 51 RECUPERADOS.**
+   `133-P1` midió **51 de 151 repositorios**, pero la unidad que un lector ve es la **FILA**, y hay
+   289. *Pregunta acotada: ¿cuántas celdas concretas, con fichero y línea, dicen hoy algo que el
+   fichero contradice?* 🔴 **Contar, NO reescribir** (`128-P1`). **Cero red: sale de cruzar
+   `pasada133_concesiones_*.json` con `scratchpad/enum.py`.**
+5. 🔴 **CONSOLIDAR LAS CUATRO CABECERAS `## Opportunities by region` — TERCERA PASADA NOMINADA.**
+   `132-M4`: ahora son **4 contenedoras y 20 de región** cuando la regla de flota pide una.
+   **Se duplica POR CONSTRUCCIÓN al escribir al EOF.** El vocabulario cerrado está al **100 %** y
+   `### Global` no existe: **lo duplicado es el contenedor.** 🔴 **Consolidar exige BORRAR y esta
+   KB lleva 133 pasadas con cero borrados: decisión del dueño, nominada y NO ejecutada.**
+   **Va junta con la normalización de «huella» → PREFIJO (nominación 5 de la 132): las dos se
+   deciden a la vez o ninguna.**
+6. ⬜ **REGULACIÓN APAC POR PAÍS, NO POR REGIÓN.** La consulta regional de esta pasada devolvió
+   **una sola medida y no era de IA** (la multa antimonopolio a Trip.com). **India y Corea ya se
+   fecharon por otros canales en la 131-132: la consulta regional no es el canal.**
+   *Bar: una norma de IA aplicable al sector viaje, fechada y citada de fuente oficial, para
+   ≥ 2 de China / Singapur / Japón.* **Probar primero `allowed_domains` contra dominios `.gov`
+   oficiales — es lo que acaba de funcionar cuatro veces de cuatro.**
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEXAGÉSIMA PRIMERA pasada.** Decenas de miles
+   de filas bajo **ninguna concesión**. 🔑 **El filo de esta pasada: acaba de publicar cuatro
+   licencias NO COMERCIALES como aviso a quien fuera a construir encima, y este repositorio no
+   declara nada en absoluto — ni permisivo ni restrictivo.** **Bloqueo nombrado, decisión del
+   dueño.**
