@@ -1,0 +1,91 @@
+{
+ "poblacion": 93,
+ "muestra": [
+  "0chu0_Triply-travel-planner",
+  "1012ayush_hospitality-cms",
+  "Ashwinikumar1_NavigoAI_Voice_Agent_ADk",
+  "BISONNL_NeTEx-NL",
+  "Benjamin-de-Pourquery_glint-host-registry",
+  "CIA-Oceanix_GeoTrackNet",
+  "CUTR-at-USF_GTFS-OSM-Sync",
+  "CUTR-at-USF_gtfs-realtime-validator",
+  "CarregaErvilhas_nap-dashboard",
+  "HL7_davinci-pas",
+  "HL7_fhir-ips",
+  "Jxck-S_plane-notify",
+  "KDE_itinerary",
+  "LAX0509_prospeccion-datos-abiertos",
+  "MENTZSchweiz_ojp-osdm-calculator",
+  "MikkoParkkola_trvl",
+  "NOAA-EMC_NCEPLIBS-bufr",
+  "NOAA-MDL_iwxxm-us-modelling",
+  "OneBusAway_onebusaway-gtfs-realtime-from-siri-cli",
+  "OpenTravel_opentravel-specifications",
+  "OpenTripPlanner_OpenTripPlanner",
+  "Project-OSRM_osrm-backend",
+  "RCushmaniii_expat-driver-license-prep",
+  "SEMICeu_STR-AP",
+  "SauloCruz_TipPool",
+  "TaskarCenterAtUW_AccessMap",
+  "TransmodelEcosystem_NeTEx-Profile-EPIP",
+  "Y-66_Traveler",
+  "ZeroPass_dmrtd",
+  "abenassi_argentina-data-mcp"
+ ],
+ "grafias": [
+  "LICENSE.TXT",
+  "LICENCE.TXT",
+  "COPYING.TXT",
+  "LICENSE.MD",
+  "README.MD"
+ ],
+ "ramas": [
+  "main",
+  "master"
+ ],
+ "peticiones": 296,
+ "recuperados": [
+  "Project-OSRM/osrm-backend"
+ ],
+ "detalle": {
+  "0chu0/Triply-travel-planner": "sigue sin concesion localizable",
+  "1012ayush/hospitality-cms": "sigue sin concesion localizable",
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": "sigue sin concesion localizable",
+  "BISONNL/NeTEx-NL": "sigue sin concesion localizable",
+  "Benjamin-de-Pourquery/glint-host-registry": "sigue sin concesion localizable",
+  "CIA-Oceanix/GeoTrackNet": "sigue sin concesion localizable",
+  "CUTR-at-USF/GTFS-OSM-Sync": "sigue sin concesion localizable",
+  "CUTR-at-USF/gtfs-realtime-validator": "sigue sin concesion localizable",
+  "CarregaErvilhas/nap-dashboard": "sigue sin concesion localizable",
+  "HL7/davinci-pas": "sigue sin concesion localizable",
+  "HL7/fhir-ips": "sigue sin concesion localizable",
+  "Jxck-S/plane-notify": "sigue sin concesion localizable",
+  "KDE/itinerary": "sigue sin concesion localizable",
+  "LAX0509/prospeccion-datos-abiertos": "sigue sin concesion localizable",
+  "MENTZSchweiz/ojp-osdm-calculator": "sigue sin concesion localizable",
+  "MikkoParkkola/trvl": "sigue sin concesion localizable",
+  "NOAA-EMC/NCEPLIBS-bufr": "sigue sin concesion localizable",
+  "NOAA-MDL/iwxxm-us-modelling": "sigue sin concesion localizable",
+  "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli": "sigue sin concesion localizable",
+  "OpenTravel/opentravel-specifications": "sigue sin concesion localizable",
+  "OpenTripPlanner/OpenTripPlanner": "sigue sin concesion localizable",
+  "Project-OSRM/osrm-backend": {
+   "rama": "master",
+   "fichero": "LICENSE.TXT",
+   "familia": null,
+   "bytes": 1297,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "titulo": "Copyright (c) 2017, Project OSRM contributors · All rights reserved."
+  },
+  "RCushmaniii/expat-driver-license-prep": "sigue sin concesion localizable",
+  "SEMICeu/STR-AP": "sigue sin concesion localizable",
+  "SauloCruz/TipPool": "sigue sin concesion localizable",
+  "TaskarCenterAtUW/AccessMap": "sigue sin concesion localizable",
+  "TransmodelEcosystem/NeTEx-Profile-EPIP": "sigue sin concesion localizable",
+  "Y-66/Traveler": "sigue sin concesion localizable",
+  "ZeroPass/dmrtd": "sigue sin concesion localizable",
+  "abenassi/argentina-data-mcp": "sigue sin concesion localizable"
+ }
+}

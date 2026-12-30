@@ -9509,3 +9509,80 @@ vez** —`owner_repo__rama__fichero`, `owner_repo_fichero` y una **variante de c
 **Publicar 12 como si fueran 12 repositorios habría inflado el hallazgo un 50 %.** Es la familia de
 `89-D4` de `retail` (un recuento de contenido duplicado leído como doble conteo) **y lo único que lo
 atrapó fue mirar QUÉ eran los duplicados.**
+
+## Pasada 134 (2026-12-30) — 102 celdas publicadas dicen hoy algo que el fichero del repositorio contradice, y se nombran con fichero y línea
+
+> **Serie de ruido #74** — ver `agents/trending.md`.
+> Instrumento: `compose/pasada134_filas.py`. **Cero red.** Sobre sellado en `5ab7595`.
+
+### `134-P3` ACIERTO a 102 (bar sellado: ≥ 30)
+
+La nominación 4 de la 133 señalaba una confusión de unidad: `133-P1` midió **51 de 151
+REPOSITORIOS** recuperados, pero **la unidad que ve un lector de esta KB es la FILA**. Medido
+hoy sobre los ocho ficheros de contenido:
+
+| Medida | Valor |
+|---|---|
+| Filas de tabla con marcador de no-concesión **y** un slug de GitHub | **323** |
+| De ésas, **celdas contradichas** por el fichero del propio repositorio | **102** (31,6 %) |
+| Repositorios distintos implicados | **51** |
+
+**Reparto por fichero — y este fichero es el más afectado, empatado con `agents/top.md`:**
+
+| Fichero | Celdas contradichas |
+|---|---|
+| `agents/top.md` | **29** |
+| **`repos/foundations.md`** | **29** |
+| `repos/trending.md` | 18 |
+| `verticals/solutions.md` | 12 |
+| `agents/trending.md` | 10 |
+| `compose/patterns.md` | 2 |
+| `intel/market.md` | 1 |
+| `intel/trends.md` | 1 |
+
+**Los ocho repositorios con más celdas contradichas**, para que la próxima pasada pueda editar
+filas nombradas y no narrativa:
+
+| Repositorio | Celdas | Familia LEÍDA del fichero |
+|---|---|---|
+| [`odoo/odoo`](https://github.com/odoo/odoo) | **8** | `LGPL-3.0` |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | **7** | `CC-BY-4.0` |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | **6** | `GPL-3.0` |
+| [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | **5** | `MIT` |
+| [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | 4 | — |
+| [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | 3 | `GPL-3.0` (`COPYING@master`) |
+| [`muneeb-io/skycargo-oss`](https://github.com/muneeb-io/skycargo-oss) | 3 | — |
+| [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | 3 | — |
+
+Ejemplos con fichero y línea, directamente utilizables: `agents/top.md:94`
+(`mborsetti/airportsdata` → **MIT** leído en `LICENSE@main`), `agents/top.md:329`
+(`wiedehopf/readsb` → **GPL-3.0** leído en `COPYING@master`), `agents/top.md:2241`
+(`openscope/openscope` → **MIT** en `LICENSE.md@master`), `agents/top.md:3481`
+(`CMSgov/hpt-validator-cli` → **CC0** en `LICENSE.md@main`).
+
+🔴 **CUENTA, NO REESCRIBE.** `128-P1` manda contar antes de tocar y esta KB lleva 134 pasadas con
+**cero borrados**. Las 102 celdas quedan **nombradas y nominadas**, no editadas.
+
+### 🔴 `134-D4` — el defecto que casi publica un «0 celdas contradichas»
+
+La primera versión del instrumento filtraba `veredicto == "CONCEDE"` y el veredicto real que
+escribe la 133 es **`CONCEDE:<familia>`** (`CONCEDE:MIT`, `CONCEDE:None`…). La igualdad exacta
+devolvió **0 celdas contradichas**, y **un 0 es indistinguible de «aquí no pasa nada»**: el
+resultado más tranquilizador y el más fácil de publicar sin que nadie pregunte. 🔑 **Lo único
+que lo atrapó fue imprimir el REPARTO DE VEREDICTOS antes de filtrar.** Regla: *nunca comparar
+por igualdad un valor cuya FORMA no se ha impreso primero.*
+
+### `134-M1` — un denominador que no se puede reproducir
+
+El sobre citó **289 filas** con marcador de no-concesión, tomado de la 133. **Esta pasada mide
+323** sobre los mismos ficheros sin cambios entre medias. La diferencia no se puede explicar:
+la 133 lo contó con `scratchpad/enum.py`, **que no está en el repositorio**. 🔑 **Un denominador
+publicado cuyo instrumento no se versiona no es verificable, y aquí dos pasadas consecutivas no
+coinciden.** ⇒ nominado: los instrumentos que fijan denominadores van en `compose/`, no en el
+scratchpad.
+
+### `134-M4` — 53 recuperados, no 51
+
+El reconstruido de la 133 tiene **53** slugs con veredicto `CONCEDE:*` y la 133 publicó **51**.
+Los 51 son los que aparecen citados en alguna fila con marcador; **los otros 2 no están citados
+en ninguna.** Diferencia pequeña y explicada, pero se escribe: dos pasadas con dos números.

@@ -16663,3 +16663,172 @@ realidad conceden (**33,8 %**). **Cómo medirlo sin romper la regla de cero borr
 fijo**, así que una segunda invocación con otra lista **destruyó en silencio el resultado de la
 primera**. **El nombre de salida deriva ahora de la lista de entrada.** 🔑 **Lo que lo salvó no fue
 un control: fue que los cuerpos quedaban cacheados y se pudo reconstruir sin red.**
+
+## Pasada 134 (2026-12-30) — patrones 273-276 y recetas P134-1..3
+
+> **Serie de ruido #74** — ver `agents/trending.md`. Todos los repositorios citados en las
+> recetas fueron verificados esta pasada o la 133 **leyendo su fichero de licencia**, nunca el
+> campo `license` de la API. Sobre sellado en `5ab7595` antes de la primera búsqueda.
+
+## Patrón 273 — Un fichero de licencia que NO SE TITULA sólo se puede nombrar por su articulado, y ninguna tabla de títulos lo alcanza por muchas filas que se le añadan
+
+**Medido en la 134.** El residuo de `CONCEDE + familia None` tenía 16 cuerpos. Cinco pasadas de
+esta KB lo trataron como *filas que faltan en la tabla `TITULO`* y añadieron entradas. La 134
+añadió seis más (NonCommercial ×3, `Attribution 3.0`, `MPL 1.1`, `MIT No Attribution`) y el
+residuo bajó **16 → 12**: **el bar sellado era < 8 y cayó.**
+
+La causa, medida con `grep` fichero a fichero: **6 de los 12 cuerpos no contienen la cadena
+«BSD» ni una sola vez.** El texto canónico BSD **no se nombra a sí mismo en ningún sitio**, y sus
+primeras líneas son un aviso de copyright (`Copyright (c) 2017, Project OSRM contributors`). No
+falta la fila «BSD-2»: **falta el texto contra el que casarla.**
+
+**La regla:** antes de añadir una fila a una tabla de títulos, **comprobar que el título existe
+en el fichero**. Si la familia sólo está en el articulado —la cláusula de no-endoso, la de
+anuncio, el verbo de renuncia— **ninguna fila la va a nombrar nunca**, y el esfuerzo que se gasta
+ahí es esfuerzo que no se gasta en leer la cláusula.
+
+## Patrón 274 — El articulado nombra lo que el fichero CONTIENE, no lo que CONCEDE, y cuando se equivoca se equivoca hacia lo permisivo
+
+**El complemento obligatorio del 273, medido en la misma pasada.** El lector por articulado
+nombra **11 de los 12** del residuo — y **contradice al título en 5 de los 396** cuerpos.
+
+El caso que fija la regla es [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens): su fichero
+se titula **`CC BY-NC 4.0 License`** y concede con **la frase del MIT** (*«Permission is hereby
+granted, free of charge…»*), con la prohibición de uso comercial **dos párrafos más abajo**. El
+canal del título lo llama `CC-BY-NC-4.0`; el canal del articulado lo llama **`MIT-0`**.
+**Para un estudio que factura, las dos lecturas son opuestas.** Y
+[`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) es el mismo error por otra vía: declara
+*«licensed under the GPL, v3»* **y además incrusta un BSD-2 de su proyecto de origen**, así que
+el articulado nombra **el aviso del tercero** y no la concesión propia.
+
+**La regla:** los dos canales se corren **juntos** y **el desacuerdo es una BANDERA, no un
+empate que resolver**. El articulado es **respaldo** del título, nunca autoridad sobre él; y
+donde discrepan, **no se publica celda sin que una persona lea el fichero**. ⇒ `Receta P134-1`.
+
+## Patrón 275 — Entre las palabras de una frase el blanco es libre; entre un NOMBRE y su NÚMERO DE VERSIÓN tiene que ser adyacente
+
+**Dos defectos de la misma pasada, opuestos en la corrección y con la misma raíz.**
+
+`134-D1`: el patrón del aviso corto de la FSF llevaba un **espacio literal** entre «and/or» y
+«modify». `opentripplanner/OpenTripPlanner` parte la línea **exactamente ahí** ⇒ 7 de 8. **Había
+que dejarle cruzar el salto** (`\s+`).
+
+`134-D3`: el reconocedor de abreviaturas llevaba `\s*` entre el nombre y el número de versión. En
+el texto de la LGPL-3.0, *«…section 3 of the GNU GPL.\n\n  2. Conveying Modified Versions.»*
+⇒ el **número de SECCIÓN se leyó como número de VERSIÓN** y **`odoo/odoo` salió `GPL-2.0`**.
+**Había que impedirle cruzarlo.**
+
+🔴 **Odoo es la fila de mayor consecuencia de esta KB** —lo que publica es *«LGPL-3.0 significa
+que los módulos propietarios SÍ están permitidos»*— y leerla como GPL-2.0 **invierte la
+recomendación**. Contradicciones **10 → 5** al exigir adyacencia.
+
+**La regla:** `132-D1` enseñó *«deja cruzar el salto de línea»* y esa lección, aplicada sin
+pensar, produce `134-D3`. **La pregunta no es si el blanco cruza: es qué relación une a las dos
+piezas.** Palabras de una frase ⇒ blanco libre. Nombre y versión, clave y valor, etiqueta y
+número ⇒ **adyacencia obligatoria**, porque lo siguiente que hay en un documento suele ser un
+número que no es el tuyo.
+
+## Patrón 276 — Un bar que una respuesta YA CONOCIDA puede satisfacer se cumple sin medir nada
+
+**`89-P1` de `retail` con otro disfraz, y conviene tener los dos para reconocer el tercero.**
+En `retail` el bar se cumplió porque la taxonomía tenía una **clase residual** que garantizaba la
+concentración. En `travel` 134, `134-P4` selló *«≥ 1 de 30 recupera concesión al barrer la
+extensión en MAYÚSCULAS»* y midió **1 de 30 en 296 peticiones** — y ese 1 es
+`Project-OSRM/osrm-backend`, **que la 133 ya había recuperado**, y que seguía figurando como
+pendiente sólo porque el JSON del reconstruido guarda el estado **anterior a su propio arreglo**.
+
+**Repositorios nuevos: 0. Bar: cumplido.**
+
+**La regla:** antes de sellar un bar, preguntarse **qué elemento concreto podría satisfacerlo
+sin aportar nada** — una clase residual, un caso ya resuelto, un elemento del conjunto de
+validación — y **excluirlo del numerador por escrito, en el sobre**. Si no se puede excluir,
+el bar mide la población, no la hipótesis. **Corolario barato: cuando una población se arrastra
+en un JSON, comprobar que el JSON refleja los arreglos posteriores antes de muestrear de él.**
+
+## Receta P134-1 — Lector de concesión de DOS CANALES con bandera de desacuerdo
+
+**Problema:** una celda de licencia publicada con el canal equivocado invita a facturar sobre
+código que lo prohíbe (`Patrón 274`).
+
+**Piezas, todas en este repositorio:**
+- `compose/lector_concesion_v6.py` — canal **TÍTULO** + canal **VERBO**. 5 controles en
+  `--autotest`, incluido el de **ORDEN** (un CC BY-NC-SA no puede salir permisivo) y el del aviso
+  corto **con salto de línea**.
+- `compose/pasada134_articulado.py` — canal **ARTICULADO**: cuenta cláusulas BSD (anuncio ⇒
+  BSD-4, no-endoso ⇒ BSD-3, ninguna ⇒ BSD-2), distingue `MIT` de `MIT-0` por la obligación de
+  incluir el aviso, y reconoce abreviaturas **con adyacencia** (`Patrón 275`).
+
+**Cableado:**
+
+1. Para cada cuerpo, correr los **tres** canales y emitir
+   `(familia_titulo, familia_articulado, concede, DESACUERDO)`.
+2. `DESACUERDO = titulo and articulado and no son la misma familia`. **Hoy son 5 sobre 396 y
+   están nombrados** (`mustangproject`, `LifeLens`, `openfreemap`, `sa11y`, `platform`).
+3. 🔴 **Regla de publicación: con `DESACUERDO` cierto, NO se escribe celda.** Va a una cola de
+   lectura humana. Con `DESACUERDO` falso y `titulo` nulo, se publica **la del articulado,
+   marcada como «por articulado»**, nunca como si viniera del título.
+4. Control de regresión obligatorio en cada corrida: **0 cuerpos que hoy nombran familia pueden
+   cambiar de familia** (medido esta pasada: 0 de 396).
+
+**Por qué así:** `familia()` resuelve por orden y la primera que casa gana; meter el articulado
+dentro convertiría un desacuerdo en un **empate silencioso**. Separados, el desacuerdo es un dato.
+
+## Receta P134-2 — Capa de verificación de salida para un agente de itinerario en Norteamérica
+
+**Problema medido, no supuesto:** en Norteamérica **el 55 % de los viajeros recibió al menos una
+recomendación mala de una IA y el 27 % recibió precios u horarios incorrectos**
+*[encuesta de proveedor, sin verificar]*. **No falta adopción: falta exactitud comprobable.**
+
+**Piezas (licencia LEÍDA del fichero, no del badge):**
+- Ruteo: [`valhalla/valhalla`](https://github.com/valhalla/valhalla) **MIT** (`COPYING` es MIT
+  literal aunque GitHub diga `NOASSERTION`) o
+  [`graphhopper/graphhopper`](https://github.com/graphhopper/graphhopper) **Apache-2.0**.
+- Transporte público: [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner)
+  **LGPL-3.0** — **y desde esta pasada el lector por fin dice que CONCEDE** (`134-P2`): LGPL
+  permite **enlazar** desde software propietario, no derivar.
+- Datos de referencia contra los que contrastar: [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata)
+  **MIT**, [`python-metar/python-metar`](https://github.com/python-metar/python-metar) **BSD-2
+  (por articulado — su fichero no lleva título)**.
+
+**Cableado:** el agente **nunca muestra** un precio, un horario o una disponibilidad que no haya
+pasado por un **verificador de salida**: cada aserción numérica que el modelo emite se re-pide a
+la fuente (GTFS, METAR, el propio GDS) y se compara. **Lo que no se puede verificar se muestra
+marcado como no verificado, no se oculta** — es la misma convención de evidencia que usa
+`intel/market.md`, aplicada al producto.
+
+🔑 **El diferencial no es el agente: es el verificador.** El agente es commodity en las cuatro
+regiones; el 27 % de datos incorrectos es un hueco de ingeniería con una métrica ya publicada.
+
+## Receta P134-3 — Agente de reserva para APAC con los checkpoints de IMDA puestos desde el día uno
+
+**Problema:** en APAC **el 79 % de las empresas de viaje declara usar IA y el 97 % planea
+hacerlo**, y **Singapur ya publicó qué se le exige a un agente que ACTÚA** — mientras la consulta
+regional de esta KB no devuelve ninguna regulación de IA en dos pasadas seguidas.
+
+**Piezas:**
+- Reserva: [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) —
+  **MIT leído de `LICENSE@main`**, 1.322★, push 2026-11-30. Es una *skill* enchufable de Fliggy:
+  incrusta búsqueda y reserva en un agente de terceros.
+- Back-office: [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) (**OSL-3.0 el core,
+  AFL-3.0 los módulos** — la extensión propietaria va en un **módulo**) o
+  [`odoo/odoo`](https://github.com/odoo/odoo) (**LGPL-3.0 leído del `LICENSE`**: los módulos
+  propietarios **SÍ** están permitidos. 🔴 **Y ojo: el lector por articulado mal calibrado lo
+  llamaba `GPL-2.0`, que invertiría esta frase** — `134-D3`).
+
+**Cableado, tomado del marco de IMDA (*Model AI Governance Framework for Agentic AI* **v1.5,
+2026-05-20**) y no inventado:**
+
+1. **Acotar los poderes del agente antes de desplegarlo:** qué puede reservar, hasta qué importe,
+   en qué mercados. Límite declarado en configuración, no en el *prompt*.
+2. **Checkpoint humano en los puntos significativos:** el marco pide aprobación humana donde la
+   acción es significativa. **En viaje eso es el pago y toda cancelación no reembolsable.**
+3. **Controles técnicos y trazabilidad** de cada acción del agente contra el back-office.
+4. **Responsabilidad del usuario final**, con atención explícita al **sesgo de automatización**
+   (añadido en la v1.5, junto a sistemas multi-agente y agentes de terceros — y
+   `flyai-skill` **es** un agente de tercero).
+
+🔑 **Por qué esta receta vale para un encargo que no sea de Singapur:** es el único documento de
+las cuatro regiones que describe **checkpoints de un agente que actúa**. En EMEA la obligación es
+vinculante pero habla de **transparencia**; en Norteamérica y LATAM **no hay texto**. Usar el de
+IMDA como plantilla de diseño es defendible en los cuatro mercados; esperar a que cada uno
+publique el suyo, no.

@@ -5801,3 +5801,55 @@ meteorológica en Norteamérica, **esta licencia es la que menos sirve, y es la 
 (Strapi) con el modelo de datos del vertical ya hecho**, igual que Odoo para ERP u OpenMRS para
 salud— y su concesión es MIT leída del fichero. 🔴 **Y se marca lo que es: 1★ y push de hace
 2,5 meses. Es un punto de partida de modelado, no una base mantenida.**
+
+## Pasada 134 (2026-12-30) — ninguna vertical nueva, dos bases re-verificadas, y un fichero de licencia que concede como MIT y prohíbe facturar
+
+> **Serie de ruido #74** — ver `agents/trending.md`. Licencias **leídas del fichero** con
+> `compose/lector_concesion_v6.py` (15 grafías × 2 ramas). Sobre sellado en `5ab7595`.
+
+### Las dos bases genéricas del vertical, re-verificadas hoy
+
+| Plataforma | Repo | Licencia LEÍDA | ★ | Último push | Para qué sirve aquí |
+|---|---|---|---|---|---|
+| **Apache OFBiz** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** ✅ (`LICENSE@master`) | 1.194 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso sigue entrando:** las ocho consultas de esta pasada vuelven a confirmar que **no existe un ERP de travel open source permisivo** |
+| **Krayin CRM** | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | **MIT** ✅ (`LICENSE@master`) | 24.467 | 2026-12-28 | CRM Laravel permisivo: la capa de cliente de una agencia, sin copyleft. **+24k★ y push de anteayer** |
+
+**Ninguna de las dos es nueva en esta KB** y **no se añade ninguna fila**: se re-verifican porque
+la consulta mandada `open source platform travel ERP CRM MIT Apache` volvió a devolverlas, y
+porque el campo `license` de la API coincidió esta vez con el fichero en las dos (no siempre lo
+hace: ver abajo).
+
+### 🥇 El caso que ninguna vertical debería copiar: `Hsuant/LifeLens`
+
+```
+CC BY-NC 4.0 License
+
+Copyright (c) 2025 Hsuant <...>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this work (the "Material"), to use, copy, modify, adapt, merge, publish,
+distribute, and/or share copies of the Material, subject to the following
+conditions:
+
+1. Attribution — ...
+2. NonCommercial — You may not use the Material for any commercial purposes,
+   including selling, licensing, or otherwise exploiting it for financial gain, ...
+```
+
+🔑 **Es la frase de concesión del MIT con una prohibición de uso comercial pegada debajo.** Un
+lector que resuelva por el **verbo** lo archiva como **MIT**; uno que resuelva por el **título**
+lo archiva como **CC BY-NC**. **Las dos lecturas son opuestas para un estudio que factura, y la
+permisiva es la que sale del canal más moderno.** `v6` lo nombra bien (`CC-BY-NC-4.0`) **porque
+el título va primero**; el lector por articulado lo llama `MIT-0`. ⇒ `Patrón 274`.
+
+🔴 **Regla para elegir una vertical de partida, escrita a partir de este caso:** un fichero de
+licencia **no se resume por su primera línea ni por su verbo**: hay que leer **las condiciones
+numeradas**. Cuatro repositorios de esta KB conceden con verbo permisivo y **prohíben el uso
+comercial** (`ClickHouse/adsb.exposed`, `tbsalling/aismessages`, `chris-dworschak/acled.api`,
+`Hsuant/LifeLens`). **Para un encargo de cliente, esos cuatro son intocables.**
+
+### 12 celdas de este fichero están contradichas por el fichero del repositorio
+
+`134-P3` las cuenta: **12 celdas** de `verticals/solutions.md` llevan hoy marcador de
+no-concesión sobre repositorios cuyo fichero **sí concede**. **Contadas y nominadas, no
+reescritas** (`128-P1`). Lista completa con línea en `compose/pasada134_filas.json`.

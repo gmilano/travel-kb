@@ -13,6 +13,84 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 134: 🥇🥇 **El aviso corto de la FSF pasa a conceder en los 8 repositorios, y el que se resistía fallaba por un ESPACIO LITERAL escrito dentro del arreglo del salto de línea**
+
+> **Serie de ruido #74** (publicación canónica en `agents/trending.md`).
+> Medido con `compose/pasada134_tabla.py` y `compose/lector_concesion_v6.py`. **Cero red.**
+> Sobre sellado en `5ab7595` antes de la primera búsqueda. Los **cinco** controles del lector se
+> imprimen en cada corrida y pasan.
+
+### `134-P2` — los 8 del aviso corto, antes y después
+
+| Repositorio | Cuerpos en el corpus | v5 concedía | v6 concede | Familia nombrada |
+|---|---|---|---|---|
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | 5 | ❌ | ✅ | `LGPL` |
+| [`ushahidi/platform`](https://github.com/ushahidi/platform) | 2 | ❌ | ✅ | `AGPL-3.0` |
+| [`TaskarCenterAtUW/AccessMap`](https://github.com/TaskarCenterAtUW/AccessMap) | 2 | ❌ | ✅ | `GPL` |
+| [`hsdn/metar-taf`](https://github.com/hsdn/metar-taf) | 2 | ❌ | ✅ | `GPL` |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | 3 | ✅ (ya) | ✅ | `GPL-3.0` |
+| [`openimis/openimis-be_py`](https://github.com/openimis/openimis-be_py) | 2 | ❌ | ✅ | 🔴 **ninguna** |
+| [`openimis/openimis-dist_dkr`](https://github.com/openimis/openimis-dist_dkr) | 2 | ❌ | ✅ | 🔴 **ninguna** |
+| [`openimis/openimis-fe_js`](https://github.com/openimis/openimis-fe_js) | 2 | ❌ | ✅ | 🔴 **ninguna** |
+
+**12 cuerpos pasan a conceder, 0 regresiones sobre los 99** que ya concedían. ⇒ `Patrón 271`
+queda cerrado como verbo y **abierto como familia**: `openimis` concede con un texto propio de
+1.852 B que **no nombra ninguna familia GNU**, así que es **otra entrada de tabla, no otro
+verbo** — justo lo que la nominación 2 de la 133 pedía medir.
+
+🔑 **`mgoberfield/GIFTs` ya concedía antes de este arreglo.** La 133 lo contó entre «8
+repositorios que no conceden» porque **uno de sus 3 cuerpos** no concedía. **Repositorio y
+cuerpo no son la misma unidad**, y es la familia de `133-D5` otra vez: aquí el error fue
+conservador (contar de más), pero el cuerpo y el repositorio siguen mezclándose en los
+recuentos de esta KB.
+
+### 🔴 `134-D1` — `132-D1` cometido dentro del arreglo de la familia de `132-D1`
+
+La primera versión del patrón fue:
+
+    is free software[:;,]?\s*(you|it)? ?can (be )?redistribute(d)? it and/or modif(y|ied)
+
+y devolvió **7 de 8**. El que faltaba era OTP, cuyo fichero dice literalmente:
+
+> *«This program is free software: you can redistribute it and/or**\n**modify it under the terms
+> of the GNU Lesser General Public License…»*
+
+**Entre «and/or» y «modify» hay un salto de línea y yo había escrito un espacio.** La 132
+arregló esta misma familia **añadiendo** `re.S` a un patrón; aquí la cometí **dentro del arreglo
+de esa misma familia**. Corregido con `\s+` en todo blanco del patrón, y añadido un **quinto
+control** que es el cuerpo REAL de OTP **con su salto de línea donde lo tiene el fichero**.
+
+🔴 **`134-D6`, del mismo nido:** mi control `CTRL_FSF` lo escribí a partir de la primera línea
+real de `wiedehopf/readsb` **más texto que inventé yo**, y el texto inventado traía *«the GNU
+General Public License»* desplegado. **El fichero real de readsb no lo deletrea en ningún
+sitio** (dice *«the GPL, v3»*), así que **mi control era más fácil que el caso real** y habría
+dado por bueno un lector que con readsb falla. ⇒ *un control escrito a partir de un fichero real
+pero completado a mano deja de ser ese fichero.*
+
+### 🔴 `134-D3` — entre un NOMBRE y su VERSIÓN el blanco NO puede cruzar la línea, y le costó a `odoo/odoo`
+
+El lector por articulado (`134-M2`) reconocía abreviaturas con `\s*` entre el nombre y el número
+de versión. En el texto de la **LGPL-3.0** eso cruza un salto de párrafo:
+
+> *«…without being bound by section 3 of the GNU GPL.**\n\n**  2. Conveying Modified Versions.»*
+
+y el **número de SECCIÓN «2.» se leyó como número de VERSIÓN** ⇒ **`odoo/odoo` salía
+`GPL-2.0`**. 🔴 **Odoo es la fila más cargada de consecuencia de toda esta KB**: lo que esta KB
+publica de Odoo es *«LGPL-3.0 significa que los módulos propietarios SÍ están permitidos»*, y
+leerlo como GPL-2.0 **invierte esa recomendación entera**. Contradicciones **10 → 5** al exigir
+adyacencia. ⇒ `Patrón 275`: **entre las palabras de una frase el blanco es libre; entre un
+nombre y su número de versión tiene que ser adyacente.** 🔑 **La 132 arregló un patrón HACIÉNDOLE
+cruzar el salto de línea y la 134 arregla otro IMPIDIÉNDOSELO: la regla no es «cruzar» ni «no
+cruzar», es qué relación une a las dos piezas.**
+
+### El canal de repositorios de esta pasada, con sus controles
+
+**Control positivo y negativo en la misma corrida y con la misma sintaxis** (`132-D2`): las
+consultas **globales** devolvieron 7 repositorios verificables (positivo: hay señal) y el canal
+**regional** devolvió **0 publicables** (`134-P7`, **vigésima** saturación consecutiva). **Por
+eso el 0 regional significa algo.** Lo que no produjo: **ni una fila nueva** — los 7 verificados
+ya estaban publicados (`134-P6` **REFUTADA a 0**). Detalle en `agents/top.md`.
+
 ## 2026-12-30 — pasada 133: 🥇🥇 **Una extensión en MAYÚSCULAS dejó a OSRM publicado como «sin licencia» tras 30 sondas, y ocho repositorios conceden con el aviso corto que redacta la propia FSF**
 
 > Medido con `compose/pasada133_concesiones.py` (red) y `compose/pasada133_gpl_corto.py` (cero red).

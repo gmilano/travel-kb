@@ -28532,3 +28532,170 @@ ausencia de hallazgos LATAM en el canal de repositorios se declaró explícitame
 **0 variantes fuera del vocabulario cerrado** (`Latam`, `Europe`, `Brazil`, `Asia`… medidas en 0
 antes y después). **Toda cifra de proveedor va marcada [sin verificar]; toda inferencia va marcada
 como inferencia.**
+
+## Market size — pasada 134 addendum: la regulación de IA que alcanza a un agente de reserva en APAC existe, pero hay que pedírsela PAÍS POR PAÍS
+
+> **Serie de ruido #74.** Convención de evidencia de este fichero: lo que sólo aparece en blog o
+> informe de proveedor va marcado **[sin verificar]**; lo que es inferencia va marcado como
+> inferencia. Sobre sellado en `5ab7595` antes de la primera búsqueda.
+
+### `134-P5` ACIERTO a 2 de 3 — y la nominación 6 de la 133 tenía razón sobre el canal
+
+La nominación 6 decía: *«la consulta regional no es el canal; probar primero `allowed_domains`
+contra dominios `.gov` oficiales»*. **Medido las dos veces, en la misma corrida:**
+
+| Canal | Qué devolvió sobre regulación de IA en APAC |
+|---|---|
+| Consulta **regional** mandada (`AI travel APAC 2026 adoption regulation players`) | **Una sola medida regulatoria y no es de IA**: la multa antimonopolio a Trip.com (SAMR, 763 M USD, julio 2026). **Segunda pasada consecutiva con el mismo resultado.** |
+| `allowed_domains` contra dominios **oficiales** | **China y Singapur, con documento y fecha.** 2 de 3 |
+
+🔑 **El mismo hecho preguntado por dos canales da «no hay regulación de IA en APAC» y «hay dos
+marcos fechados».** La diferencia no es el mundo: es la consulta.
+
+### 🔴 `134-M3` — y el límite de esta pasada, declarado: `imda.gov.sg` responde a un canal y no al otro
+
+`WebSearch` con `allowed_domains` devolvió **contenido primario de `imda.gov.sg`**. `WebFetch`
+sobre la misma URL falla con **`ENOTFOUND www.imda.gov.sg`** (fuera de los dominios permitidos
+de esta sesión). 🔑 **Es `Patrón 268` por quinta vez y en la dirección contraria a las cuatro
+anteriores:** allí un dominio se declaró inalcanzable cuando el ciego era el canal; aquí el
+dominio **sí** se alcanza por un canal y no por el otro. **Todo lo que sigue sobre Singapur sale
+de las páginas oficiales tal como las devolvió la búsqueda, no de una lectura directa de la URL,
+y se marca así en vez de omitirlo.**
+
+## Opportunities by region — pasada 134 (2026-12-30): dos de las cuatro regiones ya tienen un documento que le dice a un agente de reserva qué puede decidir solo, y las otras dos no
+
+### North America
+
+- **Adopción declarada:** cerca de **un cuarto de los viajeros** declara usar IA generativa para
+  planificar viaje (Deloitte, *Travel Industry Outlook*) **[informe de consultora]**. Entre los
+  que ya usan IA, las **plataformas de IA independientes** son lo más usado, **64 %** (informe de
+  marzo de 2026) **[sin verificar]**. Reparto por generación: **millennials 74 %, Gen Z 72 %**, y
+  los *baby boomers* **doblan hasta 27 %** **[sin verificar]**.
+- 🥇 **El dato que un estudio debe llevar a una reunión de Norteamérica es el de los ERRORES:**
+  una encuesta a 1.000 viajeros de ocio de EE. UU. (Greetwell, 2026) mide que **el 55 % recibió
+  al menos una recomendación mala de una IA** y **el 27 % recibió precios, horarios o datos
+  incorrectos** **[encuesta de proveedor, sin verificar]**. **Es la métrica que convierte
+  «adopción» en «problema de ingeniería»: no falta demanda, falta exactitud verificable.**
+- **Regulación:** el movimiento federal va hacia un **marco nacional único** — en **marzo de
+  2026** la Casa Blanca publicó recomendaciones legislativas para un marco federal de IA
+  **[prensa sectorial]**. **Dirección contraria a la de EMEA: menos obligación, no más.**
+  🔴 **Inferencia, marcada como tal:** si el marco federal preempta reglas estatales, el riesgo
+  de cumplimiento de un agente de reserva en EE. UU. **baja** y el diferencial competitivo se
+  desplaza hacia la exactitud, que es justo donde el 27 % de arriba dice que está el agujero.
+- **Jugadores:** Google llevó la **reserva agentic de hotel a pruebas en vivo en EE. UU. en
+  agosto de 2026**; Frontier Airlines y Accor citados como adoptantes operativos. **Y una señal
+  de estructura: aerolíneas y grupos hoteleros están decidiendo QUÉ agentes admiten** — el
+  control de acceso se está volviendo el punto de negociación.
+- **Oportunidad para el estudio:** una **capa de verificación de salida** (precios, horarios y
+  disponibilidad contrastados contra la fuente antes de mostrarlos) **montada sobre un motor
+  permisivo** — ver `Receta P134-2`. El mercado ya declaró el defecto; el encargo es taparlo.
+
+### EMEA
+
+- **Adopción:** el *EMEA Ticket to Travel Report 2026* de Marriott Bonvoy (~22.000 viajeros)
+  mide **la mitad de los viajeros usando IA para planificar, desde el 26 % de hace dos años**
+  **[informe de marca, sin verificar; y el trabajo de campo es de octubre de 2025, así que el
+  «2026» del título NO es la fecha del dato]**. Entre 18-24 años, **más del 70 % la usa «todo el
+  tiempo»** **[misma fuente]**.
+- **El cuello de botella, dicho por la propia oferta:** los hoteleros citan **privacidad y
+  seguridad del dato 46 %, coste 42 % y dificultad de integrar la IA con sistemas heredados
+  40 %** **[sin verificar]**. 🔑 **Tercera pasada consecutiva en que EMEA nombra el sistema
+  heredado como su primer obstáculo técnico.**
+- **Regulación:** el **AI Act** sigue siendo el eje, con la **guía de la Comisión Europea sobre
+  obligaciones de transparencia de julio de 2026** ya citada en esta KB. **Es la única de las
+  cuatro regiones donde la obligación es VINCULANTE y ya nombra al agente que interactúa con una
+  persona.**
+- **Capital:** las startups europeas de IA en viaje levantaron **158 M USD en los tres primeros
+  trimestres de 2026**, **más del 20 % de la financiación de riesgo europea revelada del año en
+  el sector** **[Skift, evento propio]**.
+- **Oportunidad:** la que esta KB lleva nombrando y hoy tiene base nueva — **el conector al
+  sistema heredado es el entregable**, no el agente. El agente es commodity; el PMS de 2004 no.
+
+### APAC
+
+- **Adopción, la más alta de las cuatro:** **64 % de los viajeros de APAC** usa IA al planificar
+  o durante el viaje (Booking.com vía Skift, abril 2026) **[dato de proveedor]**; el informe
+  *Future of APAC Travel 2026* de Expedia mide **79 % de las empresas de viaje usando IA hoy y
+  97 % con plan de usarla** **[informe de proveedor, sin verificar]**.
+- 🥇🥇 **REGULACIÓN POR PAÍS — lo que la consulta regional no devuelve en dos pasadas:**
+
+| País | Documento | Fecha | Naturaleza | ¿Alcanza a un agente de reserva? |
+|---|---|---|---|---|
+| **China** | *Medidas provisionales para la gestión de servicios de IA generativa* (CAC y otros organismos), `cac.gov.cn` / `gov.cn` | **vigentes desde 2023-08-15** | **Vinculante** | **Sí**: alcanza a quien ofrece servicios de IA generativa al público en China, y los servicios con atributos de opinión pública deben **completar el registro (filing) de algoritmo** |
+| **China** | *Medidas provisionales para servicios de IA interactiva personificada* | **en vigor 2026-07-15** | Vinculante | **Probablemente** — evaluación de seguridad, uso de algoritmos y sandbox. 🔴 **No se pudo confirmar desde fuente oficial que cubra plataformas de turismo: se declara como pendiente, no como hecho** |
+| **China** | *Plan de acción para el desarrollo innovador del turismo inteligente* (Ministerio de Cultura y Turismo + CAC + NDRC + MIIT + Administración Nacional de Datos) | 2024 | **Fomento, no norma** | Es el único documento **específico de turismo**: ocho tareas, asistentes turísticos inteligentes y IA generativa para contenido de marketing |
+| **Singapur** | **IMDA, *Model AI Governance Framework for Agentic AI*** `imda.gov.sg` | **v1.5 del 2026-05-20**; v1.0 lanzada en Davos en enero de 2026 | **Marco voluntario de gobierno, pero operativo y específico de AGENTES** | **Sí, y es el más directamente aplicable de los tres**: pide **acotar los poderes del agente**, **puntos de control con aprobación humana**, controles técnicos y responsabilidad del usuario final. La v1.5 añade **sistemas multi-agente, agentes de terceros y sesgo de automatización**, con aportes de más de 60 organizaciones |
+| **Japón** | *AI Guidelines for Business* + guía del **art. 13** de la ley de promoción de IA, `meti.go.jp` / `soumu.go.jp` | **2025-12-19** | 🔴 **Soft law explícito: esfuerzo voluntario** | **Horizontal**: cubre a todo «AI business actor» (desarrollador, proveedor, usuario de negocio). **No se puede decir que sea una norma aplicable al sector viaje sin inferir, y la inferencia no cuenta** |
+
+🔑 **Para un encargo APAC, el documento que hay que leer es el de IMDA**, aunque sea voluntario:
+es el único de los cinco que habla de **agentes que ACTÚAN** —acotar poderes, exigir aprobación
+humana en los puntos significativos— que es exactamente lo que hace un agente que reserva y
+paga. **China es el único vinculante, y lo que exige primero es registral (filing), no de
+producto.**
+- **Jugadores:** las OTA chinas empujando IA de reserva hacia fuera de China; **Fliggy con una
+  *skill* enchufable** para incrustar reserva en agentes de terceros (y su repositorio,
+  `alibaba-flyai/flyai-skill`, **1.322★, MIT leído del fichero**, es la pieza de código con la
+  que esto se construye); HBX Group como capa de ecosistema.
+
+### LATAM
+
+- **Adopción:** la región **lidera el mundo en familiaridad declarada con la IA — 89 %**
+  **[estudio citado por prensa sectorial, sin verificar]**, y la planificación por búsqueda la
+  hace terreno fértil para el descubrimiento guiado por IA.
+- **Sector público moviéndose antes que el privado, con fecha:** el ministerio de turismo de
+  **Perú** y PROMPERÚ incorporaron un **asistente virtual de viaje con IA en su sitio oficial en
+  abril de 2026**; **Chile** lanzó una app de viaje con asistencia de IA. 🔑 **Es el patrón
+  LATAM de esta KB confirmado otra vez: el comprador temprano es la promoción turística
+  estatal, no la cadena hotelera.**
+- **El freno, nombrado en castellano por la prensa local:** *«la IA cambia los viajes pero las
+  empresas arrastran sistemas rezagados»* (Expansión, México, octubre de 2026). **Es el mismo
+  40 % de sistemas heredados de EMEA, dicho sin porcentaje.**
+- **Mercado:** IA en turismo en Latinoamérica, **~93,7 M USD (2024) → ~372,6 M USD (2029)**,
+  ~26 % anual **[estimación de proveedor de informes, sin verificar — es un orden de magnitud,
+  no una cifra]**.
+- 🔴 **GAP DECLARADO, y es el mismo de la 133:** **no se encontró ninguna regulación de IA
+  específica de LATAM aplicable al sector viaje.** Ni una norma fechada, ni un regulador citado
+  de fuente oficial, en la consulta regional mandada. **Se escribe como ausencia medida, no como
+  cobertura**: si hubiera que fechar una obligación para un cliente brasileño o mexicano, **esta
+  KB no la tiene y habría que ir a la fuente nacional (PL 2338 en Brasil, el marco mexicano) en
+  un canal que esta pasada no abrió.**
+- 🔴 **Y un gap de código, también medido:** la consulta regional de repositorios para
+  LATAM/Brasil devolvió **cero repositorios de viaje específicos de la región**; lo único con
+  licencia permisiva era genérico. **Vigésima pasada sin un repositorio regional publicable.**
+
+## Pasada 134 (2026-12-30) — lectura cruzada de regiones
+
+**Las cuatro regiones se separan por primera vez en DOS GRUPOS según una pregunta concreta:
+¿existe un documento que le diga a un agente qué puede decidir sin un humano?**
+
+| Región | ¿Documento que acote al agente? | Naturaleza |
+|---|---|---|
+| **EMEA** | **Sí** — AI Act + guía de transparencia de julio 2026 | **Vinculante** |
+| **APAC** | **Sí** — IMDA *MGF for Agentic AI* v1.5 (Singapur); China vinculante pero por vía registral | **Voluntario pero operativo** (SG) / vinculante-registral (CN) |
+| **North America** | **No**, y el movimiento va hacia **menos** obligación federal | — |
+| **LATAM** | **No**, medido y declarado | — |
+
+🔑 **Lo que cambia respecto de la lectura de la 133:** la 133 cerró con que las cuatro regiones
+comparten **una brecha de integración** y la nombran distinto. **Esta pasada añade que la brecha
+de GOBIERNO ya no es común: dos regiones tienen texto que acota al agente y dos no.** Y la
+consecuencia para un estudio es la contraria de la intuitiva: **el encargo difícil no es el
+regulado.** En EMEA y Singapur **hay un documento que dice qué checkpoint poner**; en
+Norteamérica y LATAM **hay que diseñar ese checkpoint sin nada escrito a lo que agarrarse**, y
+con el 55 % de malas recomendaciones de Norteamérica como única métrica dura.
+
+### 🔧 Higiene de esta pasada
+
+Las cabeceras `### <Región>` preexistentes **no se tocaron**: este bloque se escribió **al EOF**
+y añade sus propias cuatro, en el orden North America → EMEA → APAC → LATAM.
+**`### Global` sigue sin existir en este fichero y no se creó** (`grep -c "^### Global"` = **0**,
+medido antes y después). **0 variantes fuera del vocabulario cerrado** (`Latam`, `Europe`,
+`Brazil`, `Asia`, `Americas`: medidas en 0 antes y después). **Ninguna oportunidad se escribió
+sólo para LATAM**, y **las dos ausencias de LATAM —regulación y repositorios— se declaran
+explícitamente** en vez de omitirse.
+🔴 **Este bloque añade un QUINTO `## Opportunities by region` decorado al fichero, y lo dice:**
+es la duplicación **por construcción** que `132-M4` lleva tres pasadas nominando. El ancla
+canónica `^## Opportunities by region$` sigue siendo **una sola** (línea 560) y **ninguna de las
+anteriores se tocó**; consolidar exige **BORRAR**, y esta KB lleva 134 pasadas con **cero
+borrados**: **bloqueo nombrado, decisión del dueño, NO ejecutado.**
+**Toda cifra de proveedor va marcada [sin verificar]; toda inferencia va marcada como
+inferencia; y el límite de canal de `imda.gov.sg` queda declarado arriba.**

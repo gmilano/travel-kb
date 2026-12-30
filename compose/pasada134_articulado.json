@@ -1,0 +1,141 @@
+{
+ "n_residuo": 12,
+ "nombrados_por_articulado": 11,
+ "detalle": {
+  "Project-OSRM_osrm-backend__master__LICENSE.TXT": {
+   "familia_articulado": "BSD-2",
+   "por": "sin clausula de no endoso ni de anuncio",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "bytes": 1297
+  },
+  "judsonmitchell_ClinicCases__master__README.md": {
+   "familia_articulado": "MIT",
+   "por": "aviso «shall be included»",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "bytes": 2599
+  },
+  "ledger_ledger__main__LICENSE.md": {
+   "familia_articulado": "BSD-3",
+   "por": "clausula de NO ENDOSO presente",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "bytes": 1492
+  },
+  "openimis_openimis-be_py__main__LICENSE.md": {
+   "familia_articulado": "AGPL-3.0",
+   "por": "abreviatura «AGPL v3»",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "FSF aviso corto: «is free software: you can redistribute it and/or modify»"
+   ],
+   "bytes": 1852
+  },
+  "openimis_openimis-dist_dkr__main__LICENSE.md": {
+   "familia_articulado": "AGPL-3.0",
+   "por": "abreviatura «AGPL v3»",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "FSF aviso corto: «is free software: you can redistribute it and/or modify»"
+   ],
+   "bytes": 1852
+  },
+  "openimis_openimis-fe_js__main__LICENSE.md": {
+   "familia_articulado": "AGPL-3.0",
+   "por": "abreviatura «AGPL v3»",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "FSF aviso corto: «is free software: you can redistribute it and/or modify»"
+   ],
+   "bytes": 1852
+  },
+  "phpvms_phpvms__main__LICENSE": {
+   "familia_articulado": "BSD-3",
+   "por": "clausula de NO ENDOSO presente",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "bytes": 1508
+  },
+  "python-metar_python-metar__main__LICENSE": {
+   "familia_articulado": "BSD-2",
+   "por": "sin clausula de no endoso ni de anuncio",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "bytes": 1088
+  },
+  "sfomuseum_go-bcbp__main__LICENSE": {
+   "familia_articulado": "BSD-3",
+   "por": "clausula de NO ENDOSO presente",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "bytes": 1689
+  },
+  "spdx_license-list-data__main__text_BSD-3-Clause.txt": {
+   "familia_articulado": "BSD-3",
+   "por": "clausula de NO ENDOSO presente",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "bytes": 1460
+  },
+  "spdx_license-list-data__main__text_Unlicense.txt": {
+   "familia_articulado": null,
+   "por": "sigue sin nombre",
+   "veces_BSD_en_el_texto": 0,
+   "verbos": [
+    "Unlicense: dedicacion al dominio publico"
+   ],
+   "bytes": 1211
+  },
+  "wiedehopf_readsb__master__LICENSE": {
+   "familia_articulado": "BSD-2",
+   "por": "sin clausula de no endoso ni de anuncio",
+   "veces_BSD_en_el_texto": 1,
+   "verbos": [
+    "BSD: «Redistribution and use … are permitted»"
+   ],
+   "bytes": 2155
+  }
+ },
+ "contradicciones": [
+  [
+   "ZUGFeRD_mustangproject__master__LICENSE",
+   "Apache-2.0",
+   "BSD-3"
+  ],
+  [
+   "Hsuant_LifeLens__main__LICENSE",
+   "CC-BY-NC-4.0",
+   "MIT-0"
+  ],
+  [
+   "hyperknot_openfreemap__main__LICENSE.md",
+   "BSD-3",
+   "MIT"
+  ],
+  [
+   "ryersondmp_sa11y__master__LICENSE.md",
+   "GPL",
+   "MIT"
+  ],
+  [
+   "ushahidi_platform__main__LICENSE.md",
+   "AGPL-3.0",
+   "GPL-3.0"
+  ]
+ ]
+}

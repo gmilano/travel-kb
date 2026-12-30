@@ -1,0 +1,179 @@
+{
+ "n_cuerpos": 396,
+ "residuo_v5": 16,
+ "residuo_v6": 12,
+ "residuo_v6_lista": [
+  "Project-OSRM_osrm-backend__master__LICENSE.TXT",
+  "judsonmitchell_ClinicCases__master__README.md",
+  "ledger_ledger__main__LICENSE.md",
+  "openimis_openimis-be_py__main__LICENSE.md",
+  "openimis_openimis-dist_dkr__main__LICENSE.md",
+  "openimis_openimis-fe_js__main__LICENSE.md",
+  "phpvms_phpvms__main__LICENSE",
+  "python-metar_python-metar__main__LICENSE",
+  "sfomuseum_go-bcbp__main__LICENSE",
+  "spdx_license-list-data__main__text_BSD-3-Clause.txt",
+  "spdx_license-list-data__main__text_Unlicense.txt",
+  "wiedehopf_readsb__master__LICENSE"
+ ],
+ "nc_nombrados": {
+  "Hsuant_LifeLens__main__LICENSE": "CC-BY-NC-4.0",
+  "ClickHouse_adsb.exposed__main__LICENSE": "CC-BY-NC-SA-4.0",
+  "tbsalling_aismessages__master__LICENSE": "CC-BY-NC-SA-4.0",
+  "chris-dworschak_acled.api__master__LICENSE.md": "CC-BY-NC-4.0"
+ },
+ "regresiones_familia": [],
+ "regresiones_concesion": [],
+ "nuevos_concede": [
+  "OpenTripPlanner_OpenTripPlanner__master__LICENSE",
+  "TaskarCenterAtUW_AccessMap__main__LICENSE",
+  "hsdn_metar-taf__master__LICENSE",
+  "hsdn_metar-taf__master__README.md",
+  "mgoberfield_GIFTs__master__LICENSE.md",
+  "openimis_openimis-be_py__main__LICENSE.md",
+  "openimis_openimis-dist_dkr__main__LICENSE.md",
+  "openimis_openimis-fe_js__main__LICENSE.md",
+  "opentripplanner_OpenTripPlanner_LICENSE",
+  "opentripplanner_OpenTripPlanner__dev-2.x__LICENSE",
+  "opentripplanner_OpenTripPlanner__master__LICENSE",
+  "ushahidi_platform__main__LICENSE.md"
+ ],
+ "fsf8": {
+  "opentripplanner/OpenTripPlanner": [
+   [
+    "OpenTripPlanner_OpenTripPlanner__master__LICENSE",
+    false,
+    true,
+    "LGPL"
+   ],
+   [
+    "OpenTripPlanner_OpenTripPlanner__master__README.md",
+    false,
+    false,
+    null
+   ],
+   [
+    "opentripplanner_OpenTripPlanner__dev-2.x__LICENSE",
+    false,
+    true,
+    "LGPL"
+   ],
+   [
+    "opentripplanner_OpenTripPlanner__master__LICENSE",
+    false,
+    true,
+    "LGPL"
+   ],
+   [
+    "opentripplanner_OpenTripPlanner__master__README.md",
+    false,
+    false,
+    null
+   ]
+  ],
+  "ushahidi/platform": [
+   [
+    "ushahidi_platform__main__LICENSE.md",
+    false,
+    true,
+    "AGPL-3.0"
+   ],
+   [
+    "ushahidi_platform__main__README.md",
+    false,
+    false,
+    null
+   ]
+  ],
+  "TaskarCenterAtUW/AccessMap": [
+   [
+    "TaskarCenterAtUW_AccessMap__main__LICENSE",
+    false,
+    true,
+    "GPL"
+   ],
+   [
+    "TaskarCenterAtUW_AccessMap__main__README.md",
+    false,
+    false,
+    null
+   ]
+  ],
+  "hsdn/metar-taf": [
+   [
+    "hsdn_metar-taf__master__LICENSE",
+    false,
+    true,
+    "GPL"
+   ],
+   [
+    "hsdn_metar-taf__master__README.md",
+    false,
+    true,
+    "GPL"
+   ]
+  ],
+  "mgoberfield/GIFTs": [
+   [
+    "mgoberfield_GIFTs__master__COPYING",
+    true,
+    true,
+    "GPL-3.0"
+   ],
+   [
+    "mgoberfield_GIFTs__master__LICENSE.md",
+    false,
+    true,
+    "GPL"
+   ],
+   [
+    "mgoberfield_GIFTs__master__README.md",
+    false,
+    false,
+    null
+   ]
+  ],
+  "openimis/openimis-be_py": [
+   [
+    "openimis_openimis-be_py__main__LICENSE.md",
+    false,
+    true,
+    null
+   ],
+   [
+    "openimis_openimis-be_py__main__README.md",
+    false,
+    false,
+    null
+   ]
+  ],
+  "openimis/openimis-dist_dkr": [
+   [
+    "openimis_openimis-dist_dkr__main__LICENSE.md",
+    false,
+    true,
+    null
+   ],
+   [
+    "openimis_openimis-dist_dkr__main__README.md",
+    false,
+    false,
+    null
+   ]
+  ],
+  "openimis/openimis-fe_js": [
+   [
+    "openimis_openimis-fe_js__main__LICENSE.md",
+    false,
+    true,
+    null
+   ],
+   [
+    "openimis_openimis-fe_js__main__README.md",
+    false,
+    false,
+    null
+   ]
+  ]
+ }
+}

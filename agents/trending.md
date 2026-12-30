@@ -14,6 +14,75 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 134: 🥇🥇🥇 **El residuo del lector no es una fila que falte en la tabla: seis de sus doce cuerpos no contienen la cadena «BSD» ni una sola vez, y una tabla de títulos no puede nombrarlos jamás**
+
+> **Serie de ruido #74.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 73) + 1` —
+> **el campo va 50 ids por debajo, vigésima pasada consecutiva.** Leerlo solo habría re-emitido
+> 50 ids ya en uso.
+> Sobre sellado en `5ab7595` **antes de la primera búsqueda**; marcador en
+> `compose/predictions_pasada134_scored.md`, en su propio commit. **El sobre no se anota nunca.**
+> Instrumentos: `compose/lector_concesion_v6.py`, `compose/pasada134_tabla.py`,
+> `compose/pasada134_articulado.py`, `compose/pasada134_filas.py` (los cuatro, **cero red**),
+> `compose/pasada134_mayusculas.py` y `compose/pasada134_concesiones.py` (con red).
+
+**MARCADOR: 4 ACIERTO · 2 REFUTADA · 1 CONTROL** — y, como en la 133, **lo que más vale son las
+refutadas**, con un matiz nuevo y peor: **uno de los cuatro aciertos es VACÍO.**
+
+### 1. 🔴 `134-P4` se cumplió, y no midió nada: el único repositorio que «recuperó» ya estaba recuperado
+
+El bar sellado era *«≥ 1 de una muestra declarada de 30 recupera concesión al barrer la
+extensión en MAYÚSCULAS»*. Resultado: **1 de 30, en 296 peticiones** — y el 1 es
+[`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend), **el mismo que la
+133 ya había recuperado con `LICENSE.TXT` y que seguía marcado como pendiente sólo porque el
+JSON del reconstruido guarda el estado ANTERIOR a su propio arreglo.**
+
+🔑 **Repositorios NUEVOS recuperados: 0, al precio de 296 peticiones.** El bar está satisfecho y
+la pregunta sigue sin respuesta. ⇒ `Patrón 276`, que es **`89-P1` de `retail` con otro disfraz**:
+*un bar que una respuesta YA CONOCIDA puede satisfacer se cumple sin medir nada*. Allí fue una
+clase residual en la taxonomía; aquí es un caso ya resuelto dentro de la población.
+🔴 **Consecuencia operativa, dicha sin rodeos: la nominación 3 de la 133 —barrer los ~100 slugs
+restantes, ~1.000 peticiones— queda RETIRADA. Esta pasada compró la respuesta con el 30 % de la
+muestra: el canal de las mayúsculas está agotado y sólo quedaba OSRM, que ya se había cobrado.**
+
+### 2. Las cuatro licencias NO COMERCIALES quedan nombradas, y el bar que las pedía cae igual
+
+`134-P1` **REFUTADA**: residuo **16 → 12**, bar *< 8*. Las **4 CC BY-NC** quedan nombradas
+(`CC-BY-NC-SA-4.0` ×2, `CC-BY-NC-4.0` ×2), **0 regresiones** de familia y **0** de concesión, y
+el **control de ORDEN** —el riesgo que el sobre nombró antes de medir— pasa. Ver `agents/top.md`
+para la tabla y `Patrón 273` para por qué añadir filas no podía bastar.
+
+### 3. `134-P2` ACIERTO a 8 de 8, tras un `132-D1` cometido dentro del arreglo de `132-D1`
+
+El aviso corto de la FSF (*«is free software: you can redistribute it and/or modify»*) pasa a
+`VERBO_OTORGA` y **los 8 repositorios conceden, con 0 regresiones sobre los 99** que ya
+concedían. 🔴 **La primera versión devolvió 7 de 8** porque escribí un **espacio literal** entre
+«and/or» y «modify»: `opentripplanner/OpenTripPlanner` parte la línea justo ahí. ⇒ `134-D1`.
+**Y la predicción del sobre sobre `openimis` se cumplió:** los 3 repos de `openimis` **conceden y
+siguen sin nombre de familia**, así que el titular honesto no es «8 de 8» sino **«8 conceden y 3
+siguen sin nombre»**.
+
+### 4. `134-P3` ACIERTO a 102 celdas, con fichero y línea
+
+**102 de 323** filas publicadas con marcador de no-concesión dicen algo que el fichero del
+repositorio contradice; **51 repositorios distintos**; `agents/top.md` y `repos/foundations.md`
+con **29 cada uno**. Contado, **no reescrito**. Ver `repos/foundations.md`.
+
+### 5. `134-P5` ACIERTO a 2 de 3, y Japón falló por donde el sobre dijo
+
+Regulación APAC **por país** contra dominios oficiales: **China** (medidas provisionales de IA
+generativa, vigentes desde el 2023-08-15, con obligación de registro de algoritmo) y
+**Singapur** (IMDA, *Model AI Governance Framework for Agentic AI* **v1.5, 20 de mayo de 2026**)
+✅. **Japón** se encontró, está fechado (2025-12-19, art. 13) y es **explícitamente voluntario**:
+soft law, no norma. **Exactamente lo que el sobre predijo.** Ver `intel/market.md`.
+
+### 6. 🔴 El canal global de repositorios se agotó: 7 verificados, 0 nuevos, 0 filas añadidas
+
+`134-P6` **REFUTADA a 0**. Los 7 repositorios verificados con la licencia **leída del fichero**
+ya estaban todos en esta KB. **No se añade ni una fila**, y se dice en vez de rellenar.
+`134-P7` **CONTROL**: el canal regional vuelve a dar **0 repositorios publicables**
+(**vigésima** saturación), **con control positivo pasando en la misma corrida** — las consultas
+globales sí devolvieron repositorios verificables, así que el 0 regional significa algo.
+
 ## 2026-12-30 — pasada 133: 🥇🥇🥇 **Cuatro licencias Creative Commons NO COMERCIALES estaban archivadas como «concede» sin nombre de familia, y la causa es que la tabla del lector no tiene ni una entrada NonCommercial**
 
 > **Serie de ruido #73.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 72) + 1` —

@@ -27142,3 +27142,134 @@ El canal **regional** devolvió **6 filas** (APAC 3, LATAM 3), **todas de ≤ 1�
    licencias NO COMERCIALES como aviso a quien fuera a construir encima, y este repositorio no
    declara nada en absoluto — ni permisivo ni restrictivo.** **Bloqueo nombrado, decisión del
    dueño.**
+
+## Añadido 2026-12-30 (pasada 134) — cinco pasadas añadieron filas a una tabla de títulos para nombrar ficheros que no llevan título, y un bar se cumplió con un caso que ya estaba resuelto
+
+> **Serie de ruido #74.** Sobre sellado en `5ab7595` **antes de la primera búsqueda**; marcador
+> en `compose/predictions_pasada134_scored.md`, en su propio commit, y **el sobre no se anota
+> nunca**. Instrumentos de esta pasada: `compose/lector_concesion_v6.py`,
+> `compose/pasada134_tabla.py`, `compose/pasada134_articulado.py`, `compose/pasada134_filas.py`
+> (**cero red**), `compose/pasada134_mayusculas.py`, `compose/pasada134_concesiones.py` (red).
+> **MARCADOR: 4 ACIERTO · 2 REFUTADA · 1 CONTROL**, y **uno de los cuatro aciertos es vacío**.
+
+### 1. 🥇🥇🥇 El residuo no era una tabla incompleta: era una pregunta mal hecha
+
+`134-P1` pedía que el residuo `CONCEDE + familia None` bajara **por debajo de 8** añadiendo la
+familia **NonCommercial**. Bajó **16 → 12**: **REFUTADA**. Las **4 licencias CC BY-NC quedan
+nombradas** —que era la consecuencia que importaba, porque son las que **prohíben facturar**— con
+**0 regresiones** y con un **control de ORDEN** que impide que una NC vuelva a salir permisiva.
+
+Pero el bar cayó porque **6 de los 12 cuerpos que quedan no contienen la cadena «BSD» ni una
+sola vez**. El texto canónico BSD **no se nombra a sí mismo**. ⇒ `Patrón 273`: **antes de añadir
+una fila a una tabla de títulos, comprobar que el título existe en el fichero.** Cinco pasadas
+gastadas en filas; ésta es la primera que mide que para esta clase las filas no pueden funcionar.
+
+### 2. 🥇🥇 Y el canal que sí los nombra se equivoca hacia lo permisivo
+
+Nombrar por **articulado** (cláusulas BSD contadas, `MIT` vs `MIT-0`, abreviaturas) nombra **11
+de 12** — y **contradice al título en 5 de los 396**.
+[`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) se titula `CC BY-NC 4.0 License`, concede
+con **la frase del MIT** y prohíbe el uso comercial dos párrafos más abajo: **el canal del verbo
+lo llama MIT, el del título lo llama CC BY-NC, y para un estudio que factura son respuestas
+opuestas.** ⇒ `Patrón 274`: los dos canales se corren juntos y **el desacuerdo es una bandera,
+no un empate que resolver** (`Receta P134-1`). **No se cableó dentro del lector y no se reescribió
+ninguna celda** (`128-P1`).
+
+### 3. 🔴 Un acierto vacío, y la nominación que se retira por haberlo medido
+
+`134-P4` selló *«≥ 1 de 30 recupera concesión barriendo la extensión en MAYÚSCULAS»* y midió
+**1 de 30 en 296 peticiones**. El 1 es `Project-OSRM/osrm-backend`, **que la 133 ya había
+recuperado** y que seguía apareciendo como pendiente sólo porque el JSON del reconstruido guarda
+el estado **anterior a su propio arreglo**. **Repositorios nuevos: 0.** ⇒ `Patrón 276`
+(= `89-P1` de `retail`, otro disfraz). 🔴 **La nominación 3 de la 133 —~1.000 peticiones sobre los
+~100 slugs restantes— queda RETIRADA: esta pasada compró la respuesta con el 30 % de la muestra.**
+
+### 4. Dos arreglos de blanco, opuestos, en la misma pasada
+
+`134-D1`: un **espacio literal** entre «and/or» y «modify» dejó a OTP fuera ⇒ 7 de 8; **había que
+dejar cruzar el salto de línea**. `134-D3`: `\s*` entre nombre y versión hizo que el **número de
+SECCIÓN «2.»** de la LGPL-3.0 se leyera como **versión** ⇒ **`odoo/odoo` como `GPL-2.0`**, que
+**invierte** la recomendación que esta KB publica sobre Odoo; **había que impedírselo**.
+⇒ `Patrón 275`. 🔑 **La lección de la 132 aplicada sin pensar PRODUJO el defecto de la 134.**
+
+### 5. Las 102 celdas que el lector contradice, nombradas con fichero y línea
+
+`134-P3` **ACIERTO a 102** (bar ≥ 30): de **323** filas publicadas con marcador de no-concesión,
+**102 celdas** dicen algo que el fichero del repositorio contradice, sobre **51 repositorios**;
+`agents/top.md` y `repos/foundations.md` con **29 cada uno**; `odoo/odoo` con **8 celdas** él
+solo. **Contadas, no reescritas.** 🔴 Y el instrumento casi publica **0**: filtraba
+`veredicto == "CONCEDE"` cuando el veredicto real es `CONCEDE:<familia>` (`134-D4`). **Un 0 es
+indistinguible de «aquí no pasa nada»**, y lo único que lo atrapó fue **imprimir el reparto de
+veredictos antes de filtrar**.
+
+### 6. La regulación APAC existe y la consulta regional no la ve — dos pasadas seguidas
+
+`134-P5` **ACIERTO a 2 de 3**. Por `allowed_domains` contra dominios oficiales: **China**
+(medidas provisionales de IA generativa, vigentes desde **2023-08-15**, con **registro de
+algoritmo**) y **Singapur** (**IMDA, *Model AI Governance Framework for Agentic AI*, v1.5 del
+2026-05-20**, que pide **acotar los poderes del agente** y **aprobación humana en los puntos
+significativos** — el documento más directamente aplicable a un agente que reserva y paga).
+**Japón**: encontrado y fechado (2025-12-19, art. 13) pero **soft law explícito**, exactamente
+como el sobre predijo. **La consulta regional, mientras tanto, devolvió una sola medida y no era
+de IA** (la multa antimonopolio a Trip.com).
+
+### 7. 🔴 El canal global de repositorios se agotó, y no se rellena
+
+`134-P6` **REFUTADA a 0**: 7 repositorios verificados con la concesión **leída del fichero** y
+**los 7 ya estaban en esta KB**. La 133 sacó 5; ésta, 0. **No se añade ni una fila.**
+`134-P7` **CONTROL**: canal regional **0 publicables**, **vigésima** saturación, **con control
+positivo pasando en la misma corrida**. Dos negativos verificados que se escriben:
+`michaelpersonal/trip-optimizer` (36★) **sin concesión en 30 sondas**, y `pydevcasts/travelai`
+**muerto** aunque un agregador lo siga listando.
+
+### 8. El estado del vertical, al cierre de 2026
+
+Lo que las ocho consultas mandadas devuelven este trimestre converge: **la adopción declarada ya
+no es el problema** (NA ~25 % de viajeros, EMEA 50 %, APAC 64 % de viajeros y 79 % de empresas,
+LATAM 89 % de familiaridad), **la reserva real sigue siendo marginal**, y **los tres frenos que
+nombra la propia oferta son privacidad (46 %), coste (42 %) y sistemas heredados (40 %)**
+*[cifras de informes de proveedor, marcadas sin verificar en `intel/market.md`]*. 🔑 **Lo nuevo de
+esta pasada no es un número de adopción: es que dos de las cuatro regiones ya tienen un documento
+que le dice a un agente qué puede decidir sin un humano, y dos no.**
+
+---
+
+### 🥇 NOMINACIONES PARA LA PASADA 135
+
+1. 🥇🥇🥇 **CABLEAR EL LECTOR DE DOS CANALES CON BANDERA DE DESACUERDO** (`Patrón 274`,
+   `Receta P134-1`). *Bar: los tres canales corren juntos sobre los 396 y emiten
+   `(titulo, articulado, concede, DESACUERDO)`; los **5 desacuerdos** salen nombrados, **0
+   cuerpos** que hoy nombran familia cambian de familia, y **ninguna celda se publica con
+   `DESACUERDO` cierto**.* **CERO RED.** 🔴 **Es la más barata y la de mayor consecuencia: lo que
+   evita es publicar como MIT un fichero que prohíbe facturar.**
+2. 🥇🥇 **NOMBRAR LO QUE LA TABLA DE TÍTULOS NO PUEDE** (`Patrón 273`). Los **6 cuerpos sin
+   título** (`osrm-backend`, `ledger`, `phpvms`, `python-metar`, `go-bcbp`, el BSD-3 de SPDX) y
+   la concesión propia de los **3 `openimis`**. *Bar: residuo `CONCEDE + familia None` **por
+   debajo de 5**, con los 6 BSD nombrados por cláusula y **0 contradicciones nuevas
+   introducidas**.* **CERO RED.** 🔴 **Y el `Unlicense` del conjunto de validación de SPDX NO
+   cuenta en el numerador: es `Patrón 276` esperando a que alguien lo cuente.**
+3. 🥇🥇 **UNA TABLA DE CORRECCIÓN PARA LAS 102 CELDAS, SIN BORRAR NADA.** `134-P3` las tiene
+   nombradas con fichero y línea en `compose/pasada134_filas.json`. *Bar: una tabla **añadida**
+   (append-only, cero borrados) que liste las 102 con `fichero:línea`, lo que dice la celda y la
+   familia **leída del fichero**, de modo que un lector encuentre la corrección aunque la celda
+   original siga ahí.* **CERO RED.** 🔑 **Es la forma de ejecutar la nominación 4 de la 133 sin
+   chocar con la regla de cero borrados: no se corrige la celda, se publica el desmentido.**
+4. 🥇 **LOS INSTRUMENTOS QUE FIJAN DENOMINADORES VAN EN `compose/`** (`134-M1`). El sobre citó
+   **289 filas** desde la 133 y esta pasada midió **323** sobre ficheros sin cambios: la 133 lo
+   contó con `scratchpad/enum.py`, **que no está en el repositorio**. *Bar: un
+   `compose/denominadores.py` versionado que imprima todos los denominadores que esta KB publica
+   y cuyos números coincidan con los escritos en la pasada.* **CERO RED.**
+5. 🔴 **REGULACIÓN LATAM POR PAÍS, CON EL CANAL QUE ACABA DE FUNCIONAR.** `134-P5` sacó 2 de 3 en
+   APAC con `allowed_domains` contra dominios oficiales, y **LATAM lleva dos pasadas con el gap
+   declarado y ninguna norma fechada.** *Bar: una norma o proyecto de IA aplicable al sector
+   viaje, **fechado y citado de fuente oficial**, para **≥ 2 de Brasil / México / Chile**
+   (PL 2338 brasileño como primer candidato).* **Probar `gov.br`, `diputados.gob.mx`,
+   `bcn.cl` antes que cualquier consulta regional.**
+6. ⬜ **RETIRADA: la nominación 3 de la 133** (barrer MAYÚSCULAS sobre los ~100 slugs, ~1.000
+   peticiones). **Refutada como canal a 296 peticiones: 0 repositorios nuevos.** No re-nominar
+   sin una grafía nueva que no sea una variante de caja.
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEXAGÉSIMA SEGUNDA pasada.** Decenas de miles
+   de filas bajo **ninguna concesión**. 🔑 **El filo de esta pasada: acaba de publicar que un
+   fichero titulado CC BY-NC concede con la frase del MIT, y que leerlo por el canal equivocado
+   invita a facturar sobre lo que no se puede. Este repositorio no declara nada en absoluto, así
+   que no hay canal correcto con el que leerlo.** **Bloqueo nombrado, decisión del dueño.**

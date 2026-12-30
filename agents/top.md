@@ -9151,3 +9151,134 @@ que un MIT sin título.** ⇒ `Patrón 269`.
 **Lo que NO se hace aquí, dicho antes:** no se reescribe ninguna de esas celdas. `128-P1` manda
 **contar antes de tocar**, y reescribir filas publicadas choca con la regla de cero borrados de esta
 KB. **Queda contado y nominado, no ejecutado.**
+
+## Pasada 134 (2026-12-30) — el residuo NO era una fila que faltaba en la tabla: seis de sus doce cuerpos no contienen la cadena «BSD» ni una sola vez
+
+> **Serie de ruido #74** — ver `agents/trending.md`, publicación canónica.
+> Instrumentos: `compose/lector_concesion_v6.py`, `compose/pasada134_tabla.py` (cero red),
+> `compose/pasada134_articulado.py` (cero red). Sobre sellado en `5ab7595` **antes de la
+> primera búsqueda**; marcador en `compose/predictions_pasada134_scored.md`.
+
+### `134-P1` REFUTADA: el arreglo funciona, nombra las cuatro NO COMERCIALES, y el bar no se cumple
+
+La nominación 1 de la 133 pedía añadir la familia **NonCommercial** a `TITULO` y que el residuo
+`CONCEDE + familia None` cayera **por debajo de 8**. Medido sobre los **396 cuerpos** cacheados:
+
+| | v5 (la 133) | v6 (esta pasada) | bar sellado |
+|---|---|---|---|
+| cuerpos `CONCEDE` + familia `None` | **16** | **12** | **< 8** 🔴 **REFUTADA** |
+| de ellos, licencias NO COMERCIALES sin nombrar | 4 | **0** ✅ | — |
+| regresiones de familia | — | **0** | 0 |
+| regresiones de concesión | — | **0** | 0 |
+
+Las cuatro quedan nombradas, que era la consecuencia que importaba:
+
+| Cuerpo leído | Primera línea | v5 decía | v6 dice |
+|---|---|---|---|
+| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) `main/LICENSE` | *Creative Commons Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-SA-4.0`** |
+| [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) `master/LICENSE` | *Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-SA-4.0`** |
+| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) `master/LICENSE.md` | *Attribution-**NonCommercial** 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-4.0`** |
+| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) `main/LICENSE` | *CC BY-NC 4.0 License* | «concede», **sin nombre** | **`CC-BY-NC-4.0`** |
+
+🔑 **Y el sobre acertó dónde estaba el peligro: en el ORDEN de la tabla, no en el patrón.**
+Sellé que *«si pongo las NC detrás de `CC-BY-SA-4.0`, un CC BY-NC-SA se nombrará permisivo»*.
+Por eso las entradas NC van **delante**, y `-SA`/`-ND` delante del `BY-NC` pelado, y hay un
+**control de ORDEN** en `--autotest` que falla si alguien las reordena. Los cinco controles
+(MIT íntegro, `NOTICE` de Apache, CC BY-NC-SA, aviso corto FSF, aviso corto **con salto de
+línea**) se imprimen en cada corrida.
+
+### 🥇🥇🥇 Por qué el bar no se cumplió: el residuo es OTRA CLASE, y ninguna fila de tabla la alcanza
+
+De los **12** que quedan, **6 son cuerpos cuyas primeras líneas son un AVISO DE COPYRIGHT**, no
+un título. Y el dato que cierra la cuestión, medido con `grep` sobre cada fichero:
+
+| Cuerpo | Bytes | Primera línea | Veces que aparece la cadena «BSD» |
+|---|---|---|---|
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) `master/LICENSE.TXT` | 1.297 | *Copyright (c) 2017, Project OSRM contributors* | **0** |
+| [`ledger/ledger`](https://github.com/ledger/ledger) `main/LICENSE.md` | 1.492 | *Copyright (c) 2003-2025, John Wiegley. All rights reserved.* | **0** |
+| [`phpvms/phpvms`](https://github.com/phpvms/phpvms) `main/LICENSE` | 1.508 | *Copyright (c) 2024, phpvms* | **0** |
+| [`python-metar/python-metar`](https://github.com/python-metar/python-metar) `main/LICENSE` | 1.088 | *Copyright (c) 2004-2018, Tom Pollard* | **0** |
+| [`sfomuseum/go-bcbp`](https://github.com/sfomuseum/go-bcbp) `main/LICENSE` | 1.689 | *Copyright (c) 2025, City and County of San Francisco* | **0** |
+| `spdx/license-list-data` `main/text_BSD-3-Clause.txt` | 1.460 | *Copyright (c) &lt;year&gt; &lt;owner&gt;.* | **0** |
+
+🔑 **El texto canónico BSD no se nombra a sí mismo en ningún sitio.** No es que a la tabla le
+falte la fila «BSD-2»: es que **no hay nada en el fichero contra lo que casarla**. Una tabla de
+TÍTULOS no puede nombrar jamás a un fichero que no lleva título, se le añadan las filas que se
+le añadan. ⇒ `Patrón 273`. **Cinco pasadas de esta KB han añadido filas a esa tabla; esta es la
+primera que mide que para esta clase añadir filas no puede funcionar.**
+
+Y el resto del residuo tampoco son filas que falten: **3 son los `openimis`** (mismo fichero de
+1.852 B, concesión propia redactada a mano que no nombra familia), **1 es el `Unlicense`
+canónico del conjunto de validación de SPDX** (`Patrón 267`), **1 es un `README`** que nunca fue
+un cuerpo de licencia (`judsonmitchell/ClinicCases`, con aviso de deprecación) y **1 es
+`wiedehopf/readsb`**, que dice *«licensed under the GPL, v3»* — una **abreviatura**, no el
+nombre desplegado.
+
+### 🥇 Lo que se midió sin sellarlo: nombrar por ARTICULADO nombra 11 de 12 — y hay que usarlo como RESPALDO, nunca como autoridad
+
+`compose/pasada134_articulado.py` (**no estaba sellado**; se escribió porque la refutación de
+`134-P1` lo exigía) resuelve la familia **por la cláusula operativa**: cuenta las condiciones
+canónicas BSD (anuncio ⇒ BSD-4, no-endoso ⇒ BSD-3, ninguna ⇒ BSD-2) y reconoce abreviaturas.
+**Nombra 11 de los 12.** Sus tres controles —el BSD-3 canónico de SPDX, un BSD-2 sintético y un
+`NOTICE` de Apache en negativo— pasan.
+
+🔴 **Y contradice al título en 5 de los 396. Por eso NO se cablea dentro de `familia()` y
+ninguna celda publicada se reescribe** (`128-P1`: contar antes de tocar):
+
+| Cuerpo | El TÍTULO dice | El ARTICULADO dice | Qué es en realidad |
+|---|---|---|---|
+| `Hsuant/LifeLens` `main/LICENSE` | `CC-BY-NC-4.0` | **`MIT-0`** 🔴 | **Un híbrido escrito a mano**: la frase de concesión del MIT (*«Permission is hereby granted, free of charge»*) con una condición **NonCommercial** añadida debajo |
+| `ZUGFeRD/mustangproject` `master/LICENSE` | `Apache-2.0` | `BSD-3` | Aviso de tercero incrustado |
+| `hyperknot/openfreemap` `main/LICENSE.md` | `BSD-3` | `MIT` | Dos textos en un fichero |
+| `ryersondmp/sa11y` `master/LICENSE.md` | `GPL` | `MIT` | Dos textos en un fichero |
+| `ushahidi/platform` `main/LICENSE.md` | `AGPL-3.0` | `GPL-3.0` | La AGPL nombra a la GPL en su propio articulado |
+
+🥇 **`Hsuant/LifeLens` es el caso que justifica la regla entera.** Un lector que vaya al VERBO
+lo llama **MIT**; un lector que vaya al TÍTULO lo llama **CC BY-NC**. **El fichero concede con la
+frase del MIT y prohíbe el uso comercial dos párrafos más abajo.** Para un estudio que factura,
+las dos lecturas son **opuestas**, y la permisiva es la que sale del canal que esta KB acaba de
+construir. ⇒ `Patrón 274`: **el articulado nombra lo que el fichero CONTIENE, no lo que
+CONCEDE**, y cuando se equivoca se equivoca **hacia lo permisivo**.
+
+### `134-P2` ACIERTO a 8 de 8 — y el fallo que lo dejó en 7 era `132-D1` otra vez, cometido dentro de su propio arreglo
+
+Ver `repos/trending.md` para la medida completa. **Los 8 repositorios del aviso corto de la FSF
+conceden con v6, 0 regresiones sobre los 99** que ya concedían. 🔴 **Pero la primera versión del
+patrón devolvió 7 de 8, y el que faltaba era `opentripplanner/OpenTripPlanner`: escribí un
+ESPACIO LITERAL entre «and/or» y «modify», y el fichero de OTP parte la línea exactamente ahí.**
+Es `132-D1` —la familia del salto de línea que la 132 arregló— **cometida dentro del arreglo de
+la familia del salto de línea.** ⇒ `134-D1`.
+
+### El canal global de repositorios: 7 verificados, **0 nuevos**, y se dice en vez de rellenar
+
+`134-P6` pedía **≥ 2 repositorios de viaje NUEVOS** con la concesión leída del fichero.
+Verificados con `compose/pasada134_concesiones.py` (existencia por `ls-remote`, metadatos por
+`search/repositories`, **licencia leída del fichero** sobre 15 grafías × 2 ramas):
+
+| Repo | ★ | Último push | Campo `license` de la API | Leído del FICHERO | ¿Ya publicado aquí? |
+|---|---|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | 1.322 | 2026-11-30 | MIT | **MIT** ✅ `LICENSE@main` | **sí** |
+| [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | 24.467 | 2026-12-28 | MIT | **MIT** ✅ `LICENSE@master` | **sí** |
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | 1.194 | 2026-12-26 | Apache-2.0 | **Apache-2.0** ✅ `LICENSE@master` | **sí** |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | 120 | 2026-12-24 | MIT | **MIT** ✅ `LICENSE@master` | **sí** |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | 54 | 2026-11-23 | MIT | **MIT** ✅ `LICENSE@main` | **sí** |
+| [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | 26 | 2026-10-13 | Apache-2.0 | **Apache-2.0** ✅ `LICENSE@main` | **sí** |
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | 7 | 2026-09-01 | MIT | **MIT** ✅ `LICENSE@main` | no — **7★, no se publica** |
+
+🔴 **`134-P6` REFUTADA a 0.** Siete repositorios verificados y **los siete que superan el piso de
+estrellas ya estaban en esta KB**. El sobre predijo *«rendimiento decreciente, 2 ó 3, y lo digo
+antes de verlo»*: **el rendimiento no decreció, se agotó.** Dos pasadas seguidas produciendo
+(5 en la 133) y cero en esta. 🔑 **No se añade ni una fila. Rellenar con lo que ya está escrito,
+o con un repositorio de 7★, sería padding con una licencia verificada encima — que sigue siendo
+padding** (la lección que `retail` compró en su pasada 89).
+
+**Dos negativos verificados, que se escriben porque un negativo medido es información:**
+`michaelpersonal/trip-optimizer` (36★, vivo) **no tiene concesión en 30 sondas** — 15 grafías ×
+2 ramas, ninguna responde; y [`pydevcasts/travelai`](https://github.com/pydevcasts/travelai),
+que un agregador (`awesome.ecosyste.ms`) sigue listando, **está MUERTO: `ls-remote` falla.**
+
+🔴 **Y `yealexchen/flyai` por TERCERA pasada consecutiva:** una búsqueda volvió a afirmar hoy que
+es *«fully open source under the MIT license»*, y el fichero **no lo dice en 8 sondas × 2 ramas**
+(todo 404 salvo `README.md`); `search/repositories` no lo indexa aunque `ls-remote` dice que
+vive. **La celda publicada en la línea 1858 de este fichero sigue diciendo lo correcto —
+«declarada MIT, NO verificada por mí»— y se deja como está.**
