@@ -1,0 +1,134 @@
+{
+ "familias_en_TITULO": 24,
+ "familias_distintas": 24,
+ "duplicadas": 0,
+ "con_texto_canonico_SPDX": 24,
+ "SIN_mapa_SPDX": [],
+ "paraguas_sin_version_propia": [
+  "GPL",
+  "LGPL"
+ ],
+ "verbos_declarados_en_VERBO_OTORGA": 13,
+ "familias": [
+  {
+   "familia": "EPL-2.0",
+   "spdx": "EPL-2.0",
+   "paraguas": false
+  },
+  {
+   "familia": "EUPL-1.2",
+   "spdx": "EUPL-1.2",
+   "paraguas": false
+  },
+  {
+   "familia": "OSL-3.0",
+   "spdx": "OSL-3.0",
+   "paraguas": false
+  },
+  {
+   "familia": "AFL-3.0",
+   "spdx": "AFL-3.0",
+   "paraguas": false
+  },
+  {
+   "familia": "MPL-2.0",
+   "spdx": "MPL-2.0",
+   "paraguas": false
+  },
+  {
+   "familia": "LGPL-3.0",
+   "spdx": "LGPL-3.0-only",
+   "paraguas": false
+  },
+  {
+   "familia": "LGPL-2.1",
+   "spdx": "LGPL-2.1-only",
+   "paraguas": false
+  },
+  {
+   "familia": "LGPL",
+   "spdx": "LGPL-2.0-only",
+   "paraguas": true
+  },
+  {
+   "familia": "AGPL-3.0",
+   "spdx": "AGPL-3.0-only",
+   "paraguas": false
+  },
+  {
+   "familia": "GPL-3.0",
+   "spdx": "GPL-3.0-only",
+   "paraguas": false
+  },
+  {
+   "familia": "GPL-2.0",
+   "spdx": "GPL-2.0-only",
+   "paraguas": false
+  },
+  {
+   "familia": "GPL",
+   "spdx": "GPL-1.0-only",
+   "paraguas": true
+  },
+  {
+   "familia": "Apache-2.0",
+   "spdx": "Apache-2.0",
+   "paraguas": false
+  },
+  {
+   "familia": "MIT",
+   "spdx": "MIT",
+   "paraguas": false
+  },
+  {
+   "familia": "BSD-3",
+   "spdx": "BSD-3-Clause",
+   "paraguas": false
+  },
+  {
+   "familia": "BSD-2",
+   "spdx": "BSD-2-Clause",
+   "paraguas": false
+  },
+  {
+   "familia": "ISC",
+   "spdx": "ISC",
+   "paraguas": false
+  },
+  {
+   "familia": "CC-BY-SA-4.0",
+   "spdx": "CC-BY-SA-4.0",
+   "paraguas": false
+  },
+  {
+   "familia": "CC-BY-4.0",
+   "spdx": "CC-BY-4.0",
+   "paraguas": false
+  },
+  {
+   "familia": "CC0",
+   "spdx": "CC0-1.0",
+   "paraguas": false
+  },
+  {
+   "familia": "ODbL",
+   "spdx": "ODbL-1.0",
+   "paraguas": false
+  },
+  {
+   "familia": "Unlicense",
+   "spdx": "Unlicense",
+   "paraguas": false
+  },
+  {
+   "familia": "BUSL",
+   "spdx": "BUSL-1.1",
+   "paraguas": false
+  },
+  {
+   "familia": "Elastic",
+   "spdx": "Elastic-2.0",
+   "paraguas": false
+  }
+ ]
+}
