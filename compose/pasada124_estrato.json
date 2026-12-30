@@ -1,0 +1,155 @@
+{
+ "total_candidatos": 244,
+ "estrato_30": [
+  {
+   "slug": "Qloapps/QloApps",
+   "linea": 18,
+   "licencia_publicada": "OSL-3.0"
+  },
+  {
+   "slug": "liketrek/TREK",
+   "linea": 19,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "odoo/odoo",
+   "linea": 20,
+   "licencia_publicada": "LGPL-3.0"
+  },
+  {
+   "slug": "Kamra-PMS/kamra-pms",
+   "linea": 21,
+   "licencia_publicada": "Apache-2.0"
+  },
+  {
+   "slug": "TelivityAI/haip",
+   "linea": 22,
+   "licencia_publicada": "Apache-2.0"
+  },
+  {
+   "slug": "headwaymaps/headway",
+   "linea": 23,
+   "licencia_publicada": "Apache-2.0"
+  },
+  {
+   "slug": "jpatokal/openflights",
+   "linea": 24,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "Felix-au/SyncZen-Cloud",
+   "linea": 25,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "peeraseepat-cell/open-hotel-pms",
+   "linea": 26,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "digital-druid/hoteldruid",
+   "linea": 34,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "moizkamran/ExcursioX",
+   "linea": 35,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "OneBusAway/onebusaway-application-modules",
+   "linea": 172,
+   "licencia_publicada": "Apache-2.0"
+  },
+  {
+   "slug": "hove-io/navitia",
+   "linea": 173,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "linea": 174,
+   "licencia_publicada": "LGPL-3.0"
+  },
+  {
+   "slug": "enroute-mobi/ara",
+   "linea": 175,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "GIScience/openrouteservice",
+   "linea": 257,
+   "licencia_publicada": "LGPL-3.0"
+  },
+  {
+   "slug": "sozialhelden/wheelmap-frontend",
+   "linea": 258,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "TaskarCenterAtUW/workspaces-backend",
+   "linea": 267,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "adamf/jetway",
+   "linea": 334,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "adamf/wholesky",
+   "linea": 335,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "AxelUser/carry-fit",
+   "linea": 336,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "ZUGFeRD/mustangproject",
+   "linea": 437,
+   "licencia_publicada": "Apache-2.0"
+  },
+  {
+   "slug": "wmixvideo/nfe",
+   "linea": 438,
+   "licencia_publicada": "Apache-2.0"
+  },
+  {
+   "slug": "OCA/l10n-brazil",
+   "linea": 439,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "OCA/l10n-mexico",
+   "linea": 440,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "automationsmanufaktur-labs/open-invoice-germany",
+   "linea": 442,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "Speicherstadt/belegt",
+   "linea": 443,
+   "licencia_publicada": "AGPL-3.0"
+  },
+  {
+   "slug": "open-condo-software/condo",
+   "linea": 587,
+   "licencia_publicada": "MIT"
+  },
+  {
+   "slug": "senatroxx/OpenKos",
+   "linea": 588,
+   "licencia_publicada": "Apache-2.0"
+  },
+  {
+   "slug": "Gribadan/RentTools",
+   "linea": 589,
+   "licencia_publicada": "MIT"
+  }
+ ]
+}

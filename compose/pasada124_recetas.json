@@ -1,0 +1,1818 @@
+{
+ "ficheros": {
+  "agents/top.md": {
+   "bloques": 478,
+   "con_qloapps": 4
+  },
+  "agents/trending.md": {
+   "bloques": 310,
+   "con_qloapps": 2
+  },
+  "repos/foundations.md": {
+   "bloques": 545,
+   "con_qloapps": 19
+  },
+  "repos/trending.md": {
+   "bloques": 442,
+   "con_qloapps": 18
+  },
+  "verticals/solutions.md": {
+   "bloques": 354,
+   "con_qloapps": 91
+  },
+  "intel/market.md": {
+   "bloques": 810,
+   "con_qloapps": 14
+  },
+  "intel/trends.md": {
+   "bloques": 1101,
+   "con_qloapps": 23
+  },
+  "compose/patterns.md": {
+   "bloques": 532,
+   "con_qloapps": 26
+  }
+ },
+ "clases": {
+  "E_SOLO_CITA_QLOAPPS": 113,
+  "B_RECOMIENDA_MODULO_CON_AVISO": 14,
+  "C_NOMBRA_MODULO_SIN_RECOMENDAR": 34,
+  "D_EXTIENDE_SIN_NOMBRAR_MODULO": 32,
+  "A_RECOMIENDA_MODULO_SIN_AVISO": 4
+ },
+ "miembros": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 274,
+   "titulo": "Re-medición 2026-11-23 — control anti-fabricación",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1884,
+   "titulo": "La trampa de licencia de este plano, y es doble",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6932,
+   "titulo": "`96-P5` — el lector arreglado, puntuado POR BYTES",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8496,
+   "titulo": "🔴 El agente más importante de este vertical NO es un agente, y su licencia no es la que esta KB publica",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 17,
+   "titulo": "2026-12-30 — pasada 123: 🥇🥇🥇 **Los dos canales de búsqueda están agotados a la vez por primera vez (`123-P5` REFUTADA en",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 5826,
+   "titulo": "Límite de instrumento, nuevo y acotado",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 209,
+   "titulo": "Plano de visibilidad agentic — el vocabulario que el agente lee",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2459,
+   "titulo": "Piso 2 — El PMS permisivo del vertical, que no modela nada de este plano",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2468,
+   "titulo": "La medición negativa, anclada, que define el hueco",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2968,
+   "titulo": "Hueco declarado de esta pasada, no ausencia del producto",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4202,
+   "titulo": "Clasificación hotelera — el sustrato que sí existe, y el catálogo que nadie cargó (2026-12-10, pasada 48)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4467,
+   "titulo": "🟢 Metrología: invariantes de licencia confirmados y DOS NUEVOS publicados",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5012,
+   "titulo": "🥇🥇 `R59-3` — el hueco de la licencia lo ocupa el permiso de LO QUE EL REPOSITORIO DISTRIBUYE",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5171,
+   "titulo": "Censo de licencias por bytes de la pasada 62",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5359,
+   "titulo": "`R65-4` — sexta causa de desacuerdo insignia/blob: el fichero es un AVISO o un PUNTERO, no la PLANTILLA",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5595,
+   "titulo": "Ramas por defecto no estándar (clonar con `-b main` falla)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5626,
+   "titulo": "Plano de la posición (ADS-B) — 🔴 NO HAY NADA PERMISIVO EN LA CABEZA",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6084,
+   "titulo": "Añadido pasada 78 (2026-12-19) — el sustrato del plano contractual: dos plataformas líderes y las dos son COPYLEFT DE RE",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6348,
+   "titulo": "🔴 TRAMPA DE IDENTIDAD RE-CONFIRMADA: UNA FILA QUE SERÍAN DOS",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7388,
+   "titulo": "🔍 Pasada 101 (2026-12-29) — **la «saturación regional» de 18 pasadas era del CANAL DE BÚSQUEDA, no del inventario: un fi",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7479,
+   "titulo": "📌 Lo medido sobre la base fundacional, y lo que sigue sin aparecer",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7505,
+   "titulo": "Añadido pasada 103 (2026-12-29) — base de plataforma y **el primer DATASET de la región**",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8720,
+   "titulo": "Verificación del arreglo, sobre los tres casos que lo motivaron",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8736,
+   "titulo": "🥇🥇 Canal nuevo: listar directorios sin API y sin bajar código",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8758,
+   "titulo": "🔴 `Patrón 228` ya no es una rareza: es la norma del PMS hotelero",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 16,
+   "titulo": "2026-12-30 — pasada 123: 🥇🥇🥇 **Una misma `license.txt` da AGPL-3.0 en `main` y Apache-2.0 en `develop` del MISMO reposit",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 43,
+   "titulo": "`Patrón 228` ya no es una rareza: es la norma del hospitality",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 51,
+   "titulo": "🥇🥇 Canal nuevo: listar un directorio ajeno sin API",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 75,
+   "titulo": "2026-12-30 — pasada 122: 🥇🥇🥇 **Dos cegueras apiladas sobre la fila insignia de 14.500★, y las dos se cierran: `QloApps` ",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2425,
+   "titulo": "2026-12-19 — pasada 78: cuatro defectos del MEDIDOR en una sola pasada, y la INSIGNIA de GitHub ganó tres veces",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2873,
+   "titulo": "2026-12-14 — pasada 69: el `cron` de los lunes que mantiene el dato FRESCO y la atribución AÑOS VIEJA",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3304,
+   "titulo": "Censo de licencias por bytes",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3364,
+   "titulo": "2026-12-14 — pasada 60: dieciséis longitudes MIT con un TRÍO en 1.065 B, Apache-2.0 cuádruple byte-idéntico, la TERCERA ",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3767,
+   "titulo": "2026-12-11 — quincuagesimosegunda pasada (plano de la franja horaria aeroportuaria: **EL NORMALIZADOR MIT DE LA FLOTA ES",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4029,
+   "titulo": "⚠️ Correcciones de canal: tres repos que una fuente de 2026 presentó como vivos",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4268,
+   "titulo": "⇒ LA REGLA, Y EL CONTROL QUE LA VALIDA",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4316,
+   "titulo": "2026-12-09 — cuadragesimoséptima pasada (plano de los derechos del pasajero aéreo: DOS espejos de Derecho de la UE con D",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6470,
+   "titulo": "2026-12-03 — vigesimocuarta pasada (plano del tiempo compartido: el censo completo son 22 repos y 12 estrellas, 18 sin n",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6565,
+   "titulo": "La trampa del vertical, reproducida por segunda pasada consecutiva",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6649,
+   "titulo": "El más estrellado del vertical, y la trampa",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 7227,
+   "titulo": "2026-11-28 — decimotercera pasada (plano de la unidad regulada: la capa de operación está sana y la de cumplimiento no e",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 7737,
+   "titulo": "2026-11-23",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 7781,
+   "titulo": "2026-11-21",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 14,
+   "titulo": "Plataformas recomendadas",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 29,
+   "titulo": "⚠️ Lo que los listados recomiendan y no conviene tomar",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 37,
+   "titulo": "Cómo customizar con AI",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 99,
+   "titulo": "Lo que agregó la tercera pasada del 2026-11-23",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 122,
+   "titulo": "Lo que agregó la cuarta pasada del 2026-11-23",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 161,
+   "titulo": "Lo que agregó la quinta pasada del 2026-11-23",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 247,
+   "titulo": "No hay plataforma vertical de viaje accesible open source — hay piezas",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 293,
+   "titulo": "Dónde enchufa esto en las plataformas que esta KB ya recomienda",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 372,
+   "titulo": "Lo que existe como plataforma abierta y se puede customizar",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 429,
+   "titulo": "No hay plataforma de facturación de viaje open source — pero sí hay motor fiscal maduro",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 513,
+   "titulo": "Dónde enchufa esto en las plataformas que esta KB ya recomienda",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 555,
+   "titulo": "⚠️ Corrección a esta KB: Kamra es Apache-2.0, no AGPL-3.0",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 581,
+   "titulo": "Las plataformas del plano",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 610,
+   "titulo": "Plano de la tripulación — qué se puede personalizar y qué hay que comprar (2026-11-29, decimocuarta pasada)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 775,
+   "titulo": "Liquidación interlineal — el plano sin plataforma, y hay que decirlo en la primera reunión (2026-11-30)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 868,
+   "titulo": "La recomendación de arquitectura, y el motivo es de licencia",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1004,
+   "titulo": "Las plataformas, contra lo que este plano necesita",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1090,
+   "titulo": "No hay plataforma de franjas. Hay dos PMS Apache-2.0 y una trampa de licencia",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1211,
+   "titulo": "Plataformas del plano del tiempo compartido — lo que se puede customizar y lo que hay que construir (2026-12-03, pasada ",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1224,
+   "titulo": "Lo que hay que decirle al cliente en la primera reunión",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1343,
+   "titulo": "Capa de plataforma para el plano del pasivo de fidelización (vigesimoséptima pasada, 2026-12-03)",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1353,
+   "titulo": "La advertencia de licencia de esta pasada: QloApps no es permisivo",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1546,
+   "titulo": "Lo que NO se pudo verificar en esta pasada",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1608,
+   "titulo": "Pasada 32 — plataformas sobre las que se puede montar el plano del menor que cruza la frontera",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2050,
+   "titulo": "El nivel de plataforma: 24 consultas de código, 23 ceros exactos y UN acierto que NO es del plano",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2070,
+   "titulo": "Lo que el nivel de plataforma SÍ aporta, y es más de lo que el cero sugiere",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2085,
+   "titulo": "La capa que ninguna plataforma trae y que es el producto",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2138,
+   "titulo": "Sobre qué montar, si el cliente decide construir",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2337,
+   "titulo": "⛔ Lo que este plano NO es, para que nadie lo venda mal",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2372,
+   "titulo": "Las plataformas, con la licencia LEÍDA (cerrando una brecha que la 46.ª declaró sin medir)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2425,
+   "titulo": "Clasificación hotelera — plataformas donde enchufar el clasificador (2026-12-10, pasada 48)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2558,
+   "titulo": "Dónde se enchufa el intercambio de distribución (2026-12-10, pasada 50)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2580,
+   "titulo": "⚠️ Lo que NO es open source, y se presenta como si lo fuera",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2594,
+   "titulo": "Dónde se enchufa el *gate* de superficie antes de volar (2026-12-11, pasada 51)",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2629,
+   "titulo": "Dónde se enchufa el *gate* de franja horaria (2026-12-11, pasada 52)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2645,
+   "titulo": "⚠️ Lo que un listado recomendaría aquí y no conviene tomar",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2696,
+   "titulo": "Plano de la alegación ambiental (pasada 54, 2026-12-13) — la plataforma donde el deber se incumple existe; el campo dond",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2740,
+   "titulo": "§55 — Plataformas reales del padrón y del alojamiento (pasada 55, 2026-12-14): el dato abierto no basta si su LICENCIA p",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2780,
+   "titulo": "Capa de alojamiento — y la novedad: ya hay PMS permisivo",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2815,
+   "titulo": "Pasada 57 (2026-12-14) — plataformas reales sobre las que montar IA, y la licencia que una búsqueda web no sabe leer",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2823,
+   "titulo": "Plataformas verticales reales, con su licencia del censo",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2850,
+   "titulo": "Añadido 2026-12-14 (pasada 58) — plataformas verticales reales, con licencia por bytes y DOS correcciones a lo que dicen",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2865,
+   "titulo": "🔴 Las dos correcciones, y las dos venían de resúmenes de búsqueda",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2918,
+   "titulo": "Pasada 60 (2026-12-14) — dónde se enchufa la procedencia del dato meteorológico en una vertical",
+   "clase": "A_RECOMIENDA_MODULO_SIN_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2948,
+   "titulo": "Plataformas reales sobre las que montar el deber español — 2026-12-14, pasada 61",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2979,
+   "titulo": "Dónde se enchufa un códec de tarjeta de embarque en una vertical real — 2026-12-14, pasada 62",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3041,
+   "titulo": "Pasada 64 — plataformas reales de hospitalidad y movilidad compartida, con la licencia delante (2026-12-14)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3074,
+   "titulo": "Pasada 65 — dónde se enchufa una especificación de viaje en una vertical real (2026-12-14)",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3128,
+   "titulo": "Añadido 2026-12-14 (pasada 67) — las plataformas verticales, con la rama por defecto y la licencia leídas por bytes",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3151,
+   "titulo": "Lo que esta pasada añade por debajo de la plataforma, y es donde está el problema real",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3209,
+   "titulo": "Plataformas verticales — addendum de la pasada 69 (2026-12-14)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3227,
+   "titulo": "`G69-1` — el hueco de licencia que esta pasada NO cerró",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3255,
+   "titulo": "Plataformas verticales — addendum de la pasada 70 (2026-12-14)",
+   "clase": "A_RECOMIENDA_MODULO_SIN_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3373,
+   "titulo": "Añadido pasada 74 (2026-12-16) — plataformas sobre las que SÍ se puede montar una capa agéntica de viaje",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3385,
+   "titulo": "🔴 La forma de licencia de esta capa, y por qué decide la propuesta antes que la arquitectura",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3412,
+   "titulo": "Añadido pasada 75 (2026-12-17) — las dos plataformas hoteleras reales, y la mejor licenciada tiene la licencia MODIFICAD",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3424,
+   "titulo": "🔴🔴 HALLAZGO — EL ACTIVO MÁS ATRACTIVO DEL CONJUNTO ES EL QUE PEOR SOSTIENE SU PROPIA LICENCIA",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3497,
+   "titulo": "Para alojamiento, lo que sí existe — con la licencia LEÍDA, que cambia la conclusión",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3516,
+   "titulo": "Añadido pasada 78 (2026-12-19) — plataformas reales del vertical contractual, con la cláusula que decide",
+   "clase": "A_RECOMIENDA_MODULO_SIN_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3535,
+   "titulo": "2026-12-19 — pasada 79: las plataformas reales del acceso obligado, y la que `travel` no tiene",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3571,
+   "titulo": "Tier A — plataformas reales que ya operan la puerta, con la licencia LEÍDA",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3650,
+   "titulo": "2026-12-23 — pasada 82: el «Odoo» del alojamiento **existe, tiene 14.690 estrellas y su licencia es la que nadie mira**",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3718,
+   "titulo": "El vertical del intermediario de carga — la celda de producto, medida (2026-12-28, pasada 84)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3733,
+   "titulo": "🔴 La celda de PRODUCTO está vacía, y por quinta vez la regla de las seis celdas explica por qué",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4167,
+   "titulo": "2026-12-29 — pasada 96: **el «Odoo» de este vertical existe, tiene 14.725★ y su licencia OBLIGA A LIBERAR EL SaaS** — `Q",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4173,
+   "titulo": "🥇🥇🥇 `Qloapps/QloApps` — 14.725★, PMS hotelero completo, **OSL-3.0**",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4223,
+   "titulo": "Las plataformas reales de este vertical, por lo que CONCEDEN",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4255,
+   "titulo": "Pasada 97 (2026-12-29) — la consulta de plataformas devolvió el mismo inventario de la 96, y eso ya es un dato",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4282,
+   "titulo": "Pasada 98 (2026-12-29) — la consulta de plataformas devuelve el mismo inventario por TERCERA vez, y esta pasada puede de",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4400,
+   "titulo": "📌 La consulta de plataformas devuelve el mismo inventario por CUARTA vez",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4413,
+   "titulo": "🏭 Pasada 101 (2026-12-29) — **la consulta de plataformas devuelve el mismo inventario por QUINTA vez, y esta pasada deja",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4421,
+   "titulo": "📌 Lo único nuevo de la quinta repetición, y es una precisión que faltaba",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4485,
+   "titulo": "🆕 Lo que el barrido en castellano y portugués dice del VERTICAL, y es un cero útil",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4508,
+   "titulo": "🔴 `Travilo` y `TravelCRM`: SEXTA pasada, y ahora con la razón EXACTA en vez de «sin declaración en la fuente consultada»",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4528,
+   "titulo": "🏭 Pasada 104 (2026-12-29) — 🥇🥇 **el único ERP/CRM de viaje nuevo en seis pasadas es NO COMERCIAL, y los tres canales de ",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4563,
+   "titulo": "2026-12-29 — pasada 105: el estrato de **CHANNEL MANAGER**, que esta KB nombraba y no tenía",
+   "clase": "A_RECOMIENDA_MODULO_SIN_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4589,
+   "titulo": "Pasada 106 (2026-12-29) — OTAIP entra en el estrato vertical; HAIP se busca y no aparece",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4670,
+   "titulo": "📌 Lo que SÍ cambia para un engagement, y no viene de la consulta de verticales",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4684,
+   "titulo": "Lo que cambia para este archivo: el conversor que faltaba debajo",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4805,
+   "titulo": "Verticales del plano de distribución — pasada 113 (2026-12-29)",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4831,
+   "titulo": "Pasada 114 (2026-12-29) — la plataforma de este estrato no es una plataforma: es un servidor REST de siete líneas",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4887,
+   "titulo": "🔑 La conclusión de vertical, que contradice la receta por defecto de esta KB — y la matiza",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4895,
+   "titulo": "Lo que esta pasada NO halló, y lo dice (obligación 82)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4937,
+   "titulo": "Lo que esta pasada NO halló, y lo dice (obligación 82)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5141,
+   "titulo": "🔴 Por qué ninguna de las 121 pasadas lo detectó: la clase `Patrón 227`",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5186,
+   "titulo": "Pasada 122 (2026-12-30) — 🥇🥇🥇 La fila insignia de esta KB era inverificable por DOS cegueras apiladas, y las dos se cier",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5194,
+   "titulo": "Ceguera 1 — `QloApps` no tiene `main` NI `master` (`122-P6`, `Patrón 228` confirmado)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5241,
+   "titulo": "Pasada 123 (2026-12-30) — 🥇🥇🥇 La frase que esta KB vende como LA CLAVE de su vertical es FALSA, y los 24 módulos que imp",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5252,
+   "titulo": "Cómo se midió (canal NUEVO en esta KB)",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5268,
+   "titulo": "Lo que hay realmente en los 61 módulos",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5308,
+   "titulo": "Qué módulos son, y por qué esto decide una propuesta",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 5146,
+   "titulo": "Añadido pasada 109 (2026-12-29) — 🥇🥇 la primera cifra de DINERO del vertical en la región, y el cuello de botella medido",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 9741,
+   "titulo": "Añadido pasada 123 (2026-12-30) — 🥇🥇🥇 La licencia que gobierna el motor de reserva hotelera de este vertical se litiga e",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 18035,
+   "titulo": "Añadido pasada 103 (2026-12-29) — **el Estado como operador de IA de viaje, y el piso de calidad que la 102 no pudo decl",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 19351,
+   "titulo": "Posicionamiento Globant",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 19481,
+   "titulo": "Añadido 2026-12-03 (pasada 22) — posicionamiento en el plano de la franja aeroportuaria",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 19712,
+   "titulo": "Añadido 2026-12-03 (pase 27) — posicionamiento sobre el plano del pasivo de fidelización",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 20861,
+   "titulo": "Gap register — pasada 46",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 20988,
+   "titulo": "📋 Gap register — pasada 47",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 21009,
+   "titulo": "📋 Gap register — pasada 48",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 21293,
+   "titulo": "Market size — addendum de la pasada 52 (coordinación de franjas horarias)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 22734,
+   "titulo": "Huecos declarados de la pasada 69 (un hueco informado es información; el silencio parece cobertura)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 23516,
+   "titulo": "Huecos declarados de la pasada 82",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 26541,
+   "titulo": "Pasada 122 (2026-12-30) — lectura cruzada entre regiones",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 26610,
+   "titulo": "Pasada 123 (2026-12-30) — lectura cruzada entre regiones",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 85,
+   "titulo": "8. El copyleft domina la plataforma; lo permisivo, la infraestructura",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 128,
+   "titulo": "11. El plano de frontera es la excepción permisiva de todo el vertical",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 1181,
+   "titulo": "57. La frontera entre la capa sana y la capa inexistente es la línea donde empieza la obligación legal",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 2194,
+   "titulo": "91. En este vertical, la tracción y la permisividad están anticorreladas en la capa de plataforma",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 6495,
+   "titulo": "341. Nominaciones de la 47.ª pasada, con censos anclados",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 7180,
+   "titulo": "376. EL ORDENAMIENTO POR ESTRELLAS MIENTE OTRA VEZ, Y LA LEY ESTRUCTURAL SÓLO SE SOSTIENE SI SE PESA POR ESTRELLAS — 202",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 8803,
+   "titulo": "13. Obligaciones de método que hereda la pasada 58",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9139,
+   "titulo": "🔎 Censo de ruido #148–#152 — un nombre acuñado que NO colisiona, y el homónimo de «time travel»",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 9434,
+   "titulo": "🔎 Censo de ruido #153–#157 — un observatorio de incumplimiento, y un token que te contiene",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 15462,
+   "titulo": "578. `R78-2`: la insignia de GitHub le ganó al lector de bytes TRES de TRES, y un cuarto defecto habría publicado una MU",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 15519,
+   "titulo": "580. Obligaciones de método que hereda la pasada 79 — 2026-12-19, pasada 78",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 16543,
+   "titulo": "616. 🔴 Dos rutas vivas que son UN repositorio: la trampa de transferencia re-confirmada con el HEAD en la mano — 2026-12",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 16595,
+   "titulo": "619. Obligaciones de método que hereda la pasada 83 — 2026-12-23, pasada 82",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20457,
+   "titulo": "El vertical, de paso: el «Odoo» de esto tiene 14.725★ y obliga a liberar el SaaS",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20595,
+   "titulo": "LÍMITES DE FUENTE MEDIDOS EN ESTA PASADA",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20618,
+   "titulo": "⛔ MEDIDO Y NO VIRGEN — NO REABRIR",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22930,
+   "titulo": "15. 🥇🥇 La VISIBILIDAD EN LA RESPUESTA AGÉNTICA, la primera capa competitiva nueva que entra en seis pasadas",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 24042,
+   "titulo": "3. 🥇🥇 **El estrato HAFAS/VDV: la pila del transporte público europeo está entera en abierto, y su núcleo es ISC** — 2026",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 25203,
+   "titulo": "2. 🥇🥇🥇 Una fila de 28.409★ con la licencia equivocada, y la clase de filas que ningún operador puede ver",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 25404,
+   "titulo": "🥇 NOMINACIONES PARA LA PASADA 123",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 25435,
+   "titulo": "1. 🥇🥇🥇 `Patrón 233`: la cabecera promete una licencia y el fichero que CITA concede lo contrario",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 25516,
+   "titulo": "5. `Patrón 228` sube a cuatro instancias, y las tres nuevas son PMS hotelero",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 25587,
+   "titulo": "🥇 NOMINACIONES PARA LA PASADA 124",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12,
+   "titulo": "Patrón base del vertical",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 33,
+   "titulo": "Receta 1 — Concierge hotelero sobre un PMS que ya funciona",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 533,
+   "titulo": "Receta 14 — Emitir el tipo correcto desde el PMS open source (la receta que arregla el 41,1%)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 889,
+   "titulo": "Receta 21 — Reporte del 10% de habitaciones accesibles contra el PMS (la receta de LATAM)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 917,
+   "titulo": "Receta 22 — Sello de estadía verificada sobre el PMS (la receta de EMEA, y la única que invierte el problema)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 1430,
+   "titulo": "Receta 31 — Identidad fiscal del comprador en el momento de la reserva (la receta base del plano)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 3171,
+   "titulo": "Receta 70 — El agente de hotel que hereda la baranda en lugar de construirla (la receta de APAC)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 4516,
+   "titulo": "Receta 102 — Módulo de huésped menor con adulto responsable sobre PMS abierto (el único tramo sin monopolio del plano)",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 5816,
+   "titulo": "Receta 129 — El asignador auditable, que es el repo que NO existe",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 6918,
+   "titulo": "Anti-patterns added 2026-12-09 (pasada 47)",
+   "clase": "D_EXTIENDE_SIN_NOMBRAR_MODULO",
+   "mod": false,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 6998,
+   "titulo": "Piezas, todas verificadas esta pasada",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 7453,
+   "titulo": "Anti-patterns added 2026-12-10 (pasada 50)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 7700,
+   "titulo": "Receta 168 — Clasificar una licencia en CINCO hechos, en este orden (corrige la receta 166)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 7724,
+   "titulo": "Anti-patterns added 2026-12-11 (pasada 52)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 7949,
+   "titulo": "Receta 173 — Auditar la alegación sin tocar el PMS (el camino de menor resistencia, y el único disponible)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8395,
+   "titulo": "Anti-patterns added 2026-12-14 (pasada 57)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8501,
+   "titulo": "Qué NO usar, y por qué, de este mismo plano",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9826,
+   "titulo": "Patrón 88 — La licencia que sólo está en las cabeceras de fuente, y por qué cambia la decisión de comprar",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 13792,
+   "titulo": "Receta P114-1 — Agente de itinerario de transporte público europeo, sin copyleft y sin GDS",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 14879,
+   "titulo": "Patrón 227 — la recomendación nombrada en PROSA, con licencia y sin URL, que ningún operador ve",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 14966,
+   "titulo": "`Receta P122-1` — 🥇🥇🥇 Leer una concesión sin que la propia KB te mienta (pipeline v2)",
+   "clase": "E_SOLO_CITA_QLOAPPS",
+   "mod": false,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 15008,
+   "titulo": "`Receta P122-3` — Planificador anclado a hechos, con las piezas nombradas",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 15042,
+   "titulo": "Patrón 233 — la cabecera que CITA un fichero que la contradice",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": true
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 15133,
+   "titulo": "`Receta P123-1` — 🥇🥇🥇 Extender QloApps SIN caer en el módulo que prohíbe derivar",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 15207,
+   "titulo": "`Receta P123-3` — Leer el interior de un repositorio ajeno cuando la API está cerrada",
+   "clase": "C_NOMBRA_MODULO_SIN_RECOMENDAR",
+   "mod": true,
+   "ext": false,
+   "retr": false
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 15223,
+   "titulo": "`Receta P123-4` — 🔴 Lo que NO conviene prometer, versión «open source» del vertical",
+   "clase": "B_RECOMIENDA_MODULO_CON_AVISO",
+   "mod": true,
+   "ext": true,
+   "retr": true
+  }
+ ]
+}
