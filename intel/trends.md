@@ -25429,3 +25429,194 @@ institucionalizando.** 🔴 **Y la previsión que circula —*«los agentes podr
    pasada sin medir.** Declarado, no prometido.
 7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — QUINCUAGÉSIMA pasada.** Decenas de miles de filas
    bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+
+## Añadido 2026-12-30 (pasada 123) — 🥇🥇🥇 La frase que este corpus vende como LA clave de su vertical estaba invertida, y se supo LISTANDO UN DIRECTORIO. Los dos canales de búsqueda se agotaron a la vez por primera vez
+
+### 1. 🥇🥇🥇 `Patrón 233`: la cabecera promete una licencia y el fichero que CITA concede lo contrario
+
+Esta KB publica desde hace 122 pasadas que `Qloapps/QloApps` (**14.737★**, la pieza más citada del
+corpus) es *«OSL-3.0 el core + **AFL-3.0 los módulos**»*, y de ahí deriva su recomendación más
+repetida: *«la extensión propietaria va en un módulo, no en el core»*. **La 123 la verificó. Está
+invertida.**
+
+Sobre los **61 módulos** (`modules/` tiene 63 entradas; `.htaccess` e `index.php` **no son
+módulos**):
+
+- **24 traen fichero de licencia propio. De esos 24: AFL-3.0 = CERO. OSL-3.0 = CERO.** Los **24**
+  son un **`SOFTWARE LICENCE AGREEMENT` comercial de Webkul Software Pvt. Ltd.** (19.391 B) que
+  **no menciona la OSL ni la AFL ni una sola vez** y que dice, literalmente: *«creation of
+  **Derivative Works by the Licensee is prohibited**»*, *«no… **migrate the domain license to
+  another domain**»*, *«License Fees shall be **non-refundable**»*, **«*laws of India*»**,
+  **«*the Courts at Delhi, India*»**.
+- **37 no traen fichero, y su cabecera nombra AFL-3.0** — son los **bloques de tienda HEREDADOS de
+  PrestaShop** (`@copyright 2007-2016 PrestaShop SA`): `blockcart`, `blocknewsletter`, `bankwire`,
+  `cheque`…
+- **En 22 de los 24 la cabecera dice `Open Software License version 3.0` «bundled… in the file
+  LICENSE.md» y ese LICENSE.md ES el EULA.** En los 2 restantes —`qloduitkupayment` y
+  `qlopaypalcommerce`, **los dos módulos de PAGO**— la cabecera dice **AFL-3.0** sobre el mismo EULA.
+
+🔑 **El reparto está ANTI-CORRELADO y ésa es la clave que el corpus tenía al revés: lo permisivo es
+la tienda genérica heredada; lo propietario es TODA la funcionalidad hotelera** —
+`hotelreservationsystem` (el motor de reserva), `qlocmconnector` (channel manager),
+`qlogooglehotelconnector`, `wkhotelroom`, los seis `dash*`…
+⇒ **La recomendación publicada apunta al único sitio donde derivar está PROHIBIDO.**
+⇒ `Patrón 233`, `Receta P123-1`. Instrumentos: `compose/pasada123_modulos.py`,
+`compose/pasada123_eula.py`.
+
+### 2. 🥇🥇🥇 `Patrón 234`: la misma `license.txt`, dos ramas, dos licencias opuestas — y el 200 no se anuncia
+
+`aiconec/garp-hotel` (**fork de Kamra PMS**, rama por defecto `develop`):
+**`main/license.txt` = AGPL-3.0 (34.523 B)** · **`develop/license.txt` = Apache-2.0 (11.358 B)**.
+Kamra se relicenció de AGPL-3.0 a Apache-2.0 el **2026-11-21**; el fork **congeló el grant anterior
+en `main`**.
+
+🔑 **La ley, y corrige la lectura que la pasada 120 dejó escrita.** La 120 midió *«43 main-only, 12
+master-only, CERO con ambas»* y concluyó que el riesgo era **quedarse ciego** sondeando sólo `main`.
+**El riesgo mayor es el inverso: el repo con UNA rama devuelve 404, y el 404 SE ANUNCIA. El repo con
+LAS DOS devuelve 200 sobre la rama equivocada, y nada dice que ésa no es la rama que manda.**
+🔴 **Y la dirección es la cara: leer `main` publica copyleft de red sobre algo permisivo.**
+⇒ `Patrón 234`, `Patrón 235`.
+**Control impreso antes de usar el resultado:** el canónico `Kamra-PMS/kamra-pms` da **Apache-2.0 en
+AMBAS ramas, 11.358 B las dos** ✅ — la divergencia es del fork, no del método.
+
+### 3. 🥇🥇 El canal que faltaba: listar un directorio ajeno sin API, y sin bajar código
+
+`gh api repos/{slug}` es **403** (17.ª pasada de flota) y esta pasada midió que
+**`gh api repos/{slug}/contents/` también lo es** ⇒ **la API de contenidos no lista nada**, y hasta
+hoy esta KB sólo podía **adivinar nombres de fichero** contra `raw` y leer un 404 como «no existe».
+
+```bash
+git clone --filter=tree:0 --no-checkout --depth 1 --branch <rama> https://github.com/<slug> <dir>
+git -C <dir> ls-tree HEAD <ruta>/
+```
+
+🔑 **Un clon sin árboles convierte «adivinar grafías» en «leer el índice», con cero blobs de código.**
+⇒ **Esto jubila el sondeo de grafías como método PRIMARIO. Las 37 grafías del lector v2 existen
+porque no había listado; sondear no distingue «no está» de «se llama de otra forma», listar sí.**
+⇒ `Receta P123-3`.
+
+### 4. 🔴 Los dos canales de búsqueda se agotaron a la vez, por primera vez en esta KB
+
+- **`123-P4` ACIERTO en 0** — las cuatro consultas regionales no devolvieron **ningún** repositorio
+  nuevo verificable: **novena saturación regional consecutiva**.
+- **`123-P5` REFUTADA en 0** — las cuatro consultas **globales** obligadas devolvieron **siete**
+  candidatos y **los siete ya estaban en este corpus**. **La pasada 122 midió el canal global como
+  NO agotado y publicó seis repositorios por él. Doce pasadas después, también está agotado.**
+
+Dos consultas **extra** sí dieron ocho slugs nuevos; **verificados entero** (rama por
+`ls-remote --symref`, estrellas por `search/repositories`, **licencia leída del fichero en 21
+grafías**): **4 de 7 no traen concesión alguna** y **los 7 están entre 0 y 1★**.
+🔑 **Ninguno se escribió como fila, y la regla la dictó la propia auditoría de este corpus:
+*«un pipeline que ordena por trending sin piso de estrellas ni chequeo de dominio produce ruido con
+forma de datos»*. Publicarlos con la licencia verificada encima sería el mismo ruido con coartada.**
+⇒ **Que la pasada no se quedara vacía es el dato: el hallazgo de triple medalla vino de un canal de
+LECTURA, no de búsqueda. Cuando los canales de descubrimiento se saturan, el trabajo que queda es
+RELEER lo ya publicado.**
+
+### 5. `Patrón 228` sube a cuatro instancias, y las tres nuevas son PMS hotelero
+
+`trunk` (Apache OFBiz, pasada 121) + **`develop`** en `Qloapps/QloApps` (14.737★),
+`Kamra-PMS/kamra-pms` (**188★**, Apache-2.0 **re-verificada**, push del 2026-12-30) y
+`aiconec/garp-hotel`. 🔑 **El reparto ya no es aleatorio: los proyectos de hospitality de linaje
+PrestaShop/Frappe usan `develop` por defecto. Esta KB sondeaba `main` y `master` — eso falla en la
+rama por defecto de su propia fila insignia.**
+
+### 6. ✅ `Patrón 236` y la retractación de la 122: la etiqueta `PolyForm` de esta KB es CORRECTA en 9 de 10
+
+La 122 publicó que `sepehr071/snapptrip-mcp` **no es PolyForm**. **Sí lo es** — PolyForm
+Noncommercial 1.0.0, **título en la línea 8**, porque el autor izó la cláusula *«Required Notice»*
+por encima. Sobre los 10 slugs del estrato el título vive en la línea **1, 3, 5 u 8**.
+**Licencia artesanal real: UNA**, `Jxck-S/plane-notify`, que **se autodeclara** (*«This is a custom
+license… adapted from the PolyForm Shield License 1.0.0 and the Elastic License 2.0»*).
+**`123-P3` REFUTADA en 1** (cota ≥ 3) ⇒ **la nominación 4 de la 122 queda CERRADA: la categoría
+«artesanal» es real pero RARA, y este corpus ya la tenía bien archivada casi entera.**
+
+### 🔧 Higiene de esta pasada
+
+**Tres defectos, y los tres los imprimió un control o una relectura ANTES de publicar nada:**
+
+- **`123-D1`** 🔑 **EL QUE MÁS VALE: mi propio instrumento decidía la familia por la PRIMERA LÍNEA y
+  produjo 4 FALSOS POSITIVOS DE 5.** Iba a publicar **`123-P3` ACIERTO en 5** cuando la verdad es
+  **REFUTADA en 1** — *«artesanales»* que son PolyForm con la cláusula izada. **Y habría
+  CONFIRMADO con número una afirmación de la 122 que es falsa.** Lo cazó **abrir los cuerpos**, no
+  un control: el control de v1 (positivo y negativo) **pasó los dos** y no detectó nada, porque
+  comprobaba *que se leía un fichero*, no *que se leía bien*.
+  **Un control sobre el transporte no es un control sobre el juicio.** ⇒ `Patrón 236`, v2 en
+  `compose/pasada123_artesanal_v2.py`.
+- **`123-D2`** **un recuento de API contó sus propios vacíos como éxitos**: `jq` devuelve la cadena
+  `"null|null|null|null|null"` para un repo no indexado, que **no es igual a `"null"`**, así que el
+  flag «indexado» salió **True en 2 de 9** repos con `total_count: 0`. **Familia de `89-D8`, y el
+  marcador de flota advertía textualmente de «un resultado `jq` sin chequeo de forma». La lección
+  estaba comprada y aun así se pagó otra vez.** La forma correcta es **`total_count`**.
+- **`123-D3`** (medido al sellar, `123-M1`) **los punteros `fichero:línea` de la 122 caducaron
+  dentro de su propia pasada**: `repos/trending.md:7693` apunta a una **línea en blanco** (el slug
+  vive en 7690) porque la 122 **prependió 40 líneas a ese mismo fichero después de escribir el
+  puntero**. ⇒ **no se escriben punteros de línea hacia ficheros que se prependan**, y así queda
+  dicho en `intel/market.md`.
+
+**Sobre el sello.** `123-M1` midió **antes de sellar** que la cota de la **nominación 1 de la 122**
+—la de triple medalla— **era inalcanzable por construcción: techo 3 de 8 contra un bar de ≥ 5**,
+porque **4 de las 8 «contradicciones» no contienen retracción alguna** (el token pertenece a OTRO
+proyecto citado en la misma línea: el *upstream* de `acarsdec`, **Odoo** en la celda de `ExcursioX`,
+«el OSL-3.0 de la pasada 22» en `fleetbase`, **OTP** en `osrm-backend`) y **1 puntero no resuelve**.
+🔑 **Es la lección de la pasada 89 de `retail` —una cota sobre un conjunto cuya composición nunca se
+contó— con disfraz nuevo, salvo que esta vez la cota habría FALLADO en vez de acertar vacíamente.
+Por eso la nominación se RE-ESCRIBE abajo en lugar de ejecutarse.**
+
+**Lo que esta pasada NO puede decir:** la **nominación 3** de la 122 (los 1.988 slugs por el lector
+v2) **no se intentó** y se re-nomina sin simular · la **nominación 5 de la 101** (ceguera de la API
+sobre los 236 de `99-M3`): **vigesimoctava pasada sin medir, declarado y no prometido** · el
+**ritmo de commits de las pasadas 118–121 no es verificable en un clon `--depth 1`** y **no se
+hereda como medida**.
+
+**Convenciones:** re-medidas **en código** para `travel`, no heredadas de `retail` (español,
+`pasada NN`, cinco ficheros al EOF, los dos `trending.md` **prependidos en la línea 17 y 16
+MEDIDAS**, `intel/market.md` con las cuatro regiones **verificadas antes de insertar y abortando si
+no coinciden**). **`travel` no tiene `Makefile`: `make gate` aquí sería un control fabricado.**
+**Serie de ruido `#63`**, publicada desde `max(campo 23, máximo local leído 62) + 1`.
+
+**SCORECARD: 2 ACIERTO (`P1`, `P4`) · 3 REFUTADA (`P2`, `P3`, `P5`).**
+🔑 **2 de 5 y es una buena pasada, que es justo lo contrario de lo que la 122 aprendió con su 4 de
+6. Las dos cotas que acerté no enseñaron casi nada (`P1` confirmó que hay ficheros; `P4` fue la
+novena saturación seguida). Las tres REFUTACIONES son la pasada entera: `P2` a UNA fila del bar
+obligó a abrir los cuerpos y ahí apareció el EULA; `P3` se refutó contra mi propio instrumento roto;
+`P5` cerró el último canal de descubrimiento que quedaba abierto.** Y **mis dos predicciones
+declaradas en el sobre salieron AMBAS al revés** (`P1` la predije REFUTADA y acertó; `P2` la predije
+ACIERTO y se refutó). **Predecir mal y medir bien es el resultado útil.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 124
+
+1. 🥇🥇🥇 **RE-LEER LAS RECETAS DEL CORPUS QUE RECOMIENDAN EXTENDER QLOAPPS CON UN MÓDULO.**
+   `Patrón 233` invalidó la premisa y `Receta P123-1` la reemplaza, **pero las recetas viejas siguen
+   escritas.** *Pregunta acotada y falsable: `grep -n` sobre los ocho ficheros, ¿cuántas recetas
+   dicen «módulo» como sitio de la extensión propietaria?* **Bar: localizarlas TODAS con fichero y
+   línea, y marcar cada una.** 🔴 **CERO RED.** 🔑 **Y aplíquese la lección de `123-M1`: cuéntese la
+   COMPOSICIÓN del conjunto antes de poner un número en el bar.**
+2. 🥇🥇🥇 **PASAR EL CANAL NUEVO (`--filter=tree:0`) POR LAS FILAS INSIGNIA Y CONTAR CUÁNTAS
+   LICENCIAS CAMBIAN.** El sondeo de grafías ha sido el método primario de 123 pasadas y
+   `Receta P123-3` lo jubila. *Acótese a un estrato nombrado —p. ej. las ~20 filas de
+   `verticals/solutions.md`— y séllese el bar antes.* **Es la nominación 3 de la 122 con un
+   instrumento que por fin la hace barata.**
+3. 🥇🥇 **BARRER `Patrón 234` (divergencia por rama) SOBRE LAS FILAS YA PUBLICADAS.**
+   *Pregunta: de las filas con licencia publicada, ¿en cuántas existe el MISMO fichero en una rama
+   distinta de la por defecto, y en cuántas de ésas el título DIFIERE?* **Bar a sellar antes.**
+   🔴 **El caso cobrado iba en la dirección cara (AGPL donde la rama por defecto dice Apache).**
+4. 🥇 **AÑADIR ESPAÑOL Y PORTUGUÉS AL LECTOR DE FAMILIAS.** `PROPIETARIO`, `TODOS LOS DERECHOS
+   RESERVADOS`, `Licencia Pública General`, `Licença Pública Geral`. **Toda medida de licencia LATAM
+   de esta KB está sesgada hacia `UNKNOWN` y el sesgo PARECE un fallo de descarga.** Heredada de la
+   flota (`retail`), **nunca medida en `travel`**, y `intel/market.md` la vuelve a nombrar esta
+   pasada.
+5. ✅ **CERRADO, NO RE-NOMINAR:** la **nominación 2 de la 122** (la mitad `AFL-3.0` de la fila
+   insignia: **hecho — `123-P1` ACIERTO en 12/30, `123-P2` REFUTADA en 19/30, y la respuesta es que
+   NO es AFL sino un EULA comercial**) · la **nominación 4** (categoría artesanal: **hecho —
+   `123-P3` REFUTADA en 1 de 10; la categoría es real pero RARA y el corpus la tenía bien archivada
+   en 9 de 10**) · la **nominación 1** (marcar celdas retractadas: **NO ejecutable como estaba
+   escrita — `123-M1` midió techo 3 contra bar ≥ 5; re-escrita arriba como nominación 1**).
+   **No re-nominar sin un fichero y un número de línea.**
+6. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **vigesimoctava
+   pasada sin medir.** Declarado, no prometido.
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — QUINCUAGÉSIMA PRIMERA pasada.** Decenas de miles
+   de filas bajo **ninguna concesión**. 🔑 **Y esta pasada le da filo a la ironía: acaba de publicar
+   que el `README` de QloApps se anuncia «Open Source and Free» mientras su motor de reserva prohíbe
+   derivar. Este repositorio no se anuncia de ninguna manera, que es la otra forma de no decirlo.**
+   **Bloqueo nombrado, decisión del dueño.**

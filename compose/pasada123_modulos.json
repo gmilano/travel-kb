@@ -1,0 +1,257 @@
+{
+ "instrumento": "123-P1 / 123-P2 (nominacion 2 de la 122)",
+ "canal": "git clone --filter=tree:0 --no-checkout --depth 1 --branch develop (NUEVO en esta KB)",
+ "gh_api_contents": "HTTP 403 en esta sesion -- no lista",
+ "entradas_en_modules": 63,
+ "subcarpetas_reales": 61,
+ "NO_son_modulos_descartados": [
+  ".htaccess",
+  "index.php"
+ ],
+ "denominador": 30,
+ "P1_con_fichero_de_licencia": 12,
+ "P1_bar": 10,
+ "P1_veredicto": "ACIERTO",
+ "P2_cabecera_nombra_AFL": 19,
+ "P2_bar": 20,
+ "P2_veredicto": "REFUTADA",
+ "cabecera_nombra_OSL": 12,
+ "control_POSITIVO_core_LICENSE_md_dice_OSL": true,
+ "control_NEGATIVO_ruta_inventada_vacia": true,
+ "por_modulo": {
+  "bankwire": {
+   "ficheros_licencia": [],
+   "php_probado": "bankwire.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "blockcart": {
+   "ficheros_licencia": [],
+   "php_probado": "blockcart.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 4
+  },
+  "blockcurrencies": {
+   "ficheros_licencia": [],
+   "php_probado": "blockcurrencies.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "blocklanguages": {
+   "ficheros_licencia": [],
+   "php_probado": "blocklanguages.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "blockmyaccount": {
+   "ficheros_licencia": [],
+   "php_probado": "blockmyaccount.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "blocknavigationmenu": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  },
+  "blocknewsletter": {
+   "ficheros_licencia": [],
+   "php_probado": "blocknewsletter.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "blocksocial": {
+   "ficheros_licencia": [],
+   "php_probado": "blocksocial.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "blockuserinfo": {
+   "ficheros_licencia": [],
+   "php_probado": "blockuserinfo.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "cheque": {
+   "ficheros_licencia": [],
+   "php_probado": "cheque.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "dashactivity": {
+   "ficheros_licencia": [],
+   "php_probado": "dashactivity.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "dashavailability": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  },
+  "dashgoals": {
+   "ficheros_licencia": [],
+   "php_probado": "dashgoals.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "dashguestcycle": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  },
+  "dashinsights": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  },
+  "dashoccupancy": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  },
+  "dashperformance": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  },
+  "dashproducts": {
+   "ficheros_licencia": [],
+   "php_probado": "dashproducts.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "dashtrends": {
+   "ficheros_licencia": [],
+   "php_probado": "dashtrends.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "graphnvd3": {
+   "ficheros_licencia": [],
+   "php_probado": "graphnvd3.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "gridhtml": {
+   "ficheros_licencia": [],
+   "php_probado": "gridhtml.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "hotelreservationsystem": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 3
+  },
+  "pagesnotfound": {
+   "ficheros_licencia": [],
+   "php_probado": "pagesnotfound.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "qlocleaner": {
+   "ficheros_licencia": [],
+   "php_probado": "qlocleaner.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "qlocmconnector": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "qlocmconnector.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 3
+  },
+  "qlocrontaskmanager": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "qlocrontaskmanager.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 3
+  },
+  "qloduitkupayment": {
+   "ficheros_licencia": [
+    "LICENSE.txt"
+   ],
+   "php_probado": "qloduitkupayment.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": false,
+   "n_php": 2
+  },
+  "qlogooglehotelconnector": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "qlogooglehotelconnector.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 3
+  },
+  "qlohotelreports": {
+   "ficheros_licencia": [],
+   "php_probado": "index.php",
+   "cabecera_nombra_AFL": true,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  },
+  "qlohotelreview": {
+   "ficheros_licencia": [
+    "LICENSE.md"
+   ],
+   "php_probado": "qlohotelreview.php",
+   "cabecera_nombra_AFL": false,
+   "cabecera_nombra_OSL": true,
+   "n_php": 2
+  }
+ }
+}

@@ -5235,3 +5235,111 @@ nominado con su forma exacta, no como sospecha.
 sin serlo, y ninguna tabla de familias las va a reconocer nunca — porque no pertenecen a ninguna
 familia.** ⇒ para una propuesta, **«licencia propia del autor» es una categoría que hay que poder
 escribir**, y hoy esta KB sólo sabe escribir `UNKNOWN` o el nombre de una familia ajena.
+
+---
+
+## Pasada 123 (2026-12-30) — 🥇🥇🥇 La frase que esta KB vende como LA CLAVE de su vertical es FALSA, y los 24 módulos que importan traen un EULA comercial que PROHÍBE las obras derivadas
+
+Esta KB publica, en la fila insignia de este mismo fichero, que **QloApps** es
+*«**OSL-3.0 el core + AFL-3.0 los módulos**»*, y de ahí deriva su recomendación más citada:
+
+> *«La asimetría de licencia es la clave: los módulos son AFL-3.0 (permisiva), así que la extensión
+> propietaria va en un módulo, no en el core.»*
+
+**Lleva 122 pasadas sin verificarse.** La 123 la verificó. **Es falsa en la dirección más cara
+posible.**
+
+### Cómo se midió (canal NUEVO en esta KB)
+
+`gh api repos/{slug}/contents/...` devuelve **HTTP 403** en esta sesión, así que **la API de
+contenidos no lista nada**. La 123 abrió un canal que esta KB no había usado nunca:
+
+```bash
+git clone --filter=tree:0 --no-checkout --depth 1 --branch develop \
+  https://github.com/Qloapps/QloApps /tmp/qlo-tree
+git -C /tmp/qlo-tree ls-tree HEAD modules/
+```
+
+Un **clon sin árboles** lista directorios **sin bajar un solo blob de código**. Instrumentos:
+`compose/pasada123_modulos.py` y `compose/pasada123_eula.py`.
+🔴 **`modules/` tiene 63 entradas pero sólo 61 son subcarpetas**: `.htaccess` e `index.php` no son
+módulos, y contarlos habría inflado el denominador con dos no-módulos.
+
+### Lo que hay realmente en los 61 módulos
+
+| Canal | Reparto | Qué significa |
+|---|---|---|
+| **Fichero de licencia propio** | **24 de 61 lo traen · 37 no** | — |
+| **De esos 24, cuántos son AFL-3.0** | 🔴 **CERO** | **Ninguno.** |
+| **De esos 24, cuántos son OSL-3.0** | 🔴 **CERO** | **Ninguno.** |
+| **De esos 24, cuántos son el EULA comercial de Webkul** | 🔴 **LOS 24** | `SOFTWARE LICENCE AGREEMENT`, 19.391 B |
+| **Cabecera `.php` que nombra AFL-3.0** | **37 de 61** | **Son los módulos HEREDADOS de PrestaShop** (`@copyright 2007-2016 PrestaShop SA`) |
+| **Cabecera `.php` que nombra OSL-3.0** | **24 de 61** | Son los módulos **propios de QloApps** (`@copyright Since 2010 Webkul`) |
+
+🔑 **El reparto es casi perfectamente ANTI-CORRELADO, y ésa es la clave que la KB tenía al revés:
+los módulos AFL-3.0 son los 37 BLOQUES DE TIENDA GENÉRICOS que QloApps hereda de PrestaShop
+(`blockcart`, `blocknewsletter`, `blocksocial`, `bankwire`, `cheque`…). Los 24 módulos que
+contienen la FUNCIONALIDAD HOTELERA son los que NO son AFL.**
+
+### 🔴 La contradicción, dentro del mismo directorio
+
+En **22 de los 24**, la cabecera del `.php` dice literalmente:
+
+> `* This source file is subject to the Open Software License version 3.0`
+> `* that is bundled with this package in the file LICENSE.md`
+
+**y el `LICENSE.md` que esa cabecera CITA no es la OSL.** Es un contrato comercial que **no menciona
+la OSL ni una sola vez** (`grep -c 'Open Software Licen[cs]e'` sobre el cuerpo = **0**; AFL = **0**):
+
+| Cláusula del `SOFTWARE LICENCE AGREEMENT` | Texto |
+|---|---|
+| Naturaleza | *«made effective on the date of **the purchase** of the software between Webkul Software Pvt. Ltd.»* |
+| Obras derivadas | 🔴 *«As creation of **Derivative Works by the Licensee is prohibited**…»* |
+| Redistribución | *«Licensee **does not have the right** to hand over, sell, distribute, sub-license, rent, lease or lend any portion of the Software»* |
+| Alcance | *«does not authorize the Licensee to **migrate the domain license to another domain**»* |
+| Pago | *«License Fees shall be **non-refundable**»* |
+| Ley aplicable | **«*laws of India*» · jurisdicción: «*the Courts at Delhi, India*»** |
+
+**Los 2 restantes son peores:** `qloduitkupayment` y `qlopaypalcommerce` —**los dos módulos de
+PAGO**— traen cabecera **AFL-3.0 (permisiva)** y envían el **mismo EULA comercial** como
+`LICENSE.txt`. Y `qlohotelreports` **mezcla cabeceras OSL y AFL en ficheros distintos del mismo
+módulo**.
+
+### Qué módulos son, y por qué esto decide una propuesta
+
+Los 24 con EULA incluyen **exactamente la funcionalidad por la que se elige QloApps**:
+
+`hotelreservationsystem` (**el motor de reserva**) · `qlogooglehotelconnector` (Google Hotel Ads) ·
+`qlocmconnector` (**channel manager**) · `qlohotelreview` · `qlositemap` · `qlocrontaskmanager` ·
+`wkhotelroom` · `wkroomsearchblock` · `wkhotelfilterblock` · `wkhotelfeaturesblock` ·
+`wkabouthotelblock` · `wktestimonialblock` · los seis `dash*` de analítica · `blocknavigationmenu`…
+
+🔑 **La recomendación publicada —«la extensión propietaria va en un MÓDULO, no en el core»— apunta
+al único sitio donde la licencia PROHÍBE las obras derivadas.** El core OSL-3.0 **sí** permite
+derivar (con reciprocidad); el módulo hotelero **no**, y además ata la licencia **a un dominio** y
+la cobra **por compra**. **Es el consejo exactamente invertido.**
+
+> **Corrección de la fila insignia, para leer con la tabla de arriba:** donde este fichero dice
+> *«OSL-3.0 el core + AFL-3.0 los módulos»*, léase: **OSL-3.0 el core (confirmado: `LICENSE.md`,
+> línea 1 «*Open Software License ("OSL") v. 3.0*») + AFL-3.0 los 37 módulos HEREDADOS de
+> PrestaShop + EULA COMERCIAL DE WEBKUL, ley de la India, en los 24 módulos propios —incluido el
+> motor de reserva.** **El `README` del repositorio se titula *«An Open Source and Free Platform to
+> Launch your own Hotel Booking website»*.**
+
+### 🔴 Y una retractación de la pasada 122, medida en esta
+
+La 122 publicó en este fichero que **dos filas que esta KB etiqueta `PolyForm` NO son PolyForm**:
+`Jxck-S/plane-notify` y `sepehr071/snapptrip-mcp`. **La mitad de esa afirmación es falsa.**
+
+| Slug | La 122 dijo | La 123 mide, leyendo el cuerpo entero | Veredicto |
+|---|---|---|---|
+| [`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify) | «no es PolyForm» | **Correcto.** `main/LICENSE`, 12.453 B, se AUTODECLARA: *«This is a custom license. Portions of its text are adapted from the PolyForm Shield License 1.0.0 and the Elastic License 2.0»* | ✅ **la 122 acertó** |
+| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | «no es PolyForm» | 🔴 **ES PolyForm Noncommercial 1.0.0.** El título está en la **línea 8**: el autor IZÓ la cláusula *«Required Notice: Copyright (c) 2026 Sepehr Radmard»* por encima del título | ❌ **la 122 se equivocó** |
+
+**Causa, y es la misma que `122-M2` le sacó a `familia()`: parar de leer demasiado pronto.** La 122
+leyó la **primera línea**; la PolyForm Noncommercial **trae una cláusula `Required Notice` que el
+autor puede colocar antes del título**. Sobre los 10 slugs `PolyForm` del estrato, el título de
+familia aparece en la línea **1, 3, 5 u 8** — y **la etiqueta `PolyForm` que esta KB publica es
+CORRECTA en 9 de 10** (`compose/pasada123_artesanal_v2.py`).
+🔑 **«Licencia artesanal» es una categoría real y esta KB tiene UNA, no cinco: `plane-notify`, que
+lo dice de sí misma en su primera línea.** Ver `123-P3` (**REFUTADA en 1**, cota ≥ 3) y `123-D1`.

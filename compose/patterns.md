@@ -15038,3 +15038,195 @@ los reconocerá jamás porque no pertenecen a ninguna familia.**
 **el veredicto correcto es «licencia propia del autor — requiere lectura legal», no `UNKNOWN` ni el
 nombre de la familia más parecida.** `UNKNOWN` y «propietaria artesanal» son respuestas opuestas
 para un estudio y hoy se archivan en el mismo sitio.
+
+## Patrón 233 — la cabecera que CITA un fichero que la contradice
+
+**Forma.** Un fichero de código lleva una cabecera canónica: *«This source file is subject to the
+`<LICENCIA>` that is bundled with this package in the file `<FICHERO>`»*. El lector humano —y todo
+instrumento de esta KB— trata la cabecera y el fichero como **una sola afirmación**.
+**No lo son: son dos, y pueden contradecirse.**
+
+**Caso cobrado (pasada 123).** `Qloapps/QloApps@develop`, **22 de 24** módulos propios:
+la cabecera dice `Open Software License version 3.0` y nombra `LICENSE.md`; el `LICENSE.md` que
+nombra es un **`SOFTWARE LICENCE AGREEMENT` comercial de 19.391 B** que **no menciona la OSL ni una
+sola vez** (`grep -c` = 0) y **prohíbe las obras derivadas**. Y en 2 de 24 (`qloduitkupayment`,
+`qlopaypalcommerce`, los dos de **pago**) la cabecera dice **AFL-3.0** sobre el **mismo EULA**.
+
+**Detección.**
+```bash
+# 1) leer la cabecera y extraer el fichero que CITA
+sed -n '1,30p' modulo/modulo.php | grep -oE 'in the file [A-Za-z._-]+'
+# 2) leer ESE fichero y comprobar que concede lo que la cabecera dice
+git show HEAD:modulo/LICENSE.md | head -1
+git show HEAD:modulo/LICENSE.md | grep -ci 'Open Software Licen[cs]e'   # 0 => CONTRADICE
+```
+**Regla.** **La cabecera es una PROMESA; el fichero es la CONCESIÓN. Cuando difieren, gana el
+fichero, y la diferencia se publica como dato.** Una KB que archive sólo una de las dos no puede
+detectar este patrón ni por casualidad.
+
+## Patrón 234 — la misma concesión, DOS RAMAS, DOS LICENCIAS, y el 200 que no se anuncia
+
+**Forma.** Un repositorio tiene `main` **y** `develop` (o `master`). El mismo nombre de fichero de
+licencia **existe en las dos** y **concede cosas distintas**. Todo sondeo que fije la rama devuelve
+**HTTP 200** y un cuerpo plausible, así que **la respuesta parece plenamente verificada**.
+
+**Caso cobrado (pasada 123).** `aiconec/garp-hotel`: `main/license.txt` = **AGPL-3.0** (34.523 B) ·
+`develop/license.txt` = **Apache-2.0** (11.358 B). `develop` es la rama **por defecto**.
+
+**Por qué es peor que el 404.** Un repositorio con una sola rama responde **404** al sondeo
+equivocado, y **el 404 se anuncia**. El repositorio con las dos responde **200**, y nada en la
+respuesta dice «ésta no es la rama que manda».
+🔴 **La pasada 120 de esta KB midió «43 main-only, 12 master-only, CERO con ambas» y concluyó que el
+riesgo era quedarse ciego. El riesgo mayor es el opuesto: ver, y ver lo que no es.**
+
+**Detección.**
+```bash
+R=$(git ls-remote --symref https://github.com/$S HEAD | sed -n 's|^ref: refs/heads/\(.*\)\tHEAD|\1|p')
+for B in "$R" main master develop; do
+  printf '%s %s ' "$B" "$(curl -s -o /dev/null -w '%{http_code}' "https://raw.githubusercontent.com/$S/$B/LICENSE")"
+  curl -s "https://raw.githubusercontent.com/$S/$B/LICENSE" | grep -vE '^\s*$' | head -1
+done
+```
+**Regla.** **Resolver la rama por defecto con `ls-remote --symref` ANTES de leer la concesión, y
+no publicar nunca una licencia sin decir DE QUÉ RAMA se leyó.**
+
+## Patrón 235 — el fork que congela la licencia anterior al relicenciamiento
+
+**Forma.** Un proyecto se relicencia (típicamente de copyleft a permisiva, o al revés). Sus **forks**
+siguen sirviendo el grant anterior, y sus READMEs siguen anunciando el nuevo —o el viejo— sin
+coincidir con su propio fichero.
+
+**Caso cobrado (pasada 123).** `Kamra-PMS/kamra-pms` pasó de **AGPL-3.0 a Apache-2.0 el 2026-11-21**.
+Su fork `aiconec/garp-hotel` **mantiene AGPL-3.0 en `main`**; otros forks anuncian en el README
+*«Apache-2.0»* y otros *«(AGPL)»* **sobre el mismo código**. **El canónico, re-verificado esta
+pasada, es Apache-2.0 en ambas ramas (11.358 B).**
+
+**Agravante de canal.** `gh api search/repositories -f q='repo:<fork>'` devuelve **`total_count: 0`**
+para un fork: **el buscador de repositorios de GitHub excluye forks**, así que el fork es
+**invisible al canal que esta KB usa para estrellas y fechas** y **visible** al canal que usa para
+licencias (`raw`). ⇒ **un `search/repositories` vacío no prueba que un repositorio esté muerto.**
+
+**Regla.** **Ante una fecha de relicenciamiento conocida, el fork es sospechoso por defecto.
+Verificar el CANÓNICO y no citar nunca un fork como fuente de la licencia del proyecto.**
+
+## Patrón 236 — la cláusula izada que convierte una familia conocida en «artesanal»
+
+**Forma.** Una licencia de familia reconocible trae una cláusula de aviso obligatorio
+(`Required Notice`, `Copyright …`) que el autor **coloca ANTES del título**. Todo instrumento que
+decida la familia por la **primera línea no vacía** la clasifica como **desconocida o artesanal**.
+
+**Caso cobrado (pasada 123).** Sobre los 10 slugs `PolyForm` de esta KB, el título
+`# PolyForm Noncommercial License 1.0.0` aparece en la línea **1, 3, 5 u 8**. Un test de primera
+línea declaró **5 artesanales**; leyendo el cuerpo entero son **1**. **4 falsos positivos de 5**, y
+uno de ellos (`sepehr071/snapptrip-mcp`) **ya había sido publicado como «no es PolyForm» por la
+pasada 122** — es decir, **el patrón ya había cobrado una afirmación en este corpus antes de ser
+nombrado**.
+
+**Regla.** **Buscar el título de familia EN TODO EL CUERPO, no en la primera línea.** Y reservar
+«artesanal» para quien **se autodeclara** (`Jxck-S/plane-notify`: *«This is a custom license.
+Portions of its text are adapted from the PolyForm Shield License 1.0.0 and the Elastic License
+2.0»*). **Es la misma ley que `122-M2` le sacó a `familia()`: parar de leer demasiado pronto
+produce un veredicto con forma de dato.**
+
+## Pasada 123 (2026-12-30) — cuatro recetas, y la primera reemplaza a la que este corpus repetía mal
+
+### `Receta P123-1` — 🥇🥇🥇 Extender QloApps SIN caer en el módulo que prohíbe derivar
+
+**Qué reemplaza.** Toda receta de este corpus que diga *«la extensión propietaria va en un módulo,
+no en el core»*. **Apunta al único sitio donde la licencia prohíbe las obras derivadas.**
+
+**Las piezas, con su concesión leída del fichero:**
+
+| Pieza | Licencia **leída** | Rol |
+|---|---|---|
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps)@**`develop`**, el **core** | **OSL-3.0** (`LICENSE.md` l.1) | Base. **Permite derivar con reciprocidad.** |
+| Sus **37 módulos heredados** (`blockcart`, `bankwire`, `cheque`…) | **AFL-3.0** (cabecera, `@copyright PrestaShop SA`) | Bloques de tienda genéricos. Permisivos. |
+| Sus **24 módulos propios** (`hotelreservationsystem`, `qlocmconnector`, `qlogooglehotelconnector`, `wkhotelroom`…) | 🔴 **EULA comercial Webkul**, ley de la India | **NO TOCAR. Derivar está prohibido.** |
+
+**El cableado.**
+1. **No modificar ni derivar ningún `modules/qlo*`, `modules/wk*`, `modules/dash*` ni
+   `modules/hotelreservationsystem`.** Son los 24.
+2. **Integrar por los puntos de extensión del CORE (OSL-3.0):** *hooks* y *overrides* de
+   `Core/`, que es donde la reciprocidad aplica y la derivación está permitida.
+3. **Poner la lógica agentic FUERA del árbol**, como servicio propio que habla con QloApps por su
+   API/webservice, y dejar los 24 módulos **intactos como binarios de terceros**.
+4. **Comprobar antes de cada entrega:**
+   ```bash
+   git -C <clon> ls-tree HEAD modules/ | awk '$2=="tree"{print $4}' | while read m; do
+     f=$(git -C <clon> ls-tree HEAD "$m/" --name-only | grep -iE 'LICEN[CS]E' | head -1)
+     [ -n "$f" ] && git -C <clon> show "HEAD:$f" | grep -qi 'Webkul Software Pvt' && echo "NO DERIVAR: $m"
+   done
+   ```
+   (23 de los 24 nombran a Webkul en el cuerpo; el listado completo está en
+   `compose/pasada123_eula.json`.)
+5. 🔴 **Decir al cliente, por escrito, que el motor de reserva se entrega bajo ley de la India con
+   jurisdicción en Delhi.** No es un detalle de *compliance*: es la cláusula que decide dónde se
+   litiga.
+
+**Alternativa si el cliente necesita derivar el motor de reserva:**
+[`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms)@`develop`, **Apache-2.0 re-verificada
+esta pasada** (`license.txt`, 11.358 B, **188★**, push del 2026-12-30), diseñada desde el inicio para
+que un agente la opere (MCP gobernado). **Es la única recomendación por defecto de este corpus cuya
+licencia permite derivar el núcleo hotelero.** 🔴 **Y su rama por defecto es `develop`: no leer
+`main` de ninguno de sus forks (ver `Receta P123-2`).**
+
+### `Receta P123-2` — Verificar una licencia sin que la rama te mienta (pipeline v3)
+
+**Problema que cierra.** `Patrón 234` + `Patrón 228`: sondear `main` devuelve **200** sobre la rama
+equivocada y el resultado **parece verificado**.
+
+```bash
+#!/usr/bin/env bash
+# uso: ./licencia.sh owner/repo
+S="$1"
+# 1) RAMA POR DEFECTO primero -- gh api repos/{slug} es 403, ls-remote no
+R=$(git ls-remote --symref "https://github.com/$S" HEAD \
+    | sed -n 's|^ref: refs/heads/\(.*\)\tHEAD|\1|p')
+[ -z "$R" ] && { echo "$S NO RESUELVE"; exit 1; }
+echo "rama por defecto: $R"
+# 2) LISTAR, no adivinar  (canal nuevo: clon sin arboles)
+D=$(mktemp -d); git clone -q --filter=tree:0 --no-checkout --depth 1 --branch "$R" \
+    "https://github.com/$S" "$D"
+F=$(git -C "$D" ls-tree HEAD --name-only | grep -iE '^(licen[cs]e|copying)' | head -1)
+[ -z "$F" ] && { echo "$S SIN FICHERO DE CONCESION (listado, no sondeado)"; exit 0; }
+# 3) leer el cuerpo ENTERO y buscar el titulo de familia en CUALQUIER linea (Patron 236)
+git -C "$D" show "HEAD:$F" > /tmp/cuerpo.txt
+echo "fichero: $F  bytes: $(wc -c < /tmp/cuerpo.txt)"
+grep -nEi '^#?[[:space:]]*(MIT Licen|Apache Licen|GNU AFFERO|GNU GENERAL|GNU LESSER|Mozilla Public|PolyForm [A-Za-z]+ Licen|Open Software Licen|Academic Free Licen|Eclipse Public Licen)' \
+     /tmp/cuerpo.txt | head -3
+# 4) y la divergencia por rama (Patron 234)
+for B in main master develop; do
+  [ "$B" = "$R" ] && continue
+  C=$(curl -s -o /dev/null -w '%{http_code}' "https://raw.githubusercontent.com/$S/$B/$F")
+  [ "$C" = "200" ] && echo "AVISO: $B/$F tambien existe -> comparar: $(curl -s "https://raw.githubusercontent.com/$S/$B/$F" | grep -vE '^\s*$' | head -1)"
+done
+```
+**Lo que añade sobre el v2:** resuelve la rama **antes** de leer · **lista** el fichero en vez de
+sondear 37 grafías · busca el título en **todo** el cuerpo · y **avisa de la divergencia por rama**.
+
+### `Receta P123-3` — Leer el interior de un repositorio ajeno cuando la API está cerrada
+
+**Cuándo.** `gh api repos/{slug}` y `gh api repos/{slug}/contents/` devuelven **403**: no hay
+listado por API. **Pasa en esta sesión y lleva 17 pasadas de flota midiéndose.**
+
+```bash
+D=$(mktemp -d)
+git clone --filter=tree:0 --no-checkout --depth 1 --branch "$RAMA" "https://github.com/$S" "$D"
+git -C "$D" ls-tree HEAD <ruta>/            # lista directorios y ficheros, SIN bajar blobs
+git -C "$D" ls-tree HEAD <ruta>/ | awk '$2=="tree"{print $4}'   # SOLO subcarpetas
+git -C "$D" show HEAD:<ruta>/<fichero>      # baja UN fichero a demanda
+```
+🔴 **Filtrar por `$2=="tree"`.** En `Qloapps/QloApps`, `modules/` tiene **63 entradas y sólo 61 son
+subcarpetas**: `.htaccess` e `index.php` **no son módulos** y contarlos infla el denominador.
+**Coste: cero blobs de código. Esto jubila el sondeo de grafías como método primario.**
+
+### `Receta P123-4` — 🔴 Lo que NO conviene prometer, versión «open source» del vertical
+
+| No prometer | Por qué, medido esta pasada |
+|---|---|
+| *«QloApps es open source, extendemos con un módulo»* | El `README` dice *«Open Source and Free»* y **24 módulos —incluido el motor de reserva— traen un EULA que prohíbe derivar, se cobra por compra y ata la licencia a un dominio** |
+| *«los módulos son AFL-3.0, permisivos»* | **CERO de los 24 módulos con fichero son AFL.** Los AFL son los **37 bloques de tienda heredados de PrestaShop** |
+| *«la licencia es X»* sin decir la rama | `aiconec/garp-hotel` es **AGPL-3.0 en `main` y Apache-2.0 en `develop`** |
+| *«el repo está muerto, `search/repositories` no lo ve»* | **El buscador excluye forks.** `ls-remote` resuelve los dos forks que el buscador no ve |
+| *«no tiene licencia, probamos `main` y `master`»* | **La rama por defecto del PMS insignia de este vertical es `develop`**, y `Patrón 228` ya tiene **cuatro** instancias |
+| *«es una licencia artesanal / desconocida»* por la primera línea | **4 falsos positivos de 5**: el título `PolyForm` vive en la línea 1, 3, 5 u 8 (`Patrón 236`) |

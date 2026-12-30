@@ -8728,3 +8728,89 @@ gana, sin importar el tamaño.
 🔑 **La tercera fila es la que vale una pasada entera: es la PRIMERA VEZ en 122 pasadas que el
 instrumento de esta KB confirma la licencia de su propio repositorio insignia.** Ver
 `verticals/solutions.md` de esta pasada.
+
+---
+
+## Pasada 123 (2026-12-30) — un canal de listado que esta KB no tenía, y una concesión que CAMBIA SEGÚN LA RAMA del mismo repositorio
+
+### 🥇🥇 Canal nuevo: listar directorios sin API y sin bajar código
+
+Esta KB ha medido durante 17 pasadas de flota que **`gh api repos/{slug}` devuelve HTTP 403** en
+esta sesión. La 123 comprobó que **`gh api repos/{slug}/contents/...` también es 403** ⇒
+**la API de contenidos NO LISTA NADA**, y hasta hoy esta KB no podía mirar dentro de un repositorio
+de terceros: sólo podía **adivinar rutas** contra `raw.githubusercontent.com` y leer un 404 como
+«no existe».
+
+**La solución, verificada esta pasada:**
+
+```bash
+git clone --filter=tree:0 --no-checkout --depth 1 --branch <rama> https://github.com/<slug> <dir>
+git -C <dir> ls-tree HEAD <ruta>/        # lista, sin bajar un solo blob
+git -C <dir> show HEAD:<ruta>/<fichero>  # baja SÓLO ese fichero, a demanda
+```
+
+🔑 **Un clon `--filter=tree:0 --no-checkout` convierte «adivinar nombres de fichero» en
+«leer el índice».** Es lo que permitió medir los **61 módulos** de QloApps sin descargar el PHP.
+⇒ **Toda medición futura de «¿trae fichero de licencia?» debería LISTAR en vez de SONDEAR
+GRAFÍAS.** Las 37 grafías del lector v2 existen porque no había listado; ahora lo hay.
+**Sondear grafías no distingue «no está» de «se llama de otra forma»; listar sí.**
+
+### 🔴 `Patrón 228` ya no es una rareza: es la norma del PMS hotelero
+
+La pasada 121 encontró una rama por defecto que no era `main` ni `master` (`trunk`, en Apache
+OFBiz) y la 122 lo elevó a `Patrón 228`. La 123 añade **tres instancias más, y las tres son
+hospitality**, resueltas con **`git ls-remote --symref` (no con la API, que es 403)**:
+
+| Repo | Rama por defecto | Licencia **leída del fichero** | ★ |
+|---|---|---|---|
+| [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **`develop`** | **OSL-3.0** el core (`LICENSE.md`, línea 1 *«Open Software License ("OSL") v. 3.0»*) | 14.737 |
+| [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **`develop`** | **Apache-2.0** (`license.txt`, minúscula, **11.358 B**) | **188** |
+| [aiconec/garp-hotel](https://github.com/aiconec/garp-hotel) | **`develop`** | **ver el apartado siguiente — depende de la rama** | — |
+
+🔑 **Cuatro instancias (`trunk`, `develop`×3) y el reparto ya no es aleatorio: los proyectos de
+hospitality de linaje PrestaShop/Frappe usan `develop` por defecto.** **Un sondeo a `main` y
+`master` —que es lo que esta KB hacía— falla en la rama por defecto de su propia fila insignia.**
+
+### 🥇🥇🥇 Una misma concesión, DOS RAMAS, DOS LICENCIAS OPUESTAS
+
+[`aiconec/garp-hotel`](https://github.com/aiconec/garp-hotel) es un **fork de Kamra PMS** (su README
+es el de Kamra, imagen `branding/png/kamra-mark-512.png` incluida). Leyendo **el mismo nombre de
+fichero en dos ramas**:
+
+| Rama | `license.txt` | Bytes | Línea de título |
+|---|---|---|---|
+| `main` | existe (HTTP 200) | **34.523** | 🔴 **`GNU AFFERO GENERAL PUBLIC LICENSE`** |
+| **`develop`** (la **por defecto**) | existe (HTTP 200) | **11.358** | **`Apache License`** |
+
+**Control, impreso antes de usar el resultado:** el mismo test sobre el repositorio canónico
+`Kamra-PMS/kamra-pms` da **Apache-2.0 en AMBAS ramas, 11.358 B las dos** ✅ — **la divergencia no es
+un artefacto del método; es de ese fork.**
+
+**Explicación:** Kamra fue **relicenciado de AGPL-3.0 a Apache-2.0 el 2026-11-21** (esta KB lo tiene
+registrado). El fork **conserva en `main` la rama anterior al relicenciamiento** y trajo el nuevo
+grant sólo a `develop`.
+
+🔑 **La lección, y generaliza una medida de la pasada 120.** La 120 midió *«43 main-only, 12
+master-only, CERO con ambas»* sobre 56 slugs y concluyó que sondear sólo `main` dejaría ciegos a 12
+de 56. **El riesgo real es el contrario del que esa medida sugiere: el peligro no es el repo que
+sólo tiene una rama —ése da 404 y el 404 SE ANUNCIA— sino el repo que tiene LAS DOS, porque
+entonces el sondeo devuelve 200 sobre la rama equivocada y la respuesta parece plenamente
+verificada.** 🔴 **Y la dirección importa: quien lea `main` publicará AGPL-3.0 —copyleft con
+disparador de red— sobre un repositorio cuya rama por defecto es Apache-2.0. Para una propuesta ésa
+es la diferencia entre «usable» y «hay que publicar el fuente modificado».**
+⇒ **Regla: resolver la rama por defecto con `ls-remote --symref` ANTES de leer la concesión, y no
+leer nunca una concesión de una rama que no sea la por defecto sin decir de cuál se leyó.**
+Ver `Patrón 234` y `Patrón 235` en `compose/patterns.md`.
+
+### 🔧 Límite de canal medido: `search/repositories` NO VE LOS FORKS
+
+`gh api search/repositories -f q='repo:aiconec/garp-hotel'` devuelve **`total_count: 0`**, y lo
+mismo `wilsonccccc/mcp-tb-1493965247`. **Los dos existen** (`git ls-remote` los resuelve y
+`raw.githubusercontent.com` devuelve 200 sobre sus ficheros). **Los dos son forks, y el buscador de
+repositorios de GitHub excluye forks.**
+🔑 **`search/repositories` sin resultado NO es evidencia de que un repositorio esté muerto; para un
+fork es la respuesta ESPERADA.** Esta KB ya cargaba una línea sin explicar de la misma familia
+(`repos/foundations.md:42`, *«`search/repositories` returns nothing for this live repo»*).
+**Antes de declarar un repo muerto hay que preguntárselo a `ls-remote`, no al buscador.**
+Ver `123-D2`: el instrumento de esta pasada **se equivocó en ese mismo flag en 2 de 9** porque leyó
+una cadena `jq` en vez de `total_count`.

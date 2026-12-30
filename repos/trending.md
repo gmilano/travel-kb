@@ -13,6 +13,65 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 123: 🥇🥇🥇 **Una misma `license.txt` da AGPL-3.0 en `main` y Apache-2.0 en `develop` del MISMO repositorio — y un 200 sobre la rama equivocada no se anuncia como lo hace un 404. Más: `Patrón 228` sube a cuatro instancias y las tres nuevas son PMS hotelero**
+
+> **Serie de ruido #63.** `123-P1` **ACIERTO en 12 de 30** (cota ≥ 10) · `123-P2` **REFUTADA en 19
+> de 30** (cota ≥ 20, **a una fila**) · `123-P3` **REFUTADA en 1 de 10** · `123-P4` **ACIERTO en 0**
+> (novena saturación regional) · `123-P5` **REFUTADA en 0**. **Controles antes de leer cualquier
+> recuento: el core de QloApps SÍ trae `LICENSE.md` y dice OSL ✅; la ruta inventada
+> `modules/zzz-no-existe-123/LICENSE` devuelve vacío ✅; `Kamra-PMS/kamra-pms` da Apache-2.0 en
+> AMBAS ramas, 11.358 B las dos ✅.**
+
+### 🥇🥇🥇 La divergencia por rama
+
+[`aiconec/garp-hotel`](https://github.com/aiconec/garp-hotel), **fork de Kamra PMS**, rama por
+defecto **`develop`**:
+
+| Rama | `license.txt` | Bytes | Título |
+|---|---|---|---|
+| `main` | HTTP 200 | **34.523** | 🔴 **GNU AFFERO GENERAL PUBLIC LICENSE** |
+| **`develop`** (por defecto) | HTTP 200 | **11.358** | **Apache License** |
+
+Kamra fue **relicenciado de AGPL-3.0 a Apache-2.0 el 2026-11-21**; **el fork congeló el grant
+anterior en `main`** y sólo trajo el nuevo a `develop`.
+🔑 **La pasada 120 midió «43 main-only, 12 master-only, CERO con ambas» y dedujo que sondear sólo
+`main` ciega a 12 de 56. El riesgo real es el inverso: el repo con UNA rama devuelve 404 y el 404 SE
+ANUNCIA; el repo con LAS DOS devuelve 200 sobre la rama equivocada y parece verificado.** Y la
+dirección es la cara: leer `main` publica **copyleft de red** sobre algo que es **permisivo** en su
+rama por defecto. ⇒ `Patrón 234` y `Patrón 235`.
+
+### `Patrón 228` ya no es una rareza: es la norma del hospitality
+
+`trunk` (Apache OFBiz, pasada 121) + **`develop` en `Qloapps/QloApps` (14.737★),
+`Kamra-PMS/kamra-pms` (188★) y `aiconec/garp-hotel`**. **Cuatro instancias, tres nuevas, y las tres
+nuevas son PMS hotelero de linaje PrestaShop/Frappe.** **Esta KB sondeaba `main` y `master`: eso
+falla en la rama por defecto de su propia fila insignia.** Resuelto con
+**`git ls-remote --symref`**, porque `gh api repos/{slug}` es 403 (17.ª pasada de flota).
+
+### 🥇🥇 Canal nuevo: listar un directorio ajeno sin API
+
+`gh api repos/{slug}/contents/` es **403** ⇒ la API de contenidos no lista. Pero:
+
+```bash
+git clone --filter=tree:0 --no-checkout --depth 1 --branch develop https://github.com/<slug> <dir>
+git -C <dir> ls-tree HEAD modules/
+```
+
+**lista sin bajar un solo blob.** Con él se midieron los **61 módulos** de QloApps (`modules/` tiene
+**63 entradas pero sólo 61 son subcarpetas** — `.htaccess` e `index.php` no son módulos).
+🔑 **Esto jubila el sondeo de grafías como método primario: sondear no distingue «no está» de «se
+llama de otra forma»; listar sí.** Las 37 grafías del lector v2 existen porque no había listado.
+
+### 🔧 `search/repositories` NO VE LOS FORKS
+
+`-f q='repo:aiconec/garp-hotel'` ⇒ **`total_count: 0`**, igual que `wilsonccccc/mcp-tb-1493965247`.
+**Ambos existen** (`ls-remote` los resuelve, `raw` devuelve 200). **Ambos son forks, y el buscador
+de repositorios los excluye.** ⇒ **un `search/repositories` vacío NO prueba que un repo esté
+muerto.** Explica además la línea que esta KB arrastraba sin causa en `repos/foundations.md:42`.
+🔴 **Y el instrumento de esta pasada se equivocó en ese flag en 2 de 9** leyendo una cadena `jq`
+(`"null|null|null|null|null"` ≠ `"null"`) en lugar de `total_count`: ver `123-D2`, familia de
+`89-D8`.
+
 ## 2026-12-30 — pasada 122: 🥇🥇🥇 **Dos cegueras apiladas sobre la fila insignia de 14.500★, y las dos se cierran: `QloApps` no tiene `main` NI `master` (su licencia vive en `develop`) y el lector no tenía entrada para `OSL`. Y `LICENSE.TXT` en MAYÚSCULAS archivó un motor de 8.300★ como «sin licencia»**
 
 > **Serie de ruido #62.** `122-P6` **ACIERTO en 4 filas / 3 repositorios distintos de 71**

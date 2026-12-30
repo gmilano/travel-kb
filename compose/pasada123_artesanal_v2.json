@@ -1,0 +1,185 @@
+{
+ "instrumento": "123-P3 v2 -- corrige 123-D1 (test de linea de titulo)",
+ "regla_v2": "artesanal = ninguna linea del CUERPO es titulo de familia conocida",
+ "denominador": 10,
+ "n_ARTESANAL_v2": 1,
+ "ARTESANAL_v2": [
+  "Jxck-S/plane-notify"
+ ],
+ "n_con_familia_reconocible": 9,
+ "n_autodeclara_PROPIA": 1,
+ "autodeclara_PROPIA": [
+  "Jxck-S/plane-notify"
+ ],
+ "bar": 3,
+ "veredicto": "REFUTADA",
+ "v1_n_ARTESANAL": 5,
+ "v1_veredicto": "ACIERTO",
+ "FALSOS_POSITIVOS_de_v1": [
+  "cgarza880615/erp-agencia-viajes",
+  "ctoldigital/axuse",
+  "sepehr071/iran-insurance-mcp",
+  "sepehr071/snapptrip-mcp"
+ ],
+ "n_FALSOS_POSITIVOS": 4,
+ "detalle": {
+  "Jxck-S/plane-notify": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 12453,
+   "primera_linea": "# Plane Notify Source-Available License 1.0",
+   "titulos_de_familia_HALLADOS": [],
+   "autodeclara_licencia_PROPIA": [
+    "This is a custom licen[cs]e",
+    "All rights reserved except as granted below",
+    "Source-Available Licen[cs]e"
+   ],
+   "ARTESANAL_v2": true,
+   "v1_dijo_ARTESANAL": true
+  },
+  "MikkoParkkola/trvl": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4623,
+   "primera_linea": "# PolyForm Noncommercial License 1.0.0",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 1,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": false
+  },
+  "cgarza880615/erp-agencia-viajes": {
+   "rama": "main",
+   "fichero": "LICENSE.md",
+   "bytes": 5402,
+   "primera_linea": "Required Notice: Copyright Carlos Alberto Garza Rodríguez (contacto: carlos.garza88@gmail.com)",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 3,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": true
+  },
+  "ctoldigital/axuse": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4665,
+   "primera_linea": "Copyright © CTOL Digital Solutions",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 5,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": true
+  },
+  "jeangnc/us-visa-bot": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4549,
+   "primera_linea": "# PolyForm Noncommercial License 1.0.0",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 1,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": false
+  },
+  "majidkabir/Carbonara": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4563,
+   "primera_linea": "# PolyForm Noncommercial License 1.0.0",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 1,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": false
+  },
+  "majidkabir/Sootcase": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4563,
+   "primera_linea": "# PolyForm Noncommercial License 1.0.0",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 1,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": false
+  },
+  "mater1996/travel-planning": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4626,
+   "primera_linea": "# PolyForm Noncommercial License 1.0.0",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 1,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": false
+  },
+  "sepehr071/iran-insurance-mcp": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4956,
+   "primera_linea": "Required Notice: Copyright (c) 2026 Sepehr Radmard (https://github.com/sepehr071)",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 8,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": true
+  },
+  "sepehr071/snapptrip-mcp": {
+   "rama": "main",
+   "fichero": "LICENSE",
+   "bytes": 4956,
+   "primera_linea": "Required Notice: Copyright (c) 2026 Sepehr Radmard (https://github.com/sepehr071)",
+   "titulos_de_familia_HALLADOS": [
+    {
+     "familia": "PolyForm",
+     "linea": 8,
+     "texto": "# PolyForm Noncommercial License 1.0.0"
+    }
+   ],
+   "autodeclara_licencia_PROPIA": [],
+   "ARTESANAL_v2": false,
+   "v1_dijo_ARTESANAL": true
+  }
+ }
+}

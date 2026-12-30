@@ -1,0 +1,209 @@
+{
+ "instrumento": "123-M3 (dimension del EULA en los modulos de QloApps)",
+ "canal": "clon --filter=tree:0 de Qloapps/QloApps@develop",
+ "subcarpetas": 61,
+ "reparto_FICHERO": {
+  "EULA_COMERCIAL_WEBKUL": 24,
+  "OSL_REAL": 0,
+  "AFL_REAL": 0,
+  "OTRO_FICHERO": 0,
+  "SIN_FICHERO": 37
+ },
+ "reparto_CABECERA": {
+  "cabecera_OSL": 24,
+  "cabecera_AFL": 37,
+  "cabecera_NINGUNA": 0
+ },
+ "n_CONTRADICEN_cabecera_OSL_vs_fichero_EULA": 22,
+ "CONTRADICEN": [
+  {
+   "modulo": "blocknavigationmenu",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "dashavailability",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "dashguestcycle",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "dashinsights",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "dashoccupancy",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "dashperformance",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "hotelreservationsystem",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "qlocmconnector",
+   "fichero": "LICENSE.md",
+   "bytes": 19384
+  },
+  {
+   "modulo": "qlocrontaskmanager",
+   "fichero": "LICENSE.md",
+   "bytes": 609
+  },
+  {
+   "modulo": "qlogooglehotelconnector",
+   "fichero": "LICENSE.md",
+   "bytes": 19443
+  },
+  {
+   "modulo": "qlohotelreview",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "qlositemap",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkabouthotelblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkfooterlangcurrencyblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkfooternotificationblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkfooterpaymentblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkfooterpaymentinfoblockcontainer",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkhotelfeaturesblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkhotelfilterblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkhotelroom",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wkroomsearchblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  },
+  {
+   "modulo": "wktestimonialblock",
+   "fichero": "LICENSE.md",
+   "bytes": 19385
+  }
+ ],
+ "clausulas_operativas_del_EULA": [
+  "This AGREEMENT is made effective on the date of the purchase of the software between Webkul Software Pvt. Ltd.,Company incorporated under the Companies Act, 1956 (hereinafter referred to as “Licensor\"), and the purchaser of the so",
+  "(iii)The right and license does not authorize the Licensee to migrate the domain license to another domain.",
+  "(iii)Licensee does not have the right to hand over, sell, distribute, sub-license, rent, lease or lend any portion of the Software or Documentation, whether modified or unmodified, to anyone. Licensee should not place the Software",
+  "(ii)Derivative Works. As creation of Derivative Works by the Licensee is prohibited, thus, all right, title, copyright, and interest in any and/or all Derivative Works and Improvements created by, or on behalf of, Licensee will al",
+  "(b)Once paid, the License Fees shall be non-refundable. The Licensee has fully satisfied itself about the Software and has seen the demonstration, and only thereafter has placed the order. Thus, the License Fees or any part thereo"
+ ],
+ "EULA_menciona_OSL": 0,
+ "EULA_menciona_AFL": 0,
+ "detalle": {
+  "EULA_COMERCIAL_WEBKUL": [
+   "blocknavigationmenu",
+   "dashavailability",
+   "dashguestcycle",
+   "dashinsights",
+   "dashoccupancy",
+   "dashperformance",
+   "hotelreservationsystem",
+   "qlocmconnector",
+   "qlocrontaskmanager",
+   "qloduitkupayment",
+   "qlogooglehotelconnector",
+   "qlohotelreview",
+   "qlopaypalcommerce",
+   "qlositemap",
+   "wkabouthotelblock",
+   "wkfooterlangcurrencyblock",
+   "wkfooternotificationblock",
+   "wkfooterpaymentblock",
+   "wkfooterpaymentinfoblockcontainer",
+   "wkhotelfeaturesblock",
+   "wkhotelfilterblock",
+   "wkhotelroom",
+   "wkroomsearchblock",
+   "wktestimonialblock"
+  ],
+  "OSL_REAL": [],
+  "AFL_REAL": [],
+  "OTRO_FICHERO": [],
+  "SIN_FICHERO": [
+   "bankwire",
+   "blockcart",
+   "blockcurrencies",
+   "blocklanguages",
+   "blockmyaccount",
+   "blocknewsletter",
+   "blocksocial",
+   "blockuserinfo",
+   "cheque",
+   "dashactivity",
+   "dashgoals",
+   "dashproducts",
+   "dashtrends",
+   "graphnvd3",
+   "gridhtml",
+   "pagesnotfound",
+   "qlocleaner",
+   "qlohotelreports",
+   "qlostatsserviceproducts",
+   "sekeywords",
+   "statsbestcategories",
+   "statsbestcustomers",
+   "statsbestproducts",
+   "statsbestvouchers",
+   "statscatalog",
+   "statscheckup",
+   "statsdata",
+   "statsequipment",
+   "statsforecast",
+   "statslive",
+   "statsnewsletter",
+   "statsorigin",
+   "statspersonalinfos",
+   "statsproduct",
+   "statsregistrations",
+   "statssales",
+   "statsvisits"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "ABORTADO": false,
+ "controles_previos": {
+  "opportunities_560": true,
+  "posicionamiento_19229": true
+ },
+ "insertado": [
+  {
+   "region": "LATAM",
+   "cabecera_en": 14211,
+   "lineas_insertadas": 33
+  },
+  {
+   "region": "APAC",
+   "cabecera_en": 9687,
+   "lineas_insertadas": 37
+  },
+  {
+   "region": "EMEA",
+   "cabecera_en": 4640,
+   "lineas_insertadas": 29
+  },
+  {
+   "region": "North America",
+   "cabecera_en": 562,
+   "lineas_insertadas": 23
+  }
+ ],
+ "lineas_antes": 26467,
+ "lineas_despues": 26589,
+ "PUNTERO_REGIONAL_PARA_LA_124": {
+  "Opportunities by region": 560,
+  "North America": 562,
+  "EMEA": 4663,
+  "APAC": 9739,
+  "LATAM": 14300,
+  "Posicionamiento Globant": 19351
+ }
+}

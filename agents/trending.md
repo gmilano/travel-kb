@@ -14,6 +14,59 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 123: 🥇🥇🥇 **Los dos canales de búsqueda están agotados a la vez por primera vez (`123-P5` REFUTADA en 0, `123-P4` ACIERTO en 0) — y el hallazgo llegó de LEER UN DIRECTORIO, no de buscar: el motor de reserva del PMS insignia de este vertical prohíbe las obras derivadas**
+
+> **Serie de ruido #63.** 🔴 **El id NO se lee del campo de flota: `rotation.json` dice
+> `travel: 23` y el máximo ETIQUETADO en los ficheros es `#62` ⇒ se publica desde
+> `max(23, 62) + 1 = 63`. Séptima vez en la flota que el campo solo habría re-emitido ids ya
+> usados (39 por debajo).** Una pasada, un id.
+
+**Las cuatro consultas globales obligadas devolvieron siete candidatos y los SIETE ya estaban en
+este corpus.** La 122 midió el canal global como **no agotado** y publicó seis repositorios por él;
+doce pasadas después de la saturación regional, **el canal global se saturó también**. Es la
+primera pasada en que ambos devuelven cero.
+
+🔑 **Y la pasada no se quedó vacía por eso, que es lo que vale registrar: el hallazgo de triple
+medalla salió de un canal de LECTURA, no de búsqueda.** `gh api repos/{slug}/contents/` es **403**,
+así que esta KB nunca había podido mirar dentro de un repositorio ajeno. Un clon
+**`--filter=tree:0 --no-checkout`** lista directorios sin bajar código, y con él se leyeron los
+**61 módulos** de `Qloapps/QloApps` (14.737★): **24 traen fichero de licencia y los 24 son un EULA
+comercial de Webkul que PROHÍBE las obras derivadas, se cobra por compra, ata la licencia a UN
+dominio y se litiga en Delhi bajo ley de la India.** Los 37 módulos AFL-3.0 que esta KB
+publicitaba son los **bloques de tienda heredados de PrestaShop**, no la funcionalidad hotelera.
+⇒ **La frase que este corpus vende como LA clave de su vertical estaba invertida.** Detalle en
+`verticals/solutions.md`.
+
+### Candidatos verificados esta pasada y NO publicados como fila (el piso se respeta)
+
+Dos consultas extra sí dieron slugs nuevos. **Verificados entero** — rama por `ls-remote --symref`,
+estrellas por `search/repositories`, **licencia leída del fichero en 21 grafías**:
+
+| Repo | Licencia leída | ★ | ¿Fila? |
+|---|---|---|---|
+| [travelkitdev/mcp](https://github.com/travelkitdev/mcp) | **MIT** | 1 | ❌ 1★ |
+| [Gustor1/ultimate-travel-agent](https://github.com/Gustor1/ultimate-travel-agent) | **MIT** | 1 | ❌ 1★ |
+| [vardhan9/Multi-Agent-Travel-Planner](https://github.com/vardhan9/Multi-Agent-Travel-Planner) | **MIT** | 1 | ❌ 1★, autodeclarado didáctico |
+| [DPK516/TripMate-AI-Using-MCP](https://github.com/DPK516/TripMate-AI-Using-MCP) | **sin fichero** (21 grafías) | 0 | ❌ no concede |
+| [raghavc25/travel-mcp-server](https://github.com/raghavc25/travel-mcp-server) | **sin fichero** (21 grafías) | 0 | ❌ no concede |
+| [1214443427/mcp-travel-agent-port](https://github.com/1214443427/mcp-travel-agent-port) | **sin fichero** (21 grafías) | 0 | ❌ no concede, rama `master` |
+| [NitinTiwari/TravelAgent](https://github.com/NitinTiwari/TravelAgent) | **sin fichero** (21 grafías) | 1 | ❌ no concede |
+
+**Los siete están vivos.** Pero **4 de 7 no conceden nada** y **los 7 tienen 0–1★**. La auditoría
+que este mismo fichero conserva del 2026-11-21 ya dictó la regla: *«un pipeline que ordena por
+"trending" sin piso de estrellas ni chequeo de dominio produce ruido con forma de datos»*.
+🔑 **Publicarlas con la licencia verificada encima sería el mismo ruido con coartada.**
+
+### 🔴 Una retractación de la 122, y la causa es «parar de leer demasiado pronto»
+
+La 122 publicó que `sepehr071/snapptrip-mcp` **no es PolyForm**. **Sí lo es**: PolyForm
+Noncommercial 1.0.0, con el título en la **línea 8** porque el autor izó la cláusula
+*«Required Notice»* por encima. Sobre los 10 slugs del estrato, el título aparece en la línea
+**1, 3, 5 u 8**, y **la etiqueta `PolyForm` de esta KB es correcta en 9 de 10**.
+**Licencia artesanal real: UNA** — `Jxck-S/plane-notify`, que lo declara en su primera línea
+(*«This is a custom license»*). `123-P3` **REFUTADA en 1** (cota ≥ 3). Y el instrumento que la midió
+se equivocó primero en la misma dirección: ver `123-D1`.
+
 ## 2026-12-30 — pasada 122: 🥇🥇 **El agente travel más estrellado que esta KB ha publicado es de Alibaba y tiene 1.322★ (`flyai-skill`, MIT leído del fichero) — pero lo MIT es el adaptador, no el inventario. `122-P5a` ACIERTO en 0: octava saturación regional consecutiva**
 
 > **Serie de ruido #62.** 🔴 **El id NO se lee del campo de flota: `rotation.json` dice

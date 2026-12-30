@@ -1,0 +1,19 @@
+{
+ "ABORTADO": false,
+ "hecho": [
+  {
+   "fichero": "agents/trending.md",
+   "cabecera_122_estaba_en_linea": 17,
+   "lineas_insertadas": 53,
+   "antes": 6814,
+   "despues": 6867
+  },
+  {
+   "fichero": "repos/trending.md",
+   "cabecera_122_estaba_en_linea": 16,
+   "lineas_insertadas": 59,
+   "antes": 7777,
+   "despues": 7836
+  }
+ ]
+}

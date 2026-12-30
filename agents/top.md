@@ -8446,3 +8446,59 @@ el contrario exacto del modo de falla que `intel/trends.md` lleva publicando des
   la API devuelve **`None`**. **No declara y no concede** ⇒ no es usable y no se escribe como fila.
   **`121-P2` midió que ése es el estado mayoritario (44 de 49 READMEs no dicen nada) y también el
   peor de defender en una propuesta.**
+
+---
+
+## Pasada 123 (2026-12-30) — el canal global se agotó también, y lo que devuelve la web ancha no llega al piso que esta KB se puso
+
+### 🔴 Primero, el resultado que ordena la pasada: CERO filas nuevas recomendables
+
+Las **cuatro consultas globales obligadas** (`top open source AI agents travel 2026 github MIT`,
+`github trending travel AI 2026`, `open source platform travel ERP CRM MIT Apache`,
+`AI travel industry trends 2026`) devolvieron **siete candidatos de repositorio, y los siete YA
+ESTÁN en este corpus**: `yealexchen/flyai`, `virajmishra1/wander-agent`, `Trunks820/Yuntu`,
+`RajveerSingh-24/ai_travel_agent`, `pydevcasts/travelai`, `TelivityAI/otaip`,
+`michaelpersonal/trip-optimizer`.
+
+🔑 **`123-P5` REFUTADA en 0.** La pasada 122 midió el canal global como **NO agotado** y publicó
+seis repositorios por él. **Doce pasadas después de que el canal regional se saturara, el canal
+global se ha saturado también. Es la primera pasada de esta KB en que AMBOS canales devuelven cero**
+(`123-P4` ACIERTO en 0, **novena saturación regional consecutiva**).
+
+### Lo que sí existe, verificado, y por qué NO se escribe como fila recomendada
+
+Dos consultas **extra** (no obligadas, en modo extendido) sí devolvieron slugs nuevos para este
+corpus. **Se verificaron entero: existencia y rama por `git ls-remote --symref`, estrellas por
+`search/repositories`, licencia LEÍDA DEL FICHERO en 21 grafías** (`compose/pasada123_candidatos.py`).
+
+| Repo | Rama | Licencia **leída del fichero** | ★ | Qué es | ¿Fila recomendada? |
+|---|---|---|---|---|---|
+| [travelkitdev/mcp](https://github.com/travelkitdev/mcp) | `main` | **MIT** (`LICENSE`) | **1** | Servidores MCP de viaje de sólo lectura: catálogo, aeropuertos, códigos, derechos del pasajero, itinerario con export `.ics` | ❌ **No** — 1★ |
+| [Gustor1/ultimate-travel-agent](https://github.com/Gustor1/ultimate-travel-agent) | `main` | **MIT** (`LICENSE`) | **1** | Kit multi-agente *local-first*: optimizador de itinerario, presupuesto, validación; corre como MCP por stdio o HTTP | ❌ **No** — 1★ |
+| [vardhan9/Multi-Agent-Travel-Planner](https://github.com/vardhan9/Multi-Agent-Travel-Planner) | `main` | **MIT** (`LICENSE`) | **1** | Orquestación multi-agente de planificación. El propio README lo declara proyecto de aprendizaje | ❌ **No** — 1★ y autodeclarado didáctico |
+| [DPK516/TripMate-AI-Using-MCP](https://github.com/DPK516/TripMate-AI-Using-MCP) | `main` | **SIN FICHERO** en 21 grafías | 0 | Planificador LangGraph + FastAPI + MCP | ❌ **No** — no concede |
+| [raghavc25/travel-mcp-server](https://github.com/raghavc25/travel-mcp-server) | `main` | **SIN FICHERO** en 21 grafías | 0 | MCP de viaje | ❌ **No** — no concede |
+| [1214443427/mcp-travel-agent-port](https://github.com/1214443427/mcp-travel-agent-port) | **`master`** | **SIN FICHERO** en 21 grafías | 0 | MCP con herramienta `plan_trip`; exige claves de API | ❌ **No** — no concede |
+| [NitinTiwari/TravelAgent](https://github.com/NitinTiwari/TravelAgent) | `main` | **SIN FICHERO** en 21 grafías | 1 | Agente de viaje | ❌ **No** — no concede |
+
+**Los siete resuelven por `ls-remote`: ninguno está muerto.** Pero **4 de 7 no traen fichero de
+concesión en 21 grafías** y **los 7 están entre 0 y 1★**.
+
+🔑 **Por qué ninguno sube a la tabla principal, y es la propia auditoría de esta KB la que lo
+manda:** `agents/trending.md` conserva una auditoría del ciclo 2026-11-21 que concluye
+*«**5 de 10 filas están muertas hoy** … **Ocho de diez tenían 0–3 estrellas.** Un pipeline que
+ordena por "trending" sin piso de estrellas ni chequeo de dominio produce ruido con forma de
+datos»*. **Escribir estas siete filas sería reproducir exactamente ese ruido, con la licencia
+verificada puesta encima como coartada.** **Padding con licencia leída sigue siendo padding**
+(lección de la pasada 89 de `retail`, aplicada aquí por segunda vez).
+**Tres filas reales verificadas y no recomendadas valen más que siete filas recomendadas.**
+
+### 🔴 El agente más importante de este vertical NO es un agente, y su licencia no es la que esta KB publica
+
+La pieza que `verticals/solutions.md` recomienda como **«el Odoo del hotel»** —
+[`Qloapps/QloApps`](https://github.com/Qloapps/QloApps), **14.737★**, rama por defecto **`develop`**
+— entrega su **motor de reserva** (`modules/hotelreservationsystem`) bajo un **EULA comercial de
+Webkul Software Pvt. Ltd.** que **prohíbe las obras derivadas** y se litiga en **Delhi, bajo ley de
+la India**, no bajo la AFL-3.0 que esta KB lleva 122 pasadas publicando.
+**Medición completa, con el reparto de los 61 módulos, en `verticals/solutions.md` de esta pasada.**
+⇒ **Cualquier receta de este corpus que diga «extiende QloApps con un módulo» hay que releerla.**
