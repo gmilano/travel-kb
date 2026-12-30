@@ -1,0 +1,82 @@
+{
+ "filas": [
+  {
+   "slug": "valhalla/valhalla",
+   "rama": "master",
+   "bytes": 14936,
+   "extracto_nombrado": [
+    "OpenStreetMap",
+    "Nominatim"
+   ],
+   "licencia_del_extracto": [
+    "ODbL",
+    "OSM copyright"
+   ]
+  },
+  {
+   "slug": "komoot/photon",
+   "rama": "master",
+   "bytes": 6270,
+   "extracto_nombrado": [
+    "OpenStreetMap",
+    "Nominatim"
+   ],
+   "licencia_del_extracto": []
+  },
+  {
+   "slug": "Project-OSRM/osrm-backend",
+   "rama": "master",
+   "bytes": 10639,
+   "extracto_nombrado": [
+    "OpenStreetMap",
+    "Geofabrik"
+   ],
+   "licencia_del_extracto": []
+  },
+  {
+   "slug": "motis-project/motis",
+   "rama": "master",
+   "bytes": 5806,
+   "extracto_nombrado": [
+    "OpenStreetMap",
+    "Geofabrik",
+    "GTFS"
+   ],
+   "licencia_del_extracto": []
+  },
+  {
+   "slug": "hove-io/navitia",
+   "estado": "SIN_README"
+  },
+  {
+   "slug": "GIScience/openrouteservice",
+   "rama": "master",
+   "bytes": 8358,
+   "extracto_nombrado": [
+    "OpenStreetMap"
+   ],
+   "licencia_del_extracto": []
+  },
+  {
+   "slug": "headwaymaps/headway",
+   "rama": "master",
+   "bytes": 2424,
+   "extracto_nombrado": [
+    "OpenStreetMap"
+   ],
+   "licencia_del_extracto": []
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "rama": "master",
+   "bytes": 4462,
+   "extracto_nombrado": [
+    "OpenStreetMap",
+    "GTFS"
+   ],
+   "licencia_del_extracto": []
+  }
+ ],
+ "n_nombran_extracto": 7,
+ "n_nombran_licencia_extracto": 1
+}

@@ -561,6 +561,37 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 
 ### North America
 
+### Añadido pasada 128 (2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expediente**
+
+La 127 dejó la pregunta acotada: *«¿norma DOT/FTC sobre precios algorítmicos en aviación, o sólo
+escrutinio declarado?»*. **Respuesta medida: escrutinio, y bien instrumentado.**
+
+| Instrumento | Qué es exactamente | Fecha |
+|---|---|---|
+| **FTC — órdenes 6(b)** a **Delta, United y JetBlue** | Requerimiento de información sobre **cómo fijan tarifas y si usan datos personales** para precios individualizados. **45 días para responder.** No hay acusación de ilícito | **28 oct 2026** |
+| House Energy & Commerce | Amplía a **aerolíneas** su investigación sobre *surveillance pricing* | ago 2026 |
+| FTC — declaración de política | Advierte que el precio personalizado **no divulgado** puede infringir la §5. 🔴 **Las fuentes discrepan: una la data en ago 2026, otra dice que seguía sin finalizar el 1 dic 2026** | sin cerrar |
+| **DOT** | El secretario Sean Duffy dijo que el DOT *«actuaría con mucha fuerza»* si una aerolínea usara IA para tarificar asiento por asiento. 🔴 **No hay texto de norma ni expediente localizable** | declaración |
+| `One Fair Price Act` (sen. Gallego) | Prohibiría el *surveillance pricing* y daría competencia a la FTC sobre aerolíneas | proyecto |
+
+🔑 **La asimetría que ordena un engagement en NA: lo que existe hoy no es una regla de diseño, es
+una obligación de EXPLICARSE.** Un estudio que monte precio dinámico aquí no necesita todavía
+cumplir un estándar técnico; necesita **poder reconstruir, ante un requerimiento de 45 días, qué
+datos entraron en qué precio.** **Eso es trazabilidad y retención, no *model cards*** — y es un
+entregable que se construye antes, no después.
+
+**Adopción, con la brecha intacta:** uso de IA generativa en planificación **triplicado 2023-2025**
+(Deloitte, liderado por *millennials*); **reservas referidas por IA aún por debajo del 1-2 %**
+(Skift). En Phocuswright 2026 se proyectó que los agentes podrían reservar **15-50 % de los billetes
+aéreos en dos años** — 🔴 **proyección de conferencia, no cifra medida; la horquilla de 35 puntos lo
+dice todo.** Marco federal de IA: la Casa Blanca publicó **recomendaciones legislativas en marzo de
+2026** para un estándar único — **recomendaciones, no ley.**
+
+🔴 **Hueco declarado que NO se cierra:** no se localizó un expediente DOT ni un número de registro
+federal para ninguna de estas actuaciones. **Lo que hay son notas de prensa y análisis de despacho;
+el expediente primario queda sin alcanzar y se declara como tal.**
+
+
 #### Añadido pasada 127 (2026-12-30) — North America: **el hueco de «normas estatales» se cierra con una fecha, y la fecha es el 1 de enero de 2027**
 
 Tres pasadas declararon el mismo hueco —*«normas estatales de NA, sin medir»*— **repitiendo la
@@ -4782,6 +4813,59 @@ pasada halló **un solo puente norteamericano** (`OneBusAway/onebusaway-gtfs-rea
 Apache-2.0, **56 meses sin push**) frente a **siete europeos**.
 
 ### EMEA
+
+### Añadido pasada 128 (2026-12-30) — EMEA: 🥇🥇🥇 **el número de reglamento que la 127 dejó como rumor de despacho EXISTE, se confirma por nueve fuentes y un enlace directo a EUR-Lex — y este entorno no puede abrirlo, con el código en la mano**
+
+**`128-P6`, la nominación 5 de la 127, se cierra en la única forma que la KB permitía: con un
+código.**
+
+| Dominio oficial probado | Resultado exacto |
+|---|---|
+| `eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf` | **403 `connect_rejected`** en el proxy de agente (×2) |
+| `data.europa.eu/eli/reg/2026/1744/oj` | **403 `connect_rejected`** |
+| `digital-strategy.ec.europa.eu` | **403 `connect_rejected`** |
+| `WebFetch` sobre EUR-Lex | **`ENOTFOUND`** — el host no resuelve |
+
+🔑 **El bloqueo NO es europeo: es de la política de red de esta sesión.** *«Los dominios oficiales de
+la UE son inalcanzables»* se ha publicado en esta KB durante pasadas como si fuera una propiedad del
+mundo; **es una propiedad del entorno de ingesta, y ahora tiene su código.** 🔴 **Y un
+`connect_rejected` no es un 404: el documento está ahí.**
+
+**Lo que sí queda establecido, y ya no como rumor:** la referencia **`Reglamento (UE) 2026/1744`**
+—que la 127 pudo citar sólo porque *una* fuente la mencionaba— **se confirma por nueve fuentes
+independientes, incluido el enlace canónico `eur-lex.europa.eu/eli/reg/2026/1744/oj/eng/pdf`.**
+
+| Hecho | Valor |
+|---|---|
+| Publicación en el Diario Oficial | **24 jul 2026** |
+| Entrada en vigor (art. 4, tercer día) | **27 jul 2026**, por urgencia ante el plazo del 2 ago 2026 |
+| Qué modifica | **Reglamento (UE) 2024/1689** (AI Act), más 2018/1139 (aviación civil) y 2023/1230 (máquinas) |
+| Alcance de la reforma | **36 artículos modificados**, nuevos **4a, 60a, 75a-75d**, anexos I y VIII modificados, **anexo XIV nuevo** |
+| Anexo III (alto riesgo) | **2 dic 2027** · Anexo I: **2 ago 2028** · *sandboxes* nacionales: **2 ago 2027** |
+
+🔴 **La 127 publicó estas fechas como «convergencia de despachos». Siguen siéndolo**: se confirman
+entre sí y contra un enlace de EUR-Lex **cuyo contenido no se ha podido leer**. **Convergencia
+fuerte no es lectura del primario, y se marca.** La modificación de **2018/1139 (aviación civil)** es
+la que ningún análisis sectorial de viaje había señalado y la que más importa a un pliego aéreo.
+
+🥇 **Hueco (b) de la 127, CERRADO por la negativa:** *«¿primera resolución sancionadora del AI Act
+contra una plataforma de viaje?»* — **no existe.** La ejecución del AI Act arrancó el **2 ago 2026**;
+no consta multa publicada por la Oficina de IA ni por una autoridad nacional de vigilancia de
+mercado contra una plataforma de viaje. 🔴 **Y las cifras que la prensa sectorial cita como si lo
+fueran NO son del AI Act:** los **413,24 M€** a Booking Holdings son de la **CNMC española, 2024, por
+abuso de posición dominante**. **Competencia y AI Act son regímenes distintos, con autoridades
+distintas, y mezclarlos sobreestima el riesgo regulatorio real de un despliegue.**
+
+**Adopción:** Marriott Bonvoy 2026 (**> 22.000 adultos, 11 mercados**): **más del 50 %** ha usado IA
+para planificar y **50 % se declara abierto** a reservar alojamiento con ella — *«abierto a»* es
+intención, no hecho. Barreras declaradas por hoteleros: **privacidad y seguridad 46 %, coste 42 %,
+integración con sistemas heredados 40 %** — 🔑 **ninguna de las tres es el modelo.**
+**Financiación: 158 M$ captados por *startups* europeas de IA de viaje en los tres primeros
+trimestres de 2026, más del 20 % de todo el capital riesgo europeo revelado del año** (Skift).
+🔴 **Riesgo estructural nombrado: el hotel independiente europeo puede quedar INVISIBLE en la
+respuesta de un agente antes siquiera de competir por la reserva** — y ésa es la oportunidad de
+`llms.txt` que este vertical tiene ya en código (ver `verticals/solutions.md`).
+
 
 #### Añadido pasada 127 (2026-12-30) — EMEA: **🔴 esta KB venía diciendo que el AI Act «entra en plena aplicación»; el Digital Omnibus lo partió en tres y la única fecha que ya venció es la de transparencia**
 
@@ -10005,6 +10089,48 @@ copyleft.** ⇒ `Patrón 202`.
 
 ### APAC
 
+### Añadido pasada 128 (2026-12-30) — APAC: 🥇🥇 **el hueco (c) se CIERRA con dos regímenes que ya obligan, y la región pasa a tener TRES calendarios técnicos distintos mientras Europa aún discute el suyo**
+
+La 127 dejó *«India y Corea del Sur»* como hueco nominativo. **Cerrado, y con fechas en vigor.**
+
+| Régimen | Obligación concreta | Estado |
+|---|---|---|
+| **Corea — `AI Framework Act`** (Ley Marco de IA) | Etiquetado de salida de IA generativa; divulgación clara cuando el audio/imagen/vídeo sea difícil de distinguir de lo real; obligaciones reforzadas para sistemas de *alto impacto* | **EN VIGOR desde el 22 ene 2026**, junto a su **Decreto de Ejecución nº 36053** |
+| Corea — sanciones | Multa administrativa máxima **30 M KRW**. 🔴 **El ministerio anunció al menos UN AÑO de gracia** y una fuente que leyó el articulado sostiene que **no hay multa directa por no etiquetar**: las demás lo contradicen | **discrepancia declarada** |
+| **India — enmienda a las IT Rules (contenido sintético)** | **Etiquetado prominente obligatorio** de contenido generado por IA; plazos de retirada acortados para *deepfakes* no consentidos | **EN VIGOR desde el 20 feb 2026** — **primera norma VINCULANTE de India sobre información sintética** |
+| India — `AI Governance Guidelines` (MeitY) | Siete *sutras*, `AI Governance Group`, `Technology & Policy Expert Committee`, `AI Safety Institute` | **VOLUNTARIAS.** Publicadas nov 2025, presentadas en el AI Impact Summit de feb 2026 |
+| **China — CAC** | Etiqueta visible **+ metadatos embebidos** | **EN VIGOR desde el 1 sep 2025** |
+
+🔑 **Tres regímenes técnicos ya vencidos en una sola región (China, Corea, India), y los tres
+obligan sobre el ARTEFACTO: la etiqueta, el metadato, la divulgación.** Un itinerario con foto
+generada, una descripción de hotel sintética o una voz de asistente entran en los tres. 🔴 **Europa,
+en cambio, sólo tiene vencida la divulgación redaccional del art. 50 y acaba de aplazar su anexo III
+a dic 2027.** **Para un estudio global, el pipeline de etiquetado y procedencia hay que construirlo
+para APAC, no para la UE — y luego reutilizarlo.** ⇒ `Receta P128-3`.
+
+🔴 **Las fechas del decreto coreano NO cuadran entre fuentes:** DLA Piper sitúa el detalle de
+notificación y etiquetado en el Decreto nº 36053 **en vigor el 22 ene 2026**, y otra fuente afirma
+que los avisos de etiquetado entraron **el 21 jul 2026**. **No se reconcilian; se publican las dos y
+se marca.** El texto oficial (`law.go.kr`) **no se ha leído** desde este entorno.
+
+**Adopción — sigue siendo la única región donde se mueve el numerador de la reserva:**
+**64 %** de viajeros usa IA para planificar o durante el viaje (Booking.com); **79 % de las EMPRESAS
+de viaje de APAC ya usa IA y 97 % planea usarla** (Expedia, *Future of APAC Travel 2026*);
+**~63 %** de los viajeros asiáticos declara probable usarla en su próximo viaje (Agoda);
+**Trip.com: +400 % interanual en volumen de pedidos asistidos por IA.**
+🔑 **APAC es la única región donde el dato duro lo declara el NEGOCIO y no el viajero** — y por eso
+es el único numerador comparable del fichero.
+
+**Jugadores:** las OTA chinas exportan el modelo completo (contenido, pagos, alianzas y reserva
+dirigida por IA) empezando por APAC (Phocuswright); las *superapps* entran en viaje apalancando uso
+diario; **Fliggy lanzó la *skill* `flyai`** para incrustar reserva de viaje en agentes de terceros
+(PhocusWire, mar 2026) — 🔴 **y el repositorio `yealexchen/flyai` que aparece primero al buscarla
+declara MIT en prosa y NO TIENE FICHERO DE CONCESIÓN** (ver `agents/top.md`). HBX Group sostiene que
+los jugadores regionales necesitan alianzas para sostener el equilibrio.
+🔴 **Sanción de la SAMR china a Trip.com Group por antimonopolio (~763 M$, jul 2026): UNA sola fuente
+de baja calidad ⇒ `[sin verificar]`, y en todo caso es COMPETENCIA, no IA.**
+
+
 #### Añadido pasada 127 (2026-12-30) — APAC: **el hueco «país por país» se cierra con tres regímenes incompatibles, y el que de verdad obliga a un agente de viaje es el etiquetado chino — vigente desde septiembre de 2025**
 
 **Hueco declarado tres pasadas: *«APAC país por país, sin medir»*. Cerrado cambiando la forma de la
@@ -14713,6 +14839,50 @@ plano aéreo —donde APAC pesa más— es precisamente el que **no tiene ni un 
 (`ssim ndc` y `padis ndc converter` ⇒ `total_count` **0** los dos).
 
 ### LATAM
+
+### Añadido pasada 128 (2026-12-30) — LATAM: 🥇 **el hueco (d) se CIERRA a medias y con el identificador en la mano: hay cuatro iniciativas vivas, ninguna es ley, y la que más avanzó lleva número del SENADO, no de Diputados**
+
+La 127 preguntó: *«México: ¿iniciativa de IA con número?»*. **Se buscó en castellano, país por país.
+Resultado: identificadores sí; número de expediente de la Cámara de Diputados, no.**
+
+| Iniciativa | Quién / dónde | Identificador | Estado |
+|---|---|---|---|
+| **Ley General para Regular y Fomentar el Uso de la IA** | **Gaceta del Senado** | **`LXVI/3PPO-383/165643`** | Publicada **10 dic 2026**. 🔴 **Identificador del SENADO** |
+| Ley General para la Regulación y Uso Responsable de la IA | dip. **Merilyn Gómez Pozos** (Morena), Cámara de Diputados | — | Presentada **6 oct 2026**, **en comisiones** |
+| Ley Federal para el Desarrollo Ético, Soberano e Inclusivo de la IA | Cámara de Diputados | — | 🔴 **Fechas en conflicto: 24 jul 2026 según una fuente, 8 sep 2026 según otra** |
+| Reforma al **art. 73 constitucional** | Morena | — | 🔑 **Candado previo: sin esta habilitación el Congreso no puede expedir una ley GENERAL de IA** |
+| Propuesta Benítez / Armendáriz | — | — | `Sistema Nacional de IA` + autoridad reguladora especializada |
+
+🔑 **El hallazgo que ordena un engagement mexicano no es ninguna de las cuatro: es el candado.**
+**Mientras no pase la reforma del art. 73, ninguna ley general de IA puede expedirse**, y las cuatro
+iniciativas compiten por un espacio que todavía no existe. **Lo que sí rige en México hoy es
+sectorial** (protección de datos, consumo, competencia), **no una norma de IA.**
+🔴 **Una fuente afirma que el pleno aprobó una ley el 7 de abril con 335 votos: CONTRADICE a todas
+las demás y no se publica como hecho.** **Brasil: `PL 2338` sigue sin ser ley, en Cámara desde
+dic 2024 — decimoquinta pasada declarándolo.**
+
+🔴 **Y el hueco se cierra A MEDIAS, con el motivo nombrado:** los identificadores vienen de la
+**Gaceta Parlamentaria y del Observatorio IA México**, no de un expediente de Diputados.
+`gaceta.diputados.gob.mx` apareció en resultados pero **el expediente concreto no se abrió**, y el
+**Sistema de Información Legislativa no se consultó.** **Esto es «identificador localizado», no
+«expediente leído», y la diferencia se publica.**
+
+**Adopción — la región sigue liderando en familiaridad y sin una sola cifra de reserva:**
+**89 % de familiaridad con IA, la más alta del mundo** (estudio patrocinado por Booking.com vía
+Statista — 🔴 **patrocinado, se marca**). Mercado de IA en turismo: **93,7 M$ (2024) → 372,6 M$
+(2029), 25,9 % CAGR** — 🔴 **previsión de proveedor, `[sin verificar]`.** 🔑 **Un 89 % de
+familiaridad no es un 89 % de nada más**, y LATAM sigue **sin medición publicada de reserva
+asistida**: decimosexta pasada con el mismo hueco.
+
+**Jugadores, y aquí la región sí tiene algo que las otras no:** **el Estado construye.**
+**Perú — MINCETUR / PROMPERÚ integraron un asistente de viaje con IA directamente en el portal
+oficial `Peru.travel`**; **Chile** opera una app nacional de viaje con asistencia y personalización.
+**Rappi** empuja viaje desde la *superapp* con foco en fidelización. 🔑 **Es el mismo mecanismo que
+las pasadas 85-91 midieron en el padrón de alojamiento: en LATAM el artefacto público existe y el
+código lo escribe un TERCERO, nunca el emisor.** Skift añade el porqué estructural: **la
+planificación en la región es más abierta y menos dependiente de plataforma, con fuerte apoyo en
+buscador** — **exactamente el sustrato donde un agente desplaza antes al intermediario.**
+
 
 #### Añadido pasada 127 (2026-12-30) — LATAM: **el hueco se cierra sólo a medias, y la razón es que la norma que la región espera SIGUE SIN EXISTIR**
 
@@ -27505,4 +27675,73 @@ lectura que un 25 % de planificación frente a un 1-2 % de reserva en NA.
 pasada consecutiva.** **`intel/market.md` no tiene `### Global` y sigue sin tenerlo.**
 Serie de ruido **#67** desde `max(campo 23, máximo local LEÍDO 66) + 1`.
 Patrones **246, 247, 248**; recetas **P127-1..3**. **`travel` no tiene `Makefile`** — `make gate` y
+`make accuse` serían controles fabricados.
+
+## Tamaño del mercado — addendum de la pasada 128 (2026-12-30): la primera cifra de FINANCIACIÓN de esta KB que viene con su propio denominador, y dice más que cualquier previsión del fichero
+
+**158 M$** captados por *startups* europeas de IA de viaje en los tres primeros trimestres de 2026, y
+—la parte que importa— **más del 20 % de todo el capital riesgo europeo revelado del año** (Skift).
+
+🔑 **Es la primera cifra de este fichero que trae su propio denominador.** Las previsiones que esta
+KB arrastra (93,7 M$ → 372,6 M$ en LATAM; horquillas de proveedor) dicen *«cuánto»* sin decir
+*«sobre qué»*. **Un 20 % del capital revelado de un continente es una afirmación falsable: dice que
+el viaje dejó de ser un vertical de nicho para el inversor europeo.** 🔴 **Y sigue siendo Skift, no
+un registro: `[sin verificar contra fuente primaria]`.**
+
+🔴 **La comparación que el fichero puede hacer ahora y antes no podía:** 158 M$ de inversión europea
+anual frente a los **413,24 M€** de una sola multa de competencia española a Booking Holdings.
+**La sanción es 2,6 veces todo lo invertido en el sector en Europa en nueve meses.** Es la segunda
+vez que esta KB calibra el mercado contra una multa y obtiene el mismo resultado: **el mercado cabe
+dentro de ella.**
+
+## Pasada 128 (2026-12-30) — lectura entre regiones: **los cuatro huecos regulatorios de la 127 se cierran, y al cerrarse revelan que las cuatro regiones no están en calendarios distintos del mismo reloj, sino en RELOJES distintos**
+
+`Patrón 248` volvió a funcionar: **4 de 4 huecos cerrados** (`128-P4`, bar ≥ 2), **sin repetir una
+sola vez la consulta regional genérica** — que se corrió aparte, como control, y dio **0**
+(`128-P5`, decimocuarta saturación).
+
+### Lo que obliga HOY, por región y por TIPO de obligación
+
+| Región | Obligación vencida | Tipo | Desde |
+|---|---|---|---|
+| **APAC — China** | etiqueta visible + **metadatos embebidos** | **TÉCNICA** | 1 sep 2025 |
+| **APAC — Corea** | etiquetado de salida generativa + divulgación | **TÉCNICA** | **22 ene 2026** |
+| **APAC — India** | etiquetado prominente de contenido sintético | **TÉCNICA** | **20 feb 2026** |
+| **EMEA — UE art. 50** | declarar al viajero que habla con una IA | **REDACCIONAL** | 2 ago 2026 |
+| **North America** | 🔴 **ninguna**. Órdenes 6(b) de la FTC con 45 días de plazo | **PROBATORIA** | 28 oct 2026 |
+| **LATAM** | 🔴 **ninguna**. Cuatro iniciativas, **candado constitucional** pendiente | — | — |
+
+🔑 **La lectura que esto permite y que la 127 no podía hacer: no son cuatro fechas del mismo
+calendario, son TRES CLASES DE OBLIGACIÓN que piden tres equipos distintos.** APAC pide
+**ingeniería** (metadato, etiqueta, procedencia en el artefacto). EMEA pide **redacción** (la frase
+de divulgación) y aplaza lo organizativo a dic 2027. North America no pide diseño: pide
+**poder demostrar, en 45 días, qué datos entraron en qué precio** — eso es **trazabilidad y
+retención**. 🔴 **Un plan de cumplimiento global que empiece por el AI Act europeo —que es lo que
+hace toda la prensa sectorial— construye primero lo que menos obliga y más tarde obliga.**
+
+### La brecha planificación → reserva, actualizada
+
+| Región | Planificación | Reserva |
+|---|---|---|
+| North America | **triplicado 2023-2025** (Deloitte) | **< 1-2 %** de reservas referidas (Skift) |
+| EMEA | **> 50 %** ha planificado con IA; 50 % *abierto a* reservar | sin cifra de hecho consumado |
+| APAC | 64 % viajeros · **79 % de las EMPRESAS, 97 % planea** | **Trip.com +400 %** interanual |
+| LATAM | **89 % de familiaridad, la más alta del mundo** | **sin medición publicada** (16ª pasada) |
+
+🔑 **Sigue habiendo una sola región con numerador, y sigue siendo la que lo declara desde el
+negocio.** **La proyección de Phocuswright (15-50 % de billetes aéreos en dos años) tiene una
+horquilla de 35 puntos: eso no es un pronóstico, es la admisión de que nadie lo sabe.**
+
+### 🔧 Higiene de esta pasada
+
+**Cero borrados en los ocho ficheros de contenido**, probado con el test que mide la pregunta
+(líneas previas conservadas, no «el fichero creció» — `127-D8`). Anclas verificadas una a una
+**inmediatamente antes de escribir** (`compose/pasada128_insercion.py`). 🔴 **Y re-medidas, porque
+las que la 127 publicó YA ERAN FALSAS al publicarlas:** dijo `562 / 4732 / 9898 / 14546` y `grep`
+daba `562 / 4784 / 10006 / 14715` — **la propia 127 insertó en North America y EMEA y corrió sus
+tres anclas posteriores.** ⇒ `128-D3`: **las coordenadas de una inserción son PRE-inserción y
+caducan al escribirlas; publicarlas como «desfase 0» es publicar un control que ya no se puede
+repetir.** `## Opportunities by region` en **560**; `### Global` **sigue sin existir**
+(`grep -c = 0`). Serie de ruido **#68** desde `max(campo 23, máximo local LEÍDO 67) + 1`.
+Patrones **249, 250, 251**; recetas **P128-1..3**. **`travel` no tiene `Makefile`** — `make gate` y
 `make accuse` serían controles fabricados.

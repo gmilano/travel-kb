@@ -1,0 +1,184 @@
+{
+ "controles": [
+  {
+   "estilo_esperado": "E1_permiso_impersonal",
+   "licencia": "MIT",
+   "CONCEDE": true,
+   "bytes": 1078,
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "estilos_detectados": [
+    "E1_permiso_impersonal"
+   ],
+   "ESTILO_ESPERADO_DETECTADO": true
+  },
+  {
+   "estilo_esperado": "E2_concesion_licenciante",
+   "licencia": "Apache-2.0",
+   "CONCEDE": true,
+   "bytes": 10280,
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos_detectados": [
+    "E2_concesion_licenciante",
+    "E3_articulado_numerado"
+   ],
+   "ESTILO_ESPERADO_DETECTADO": true
+  },
+  {
+   "estilo_esperado": "E3_articulado_numerado",
+   "licencia": "GPL-3.0-only",
+   "CONCEDE": true,
+   "bytes": 34674,
+   "verbos": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "estilos_detectados": [
+    "E3_articulado_numerado"
+   ],
+   "ESTILO_ESPERADO_DETECTADO": true
+  },
+  {
+   "estilo_esperado": "E4_dedicacion",
+   "licencia": "Unlicense",
+   "CONCEDE": true,
+   "bytes": 1211,
+   "verbos": [
+    "Unlicense: dedicacion al dominio publico"
+   ],
+   "estilos_detectados": [
+    "E4_dedicacion"
+   ],
+   "ESTILO_ESPERADO_DETECTADO": true
+  },
+  {
+   "estilo_esperado": "E4_dedicacion",
+   "licencia": "CC0-1.0",
+   "CONCEDE": false,
+   "bytes": 7048,
+   "verbos": [],
+   "estilos_detectados": [],
+   "ESTILO_ESPERADO_DETECTADO": false
+  }
+ ],
+ "controles_que_fallan": [
+  {
+   "estilo_esperado": "E4_dedicacion",
+   "licencia": "CC0-1.0",
+   "CONCEDE": false,
+   "bytes": 7048,
+   "verbos": [],
+   "estilos_detectados": [],
+   "ESTILO_ESPERADO_DETECTADO": false
+  }
+ ],
+ "n_controles_fallan": 1,
+ "E3_alternativas": [
+  "TERMS AND CONDITIONS FOR COPYING",
+  "You may copy and distribute verbatim",
+  "Each licensee is addressed as",
+  "You may convey",
+  "TERMS AND CONDITIONS\\s*$"
+ ],
+ "E3_alternativas_que_disparan_en_Apache_canonica": [
+  "TERMS AND CONDITIONS\\s*$"
+ ],
+ "multiverbo": [
+  {
+   "slug": "Kamra-PMS/kamra-pms",
+   "ruta": "license.txt",
+   "familia": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbo_extra_FALSO": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "causa": [
+    "E3 sobre Apache-2.0 por 'TERMS AND CONDITIONS\\\\s*$'"
+   ]
+  },
+  {
+   "slug": "TelivityAI/haip",
+   "ruta": "LICENSE",
+   "familia": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbo_extra_FALSO": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "causa": [
+    "E3 sobre Apache-2.0 por 'TERMS AND CONDITIONS\\\\s*$'"
+   ]
+  },
+  {
+   "slug": "headwaymaps/headway",
+   "ruta": "LICENSE",
+   "familia": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbo_extra_FALSO": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "causa": [
+    "E3 sobre Apache-2.0 por 'TERMS AND CONDITIONS\\\\s*$'"
+   ]
+  },
+  {
+   "slug": "ZUGFeRD/mustangproject",
+   "ruta": "LICENSE",
+   "familia": "Apache-2.0",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»",
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbo_extra_FALSO": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "causa": [
+    "E3 sobre Apache-2.0 por 'TERMS AND CONDITIONS\\\\s*$'"
+   ]
+  },
+  {
+   "slug": "wmixvideo/nfe",
+   "ruta": "LICENSE",
+   "familia": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbo_extra_FALSO": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "causa": [
+    "E3 sobre Apache-2.0 por 'TERMS AND CONDITIONS\\\\s*$'"
+   ]
+  },
+  {
+   "slug": "senatroxx/OpenKos",
+   "ruta": "LICENSE",
+   "familia": "Apache-2.0",
+   "verbos": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "verbo_extra_FALSO": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "causa": [
+    "E3 sobre Apache-2.0 por 'TERMS AND CONDITIONS\\\\s*$'"
+   ]
+  }
+ ],
+ "n_multiverbo": 6,
+ "n_falso_positivo": 6
+}

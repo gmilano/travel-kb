@@ -1,0 +1,19 @@
+{
+ "dejan_128": [
+  "TelivityAI/haip/THIRD_PARTY_LICENSES",
+  "OneBusAway/onebusaway-application-modules/LICENSE.txt",
+  "opentripplanner/OpenTripPlanner/LICENSE"
+ ],
+ "n_dejan_128": 3,
+ "n_siguen_128": 26,
+ "cambios_de_veredicto": [],
+ "n_cambios": 0,
+ "de_las_5_conceden": [
+  {
+   "fila": "TaskarCenterAtUW/workspaces-backend/LICENSE.template",
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ]
+  }
+ ]
+}

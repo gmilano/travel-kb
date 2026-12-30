@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "yealexchen/flyai",
+  "estado": "SIN_CONCESION",
+  "ramas": [
+   "main"
+  ]
+ },
+ {
+  "slug": "virajmishra1/wander-agent",
+  "rama": "main",
+  "ruta": "LICENSE",
+  "bytes": 1069,
+  "familia_LEIDA": "MIT",
+  "CONCEDE": true,
+  "verbos": [
+   "MIT/ISC: «Permission is hereby granted»"
+  ],
+  "via": "TITULO",
+  "stars": 11,
+  "pushed_at": "2026-10-04T23:00:50Z",
+  "api_license": "MIT",
+  "desc": "Your AI's personal travel agent. 75 tools, zero API keys. Flights (incl. fares airlines hi"
+ },
+ {
+  "slug": "michaelpersonal/trip-optimizer",
+  "estado": "SIN_CONCESION",
+  "ramas": [
+   "master"
+  ],
+  "stars": 36,
+  "pushed_at": "2026-04-02T00:51:46Z",
+  "api_license": null,
+  "desc": "Autonomously optimize travel plans using the autoresearch pattern"
+ },
+ {
+  "slug": "Trunks820/Yuntu",
+  "rama": "main",
+  "ruta": "LICENSE",
+  "bytes": 1066,
+  "familia_LEIDA": "MIT",
+  "CONCEDE": true,
+  "verbos": [
+   "MIT/ISC: «Permission is hereby granted»"
+  ],
+  "via": "TITULO",
+  "stars": 54,
+  "pushed_at": "2026-11-23T09:53:52Z",
+  "api_license": "MIT",
+  "desc": "AI travel planning engine with deterministic route scheduling, verified POIs, and fact-gro"
+ },
+ {
+  "slug": "pydevcasts/travelai",
+  "estado": "NO_EXISTE"
+ },
+ {
+  "slug": "embabel/embabel-agent",
+  "rama": "main",
+  "ruta": "LICENSE",
+  "bytes": 11357,
+  "familia_LEIDA": "Apache-2.0",
+  "CONCEDE": true,
+  "verbos": [
+   "Apache §2: «each Contributor (hereby) grants»"
+  ],
+  "via": "TITULO",
+  "stars": 4594,
+  "pushed_at": "2026-12-30T04:36:23Z",
+  "api_license": "Apache-2.0",
+  "desc": "Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/"
+ }
+]

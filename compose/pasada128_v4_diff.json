@@ -1,0 +1,748 @@
+{
+ "controles": [
+  {
+   "licencia": "MIT",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ]
+  },
+  {
+   "licencia": "Apache-2.0",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  },
+  {
+   "licencia": "GPL-3.0-only",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ]
+  },
+  {
+   "licencia": "Unlicense",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "Unlicense: dedicacion al dominio publico"
+   ]
+  },
+  {
+   "licencia": "CC0-1.0",
+   "v3": false,
+   "v4": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "licencia": "AGPL-3.0-only",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ]
+  },
+  {
+   "licencia": "LGPL-3.0-only",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ]
+  },
+  {
+   "licencia": "MPL-2.0",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "MPL: «hereby granted … by each Contributor»",
+    "EUPL: «hereby grants … a worldwide, royalty-free»"
+   ]
+  },
+  {
+   "licencia": "ISC",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "ISC: «Permission to use, copy, modify»"
+   ]
+  },
+  {
+   "licencia": "BSD-3-Clause",
+   "v3": true,
+   "v4": true,
+   "verbos_v4": [
+    "BSD: «Redistribution and use … are permitted»"
+   ]
+  }
+ ],
+ "cambia_veredicto_corpus34": [],
+ "cambia_verbos_corpus34": [
+  {
+   "fila": "Kamra-PMS/kamra-pms/license.txt",
+   "familia": "Apache-2.0",
+   "v3": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  },
+  {
+   "fila": "TelivityAI/haip/LICENSE",
+   "familia": "Apache-2.0",
+   "v3": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  },
+  {
+   "fila": "headwaymaps/headway/LICENSE",
+   "familia": "Apache-2.0",
+   "v3": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  },
+  {
+   "fila": "ZUGFeRD/mustangproject/LICENSE",
+   "familia": "Apache-2.0",
+   "v3": [
+    "MIT/ISC: «Permission is hereby granted»",
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "v4": [
+    "MIT/ISC: «Permission is hereby granted»",
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  },
+  {
+   "fila": "wmixvideo/nfe/LICENSE",
+   "familia": "Apache-2.0",
+   "v3": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  },
+  {
+   "fila": "senatroxx/OpenKos/LICENSE",
+   "familia": "Apache-2.0",
+   "v3": [
+    "Apache §2: «each Contributor (hereby) grants»",
+    "GPL/AGPL/LGPL: articulado operativo"
+   ],
+   "v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  }
+ ],
+ "barrido_cc0": [
+  {
+   "slug": "CMSgov/hospital-price-transparency",
+   "estado": "SIN_FICHERO_EN_6_GRAFIAS_x2_RAMAS"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "rama": "main",
+   "ruta": "LICENSE.md",
+   "bytes": 1369,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0 primera persona: «we waive … through the CC0»"
+   ]
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "rama": "main",
+   "ruta": "LICENSE.md",
+   "bytes": 1369,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0 primera persona: «we waive … through the CC0»"
+   ]
+  },
+  {
+   "slug": "HL7/davinci-pas",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 167,
+   "familia": null,
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": false,
+   "verbos_v4": []
+  },
+  {
+   "slug": "HL7/fhir-bfdr",
+   "estado": "SIN_FICHERO_EN_6_GRAFIAS_x2_RAMAS"
+  },
+  {
+   "slug": "HL7/fhir-ips",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 167,
+   "familia": null,
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": false,
+   "verbos_v4": []
+  },
+  {
+   "slug": "HL7/fhir-mdi-ig",
+   "estado": "SIN_FICHERO_EN_6_GRAFIAS_x2_RAMAS"
+  },
+  {
+   "slug": "HL7/vrdr",
+   "estado": "SIN_FICHERO_EN_6_GRAFIAS_x2_RAMAS"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "rama": "master",
+   "ruta": "LICENSE.md",
+   "bytes": 6974,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "MobilityData/mobility-database-catalogs",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 11357,
+   "familia": "Apache-2.0",
+   "v3_CONCEDE": true,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "Apache §2: «each Contributor (hereby) grants»"
+   ]
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "YONHKAN11/child-abduction-family-law-research",
+   "estado": "SIN_FICHERO_EN_6_GRAFIAS_x2_RAMAS"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "dr-aw-med/aeromedical-fhir-site",
+   "estado": "SIN_FICHERO_EN_6_GRAFIAS_x2_RAMAS"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "rama": "master",
+   "ruta": "LICENSE.txt",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "gtfs-zone/gtfs-zone-feed-list",
+   "rama": "main",
+   "ruta": "LICENSE.txt",
+   "bytes": 34523,
+   "familia": "AGPL-3.0",
+   "v3_CONCEDE": true,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "GPL/AGPL/LGPL: articulado operativo"
+   ]
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "jalbertbowden/usda-aphis-data",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 6555,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "legalize-dev/legalize-eu",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 768,
+   "familia": "MIT",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": false,
+   "verbos_v4": []
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "public-transport/transitous",
+   "estado": "SIN_FICHERO_EN_6_GRAFIAS_x2_RAMAS"
+  },
+  {
+   "slug": "quankiquanki/skytrax-reviews-dataset",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 6556,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 181,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0 corto: «has waived all copyright and related rights»"
+   ]
+  }
+ ],
+ "n_arregladas": 21,
+ "arregladas": [
+  {
+   "slug": "CMSgov/hpt-validator",
+   "rama": "main",
+   "ruta": "LICENSE.md",
+   "bytes": 1369,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0 primera persona: «we waive … through the CC0»"
+   ]
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "rama": "main",
+   "ruta": "LICENSE.md",
+   "bytes": 1369,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0 primera persona: «we waive … through the CC0»"
+   ]
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "rama": "master",
+   "ruta": "LICENSE.md",
+   "bytes": 6974,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "rama": "master",
+   "ruta": "LICENSE.txt",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "jalbertbowden/usda-aphis-data",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 6555,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "quankiquanki/skytrax-reviews-dataset",
+   "rama": "master",
+   "ruta": "LICENSE",
+   "bytes": 6556,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 7048,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0: renuncia al dominio publico (§2) / licencia de respaldo (§3)"
+   ]
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "rama": "main",
+   "ruta": "LICENSE",
+   "bytes": 181,
+   "familia": "CC0",
+   "v3_CONCEDE": false,
+   "v4_CONCEDE": true,
+   "verbos_v4": [
+    "CC0 corto: «has waived all copyright and related rights»"
+   ]
+  }
+ ],
+ "n_sin_fichero": 7
+}

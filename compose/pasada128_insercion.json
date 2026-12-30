@@ -1,0 +1,63 @@
+{
+ "anclas": {
+  "agents/trending.md": 17,
+  "repos/trending.md": 16,
+  "market:## Opportunities by region": 560,
+  "market:### Global (debe ser 0)": 0,
+  "market:### North America": 562,
+  "market:### EMEA": 4784,
+  "market:### APAC": 10006,
+  "market:### LATAM": 14715
+ },
+ "integridad": {
+  "agents/top.md": {
+   "lineas_antes": 8773,
+   "lineas_despues": 8866,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  },
+  "repos/foundations.md": {
+   "lineas_antes": 9133,
+   "lineas_despues": 9197,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  },
+  "verticals/solutions.md": {
+   "lineas_antes": 5569,
+   "lineas_despues": 5614,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  },
+  "compose/patterns.md": {
+   "lineas_antes": 15822,
+   "lineas_despues": 15950,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  },
+  "intel/trends.md": {
+   "lineas_antes": 26356,
+   "lineas_despues": 26500,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  },
+  "agents/trending.md": {
+   "lineas_antes": 7020,
+   "lineas_despues": 7072,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  },
+  "repos/trending.md": {
+   "lineas_antes": 7994,
+   "lineas_despues": 8054,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  },
+  "intel/market.md": {
+   "lineas_antes": 27508,
+   "lineas_despues": 27747,
+   "lineas_PERDIDAS": 0,
+   "ejemplos": []
+  }
+ },
+ "errores": []
+}

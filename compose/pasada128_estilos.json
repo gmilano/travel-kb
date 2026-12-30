@@ -65,7 +65,7 @@
     "E2_concesion_licenciante"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "liketrek/TREK",
@@ -80,7 +80,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "odoo/odoo",
@@ -95,7 +95,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "Kamra-PMS/kamra-pms",
@@ -112,7 +112,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 2,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "TelivityAI/haip",
@@ -129,7 +129,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 2,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "TelivityAI/haip",
@@ -140,7 +140,7 @@
    "verbos": [],
    "estilos": [],
    "n_verbos": 0,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "headwaymaps/headway",
@@ -157,7 +157,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 2,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "jpatokal/openflights",
@@ -172,7 +172,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "Felix-au/SyncZen-Cloud",
@@ -187,7 +187,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "peeraseepat-cell/open-hotel-pms",
@@ -202,7 +202,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "digital-druid/hoteldruid",
@@ -217,7 +217,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "OneBusAway/onebusaway-application-modules",
@@ -228,7 +228,7 @@
    "verbos": [],
    "estilos": [],
    "n_verbos": 0,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "hove-io/navitia",
@@ -243,7 +243,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "opentripplanner/OpenTripPlanner",
@@ -254,7 +254,7 @@
    "verbos": [],
    "estilos": [],
    "n_verbos": 0,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "enroute-mobi/ara",
@@ -269,7 +269,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "GIScience/openrouteservice",
@@ -284,7 +284,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "GIScience/openrouteservice",
@@ -299,7 +299,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "sozialhelden/wheelmap-frontend",
@@ -314,7 +314,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "adamf/jetway",
@@ -329,7 +329,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "adamf/wholesky",
@@ -344,7 +344,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "AxelUser/carry-fit",
@@ -359,7 +359,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "ZUGFeRD/mustangproject",
@@ -378,7 +378,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 3,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "wmixvideo/nfe",
@@ -395,7 +395,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 2,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "OCA/l10n-brazil",
@@ -410,7 +410,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "OCA/l10n-mexico",
@@ -425,7 +425,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "automationsmanufaktur-labs/open-invoice-germany",
@@ -440,7 +440,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "Speicherstadt/belegt",
@@ -455,7 +455,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "open-condo-software/condo",
@@ -470,7 +470,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "senatroxx/OpenKos",
@@ -487,7 +487,7 @@
     "E3_articulado_numerado"
    ],
    "n_verbos": 2,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "liketrek/TREK",
@@ -498,7 +498,7 @@
    "verbos": [],
    "estilos": [],
    "n_verbos": 0,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "odoo/odoo",
@@ -509,7 +509,7 @@
    "verbos": [],
    "estilos": [],
    "n_verbos": 0,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "GIScience/openrouteservice",
@@ -520,7 +520,7 @@
    "verbos": [],
    "estilos": [],
    "n_verbos": 0,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "TaskarCenterAtUW/workspaces-backend",
@@ -535,7 +535,7 @@
     "E1_permiso_impersonal"
    ],
    "n_verbos": 1,
-   "via": "RED"
+   "via": "CACHE"
   },
   {
    "slug": "ZUGFeRD/mustangproject",
@@ -546,7 +546,7 @@
    "verbos": [],
    "estilos": [],
    "n_verbos": 0,
-   "via": "RED"
+   "via": "CACHE"
   }
  ],
  "fallo_de_red": []
