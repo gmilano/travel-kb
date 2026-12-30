@@ -1,0 +1,167 @@
+{
+ "M1": {
+  "cuerpos_totales": 81,
+  "repos_distintos": 63,
+  "cuerpos_familia_None": 9,
+  "repos_con_al_menos_un_cuerpo_sin_familia": 8,
+  "ficheros_sin_familia": [
+   "GIScience_openrouteservice__master__README.md",
+   "HL7_davinci-pas__master__LICENSE",
+   "HL7_fhir-ips__master__LICENSE",
+   "Project-OSRM_osrm-backend__master__README.md",
+   "motis-project_motis__master__README.md",
+   "odoo_odoo__20.0__COPYRIGHT",
+   "opentripplanner_OpenTripPlanner__master__README.md",
+   "spdx_license-list-data__main__text_BSD-3-Clause.txt",
+   "spdx_license-list-data__main__text_Unlicense.txt"
+  ],
+  "de_esos_que_SI_conceden": 2,
+  "de_esos_que_NO_conceden": 7
+ },
+ "M2": {
+  "bytes": 25255,
+  "familia": "ODbL",
+  "via": "TITULO",
+  "concede": false,
+  "verbos_que_disparan": [],
+  "punteros": [],
+  "negaciones": [],
+  "n_patrones_VERBO_OTORGA": 13
+ },
+ "M2b": {
+  "n": 24,
+  "no_conceden_HOY": [
+   "BUSL-1.1",
+   "EPL-2.0",
+   "Elastic-2.0",
+   "ODbL-1.0"
+  ],
+  "familia_None_HOY": [
+   "BSD-2-Clause",
+   "BSD-3-Clause",
+   "Unlicense"
+  ],
+  "detalle": {
+   "AFL-3.0": {
+    "familia": "AFL-3.0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "AGPL-3.0-only": {
+    "familia": "AGPL-3.0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "Apache-2.0": {
+    "familia": "Apache-2.0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "BSD-2-Clause": {
+    "familia": null,
+    "concede": true,
+    "n_verbos": 1
+   },
+   "BSD-3-Clause": {
+    "familia": null,
+    "concede": true,
+    "n_verbos": 1
+   },
+   "BUSL-1.1": {
+    "familia": "BUSL",
+    "concede": false,
+    "n_verbos": 0
+   },
+   "CC-BY-4.0": {
+    "familia": "CC-BY-4.0",
+    "concede": true,
+    "n_verbos": 3
+   },
+   "CC-BY-SA-4.0": {
+    "familia": "CC-BY-SA-4.0",
+    "concede": true,
+    "n_verbos": 3
+   },
+   "CC0-1.0": {
+    "familia": "CC0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "EPL-2.0": {
+    "familia": "EPL-2.0",
+    "concede": false,
+    "n_verbos": 0
+   },
+   "EUPL-1.2": {
+    "familia": "EUPL-1.2",
+    "concede": true,
+    "n_verbos": 3
+   },
+   "Elastic-2.0": {
+    "familia": "Elastic",
+    "concede": false,
+    "n_verbos": 0
+   },
+   "GPL-1.0-only": {
+    "familia": "GPL",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "GPL-2.0-only": {
+    "familia": "GPL-2.0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "GPL-3.0-only": {
+    "familia": "GPL-3.0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "ISC": {
+    "familia": "ISC",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "LGPL-2.0-only": {
+    "familia": "LGPL",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "LGPL-2.1-only": {
+    "familia": "LGPL-2.1",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "LGPL-3.0-only": {
+    "familia": "LGPL-3.0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "MIT": {
+    "familia": "MIT",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "MPL-2.0": {
+    "familia": "MPL-2.0",
+    "concede": true,
+    "n_verbos": 2
+   },
+   "ODbL-1.0": {
+    "familia": "ODbL",
+    "concede": false,
+    "n_verbos": 0
+   },
+   "OSL-3.0": {
+    "familia": "OSL-3.0",
+    "concede": true,
+    "n_verbos": 1
+   },
+   "Unlicense": {
+    "familia": null,
+    "concede": true,
+    "n_verbos": 1
+   }
+  }
+ }
+}

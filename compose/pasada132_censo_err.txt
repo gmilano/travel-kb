@@ -1,0 +1,2 @@
+/tmp/claude-0/-home-user-globant-kb/12ae0f93-8157-513c-924d-0f27723e4919/scratchpad/travel-kb/compose/lector_concesion_v4.py:9: SyntaxWarning: invalid escape sequence '\s'
+  `128-P3`: la alternativa `TERMS AND CONDITIONS\s*$` del patron E3 dispara sobre
