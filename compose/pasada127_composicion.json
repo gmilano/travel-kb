@@ -1,0 +1,86 @@
+{
+ "n_cuerpos": 5,
+ "ficheros": [
+  {
+   "fichero": "GIScience_openrouteservice_NOTICE.md",
+   "bytes": 1590,
+   "lineas": 35,
+   "titulo_3_lineas": "The source code of OpenRouteService is licensed under the [Apache license, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0). · OpenRouteServi",
+   "otorgan": [],
+   "punteros": [
+    "PTR_licensed_un"
+   ],
+   "niegan": []
+  },
+  {
+   "fichero": "TaskarCenterAtUW_workspaces-backend_LICENSE.template",
+   "bytes": 1074,
+   "lineas": 22,
+   "titulo_3_lineas": "MIT License · Copyright (c) 2024 Luciano Garbarino · Permission is hereby granted, free of charge, to any person obtaining a copy",
+   "otorgan": [
+    "MIT_hereby"
+   ],
+   "punteros": [],
+   "niegan": [
+    "NEG_plantilla"
+   ]
+  },
+  {
+   "fichero": "ZUGFeRD_mustangproject_NOTICE",
+   "bytes": 2425,
+   "lineas": 43,
+   "titulo_3_lineas": "Mustangproject · Copyright 2014 Jochen Staerk <jstaerk@usegroup.de> · Licensed under the Apache License, Version 2.0 (the \"License\");",
+   "otorgan": [],
+   "punteros": [
+    "PTR_obtain_copy",
+    "PTR_compliance"
+   ],
+   "niegan": []
+  },
+  {
+   "fichero": "liketrek_TREK_NOTICE.md",
+   "bytes": 6876,
+   "lineas": 124,
+   "titulo_3_lineas": "# Third-party data & attributions · TREK bundles and uses third-party data that requires attribution. · ## geoBoundaries — country & sub-national boun",
+   "otorgan": [],
+   "punteros": [],
+   "niegan": []
+  },
+  {
+   "fichero": "odoo_odoo_COPYRIGHT",
+   "bytes": 433,
+   "lineas": 16,
+   "titulo_3_lineas": "Most of the files are · Copyright (c) 2004-2015 Odoo S.A. · Many files also contain contributions from third",
+   "otorgan": [],
+   "punteros": [],
+   "niegan": []
+  }
+ ],
+ "totales": {
+  "otorgan": {
+   "MIT_hereby": 1
+  },
+  "punteros": {
+   "PTR_licensed_un": 1,
+   "PTR_obtain_copy": 1,
+   "PTR_compliance": 1
+  },
+  "niegan": {
+   "NEG_plantilla": 1
+  }
+ },
+ "distribucion_bytes": {
+  "min": 433,
+  "max": 6876,
+  "mediana": 1590,
+  "todos": [
+   433,
+   1074,
+   1590,
+   2425,
+   6876
+  ]
+ },
+ "con_verbo_de_otorgamiento": 1,
+ "solo_puntero": 2
+}
