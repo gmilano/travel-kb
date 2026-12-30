@@ -1,0 +1,143 @@
+{
+ "CERO_RED": true,
+ "instrumento": "123-M1 (clases de las 8 de 122-D5)",
+ "denominador": 8,
+ "casos": {
+  "marcplouhinec/opentravelmate": {
+   "clase": "A_TABLA_CORRECCION",
+   "puntero": "agents/top.md:7913",
+   "resuelve": true,
+   "lineas_con_el_slug_en_ese_fichero": [
+    7913,
+    7984
+   ],
+   "atado": [
+    "LGPL-3.0"
+   ],
+   "celda_segun_122": [
+    "GPL-3.0"
+   ],
+   "linea_120": "| [marcplouhinec/opentravelmate](https://github.com/marcplouhinec/opentravelmate) | `GPL-3.0` | **`LGPL-3.0`** — publica"
+  },
+  "f00b4r0/acarsdec": {
+   "clase": "C_OTRO_PROYECTO",
+   "puntero": "repos/foundations.md:6070",
+   "resuelve": true,
+   "lineas_con_el_slug_en_ese_fichero": [
+    6070
+   ],
+   "atado": [
+    "LGPL"
+   ],
+   "celda_segun_122": [
+    "GPL-2.0"
+   ],
+   "linea_120": "| …pero con fichero de licencia explícito | [`f00b4r0/acarsdec`](https://github.com/f00b4r0/acarsdec) | **GPL-2.0** (17."
+  },
+  "daydos/us-visa-appointment": {
+   "clase": "A_TABLA_CORRECCION",
+   "puntero": "repos/foundations.md:8033",
+   "resuelve": true,
+   "lineas_con_el_slug_en_ese_fichero": [
+    8033
+   ],
+   "atado": [
+    "LGPL"
+   ],
+   "celda_segun_122": [
+    "GPL-2.0"
+   ],
+   "linea_120": "| [`daydos/us-visa-appointment`](https://github.com/daydos/us-visa-appointment) | **GPL-2.0** | 87 | 2024-01-04 | 🔴 mi p"
+  },
+  "motis-project/motis": {
+   "clase": "D_NO_RESUELVE",
+   "puntero": "repos/trending.md:7693",
+   "resuelve": false,
+   "lineas_con_el_slug_en_ese_fichero": [
+    876,
+    2785,
+    3110,
+    7690,
+    7733
+   ],
+   "atado": [
+    "LGPL"
+   ],
+   "celda_segun_122": [
+    "MIT"
+   ],
+   "linea_120": ""
+  },
+  "moizkamran/ExcursioX": {
+   "clase": "C_OTRO_PROYECTO",
+   "puntero": "verticals/solutions.md:35",
+   "resuelve": true,
+   "lineas_con_el_slug_en_ese_fichero": [
+    35
+   ],
+   "atado": [
+    "LGPL-3.0"
+   ],
+   "celda_segun_122": [
+    "MIT"
+   ],
+   "linea_120": "| [moizkamran/ExcursioX](https://github.com/moizkamran/ExcursioX) | Es **el único resultado travel-específico** al busca"
+  },
+  "fleetbase/fleetbase": {
+   "clase": "C_OTRO_PROYECTO",
+   "puntero": "verticals/solutions.md:1176",
+   "resuelve": true,
+   "lineas_con_el_slug_en_ese_fichero": [
+    1176
+   ],
+   "atado": [
+    "OSL-3.0"
+   ],
+   "celda_segun_122": [
+    "AGPL-3.0"
+   ],
+   "linea_120": "| **Fleetbase** | [`fleetbase/fleetbase`](https://github.com/fleetbase/fleetbase) | **AGPL-3.0** | 5.050 | **No** — copy"
+  },
+  "Project-OSRM/osrm-backend": {
+   "clase": "C_OTRO_PROYECTO",
+   "puntero": "verticals/solutions.md:2897",
+   "resuelve": true,
+   "lineas_con_el_slug_en_ese_fichero": [
+    2897,
+    3383
+   ],
+   "atado": [
+    "LGPL"
+   ],
+   "celda_segun_122": [
+    "BSD-2-Clause"
+   ],
+   "linea_120": "| [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | BSD-2-Clause | Ruteo. **Permisivo: sí se p"
+  },
+  "hcengineering/platform": {
+   "clase": "B_RETRACCION_PROSA",
+   "puntero": "verticals/solutions.md:5133",
+   "resuelve": true,
+   "lineas_con_el_slug_en_ese_fichero": [
+    5133
+   ],
+   "atado": [
+    "EPL-2.0"
+   ],
+   "celda_segun_122": [
+    "Apache-2.0"
+   ],
+   "linea_120": "| Huly | [`hcengineering/platform`](https://github.com/hcengineering/platform) | `Apache-2.0` | 🔴 **`EPL-2.0`** — `main:"
+  }
+ },
+ "reparto": {
+  "A_TABLA_CORRECCION": 2,
+  "C_OTRO_PROYECTO": 4,
+  "D_NO_RESUELVE": 1,
+  "B_RETRACCION_PROSA": 1
+ },
+ "n_con_retraccion_alguna": 3,
+ "techo_de_la_nominacion_1": 3,
+ "control_POSITIVO_puntero_bueno_resuelve": true,
+ "control_NEGATIVO_slug_inventado_no_resuelve": true
+}
