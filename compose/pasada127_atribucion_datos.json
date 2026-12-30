@@ -1,0 +1,43 @@
+{
+ "slugs_barridos": 14,
+ "ficheros_con_senal_de_datos": 2,
+ "filas_con_OBLIGACION": 2,
+ "slugs_con_OBLIGACION": [
+  "jpatokal/openflights",
+  "liketrek/TREK"
+ ],
+ "NUEVAS_ademas_de_TREK": [
+  "jpatokal/openflights"
+ ],
+ "n_NUEVAS": 1,
+ "detalle": [
+  {
+   "slug": "liketrek/TREK",
+   "rama": "main",
+   "fichero": "NOTICE.md",
+   "bytes": 6876,
+   "datos": [
+    "OpenStreetMap",
+    "geoBoundaries",
+    "Creative Commons sobre datos",
+    "Wikidata/Wikipedia"
+   ],
+   "obliga": [
+    "«must attribute» / «attribution required»",
+    "«© OpenStreetMap contributors»"
+   ]
+  },
+  {
+   "slug": "jpatokal/openflights",
+   "rama": "master",
+   "fichero": "data/LICENSE",
+   "bytes": 25313,
+   "datos": [
+    "OpenStreetMap"
+   ],
+   "obliga": [
+    "ODbL §4.2/§4.3: «keep intact … notices» / «must include the notices»"
+   ]
+  }
+ ]
+}

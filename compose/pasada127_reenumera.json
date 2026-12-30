@@ -1,0 +1,139 @@
+{
+ "n_CONCESION_declaradas": 29,
+ "n_juzgadas": 29,
+ "n_fallo_de_red_NO_juzgadas": 0,
+ "fallo_de_red": [],
+ "DEJAN_de_conceder": 3,
+ "siguen_concediendo": 26,
+ "las_que_dejan": [
+  {
+   "slug": "TelivityAI/haip",
+   "rama": "main",
+   "ruta": "THIRD_PARTY_LICENSES",
+   "familia_125": "DESCONOCIDA",
+   "familia_127": "MIT",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [],
+   "niegan": [],
+   "bytes": 1274
+  },
+  {
+   "slug": "OneBusAway/onebusaway-application-modules",
+   "rama": "main",
+   "ruta": "LICENSE.txt",
+   "familia_125": "Apache-2.0",
+   "familia_127": "Apache-2.0",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»"
+   ],
+   "niegan": [],
+   "bytes": 547
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "rama": "dev-2.x",
+   "ruta": "LICENSE",
+   "familia_125": "LGPL",
+   "familia_127": "LGPL",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»",
+    "«under the terms of the GNU …»"
+   ],
+   "niegan": [],
+   "bytes": 2195
+  }
+ ],
+ "cambio_de_familia": [
+  {
+   "slug": "TelivityAI/haip",
+   "rama": "main",
+   "ruta": "THIRD_PARTY_LICENSES",
+   "familia_125": "DESCONOCIDA",
+   "familia_127": "MIT",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [],
+   "niegan": [],
+   "bytes": 1274
+  }
+ ],
+ "rechazadas_5": [
+  {
+   "familia_NOMBRADA": "Apache-2.0",
+   "via_familia": "TITULO",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [
+    "«is licensed under the …»"
+   ],
+   "niegan": [],
+   "AGREGA_terceros": false,
+   "bytes": 1590,
+   "titulo": "The source code of OpenRouteService is licensed under the [Apache license, Version 2.0](https://www.apache.org/licenses/",
+   "fichero": "GIScience_openrouteservice_NOTICE.md"
+  },
+  {
+   "familia_NOMBRADA": "MIT",
+   "via_familia": "TITULO",
+   "CONCEDE": true,
+   "verbos": [
+    "MIT/ISC: «Permission is hereby granted»"
+   ],
+   "punteros": [],
+   "niegan": [],
+   "AGREGA_terceros": false,
+   "bytes": 1074,
+   "titulo": "MIT License · Copyright (c) 2024 Luciano Garbarino",
+   "fichero": "TaskarCenterAtUW_workspaces-backend_LICENSE.template"
+  },
+  {
+   "familia_NOMBRADA": "Apache-2.0",
+   "via_familia": "TITULO",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [
+    "«You may obtain a copy of the License at»",
+    "«except in compliance with the License»"
+   ],
+   "niegan": [],
+   "AGREGA_terceros": false,
+   "bytes": 2425,
+   "titulo": "Mustangproject · Copyright 2014 Jochen Staerk <jstaerk@usegroup.de>",
+   "fichero": "ZUGFeRD_mustangproject_NOTICE"
+  },
+  {
+   "familia_NOMBRADA": "ODbL",
+   "via_familia": "CUERPO",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [
+    "«is licensed under the …»"
+   ],
+   "niegan": [],
+   "AGREGA_terceros": false,
+   "bytes": 6876,
+   "titulo": "# Third-party data & attributions · TREK bundles and uses third-party data that requires attribution.",
+   "fichero": "liketrek_TREK_NOTICE.md"
+  },
+  {
+   "familia_NOMBRADA": null,
+   "via_familia": "NINGUNO",
+   "CONCEDE": false,
+   "verbos": [],
+   "punteros": [],
+   "niegan": [],
+   "AGREGA_terceros": false,
+   "bytes": 433,
+   "titulo": "Most of the files are · Copyright (c) 2004-2015 Odoo S.A.",
+   "fichero": "odoo_odoo_COPYRIGHT"
+  }
+ ],
+ "de_las_5_CONCEDEN": 1
+}

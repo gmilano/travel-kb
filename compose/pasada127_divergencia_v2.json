@@ -1,0 +1,48 @@
+{
+ "corpus": 35,
+ "barridas": 35,
+ "divergen_por_TITULO": 2,
+ "divergen_por_FAMILIA": 0,
+ "detalle_titulo": [
+  {
+   "slug": "AxelUser/carry-fit",
+   "ruta": "LICENSE",
+   "titulo_pub": "MIT License · Copyright (c) 2025 Aleksey Maltsev",
+   "ramas": [
+    {
+     "rama": "60-feature-allowances-update-mechanics",
+     "titulo": "MIT License · Copyright (c) 2025 Alexey Maltsev"
+    },
+    {
+     "rama": "63-feature-migrate-stores-to-indexeddb",
+     "titulo": "MIT License · Copyright (c) 2025 Alexey Maltsev"
+    }
+   ]
+  },
+  {
+   "slug": "motis-project/motis",
+   "ruta": "LICENSE",
+   "titulo_pub": "MIT License · Copyright (c) 2024 MOTIS Project",
+   "ramas": [
+    {
+     "rama": "algoprak-motis-web",
+     "titulo": "MIT License · Copyright (c) 2020 MOTIS Project"
+    },
+    {
+     "rama": "algoprak-ss21-csa",
+     "titulo": "MIT License · Copyright (c) 2020 MOTIS Project"
+    },
+    {
+     "rama": "bitfield",
+     "titulo": "MIT License · Copyright (c) 2020 MOTIS Project"
+    },
+    {
+     "rama": "bitfield1",
+     "titulo": "MIT License · Copyright (c) 2020 MOTIS Project"
+    }
+   ]
+  }
+ ],
+ "detalle_familia": [],
+ "errores": []
+}

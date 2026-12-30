@@ -1,0 +1,30 @@
+{
+ "filas_publicadas": 29,
+ "filas_barridas": 29,
+ "rama_unica": 3,
+ "con_el_fichero_en_OTRA_rama": 25,
+ "con_TITULO_DIVERGENTE": 1,
+ "divergentes": [
+  {
+   "slug": "AxelUser/carry-fit",
+   "ruta": "LICENSE",
+   "rama_pub": "main",
+   "titulo_pub": "MIT License · Copyright (c) 2025 Aleksey Maltsev",
+   "divergentes": [
+    {
+     "rama": "60-feature-allowances-update-mechanics",
+     "bytes": 1071,
+     "titulo": "MIT License · Copyright (c) 2025 Alexey Maltsev",
+     "mismo_titulo": false
+    },
+    {
+     "rama": "63-feature-migrate-stores-to-indexeddb",
+     "bytes": 1071,
+     "titulo": "MIT License · Copyright (c) 2025 Alexey Maltsev",
+     "mismo_titulo": false
+    }
+   ]
+  }
+ ],
+ "errores": []
+}

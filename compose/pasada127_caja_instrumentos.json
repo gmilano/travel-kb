@@ -1,0 +1,174 @@
+{
+ "total_instrumentos_que_comparan_familias": 72,
+ "INSENSIBLES_a_caja": 59,
+ "SENSIBLES_a_caja": 13,
+ "sensibles": [
+  {
+   "instrumento": "pasada102_escritor_celdas.py",
+   "familias_citadas": [
+    "BSD 3-Clause"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada104_insercion_trending.py",
+   "familias_citadas": [
+    "MIT License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada107_escritor2.py",
+   "familias_citadas": [
+    "GNU GENERAL PUBLIC"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada111_insercion_eof.py",
+   "familias_citadas": [
+    "MIT License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada112_concesiones.py",
+   "familias_citadas": [
+    "GNU AFFERO",
+    "GNU GENERAL PUBLIC",
+    "MIT License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada113_concesiones.py",
+   "familias_citadas": [
+    "GNU AFFERO",
+    "GNU GENERAL PUBLIC",
+    "MIT License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada116_insercion_trending.py",
+   "familias_citadas": [
+    "Apache License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada122_denominador.py",
+   "familias_citadas": [
+    "MIT License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada126_cuerpos.sh",
+   "familias_citadas": [
+    "Apache License",
+    "GNU AFFERO",
+    "GNU LESSER",
+    "ISC License",
+    "MIT License",
+    "Open Software License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada95_lector_concesion.py",
+   "familias_citadas": [
+    "Apache License",
+    "Eclipse Public License",
+    "GNU AFFERO",
+    "GNU GENERAL PUBLIC",
+    "GNU LESSER",
+    "ISC License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada96_comparador.py",
+   "familias_citadas": [
+    "Apache License",
+    "MIT License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada97_insercion_regional.py",
+   "familias_citadas": [
+    "Apache License"
+   ],
+   "normaliza_caja": false
+  },
+  {
+   "instrumento": "pasada98_insercion_regional.py",
+   "familias_citadas": [
+    "Apache License"
+   ],
+   "normaliza_caja": false
+  }
+ ],
+ "insensibles": [
+  "lector_concesion_mod.py",
+  "lector_concesion_v2.py",
+  "pasada101_lector_concesion.py",
+  "pasada102_lector_concesion.py",
+  "pasada103_lector_concesion.py",
+  "pasada104_grant_vacio.py",
+  "pasada105_lector_nc.py",
+  "pasada105_union_auditada.py",
+  "pasada107_agujas_verifica.py",
+  "pasada107_concesiones.py",
+  "pasada107_lector_version.py",
+  "pasada107_verifica.py",
+  "pasada108_lector_concesion.py",
+  "pasada109_lector_concesion.py",
+  "pasada110_lector_concesion.py",
+  "pasada111_concesiones.py",
+  "pasada111_concesiones_v2.py",
+  "pasada114_lector_concesion.py",
+  "pasada115_lector_concesion.py",
+  "pasada118_p1_otaip.py",
+  "pasada118_p2_titular.py",
+  "pasada118_verifica.py",
+  "pasada119_lector_abierto.py",
+  "pasada119_medida_local.py",
+  "pasada121_candidatos.py",
+  "pasada122_sondeo.py",
+  "pasada123_artesanal.py",
+  "pasada123_artesanal_v2.py",
+  "pasada123_candidatos.py",
+  "pasada124_canal_tree0.sh",
+  "pasada125_cardinalidad.sh",
+  "pasada126_caja.sh",
+  "pasada127_caja_instrumentos.py",
+  "pasada57_tres_locus_licencia.py",
+  "pasada58_lector_licencias.py",
+  "pasada73_puerta.py",
+  "pasada74_puerta.py",
+  "pasada75_puerta.py",
+  "pasada76_puerta.py",
+  "pasada77_licencia_por_bytes.py",
+  "pasada77_puerta.py",
+  "pasada78_licencia_por_titulo.py",
+  "pasada78_puerta.py",
+  "pasada79_licencia_por_titulo.py",
+  "pasada79_puerta.py",
+  "pasada80_licencia_por_titulo.py",
+  "pasada81_invariante_licencia.py",
+  "pasada84_lector_concesion.py",
+  "pasada85_lector_concesion.py",
+  "pasada86_lector_concesion.py",
+  "pasada87_lector_concesion.py",
+  "pasada88_lector_concesion.py",
+  "pasada89_lector_concesion.py",
+  "pasada90_lector_concesion.py",
+  "pasada93_lector_concesion.py",
+  "pasada96_lector_concesion.py",
+  "pasada98_insercion_eof.py",
+  "pasada98_insercion_trending.py",
+  "pasada98_normalizador.py"
+ ]
+}
