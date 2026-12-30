@@ -1,0 +1,91 @@
+{
+ "CERO_RED": true,
+ "instrumento": "122-D5 (re-medida CON ROL)",
+ "denominador": 71,
+ "n_CONTRADICE_su_propia_celda": 8,
+ "n_ambiguo_prosa_multi_slug": 0,
+ "n_limpio": 63,
+ "CONTRADICE": {
+  "marcplouhinec/opentravelmate": {
+   "familias_que_122_M3_le_ato": [
+    "LGPL-3.0"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "GPL-3.0"
+   ],
+   "ejemplo": "agents/top.md:7913",
+   "celda": "`GPL-3.0`"
+  },
+  "f00b4r0/acarsdec": {
+   "familias_que_122_M3_le_ato": [
+    "LGPL"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "GPL-2.0"
+   ],
+   "ejemplo": "repos/foundations.md:6070",
+   "celda": "**GPL-2.0** (17.895 B)"
+  },
+  "daydos/us-visa-appointment": {
+   "familias_que_122_M3_le_ato": [
+    "LGPL"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "GPL-2.0"
+   ],
+   "ejemplo": "repos/foundations.md:8033",
+   "celda": "**GPL-2.0**"
+  },
+  "motis-project/motis": {
+   "familias_que_122_M3_le_ato": [
+    "LGPL"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "MIT"
+   ],
+   "ejemplo": "repos/trending.md:7693",
+   "celda": "MIT"
+  },
+  "moizkamran/ExcursioX": {
+   "familias_que_122_M3_le_ato": [
+    "LGPL-3.0"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "MIT"
+   ],
+   "ejemplo": "verticals/solutions.md:35",
+   "celda": "Es **el único resultado travel-específico** al buscar \"travel CRM open"
+  },
+  "fleetbase/fleetbase": {
+   "familias_que_122_M3_le_ato": [
+    "OSL-3.0"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "AGPL-3.0"
+   ],
+   "ejemplo": "verticals/solutions.md:1176",
+   "celda": "**AGPL-3.0**"
+  },
+  "Project-OSRM/osrm-backend": {
+   "familias_que_122_M3_le_ato": [
+    "LGPL"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "BSD-2-Clause"
+   ],
+   "ejemplo": "verticals/solutions.md:2897",
+   "celda": "BSD-2-Clause"
+  },
+  "hcengineering/platform": {
+   "familias_que_122_M3_le_ato": [
+    "EPL-2.0"
+   ],
+   "lo_que_dice_SU_CELDA": [
+    "Apache-2.0"
+   ],
+   "ejemplo": "verticals/solutions.md:5133",
+   "celda": "`Apache-2.0`"
+  }
+ },
+ "AMBIGUO": {}
+}

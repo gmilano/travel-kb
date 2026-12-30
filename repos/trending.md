@@ -13,6 +13,46 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 122: 🥇🥇🥇 **Dos cegueras apiladas sobre la fila insignia de 14.500★, y las dos se cierran: `QloApps` no tiene `main` NI `master` (su licencia vive en `develop`) y el lector no tenía entrada para `OSL`. Y `LICENSE.TXT` en MAYÚSCULAS archivó un motor de 8.300★ como «sin licencia»**
+
+> **Serie de ruido #62.** `122-P6` **ACIERTO en 4 filas / 3 repositorios distintos de 71**
+> (cota ≥ 2 NUEVOS); `122-P1` **REFUTADA en 8 de 18**; `122-P2` **ACIERTO en 16 de 18**.
+> **Controles antes de usar el recuento: slug inventado NO resuelve ✅; `NO_RESUELVE` = 0 sobre los
+> 71.** 🔴 **Y el control POSITIVO FALLÓ e imprimió su fallo: ver `122-D1` — afirmaba `main` sobre
+> `graphhopper`, que usa `master`.**
+
+**Lo nuevo de esta semana en la capa de repos e infraestructura:**
+
+1. 🥇🥇🥇 **`Patrón 228` al estrato nombrado: 4 de 71 no tienen `main` NI `master`.**
+
+| Slug | Cabezas | Rama donde SÍ está la licencia |
+|---|---|---|
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) **14.500★** | **12**, ninguna `main`/`master` (`develop`, `v0.9`…`v1.8.x`) | **`develop/LICENSE.md`** ⇒ **OSL-3.0 confirmado por primera vez** |
+| [`webkul/hotelcommerce`](https://github.com/webkul/hotelcommerce) | **12**, las mismas | `develop/LICENSE.md` ⇒ OSL-3.0 |
+| [`OpenRailAssociation/osrd`](https://github.com/OpenRailAssociation/osrd) | **514** cabezas, ninguna `main`/`master` | — |
+| `qloapps/QloApps` (variante de caja del primero) | 12 | idem |
+
+   🔑 **`etalab` (12 cabezas), `apache/ofbiz-framework` (`trunk`), `QloApps` (`develop`) y `osrd`
+   (514 cabezas) son la misma clase, y son cuatro de los repositorios MÁS institucionales del
+   corpus. La rama por defecto no es una dimensión binaria y los proyectos grandes son los que más
+   la rompen.** Reparto del estrato: **`main` 34 · `master` 33 · ninguna de las dos 4**.
+
+2. 🔴 **`Patrón 229` (nuevo): el barrido de grafías distingue MAYÚSCULAS.**
+   `Project-OSRM/osrm-backend` publica **`LICENSE.TXT`** (HTTP **200**); las 26 grafías traían
+   `LICENSE.txt` y lo archivaron como **sin fichero**. **La dimensión que faltaba no era el número
+   de nombres, era la CAJA.** Ver `repos/foundations.md` de esta pasada.
+
+3. 🔴 **`Patrón 230` (nuevo): en LGPL el fichero que concede es el PEQUEÑO.**
+   `GIScience/openrouteservice` trae `LICENSE` (35.150 B, GPL-3.0) **y** `LICENSE.LESSER` (200,
+   LGPL-3.0). Ordenar por tamaño devuelve **GPL-3.0** donde la concesión es **LGPL-3.0**.
+   🔴 **Y `agents/top.md:7913` YA registraba `COPYING.LESSER` para `opentravelmate`: la lección
+   estaba escrita en una fila y el módulo nunca la recibió.**
+
+4. ⇒ **`compose/lector_concesion_v2.py` publicado**: 37 grafías con variantes de caja, `.LESSER`
+   marcado como `MANDA`, familia resuelta por **LÍNEA DE TÍTULO** antes que por cuerpo, entradas
+   nuevas para `OSL`/`AFL`/`EPL`/`PolyForm`/`SSPL`/`CDDL`/`Artistic`/`Zlib`, y `LGPL` movida **antes**
+   que `GPL` en el respaldo de cuerpo. **Verificado sobre los tres casos que lo motivaron.**
+
 ## 2026-12-30 — pasada 121: 🥇🥇🥇 **1.430 peticiones sobre la rama canónica devuelven CERO cuerpos nuevos: la corrección que esta KB llevaba dos pasadas nominando no tenía nada que corregir, y se sabía leyendo el módulo. Y aparece una rama por defecto que no es `main` NI `master`: `trunk`, en Apache OFBiz**
 
 > **Serie de ruido #61.** `121-P1` **ACIERTO en 0 de 1.430** (0 errores de transporte);

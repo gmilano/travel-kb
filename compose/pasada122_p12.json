@@ -1,0 +1,422 @@
+{
+ "instrumento": "122-P1 + 122-P2",
+ "muestra": {
+  "Qloapps/QloApps": {
+   "clase_afirmada_por_la_KB": "OSL",
+   "ramas": [
+    "develop",
+    "v0.9",
+    "v1.0"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "develop/LICENSE.md",
+     "bytes": 10365,
+     "linea_de_titulo": "Open Software License (\"OSL\") v. 3.0 · This Open Software License (the \"License\") applies to any original work of authorship (the \"Original Work\") whose owner (",
+     "SELLADO": null,
+     "CORREGIDO": "OSL-3.0",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "fleetbase/fleetbase": {
+   "clase_afirmada_por_la_KB": "OSL",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE.md",
+     "bytes": 34353,
+     "linea_de_titulo": "GNU Affero General Public License · ================================= · _Version 3, 19 November 2007_",
+     "SELLADO": "AGPL-3.0",
+     "CORREGIDO": "AGPL-3.0",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "webkul/hotelcommerce": {
+   "clase_afirmada_por_la_KB": "OSL",
+   "ramas": [
+    "develop",
+    "v0.9",
+    "v1.0"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "develop/LICENSE.md",
+     "bytes": 10365,
+     "linea_de_titulo": "Open Software License (\"OSL\") v. 3.0 · This Open Software License (the \"License\") applies to any original work of authorship (the \"Original Work\") whose owner (",
+     "SELLADO": null,
+     "CORREGIDO": "OSL-3.0",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "hcengineering/platform": {
+   "clase_afirmada_por_la_KB": "EPL",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 14197,
+     "linea_de_titulo": "Eclipse Public License - v 2.0 · THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE · PUBLIC LICENSE (\"AGREEMENT\"). ANY USE, REPRODUCTION OR D",
+     "SELLADO": "GPL-2.0",
+     "CORREGIDO": "EPL-2.0",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "Henningzen/clj-transmodel": {
+   "clase_afirmada_por_la_KB": "EPL",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 11219,
+     "linea_de_titulo": "THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE PUBLIC · LICENSE (\"AGREEMENT\"). ANY USE, REPRODUCTION OR DISTRIBUTION OF THE PROGRAM · CONS",
+     "SELLADO": null,
+     "CORREGIDO": null,
+     "via": "NINGUNO"
+    }
+   ]
+  },
+  "Jxck-S/plane-notify": {
+   "clase_afirmada_por_la_KB": "PolyForm",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 12453,
+     "linea_de_titulo": "# Plane Notify Source-Available License 1.0 · Copyright (c) Jack Sweeney and GRNDCTRL LLC. All rights reserved except as granted below. · This is a custom licen",
+     "SELLADO": "Elastic",
+     "CORREGIDO": "Elastic",
+     "via": "CUERPO"
+    }
+   ]
+  },
+  "MikkoParkkola/trvl": {
+   "clase_afirmada_por_la_KB": "PolyForm",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 4623,
+     "linea_de_titulo": "# PolyForm Noncommercial License 1.0.0 · <https://polyformproject.org/licenses/noncommercial/1.0.0> · ## Acceptance",
+     "SELLADO": null,
+     "CORREGIDO": "PolyForm",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "sepehr071/snapptrip-mcp": {
+   "clase_afirmada_por_la_KB": "PolyForm",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 4956,
+     "linea_de_titulo": "Required Notice: Copyright (c) 2026 Sepehr Radmard (https://github.com/sepehr071) · Free for personal and non-commercial use under the terms below. Commercial u",
+     "SELLADO": null,
+     "CORREGIDO": null,
+     "via": "NINGUNO"
+    }
+   ]
+  },
+  "mater1996/travel-planning": {
+   "clase_afirmada_por_la_KB": "PolyForm",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 4626,
+     "linea_de_titulo": "# PolyForm Noncommercial License 1.0.0 · <https://polyformproject.org/licenses/noncommercial/1.0.0> · ## Acceptance",
+     "SELLADO": null,
+     "CORREGIDO": "PolyForm",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "entur/tiamat": {
+   "clase_afirmada_por_la_KB": "EUPL",
+   "ramas": [
+    "master"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE.txt",
+     "bytes": 13793,
+     "linea_de_titulo": "EUROPEAN UNION PUBLIC LICENCE v. 1.2 · EUPL © the European Union 2007, 2016 · This European Union Public Licence (the ‘EUPL’) applies to the Work (as defined be",
+     "SELLADO": "EUPL",
+     "CORREGIDO": "EUPL-1.2",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "eurostat/eurostat-map": {
+   "clase_afirmada_por_la_KB": "EUPL",
+   "ramas": [
+    "master"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 13957,
+     "linea_de_titulo": "EUROPEAN UNION PUBLIC LICENCE v. 1.2 · EUPL © the European Union 2007, 2016 · This European Union Public Licence (the ‘EUPL’) applies to the Work (as defined be",
+     "SELLADO": "EUPL",
+     "CORREGIDO": "EUPL-1.2",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+   "clase_afirmada_por_la_KB": "EUPL",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE.txt",
+     "bytes": 13961,
+     "linea_de_titulo": "﻿EUROPEAN UNION PUBLIC LICENCE v. 1.2 · EUPL © the European Union 2007, 2016 · This European Union Public Licence (the ‘EUPL’) applies to the Work (as defined b",
+     "SELLADO": "EUPL",
+     "CORREGIDO": "EUPL-1.2",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "eurocontrol/pybada": {
+   "clase_afirmada_por_la_KB": "EUPL",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENCE.txt",
+     "bytes": 13826,
+     "linea_de_titulo": "EUROPEAN UNION PUBLIC LICENCE v. 1.2 · EUPL © the European Union 2007, 2016 · This European Union Public Licence (the ‘EUPL’) applies to the Work (as defined",
+     "SELLADO": "EUPL",
+     "CORREGIDO": "EUPL-1.2",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "SEMICeu/sdep": {
+   "clase_afirmada_por_la_KB": "EUPL",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE.md",
+     "bytes": 13829,
+     "linea_de_titulo": "# EUROPEAN UNION PUBLIC LICENCE v. 1.2 · EUPL © the European Union 2007, 2016 · This European Union Public Licence (the ‘EUPL’) applies to the Work (as defined",
+     "SELLADO": "EUPL",
+     "CORREGIDO": "EUPL-1.2",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "ConnectingEurope/eInvoicing-EN16931": {
+   "clase_afirmada_por_la_KB": "EUPL",
+   "ramas": [
+    "master"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE.txt",
+     "bytes": 13871,
+     "linea_de_titulo": "==== · Licensed under European Union Public Licence (EUPL) version 1.2. · ====",
+     "SELLADO": "EUPL",
+     "CORREGIDO": "EUPL",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "odoo/odoo": {
+   "clase_afirmada_por_la_KB": "LGPL",
+   "ramas": [
+    "master"
+   ],
+   "n_ficheros": 2,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 43529,
+     "linea_de_titulo": "For copyright information, please see the COPYRIGHT file. · Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 · (LGPLv3), as included bel",
+     "SELLADO": "LGPL",
+     "CORREGIDO": "LGPL-3.0",
+     "via": "TITULO"
+    },
+    {
+     "ruta": "master/COPYRIGHT",
+     "bytes": 433,
+     "linea_de_titulo": "Most of the files are · Copyright (c) 2004-2015 Odoo S.A. · Many files also contain contributions from third",
+     "SELLADO": null,
+     "CORREGIDO": null,
+     "via": "NINGUNO"
+    }
+   ]
+  },
+  "OpenTripPlanner/OpenTripPlanner": {
+   "clase_afirmada_por_la_KB": "LGPL",
+   "ramas": [
+    "master"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 2195,
+     "linea_de_titulo": "This program is free software: you can redistribute it and/or · modify it under the terms of the GNU Lesser General Public License · as published by the Free So",
+     "SELLADO": "Apache-2.0",
+     "CORREGIDO": "LGPL",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "Project-OSRM/osrm-backend": {
+   "clase_afirmada_por_la_KB": "LGPL",
+   "ramas": [
+    "master"
+   ],
+   "ficheros": 0,
+   "NOTA": "sin fichero en 26 grafias"
+  },
+  "motis-project/motis": {
+   "clase_afirmada_por_la_KB": "LGPL",
+   "ramas": [
+    "master"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "master/LICENSE",
+     "bytes": 1070,
+     "linea_de_titulo": "MIT License · Copyright (c) 2024 MOTIS Project · Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "SELLADO": "MIT",
+     "CORREGIDO": "MIT",
+     "via": "TITULO"
+    }
+   ]
+  },
+  "GIScience/openrouteservice": {
+   "clase_afirmada_por_la_KB": "LGPL",
+   "ramas": [
+    "main"
+   ],
+   "n_ficheros": 1,
+   "ficheros": [
+    {
+     "ruta": "main/LICENSE",
+     "bytes": 35150,
+     "linea_de_titulo": "GNU GENERAL PUBLIC LICENSE · Version 3, 29 June 2007 · Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+     "SELLADO": "GPL-3.0",
+     "CORREGIDO": "GPL-3.0",
+     "via": "TITULO"
+    }
+   ]
+  }
+ },
+ "control_positivo": {
+  "graphhopper/graphhopper": {
+   "ruta": "master/LICENSE.txt",
+   "bytes": 11359,
+   "linea_de_titulo": "Apache License · Version 2.0, January 2004 · http://www.apache.org/licenses/",
+   "SELLADO": "Apache-2.0",
+   "CORREGIDO": "Apache-2.0",
+   "via": "TITULO",
+   "REGRESION": false
+  },
+  "valhalla/valhalla": {
+   "ruta": "master/COPYING",
+   "bytes": 1135,
+   "linea_de_titulo": "The MIT License (MIT) · Copyright (c) 2018 Valhalla contributors · Copyright (c) 2015-2017 Mapillary AB, Mapzen",
+   "SELLADO": "MIT",
+   "CORREGIDO": "MIT",
+   "via": "TITULO",
+   "REGRESION": false
+  },
+  "google/or-tools": {
+   "ruta": "main/LICENSE",
+   "bytes": 12419,
+   "linea_de_titulo": "Apache License · Version 2.0, January 2004 · http://www.apache.org/licenses/",
+   "SELLADO": "Apache-2.0",
+   "CORREGIDO": "Apache-2.0",
+   "via": "TITULO",
+   "REGRESION": false
+  },
+  "medusajs/medusa": {
+   "ruta": "master/LICENSE",
+   "bytes": 1075,
+   "linea_de_titulo": "The MIT License (MIT) · Copyright (c) 2021 Medusajs · Permission is hereby granted, free of charge, to any person obtain",
+   "SELLADO": "MIT",
+   "CORREGIDO": "MIT",
+   "via": "TITULO",
+   "REGRESION": false
+  },
+  "tigerbeetle/tigerbeetle": {
+   "ruta": "main/LICENSE",
+   "bytes": 10174,
+   "linea_de_titulo": "Apache License · Version 2.0, January 2004 · http://www.apache.org/licenses/",
+   "SELLADO": "Apache-2.0",
+   "CORREGIDO": "Apache-2.0",
+   "via": "TITULO",
+   "REGRESION": false
+  },
+  "uber/h3": {
+   "ruta": "master/LICENSE",
+   "bytes": 11357,
+   "linea_de_titulo": "Apache License · Version 2.0, January 2004 · http://www.apache.org/licenses/",
+   "SELLADO": "Apache-2.0",
+   "CORREGIDO": "Apache-2.0",
+   "via": "TITULO",
+   "REGRESION": false
+  },
+  "pa11y/pa11y": {
+   "ruta": "main/LICENSE",
+   "bytes": 7651,
+   "linea_de_titulo": "GNU LESSER GENERAL PUBLIC LICENSE · Version 3, 29 June 2007 · Copyright (C) 2007 Free Software Foundation, Inc. <http://",
+   "SELLADO": "LGPL",
+   "CORREGIDO": "LGPL-3.0",
+   "via": "TITULO",
+   "REGRESION": true
+  },
+  "frappe/hrms": {
+   "ruta": "develop/license.txt",
+   "bytes": 34916,
+   "linea_de_titulo": "### GNU GENERAL PUBLIC LICENSE · Version 3, 29 June 2007 · Copyright (C) 2007 Free Software Foundation, Inc.",
+   "SELLADO": "GPL-3.0",
+   "CORREGIDO": "GPL-3.0",
+   "via": "TITULO",
+   "REGRESION": false
+  }
+ }
+}

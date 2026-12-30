@@ -1,0 +1,573 @@
+{
+ "instrumento": "122-P6",
+ "denominador": 71,
+ "CONTROLES": {
+  "positivo_graphhopper_tiene_main": false,
+  "negativo_slug_inventado_no_resuelve": true
+ },
+ "NO_RESUELVE": [],
+ "n_no_resuelve": 0,
+ "SIN_main_NI_master": [
+  {
+   "slug": "OpenRailAssociation/osrd",
+   "cabezas": [
+    "0177288",
+    "aba/bump-playwright-1.64.1",
+    "aba/e2e-axe-accessibility",
+    "aba/e2e-bypass-proxy",
+    "aba/e2e-change-revoke-permissions",
+    "aba/e2e-handle-failed-requests",
+    "aba/e2e-infra-permissions",
+    "aba/e2e-project-permissions",
+    "aba/e2e-sharding",
+    "aba/e2e-stdcm-loading-gauge",
+    "aba/e2e-time-propagation",
+    "abo/core-editoast-front/topologic-to-geometric-projection",
+    "abo/editoast/fix-document-errors-name",
+    "abo/front/fix-op-autocomplete",
+    "ace/adapt-gc-for-tss"
+   ],
+   "n": 514
+  },
+  {
+   "slug": "Qloapps/QloApps",
+   "cabezas": [
+    "develop",
+    "v0.9",
+    "v1.0",
+    "v1.1.0",
+    "v1.1.1",
+    "v1.2.0",
+    "v1.3.x",
+    "v1.4.x",
+    "v1.5.x",
+    "v1.6.x",
+    "v1.7.x",
+    "v1.8.x"
+   ],
+   "n": 12
+  },
+  {
+   "slug": "qloapps/QloApps",
+   "cabezas": [
+    "develop",
+    "v0.9",
+    "v1.0",
+    "v1.1.0",
+    "v1.1.1",
+    "v1.2.0",
+    "v1.3.x",
+    "v1.4.x",
+    "v1.5.x",
+    "v1.6.x",
+    "v1.7.x",
+    "v1.8.x"
+   ],
+   "n": 12
+  },
+  {
+   "slug": "webkul/hotelcommerce",
+   "cabezas": [
+    "develop",
+    "v0.9",
+    "v1.0",
+    "v1.1.0",
+    "v1.1.1",
+    "v1.2.0",
+    "v1.3.x",
+    "v1.4.x",
+    "v1.5.x",
+    "v1.6.x",
+    "v1.7.x",
+    "v1.8.x"
+   ],
+   "n": 12
+  }
+ ],
+ "n_sin_main_ni_master": 4,
+ "cota_sellada": ">= 2 NUEVOS",
+ "veredicto": "ACIERTO",
+ "por_slug": {
+  "ConnectingEurope/eInvoicing-EN16931": {
+   "n_cabezas": 8,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "GIScience/openrouteservice": {
+   "n_cabezas": 140,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "Henningzen/clj-transmodel": {
+   "n_cabezas": 2,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "IfcOpenShell/IfcOpenShell": {
+   "n_cabezas": 631,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "Jxck-S/plane-notify": {
+   "n_cabezas": 6,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "MikkoParkkola/trvl": {
+   "n_cabezas": 54,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "OpenRailAssociation/osrd": {
+   "n_cabezas": 514,
+   "tiene_main_o_master": false,
+   "defecto": null,
+   "cabezas_si_rara": [
+    "0177288",
+    "aba/bump-playwright-1.64.1",
+    "aba/e2e-axe-accessibility",
+    "aba/e2e-bypass-proxy",
+    "aba/e2e-change-revoke-permissions",
+    "aba/e2e-handle-failed-requests",
+    "aba/e2e-infra-permissions",
+    "aba/e2e-project-permissions",
+    "aba/e2e-sharding",
+    "aba/e2e-stdcm-loading-gauge",
+    "aba/e2e-time-propagation",
+    "abo/core-editoast-front/topologic-to-geometric-projection",
+    "abo/editoast/fix-document-errors-name",
+    "abo/front/fix-op-autocomplete",
+    "ace/adapt-gc-for-tss"
+   ]
+  },
+  "OpenTripPlanner/OpenTripPlanner": {
+   "n_cabezas": 156,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "Project-OSRM/osrm-backend": {
+   "n_cabezas": 14,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "Qloapps/QloApps": {
+   "n_cabezas": 12,
+   "tiene_main_o_master": false,
+   "defecto": null,
+   "cabezas_si_rara": [
+    "develop",
+    "v0.9",
+    "v1.0",
+    "v1.1.0",
+    "v1.1.1",
+    "v1.2.0",
+    "v1.3.x",
+    "v1.4.x",
+    "v1.5.x",
+    "v1.6.x",
+    "v1.7.x",
+    "v1.8.x"
+   ]
+  },
+  "SEMICeu/sdep": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "Spillgebees/Transmodel": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "TLeconte/acarsdec": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "TadaSoftware/PyNFe": {
+   "n_cabezas": 6,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "TuDelft-CNS-ATM/openap": {
+   "n_cabezas": 3,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "ZeroPass/dmrtd": {
+   "n_cabezas": 6,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "ZeroPass/pymrtd": {
+   "n_cabezas": 10,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "airsim/airrac": {
+   "n_cabezas": 2,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "amattioc/SDMX": {
+   "n_cabezas": 2,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "bliksemlabs/ojp-java-model": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "cefriel/convergo": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "cgarza880615/erp-agencia-viajes": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "cre8/eudi-pcaf": {
+   "n_cabezas": 6,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "ctoldigital/axuse": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "datex2-tools/datex2-xml2json": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "daydos/us-visa-appointment": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "duuba/xades": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "ec-europa/europa-component-library": {
+   "n_cabezas": 268,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "edutap-eu/edutap.wallet_apple": {
+   "n_cabezas": 11,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "entur/kishar": {
+   "n_cabezas": 23,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "entur/netex-gtfs-converter-java": {
+   "n_cabezas": 10,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "entur/netex-java-model": {
+   "n_cabezas": 18,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "entur/osm-to-netex": {
+   "n_cabezas": 4,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "entur/tiamat": {
+   "n_cabezas": 177,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "es-ine/mcp": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "estevaocm/AssinadorPdf": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "eu-digital-identity-wallet/av-app-android-wallet-ui": {
+   "n_cabezas": 4,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+   "n_cabezas": 2,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "eu-digital-identity-wallet/eudi-app-ios-wallet-ui": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "eurocontrol/pybada": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "eurostat/eurostat-map": {
+   "n_cabezas": 5,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "eurostat/restatapi": {
+   "n_cabezas": 3,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "f00b4r0/acarsdec": {
+   "n_cabezas": 2,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "finnishtransportagency/infra2railml": {
+   "n_cabezas": 8,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "fleetbase/fleetbase": {
+   "n_cabezas": 61,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "gematik/api-ncpeh": {
+   "n_cabezas": 5,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "gtfs-zone/gtfs-zone-feed-list": {
+   "n_cabezas": 3,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "hcengineering/platform": {
+   "n_cabezas": 68,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "jeangnc/us-visa-bot": {
+   "n_cabezas": 6,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "libdivecomputer/libdivecomputer": {
+   "n_cabezas": 6,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "majidkabir/Carbonara": {
+   "n_cabezas": 58,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "majidkabir/Sootcase": {
+   "n_cabezas": 58,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "marcplouhinec/opentravelmate": {
+   "n_cabezas": 2,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "mater1996/travel-planning": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "moizkamran/ExcursioX": {
+   "n_cabezas": 54,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "motis-project/motis": {
+   "n_cabezas": 109,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "odoo/odoo": {
+   "n_cabezas": 98,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "openl-tablets/openl-tablets": {
+   "n_cabezas": 35,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "opentripplanner/OpenTripPlanner": {
+   "n_cabezas": 156,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "pa11y/pa11y": {
+   "n_cabezas": 7,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "pa11y/pa11y-ci": {
+   "n_cabezas": 12,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "php-edifact/edifact": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "qloapps/QloApps": {
+   "n_cabezas": 12,
+   "tiene_main_o_master": false,
+   "defecto": null,
+   "cabezas_si_rara": [
+    "develop",
+    "v0.9",
+    "v1.0",
+    "v1.1.0",
+    "v1.1.1",
+    "v1.2.0",
+    "v1.3.x",
+    "v1.4.x",
+    "v1.5.x",
+    "v1.6.x",
+    "v1.7.x",
+    "v1.8.x"
+   ]
+  },
+  "sepehr071/iran-insurance-mcp": {
+   "n_cabezas": 6,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "sepehr071/snapptrip-mcp": {
+   "n_cabezas": 5,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "thomsonreuters/eessi-as4.net": {
+   "n_cabezas": 11,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "tmfg/digitraffic-road": {
+   "n_cabezas": 3,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "trep/opentrep": {
+   "n_cabezas": 2,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "tyclipso/dac7_reporter": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "main",
+   "cabezas_si_rara": null
+  },
+  "vmavromatis/hotel-api-sdk-python": {
+   "n_cabezas": 1,
+   "tiene_main_o_master": true,
+   "defecto": "master",
+   "cabezas_si_rara": null
+  },
+  "webkul/hotelcommerce": {
+   "n_cabezas": 12,
+   "tiene_main_o_master": false,
+   "defecto": null,
+   "cabezas_si_rara": [
+    "develop",
+    "v0.9",
+    "v1.0",
+    "v1.1.0",
+    "v1.1.1",
+    "v1.2.0",
+    "v1.3.x",
+    "v1.4.x",
+    "v1.5.x",
+    "v1.6.x",
+    "v1.7.x",
+    "v1.8.x"
+   ]
+  }
+ }
+}

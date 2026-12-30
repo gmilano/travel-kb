@@ -560,6 +560,35 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 ## Opportunities by region
 
 ### North America
+#### Añadido pasada 122 (2026-12-30) — el marco federal se mueve hacia la DESREGULACIÓN y el pleito se desplaza al PRECIO
+
+- **Adopción medida, no prometida:** reservas referidas por AI **por debajo del 1–2 %** del volumen en
+  los mayores operadores (Skift 2026), contra una previsión que circula de **15–50 % de billetes
+  aéreos en dos años** atribuida a cobertura de Phocuswright 2026. 🔴 **Lo primero es una medida, lo
+  segundo un pronóstico de analista; escribirlos juntos es la única forma honesta de citarlos.**
+- **Uso de Gen AI en planificación de viaje se TRIPLICÓ entre 2023 y 2025**, con los *millennials* al
+  frente (Deloitte, *2026 Travel Industry Outlook*).
+- **Google movió la reserva hotelera agentic a pruebas en vivo en EE. UU. en agosto de 2026**
+  [sin verificar — fuente secundaria].
+- 🔴 **Dirección regulatoria OPUESTA a la de EMEA:** la Casa Blanca publicó **recomendaciones
+  legislativas para un marco federal de AI en marzo de 2026** (AltexSoft), con lectura de sector de
+  que **aliviaría** la carga de despliegue. **El conflicto vivo no es el modelo: es el PRECIO**
+  —disputas sobre precio algorítmico, asignación de asiento y priorización de atención.
+  🔑 **Para un engagement de NA la pregunta de compliance no es «¿pasa el AI Act?» sino «¿puede
+  demostrar que su precio no discrimina?», y son auditorías distintas.**
+- **Infraestructura propia que ninguna otra región tiene** (pasada 17, sostenido): **dos cámaras de
+  compensación (ICH y ACH)**, ARC sólo de EE. UU. y además **acreditador**, y **las órdenes ya
+  liquidan** (ARC Connex Orders, 27 de enero de 2026).
+- **Players nombrados en Phocuswright 2026:** United, Hilton, Airbnb, Priceline, Spotnana, Booking
+  Holdings, Expedia, Google, Hopper, Carnival. Accor con revenue management AI; Frontier con módulos
+  AI de mantenimiento.
+
+**Oportunidad Globant en NA:** la asimetría regulatoria es vendible en sí misma. **Un cliente
+multinacional necesita UNA arquitectura que pase el AI Act europeo y una auditoría de precio
+estadounidense, y son requisitos distintos sobre el mismo código.** La pieza reutilizable es el
+**registro de decisión por reserva** (qué se ofreció, a qué precio, con qué señales), que sirve de
+evidencia en los dos regímenes.
+
 #### Añadido pasada 121 (2026-12-30) — la región donde el portón del inventario hotelero tiene PRECIO DESCONOCIDO y CALENDARIO CONOCIDO, que es lo contrario de lo que una propuesta necesita
 
 🥇 **`121-P3` ACIERTO.** Se selló que **no existe precio público** de acceso a **SiteConnect /
@@ -4609,6 +4638,43 @@ pasada halló **un solo puente norteamericano** (`OneBusAway/onebusaway-gtfs-rea
 Apache-2.0, **56 meses sin push**) frente a **siete europeos**.
 
 ### EMEA
+#### Añadido pasada 122 (2026-12-30) — 🥇🥇 el estrato EUPL es la capa de sector público de esta KB, y es la que su propio lector sombreaba
+
+- 🔑 **Hallazgo estructural de esta pasada, con consecuencia directa para EMEA:** de los 71 slugs que
+  esta KB publica con una familia que su lector no sabía resolver, **29 son EUPL** y son
+  **el sector público europeo**: `entur` (×5, Noruega), `eurostat` (×2), `eu-digital-identity-wallet`
+  (×3), `eurocontrol`, `SEMICeu`, `ec-europa`, `ConnectingEurope`, `gematik`, `tmfg` (Finlandia),
+  `finnishtransportagency`, `etalab` (Francia), `datex2-tools`, `cefriel`, `tyclipso`.
+  **`122-P1` midió que los 6 de la muestra se clasifican BIEN** (el apéndice de la EUPL, que es donde
+  nombra a la MPL y a la GPL, cae más allá del byte 8.000 que el lector leía) — **pero el margen era
+  accidental, no diseñado.** ⇒ con el lector v2 la EUPL se resuelve **por línea de título** y queda
+  firme.
+- 🔴 **Y una grafía británica más, en una agencia europea:** `eurocontrol/pybada` publica
+  **`LICENCE.txt`**, no `LICENSE.txt`. **Es la enésima vez que la ortografía británica aparece
+  exactamente en el sector público de EMEA**, y la razón por la que el barrido de grafías no se puede
+  recortar.
+- **Adopción:** **50 %** de los viajeros EMEA usa AI para planificar, desde **26 %** hace dos años, y
+  **29 %** en la franja 55–64 desde 18 % en 2024 (Marriott Bonvoy *Ticket to Travel* EMEA 2026,
+  22.000+ viajeros) **[patrocinada por operador]**.
+- **Barreras declaradas por hoteleros:** privacidad y seguridad de datos **46 %**, coste **42 %**,
+  integración con sistemas legados **40 %**. Skift añade cumplimiento, diversidad lingüística y
+  **soberanía del dato**, más el riesgo de que **el hotel independiente quede invisible en las
+  respuestas de AI**.
+- **Regulación:** **AI Act de la UE** entrando en aplicación plena, y **guías de transparencia de la
+  Comisión Europea publicadas en julio de 2026** [fuente secundaria]. 🔴 **Los dominios oficiales de
+  la UE siguen bloqueados en este entorno (decimonovena pasada), así que nada de esto está
+  verificado contra fuente primaria.**
+- **Capital:** startups travel AI europeas levantaron **USD 158 M en los primeros 9 meses de 2026**,
+  **más del 20 % del venture europeo revelado del año**.
+- **Players:** Accor con IDeaS G3; **Finnair con una *order* sobre Nevio**.
+
+**Oportunidad Globant en EMEA:** **la EUPL es la licencia del comprador público europeo y es
+recíproca**, así que un entregable que la toque hereda obligaciones. La capacidad vendible es
+**saber qué pieza del stack es EUPL y cuál no** — y esta pasada deja los 29 slugs nombrados y
+resolubles con el lector v2. 🔑 **El riesgo real para un cliente no es elegir mal la licencia: es
+creer que un fichero llamado `LICENSE` contiene la concesión cuando el que concede es
+`LICENSE.LESSER` (`Patrón 230`).**
+
 #### Añadido pasada 121 (2026-12-30) — la pieza más relevante de la región para un encargo de datos de transporte **no publica concesión en ninguna de sus 12 ramas**, y ahora está medido
 
 🥇🥇🥇 **El hallazgo regional de esta pasada es una AUSENCIA CONFIRMADA, no un repositorio nuevo.**
@@ -9619,6 +9685,40 @@ construir producto propietario sobre la capa de transporte — EXCEPTO en NeTEx,
 copyleft.** ⇒ `Patrón 202`.
 
 ### APAC
+#### Añadido pasada 122 (2026-12-30) — 🥇🥇 APAC es la ÚNICA región que esta pasada devolvió en forma de CÓDIGO, y lo publica un operador
+
+- 🔑 **Los tres repositorios travel-específicos más activos que esta pasada verificó son de APAC**, y
+  el mayor lo publica un operador, no la comunidad:
+  **[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill)** (**MIT** leído del
+  fichero, **1.322★**, push 2026-11-30) es la *skill* de viaje de **Fliggy**;
+  **[`Danceiny/gotry`](https://github.com/Danceiny/gotry)** (**MIT**, 281★, **push del 2026-12-29**) y
+  **[`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu)** (**MIT**, 54★) completan el trío.
+  🔑 **Es la inversión de la ley que esta KB publica desde la pasada 14: aquí el código NO aparece
+  donde hay obligación regulatoria, aparece donde hay un operador que quiere distribución.**
+  🔴 **Pero lo MIT es el ADAPTADOR y el inventario sigue siendo propietario (`Receta P122-2`): una
+  propuesta que lea «reserva open source» leerá mal.**
+- **Adopción, la más alta medida del mundo:** **64 %** de viajeros APAC usa AI al planificar o durante
+  el viaje (Booking.com vía Skift, 2026-04-27; **patrocinada**, y el dato de consumidor procede de un
+  informe de 2025). Del lado empresa: **79 % de las empresas travel de APAC ya usa AI y 97 % piensa
+  usarla** (Expedia Group, *Future of APAC Travel* 2026; **patrocinada por operador**).
+- **Un analista de Phocuswright describe la adopción de APAC como «una progresión natural»** frente a
+  las regiones occidentales.
+- **Players:** **Trip.com** (volumen de pedidos asistidos por AI **+400 % interanual**, autoinformado)
+  como el más adelantado del mundo según Skift; **superapps** entrando en viaje y apalancando
+  frecuencia de uso; **HBX Group** posicionándose como coordinador de jugadores regionales.
+- 🔴 **HUECO INFORMADO, Y SE ESCRIBE PORQUE EL SILENCIO SE PARECE A LA COBERTURA: la consulta
+  regional de APAC NO devolvió regulación de APAC.** La única referencia regulatoria del resultado fue
+  al **AI Act europeo**, que no es de la región. **No hay en esta pasada evidencia sobre Singapur,
+  China, Japón, India ni Australia**, y el único apunte fue genérico («diversidad regulatoria,
+  infraestructura desigual»). ⇒ **para un engagement en APAC la regulación hay que levantarla país
+  por país y esta KB NO la tiene.** **Lo que sí tiene medido (pasada 14) es que la fase 2 de las
+  reglas FDTL de la DGCA detonó la crisis de IndiGo de diciembre de 2025 y el regulador no cedió.**
+
+**Oportunidad Globant en APAC:** es la única región donde la pieza open source **ya existe, es
+permisiva y está viva**, así que el trabajo no es construir el agente sino **integrarlo contra un
+portón comercial** y **declarar el límite de la licencia** al cliente. Y es la región con el
+comprador más claro para `crew-rules` / rostering (pasada 14).
+
 #### Añadido pasada 121 (2026-12-30) — la única región donde la adopción EMPRESARIAL supera a la del viajero, y la única con una sanción antimonopolio de nueve cifras sobre un OTA
 
 🥇 **La inversión que distingue a APAC de las otras tres, medida con dos encuestadores distintos:**
@@ -14109,6 +14209,44 @@ plano aéreo —donde APAC pesa más— es precisamente el que **no tiene ni un 
 (`ssim ndc` y `padis ndc converter` ⇒ `total_count` **0** los dos).
 
 ### LATAM
+#### Añadido pasada 122 (2026-12-30) — el Estado es el publicador, y la regulación de AI en viajes NO APARECE
+
+- **Adopción:** **89 % de familiaridad con AI, la más alta del mundo** (Booking.com vía Statista;
+  **patrocinada**). Mercado de AI en turismo de LATAM estimado en **USD 93,7 M (2024) → USD 372,6 M
+  (2029)**, CAGR **25,9 %** (MarketsandMarkets) **[estimación de proveedor, sin verificar]**.
+- 🔑 **Skift describe la planificación en la región como *menos dependiente de plataforma y más
+  abierta*, con fuerte peso de la búsqueda** ⇒ condiciones para una adopción rápida de descubrimiento
+  guiado por AI. **Es la única región donde esta KB tiene una razón ESTRUCTURAL, y no sólo una
+  encuesta, para esperar adopción temprana.**
+- **El publicador es el Estado, otra vez:** el ministerio de turismo de Perú integró un **asistente
+  conversacional en `peru.travel`**, descrito por el propio gobierno como el primero oficial de
+  Sudamérica integrado en una plataforma nacional de turismo; **Chile** tiene app nacional con
+  asistencia AI [🔴 **dos fuentes dan fechas distintas, abril y septiembre de 2026 — sin verificar**].
+  **Rappi** empuja viaje con fidelización y personalización (PhocusWire, enero 2026).
+  🔑 **Coincide con la ley de la pasada 14 medida al revés: en LATAM el mejor publicador de datos y
+  de interfaz es el regulador/Estado, igual que EASA y la FAA en el plano de tripulación.**
+- 🔴 **HUECO INFORMADO Y EXPLÍCITO: la consulta regional de LATAM devolvió CERO regulación
+  latinoamericana de AI aplicada a viajes.** La única referencia regulatoria fue el **AI Act
+  europeo**. **No hay en esta pasada nada sobre las leyes de AI de Brasil ni de México**, ni sobre
+  protección de datos o reglas de consumidor en pago aplicadas al agente. **Se escribe porque un
+  hueco declarado es información y el silencio se parece a la cobertura.**
+- **Lo que esta KB sí tiene medido para LATAM y sigue siendo lo más fuerte de su capa open source:**
+  la facturación fiscal brasileña (`wmixvideo/nfe` **770★ Apache-2.0**, `mustangproject` **497★
+  Apache-2.0**) y el aviso del propio Ministerio brasileño de que estar en el **Cadastur**
+  *«não deve ser encarada isoladamente como garantia de segurança»* ⇒ **un registro prueba
+  existencia, no solvencia.**
+- 🔴 **Y el sesgo de medición que esta KB se debe a sí misma desde la pasada 89 de `retail`:** el
+  lector de familias **no reconoce `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública
+  General` ni `Licença Pública Geral`.** **Toda medida de familia de licencia sobre software de LATAM
+  en esta KB está sesgada hacia `UNKNOWN`, y el sesgo PARECE un fallo de descarga.** El lector v2 de
+  esta pasada **tampoco** lo arregla: se declara como deuda abierta, no como hecho.
+
+**Oportunidad Globant en LATAM:** el comprador con intención demostrada es **público** (Perú, Chile)
+y el *stack* fiscal es permisivo y de la región. **La propuesta que encaja es asistente oficial de
+destino + emisión fiscal, con la identidad fiscal del comprador pasada EN la reserva** (pasada 11:
+si no va en la reserva, el IVA se pierde para siempre). 🔴 **Lo que NO se puede prometer hoy es
+cumplimiento regulatorio de AI: esta pasada midió que no hay fuente.**
+
 #### Añadido pasada 121 (2026-12-30) — el Estado como desplegador, y un VACÍO REGULATORIO que se declara con su búsqueda delante en vez de dejarse en silencio
 
 🥇 **La inversión propia de la región, y es de sector público:** LATAM es la única de las cuatro
@@ -26275,3 +26413,54 @@ sigue siendo rellenar.**
 contra `git show HEAD:intel/market.md` — racha honesta de desfase cero: **21**. **No se selló como
 cota porque ya estaba medido al abrir el sobre, y una cota sobre un número que ya está en pantalla
 no es una cota.**
+
+---
+
+## Pasada 122 (2026-12-30) — lectura cruzada entre regiones
+
+**La divergencia regulatoria dejó de ser un matiz y es ya una decisión de arquitectura.** EMEA va
+hacia la **aplicación plena del AI Act**; North America publicó en marzo de 2026 **recomendaciones
+para un marco federal** que el sector lee como alivio, y su pleito vivo es el **precio algorítmico**;
+y para **APAC y LATAM esta pasada midió que NO HAY FUENTE** de regulación de AI aplicada a viajes —
+las dos consultas regionales devolvieron únicamente una referencia al AI Act europeo, que no es de
+ninguna de las dos regiones. 🔑 **Esto no es simetría de cobertura: es una región con regulación
+verificable, una con dirección política declarada y dos con un hueco que esta KB ahora nombra en vez
+de dejar en blanco.**
+
+**Y la inversión de la ley del gradiente regulatorio inverso, medida en código:** esta KB publica
+desde la pasada 14 que *el código abierto se detiene donde equivocarse genera responsabilidad*.
+**APAC la invierte: los tres repositorios travel más activos y mejor licenciados de esta pasada son
+de APAC, y el mayor (1.322★, MIT) lo publica un OPERADOR —Fliggy— que busca distribución, no
+cumplimiento.** ⇒ **hay dos motores que producen open source en este vertical y sólo uno es
+regulatorio; el otro es la pelea por ser el adaptador por defecto.**
+
+**Reparto del estrato de licencia por región, medido esta pasada (`122-M3`, 71 slugs):**
+
+| Familia | n | Qué capa es, en la práctica |
+|---|---|---|
+| **EUPL** | **29** | **Sector público de EMEA** (`entur`, `eurostat`, EUDI wallet, `eurocontrol`, `SEMICeu`, `etalab`) |
+| **LGPL** | **26** | **Núcleo de ruteo global** (`odoo`, `OpenTripPlanner`, `motis`, `openrouteservice`) |
+| **PolyForm** | **10** | Agentes pequeños, y **2 de ellos NO son PolyForm** sino licencia artesanal |
+| **OSL** | **4** | **La fila insignia del vertical** (`QloApps`, `hotelcommerce`) |
+| **EPL** | **2** | `hcengineering/platform` (Huly) y `clj-transmodel` |
+
+🔑 **Las dos familias que el lector de esta KB peor trataba —EUPL y LGPL— son exactamente las dos
+capas que esta KB más recomienda a un cliente: la pública europea y el motor de ruteo. No es
+casualidad estadística; es que las licencias institucionales y las derivadas son las que nombran a
+otras licencias dentro de su propio texto.**
+
+### 🔧 Higiene de esta pasada
+
+**`122-M1` — PUNTERO REGIONAL: desfase CERO, racha honesta 22.** La 121 publicó
+`562 · 4611 · 9621 · 14111 · 19091` y `git show HEAD:intel/market.md` devuelve **exactamente**
+`562 · 4611 · 9621 · 14111 · 19091`. **Y el control de `116-D9` se reproduce por novena vez: la
+subcadena `### EMEA` aparece **25** veces y la cabecera anclada a línea sigue siendo UNA.**
+
+**Bloqueo de entorno, re-comprobado esta pasada:** `travel-europe.europa.eu`,
+`home-affairs.ec.europa.eu` (**decimonovena**), `www.phocuswright.com` (**duodécima**),
+`www.camara.leg.br`, `www.senado.leg.br`, `www.labeline.com`, `developer.siteminder.com`.
+**Decisión del dueño.**
+
+**Puntero regional para la pasada 123** (líneas de `### North America`, `### EMEA`, `### APAC`,
+`### LATAM` y `## Posicionamiento Globant` en este fichero, medidas tras el append):
+**562** · **4640** · **9687** · **14211** · **19229**

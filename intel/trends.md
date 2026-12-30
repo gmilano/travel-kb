@@ -25289,3 +25289,143 @@ verificada por esta KB.** 📌 **El entregable no es la herramienta: es el cruce
    network settings don't allow this host`. **Decisión del dueño.**
 8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — CUADRAGÉSIMA NOVENA pasada.** Decenas de miles de
    filas bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**
+
+---
+
+## Añadido 2026-12-30 (pasada 122) — 🥇🥇🥇 Una tabla de corrección y un error tienen LA MISMA FORMA, y esta pasada midió dos veces que esta KB no sabe distinguirlos
+
+### 1. 🥇🥇🥇 `Patrón 232`: estuve a un paso de acusar a esta KB de cuatro errores de licencia que no existen — y la causa fue leer una tabla sin ROL
+
+`122-M3` ató cada token de familia a **todos** los slugs de su línea. Con esa atadura salieron cinco
+«errores de la KB» con aspecto de hallazgo. **Leyendo las líneas, cuatro se evaporaron y el quinto
+era mío:**
+
+| Slug | `122-M3` le ató | Lo que dice **SU CELDA** | Qué pasaba de verdad |
+|---|---|---|---|
+| `motis-project/motis` | `LGPL` | **`MIT`** | La fila dice MIT; el `LGPL` es de **OTP**, nombrado en la prosa de la misma fila |
+| `Project-OSRM/osrm-backend` | `LGPL` | **`BSD-2-Clause`** | Igual: *«La elección por defecto frente a OTP (LGPL)»* |
+| `fleetbase/fleetbase` | `OSL-3.0` | **`AGPL-3.0`** | *«igual de inservible que el OSL-3.0 de la pasada 22»* — una COMPARACIÓN |
+| `hcengineering/platform` | `EPL-2.0` | `Apache-2.0` | 🔑 La línea **es la tabla de corrección de la 121**: `Apache-2.0` es el valor MALO que la propia KB ya tachó |
+| `marcplouhinec/opentravelmate` | `LGPL-3.0` | `GPL-3.0` | 🔑 Otra **tabla de corrección**, con `COPYING.LESSER` ya documentado |
+
+**Medida:** **8 de 71 (11,3 %)** contradicen su propia celda; **63 limpios**; **0 ambiguos**.
+🔑 **Y el reparto de esos 8 es la lección: NINGUNO era un error de la KB. Cinco son líneas donde la
+KB ya había encontrado y corregido exactamente ese error, y mi operador las cosechó como si fueran
+los errores sin corregir.** 🔴 **Una KB que registra sus correcciones en el mismo fichero que sus
+datos no puede ser auditada por un operador de línea: la corrección y el defecto son
+tipográficamente idénticos.**
+
+**Y se midió DOS VECES, con instrumentos independientes:** `122-P3` re-derivó el denominador de la
+nominación 1 y **dos de las 20 afirmaciones «reales» que quedaron son también líneas de tabla de
+corrección** (`Huly → Apache-2.0` en `verticals/solutions.md:4944`, `Kamra → AGPL-3.0` en
+`intel/trends.md:88`, ambas ya retractadas en el README). 🔑 **La nominación 1 de la 121 estaba
+FUNDADA sobre este defecto: su «Huly ya cuenta como 1 de 1 mal» leía una retractación como una
+afirmación.**
+
+### 2. 🥇🥇 La ley que creí derivar ya estaba medida en esta KB, con número de línea
+
+`122-M2` derivó del **flujo de control** del módulo —sin abrir un cuerpo— que toda licencia
+**derivada** se lee como su **pariente** cuando el pariente está antes en la lista de prioridad
+(`EPL`→`GPL-2.0`, `LGPL`→`GPL-3.0`, `EUPL`→`MPL`). **Verificado con cuerpos: `hcengineering/platform`
+devuelve `GPL-2.0` donde su línea 1 dice *«Eclipse Public License - v 2.0»*.**
+
+🔴 **Pero `repos/foundations.md:8033` ya lo decía desde la pasada 111:** *«mi primer lector la filó
+**LGPL** porque el apéndice de la GPL-2.0 *menciona* la LGPL … ⇒ `111-D2`»*. 🔑 **Lo nuevo de
+`122-M2` no es la ley: son las CUATRO FAMILIAS SIN ENTRADA (`OSL`, `AFL`, `EPL`, `PolyForm`) y las
+296 ocurrencias que esta KB publica de ellas. La ley es una re-derivación, y decirlo cuesta menos que
+que lo descubra la pasada 123.**
+
+### 3. 🥇 Lo que el arreglo sí consigue, con su límite declarado
+
+**`122-P2` ACIERTO: 16 de 18 correctos** con la familia resuelta por **línea de título**, y
+**0 regresiones reales** sobre 8 cuerpos de control (MIT, Apache-2.0, BSD, GPL-3.0).
+**Los 2 fallos acotan la regla:**
+
+- `Henningzen/clj-transmodel`: el título dice *«… ECLIPSE PUBLIC / LICENSE …»* **partido en dos
+  líneas** ⇒ el regex no casa. **`122-D2`: un salto de línea derrota la regla de título, en el
+  fichero EPL que motivó la regla.**
+- `maplibre/maplibre-gl-js`: su `LICENSE.txt` (5.984 B) **AGREGA concesiones de terceros**; la línea
+  de título es un aviso BSD sin nombre propio ⇒ el respaldo de cuerpo devolvió **`MIT`** donde la
+  concesión es **BSD-3-Clause**. ⇒ **`Patrón 231`: la regla de título sirve para las licencias que SE
+  NOMBRAN A SÍ MISMAS (EPL, EUPL, OSL, PolyForm, Apache, familia GNU) y es ciega a las que empiezan
+  por el copyright (BSD, ISC, MIT sin cabecera). Por eso el respaldo de cuerpo NO se elimina.**
+
+### 4. La adopción se midió sola otra vez, y los dos canales obligados divergen
+
+**`122-P5a` ACIERTO en 0 · `122-P5b` ACIERTO con 5.** Las cuatro consultas regionales devolvieron
+**cero repositorios** (octava saturación consecutiva) y las globales devolvieron **cinco verificados**.
+Lo de mercado está en `intel/market.md` de esta pasada, por región.
+
+**Cifras de adopción recogidas, con su fuente y su reserva:**
+
+| Cifra | Fuente | Reserva |
+|---|---|---|
+| **50 %** de viajeros EMEA usan AI para planificar (desde 26 % hace dos años); **29 %** en 55–64 (desde 18 %) | Marriott Bonvoy *Ticket to Travel* EMEA 2026, 22.000+ viajeros | **Patrocinada por operador** |
+| **64 %** de viajeros APAC usan AI al planificar o durante el viaje | Booking.com vía Skift 2026-04-27 | **Patrocinada**; el dato de consumidor es de un informe de 2025 |
+| **79 %** de empresas travel de APAC ya usan AI; **97 %** piensa usarla | Expedia Group, *Future of APAC Travel* 2026 | **Patrocinada por operador** |
+| **89 %** de familiaridad con AI en LATAM, la más alta del mundo | Booking.com vía Statista | **Patrocinada** |
+| **61 %+** de empresas experimentan o escalan AI agentic, pero sólo **2 %** de ejecutivos la ve en uso extendido | Skift / Phocuswright 2026 | Consistente con el 52/2 que esta KB publica desde la pasada 1 |
+| Reservas referidas por AI: **< 1–2 %** del volumen en los mayores | Skift 2026 | 🔑 **Tercer año consecutivo en que planificación y reserva no convergen** |
+| Trip.com: volumen de pedidos asistidos por AI **+400 % interanual** | Trip.com vía Paypers | **Autoinformada** |
+| Startups travel AI europeas: **USD 158 M** en 9M-2026, **> 20 %** del venture europeo revelado del año | Skift | Secundaria |
+
+🔑 **El 52 % planifica / 2 % reserva que esta KB sostiene desde la primera pasada SIGUE SIN
+ROMPERSE, y ahora tiene dos años de serie: la brecha no se está cerrando, se está
+institucionalizando.** 🔴 **Y la previsión que circula —*«los agentes podrían reservar del 15 % al
+50 % de los billetes aéreos en dos años»*, atribuida a cobertura de Phocuswright 2026— convive con un
+< 1–2 % medido. Es un pronóstico de analista, no un dato, y se marca como tal.**
+
+### 🔧 Higiene de esta pasada
+
+- **Siete defectos, los siete míos, cuatro impresos por un control antes de publicar un número.**
+- **`122-D1`** 🔑 **el control POSITIVO afirmaba `main` sobre `graphhopper`, que usa `master`, y
+  devolvió `false` — en la pasada cuyo tema ES que la rama no es binaria.** El instrumento estaba
+  bien; **el control codificaba mi suposición.** `89-D2` dijo que un negativo solo no es control;
+  **falta la otra mitad: un positivo mal escrito tampoco lo es.**
+- **`122-D2`** la regla de título derrotada por un **salto de línea**. **`122-D3`** mi detector de
+  regresiones marcó `pa11y` `LGPL`→`LGPL-3.0` como regresión siendo un **refinamiento**: un detector
+  que no distingue refinar de regresar **habría bloqueado el arreglo correcto**.
+- **`122-D4`** las 26 grafías son **sensibles a la caja** (`LICENSE.TXT` = 200 en OSRM) y no cubrían
+  `.LESSER`. **`122-D6`** tomar el fichero **más grande** invierte la convención GNU. 🔴 **Las dos
+  estaban escritas en `agents/top.md:7913` desde antes y el módulo nunca las recibió.**
+- **`122-D5`** el operador de estrato sin ROL (11,3 % contaminado). **`122-D7`** la ceguera de la
+  regla de título a BSD/ISC/MIT sin cabecera.
+- 🔴 **LA NOMINACIÓN 3 NO SE EJECUTÓ, Y SE DICE POR QUÉ.** El sobre se obligó a reescribir las
+  afirmaciones «ausente en 62 rutas» con la N correcta (26). **Censo medido: 62 líneas en los 8
+  ficheros mencionan «62 rutas» o «52 rutas»; 23 AFIRMAN ausencia.** 🔑 **Pero `122-D4` invalidó la
+  N de reemplazo en la misma pasada: 26 grafías son ciegas a la caja y al `.LESSER`, así que
+  reescribir 62→26 habría publicado un número nuevo y también falso.** ⇒ **se arregló el INSTRUMENTO
+  (`lector_concesion_v2.py`, 37 grafías) en lugar de reescribir 23 prosas hacia una cifra recién
+  desmentida. Es una decisión, no un olvido, y la nominación se re-nomina con la N del v2.**
+- **Bloqueo de entorno, re-comprobado:** `travel-europe.europa.eu`, `home-affairs.ec.europa.eu`
+  (**decimonovena**), `www.phocuswright.com` (**duodécima**), `www.camara.leg.br`,
+  `www.senado.leg.br`, `www.labeline.com`, `developer.siteminder.com`. **Decisión del dueño.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 123
+
+1. 🥇🥇🥇 **SEPARAR LAS CORRECCIONES DE LOS DATOS CON UNA MARCA LEGIBLE POR MÁQUINA.** Es la causa
+   raíz de `122-D5` y de la nominación 1 de la 121, y ya ha costado dos pasadas.
+   *Propuesta falsable: marcar toda celda retractada con un prefijo fijo (p. ej. `~~` o `[RETRACTADO]`)
+   y medir cuántas de las 8 contradicciones de `compose/pasada122_rol.json` desaparecen.*
+   **Bar: ≥ 5 de 8.** 🔴 **Cero red, y las 8 están localizadas con fichero y línea.**
+2. 🥇🥇🥇 **CONFIRMAR O DESMENTIR LA MITAD `AFL-3.0` DE LA FILA INSIGNIA.** El core OSL-3.0 quedó
+   confirmado hoy; los módulos **no**, y se sabe por qué: viven en subdirectorios.
+   *Pregunta acotada: listando `modules/` de `Qloapps/QloApps@develop`, ¿cuántos módulos traen
+   fichero de licencia propio y cuántos dicen AFL-3.0?* **Es la frase que esta KB vende como LA clave
+   de su vertical y lleva 122 pasadas sin verificar.**
+3. 🥇🥇 **PASAR LOS 1.988 SLUGS POR EL LECTOR v2 Y CONTAR CUÁNTOS VEREDICTOS CAMBIAN.** Con las 37
+   grafías, `.LESSER` mandando y la familia por título. *Bar a sellar antes: ≥ 20 cambios.*
+   🔴 **Acótese a un estrato y dígase cuál; `122-P1` enseñó que el denominador se encoge al medir.**
+4. 🥇 **DAR UNA CATEGORÍA A LA LICENCIA ARTESANAL.** `plane-notify` y `snapptrip-mcp` están
+   publicados como `PolyForm` y no lo son. *Pregunta: sobre los 71 del estrato, ¿cuántos traen una
+   licencia escrita por su autor que no pertenece a familia alguna?* **`UNKNOWN` y «propietaria
+   artesanal» son respuestas opuestas archivadas en el mismo sitio.**
+5. ✅ **CERRADO, NO RE-NOMINAR:** la nominación 2 de la 121 (arreglar el lector de familias:
+   **hecho, `lector_concesion_v2.py`, verificado sobre 3 casos**) · la nominación 4 (`Patrón 228` al
+   corpus: **hecho, 4 de 71**) · la nominación 1 (afirmaciones sin URL: **hecha — `122-P3` ACIERTO en
+   20 de 41 y `122-P4` REFUTADA en 0 de 5; las afirmaciones sobre proyectos reales están BIEN**).
+   **No re-nominar sin un fichero y un número de línea.**
+6. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **vigesimoséptima
+   pasada sin medir.** Declarado, no prometido.
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — QUINCUAGÉSIMA pasada.** Decenas de miles de filas
+   bajo **ninguna concesión**. **Bloqueo nombrado, decisión del dueño.**

@@ -14958,3 +14958,83 @@ del canal).
 
 **Coste medido esta pasada: 14 candidatos, 12 existentes, 2 inexistentes, 1 discrepancia
 API-vs-fichero y 1 corrección publicada sobre una fila de 28.409★.**
+
+---
+
+## Pasada 122 (2026-12-30) — cuatro recetas, y la primera es la que esta KB necesitaba para leerse a sí misma
+
+### `Receta P122-1` — 🥇🥇🥇 Leer una concesión sin que la propia KB te mienta (pipeline v2)
+
+**Problema que resuelve:** esta pasada estuvo **a un paso de publicar cuatro errores de licencia que
+no existen**, y la causa no fue la red: fue leer una tabla sin entender el ROL de cada celda.
+
+```
+1. ls-remote --heads            -> cabezas REALES. Si no hay main NI master, se usan las
+                                   que haya (Patrón 228: QloApps=develop, ofbiz=trunk,
+                                   osrd=514 cabezas, etalab=12).
+2. barrido de 37 grafías        -> CON variantes de CAJA (Patrón 229: LICENSE.TXT ≠ LICENSE.txt)
+                                   y CON .LESSER (Patrón 230).
+3. si existe *.LESSER           -> MANDA, sin importar el tamaño. El fichero grande es la GPL;
+                                   el pequeño es el que concede la LGPL.
+4. familia por LÍNEA DE TÍTULO  -> 3 primeras líneas no vacías (Patrón 226: la EPL nombra la
+                                   GPL-2.0, la EUPL nombra la MPL y la EPL).
+5. si el título no nombra nada  -> respaldo por CUERPO, y se DECLARA via=CUERPO como
+                                   indicativa (Patrón 231: un fichero que AGREGA concesiones
+                                   de terceros filtra la primera que casa).
+6. antes de acusar a una fila   -> leer la LÍNEA ENTERA (Patrón 232). Una tabla de corrección
+                                   y un error tienen la misma forma.
+```
+
+**Coste medido esta pasada:** 71 slugs por `ls-remote`, 20 cuerpos descargados, 8 control positivo,
+**3 patrones nuevos y 7 defectos, los 7 míos.**
+
+### `Receta P122-2` — 🔴 El patrón «adaptador permisivo, portón comercial», ahora con su mejor ejemplo
+
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) (**MIT**, **1.322★**) es
+el repositorio travel más estrellado del corpus **y no entrega inventario**: es la *skill* que
+conecta un agente de terceros con el backend de Fliggy.
+
+```
+[Agente del cliente]  --MCP/skill-->  [flyai-skill  MIT 1.322★]  --API-->  [Fliggy  PROPIETARIO]
+                                       ^^^^^^^^^^^^^^^^^^^^^^^              ^^^^^^^^^^^^^^^^^^^
+                                       esto es lo open source               esto es lo que cobra
+```
+
+**Cómo se dice en una propuesta:** *«el adaptador es MIT y se puede forkear; el acceso a inventario
+es un acuerdo comercial con el proveedor y no lo cubre ninguna licencia».* 🔑 **Es la misma forma que
+`Patrón 213` midió para SiteConnect/pmsXchange, y la tercera vez que aparece: el open source del
+vertical se concentra en el ENCHUFE.**
+
+### `Receta P122-3` — Planificador anclado a hechos, con las piezas nombradas
+
+Para el modo de falla que esta KB lleva 122 pasadas publicando (el agente inventa un POI o una ruta):
+
+```
+[POIs verificados]        Trunks820/Yuntu      (MIT, 54★)   -- trae POI verificado + ruteo determinista
+        ↓
+[Ruteo real]              GIScience/openrouteservice  (LGPL-3.0 vía LICENSE.LESSER — enlazable,
+                          NO es GPL-3.0; ver Patrón 230)
+        o                 Project-OSRM/osrm-backend   (BSD-2 vía LICENSE.TXT — permisivo, cerrable)
+        ↓
+[Patrón de contexto]      carlyrichmond/context-engineering-ai-agent  (Apache-2.0, 26★)
+        ↓
+[Plataforma que ya opera] Qloapps/QloApps  (OSL-3.0 el core, CONFIRMADO leyendo develop/LICENSE.md;
+                          AFL-3.0 los módulos SIGUE SIN CONFIRMAR)
+```
+
+🔴 **La decisión de licencia del tramo de ruteo cambió de signo esta pasada:** si se necesita
+entregar cerrado, **OSRM (BSD-2)**; si se puede enlazar dinámicamente, **openrouteservice
+(LGPL-3.0)** — y **NO** es GPL-3.0, que es lo que un barrido ingenuo devuelve y lo que habría hecho
+descartarlo.
+
+### `Receta P122-4` — 🔴 Lo que NO conviene prometer, versión licencias artesanales
+
+`Jxck-S/plane-notify` y `sepehr071/snapptrip-mcp` están publicados aquí como `PolyForm` y **no lo
+son**: el primero trae una *«Plane Notify Source-Available License 1.0»* escrita por su autor y el
+segundo un *«Required Notice … free for personal and non-commercial»*. **Ninguna tabla de familias
+los reconocerá jamás porque no pertenecen a ninguna familia.**
+
+**Regla:** ante un fichero cuya línea de título no casa con ninguna familia conocida,
+**el veredicto correcto es «licencia propia del autor — requiere lectura legal», no `UNKNOWN` ni el
+nombre de la familia más parecida.** `UNKNOWN` y «propietaria artesanal» son respuestas opuestas
+para un estudio y hoy se archivan en el mismo sitio.

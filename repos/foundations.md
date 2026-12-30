@@ -8675,3 +8675,56 @@ son la misma clase y suman 2 de los repositorios más institucionales del corpus
 📌 **Trampa de lectura, medida al pasar:** `curl -s .../main/LICENSE | head -1` devolvió literalmente
 **`404: Not Found`** para OFBiz y Krayin — **el cuerpo del 404 se imprime como si fuera contenido**.
 Sin `-o /dev/null -w '%{http_code}'` esa línea entra en una tabla como si fuera una licencia.
+
+---
+
+## Pasada 122 (2026-12-30) — 🔴 `Patrón 229`: el barrido de grafías es sensible a MAYÚSCULAS, y eso archivó un motor de 8.300★ como «sin licencia»
+
+`122-P6` **ACIERTO**, y `122-D4` es el hallazgo que lo acompaña.
+
+### 🔴 `Patrón 229`: `LICENSE.TXT` ≠ `LICENSE.txt` — `raw.githubusercontent.com` distingue la caja
+
+[`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) publica
+**`master/LICENSE.TXT`** y devuelve **HTTP 200**. Las 26 grafías de `lector_concesion_mod.py`
+incluían `LICENSE.txt` en minúsculas y **NO** `LICENSE.TXT` ⇒ el barrido de esta pasada lo archivó
+como **«sin fichero en 26 grafías»** para un motor de ruteo de **8.300★** cuya licencia real,
+**BSD-2-Clause**, esta KB ya tenía bien escrita en `verticals/solutions.md:2897`.
+
+| Grafía probada sobre `osrm-backend@master` | HTTP |
+|---|---|
+| `LICENSE.TXT` | **200** ✅ |
+| `LICENCE.TXT` · `LICENSE.MD` · `COPYING.TXT` · `License.txt` · `License.md` · `Licence.txt` · `LICENSE-BSD` · `LICENSE.BSD` | 404 |
+
+🔑 **`89-D9` enseñó que cuatro grafías no son evidencia de ausencia y esta KB subió a 26. La
+dimensión que faltaba no era el NÚMERO de nombres sino la CAJA, y una grafía de más en minúsculas no
+cubre su gemela en mayúsculas.** ⇒ el lector v2 sube a **37 grafías incluyendo variantes de caja**.
+
+### 🔴 `Patrón 230`: en un proyecto LGPL el fichero que CONCEDE es el PEQUEÑO, y tomar el mayor invierte la licencia
+
+[`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) publica **dos**
+ficheros: `main/LICENSE` (**35.150 B**, texto íntegro de la **GPL-3.0**) y **`main/LICENSE.LESSER`**
+(**HTTP 200**, las *additional permissions* que lo convierten en **LGPL-3.0**). **Mi sonda ordenó por
+tamaño descendente y tomó el primero** ⇒ devolvió **GPL-3.0** donde la concesión es **LGPL-3.0**.
+
+🔴 **Y la vuelta de tuerca: esta KB YA LO SABÍA.** `agents/top.md:7913` registra, para
+`marcplouhinec/opentravelmate`, exactamente *«publica `COPYING` (texto GPL) **y `COPYING.LESSER`**
+(LGPL-3.0, 7651 B, HTTP 200)»*. 🔑 **La lección estaba escrita en una fila y el módulo nunca la
+recibió: `COPYING.LESSER` y `LICENSE.LESSER` no estaban entre las 26 grafías. Es `Patrón 224` en su
+forma más cara —explicar la corrección no la aplica— y se cobró una licencia en dirección
+RESTRICTIVA sobre el motor de ruteo peatonal con 27 ficheros `Wheelchair*` que esta KB recomienda
+para accesibilidad.**
+
+⇒ El lector v2 marca `COPYING.LESSER` / `LICENSE.LESSER` como **`MANDA`**: si existen, su familia
+gana, sin importar el tamaño.
+
+### Verificación del arreglo, sobre los tres casos que lo motivaron
+
+| Slug | v1 (sellado) | **v2** | Ruta que manda |
+|---|---|---|---|
+| `Project-OSRM/osrm-backend` | **SIN FICHERO** (26 grafías) | **BSD-2** ✅ | `master/LICENSE.TXT` |
+| `GIScience/openrouteservice` | `GPL-3.0` ❌ | **`LGPL-3.0`** ✅ | `main/LICENSE.LESSER` |
+| `Qloapps/QloApps` | `None` ❌ | **`OSL-3.0`** ✅ | `develop/LICENSE.md` |
+
+🔑 **La tercera fila es la que vale una pasada entera: es la PRIMERA VEZ en 122 pasadas que el
+instrumento de esta KB confirma la licencia de su propio repositorio insignia.** Ver
+`verticals/solutions.md` de esta pasada.

@@ -8401,3 +8401,48 @@ pregunta —si una cita es falsa— y se publica aquí para que no se confunda c
 `pydevcasts/travelai` y `pixelcove-co/citation-tracker`: **`git ls-remote` no devuelve ninguna
 cabeza.** **Un 404 no es un hallazgo y no se publica como fila.** Se nombran aquí para que la
 próxima pasada no vuelva a gastar las peticiones.
+
+---
+
+## Pasada 122 (2026-12-30) — cinco agentes nuevos verificados, y el más estrellado del vertical es de Alibaba
+
+> **Serie de ruido #62.** `122-P5b` **ACIERTO**: el canal GLOBAL devolvió **5 repositorios nuevos
+> verificados**; `122-P5a` **ACIERTO en 0**: el canal REGIONAL devolvió **cero repositorios** (octava
+> saturación consecutiva). **Los dos canales se puntuaron POR SEPARADO** porque `retail` midió que
+> demotarlos juntos fue el error de seis pasadas.
+> **Licencia LEÍDA DEL FICHERO con el lector v2 de esta pasada**, estrellas y `pushed_at` por
+> `search/repositories`, existencia por `git ls-remote`.
+
+| Agente | Licencia (leída) | ★ | Creado | Último push | Qué hace | Región |
+|---|---|---|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (`main/LICENSE`, 1.070 B, línea 1 *«MIT License»*) | **1.322** | 2026-03-19 | 2026-11-30 | *Skill* de viaje de **Fliggy/Flyai** para empotrar búsqueda y reserva dentro de un agente de terceros | APAC |
+| [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **MIT** (`main/LICENSE`, 1.073 B) | **281** | 2026-08-22 | **2026-12-29** | Agente de viaje «de una salida a la siguiente», plugin `dsh`; **push de ayer** | APAC |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (`main/LICENSE`, 1.066 B) | 54 | 2026-08-18 | 2026-11-23 | Motor de planificación con **ruteo determinista + POIs verificados + generación anclada a hechos** | APAC |
+| [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0** (`main/LICENSE`, 11.357 B) | 26 | 2026-01-14 | 2026-10-13 | Planificador de referencia sobre AI SDK de Vercel: es un **patrón de context engineering**, no un producto | Global |
+| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | **MIT** (`main/LICENSE`, 1.069 B) | 11 | 2026-01-20 | 2026-10-04 | MCP de 66 herramientas **sin claves de API**: vuelos, hoteles, visados, clima | Global |
+
+🔑 **`flyai-skill` es, con 1.322★, el repositorio travel-específico más estrellado que esta KB ha
+publicado como agente, y es de un operador (Alibaba/Fliggy), no de la comunidad.** Confirma por
+código lo que la consulta regional de APAC devolvió sólo como prosa: **Fliggy publicó una *skill* de
+viaje para agentes.** 🔴 **Pero es una skill CONTRA UN BACKEND PROPIETARIO: lo MIT es el adaptador,
+no el inventario. Es exactamente la forma de `Patrón 213` —la licencia permisiva cubre el enchufe y
+el portón sigue siendo comercial— y conviene decirlo antes que un cliente lo lea como «reserva open
+source».**
+
+🔑 **`Trunks820/Yuntu` es el primero del corpus que pone la mitigación de alucinación EN SU PROPIA
+DESCRIPCIÓN** (*«deterministic route scheduling, verified POIs, fact-grounded LLM generation»*). Es
+el contrario exacto del modo de falla que `intel/trends.md` lleva publicando desde la pasada 1.
+
+### 🔴 Dos candidatos que NO se publican como fila, y por qué
+
+- [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) — **MIT leído**,
+  **120★**, push del 2026-12-24 (vivo). **Pero fue creado el 2018-01-13 y NO es un agente**: es un
+  proyecto-tutorial de guía de destinos. **Una consulta de «travel AI» lo devuelve por colisión de
+  keyword.** 🔑 **Misma clase que `jdpangilinan02/family-book` —el árbol genealógico que esta KB
+  publicó como agente de travel en 2026-11-21—, y la lección es que el filtro que falta no es de
+  estrellas ni de licencia, es de DOMINIO.**
+- [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) — existe,
+  **36★**, pero **SIN FICHERO DE CONCESIÓN en las 37 grafías del lector v2** y el campo `license` de
+  la API devuelve **`None`**. **No declara y no concede** ⇒ no es usable y no se escribe como fila.
+  **`121-P2` midió que ése es el estado mayoritario (44 de 49 READMEs no dicen nada) y también el
+  peor de defender en una propuesta.**

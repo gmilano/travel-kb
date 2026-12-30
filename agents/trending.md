@@ -14,6 +14,41 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 122: 🥇🥇 **El agente travel más estrellado que esta KB ha publicado es de Alibaba y tiene 1.322★ (`flyai-skill`, MIT leído del fichero) — pero lo MIT es el adaptador, no el inventario. `122-P5a` ACIERTO en 0: octava saturación regional consecutiva**
+
+> **Serie de ruido #62.** 🔴 **El id NO se lee del campo de flota: `rotation.json` dice
+> `travel: 23` y el máximo ETIQUETADO en los ficheros es `#61` ⇒ se publica desde
+> `max(23, 61) + 1 = 62`. Sexta vez en la flota que el campo solo habría re-emitido ids ya usados
+> (39 por debajo).** Una pasada, un id.
+> **Los dos canales obligados se puntuaron POR SEPARADO** (`122-P5a` regional / `122-P5b` global),
+> que es la corrección que `retail` compró con seis pasadas de demotarlos juntos.
+
+**Lo nuevo de esta semana en la capa de agentes de travel:**
+
+1. 🥇🥇 **[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) — MIT,
+   **1.322★**, creado 2026-03-19, push 2026-11-30.** La *skill* de viaje de Fliggy para empotrar
+   búsqueda y reserva dentro de un agente de terceros. **Confirma en código lo que la consulta
+   regional de APAC sólo devolvió como prosa.** 🔴 **Es un adaptador MIT contra un backend
+   propietario: `Patrón 213` otra vez —lo permisivo cubre el enchufe, el portón sigue siendo
+   comercial—, y un cliente que lea «reserva open source» leerá mal.**
+2. 🥇 **[`Danceiny/gotry`](https://github.com/Danceiny/gotry) — MIT, 281★, push de AYER
+   (2026-12-29).** Agente de viaje en chino, plugin `dsh`. **El repositorio travel más activo del
+   corpus en este momento.**
+3. **[`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) — MIT, 54★.** El primero del corpus que
+   pone la mitigación de alucinación **en su propia descripción**: ruteo determinista, POIs
+   verificados, generación anclada a hechos.
+4. **Dos que NO se publican como fila:** `zero-to-mastery/travel-guide` (MIT, 120★, **vivo pero
+   creado en 2018 y no es un agente** — colisión de keyword, misma clase que el árbol genealógico
+   `family-book` de noviembre) y `michaelpersonal/trip-optimizer` (36★, **sin concesión en las 37
+   grafías del lector v2 y `license: None` en la API**). **Rellenar con una licencia verificada
+   sigue siendo rellenar.**
+
+🔴 **`122-P5a` ACIERTO en 0 de 4 consultas regionales: las cuatro devolvieron análisis de mercado y
+CERO repositorios.** Y dos devolvieron **menos** que eso, lo cual se escribe porque el silencio y la
+cobertura se parecen: **la consulta de APAC no devolvió regulación de APAC** (sólo una referencia al
+AI Act europeo, que no es de la región) y **la de LATAM no devolvió NINGUNA regulación
+latinoamericana de AI en viajes**. **Eso es un hueco informado, no una ausencia de hallazgo.**
+
 ## 2026-12-30 — pasada 121: 🥇🥇 **El hueco del probe de citación se cerró y lo cerró un MCP de 8★: `AutomateLab-tech/citation-intelligence` (MIT, leído del fichero) mide qué URLs citan seis asistentes. `121-P4` REFUTADA — y el estrato de «declara pero no concede» resulta RARO, 4 de 56 y no ≥ 8**
 
 > **Serie de ruido #61.** Dos cotas de agentes, **las dos REFUTADAS**, y en las dos la refutación

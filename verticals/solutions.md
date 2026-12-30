@@ -5180,3 +5180,58 @@ espejo se cobró la pieza de 28.409★ dos pasadas después.** ⇒ `Patrón 226`
 🔴 **Y es la PRIMERA vez en esta KB que el campo `license` de la API acierta donde el lector de
 fichero falla. La regla «la API es afirmación de tercero» sigue valiendo; lo que se añade es que el
 lector propio TAMBIÉN lo es cuando su lista de familias está cerrada.**
+
+---
+
+## Pasada 122 (2026-12-30) — 🥇🥇🥇 La fila insignia de esta KB era inverificable por DOS cegueras apiladas, y las dos se cierran hoy
+
+`Qloapps/QloApps` (**14.500★**) es la plataforma que `verticals/solutions.md` encabeza desde la
+pasada 1, y su frase de venta es la **asimetría de licencia**: *«los módulos son AFL-3.0
+(permisiva), así que la extensión propietaria va en un módulo, no en el core»*. **Esa afirmación
+nunca había sido verificada por el instrumento de esta KB, y esta pasada mide por qué: fallaban DOS
+cosas a la vez, cada una suficiente por sí sola.**
+
+### Ceguera 1 — `QloApps` no tiene `main` NI `master` (`122-P6`, `Patrón 228` confirmado)
+
+`git ls-remote --heads` devuelve **12 cabezas** y **ninguna se llama `main` ni `master`**:
+
+```
+develop · v0.9 · v1.0 · v1.1.0 · v1.1.1 · v1.2.0 · v1.3.x · v1.4.x · v1.5.x · v1.6.x · v1.7.x · v1.8.x
+```
+
+🔴 **Todo sondeo `raw.githubusercontent.com/Qloapps/QloApps/{main,master}/LICENSE*` que esta KB haya
+hecho devolvió 404, y un 404 es indistinguible de «sin concesión».** El fichero está en
+**`develop/LICENSE.md`** (10.365 B).
+
+### Ceguera 2 — el lector no tenía entrada para `OSL` ni para `AFL` (`122-M2`)
+
+Aunque el sondeo hubiera acertado la rama, `familia()` **no podía devolver `OSL-3.0`**: la lista
+`FAMILIAS` no tiene entrada para OSL, AFL, EPL ni PolyForm. Medido: el lector sellado devuelve
+**`None`** sobre el cuerpo correcto.
+
+### El resultado, con el lector v2
+
+| | Valor |
+|---|---|
+| Ruta | **`develop/LICENSE.md`**, 10.365 B |
+| Línea de título | *«Open Software License ("OSL") v. 3.0»* |
+| **Familia que MANDA** | **`OSL-3.0`** ✅ **vía TÍTULO** |
+| `webkul/hotelcommerce` (mismas 12 cabezas) | **`OSL-3.0`** ✅, `develop/LICENSE.md` |
+
+✅ **El core es OSL-3.0 y queda CONFIRMADO leyendo el fichero, por primera vez.**
+🔴 **La mitad AFL-3.0 de la afirmación sigue SIN confirmar, y ahora se sabe por qué no basta un
+barrido de raíz: las licencias de módulo viven en los directorios de los módulos, no en la raíz del
+repositorio. Un sondeo de 37 grafías sobre la raíz es estructuralmente ciego a ellas.** ⇒ queda
+nominado con su forma exacta, no como sospecha.
+
+### 🔴 Dos filas que esta KB publica como `PolyForm` y NO son PolyForm
+
+| Slug | Esta KB dice | Línea de título del fichero REAL | Qué es en realidad |
+|---|---|---|---|
+| [`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify) | `PolyForm` | *«# Plane Notify Source-Available License 1.0 · Copyright (c) Jack Sweeney and GRNDCTRL LLC. All rights reserved»* | **Licencia PROPIA del autor**, *source-available*, no una PolyForm. El lector sellado la filó **`Elastic`** |
+| [`sepehr071/snapptrip-mcp`](https://github.com/sepehr071/snapptrip-mcp) | `PolyForm` | *«Required Notice: Copyright (c) 2026 Sepehr Radmard · Free for personal and non-...»* | **Aviso propio**, sin familia reconocible. Los dos lectores devuelven `None` |
+
+🔑 **Las dos son licencias ARTESANALES que se parecen a PolyForm (no comercial, *source-available*)
+sin serlo, y ninguna tabla de familias las va a reconocer nunca — porque no pertenecen a ninguna
+familia.** ⇒ para una propuesta, **«licencia propia del autor» es una categoría que hay que poder
+escribir**, y hoy esta KB sólo sabe escribir `UNKNOWN` o el nombre de una familia ajena.

@@ -1,0 +1,136 @@
+{
+ "CERO_RED": true,
+ "instrumento": "122-P3",
+ "total_121": 41,
+ "nombres_distintos_121": 28,
+ "filas_en_detalle": 41,
+ "excluidas": {
+  "EXCLUIDA_es_la_licencia": 9,
+  "EXCLUIDA_no_es_proyecto": 7,
+  "EXCLUIDA_organismo_o_norma": 5
+ },
+ "DENOMINADOR_REAL_filas": 20,
+ "DENOMINADOR_REAL_nombres_distintos": 16,
+ "nombres_reales": [
+  "Apache OFBiz",
+  "Dolibarr",
+  "ERPNext",
+  "Fleetbase",
+  "Frappe HRMS",
+  "Gna.Iata",
+  "Huly",
+  "Icaro",
+  "IsItSafeToTravel",
+  "Kamra",
+  "Krayin",
+  "MapLibre GL JS",
+  "ModeS",
+  "OFBiz",
+  "ONE-Record",
+  "QloApps"
+ ],
+ "cota_sellada": "<= 20 de 41",
+ "veredicto": "ACIERTO",
+ "detalle_real": [
+  {
+   "nombre": "Frappe HRMS",
+   "licencia_afirmada": "GPL-3.0",
+   "donde": "repos/foundations.md:3233"
+  },
+  {
+   "nombre": "OFBiz",
+   "licencia_afirmada": "Apache-2.0",
+   "donde": "verticals/solutions.md:1196"
+  },
+  {
+   "nombre": "QloApps",
+   "licencia_afirmada": "OSL-3.0",
+   "donde": "verticals/solutions.md:1238"
+  },
+  {
+   "nombre": "Frappe HRMS",
+   "licencia_afirmada": "GPL-3.0",
+   "donde": "verticals/solutions.md:1698"
+  },
+  {
+   "nombre": "Dolibarr",
+   "licencia_afirmada": "GPL-3.0",
+   "donde": "verticals/solutions.md:1698"
+  },
+  {
+   "nombre": "Icaro",
+   "licencia_afirmada": "GPLv2",
+   "donde": "verticals/solutions.md:4900"
+  },
+  {
+   "nombre": "Icaro",
+   "licencia_afirmada": "GPLv2",
+   "donde": "verticals/solutions.md:4941"
+  },
+  {
+   "nombre": "Huly",
+   "licencia_afirmada": "Apache-2.0",
+   "donde": "verticals/solutions.md:4944"
+  },
+  {
+   "nombre": "Krayin",
+   "licencia_afirmada": "MIT",
+   "donde": "verticals/solutions.md:4944"
+  },
+  {
+   "nombre": "Apache OFBiz",
+   "licencia_afirmada": "Apache-2.0",
+   "donde": "verticals/solutions.md:4944"
+  },
+  {
+   "nombre": "ERPNext",
+   "licencia_afirmada": "GPL-3.0",
+   "donde": "intel/market.md:19138"
+  },
+  {
+   "nombre": "Fleetbase",
+   "licencia_afirmada": "AGPL-3.0",
+   "donde": "intel/market.md:19138"
+  },
+  {
+   "nombre": "QloApps",
+   "licencia_afirmada": "OSL-3.0",
+   "donde": "intel/market.md:23109"
+  },
+  {
+   "nombre": "Kamra",
+   "licencia_afirmada": "AGPL-3.0",
+   "donde": "intel/trends.md:88"
+  },
+  {
+   "nombre": "MapLibre GL JS",
+   "licencia_afirmada": "BSD-3-Clause",
+   "donde": "intel/trends.md:4603"
+  },
+  {
+   "nombre": "IsItSafeToTravel",
+   "licencia_afirmada": "MIT",
+   "donde": "compose/patterns.md:2059"
+  },
+  {
+   "nombre": "OFBiz",
+   "licencia_afirmada": "Apache-2.0",
+   "donde": "compose/patterns.md:3315"
+  },
+  {
+   "nombre": "ModeS",
+   "licencia_afirmada": "GPL-3.0",
+   "donde": "compose/patterns.md:9611"
+  },
+  {
+   "nombre": "Gna.Iata",
+   "licencia_afirmada": "MIT",
+   "donde": "compose/patterns.md:14042"
+  },
+  {
+   "nombre": "ONE-Record",
+   "licencia_afirmada": "MIT",
+   "donde": "compose/patterns.md:14051"
+  }
+ ]
+}

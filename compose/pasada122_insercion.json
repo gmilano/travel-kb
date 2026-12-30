@@ -1,0 +1,95 @@
+{
+ "CERO_RED": true,
+ "pasada": 122,
+ "fecha": "2026-12-30",
+ "acciones": [
+  {
+   "fichero": "agents/top.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 8403,
+   "lineas_anadidas": 45
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 8677,
+   "lineas_anadidas": 53
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 5182,
+   "lineas_anadidas": 55
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 14960,
+   "lineas_anadidas": 80
+  },
+  {
+   "fichero": "intel/trends.md",
+   "modo": "APPEND_EOF",
+   "lineas_antes": 25291,
+   "lineas_anadidas": 140
+  },
+  {
+   "fichero": "agents/trending.md",
+   "modo": "PREPEND",
+   "linea_de_insercion_MEDIDA": 17,
+   "lineas_antes": 6778,
+   "lineas_anadidas": 35
+  },
+  {
+   "fichero": "repos/trending.md",
+   "modo": "PREPEND",
+   "linea_de_insercion_MEDIDA": 16,
+   "lineas_antes": 7736,
+   "lineas_anadidas": 40
+  },
+  {
+   "fichero": "intel/market.md",
+   "modo": "4_INSERCIONES_REGIONALES_mas_EOF",
+   "cabeceras_halladas_ancladas_a_linea": {
+    "North America": 562,
+    "EMEA": 4611,
+    "APAC": 9621,
+    "LATAM": 14111
+   },
+   "lineas_anadidas_por_region": {
+    "LATAM": 38,
+    "APAC": 34,
+    "EMEA": 37,
+    "North America": 29
+   },
+   "lineas_anadidas_EOF": 51
+  }
+ ],
+ "PRE_VUELO": {
+  "bloques_exigidos": 12,
+  "faltan": 0,
+  "vacios": 0,
+  "marcador_puntero": "1 ocurrencia"
+ },
+ "frontmatter_actualizado_en": 8,
+ "PUNTERO_PARA_LA_122": {
+  "North America": 562,
+  "EMEA": 4640,
+  "APAC": 9687,
+  "LATAM": 14211,
+  "Posicionamiento Globant": 19229
+ },
+ "puntero_sustituido": "**562** · **4640** · **9687** · **14211** · **19229**",
+ "control_116_D9_subcadena_###_EMEA": 28,
+ "cabeceras_###_EMEA_ancladas_a_linea": 1,
+ "lineas_por_fichero_TRAS_el_append": {
+  "agents/top.md": 8448,
+  "repos/foundations.md": 8730,
+  "verticals/solutions.md": 5237,
+  "compose/patterns.md": 15040,
+  "intel/trends.md": 25431,
+  "agents/trending.md": 6813,
+  "repos/trending.md": 7776,
+  "intel/market.md": 26466
+ }
+}
