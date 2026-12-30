@@ -1,0 +1,110 @@
+{
+ "UNIDAD_ocurrencias": 48,
+ "UNIDAD_lineas": 48,
+ "UNIDAD_celdas_de_tabla": 20,
+ "UNIDAD_celdas_con_sha256_en_la_fila": 15,
+ "ocurrencias_en_PROSA": 28,
+ "lineas_de_prosa": 28,
+ "celdas": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 4817,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5560,
+   "celda": "✅ `LICENSE`, 7.047 B / `6d489af62926`"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 3058,
+   "celda": "**CC0-1.0** (`LICENSE`, 7.047 B / `6d489af62926`)"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4091,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 4092,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4761,
+   "celda": "**CC0-1.0** (`LICENSE` 7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4763,
+   "celda": "**CC0-1.0** (`LICENSE.txt` 7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4856,
+   "celda": "**CC0-1.0** — `LICENSE` **7.048 B** (cuerpo sin el salto final: 7.047 B / `6d489af62926`; "
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6925,
+   "celda": "**CC0-1.0** (`LICENSE`, **7.047 B**)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 80,
+   "celda": "**7.047**"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 1978,
+   "celda": "**CC0-1.0** (7.047 B)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3899,
+   "celda": "**CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d4"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3946,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 3950,
+   "celda": "**CC0-1.0** (7.047 B, byte-idéntico al anterior)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2754,
+   "celda": "✅ **CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2755,
+   "celda": "✅ **CC0-1.0** (7.047 B)"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 3888,
+   "celda": "[`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-cens"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 13989,
+   "celda": "CC0-1.0, 7.047 B / `6d489af62926`"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8092,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 8096,
+   "celda": "**CC0-1.0** (7.047 B)"
+  }
+ ]
+}

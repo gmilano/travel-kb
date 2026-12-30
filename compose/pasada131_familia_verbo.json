@@ -1,0 +1,195 @@
+{
+ "filas": [
+  {
+   "spdx": "AFL-3.0",
+   "v4": "AFL-3.0",
+   "via_v4": "TITULO",
+   "v5": "AFL-3.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "AGPL-3.0-only",
+   "v4": "AGPL-3.0",
+   "via_v4": "TITULO",
+   "v5": "AGPL-3.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "Apache-2.0",
+   "v4": "Apache-2.0",
+   "via_v4": "TITULO",
+   "v5": "Apache-2.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "BSD-2-Clause",
+   "v4": null,
+   "via_v4": "NINGUNO",
+   "v5": "BSD-2",
+   "via_v5": "VERBO"
+  },
+  {
+   "spdx": "BSD-3-Clause",
+   "v4": null,
+   "via_v4": "NINGUNO",
+   "v5": "BSD-3",
+   "via_v5": "VERBO"
+  },
+  {
+   "spdx": "BUSL-1.1",
+   "v4": "BUSL",
+   "via_v4": "TITULO",
+   "v5": "BUSL",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "CC-BY-4.0",
+   "v4": "CC-BY-4.0",
+   "via_v4": "TITULO",
+   "v5": "CC-BY-4.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "CC-BY-SA-4.0",
+   "v4": "CC-BY-SA-4.0",
+   "via_v4": "TITULO",
+   "v5": "CC-BY-SA-4.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "CC0-1.0",
+   "v4": "CC0",
+   "via_v4": "TITULO",
+   "v5": "CC0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "EPL-2.0",
+   "v4": "EPL-2.0",
+   "via_v4": "TITULO",
+   "v5": "EPL-2.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "EUPL-1.2",
+   "v4": "EUPL-1.2",
+   "via_v4": "TITULO",
+   "v5": "EUPL-1.2",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "Elastic-2.0",
+   "v4": "Elastic",
+   "via_v4": "TITULO",
+   "v5": "Elastic",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "GPL-1.0-only",
+   "v4": "GPL",
+   "via_v4": "TITULO",
+   "v5": "GPL",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "GPL-2.0-only",
+   "v4": "GPL-2.0",
+   "via_v4": "TITULO",
+   "v5": "GPL-2.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "GPL-3.0-only",
+   "v4": "GPL-3.0",
+   "via_v4": "TITULO",
+   "v5": "GPL-3.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "ISC",
+   "v4": "ISC",
+   "via_v4": "TITULO",
+   "v5": "ISC",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "LGPL-2.0-only",
+   "v4": "LGPL",
+   "via_v4": "TITULO",
+   "v5": "LGPL",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "LGPL-2.1-only",
+   "v4": "LGPL-2.1",
+   "via_v4": "TITULO",
+   "v5": "LGPL-2.1",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "LGPL-3.0-only",
+   "v4": "LGPL-3.0",
+   "via_v4": "TITULO",
+   "v5": "LGPL-3.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "MIT",
+   "v4": "MIT",
+   "via_v4": "TITULO",
+   "v5": "MIT",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "MPL-2.0",
+   "v4": "MPL-2.0",
+   "via_v4": "TITULO",
+   "v5": "MPL-2.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "ODbL-1.0",
+   "v4": "ODbL",
+   "via_v4": "TITULO",
+   "v5": "ODbL",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "OSL-3.0",
+   "v4": "OSL-3.0",
+   "via_v4": "TITULO",
+   "v5": "OSL-3.0",
+   "via_v5": "TITULO"
+  },
+  {
+   "spdx": "Unlicense",
+   "v4": null,
+   "via_v4": "NINGUNO",
+   "v5": "Unlicense",
+   "via_v5": "VERBO"
+  }
+ ],
+ "RECUPERADAS": [
+  {
+   "spdx": "BSD-2-Clause",
+   "v5": "BSD-2"
+  },
+  {
+   "spdx": "BSD-3-Clause",
+   "v5": "BSD-3"
+  },
+  {
+   "spdx": "Unlicense",
+   "v5": "Unlicense"
+  }
+ ],
+ "n_recuperadas": 3,
+ "FALSOS_POSITIVOS_sobre_las_que_v4_ya_resolvia": [],
+ "n_fp": 0,
+ "v4_devuelve_None": [
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "Unlicense"
+ ],
+ "v5_devuelve_None": []
+}

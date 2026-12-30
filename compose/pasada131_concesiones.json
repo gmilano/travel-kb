@@ -1,0 +1,83 @@
+{
+ "inhotel-io/govisit-toolkit": {
+  "RAMA": "main",
+  "grafias_probadas": 15,
+  "grafias_servidas": [
+   "LICENSE"
+  ],
+  "ficheros": {
+   "LICENSE": {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1070,
+    "titulo": "MIT License · Copyright (c) 2026 inHotel Sàrl",
+    "http": "200"
+   }
+  }
+ },
+ "wang-bool/travel-story-dsh": {
+  "RAMA": "main",
+  "grafias_probadas": 15,
+  "grafias_servidas": [
+   "LICENSE"
+  ],
+  "ficheros": {
+   "LICENSE": {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1066,
+    "titulo": "MIT License · Copyright (c) 2026 wang-bool",
+    "http": "200"
+   }
+  }
+ },
+ "ran-net/hotel-booking-assistant": {
+  "RAMA": "main",
+  "grafias_probadas": 15,
+  "grafias_servidas": [
+   "LICENSE.txt"
+  ],
+  "ficheros": {
+   "LICENSE.txt": {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1088,
+    "titulo": "MIT License · Copyright (c) 2026 hotel-booking-assistant authors",
+    "http": "200"
+   }
+  }
+ },
+ "shouzhuoshouzhuo/FloatTrip": {
+  "RAMA": "main",
+  "grafias_probadas": 15,
+  "grafias_servidas": [],
+  "ficheros": {}
+ },
+ "nbellocam/travel-agent": {
+  "RAMA": "main",
+  "grafias_probadas": 15,
+  "grafias_servidas": [],
+  "ficheros": {}
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "agents/top.md": {
+  "lineas_antes": 8989,
+  "lineas_despues": 9024,
+  "delta": 35,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "agents/trending.md": {
+  "lineas_antes": 7231,
+  "lineas_despues": 7282,
+  "delta": 51,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "repos/foundations.md": {
+  "lineas_antes": 9287,
+  "lineas_despues": 9337,
+  "delta": 50,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "repos/trending.md": {
+  "lineas_antes": 8146,
+  "lineas_despues": 8196,
+  "delta": 50,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "verticals/solutions.md": {
+  "lineas_antes": 5667,
+  "lineas_despues": 5704,
+  "delta": 37,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "intel/market.md": {
+  "lineas_antes": 28047,
+  "lineas_despues": 28192,
+  "delta": 145,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "intel/trends.md": {
+  "lineas_antes": 26785,
+  "lineas_despues": 26923,
+  "delta": 138,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "compose/patterns.md": {
+  "lineas_antes": 16221,
+  "lineas_despues": 16353,
+  "delta": 132,
+  "lineas_que_PERDIERON_multiplicidad": 0,
+  "ejemplos": [],
+  "OK": true
+ },
+ "_VEREDICTO": "CERO BORRADOS EN LOS OCHO"
+}

@@ -1,0 +1,2 @@
+/tmp/travel-kb/compose/lector_concesion_v4.py:9: SyntaxWarning: invalid escape sequence '\s'
+  `128-P3`: la alternativa `TERMS AND CONDITIONS\s*$` del patron E3 dispara sobre

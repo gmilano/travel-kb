@@ -1,0 +1,138 @@
+{
+ "cuerpos": {},
+ "cambian": [],
+ "n_cuerpos": 81,
+ "n_repos": 63,
+ "n_cambian": 0,
+ "repos_que_cambian": [],
+ "canonicos": {
+  "AFL-3.0": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "AGPL-3.0-only": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "Apache-2.0": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "BSD-2-Clause": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "BSD-3-Clause": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "BUSL-1.1": {
+   "sin_reI": false,
+   "con_reI": true,
+   "cambia": true
+  },
+  "CC-BY-4.0": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "CC-BY-SA-4.0": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "CC0-1.0": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "EPL-2.0": {
+   "sin_reI": false,
+   "con_reI": true,
+   "cambia": true
+  },
+  "EUPL-1.2": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "Elastic-2.0": {
+   "sin_reI": false,
+   "con_reI": true,
+   "cambia": true
+  },
+  "GPL-1.0-only": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "GPL-2.0-only": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "GPL-3.0-only": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "ISC": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "LGPL-2.0-only": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "LGPL-2.1-only": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "LGPL-3.0-only": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "MIT": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "MPL-2.0": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "ODbL-1.0": {
+   "sin_reI": false,
+   "con_reI": false,
+   "cambia": false
+  },
+  "OSL-3.0": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  },
+  "Unlicense": {
+   "sin_reI": true,
+   "con_reI": true,
+   "cambia": false
+  }
+ },
+ "canonicos_que_cambian": [
+  "BUSL-1.1",
+  "EPL-2.0",
+  "Elastic-2.0"
+ ],
+ "canonicos_que_SIGUEN_sin_conceder": [
+  "ODbL-1.0"
+ ]
+}
