@@ -1,0 +1,529 @@
+{
+ "pasada": 126,
+ "red": "CERO",
+ "poblacion_de_126_M1": 39,
+ "TESTABLES_tras_regla_mismo_objeto": 12,
+ "COINCIDEN": 1,
+ "DESAJUSTES": 11,
+ "testables": [
+  {
+   "instrumento": "compose/pasada106_obligacion130.py",
+   "linea": 40,
+   "declara": "824 filas",
+   "n_declarado": 824,
+   "fichero_citado": "compose/pasada105_falso_negativo.json",
+   "cardinalidades_reales": [
+    5,
+    6
+   ],
+   "metodo": "json: nivel superior + mayor lista anidada",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada108_insercion_trending.py",
+   "linea": 18,
+   "declara": "55 artefactos",
+   "n_declarado": 55,
+   "fichero_citado": "compose/pasada108_serie_ruido.py",
+   "cardinalidades_reales": [
+    13
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada108_insercion_trending.py",
+   "linea": 18,
+   "declara": "55 artefactos",
+   "n_declarado": 55,
+   "fichero_citado": "compose/pasada107_ruido_resultado.json",
+   "cardinalidades_reales": [
+    3,
+    10
+   ],
+   "metodo": "json: nivel superior + mayor lista anidada",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada111_agujas14.py",
+   "linea": 1,
+   "declara": "3 agujas",
+   "n_declarado": 3,
+   "fichero_citado": "compose/pasada110_fabrica.py",
+   "cardinalidades_reales": [
+    11
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada119_insercion_trending.py",
+   "linea": 13,
+   "declara": "17 adaptadores",
+   "n_declarado": 17,
+   "fichero_citado": "compose/pasada119_cobertura_v2.py",
+   "cardinalidades_reales": [
+    4
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada119_insercion_trending.py",
+   "linea": 13,
+   "declara": "27 adaptadores",
+   "n_declarado": 27,
+   "fichero_citado": "compose/pasada119_cobertura_v2.py",
+   "cardinalidades_reales": [
+    4
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada124_canal_tree0.sh",
+   "linea": 10,
+   "declara": "21 grafias",
+   "n_declarado": 21,
+   "fichero_citado": "compose/lector_concesion_v2.py",
+   "cardinalidades_reales": [
+    36
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada125_cardinalidad.sh",
+   "linea": 1,
+   "declara": "30 slugs",
+   "n_declarado": 30,
+   "fichero_citado": "compose/pasada124_estrato.json",
+   "cardinalidades_reales": [
+    2,
+    30
+   ],
+   "metodo": "json: nivel superior + mayor lista anidada",
+   "VEREDICTO": "COINCIDE"
+  },
+  {
+   "instrumento": "compose/pasada125_cardinalidad.sh",
+   "linea": 1,
+   "declara": "30 slugs",
+   "n_declarado": 30,
+   "fichero_citado": "compose/pasada124_canal_tree0.sh",
+   "cardinalidades_reales": [
+    5
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada125_cardinalidad.sh",
+   "linea": 1,
+   "declara": "30 slugs",
+   "n_declarado": 30,
+   "fichero_citado": "compose/lector_concesion_v2.py",
+   "cardinalidades_reales": [
+    36
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada97_insercion_trending.py",
+   "linea": 75,
+   "declara": "104 repositorios",
+   "n_declarado": 104,
+   "fichero_citado": "compose/pasada97_lector_mapa.py",
+   "cardinalidades_reales": [
+    12
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_trending.py",
+   "linea": 74,
+   "declara": "105 repositorios",
+   "n_declarado": 105,
+   "fichero_citado": "compose/pasada98_lector_mapa.py",
+   "cardinalidades_reales": [
+    12
+   ],
+   "metodo": "mayor lista literal / mayor asignacion multilinea",
+   "VEREDICTO": "DESAJUSTE"
+  }
+ ],
+ "descartados_por_la_regla": [
+  {
+   "instrumento": "compose/pasada100_desnudas.py",
+   "fichero": "verticals/solutions.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada100_version.py",
+   "fichero": "compose/pasada78_licencia_por_titulo.py",
+   "motivo": "d:'repositorios' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada100_version.py",
+   "fichero": "compose/pasada78_licencia_por_titulo.py",
+   "motivo": "d:'celdas' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada102_insercion_trending.py",
+   "fichero": "agents/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada102_insercion_trending.py",
+   "fichero": "intel/market.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada102_insercion_trending.py",
+   "fichero": "repos/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada102_insercion_trending.py",
+   "fichero": "agents/top.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada102_insercion_trending.py",
+   "fichero": "rotation.json",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada102_insercion_trending.py",
+   "fichero": "compose/pasada102_lector_arreglado.py",
+   "motivo": "d:'consultas' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada104_insercion_trending.py",
+   "fichero": "agents/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada106_cc_filas.py",
+   "fichero": "compose/patterns.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada106_insercion_trending.py",
+   "fichero": "compose/pasada106_serie_ruido.py",
+   "motivo": "d:'filas' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada106_insercion_trending.py",
+   "fichero": "compose/pasada105_ruido_resultado.json",
+   "motivo": "d:'filas' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada107_escritor.py",
+   "fichero": "repos/foundations.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada107_escritor.py",
+   "fichero": "master/LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada107_escritor.py",
+   "fichero": "main/LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada107_escritor.py",
+   "fichero": "agents/top.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada107_escritor.py",
+   "fichero": "repos/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada107_escritor2.py",
+   "fichero": "intel/trends.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada107_escritor2.py",
+   "fichero": "repos/foundations.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada107_insercion_trending.py",
+   "fichero": "repos/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada108_insercion_trending.py",
+   "fichero": "agents/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada108_insercion_trending.py",
+   "fichero": "repos/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada110_insercion_eof.py",
+   "fichero": "agents/top.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada110_insercion_eof.py",
+   "fichero": "agents/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada110_insercion_trending.py",
+   "fichero": "compose/pasada110_serie_ruido.py",
+   "motivo": "d:'repositorios' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada110_insercion_trending.py",
+   "fichero": "compose/pasada109_ruido_resultado.json",
+   "motivo": "d:'repositorios' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada110_insercion_trending.py",
+   "fichero": "LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada111_agujas14.py",
+   "fichero": "compose/pasada110_fabrica.py",
+   "motivo": "d:'SIGLAs' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada112_poda.py",
+   "fichero": "repos/foundations.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada112_poda.py",
+   "fichero": "compose/pasada106_capas.py",
+   "motivo": "d:'admisiones' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada112_poda.py",
+   "fichero": "compose/pasada109_capas_lib.py",
+   "motivo": "d:'admisiones' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada113_insercion_trending.py",
+   "fichero": "agents/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada114_insercion_eof.py",
+   "fichero": "license.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada114_insercion_regional.py",
+   "fichero": "intel/market.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada114_insercion_trending.py",
+   "fichero": "license.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada114_insercion_trending.py",
+   "fichero": "agents/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada116_insercion_eof.py",
+   "fichero": "repos/foundations.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada116_insercion_eof.py",
+   "fichero": "main/LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada116_insercion_eof.py",
+   "fichero": "verticals/solutions.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada116_insercion_market_eof.py",
+   "fichero": "compose/pasada116_insercion_market_eof.json",
+   "motivo": "d:'puntos' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada116_insercion_regional.py",
+   "fichero": "intel/market.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada117_insercion_eof.py",
+   "fichero": "verticals/solutions.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada117_insercion_regional.py",
+   "fichero": "intel/market.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada119_insercion_regional.py",
+   "fichero": "intel/market.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada119_insercion_trending.py",
+   "fichero": "rotation.json",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada119_insercion_trending.py",
+   "fichero": "docs/architecture/ADAPTER_STATUS.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada120_umbral.py",
+   "fichero": "compose/pasada119_hermanos.json",
+   "motivo": "d:'filas' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada120_umbral.py",
+   "fichero": "compose/pasada119_hermanos.json",
+   "motivo": "d:'homonimos' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada97_insercion_trending.py",
+   "fichero": "repos/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada97_insercion_trending.py",
+   "fichero": "LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_eof.py",
+   "fichero": "agents/top.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_eof.py",
+   "fichero": "package.json",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_eof.py",
+   "fichero": "repos/foundations.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_trending.py",
+   "fichero": "repos/trending.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_trending.py",
+   "fichero": "compose/pasada98_normalizador.py",
+   "motivo": "d:'repositorios' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_trending.py",
+   "fichero": "package.json",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_trending.py",
+   "fichero": "LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_trending.py",
+   "fichero": "agents/top.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada98_insercion_trending.py",
+   "fichero": "repos/foundations.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_eof.py",
+   "fichero": "main/LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_eof.py",
+   "fichero": "LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "compose/pasada99_serie_ruido.py",
+   "motivo": "d:'huellas' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "rotation.json",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "agents/top.md",
+   "motivo": "b:FICHERO_DE_CONTENIDO"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "main/LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "master/LICENSE.md",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "compose/pasada99_huellas_resultado.json",
+   "motivo": "d:'huellas' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "compose/pasada78_licencia_por_titulo.py",
+   "motivo": "d:'aciertos' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "compose/pasada78_licencia_por_titulo.py",
+   "motivo": "d:'discrepancias' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "compose/pasada78_licencia_por_titulo.py",
+   "motivo": "d:'silencios' NO APARECE en el citado"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "package.json",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada99_insercion_trending.py",
+   "fichero": "composer.json",
+   "motivo": "b:NO_EXISTE"
+  },
+  {
+   "instrumento": "compose/pasada99_recomprobar_huellas.py",
+   "fichero": "compose/pasada99_huellas.py",
+   "motivo": "d:'primeros' NO APARECE en el citado"
+  }
+ ]
+}

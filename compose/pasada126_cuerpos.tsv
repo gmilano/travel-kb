@@ -1,0 +1,6 @@
+slug	rama	ruta	http	bytes	fam_8	fam_15	cambia_ventana	titulo_nombra_familia	CONCEDE_regla_nom2	veredicto_125
+liketrek/TREK	main	NOTICE.md	200	6876	DESCONOCIDA	DESCONOCIDA	no	no	no	NO_CONCESION:NOTICE
+odoo/odoo	20.0	COPYRIGHT	200	433	DESCONOCIDA	DESCONOCIDA	no	no	no	NO_CONCESION:COPYRIGHT
+GIScience/openrouteservice	main	NOTICE.md	200	1590	Apache?	Apache?	no	no	no	NO_CONCESION:NOTICE
+TaskarCenterAtUW/workspaces-backend	main	LICENSE.template	200	1074	MIT	MIT	no	SI	SI	NO_CONCESION:PLANTILLA_RUTA
+ZUGFeRD/mustangproject	master	NOTICE	200	2425	Apache-2.0	Apache-2.0	no	SI	SI	NO_CONCESION:NOTICE
