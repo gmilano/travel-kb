@@ -1,0 +1,203 @@
+{
+ "CERO_RED": true,
+ "pasada": 122,
+ "instrumento": "122-M2 (analisis estructural)",
+ "modulo_leido": "compose/lector_concesion_mod.py",
+ "orden_de_prioridad_LEIDO": [
+  "CC-BY-SA-4.0",
+  "CC-BY-4.0",
+  "CC0",
+  "ODbL",
+  "Apache-2.0",
+  "Apache-2.0",
+  "Apache-2.0",
+  "MIT",
+  "ISC",
+  "BSD-3",
+  "BSD-2",
+  "MPL-2.0",
+  "AGPL-3.0",
+  "GPL-3.0",
+  "GPL-2.0",
+  "LGPL",
+  "EUPL",
+  "Unlicense",
+  "Prosperity",
+  "BUSL",
+  "Elastic"
+ ],
+ "n_entradas": 21,
+ "n_familias_distintas": 19,
+ "rutas_del_lector": {
+  "nombres": 26,
+  "ramas": 2,
+  "producto": 52
+ },
+ "A_SIN_ENTRADA_no_devolvible_jamas": [
+  "AFL",
+  "EPL",
+  "OSL",
+  "PolyForm"
+ ],
+ "B_SOMBREADAS_pariente_antes_en_la_lista": [
+  {
+   "familia": "LGPL",
+   "tiene_entrada_propia": true,
+   "indice_propio": 15,
+   "parientes_ANTES_en_la_lista": [
+    {
+     "familia": "GPL-3.0",
+     "indice": 13
+    },
+    {
+     "familia": "GPL-2.0",
+     "indice": 14
+    }
+   ]
+  },
+  {
+   "familia": "EPL",
+   "tiene_entrada_propia": false,
+   "indice_propio": null,
+   "parientes_ANTES_en_la_lista": [
+    {
+     "familia": "GPL-2.0",
+     "indice": 14
+    }
+   ]
+  },
+  {
+   "familia": "EUPL",
+   "tiene_entrada_propia": true,
+   "indice_propio": 16,
+   "parientes_ANTES_en_la_lista": [
+    {
+     "familia": "MPL-2.0",
+     "indice": 11
+    },
+    {
+     "familia": "GPL-2.0",
+     "indice": 14
+    },
+    {
+     "familia": "GPL-3.0",
+     "indice": 13
+    },
+    {
+     "familia": "AGPL-3.0",
+     "indice": 12
+    }
+   ]
+  }
+ ],
+ "C_familias_PUBLICADAS_por_la_KB_que_el_lector_NO_PUEDE_DEVOLVER": {
+  "OSL-3.0": {
+   "ocurrencias": 136,
+   "familia_raiz": "OSL",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "agents/top.md:1891",
+    "agents/top.md:1892",
+    "agents/top.md:5502"
+   ]
+  },
+  "PolyForm": {
+   "ocurrencias": 115,
+   "familia_raiz": "PolyForm",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "agents/top.md:315",
+    "agents/top.md:326",
+    "agents/top.md:438"
+   ]
+  },
+  "AFL-3.0": {
+   "ocurrencias": 14,
+   "familia_raiz": "AFL",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "repos/trending.md:7648",
+    "repos/trending.md:7689",
+    "verticals/solutions.md:18"
+   ]
+  },
+  "EPL-2.0": {
+   "ocurrencias": 9,
+   "familia_raiz": "EPL",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "verticals/solutions.md:5133",
+    "verticals/solutions.md:5170",
+    "verticals/solutions.md:5171"
+   ]
+  },
+  "EPL-1.0": {
+   "ocurrencias": 8,
+   "familia_raiz": "EPL",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "agents/top.md:3001",
+    "repos/foundations.md:5990",
+    "repos/foundations.md:7889"
+   ]
+  },
+  "PolyForm-NC": {
+   "ocurrencias": 8,
+   "familia_raiz": "PolyForm",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "agents/top.md:7365",
+    "intel/market.md:9533",
+    "intel/market.md:9534"
+   ]
+  },
+  "SSPL-1.0": {
+   "ocurrencias": 2,
+   "familia_raiz": "SSPL",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "intel/trends.md:22442",
+    "compose/patterns.md:12722"
+   ]
+  },
+  "PolyForm-Noncommercial-": {
+   "ocurrencias": 1,
+   "familia_raiz": "PolyForm",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "agents/trending.md:1620"
+   ]
+  },
+  "Zlib": {
+   "ocurrencias": 1,
+   "familia_raiz": "Zlib",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "compose/patterns.md:12313"
+   ]
+  },
+  "PolyForm-Noncommercial": {
+   "ocurrencias": 1,
+   "familia_raiz": "PolyForm",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "compose/patterns.md:12594"
+   ]
+  },
+  "PolyForm-Small-Business": {
+   "ocurrencias": 1,
+   "familia_raiz": "PolyForm",
+   "en_FAMILIAS": false,
+   "ejemplos": [
+    "compose/patterns.md:12595"
+   ]
+  }
+ },
+ "total_ocurrencias_publicadas_no_devolvibles": 296,
+ "CONTROL_positivo_MIT_Apache_SI_tienen_entrada": {
+  "MIT": true,
+  "Apache-2.0": true,
+  "GPL-3.0": true,
+  "AGPL-3.0": true
+ }
+}

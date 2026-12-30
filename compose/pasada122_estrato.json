@@ -1,0 +1,644 @@
+{
+ "CERO_RED": true,
+ "pasada": 122,
+ "instrumento": "122-M3 (estrato del sondeo)",
+ "slugs_distintos": 71,
+ "lineas_con_familia_y_SIN_url_descartadas": 644,
+ "NOTA_87_D1": "slug tomado solo de github.com/<o>/<r> en la MISMA linea",
+ "estrato": {
+  "ConnectingEurope/eInvoicing-EN16931": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:1300"
+   ]
+  },
+  "GIScience/openrouteservice": {
+   "familias_afirmadas": [
+    "LGPL-2.1",
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:742",
+    "repos/trending.md:7441"
+   ]
+  },
+  "Henningzen/clj-transmodel": {
+   "familias_afirmadas": [
+    "EPL-1.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:7889",
+    "repos/trending.md:641"
+   ]
+  },
+  "IfcOpenShell/IfcOpenShell": {
+   "familias_afirmadas": [
+    "LGPL",
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "agents/top.md:2903",
+    "repos/foundations.md:3148"
+   ]
+  },
+  "Jxck-S/plane-notify": {
+   "familias_afirmadas": [
+    "PolyForm"
+   ],
+   "ejemplos": [
+    "agents/top.md:326",
+    "agents/trending.md:6674"
+   ]
+  },
+  "MikkoParkkola/trvl": {
+   "familias_afirmadas": [
+    "PolyForm"
+   ],
+   "ejemplos": [
+    "agents/top.md:315",
+    "agents/top.md:4479"
+   ]
+  },
+  "OpenRailAssociation/osrd": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:4589",
+    "repos/trending.md:3651"
+   ]
+  },
+  "OpenTripPlanner/OpenTripPlanner": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:5564",
+    "repos/trending.md:2818"
+   ]
+  },
+  "Project-OSRM/osrm-backend": {
+   "familias_afirmadas": [
+    "LGPL"
+   ],
+   "ejemplos": [
+    "verticals/solutions.md:2897"
+   ]
+  },
+  "Qloapps/QloApps": {
+   "familias_afirmadas": [
+    "AFL-3.0",
+    "OSL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:2464",
+    "repos/foundations.md:4215"
+   ]
+  },
+  "SEMICeu/sdep": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/trending.md:1997",
+    "repos/foundations.md:6634"
+   ]
+  },
+  "Spillgebees/Transmodel": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:354",
+    "repos/foundations.md:6706"
+   ]
+  },
+  "TLeconte/acarsdec": {
+   "familias_afirmadas": [
+    "LGPL"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6069",
+    "repos/trending.md:2384"
+   ]
+  },
+  "TadaSoftware/PyNFe": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:1303",
+    "intel/market.md:15108"
+   ]
+  },
+  "TuDelft-CNS-ATM/openap": {
+   "familias_afirmadas": [
+    "EUPL",
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "agents/top.md:2239",
+    "repos/trending.md:6286"
+   ]
+  },
+  "ZeroPass/dmrtd": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/trending.md:6780"
+   ]
+  },
+  "ZeroPass/pymrtd": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "agents/top.md:1698"
+   ]
+  },
+  "airsim/airrac": {
+   "familias_afirmadas": [
+    "LGPL-2.1"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:1870",
+    "verticals/solutions.md:814"
+   ]
+  },
+  "amattioc/SDMX": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:5724",
+    "verticals/solutions.md:3328"
+   ]
+  },
+  "bliksemlabs/ojp-java-model": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:7948",
+    "repos/trending.md:578"
+   ]
+  },
+  "cefriel/convergo": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6736",
+    "repos/foundations.md:6784"
+   ]
+  },
+  "cgarza880615/erp-agencia-viajes": {
+   "familias_afirmadas": [
+    "PolyForm"
+   ],
+   "ejemplos": [
+    "verticals/solutions.md:4539"
+   ]
+  },
+  "cre8/eudi-pcaf": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/top.md:6066",
+    "repos/foundations.md:6255"
+   ]
+  },
+  "ctoldigital/axuse": {
+   "familias_afirmadas": [
+    "PolyForm"
+   ],
+   "ejemplos": [
+    "agents/top.md:438",
+    "agents/trending.md:6514"
+   ]
+  },
+  "datex2-tools/datex2-xml2json": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/top.md:5618",
+    "agents/top.md:7030"
+   ]
+  },
+  "daydos/us-visa-appointment": {
+   "familias_afirmadas": [
+    "LGPL"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:8033"
+   ]
+  },
+  "duuba/xades": {
+   "familias_afirmadas": [
+    "LGPL",
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:3886"
+   ]
+  },
+  "ec-europa/europa-component-library": {
+   "familias_afirmadas": [
+    "EUPL"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6138",
+    "repos/trending.md:2278"
+   ]
+  },
+  "edutap-eu/edutap.wallet_apple": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:8151",
+    "verticals/solutions.md:4789"
+   ]
+  },
+  "entur/kishar": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:353",
+    "repos/foundations.md:8294"
+   ]
+  },
+  "entur/netex-gtfs-converter-java": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/top.md:7032",
+    "repos/foundations.md:352"
+   ]
+  },
+  "entur/netex-java-model": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6734",
+    "repos/trending.md:1801"
+   ]
+  },
+  "entur/osm-to-netex": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/top.md:6705",
+    "repos/foundations.md:6833"
+   ]
+  },
+  "entur/tiamat": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6733",
+    "repos/foundations.md:6781"
+   ]
+  },
+  "es-ine/mcp": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/top.md:5559",
+    "agents/trending.md:2604"
+   ]
+  },
+  "estevaocm/AssinadorPdf": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6175"
+   ]
+  },
+  "eu-digital-identity-wallet/av-app-android-wallet-ui": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/trending.md:7660"
+   ]
+  },
+  "eu-digital-identity-wallet/eudi-app-android-wallet-ui": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6192",
+    "repos/trending.md:7660"
+   ]
+  },
+  "eu-digital-identity-wallet/eudi-app-ios-wallet-ui": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/trending.md:7660"
+   ]
+  },
+  "eurocontrol/pybada": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/top.md:2208",
+    "repos/trending.md:6283"
+   ]
+  },
+  "eurostat/eurostat-map": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:5732",
+    "verticals/solutions.md:3332"
+   ]
+  },
+  "eurostat/restatapi": {
+   "familias_afirmadas": [
+    "EUPL"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:5729",
+    "intel/trends.md:14030"
+   ]
+  },
+  "f00b4r0/acarsdec": {
+   "familias_afirmadas": [
+    "LGPL"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6070"
+   ]
+  },
+  "finnishtransportagency/infra2railml": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:8333"
+   ]
+  },
+  "fleetbase/fleetbase": {
+   "familias_afirmadas": [
+    "OSL-3.0"
+   ],
+   "ejemplos": [
+    "verticals/solutions.md:1176"
+   ]
+  },
+  "gematik/api-ncpeh": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/trending.md:4751",
+    "repos/foundations.md:3629"
+   ]
+  },
+  "gtfs-zone/gtfs-zone-feed-list": {
+   "familias_afirmadas": [
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/top.md:7032"
+   ]
+  },
+  "hcengineering/platform": {
+   "familias_afirmadas": [
+    "EPL-2.0"
+   ],
+   "ejemplos": [
+    "verticals/solutions.md:5133"
+   ]
+  },
+  "jeangnc/us-visa-bot": {
+   "familias_afirmadas": [
+    "PolyForm"
+   ],
+   "ejemplos": [
+    "agents/top.md:7826",
+    "repos/foundations.md:8034"
+   ]
+  },
+  "libdivecomputer/libdivecomputer": {
+   "familias_afirmadas": [
+    "LGPL",
+    "LGPL-2.1"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:4491",
+    "compose/patterns.md:7510"
+   ]
+  },
+  "majidkabir/Carbonara": {
+   "familias_afirmadas": [
+    "PolyForm"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:654"
+   ]
+  },
+  "majidkabir/Sootcase": {
+   "familias_afirmadas": [
+    "PolyForm"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:653"
+   ]
+  },
+  "marcplouhinec/opentravelmate": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "agents/top.md:7913"
+   ]
+  },
+  "mater1996/travel-planning": {
+   "familias_afirmadas": [
+    "PolyForm",
+    "PolyForm-Noncommercial-"
+   ],
+   "ejemplos": [
+    "agents/top.md:6678",
+    "agents/top.md:6890"
+   ]
+  },
+  "moizkamran/ExcursioX": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "verticals/solutions.md:35"
+   ]
+  },
+  "motis-project/motis": {
+   "familias_afirmadas": [
+    "LGPL"
+   ],
+   "ejemplos": [
+    "repos/trending.md:7693"
+   ]
+  },
+  "odoo/odoo": {
+   "familias_afirmadas": [
+    "LGPL",
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:3201",
+    "repos/foundations.md:5365"
+   ]
+  },
+  "openl-tablets/openl-tablets": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "compose/patterns.md:1571",
+    "compose/patterns.md:1663"
+   ]
+  },
+  "opentripplanner/OpenTripPlanner": {
+   "familias_afirmadas": [
+    "LGPL",
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:20",
+    "repos/foundations.md:743"
+   ]
+  },
+  "pa11y/pa11y": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:733"
+   ]
+  },
+  "pa11y/pa11y-ci": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:734"
+   ]
+  },
+  "php-edifact/edifact": {
+   "familias_afirmadas": [
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:1046",
+    "repos/trending.md:7368"
+   ]
+  },
+  "qloapps/QloApps": {
+   "familias_afirmadas": [
+    "OSL-3.0"
+   ],
+   "ejemplos": [
+    "repos/trending.md:2817",
+    "verticals/solutions.md:3215"
+   ]
+  },
+  "sepehr071/iran-insurance-mcp": {
+   "familias_afirmadas": [
+    "PolyForm-NC"
+   ],
+   "ejemplos": [
+    "intel/market.md:9534"
+   ]
+  },
+  "sepehr071/snapptrip-mcp": {
+   "familias_afirmadas": [
+    "PolyForm",
+    "PolyForm-NC"
+   ],
+   "ejemplos": [
+    "agents/trending.md:1383",
+    "intel/market.md:9533"
+   ]
+  },
+  "thomsonreuters/eessi-as4.net": {
+   "familias_afirmadas": [
+    "EUPL"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:3885"
+   ]
+  },
+  "tmfg/digitraffic-road": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "agents/trending.md:2560",
+    "repos/foundations.md:5802"
+   ]
+  },
+  "trep/opentrep": {
+   "familias_afirmadas": [
+    "LGPL-2.1"
+   ],
+   "ejemplos": [
+    "repos/trending.md:2943",
+    "verticals/solutions.md:3183"
+   ]
+  },
+  "tyclipso/dac7_reporter": {
+   "familias_afirmadas": [
+    "EUPL",
+    "EUPL-1.2"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:1500"
+   ]
+  },
+  "vmavromatis/hotel-api-sdk-python": {
+   "familias_afirmadas": [
+    "LGPL-2.1",
+    "LGPL-3.0"
+   ],
+   "ejemplos": [
+    "repos/foundations.md:6095",
+    "repos/trending.md:2334"
+   ]
+  },
+  "webkul/hotelcommerce": {
+   "familias_afirmadas": [
+    "OSL-3.0"
+   ],
+   "ejemplos": [
+    "verticals/solutions.md:2957",
+    "verticals/solutions.md:3182"
+   ]
+  }
+ }
+}
