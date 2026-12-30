@@ -1,0 +1,156 @@
+{
+ "n_celdas_familia_None": 9,
+ "P2": {
+  "EN_MUESTRA_control_positivo": [
+   {
+    "fichero": "spdx_license-list-data__main__text_BSD-3-Clause.txt",
+    "familia_v5": "BSD-3",
+    "via": "VERBO"
+   },
+   {
+    "fichero": "spdx_license-list-data__main__text_Unlicense.txt",
+    "familia_v5": "Unlicense",
+    "via": "VERBO"
+   }
+  ],
+  "control_positivo_PASA": true,
+  "FUERA_DE_MUESTRA": [
+   {
+    "fichero": "GIScience_openrouteservice__master__README.md",
+    "familia_v5": null,
+    "via": "NINGUNO"
+   },
+   {
+    "fichero": "HL7_davinci-pas__master__LICENSE",
+    "familia_v5": null,
+    "via": "NINGUNO"
+   },
+   {
+    "fichero": "HL7_fhir-ips__master__LICENSE",
+    "familia_v5": null,
+    "via": "NINGUNO"
+   },
+   {
+    "fichero": "Project-OSRM_osrm-backend__master__README.md",
+    "familia_v5": null,
+    "via": "NINGUNO"
+   },
+   {
+    "fichero": "motis-project_motis__master__README.md",
+    "familia_v5": null,
+    "via": "NINGUNO"
+   },
+   {
+    "fichero": "odoo_odoo__20.0__COPYRIGHT",
+    "familia_v5": null,
+    "via": "NINGUNO"
+   },
+   {
+    "fichero": "opentripplanner_OpenTripPlanner__master__README.md",
+    "familia_v5": null,
+    "via": "NINGUNO"
+   }
+  ],
+  "n_fuera_de_muestra": 7,
+  "n_recuperadas_fuera_de_muestra": 0
+ },
+ "P3": {
+  "detalle": [
+   {
+    "fichero": "GIScience_openrouteservice__master__README.md",
+    "bytes": 8358,
+    "CONCEDE_v4": false,
+    "verbos_v4": [],
+    "verbos_con_dotall": [],
+    "punteros": [],
+    "SIN_CONCESION_ALGUNA": true
+   },
+   {
+    "fichero": "HL7_davinci-pas__master__LICENSE",
+    "bytes": 167,
+    "CONCEDE_v4": false,
+    "verbos_v4": [],
+    "verbos_con_dotall": [],
+    "punteros": [
+     "«is licensed under the …»"
+    ],
+    "SIN_CONCESION_ALGUNA": true
+   },
+   {
+    "fichero": "HL7_fhir-ips__master__LICENSE",
+    "bytes": 167,
+    "CONCEDE_v4": false,
+    "verbos_v4": [],
+    "verbos_con_dotall": [],
+    "punteros": [
+     "«is licensed under the …»"
+    ],
+    "SIN_CONCESION_ALGUNA": true
+   },
+   {
+    "fichero": "Project-OSRM_osrm-backend__master__README.md",
+    "bytes": 10639,
+    "CONCEDE_v4": false,
+    "verbos_v4": [],
+    "verbos_con_dotall": [],
+    "punteros": [],
+    "SIN_CONCESION_ALGUNA": true
+   },
+   {
+    "fichero": "motis-project_motis__master__README.md",
+    "bytes": 5806,
+    "CONCEDE_v4": false,
+    "verbos_v4": [],
+    "verbos_con_dotall": [],
+    "punteros": [],
+    "SIN_CONCESION_ALGUNA": true
+   },
+   {
+    "fichero": "odoo_odoo__20.0__COPYRIGHT",
+    "bytes": 433,
+    "CONCEDE_v4": false,
+    "verbos_v4": [],
+    "verbos_con_dotall": [],
+    "punteros": [],
+    "SIN_CONCESION_ALGUNA": true
+   },
+   {
+    "fichero": "opentripplanner_OpenTripPlanner__master__README.md",
+    "bytes": 4462,
+    "CONCEDE_v4": false,
+    "verbos_v4": [],
+    "verbos_con_dotall": [],
+    "punteros": [],
+    "SIN_CONCESION_ALGUNA": true
+   },
+   {
+    "fichero": "spdx_license-list-data__main__text_BSD-3-Clause.txt",
+    "bytes": 1460,
+    "CONCEDE_v4": true,
+    "verbos_v4": [
+     "BSD: «Redistribution and use … are permitted»"
+    ],
+    "verbos_con_dotall": [
+     "BSD: «Redistribution and use … are permitted»"
+    ],
+    "punteros": [],
+    "SIN_CONCESION_ALGUNA": false
+   },
+   {
+    "fichero": "spdx_license-list-data__main__text_Unlicense.txt",
+    "bytes": 1211,
+    "CONCEDE_v4": true,
+    "verbos_v4": [
+     "Unlicense: dedicacion al dominio publico"
+    ],
+    "verbos_con_dotall": [
+     "Unlicense: dedicacion al dominio publico"
+    ],
+    "punteros": [],
+    "SIN_CONCESION_ALGUNA": false
+   }
+  ],
+  "n_sin_concesion_alguna": 7,
+  "n_con_concesion": 2
+ }
+}

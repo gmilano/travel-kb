@@ -1,0 +1,23 @@
+{
+ "canonicos": {
+  "n": 24,
+  "base_vs_bsd": [],
+  "bsd_vs_global": []
+ },
+ "cuerpos128": {
+  "n": 81,
+  "base_vs_bsd": [],
+  "bsd_vs_global": []
+ },
+ "cuerpos132": {
+  "n": 21,
+  "base_vs_bsd": [
+   {
+    "f": "phpvms_phpvms__main__LICENSE",
+    "base": false,
+    "bsd": true
+   }
+  ],
+  "bsd_vs_global": []
+ }
+}

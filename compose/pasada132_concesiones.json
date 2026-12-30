@@ -1,0 +1,319 @@
+{
+ "huizhi2026new/huitravel-mcp": {
+  "grafias_probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1066,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 2421,
+    "familia": "MIT",
+    "via": "CUERPO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT"
+ },
+ "thiagodsti/partiu": {
+  "grafias_probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1067,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 30149,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT"
+ },
+ "billpwchan/flyprint": {
+  "grafias_probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1092,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "main",
+    "fichero": "NOTICE",
+    "bytes": 2361,
+    "familia": "ODbL",
+    "via": "TITULO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 6710,
+    "familia": "MIT",
+    "via": "CUERPO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT"
+ },
+ "planarnetwork/raptor": {
+  "grafias_probadas": 30,
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "bytes": 11848,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [
+     "«is licensed under the …»"
+    ],
+    "niega": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE"
+ },
+ "planarnetwork/gb-transit": {
+  "grafias_probadas": 30,
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "bytes": 11618,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [
+     "«is licensed under the …»"
+    ],
+    "niega": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE"
+ },
+ "asdfghj1237890/mini-macau": {
+  "grafias_probadas": 30,
+  "encontrados": [
+   {
+    "rama": "master",
+    "fichero": "LICENSE",
+    "bytes": 1071,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "bytes": 80601,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT"
+ },
+ "phpvms/phpvms": {
+  "grafias_probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1508,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": [
+     "«All rights reserved» sin verbo"
+    ]
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 5277,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE"
+ },
+ "erenariel/konaklamaflow": {
+  "grafias_probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1081,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 8166,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT"
+ },
+ "zainalshanan/thebookingkit": {
+  "grafias_probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 26953,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT"
+ },
+ "flaviorighi/ha-flight-prices": {
+  "grafias_probadas": 15,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "LICENSE",
+    "bytes": 1069,
+    "familia": "MIT",
+    "via": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 14617,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "CONCEDE:MIT"
+ },
+ "SebaVarshini/AI_Travel_Itinerary": {
+  "grafias_probadas": 30,
+  "encontrados": [
+   {
+    "rama": "main",
+    "fichero": "README.md",
+    "bytes": 3083,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   },
+   {
+    "rama": "master",
+    "fichero": "README.md",
+    "bytes": 3083,
+    "familia": null,
+    "via": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niega": []
+   }
+  ],
+  "veredicto": "SIN_CONCESION_LOCALIZABLE"
+ }
+}

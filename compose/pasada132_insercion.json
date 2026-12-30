@@ -1,0 +1,65 @@
+{
+ "anclas_medidas_justo_antes": {
+  "agents/trending.md": 17,
+  "repos/trending.md": 16
+ },
+ "multiplicidad": {
+  "agents/trending.md": {
+   "modo": "PREPEND",
+   "lineas_antes": 7282,
+   "lineas_despues": 7417,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  },
+  "repos/trending.md": {
+   "modo": "PREPEND",
+   "lineas_antes": 8196,
+   "lineas_despues": 8290,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  },
+  "agents/top.md": {
+   "modo": "APPEND_EOF",
+   "lineas_antes": 9024,
+   "lineas_despues": 9088,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  },
+  "repos/foundations.md": {
+   "modo": "APPEND_EOF",
+   "lineas_antes": 9337,
+   "lineas_despues": 9390,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  },
+  "verticals/solutions.md": {
+   "modo": "APPEND_EOF",
+   "lineas_antes": 5704,
+   "lineas_despues": 5737,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  },
+  "intel/market.md": {
+   "modo": "APPEND_EOF",
+   "lineas_antes": 28192,
+   "lineas_despues": 28344,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  },
+  "intel/trends.md": {
+   "modo": "APPEND_EOF",
+   "lineas_antes": 26923,
+   "lineas_despues": 27023,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  },
+  "compose/patterns.md": {
+   "modo": "APPEND_EOF",
+   "lineas_antes": 16353,
+   "lineas_despues": 16492,
+   "lineas_con_multiplicidad_REDUCIDA": {},
+   "OK": true
+  }
+ },
+ "TODOS_OK": true
+}

@@ -1,0 +1,43 @@
+{
+ "P1": {
+  "patron": "grants to You a worldwide, royalty-free, non-exclusive",
+  "dispara_sobre": [
+   "ODbL-1.0"
+  ],
+  "dispara_sobre_ODbL": true,
+  "falsos_positivos_entre_los_otros_23": [],
+  "n_falsos_positivos": 0
+ },
+ "D1": {
+  "patron": "Redistribution and use in source and binary forms.{0,200}?are permitted",
+  "canonicos_que_casan_SIN_dotall": [
+   "BSD-2-Clause",
+   "BSD-3-Clause"
+  ],
+  "canonicos_que_casan_CON_dotall": [
+   "BSD-2-Clause",
+   "BSD-3-Clause"
+  ],
+  "cuerpos_reales_que_SOLO_casan_con_dotall": [
+   {
+    "dir": "pasada128_cuerpos",
+    "fichero": "ZUGFeRD_mustangproject__master__LICENSE",
+    "CONCEDE_antes": true,
+    "cambia_veredicto": false
+   },
+   {
+    "dir": "pasada132_cuerpos",
+    "fichero": "phpvms_phpvms__main__LICENSE",
+    "CONCEDE_antes": false,
+    "cambia_veredicto": true
+   }
+  ],
+  "n_cuerpos_afectados": 2,
+  "n_cuerpos_que_CAMBIAN_veredicto": 1
+ },
+ "D1_antirregresion_24_canonicos": {
+  "cambios": [],
+  "n_cambios": 0,
+  "nota": "0 cambios = el arreglo no toca ningun canonico; su efecto es solo sobre ficheros REALES"
+ }
+}

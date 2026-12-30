@@ -1,0 +1,43 @@
+What here belongs to whom
+
+Code: MIT, see LICENSE.
+
+Sky data. The files in the releases sky/2023, sky/2024 and so on are a derivative
+database of adsb.lol's open archive (https://github.com/adsblol), under the
+Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Anyone may use and share them, saying that they come from adsb.lol, and sharing
+databases made from them in the same way.
+
+The usual times (release sky/times) are made from those files, from the routes of
+vradarserver/standing-data (CC0) and from the flight information of Hong Kong
+International Airport on DATA.GOV.HK (https://data.gov.hk/en-data/dataset/aahk-team1-flight-info),
+whose intellectual property belongs to the Airport Authority Hong Kong and is
+used under the terms of DATA.GOV.HK. ODbL 1.0 as well.
+
+sky/airports.json. Positions, cities and time zones from mwgg/Airports
+(https://github.com/mwgg/Airports, MIT, Copyright (c) mwgg) and OurAirports,
+heights from OurAirports (https://ourairports.com/data/, public domain).
+
+sky/airlines.json. From Wikidata (CC0) and vradarserver/standing-data
+(https://github.com/vradarserver/standing-data, CC0).
+
+Pictures in docs/assets. Screens of flyprint.org with invented travellers. The
+Earth in them is made from:
+- Sentinel-2 cloudless 2024 by EOX IT Services GmbH (https://s2maps.eu; contains
+  modified Copernicus Sentinel data 2024), CC BY-NC-SA 4.0. For that reason the
+  pictures are under CC BY-NC-SA 4.0 too.
+- (c) ESA WorldCover project / contains modified Copernicus Sentinel data (2021)
+  processed by the ESA WorldCover consortium (https://esa-worldcover.org), CC BY 4.0.
+- NASA Blue Marble, Black Marble and GIBS, public domain.
+- Terrain Tiles on AWS (https://registry.opendata.aws/terrain-tiles/), whose page
+  names the source of each country's heights.
+docs/assets/trips.webp and trips-en.webp also show photographs of cities from
+Wikimedia Commons, cropped and adjusted in tone; their authors and licences are
+listed at https://flyprint.org/sources/photographs. Each photograph
+in them stays under its own licence.
+docs/assets/sky-day.webp is drawn from the sky data and is under the ODbL.
+
+Names and marks of airlines belong to them. Flyprint is not connected with any
+airline, nor with Flighty, Flightradar24 or OpenFlights.
+
+Flyprint 1.5.1 and earlier have a NOTICE of their own, under their tags.
