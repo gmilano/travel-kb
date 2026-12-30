@@ -1,0 +1,98 @@
+{
+ "base": {
+  "por_repo": {
+   "MRJonam91/OpenBureaucracy": "0_SIN_FORMA",
+   "MRJonam91/eu261-claim": "0_SIN_FORMA",
+   "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+   "aks129/HealthClawGuardrails": "0_SIN_FORMA",
+   "alexgoldhoorn/legal-eta": "0_SIN_FORMA",
+   "ivannikolovbg/repull-channel-manager": "0_SIN_FORMA",
+   "medusajs/medusa": "1_RESTRICTIVO_open_core",
+   "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core"
+  },
+  "aciertos": 3
+ },
+ "H1 solo: quitar el enfasis `**` de markdown": {
+  "aciertos": 4,
+  "repara": [
+   "MRJonam91/eu261-claim"
+  ],
+  "por_repo": {
+   "MRJonam91/OpenBureaucracy": "0_SIN_FORMA",
+   "MRJonam91/eu261-claim": "2_RELICENCIA_dual_offer",
+   "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+   "aks129/HealthClawGuardrails": "0_SIN_FORMA",
+   "alexgoldhoorn/legal-eta": "0_SIN_FORMA",
+   "ivannikolovbg/repull-channel-manager": "0_SIN_FORMA",
+   "medusajs/medusa": "1_RESTRICTIVO_open_core",
+   "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core"
+  }
+ },
+ "H2 solo: anadir el plural al vocabulario": {
+  "aciertos": 4,
+  "repara": [
+   "alexgoldhoorn/legal-eta"
+  ],
+  "por_repo": {
+   "MRJonam91/OpenBureaucracy": "0_SIN_FORMA",
+   "MRJonam91/eu261-claim": "0_SIN_FORMA",
+   "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+   "aks129/HealthClawGuardrails": "0_SIN_FORMA",
+   "alexgoldhoorn/legal-eta": "2_RELICENCIA_dual_offer",
+   "ivannikolovbg/repull-channel-manager": "0_SIN_FORMA",
+   "medusajs/medusa": "1_RESTRICTIVO_open_core",
+   "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core"
+  }
+ },
+ "H3 solo: leer el reparto en la TABLA": {
+  "aciertos": 4,
+  "repara": [
+   "MRJonam91/OpenBureaucracy"
+  ],
+  "por_repo": {
+   "MRJonam91/OpenBureaucracy": "6_PARTIDO_POR_TIPO_DE_ARTEFACTO",
+   "MRJonam91/eu261-claim": "6_PARTIDO_POR_TIPO_DE_ARTEFACTO",
+   "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+   "aks129/HealthClawGuardrails": "0_SIN_FORMA",
+   "alexgoldhoorn/legal-eta": "0_SIN_FORMA",
+   "ivannikolovbg/repull-channel-manager": "0_SIN_FORMA",
+   "medusajs/medusa": "1_RESTRICTIVO_open_core",
+   "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core"
+  }
+ },
+ "H1+H2": {
+  "aciertos": 5,
+  "repara": [
+   "MRJonam91/eu261-claim",
+   "alexgoldhoorn/legal-eta"
+  ],
+  "por_repo": {
+   "MRJonam91/OpenBureaucracy": "0_SIN_FORMA",
+   "MRJonam91/eu261-claim": "2_RELICENCIA_dual_offer",
+   "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+   "aks129/HealthClawGuardrails": "0_SIN_FORMA",
+   "alexgoldhoorn/legal-eta": "2_RELICENCIA_dual_offer",
+   "ivannikolovbg/repull-channel-manager": "0_SIN_FORMA",
+   "medusajs/medusa": "1_RESTRICTIVO_open_core",
+   "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core"
+  }
+ },
+ "H1+H2+H3 (las tres)": {
+  "aciertos": 6,
+  "repara": [
+   "MRJonam91/OpenBureaucracy",
+   "MRJonam91/eu261-claim",
+   "alexgoldhoorn/legal-eta"
+  ],
+  "por_repo": {
+   "MRJonam91/OpenBureaucracy": "6_PARTIDO_POR_TIPO_DE_ARTEFACTO",
+   "MRJonam91/eu261-claim": "2_RELICENCIA_dual_offer",
+   "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+   "aks129/HealthClawGuardrails": "0_SIN_FORMA",
+   "alexgoldhoorn/legal-eta": "2_RELICENCIA_dual_offer",
+   "ivannikolovbg/repull-channel-manager": "0_SIN_FORMA",
+   "medusajs/medusa": "1_RESTRICTIVO_open_core",
+   "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core"
+  }
+ }
+}

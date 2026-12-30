@@ -6117,3 +6117,70 @@ llama `LICENSE.md`, y una sonda de una sola grafía lo habría dado por inexiste
   vive en la infraestructura propia de Apache. **Para un estudio: la licencia es ideal y el espejo
   no es la señal de vida.** `89-P3` de `retail` dejó dicho que `pushed_at` es el canal de rancio;
   este es el caso en que `pushed_at` del espejo **no** mide el proyecto.
+
+## Pasada 140 (2026-12-30) — el channel manager cuyo bloqueo real no es el umbral sino la insignia, y por qué «el core es permisivo» no basta para un entregable
+
+> **Serie de ruido #80** — ver `agents/trending.md`. Toda licencia de esta sección se leyó del
+> **cuerpo** del fichero de concesión, en la rama que devuelve `git ls-remote --symref`.
+
+### La tabla de plataformas, con la columna que faltaba: **¿puede un estudio entregarlo WHITE-LABEL?**
+
+Esta KB lleva pasadas midiendo *familia de licencia*. La 140 añade la pregunta que decide un
+encargo de agencia, porque una licencia permisiva **y** una obligación de atribución en la UI son
+compatibles entre sí y **no** son compatibles con un encargo *white-label*.
+
+| Plataforma | Familia leída | Recorte / obligación extra | ¿Entregable white-label? |
+|---|---|---|---|
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (`license.txt`, 11.358 B, rama `develop`) | `TRADEMARK.md` reserva **sólo la marca** | ✅ **sí** — quitando marca y logotipo |
+| [`medusajs/medusa`](https://github.com/medusajs/medusa) | **MIT** (`LICENSE`@`develop`, recortada) | **`ENTERPRISE-LICENSE.md`** — *«Enterprise Materials … are **not** licensed under the MIT License»* | ✅ **sí, fuera de los Enterprise Materials** |
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | **Apache-2.0** fuera de `src/commercial/` | **`BUSL-1.1`** dentro, *`Additional Use Grant: None`*, *Change Date* **2030-10-04** | ⚠️ **sólo fuera de `src/commercial/`** |
+| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) | licencia propia, *«All rights reserved»* | **umbral 100 anuncios / 1 M USD ARR** + 🔴 **insignia «Powered by Repull» OBLIGATORIA para todo despliegue público** | 🔴 **NO — y el motivo es la insignia, no el umbral** |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | **PolyForm Noncommercial 1.0.0** | tarifa **USD/EUR 100 o 500 al mes**, pero sólo *«internal commercial use … by **one** organization»* | 🔴 **NO — entregar a un cliente es *resale*, fuera de tarifa** |
+| [`hcengineering/platform`](https://github.com/hcengineering/platform) (Huly) | 🔴 **EPL-2.0** (`LICENSE`@**`develop`**, 14.197 B) — **no Apache-2.0** | copyleft débil de fichero | ⚠️ **sí con cuidado**: las modificaciones del fichero vuelven |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0** el core | **EULA comercial de Webkul en 24 de 61 módulos**, incl. `hotelreservationsystem`; **prohíbe derivadas** | 🔴 **NO en el núcleo hotelero** (`pasada 123`) |
+
+🔑 **La fila nueva de esta pasada es `repull-channel-manager` y la lección es transferible: el
+`COMMERCIAL.md` de un proyecto puede ser generosísimo en el umbral y aun así inservible para un
+estudio por una línea de UI.** *«Every publicly-deployed app you ship on top of the Repull Channel
+Manager or its derivatives needs a visible "Powered by Repull" link in the footer … Doesn't matter
+if you're under the threshold — this is required for everyone who deploys publicly.»*
+**Ninguna licencia permisiva impone eso.** Y el propio fichero explica por qué, con una franqueza
+que conviene citar al cliente: *«the template is free to use, but the underlying API at
+`api.repull.dev` is what costs us money to run, secure, maintain, and keep partner-approved with
+Airbnb, Booking.com, Vrbo»* ⇒ **el repositorio es el señuelo y la API es el producto**; la licencia
+del template **se termina automáticamente si se revoca la clave de la API**, y *«the template is
+non-functional without an active API key by design»*.
+⚠️ **Para una propuesta: esto no es un channel manager open source, es un SDK de un servicio
+comercial.** Es la sexta vez en esta red de KBs que *«open source»* en la descripción contradice el
+fichero.
+
+### 🔶 El tipo de recorte que esta tabla no tenía columna para expresar: **el reparto por ARTEFACTO**
+
+`MRJonam91/OpenBureaucracy` reparte **Apache-2.0 al código y a los esquemas** y **`CC BY-SA 4.0` a
+la documentación** (ver `repos/foundations.md` de esta fecha). **Para una plataforma vertical eso es
+más peligroso que un subárbol propietario**, porque lo que un estudio copia de un motor de
+procedimientos administrativos **es precisamente la documentación de procedimientos**, y
+`CC BY-SA` la devuelve *share-alike* al manual del cliente. ⇒ **La pregunta de diligencia no es
+sólo «¿qué licencia tiene el código?», es «¿qué licencia tiene la parte que yo voy a copiar?».**
+
+### Cómo customizar con AI — el paso 0 que esta pasada añade al patrón Globant
+
+```
+0. ANTES de elegir la plataforma base, leer su fichero de RECORTE, no sólo su LICENSE:
+   LICENSING.md · COMMERCIAL.md · ENTERPRISE-LICENSE.md · LICENSE-BUSL · ee/LICENSE
+   (23 grafías barridas en la 139; `LICENSING.md` es la MÁS productiva y no estaba
+    en la lista que la nominación mandó barrer)
+   Y hacerle al fichero las CUATRO preguntas de `Receta P140-1`, no una.
+1. Seleccionar plataforma vertical base  -> ver la columna «¿white-label?» de arriba
+2. Exponer APIs internas como MCP tools  -> FastMCP o el SDK oficial
+3. Conectar MCP servers de GDS           -> y comprobar que el MCP server tiene concesión propia
+4. Desplegar agente orquestador
+5. UI conversacional (WhatsApp LATAM / web chat / voice)
+6. Eval continuo
+```
+
+🔴 **Y el aviso de orden: el paso 0 va antes del 1 porque en esta KB TRES celdas publicaron
+`✅ Apache-2.0` sobre `fangmanle-ai-native-pms` —una de ellas con «¿Base para AI? Sí, por diseño»—
+mientras su `ai_core/` estaba bajo BUSL-1.1.** La API de GitHub decía `Apache-2.0` y también se
+equivocaba. **El campo `license` de la API lleva cuatro errores en esta flota y los cuatro hacia lo
+permisivo.**

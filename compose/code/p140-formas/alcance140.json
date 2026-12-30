@@ -1,0 +1,120 @@
+{
+ "total_cuerpos": 374,
+ "readme_excluidos": 166,
+ "partidos_sin_readme": {
+  "Jxck-S_plane-notify": {
+   "portions": [
+    "LICENSE",
+    "Portions of its text"
+   ],
+   "excepto": [
+    "LICENSE",
+    "except as granted"
+   ]
+  },
+  "Matdata-eu_slides-telematics-xsd-source-issues": {
+   "dual": [
+    "LICENSE",
+    "licensed under either"
+   ]
+  },
+  "ZUGFeRD_mustangproject": {
+   "ruta": [
+    "NOTICE",
+    "codelist-resolve/ under"
+   ],
+   "excluding": [
+    "LICENSE",
+    "excluding"
+   ]
+  },
+  "n8n-io_n8n": {
+   "portions": [
+    "LICENSE.md",
+    "Portions of this software"
+   ],
+   "excluding": [
+    "LICENSE.md",
+    "not licensed"
+   ],
+   "ruta": [
+    "LICENSE.md",
+    "code files that contain \".ee.\" in their filename or \".ee\" in their dir"
+   ]
+  },
+  "sebastienrousseau_camt053": {
+   "dual": [
+    "LICENSE",
+    "dual-licensed"
+   ]
+  }
+ },
+ "n_partidos_sin_readme": 5,
+ "n_137_con_readme": 14,
+ "caidos": [
+  "Bahmni_openmrs-module-bahmniapps",
+  "Project-OSRM_osrm-backend",
+  "billpwchan_flyprint",
+  "gadec-uk_departures-board",
+  "interline-io_transitland-lib",
+  "novuhq_novu",
+  "openmobilityfoundation_mobility-data-specification",
+  "phax_phive-rules",
+  "planarnetwork_gb-transit"
+ ],
+ "marcas_sanas": 7,
+ "detalle": {
+  "Jxck-S_plane-notify": [
+   {
+    "marca": "excepto",
+    "fichero": "LICENSE",
+    "veredicto": "EN LA CONCESION",
+    "evidencia": "except as granted"
+   },
+   {
+    "marca": "portions",
+    "fichero": "LICENSE",
+    "veredicto": "EN LA CONCESION",
+    "evidencia": "Portions of its text"
+   }
+  ],
+  "Matdata-eu_slides-telematics-xsd-source-issues": [
+   {
+    "marca": "dual",
+    "fichero": "LICENSE",
+    "veredicto": "EN LA CONCESION",
+    "evidencia": "licensed under either"
+   }
+  ],
+  "ZUGFeRD_mustangproject": [
+   {
+    "marca": "ruta",
+    "fichero": "NOTICE",
+    "veredicto": "NOMBRADO POR LICENSE",
+    "evidencia": "codelist-resolve/ under"
+   }
+  ],
+  "n8n-io_n8n": [
+   {
+    "marca": "portions",
+    "fichero": "LICENSE.md",
+    "veredicto": "EN LA CONCESION",
+    "evidencia": "Portions of this software"
+   },
+   {
+    "marca": "ruta",
+    "fichero": "LICENSE.md",
+    "veredicto": "EN LA CONCESION",
+    "evidencia": "code files that contain \".ee.\" in their filename or \".ee\" in their dir"
+   }
+  ],
+  "sebastienrousseau_camt053": [
+   {
+    "marca": "dual",
+    "fichero": "LICENSE",
+    "veredicto": "EN LA CONCESION",
+    "evidencia": "dual-licensed"
+   }
+  ]
+ }
+}

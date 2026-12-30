@@ -1093,7 +1093,7 @@ una plataforma que falte: es **un conector por registro**, y es el hueco constru
 
 | Repo | Lo que parece | Lo que dice el archivo | Consecuencia |
 |---|---|---|---|
-| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) 6★, commit 2026-11-10 | Su descripción dice literalmente «**Open-source** channel manager starter — fork it, deploy to Vercel, ship your own» | `LICENSE.md` (11.134 B) es una licencia propia, «**Repull Channel Manager Community License Agreement**», que **contiene “All rights reserved”**. `NOTICE` (301 B), © Divanova Inc. | **No es open source utilizable.** Es la quinta vez en esta red de KBs que «open source» en la descripción contradice el archivo. La API de GitHub dice `NOASSERTION`, y acá **acierta** |
+| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) 6★, commit 2026-11-10 | Su descripción dice literalmente «**Open-source** channel manager starter — fork it, deploy to Vercel, ship your own» | `LICENSE.md` (11.134 B) es una licencia propia, «**Repull Channel Manager Community License Agreement**», que **contiene “All rights reserved”**. `NOTICE` (301 B), © Divanova Inc. | ⚠️ **No es open source — y SÍ es usable bajo umbral** (corregido en la pasada 140). `COMMERCIAL.md` (3.512 B): gratis hasta **100 anuncios activos propios**; pago sólo si operas anuncios **de terceros** **Y** pasas de 100 anuncios o **1 M USD ARR**. 🔴 **El veto real para un estudio no es el umbral: es la insignia «Powered by Repull» OBLIGATORIA en todo despliegue público, cruce o no el umbral — incompatible con un encargo *white-label*.** Es la quinta vez en esta red de KBs que «open source» en la descripción contradice el archivo. La API de GitHub dice `NOASSERTION`, y acá **acierta** |
 | [`openstr-protocol/protocol`](https://github.com/openstr-protocol/protocol) 5★ | Badge «License Apache 2.0» en el README y un `LICENSE` de 9.761 B que abre con «Apache License, Version 2.0» | **Es un Apache-2.0 reescrito**: **12 bloques difieren** del texto canónico, **falta el APPENDIX completo**, y la definición de `"Contribution"` **perdió su sujeto** — dice *«“Contribution” shall mean, as submitted to the Licensor for inclusion in the Work…»*, sin el *«any work of authorship, including the original version of the Work and any modifications…»* del original | **Grave y nueva en esta KB.** El §5 de Apache-2.0 (concesión entrante del contribuyente) **se apoya en esa definición**, que acá no define nada. Una empresa que contribuya aguas arriba **no tiene concesión clara**. Requiere revisión legal antes de adoptar. **Primer caso en esta red de KBs donde `NOASSERTION` de GitHub es probablemente CORRECTO** |
 | [`chaochenxuanhua-boop/japan-resort-minpaku-map`](https://github.com/chaochenxuanhua-boop/japan-resort-minpaku-map) 0★, commit 2026-11-26 | Explorador de ordenanzas de zonificación minpaku en inglés (tope 180 vs 365 días) — contenido **directamente** sobre este plano | **Sin archivo de licencia bajo 14 grafías** | Contenido útil, **no reutilizable**. Se cita como fuente de lectura, no como dependencia |
 | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) 116★ | El README **de esta propia KB** afirmaba «Kamra **AGPL-3.0**» | `license.txt` (**11.358 B**) es **Apache-2.0** íntegro, y `pyproject.toml` declara `Apache-2.0`. Hay además un `TRADEMARK.md` que separa marca de código «in the same spirit as Frappe and ERPNext» | **Error propio corregido, no anotado.** Kamra es **Apache-2.0**. Ver la corrección en `verticals/solutions.md` y en el README |
@@ -3930,7 +3930,7 @@ cae. Buscado con `occasional passenger transport` (GH: 0), `12 day derogation` (
 | 🥇 [`rucinpk/driver-hours`](https://github.com/rucinpk/driver-hours) | **Apache-2.0** (11.358 · `cfc7749b96f6`) | 2026-09-17 | Python puro, **cero dependencias**; 561/2006 **y 2002/15/CE**: turnos, pausas, infracciones, factibilidad. **Esta KB ya lo tenía como espécimen de licencia por automotive; hoy pasa a ser fila sustantiva** |
 | ★★★ [`Cristina-Ch-Dr/Mi-Tacografo`](https://github.com/Cristina-Ch-Dr/Mi-Tacografo) | **MIT** (1.088 · `ce7ef3934e5d`) | 2026-12-03 | Kotlin, **arquitectura hexagonal con el dominio en Kotlin puro** (el motor se prueba sin emulador). Diaria/semanal/bisemanal, pausas, descansos **fraccionado 3+9**, reducidos y **compensaciones**. 🔴 **Su propio README dice «conductor profesional de CAMIÓN»: vocabulario de viajeros = 0** |
 | ★★★ [`CSOAI-ORG/meok-eu-mobility-package-mcp`](https://github.com/CSOAI-ORG/meok-eu-mobility-package-mcp) | **MIT** (1.090 · `877954ab0553`) | **2026-12-07** | **Servidor MCP** — la capa agentic del plano. 561/2006, **Smart Tachograph 2**, cabotaje 3-en-7, retorno a base de 4 semanas, Posted Workers, declaraciones IMI; 27 EM + UK/EFTA/EEE. **Todo concepto de MERCANCÍA/cabotaje; nada de viajeros** |
-| ⚠️ [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) | **AGPL-3.0** (34.523 · `0d96a4ff68ad`) | 2026-10-19 | Planificador: inserta pausas y descansos en una ruta y devuelve una **ETA legal**. **AGPL ⇒ fuera del entregable; úsese como oráculo de pruebas** |
+| ⚠️ [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) | **AGPL-3.0** (34.523 · `0d96a4ff68ad`) | 2026-10-19 | Planificador: inserta pausas y descansos en una ruta y devuelve una **ETA legal**. ⚠️ **RELICENCIABLE, no «fuera del entregable»** (corregido en la pasada 140, `Patrón 294`): su `COMMERCIAL-LICENSE.md` (239 B, rama `main`) ofrece licencia comercial *«with no copyleft obligations»*. Decisión de compras, no bloqueo técnico. Ver `agents/top.md` → Pasada 140 |
 | ⛔ [`SamPerCap/fleet-dispatchguard`](https://github.com/SamPerCap/fleet-dispatchguard) | **ANTI-LICENCIA** (864 · `2ed86de383e4`) | 2026-12-01 | **Rechaza una asignación ilegal ANTES de guardarla** — el lado de la PREVENCIÓN que esta KB lleva pasadas echando en falta. Y es **el único repo que no se puede ni tocar** (ver abajo) |
 | ⚠️ [`GeorgeTzan/optimal-bus-scheduling`](https://github.com/GeorgeTzan/optimal-bus-scheduling) | **MIT** (1.103 · `688597aaabe8`) | 2026-11-16 | Python; **programación de autobuses y conductores para los KTEL griegos** con solver de optimización. 🔴 **La comprobación legal de horas la promete la DESCRIPCIÓN y el README NO la sustancia: queda NO VERIFICADA** |
 | ⛔ [`hugodscarvalho/drivtime`](https://github.com/hugodscarvalho/drivtime) | **MIT** (1.075 · `c39d1ac83ca1`) | **2021-12-08** | **6 KB**. Resume las reglas; no calcula. **Muerto hace 5 años** |
@@ -9613,3 +9613,116 @@ licencia por su articulado. **Cero peticiones hicieron falta para arreglarlo** (
   licencia es una DECLARACIÓN, no una CONCESIÓN.** `agents/top.md:4256`, `:5707` y `:5794` ya lo
   decían y **siguen siendo correctas**; esta pasada no añade un hallazgo, añade 16 grafías de
   cobertura a una ausencia ya publicada.
+
+## Pasada 140 (2026-12-30) — las celdas que afirmaban lo contrario de lo que dice la forma de su recorte, y la que NO se tocó a propósito
+
+> **Serie de ruido #80** — ver `agents/trending.md`, publicación canónica.
+> Sobre sellado en `0ce914e` **antes de la primera consulta**; marcador en
+> `compose/predictions_pasada140_scored.md`.
+
+**`140-P3` — ACIERTO.** Sellado: *3 de las 22 celdas entregables cambian de VEREDICTO (no de
+texto)*; bar `[1,6]` ACIERTO, `0` REFUTADA, `≥9` REFUTADA. Medido: **4**. El censo de las 22 celdas
+se hizo **antes de sellar y sin abrir un solo cuerpo**
+(`compose/code/p140-formas/censo_celdas.py`, cero red; `Patrón 283`: sólo cuenta como celda una
+línea que empieza por `|`).
+
+### 🔴 La corrección que esta KB se debía a sí misma: **una celda de este fichero dice lo contrario que otra celda de este mismo fichero**
+
+| ref | veredicto VIEJO | veredicto NUEVO | forma que lo fuerza |
+|---|---|---|---|
+| **`agents/top.md:3933`** | *«**AGPL ⇒ fuera del entregable**; úsese como oráculo de pruebas»* | ⚠️ **RELICENCIABLE — no «fuera del entregable»** | **2 · oferta de salida** |
+
+La 139 midió esto bien y lo escribió en `agents/top.md:9549`, con el encabezado literal
+*«La celda se corrige a:»* — **pero lo publicó como una tabla NUEVA al final del fichero y dejó la
+celda vieja intacta 5.616 líneas más arriba.** Hoy el fichero afirma las dos cosas. ⇒ 🔑
+**`Patrón 294`: en un fichero APPEND-ONLY que además es una TABLA ENTREGABLE, una corrección
+publicada como apéndice no corrige nada — duplica.** La convención que protege la historia de las
+tendencias **destruye la consistencia de los entregables**, y es la primera vez que esta KB lo
+paga en una contradicción interna literal.
+
+**Qué dice el fichero de `alexgoldhoorn/legal-eta` (`COMMERCIAL-LICENSE.md`, 239 B, rama `main`),
+leído entero:** *«legaleta is published under the AGPL-3.0-or-later. If you want to use it in a
+product without the AGPL's obligations (for example, inside a closed SaaS), commercial licences are
+available.»* ⇒ el bloqueo es **de compras, no técnico**. `0★`, `push` 2026-10-19: **el riesgo real
+sigue siendo el bus factor, no la licencia.**
+
+### La segunda celda, y la razón por la que «no es open source» y «no es usable» son dos frases distintas
+
+| ref | veredicto VIEJO | veredicto NUEVO | forma |
+|---|---|---|---|
+| **`agents/top.md:1096`** | *«**No es open source utilizable.**»* | ⚠️ **No es open source — y SÍ es usable bajo umbral. El bloqueo operativo no es el umbral: es la INSIGNIA** | **5 · umbral de uso** |
+
+`ivannikolovbg/repull-channel-manager@main/COMMERCIAL.md` (3.512 B) dice, con sus palabras:
+
+- **Gratis** para: desarrollador en solitario evaluando, investigación o proyecto académico,
+  contribuidor de open source, equipo experimentando sin clientes vivos, y **un anfitrión de
+  alquiler vacacional con sus propios anuncios (o los de su propia sociedad) hasta 100 anuncios
+  activos** (ventana móvil de 30 días).
+- **Licencia de pago sólo si se cumplen LAS DOS:** (1) operas sobre anuncios **de terceros** **Y**
+  (2) pasas de **100 anuncios activos** o de **1 M USD de ARR** atribuible.
+- 🔴 **Y para TODO EL MUNDO, cruce o no el umbral: «Powered by Repull» visible en el pie de cada
+  despliegue público**, enlazando a `repull.dev`.
+
+🔑 **Para un estudio la frase que decide no es el umbral: es la insignia.** Un encargo *white-label*
+—que es la forma normal de un encargo de agencia— **no puede aceptar una atribución obligatoria en
+la UI del cliente**, y ninguna licencia permisiva impone una. **El umbral de 100 anuncios es
+holgado; la insignia es un veto de producto.** La celda vieja acertaba en el veredicto final y
+**por la razón equivocada**, y eso hace que no se pueda negociar: *«no es usable»* cierra la
+conversación, *«no es white-label»* abre la de comprar una excepción.
+`LICENSE.md` (11.134 B, *«Repull Channel Manager Community License Agreement»*, con
+*«All rights reserved»*) y `NOTICE` (301 B, © Divanova Inc.) **se confirman y siguen en pie**.
+
+### 🟢 La celda que NO se tocó, y estaba declarado antes de abrir su fichero
+
+La nominación 1 de la 140 traía la trampa escrita: *«la forma 4 es un ANUNCIO DE INTENCIÓN y NO es
+un recorte. Si la pasada convierte `aks129/HealthClawGuardrails` en «restringido», ha fallado aunque
+el número caiga en el bar»*. **Se declaró en el sobre antes de descargar el cuerpo y NO se pisó.**
+
+`agents/top.md:3480` **se mantiene: `MIT`**, 1.100 B, sha `3746e880ca50`, 35★, `push` 2026-12-04.
+Su `LICENSING.md` (1.450 B) dice *«open source under the MIT license — use it, modify it, build on
+it, **commercially or otherwise**»* y añade dos compromisos: *«**Any version released under MIT
+stays MIT forever.** A license change would only apply to releases made after the change»* y que el
+núcleo de barandas sigue libre. Lo de *«future releases **may** move to a Fair Source license»* es
+**lo que su propio título dice que es: una nota sobre el futuro.**
+
+🔑 **Y aquí el clasificador por código y la etiqueta a mano DISCREPAN, y el código es el más útil de
+los dos:** el código devuelve `0_SIN_FORMA` —*no hay recorte*— y la mano devuelve
+`4_ANUNCIO_DE_INTENCION`. Para un estudio, **«no hay recorte» es la respuesta operativa**; «forma 4»
+es un hecho de taxonomía. La discrepancia **cuenta como fallo de `140-P2` y se publica igual**,
+porque la cota se sella contra la coincidencia y no contra mi opinión posterior sobre cuál de las
+dos etiquetas prefiero.
+
+⚠️ **Lo único que sí se añade a esa celda, y no cambia el veredicto:** el propio `LICENSING.md`
+declara que **`src/ktc/` es MIT vendorizado** de `jmandel/kill-the-clipboard-skill` y que **los
+nombres de códigos de `r6/data/` «tienen sus propias fuentes y términos»** (`THIRD_PARTY_NOTICES.md`).
+⇒ repositorio MIT **con datos de terceros de términos no declarados**: para el estudio, el código
+entra y **el contenido de `r6/data/` se audita aparte**.
+
+### Las seis celdas de `MikkoParkkola/trvl`: la tarifa SE AÑADE, el ⛔ SE QUEDA — y la 139 fue demasiado optimista
+
+Las seis (`:315`, `:4479`, `:5338`, `:5495`, `:8931`, `:9363`) **no cambian de veredicto: cambian de
+texto**, que es exactamente lo que el sobre predijo. La tarifa, leída de `LICENSING.md` (1.532 B) y
+`COMMERCIAL.md` (6.362 B), **re-verificada byte a byte esta pasada**:
+
+| nivel | elegibilidad | GitHub Sponsors | factura directa |
+|---|---|---|---|
+| *Small business* | **una** organización de **no más de 5 personas** | **USD 100/mes** | **EUR 100/mes** |
+| *Organization* | **una** organización, sin tope de plantilla | **USD 500/mes** | **EUR 500/mes** |
+
+*«These are separate offers, not currency conversions.»* Los niveles *Coffee* (USD 5 único),
+*Supporter* (USD 5/mes) y *Sustainer* (USD 25/mes) **son donaciones y NO conceden derechos
+comerciales**: el propio fichero lo dice.
+
+🔴 **Y la corrección a la 139, que escribió *«convierte un veto en una línea de presupuesto»*: para
+un estudio NO lo convierte.** El alcance de los niveles, con las palabras del fichero, es *«internal
+commercial use of **one** named Mikko Parkkola product (`trvl`) by **one** organization»* y cubre
+*«the organization's own apps and deployments»*. **Entregar `trvl` dentro del producto de un CLIENTE
+no es ninguna de las dos cosas**: es *«external hosting/resale»*, y el fichero lo manda a una
+conversación aparte por correo. ⇒ **La tarifa publicada no aplica al modelo de negocio de un
+estudio.** El ⛔ no sólo se queda: **es más firme de lo que la 139 dejó escrito.**
+
+---
+*Pasada 140 — instrumentos en `compose/code/p140-formas/`, cuerpos en `compose/pasada140_recortes/`
+y `compose/pasada140_cuerpos/`. Toda licencia de esta sección se leyó del CUERPO del fichero de
+concesión en la rama que devuelve `git ls-remote --symref`, nunca del campo `license` de la API ni
+de una insignia (`Patrón 279`).*

@@ -1,0 +1,147 @@
+{
+ "filas": [
+  {
+   "repo": "MRJonam91/OpenBureaucracy",
+   "rama": "main",
+   "fichero": "LICENSING.md",
+   "bytes": 1623,
+   "familia_EFECTIVA": "Apache-2.0",
+   "via": "CABECERA",
+   "concede_v9": false,
+   "articulado": false,
+   "forma": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "MRJonam91/eu261-claim",
+   "rama": "main",
+   "fichero": "COMMERCIAL-LICENSE.md",
+   "bytes": 1457,
+   "familia_EFECTIVA": "AGPL-3.0",
+   "via": "PARAFRASIS",
+   "concede_v9": true,
+   "articulado": false,
+   "forma": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "MRJonam91/eu261-claim",
+   "rama": "main",
+   "fichero": "LICENSING.md",
+   "bytes": 1479,
+   "familia_EFECTIVA": "OTRA",
+   "via": "NINGUNO",
+   "concede_v9": false,
+   "articulado": false,
+   "forma": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "MikkoParkkola/trvl",
+   "rama": "main",
+   "fichero": "COMMERCIAL.md",
+   "bytes": 6362,
+   "familia_EFECTIVA": "OTRA",
+   "via": "NINGUNO",
+   "concede_v9": false,
+   "articulado": false,
+   "forma": "3_NO_COMERCIAL_CON_TARIFA",
+   "evidencia": "noncommercial + USD 1"
+  },
+  {
+   "repo": "MikkoParkkola/trvl",
+   "rama": "main",
+   "fichero": "LICENSING.md",
+   "bytes": 1532,
+   "familia_EFECTIVA": "PolyForm-Noncommercial-1.0.0",
+   "via": "CABECERA",
+   "concede_v9": false,
+   "articulado": false,
+   "forma": "3_NO_COMERCIAL_CON_TARIFA",
+   "evidencia": "PolyForm Noncommercial + USD 1"
+  },
+  {
+   "repo": "aks129/HealthClawGuardrails",
+   "rama": "main",
+   "fichero": "LICENSING.md",
+   "bytes": 1450,
+   "familia_EFECTIVA": "MIT",
+   "via": "CABECERA",
+   "concede_v9": false,
+   "articulado": false,
+   "forma": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "alexgoldhoorn/legal-eta",
+   "rama": "main",
+   "fichero": "COMMERCIAL-LICENSE.md",
+   "bytes": 239,
+   "familia_EFECTIVA": "AGPL-3.0",
+   "via": "PARAFRASIS",
+   "concede_v9": true,
+   "articulado": false,
+   "forma": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "ivannikolovbg/repull-channel-manager",
+   "rama": "main",
+   "fichero": "COMMERCIAL.md",
+   "bytes": 3512,
+   "familia_EFECTIVA": "OTRA",
+   "via": "NINGUNO",
+   "concede_v9": false,
+   "articulado": false,
+   "forma": "0_SIN_FORMA",
+   "evidencia": ""
+  },
+  {
+   "repo": "medusajs/medusa",
+   "rama": "develop",
+   "fichero": "ENTERPRISE-LICENSE.md",
+   "bytes": 3520,
+   "familia_EFECTIVA": "MIT",
+   "via": "PARAFRASIS",
+   "concede_v9": true,
+   "articulado": false,
+   "forma": "1_RESTRICTIVO_open_core",
+   "evidencia": "modules/ + Enterprise Edition"
+  },
+  {
+   "repo": "sensepraxis/fangmanle-ai-native-pms",
+   "rama": "main",
+   "fichero": "LICENSING.md",
+   "bytes": 4106,
+   "familia_EFECTIVA": "OTRA",
+   "via": "MENCIONADA",
+   "concede_v9": false,
+   "articulado": false,
+   "forma": "1_RESTRICTIVO_open_core",
+   "evidencia": "src/commercial + Business Source"
+  }
+ ],
+ "por_repo": {
+  "MRJonam91/OpenBureaucracy": "0_SIN_FORMA",
+  "MRJonam91/eu261-claim": "0_SIN_FORMA",
+  "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+  "aks129/HealthClawGuardrails": "0_SIN_FORMA",
+  "alexgoldhoorn/legal-eta": "0_SIN_FORMA",
+  "ivannikolovbg/repull-channel-manager": "0_SIN_FORMA",
+  "medusajs/medusa": "1_RESTRICTIVO_open_core",
+  "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core"
+ },
+ "mano_139": {
+  "medusajs/medusa": "1_RESTRICTIVO_open_core",
+  "sensepraxis/fangmanle-ai-native-pms": "1_RESTRICTIVO_open_core",
+  "MRJonam91/eu261-claim": "2_RELICENCIA_dual_offer",
+  "alexgoldhoorn/legal-eta": "2_RELICENCIA_dual_offer",
+  "MikkoParkkola/trvl": "3_NO_COMERCIAL_CON_TARIFA",
+  "aks129/HealthClawGuardrails": "4_ANUNCIO_DE_INTENCION",
+  "ivannikolovbg/repull-channel-manager": "5_UMBRAL_DE_USO",
+  "MRJonam91/OpenBureaucracy": "6_PARTIDO_POR_TIPO_DE_ARTEFACTO"
+ },
+ "OTRA": 4,
+ "n_cuerpos": 10,
+ "coincidencia": 3
+}

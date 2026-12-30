@@ -13,6 +13,123 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 140: 🥇🥇 **Los DOS canales de búsqueda del prompt están saturados a la vez por primera vez en esta KB: las 4 consultas regionales devuelven 0 repositorios y las 4 globales devuelven 11, de los cuales 9 ya estaban en una fila y los 2 «nuevos» son un ALIAS DE RENOMBRE y una copia de 2 refs del mismo proyecto**
+
+> **Serie de ruido #80** (publicación canónica en `agents/trending.md`).
+
+**Las ocho consultas obligadas, corridas enteras.** Año calculado, no fijado: **2026**.
+
+| consulta | repositorios devueltos | nuevos y verificados |
+|---|---|---|
+| `top open source AI agents travel 2026 github MIT` | 4 | **0** |
+| `github trending travel AI 2026` | 5 | **0** |
+| `open source platform travel ERP CRM MIT Apache` | 4 | **0** |
+| `AI travel industry trends 2026` | 0 | — |
+| `AI travel North America 2026 adoption regulation players` | **0** | — |
+| `AI travel EMEA 2026 adoption regulation players` | **0** | — |
+| `AI travel APAC 2026 adoption regulation players` | **0** | — |
+| `AI travel LATAM 2026 adoption regulation players` | **0** | — |
+
+### `140-P6` — ACIERTO: **undécima saturación regional consecutiva**
+
+Sellado: *las consultas REGIONALES devuelven 0 repositorios verificados nuevos*; bar `0` ⇒ ACIERTO.
+Medido: **0 de 0** — las cuatro consultas regionales no devolvieron **ni un solo repositorio**, ni
+nuevo ni viejo. Devolvieron prensa sectorial, informes de proveedor y páginas de evento.
+
+**Controles, impresos antes del veredicto** (`89-D2`), `grep -F` con el prefijo `github.com/`:
+
+| control | esperado | medido |
+|---|---|---|
+| POSITIVO `TelivityAI/otaip` | ya presente | **ya presente (37 líneas)** |
+| POSITIVO `MikkoParkkola/trvl` | ya presente | **ya presente (19 líneas)** |
+| NEGATIVO `SLUG-INVENTADO-140-A/nope` (nuevo) | no presente | **no presente** |
+| NEGATIVO `SLUG-INVENTADO-140-B/nada` (nuevo) | no presente | **no presente** |
+
+### 🔴 `140-P7` — REFUTADA: el canal global **también** está agotado
+
+Sellado: *las consultas GLOBALES devuelven ≥ 1 repositorio verificado nuevo*; bar `≥1` ACIERTO,
+`0` REFUTADA. Medido: **0** ⇒ **REFUTADA**. Los 11 slugs que devolvieron se resolvieron uno a uno
+con `git ls-remote --symref` y se contrastaron contra las 8 tablas:
+
+| slug | existe | rama real | ya en la KB |
+|---|---|---|---|
+| `TelivityAI/otaip` | sí | `main` | **sí (37)** |
+| `alibaba-flyai/flyai-skill` | sí | `main` | **sí (63)** |
+| `zero-to-mastery/travel-guide` | sí | **`master`** | **sí (20)** |
+| `michaelpersonal/trip-optimizer` | sí | **`master`** | **sí (32)** |
+| `Trunks820/Yuntu` | sí | `main` | **sí (34)** |
+| `carlyrichmond/context-engineering-ai-agent` | sí | `main` | **sí (9)** |
+| `virajmishra1/wander-agent` | sí | `main` | **sí (10)** |
+| `hcengineering/platform` (Huly) | sí | **`develop`** | **sí (4)** |
+| `1216-dev/TravelAI` | sí | `main` | **sí (1)** |
+| `yealexchen/flyai` | sí | `main` | **sí (33)** |
+| `pydevcasts/travelai` | 🔴 **NO EXISTE** | — | — |
+
+**Y los dos que sí eran slugs nuevos no son repositorios nuevos.** La búsqueda afirmaba que *«el
+código principal está en `github.com/telivity-otaip/otaip`, con un espejo en `TelivityAI/otaip`».
+Medido, esa afirmación es falsa en la parte que importa:
+
+| slug | `HEAD` | nº de refs | `search/repositories` |
+|---|---|---|---|
+| `telivity-otaip/otaip` | `1be0d6fe7b58` | **202** | 🔴 **HTTP 422** *«cannot be searched»* |
+| `TelivityAI/otaip` | **`1be0d6fe7b58`** | **202** | ✅ 50★ · Apache-2.0 · `push` 2026-12-29 · `fork=false` |
+| `shakguru/otaip` | `c5a71a071dd4` | **2** | (vacío) |
+
+🔑 **Mismo `HEAD` y mismo número de refs ⇒ `telivity-otaip/otaip` es un ALIAS DE RENOMBRE que
+redirige, no un repositorio distinto.** Es la firma que `89-P... ` de `retail` dejó escrita —*`raw`
+sigue un renombre y el índice de búsqueda no*— y aquí sirve para lo contrario de lo habitual:
+**confirma que la celda que esta KB ya publica (`TelivityAI/otaip`) es el nombre CANÓNICO y que la
+fuente secundaria se equivocaba.** `shakguru/otaip` tiene **2 refs** y `HEAD` distinto: es una copia
+vacía, no un espejo. **Ninguno de los dos entra en una tabla.**
+
+🔴 **Y la lección que `89-P5` de `retail` dejó comprada se aplica aquí sin excepción: un slug nuevo
+no es un repositorio nuevo, y padding con licencia verificada sigue siendo padding.** Esta pasada
+**no añade ni una fila de agente ni una fila fundacional** por el canal de búsqueda, y lo dice.
+
+### 🟢 Lo que sí se midió de los candidatos: licencias LEÍDAS DEL CUERPO, 20 grafías, rama de `--symref`
+
+`compose/code/p140-formas/sonda_concesion.sh` — **20 grafías** (incluidas `LICENCE` británica y
+`COPYING`, que `89-D9` dejó escritas), sobre la rama que devuelve `--symref`. **`curl -sI` NO se
+usa** (`139-P7`); se usa `curl -s -o /dev/null -w '%{http_code}'`.
+
+**Controles de la sonda, antes de los candidatos:** positivo `medusajs/medusa@develop` → **2
+ficheros**; negativo repo inexistente → **0**; negativo rama inexistente sobre repo real → **0**.
+
+| repo | fichero | bytes | familia **leída del cuerpo** por `v9` | vía |
+|---|---|---|---|---|
+| `TelivityAI/otaip` | `LICENSE` | 11.357 | **Apache-2.0** | CABECERA |
+| `carlyrichmond/context-engineering-ai-agent` | `LICENSE` | 11.357 | **Apache-2.0** | CABECERA |
+| `alibaba-flyai/flyai-skill` | `LICENSE` | 1.070 | **MIT** | TÍTULO |
+| `zero-to-mastery/travel-guide` | `LICENSE`@`master` | 1.072 | **MIT** | TÍTULO |
+| `Trunks820/Yuntu` | `LICENSE` | 1.066 | **MIT** | TÍTULO |
+| `virajmishra1/wander-agent` | `LICENSE` | 1.069 | **MIT** | TÍTULO |
+| `hcengineering/platform` | `LICENSE`@**`develop`** | 14.197 | 🔴 **EPL-2.0** | TÍTULO |
+| `michaelpersonal/trip-optimizer` | — | — | 🔴 **ninguna de 20 grafías sobre `master`** | — |
+| `1216-dev/TravelAI` | — | — | 🔴 **ninguna de 20 grafías sobre `main`** | — |
+
+🔴 **Huly (`hcengineering/platform`) es `EPL-2.0`, no Apache-2.0.** La fuente secundaria de esta
+pasada volvió a decir *«Huly Platform is Apache 2.0»*; su `LICENSE` de `develop` —**que no es `main`
+ni `master`**— son 14.197 B de Eclipse Public License 2.0. `verticals/solutions.md:5157` **ya
+publica el desmentido y sigue siendo correcto**: esto es una **confirmación, no un hallazgo**. Y es
+la quinta vez que la rama por defecto de una pieza de esta KB no es `main`.
+
+### 🟡 Dos huecos que esta KB publica como CERO y que siguen en cero — uno con una razón nueva
+
+- **OSDM (venta ferroviaria).** `UnionInternationalCheminsdeFer/OSDM` existe, rama **`master`**,
+  Apache-2.0, y **ya está en esta KB (10 líneas)**. `SoerenDB/OSDM` es un fork de la
+  **especificación**, no un cliente. **Sigue sin haber una implementación de cliente OSDM abierta.**
+- 🔑 **Validador de número de registro de alojamiento (Reglamento (UE) 2024/1028, aplicable desde
+  el 2026-05-20).** La 13.ª pasada publicó *«ocho búsquedas en GitHub en 0»*. Sigue en 0 —
+  `gh api search/repositories` con `short-term rental registration number validator` devuelve
+  **nada**— **pero ahora hay una razón distinta de «nadie lo construyó»: existe un ayudante
+  desplegado** (`eu-str-registration-helper.vercel.app`, cubre IT/FR/ES/NL/PT) **y su repositorio
+  NO es público**: `iron26/eu-str-registration` y `iron26/eu-str-registration-helper` dan
+  **NO EXISTE** en `ls-remote`. ⇒ El hueco no es *«no está hecho»*, es *«está hecho y no está
+  abierto»*, y la propia herramienta dice lo que esta KB midió en la 13.ª: *«a format check is not
+  proof of registration»* — exactamente el `self_declared` de VRP.
+
+---
+
 ## 2026-12-30 — pasada 139: 🥇🥇 **La población que la nominación cifró en «~190» son 1.742 repositorios, y la grafía que más recortes encuentra —`LICENSING.md`— no estaba en la lista de cinco que la nominación mandó barrer**
 
 > **Serie de ruido #79** (publicación canónica en `agents/trending.md`).

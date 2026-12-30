@@ -4170,7 +4170,7 @@ FRESCURA DESPUÉS; las estrellas eligen el AGPL.** Es `Patrón 62`.
 | https://github.com/romebkkk/vuelo-reclama | **MIT** | **1.032 / `745e05f91f85`** → **MIT-CANÓNICO** | 0 | Una sola página, sin build. **48 aeropuertos** medidos (ver la autocrítica abajo) |
 | https://github.com/prathammukewar/delay-pay | **MIT** | **1.032 / `745e05f91f85`** → **MIT-CANÓNICO** | 0 | Cubre EU261, UK261 y reglas de EE. UU. y Canadá |
 | https://github.com/davidupdesign/eu261-delay-checker | **GPL-2.0** (sin §13) | **17.324 / `388212d29edc`** → **ANCLA NUEVA DE LA FLOTA** | 0 | **El mejor documentado del plano**, y es copyleft |
-| https://github.com/MRJonam91/eu261-claim | **AGPL-3.0**, §13 de uso en red **PRESENTE** | **33.581 / `65d60ec99ac7`** → **ANCLA NUEVA DE LA FLOTA** | 2 | ⛔ Un servicio de reclamaciones es, por definición, de red: **el §13 es la cláusula que decide, y lo decide en contra** |
+| https://github.com/MRJonam91/eu261-claim | **AGPL-3.0**, §13 de uso en red **PRESENTE** | **33.581 / `65d60ec99ac7`** → **ANCLA NUEVA DE LA FLOTA** | 2 | ⚠️ **RELICENCIABLE** (corregido en la pasada 140, `Patrón 294`). El §13 sigue presente y decide **sólo si no se compra la salida**: su `COMMERCIAL-LICENSE.md` (1.457 B, `main`, bilingüe IT/EN) ofrece licencia **comercial / OEM / white-label** *«with no copyleft obligations»*, soporte, y **cesión del proyecto (*full IP buyout*)**. Ver → Pasada 140 |
 | https://github.com/hans-chr-f/Transportklagenmenda | **MIT** (badge) | — | 0 | 🥇 **Corpus de resoluciones del Transportklagenemnda noruego en texto plano.** Decisiones ADR reales y adjudicadas: es **datos de evaluación**, la pieza que ningún otro repo del plano tiene |
 | https://github.com/i2y/rulec | **Apache-2.0** (badge) | — | 3 | **ARCHIVADO.** «proves there are no gaps, overlaps or dead rows… generates dependency-free code in 12 languages. Built for AI agents» ⇒ exactamente el probador que las bandas del art. 7 necesitan, y está muerto pero es forkeable |
 
@@ -4220,7 +4220,7 @@ sacar los datos.
 | [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | 2 | 0 | ✅ MIT (`LICENSE`) | `main` | 2026-11-13 | **MCP de hospitalidad**: el borde donde un agente lee el PMS |
 | [`MartDevelopers-Inc/KEA-Hotel-ERP`](https://github.com/MartDevelopers-Inc/KEA-Hotel-ERP) | 15 | 12 | ✅ MIT (`LICENSE`) | `master` | **2021-02-05** | ⚠️ **ERP hotelero MIT pero SIN PUSH EN 5 AÑOS.** No partir de aquí |
 | [`roomnexa-official/awesome-hotel-technology`](https://github.com/roomnexa-official/awesome-hotel-technology) | 1 | 1 | ✅ MIT (`LICENSE`) | `main` | 2026-10-08 | Índice curado de tecnología hotelera. Útil como mapa, no como código |
-| [`MRJonam91/OpenBureaucracy`](https://github.com/MRJonam91/OpenBureaucracy) | 2 | 0 | ✅ Apache-2.0 (`LICENSE`) | `main` | 2026-11-07 | **Motor de listas de verificación** genérico: el esqueleto del clasificador |
+| [`MRJonam91/OpenBureaucracy`](https://github.com/MRJonam91/OpenBureaucracy) | 2 | 0 | ⚠️ **Apache-2.0 el CÓDIGO y los ESQUEMAS · 🔶 `CC BY-SA 4.0` la DOCUMENTACIÓN** (`LICENSING.md`, 1.623 B; corregido en la pasada 140). **El repositorio entero NO es Apache-2.0**: copiar su texto de procedimientos arrastra *share-alike* | `main` | 2026-11-07 | **Motor de listas de verificación** genérico: el esqueleto del clasificador |
 
 ⇒ 🥇 **Seis permisivos vivos contra un OSL-3.0 de 14.600★.** La asimetría del vertical se repite:
 **el líder en adopción es el que no se puede incorporar a un producto cerrado.** Para Globant el
@@ -10146,3 +10146,113 @@ un README son igual de espurios.** Leídos con la misma regla:
 `excluding` vive en el `LICENSE`; lo que se cae es **el canal**. ⇒ `Patrón 287`: *el alcance vive en
 el fichero de concesión o en el fichero que la concesión nombra; nunca en la prosa del README.* Es
 `Patrón 284` generalizado, y **la 138 lo tenía delante en forma de 3 casos sin ver que eran 6**.
+
+## Pasada 140 (2026-12-30) — las dos filas fundacionales que cambian de veredicto, y el alcance recontado con el README excluido POR CONSTRUCCIÓN
+
+> **Serie de ruido #80** — ver `agents/trending.md`.
+
+### Las dos celdas de este fichero que cambian de VEREDICTO (`140-P3`, 2 de las 4)
+
+| ref | veredicto VIEJO | veredicto NUEVO | forma |
+|---|---|---|---|
+| **`repos/foundations.md:4173`** | ⛔ *«Un servicio de reclamaciones es, por definición, de red: **el §13 es la cláusula que decide, y lo decide en contra**»* | ⚠️ **RELICENCIABLE: el §13 decide sólo si no se compra la salida, y la salida está publicada** | **2 · oferta de salida** |
+| **`repos/foundations.md:4223`** | ✅ *«**Apache-2.0** (`LICENSE`)»* | ✅ **Apache-2.0 el CÓDIGO y los ESQUEMAS · 🔶 `CC BY-SA 4.0` la DOCUMENTACIÓN** | **6 · partido por tipo de artefacto** |
+
+**`MRJonam91/eu261-claim` — lo que dice su `COMMERCIAL-LICENSE.md` (1.457 B, rama `main`), que es
+bilingüe IT/EN y por eso se cita en los dos idiomas:**
+
+> *«`eu261-claim` is licensed under **AGPL-3.0-only**. If the AGPL terms (source disclosure for
+> derivative works, **including network use**) do not fit your use case, a separate **commercial
+> license** is available **with no copyleft obligations**.»*
+
+Y enumera **tres** salidas, no una: **licencia comercial / OEM / white-label** (producto cerrado o
+SaaS, con marca propia), **soporte y personalización** (fuentes de datos nuevas, SLA) y
+**cesión del proyecto — *full IP buyout*: transferencia de código, repositorio, nombre y derechos**.
+🔑 **La tercera es la que cambia la conversación de un estudio: un repositorio de 2★ cuyo autor
+vende el IP entero no es un riesgo de licencia, es una opción de adquisición.** El `§13` de la
+AGPL-3.0 **se midió bien en su día y sigue presente** (33.581 B / `65d60ec99ac7`); lo que estaba mal
+es tratarlo como la última palabra cuando el mismo repositorio publica la penúltima.
+
+**`MRJonam91/OpenBureaucracy` — su `LICENSING.md` (1.623 B) no es prosa: es una TABLA**, y por eso
+la regla escrita contra frases no la vio (`140-P2`, `Patrón 291`):
+
+| Parte | Licencia | Fichero |
+|---|---|---|
+| Codice sorgente / Source code | **Apache-2.0** | `LICENSE`, `NOTICE` |
+| **Documentazione / Documentation** | 🔶 **CC BY-SA 4.0** | — |
+| Schemi e cataloghi procedurali / Schemas & procedure catalog | **Apache-2.0** | — |
+
+⚠️ **Consecuencia concreta para un entregable:** el código y los esquemas entran sin fricción; **la
+documentación de procedimientos es `CC BY-SA 4.0`, que es *share-alike***, así que copiar su texto
+en el manual de un cliente **arrastra la obligación de compartir igual**. La celda decía ✅ para el
+repositorio entero y **el repositorio entero no es Apache-2.0**. (Mismo autor que `eu261-claim`;
+los dos ficheros son bilingües IT/EN y **ninguno dice cuál de los dos textos manda.**)
+
+### `140-P4` — el alcance, con el README excluido en el ENUMERADOR y no en el recuento
+
+`Patrón 287` (139): *el alcance vive en el fichero de concesión o en el fichero que la concesión
+nombra; en la prosa de un README no vive nunca.* El bar de la nominación 3 exigía *«el recuento
+re-publicado con el README excluido **por construcción**, no por descuento posterior»* — porque
+descontar después de leer el número es `obligación 145` y en esta KB ya costó una REFUTADA que se
+conservó (`138-P4`). `compose/code/p140-formas/alcance140.py` **no abre un solo `README.md`**, y hay
+un control que lo comprueba **contando** los que el enumerador deja fuera: **166 de 374, esperados
+166**; y un segundo control que confirma que **ningún README aparece entre los 208 devueltos**.
+
+**(a) La resta — y la resta estaba mal, no el bar.**
+
+| | repositorios con alcance partido |
+|---|---|
+| la **137** midió, con el README dentro | **14** de 221 |
+| la **140** mide, README **fuera por construcción** | **5** |
+| predicción sellada (DERIVADA de `pasada137_alcance2.json`, leído antes de sellar) | 8 · bar `[5,11]` |
+
+Cae **en el suelo del bar**. 🔴 **Pero la derivación era falsa y eso vale más que el acierto: la 139
+dijo «se retiran 6 marcas de README y quedan 8 repositorios», y por construcción CAEN 9
+repositorios, no 6** — `openmrs-module-bahmniapps`, `osrm-backend`, `flyprint`,
+`departures-board`, `transitland-lib`, `novu`, `mobility-data-specification`, `phive-rules` y
+`gb-transit`. La 139 examinó sólo las **marcas `ruta`**; las de otras clases nunca se preguntaron lo
+mismo. 🔑 **`Patrón 287` era un 36 % mayor de lo que su propia pasada midió.**
+
+**(b) La predicción de verdad — REFUTADA, y por la misma causa que (a).**
+Sellado: *de los supervivientes, sólo **2** tienen la marca en el fichero de concesión o en un
+fichero que la concesión NOMBRA*; bar `[1,4]` ACIERTO, `≥7` REFUTADA. Medido: **7** ⇒ **REFUTADA**,
+justo en el borde.
+
+| repositorio | marca | fichero de la marca | veredicto |
+|---|---|---|---|
+| `Jxck-S/plane-notify` | `excepto` | `LICENSE` | **en la concesión** |
+| `Jxck-S/plane-notify` | `portions` | `LICENSE` | **en la concesión** |
+| `Matdata-eu/slides-telematics-xsd-source-issues` | `dual` | `LICENSE` | **en la concesión** |
+| `n8n-io/n8n` | `portions` | `LICENSE.md` | **en la concesión** |
+| `n8n-io/n8n` | `ruta` | `LICENSE.md` | **en la concesión** |
+| `sebastienrousseau/camt053` | `dual` | `LICENSE` | **en la concesión** |
+| `ZUGFeRD/mustangproject` | `ruta` | `NOTICE` | **NOMBRADO POR `LICENSE`** |
+
+**Cero marcas en un tercer fichero no nombrado.** Y la razón por la que sellé 2 y hay 7 es la de
+(a): **el «2 marcas sanas» de la 139 también era sólo sobre las `ruta`.** ⇒ 🔴 **`140-D4`: sellé dos
+bares contra números de la pasada anterior sin comprobar su UNIDAD, y los dos se fueron en la misma
+dirección.** Es `139-D3` con otra ropa —*un bar numérico sobre una población que nadie contó mide la
+población*— y la versión nueva es peor, porque **la población sí estaba contada: lo que no comprobé
+fue QUÉ contaba.**
+
+🔑 **El único caso interesante de la tabla generaliza a `Patrón 292`:** la marca de
+`ZUGFeRD/mustangproject` vive en `NOTICE` y es **sana**, pero **no porque se llame `NOTICE`** — es
+sana porque **mustangproject es Apache-2.0 y el §4(d) de la Apache-2.0 NOMBRA el fichero `NOTICE`
+dentro del articulado**. Bajo **MIT, que no nombra nada**, la misma marca en el mismo fichero
+**caería**. ⇒ *«¿lo nombra la concesión?» no se responde mirando el nombre del fichero: se responde
+mirando la FAMILIA de la licencia.*
+
+### 🔴 Lo que esta pasada NO añade, y por qué se dice
+
+**Ni una fila fundacional nueva.** Los 11 repositorios que devolvieron las cuatro consultas globales
+existen, se resolvieron con `ls-remote --symref` y **9 ya estaban en una fila de esta KB**; de los 2
+restantes, uno es un **alias de renombre** del mismo proyecto y el otro una copia de **2 refs**. Las
+cuatro consultas regionales devolvieron **0 repositorios**. `140-P7` queda **REFUTADA** y
+`140-P6` **ACIERTO (undécima saturación consecutiva)**. Detalle y controles en `repos/trending.md`
+de esta fecha. **Rellenar la tabla con lo que había habría sido padding con licencia verificada, que
+sigue siendo padding (`89-P5` de `retail`).**
+
+Dos ausencias medidas a **20 grafías** sobre la rama de `--symref`, no a cuatro (`89-D9`):
+**`michaelpersonal/trip-optimizer` (`master`) y `1216-dev/TravelAI` (`main`) no tienen fichero de
+concesión en ninguna de las 20.** Las dos estaban ya en esta KB y las dos siguen **no siendo
+dependencias utilizables**.

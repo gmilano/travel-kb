@@ -1,0 +1,125 @@
+{
+ "denominador": {
+  "PT": 9,
+  "EN": 326,
+  "IT": 2,
+  "INDECIDIBLE": 27,
+  "ES": 5,
+  "BILINGUE:ES+PT": 1,
+  "BILINGUE:EN+PT": 4
+ },
+ "denominador_concesiones": {
+  "EN": 171,
+  "INDECIDIBLE": 11
+ },
+ "no_en": [
+  [
+   "PT",
+   "0chu0_Triply-travel-planner",
+   "README.md"
+  ],
+  [
+   "IT",
+   "0lucamarangon-qhse_green-claims-it",
+   "README.md"
+  ],
+  [
+   "PT",
+   "CarregaErvilhas_nap-dashboard",
+   "README.md"
+  ],
+  [
+   "ES",
+   "LAX0509_prospeccion-datos-abiertos",
+   "README.md"
+  ],
+  [
+   "PT",
+   "TadaSoftware_PyNFe",
+   "README.md"
+  ],
+  [
+   "BILINGUE:ES+PT",
+   "abenassi_argentina-data-mcp",
+   "README.md"
+  ],
+  [
+   "ES",
+   "cgarza880615_erp-agencia-viajes",
+   "README.md"
+  ],
+  [
+   "PT",
+   "danpiz_MilhasAlerta",
+   "README.md"
+  ],
+  [
+   "PT",
+   "dinesh2432_AI_Powered_Tourism_Website",
+   "README.md"
+  ],
+  [
+   "BILINGUE:EN+PT",
+   "drazen-citrus_tourist-guides-registry",
+   "README.md"
+  ],
+  [
+   "PT",
+   "eduardowanderleyde_turismo-brasil-lakehouse",
+   "README.md"
+  ],
+  [
+   "IT",
+   "etalab_transport-profil-netex-fr",
+   "README.md"
+  ],
+  [
+   "BILINGUE:EN+PT",
+   "gotify_server",
+   "README.md"
+  ],
+  [
+   "PT",
+   "howl-anderson_ATIS_dataset",
+   "README.md"
+  ],
+  [
+   "ES",
+   "martincito306_rnt-turismo-bi",
+   "README.md"
+  ],
+  [
+   "ES",
+   "nbellocam_travel-agent",
+   "README.md"
+  ],
+  [
+   "BILINGUE:EN+PT",
+   "novuhq_novu",
+   "README.md"
+  ],
+  [
+   "PT",
+   "odoo_odoo",
+   "README.md"
+  ],
+  [
+   "ES",
+   "rmickel81_SES-Hospedajes-API",
+   "README.md"
+  ],
+  [
+   "PT",
+   "shouzhuoshouzhuo_FloatTrip",
+   "README.md"
+  ],
+  [
+   "BILINGUE:EN+PT",
+   "stayingapi_hotel-mcp",
+   "README.md"
+  ]
+ ],
+ "cambian": [],
+ "disparos": {},
+ "n_cuerpos": 374
+}

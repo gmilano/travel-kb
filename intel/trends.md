@@ -28172,3 +28172,224 @@ esa vía.
    la cierra `139-P3` **con 4 rescates y 12/12 controles**; la 3 (los 3 de alcance) la cierra
    `139-P4` **con los 3 retirados y 6 marcas espurias halladas**. **No re-nominar ninguna sin fichero
    y línea nuevos.**
+
+## Añadido 2026-12-30 (pasada 140) — la prohibición leída como concesión, el sesgo LATAM que se cierra con un denominador en vez de con vocabulario, y los dos canales de búsqueda saturados a la vez
+
+> **Serie de ruido #80.** Sobre sellado en `0ce914e` **antes de la primera búsqueda y antes de abrir
+> un solo cuerpo**; marcador en `compose/predictions_pasada140_scored.md`, commit aparte. El sobre
+> **no se anota**. Instrumentos en `compose/code/p140-formas/`.
+> Convenciones **medidas en código** esta pasada, no copiadas de `retail` (`139-D1`): español;
+> unidad `pasada NN`; los seis ficheros de contenido **APPEND al final**; los dos `trending.md`
+> **PREPEND** (línea 17 en `agents/`, 16 en `repos/`); `compose/patterns.md` en secuencia **GLOBAL**
+> `## Patrón NNN` (289 cerrada ⇒ ésta abre en **290**); `intel/market.md` con cuatro `###`
+> regionales y **ningún `### Global`**.
+
+### 1. `140-P1` — ACIERTO: un lector de concesión devuelve, ante un fichero de recorte, la familia de lo que el recorte EXCLUYE
+
+Sellado **6 de 10** cuerpos en `OTRA`, bar `[3,8]`. Medido **4 de 10** ⇒ **ACIERTO**. Y el número es
+lo de menos: **de los 6 cuerpos a los que `v9` sí pone familia, sólo 2 son la familia del
+repositorio.** Tres son la de lo que el fichero niega o lo que ofrece abandonar y una es la de un
+subárbol. La columna *«¿de quién es esa familia?»* era **obligación sellada**: sin ella la tabla
+parece un dato y es una trampa. ⇒ `Patrón 290`. Tabla completa en `agents/trending.md`.
+
+### 2. 🔴 `140-D2` — el defecto que vale la pasada: `v9` no tiene canal de NEGACIÓN
+
+`medusajs/medusa@develop/ENTERPRISE-LICENSE.md` dice *«(the "Enterprise Materials") are proprietary
+software. They are **not** licensed under the MIT License that applies to the remainder of this
+repository»*. `v9.parafrasis()` devuelve **`MIT`** con la evidencia literal *«licensed under the MIT
+License»*: su canal `OPERATIVA` casa `licensed under` y su lista `NO_OPERATIVA` —`adapted from`,
+`derived from`, `portions of its text`— **no tiene `not`**.
+
+🔑 **El resultado de leer una prohibición sin canal de negación no es `OTRA`: es una familia
+permisiva con pinta de respuesta. `OTRA` hace que alguien mire; `MIT` hace que nadie mire.** Es la
+familia de `89-D3` de `retail` y la **cuarta** vez que esta flota se equivoca **hacia lo permisivo**.
+
+`compose/lector_concesion_v10.py` añade el canal, con **9/9** controles —uno de ellos probando que
+**`v9` sí se equivoca**, porque si no `v10` no haría falta, y un positivo al lado de cada negativo
+(`89-D2`)—, ventana **en palabras** y corte en el punto de la oración anterior.
+🟢 **Radio de daño, medido y no supuesto: sobre los 389 cuerpos del corpus cambia 0 familias.** La
+razón no es suerte: **un grant nunca dice «no está licenciado bajo X» y un recorte no dice otra cosa.**
+
+### 3. 🥇🥇🥇 `140-P5` — ACIERTO en 0, y la obligación sellada convierte el acierto en el cierre de una nominación abierta desde `retail`
+
+Sellado: *añadidas las cuatro cadenas a `REFERENCIA`, **0** cuerpos cambian de `familia_EFECTIVA`*;
+bar `[0,2]`. Medido **0** ⇒ ACIERTO. **Un acierto en cero no dice nada por sí solo, y por eso el
+sobre obligó a publicar el denominador:** *«si el número de cuerpos en español o portugués es 0,
+añadir vocabulario y releer el corpus NO MIDE NADA sobre el sesgo LATAM, y la pasada tiene que
+decirlo con esas palabras en vez de apuntarse un acierto.»*
+
+**El denominador: 374 cuerpos, 182 de ellos ficheros de concesión. De esos 182, CERO en español,
+portugués o italiano. Los 21 cuerpos no ingleses del corpus son `README.md` los 21.** Las nueve
+formas nuevas disparan en **0 de 374**.
+
+🔑 **El sesgo que `retail` nominó y que dos pasadas de `travel` arrastraron NO EXISTE como sesgo de
+vocabulario, porque no hay nada sobre lo que el vocabulario pueda disparar. Una concesión es un
+instrumento jurídico y el mundo la escribe en inglés aunque el proyecto sea brasileño, argentino,
+mexicano o italiano.** `odoo/odoo`: README en portugués, `LICENSE` en inglés. `TadaSoftware/PyNFe`,
+software fiscal brasileño: igual. `cgarza880615/erp-agencia-viajes`: igual.
+⇒ **El español y el portugués aparecen exactamente en el único canal que cinco pasadas han probado
+que no concede nada.** ⇒ `Patrón 293` + `Receta P140-3`. **Nominación CERRADA por medición, con
+denominador. No re-nominar sin un grant en español y su ruta.**
+
+### 4. 🔴 `140-P2` — REFUTADA en 3 de 8: cinco discrepancias, cuatro causas, y ninguna es la taxonomía
+
+Sellado **7 de 8**, bar `[6,8]`, `≤4` REFUTADA. Medido **3 de 8** ⇒ **REFUTADA**. Las causas,
+probadas **una por una** y **sin re-puntuar la cota** (`obligación 145`): el **énfasis `**` de
+markdown** parte la frase (`up to **100`, `commercial license** is`) y repara 2; el **plural**
+(`commercial licences **are** available`) repara 1; leer el reparto en la **TABLA** y no en la frase
+repara 1 (`| Documentazione | CC BY-SA 4.0 | — |`); y un **adjetivo entre el número y su unidad**
+(`up to 100 **active** listings`) no lo repara ninguna de las tres. H1+H2+H3 llevaría a 6 de 8 —
+**publicado SIN PUNTUAR; la cota conserva REFUTADA.** ⇒ `Patrón 291`.
+
+🔑 **Es `137-P2` otra vez: el número sellado era razonable y el instrumento era malo. Y la causa de
+fondo es que escribí reglas de prosa inglesa contra ficheros que son markdown bilingüe escrito por
+humanos para humanos.**
+
+### 5. 🔴 `140-D1` — lo imprimió un control NEGATIVO antes de tocar un dato, y es `137-D2` reencarnado
+
+La primera regla de la forma 6 exigía sólo `software … and … documentation`: **eso es literal el
+aviso de permiso de la MIT** (*«this software and associated documentation files (the "Software"),
+to deal in the Software»*). El control `NEG articulado MIT íntegro` devolvió
+`6_PARTIDO_POR_TIPO_DE_ARTEFACTO` y **paró la ejecución antes de abrir el primer cuerpo**. Arreglado
+ahí mismo: el segundo artefacto necesita **su propio verbo de concesión** y el aviso MIT entra como
+negación con control propio. **La lección se compró en la 137 y se volvió a pagar; lo único que
+cambió es que esta vez la pagó un control y no una celda publicada.**
+
+### 6. 🔴 `140-D3` — el control falló y lo que estaba mal era MI EXPECTATIVA, no el instrumento
+
+El detector de idioma devolvió `INDECIDIBLE` sobre el `LICENSING.md` de `MRJonam91/OpenBureaucracy`
+cuando yo esperaba `IT`. **El fichero tiene dos mitades, `## 🇮🇹` y `## 🇬🇧`, y dice lo mismo dos
+veces: EN=17, IT=18.** La regla de dominancia 1,3× **se negó a elegir, que es exactamente lo que
+debía hacer**.
+
+🔑 **«Idioma dominante» es el modelo equivocado para un documento de licencia. La pregunta que
+importa no es en qué idioma está escrito sino CUÁL DE LOS DOS TEXTOS MANDA — y los tres ficheros
+bilingües que esta KB ha leído no lo dicen.** Se añadió la clase `BILINGUE` en vez de bajar el
+umbral: **no se cambia el detector para que salga un idioma, se cambia la taxonomía para que quepa
+lo que hay.**
+
+### 7. `140-P3` — ACIERTO: 4 celdas cambian de veredicto, y una contradice a otra del mismo fichero
+
+Sellado **3 de 22**, bar `[1,6]`. Medido **4** ⇒ ACIERTO, con fichero, línea, veredicto viejo,
+veredicto nuevo y forma — las cinco cosas que el sobre exigía. 🟢 **Y la trampa declarada antes de
+abrir el cuerpo NO se pisó: `aks129/HealthClawGuardrails` sigue `MIT`.**
+
+| ref | viejo → nuevo | forma |
+|---|---|---|
+| `agents/top.md:3933` | *«AGPL ⇒ fuera del entregable»* → **RELICENCIABLE** | 2 |
+| `repos/foundations.md:4173` | *«el §13 … lo decide en contra»* → **RELICENCIABLE, con *full IP buyout*** | 2 |
+| `repos/foundations.md:4223` | *«✅ Apache-2.0»* → **Apache-2.0 el código · `CC BY-SA 4.0` la documentación** | 6 |
+| `agents/top.md:1096` | *«No es open source utilizable»* → **no es open source y SÍ es usable; el veto es la INSIGNIA** | 5 |
+
+🔴 **El hallazgo estructural: la 139 ya había medido bien lo de `legal-eta` y escribió «La celda se
+corrige a:» … en una tabla NUEVA al final del fichero, dejando la vieja intacta 5.616 líneas más
+arriba.** El fichero afirmaba las dos cosas. ⇒ `Patrón 294`: **en un fichero APPEND-ONLY que además
+es tabla entregable, una corrección publicada como apéndice no corrige: duplica.** Esta pasada
+**edita las cuatro celdas en su sitio Y deja la nota fechada**, que es la regla que `Patrón 294`
+obliga — y habría sido incoherente publicarla sin cumplirla en la misma pasada.
+
+### 8. 🔴 `140-P4` y `140-D4` — sellé dos bares contra los números de la pasada anterior sin comprobar su UNIDAD, y los dos se fueron en la misma dirección
+
+- **(a) la resta, DERIVADA y por tanto puntuada aparte:** predicha 8, medida **5** (bar `[5,11]`,
+  **en el suelo**). 🔴 **La derivación era falsa: la 139 dijo «se retiran 6 marcas de README»; por
+  construcción CAEN 9 REPOSITORIOS.** `Patrón 287` era un **36 % mayor** de lo que su propia pasada
+  midió.
+- **(b) la predicción de verdad: REFUTADA.** Predichas **2** marcas sanas, medidas **7** (bar `≥7`
+  REFUTADA, justo en el borde). Y **0 marcas en un tercer fichero no nombrado**.
+
+🔑 **Las dos mitades fallan por lo mismo: el «6 espurias» y el «2 sanas» de la 139 eran sólo sobre
+las marcas `ruta`, y yo los sellé como si fueran sobre TODAS las marcas.** Es `139-D3` con otra ropa
+—*un bar numérico sobre una población que nadie contó mide la población*— **y esta versión es peor,
+porque la población sí estaba contada: lo que no comprobé fue QUÉ contaba.** El README **sí** se
+excluyó por construcción y hay dos controles que lo demuestran contando (166 de 374 fuera, 0 README
+entre los 208 devueltos), así que el bar se cumplió en su forma; lo que falló fue el número.
+
+El único caso sano fuera del `LICENSE` generaliza: la marca de `ZUGFeRD/mustangproject` vive en
+`NOTICE` y es sana **porque el §4(d) del articulado de la Apache-2.0 nombra el fichero `NOTICE`** —
+bajo MIT, que no nombra ninguno, caería. ⇒ `Patrón 292`.
+
+### 9. `140-P6` ACIERTO / `140-P7` REFUTADA — los dos canales del prompt saturados a la vez, por primera vez
+
+**Regional: 0 repositorios en las cuatro regiones** (undécima saturación consecutiva), con 2
+controles positivos y 2 negativos nuevos impresos antes del veredicto.
+**Global: 11 slugs, 9 ya en una fila de esta KB, 1 inexistente (`pydevcasts/travelai`) y 2 «nuevos»
+que no son repositorios nuevos**: `telivity-otaip/otaip` comparte **`HEAD` y las 202 refs** con
+`TelivityAI/otaip` (⇒ **alias de renombre**; y `search/repositories` le da **422** mientras `raw` le
+da 200, la firma que `retail` dejó escrita) y `shakguru/otaip` tiene **2 refs** y otro `HEAD`.
+
+🔑 **Y la consecuencia editorial, que es la parte difícil: esta pasada NO añade ni una fila de agente
+ni una fila fundacional, y lo dice en los dos ficheros.** `89-P5` de `retail` dejó la lección
+comprada —*padding con licencia verificada sigue siendo padding*— y la obligación sellada de `140-P7`
+la repetía. **Rellenar la tabla con los 9 que ya estaban habría sido la salida fácil y habría
+falseado la señal de saturación que es el hallazgo.**
+
+### 10. 🔴 `140-D0` — la 139 publicó el sobre y nunca el marcador
+
+`compose/predictions_pasada139_scored.md` **no existía**. Las pasadas 131–138 tienen las dos piezas.
+Los veredictos de la 139 **sí** estaban redactados, en `intel/trends.md:28077` y siguientes, pero no
+en el fichero que la convención reserva para ellos — **que es el único sitio donde la pasada
+siguiente los busca**. Reparado en esta pasada **transcribiendo lo ya publicado, sin volver a medir
+y diciéndolo dentro del propio fichero**.
+
+### 11. ✅ Lo que se re-verificó y NO es un hallazgo (se dice para que no se cuente como cosecha)
+
+- **Huly (`hcengineering/platform`) es `EPL-2.0`**, leído de `LICENSE`@**`develop`** (14.197 B). La
+  fuente secundaria volvió a decir *«Apache 2.0»*. `verticals/solutions.md:5157` **ya lo desmiente y
+  sigue correcto**. Quinta pieza de esta KB cuya rama por defecto no es `main` ni `master`.
+- **La tarifa de `trvl`** (USD/EUR 100 y 500 al mes) se re-verificó byte a byte. 🔴 **Pero se corrige
+  a la 139: NO «convierte un veto en una línea de presupuesto» para un estudio.** El alcance es
+  *«internal commercial use of **one** named … product by **one** organization»* y cubre *«the
+  organization's own apps and deployments»*: **entregar `trvl` dentro del producto de un cliente es
+  *external hosting/resale*, que el fichero manda a otra conversación. La tarifa publicada no aplica
+  al modelo de negocio de un estudio.**
+- **El validador abierto de número de registro de alojamiento sigue en 0** — pero con **razón nueva**:
+  existe un ayudante **desplegado** (`eu-str-registration-helper.vercel.app`, IT/FR/ES/NL/PT) y su
+  repositorio **no es público** (`iron26/eu-str-registration` → NO EXISTE en `ls-remote`). ⇒ El hueco
+  no es *«nadie lo construyó»*, es *«está construido y no está abierto»*, y la propia herramienta
+  repite lo que esta KB midió: *«a format check is not proof of registration»*.
+- **OSDM:** `UnionInternationalCheminsdeFer/OSDM` existe (rama `master`, Apache-2.0) y **ya está en
+  esta KB**; `SoerenDB/OSDM` es un fork de la **especificación**, no un cliente. **Sin cliente abierto.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 141
+
+1. 🥇🥇🥇 **PONER EL CANAL DE NEGACIÓN A TRABAJAR DONDE SÍ PUEDE ENCONTRAR ALGO: los ficheros de
+   recorte de TODA la flota, no sólo los 10 de `travel`.** `140-D2` midió radio **0** sobre los 389
+   cuerpos de esta KB **porque aquí casi todos los cuerpos son grants**. Los recortes están en otras
+   KBs sin leer. *Bar: predicción numérica de cuántos cuerpos de recorte de `travel` + al menos otra
+   industria devuelven `familia_EXCLUIDA` no nula, con `v10` y sus 9 controles impresos antes.*
+   🔴 **`OTRA` se puntúa aparte y se excluye de todo recuento de aciertos** (`138-D5`).
+2. 🥇🥇 **RE-CORRER EL CLASIFICADOR DE FORMA CON LAS CUATRO CAUSAS DE `Patrón 291` ARREGLADAS, Y
+   SELLARLO ANTES.** Esta pasada llegó a **6 de 8** con H1+H2+H3 y lo publicó **SIN PUNTUAR**; la
+   cuarta causa (adjetivo entre número y unidad) sigue sin arreglar. *Bar: coincidencia sellada
+   ANTES de correr, sobre los mismos 8, con el canal de TABLA como canal propio.* 🔴 **Y el número
+   de esta pasada (6) NO es el punto de partida del bar: es un resultado sin puntuar, y usarlo como
+   línea base sería puntuar dos veces lo mismo.**
+3. 🥇 **EDITAR EN SU SITIO LAS CELDAS QUE PASADAS ANTERIORES «CORRIGIERON» POR APÉNDICE**
+   (`Patrón 294`). La 140 arregló **4**; nadie ha contado cuántas más hay. *Bar: `grep` de cada slug
+   corregido en las pasadas 120–139 sobre los 3 ficheros entregables, y recuento de slugs que
+   aparecen en **más de una fila con veredictos distintos**.* **CERO RED.** 🔴 **Es el defecto más
+   barato de medir y el más caro de dejar: una tabla que se contradice no es una tabla.**
+4. 🔴 **DECIDIR SI EL `trending.md` DE UN ENTREGABLE DEBE SER APPEND-ONLY.** `Patrón 294` nombra una
+   incompatibilidad de objetivos que ninguna pasada puede resolver sola porque **es la convención, no
+   un error**: proteger la historia de la tendencia y mantener consistente la tabla entregable son
+   dos cosas distintas en el mismo fichero. **Es decisión del dueño del prompt de ingesta, que es el
+   que impone «APPEND-ONLY», y afecta a las doce industrias.** El bloqueo queda nombrado con la
+   medición al lado (4 celdas, 5.616 líneas de distancia en el peor caso).
+5. 🔴 **CORREGIR EL PROMPT DE INGESTA — segunda pasada consecutiva: manda `curl -sI` y ese comando
+   devuelve `200` en su primera línea para toda URL, incluidas las 404.** Re-verificado hoy antes de
+   sellar: `curl -sI …/NO_SUCH_FILE_XYZ | head -1` → `HTTP/1.1 200 Connection Established`, mientras
+   `curl -s -o /dev/null -w '%{http_code}'` sobre la MISMA URL → `404`. **Afecta a las doce
+   industrias.** Decisión del dueño del prompt.
+6. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEXAGÉSIMA OCTAVA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**, en un repositorio que esta pasada ha usado para publicar
+   `Patrón 293` —*una concesión se escribe en inglés y un README no concede*— contra 374 cuerpos
+   ajenos, y para corregir a dos autores más. **Este repositorio no tiene ni README que lo declare.**
+   Es decisión del dueño y el bloqueo está nombrado.
+7. ⬜ **RETIRADAS, cerradas por medición:** la **nominación 2** de la 140 (leer las formas con un
+   instrumento) la cierran `140-P1` y `140-P2` —la primera con ACIERTO y la segunda **por
+   refutación, que es la que enseñó algo**—; la **3** (restringir el alcance al grant) la cierra
+   `140-P4` **con el README excluido por construcción y dos controles que lo cuentan**; la **4**
+   (español y portugués) la cierra `140-P5` **con el denominador: 0 de 182 grants, 21 de 21 no
+   ingleses son README**. 🔴 **La 4 queda CERRADA, no aplazada: no re-nominar sin exhibir un fichero
+   de concesión en español o portugués con su ruta.** La **1** (clasificar los 8 recortes y propagar
+   a las celdas) la cierra `140-P3` con **4 celdas corregidas en su sitio**.

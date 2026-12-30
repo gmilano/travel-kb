@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-11-30
+updated: 2026-12-30
 ---
 
 # ✈️ Travel & Hospitality KB
@@ -9,6 +9,34 @@ updated: 2026-11-30
 > Knowledge base de la industria **Travel & Hospitality** para Globant AI Studios.
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
+
+## Estado al 2026-12-30 (pasada 140)
+
+> 🔴 **LO PRIMERO, MEDIDO EN LA PASADA 140 Y CONTRA UN DENOMINADOR: el sesgo LATAM de licencias que
+> esta flota arrastraba desde `retail` NO EXISTE como sesgo de vocabulario.** De los **182 ficheros
+> de concesión** del corpus de esta KB, **CERO** están en español, portugués o italiano, y los **21**
+> cuerpos no ingleses son **`README.md` los 21**. Una concesión es un instrumento jurídico y el mundo
+> la escribe en inglés aunque el proyecto sea brasileño, argentino, mexicano o italiano
+> (`odoo/odoo`, `TadaSoftware/PyNFe`, `cgarza880615/erp-agencia-viajes`: README en su idioma,
+> `LICENSE` en inglés).
+> ⇒ **Regla de diligencia para un encargo LATAM:** no esperes el grant en español; espéralo en inglés
+> o **ausente**, y espera que lo único en español sea una **declaración de README**, que por
+> `Patrón 279` **no concede nada**. Ver `Patrón 293` y **`Receta P140-3`**.
+>
+> 🔴 **Y lo segundo, porque cambia cómo se lee cualquier fichero de recorte:** un lector de concesión
+> apuntado a un `ENTERPRISE-LICENSE.md` o un `COMMERCIAL.md` devuelve **la familia de lo que el
+> fichero EXCLUYE**. `medusajs/medusa@develop/ENTERPRISE-LICENSE.md` se lee **`MIT`** porque dice
+> *«are **not** licensed under the MIT License»* y el `not` está dos palabras a la izquierda.
+> **El resultado peligroso no es `OTRA` —que se audita— sino una familia permisiva con pinta de
+> respuesta.** Usar `compose/lector_concesion_v10.py` (canal de NEGACIÓN, 9/9 controles) y las
+> **cuatro preguntas** de `Receta P140-1`, no una.
+>
+> ⚠️ **Tercero, para una propuesta de agencia: «licencia permisiva» y «entregable white-label» NO son
+> la misma columna.** `ivannikolovbg/repull-channel-manager` es gratis hasta 100 anuncios y **exige
+> «Powered by Repull» visible en todo despliegue público**; `MikkoParkkola/trvl` publica tarifa de
+> USD/EUR 100–500 al mes **que sólo cubre *«one organization's own apps»*** — entregarlo dentro del
+> producto de un cliente es *resale* y **la tarifa no aplica**. Ver la columna «¿entregable
+> white-label?» en `verticals/solutions.md` y **`Receta P140-2`**.
 
 ## Estado al 2026-12-30 (pasada 123)
 
@@ -169,8 +197,8 @@ travel-kb/
 │                 #   pago, visibilidad, plano terrestre + brechas medidas
 ├── verticals/     # Plataformas reales customizables con AI (QloApps, Odoo, HAIP, Kamra)
 ├── intel/         # Mercado y tendencias, con oportunidades por región
-└── compose/       # recetas + patrones concretos con repos nombrados (hasta `Patrón 236`
-│                 #   y `Receta P123-4`), instrumentos y sobres de predicciones por pasada
+└── compose/       # recetas + patrones concretos con repos nombrados (hasta `Patrón 294`
+│                 #   y `Receta P140-3`), instrumentos y sobres de predicciones por pasada
 ```
 
 ## Uso
@@ -181,6 +209,10 @@ travel-kb/
    **`Receta P123-2`** (resolver la rama por defecto con `ls-remote --symref` ANTES de leer el
    fichero, y buscar el título de familia en TODO el cuerpo, no en la primera línea)
 4. **Antes de prometer un alcance**: `compose/patterns.md` → "Lo que NO conviene prometer"
+5. **Antes de prometer un entregable white-label**: `verticals/solutions.md` → la columna
+   «¿entregable white-label?», y **`Receta P140-2`**. Una licencia permisiva con **insignia
+   obligatoria en la UI** no es entregable con la marca del cliente, y ninguna licencia permisiva
+   impone una insignia: el recorte vive **fuera** del `LICENSE`.
 
 ---
 *Red de KBs Globant AI Studios → [globant-kb](../globant-kb/)*

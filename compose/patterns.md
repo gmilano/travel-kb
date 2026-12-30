@@ -17527,3 +17527,193 @@ regiones piden, con palabras distintas, **la otra mitad**.
 2. 🔴 **Y el aviso que se gana leyendo esta pasada: antes de poner `fangmanle-ai-native-pms` en el
    diagrama, comprueba que la pieza que usas está FUERA de `src/commercial/`.** Tres celdas de esta
    KB lo publicaban como `✅ Apache-2.0` entero, y la API de GitHub también.
+
+## Patrón 290 — Un lector de concesión apuntado a un fichero de RECORTE devuelve la familia de lo que el recorte EXCLUYE, y el residuo era la salida segura
+
+**Medido en la 140 sobre 10 cuerpos reales.** `lector_concesion_v9` tiene cinco canales y los cinco
+están escritos contra un documento que **concede**. Un `LICENSING.md` es un **enrutador** y un
+`COMMERCIAL.md` es una **lista de precios**. Resultado:
+
+- **4 de 10** devuelven `OTRA` ⇒ **clase residual, visiblemente desconocida, se audita.**
+- **6 de 10** devuelven una familia ⇒ y **sólo 2 de esas 6 son la familia del repositorio.**
+  - `medusajs/medusa/ENTERPRISE-LICENSE.md` → **`MIT`**, y el fichero dice *«are **not** licensed
+    under the MIT License»*. **La familia es la que el fichero NIEGA.**
+  - `eu261-claim/COMMERCIAL-LICENSE.md` y `legal-eta/COMMERCIAL-LICENSE.md` → **`AGPL-3.0`**: cierto
+    del repositorio, **y el fichero existe para SALIR de esa licencia**.
+  - `OpenBureaucracy/LICENSING.md` → **`Apache-2.0`**: la familia de **un subárbol** (código y
+    esquemas), no la del repositorio — su documentación es `CC BY-SA 4.0`.
+
+🔑 **La regla.** *`OTRA` no es el peligro: es la respuesta honesta. El peligro es una familia
+permisiva con pinta de dato.* `OTRA` hace que alguien mire; `MIT` hace que nadie mire.
+
+**Cómo se aplica.** Todo lector de concesión necesita un **canal de NEGACIÓN**
+(`compose/lector_concesion_v10.py`, 9/9 controles), con la ventana medida **en palabras y no en
+bytes** —*«is not, and has never been, licensed under»* pone el negador a seis palabras— y **cortada
+en el punto de la oración anterior**, para que un `not` de la frase previa no invierta ésta.
+
+🟢 **Y el radio de daño se MIDE, no se supone:** sobre los **389 cuerpos** del corpus de esta KB el
+canal de negación cambia **0** familias. No por suerte: **un fichero de concesión nunca dice «no está
+licenciado bajo X» y un fichero de recorte no hace otra cosa.** El canal hacía falta exactamente
+donde se fue a buscar.
+
+## Patrón 291 — Estos ficheros son MARKDOWN, no prosa: el énfasis, el plural y un adjetivo intermedio derrotan a una regla de adyacencia
+
+`140-P2` quedó REFUTADA en 3 de 8 y las cinco discrepancias tienen **cuatro causas, ninguna de ellas
+la taxonomía**. Probadas una a una, cada una con lo que repara:
+
+| causa | lo que el fichero dice | por qué no casa | repara |
+|---|---|---|---|
+| **énfasis `**`** | `up to **100` · `commercial license** is` | los asteriscos se meten dentro de la frase | +1 y +1 |
+| **número** | `commercial licences **are** available` | la regla pedía el singular `licence … is` | +1 |
+| **tabla vs frase** | `\| Documentazione \| CC BY-SA 4.0 \| — \|` | **una fila de tabla no tiene verbo** | +1 |
+| **adjetivo intermedio** | `up to 100 **active** listings` | la unidad no está pegada al número | 0 — sigue sin casar |
+
+🔑 **`Patrón 283` dejó escrito que la prosa cuenta sintaxis markdown y no repositorios. El reverso es
+igual de cierto y más caro: una regla escrita contra prosa no puede ver una tabla — y el reparto de
+licencia se publica en TABLA más a menudo que en frase, porque una tabla es la forma natural de
+*«parte → licencia → fichero»*.**
+
+**Receta operativa:** normalizar antes de casar (quitar `**`, `__`, `*`, `` ` ``), admitir
+singular **y** plural en todo verbo de concesión, permitir `[\w\s-]{0,20}` entre un número y su
+unidad, y **leer la tabla como un canal propio** cuando el fichero tiene filas `|`.
+
+## Patrón 292 — «¿Lo nombra la concesión?» no se responde mirando el nombre del fichero: se responde mirando la FAMILIA de la licencia
+
+`Patrón 287` dice que el alcance vive en el fichero de concesión **o en el fichero que la concesión
+nombra**. La 140 lo midió y el único caso sano fuera del `LICENSE` es
+`ZUGFeRD/mustangproject`, cuya marca `ruta` vive en **`NOTICE`**.
+
+🔑 **Y es sano NO porque se llame `NOTICE`, sino porque el proyecto es Apache-2.0 y el §4(d) del
+articulado de la Apache-2.0 nombra el fichero `NOTICE` dentro de la propia concesión.** Bajo **MIT,
+que no nombra ningún fichero**, esa misma marca en ese mismo fichero **caería por `Patrón 287`**.
+
+⇒ El test correcto es de **dos pasos**: (1) ¿qué familia concede?, (2) ¿el articulado de ESA familia
+nombra el fichero donde está la marca? Las familias que nombran ficheros en su articulado son pocas
+y conviene tenerlas a mano: **Apache-2.0** (`NOTICE`), **MPL-2.0** (el fichero por el que se declara
+*Covered Software*), **EPL-2.0** (avisos del fichero). **MIT, BSD e ISC no nombran ninguno.**
+
+## Patrón 293 — La concesión se escribe en inglés aunque el proyecto no sea inglés: la declaración en español o portugués vive en el README, que es el único canal que no concede
+
+**La nominación estaba abierta desde `retail` y desde dos pasadas de `travel`: añadir
+`Licencia Pública General`, `Licença Pública Geral`, `PROPIETARIO` y `TODOS LOS DERECHOS RESERVADOS`
+al vocabulario de familias, porque *«toda medición de familia en LATAM de esta flota sigue sesgada
+hacia `OTRA` y el sesgo PARECE UN FALLO DE DESCARGA»*.** Se añadieron (9 formas, con `\b` a los dos
+lados) y se releyó el corpus entero. **El denominador decide:**
+
+| | cuerpos | de los cuales FICHEROS DE CONCESIÓN |
+|---|---|---|
+| **EN** | 326 | **171** |
+| INDECIDIBLE | 27 | **11** |
+| **PT** | 9 | **0** |
+| **ES** | 5 | **0** |
+| BILINGÜE EN+PT | 4 | **0** |
+| **IT** | 2 | **0** |
+| BILINGÜE ES+PT | 1 | **0** |
+
+🔴 **De los 182 ficheros de concesión del corpus, CERO están en español, portugués o italiano. Los 21
+cuerpos no ingleses son README.md los 21.** Y las nueve formas nuevas **disparan en 0 de 374
+cuerpos**; añadirlas cambia **0** familias.
+
+🔑 **La hipótesis del sesgo es FALSA y se cierra con un denominador, no con una opinión: no hay sesgo
+de vocabulario porque no hay nada sobre lo que el vocabulario pueda disparar.** `odoo/odoo` tiene
+README en portugués y `LICENSE` en inglés. `TadaSoftware/PyNFe` —software fiscal brasileño, el plano
+donde esta KB midió la capa abierta más fuerte de LATAM— igual. `cgarza880615/erp-agencia-viajes`,
+un ERP de agencia de viajes con nombre en español, igual.
+
+⇒ **Regla de diligencia para un encargo LATAM, que es lo accionable:** *no esperes el grant en
+español. Espéralo en inglés o ausente, y espera que lo único que esté en español o portugués sea una
+declaración de README — que por `Patrón 279` no concede nada.* **El canal donde el español aparece es
+precisamente el que cinco pasadas han probado que no es una licencia.**
+
+## Patrón 294 — En un fichero APPEND-ONLY que además es una tabla entregable, una corrección publicada como apéndice no corrige: DUPLICA
+
+La 139 midió que `alexgoldhoorn/legal-eta` es **relicenciable** y escribió la corrección con el
+encabezado literal *«La celda se corrige a:»* en **`agents/top.md:9549`**. La celda vieja sigue en
+**`agents/top.md:3933`** diciendo *«AGPL ⇒ fuera del entregable»*. **5.616 líneas de distancia y el
+fichero afirma las dos cosas.**
+
+🔑 **La convención APPEND-ONLY existe para proteger la HISTORIA de una tendencia. Aplicada a una
+TABLA ENTREGABLE destruye su CONSISTENCIA, que es justo lo que un entregable necesita.** Son dos
+objetivos incompatibles conviviendo en el mismo fichero.
+
+⇒ **Regla:** cuando una pasada corrige una celda, **edita la celda en su sitio Y deja la nota
+fechada al final**, no sólo lo segundo. Y antes de publicar una corrección, `grep` del slug sobre el
+fichero entero: **si aparece en más de una fila, todas las filas cambian o ninguna.**
+
+### 🧪 Receta P140-1 — Leer un fichero de recorte: cuatro preguntas, no una
+
+**Cuándo.** Antes de poner cualquier repositorio en una propuesta, si el barrido de 23 grafías
+encontró `LICENSING.md`, `COMMERCIAL.md`, `ENTERPRISE-LICENSE.md`, `LICENSE-BUSL`, `ee/LICENSE`…
+
+```python
+# compose/lector_concesion_v10.py  (CERO RED una vez descargado el cuerpo)
+from lector_concesion_v10 import analiza10
+r = analiza10(open(cuerpo, encoding="utf-8").read())
+
+# 1. ¿CONCEDE algo este fichero?
+r["CONCEDE"]              # False en un enrutador o una lista de precios
+# 2. ¿Qué familia NIEGA?  -- el canal nuevo de la 140
+r["familia_EXCLUIDA"]     # 'MIT' en medusa/ENTERPRISE-LICENSE.md
+# 3. ¿De QUIÉN es la familia que sale?  -- esto NO lo responde el lector
+#    repositorio entero | subárbol | la que el fichero ofrece abandonar
+# 4. ¿Qué HACE el fichero?
+r["proposito"]            # RECORTE_EXCLUYE | OFERTA_DE_SALIDA | ENRUTADOR | TARIFA
+```
+
+🔴 **La pregunta 3 no tiene código y por eso es obligación de quien publica la celda.** Un lector de
+concesión **no puede** distinguir «la licencia del repo» de «la licencia de `src/`», porque ambas se
+escriben con la misma frase. **Si la celda no dice el alcance, la celda miente por omisión.**
+
+⚠️ **Y la trampa que la 140 declaró antes de abrir el fichero y no pisó:** un **anuncio de intención**
+no es un recorte. `aks129/HealthClawGuardrails` dice *«future releases **may** move to a Fair Source
+license»* y también *«any version released under MIT stays MIT forever»*. **Es MIT hoy. Convertirlo en
+«restringido» habría sido el error, no el hallazgo.**
+
+### 🧪 Receta P140-2 — La columna «¿entregable white-label?», que no es la columna «¿licencia permisiva?»
+
+**Cuándo.** En todo encargo de agencia, que es el modelo normal de Globant: el software se entrega
+dentro del producto de un cliente, con la marca del cliente.
+
+```
+Para cada dependencia candidata, tres preguntas EN ESTE ORDEN:
+
+1. FAMILIA        -> ¿permisiva?            (leída del CUERPO, rama de --symref)
+2. RECORTE        -> ¿hay subárbol, umbral, tarifa?   (Receta P140-1)
+3. 🔴 OBLIGACIÓN DE UI / ALCANCE DEL SUJETO  -> la que tumba encargos
+     · ¿insignia obligatoria en el pie?            -> repull-channel-manager
+     · ¿la tarifa cubre «one organization's own
+        apps» y nada más?                          -> trvl  (entregar = resale)
+     · ¿la marca está reservada aparte?            -> kamra-pms (TRADEMARK.md: se quita y ya)
+```
+
+🔑 **Una licencia puede ser gratis, generosa en el umbral y aun así inservible por una línea de
+interfaz.** `repull-channel-manager` regala el template hasta 100 anuncios **y exige «Powered by
+Repull» visible en todo despliegue público, cruce o no el umbral**. **Ninguna licencia permisiva
+impone eso.** El umbral se negocia; la insignia es un veto de producto — y decirlo así convierte un
+«no» en una conversación de compras.
+
+### 🧪 Receta P140-3 — Diligencia de licencia en un encargo LATAM, con lo que `Patrón 293` midió
+
+```
+1. NO busques el grant en español. Busca `LICENSE` y 19 grafías más (incl. `LICENCE`
+   británica y `COPYING`) sobre la rama que devuelve `git ls-remote --symref`.
+     $ compose/code/p140-formas/sonda_concesion.sh <owner/repo> <rama>
+   Controles obligatorios ANTES de los candidatos: 1 repo real (>=1 fichero),
+   1 repo inexistente (0), 1 rama inexistente sobre repo real (0).
+
+2. Si NO hay fichero en las 20 grafías -> la respuesta es «sin concesión», y se dice.
+   🔴 `89-D9`: cuatro grafías NO son evidencia de ausencia. Veinte sí lo son.
+
+3. Si el README declara una licencia en español o portugués -> eso es una DECLARACIÓN,
+   no una CONCESIÓN (`Patrón 279`). Se cita como lectura, nunca como dependencia.
+   Medido: 21 de 21 cuerpos no ingleses de esta KB son README; 0 de 182 grants.
+
+4. Si el fichero es BILINGÜE (IT/EN, ES/PT…) -> comprobar si dice CUÁL DE LOS DOS TEXTOS
+   MANDA. Los tres bilingües que esta KB ha leído NO LO DICEN, y eso es un riesgo
+   nombrable en la propuesta, no un detalle de traducción.
+```
+
+⚠️ **Y el dato de negocio que acompaña a la receta: en LATAM el comprador de 2026 fue un ministerio
+tres veces** (Perú 2026-04-07, Argentina 2026-05-11, Chile). **Es la única región donde una licencia
+permisiva puede ser REQUISITO de pliego y no preferencia técnica** — lo que convierte los pasos 1–4
+de higiene en entregable facturable.

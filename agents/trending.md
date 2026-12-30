@@ -14,6 +14,125 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 140: 🥇🥇🥇 **Un lector de concesión apuntado al fichero que RECORTA devuelve la familia de lo que el recorte EXCLUYE: `ENTERPRISE-LICENSE.md` de Medusa se lee `MIT` porque la palabra `not` está dos palabras a la izquierda y el lector no tiene canal de negación**
+
+> **Serie de ruido #80.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 79) + 1`.
+> 🔴 La regla literal de `retail` —*`max(noise_series_next, máximo local) + 1`*— daría **#516** e
+> **importaría a `travel` el contador de `retail`**, que es lo que `noise_series_semantics`
+> prohíbe. `travel` lleva diez pasadas publicando desde su propia serie y así sigue.
+
+**Lo que mandaba la nominación.** La nominación 2 de la 139 decía literal: *«esta pasada supo
+**dónde** están los ficheros; no leyó las 8 formas con un instrumento, las leyó a mano»*. El corpus
+son **10 cuerpos** (7 del barrido ancho + 3 de las cinco rutas selladas) sobre **8 repositorios**,
+y los 10 se volvieron a descargar esta pasada: **los 10 dan `200` y los 10 miden exactamente los
+mismos bytes que la 139** — reproducible.
+
+**`140-P1` — ACIERTO, y el número es lo de menos.** Sellado: *`familia_EFECTIVA == "OTRA"` para 6
+de los 10*; bar `[3,8]`. Medido: **4 de 10**. Los 12 controles de `lector_concesion_v9` se
+imprimieron **antes de abrir el primer cuerpo**: `12/12`.
+
+| fichero | repo | familia que devuelve `v9` | vía | ¿de QUIÉN es esa familia? |
+|---|---|---|---|---|
+| `ENTERPRISE-LICENSE.md` | `medusajs/medusa` | **`MIT`** | PARÁFRASIS | 🔴 **DE NADIE — es la familia que el fichero NIEGA** |
+| `COMMERCIAL-LICENSE.md` | `MRJonam91/eu261-claim` | **`AGPL-3.0`** | PARÁFRASIS | 🔴 del REPO, pero el fichero existe para SALIR de ella |
+| `COMMERCIAL-LICENSE.md` | `alexgoldhoorn/legal-eta` | **`AGPL-3.0`** | PARÁFRASIS | 🔴 ídem |
+| `LICENSING.md` | `MRJonam91/OpenBureaucracy` | **`Apache-2.0`** | CABECERA | ⚠️ **de un SUBÁRBOL** (código y esquemas; la documentación es `CC BY-SA 4.0`) |
+| `LICENSING.md` | `MikkoParkkola/trvl` | `PolyForm-Noncommercial-1.0.0` | CABECERA | ✅ del repositorio entero |
+| `LICENSING.md` | `aks129/HealthClawGuardrails` | `MIT` | CABECERA | ✅ del repositorio entero |
+| `LICENSING.md` | `sensepraxis/fangmanle-ai-native-pms` | `OTRA` | MENCIONADA | — residual |
+| `LICENSING.md` | `MRJonam91/eu261-claim` | `OTRA` | NINGUNO | — residual |
+| `COMMERCIAL.md` | `MikkoParkkola/trvl` | `OTRA` | NINGUNO | — residual |
+| `COMMERCIAL.md` | `ivannikolovbg/repull-channel-manager` | `OTRA` | NINGUNO | — residual |
+
+🔑 **De los 6 cuerpos a los que `v9` SÍ les pone familia, sólo 2 aciertan. Tres devuelven la
+familia de lo que el fichero EXCLUYE o de lo que ofrece abandonar, y uno la de un subárbol.** La
+columna *«¿de quién es esa familia?»* era **obligación sellada**, no adorno: sin ella la tabla de
+arriba parece un dato y es una trampa.
+
+### 🔴 `140-D2` — el defecto, con el cuerpo real al lado
+
+`medusajs/medusa@develop/ENTERPRISE-LICENSE.md` dice:
+
+> *«The Enterprise Edition materials identified below (the "Enterprise Materials") are proprietary
+> software. They are **not** licensed under the MIT License that applies to the remainder of this
+> repository.»*
+
+`v9.parafrasis()` devuelve **`MIT`**, vía `PARAFRASIS`, con la evidencia literal
+*«licensed under the MIT License»*. Su canal `OPERATIVA` casa `licensed under`; su lista
+`NO_OPERATIVA` tiene `adapted from`, `derived from`, `portions of its text`… y **no tiene `not`**.
+
+🔑 **UN LECTOR DE CONCESIÓN SIN CANAL DE NEGACIÓN LEE UNA PROHIBICIÓN COMO UNA CONCESIÓN — Y EL
+RESULTADO NO ES `OTRA`, ES UNA FAMILIA PERMISIVA CON PINTA DE RESPUESTA.** `OTRA` se audita;
+`MIT` no. **En este fichero la clase residual era la salida SEGURA y la peligrosa es la que parece
+un dato.** Es la familia de `89-D3` de `retail` (el *«All rights reserved»* del BSD leído como
+propietario: el inverso exacto del error que la clase existe para cazar) y la **cuarta** vez que
+esta flota se equivoca **hacia lo permisivo**, que es la dirección cara para un estudio.
+
+**El arreglo, con su radio de daño MEDIDO en vez de supuesto.** `compose/lector_concesion_v10.py`
+añade el canal `NEGACION` (ventana de **12 palabras**, no de bytes, porque *«is not, and has never
+been, licensed under»* pone la negación a seis palabras; y cortada en el **punto** de la oración
+anterior, con control para eso). `9/9` controles, uno de ellos probando que **`v9` sí se equivoca**
+—si no, `v10` no haría falta— y un positivo al lado de cada negativo (`89-D2`).
+
+- Sobre los 10 recortes: cambia **1** (`medusa`: `MIT` → `OTRA`, familia excluida `MIT`).
+- 🟢 **Sobre el corpus entero de esta KB — 389 cuerpos en 7 directorios — cambia 0.**
+
+🔑 **El defecto es real, es grave en su sitio, y su radio sobre lo ya publicado es CERO — y eso se
+dice con el número, no con un adjetivo.** La razón no es suerte: **un fichero de concesión nunca
+dice «no está licenciado bajo X», y un fichero de recorte no hace otra cosa.** El canal que faltaba
+hacía falta exactamente donde la nominación mandó mirar y en ningún otro sitio. ⇒ `Patrón 290`.
+
+### `140-P2` — REFUTADA en 3 de 8, y las cinco discrepancias tienen CUATRO causas, ninguna de ellas la taxonomía
+
+Sellado: *el clasificador coincide con la asignación a mano de la 139 en **7 de 8** repositorios*;
+bar `[6,8]`, `≤4` REFUTADA. Medido: **3 de 8** ⇒ **REFUTADA**. Los 10 controles del clasificador
+pasaron antes de abrir un cuerpo — y uno de ellos **falló primero** (ver `140-D1` abajo).
+
+🔴 **Lo que sigue NO re-puntúa la cota** (`obligación 145` / `Patrón 280`): `140-P2` conserva
+**REFUTADA**. Cada hipótesis se probó **por separado** y se dice cuántos repara **cada una**:
+
+| hipótesis | aciertos | repara |
+|---|---|---|
+| línea base (la que puntuó) | **3 de 8** | — |
+| **H1** quitar el énfasis `**` de markdown | 4 de 8 | `eu261-claim` |
+| **H2** añadir el PLURAL al vocabulario | 4 de 8 | `legal-eta` |
+| **H3** leer el reparto en la **TABLA**, no en la frase | 4 de 8 | `OpenBureaucracy` |
+| H1+H2 | 5 de 8 | las dos |
+| **H1+H2+H3** | **6 de 8** | las tres |
+
+**Y la prueba directa, con el texto literal:**
+
+| repo | lo que el fichero dice | por qué no casaba |
+|---|---|---|
+| `repull-channel-manager` | `up to **100` | el `**` se mete entre el espacio y el dígito |
+| `eu261-claim` | `commercial license** is` | el `**` parte `license … is available` |
+| `legal-eta` | `commercial licences are available` | **plural**: la regla pedía `licence … is` |
+
+**La cuarta causa, que ni H1 ni H2 ni H3 arreglan:** aun quitando el énfasis, *«up to 100 **active**
+listings»* sigue sin casar, porque la regla exige la unidad **pegada** al número y aquí hay un
+**adjetivo en medio**. ⇒ `Patrón 291`.
+
+🔑 **Las cinco discrepancias no desmienten las seis formas de la 139: desmienten la SUPERFICIE
+contra la que yo escribí las reglas.** Estos ficheros son **markdown escrito por humanos para
+humanos**, y el reparto de licencia se publica **en una tabla** más a menudo que en una frase —
+porque una tabla es la forma natural de *«parte → licencia → fichero»*. `Patrón 283` dejó escrito
+que *la prosa cuenta sintaxis markdown y no repositorios*; **el reverso también es cierto y es el
+que me costó la cota: una regla escrita contra prosa no puede ver una tabla.** Misma forma que
+`137-P2`, donde el número sellado era bueno y el instrumento era malo.
+
+### 🔴 `140-D1` — y lo imprimió un control NEGATIVO antes de tocar un solo dato
+
+La primera versión de la regla de la forma 6 exigía sólo `software … and … documentation`. **Eso es
+literal el aviso de permiso de la MIT** — *«this software and associated documentation files (the
+"Software"), to deal in the Software»* — y el control `NEG articulado MIT íntegro` devolvió
+`6_PARTIDO_POR_TIPO_DE_ARTEFACTO`. **Es `137-D2` otra vez**: un barrido escrito contra la prosa
+cuenta el articulado de las dos licencias permisivas más comunes de esta KB. La lección se compró
+en la 137 y se volvió a pagar aquí. Arreglo **antes de abrir ningún cuerpo**: el segundo tipo de
+artefacto tiene que llevar **su propio verbo de concesión** al lado, y el aviso MIT entra como
+**negación explícita** con su control nuevo.
+
+---
+
 ## 2026-12-30 — pasada 139: 🥇🥇🥇 **Dos agentes que esta KB echó del entregable «porque son AGPL» traen un fichero que ofrece relicenciarlos sin copyleft, y la celda de un tercero decía «no leído» sobre un cuerpo que lleva seis pasadas guardado en este repositorio**
 
 > **Serie de ruido #79.**
