@@ -1,0 +1,429 @@
+{
+ "n_nombres": 405,
+ "dirs": [
+  [
+   "pasada126_cuerpos",
+   5
+  ],
+  [
+   "pasada127_cuerpos",
+   4
+  ],
+  [
+   "pasada128_cuerpos",
+   81
+  ],
+  [
+   "pasada132_cuerpos",
+   21
+  ],
+  [
+   "pasada133_cuerpos",
+   297
+  ],
+  [
+   "pasada135_cuerpos",
+   11
+  ]
+ ],
+ "via": {
+  "NINGUNO": 205,
+  "MENCIONADA": 38,
+  "TITULO": 93,
+  "CABECERA": 68,
+  "PROCEDENCIA": 1
+ },
+ "mencionada": [
+  {
+   "cuerpo": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+   "prefijo": "0lucamarangon-qhse_green-claims-it",
+   "rama": "main",
+   "fichero": "LICENSE",
+   "familia": "MIT",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "bytes": 2082
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator-cli__main__README.md",
+   "prefijo": "CMSgov_hpt-validator-cli",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "CC0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 4844
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator__main__README.md",
+   "prefijo": "CMSgov_hpt-validator",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "CC0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 1444
+  },
+  {
+   "cuerpo": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "prefijo": "CarregaErvilhas_nap-dashboard",
+   "rama": "main",
+   "fichero": "LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "CONCEDE": true,
+   "NO_FACTURABLE": true,
+   "bytes": 6495
+  },
+  {
+   "cuerpo": "IamWarlock_opentravel-crm__main__README.md",
+   "prefijo": "IamWarlock_opentravel-crm",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 2011
+  },
+  {
+   "cuerpo": "SebAlbert_osm2railML__master__LICENSE",
+   "prefijo": "SebAlbert_osm2railML",
+   "rama": "master",
+   "fichero": "LICENSE",
+   "familia": "GPL",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "bytes": 32892
+  },
+  {
+   "cuerpo": "TelivityAI_haip_THIRD_PARTY_LICENSES",
+   "prefijo": null,
+   "rama": null,
+   "fichero": "TelivityAI_haip_THIRD_PARTY_LICENSES",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 1274
+  },
+  {
+   "cuerpo": "TelivityAI_haip__main__THIRD_PARTY_LICENSES",
+   "prefijo": "TelivityAI_haip",
+   "rama": "main",
+   "fichero": "THIRD_PARTY_LICENSES",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 1274
+  },
+  {
+   "cuerpo": "Y-66_Traveler__master__README.md",
+   "prefijo": "Y-66_Traveler",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 11075
+  },
+  {
+   "cuerpo": "ZeroPass_dmrtd__master__README.md",
+   "prefijo": "ZeroPass_dmrtd",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "LGPL",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 4716
+  },
+  {
+   "cuerpo": "andya901_generic-ota-hotel-api-service__master__README.md",
+   "prefijo": "andya901_generic-ota-hotel-api-service",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 857
+  },
+  {
+   "cuerpo": "apljacob_travel-agent__main__README.md",
+   "prefijo": "apljacob_travel-agent",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "CC-BY-NC-4.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": true,
+   "bytes": 6864
+  },
+  {
+   "cuerpo": "billpwchan_flyprint__main__README.md",
+   "prefijo": "billpwchan_flyprint",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 6710
+  },
+  {
+   "cuerpo": "cascadiacollections_citibike.php__master__README.md",
+   "prefijo": "cascadiacollections_citibike.php",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "bytes": 3050
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__main__README.md",
+   "prefijo": "drazen-citrus_tourist-guides-registry",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 3911
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__master__README.md",
+   "prefijo": "drazen-citrus_tourist-guides-registry",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 3911
+  },
+  {
+   "cuerpo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__main__README.md",
+   "prefijo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "CC-BY-4.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 5109
+  },
+  {
+   "cuerpo": "gotify_server__master__README.md",
+   "prefijo": "gotify_server",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 3002
+  },
+  {
+   "cuerpo": "headwaymaps_headway__master__README.md",
+   "prefijo": "headwaymaps_headway",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "AGPL-3.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 2424
+  },
+  {
+   "cuerpo": "hsdn_metar-taf__master__README.md",
+   "prefijo": "hsdn_metar-taf",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "GPL",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "bytes": 2186
+  },
+  {
+   "cuerpo": "huizhi2026new_huitravel-mcp__main__README.md",
+   "prefijo": "huizhi2026new_huitravel-mcp",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 2421
+  },
+  {
+   "cuerpo": "kelvinn_capparselib__master__LICENSE",
+   "prefijo": "kelvinn_capparselib",
+   "rama": "master",
+   "fichero": "LICENSE",
+   "familia": "MPL-1.1",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "bytes": 25755
+  },
+  {
+   "cuerpo": "komoot_photon__master__README.md",
+   "prefijo": "komoot_photon",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "Apache-2.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 6270
+  },
+  {
+   "cuerpo": "legalize-dev_legalize-eu__main__README.md",
+   "prefijo": "legalize-dev_legalize-eu",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "CC0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 4863
+  },
+  {
+   "cuerpo": "lexifina_european-union-law__main__LICENSE",
+   "prefijo": "lexifina_european-union-law",
+   "rama": "main",
+   "fichero": "LICENSE",
+   "familia": "CC0",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "bytes": 2320
+  },
+  {
+   "cuerpo": "liketrek_TREK_NOTICE.md",
+   "prefijo": null,
+   "rama": null,
+   "fichero": "liketrek_TREK_NOTICE.md",
+   "familia": "ODbL",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 6876
+  },
+  {
+   "cuerpo": "liketrek_TREK__main__NOTICE.md",
+   "prefijo": "liketrek_TREK",
+   "rama": "main",
+   "fichero": "NOTICE.md",
+   "familia": "ODbL",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 6876
+  },
+  {
+   "cuerpo": "mater1996_travel-planning__main__README.md",
+   "prefijo": "mater1996_travel-planning",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": true,
+   "bytes": 11803
+  },
+  {
+   "cuerpo": "medusajs_medusa__master__README.md",
+   "prefijo": "medusajs_medusa",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 3859
+  },
+  {
+   "cuerpo": "moizkamran_ExcursioX__developMain__README.md",
+   "prefijo": "moizkamran_ExcursioX",
+   "rama": "developMain",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 1450
+  },
+  {
+   "cuerpo": "n8n-io_n8n__master__README.md",
+   "prefijo": "n8n-io_n8n",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "Sustainable-Use",
+   "CONCEDE": false,
+   "NO_FACTURABLE": true,
+   "bytes": 3996
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__main__README.md",
+   "prefijo": "noi-techpark_transmodel-api",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "AGPL-3.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 4764
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__master__README.md",
+   "prefijo": "noi-techpark_transmodel-api",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "AGPL-3.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 4764
+  },
+  {
+   "cuerpo": "openscope_openscope__master__README.md",
+   "prefijo": "openscope_openscope",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 3789
+  },
+  {
+   "cuerpo": "swlines_CIFReader__master__LICENCE",
+   "prefijo": "swlines_CIFReader",
+   "rama": "master",
+   "fichero": "LICENCE",
+   "familia": "GPL",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "bytes": 32607
+  },
+  {
+   "cuerpo": "valhalla_valhalla__master__README.md",
+   "prefijo": "valhalla_valhalla",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 14936
+  },
+  {
+   "cuerpo": "yealexchen_flyai__main__README.md",
+   "prefijo": "yealexchen_flyai",
+   "rama": "main",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 4815
+  },
+  {
+   "cuerpo": "yealexchen_flyai__master__README.md",
+   "prefijo": "yealexchen_flyai",
+   "rama": "master",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "bytes": 4815
+  }
+ ],
+ "sin_forma": [
+  "GIScience_openrouteservice_NOTICE.md",
+  "OneBusAway_onebusaway-application-modules_LICENSE.txt",
+  "Qloapps_QloApps_LICENSE.md",
+  "TaskarCenterAtUW_workspaces-backend_LICENSE.template",
+  "TelivityAI_haip_THIRD_PARTY_LICENSES",
+  "ZUGFeRD_mustangproject_NOTICE",
+  "liketrek_TREK_NOTICE.md",
+  "odoo_odoo_COPYRIGHT",
+  "opentripplanner_OpenTripPlanner_LICENSE"
+ ]
+}
