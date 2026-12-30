@@ -1,0 +1,80 @@
+{
+ "139_P1": {
+  "prediccion": 22,
+  "bar": "[11,44] ACIERTO; 0 REFUTADA; >=60 REFUTADA",
+  "poblacion_declarada_por_la_nominacion": "~190",
+  "poblacion_MEDIDA": 1742,
+  "factor_de_error_de_la_nominacion": 9.2,
+  "resuelven_symref": 1730,
+  "no_existen": 12,
+  "sondas": 8650,
+  "rutas": 5,
+  "repos_con_recorte": 3,
+  "VEREDICTO": "REFUTADA -- 3 medido contra 22 predicho (7.3x de sobre-estimacion)",
+  "obligacion_celdas": "CUMPLIDA: 9 celdas nombradas con fichero y linea"
+ },
+ "139_P2": {
+  "bar": ">=2x ACIERTO; <1.5x REFUTADA",
+  "rutas_selladas": 5,
+  "repos_por_las_5": 3,
+  "rutas_anchas": 18,
+  "repos_por_las_18": 6,
+  "ratio": 2.0,
+  "VEREDICTO": "ACIERTO (exactamente 2.0x)",
+  "union_distintos": 8,
+  "grafia_mas_productiva": "LICENSING.md -> 5 repos, MAS que las 5 rutas selladas juntas (3)",
+  "nota": "LICENSING.md NO esta en la lista de la nominacion 1"
+ },
+ "controles": {
+  "pos_medusa_ENTERPRISE-LICENSE.md": "200/3520 B",
+  "neg_ruta_inexistente_mismo_repo": "404",
+  "neg_repo_inexistente_symref": "falla",
+  "los_tres_leidos_ANTES_del_veredicto": true
+ },
+ "sellado": [
+  "MRJonam91/eu261-claim",
+  "alexgoldhoorn/legal-eta",
+  "medusajs/medusa"
+ ],
+ "ancho": [
+  "MRJonam91/OpenBureaucracy",
+  "MRJonam91/eu261-claim",
+  "MikkoParkkola/trvl",
+  "aks129/HealthClawGuardrails",
+  "ivannikolovbg/repull-channel-manager",
+  "sensepraxis/fangmanle-ai-native-pms"
+ ],
+ "union": [
+  "MRJonam91/OpenBureaucracy",
+  "MRJonam91/eu261-claim",
+  "MikkoParkkola/trvl",
+  "aks129/HealthClawGuardrails",
+  "alexgoldhoorn/legal-eta",
+  "ivannikolovbg/repull-channel-manager",
+  "medusajs/medusa",
+  "sensepraxis/fangmanle-ai-native-pms"
+ ],
+ "FORMAS_DEL_RECORTE": {
+  "1_RESTRICTIVO_open_core": [
+   "medusajs/medusa",
+   "sensepraxis/fangmanle-ai-native-pms"
+  ],
+  "2_RELICENCIA_dual_offer": [
+   "MRJonam91/eu261-claim",
+   "alexgoldhoorn/legal-eta"
+  ],
+  "3_NO_COMERCIAL_CON_TARIFA": [
+   "MikkoParkkola/trvl"
+  ],
+  "4_ANUNCIO_DE_INTENCION": [
+   "aks129/HealthClawGuardrails"
+  ],
+  "5_UMBRAL_DE_USO": [
+   "ivannikolovbg/repull-channel-manager"
+  ],
+  "6_PARTIDO_POR_TIPO_DE_ARTEFACTO": [
+   "MRJonam91/OpenBureaucracy"
+  ],
+  "clave": "la nominacion pedia UN recuento; hay SEIS formas y 2 de ellas AMPLIAN lo que el estudio puede hacer"
+ }
+}
