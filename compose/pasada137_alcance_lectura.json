@@ -1,0 +1,733 @@
+{
+ "cota": "137-P2 (lectura)",
+ "n_aciertos": 63,
+ "clasificacion": {
+  "FALSO POSITIVO": 55,
+  "ALCANCE REAL": 8
+ },
+ "aciertos_en_fichero_de_concesion": 51,
+ "clasificacion_en_concesion": {
+  "FALSO POSITIVO": 49,
+  "ALCANCE REAL": 2
+ },
+ "tasa_falso_positivo_en_concesion": 0.9608,
+ "bar_sellada_tasa_FP": ">= 1/3 (0.3333)",
+ "bar_cumplida": true,
+ "n_SIN_LEER": 0,
+ "REPOSITORIOS_CON_MAS_DE_UNA_LICENCIA_SEGUN_LA_PARTE": [
+  "headwaymaps_headway",
+  "n8n-io_n8n",
+  "noi-techpark_transmodel-api",
+  "public-transport_transitous",
+  "sebastienrousseau_camt053"
+ ],
+ "n_repositorios_alcance_real": 5,
+ "controles_positivos_declarados": {
+  "headwaymaps_headway": "ENCONTRADO",
+  "public-transport_transitous": "ENCONTRADO",
+  "open-mercato": "🔴 NO ESTA EN ESTE CORPUS (es de `retail`): el sobre lo declaro como control y no era un control disponible. 2 de 3, los 2 disparan."
+ },
+ "nuevos_no_declarados": [
+  "noi-techpark_transmodel-api",
+  "sebastienrousseau_camt053",
+  "n8n-io_n8n"
+ ],
+ "filas": [
+  {
+   "fichero": "TaskarCenterAtUW_workspaces-backend_LICENSE.template",
+   "clave_repo": "TaskarCenterAtUW_workspaces-backend",
+   "tipo": "LICENSE.template",
+   "es_concesion": false,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "AxelUser_carry-fit__main__LICENSE",
+   "clave_repo": "AxelUser_carry-fit",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "Felix-au_SyncZen-Cloud__main__LICENSE",
+   "clave_repo": "Felix-au_SyncZen-Cloud",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "TaskarCenterAtUW_workspaces-backend__main__LICENSE.template",
+   "clave_repo": "TaskarCenterAtUW_workspaces-backend",
+   "tipo": "LICENSE.template",
+   "es_concesion": false,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "Trunks820_Yuntu__main__LICENSE",
+   "clave_repo": "Trunks820_Yuntu",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "adamf_jetway__main__LICENSE",
+   "clave_repo": "adamf_jetway",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "adamf_wholesky__main__LICENSE",
+   "clave_repo": "adamf_wholesky",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "headwaymaps_headway__master__README.md",
+   "clave_repo": "headwaymaps_headway",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "clients/"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "la app iOS esta bajo AGPL-3.0 (`clients/ios/LICENSE`) mientras el servidor y la web app son Apache-2.0. CONTROL POSITIVO declarado en el sobre: el barrido lo encuentra."
+  },
+  {
+   "fichero": "motis-project_motis__master__README.md",
+   "clave_repo": "motis-project_motis",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "the following dirs/files"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "«Create a folder with the following files» son INSTRUCCIONES DE INSTALACION."
+  },
+  {
+   "fichero": "open-condo-software_condo__main__LICENSE",
+   "clave_repo": "open-condo-software_condo",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "peeraseepat-cell_open-hotel-pms__main__LICENSE",
+   "clave_repo": "peeraseepat-cell_open-hotel-pms",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "sozialhelden_wheelmap-frontend__beta__LICENSE",
+   "clave_repo": "sozialhelden_wheelmap-frontend",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "spdx_license-list-data__main__text_MIT.txt",
+   "clave_repo": "spdx_license-list-data",
+   "tipo": "text_MIT.txt",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "virajmishra1_wander-agent__main__LICENSE",
+   "clave_repo": "virajmishra1_wander-agent",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "asdfghj1237890_mini-macau__master__LICENSE",
+   "clave_repo": "asdfghj1237890_mini-macau",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "billpwchan_flyprint__main__LICENSE",
+   "clave_repo": "billpwchan_flyprint",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "erenariel_konaklamaflow__main__LICENSE",
+   "clave_repo": "erenariel_konaklamaflow",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "flaviorighi_ha-flight-prices__main__LICENSE",
+   "clave_repo": "flaviorighi_ha-flight-prices",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "huizhi2026new_huitravel-mcp__main__LICENSE",
+   "clave_repo": "huizhi2026new_huitravel-mcp",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "thiagodsti_partiu__main__LICENSE",
+   "clave_repo": "thiagodsti_partiu",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "zainalshanan_thebookingkit__main__LICENSE",
+   "clave_repo": "zainalshanan_thebookingkit",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+   "clave_repo": "0lucamarangon-qhse_green-claims-it",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "LetsFG_LetsFG__main__LICENSE",
+   "clave_repo": "LetsFG_LetsFG",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "Matdata-eu_slides-telematics-xsd-source-issues__main__LICENSE",
+   "clave_repo": "Matdata-eu_slides-telematics-xsd-source-issues",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "MissiaL_travel-search-ru-mcp__main__LICENSE",
+   "clave_repo": "MissiaL_travel-search-ru-mcp",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "MobilityData_gbfs__master__LICENSE",
+   "clave_repo": "MobilityData_gbfs",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "except for the"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "«Except for the limited purpose of indicating to the public that the Work is licensed under the CCPL» es BOILERPLATE de Creative Commons sobre el uso de la marca «Creative Commons», no una particion de alcance."
+  },
+  {
+   "fichero": "SuperQuentin_UnitSportSwitzerland__main__LICENSE",
+   "clave_repo": "SuperQuentin_UnitSportSwitzerland",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "TracksideTransport_gtfs-mcp__main__LICENSE",
+   "clave_repo": "TracksideTransport_gtfs-mcp",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "ZhenyuanPAN822_medbill-remedy-workbench__main__LICENSE",
+   "clave_repo": "ZhenyuanPAN822_medbill-remedy-workbench",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "arielff3_br-health-kit__main__LICENSE",
+   "clave_repo": "arielff3_br-health-kit",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "cascadiacollections_citibike.php__master__LICENSE",
+   "clave_repo": "cascadiacollections_citibike.php",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "cascadiacollections_citibike.php__master__README.md",
+   "clave_repo": "cascadiacollections_citibike.php",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "chris-dworschak_acled.api__master__LICENSE.md",
+   "clave_repo": "chris-dworschak_acled.api",
+   "tipo": "LICENSE.md",
+   "es_concesion": true,
+   "marcas": [
+    "except for the"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "mismo boilerplate CC0/CCPL que `MobilityData/gbfs`."
+  },
+  {
+   "fichero": "cleven12_tanzania-tourism-cms__main__LICENSE",
+   "clave_repo": "cleven12_tanzania-tourism-cms",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "contentauth_c2pa-rs__main__LICENSE-MIT",
+   "clave_repo": "contentauth_c2pa-rs",
+   "tipo": "LICENSE-MIT",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "gotify_server__master__LICENSE",
+   "clave_repo": "gotify_server",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "hyperknot_openfreemap__main__LICENSE.md",
+   "clave_repo": "hyperknot_openfreemap",
+   "tipo": "LICENSE.md",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "judsonmitchell_ClinicCases__master__README.md",
+   "clave_repo": "judsonmitchell_ClinicCases",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "mborsetti_airportsdata__main__LICENSE",
+   "clave_repo": "mborsetti_airportsdata",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "medusajs_medusa__master__LICENSE",
+   "clave_repo": "medusajs_medusa",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "motis-project_motis__master__LICENSE",
+   "clave_repo": "motis-project_motis",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "muneeb-io_skycargo-oss__main__LICENSE",
+   "clave_repo": "muneeb-io_skycargo-oss",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "n8n-io_n8n__master__LICENSE.md",
+   "clave_repo": "n8n-io_n8n",
+   "tipo": "LICENSE.md",
+   "es_concesion": true,
+   "marcas": [
+    ".ee.",
+    "portions of ... software"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "«Portions of this software are licensed as follows» + los ficheros con `.ee.` en el nombre o `.ee` en el directorio NO estan bajo la Sustainable Use License + el contenido de ramas distintas de `master` NO esta licenciado. TRES ejes de alcance en un solo fichero: por ruta, por nombre de fichero y POR RAMA."
+  },
+  {
+   "fichero": "noi-techpark_transmodel-api__main__README.md",
+   "clave_repo": "noi-techpark_transmodel-api",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "SPDX-FileCopyrightText",
+    "REUSE"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "🥇 NUEVO. Cabecera REUSE: `SPDX-FileCopyrightText: NOI Techpark` + `SPDX-License-Identifier: CC0-1.0` **en el README**, con badge de REUSE Compliance. El README es CC0-1.0; el codigo NO. Y es justamente el cuerpo que `137-P1` clasifica como `SOLO DECLARACION DE README` con familia AGPL-3.0 por MENCION ⇒ la celda publicada mezcla la licencia del README con la del codigo."
+  },
+  {
+   "fichero": "noi-techpark_transmodel-api__master__README.md",
+   "clave_repo": "noi-techpark_transmodel-api",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "SPDX-FileCopyrightText",
+    "REUSE"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "🥇 NUEVO. Cabecera REUSE: `SPDX-FileCopyrightText: NOI Techpark` + `SPDX-License-Identifier: CC0-1.0` **en el README**, con badge de REUSE Compliance. El README es CC0-1.0; el codigo NO. Y es justamente el cuerpo que `137-P1` clasifica como `SOLO DECLARACION DE README` con familia AGPL-3.0 por MENCION ⇒ la celda publicada mezcla la licencia del README con la del codigo."
+  },
+  {
+   "fichero": "novuhq_novu__main__LICENSE",
+   "clave_repo": "novuhq_novu",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "openscope_openscope__master__LICENSE.md",
+   "clave_repo": "openscope_openscope",
+   "tipo": "LICENSE.md",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "phax_phive-rules__master__README.md",
+   "clave_repo": "phax_phive-rules",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "except for the"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "«The rules equal PINT Billing 1.1.4 except for the type code rule `ibr-cl-01`» es prosa de CHANGELOG sobre reglas de validacion de factura, no sobre licencias."
+  },
+  {
+   "fichero": "public-transport_transitous__main__README.md",
+   "clave_repo": "public-transport_transitous",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "SPDX-FileCopyrightText"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "`SPDX-FileCopyrightText: none` + `SPDX-License-Identifier: CC0-1.0` en la cabecera del propio README: bajo REUSE cada fichero declara la suya. La 130 ya midio ONCE licencias en este repo. CONTROL POSITIVO declarado en el sobre: el barrido lo encuentra."
+  },
+  {
+   "fichero": "public-transport_transitous__master__README.md",
+   "clave_repo": "public-transport_transitous",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "SPDX-FileCopyrightText"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "`SPDX-FileCopyrightText: none` + `SPDX-License-Identifier: CC0-1.0` en la cabecera del propio README: bajo REUSE cada fichero declara la suya. La 130 ya midio ONCE licencias en este repo. CONTROL POSITIVO declarado en el sobre: el barrido lo encuentra."
+  },
+  {
+   "fichero": "rmickel81_SES-Hospedajes-API__main__LICENSE",
+   "clave_repo": "rmickel81_SES-Hospedajes-API",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "except for the"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "mismo boilerplate CC0/CCPL."
+  },
+  {
+   "fichero": "rneubauer_apx__main__LICENSE",
+   "clave_repo": "rneubauer_apx",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "ryersondmp_sa11y__master__LICENSE.md",
+   "clave_repo": "ryersondmp_sa11y",
+   "tipo": "LICENSE.md",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "sansastra_Anomaly-Detection__main__LICENSE",
+   "clave_repo": "sansastra_Anomaly-Detection",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "sebastienrousseau_camt053__main__LICENSE",
+   "clave_repo": "sebastienrousseau_camt053",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "dual-licensed"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "🥇 NUEVO. «This project is dual-licensed under either of: Apache-2.0 (LICENSE-APACHE) o MIT (LICENSE-MIT) at your option». No es alcance por parte sino DOBLE LICENCIA a eleccion del receptor: para un estudio es la condicion MAS permisiva del corpus."
+  },
+  {
+   "fichero": "sebastienrousseau_camt053__main__LICENSE-MIT",
+   "clave_repo": "sebastienrousseau_camt053",
+   "tipo": "LICENSE-MIT",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "sebastienrousseau_camt053__main__README.md",
+   "clave_repo": "sebastienrousseau_camt053",
+   "tipo": "README.md",
+   "es_concesion": false,
+   "marcas": [
+    "dual-licensed"
+   ],
+   "veredicto": "ALCANCE REAL",
+   "por_que": "el README repite la doble licencia Apache-2.0 / MIT. Confirma el LICENSE."
+  },
+  {
+   "fichero": "stayingapi_hotel-mcp__main__LICENSE",
+   "clave_repo": "stayingapi_hotel-mcp",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "tbsalling_aismessages__master__LICENSE",
+   "clave_repo": "tbsalling_aismessages",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "except for the"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "mismo boilerplate CC0/CCPL."
+  },
+  {
+   "fichero": "valhalla_valhalla__master__COPYING",
+   "clave_repo": "valhalla_valhalla",
+   "tipo": "COPYING",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "Azure-Samples_azure-ai-travel-agents__main__LICENSE.md",
+   "clave_repo": "Azure-Samples_azure-ai-travel-agents",
+   "tipo": "LICENSE.md",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "IamWarlock_opentravel-crm__main__LICENSE",
+   "clave_repo": "IamWarlock_opentravel-crm",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  },
+  {
+   "fichero": "borski_travel-hacking-toolkit__main__LICENSE",
+   "clave_repo": "borski_travel-hacking-toolkit",
+   "tipo": "LICENSE",
+   "es_concesion": true,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "veredicto": "FALSO POSITIVO",
+   "por_que": "unica marca = `portions of the Software`, que es el BOILERPLATE VERBATIM de MIT/ISC sobre redistribucion, no una particion de alcance"
+  }
+ ]
+}

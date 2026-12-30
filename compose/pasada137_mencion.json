@@ -1,0 +1,681 @@
+{
+ "cota": "137-P1",
+ "n_cuerpos": 419,
+ "n_nombres_distintos": 405,
+ "convenios_de_nombre": {
+  "A": 9,
+  "B": 410
+ },
+ "ficheros_sin_tipo_resoluble": [],
+ "reparto_via_familia_FICHEROS": {
+  "NINGUNO": 213,
+  "TITULO": 95,
+  "CABECERA": 71,
+  "MENCIONADA": 39,
+  "PROCEDENCIA": 1
+ },
+ "reparto_via_familia_NOMBRES_DISTINTOS": {
+  "NINGUNO": 205,
+  "TITULO": 93,
+  "CABECERA": 68,
+  "MENCIONADA": 38,
+  "PROCEDENCIA": 1
+ },
+ "RE_DERIVACION_136": {
+  "la_136_publico": "38 de 405 por MENCION",
+  "hoy_nombres_distintos": 38,
+  "hoy_ficheros": 39,
+  "casa": true
+ },
+ "MENCIONADA_por_tipo": {
+  "README.md": 28,
+  "LICENSE": 5,
+  "THIRD_PARTY_LICENSES": 2,
+  "NOTICE.md": 2,
+  "LICENCE": 1
+ },
+ "clasificacion": {
+  "CON CONCESION PROPIA": 21,
+  "SOLO DECLARACION DE README": 11,
+  "ES FICHERO DE CONCESION, familia solo en el cuerpo": 6
+ },
+ "n_sin_concesion_propia": 17,
+ "prediccion_sellada_[8,18]": true,
+ "filas": [
+  {
+   "fichero": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+   "clave_repo": "0lucamarangon-qhse_green-claims-it",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": true,
+   "SPDX": null,
+   "bytes": 2082,
+   "veredicto": "ES FICHERO DE CONCESION, familia solo en el cuerpo",
+   "concesion_propia": [],
+   "titulo": "Questo repository usa due licenze. · 1. Script (cartella green-claims-it/scripts/): licenza MIT, testo qui sotto."
+  },
+  {
+   "fichero": "CMSgov_hpt-validator__main__README.md",
+   "clave_repo": "CMSgov_hpt-validator",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "CC0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 1444,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "CMSgov_hpt-validator__main__LICENSE.md",
+     "familia": "CC0",
+     "via": "CABECERA"
+    },
+    {
+     "fichero": "CMSgov_hpt-validator__main__LICENSE.md",
+     "familia": "CC0",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "# Hospital Price Transparency Validator · [![Version](https://img.shields.io/npm/v/@cmsgov/hpt-validator)](https://www.n"
+  },
+  {
+   "fichero": "CMSgov_hpt-validator-cli__main__README.md",
+   "clave_repo": "CMSgov_hpt-validator-cli",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "CC0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 4844,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "CMSgov_hpt-validator-cli__main__LICENSE.md",
+     "familia": "CC0",
+     "via": "CABECERA"
+    },
+    {
+     "fichero": "CMSgov_hpt-validator-cli__main__LICENSE.md",
+     "familia": "CC0",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "# Hospital Price Transparency CLI Validator · [![Version](https://img.shields.io/npm/v/@cmsgov/hpt-validator-cli)](https"
+  },
+  {
+   "fichero": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "clave_repo": "CarregaErvilhas_nap-dashboard",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "familia_por_mencion": "PolyForm-Noncommercial-1.0.0",
+   "CONCEDE": true,
+   "SPDX": "PolyForm-Noncommercial-1.0.0",
+   "bytes": 6495,
+   "veredicto": "ES FICHERO DE CONCESION, familia solo en el cuerpo",
+   "concesion_propia": [],
+   "titulo": "Postos PT — EV charging network analysis (Portugal) · Copyright (c) 2026 O Carro Elétrico / Fernando Miguel"
+  },
+  {
+   "fichero": "IamWarlock_opentravel-crm__main__README.md",
+   "clave_repo": "IamWarlock_opentravel-crm",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 2011,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "IamWarlock_opentravel-crm__main__LICENSE",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "# OpenTravel CRM · An open-source CRM and business management platform for travel agencies, tour operators, and destinat"
+  },
+  {
+   "fichero": "SebAlbert_osm2railML__master__LICENSE",
+   "clave_repo": "SebAlbert_osm2railML",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "familia_por_mencion": "GPL",
+   "CONCEDE": true,
+   "SPDX": null,
+   "bytes": 32892,
+   "veredicto": "ES FICHERO DE CONCESION, familia solo en el cuerpo",
+   "concesion_propia": [],
+   "titulo": "The source code in this repository is licensed under the GNU GPL · version 3, which is reproduced below."
+  },
+  {
+   "fichero": "TelivityAI_haip_THIRD_PARTY_LICENSES",
+   "clave_repo": "TelivityAI_haip",
+   "tipo": "THIRD_PARTY_LICENSES",
+   "convenio": "A",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 1274,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "TelivityAI_haip__main__LICENSE",
+     "familia": "Apache-2.0",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "No third-party model weights are redistributed in this repository. HAIP AI is · produced by a private build pipeline and"
+  },
+  {
+   "fichero": "TelivityAI_haip__main__THIRD_PARTY_LICENSES",
+   "clave_repo": "TelivityAI_haip",
+   "tipo": "THIRD_PARTY_LICENSES",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 1274,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "TelivityAI_haip__main__LICENSE",
+     "familia": "Apache-2.0",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "No third-party model weights are redistributed in this repository. HAIP AI is · produced by a private build pipeline and"
+  },
+  {
+   "fichero": "Y-66_Traveler__master__README.md",
+   "clave_repo": "Y-66_Traveler",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 11075,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "# 🌍 Agno-Based Travel Planning Agent System / 基于Agno的旅游规划智能体 · [![English](https://img.shields.io/badge/Language-English"
+  },
+  {
+   "fichero": "ZeroPass_dmrtd__master__README.md",
+   "clave_repo": "ZeroPass_dmrtd",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "LGPL",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 4716,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "## Dart library for ICAO Machine Readable Travel Documents standard - Biometric Passport · [![LGPL v3](https://img.shiel"
+  },
+  {
+   "fichero": "andya901_generic-ota-hotel-api-service__master__README.md",
+   "clave_repo": "andya901_generic-ota-hotel-api-service",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 857,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "Installation · ============"
+  },
+  {
+   "fichero": "apljacob_travel-agent__main__README.md",
+   "clave_repo": "apljacob_travel-agent",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "CC-BY-NC-4.0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 6864,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "apljacob_travel-agent__main__LICENSE",
+     "familia": "CC-BY-NC-4.0",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "# Travel Agent · A [Claude Code](https://claude.com/claude-code) skill that turns Claude into a world-class travel plann"
+  },
+  {
+   "fichero": "billpwchan_flyprint__main__README.md",
+   "clave_repo": "billpwchan_flyprint",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 6710,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "billpwchan_flyprint__main__LICENSE",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "<div align=\"center\"> · <img src=\"docs/assets/mark.svg\" width=\"76\" alt=\"\" />"
+  },
+  {
+   "fichero": "cascadiacollections_citibike.php__master__README.md",
+   "clave_repo": "cascadiacollections_citibike.php",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": true,
+   "SPDX": null,
+   "bytes": 3050,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "cascadiacollections_citibike.php__master__LICENSE",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "[![Build Status](https://travis-ci.org/KevinTCoughlin/citibike.php.png?branch=master)](https://travis-ci.org/KevinTCough"
+  },
+  {
+   "fichero": "drazen-citrus_tourist-guides-registry__main__README.md",
+   "clave_repo": "drazen-citrus_tourist-guides-registry",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 3911,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "<p align=\"center\"><a href=\"https://laravel.com\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/laravel/art/"
+  },
+  {
+   "fichero": "drazen-citrus_tourist-guides-registry__master__README.md",
+   "clave_repo": "drazen-citrus_tourist-guides-registry",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 3911,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "<p align=\"center\"><a href=\"https://laravel.com\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/laravel/art/"
+  },
+  {
+   "fichero": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__main__README.md",
+   "clave_repo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "CC-BY-4.0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 5109,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__main__LICENCE",
+     "familia": "CC-BY-4.0",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "# The European Digital Identity Wallet · ![Digital Identity for all Europeans - A personal digital wallet for EU citizen"
+  },
+  {
+   "fichero": "gotify_server__master__README.md",
+   "clave_repo": "gotify_server",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 3002,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "gotify_server__master__LICENSE",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "<p align=\"center\"> · <a href=\"https://github.com/gotify/logo\">"
+  },
+  {
+   "fichero": "headwaymaps_headway__master__README.md",
+   "clave_repo": "headwaymaps_headway",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "AGPL-3.0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 2424,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "headwaymaps_headway__main__LICENSE",
+     "familia": "Apache-2.0",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "# <p align=center>Headway</p> · <p align=center>"
+  },
+  {
+   "fichero": "hsdn_metar-taf__master__README.md",
+   "clave_repo": "hsdn_metar-taf",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "GPL",
+   "CONCEDE": true,
+   "SPDX": null,
+   "bytes": 2186,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "hsdn_metar-taf__master__LICENSE",
+     "familia": "GPL",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "## HSDN METAR/TAF Parser Class · This script is a PHP library which allows to parse the METAR and TAF code, and convert "
+  },
+  {
+   "fichero": "huizhi2026new_huitravel-mcp__main__README.md",
+   "clave_repo": "huizhi2026new_huitravel-mcp",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 2421,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "huizhi2026new_huitravel-mcp__main__LICENSE",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "# HuiTravel MCP · [中文说明](./README.zh-CN.md) | [English](./README.en.md)"
+  },
+  {
+   "fichero": "kelvinn_capparselib__master__LICENSE",
+   "clave_repo": "kelvinn_capparselib",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "familia_por_mencion": "MPL-1.1",
+   "CONCEDE": true,
+   "SPDX": null,
+   "bytes": 25755,
+   "veredicto": "ES FICHERO DE CONCESION, familia solo en el cuerpo",
+   "concesion_propia": [],
+   "titulo": "MOZILLA PUBLIC LICENSE · Version 1.1"
+  },
+  {
+   "fichero": "komoot_photon__master__README.md",
+   "clave_repo": "komoot_photon",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "Apache-2.0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 6270,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "# About photon · [![Continuous Integration](https://github.com/komoot/photon/workflows/CI/badge.svg)](https://github.com"
+  },
+  {
+   "fichero": "legalize-dev_legalize-eu__main__README.md",
+   "clave_repo": "legalize-dev_legalize-eu",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "CC0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 4863,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "legalize-dev_legalize-eu__main__LICENSE",
+     "familia": "MIT",
+     "via": "CABECERA"
+    },
+    {
+     "fichero": "legalize-dev_legalize-eu__main__LICENSE",
+     "familia": "MIT",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "# legalize-eu · European Union legislation in Markdown, version-controlled as a git repository."
+  },
+  {
+   "fichero": "lexifina_european-union-law__main__LICENSE",
+   "clave_repo": "lexifina_european-union-law",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "familia_por_mencion": "CC0",
+   "CONCEDE": true,
+   "SPDX": null,
+   "bytes": 2320,
+   "veredicto": "ES FICHERO DE CONCESION, familia solo en el cuerpo",
+   "concesion_propia": [],
+   "titulo": "The legal texts are acts of the European Union as published by the Publications Office of the European Union in · EUR-Le"
+  },
+  {
+   "fichero": "liketrek_TREK_NOTICE.md",
+   "clave_repo": "liketrek_TREK",
+   "tipo": "NOTICE.md",
+   "convenio": "A",
+   "familia_por_mencion": "ODbL",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 6876,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "liketrek_TREK__main__LICENSE",
+     "familia": "AGPL-3.0",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "# Third-party data & attributions · TREK bundles and uses third-party data that requires attribution."
+  },
+  {
+   "fichero": "liketrek_TREK__main__NOTICE.md",
+   "clave_repo": "liketrek_TREK",
+   "tipo": "NOTICE.md",
+   "convenio": "B",
+   "familia_por_mencion": "ODbL",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 6876,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "liketrek_TREK__main__LICENSE",
+     "familia": "AGPL-3.0",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "# Third-party data & attributions · TREK bundles and uses third-party data that requires attribution."
+  },
+  {
+   "fichero": "mater1996_travel-planning__main__README.md",
+   "clave_repo": "mater1996_travel-planning",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "PolyForm-Noncommercial-1.0.0",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 11803,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "mater1996_travel-planning__main__LICENSE",
+     "familia": "PolyForm-Noncommercial-1.0.0",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "# Travel Planning Plugin · 面向 Codex 的旅行研究与行程交付插件。它会先比较路线并让用户确认，再按需查询地图、交通、住宿、天气和社区体验，最后生成带来源的 `itinerary.json` 与可独立打开的响应"
+  },
+  {
+   "fichero": "medusajs_medusa__master__README.md",
+   "clave_repo": "medusajs_medusa",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 3859,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "medusajs_medusa__master__LICENSE",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "<p align=\"center\"> · <a href=\"https://www.medusajs.com\">"
+  },
+  {
+   "fichero": "moizkamran_ExcursioX__developMain__README.md",
+   "clave_repo": "moizkamran_ExcursioX",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 1450,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "![Banner](https://i.ibb.co/NszfZFN/Excursio-X-Banner.png) · # ExcursioX - Open Source Travel CRM"
+  },
+  {
+   "fichero": "n8n-io_n8n__master__README.md",
+   "clave_repo": "n8n-io_n8n",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "Sustainable-Use",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 3996,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "n8n-io_n8n__master__LICENSE.md",
+     "familia": "Sustainable-Use",
+     "via": "CABECERA"
+    }
+   ],
+   "titulo": "![Banner image](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/readme-banner.jpg) · # n8n – The Platform for"
+  },
+  {
+   "fichero": "noi-techpark_transmodel-api__main__README.md",
+   "clave_repo": "noi-techpark_transmodel-api",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "AGPL-3.0",
+   "CONCEDE": false,
+   "SPDX": "CC0-1.0",
+   "bytes": 4764,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "<!-- · SPDX-FileCopyrightText: NOI Techpark <digital@noi.bz.it>"
+  },
+  {
+   "fichero": "noi-techpark_transmodel-api__master__README.md",
+   "clave_repo": "noi-techpark_transmodel-api",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "AGPL-3.0",
+   "CONCEDE": false,
+   "SPDX": "CC0-1.0",
+   "bytes": 4764,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "<!-- · SPDX-FileCopyrightText: NOI Techpark <digital@noi.bz.it>"
+  },
+  {
+   "fichero": "openscope_openscope__master__README.md",
+   "clave_repo": "openscope_openscope",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 3789,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "openscope_openscope__master__LICENSE.md",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "[![openScope Current Release](https://img.shields.io/github/v/release/openscope/openscope.svg)](https://github.com/opens"
+  },
+  {
+   "fichero": "swlines_CIFReader__master__LICENCE",
+   "clave_repo": "swlines_CIFReader",
+   "tipo": "LICENCE",
+   "convenio": "B",
+   "familia_por_mencion": "GPL",
+   "CONCEDE": true,
+   "SPDX": null,
+   "bytes": 32607,
+   "veredicto": "ES FICHERO DE CONCESION, familia solo en el cuerpo",
+   "concesion_propia": [],
+   "titulo": "All files with exception of those listed below are under GPL v3. Files not · under GPL v3:"
+  },
+  {
+   "fichero": "valhalla_valhalla__master__README.md",
+   "clave_repo": "valhalla_valhalla",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 14936,
+   "veredicto": "CON CONCESION PROPIA",
+   "concesion_propia": [
+    {
+     "fichero": "valhalla_valhalla__master__COPYING",
+     "familia": "MIT",
+     "via": "TITULO"
+    }
+   ],
+   "titulo": "██▒   █▓ ▄▄▄       ██▓     ██░ ██  ▄▄▄       ██▓     ██▓    ▄▄▄ · ▓██░   █▒▒████▄    ▓██▒    ▓██░ ██▒▒████▄    ▓██▒    ▓"
+  },
+  {
+   "fichero": "yealexchen_flyai__main__README.md",
+   "clave_repo": "yealexchen_flyai",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 4815,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "# FlyAI · An open-source, AI-powered personal travel assistant built on [Fliggy MCP](https://github.com/anthropics/model"
+  },
+  {
+   "fichero": "yealexchen_flyai__master__README.md",
+   "clave_repo": "yealexchen_flyai",
+   "tipo": "README.md",
+   "convenio": "B",
+   "familia_por_mencion": "MIT",
+   "CONCEDE": false,
+   "SPDX": null,
+   "bytes": 4815,
+   "veredicto": "SOLO DECLARACION DE README",
+   "concesion_propia": [],
+   "titulo": "# FlyAI · An open-source, AI-powered personal travel assistant built on [Fliggy MCP](https://github.com/anthropics/model"
+  }
+ ]
+}

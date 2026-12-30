@@ -1,0 +1,35 @@
+{
+ "n_slugs": 221,
+ "n_consultados_OK": 219,
+ "n_errores_de_API": 2,
+ "errores_de_API": {
+  "osama-ata/Awesome-AECO": "gh: Validation Failed (HTTP 422)",
+  "yealexchen/flyai": "gh: Validation Failed (HTTP 422)"
+ },
+ "SIN_RESULTADO_en_el_indice_pero_ls_remote_OK": [],
+ "n_sin_resultado": 0,
+ "FULL_NAME_DISTINTO": {
+  "CUTR-at-USF/GTFS-OSM-Sync": "CUTR-at-USF/gtfs-osm-sync",
+  "OpenTripPlanner/OpenTripPlanner": "opentripplanner/OpenTripPlanner",
+  "virajmishra1/wander-agent": "VirajMishra1/wander-agent"
+ },
+ "solo_cambio_de_CAJA": {
+  "CUTR-at-USF/GTFS-OSM-Sync": "CUTR-at-USF/gtfs-osm-sync",
+  "OpenTripPlanner/OpenTripPlanner": "opentripplanner/OpenTripPlanner",
+  "virajmishra1/wander-agent": "VirajMishra1/wander-agent"
+ },
+ "RENOMBRES_reales": {},
+ "ARCHIVADOS": [
+  "CUTR-at-USF/GTFS-OSM-Sync",
+  "CUTR-at-USF/gtfs-realtime-validator",
+  "TransmodelEcosystem/NeTEx-Profile-EPIP",
+  "aisstream/aisstream",
+  "aisstream/example",
+  "cascadiacollections/citibike.php",
+  "ciaranmccormick/transidate",
+  "entur/osm-to-netex",
+  "judsonmitchell/ClinicCases",
+  "nick-knowles/NeTEx-XML"
+ ],
+ "n_archivados": 10
+}

@@ -1,0 +1,668 @@
+{
+ "cota": "137-P4",
+ "n_claves": 221,
+ "n_slugs": 221,
+ "claves_sin_slug_formable": [],
+ "n_resueltos": 221,
+ "n_resolubles": 221,
+ "tasa_resueltos_sobre_resolubles": 1.0,
+ "bar": ">= 0.95",
+ "bar_cumplida": true,
+ "repositorios_DESAPARECIDOS": {},
+ "otros_fallos": {},
+ "reparto_de_ramas_por_defecto": {
+  "main": 137,
+  "master": 59,
+  "develop": 11,
+  "19.0": 2,
+  "dev-2.x": 2,
+  "dev": 2,
+  "design-consid-multiversion": 2,
+  "python-port": 1,
+  "v2.4": 1,
+  "developMain": 1,
+  "next": 1,
+  "20.0": 1,
+  "beta": 1
+ },
+ "n_cuerpos_mal_archivados": 69,
+ "cuerpos_mal_archivados": [
+  {
+   "slug": "1012ayush/hospitality-cms",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "1012ayush_hospitality-cms__master__README.md"
+  },
+  {
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "Ashwinikumar1_NavigoAI_Voice_Agent_ADk__master__README.md"
+  },
+  {
+   "slug": "Benjamin-de-Pourquery/glint-host-registry",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "Benjamin-de-Pourquery_glint-host-registry__master__README.md"
+  },
+  {
+   "slug": "GIScience/openrouteservice",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "GIScience_openrouteservice__master__README.md"
+  },
+  {
+   "slug": "KXHXK/fieldpilot",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "KXHXK_fieldpilot__master__README.md"
+  },
+  {
+   "slug": "LAX0509/prospeccion-datos-abiertos",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "LAX0509_prospeccion-datos-abiertos__master__README.md"
+  },
+  {
+   "slug": "MENTZSchweiz/ojp-osdm-calculator",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "MENTZSchweiz_ojp-osdm-calculator__master__README.md"
+  },
+  {
+   "slug": "NOAA-EMC/NCEPLIBS-bufr",
+   "rama_guardada": "master",
+   "rama_por_defecto": "develop",
+   "fichero": "NOAA-EMC_NCEPLIBS-bufr__master__LICENSE.md"
+  },
+  {
+   "slug": "NOAA-EMC/NCEPLIBS-bufr",
+   "rama_guardada": "master",
+   "rama_por_defecto": "develop",
+   "fichero": "NOAA-EMC_NCEPLIBS-bufr__master__README.md"
+  },
+  {
+   "slug": "OpenTravel/opentravel-specifications",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "OpenTravel_opentravel-specifications__master__README.md"
+  },
+  {
+   "slug": "OpenTripPlanner/OpenTripPlanner",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev-2.x",
+   "fichero": "OpenTripPlanner_OpenTripPlanner__master__LICENSE"
+  },
+  {
+   "slug": "OpenTripPlanner/OpenTripPlanner",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev-2.x",
+   "fichero": "OpenTripPlanner_OpenTripPlanner__master__README.md"
+  },
+  {
+   "slug": "SEMICeu/STR-AP",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "SEMICeu_STR-AP__master__README.md"
+  },
+  {
+   "slug": "SebaVarshini/AI_Travel_Itinerary",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "SebaVarshini_AI_Travel_Itinerary__master__README.md"
+  },
+  {
+   "slug": "aisstream/aisstream",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "aisstream_aisstream__master__README.md"
+  },
+  {
+   "slug": "aisstream/example",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "aisstream_example__master__README.md"
+  },
+  {
+   "slug": "arjunprabhulal/adk-python-mcp-client",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "arjunprabhulal_adk-python-mcp-client__master__README.md"
+  },
+  {
+   "slug": "bis-med-it/pysdmx",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "bis-med-it_pysdmx__main__LICENSE"
+  },
+  {
+   "slug": "ciaranmccormick/transidate",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "ciaranmccormick_transidate__master__README.md"
+  },
+  {
+   "slug": "contextsprite/plugin-transitous",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "contextsprite_plugin-transitous__master__README.md"
+  },
+  {
+   "slug": "danpiz/MilhasAlerta",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "danpiz_MilhasAlerta__master__README.md"
+  },
+  {
+   "slug": "dinesh2432/AI_Powered_Tourism_Website",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "dinesh2432_AI_Powered_Tourism_Website__master__README.md"
+  },
+  {
+   "slug": "drazen-citrus/tourist-guides-registry",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "drazen-citrus_tourist-guides-registry__master__README.md"
+  },
+  {
+   "slug": "dsantana77/Master_Cadastur-vs-CNPJ",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "dsantana77_Master_Cadastur-vs-CNPJ__master__README.md"
+  },
+  {
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "eduardowanderleyde_turismo-brasil-lakehouse__master__README.md"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "rama_guardada": "master",
+   "rama_por_defecto": "python-port",
+   "fichero": "egite_E-s-VRS-Database-Updater__master__LICENSE.txt"
+  },
+  {
+   "slug": "esakrissa/hotels_mcp_server",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "esakrissa_hotels_mcp_server__master__README.md"
+  },
+  {
+   "slug": "etalab/transport-profil-netex-fr",
+   "rama_guardada": "main",
+   "rama_por_defecto": "v2.4",
+   "fichero": "etalab_transport-profil-netex-fr__main__README.md"
+  },
+  {
+   "slug": "etalab/transport-profil-netex-fr",
+   "rama_guardada": "master",
+   "rama_por_defecto": "v2.4",
+   "fichero": "etalab_transport-profil-netex-fr__master__README.md"
+  },
+  {
+   "slug": "headwaymaps/headway",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "headwaymaps_headway__master__README.md"
+  },
+  {
+   "slug": "iZiTTMarvin/OpenTravelQA",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "iZiTTMarvin_OpenTravelQA__master__README.md"
+  },
+  {
+   "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "jacoco-jambo_unofficial-eudi-hub-de-transparency-api-viewer__master__README.md"
+  },
+  {
+   "slug": "jerramirez1/proyectornt",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "jerramirez1_proyectornt__master__README.md"
+  },
+  {
+   "slug": "martincito306/rnt-turismo-bi",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "martincito306_rnt-turismo-bi__master__README.md"
+  },
+  {
+   "slug": "medusajs/medusa",
+   "rama_guardada": "master",
+   "rama_por_defecto": "develop",
+   "fichero": "medusajs_medusa__master__LICENSE"
+  },
+  {
+   "slug": "medusajs/medusa",
+   "rama_guardada": "master",
+   "rama_por_defecto": "develop",
+   "fichero": "medusajs_medusa__master__README.md"
+  },
+  {
+   "slug": "megumi-ben/marco-polo.skill",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "megumi-ben_marco-polo.skill__master__README.md"
+  },
+  {
+   "slug": "nbellocam/travel-agent",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "nbellocam_travel-agent__master__README.md"
+  },
+  {
+   "slug": "noi-techpark/transmodel-api",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "noi-techpark_transmodel-api__master__README.md"
+  },
+  {
+   "slug": "novuhq/novu",
+   "rama_guardada": "main",
+   "rama_por_defecto": "next",
+   "fichero": "novuhq_novu__main__LICENSE"
+  },
+  {
+   "slug": "novuhq/novu",
+   "rama_guardada": "main",
+   "rama_por_defecto": "next",
+   "fichero": "novuhq_novu__main__README.md"
+  },
+  {
+   "slug": "odoo/odoo",
+   "rama_guardada": "master",
+   "rama_por_defecto": "20.0",
+   "fichero": "odoo_odoo__master__LICENSE"
+  },
+  {
+   "slug": "odoo/odoo",
+   "rama_guardada": "master",
+   "rama_por_defecto": "20.0",
+   "fichero": "odoo_odoo__master__README.md"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "rama_guardada": "master",
+   "rama_por_defecto": "design-consid-multiversion",
+   "fichero": "oijauregui_ehdsimaging-r4__master__LICENSE"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "rama_guardada": "master",
+   "rama_por_defecto": "design-consid-multiversion",
+   "fichero": "oijauregui_ehdsimaging-r5__master__LICENSE"
+  },
+  {
+   "slug": "openimis/openimis-be_py",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "openimis_openimis-be_py__main__LICENSE.md"
+  },
+  {
+   "slug": "openimis/openimis-be_py",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "openimis_openimis-be_py__main__README.md"
+  },
+  {
+   "slug": "openimis/openimis-dist_dkr",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "openimis_openimis-dist_dkr__main__LICENSE.md"
+  },
+  {
+   "slug": "openimis/openimis-dist_dkr",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "openimis_openimis-dist_dkr__main__README.md"
+  },
+  {
+   "slug": "openimis/openimis-fe_js",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "openimis_openimis-fe_js__main__LICENSE.md"
+  },
+  {
+   "slug": "openimis/openimis-fe_js",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "openimis_openimis-fe_js__main__README.md"
+  },
+  {
+   "slug": "openscope/openscope",
+   "rama_guardada": "master",
+   "rama_por_defecto": "develop",
+   "fichero": "openscope_openscope__master__LICENSE.md"
+  },
+  {
+   "slug": "openscope/openscope",
+   "rama_guardada": "master",
+   "rama_por_defecto": "develop",
+   "fichero": "openscope_openscope__master__README.md"
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev-2.x",
+   "fichero": "opentripplanner_OpenTripPlanner__master__README.md"
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev-2.x",
+   "fichero": "opentripplanner_OpenTripPlanner__master__LICENSE"
+  },
+  {
+   "slug": "opentripplanner/OpenTripPlanner",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev-2.x",
+   "fichero": "opentripplanner_OpenTripPlanner__master__README.md"
+  },
+  {
+   "slug": "poznan-ai-transit/ztm-mcp-server",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "poznan-ai-transit_ztm-mcp-server__master__README.md"
+  },
+  {
+   "slug": "prhost/fnrh-sdk",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "prhost_fnrh-sdk__master__README.md"
+  },
+  {
+   "slug": "public-transport/transitous",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "public-transport_transitous__master__README.md"
+  },
+  {
+   "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "qandos-git_AFRD-arabic-fake-reviews-dataset__master__README.md"
+  },
+  {
+   "slug": "shouzhuoshouzhuo/FloatTrip",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "shouzhuoshouzhuo_FloatTrip__master__README.md"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "usdot-jpo-ode_wzdx__main__LICENSE"
+  },
+  {
+   "slug": "ushahidi/platform",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "ushahidi_platform__main__LICENSE.md"
+  },
+  {
+   "slug": "ushahidi/platform",
+   "rama_guardada": "main",
+   "rama_por_defecto": "develop",
+   "fichero": "ushahidi_platform__main__README.md"
+  },
+  {
+   "slug": "wiedehopf/readsb",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev",
+   "fichero": "wiedehopf_readsb__master__COPYING"
+  },
+  {
+   "slug": "wiedehopf/readsb",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev",
+   "fichero": "wiedehopf_readsb__master__LICENSE"
+  },
+  {
+   "slug": "wiedehopf/readsb",
+   "rama_guardada": "master",
+   "rama_por_defecto": "dev",
+   "fichero": "wiedehopf_readsb__master__README.md"
+  },
+  {
+   "slug": "yealexchen/flyai",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "yealexchen_flyai__master__README.md"
+  },
+  {
+   "slug": "yichunfu5-prog/travel-agent",
+   "rama_guardada": "master",
+   "rama_por_defecto": "main",
+   "fichero": "yichunfu5-prog_travel-agent__master__README.md"
+  }
+ ],
+ "ramas_por_defecto": {
+  "0chu0/Triply-travel-planner": "master",
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk": "main",
+  "BISONNL/NeTEx-NL": "master",
+  "AxelUser/carry-fit": "main",
+  "Azure-Samples/azure-ai-travel-agents": "main",
+  "1012ayush/hospitality-cms": "main",
+  "0lucamarangon-qhse/green-claims-it": "main",
+  "Bahmni/openmrs-module-bahmniapps": "master",
+  "Benjamin-de-Pourquery/glint-host-registry": "main",
+  "CIA-Oceanix/GeoTrackNet": "master",
+  "CarregaErvilhas/nap-dashboard": "main",
+  "CUTR-at-USF/gtfs-realtime-validator": "master",
+  "CMSgov/hpt-validator": "main",
+  "ClickHouse/adsb.exposed": "main",
+  "CMSgov/hpt-validator-cli": "main",
+  "CUTR-at-USF/GTFS-OSM-Sync": "master",
+  "Felix-au/SyncZen-Cloud": "main",
+  "EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer": "main",
+  "Hsuant/LifeLens": "main",
+  "HL7/fhir-ips": "master",
+  "IamWarlock/opentravel-crm": "main",
+  "HL7/davinci-pas": "master",
+  "Jxck-S/plane-notify": "main",
+  "GIScience/openrouteservice": "main",
+  "KXHXK/fieldpilot": "main",
+  "Kamra-PMS/kamra-pms": "develop",
+  "KDE/itinerary": "master",
+  "LAX0509/prospeccion-datos-abiertos": "main",
+  "MikkoParkkola/trvl": "main",
+  "LetsFG/LetsFG": "main",
+  "MENTZSchweiz/ojp-osdm-calculator": "main",
+  "Matdata-eu/slides-telematics-xsd-source-issues": "main",
+  "MissiaL/travel-search-ru-mcp": "main",
+  "MobilityData/gbfs": "master",
+  "MobilityData/mobility-database-catalogs": "main",
+  "OCA/l10n-brazil": "19.0",
+  "NOAA-MDL/iwxxm-us-modelling": "main",
+  "OCA/l10n-mexico": "19.0",
+  "MobilityData/awesome-transit": "master",
+  "NOAA-EMC/NCEPLIBS-bufr": "develop",
+  "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli": "master",
+  "OneBusAway/onebusaway-application-modules": "main",
+  "OpenTravel/opentravel-specifications": "main",
+  "Qloapps/QloApps": "develop",
+  "SEMICeu/STR-AP": "main",
+  "RCushmaniii/expat-driver-license-prep": "main",
+  "OpenTripPlanner/OpenTripPlanner": "dev-2.x",
+  "Project-OSRM/osrm-backend": "master",
+  "SebAlbert/osm2railML": "master",
+  "SauloCruz/TipPool": "main",
+  "SebaVarshini/AI_Travel_Itinerary": "main",
+  "Speicherstadt/belegt": "main",
+  "SuperQuentin/UnitSportSwitzerland": "main",
+  "TadaSoftware/PyNFe": "main",
+  "TaskarCenterAtUW/workspaces-backend": "main",
+  "TaskarCenterAtUW/AccessMap": "main",
+  "TracksideTransport/gtfs-mcp": "main",
+  "Traewelling/transitous-licenses": "main",
+  "TelivityAI/haip": "main",
+  "Traewelling/transitous-wikidata-operator-matching": "main",
+  "TransmodelEcosystem/NeTEx-Profile-EPIP": "master",
+  "WSDOT/wzdx.models": "main",
+  "Trunks820/Yuntu": "main",
+  "Y-66/Traveler": "master",
+  "ZUGFeRD/mustangproject": "master",
+  "YONHKAN11/child-abduction-family-law-research": "master",
+  "ZhenyuanPAN822/medbill-remedy-workbench": "main",
+  "ZeroPass/dmrtd": "master",
+  "adamf/wholesky": "main",
+  "abenassi/argentina-data-mcp": "master",
+  "aisstream/aisstream": "main",
+  "adamf/jetway": "main",
+  "aisstream/example": "main",
+  "andya901/generic-ota-hotel-api-service": "master",
+  "aixm/browser": "main",
+  "arielff3/br-health-kit": "main",
+  "asdfghj1237890/mini-macau": "master",
+  "apljacob/travel-agent": "main",
+  "arjunprabhulal/adk-python-mcp-client": "main",
+  "atlas-doc/atlas-flight-booking-skill": "main",
+  "automationsmanufaktur-labs/open-invoice-germany": "main",
+  "billpwchan/flyprint": "main",
+  "borski/travel-hacking-toolkit": "main",
+  "bis-med-it/pysdmx": "develop",
+  "cgarza880615/erp-agencia-viajes": "main",
+  "cleven12/tanzania-tourism-cms": "main",
+  "chris-dworschak/acled.api": "master",
+  "cascadiacollections/citibike.php": "master",
+  "ciaranmccormick/transidate": "main",
+  "contentauth/c2pa-rs": "main",
+  "contextsprite/plugin-transitous": "main",
+  "cotletdev/omio-api-mcp-server": "main",
+  "cran/ssimparser": "master",
+  "danpiz/MilhasAlerta": "main",
+  "ddoeppner/awesome-one-record": "main",
+  "dinesh2432/AI_Powered_Tourism_Website": "main",
+  "digital-druid/hoteldruid": "master",
+  "eduardowanderleyde/turismo-brasil-lakehouse": "main",
+  "drazen-citrus/tourist-guides-registry": "main",
+  "dsantana77/Master_Cadastur-vs-CNPJ": "main",
+  "efphe/ZaK": "master",
+  "egite/E-s-VRS-Database-Updater": "python-port",
+  "embabel/embabel-agent": "main",
+  "etalab/transport-profil-netex-fr": "v2.4",
+  "erenariel/konaklamaflow": "main",
+  "enroute-mobi/ara": "master",
+  "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework": "main",
+  "esakrissa/hotels_mcp_server": "main",
+  "flaviorighi/ha-flight-prices": "main",
+  "gadec-uk/departures-board": "main",
+  "entur/osm-to-netex": "master",
+  "gotify/server": "master",
+  "gpgoodman/ridb-normalizer": "main",
+  "headwaymaps/headway": "main",
+  "gtfs-zone/gtfs-zone-feed-list": "main",
+  "howl-anderson/ATIS_dataset": "master",
+  "hove-io/navitia": "dev",
+  "hsdn/metar-taf": "master",
+  "hyperknot/openfreemap": "main",
+  "huizhi2026new/huitravel-mcp": "main",
+  "iZiTTMarvin/OpenTravelQA": "main",
+  "ilostat/Rilostat": "master",
+  "interline-io/transitland-lib": "main",
+  "ivannikolovbg/repull-channel-manager": "main",
+  "itsleeds/openraildata": "main",
+  "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer": "main",
+  "jalbertbowden/usda-aphis-data": "master",
+  "jembi/openhim-core-js": "master",
+  "jeangnc/us-visa-bot": "main",
+  "jerramirez1/proyectornt": "main",
+  "judsonmitchell/ClinicCases": "master",
+  "kelvinn/capparselib": "master",
+  "jpatokal/openflights": "master",
+  "komoot/photon": "master",
+  "kish210/airload": "main",
+  "ledger/ledger": "main",
+  "legalize-dev/legalize-eu": "main",
+  "ledgersmb/LedgerSMB": "master",
+  "liketrek/TREK": "main",
+  "lexifina/european-union-law": "main",
+  "mak4lab/aphis-pet-travel-data": "main",
+  "mantrabrain/yatra": "master",
+  "markchweya/sdmx-data-mcp": "main",
+  "martincito306/rnt-turismo-bi": "main",
+  "lyestarzalt/x-dispatch": "main",
+  "mater1996/travel-planning": "main",
+  "mborsetti/airportsdata": "main",
+  "mgoberfield/GIFTs": "master",
+  "michaelpersonal/trip-optimizer": "master",
+  "motis-project/motis": "master",
+  "megumi-ben/marco-polo.skill": "main",
+  "moizkamran/ExcursioX": "developMain",
+  "muchaisam/Tours-Travel": "main",
+  "medusajs/medusa": "develop",
+  "nbellocam/travel-agent": "main",
+  "n8n-io/n8n": "master",
+  "nick-knowles/NeTEx-XML": "master",
+  "noi-techpark/transmodel-api": "main",
+  "novuhq/novu": "next",
+  "oeg-upm/transmodel-ontology": "master",
+  "muneeb-io/skycargo-oss": "main",
+  "oijauregui/ehdsimaging-r4": "design-consid-multiversion",
+  "open-condo-software/condo": "main",
+  "openimis/openimis-be_py": "develop",
+  "openimis/openimis-dist_dkr": "develop",
+  "openimis/openimis-fe_js": "develop",
+  "oijauregui/ehdsimaging-r5": "design-consid-multiversion",
+  "openmobilityfoundation/mobility-data-specification": "main",
+  "openmrs/openmrs-core": "master",
+  "openscope/openscope": "develop",
+  "odoo/odoo": "20.0",
+  "opentripplanner/OpenTripPlanner": "dev-2.x",
+  "osama-ata/Awesome-AECO": "main",
+  "openstr-protocol/protocol": "main",
+  "optgeo/mmx-gtfs": "main",
+  "peeraseepat-cell/open-hotel-pms": "main",
+  "phax/phive-rules": "master",
+  "phpvms/phpvms": "main",
+  "philbob500/transitous-cli": "master",
+  "planarnetwork/gb-transit": "master",
+  "prhost/fnrh-sdk": "main",
+  "planarnetwork/raptor": "master",
+  "public-transport/transitous": "main",
+  "poznan-ai-transit/ztm-mcp-server": "main",
+  "python-metar/python-metar": "main",
+  "qandos-git/AFRD-arabic-fake-reviews-dataset": "main",
+  "quankiquanki/skytrax-reviews-dataset": "master",
+  "realtimetrains/nr-reference-data": "main",
+  "rmickel81/SES-Hospedajes-API": "main",
+  "ropensci/rcites": "main",
+  "rneubauer/apx": "main",
+  "ryersondmp/sa11y": "master",
+  "sansastra/Anomaly-Detection": "main",
+  "schwehr/libais": "main",
+  "senatroxx/OpenKos": "main",
+  "sebastienrousseau/camt053": "main",
+  "sfomuseum/go-bcbp": "main",
+  "sozialhelden/wheelmap-frontend": "beta",
+  "spdx/license-list-data": "main",
+  "shouzhuoshouzhuo/FloatTrip": "main",
+  "stayingapi/hotel-mcp": "main",
+  "tbsalling/aismessages": "master",
+  "thiagodsti/partiu": "main",
+  "swlines/CIFReader": "master",
+  "tsegers/opendeco": "main",
+  "uscensusbureau/us-census-bureau-data-api-mcp": "main",
+  "usdot-jpo-ode/wzdx": "develop",
+  "vacationrentalprotocol/vrp-spec": "main",
+  "vradarserver/standing-data": "main",
+  "valhalla/valhalla": "master",
+  "virajmishra1/wander-agent": "main",
+  "ushahidi/platform": "develop",
+  "visa/trusted-agent-protocol": "main",
+  "wiedehopf/readsb": "dev",
+  "wiedehopf/tar1090": "master",
+  "w3c/baggage": "main",
+  "wmixvideo/nfe": "master",
+  "yichunfu5-prog/travel-agent": "main",
+  "yealexchen/flyai": "main",
+  "y8y-hq/llms-txt-for-hotels": "main",
+  "zainalshanan/thebookingkit": "main"
+ }
+}

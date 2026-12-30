@@ -1,0 +1,188 @@
+{
+ "defecto": "137-D4",
+ "bar_de_la_136": "«0 regresiones DE FAMILIA» -- medida sobre el campo que el arreglo NO cambiaba",
+ "n_cuerpos": 419,
+ "n_veredictos_iguales": 407,
+ "n_veredictos_que_CAMBIAN": 12,
+ "REGRESIONES_v6_concede_v8_NO": 2,
+ "ganancias_v6_NO_v8_concede": 10,
+ "familias_de_las_regresiones": {
+  "OSL-3.0": 2
+ },
+ "repositorios_afectados": [
+  "Qloapps_QloApps"
+ ],
+ "n_repositorios_afectados": 1,
+ "detalle_regresiones": [
+  {
+   "fichero": "Qloapps_QloApps_LICENSE.md",
+   "clave_repo": "Qloapps_QloApps",
+   "tipo": "LICENSE.md",
+   "familia_v8": "OSL-3.0",
+   "via": "TITULO",
+   "v6_CONCEDE": true,
+   "v8_CONCEDE": false,
+   "verbos_v6": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "verbos_v8": [],
+   "titulo": "Open Software License (\"OSL\") v. 3.0 · This Open Software License (the \"License\") applies to any original work of author"
+  },
+  {
+   "fichero": "Qloapps_QloApps__develop__LICENSE.md",
+   "clave_repo": "Qloapps_QloApps",
+   "tipo": "LICENSE.md",
+   "familia_v8": "OSL-3.0",
+   "via": "TITULO",
+   "v6_CONCEDE": true,
+   "v8_CONCEDE": false,
+   "verbos_v6": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ],
+   "verbos_v8": [],
+   "titulo": "Open Software License (\"OSL\") v. 3.0 · This Open Software License (the \"License\") applies to any original work of author"
+  }
+ ],
+ "detalle_ganancias": [
+  {
+   "fichero": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "clave_repo": "CarregaErvilhas_nap-dashboard",
+   "tipo": "LICENSE",
+   "familia_v8": "PolyForm-Noncommercial-1.0.0",
+   "via": "MENCIONADA",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "Postos PT — EV charging network analysis (Portugal) · Copyright (c) 2026 O Carro Elétrico / Fernando Miguel"
+  },
+  {
+   "fichero": "Jxck-S_plane-notify__main__LICENSE",
+   "clave_repo": "Jxck-S_plane-notify",
+   "tipo": "LICENSE",
+   "familia_v8": "Elastic-2.0",
+   "via": "PROCEDENCIA",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "# Plane Notify Source-Available License 1.0 · Copyright (c) Jack Sweeney and GRNDCTRL LLC. All rights reserved except as"
+  },
+  {
+   "fichero": "MikkoParkkola_trvl__main__LICENSE",
+   "clave_repo": "MikkoParkkola_trvl",
+   "tipo": "LICENSE",
+   "familia_v8": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "# PolyForm Noncommercial License 1.0.0 · <https://polyformproject.org/licenses/noncommercial/1.0.0>"
+  },
+  {
+   "fichero": "SauloCruz_TipPool__main__LICENSE",
+   "clave_repo": "SauloCruz_TipPool",
+   "tipo": "LICENSE",
+   "familia_v8": "Elastic-2.0",
+   "via": "CABECERA",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "Copyright (c) 2026 Saulo Cruz · Elastic License 2.0"
+  },
+  {
+   "fichero": "abenassi_argentina-data-mcp__master__LICENSE",
+   "clave_repo": "abenassi_argentina-data-mcp",
+   "tipo": "LICENSE",
+   "familia_v8": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "# PolyForm Noncommercial License 1.0.0 · <https://polyformproject.org/licenses/noncommercial/1.0.0>"
+  },
+  {
+   "fichero": "cotletdev_omio-api-mcp-server__main__LICENSE",
+   "clave_repo": "cotletdev_omio-api-mcp-server",
+   "tipo": "LICENSE",
+   "familia_v8": "Elastic-2.0",
+   "via": "TITULO",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "Elastic License 2.0 · URL: https://www.elastic.co/licensing/elastic-license"
+  },
+  {
+   "fichero": "jeangnc_us-visa-bot__main__LICENSE",
+   "clave_repo": "jeangnc_us-visa-bot",
+   "tipo": "LICENSE",
+   "familia_v8": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "# PolyForm Noncommercial License 1.0.0 · <https://polyformproject.org/licenses/noncommercial/1.0.0>"
+  },
+  {
+   "fichero": "mater1996_travel-planning__main__LICENSE",
+   "clave_repo": "mater1996_travel-planning",
+   "tipo": "LICENSE",
+   "familia_v8": "PolyForm-Noncommercial-1.0.0",
+   "via": "TITULO",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "# PolyForm Noncommercial License 1.0.0 · <https://polyformproject.org/licenses/noncommercial/1.0.0>"
+  },
+  {
+   "fichero": "n8n-io_n8n__master__LICENSE.md",
+   "clave_repo": "n8n-io_n8n",
+   "tipo": "LICENSE.md",
+   "familia_v8": "Sustainable-Use",
+   "via": "CABECERA",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "# License · Portions of this software are licensed as follows:"
+  },
+  {
+   "fichero": "cgarza880615_erp-agencia-viajes__main__LICENSE.md",
+   "clave_repo": "cgarza880615_erp-agencia-viajes",
+   "tipo": "LICENSE.md",
+   "familia_v8": "PolyForm-Noncommercial-1.0.0",
+   "via": "CABECERA",
+   "v6_CONCEDE": false,
+   "v8_CONCEDE": true,
+   "verbos_v6": [],
+   "verbos_v8": [
+    "source-available: «the licensor grants you»"
+   ],
+   "titulo": "Required Notice: Copyright Carlos Alberto Garza Rodríguez (contacto: carlos.garza88@gmail.com) · # PolyForm Noncommercia"
+  }
+ ]
+}

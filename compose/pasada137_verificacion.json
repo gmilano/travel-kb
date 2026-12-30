@@ -1,0 +1,738 @@
+[
+ {
+  "slug": "JourniOne-ai/JourniOne-Planning-Skills",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。",
+   "full_name": "JourniOne-ai/JourniOne-Planning-Skills",
+   "license": "MIT",
+   "pushed_at": "2026-11-25T09:24:52Z",
+   "stars": 1218
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 1066,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "MIT License · Copyright (c) 2026 JourniOne"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "Kamra-PMS/kamra-pms",
+  "rama_por_defecto": "develop",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Free, open-source hotel PMS: no licence fee, no per-room pricing, you own the data. Front desk, booking engine, folios & tax, POS, housekeeping, banquets for hotels, resorts and villas. Agentic AI-ready: governed MCP so Claude or ChatGPT can run the desk. Apache-2.0, built on Frappe.",
+   "full_name": "Kamra-PMS/kamra-pms",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-30T16:13:31Z",
+   "stars": 191
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "license.txt": {
+    "bytes": 11358,
+    "familia_NOMBRADA": "Apache-2.0",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "Apache §2: «each Contributor (hereby) grants»",
+     "MPL: «hereby granted … by each Contributor»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»",
+     "«See the LICENSE file»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Apache License · Version 2.0, January 2004"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "OrbisAPI/travel-mcp",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "500+ travel APIs for AI agents — flights, hotels, destinations. Pay per call with USDC via x402.",
+   "full_name": "OrbisAPI/travel-mcp",
+   "license": "(ninguna)",
+   "pushed_at": "2026-06-08T15:24:30Z",
+   "stars": 3
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {},
+  "n_concesiones": 0
+ },
+ {
+  "slug": "Qloapps/QloApps",
+  "rama_por_defecto": "develop",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.",
+   "full_name": "Qloapps/QloApps",
+   "license": "OSL-3.0",
+   "pushed_at": "2026-12-15T11:02:04Z",
+   "stars": 14745
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE.md": {
+    "bytes": 10365,
+    "familia_NOMBRADA": "OSL-3.0",
+    "via_familia": "TITULO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Open Software License (\"OSL\") v. 3.0 · This Open Software License (the \"License\") applies to any original work of author"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "TelivityAI/haip",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "HAIP (Hotel AI Platform) — Open-source, API-first hotel PMS. TypeScript/Node.js/NestJS.",
+   "full_name": "TelivityAI/haip",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-24T22:03:35Z",
+   "stars": 73
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 10760,
+    "familia_NOMBRADA": "Apache-2.0",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "Apache §2: «each Contributor (hereby) grants»",
+     "MPL: «hereby granted … by each Contributor»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»",
+     "«See the LICENSE file»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Apache License · Version 2.0, January 2004"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "TelivityAI/otaip",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Open Travel AI Platform — domain-specific AI agent orchestration for the travel industry",
+   "full_name": "TelivityAI/otaip",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-29T04:47:24Z",
+   "stars": 50
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 11357,
+    "familia_NOMBRADA": "Apache-2.0",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "Apache §2: «each Contributor (hereby) grants»",
+     "MPL: «hereby granted … by each Contributor»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»",
+     "«See the LICENSE file»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Apache License · Version 2.0, January 2004"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "alibaba-flyai/flyai-skill",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "fly ai agent skill",
+   "full_name": "alibaba-flyai/flyai-skill",
+   "license": "MIT",
+   "pushed_at": "2026-11-30T02:23:27Z",
+   "stars": 1322
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 1070,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "MIT License · Copyright (c) 2026 alibaba-flyai"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "apache/ofbiz-framework",
+  "rama_por_defecto": "trunk",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Apache OFBiz is an open source ERP. It includes business applications for accounting, orders, purchasing, inventory and warehouse management, manufacturing and CRM, on a framework for building enterprise solutions.",
+   "full_name": "apache/ofbiz-framework",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-26T13:35:18Z",
+   "stars": 1194
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 11906,
+    "familia_NOMBRADA": "Apache-2.0",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "Apache §2: «each Contributor (hereby) grants»",
+     "MPL: «hereby granted … by each Contributor»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»",
+     "«See the LICENSE file»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Apache License · Version 2.0, January 2004"
+   },
+   "NOTICE": {
+    "bytes": 166,
+    "familia_NOMBRADA": null,
+    "via_familia": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": null,
+    "titulo": "Apache OFBiz · Copyright 2001-2026 The Apache Software Foundation"
+   }
+  },
+  "n_concesiones": 2
+ },
+ {
+  "slug": "ben4mn/amadeus-mcp",
+  "rama_por_defecto": null,
+  "existencia": "ERROR: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ {
+  "slug": "gondola-ai/gondola-mcp",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Cash-vs-award travel search MCP — hotels, flights, and rental cars across every major loyalty program, with cents-per-point valuations, loyalty tracking, and direct booking.",
+   "full_name": "gondola-ai/gondola-mcp",
+   "license": "MIT",
+   "pushed_at": "2026-11-24T19:25:46Z",
+   "stars": 13
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 1067,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "MIT License · Copyright (c) 2026 Gondola AI"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "graphhopper/graphhopper",
+  "rama_por_defecto": "master",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server.",
+   "full_name": "graphhopper/graphhopper",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-30T14:58:56Z",
+   "stars": 6874
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE.txt": {
+    "bytes": 11359,
+    "familia_NOMBRADA": "Apache-2.0",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "Apache §2: «each Contributor (hereby) grants»",
+     "MPL: «hereby granted … by each Contributor»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»",
+     "«See the LICENSE file»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Apache License · Version 2.0, January 2004"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "gs-ysingh/travel-mcp-server",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": null,
+   "full_name": "gs-ysingh/travel-mcp-server",
+   "license": "(ninguna)",
+   "pushed_at": "2026-02-20T03:50:20Z",
+   "stars": 16
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {},
+  "n_concesiones": 0
+ },
+ {
+  "slug": "hcengineering/platform",
+  "rama_por_defecto": "develop",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
+   "full_name": "hcengineering/platform",
+   "license": "EPL-2.0",
+   "pushed_at": "2026-11-09T14:14:12Z",
+   "stars": 28417
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 14197,
+    "familia_NOMBRADA": "EPL-2.0",
+    "via_familia": "TITULO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Eclipse Public License - v 2.0 · THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "komoot/photon",
+  "rama_por_defecto": "master",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "an open source geocoder for openstreetmap data",
+   "full_name": "komoot/photon",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-28T20:16:21Z",
+   "stars": 3310
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 11357,
+    "familia_NOMBRADA": "Apache-2.0",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "Apache §2: «each Contributor (hereby) grants»",
+     "MPL: «hereby granted … by each Contributor»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»",
+     "«See the LICENSE file»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "Apache License · Version 2.0, January 2004"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "krayin/laravel-crm",
+  "rama_por_defecto": "2.2",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
+   "full_name": "krayin/laravel-crm",
+   "license": "MIT",
+   "pushed_at": "2026-12-28T07:53:13Z",
+   "stars": 24468
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 1078,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "MIT License · Copyright 2010-2025, Webkul Software"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "liketrek/TREK",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+   "full_name": "liketrek/TREK",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-29T13:31:19Z",
+   "stars": 16683
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 34523,
+    "familia_NOMBRADA": "AGPL-3.0",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "GPL/AGPL/LGPL: articulado operativo",
+     "FSF aviso corto: «is free software: you can redistribute it and/or modify»"
+    ],
+    "punteros": [
+     "«under the terms of the GNU …»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "GNU AFFERO GENERAL PUBLIC LICENSE · Version 3, 19 November 2007"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "michaelpersonal/trip-optimizer",
+  "rama_por_defecto": "master",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Autonomously optimize travel plans using the autoresearch pattern",
+   "full_name": "michaelpersonal/trip-optimizer",
+   "license": "(ninguna)",
+   "pushed_at": "2026-04-02T00:51:46Z",
+   "stars": 36
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {},
+  "n_concesiones": 0
+ },
+ {
+  "slug": "motis-project/motis",
+  "rama_por_defecto": "master",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "multimodal routing, geocoding, and map tiles",
+   "full_name": "motis-project/motis",
+   "license": "MIT",
+   "pushed_at": "2026-12-30T00:41:13Z",
+   "stars": 667
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 1070,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "MIT License · Copyright (c) 2024 MOTIS Project"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "negm17111995/mcp-server",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Remote MCP server for hotel and flight search on MAQAMI (3M+ hotels). Search live rates, read hotel details, then send the customer a secure checkout link on book.maqami.co. Streamable HTTP, no API key.",
+   "full_name": "negm17111995/mcp-server",
+   "license": "MIT",
+   "pushed_at": "2026-10-17T12:28:48Z",
+   "stars": 2
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 1080,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "MIT License · Copyright (c) 2026 MAQAMI LLC (Ahmed Nejm)"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "oai/sig-travel",
+  "rama_por_defecto": "main",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "A repo for managing the travel working group within the OpenAPI Initiative (OAI)",
+   "full_name": "OAI/sig-travel",
+   "license": "(ninguna)",
+   "pushed_at": "2021-11-18T15:06:13Z",
+   "stars": 10
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {},
+  "n_concesiones": 0
+ },
+ {
+  "slug": "odoo/odoo",
+  "rama_por_defecto": "20.0",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Odoo. Open Source Apps To Grow Your Business.",
+   "full_name": "odoo/odoo",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-30T17:43:18Z",
+   "stars": 56767
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 43529,
+    "familia_NOMBRADA": "LGPL-3.0",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "GPL/AGPL/LGPL: articulado operativo",
+     "FSF aviso corto: «is free software: you can redistribute it and/or modify»"
+    ],
+    "punteros": [
+     "«under the terms of the GNU …»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "For copyright information, please see the COPYRIGHT file. · Odoo is published under the GNU LESSER GENERAL PUBLIC LICENS"
+   },
+   "COPYRIGHT": {
+    "bytes": 433,
+    "familia_NOMBRADA": null,
+    "via_familia": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": null,
+    "titulo": "Most of the files are · Copyright (c) 2004-2015 Odoo S.A."
+   }
+  },
+  "n_concesiones": 2
+ },
+ {
+  "slug": "opentripplanner/OpenTripPlanner",
+  "rama_por_defecto": "dev-2.x",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "An open source multi-modal trip planner",
+   "full_name": "opentripplanner/OpenTripPlanner",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-23T17:39:51Z",
+   "stars": 2816
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 2195,
+    "familia_NOMBRADA": "LGPL",
+    "via_familia": "CABECERA",
+    "CONCEDE": true,
+    "verbos": [
+     "FSF aviso corto: «is free software: you can redistribute it and/or modify»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«except in compliance with the License»",
+     "«under the terms of the GNU …»",
+     "«See the LICENSE file»"
+    ],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "This program is free software: you can redistribute it and/or · modify it under the terms of the GNU Lesser General Publ"
+   }
+  },
+  "n_concesiones": 1
+ },
+ {
+  "slug": "pydevcasts/travelai",
+  "rama_por_defecto": null,
+  "existencia": "ERROR: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
+ },
+ {
+  "slug": "valhalla/valhalla",
+  "rama_por_defecto": "master",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "Open Source Routing Engine for OpenStreetMap",
+   "full_name": "valhalla/valhalla",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-28T12:11:04Z",
+   "stars": 6635
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE.md": {
+    "bytes": 44,
+    "familia_NOMBRADA": null,
+    "via_familia": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": null,
+    "titulo": "For license information see [here](COPYING)"
+   },
+   "COPYING": {
+    "bytes": 1135,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "The MIT License (MIT) · Copyright (c) 2018 Valhalla contributors"
+   }
+  },
+  "n_concesiones": 2
+ },
+ {
+  "slug": "zero-to-mastery/travel-guide",
+  "rama_por_defecto": "master",
+  "existencia": "OK",
+  "api_TERCERO": {
+   "archived": false,
+   "desc": "\"A travel guide to suggest activities  you can do once you arrive to a  certain destination. Or you can just  browse destinations and check  out the different available activities.\"",
+   "full_name": "zero-to-mastery/travel-guide",
+   "license": "MIT",
+   "pushed_at": "2026-12-24T08:24:42Z",
+   "stars": 120
+  },
+  "grafias_probadas": 15,
+  "concesiones_LEIDAS": {
+   "LICENSE": {
+    "bytes": 1072,
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "SPDX": null,
+    "NO_FACTURABLE": false,
+    "titulo": "MIT License · Copyright (c) 2019 Zero To Mastery"
+   }
+  },
+  "n_concesiones": 1
+ }
+]

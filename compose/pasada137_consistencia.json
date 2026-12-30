@@ -1,0 +1,253 @@
+{
+ "cota": "137-P3",
+ "medida_de_hoy_corpus_COMPLETO": {
+  "ficheros": 419,
+  "nombres": 405,
+  "en_mas_de_un_dir": 14,
+  "claves_repo": 221,
+  "canonicos_spdx": 0,
+  "pares_main_master": 36
+ },
+ "medida_de_hoy_corpus_SELLADO_sin_135": {
+  "ficheros": 408,
+  "nombres": 396,
+  "en_mas_de_un_dir": 12,
+  "claves_repo": 216,
+  "canonicos_spdx": 0,
+  "pares_main_master": 36
+ },
+ "cuerpos_traidos_por_la_135": 11,
+ "n_json_en_compose": 351,
+ "json_REPARADOS_al_leer": [
+  {
+   "fichero": "pasada130_candidatos.json",
+   "lineas_de_basura_antes_del_JSON": 6,
+   "primera_linea": "control                      familia      CONCEDE   veredicto"
+  },
+  {
+   "fichero": "pasada130_reuse.json",
+   "lineas_de_basura_antes_del_JSON": 6,
+   "primera_linea": "control                      familia      CONCEDE   veredicto"
+  },
+  {
+   "fichero": "pasada130_verbo.json",
+   "lineas_de_basura_antes_del_JSON": 6,
+   "primera_linea": "control                      familia      CONCEDE   veredicto"
+  }
+ ],
+ "json_ILEGIBLES": [],
+ "comparaciones": [
+  {
+   "fichero": "pasada133_concede_sin_nombre.json",
+   "clave": "n_cuerpos",
+   "publicado": 378,
+   "hoy": 378,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada133_gpl_corto.json",
+   "clave": "n_cuerpos",
+   "publicado": 396,
+   "hoy": 396,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada133_membresia.json",
+   "clave": "n_cuerpos",
+   "publicado": 352,
+   "hoy": 352,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada133_nc_corregido.json",
+   "clave": "n_cuerpos",
+   "publicado": 378,
+   "hoy": 378,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada134_tabla.json",
+   "clave": "n_cuerpos",
+   "publicado": 396,
+   "hoy": 396,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada135_caja.json",
+   "clave": "n_cuerpos",
+   "publicado": 396,
+   "hoy": 396,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada135_denominador.json",
+   "clave": "nombres_corpus_sellado",
+   "publicado": 396,
+   "hoy": 396,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada135_denominador.json",
+   "clave": "pares_main_master_sellado",
+   "publicado": 36,
+   "hoy": 36,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada135_duplicados.json",
+   "clave": "nombres_dup_entre_dirs",
+   "publicado": 14,
+   "hoy": 14,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada135_fantasmas.json",
+   "clave": "nombres_corpus",
+   "publicado": 415,
+   "hoy": 405,
+   "casa": false,
+   "estado_del_json": "LIMPIO",
+   "atribucion": "🔴 ATRIBUIDO (y ya lo atribuyo `136-P3`): `fantasmas.json` INCLUYE `pasada135_cuerpos` y ademas cuenta por FICHERO en algunos puntos. La 136 explico el salto 396↔415 y 36↔46 fichero a fichero."
+  },
+  {
+   "fichero": "pasada135_spdx.json",
+   "clave": "n_cuerpos",
+   "publicado": 405,
+   "hoy": 405,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada136_base.json",
+   "clave": "n_cuerpos",
+   "publicado": 405,
+   "hoy": 405,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada136_corpus.json",
+   "clave": "delta_nombres",
+   "publicado": 9,
+   "hoy": 9,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada136_medida.json",
+   "clave": "n_cuerpos",
+   "publicado": 405,
+   "hoy": 405,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada136_symref.json",
+   "clave": "slugs_corpus",
+   "publicado": 221,
+   "hoy": 221,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_alcance.json",
+   "clave": "n_cuerpos_barridos",
+   "publicado": 405,
+   "hoy": 405,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_mencion.json",
+   "clave": "n_cuerpos",
+   "publicado": 419,
+   "hoy": 419,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_mencion.json",
+   "clave": "n_nombres_distintos",
+   "publicado": 405,
+   "hoy": 405,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_poblacion.json",
+   "clave": "n_ficheros",
+   "publicado": 419,
+   "hoy": 419,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_poblacion.json",
+   "clave": "n_nombres_distintos",
+   "publicado": 405,
+   "hoy": 405,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_poblacion.json",
+   "clave": "n_nombres_en_mas_de_un_directorio",
+   "publicado": 14,
+   "hoy": 14,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_poblacion.json",
+   "clave": "pares_main_master",
+   "publicado": 36,
+   "hoy": 36,
+   "casa": true,
+   "estado_del_json": "LIMPIO",
+   "atribucion": null
+  },
+  {
+   "fichero": "pasada137_poblacion.json",
+   "clave": "n_slugs_distintos_por_convenio_de_nombre",
+   "publicado": 230,
+   "hoy": 221,
+   "casa": false,
+   "estado_del_json": "LIMPIO",
+   "atribucion": "🔴 ATRIBUIDO: `pasada137_poblacion.py` conto el prefijo anterior al primer `__` SIN entender el convenio A ni los canonicos SPDX, asi que conto 9 nombres enteros como si fuesen claves de repo y metio los `text_<SPDX>.txt`. Con el parser corregido de `137-D1` la cifra es la de esta columna. Delta atribuido entero."
+  }
+ ],
+ "n_comparaciones": 23,
+ "n_discrepancias_atribuidas": 2,
+ "DISCREPANCIAS_SIN_ATRIBUIR": [],
+ "bar": "0 sin atribuir",
+ "bar_cumplida": true
+}

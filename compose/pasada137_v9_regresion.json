@@ -1,0 +1,37 @@
+{
+ "instrumento": "v9",
+ "n_cuerpos": 419,
+ "a_REGRESIONES_frente_a_v6": 0,
+ "detalle_regresiones_v6": [],
+ "b_ganancias_de_v8": 10,
+ "b_ganancias_CONSERVADAS": 10,
+ "b_cumplida": true,
+ "regresiones_frente_a_v8": 0,
+ "detalle_reg_v8": [],
+ "RECUPERADOS_que_v8_habia_perdido": [
+  {
+   "clave_repo": "Qloapps_QloApps",
+   "tipo": "LICENSE.md",
+   "familia": "OSL-3.0",
+   "verbos_v9": [
+    "OSL/AFL: «Licensor (hereby) grants You» [CON CAJA]"
+   ]
+  },
+  {
+   "clave_repo": "Qloapps_QloApps",
+   "tipo": "LICENSE.md",
+   "familia": "OSL-3.0",
+   "verbos_v9": [
+    "OSL/AFL: «Licensor (hereby) grants You» [CON CAJA]"
+   ]
+  }
+ ],
+ "n_recuperados": 2,
+ "ganancias_netas_frente_a_v6": 10,
+ "familias_de_las_ganancias": {
+  "PolyForm-Noncommercial-1.0.0": 6,
+  "Elastic-2.0": 3,
+  "Sustainable-Use": 1
+ },
+ "ACEPTACION": true
+}

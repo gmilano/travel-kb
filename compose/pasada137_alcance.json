@@ -1,0 +1,1170 @@
+{
+ "cota": "137-P2",
+ "n_cuerpos_barridos": 405,
+ "n_cuerpos_con_marca": 63,
+ "prediccion_sellada_rango_[30,95]": true,
+ "por_marca": {
+  "portions of ... software": 50,
+  "except for the": 5,
+  "SPDX-FileCopyrightText": 4,
+  "REUSE": 2,
+  "dual-licensed": 2,
+  "clients/": 1,
+  "the following dirs/files": 1,
+  ".ee.": 1
+ },
+ "n_aciertos_en_fichero_de_concesion": 51,
+ "n_aciertos_en_README_o_aviso": 12,
+ "repos_distintos_con_marca": 56,
+ "filas": [
+  {
+   "fichero": "TaskarCenterAtUW_workspaces-backend_LICENSE.template",
+   "dir": "pasada126_cuerpos",
+   "clave_repo": "TaskarCenterAtUW_workspaces-backend",
+   "tipo": "LICENSE.template",
+   "convenio": "A",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "AxelUser_carry-fit__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "AxelUser_carry-fit",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "Felix-au_SyncZen-Cloud__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "Felix-au_SyncZen-Cloud",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "TaskarCenterAtUW_workspaces-backend__main__LICENSE.template",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "TaskarCenterAtUW_workspaces-backend",
+   "tipo": "LICENSE.template",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "Trunks820_Yuntu__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "Trunks820_Yuntu",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "adamf_jetway__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "adamf_jetway",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "adamf_wholesky__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "adamf_wholesky",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "headwaymaps_headway__master__README.md",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "headwaymaps_headway",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "clients/"
+   ],
+   "hits": [
+    {
+     "marca": "clients/",
+     "bytes_citados": "he Headway iOS app is licensed under the [GNU Affero General Public License, version 3.0](clients/ios/LICENSE). Please consider opening a PR for any enhancements or bugfixes! ⏎ "
+    }
+   ]
+  },
+  {
+   "fichero": "motis-project_motis__master__README.md",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "motis-project_motis",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "the following dirs/files"
+   ],
+   "hits": [
+    {
+     "marca": "the following dirs/files",
+     "bytes_citados": "nth. ⏎  ⏎ Features can be turned on and off as needed. ⏎  ⏎ # Quick Start ⏎  ⏎ - Create a folder with the following files. ⏎ - Download MOTIS from ⏎   the [latest release](https://github.com/motis-project/motis/releases) and ⏎   extract "
+    }
+   ]
+  },
+  {
+   "fichero": "open-condo-software_condo__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "open-condo-software_condo",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "peeraseepat-cell_open-hotel-pms__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "peeraseepat-cell_open-hotel-pms",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "sozialhelden_wheelmap-frontend__beta__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "sozialhelden_wheelmap-frontend",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "spdx_license-list-data__main__text_MIT.txt",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "spdx_license-list-data",
+   "tipo": "text_MIT.txt",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all copies or substantial ⏎ portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT ⏎ LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "virajmishra1_wander-agent__main__LICENSE",
+   "dir": "pasada128_cuerpos",
+   "clave_repo": "virajmishra1_wander-agent",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "asdfghj1237890_mini-macau__master__LICENSE",
+   "dir": "pasada132_cuerpos",
+   "clave_repo": "asdfghj1237890_mini-macau",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "billpwchan_flyprint__main__LICENSE",
+   "dir": "pasada132_cuerpos",
+   "clave_repo": "billpwchan_flyprint",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "erenariel_konaklamaflow__main__LICENSE",
+   "dir": "pasada132_cuerpos",
+   "clave_repo": "erenariel_konaklamaflow",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "flaviorighi_ha-flight-prices__main__LICENSE",
+   "dir": "pasada132_cuerpos",
+   "clave_repo": "flaviorighi_ha-flight-prices",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "huizhi2026new_huitravel-mcp__main__LICENSE",
+   "dir": "pasada132_cuerpos",
+   "clave_repo": "huizhi2026new_huitravel-mcp",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "thiagodsti_partiu__main__LICENSE",
+   "dir": "pasada132_cuerpos",
+   "clave_repo": "thiagodsti_partiu",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "zainalshanan_thebookingkit__main__LICENSE",
+   "dir": "pasada132_cuerpos",
+   "clave_repo": "zainalshanan_thebookingkit",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "0lucamarangon-qhse_green-claims-it",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "LetsFG_LetsFG__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "LetsFG_LetsFG",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "Matdata-eu_slides-telematics-xsd-source-issues__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "Matdata-eu_slides-telematics-xsd-source-issues",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "MissiaL_travel-search-ru-mcp__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "MissiaL_travel-search-ru-mcp",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "MobilityData_gbfs__master__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "MobilityData_gbfs",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "except for the"
+   ],
+   "hits": [
+    {
+     "marca": "except for the",
+     "bytes_citados": "as the Licensor hereunder, it ⏎     shall have all rights and obligations of Licensor. ⏎  ⏎     Except for the limited purpose of indicating to the public that the ⏎     Work is licensed under the CCPL, Creative Commons do"
+    }
+   ]
+  },
+  {
+   "fichero": "SuperQuentin_UnitSportSwitzerland__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "SuperQuentin_UnitSportSwitzerland",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "TracksideTransport_gtfs-mcp__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "TracksideTransport_gtfs-mcp",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "ZhenyuanPAN822_medbill-remedy-workbench__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "ZhenyuanPAN822_medbill-remedy-workbench",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "arielff3_br-health-kit__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "arielff3_br-health-kit",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "cascadiacollections_citibike.php__master__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "cascadiacollections_citibike.php",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in ⏎ all copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "cascadiacollections_citibike.php__master__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "cascadiacollections_citibike.php",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in ⏎ all copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "chris-dworschak_acled.api__master__LICENSE.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "chris-dworschak_acled.api",
+   "tipo": "LICENSE.md",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "except for the"
+   ],
+   "hits": [
+    {
+     "marca": "except for the",
+     "bytes_citados": "public licenses is dedicated to the public domain under the CC0 Public Domain Dedication. Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise"
+    }
+   ]
+  },
+  {
+   "fichero": "cleven12_tanzania-tourism-cms__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "cleven12_tanzania-tourism-cms",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "contentauth_c2pa-rs__main__LICENSE-MIT",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "contentauth_c2pa-rs",
+   "tipo": "LICENSE-MIT",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "gotify_server__master__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "gotify_server",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "hyperknot_openfreemap__main__LICENSE.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "hyperknot_openfreemap",
+   "tipo": "LICENSE.md",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "judsonmitchell_ClinicCases__master__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "judsonmitchell_ClinicCases",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "mborsetti_airportsdata__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "mborsetti_airportsdata",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "medusajs_medusa__master__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "medusajs_medusa",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "motis-project_motis__master__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "motis-project_motis",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "muneeb-io_skycargo-oss__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "muneeb-io_skycargo-oss",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "n8n-io_n8n__master__LICENSE.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "n8n-io_n8n",
+   "tipo": "LICENSE.md",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 2,
+   "marcas": [
+    ".ee.",
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": ".ee.",
+     "bytes_citados": " than the main branch (i.e. \"master\") are not licensed. ⏎ - Source code files that contain \".ee.\" in their filename or \".ee\" in their dirname are NOT licensed under ⏎   the Sustainable Use License. ⏎   To use s"
+    },
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "# License ⏎  ⏎ Portions of this software are licensed as follows: ⏎  ⏎ - Content of branches other than the main branch (i.e. \"master\") are not licensed. ⏎ "
+    }
+   ]
+  },
+  {
+   "fichero": "noi-techpark_transmodel-api__main__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "noi-techpark_transmodel-api",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 2,
+   "marcas": [
+    "SPDX-FileCopyrightText",
+    "REUSE"
+   ],
+   "hits": [
+    {
+     "marca": "SPDX-FileCopyrightText",
+     "bytes_citados": "<!-- ⏎ SPDX-FileCopyrightText: NOI Techpark <digital@noi.bz.it> ⏎  ⏎ SPDX-License-Identifier: CC0-1.0 ⏎ --> ⏎  ⏎ # Transmodel (NeTEx and SIRI FM) API"
+    },
+    {
+     "marca": "REUSE",
+     "bytes_citados": "entifier: CC0-1.0 ⏎ --> ⏎  ⏎ # Transmodel (NeTEx and SIRI FM) API wrapper for Open Data Hub ⏎  ⏎ [![REUSE Compliance](https://github.com/noi-techpark/transmodel-api/actions/workflows/reuse.yml/badge.svg)](https://gi"
+    }
+   ]
+  },
+  {
+   "fichero": "noi-techpark_transmodel-api__master__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "noi-techpark_transmodel-api",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 2,
+   "marcas": [
+    "SPDX-FileCopyrightText",
+    "REUSE"
+   ],
+   "hits": [
+    {
+     "marca": "SPDX-FileCopyrightText",
+     "bytes_citados": "<!-- ⏎ SPDX-FileCopyrightText: NOI Techpark <digital@noi.bz.it> ⏎  ⏎ SPDX-License-Identifier: CC0-1.0 ⏎ --> ⏎  ⏎ # Transmodel (NeTEx and SIRI FM) API"
+    },
+    {
+     "marca": "REUSE",
+     "bytes_citados": "entifier: CC0-1.0 ⏎ --> ⏎  ⏎ # Transmodel (NeTEx and SIRI FM) API wrapper for Open Data Hub ⏎  ⏎ [![REUSE Compliance](https://github.com/noi-techpark/transmodel-api/actions/workflows/reuse.yml/badge.svg)](https://gi"
+    }
+   ]
+  },
+  {
+   "fichero": "novuhq_novu__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "novuhq_novu",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "openscope_openscope__master__LICENSE.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "openscope_openscope",
+   "tipo": "LICENSE.md",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "phax_phive-rules__master__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "phax_phive-rules",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "except for the"
+   ],
+   "hits": [
+    {
+     "marca": "except for the",
+     "bytes_citados": "](https://github.com/phax/phive-rules/issues/112). ⏎     The rules equal PINT Billing 1.1.4 except for the type code rule `ibr-cl-01` ⏎   * Added PINT A-NZ 1.1.4, VES coordinates `org.peppol.pint.aunz:{invoice,creditno"
+    }
+   ]
+  },
+  {
+   "fichero": "public-transport_transitous__main__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "public-transport_transitous",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "SPDX-FileCopyrightText"
+   ],
+   "hits": [
+    {
+     "marca": "SPDX-FileCopyrightText",
+     "bytes_citados": "<!-- ⏎ SPDX-License-Identifier: CC0-1.0 ⏎ SPDX-FileCopyrightText: none ⏎ --> ⏎  ⏎ <p align=\"center\"> ⏎     <picture> ⏎         <source media=\"(prefers-color-scheme: dark)\" srcset=\"webs"
+    }
+   ]
+  },
+  {
+   "fichero": "public-transport_transitous__master__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "public-transport_transitous",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "SPDX-FileCopyrightText"
+   ],
+   "hits": [
+    {
+     "marca": "SPDX-FileCopyrightText",
+     "bytes_citados": "<!-- ⏎ SPDX-License-Identifier: CC0-1.0 ⏎ SPDX-FileCopyrightText: none ⏎ --> ⏎  ⏎ <p align=\"center\"> ⏎     <picture> ⏎         <source media=\"(prefers-color-scheme: dark)\" srcset=\"webs"
+    }
+   ]
+  },
+  {
+   "fichero": "rmickel81_SES-Hospedajes-API__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "rmickel81_SES-Hospedajes-API",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "except for the"
+   ],
+   "hits": [
+    {
+     "marca": "except for the",
+     "bytes_citados": "public licenses is dedicated to the public domain under the CC0 Public ⏎ Domain Dedication. Except for the limited purpose of indicating that ⏎ material is shared under a Creative Commons public license or as ⏎ otherwise"
+    }
+   ]
+  },
+  {
+   "fichero": "rneubauer_apx__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "rneubauer_apx",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "ryersondmp_sa11y__master__LICENSE.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "ryersondmp_sa11y",
+   "tipo": "LICENSE.md",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "sansastra_Anomaly-Detection__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "sansastra_Anomaly-Detection",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "sebastienrousseau_camt053__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "sebastienrousseau_camt053",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "dual-licensed"
+   ],
+   "hits": [
+    {
+     "marca": "dual-licensed",
+     "bytes_citados": "This project is dual-licensed under either of: ⏎  ⏎   * Apache License, Version 2.0 — see LICENSE-APACHE ⏎   * MIT license — see LICENSE-MIT ⏎  ⏎ at "
+    }
+   ]
+  },
+  {
+   "fichero": "sebastienrousseau_camt053__main__LICENSE-MIT",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "sebastienrousseau_camt053",
+   "tipo": "LICENSE-MIT",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "sebastienrousseau_camt053__main__README.md",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "sebastienrousseau_camt053",
+   "tipo": "README.md",
+   "convenio": "B",
+   "es_concesion": false,
+   "n_marcas": 1,
+   "marcas": [
+    "dual-licensed"
+   ],
+   "hits": [
+    {
+     "marca": "dual-licensed",
+     "bytes_citados": " described in the ⏎ [toolchain policy](docs/POLICIES.md). ⏎  ⏎ --- ⏎  ⏎ ## License ⏎  ⏎ This project is dual-licensed under either: ⏎  ⏎ * Apache License, Version 2.0 ([`LICENSE-APACHE`](LICENSE-APACHE) or <https://www.apache.org/l"
+    }
+   ]
+  },
+  {
+   "fichero": "stayingapi_hotel-mcp__main__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "stayingapi_hotel-mcp",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "tbsalling_aismessages__master__LICENSE",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "tbsalling_aismessages",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "except for the"
+   ],
+   "hits": [
+    {
+     "marca": "except for the",
+     "bytes_citados": "public licenses is dedicated to the public domain under the CC0 Public ⏎ Domain Dedication. Except for the limited purpose of indicating that ⏎ material is shared under a Creative Commons public license or as ⏎ otherwise"
+    }
+   ]
+  },
+  {
+   "fichero": "valhalla_valhalla__master__COPYING",
+   "dir": "pasada133_cuerpos",
+   "clave_repo": "valhalla_valhalla",
+   "tipo": "COPYING",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in ⏎ all copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "Azure-Samples_azure-ai-travel-agents__main__LICENSE.md",
+   "dir": "pasada135_cuerpos",
+   "clave_repo": "Azure-Samples_azure-ai-travel-agents",
+   "tipo": "LICENSE.md",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "ight notice and this permission notice shall be included in all ⏎     copies or substantial portions of the Software. ⏎  ⏎     THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎     IMPLIED, INCLUDING BUT N"
+    }
+   ]
+  },
+  {
+   "fichero": "IamWarlock_opentravel-crm__main__LICENSE",
+   "dir": "pasada135_cuerpos",
+   "clave_repo": "IamWarlock_opentravel-crm",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  },
+  {
+   "fichero": "borski_travel-hacking-toolkit__main__LICENSE",
+   "dir": "pasada135_cuerpos",
+   "clave_repo": "borski_travel-hacking-toolkit",
+   "tipo": "LICENSE",
+   "convenio": "B",
+   "es_concesion": true,
+   "n_marcas": 1,
+   "marcas": [
+    "portions of ... software"
+   ],
+   "hits": [
+    {
+     "marca": "portions of ... software",
+     "bytes_citados": "opyright notice and this permission notice shall be included in all ⏎ copies or substantial portions of the Software. ⏎  ⏎ THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR ⏎ IMPLIED, INCLUDING BUT NOT LIMIT"
+    }
+   ]
+  }
+ ]
+}
