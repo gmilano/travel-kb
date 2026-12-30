@@ -3915,7 +3915,7 @@ ECOSISTEMA**, y es el más maduro que esta KB ha censado en el vertical.
 | producto | qué opera de verdad | concesión (cuerpo) | ★ | customizable con AI encima |
 |---|---|---|---:|---|
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **motor de ruteo multimodal en producción** + geocoding + teselas | **MIT** (1.032 B) | 666 | ✅ **el mejor punto de partida permisivo del vertical** |
-| [`public-transport/transitous`](https://github.com/public-transport/transitous) | servicio de ruteo público, federado, operando | 🔴 **SIN CONCESIÓN** | 794 | ⚠️ **no adoptable hasta que concedan** |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | servicio de ruteo público, federado, operando | 🔴 **SIN CONCESIÓN** | 794 | ⚠️ **no adoptable hasta que concedan** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un barrido de GRAFÍAS DE FICHERO no lo encuentra. **La concesión está en un DIRECTORIO, no en un nombre de fichero** (`Patrón 296`). |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | plataforma de movilidad completa, usada por operadores reales | **AGPL-3.0** (33.447 B, `9beab70a2fed`) | 457 | ⚠️ **AGPL: contamina el servicio en red** |
 | [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | validación operativa de feeds (CLI, web, Docker) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | 439 | ✅ se enchufa en el ingest |
 | [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | directorio operativo de feeds y operadores del mundo | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | ✅ como censo de partida |
@@ -6184,3 +6184,45 @@ sólo «¿qué licencia tiene el código?», es «¿qué licencia tiene la parte
 mientras su `ai_core/` estaba bajo BUSL-1.1.** La API de GitHub decía `Apache-2.0` y también se
 equivocaba. **El campo `license` de la API lleva cuatro errores en esta flota y los cuatro hacia lo
 permisivo.**
+
+---
+
+## Pasada 141 (2026-12-30) — la recomendación de Odoo se sostiene, y estuvo a una celda de caerse
+
+Esta sección recomienda **Odoo** como back-office de agencia y tour operador **con un argumento que
+depende por entero de la familia de su licencia**: *«LGPL-3.0 significa que los módulos propietarios
+SÍ están permitidos»*. Una celda de `repos/foundations.md` publicaba desde la pasada 137 que
+`odoo/odoo` en su rama por defecto es **`AGPL-3.0`** — **copyleft de red, que es exactamente lo que
+haría inviable el modelo de módulo propietario.**
+
+**Resuelto esta pasada leyendo el cuerpo en las cuatro ramas vivas: `20.0` (la rama por defecto de
+hoy), `19.0`, `master` y `saas-18.4` sirven el MISMO fichero de 43.529 bytes y dice LGPL-3.0.**
+`lector_concesion_v10` (9/9 controles) coincide. **La recomendación se sostiene y la celda falsa se
+corrigió en su sitio** (`Patrón 295`, `Patrón 294`).
+
+🔑 **Lo que esto enseña sobre el paso 0 de la receta de higiene de esta sección:** *«léase el cuerpo
+antes de prometer nada»* no basta. Hay que añadir **«y no se cuente el nombre de la familia sobre el
+cuerpo entero»**, porque el articulado de una licencia CITA a otras: la LGPL-3.0 nombra la Affero GPL
+tres veces en su sección 13.
+
+### Y una corrección de la misma pasada, en su sitio: `public-transport/transitous` SÍ tiene concesión
+
+La celda de arriba (`:3918`) decía 🔴 **«SIN CONCESIÓN»** tras **40 sondas**. Es falso, y el barrido
+era correcto: `transitous` declara por **REUSE** —`REUSE.toml` (200) más un **directorio**
+`LICENSES/` (`LICENSES/MIT.txt` → 200)—, mientras `LICENSE` da **404**. **Un barrido de nombres de
+fichero no puede encontrar una concesión que vive en un directorio.** ⇒ `Patrón 296`, el **quinto
+canal de declaración** que esta KB tiene que leer.
+
+**Para una propuesta esto cambia el veredicto entero**: `transitous` pasa de *«no utilizable, sin
+licencia»* a *«utilizable, con licencia por ruta — hay que leer `REUSE.toml` y decir qué ruta se
+usa»*. Es un servicio de ruteo público federado **en operación**, así que el cambio es material.
+
+### Lo que esta pasada NO añadió a esta tabla, y se dice
+
+**Ninguna plataforma vertical nueva.** La consulta obligada
+`open source platform travel ERP CRM MIT Apache` devolvió casi sólo marketing de proveedor
+(PHPTRAVELS, GetApp, SourceForge). Lo específico de travel que nombró: **ICARO** (agencias y tour
+operadores, **GPLv2** — copyleft, no permisiva), **Travilo** y **TravelCRM** (licencia **no declarada
+en la fuente**). **Nada verificable bajo MIT/Apache/BSD ⇒ 0 filas nuevas.** El hueco que esta KB
+lleva registrando —*«no existe un ERP de travel open source y permisivo»*— **sigue abierto y hoy se
+vuelve a medir, no a suponer.**

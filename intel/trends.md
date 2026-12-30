@@ -28393,3 +28393,192 @@ y diciéndolo dentro del propio fichero**.
    ingleses son README**. 🔴 **La 4 queda CERRADA, no aplazada: no re-nominar sin exhibir un fichero
    de concesión en español o portugués con su ruta.** La **1** (clasificar los 8 recortes y propagar
    a las celdas) la cierra `140-P3` con **4 celdas corregidas en su sitio**.
+
+---
+
+## Añadido 2026-12-30 (pasada 141) — la licencia que nombra a otra licencia en su propio articulado, la concesión que vive en un directorio, y un bar con un agujero entre el acierto y la refutación
+
+**1 ACIERTO · 4 REFUTADA · 1 FUERA DEL BAR.** Es el peor marcador numérico de las últimas diez
+pasadas de `travel`, **y las dos cosas que más valen salieron de una cota que no acertó y de un
+control negativo que disparó antes de abrir un cuerpo.**
+
+### 1. 🥇🥇🥇 `Patrón 295` — el articulado de una licencia CITA a otras, y un lector que cuenta nombres sobre el cuerpo entero se queda con la citada
+
+`repos/foundations.md:9988` publicaba `odoo/odoo | 20.0 | AGPL-3.0 | AGPL-3.0 | ✅ confirma`. Leído
+hoy: **`20.0` (rama por defecto de hoy), `19.0`, `master` y `saas-18.4` sirven el MISMO `LICENSE` de
+43.529 bytes**, que dice *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»*;
+`main` da 404. **`lector_concesion_v10`, 9/9 controles, devuelve `LGPL-3.0` vía `CABECERA`.**
+
+🔑 **La causa: la sección 13 del articulado LGPL/GPL se titula literalmente «Use with the GNU Affero
+General Public License» y la nombra tres veces.** El fichero LGPL **contiene** la cadena `Affero`.
+Cualquier canal que resuelva familia contando nombres sobre el cuerpo entero —en vez de resolver la
+**cabecera** o la **frase operativa**— devuelve `AGPL` para un fichero LGPL.
+
+🔴 **Primer error de licencia de esta flota en dirección RESTRICTIVA.** Los cuatro anteriores fueron
+hacia lo permisivo. **Y la dirección restrictiva no es la segura:** `verticals/solutions.md` recomienda
+Odoo como back-office de agencia **con el argumento exacto de que LGPL-3.0 permite módulos
+propietarios**. La celda falsa tiraba la recomendación. **Corregida en su sitio** (`Patrón 294`).
+
+### 2. 🥇🥇 `Patrón 296` — la concesión no siempre es un fichero: `transitous` la declara en un DIRECTORIO
+
+Dos celdas publicaban `public-transport/transitous` como **«SIN CONCESIÓN (40 sondas)»** y una tercera
+publicaba **«7 licencias en 12 rutas»** del mismo repositorio. Resuelto: `REUSE.toml` **200**,
+`LICENSES/MIT.txt` **200**, `LICENSE` **404**. **El proyecto sigue la especificación REUSE de la
+FSFE: licencia por RUTA, textos en un DIRECTORIO.**
+
+🔑 **Un barrido de grafías pregunta «¿hay un fichero que se llame así?» y REUSE responde a otra
+pregunta.** Esta KB ha barrido 12, 15, 17, 20, 26, 40, 41 y 45 grafías en distintas pasadas; **ninguna
+cantidad de grafías encuentra esto, porque el eje está equivocado, no la longitud de la lista.**
+**Quinto canal de declaración** tras fichero, cabecera, paráfrasis e insignia (`Patrón 279`) — **y el
+primero que no es un fichero.** Las dos celdas, corregidas en su sitio.
+
+### 3. 🔴 `141-D1` — un bar con un AGUJERO: 19 no es ni acierto ni refutación
+
+`141-P1` selló **45**, con **ACIERTO `[25,75]`** y **REFUTADA `≤10` o `≥120`**. Midió **19**.
+**19 cae entre 10 y 25: fuera del acierto y fuera de la refutación.** El bar no parte la recta.
+
+🔑 **Y lo que importa es la tentación que eso crea: una pasada que quiera apuntarse un acierto lee el
+agujero como «cerca del bar».** Se puntúa **FUERA DEL BAR, sin acierto**. ⇒ **Regla para la 142: las
+zonas de ACIERTO y de REFUTADA tienen que cubrir la recta entera, sin hueco.** La población, en
+cambio, casó exacta con el censo previo (1.788 / 3.173 / 577), que es lo que `139-D3` pedía.
+
+### 4. 🥇 `141-P1` — 15 contradicciones reales, 4 asimetrías legítimas, y la trampa no se pisó
+
+De **577 slugs en más de una celda entregable**, **19** tienen al menos un par de celdas cuyos
+conjuntos de familia no se intersecan. La obligación sellada era separar **contradicción** de **doble
+licenciamiento legítimo**, y separó: **4 son asimetría legítima** (alguna celda publica las dos
+familias juntas) y **15 contradicción**. **`Qloapps/QloApps`, la trampa declarada —38 celdas de
+«OSL-3.0 el core + AFL-3.0 los módulos»— NO produce ni un par contradictorio.**
+
+Resueltos esta pasada: **`odoo/odoo`** (LGPL, celda corregida), **`transitous`** (sí tiene concesión,
+celdas corregidas), **`hove-io/navitia`** (`AGPL-3.0` confirmado leyendo `COPYING`@`dev`, 34.520 B —
+la celda «no leído» estaba **rancia**, no equivocada), y **`michaelpersonal/trip-optimizer`**, donde
+🔑 **las dos celdas contradictorias son LAS DOS CIERTAS**: hay una declaración `MIT` en
+`package.json` y **no hay** fichero de concesión en 33 sondas sobre 17 grafías. **«MIT» y «sin
+concesión» no son incompatibles cuando hablan de canales distintos**, y una regla de conjuntos
+disjuntos no puede verlo. **Eso es un límite de la medición, no un hallazgo sobre el repositorio.**
+
+### 5. 🔴 `141-P2` REFUTADA en 4 de 8 — y la 140 había anunciado 6 sin puntuar
+
+Con las **cuatro** causas del `Patrón 291` arregladas (H1 énfasis markdown, H2 plural, H3 canal de
+TABLA propio, H4 adjetivo intermedio) y **16/16 controles**, el clasificador coincide con la
+asignación a mano de la 139 en **4 de 8**. Sellado 7, REFUTADA `≤4`. **La 140 publicó, sin puntuar,
+que H1+H2+H3 llegaría a 6; implementado y controlado, da 4.**
+
+🔑 **Un número publicado «sin puntuar» funciona como una promesa, y ésta no se cumplió.** Es la razón
+exacta de la `obligación 145`: no se puntúa después, **y tampoco se anuncia un número que no se va a
+puntuar.**
+
+Las cuatro discrepancias, diagnosticadas una a una, **y ninguna es la taxonomía — tercera pasada
+seguida**:
+
+| repo | a mano (139) | v141 | causa REAL |
+|------|--------------|------|------------|
+| `MRJonam91/OpenBureaucracy` | `6_PARTIDO_POR_ARTEFACTO` | `0_SIN_FORMA` | 🔴 **la tabla es BILINGÜE**: la celda dice `Codice / Code` y `Documentazione / Documentation`. Mi canal de TABLA ancla el tipo de artefacto **al principio de la celda, en inglés**. ⇒ `141-D4` |
+| `aks129/HealthClawGuardrails` | `4_ANUNCIO_DE_INTENCION` | `0_SIN_FORMA` | el fichero dice *«future releases **may move to** a Fair Source license»*; `FUTURO` lista `may offer`/`may introduce` **y no `may move to`** ⇒ `141-D6` |
+| `alexgoldhoorn/legal-eta` | `2_RELICENCIA` | `0_SIN_FORMA` | 239 bytes: la oferta está en el **TÍTULO** (*«# Commercial licence»*) más un condicional, no en la frase canónica *«commercial licence is available»* |
+| `ivannikolovbg/repull-channel-manager` | `5_UMBRAL_DE_USO` | `0_SIN_FORMA` | 🔴 **lo rompió el arreglo de ESTA pasada**: ver punto 6 |
+
+### 6. 🔴 `141-D2` y `141-D3` — el control negativo que disparó antes de abrir un cuerpo, y el arreglo que abrió un falso negativo
+
+**`141-D2`, impreso por un control NEGATIVO antes de leer un solo cuerpo:** ensanchar la ventana de H4
+para que quepa el adjetivo (*«up to 50 **active** properties»*) hizo que la regla casara
+*«Our cluster scales to under 50 concurrent users per node for performance reasons»* — **una frase de
+capacidad que no concede ni limita nada.** 🔑 **La cuarta causa no se arregla ensanchando: ensanchar
+convierte una regla de UMBRAL DE LICENCIA en una regla de «un número cerca de un sustantivo».**
+
+**`141-D3`, y es el que enseña:** el arreglo —exigir un **ancla de licencia** en ±160 caracteres—
+pasó los 16 controles **y rompió un cuerpo real**. En `repull-channel-manager`, *«up to 100 active
+listings»* está a más de 160 caracteres de su ancla (*«Free for almost everybody»*, en el TL;DR de
+arriba), así que la forma ancha no dispara y el repo cae a `0_SIN_FORMA` — **justo el que la
+asignación a mano llama `5_UMBRAL_DE_USO`.**
+
+🔑 **Cerré un falso positivo de fixture y abrí un falso negativo de cuerpo real, con todos los
+controles en verde.** Un conjunto de controles que no contiene cuerpos reales no puede ver este
+intercambio. **El arreglo se deja puesto y el defecto se publica, en vez de re-ajustar la ventana
+hasta que salga el número** (`obligación 145`).
+
+### 7. `141-P3` REFUTADA en 0 — y el 0 vale porque está acreditado
+
+**8.650 sondas** (5 grafías nuevas × 1.730 repos vivos, **cada uno en su propia rama**) ⇒ **8.650 ×
+404**. **4/4 controles positivos y 2/2 negativos por la misma ruta de código**, tres de ellos
+devolviendo **los mismos bytes exactos** que la 139. **La ausencia es real.** Entre la 139 y la 141,
+**17.300 sondas sobre 12 grafías han producido 10 cuerpos de recorte y los 10 ya estaban**: el canal
+de la grafía está **saturado en `travel`**. 🔑 **Y `Patrón 296` explica por qué seguir alargando la
+lista no iba a funcionar: el eje estaba mal.**
+
+### 8. `141-P4` ACIERTO / `141-P5` REFUTADA — los dos canales de búsqueda, segunda pasada saturados a la vez
+
+Regional: **0 repositorios nuevos** entre las cuatro consultas (**duodécima saturación consecutiva**),
+con 2 controles positivos y 2 negativos nuevos impresos antes del veredicto. Global: **13 slugs, 12 ya
+en fila**; el único nuevo, **`FoundationAgents/MetaGPT`** (MIT leído del cuerpo, 1.072 B, 71.893★),
+**no es de travel y no se escribió en ninguna tabla entregable.**
+
+🔴 **`141-D5` — y es un defecto de SOBRE, no de instrumento:** el sobre predijo *«0 nuevos **y de
+travel**»* **y además copió de la 140 la cláusula «un repo que no sea de travel cuenta para el bar»**.
+En la 140 el bar era `≥1 ⇒ ACIERTO` y esa cláusula lo endurecía; **aquí el bar apunta al revés y la
+misma cláusula lo ablanda o lo endurece según cómo se lea.** Se puntuó bajo la lectura que
+perjudica: **REFUTADA en 1.** 🔑 **Una cláusula de higiene heredada de un bar que apuntaba al otro
+lado cambia el significado del bar sin que nadie toque el número.**
+
+### 9. `141-P6` REFUTADA en 30 de 80 — refutada en la dirección buena, y la regla era laxa
+
+Sellado 71 de 80, medido **30**. **Esta KB nombra la rama mucho más de lo que predije**: 49 slugs la
+llevan entre backticks, 23 con la palabra `rama`/`branch`, 8 con `@rama`. 🔴 **La regla sellada cuenta
+un `` `develop` `` en cualquier punto de la fila, hable de lo que hable, así que 30 es un SUELO del
+número real.** Se dice **en vez de re-apretar la regla después de ver el número.** Lo que queda
+accionable y nombrado: `frappe/erpnext` (`develop`, 5 celdas), `TransmodelEcosystem/NeTEx` (`v2.0`, 3),
+`frappe/hrms` (`develop`, 2), `opentripplanner/otp-react-redux` (`dev`, 1).
+
+### 10. ✅ Lo que se re-verificó y NO es hallazgo (se dice para que no se cuente como cosecha)
+
+- **`curl -sI` sigue devolviendo `200 Connection Established` para una URL 404** — re-medido antes de
+  sellar, **tercera pasada consecutiva**, contra `curl -s -o /dev/null -w '%{http_code}'` → `404` sobre
+  la misma URL.
+- **El campo `license` de la API sigue devolviendo `NOASSERTION` para `odoo/odoo`** — quinta vez que
+  esta flota lo ve fallar, y aquí **habría sido inútil en las dos direcciones**: no dice LGPL ni AGPL.
+- 🔴 **Una trampa del entorno que esta KB NO tiene pisada, y se dice para no acusarla de un defecto
+  ajeno:** `git ls-remote ... | head` devuelve **`rc=0` aunque el repositorio no exista** (el código es
+  el de `head`). **Los 4 scripts de `travel` que prueban existencia usan `--exit-code` sin tubería** y
+  los 3 que usan `| head -1` leen la **salida** del `--symref`, no el código. **La trampa existe y está
+  esquivada.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 142
+
+1. 🥇🥇🥇 **BARRER `REUSE.toml` Y `LICENSES/` SOBRE LOS 1.742, QUE ES EL EJE QUE `Patrón 296` ACABA DE
+   ABRIR.** Esta KB tiene **cientos de celdas «SIN CONCESIÓN» producidas por barridos de GRAFÍA**, y
+   acaba de medir que al menos una era falsa por el eje equivocado. *Bar: predicción numérica de
+   cuántos de los repositorios hoy marcados «sin concesión» devuelven `200` en `REUSE.toml` o en
+   `LICENSES/<algo>`, con controles positivos y negativos por la misma ruta de código.* 🔴 **Contar
+   primero cuántas celdas «SIN CONCESIÓN» hay: `139-D3`.** **Es el hallazgo más barato de verificar y
+   el que más celdas puede mover de esta KB.**
+2. 🥇🥇 **AÑADIR CUERPOS REALES AL CONJUNTO DE CONTROLES DEL CLASIFICADOR DE FORMA.** `141-D3` mostró
+   que 16/16 controles sintéticos no ven un intercambio precisión/recall que un solo cuerpo real
+   exhibe. *Bar: con los 10 cuerpos de `pasada140_recortes/` DENTRO del conjunto de controles y la
+   regla de H4 re-escrita con ancla de FRASE (no de ventana de caracteres), coincidencia sellada
+   ANTES de correr sobre los mismos 8.* 🔴 **El 4 de esta pasada tampoco es la línea base: es un
+   resultado puntuado, y partir de él sería puntuar dos veces.**
+3. 🥇 **EL CANAL DE TABLA, BILINGÜE** (`141-D4`). `OpenBureaucracy` escribe `Codice / Code`; la 140 ya
+   había descubierto que ese mismo fichero es bilingüe (`140-D3`) **y el canal nuevo volvió a asumir
+   inglés primero.** *Bar: cuántas de las celdas de tipo-de-artefacto de los 10 cuerpos casan con un
+   ancla que acepte `<idioma> / <inglés>` en cualquier orden.* **CERO RED.**
+4. 🔴 **LAS ZONAS DE ACIERTO Y REFUTADA DEBEN CUBRIR LA RECTA ENTERA** (`141-D1`). No es una
+   nominación de medición: es una regla de redacción del sobre, y se aplica desde la 142.
+5. 🔴 **CORREGIR EL PROMPT DE INGESTA — tercera pasada consecutiva: manda `curl -sI` y ese comando
+   devuelve `200` en su primera línea para toda URL, incluidas las 404.** Re-verificado hoy antes de
+   sellar. **Afecta a las doce industrias.** Decisión del dueño del prompt.
+6. 🔴 **DECIDIR SI EL `trending.md` DE UN ENTREGABLE DEBE SER APPEND-ONLY** (`Patrón 294`). Sin
+   cambios desde la 140: **es la convención, no un error**, y resolverla no está en manos de una
+   pasada. Esta pasada corrigió **3 celdas en su sitio** y la medición sigue en pie.
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEXAGÉSIMA NOVENA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**, en el repositorio que hoy ha publicado `Patrón 295` y
+   `Patrón 296` contra la declaración de licencia de terceros **y ha corregido a dos proyectos
+   ajenos**. Es decisión del dueño y el bloqueo está nombrado.
+8. ⬜ **RETIRADAS, cerradas por medición:** la **nominación 3** de la 140 (contar las celdas
+   «corregidas por apéndice») la cierra `141-P1` con **19 slugs, 15 contradicciones reales y 3 celdas
+   corregidas en su sitio**. La **nominación 2** (re-correr el clasificador con las causas
+   arregladas) la cierra `141-P2` **por refutación, que es la que enseñó**. 🔴 **La nominación 1 (el
+   canal de negación sobre TODA la flota) NO se cierra: no se pudo cumplir porque esta sesión no
+   puede leer las KBs de las otras once industrias (`gh api repos/{slug}` → 403). Queda ABIERTA en su
+   forma original, y lo que esta pasada hizo en su lugar —5 grafías nuevas × 1.730 repos— salió 0 de
+   8.650.**

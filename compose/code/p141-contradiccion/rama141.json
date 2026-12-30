@@ -1,0 +1,43 @@
+{
+ "poblacion": 80,
+ "con_celda": 80,
+ "sin_rama": 30,
+ "con_rama": 50,
+ "por_forma": {
+  "`rama`": 49,
+  "@rama": 8,
+  "palabra rama/branch": 23
+ },
+ "lista_sin_rama": [
+  "AT-backbone/Cap-PHP-library",
+  "Aruvaro-Chulvi/OFFLINED",
+  "IBMa/equal-access",
+  "ITxPT/S03",
+  "MarioRubioDev/partesviajeros",
+  "OpenRailAssociation/osrd",
+  "TransmodelEcosystem/NeTEx",
+  "VDVde/OJP",
+  "a-sit-plus/vck",
+  "aliaksei135/FlightDutyTracker",
+  "aveao/passauf",
+  "conveyal/gtfs-lib",
+  "darkrei08/cron-alloggiati-web",
+  "dequelabs/axe-core",
+  "egite/E-s-VRS-Database-Updater",
+  "faa-swim/fns-client",
+  "frappe/erpnext",
+  "frappe/hrms",
+  "fuseai-fellowship/Travya---Agentic-AI-Powered-Travel-Companion",
+  "gmb-eudi/go-eudi-rpcert",
+  "ibi-group/datatools-ui",
+  "itinero/GTFS",
+  "jinahya/iata-ndc-bind-2133-javax",
+  "life-in-the-air/MRZParser",
+  "life-in-the-air/MRZScanner",
+  "oijauregui/ehdsimaging-r4",
+  "oijauregui/ehdsimaging-r5",
+  "opentripplanner/otp-react-redux",
+  "qloapps/QloApps",
+  "zammad/zammad"
+ ]
+}

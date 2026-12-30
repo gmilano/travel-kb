@@ -6697,7 +6697,7 @@ mitades del mismo plano (GTFS y GBFS) se conceden de forma distinta y hay que de
 
 | repo | concesión (cuerpo) | ★ | push | nota |
 |---|---|---:|---|---|
-| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 🔴 **SIN CONCESIÓN** (40 sondas) | **794** | 2026-12-28 | **ruteo libre y abierto de transporte público… sin un permiso que lo diga** |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 🔴 **SIN CONCESIÓN** (40 sondas) | **794** | 2026-12-28 | **ruteo libre y abierto de transporte público… sin un permiso que lo diga** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un barrido de GRAFÍAS DE FICHERO no lo encuentra. **La concesión está en un DIRECTORIO, no en un nombre de fichero** (`Patrón 296`). |
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** (1.032 B, `69539425723b`) | 666 | 2026-12-28 | 🥇 **el único ≥500★ permisivo del plano**; ruteo multimodal |
 | [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (`6fd8d5f09ee1`) | 439 | 2026-12-23 | el validador canónico |
 | [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | 2026-12-27 | directorio abierto de feeds y operadores |
@@ -9985,7 +9985,7 @@ significado que la alarma era ruido entera.
 | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `develop` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
 | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | `develop` | `OSL-3.0` | `OSL-3.0` | ✅ confirma |
 | [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | `dev-2.x` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
-| [`odoo/odoo`](https://github.com/odoo/odoo) | `20.0` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | `20.0` | **`LGPL-3.0`** | **`LGPL-3.0`** (43.529 B, idéntico en `20.0`, `19.0`, `master` y `saas-18.4`) | 🔴 **CORREGIDO EN SU SITIO por la pasada 141** — esta fila decía `AGPL-3.0`/`AGPL-3.0`/«✅ confirma» y las dos columnas eran falsas. El cuerpo dice *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»*; `lector_concesion_v10` (9/9 controles) devuelve `LGPL-3.0` vía CABECERA. **La causa: el articulado de la LGPL NOMBRA la Affero GPL tres veces en su propia sección 13** (`Patrón 295`). |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | `dev` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
 | [`ushahidi/platform`](https://github.com/ushahidi/platform) | `develop` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
 | [`openscope/openscope`](https://github.com/openscope/openscope) | `develop` | `MIT` | `MIT` | ✅ confirma |
@@ -10256,3 +10256,63 @@ Dos ausencias medidas a **20 grafías** sobre la rama de `--symref`, no a cuatro
 **`michaelpersonal/trip-optimizer` (`master`) y `1216-dev/TravelAI` (`main`) no tienen fichero de
 concesión en ninguna de las 20.** Las dos estaban ya en esta KB y las dos siguen **no siendo
 dependencias utilizables**.
+
+---
+
+## Pasada 141 (2026-12-30) — una fila corregida EN SU SITIO, y ninguna añadida
+
+**Ni una fila fundacional nueva.** Las 4 consultas globales devolvieron 13 slugs (12 ya en fila, 1
+nuevo que **no es de travel**: `FoundationAgents/MetaGPT`, MIT verificado, 71.893★) y las 4
+regionales **0 repositorios**. `141-P4` **ACIERTO (duodécima saturación)**, `141-P5` **REFUTADA**.
+Detalle y controles en `agents/trending.md` y `repos/trending.md` de esta fecha.
+
+### 🔴 La corrección: `odoo/odoo` NO es `AGPL-3.0` en ninguna rama viva
+
+La fila de la tabla de ramas de la pasada 137 (arriba, `:9988`) publicaba
+`odoo/odoo | 20.0 | AGPL-3.0 | AGPL-3.0 | ✅ confirma`. **Las dos columnas de familia eran falsas** y
+se contradecían con las otras **tres** celdas de esta misma KB, que dicen `LGPL-3.0`. Lo encontró
+`141-P1` y se resolvió leyendo:
+
+| rama | `LICENSE` | bytes | qué dice el cuerpo |
+|------|-----------|-------|--------------------|
+| **`20.0`** (rama por defecto HOY) | 200 | 43.529 | *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3)»* |
+| `19.0` | 200 | 43.529 | idéntico |
+| `master` | 200 | 43.529 | idéntico |
+| `saas-18.4` | 200 | 43.529 | idéntico |
+| `main` | **404** | — | no existe |
+
+**`lector_concesion_v10`, con sus 9/9 controles impresos antes de abrir el cuerpo, devuelve
+`LGPL-3.0` vía `CABECERA`.** El instrumento vigente de esta KB acierta: **lo que estaba mal era la
+celda publicada.** Corregida en su sitio.
+
+🔑 **La causa es general y se lleva un patrón: el articulado de la LGPL-3.0 nombra la GNU Affero
+General Public License TRES VECES, en su propia sección 13.** Un lector que cuente nombres de familia
+sobre el cuerpo entero encuentra «Affero» dentro de un fichero LGPL. ⇒ `Patrón 295`.
+**Y es el primer error de licencia de esta flota en dirección RESTRICTIVA** — los cuatro anteriores
+fueron hacia lo permisivo. **La dirección restrictiva no es «el error seguro»: aquí habría eliminado
+la única recomendación de ERP que esta KB sostiene para agencias de viaje** (ver
+`verticals/solutions.md`: LGPL-3.0 permite módulos propietarios; AGPL-3.0 no).
+
+### `141-P6` — de 80 repositorios con rama por defecto rara, 30 no la nombran en ninguna celda
+
+Medido sobre los **80 repositorios vivos de `compose/code/p139-recorte/ramas_1742.tsv` cuya rama por
+defecto no es ni `main` ni `master`** (de 1.742: 1.137 `main`, 513 `master`, 12 `NOEXISTE`), **los 80
+presentes en los 3 ficheros entregables**. Sellado 71, **medido 30 ⇒ REFUTADA, en la dirección
+buena**: esta KB registra la rama mucho más de lo que predije. 🔴 **La regla sellada es laxa, así que
+30 es un SUELO.** Los que más cuestan: `frappe/erpnext` (`develop`, 5 celdas),
+`TransmodelEcosystem/NeTEx` (`v2.0`, 3), `frappe/hrms` (`develop`, 2),
+`opentripplanner/otp-react-redux` (`dev`, 1). Tabla completa por forma en `repos/trending.md`.
+
+### Ausencias declaradas, no omitidas
+
+- **0 cuerpos de recorte nuevos** en 8.650 sondas sobre 5 grafías nuevas, **con 4/4 controles
+  positivos y 2/2 negativos por la misma ruta de código** ⇒ la ausencia es real y el canal de la
+  grafía está saturado en `travel` (`141-P3` REFUTADA en 0).
+- **0 plataformas verticales de travel nuevas bajo MIT/Apache/BSD.** La consulta
+  `open source platform travel ERP CRM MIT Apache` devolvió sobre todo páginas de marketing de
+  proveedor; los únicos proyectos específicos de travel que nombró (**ICARO**, GPLv2; **Travilo** y
+  **TravelCRM**, licencia no declarada en la fuente) **no son permisivos o no se pueden verificar**.
+  Se escribe en vez de rellenar.
+- **Las KBs de las otras once industrias no son legibles desde esta sesión** (`gh api repos/{slug}` →
+  403; sólo `globant-kb` y `travel-kb` atados). La nominación 1 de la 140 **no se pudo cumplir en su
+  forma original** y queda abierta.

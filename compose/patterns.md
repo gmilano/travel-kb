@@ -17717,3 +17717,128 @@ impone eso.** El umbral se negocia; la insignia es un veto de producto — y dec
 tres veces** (Perú 2026-04-07, Argentina 2026-05-11, Chile). **Es la única región donde una licencia
 permisiva puede ser REQUISITO de pliego y no preferencia técnica** — lo que convierte los pasos 1–4
 de higiene en entregable facturable.
+
+---
+
+## Patrón 295 — El articulado de una licencia NOMBRA a otras licencias, y un lector que cuenta nombres sobre el cuerpo entero devuelve la licencia CITADA
+
+**Medido en la 141 sobre `odoo/odoo`, la plataforma más citada de esta KB (27 celdas).**
+
+El fichero `LICENSE` de Odoo, **idéntico en `20.0` (rama por defecto de hoy), `19.0`, `master` y
+`saas-18.4`, 43.529 bytes**, abre con *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE,
+Version 3»*. **Y contiene la cadena `Affero` tres veces**, porque la sección 13 del articulado
+GPL/LGPL se titula literalmente **«Use with the GNU Affero General Public License»**.
+
+```
+❌ MAL  — resolver familia contando nombres sobre el cuerpo entero
+         grep -o 'AGPL\|Affero\|LGPL\|MIT' LICENSE | sort | uniq -c
+         -> encuentra «Affero» en un fichero LGPL y publica AGPL-3.0
+
+✅ BIEN — resolver por CABECERA (las primeras líneas declarativas) o por la FRASE OPERATIVA
+         («is published under the …», «licensed under the …»), que es lo que hace
+         `compose/lector_concesion_v10.py` -> `familia_NOMBRADA: LGPL-3.0`, `via: CABECERA`
+         (9/9 controles impresos antes de abrir el cuerpo)
+```
+
+**La receta de verificación, en cuatro pasos y sin red más allá de un `curl`:**
+
+1. `git ls-remote --symref https://github.com/<slug> HEAD` **sin tubería** (una tubería devuelve el
+   `rc` de `head`, no el de `git`) → **la rama por defecto de HOY**.
+2. `curl -s -o cuerpo -w '%{http_code}'` sobre el fichero de concesión **en esa rama**. **Nunca
+   `curl -sI`**: devuelve `200 Connection Established` para toda URL, incluidas las 404.
+3. Resolver la familia con **cabecera o frase operativa**, no por recuento de nombres.
+4. **Si el cuerpo nombra más de una familia, decir CUÁL es la citada y por qué** — y si la citada
+   aparece sólo dentro del articulado, **no es la licencia del repositorio.**
+
+🔴 **Por qué importa la DIRECCIÓN:** es el primer error de licencia de esta flota hacia lo
+**restrictivo** (los cuatro anteriores fueron hacia lo permisivo). **Lo restrictivo no es el error
+seguro**: `AGPL-3.0` sobre Odoo habría eliminado la **única** recomendación de ERP que esta KB
+sostiene para agencias de viaje, cuyo argumento entero es *«LGPL-3.0 permite módulos propietarios»*.
+**Un falso positivo de copyleft cuesta el proyecto; un falso negativo cuesta el pleito. Los dos se
+pagan.**
+
+## Patrón 296 — La concesión no siempre es un FICHERO: con REUSE vive en un DIRECTORIO, y ningún barrido de grafías puede encontrarla
+
+**Medido en la 141 sobre `public-transport/transitous`, que dos celdas de esta KB publicaban como
+«SIN CONCESIÓN» tras 40 sondas.**
+
+| ruta en `main` | código |
+|---|---|
+| `REUSE.toml` | **200** |
+| `LICENSES/MIT.txt` | **200** |
+| `LICENSE` | **404** |
+
+El proyecto sigue la **especificación REUSE de la FSFE**: la licencia se declara **por ruta** en
+`REUSE.toml` (o en cabeceras `SPDX-FileCopyrightText:` / `SPDX-License-Identifier:` dentro de cada
+fichero) y los textos viven en un **directorio `LICENSES/`**.
+
+🔑 **Esta KB ha barrido 12, 15, 17, 20, 26, 40, 41 y 45 grafías en distintas pasadas. Ninguna cantidad
+de grafías encuentra esto: el eje está equivocado, no la longitud de la lista.** Un barrido de grafías
+pregunta *«¿existe un fichero llamado así?»*; REUSE responde *«depende de qué ruta del árbol
+preguntes»*.
+
+**La receta, que se ejecuta ANTES de escribir «sin concesión» en ninguna celda:**
+
+```
+0. ls-remote --symref            -> rama por defecto (sin tubería)
+1. ¿REUSE.toml o .reuse/dep5?    -> si 200, la licencia es POR RUTA: leer el TOML y decir
+                                    QUÉ RUTA se va a usar en el engagement, no «la licencia del repo»
+2. ¿LICENSES/<algo>?             -> directorio de textos; `LICENSES/MIT.txt`, `LICENSES/CC0-1.0.txt`…
+3. ¿cabecera SPDX en los ficheros que se van a USAR?  -> `SPDX-License-Identifier:` por fichero
+4. sólo entonces, el barrido de grafías de LICENSE/COPYING/LICENCE…
+5. y si todo da 404: la celda dice «sin fichero de concesión en N grafías Y sin REUSE»,
+   que es una afirmación distinta y más pequeña que «sin concesión»
+```
+
+**Quinto canal de declaración** que esta KB tiene que leer, tras (1) el fichero de concesión, (2) la
+cabecera, (3) la paráfrasis y (4) la insignia de README (`Patrón 279`). **Y el primero que no es un
+fichero.**
+
+⚠️ **Consecuencia de negocio, inmediata:** `transitous` pasa de *«no utilizable, sin licencia»* a
+*«utilizable, con licencia por ruta»*. Es un servicio de ruteo público **federado y en operación**:
+para una propuesta de movilidad en EMEA, es la diferencia entre descartarlo y partir de él.
+
+## Receta P141-1 — Back-office de agencia sobre Odoo, con la licencia verificada como entregable
+
+**Piezas, todas verificadas leyendo el cuerpo en la rama por defecto de hoy:**
+
+```
+[ERP / back-office]        odoo/odoo            LGPL-3.0  (LICENSE@20.0, 43.529 B)
+                           └─ módulos PROPIETARIOS PERMITIDOS: ése es el motivo de elegirlo
+[ruteo e isócronas]        valhalla/valhalla    MIT       (COPYING; GitHub dice NOASSERTION)
+                           graphhopper/graphhopper  Apache-2.0
+[capa de acceso tipado]    MCP server propio sobre los modelos de Odoo
+[agente]                   el framework que el cliente ya tenga
+```
+
+**El paso que esta pasada añade, y es facturable en LATAM y EMEA:**
+
+```
+0. Para CADA pieza, antes de la propuesta:
+   a) ls-remote --symref, SIN tubería                 -> rama por defecto de HOY
+   b) cuerpo del fichero de concesión EN ESA RAMA     -> curl -s -o … -w '%{http_code}'
+   c) familia por CABECERA o FRASE OPERATIVA          -> nunca por recuento de nombres (Patrón 295)
+   d) si no hay fichero: REUSE.toml, LICENSES/, SPDX  -> antes de escribir «sin licencia» (Patrón 296)
+   e) la celda de la propuesta cita RAMA + BYTES + la frase literal
+```
+
+🔴 **El aviso que esta pasada compró caro: el paso (c) no es decorativo.** Sin él, el articulado de la
+LGPL de Odoo se lee `AGPL-3.0` —**porque su sección 13 nombra la Affero GPL tres veces**— y la
+recomendación entera se cae. **Esa celda estuvo publicada en esta KB desde la pasada 137 hasta hoy.**
+
+## Receta P141-2 — Qué entregar en cada región, medido en la 141
+
+**La capacidad técnica es la misma; lo que cambia es el comprador y, con él, el entregable que se
+factura.**
+
+| región | lo que compra | el entregable concreto |
+|--------|---------------|------------------------|
+| **North America** | **responsabilidad** | auditoría de sesgo de **precio y asignación de asiento** sobre el motor del cliente + punto de intervención humana en el pago. El foco regulatorio de viajes allí es la discriminación. |
+| **EMEA** | **cumplimiento e integración a través de fronteras** | capa MCP tipada sobre el PMS/GDS legado — las barreras medidas son privacidad 46 %, coste 42 %, **integración con legados 40 %** — más el **validador de número de registro de alojamiento**, que sigue sin existir en abierto. |
+| **APAC** | **interfaz** | integración con el punto de enchufe que ya es open source (`alibaba-flyai/flyai-skill`) hacia superapp. El regulador que pesa es el de **plataforma**, no el de AI. |
+| **LATAM** | **pliego público** | la higiene de licencia COMO ENTREGABLE: cuatro compradores de gobierno en 2026 (Perú `Peru.travel` vía MINCETUR/PROMPERÚ, Argentina, Chile Travel App). **Es la única región donde una licencia permisiva puede ser REQUISITO de pliego y no preferencia técnica.** |
+
+🔴 **Y el aviso de caso de negocio para LATAM, que corrige la lectura fácil: cerca de la mitad del
+crecimiento récord de reservas brutas de 2025 vino del TIPO DE CAMBIO, no de más viajeros**
+(Phocuswright, fuente secundaria). **Un business case construido sobre el crecimiento bruto de la
+región está construido sobre una divisa.**

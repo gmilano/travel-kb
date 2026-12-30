@@ -13,6 +13,82 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 141: 🥇🥇 **Un barrido de 40 grafías de fichero devolvió «SIN CONCESIÓN» sobre un repositorio que SÍ declara licencia: `transitous` la declara por REUSE, en un DIRECTORIO (`LICENSES/`) y un `REUSE.toml`, y ningún barrido de NOMBRES DE FICHERO puede encontrar eso**
+
+> **Serie de ruido #81** (publicación canónica en `agents/trending.md`).
+
+**Las ocho consultas obligadas, corridas enteras.** Año **calculado**: **2026**.
+**Canal regional: 0 repositorios nuevos (duodécima saturación, `141-P4` ACIERTO).**
+**Canal global: 13 slugs, 12 ya en fila, 1 nuevo y NO es de travel (`141-P5` REFUTADA, ver
+`agents/trending.md`).** **Ni una fila fundacional nueva, y se dice en vez de rellenar.**
+
+### 🥇🥇 El quinto canal de declaración: **REUSE**
+
+`repos/foundations.md:6700` y `verticals/solutions.md:3918` publicaban
+`public-transport/transitous` como 🔴 **«SIN CONCESIÓN (40 sondas)»**, mientras `agents/top.md:7011`
+publicaba **«7 licencias en 12 rutas»** del mismo repositorio. **Veredictos opuestos sobre el mismo
+slug**, y los encontró `141-P1`. Resuelto hoy, leyendo:
+
+| ruta en `main` | código real |
+|---|---|
+| `REUSE.toml` | **200** |
+| `LICENSES/MIT.txt` | **200** |
+| `LICENSE` | **404** |
+
+🔑 **La celda «SIN CONCESIÓN» es FALSA y su barrido de 40 grafías era correcto**: `transitous` sigue
+la especificación **REUSE** de la FSFE, que declara la licencia **por ruta** en un `REUSE.toml` y
+guarda los textos en un **directorio `LICENSES/`**. **Un barrido que pregunta «¿existe un fichero que
+se llame así?» no puede encontrar una concesión que vive en un DIRECTORIO.** ⇒ **`Patrón 296`**.
+**Las dos celdas, corregidas EN SU SITIO** (`Patrón 294`), no por apéndice.
+
+Es el **quinto canal** que esta KB tiene que leer, tras el fichero de concesión, la cabecera, la
+paráfrasis y la insignia de README (`Patrón 279`). **Y es el primero que no es un fichero.**
+
+### `141-P3` REFUTADA en 0 — 8.650 sondas nuevas, 0 cuerpos, y la ausencia ACREDITADA
+
+5 grafías nuevas (`LICENSE-COMMERCIAL.md`, `COMMERCIAL-LICENSE` sin extensión, `ENTERPRISE.md`,
+`EULA.md`, `LICENSE.commercial`) × 1.730 repos vivos de `ramas_1742.tsv`, **cada uno en la rama que
+ese fichero le resolvió, no en `main` por defecto** ⇒ **8.650 × `404`**.
+**4/4 controles positivos y 2/2 negativos por la misma ruta de código** (tabla en
+`agents/trending.md`): tres de los positivos devolvieron **los mismos bytes exactos** que midió la
+139 — reproducible. **La ausencia es real, no un fallo de descarga.**
+
+🔴 **LÍMITE DECLARADO:** la nominación 1 de la 140 pedía correr el canal de negación sobre *«los
+ficheros de recorte de TODA la flota»*. Esta sesión sólo tiene atados `gmilano/globant-kb` y
+`gmilano/travel-kb`; **`gh api repos/{slug}` devuelve 403** y las KBs de las otras once industrias no
+son legibles desde aquí. **La nominación se adaptó a «más grafías sobre la población propia» y queda
+ABIERTA en su forma original para la 142.** Se escribe en vez de omitirse.
+
+### `141-P6` REFUTADA en 30 de 80 — **y refutada en la dirección buena**
+
+Sellado: *«de los 80 repositorios vivos cuya rama por defecto no es `main` ni `master`, **71** no
+tienen ni una celda entregable que nombre una rama»*; bar `[60,78]`, REFUTADA `≤45`.
+**Medido: 30.** La población casó exacta (80 repos, **80 de 80 con celda entregable**).
+
+| forma de nombrar la rama (regla sellada) | repos |
+|---|---|
+| `` `rama` `` (backticks) | 49 |
+| la palabra `rama`/`branch` seguida de identificador | 23 |
+| `@rama` | 8 |
+| **ninguna de las tres** | **30** |
+
+**Esta KB registra la rama MUCHO más de lo que predije**, y eso es una buena noticia sobre el trabajo
+de las pasadas 136–140. 🔴 **Pero la regla sellada es LAXA** —cuenta un `` `develop` `` en cualquier
+punto de la fila, aunque hable de otra cosa—, así que **30 es un SUELO del número real de celdas sin
+rama, no el número**. Se dice aquí en vez de re-ajustar la regla después de ver el número
+(`obligación 145`).
+
+**Los que más cuestan, todos con rama por defecto rara y ninguna celda que la nombre:**
+
+| repo | rama por defecto | celdas | por qué importa |
+|------|------------------|--------|-----------------|
+| [frappe/erpnext](https://github.com/frappe/erpnext) | **`develop`** | 5 | ERP real, candidato de back-office; su licencia se leyó sin decir de dónde |
+| [TransmodelEcosystem/NeTEx](https://github.com/TransmodelEcosystem/NeTEx) | **`v2.0`** | 3 | el estándar europeo de datos de transporte |
+| [frappe/hrms](https://github.com/frappe/hrms) | **`develop`** | 2 | |
+| [opentripplanner/otp-react-redux](https://github.com/opentripplanner/otp-react-redux) | **`dev`** | 1 | front del planificador multimodal de referencia |
+
+---
+
 ## 2026-12-30 — pasada 140: 🥇🥇 **Los DOS canales de búsqueda del prompt están saturados a la vez por primera vez en esta KB: las 4 consultas regionales devuelven 0 repositorios y las 4 globales devuelven 11, de los cuales 9 ya estaban en una fila y los 2 «nuevos» son un ALIAS DE RENOMBRE y una copia de 2 refs del mismo proyecto**
 
 > **Serie de ruido #80** (publicación canónica en `agents/trending.md`).

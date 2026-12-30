@@ -14,6 +14,121 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 141: 🥇🥇🥇 **La celda más cara de esta KB decía `AGPL-3.0` sobre `odoo/odoo@20.0` porque el articulado de la LGPL NOMBRA a la Affero GPL tres veces en su propia sección 13 — y es el PRIMER error de esta flota en dirección RESTRICTIVA, justo el que habría tirado la única recomendación de ERP que esta KB sostiene**
+
+> **Serie de ruido #81.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 80) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, que es el contador de `retail`: `noise_series_semantics`
+> prohíbe leerlo como global y la 140 ya midió que la regla literal de `retail` daría `#516` e
+> importaría a `travel` la serie de otra industria. Undécima pasada seguida publicando desde la serie propia.
+
+**Las ocho consultas obligadas del prompt, corridas enteras.** Año **calculado**, no fijado: **2026**.
+
+### `141-P4` ACIERTO — el canal regional, **duodécima saturación consecutiva**
+
+Las cuatro consultas regionales (`AI travel {North America|EMEA|APAC|LATAM} 2026 adoption regulation
+players`) devolvieron **un solo repositorio entre las cuatro**: `alibaba-flyai/flyai-skill`, vía APAC,
+**que ya está en 24 celdas de esta KB**. **0 repositorios verificados NUEVOS ⇒ ACIERTO.**
+
+**Controles impresos ANTES del veredicto** (`compose/code/p141-contradiccion/presencia141.sh`):
+
+| control | esperado | medido |
+|---|---|---|
+| `odoo/odoo` (positivo) | YA PRESENTE | ✅ YA PRESENTE |
+| `TelivityAI/otaip` (positivo) | YA PRESENTE | ✅ YA PRESENTE |
+| `inventado141/no-existe-xyz` (negativo NUEVO) | no presente | ✅ no presente |
+| `zzz-p141/slug-fabricado` (negativo NUEVO) | no presente | ✅ no presente |
+
+### 🔴 `141-P5` REFUTADA — y la refutación la causa una cláusula que ESTE sobre heredó de un bar que apuntaba al revés
+
+Sellado: *«las consultas GLOBALES devuelven 0 repositorios verificados nuevos y de travel»*, `≥1` ⇒
+REFUTADA. **De los 13 slugs que devolvieron las cuatro globales, 12 ya estaban en una fila de esta
+KB.** El único nuevo:
+
+| repo | licencia **leída del cuerpo** | ★ | `pushed_at` | ¿travel? |
+|------|------------------------------|---|-------------|----------|
+| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | **MIT** (`LICENSE`@`main`, 1.072 B, *«The MIT License»*) | 71.893 | 2026-01-21 | ❌ **NO** — *«The Multi-Agent Framework: First AI Software Company»* |
+
+**`MetaGPT` NO entra en ninguna tabla entregable**: padding con licencia verificada sigue siendo
+padding (`89-P5` de `retail`, `140-P7`). **Pero el sobre dice, literalmente, que un repositorio
+verificado que no sea de travel «cuenta para el bar».** Esa cláusula vino de la 140, donde el bar era
+`≥1 ⇒ ACIERTO` y contarlo endurecía la medición. **Aquí el bar apunta al revés, así que la misma
+cláusula la ABLANDA en un sentido y la ENDURECE en otro según cómo se lea.** Se puntúa bajo la
+lectura que me perjudica: **REFUTADA en 1.** ⇒ `141-D5`.
+
+🔑 **Una cláusula de higiene copiada de una pasada cuyo bar iba en la otra dirección cambia el
+significado del bar sin que nadie toque el número.**
+
+### 🥇🥇🥇 El hallazgo: `odoo/odoo` publicado como `AGPL-3.0` en la rama en la que Odoo vive
+
+`141-P1` (abajo) encontró **19 slugs con celdas que se contradicen**. El más citado es **el más caro
+de todos**: `odoo/odoo`, con **27 celdas**.
+
+| ref | lo que publicaba | lo que dice el cuerpo |
+|---|---|---|
+| `repos/foundations.md:9988` | `20.0` · `AGPL-3.0` · `AGPL-3.0` · ✅ confirma | 🔴 **falso en las dos columnas** |
+| `repos/foundations.md:3201`, `:5365`, `:9548` | `LGPL-3.0` | ✅ correcto |
+
+**Leído hoy, del cuerpo, en las cuatro ramas vivas:** `20.0` (la rama por defecto **de hoy**), `19.0`,
+`master` y `saas-18.4` devuelven **el mismo fichero, 43.529 bytes**, y dice *«Odoo is published under
+the GNU LESSER GENERAL PUBLIC LICENSE, Version 3 (LGPLv3)»*. `main` da **404**.
+**`lector_concesion_v10`, con sus 9/9 controles impresos antes, devuelve `LGPL-3.0` vía `CABECERA`.**
+**El instrumento está limpio; lo que estaba mal era la celda.**
+
+🔑 **LA CAUSA, y es general:** el articulado de la LGPL-3.0 **nombra a la GNU Affero General Public
+License tres veces, en su propia sección 13** (`«13. Use with the GNU Affero General Public
+License.»`). **Cualquier lector que cuente nombres de familia sobre el cuerpo entero encuentra
+«Affero» dentro de un fichero LGPL.** ⇒ **`Patrón 295`**.
+
+🔴 **Y la dirección importa: es el PRIMER error de licencia de esta flota hacia lo RESTRICTIVO.** Los
+cuatro anteriores fueron todos hacia lo permisivo, que es la dirección cara en lo legal. **Éste es
+caro en lo comercial:** `verticals/solutions.md` recomienda Odoo como back-office de agencia
+**precisamente porque «LGPL-3.0 significa que los módulos propietarios SÍ están permitidos»**. Si una
+pasada hubiera creído la celda `AGPL-3.0`, el estudio habría descartado el único ERP que esta KB
+sostiene para el vertical. **Corregida EN SU SITIO, no por apéndice** (`Patrón 294`).
+
+### 🥇🥇 `141-P1` — 19 de 577, y la medición tuvo que distinguir contradicción de asimetría legítima
+
+**Sellado: 45. Bar ACIERTO `[25,75]`, REFUTADA `≤10` o `≥120`. Medido: 19.** El 19 **no cae en el bar
+ni en la refutación**: el bar tiene un **agujero** entre 10 y 25. ⇒ `141-D1`, y la cota se puntúa
+**FUERA DEL BAR, sin acierto**. La población casó exacta con el censo previo (1.788 slugs / 3.173
+celdas / 577 en más de una celda).
+
+De los 19: **4 son asimetría legítima** (alguna celda publica las dos familias juntas) y **15 son
+contradicción de verdad**. **La trampa declarada en el sobre NO se pisó:** `Qloapps/QloApps`, con sus
+38 celdas de *«OSL-3.0 el core + AFL-3.0 los módulos»*, **no produce ni un par contradictorio**.
+
+| slug | celdas | veredictos enfrentados | resuelto hoy |
+|------|--------|------------------------|--------------|
+| [`odoo/odoo`](https://github.com/odoo/odoo) | 27 | `LGPL-3.0` ↔ `AGPL-3.0` | ✅ **LGPL-3.0** — celda corregida |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 18 | `MIT`+`AGPL`+`CC-BY-SA` vía REUSE ↔ **`SIN CONCESIÓN` (40 sondas)** | ✅ **la concesión EXISTE** — ver `Patrón 296` |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 17 | `MIT` (sólo en `package.json`) ↔ `SIN CONCESIÓN` (33×404 en 17 grafías) | ⚠️ **las dos son ciertas**: hay declaración en metadatos y no hay fichero de concesión |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | 9 | `AGPL-3.0` ↔ **`no leído`** | ✅ **AGPL-3.0** (`COPYING`@`dev`, 34.520 B) — la celda «no leído» está rancia |
+
+### 🥇 `141-P3` REFUTADA en 0 — y el 0 está acreditado, que es lo que lo hace valer
+
+Sellado **2** cuerpos nuevos de recorte; `0` ⇒ REFUTADA. **Barrido: 5 grafías NUEVAS × 1.730 repos
+vivos de `ramas_1742.tsv`, cada uno EN SU PROPIA RAMA = 8.650 sondas ⇒ 8.650 × `404`, ni un 200.**
+Grafías: `LICENSE-COMMERCIAL.md`, `COMMERCIAL-LICENSE` (sin extensión), `ENTERPRISE.md`, `EULA.md`,
+`LICENSE.commercial`.
+
+🔴 **Un 0 de 8.650 es indistinguible de un fetch roto, así que se acreditó por la MISMA ruta de
+código** (`/tmp/ctrl141.sh`, misma función `probe`):
+
+| control | medido |
+|---|---|
+| `medusajs/medusa@develop/ENTERPRISE-LICENSE.md` (POS) | **200, 3.520 B** — byte a byte lo que midió la 139 |
+| `MRJonam91/eu261-claim@main/COMMERCIAL-LICENSE.md` (POS) | **200, 1.457 B** — ídem |
+| `MikkoParkkola/trvl@main/LICENSING.md` (POS) | **200, 1.532 B** |
+| `elastic/elasticsearch@main/LICENSE.txt` (POS, grafía nueva) | **200, 669 B** |
+| `medusajs/medusa@develop/NO_EXISTE_P141_XYZ.md` (NEG) | **404** |
+| `inventado141/no-existe@main/EULA.md` (NEG) | **404** |
+
+**4/4 positivos y 2/2 negativos ⇒ la ausencia es real.** El canal de la GRAFÍA de fichero de recorte
+está **saturado en `travel`**: entre la 139 y la 141, **17.300 sondas sobre 12 grafías han producido
+10 cuerpos, y los 10 ya estaban.**
+
+---
+
 ## 2026-12-30 — pasada 140: 🥇🥇🥇 **Un lector de concesión apuntado al fichero que RECORTA devuelve la familia de lo que el recorte EXCLUYE: `ENTERPRISE-LICENSE.md` de Medusa se lee `MIT` porque la palabra `not` está dos palabras a la izquierda y el lector no tiene canal de negación**
 
 > **Serie de ruido #80.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 79) + 1`.

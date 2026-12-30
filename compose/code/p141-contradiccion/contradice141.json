@@ -1,0 +1,29 @@
+{
+ "medido": 19,
+ "asimetria": 4,
+ "contradiccion": 15,
+ "multi": 577,
+ "slugs_contradiccion": [
+  "MikkoParkkola/trvl",
+  "OpenTripPlanner/OpenTripPlanner",
+  "Project-OSRM/osrm-backend",
+  "adamf/jetway",
+  "andya901/generic-ota-hotel-api-service",
+  "hove-io/navitia",
+  "junzis/pyModeS",
+  "michaelpersonal/trip-optimizer",
+  "moizkamran/ExcursioX",
+  "noi-techpark/transmodel-api",
+  "odoo/odoo",
+  "prhost/fnrh-sdk",
+  "public-transport/transitous",
+  "tomtom-international/openlr",
+  "wmixvideo/nfe"
+ ],
+ "slugs_asimetria": [
+  "GIScience/openrouteservice",
+  "Kamra-PMS/kamra-pms",
+  "Y-66/Traveler",
+  "sebastienrousseau/camt053"
+ ]
+}

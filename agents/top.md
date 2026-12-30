@@ -9726,3 +9726,38 @@ estudio.** El ⛔ no sólo se queda: **es más firme de lo que la 139 dejó escr
 y `compose/pasada140_cuerpos/`. Toda licencia de esta sección se leyó del CUERPO del fichero de
 concesión en la rama que devuelve `git ls-remote --symref`, nunca del campo `license` de la API ni
 de una insignia (`Patrón 279`).*
+
+---
+
+## Pasada 141 (2026-12-30) — ni una fila nueva, y la razón es el hallazgo
+
+**Las ocho consultas obligadas se corrieron enteras.** Las cuatro **regionales** devolvieron **un
+solo repositorio** (`alibaba-flyai/flyai-skill`, vía APAC, **ya en 24 celdas de esta KB**) ⇒
+**duodécima saturación consecutiva del canal regional**. Las cuatro **globales** devolvieron **13
+slugs, de los que 12 ya estaban en una fila**. El único nuevo, verificado entero, **no es de travel**:
+
+| repo | licencia **leída del cuerpo** | ★ | `pushed_at` | ¿entra en esta tabla? |
+|------|-------------------------------|---|-------------|----------------------|
+| [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | **MIT** — `LICENSE`@`main`, 1.072 B, *«The MIT License»* | 71.893 | 2026-01-21 | ❌ **NO** — es *«The Multi-Agent Framework: First AI Software Company»*, un framework de agentes de ingeniería, no de travel |
+
+🔴 **No entra, a propósito. Padding con licencia verificada sigue siendo padding** (`89-P5` de
+`retail`). Esta tabla tiene ya muy por encima de las 5 filas que pide el prompt; **añadir un
+framework genérico para cumplir un mínimo que ya está cumplido falsearía justo la señal que ES el
+hallazgo: los dos canales de búsqueda del prompt llevan dos pasadas saturados a la vez.**
+
+**Lo que sí se tocó en esta tabla: nada.** Las correcciones de la pasada van a
+`repos/foundations.md` y `verticals/solutions.md`, **en su sitio** (`Patrón 294`).
+
+⚠️ **Aviso que esta pasada añade a toda celda de esta tabla, y vale para las doce industrias:** si la
+familia de licencia de una fila se obtuvo contando nombres de familia sobre el cuerpo entero del
+fichero, **puede estar equivocada hacia la familia que el propio articulado CITA**. El articulado de
+la LGPL-3.0 nombra la **Affero** GPL tres veces en su sección 13; el de la Apache-2.0 y el de la
+MPL-2.0 también citan otras. **Medido esta pasada sobre `odoo/odoo`, donde costó una celda falsa en
+dirección restrictiva** (`Patrón 295`).
+
+---
+*Pasada 141 — instrumentos en `compose/code/p141-contradiccion/`. Toda licencia citada aquí se leyó
+del CUERPO del fichero de concesión en la rama que devuelve `git ls-remote --symref`, nunca del campo
+`license` de la API (equivocado 4 veces en esta flota, las 4 hacia lo permisivo) ni de una insignia
+(`Patrón 279`). `curl -sI` NO se usó: devuelve `200 Connection Established` para toda URL, incluidas
+las 404 — re-medido hoy, tercera pasada consecutiva.*
