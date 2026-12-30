@@ -10032,3 +10032,117 @@ un fichero, sino los dos y las cabeceras del código**; queda nombrado, no resue
 directorios sellados** (antes 396) · **0 fantasmas `main`/`master`** (antes 36) · `denominadores.py`
 dice **`CONSISTENCIA: OK`** contra el denominador nuevo de `compose/pasada138_denominador.json`,
 que conserva el de la 135 como historia.
+
+## Pasada 139 (2026-12-30) — el PMS que esta tabla propone como base AI tiene el núcleo AI bajo BUSL, y los tres hallazgos de alcance que descansaban en prosa de README se retiran los tres
+
+> **Serie de ruido #79.**
+
+### 🥇🥇🥇 `sensepraxis/fangmanle-ai-native-pms`: tres celdas publican `✅ Apache-2.0` y el `ai_core/` es BUSL-1.1 hasta 2030
+
+Lo que esta KB publica hoy, en tres sitios:
+
+| Fichero y línea | Lo publicado |
+|---|---|
+| `repos/foundations.md:4219` | `✅ Apache-2.0 (LICENSE)` · «PMS *AI-native* autoalojado, **núcleo abierto**» |
+| `verticals/solutions.md:2441` | `✅ Apache-2.0` · **«¿Base para AI? Sí, por diseño»** |
+| `repos/trending.md:5196` | `✅ Apache-2.0` |
+
+El repositorio sirve en `main` un **`LICENSING.md`** (4.106 B) que empieza *«This repository is
+**dual-licensed**»* y trae esta tabla:
+
+| Árbol | Licencia |
+|-------|----------|
+| `src/` **excepto** `src/commercial/` | Apache-2.0 · OpenCore |
+| **`src/commercial/` (`ai_core/` + domain LLM scenes)** | **BUSL-1.1 · Commercial Core** |
+
+Y el `LICENSE-BUSL` (4.119 B, leído) fija los parámetros:
+
+```
+Licensor:             上海感物知行科技有限公司   (SensePraxis, Shanghai)
+Licensed Work:        房满乐商业版核心 (Fangmanle Commercial Core)
+Additional Use Grant: None
+Change Date:          2030-10-04
+Change License:       Apache License, Version 2.0
+```
+
+El `NOTICE` lo confirma desde el otro lado: *«The OpenCore portions of this repository (**everything
+outside `src/commercial/`**, unless a file states otherwise) are licensed under the Apache License,
+Version 2.0.»* Y el árbol existe: `src/commercial/ai_core/__init__.py` devuelve **200**.
+
+🔴 **`Additional Use Grant: None` significa que no hay NINGÚN uso en producción del núcleo comercial
+bajo la BUSL hasta el 2030-10-04.** Las tres celdas se corrigen:
+
+| Repo | Publicado | Leído del fichero | Dirección del error |
+|---|---|---|---|
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | `✅ Apache-2.0` | **Apache-2.0 fuera de `src/commercial/`; `BUSL-1.1` dentro, `Additional Use Grant: None`, hasta 2030-10-04** | 🔴 **PERMISIVA** — y justo sobre la parte AI, que es por la que la tabla lo propone |
+
+🔑 **El agravante está en `verticals/solutions.md:2441`: la celda «¿Base para AI? **Sí, por diseño**»
+señala exactamente el directorio que NO está bajo Apache-2.0.** El OpenCore es el PMS; el `ai_core/`
+es lo que un estudio vendría a buscar.
+
+🔴 **Y el campo `license` de la API dice `Apache-2.0`.** Tercera vez que esta flota lo coge
+equivocándose **en dirección permisiva** (tras `NOASSERTION` sobre MIT en Medusa y sobre la MIT
+acotada de `retail`). **Un `LICENSING.md` no mueve el campo de la API; mueve el derecho.**
+
+### ✅ `MRJonam91/eu261-claim`: la celda más dura de esta tabla se ablanda
+
+`repos/foundations.md:4173` publica *«⛔ Un servicio de reclamaciones es, por definición, de red: **el
+§13 es la cláusula que decide, y lo decide en contra**»*. El repositorio sirve en `main`
+**`COMMERCIAL-LICENSE.md`** (1.457 B, bilingüe IT/EN) y **`LICENSING.md`** (1.479 B). El primero dice:
+
+> *«`eu261-claim` is licensed under **AGPL-3.0-only**. If the AGPL terms (**source disclosure for
+> derivative works, including network use**) do not fit your use case, a separate **commercial
+> license** is available **with no copyleft obligations**.»* — con tres opciones nombradas:
+> licencia comercial / OEM / white-label, soporte y personalización, y **cesión total de la IP**.
+
+🔴 **El §13 sigue estando y sigue diciendo lo que decía; lo que cambia es que el titular ofrece no
+invocarlo.** La celda se corrige de **⛔ bloqueo** a **⚠️ relicenciable, con tres vías nombradas y un
+contacto**. Lo mismo vale para `repos/trending.md:8210` y `compose/patterns.md:1659`, que publican
+*«Copyleft de red: como servicio, no embebido»* — **embebido SÍ, con licencia comercial.**
+
+### ⚠️ `MRJonam91/OpenBureaucracy`: no es un error, es un reparto que la celda no dice
+
+`repos/foundations.md:4223` publica `✅ Apache-2.0 (LICENSE)` para un **motor de listas de
+verificación** cuyo valor, según la propia celda, es *«el esqueleto del clasificador»*. Su
+`LICENSING.md` (1.623 B) reparte por **tipo de artefacto**, no por árbol:
+
+| Parte | Licencia |
+|---|---|
+| Código fuente | Apache-2.0 (`LICENSE`, `NOTICE`) |
+| **Documentación** | **CC BY-SA 4.0** |
+| Esquemas y catálogo de procedimientos | Apache-2.0 |
+
+✅ El código es Apache-2.0: **la celda acierta.** Pero `CC BY-SA 4.0` es **copyleft con obligación de
+compartir-igual**, y en un motor de checklists la frontera entre «documentación» y «catálogo de
+procedimientos» es justo donde vive el producto. **Se publica el reparto; la celda no se marca como
+errónea.**
+
+### 🥇🥇 Nominación 3 de la 138 cerrada: los 3 se retiran, y resulta que el canal culpable produjo **0 de 6** marcas sanas
+
+La 138 dejó *«de esos 11, sólo 8 tienen su evidencia en un cuerpo de concesión; 3 descansan
+enteramente en prosa de README sobre artefactos de build»*. Resueltos uno a uno **con la cadena
+literal, leída de la rama `--symref`** (`139-P4`, **ACIERTO**, 3 de 3 retirados):
+
+| Repo | Rama | Línea | La cadena literal | Veredicto |
+|---|---|---|---|---|
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `master` | `README.md:79` | *«Note there is no `berlin-latest.osrm` file, but multiple `berlin-latest.osrm.*` files, i.e. `berlin-latest.osrm` is **not a file path, but a "base" path** referring to a set of files»* | 🗑️ **RETIRADO** — documenta el nombrado de ficheros de datos de una invocación Docker |
+| [`gadec-uk/departures-board`](https://github.com/gadec-uk/departures-board) | `main` | `README.md:255` | *«Only the **firmware.bin** file should be uploaded via */update*. The other .bin files are not used for upgrades.»* | 🗑️ **RETIRADO** — instrucciones de carga de firmware |
+| [`planarnetwork/gb-transit`](https://github.com/planarnetwork/gb-transit) | `master` | `README.md:186` | *«Named for what it checks rather than for a file, and **out of `src/` because it is not published**.»* | 🗑️ **RETIRADO** — tabla de convenciones de test; *«published»* es «no va en el paquete npm» |
+
+**El recuento de alcance partido baja de 11 a 8 repositorios.**
+
+🔑 **Y lo que la nominación no pedía y el trabajo obligó a mirar: los otros tres `ruta` que vienen de
+un README son igual de espurios.** Leídos con la misma regla:
+
+| Repo | Línea | La cadena | Veredicto de la marca |
+|---|---|---|---|
+| `Bahmni/openmrs-module-bahmniapps` | `README.md:9` | *«See the sub-folder: `ui/app/` to understand which all modules of the EMR UI are contained in this codebase»* | 🗑️ **espuria** (instrucción de navegación) |
+| `interline-io/transitland-lib` | `README.md:134` | *«temporary files will be created in `testdata/server/tmp`; these are **excluded in `.gitignore`**»* | 🗑️ **espuria** (es `.gitignore`, no licencia) |
+| `phax/phive-rules` | `README.md:350` | *«The test file "SG INV example 07 - Foreign buyer.xml" … **is not part of the test files**, because it still uses the Buyer electronic address scheme `0193`»* | 🗑️ **espuria** (entrada de changelog sobre una fixture) |
+
+🔴 **De las 8 marcas `ruta`, 6 salen de un `README.md` y las SEIS son espurias. Las 2 sanas salen de
+`LICENSE.md` (`n8n-io/n8n`, la regla `.ee.`) y de `NOTICE` (`ZUGFeRD/mustangproject`,
+`codelist-resolve/`).** Los tres repos de arriba **no se caen de la lista** porque su marca
+`excluding` vive en el `LICENSE`; lo que se cae es **el canal**. ⇒ `Patrón 287`: *el alcance vive en
+el fichero de concesión o en el fichero que la concesión nombra; nunca en la prosa del README.* Es
+`Patrón 284` generalizado, y **la 138 lo tenía delante en forma de 3 casos sin ver que eran 6**.

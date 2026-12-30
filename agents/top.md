@@ -9515,3 +9515,101 @@ y escribió «igual».** **Dos desconocidos comparados dan iguales y eso no es u
 la forma de `89-P1` de `retail` (una clase residual garantiza concentración y el falsador no llega a
 dispararse). ⇒ nominación 2 para la 139: **enseñarle al lector el canal de PARÁFRASIS y excluir
 `OTRA` de cualquier veredicto de «igual»**.
+
+## Pasada 139 (2026-12-30) — dos agentes que esta KB excluyó del entregable por una obligación que el propio repositorio se ofrece a levantar, y una celda que decía «no leído» sobre un fichero que está en este repositorio
+
+> **Serie de ruido #79.**
+>
+> La nominación 1 de la 138 mandó barrer el **fichero de recorte** sobre todo repositorio que esta
+> KB propone entregar. Se barrió. **El recuento salió mal —3 contra 22 predichos, `139-P1`
+> REFUTADA— y lo que el barrido encontró no es lo que la nominación suponía que encontraría.**
+
+### 🥇🥇🥇 `alexgoldhoorn/legal-eta`: la AGPL no era la última palabra, y el fichero que lo dice estaba a una petición
+
+`agents/top.md:3933` publica hoy:
+
+> `⚠️ alexgoldhoorn/legal-eta | AGPL-3.0 (34.523 · 0d96a4ff68ad) | 2026-10-19 | Planificador: inserta
+> pausas y descansos en una ruta y devuelve una ETA legal.` **`AGPL ⇒ fuera del entregable; úsese
+> como oráculo de pruebas`**
+
+El repositorio sirve, en la rama `main` que devuelve `--symref`, un
+**`COMMERCIAL-LICENSE.md`** que esta KB nunca había pedido. Dice, literal:
+
+> *«legaleta is published under the AGPL-3.0-or-later. If you want to use it in a product without
+> the AGPL's obligations (for example, **inside a closed SaaS**), commercial licences are available.
+> Contact alex@goldhoorn.net.»*
+
+🔴 **La cláusula por la que esta KB lo echó del entregable es exactamente la que el autor se ofrece a
+no aplicar.** La celda no está mal en los hechos —el `LICENSE` ES la AGPL-3.0— pero la **consecuencia
+que publica es falsa**: «fuera del entregable» describe un callejón sin salida donde hay una puerta
+con un precio. La celda se corrige a:
+
+| Repo | Concesión leída | Qué puede hacer un estudio |
+|---|---|---|
+| [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) | **AGPL-3.0-or-later** (`LICENSE`, articulado íntegro) **+ `COMMERCIAL-LICENSE.md`, 239 B, rama `main`** | ⚠️ **No «fuera del entregable»: RELICENCIABLE.** Embebible en un SaaS cerrado **previa licencia comercial del autor**. Es una decisión de compras, no un bloqueo técnico. 0★, `push` 2026-10-19 — **el riesgo real es el bus factor, no la licencia** |
+
+### 🔑 La distinción que la nominación no tenía y el barrido obligó a inventar: **el recorte tiene SEIS formas y dos de ellas AMPLÍAN**
+
+La 138 encontró Medusa y escribió la nominación en los términos de Medusa: *un fichero de recorte
+dice que una parte es propietaria*. **De los 8 repositorios con fichero de recorte que esta pasada
+halló, sólo 2 tienen esa forma.** Las seis, con su consecuencia para un estudio:
+
+| # | Forma | Qué hace al derecho | Repos de este censo |
+|---|-------|---------------------|---------------------|
+| 1 | **RESTRICTIVO / open-core** | **Quita.** La licencia abierta no cubre una parte del árbol | `medusajs/medusa`, `sensepraxis/fangmanle-ai-native-pms` |
+| 2 | **RELICENCIA / oferta dual** | **Da.** La licencia abierta cubre todo; la comercial es una ALTERNATIVA para escapar del copyleft | `MRJonam91/eu261-claim`, `alexgoldhoorn/legal-eta` |
+| 3 | **NO COMERCIAL CON TARIFA** | **Ni quita ni da: PONE PRECIO** a la excepción | `MikkoParkkola/trvl` |
+| 4 | **ANUNCIO DE INTENCIÓN** | **Nada.** Es una declaración sobre el futuro | `aks129/HealthClawGuardrails` |
+| 5 | **UMBRAL DE USO** | **Condiciona** según escala y titularidad de los datos | `ivannikolovbg/repull-channel-manager` |
+| 6 | **PARTIDO POR TIPO DE ARTEFACTO** | **Reparte**: el código una licencia, la documentación otra | `MRJonam91/OpenBureaucracy` |
+
+🔴 **Un recuento solo —que es lo que la nominación pedía— mete en la misma casilla una restricción,
+una oferta, una lista de precios y un comunicado.** Para un estudio las formas 1 y 2 tienen
+consecuencias **opuestas**: la primera recorta lo que puede entregar, la segunda amplía lo que puede
+proponer. ⇒ `Patrón 286`.
+
+### 🥇🥇 `markchweya/sdmx-data-mcp`: la celda dice «⚠️ no leído» y el cuerpo lleva seis pasadas en este repositorio
+
+`agents/top.md:5570` publica hoy:
+
+> `| **SDMX Data MCP** | markchweya/sdmx-data-mcp | 3 | NOASSERTION |` **`⚠️ no leído`** `| descubre y
+> recupera estadística oficial de cualquier servicio SDMX | Global |`
+
+El cuerpo está en **`compose/pasada133_cuerpos/markchweya_sdmx-data-mcp__main__LICENSE`**, en este
+mismo repositorio, desde la pasada 133. Y concede:
+
+> *«The `sdmx-data-mcp` python package is **licensed under the Apache License, Version 2.0** (the
+> "License"); you may not use this file except in compliance with the License.»*
+
+**No reproduce el articulado de Apache-2.0** —por eso los cuatro canales de `lector_concesion_v8`
+devolvían `familia: None`— pero **concede por referencia**. El canal nuevo de `v9` lo nombra:
+
+| Repo | Vía | Concesión | Celda corregida |
+|---|---|---|---|
+| [`markchweya/sdmx-data-mcp`](https://github.com/markchweya/sdmx-data-mcp) | **`PARAFRASIS`** (no `TITULO`, no `CABECERA`) | ✅ **Apache-2.0** — *«licensed under the Apache License, Version 2.0»*, cuerpo de 889 B, rama `main` | **`NOASSERTION` / «no leído» ⇒ `Apache-2.0` leída.** 3★, `push` 2026-08-11 |
+
+🔑 **«No leído» y «no legible» no son lo mismo, y esta celda confundía el segundo con el primero
+teniendo el fichero en disco.** La causa no fue la red: fue que el lector sólo sabía reconocer una
+licencia por su articulado. **Cero peticiones hicieron falta para arreglarlo** (`139-P3`, ACIERTO).
+
+### ✅ Confirmaciones que no mueven una celda, y que por eso hay que escribir
+
+- **`aks129/HealthClawGuardrails` sigue siendo MIT y la celda `agents/top.md:3480` está BIEN.** Su
+  `LICENSING.md` (1.450 B) **no es un recorte**: dice que *«future releases **may** move to a Fair
+  Source license … and/or an open-core model»* y promete que *«any version released under MIT stays
+  MIT forever»*. 🔴 **Leerlo como recorte habría publicado una restricción que no existe** — y es la
+  forma 4 de la tabla de arriba. 37★, `push` 2026-12-30, API `MIT` y aquí **la API acierta**.
+- **`MikkoParkkola/trvl` sigue prohibiendo el uso comercial** (PolyForm Noncommercial 1.0.0,
+  verificada otra vez). **Lo que esta KB nunca publicó es que hay tarifa**: su `LICENSING.md` (1.532 B)
+  fija **USD 100/mes hasta cinco personas y USD 500/mes sin tope** (o EUR 100/500 por factura
+  directa, *«separate offers, not currency conversions»*) para uso comercial interno de **un** producto
+  por **una** organización. Seis celdas de esta KB dicen **«NO USAR»**; ninguna dice **cuánto cuesta
+  usarlo**. Para un estudio eso convierte un veto en una línea de presupuesto. La prohibición se
+  mantiene; **se le añade el precio, no se le quita el ⛔**.
+- **`yealexchen/flyai` sigue sin fichero de concesión — re-medido a 20 grafías sobre `main`, no a
+  cuatro** (`89-D9`: cuatro grafías no son evidencia de ausencia). Ninguna de las 20 existe;
+  `package.json` **no tiene campo `license`**; el README sí dice *«fully open source under the MIT
+  license»* y trae una sección `## License / MIT`. **`Patrón 279` en pie: un README que nombra una
+  licencia es una DECLARACIÓN, no una CONCESIÓN.** `agents/top.md:4256`, `:5707` y `:5794` ya lo
+  decían y **siguen siendo correctas**; esta pasada no añade un hallazgo, añade 16 grafías de
+  cobertura a una ausencia ya publicada.

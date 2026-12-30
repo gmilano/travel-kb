@@ -14,6 +14,57 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 139: 🥇🥇🥇 **Dos agentes que esta KB echó del entregable «porque son AGPL» traen un fichero que ofrece relicenciarlos sin copyleft, y la celda de un tercero decía «no leído» sobre un cuerpo que lleva seis pasadas guardado en este repositorio**
+
+> **Serie de ruido #79.**
+
+**Lo que se barrió.** La nominación 1 de la 138 mandó buscar el **fichero de recorte** en todo
+repositorio que esta KB propone entregar. Población **medida en los ficheros: 1.742** slugs en filas
+de tabla de los tres ficheros entregables — **la nominación decía «~190», un factor 9,2**. De ellos
+**1.730 resuelven `--symref`** y 12 no existen. **8.650 sondas** sobre las 5 rutas selladas.
+
+**Resultado: 3 repositorios.** `139-P1` predijo **22** ⇒ **REFUTADA**, sobre-estimación de 7,3×.
+
+🔑 **Y el número era la pregunta menos interesante.** De los 8 repositorios con fichero de recorte
+que la pasada acabó encontrando, **sólo 2 tienen la forma que la nominación suponía** (una parte del
+árbol es propietaria, como Medusa). **Dos de las otras cuatro formas AMPLÍAN lo que un estudio puede
+hacer**, y son justo las que esta KB tenía archivadas como bloqueos:
+
+- [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) — `agents/top.md:3933` dice
+  **«AGPL ⇒ fuera del entregable»**. Su `COMMERCIAL-LICENSE.md` (239 B, `main`) dice *«If you want to
+  use it in a product **without the AGPL's obligations** (for example, inside a closed SaaS),
+  commercial licences are available.»*
+- [`MRJonam91/eu261-claim`](https://github.com/MRJonam91/eu261-claim) — `repos/foundations.md:4173`
+  dice **«el §13 es la cláusula que decide, y lo decide en contra»**. Su `COMMERCIAL-LICENSE.md`
+  (1.457 B) ofrece licencia comercial, OEM/white-label **y cesión total de la IP**.
+
+🔴 **La cláusula por la que esta KB los excluyó es exactamente la que el titular se ofrece a no
+invocar.** Ninguna de las dos celdas es falsa en los hechos y **las dos publican una consecuencia
+falsa.** ⇒ `Patrón 286`.
+
+**El segundo hallazgo no necesitó red.** `agents/top.md:5570` publica
+[`markchweya/sdmx-data-mcp`](https://github.com/markchweya/sdmx-data-mcp) como `NOASSERTION` y
+**«⚠️ no leído»**. El cuerpo está en `compose/pasada133_cuerpos/markchweya_sdmx-data-mcp__main__LICENSE`
+**desde la pasada 133** y dice *«licensed under the Apache License, Version 2.0»* — **sin reproducir
+el articulado**, que es por lo que los cuatro canales de `v8` devolvían `familia: None`. El canal
+nuevo de **`lector_concesion_v9`** (`PARAFRASIS`) lo nombra **Apache-2.0**. `139-P3` **ACIERTO**:
+los tres cuerpos `openimis` pasan de `OTRA` a `AGPL-3.0`, y el `sdmx-data-mcp` salió de regalo —
+**cuatro rescates, 12/12 controles, cero peticiones**.
+
+**Y el precio que seis celdas no decían.** [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl)
+sigue siendo PolyForm Noncommercial 1.0.0 y seis celdas de esta KB dicen **«NO USAR»**. Su
+`LICENSING.md` publica la tarifa: **USD 100/mes hasta cinco personas, USD 500/mes sin tope** (o EUR
+100/500 por factura directa, *«separate offers, not currency conversions»*). **El ⛔ se mantiene; se
+le añade cuánto cuesta levantarlo.**
+
+**Cosecha de agentes nuevos: CERO** (`139-P5`, **décima saturación regional** y **segunda vez
+seguida que el canal global también sale seco**). Los candidatos que devolvieron los agregadores
+—`yealexchen/flyai`, `Trunks820/Yuntu`, `RajveerSingh-24/ai_travel_agent`,
+`michaelpersonal/trip-optimizer`— **ya estaban todos aquí** (flyai con 184 menciones). `flyai` se
+re-midió **a 20 grafías de fichero de concesión, no a cuatro**: ninguna existe, `package.json` no
+tiene campo `license`, y su README sigue declarando MIT. **`Patrón 279` en pie y la celda ya
+publicada sigue siendo correcta** — esto no es cosecha, es cobertura.
+
 ## 2026-12-30 — pasada 138: 🥇🥇🥇 **`medusajs/medusa` no es MIT a secas en la rama en la que Medusa desarrolla: su `LICENSE` de `develop` lleva 327 bytes más que el de `master`, y esos bytes dicen que la Enterprise Edition es software propietario**
 
 > **Serie de ruido #78.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 77) + 1`.

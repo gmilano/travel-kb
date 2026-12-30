@@ -27976,3 +27976,199 @@ metido una fila falsa **con licencia verificada**, que es la peor clase. `browse
    refutación, con `Patrón 283` publicado**; y la 5 (la rotación) la cierra `138-P6` **con el
    permiso MEDIDO y el bloqueo reclasificado de capacidad a política**. **No re-nominar ninguna sin
    fichero y línea nuevos.**
+
+## Añadido 2026-12-30 (pasada 139) — la exclusión que el propio repositorio se ofrecía a levantar, la población cifrada nueve veces por debajo, y el comando que el prompt manda usar y que devuelve 200 para un 404
+
+> **Serie de ruido #79.**
+
+### 1. `139-P1` — REFUTADA a 3 contra 22, y la refutación vale menos que la celda que obligó a tocar
+
+La nominación 1 de la 138 mandó barrer el **fichero de recorte** sobre todo repositorio que esta KB
+propone entregar, con **predicción numérica obligatoria**. Sellado: **22**, bar `[11,44]`.
+**Medido: 3.** Sobre-estimación de **7,3×** ⇒ **REFUTADA**.
+
+🔑 **Y la causa del error es metodológica, no aritmética: el 22 se extrapoló del 1-de-25 de Medusa
+(4 %) a 1.742 repositorios.** Pero los 25 de la 138 eran **un subconjunto curado** —ramas raras, de
+piezas comercialmente significativas— y los 1.742 son **la cola larga entera**: cientos de
+repositorios de 0 a 5 estrellas que no tienen edición empresarial porque no tienen empresa.
+**Extrapolar una tasa medida sobre una muestra curada a una cola larga no es estimar: es confundir
+dos poblaciones.** ⇒ `139-D4`.
+
+### 2. 🥇🥇🥇 Lo que el barrido SÍ encontró: dos exclusiones levantables y seis formas donde la nominación veía una
+
+De los 8 repositorios con fichero de recorte, **sólo 2 tienen la forma que la nominación suponía**.
+**Dos de las otras cuatro AMPLÍAN lo que un estudio puede hacer** — y son precisamente las que esta
+KB tenía archivadas como bloqueos duros:
+
+| Celda publicada | Lo que dice | Lo que el repositorio ofrece |
+|---|---|---|
+| `agents/top.md:3933` | `alexgoldhoorn/legal-eta`: **«AGPL ⇒ fuera del entregable»** | `COMMERCIAL-LICENSE.md` (239 B): *«without the AGPL's obligations (for example, inside a closed SaaS), commercial licences are available»* |
+| `repos/foundations.md:4173` | `MRJonam91/eu261-claim`: **«el §13 es la cláusula que decide, y lo decide en contra»** | `COMMERCIAL-LICENSE.md` (1.457 B): comercial / OEM / white-label / **cesión total de la IP** |
+
+🔴 **La cláusula por la que esta KB los echó es exactamente la que el titular se ofrece a no
+invocar.** Ninguna de las dos celdas es falsa en los hechos; **las dos publican una consecuencia
+falsa.** Un estudio que leyera esta KB descartaría dos piezas que están disponibles por una decisión
+de compras. ⇒ `Patrón 286`, con la tabla de las seis formas.
+
+### 3. 🥇🥇 El PMS que tres celdas publican como `✅ Apache-2.0` y cuyo `ai_core/` es BUSL-1.1 hasta 2030
+
+`sensepraxis/fangmanle-ai-native-pms` aparece en `repos/foundations.md:4219`,
+`verticals/solutions.md:2441` y `repos/trending.md:5196` como **`✅ Apache-2.0`**, y en la segunda con
+**«¿Base para AI? Sí, por diseño»**. Su `LICENSING.md` parte el árbol: **Apache-2.0 fuera de
+`src/commercial/`**, **BUSL-1.1 dentro** (`ai_core/` + domain LLM scenes), con
+**`Additional Use Grant: None`** y **`Change Date: 2030-10-04`**. El `NOTICE` lo confirma desde el
+otro lado y `src/commercial/ai_core/__init__.py` devuelve **200**.
+
+🔑 **El error está en dirección permisiva y justo sobre la parte por la que la tabla lo propone.**
+🔴 **Y el campo `license` de la API dice `Apache-2.0`: tercera vez que esta flota lo coge
+equivocándose hacia lo permisivo.**
+
+### 4. `139-P2` — ACIERTO a 2,0× exacto, y la grafía que gana no estaba en la lista
+
+Mismo universo, misma rama: **5 rutas selladas → 3 repositorios; 18 grafías más → 6; unión → 8.**
+Ratio **2,0×** (bar: `≥2×`). 🔑 **`LICENSING.md` sola encuentra 5 —más que las cinco rutas selladas
+juntas— y la nominación no la nombra.** Esta KB ha barrido 12, 15, 26, 41 y 45 grafías en pasadas
+anteriores y `89-D9` dejó escrito que cuatro grafías no son evidencia de ausencia. **La lección
+estaba comprada y se volvió a pagar: tercera vez contando `138-D9`.**
+
+### 5. `139-P3` — ACIERTO: el canal de PARÁFRASIS, cuatro rescates y cero peticiones
+
+`lector_concesion_v9` añade el quinto canal. Los tres cuerpos `openimis` (1.852 B, **byte a byte
+idénticos**) pasan de `familia: None` a **`AGPL-3.0` vía `PARAFRASIS`**, y **`OTRA` queda excluida de
+todo veredicto de «igual»** (`veredicto_igual()` devuelve `INDECIDIBLE`). **12/12 controles**, con un
+positivo al lado de cada negativo (`89-D2`).
+
+**Rescate que la nominación no pedía:** `markchweya/sdmx-data-mcp` → **Apache-2.0**. Su celda
+`agents/top.md:5570` decía **`NOASSERTION` / «⚠️ no leído»** sobre un cuerpo guardado en
+`compose/pasada133_cuerpos/` **desde la pasada 133**. 🔴 **«No leído» y «no legible» no son lo mismo,
+y la celda confundía el segundo con el primero teniendo el fichero en disco.**
+
+**Y lo que el canal nuevo NO arregla:** `openimis` **no es AGPL-3.0 a secas** — su cuerpo añade
+*«subject to the public law of Switzerland. The place of jurisdiction is Berne»*, **una cláusula de
+foro que la AGPL no contiene**. La familia es correcta y **el fichero concede más cosas que la
+familia**.
+
+### 6. `139-P4` — ACIERTO, 3 de 3 retirados; y el canal culpable produjo **0 de 6** marcas sanas
+
+Los tres hallazgos de alcance que descansaban en prosa de README se retiran los tres, resueltos con
+la cadena literal (ver `repos/foundations.md`). **El alcance partido baja de 11 a 8 repositorios.**
+
+🔑 **Y lo que la nominación no pedía: los otros tres `ruta` que salen de un README son igual de
+espurios** (`Bahmni` «navegación», `interline-io` «`.gitignore`», `phax` «changelog de fixture»).
+**De las 8 marcas `ruta`, 6 vienen de `README.md` y las SEIS son espurias; las 2 sanas vienen de
+`LICENSE.md` y de `NOTICE`.** ⇒ `Patrón 287`. 🔴 **La 138 tenía los seis delante y contó tres, porque
+contó REPOSITORIOS cuyo única evidencia era el README en lugar de contar MARCAS.**
+
+### 7. `139-P5` — ACIERTO en las dos mitades: décima saturación regional, segundo cero global seguido
+
+Las **8 consultas** (4 globales + 4 regionales) corridas enteras. **Cero repositorios de viaje nuevos
+con concesión leída.** Los candidatos de los agregadores —`yealexchen/flyai`, `Trunks820/Yuntu`,
+`RajveerSingh-24/ai_travel_agent`, `michaelpersonal/trip-optimizer`, `krayin/laravel-crm`,
+`hcengineering/platform`, `apache/ofbiz`— **ya estaban todos aquí** (flyai con **184** menciones).
+**`pydevcasts/travelai` vuelve a no existir** (`--symref` falla), igual que en la 138: **un 404 no es
+un hallazgo, y re-confirmarlo tampoco es cosecha.**
+
+**Lo que sí se ganó sin publicar una fila:** `flyai` re-medido **a 20 grafías** (ninguna existe;
+`package.json` tiene `"private": true` y **ningún campo `license`**; el README declara MIT) —
+**`Patrón 279` en pie y la celda ya publicada sigue correcta**. Y `michaelpersonal/trip-optimizer`
+(36★, `push` 2026-04-02) **no tiene fichero de concesión en 5 grafías y la API dice `null`**: no
+entra. 🔴 **Rellenar con licencia verificada sigue siendo rellenar; rellenar SIN licencia es peor.**
+
+### 8. `139-P7` — ACIERTO: lo que 16 pasadas archivaron como «`curl -sI` es 403» es falso, y la verdad es peor
+
+**El prompt de ingesta manda `curl -sI` para verificar cada URL.** Dieciséis pasadas de esta flota
+escribieron *«`curl -sI` es 403»* y lo evitaron. **Medido esta pasada contra un 404 garantizado:**
+
+```
+$ curl -sI https://raw.githubusercontent.com/medusajs/medusa/develop/NO-SUCH-FILE-139.md
+HTTP/1.1 200 Connection Established      <- el TÚNEL del proxy
+                                          (línea en blanco)
+HTTP/2 404                               <- el recurso de verdad
+```
+
+🔴 **No es 403: son DOS líneas de estado y la primera es la del proxy.** Cualquier tubería que haga
+`| head -1`, `| head -2` o `grep -m1 HTTP` **lee `200` para un recurso que es `404`** — y lo lee así
+para **todas** las URLs, existan o no. **Un 403 falla ruidosamente y se arregla; un 200 falso se
+publica.** 🔑 **El diagnóstico archivado era benigno y la realidad es silenciosa, que es la peor
+combinación posible: 16 pasadas evitaron el comando por la razón equivocada y por eso nunca
+descubrieron la trampa de verdad.** La forma correcta, que esta flota ya usa:
+`curl -s -o /dev/null -w '%{http_code}'`. ⇒ `139-D2`.
+
+### 9. `139-D3` — un bar numérico sobre una población que nadie contó mide la población
+
+La nominación 1 escribió *«se barrieron **25**; los otros **~190** no se barrieron»*. Contado en los
+ficheros con la regla de `Patrón 283`: **1.742** slugs en filas de tabla de los tres ficheros
+entregables (1.993 distintos en los ocho; 1.900 en alguna fila; 93 sólo en prosa). **Factor 9,2.**
+**La cifra se escribió sin contarla**, y si esta pasada hubiera sellado el bar contra «~190» habría
+estado midiendo su propio error de censo. **Contar la población ANTES de sellar el bar es parte del
+sello, no un preliminar.**
+
+### 10. `139-D1` — mi propio sello copió la convención de `retail` después de que la rotación avisara de no hacerlo
+
+El sello de esta pasada dice *«consume **#79–#86**, uno por fichero de contenido»*. **Eso es la
+convención de `retail`.** Medida en los ficheros de `travel`: **#71 aparece en los 8 ficheros de su
+pasada, #74 en los 8, y #76, #77 y #78 en los 2 `trending.md` de las suyas** ⇒ **`travel` consume UN
+id por PASADA, repetido en cada fichero que la pasada toca.** Esta pasada publica **#79 y sólo #79**.
+
+🔴 **El agravante: el estado de rotación avisaba literalmente** *«NEXT IS `travel` (index 6) AND IT
+HAS ITS OWN CONVENTIONS: MEASURE THEM IN CODE, DO NOT COPY THESE»*. **Se midieron seis convenciones
+en código —idioma, unidad, dónde aprieta cada fichero, la secuencia global de `Patrón`, los cuatro
+`###` regionales— y se copió la séptima.** 🔑 **Medir seis de siete convenciones y asumir la séptima
+produce exactamente el mismo fallo que no medir ninguna, porque el fallo está en la que asumiste.**
+
+### 11. `139-D5` y `139-D6` — dos defectos de instrumento que imprimieron antes de hacer daño
+
+🔴 **`139-D5`: una sonda que sólo imprime sus aciertos no puede informar de su propio denominador.**
+`sondaW.sh` filtra con `[ "$code" = "200" ]`, así que **«todavía corriendo» y «terminado con cero»
+son el mismo fichero vacío**. Hubo que añadir un centinela (`W.done`) para distinguirlos. **En un
+barrido cuyo resultado esperado es casi todo 404, el fichero vacío es el estado normal y la
+terminación es invisible.**
+
+🔴 **`139-D6`: `raw` 200 + `search/repositories` 422 es una FIRMA, no un DIAGNÓSTICO.** En `retail`
+(`89-P4`) esa firma significaba **renombrado**. En `yealexchen/flyai` significa otra cosa: el
+repositorio existe (`README.md` y `package.json` dan **200**), **no hay redirección**, y
+`package.json` lleva **`"private": true`** sin campo `license` — **no está indexado, no está
+renombrado**. 🔑 **Se iba a leer la firma de `retail` sobre un caso de `travel` y habría publicado un
+renombrado inexistente.** Nota de entorno: **`github.com` en HTML devuelve 403 por este proxy**, así
+que el canal de redirección **no es comprobable desde aquí** y la firma no se puede desambiguar por
+esa vía.
+
+### 🥇 NOMINACIONES PARA LA PASADA 140
+
+1. 🥇🥇🥇 **CLASIFICAR LOS 8 FICHEROS DE RECORTE POR FORMA, Y PROPAGARLO A LAS CELDAS** (`Patrón 286`).
+   Esta pasada nombró las seis formas y corrigió cuatro celdas; **quedan sin tocar las de
+   `MRJonam91/OpenBureaucracy` (reparto por tipo de artefacto) y las seis de `MikkoParkkola/trvl`
+   que dicen «NO USAR» sin decir la tarifa.** *Bar: predicción numérica de cuántas celdas de las
+   tablas entregables cambian de VEREDICTO (no de texto), con fichero y línea cada una.*
+   🔴 **Y la forma 4 es la trampa: un anuncio de intención NO es un recorte. Si la pasada convierte
+   `HealthClawGuardrails` en «restringido», ha fallado aunque el número caiga en el bar.**
+2. 🥇🥇 **BARRER `LICENSING.md` Y `COMMERCIAL.md` SOBRE LOS 1.730 CON EL LECTOR `v9`, NO SÓLO
+   COMPROBAR QUE EXISTEN.** Esta pasada supo **dónde** están los ficheros; **no leyó las 8 formas con
+   un instrumento, las leyó a mano.** *Bar: `familia_EFECTIVA` y forma asignadas por código a los 8,
+   con los controles de `v9` impresos antes del veredicto, y el residuo `OTRA` re-contado.*
+   🔴 **`OTRA` se puntúa POR SEPARADO y se EXCLUYE de cualquier recuento de aciertos** (`138-D5`).
+3. 🥇 **RESTRINGIR EL BARRIDO DE ALCANCE AL FICHERO DE CONCESIÓN Y A LOS QUE LA CONCESIÓN NOMBRA**
+   (`Patrón 287`). Las 6 marcas de README se retiran; **quedan 8 repositorios y 2 marcas sanas**.
+   *Bar: el recuento re-publicado con el README excluido por construcción, no por descuento
+   posterior* — 🔴 **descontar después de leer el número es `obligación 145` / `Patrón 280`, y en
+   esta KB ya costó una REFUTADA que se conservó (`138-P4`).* **CERO RED.**
+4. 🔴 **AÑADIR ESPAÑOL Y PORTUGUÉS AL VOCABULARIO DE FAMILIAS — sigue abierta**, heredada de la
+   nominación 2 de `retail` y de la 4 de la 138. `v9` **ya metió `bajo los términos de` y `sob os
+   termos da` en la frase OPERATIVA**, pero **`REFERENCIA` sigue sin `Licencia Pública General`,
+   `Licença Pública Geral`, `PROPIETARIO` ni `TODOS LOS DERECHOS RESERVADOS`**. *Bar: las cuatro
+   cadenas en `REFERENCIA` y el corpus re-leído.* **Toda medición de familia en LATAM de esta flota
+   sigue sesgada hacia `OTRA` y el sesgo PARECE UN FALLO DE DESCARGA.** **CERO RED.**
+5. 🔴 **CORREGIR EL PROMPT DE INGESTA, O DEJARLO NOMBRADO: manda `curl -sI` y ese comando devuelve
+   `200` en su primera línea para toda URL, incluidas las 404** (`139-P7`). **Es la única nominación
+   de esta lista que afecta a las doce industrias**, porque el prompt es el mismo para todas. Es
+   decisión del dueño del prompt; **el bloqueo queda nombrado con la medición al lado.**
+6. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEXAGÉSIMA SÉPTIMA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**, en un repositorio que esta pasada ha usado para publicar
+   `Patrón 286` —*un fichero de recorte no es una cosa*— contra **ocho repositorios ajenos**, y para
+   corregir a un tercero por publicar `Apache-2.0` donde hay BUSL. **Este repositorio no tiene ni
+   README que lo declare.** Es decisión del dueño y el bloqueo está nombrado.
+7. ⬜ **RETIRADAS, cerradas por medición:** la nominación 1 de la 138 (barrer el recorte) la cierra
+   `139-P1` **por refutación, con las 6 formas y 4 celdas corregidas**; la 2 (el canal de paráfrasis)
+   la cierra `139-P3` **con 4 rescates y 12/12 controles**; la 3 (los 3 de alcance) la cierra
+   `139-P4` **con los 3 retirados y 6 marcas espurias halladas**. **No re-nominar ninguna sin fichero
+   y línea nuevos.**

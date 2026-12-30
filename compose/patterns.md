@@ -17389,3 +17389,141 @@ empujaron a `main` directamente.**
    commit `rotation:` de `travel` en toda la historia**, mientras once industrias esperaban turno.
    **Un bloqueo mal diagnosticado se hereda intacto de pasada en pasada**, porque nadie vuelve a
    probar lo que ya está escrito como imposible.
+
+## Patrón 286 — Un «fichero de recorte» no es una cosa: hay seis formas y dos de ellas AMPLÍAN lo que puedes entregar
+
+**La forma.** Una pasada encuentra un repositorio con `LICENSE` permisivo y, al lado, un
+`ENTERPRISE-LICENSE.md` que declara propietaria una parte del árbol. Escribe la lección como
+*«barrer el fichero de recorte»* y pide **un recuento**.
+
+**Medido (`139-P1`/`139-P2`, 8 repositorios con fichero de recorte sobre 1.730 vivos):**
+
+| # | Forma | Qué hace al derecho | Caso |
+|---|-------|---------------------|------|
+| 1 | **RESTRICTIVO / open-core** | **Quita** | `medusajs/medusa` · `sensepraxis/fangmanle-ai-native-pms` (`src/commercial/` BUSL-1.1) |
+| 2 | **RELICENCIA / oferta dual** | **Da** | `alexgoldhoorn/legal-eta` · `MRJonam91/eu261-claim` (AGPL + comercial *«with no copyleft obligations»*) |
+| 3 | **NO COMERCIAL CON TARIFA** | **Pone precio** | `MikkoParkkola/trvl` (USD 100/500 al mes) |
+| 4 | **ANUNCIO DE INTENCIÓN** | **Nada** | `aks129/HealthClawGuardrails` (*«future releases **may** move…»*) |
+| 5 | **UMBRAL DE USO** | **Condiciona** | `ivannikolovbg/repull-channel-manager` (100 fichas / 1 M USD ARR / «Powered by») |
+| 6 | **PARTIDO POR TIPO DE ARTEFACTO** | **Reparte** | `MRJonam91/OpenBureaucracy` (código Apache-2.0, docs CC BY-SA 4.0) |
+
+1. 🔴 **Un recuento mete las seis en la misma casilla, y las formas 1 y 2 tienen consecuencias
+   OPUESTAS para un estudio.** La 1 recorta lo que puedes entregar; la 2 amplía lo que puedes
+   proponer. **Contarlas juntas no es incompleto: es engañoso.**
+2. 🔴 **Y la forma 4 es la trampa activa: un comunicado sobre el futuro leído como recorte publica una
+   restricción que no existe.** `HealthClawGuardrails` es MIT hoy y promete *«any version released
+   under MIT stays MIT forever»*. **La celda correcta era la que ya estaba.**
+3. **La pregunta correcta no es «cuántos llevan un fichero de recorte» sino «qué hace cada fichero
+   al derecho».** La primera se responde con un recuento; la segunda, leyendo. **Y sólo la segunda
+   cambia una celda.**
+
+## Patrón 287 — El alcance vive en el fichero de concesión o en el fichero que la concesión nombra; en la prosa de un README no vive nunca
+
+**La forma.** Un barrido de alcance busca palabras como `excluding`, `except`, `only`, o un token
+con forma de ruta cerca de `code`/`files`/`folder`, **y lo busca en todos los ficheros del
+repositorio**, README incluido. `Patrón 283` ya le quitó la sintaxis Markdown. Faltaba quitarle el
+README entero.
+
+**Medido (`139-P4`, 8 marcas `ruta` resueltas una a una con la cadena literal):**
+
+| Origen de la marca | Marcas | Sanas |
+|---|---|---|
+| `README.md` | **6** | **0** |
+| `LICENSE.md` / `NOTICE` | **2** | **2** |
+
+Las seis espurias, con su cadena:
+
+| Repo | La cadena que disparaba | Qué era de verdad |
+|---|---|---|
+| `Project-OSRM/osrm-backend` | *«not a file path, but a "base" path referring to a set of files»* | nombrado de ficheros de datos en Docker |
+| `gadec-uk/departures-board` | *«Only the firmware.bin file should be uploaded via /update»*  | instrucciones de firmware |
+| `planarnetwork/gb-transit` | *«out of `src/` because it is not published»* | convención de tests (npm) |
+| `Bahmni/openmrs-module-bahmniapps` | *«See the sub-folder: `ui/app/` to understand which all modules…»* | navegación |
+| `interline-io/transitland-lib` | *«these are **excluded in `.gitignore`**»* | `.gitignore` |
+| `phax/phive-rules` | *«is not part of the test files, because it still uses…»* | changelog de una fixture |
+
+Las dos sanas: `n8n-io/n8n` (`LICENSE.md`, la regla `.ee.`) y `ZUGFeRD/mustangproject`
+(`NOTICE`, `codelist-resolve/`).
+
+1. **Restringe el barrido al fichero de concesión y a los ficheros que la concesión NOMBRA** —que es
+   justo lo que `Patrón 284` enseñó con Medusa. **El README no es uno de ellos.**
+2. 🔴 **Y la consecuencia de método: la 138 tenía estos seis delante y vio tres.** Nombró *«3 que
+   descansan en prosa de README»* porque miró los repos cuya ÚNICA evidencia era el README, no las
+   marcas. **Contar repositorios cuando el defecto está en las marcas esconde la mitad del defecto.**
+
+## Patrón 288 — Una concesión por PARÁFRASIS concede: el articulado es una forma de declarar, no la única
+
+**La forma.** Un lector de licencias se construye sobre el **articulado**: reconoce la MIT por
+*«Permission is hereby granted, free of charge»*, la AGPL por su `TERMS AND CONDITIONS`. Un fichero
+que dice **bajo qué licencia se distribuye** sin reproducirla devuelve `OTRA`/`None`, y `OTRA` se
+archiva junto a «no hay fichero».
+
+**Medido (`139-P3`, `lector_concesion_v9`, 197 ficheros de concesión del corpus, CERO RED):**
+
+```
+openimis/openimis-{be_py,fe_js,dist_dkr}  LICENSE.md, 1.852 B, IDÉNTICOS
+  «This program is free software: you can redistribute it and/or modify it
+   under the terms of the GNU AGPL v3 License as published by the Free
+   Software Foundation, version 3 of the License.»
+  -> v8: familia None, via NINGUNO      -> v9: AGPL-3.0, via PARAFRASIS   ✅ concede
+
+markchweya/sdmx-data-mcp  LICENSE, 889 B
+  «licensed under the Apache License, Version 2.0 (the "License")»
+  -> v8: familia None  -> v9: Apache-2.0, via PARAFRASIS   ✅ concede
+```
+
+**Cuatro rescates. Residuo `OTRA`: 31 de 197.**
+
+1. **La regla que distingue `PARAFRASIS` de `MENCIONADA` no es dónde aparece el nombre: es si la
+   frase es OPERATIVA.** *«under the terms of the GNU AGPL v3»* dice qué puedes hacer; *«portions of
+   its text are adapted from the Elastic License 2.0»* dice de dónde salió el texto. **La primera
+   concede; la segunda no** — y `136-D2` ya había pagado por esa confusión con `Jxck-S/plane-notify`.
+2. **Exige las tres cosas a la vez:** articulado **ausente**, frase **operativa**, y nombre de
+   familia **a ≤200 bytes después** de esa frase. Las tres sobre el mismo texto.
+3. 🔴 **Y lo que `138-D5` dejó escrito y `v9` implementa: `veredicto_igual()` devuelve `INDECIDIBLE`
+   cuando cualquiera de los dos lados es `OTRA` o `None`.** **Dos desconocidos comparados dan iguales
+   y eso no es una confirmación.** Una clase residual nunca confirma nada — es `89-P1` de `retail`,
+   tercera vez en la flota.
+4. **Y lo que no cambia con el canal nuevo: `openimis` no es AGPL-3.0 a secas.** Su cuerpo añade
+   *«In case of dispute … it is subject to the public law of Switzerland. The place of jurisdiction
+   is **Berne**»* — **una cláusula de foro que la AGPL no contiene**. La familia es correcta; **el
+   fichero concede MÁS cosas que la familia**, y para un entregable eso se lee antes de firmar.
+
+## Patrón 289 — El hueco de mercado de los cuatro regiones es el LADO DEL PROVEEDOR, no otro agente
+
+**La forma.** Cada pasada de esta KB cataloga agentes que planifican, buscan y comparan. Las cuatro
+regiones piden, con palabras distintas, **la otra mitad**.
+
+**Medido, pasada 139, en las cuatro regiones a la vez:**
+
+- **NA** — Google tiene reserva agentic de hotel en prueba viva (ago-2026) y Skift anticipa que
+  *«más aerolíneas y grupos hoteleros decidirán **qué agentes de IA dejan entrar**»*.
+- **EMEA** — los hoteles independientes *«arriesgan ser invisibles en las respuestas de IA antes de
+  competir por una reserva»*; y **40 % de los hoteleros declara el legado como barrera**.
+- **APAC** — **Fliggy publica la reserva como *skill* enchufable a un agente**: la plataforma se
+  ofrece como capacidad, no al revés.
+- **LATAM** — *«las empresas arrastran sistemas rezagados»*, con **89 % de familiaridad** y
+  **<1–2 % de reserva**.
+
+**La receta, con las piezas que esta KB ya tiene verificadas:**
+
+```
+[Inventario que ya opera]   QloApps (OSL-3.0 core / AFL-3.0 módulos)  ·  Kamra PMS (Apache-2.0, rama develop)
+         │                   Odoo (AGPL-3.0, serie 20.0)              ·  fangmanle PMS (Apache-2.0 SIN src/commercial/)
+         ▼
+[ADMISIÓN — la pieza que NO existe en ningún repo de esta KB]
+         ·  registro de agentes autorizados      ·  cuota y límite por agente
+         ·  atribución de la reserva al agente   ·  política de precio por canal
+         ▼
+[Superficie publicada al agente]   un servidor MCP sobre el PMS
+         ▼
+[Agentes de terceros]  — y aquí NO se embebe trvl (PolyForm Noncommercial, USD 100/500 al mes)
+                         ni el `src/commercial/` de fangmanle (BUSL-1.1 hasta 2030-10-04)
+```
+
+1. **La extensión va en el módulo AFL-3.0 de QloApps, no en el core OSL-3.0** — la asimetría de
+   licencia que esta KB midió en la 121 es justo lo que permite que el registro de admisión sea
+   propietario.
+2. 🔴 **Y el aviso que se gana leyendo esta pasada: antes de poner `fangmanle-ai-native-pms` en el
+   diagrama, comprueba que la pieza que usas está FUERA de `src/commercial/`.** Tres celdas de esta
+   KB lo publicaban como `✅ Apache-2.0` entero, y la API de GitHub también.

@@ -13,6 +13,60 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 139: 🥇🥇 **La población que la nominación cifró en «~190» son 1.742 repositorios, y la grafía que más recortes encuentra —`LICENSING.md`— no estaba en la lista de cinco que la nominación mandó barrer**
+
+> **Serie de ruido #79** (publicación canónica en `agents/trending.md`).
+
+**La población, contada antes de sellar nada.** Extrayendo `owner/repo` **sólo de URLs
+`https://github.com/…`** y **sólo de líneas que empiezan por `|`** —la regla que `Patrón 283` dejó
+escrita, porque la prosa cuenta sintaxis Markdown y no repositorios:
+
+| Población | Cuenta |
+|---|---|
+| Slugs distintos en los 8 ficheros de contenido | **1.993** |
+| Slugs en **alguna fila de tabla** | **1.900** |
+| Slugs **sólo en prosa**, nunca en una fila | **93** |
+| 🎯 Slugs en una fila de los **tres ficheros entregables** | **1.742** |
+| De esos, **resuelven `git ls-remote --symref`** | **1.730** |
+| **No existen** | **12** |
+
+🔴 **La nominación 1 de la 138 decía «se barrieron 25; los otros ~190 no se barrieron». La población
+real es 1.742: un factor 9,2.** La cifra se escribió sin contarla, y un bar numérico sobre una
+población mal cifrada mide la población, no la hipótesis.
+
+**El barrido ancho, y por qué `139-P2` acertó.** Se barrieron las **5 rutas selladas** de la
+nominación y, sobre **la misma población y la misma rama**, **18 grafías más**:
+
+| Barrido | Rutas | Sondas | Repos con recorte |
+|---|---|---|---|
+| Las 5 que la nominación nombra | 5 | 8.650 | **3** |
+| El ancho | 18 | 31.140 | **6** |
+| **Unión de los dos** | 23 | 39.790 | **8** |
+
+**Ratio 2,0× exacto** ⇒ `139-P2` **ACIERTO** (bar: `≥2×` acierto, `<1,5×` refutada).
+
+🔑 **Y el detalle que vale más que el ratio: `LICENSING.md` sola encuentra 5 repositorios —más que
+las cinco rutas selladas juntas, que encuentran 3— y no figura en la nominación.** Los repos que
+sólo aparecen por esa grafía: `MRJonam91/OpenBureaucracy`, `MikkoParkkola/trvl`,
+`aks129/HealthClawGuardrails`, `sensepraxis/fangmanle-ai-native-pms`. Esta KB ha barrido 12, 15, 26,
+41 y 45 grafías en pasadas anteriores y `89-D9` de `retail` dejó escrito que **cuatro grafías no son
+evidencia de ausencia**; la nominación pidió cinco. **La lección estaba comprada y se volvió a
+pagar** — por tercera vez contando `138-D9`.
+
+**El hallazgo de infraestructura de la pasada.**
+[`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) se
+publica en tres sitios de esta KB como `✅ Apache-2.0`, uno de ellos con **«¿Base para AI? Sí, por
+diseño»**. Su `LICENSING.md` reparte el árbol: `src/` **excepto** `src/commercial/` es Apache-2.0,
+y **`src/commercial/` (`ai_core/` + domain LLM scenes) es BUSL-1.1** con **`Additional Use Grant:
+None`** y **`Change Date: 2030-10-04`**. `src/commercial/ai_core/__init__.py` devuelve **200**: el
+árbol existe. 🔴 **El campo `license` de la API dice `Apache-2.0`** — tercera vez que esta flota lo
+coge equivocándose **en dirección permisiva**.
+
+**Controles, leídos antes que el veredicto** (`89-D2`: un control negativo sin uno positivo al lado
+no es un control): positivo `medusajs/medusa@develop/ENTERPRISE-LICENSE.md` → **200 / 3.520 B**;
+negativo ruta inexistente del mismo repositorio → **404**; negativo `owner/repo` inexistente →
+**`--symref` falla**. **Los tres, antes de mirar el recuento.**
+
 ## 2026-12-30 — pasada 138: 🥇🥇 **El corpus de cuerpos de esta KB baja de 405 a 367 nombres y de 36 fantasmas a 0 — y la reparación se partió por TIPO DE FICHERO, no por rama, porque renombrar un README afirma algo que la rama no dice**
 
 > **Serie de ruido #78** (publicación canónica en `agents/trending.md`).

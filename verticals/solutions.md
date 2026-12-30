@@ -6053,3 +6053,67 @@ peor que no tenerlo, porque parece un hueco de investigación cuando es un hueco
 `develop`) **confirman su licencia leída de su propia rama.** La nominación 3 de la 137 decía que
 había que re-leerlas porque *«son piezas que esta KB propone para entregar»*: están re-leídas y
 **están bien**. La única que movía era Medusa.
+
+## Pasada 139 (2026-12-30) — el PMS que esta tabla recomienda como base AI tiene el `ai_core/` bajo BUSL, y el umbral exacto al que el channel manager deja de ser gratis
+
+> **Serie de ruido #79.**
+
+### 🔴 `fangmanle-ai-native-pms`: la celda señala «Sí, por diseño» justo al directorio que no es Apache-2.0
+
+`verticals/solutions.md:2441` publica hoy:
+
+> `| fangmanle-ai-native-pms | PMS autoalojado de núcleo abierto, diseño *AI-native* | 4 |
+> ✅ Apache-2.0 |` **`Sí, por diseño`** `| 🔴 No |`
+
+Leído el `LICENSING.md` de la rama `main` (4.106 B) y el `LICENSE-BUSL` (4.119 B):
+
+| Árbol | Licencia | Qué puede hacer un estudio |
+|-------|----------|----------------------------|
+| Todo salvo `src/commercial/` | **Apache-2.0** (`LICENSE`, `NOTICE` lo confirma) | ✅ Entregable |
+| **`src/commercial/` — `ai_core/` + domain LLM scenes** | **BUSL-1.1**, `Additional Use Grant:` **`None`**, `Change Date:` **`2030-10-04`**, `Change License: Apache-2.0` | ⛔ **Ningún uso en producción hasta 2030-10-04**, salvo acuerdo con 上海感物知行科技有限公司 (`contact@sensepraxis.com`) |
+
+🔑 **El OpenCore es el PMS; el `ai_core/` es lo que un estudio vendría a buscar.** La celda se
+corrige a **`Apache-2.0 el PMS · BUSL-1.1 el núcleo AI`** y la columna «¿Base para AI?» pasa de
+**«Sí, por diseño»** a **«Sí para el PMS; el núcleo AI hay que reescribirlo o licenciarlo»**.
+`src/commercial/ai_core/__init__.py` devuelve **200** — el árbol no es hipotético. 4★, `push`
+2026-10-07. 🔴 **La API dice `Apache-2.0`.**
+
+### ⚠️ `repull-channel-manager`: la celda acierta en el veredicto y le faltaba el umbral
+
+`agents/top.md:1096` ya establece que su `LICENSE.md` (11.134 B) es una licencia propia —*«Repull
+Channel Manager Community License Agreement»*— que **contiene «All rights reserved»**, y que la
+descripción del repositorio dice «open-source» contradiciendo el fichero. **Eso sigue en pie.** Lo
+que añade esta pasada es el `COMMERCIAL.md` (3.512 B), que fija dónde está la línea:
+
+> **Gratis** para: desarrollador en solitario evaluando o prototipando; proyecto académico o de
+> investigación; **anfitrión de alquiler vacacional con sus propias fichas — hasta 100 fichas
+> activas**; equipo experimentando internamente sin clientes en vivo.
+>
+> **Licencia de pago** sólo si se cumplen **las dos**: (1) se opera **por cuenta de terceros** —las
+> fichas no son tuyas ni de tu entidad— **y** (2) se superan **100 fichas activas** (ventana móvil de
+> 30 días) **o 1 M USD de ARR**.
+>
+> Y en todo caso: **mantener el pie «Powered by Repull»**.
+
+🔴 **Para un estudio eso es exactamente el caso de uso que se vende: un channel manager operado para
+las fichas del cliente.** Un piloto por debajo de 100 fichas es gratis; **el día que el cliente
+crece, hay licencia**. Es la **forma 5** del recorte (umbral de uso), no un veto. La celda mantiene
+su ⛔ sobre «open source» y gana la frontera numérica. Su `LICENSE` devuelve **404**: el fichero se
+llama `LICENSE.md`, y una sonda de una sola grafía lo habría dado por inexistente.
+
+### ✅ Re-verificaciones que no mueven la tabla
+
+- **Huly (`hcengineering/platform`) sigue siendo `EPL-2.0`, no `Apache-2.0`.** Leído otra vez del
+  fichero: `LICENSE` de `develop`, 14.197 B, línea 1 *«Eclipse Public License - v 2.0»*. Un roundup
+  de esta pasada volvió a decir *«fully open-source under the Apache License 2.0»*.
+  `verticals/solutions.md:5157` **ya publica el desmentido y sigue siendo correcto**; aquí la API
+  acierta (`EPL-2.0`) y la prosa falla. **Es una confirmación, no un hallazgo.**
+- **`krayin/laravel-crm` es MIT de verdad** — `LICENSE` 1.078 B, *«MIT License · Copyright 2010-2025,
+  Webkul Software»*, **leído de la rama `2.2`**, que es la que devuelve `--symref`: **ni `main` ni
+  `master`**. 24.469★, `push` 2026-12-28. Es el CRM permisivo más vivo del segmento y **ya está en
+  esta KB**: no se re-publica como fila nueva.
+- 🔴 **`apache/ofbiz` tiene `push` el 2026-04-27 en `trunk`** y 805★. El ERP Apache-2.0 que los
+  roundups siguen nombrando lleva **ocho meses sin empujar en el espejo de GitHub** — el desarrollo
+  vive en la infraestructura propia de Apache. **Para un estudio: la licencia es ideal y el espejo
+  no es la señal de vida.** `89-P3` de `retail` dejó dicho que `pushed_at` es el canal de rancio;
+  este es el caso en que `pushed_at` del espejo **no** mide el proyecto.

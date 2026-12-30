@@ -29442,3 +29442,168 @@ su mayoría de prensa sectorial y de estudios patrocinados (Marriott, Booking.co
 Phocuswright) y las de tamaño de mercado, de un informe de proveedor: son FUENTE SECUNDARIA y así se
 citan.** La previsión de Phocuswright (15–50 % de billetes aéreos en dos años) **contradice el dato
 de reservas actual y se publica como previsión, no como base de cálculo.**
+
+## Market size — pasada 139 addendum: la única cifra regional nueva es de un solo proveedor, y la de adopción más citada de la pasada se contradice con otra del mismo mercado
+
+> **Serie de ruido #79.**
+
+| Cifra | Valor | Fuente | Calificación |
+|---|---|---|---|
+| AI en turismo, **LATAM** | **93,7 M USD (2024) → 372,6 M USD (2029)**, CAGR **25,9 %** | MarketsandMarkets | 🔴 **[sin verificar]** — un solo proveedor, sin contraste. **No usar como base de cálculo** |
+| Inversión en *startups* de travel AI, **EMEA** | **158 M USD** en los tres primeros trimestres de 2026 | Skift | ⚠️ **Prensa sectorial.** Es la cifra regional de inversión más concreta de la pasada |
+| Negocios de viaje que ya usan IA, **APAC** | **79 % hoy · 97 % prevén usarla** | *Expedia Group, Future of APAC Travel Report 2026* | 🔴 **Estudio de proveedor** sobre su propio ecosistema |
+| Viajeros que usan IA para planificar, **APAC** | **64 %** | Booking.com (vía Skift, 2026-04-27) | 🔴 **Estudio patrocinado por un OTA** |
+| Viajeros que usan IA generativa, **NA** | **33 %** | TravelPulse | ⚠️ **Contradice** el *«casi una cuarta parte»* del outlook de Deloitte 2026 para el mismo mercado |
+
+🔴 **Las dos cifras de NA no se pueden promediar ni elegir: son encuestas distintas con universos
+distintos y esta KB publica las dos con su fuente.** La horquilla real de uso declarado en NA está
+entre **~25 % y 33 %**, y eso es lo que un estudio puede defender ante un cliente.
+
+🔴 **Cifras NO publicadas por falta de fuente primaria:** *«WTTC: 43.000 M USD añadidos al PIB
+turístico de EE. UU. por IA»* y *«el 40 % de los viajes en EE. UU. involucran IA»* aparecen **en un
+solo sitio secundario** (`nomadlawyer.org`) y **no se han podido contrastar**. Se dejan fuera de la
+tabla, nombradas, para que la próxima pasada no las re-descubra como novedad.
+
+## Opportunities by region — pasada 139 (2026-12-30): el canal regional satura por décima vez, y el hueco regulatorio que sigue abierto es el mismo en tres de las cuatro regiones
+
+Las 8 consultas mandadas (4 globales + 4 regionales) se corrieron enteras. **Cero repositorios
+nuevos con concesión leída, en las dos mitades** (`139-P5`, ACIERTO en las dos). Lo que sigue es
+**inteligencia de mercado**, que es lo que el canal sí produjo.
+
+### North America
+
+- **La palanca regulatoria se mueve hacia la UNIFICACIÓN, no hacia la restricción.** En **marzo de
+  2026** la Casa Blanca publicó **recomendaciones legislativas para un marco federal de IA**, cuyo
+  efecto declarado es acercar la regulación a **un estándar federal único** en lugar del mosaico
+  estatal. ⚠️ Prensa sectorial; **no se localizó el texto primario desde este entorno.** Para un
+  estudio: **el riesgo de cumplimiento multi-estado de un agente de viaje es el que puede bajar, no
+  subir** — y eso cambia el cálculo de una propuesta a 18 meses.
+- **La reserva agentic ya está en pruebas vivas:** Google llevó la **reserva agentic de hotel a
+  prueba en vivo en EE. UU. en agosto de 2026** (Skift). Y Skift anticipa que *«más aerolíneas y
+  grupos hoteleros decidirán qué agentes de IA dejan entrar»*. 🔑 **La oportunidad no es construir el
+  agente: es construir el LADO DEL PROVEEDOR —el control de admisión, la cuota, la atribución— que
+  todavía no existe en ningún PMS ni channel manager abierto de esta KB.**
+- **Adopción por generación** (TravelPulse): millennials **74 %**, Gen Z **72 %**, *baby boomers*
+  **27 %, el doble que antes**. ⚠️ Encuesta. **El crecimiento está en el tramo que más asistencia
+  telefónica consume**, que es donde un agente tiene ROI medible.
+- 🔴 **El dato incómodo y el más útil para una propuesta:** una encuesta de Greetwell a 1.000
+  viajeros de ocio de EE. UU. da **55 % con al menos una recomendación de IA mala**. ⚠️ Encuesta de
+  un solo proveedor. **Vender «planificación con IA» sin una capa de verificación de POI es vender
+  contra ese 55 %** — y es exactamente lo que `Trunks820/Yuntu` (MIT, en esta KB) hace con POI
+  verificados y generación anclada en hechos.
+- **Hueco declarado:** la *«guía de la FTC de enero exigiendo consentimiento explícito antes de
+  compartir datos de clientes con anunciantes»* aparece **en una sola fuente secundaria** y **no se
+  pudo contrastar contra ftc.gov desde este entorno**. **No se publica como norma.**
+
+### EMEA
+
+- **El AI Act es el marco, y el coste de cumplimiento es el argumento comercial.** La prensa
+  sectorial describe la aplicación plena como inminente y enmarca el cumplimiento como **coste real
+  para el operador europeo**: un regulador que escruta, **una docena de idiomas** y una exigencia
+  interna de ROI. ⚠️ **No se localizó ninguna obligación del AI Act dirigida específicamente a
+  plataformas de viaje** — es un hueco, no una cobertura.
+- **El dato de adopción con mejor muestra de toda la pasada:** el informe EMEA 2026 de Marriott
+  Bonvoy, sobre **~22.000 adultos en 11 mercados**, da **más de la mitad** de los viajeros EMEA
+  usando IA para planificar o investigar y **50 % abiertos a reservar alojamiento con ella en el
+  futuro**. 🔴 **Estudio de una cadena hotelera sobre su propio mercado**, pero la muestra es la
+  mayor citada esta pasada.
+- **Las barreras que declara el lado hotelero, y son de integración, no de modelo:** privacidad y
+  seguridad del dato **46 %**, coste **42 %**, **dificultad de integrar la IA con sistemas legados
+  40 %**. 🔑 **El tercio de los hoteleros bloqueado por el legado es el mercado directo de un
+  estudio**: la pieza que falta no es un modelo, es un adaptador entre el PMS que ya opera y el
+  agente.
+- **Visibilidad como frente nuevo:** Skift advierte que **los hoteles independientes europeos
+  arriesgan ser invisibles en las respuestas de IA antes de competir por una reserva**. Para un
+  estudio es una línea de servicio entera —*answer engine optimization* para inventario
+  hotelero— y **no hay en esta KB ni un repositorio que la ataque**.
+- **Actores nombrados:** Finnair (pedido sobre Nevio), Accor (IDeaS para *revenue management* en
+  toda su cartera), Frontier (AVIATAR, analítica predictiva — NA pero mismo proveedor).
+
+### APAC
+
+- **La región con la adopción declarada más alta y la mejor evidencia de volumen:** **TripGenie de
+  Trip.com creció ~400 % interanual en volumen de pedidos asistidos por IA**. ⚠️ Cifra de la propia
+  compañía. **Es el único dato de VOLUMEN —no de encuesta— de toda la pasada, en las cuatro
+  regiones.** Un estudio que necesite un caso de referencia agentic lo tiene aquí y en ningún otro
+  sitio.
+- **Adopción:** **64 %** de viajeros usando IA al planificar o durante el viaje (Booking.com), **~63 %**
+  probable para el próximo viaje (Agoda), **79 % de los negocios de viaje ya usándola** (Expedia).
+  🔴 **Las tres son de proveedor.** Concuerdan entre sí, lo que es más de lo que puede decirse de NA.
+- **El canal de distribución que la región ha inventado:** **Fliggy lanzó una *skill* enchufable que
+  permite a un desarrollador embeber la reserva de viaje dentro de un agente de IA.** 🔑 **Eso
+  invierte el modelo: en lugar de que el agente llame a una API de viaje, la plataforma de viaje se
+  publica como capacidad del agente.** `yealexchen/flyai` se construye sobre ese backend MCP — y
+  **sigue sin fichero de concesión a 20 grafías**, así que la vía de integración existe y la pieza
+  abierta de referencia no.
+- **Regulación: lo que hay es COMPETENCIA, no IA.** El regulador de mercado chino halló que Trip.com
+  Group **violó la ley antimonopolio**, con sanción de **763 M USD**. ⚠️ La fuente la fecha el
+  **2026-07-27**; esa fecha **ya figura en esta KB desde la 138** y no se cuenta como cosecha.
+- **Hueco declarado:** **no se encontró regulación de IA específica de viaje en ningún mercado APAC.**
+  Lo que las fuentes describen es *«diversidad regulatoria, infraestructura desigual y adopción
+  digital rápida»* — tres presiones, cero normas. **Es un hueco, y es el mismo que la 138 declaró.**
+
+### LATAM
+
+- **El caso público más concreto de las cuatro regiones, y es de un Estado:** **Perú puso un
+  asistente de viaje conversacional de IA en la plataforma oficial `Peru.travel` en abril de 2026**
+  (MINCETUR y PROMPERÚ), descrito por el propio gobierno como **el primer asistente oficial de ese
+  tipo integrado en una plataforma nacional de turismo de Sudamérica**. ⚠️ Comunicación
+  gubernamental. 🔑 **Para un estudio es la referencia que faltaba para vender a una entidad pública
+  de turismo: existe, es nacional y es citable.** **Chile** tiene su *Chile Travel App* con asistente
+  de IA y geolocalización.
+- **Familiaridad altísima, reserva casi nula — y la brecha es la propuesta:** un estudio patrocinado
+  por Booking.com da **LATAM a la cabeza mundial en familiaridad con la IA, 89 %**; Skift sitúa las
+  reservas referidas por IA **por debajo del 1–2 % del volumen en los mayores actores**. 🔴 **No se
+  contradicen: una mide conocimiento y la otra conversión.** **La región sabe qué es la IA y no
+  reserva con ella** — es la misma asimetría de las otras tres regiones, **con el extremo superior
+  más alto**.
+- **El freno declarado por la propia prensa de negocios regional:** *«la IA cambia los viajes pero
+  las empresas arrastran sistemas rezagados»* (Expansión, 2026-10-12). **Mismo diagnóstico que el
+  40 % de integración con legado de EMEA**, y el mismo mercado para un estudio.
+- **Actores:** **Rappi** empujando una apuesta de viaje sobre fidelidad, personalización e IA — la
+  superapp como canal, igual que en APAC.
+- 🔴 **Hueco declarado, y es el más grande de la pasada: NO se encontró ninguna regulación de IA
+  específica de viaje en LATAM.** La única referencia regulatoria que devolvió el canal regional fue
+  **el AI Act europeo**, que no aplica. **No es que LATAM no regule: es que esta consulta no lo
+  encuentra**, y la 138 ya había tenido que llegar a Brasil por el canal de dominio oficial
+  (Decreto 13.197/2026, FNRH, Cadastur) y no por este. **El canal regional de búsqueda no sirve para
+  normativa LATAM; el canal de dominio oficial sí. Son dos canales y se demotaron juntos.**
+
+## Pasada 139 (2026-12-30) — lectura cruzada de regiones
+
+1. 🥇 **El dato que mejor sostiene una propuesta en las cuatro regiones es el MISMO y ninguna
+   encuesta lo da: el único número de VOLUMEN de toda la pasada es el +400 % interanual de TripGenie
+   en APAC.** Todo lo demás —33 %, >50 %, 64 %, 79 %, 89 %— es **intención declarada en encuestas
+   de proveedor**. 🔑 **Un estudio que cite adopción cita encuestas; uno que cite TripGenie cita
+   pedidos.** Y el contrapeso sigue siendo el mismo: **menos del 1–2 % de reservas referidas por IA**.
+2. **La barrera es la MISMA en EMEA y LATAM y está nombrada en las dos con palabras distintas:**
+   *«dificultad de integrar la IA con sistemas legados, 40 %»* (hoteleros EMEA) y *«las empresas
+   arrastran sistemas rezagados»* (prensa de negocios LATAM). **No es un problema de modelo en
+   ninguna de las dos.** La pieza vendible es el **adaptador entre el sistema que ya opera y el
+   agente**, y esta KB tiene las dos puntas —QloApps, Kamra, Odoo del lado operativo; MCP del lado
+   del agente— **y ni una receta que las una en producción con el PMS del cliente**.
+3. 🔴 **Huecos declarados, porque un hueco declarado es información y un silencio parece cobertura:**
+   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro
+   regiones — décima pasada consecutiva.** **APAC: cero normas de IA, sólo una sanción de
+   competencia ya publicada aquí.** **LATAM: cero, y el canal regional devolvió el AI Act europeo
+   como única referencia regulatoria, que no aplica.** **NA: la guía de la FTC de enero y las cifras
+   del WTTC no se pudieron contrastar y NO se publican.** **EMEA: ninguna obligación del AI Act
+   dirigida específicamente a plataformas de viaje.**
+4. **Y la oportunidad que ninguna región cubre todavía: el LADO DEL PROVEEDOR.** NA ya tiene reserva
+   agentic en pruebas vivas y aerolíneas decidiendo *«qué agentes dejan entrar»*; EMEA tiene hoteles
+   independientes arriesgando invisibilidad en las respuestas de IA. **Las dos caras del mismo hueco:
+   no existe, en ningún repositorio de esta KB, el control de admisión, la cuota y la atribución que
+   un proveedor de inventario necesita para dejar entrar a un agente.** ⇒ `Patrón 289`.
+
+### 🔧 Higiene de esta pasada
+
+**Cada instrumento nuevo se comprobó contra este fichero antes de llamarlo nuevo.** Con **0
+menciones previas**: `Greetwell` → 0, `Peru.travel` → 0, `PROMPERÚ` → 0, `Chile Travel App` → 0,
+`158 M` (inversión EMEA) → 0, `Marriott Bonvoy` EMEA 22.000 → 0. **Ya estaban y NO se cuentan como
+cosecha:** `TripGenie` → presente, `763 M` / antimonopolio Trip.com → presente desde la 138,
+`Fliggy` → presente, `13.197` y `FNRH` → presentes desde la 138, `AI Act` → presente en 40+ sitios.
+🔴 **Las cifras de adopción de esta pasada provienen, sin una sola excepción, de encuestas
+patrocinadas o de estudios de proveedor (Marriott, Booking.com, Expedia, Agoda, TravelPulse,
+Greetwell) y la de tamaño de mercado LATAM, de un solo informe de proveedor: son FUENTE SECUNDARIA
+y así se citan.** **No se promedia ninguna, no se convierte ninguna en base de cálculo, y las dos
+cifras de NA se publican contradiciéndose en lugar de elegir una.**
