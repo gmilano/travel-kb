@@ -1,0 +1,1186 @@
+{
+ "filas": [
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "agents/top.md",
+   "linea": 3481,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0",
+    "NOASSERTION"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge**"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "agents/top.md",
+   "linea": 8829,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**Primera persona** — *«we waive … through the CC0»*"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "agents/trending.md",
+   "linea": 5046,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**dominio público EE.UU. + renuncia CC0**, 1.369 B, sha `1dc3471d9b8b`, **idéntico en los tres**"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/foundations.md",
+   "linea": 3646,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0",
+    "NOASSERTION"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. API: `NOASSERTION` (**falso negativo**)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/foundations.md",
+   "linea": 3648,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/trending.md",
+   "linea": 44,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0 (1ª persona)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/trending.md",
+   "linea": 5449,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "intel/market.md",
+   "linea": 2710,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CLONADO: 127 ficheros**, TypeScript v2.6.1, **4 esquemas JSON** (v2.0.0, v2.1.0, v2.2.0, v3.0.0), esquemas de alerta, validadores CSV+JSON, `test/fixtures/`. Dominio público EE.UU. + CC0, 1.369 B sha `1dc3471d9b8b`."
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "intel/market.md",
+   "linea": 2711,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "compose/patterns.md",
+   "linea": 15853,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "*«we **waive** copyright and related rights … through the CC0»*"
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "agents/top.md",
+   "linea": 3481,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0",
+    "NOASSERTION"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge**"
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "repos/foundations.md",
+   "linea": 3648,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "repos/trending.md",
+   "linea": 44,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0 (1ª persona)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "intel/market.md",
+   "linea": 2711,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/foundations.md",
+   "linea": 330,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE.md`, 6974B)"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/foundations.md",
+   "linea": 3470,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0-1.0"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/foundations.md",
+   "linea": 5610,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0**"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/trending.md",
+   "linea": 41,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "verticals/solutions.md",
+   "linea": 2802,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0**"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 6866,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 6894,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DOMINIO PÚBLICO**"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 6904,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 7091,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** — `main:LICENSE`, 7.048 B"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/trending.md",
+   "linea": 30,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/trending.md",
+   "linea": 1977,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO**; el índice coincide"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/trending.md",
+   "linea": 1986,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "verticals/solutions.md",
+   "linea": 4043,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO: los datos se toman enteros, sin atribución**"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "verticals/solutions.md",
+   "linea": 5585,
+   "veredicto": "CONTRADICE",
+   "familias": [
+    "CC0",
+    "SIN_CONCESION"
+   ],
+   "motivo": "CC0 junto a SIN_CONCESION sin marca de correccion",
+   "celda": "**CC0-1.0** en el de licencias; 🔴 **sin fichero localizable** en `transitous`"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "intel/market.md",
+   "linea": 4483,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "intel/market.md",
+   "linea": 9682,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "fichero": "repos/foundations.md",
+   "linea": 6895,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**"
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "fichero": "repos/trending.md",
+   "linea": 31,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "fichero": "repos/trending.md",
+   "linea": 1978,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**; el índice coincide"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "repos/foundations.md",
+   "linea": 5805,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0**, 7.048 B / `a2010f343487` — 🥇 **byte-idéntica a la de USDOT**"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "repos/trending.md",
+   "linea": 28,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "verticals/solutions.md",
+   "linea": 5583,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B)"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "intel/market.md",
+   "linea": 3892,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0-1.0, 7.048 B / `a2010f343487` (byte-idéntica a la federal)"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "intel/trends.md",
+   "linea": 14435,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0, 7.048 B / `a2010f343487`**"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "agents/top.md",
+   "linea": 1949,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B, sha256 `a2010f343487`)"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "agents/top.md",
+   "linea": 6296,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** · 7.048 B · huella `3de3b5118df8`"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "repos/foundations.md",
+   "linea": 2363,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** 7.048 B `a2010f343487`"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "repos/trending.md",
+   "linea": 35,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "repos/trending.md",
+   "linea": 1500,
+   "veredicto": "CONTRADICE",
+   "familias": [
+    "MIT"
+   ],
+   "motivo": "afirma MIT y NO CC0",
+   "celda": "**MIT** — `master/LICENCE`, **1.077 B, sha256 `7eabcc6d4b52`**, «Copyright (c) 2022 Christos Koutsiaris»"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "agents/top.md",
+   "linea": 4817,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "agents/trending.md",
+   "linea": 3933,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "repos/foundations.md",
+   "linea": 4763,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE.txt` 7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "repos/trending.md",
+   "linea": 39,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "repos/trending.md",
+   "linea": 3858,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B, byte-idéntico al anterior)"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "verticals/solutions.md",
+   "linea": 2755,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "✅ **CC0-1.0** (7.047 B)"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "compose/patterns.md",
+   "linea": 8096,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B)"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "repos/foundations.md",
+   "linea": 4856,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** — `LICENSE` **7.048 B** (cuerpo sin el salto final: 7.047 B / `6d489af62926`; blob íntegro: `a2010f343487`)"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "repos/trending.md",
+   "linea": 33,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "repos/trending.md",
+   "linea": 3807,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926`"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "verticals/solutions.md",
+   "linea": 5587,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B)"
+  },
+  {
+   "slug": "jalbertbowden/usda-aphis-data",
+   "fichero": "repos/foundations.md",
+   "linea": 6374,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (insignia)"
+  },
+  {
+   "slug": "jalbertbowden/usda-aphis-data",
+   "fichero": "repos/trending.md",
+   "linea": 43,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0",
+    "CC-BY"
+   ],
+   "motivo": "correccion explicita hacia CC0 (CC-BY)",
+   "celda": "⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotocol/vrp-spec`, `vradarserver/standing-data`): **la guardia de tamaño de esta KB lo habría cazado sin red**"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "repos/foundations.md",
+   "linea": 7718,
+   "veredicto": "CONTRADICE",
+   "familias": [
+    "CC-BY"
+   ],
+   "motivo": "afirma CC-BY y NO CC0",
+   "celda": "`CC-BY (Creative Commons)`"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "repos/trending.md",
+   "linea": 34,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "verticals/solutions.md",
+   "linea": 5588,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B)"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "intel/market.md",
+   "linea": 4189,
+   "veredicto": "CONTRADICE",
+   "familias": [
+    "CC-BY",
+    "MIT"
+   ],
+   "motivo": "afirma CC-BY,MIT y NO CC0",
+   "celda": "**CC-BY (Creative Commons), 7.048 B**, `sha12 a2010f343487` — **NO es MIT y el instrumento lo dejó SOLO**"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "fichero": "repos/foundations.md",
+   "linea": 3665,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos)"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "fichero": "repos/trending.md",
+   "linea": 40,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "fichero": "repos/foundations.md",
+   "linea": 3665,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos)"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "fichero": "repos/trending.md",
+   "linea": 40,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "fichero": "repos/foundations.md",
+   "linea": 6925,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE`, **7.047 B**)"
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "fichero": "repos/trending.md",
+   "linea": 32,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "fichero": "repos/trending.md",
+   "linea": 1886,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B)"
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "fichero": "agents/top.md",
+   "linea": 2918,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7 048 B, `a2010f343487`)"
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "fichero": "repos/foundations.md",
+   "linea": 3153,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7 048 B, `a2010f343487`)"
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "fichero": "repos/trending.md",
+   "linea": 38,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "quankiquanki/skytrax-reviews-dataset",
+   "fichero": "repos/foundations.md",
+   "linea": 7548,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "✅ **CC0** · 6.556 B · `6a1ee543e528` · `master/LICENSE`"
+  },
+  {
+   "slug": "quankiquanki/skytrax-reviews-dataset",
+   "fichero": "repos/trending.md",
+   "linea": 42,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "agents/top.md",
+   "linea": 5560,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0**"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "agents/trending.md",
+   "linea": 2899,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE`, 7.047 B / `6d489af62926`)"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "repos/trending.md",
+   "linea": 37,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "intel/market.md",
+   "linea": 3856,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "intel/trends.md",
+   "linea": 13989,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0-1.0, 7.047 B / `6d489af62926`"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "agents/top.md",
+   "linea": 8827,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**Largo** — texto íntegro del CC0"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "repos/foundations.md",
+   "linea": 5803,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0**, 7.048 B / `a2010f343487`"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "repos/trending.md",
+   "linea": 27,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "verticals/solutions.md",
+   "linea": 3370,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0**, 7.048 B / `a2010f343487`"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "verticals/solutions.md",
+   "linea": 5583,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B)"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "intel/trends.md",
+   "linea": 14413,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "intel/trends.md",
+   "linea": 14435,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0, 7.048 B / `a2010f343487`**"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "compose/patterns.md",
+   "linea": 15851,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "agents/top.md",
+   "linea": 1029,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0",
+    "Apache-2.0"
+   ],
+   "motivo": "afirma CC0 + permisiva compatible",
+   "celda": "**CC0-1.0** la spec (`LICENSE`, 7.048 B) + **Apache-2.0** el código (`LICENSE-CODE`, 11.358 B)"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "agents/trending.md",
+   "linea": 6551,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0",
+    "Apache-2.0"
+   ],
+   "motivo": "afirma CC0 + permisiva compatible",
+   "celda": "**CC0-1.0** (spec) + **Apache-2.0** (código)"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "repos/foundations.md",
+   "linea": 1490,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0",
+    "Apache-2.0"
+   ],
+   "motivo": "afirma CC0 + permisiva compatible",
+   "celda": "**CC0-1.0** spec (7.048 B) + **Apache-2.0** código (11.358 B)"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "repos/trending.md",
+   "linea": 36,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "agents/trending.md",
+   "linea": 3932,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/foundations.md",
+   "linea": 4761,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (`LICENSE` 7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/trending.md",
+   "linea": 29,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/trending.md",
+   "linea": 3807,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926`"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/trending.md",
+   "linea": 3854,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "verticals/solutions.md",
+   "linea": 2754,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "✅ **CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "verticals/solutions.md",
+   "linea": 5584,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.048 B)"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "compose/patterns.md",
+   "linea": 8092,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "agents/top.md",
+   "linea": 160,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "agents/top.md",
+   "linea": 8828,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "repos/foundations.md",
+   "linea": 8433,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "🥇 **CC0-1.0** · `main/LICENSE` **181 B** · *«y8y has waived all copyright»*"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "repos/trending.md",
+   "linea": 45,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "CC0 (corto)"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "verticals/solutions.md",
+   "linea": 5021,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "🥇 **CC0-1.0** · `main/LICENSE` **181 B**"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "verticals/solutions.md",
+   "linea": 5589,
+   "veredicto": "CONCUERDA",
+   "familias": [
+    "CC0"
+   ],
+   "motivo": "afirma CC0",
+   "celda": "**CC0-1.0** (aviso corto, 181 B)"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "compose/patterns.md",
+   "linea": 15852,
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "familias": [],
+   "motivo": "sin celda de licencia detectable",
+   "celda": null
+  }
+ ],
+ "resumen": {
+  "total_filas": 109,
+  "CONCUERDA": 85,
+  "CONTRADICE": 4,
+  "NO_AFIRMA_LICENCIA": 20,
+  "contradicciones_por_slug": {
+   "mak4lab/aphis-pet-travel-data": 2,
+   "Traewelling/transitous-licenses": 1,
+   "ddoeppner/awesome-one-record": 1
+  },
+  "n_slugs_con_contradiccion": 3,
+  "max_contradicciones_en_un_slug": 2,
+  "slug_concentrador": "mak4lab/aphis-pet-travel-data"
+ }
+}

@@ -1,0 +1,773 @@
+{
+ "cuerpos": [
+  {
+   "cache": "AxelUser_carry-fit__main__LICENSE",
+   "propio": "AxelUser/carry-fit",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "CMSgov_hpt-validator-cli__main__LICENSE.md",
+   "propio": "CMSgov/hpt-validator-cli",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "CMSgov_hpt-validator__main__LICENSE.md",
+   "propio": "CMSgov/hpt-validator",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "Felix-au_SyncZen-Cloud__main__LICENSE",
+   "propio": "Felix-au/SyncZen-Cloud",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "GIScience_openrouteservice__main__LICENSE",
+   "propio": "GIScience/openrouteservice",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "GIScience_openrouteservice__main__LICENSE.LESSER",
+   "propio": "GIScience/openrouteservice",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "GIScience_openrouteservice__main__NOTICE.md",
+   "propio": "GIScience/openrouteservice",
+   "slugs_ajenos": [
+    "MeteoGroup/jbrotli",
+    "brettwooldridge/HikariCP",
+    "graphhopper/graphhopper",
+    "stleary/JSON-java",
+    "typesafehub/config"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8608",
+    "agents/top.md:8668",
+    "repos/foundations.md:742",
+    "repos/trending.md:66",
+    "repos/trending.md:153",
+    "repos/trending.md:7759",
+    "verticals/solutions.md:257",
+    "verticals/solutions.md:5482"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "GIScience_openrouteservice__master__README.md",
+   "propio": "GIScience/openrouteservice",
+   "slugs_ajenos": [
+    "GIScience/graphhopper",
+    "GIScience/openelevationservice",
+    "GIScience/openpoiservice",
+    "GIScience/ors-map-client",
+    "VROOM-Project/vroom"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8608",
+    "agents/top.md:8668",
+    "repos/foundations.md:742",
+    "repos/trending.md:66",
+    "repos/trending.md:153",
+    "repos/trending.md:7759",
+    "verticals/solutions.md:257",
+    "verticals/solutions.md:5482"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "HL7_davinci-pas__master__LICENSE",
+   "propio": "HL7/davinci-pas",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "HL7_fhir-ips__master__LICENSE",
+   "propio": "HL7/fhir-ips",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "Kamra-PMS_kamra-pms__develop__license.txt",
+   "propio": "Kamra-PMS/kamra-pms",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "MobilityData_awesome-transit__master__LICENSE.md",
+   "propio": "MobilityData/awesome-transit",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "MobilityData_mobility-database-catalogs__main__LICENSE",
+   "propio": "MobilityData/mobility-database-catalogs",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "OCA_l10n-brazil__19.0__LICENSE",
+   "propio": "OCA/l10n-brazil",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "OCA_l10n-mexico__19.0__LICENSE",
+   "propio": "OCA/l10n-mexico",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "OneBusAway_onebusaway-application-modules__main__LICENSE.txt",
+   "propio": "OneBusAway/onebusaway-application-modules",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "Project-OSRM_osrm-backend__master__README.md",
+   "propio": "Project-OSRM/osrm-backend",
+   "slugs_ajenos": [
+    "Project-OSRM/osrm-frontend",
+    "Project-OSRM/osrm-text-instructions",
+    "door2door-io/osrm-express-server-demo",
+    "microsoft/vcpkg.git",
+    "sponsors/Project-OSRM",
+    "wjakob/nanobind"
+   ],
+   "celdas_publicadas": [
+    "repos/foundations.md:5003",
+    "repos/trending.md:64",
+    "verticals/solutions.md:2897"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "Qloapps_QloApps__develop__LICENSE.md",
+   "propio": "Qloapps/QloApps",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "Speicherstadt_belegt__main__LICENSE",
+   "propio": "Speicherstadt/belegt",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "TaskarCenterAtUW_workspaces-backend__main__LICENSE.template",
+   "propio": "TaskarCenterAtUW/workspaces-backend",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "TelivityAI_haip__main__LICENSE",
+   "propio": "TelivityAI/haip",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "TelivityAI_haip__main__THIRD_PARTY_LICENSES",
+   "propio": "TelivityAI/haip",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "Traewelling_transitous-licenses__main__LICENSE",
+   "propio": "Traewelling/transitous-licenses",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "Traewelling_transitous-wikidata-operator-matching__main__LICENSE",
+   "propio": "Traewelling/transitous-wikidata-operator-matching",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "Trunks820_Yuntu__main__LICENSE",
+   "propio": "Trunks820/Yuntu",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "WSDOT_wzdx.models__main__LICENSE",
+   "propio": "WSDOT/wzdx.models",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "YONHKAN11_child-abduction-family-law-research__master__LICENSE",
+   "propio": "YONHKAN11/child-abduction-family-law-research",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "ZUGFeRD_mustangproject__master__LICENSE",
+   "propio": "ZUGFeRD/mustangproject",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "ZUGFeRD_mustangproject__master__NOTICE",
+   "propio": "ZUGFeRD/mustangproject",
+   "slugs_ajenos": [
+    "ConnectingEurope/eInvoicing-EN16931",
+    "adobe-fonts/source-sans",
+    "adobe-fonts/source-serif",
+    "itplr-kosit/xrechnung-schematron",
+    "itplr-kosit/xrechnung-visualization",
+    "phax/en16931-cii2ubl",
+    "phax/ph-schematron",
+    "saucecontrol/Compact-ICC-Profiles",
+    "veraPDF/veraPDF-library"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8667",
+    "repos/foundations.md:1298",
+    "repos/trending.md:154",
+    "repos/trending.md:7569",
+    "verticals/solutions.md:437",
+    "verticals/solutions.md:5483",
+    "verticals/solutions.md:5513",
+    "compose/patterns.md:1487",
+    "compose/patterns.md:1530"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "adamf_jetway__main__LICENSE",
+   "propio": "adamf/jetway",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "adamf_wholesky__main__LICENSE",
+   "propio": "adamf/wholesky",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "automationsmanufaktur-labs_open-invoice-germany__main__LICENSE",
+   "propio": "automationsmanufaktur-labs/open-invoice-germany",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "ddoeppner_awesome-one-record__main__LICENSE",
+   "propio": "ddoeppner/awesome-one-record",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "digital-druid_hoteldruid__master__COPYING",
+   "propio": "digital-druid/hoteldruid",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "egite_E-s-VRS-Database-Updater__master__LICENSE.txt",
+   "propio": "egite/E-s-VRS-Database-Updater",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "embabel_embabel-agent__main__LICENSE",
+   "propio": "embabel/embabel-agent",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "enroute-mobi_ara__master__LICENSE",
+   "propio": "enroute-mobi/ara",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "gtfs-zone_gtfs-zone-feed-list__main__LICENSE.txt",
+   "propio": "gtfs-zone/gtfs-zone-feed-list",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "headwaymaps_headway__main__LICENSE",
+   "propio": "headwaymaps/headway",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "headwaymaps_headway__master__README.md",
+   "propio": "headwaymaps/headway",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "hove-io_navitia__dev__COPYING",
+   "propio": "hove-io/navitia",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "itsleeds_openraildata__main__LICENSE",
+   "propio": "itsleeds/openraildata",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "jalbertbowden_usda-aphis-data__master__LICENSE",
+   "propio": "jalbertbowden/usda-aphis-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "jpatokal_openflights__master__LICENSE",
+   "propio": "jpatokal/openflights",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "komoot_photon__master__README.md",
+   "propio": "komoot/photon",
+   "slugs_ajenos": [
+    "komoot/leaflet.photon",
+    "yohanboniface/osm-geocoding-tester"
+   ],
+   "celdas_publicadas": [
+    "repos/foundations.md:29",
+    "repos/trending.md:63",
+    "compose/patterns.md:302",
+    "compose/patterns.md:648"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "legalize-dev_legalize-eu__main__LICENSE",
+   "propio": "legalize-dev/legalize-eu",
+   "slugs_ajenos": [
+    "legalize-dev/legalize-pipeline"
+   ],
+   "celdas_publicadas": [
+    "repos/trending.md:49"
+   ],
+   "ya_declarado_por_la_128": true
+  },
+  {
+   "cache": "liketrek_TREK__main__LICENSE",
+   "propio": "liketrek/TREK",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "liketrek_TREK__main__NOTICE.md",
+   "propio": "liketrek/TREK",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "mak4lab_aphis-pet-travel-data__main__LICENSE",
+   "propio": "mak4lab/aphis-pet-travel-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "motis-project_motis__master__README.md",
+   "propio": "motis-project/motis",
+   "slugs_ajenos": [
+    "motis-project/pkg",
+    "motis-project/test-data"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:6605",
+    "repos/foundations.md:21",
+    "repos/foundations.md:5270",
+    "repos/foundations.md:5613",
+    "repos/foundations.md:6701",
+    "repos/foundations.md:7628",
+    "repos/trending.md:65",
+    "repos/trending.md:3388",
+    "repos/trending.md:7968",
+    "repos/trending.md:8011",
+    "verticals/solutions.md:2798",
+    "verticals/solutions.md:3917",
+    "compose/patterns.md:301"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "odoo_odoo__20.0__COPYRIGHT",
+   "propio": "odoo/odoo",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "odoo_odoo__20.0__LICENSE",
+   "propio": "odoo/odoo",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "oijauregui_ehdsimaging-r4__master__LICENSE",
+   "propio": "oijauregui/ehdsimaging-r4",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "oijauregui_ehdsimaging-r5__master__LICENSE",
+   "propio": "oijauregui/ehdsimaging-r5",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "open-condo-software_condo__main__LICENSE",
+   "propio": "open-condo-software/condo",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "opentripplanner_OpenTripPlanner__dev-2.x__LICENSE",
+   "propio": "opentripplanner/OpenTripPlanner",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "opentripplanner_OpenTripPlanner__master__README.md",
+   "propio": "opentripplanner/OpenTripPlanner",
+   "slugs_ajenos": [
+    "MobilityData/awesome-transit",
+    "openplans/OpenTripPlanner"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8707",
+    "repos/foundations.md:20",
+    "repos/foundations.md:743",
+    "repos/foundations.md:4588",
+    "repos/foundations.md:5366",
+    "repos/trending.md:68",
+    "repos/trending.md:3347",
+    "repos/trending.md:3968",
+    "verticals/solutions.md:174",
+    "verticals/solutions.md:256",
+    "verticals/solutions.md:2062",
+    "verticals/solutions.md:2667",
+    "verticals/solutions.md:3088",
+    "verticals/solutions.md:5481"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "optgeo_mmx-gtfs__main__LICENSE",
+   "propio": "optgeo/mmx-gtfs",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "osama-ata_Awesome-AECO__main__LICENSE",
+   "propio": "osama-ata/Awesome-AECO",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "peeraseepat-cell_open-hotel-pms__main__LICENSE",
+   "propio": "peeraseepat-cell/open-hotel-pms",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "quankiquanki_skytrax-reviews-dataset__master__LICENSE",
+   "propio": "quankiquanki/skytrax-reviews-dataset",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "senatroxx_OpenKos__main__LICENSE",
+   "propio": "senatroxx/OpenKos",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "sozialhelden_wheelmap-frontend__beta__LICENSE",
+   "propio": "sozialhelden/wheelmap-frontend",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_AGPL-3.0-only.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_Apache-2.0.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_BSD-3-Clause.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_CC0-1.0.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_GPL-3.0-only.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_ISC.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_LGPL-3.0-only.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_MIT.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_MPL-2.0.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "spdx_license-list-data__main__text_Unlicense.txt",
+   "propio": "spdx/license-list-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "uscensusbureau_us-census-bureau-data-api-mcp__main__LICENSE",
+   "propio": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "usdot-jpo-ode_wzdx__main__LICENSE",
+   "propio": "usdot-jpo-ode/wzdx",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "vacationrentalprotocol_vrp-spec__main__LICENSE",
+   "propio": "vacationrentalprotocol/vrp-spec",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "valhalla_valhalla__master__README.md",
+   "propio": "valhalla/valhalla",
+   "slugs_ajenos": [
+    "JuliaBinaryWrappers/Valhalla_jll.jl",
+    "Rallista/valhalla-mobile",
+    "gis-ops/routingjs",
+    "gis-ops/routingpy",
+    "gis-ops/valhalla-app",
+    "gis-ops/valhalla-qgis-plugin",
+    "itayankri/valhalla-operator",
+    "orgs/valhalla",
+    "valhalla/demos"
+   ],
+   "celdas_publicadas": [
+    "repos/foundations.md:19",
+    "repos/trending.md:62",
+    "verticals/solutions.md:4168",
+    "compose/patterns.md:301",
+    "compose/patterns.md:647"
+   ],
+   "ya_declarado_por_la_128": false
+  },
+  {
+   "cache": "virajmishra1_wander-agent__main__LICENSE",
+   "propio": "virajmishra1/wander-agent",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "vradarserver_standing-data__main__LICENSE",
+   "propio": "vradarserver/standing-data",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "wmixvideo_nfe__master__LICENSE",
+   "propio": "wmixvideo/nfe",
+   "slugs_ajenos": []
+  },
+  {
+   "cache": "y8y-hq_llms-txt-for-hotels__main__LICENSE",
+   "propio": "y8y-hq/llms-txt-for-hotels",
+   "slugs_ajenos": []
+  }
+ ],
+ "ajenos": [
+  {
+   "cache": "GIScience_openrouteservice__main__NOTICE.md",
+   "propio": "GIScience/openrouteservice",
+   "slugs_ajenos": [
+    "MeteoGroup/jbrotli",
+    "brettwooldridge/HikariCP",
+    "graphhopper/graphhopper",
+    "stleary/JSON-java",
+    "typesafehub/config"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8608",
+    "agents/top.md:8668",
+    "repos/foundations.md:742",
+    "repos/trending.md:66",
+    "repos/trending.md:153",
+    "repos/trending.md:7759",
+    "verticals/solutions.md:257",
+    "verticals/solutions.md:5482"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "NOTICE.md",
+   "es_fichero_de_concesion": false
+  },
+  {
+   "cache": "GIScience_openrouteservice__master__README.md",
+   "propio": "GIScience/openrouteservice",
+   "slugs_ajenos": [
+    "GIScience/graphhopper",
+    "GIScience/openelevationservice",
+    "GIScience/openpoiservice",
+    "GIScience/ors-map-client",
+    "VROOM-Project/vroom"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8608",
+    "agents/top.md:8668",
+    "repos/foundations.md:742",
+    "repos/trending.md:66",
+    "repos/trending.md:153",
+    "repos/trending.md:7759",
+    "verticals/solutions.md:257",
+    "verticals/solutions.md:5482"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "README.md",
+   "es_fichero_de_concesion": false
+  },
+  {
+   "cache": "Project-OSRM_osrm-backend__master__README.md",
+   "propio": "Project-OSRM/osrm-backend",
+   "slugs_ajenos": [
+    "Project-OSRM/osrm-frontend",
+    "Project-OSRM/osrm-text-instructions",
+    "door2door-io/osrm-express-server-demo",
+    "microsoft/vcpkg.git",
+    "sponsors/Project-OSRM",
+    "wjakob/nanobind"
+   ],
+   "celdas_publicadas": [
+    "repos/foundations.md:5003",
+    "repos/trending.md:64",
+    "verticals/solutions.md:2897"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "README.md",
+   "es_fichero_de_concesion": false
+  },
+  {
+   "cache": "ZUGFeRD_mustangproject__master__NOTICE",
+   "propio": "ZUGFeRD/mustangproject",
+   "slugs_ajenos": [
+    "ConnectingEurope/eInvoicing-EN16931",
+    "adobe-fonts/source-sans",
+    "adobe-fonts/source-serif",
+    "itplr-kosit/xrechnung-schematron",
+    "itplr-kosit/xrechnung-visualization",
+    "phax/en16931-cii2ubl",
+    "phax/ph-schematron",
+    "saucecontrol/Compact-ICC-Profiles",
+    "veraPDF/veraPDF-library"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8667",
+    "repos/foundations.md:1298",
+    "repos/trending.md:154",
+    "repos/trending.md:7569",
+    "verticals/solutions.md:437",
+    "verticals/solutions.md:5483",
+    "verticals/solutions.md:5513",
+    "compose/patterns.md:1487",
+    "compose/patterns.md:1530"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "NOTICE",
+   "es_fichero_de_concesion": false
+  },
+  {
+   "cache": "komoot_photon__master__README.md",
+   "propio": "komoot/photon",
+   "slugs_ajenos": [
+    "komoot/leaflet.photon",
+    "yohanboniface/osm-geocoding-tester"
+   ],
+   "celdas_publicadas": [
+    "repos/foundations.md:29",
+    "repos/trending.md:63",
+    "compose/patterns.md:302",
+    "compose/patterns.md:648"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "README.md",
+   "es_fichero_de_concesion": false
+  },
+  {
+   "cache": "legalize-dev_legalize-eu__main__LICENSE",
+   "propio": "legalize-dev/legalize-eu",
+   "slugs_ajenos": [
+    "legalize-dev/legalize-pipeline"
+   ],
+   "celdas_publicadas": [
+    "repos/trending.md:49"
+   ],
+   "ya_declarado_por_la_128": true,
+   "clase_fichero": "LICENSE",
+   "es_fichero_de_concesion": true
+  },
+  {
+   "cache": "motis-project_motis__master__README.md",
+   "propio": "motis-project/motis",
+   "slugs_ajenos": [
+    "motis-project/pkg",
+    "motis-project/test-data"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:6605",
+    "repos/foundations.md:21",
+    "repos/foundations.md:5270",
+    "repos/foundations.md:5613",
+    "repos/foundations.md:6701",
+    "repos/foundations.md:7628",
+    "repos/trending.md:65",
+    "repos/trending.md:3388",
+    "repos/trending.md:7968",
+    "repos/trending.md:8011",
+    "verticals/solutions.md:2798",
+    "verticals/solutions.md:3917",
+    "compose/patterns.md:301"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "README.md",
+   "es_fichero_de_concesion": false
+  },
+  {
+   "cache": "opentripplanner_OpenTripPlanner__master__README.md",
+   "propio": "opentripplanner/OpenTripPlanner",
+   "slugs_ajenos": [
+    "MobilityData/awesome-transit",
+    "openplans/OpenTripPlanner"
+   ],
+   "celdas_publicadas": [
+    "agents/top.md:8707",
+    "repos/foundations.md:20",
+    "repos/foundations.md:743",
+    "repos/foundations.md:4588",
+    "repos/foundations.md:5366",
+    "repos/trending.md:68",
+    "repos/trending.md:3347",
+    "repos/trending.md:3968",
+    "verticals/solutions.md:174",
+    "verticals/solutions.md:256",
+    "verticals/solutions.md:2062",
+    "verticals/solutions.md:2667",
+    "verticals/solutions.md:3088",
+    "verticals/solutions.md:5481"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "README.md",
+   "es_fichero_de_concesion": false
+  },
+  {
+   "cache": "valhalla_valhalla__master__README.md",
+   "propio": "valhalla/valhalla",
+   "slugs_ajenos": [
+    "JuliaBinaryWrappers/Valhalla_jll.jl",
+    "Rallista/valhalla-mobile",
+    "gis-ops/routingjs",
+    "gis-ops/routingpy",
+    "gis-ops/valhalla-app",
+    "gis-ops/valhalla-qgis-plugin",
+    "itayankri/valhalla-operator",
+    "orgs/valhalla",
+    "valhalla/demos"
+   ],
+   "celdas_publicadas": [
+    "repos/foundations.md:19",
+    "repos/trending.md:62",
+    "verticals/solutions.md:4168",
+    "compose/patterns.md:301",
+    "compose/patterns.md:647"
+   ],
+   "ya_declarado_por_la_128": false,
+   "clase_fichero": "README.md",
+   "es_fichero_de_concesion": false
+  }
+ ],
+ "resumen": {
+  "n_cuerpos_analizados": 81,
+  "n_con_slug_ajeno": 9,
+  "n_con_slug_ajeno_SIN_contar_legalize_eu": 8,
+  "n_de_esos_que_sostienen_celda_publicada": 8
+ },
+ "resumen_v2_SOLO_FICHEROS_DE_CONCESION": {
+  "n_ficheros_de_concesion_en_cache": 59,
+  "n_con_slug_ajeno_TODAS_LAS_CLASES": 9,
+  "de_esos_son_README": 6,
+  "de_esos_son_NOTICE": 2,
+  "n_con_slug_ajeno_EN_FICHERO_DE_CONCESION": 1,
+  "de_esos_NO_declarados_por_la_128": 0,
+  "veredicto": "REFUTADA: el bar pedia >=3 y hay 0"
+ }
+}

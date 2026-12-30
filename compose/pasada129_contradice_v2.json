@@ -1,0 +1,1661 @@
+{
+ "filas": [
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "agents/top.md",
+   "linea": 3481,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "agents/top.md",
+   "linea": 8829,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "agents/trending.md",
+   "linea": 5110,
+   "cabecera": [
+    "quién",
+    "qué publica",
+    "licencia (leída por bytes)"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**dominio público EE.UU. + renuncia CC0**, 1.369 B, sha `1dc3471d9b8b`, **idéntico en los tres**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/foundations.md",
+   "linea": 3646,
+   "cabecera": [
+    "Repo",
+    "Licencia (leída)",
+    "★ / forks",
+    "Push",
+    "Qué es, medido",
+    "Región"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. API: `NOASSERTION` (**falso negativo**)",
+   "familias": [
+    "CC0",
+    "NOASSERTION"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/foundations.md",
+   "linea": 3648,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/trending.md",
+   "linea": 87,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "CMSgov/hpt-validator",
+    "CMSgov/hpt-validator-cli"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "repos/trending.md",
+   "linea": 5492,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "intel/market.md",
+   "linea": 2742,
+   "cabecera": [
+    "artefacto",
+    "medida"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "intel/market.md",
+   "linea": 2743,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator",
+   "fichero": "compose/patterns.md",
+   "linea": 15853,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "agents/top.md",
+   "linea": 3481,
+   "cabecera": [
+    "Agente / repo",
+    "Licencia (leída, bytes + sha256)",
+    "★",
+    "Último push",
+    "Qué hace, medido",
+    "Región"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO del badge**",
+   "familias": [
+    "CC0",
+    "NOASSERTION"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "repos/foundations.md",
+   "linea": 3648,
+   "cabecera": [
+    "Repo",
+    "Licencia (leída)",
+    "★ / forks",
+    "Push",
+    "Qué es, medido",
+    "Región"
+   ],
+   "col_anterior_presente": false,
+   "celda": "igual: 1.369 B, sha `1dc3471d9b8b`",
+   "familias": [],
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "motivo": "celda sin familia"
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "repos/trending.md",
+   "linea": 87,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "CMSgov/hpt-validator",
+    "CMSgov/hpt-validator-cli"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "CMSgov/hpt-validator-cli",
+   "fichero": "intel/market.md",
+   "linea": 2743,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/foundations.md",
+   "linea": 330,
+   "cabecera": [
+    "Repo",
+    "Licencia (archivo leído)",
+    "Stars",
+    "Último push",
+    "Qué especifica",
+    "¿Se puede vendorizar?"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE.md`, 6974B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/foundations.md",
+   "linea": 3470,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/foundations.md",
+   "linea": 5610,
+   "cabecera": [
+    "Repo",
+    "★",
+    "Licencia",
+    "Lenguaje",
+    "Rama",
+    "Qué aporta"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "repos/trending.md",
+   "linea": 84,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "MobilityData/awesome-transit",
+   "fichero": "verticals/solutions.md",
+   "linea": 2802,
+   "cabecera": [
+    "Plataforma",
+    "Repo",
+    "Licencia",
+    "★",
+    "Push",
+    "Qué es, y qué implica la licencia",
+    "Región"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 6866,
+   "cabecera": [
+    "artefacto de esquema",
+    "commits",
+    "ventana",
+    "qué define para el campo de licencia",
+    "¿se aplica?"
+   ],
+   "col_anterior_presente": false,
+   "celda": "🥇 **`spdx` O `custom_license`, ambos con `url`** — el único de los cuatro que **exige que toda ficha resuelva a una concesión**",
+   "familias": [],
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "motivo": "celda sin familia"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 6894,
+   "cabecera": [
+    "repo",
+    "qué aporta al cimiento",
+    "concesión LEÍDA AL CUERPO",
+    "★",
+    "último push"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DOMINIO PÚBLICO**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 6904,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/foundations.md",
+   "linea": 7091,
+   "cabecera": [
+    "repo",
+    "★",
+    "concesión LEÍDA (ruta, bytes)",
+    "`pushed_at`",
+    "qué aporta"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** — `main:LICENSE`, 7.048 B",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/trending.md",
+   "linea": 73,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/trending.md",
+   "linea": 2020,
+   "cabecera": [
+    "artefacto",
+    "qué es",
+    "concesión LEÍDA AL CUERPO",
+    "★",
+    "último push"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO**; el índice coincide",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "repos/trending.md",
+   "linea": 2029,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "verticals/solutions.md",
+   "linea": 4043,
+   "cabecera": [
+    "plataforma",
+    "qué es",
+    "concesión LEÍDA AL CUERPO",
+    "★",
+    "veredicto de personalización"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2026-02-27) — **clase BASE DE DATOS / DEDICACIÓN AL DOMINIO PÚBLICO: los datos se toman enteros, sin atribución**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "verticals/solutions.md",
+   "linea": 5585,
+   "cabecera": [
+    "Plataforma / base",
+    "Qué aporta a un pliego de viaje",
+    "Licencia (LEÍDA)"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** en el de licencias; 🔴 **sin fichero localizable** en `transitous`",
+   "familias": [
+    "CC0",
+    "SIN_CONCESION"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "intel/market.md",
+   "linea": 4515,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "Traewelling/transitous-licenses",
+   "fichero": "intel/market.md",
+   "linea": 9746,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "fichero": "repos/foundations.md",
+   "linea": 6895,
+   "cabecera": [
+    "repo",
+    "qué aporta al cimiento",
+    "concesión LEÍDA AL CUERPO",
+    "★",
+    "último push"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "fichero": "repos/trending.md",
+   "linea": 74,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "Traewelling/transitous-wikidata-operator-matching",
+   "fichero": "repos/trending.md",
+   "linea": 2021,
+   "cabecera": [
+    "artefacto",
+    "qué es",
+    "concesión LEÍDA AL CUERPO",
+    "★",
+    "último push"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE` 7.048 B, alta 2025-04-14) — **clase BASE DE DATOS**; el índice coincide",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "repos/foundations.md",
+   "linea": 5805,
+   "cabecera": [
+    "Repositorio",
+    "Quién lo firma",
+    "Licencia (leída por bytes)",
+    "`git log`",
+    "Por qué es cimiento"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0**, 7.048 B / `a2010f343487` — 🥇 **byte-idéntica a la de USDOT**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "repos/trending.md",
+   "linea": 71,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "verticals/solutions.md",
+   "linea": 5583,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "WSDOT/wzdx.models",
+    "usdot-jpo-ode/wzdx"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "intel/market.md",
+   "linea": 3924,
+   "cabecera": [
+    "Lo que vino después",
+    "Quién",
+    "Licencia (bytes)",
+    "`git log`"
+   ],
+   "col_anterior_presente": false,
+   "celda": "CC0-1.0, 7.048 B / `a2010f343487` (byte-idéntica a la federal)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "WSDOT/wzdx.models",
+   "fichero": "intel/trends.md",
+   "linea": 14435,
+   "cabecera": [
+    "Par byte-idéntico",
+    "Longitud / `sha256₁₂`",
+    "Dueños"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "agents/top.md",
+   "linea": 1949,
+   "cabecera": [
+    "Nombre",
+    "Repo",
+    "Licencia (medida)",
+    "★",
+    "Último commit",
+    "Qué hace, medido"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.048 B, sha256 `a2010f343487`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "agents/top.md",
+   "linea": 6296,
+   "cabecera": [
+    "Agente / herramienta",
+    "Repo",
+    "Licencia (LEÍDA del fichero)",
+    "★",
+    "Último push",
+    "Qué hace y dónde encaja"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** · 7.048 B · huella `3de3b5118df8`",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "agents/trending.md",
+   "linea": 45,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "repos/foundations.md",
+   "linea": 2363,
+   "cabecera": [
+    "Repo",
+    "Licencia",
+    "★",
+    "forks",
+    "`pushed_at`",
+    "Nota medida"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** 7.048 B `a2010f343487`",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "repos/trending.md",
+   "linea": 78,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "ddoeppner/awesome-one-record",
+   "fichero": "repos/trending.md",
+   "linea": 1543,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "agents/top.md",
+   "linea": 4817,
+   "cabecera": [
+    "Agente / lector",
+    "Licencia (por bytes)",
+    "★",
+    "Creado",
+    "Push",
+    "Nota"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "agents/trending.md",
+   "linea": 3997,
+   "cabecera": [
+    "Agente / lector",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Nota"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "repos/foundations.md",
+   "linea": 4763,
+   "cabecera": [
+    "Repo",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Qué aporta"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE.txt` 7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "repos/trending.md",
+   "linea": 82,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "repos/trending.md",
+   "linea": 3901,
+   "cabecera": [
+    "Repo",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Por qué importa esta semana"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B, byte-idéntico al anterior)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "verticals/solutions.md",
+   "linea": 2755,
+   "cabecera": [
+    "Plataforma",
+    "Repo",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Qué cubre y qué NO"
+   ],
+   "col_anterior_presente": false,
+   "celda": "✅ **CC0-1.0** (7.047 B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "egite/E-s-VRS-Database-Updater",
+   "fichero": "compose/patterns.md",
+   "linea": 8096,
+   "cabecera": [
+    "Pieza",
+    "Licencia (por bytes)",
+    "Para qué"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "repos/foundations.md",
+   "linea": 4856,
+   "cabecera": [
+    "Repo",
+    "Licencia (por bytes salvo nota)",
+    "★",
+    "Push",
+    "¿Qué republica?",
+    "Región"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** — `LICENSE` **7.048 B** (cuerpo sin el salto final: 7.047 B / `6d489af62926`; blob íntegro: `a2010f343487`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "repos/trending.md",
+   "linea": 76,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "repos/trending.md",
+   "linea": 3850,
+   "cabecera": [
+    "Repo",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Por qué importa esta semana"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** — blob **7.048 B** / `a2010f343487`; cuerpo sin salto final **7.047 B** / `6d489af62926`",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "itsleeds/openraildata",
+   "fichero": "verticals/solutions.md",
+   "linea": 5587,
+   "cabecera": [
+    "Plataforma / base",
+    "Qué aporta a un pliego de viaje",
+    "Licencia (LEÍDA)"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.048 B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "jalbertbowden/usda-aphis-data",
+   "fichero": "repos/foundations.md",
+   "linea": 6374,
+   "cabecera": [
+    "repositorio",
+    "★",
+    "concesión **leída del fichero**",
+    "`HEAD`",
+    "empujado",
+    "capa"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (insignia)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "jalbertbowden/usda-aphis-data",
+   "fichero": "repos/trending.md",
+   "linea": 86,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "cabecera": [
+    "repositorio",
+    "★",
+    "concesión **leída del fichero**",
+    "`HEAD`",
+    "empujado",
+    "capa"
+   ],
+   "col_anterior_presente": false,
+   "celda": "⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0**, **7.048 B**, `sha12 a2010f343487`, **leída de los bytes en la pasada 106**. 🔑 **7.048 B es el tamaño CANÓNICO de CC0**, medido otras **cuatro** veces en el mismo barrido (`uscensusbureau/us-census-bureau-data-api-mcp`, `usdot-jpo-ode/wzdx`, `vacationrentalprotocol/vrp-spec`, `vradarserver/standing-data`): **la guardia de tamaño de esta KB lo habría cazado sin red**",
+   "familias": [
+    "CC0",
+    "CC-BY"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "repos/foundations.md",
+   "linea": 7718,
+   "cabecera": [
+    "Fila",
+    "Publicaba",
+    "Los bytes dicen",
+    "Dónde"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "repos/trending.md",
+   "linea": 77,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "verticals/solutions.md",
+   "linea": 5588,
+   "cabecera": [
+    "Plataforma / base",
+    "Qué aporta a un pliego de viaje",
+    "Licencia (LEÍDA)"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.048 B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "mak4lab/aphis-pet-travel-data",
+   "fichero": "intel/market.md",
+   "linea": 4221,
+   "cabecera": [
+    "repositorio",
+    "★",
+    "concesión **leída del fichero**",
+    "empujado",
+    "qué es"
+   ],
+   "col_anterior_presente": false,
+   "celda": "⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0-1.0**, **7.048 B**, `sha12 a2010f343487` — **corregido en la pasada 129 (`129-P1`): esos bytes con esa huella SON el texto canónico del CC0 de SPDX, leído de los 16 cuerpos cacheados**",
+   "familias": [
+    "CC0",
+    "CC-BY"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "fichero": "repos/foundations.md",
+   "linea": 3665,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "oijauregui/ehdsimaging-r4",
+    "oijauregui/ehdsimaging-r5"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r4",
+   "fichero": "repos/trending.md",
+   "linea": 83,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "oijauregui/ehdsimaging-r4",
+    "oijauregui/ehdsimaging-r5"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "fichero": "repos/foundations.md",
+   "linea": 3665,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "oijauregui/ehdsimaging-r4",
+    "oijauregui/ehdsimaging-r5"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "oijauregui/ehdsimaging-r5",
+   "fichero": "repos/trending.md",
+   "linea": 83,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "oijauregui/ehdsimaging-r4",
+    "oijauregui/ehdsimaging-r5"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "fichero": "repos/foundations.md",
+   "linea": 6925,
+   "cabecera": [
+    "Repo",
+    "Licencia (leída, bytes)",
+    "Stars",
+    "Último push",
+    "Por qué importa",
+    "¿Base para AI?"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE`, **7.047 B**)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "fichero": "repos/trending.md",
+   "linea": 75,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "optgeo/mmx-gtfs",
+   "fichero": "repos/trending.md",
+   "linea": 1929,
+   "cabecera": [
+    "Repo",
+    "Licencia (bytes)",
+    "★",
+    "push",
+    "nota"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "fichero": "agents/top.md",
+   "linea": 2918,
+   "cabecera": [
+    "Repo",
+    "Licencia (leída, bytes/sha256 cuando importa)",
+    "★",
+    "Push",
+    "Qué es"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7 048 B, `a2010f343487`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "fichero": "repos/foundations.md",
+   "linea": 3153,
+   "cabecera": [
+    "Repo",
+    "Licencia (archivo leído)",
+    "★",
+    "Push",
+    "Para qué sirve aquí"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7 048 B, `a2010f343487`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "osama-ata/Awesome-AECO",
+   "fichero": "repos/trending.md",
+   "linea": 81,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "quankiquanki/skytrax-reviews-dataset",
+   "fichero": "repos/foundations.md",
+   "linea": 7548,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "quankiquanki/skytrax-reviews-dataset",
+   "fichero": "repos/trending.md",
+   "linea": 85,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "agents/top.md",
+   "linea": 5560,
+   "cabecera": [
+    "Agente",
+    "Repo",
+    "★",
+    "Licencia",
+    "Blob leído por bytes",
+    "Qué hace",
+    "Región"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "agents/trending.md",
+   "linea": 2963,
+   "cabecera": [
+    "Agente",
+    "★",
+    "Licencia (blob leído)",
+    "Quién lo firma",
+    "Región"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE`, 7.047 B / `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "repos/trending.md",
+   "linea": 80,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "intel/market.md",
+   "linea": 3888,
+   "cabecera": [
+    "Qué",
+    "Medida",
+    "Instrumento"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "uscensusbureau/us-census-bureau-data-api-mcp",
+   "fichero": "intel/trends.md",
+   "linea": 13989,
+   "cabecera": [
+    "Región",
+    "Agente de dato oficial mejor posicionado",
+    "★",
+    "Quién lo firma",
+    "Licencia (blob leído)"
+   ],
+   "col_anterior_presente": false,
+   "celda": "CC0-1.0, 7.047 B / `6d489af62926`",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "agents/top.md",
+   "linea": 8827,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "repos/foundations.md",
+   "linea": 5803,
+   "cabecera": [
+    "Repositorio",
+    "Quién lo firma",
+    "Licencia (leída por bytes)",
+    "`git log`",
+    "Por qué es cimiento"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0**, 7.048 B / `a2010f343487`",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "repos/trending.md",
+   "linea": 70,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "verticals/solutions.md",
+   "linea": 3370,
+   "cabecera": [
+    "Plataforma",
+    "Qué es, en producción",
+    "Licencia (leída por bytes)",
+    "Qué se le pone encima"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0**, 7.048 B / `a2010f343487`",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "verticals/solutions.md",
+   "linea": 5583,
+   "veredicto": "FILA_MULTI_SLUG",
+   "enlazados": [
+    "WSDOT/wzdx.models",
+    "usdot-jpo-ode/wzdx"
+   ],
+   "motivo": "la fila cubre 2 slugs; veredicto por slug indecidible (129-D2b)"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "intel/trends.md",
+   "linea": 14413,
+   "cabecera": [
+    "Región",
+    "Qué publicó la agencia",
+    "Cuándo, contra los terceros",
+    "Estado del ecosistema"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "intel/trends.md",
+   "linea": 14435,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "usdot-jpo-ode/wzdx",
+   "fichero": "compose/patterns.md",
+   "linea": 15851,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "agents/top.md",
+   "linea": 1029,
+   "cabecera": [
+    "Protocolo",
+    "Repo",
+    "Licencia (**archivo leído**)",
+    "★",
+    "Último commit en rama default",
+    "Qué define"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** la spec (`LICENSE`, 7.048 B) + **Apache-2.0** el código (`LICENSE-CODE`, 11.358 B)",
+   "familias": [
+    "CC0",
+    "Apache-2.0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "agents/trending.md",
+   "linea": 6615,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "repos/foundations.md",
+   "linea": 1490,
+   "cabecera": [
+    "Repo",
+    "Licencia (archivo)",
+    "★",
+    "Rama / último commit",
+    "Para qué sirve en un engagement"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** spec (7.048 B) + **Apache-2.0** código (11.358 B)",
+   "familias": [
+    "CC0",
+    "Apache-2.0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "vacationrentalprotocol/vrp-spec",
+   "fichero": "repos/trending.md",
+   "linea": 79,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "agents/trending.md",
+   "linea": 3996,
+   "cabecera": [
+    "Agente / lector",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Nota"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/foundations.md",
+   "linea": 4761,
+   "cabecera": [
+    "Repo",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Qué aporta"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (`LICENSE` 7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/foundations.md",
+   "linea": 6372,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/trending.md",
+   "linea": 72,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/trending.md",
+   "linea": 3850,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "repos/trending.md",
+   "linea": 3897,
+   "cabecera": [
+    "Repo",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Por qué importa esta semana"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "verticals/solutions.md",
+   "linea": 2754,
+   "cabecera": [
+    "Plataforma",
+    "Repo",
+    "Licencia (por bytes)",
+    "★",
+    "Push",
+    "Qué cubre y qué NO"
+   ],
+   "col_anterior_presente": false,
+   "celda": "✅ **CC0-1.0** (7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "verticals/solutions.md",
+   "linea": 5584,
+   "cabecera": [
+    "Plataforma / base",
+    "Qué aporta a un pliego de viaje",
+    "Licencia (LEÍDA)"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.048 B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "vradarserver/standing-data",
+   "fichero": "compose/patterns.md",
+   "linea": 8092,
+   "cabecera": [
+    "Pieza",
+    "Licencia (por bytes)",
+    "Para qué"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (7.047 B `6d489af62926`)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "agents/top.md",
+   "linea": 160,
+   "cabecera": [
+    "Repo",
+    "Licencia",
+    "Stars",
+    "Creado",
+    "Qué es"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**sin archivo de licencia**",
+   "familias": [],
+   "veredicto": "NO_AFIRMA_LICENCIA",
+   "motivo": "celda sin familia"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "agents/top.md",
+   "linea": 8828,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "repos/foundations.md",
+   "linea": 8433,
+   "cabecera": [
+    "Repo",
+    "Licencia (verificada · titular)",
+    "★",
+    "Último push",
+    "Por qué importa",
+    "¿Base para AI?"
+   ],
+   "col_anterior_presente": false,
+   "celda": "🥇 **CC0-1.0** · `main/LICENSE` **181 B** · *«y8y has waived all copyright»*",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "repos/trending.md",
+   "linea": 88,
+   "cabecera": [
+    "Repositorio",
+    "Rama",
+    "Bytes",
+    "Familia leída",
+    "v3",
+    "v4"
+   ],
+   "col_anterior_presente": false,
+   "veredicto": "SIN_COLUMNA_DE_LICENCIA",
+   "motivo": "la cabecera de la tabla no nombra columna de concesion"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "verticals/solutions.md",
+   "linea": 5021,
+   "cabecera": [
+    "Plataforma / pieza",
+    "Repo",
+    "Licencia (verificada · titular)",
+    "★",
+    "Stack",
+    "Caso de uso"
+   ],
+   "col_anterior_presente": false,
+   "celda": "🥇 **CC0-1.0** · `main/LICENSE` **181 B**",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "verticals/solutions.md",
+   "linea": 5589,
+   "cabecera": [
+    "Plataforma / base",
+    "Qué aporta a un pliego de viaje",
+    "Licencia (LEÍDA)"
+   ],
+   "col_anterior_presente": false,
+   "celda": "**CC0-1.0** (aviso corto, 181 B)",
+   "familias": [
+    "CC0"
+   ],
+   "veredicto": "CONCUERDA",
+   "motivo": "afirma CC0 en la columna de concesion"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "compose/patterns.md",
+   "linea": 15852,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  },
+  {
+   "slug": "y8y-hq/llms-txt-for-hotels",
+   "fichero": "compose/patterns.md",
+   "linea": 16059,
+   "veredicto": "NO_ES_SU_FILA",
+   "motivo": "el slug solo aparece en PROSA, no como repo enlazado (129-D2)"
+  }
+ ],
+ "resumen": {
+  "total": 111,
+  "NO_ES_SU_FILA": 27,
+  "CONCUERDA": 51,
+  "FILA_MULTI_SLUG": 8,
+  "SIN_COLUMNA_DE_LICENCIA": 22,
+  "NO_AFIRMA_LICENCIA": 3,
+  "contradicciones_por_slug": {},
+  "n_slugs_con_contradiccion": 0,
+  "max_en_un_slug": 0
+ }
+}

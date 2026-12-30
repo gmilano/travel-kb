@@ -1,0 +1,302 @@
+[
+ {
+  "slug": "agoda-com/api-agent",
+  "n_ramas": 6,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1079,
+    "titulo": "MIT License · Copyright (c) 2026 API Agent Contributors",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "3ee8c9584a80"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "alibaba-flyai/flyai-skill",
+  "n_ramas": 2,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1070,
+    "titulo": "MIT License · Copyright (c) 2026 alibaba-flyai",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "f55627ee87d8"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "zero-to-mastery/travel-guide",
+  "n_ramas": 15,
+  "ramas_probadas": [
+   "master"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1072,
+    "titulo": "MIT License · Copyright (c) 2019 Zero To Mastery",
+    "ruta": "LICENSE",
+    "rama": "master",
+    "sha12": "4d655e6d2364"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "Danceiny/gotry",
+  "n_ramas": 32,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1073,
+    "titulo": "MIT License · Copyright (c) 2026 Danceiny (GoTry)",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "36ea7e7b0e9a"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "michaelpersonal/trip-optimizer",
+  "n_ramas": 1,
+  "ramas_probadas": [
+   "master"
+  ],
+  "hallazgos": [],
+  "estado": "SIN_FICHERO_EN_15_GRAFIAS"
+ },
+ {
+  "slug": "Trunks820/Yuntu",
+  "n_ramas": 2,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1066,
+    "titulo": "MIT License · Copyright (c) 2026 Trunks820",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "5b169cf1d9d6"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "JourniOne-ai/JourniOne-Planning-Skills",
+  "n_ramas": 3,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1066,
+    "titulo": "MIT License · Copyright (c) 2026 JourniOne",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "31c08dae7da2"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "Fieldy76/Agentic-Travel-Planner",
+  "n_ramas": 1,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1056,
+    "titulo": "MIT License · Copyright (c) 2025",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "06dcddbb6908"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "MikkoParkkola/trvl",
+  "n_ramas": 53,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": null,
+    "via_familia": "NINGUNO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 4623,
+    "titulo": "# PolyForm Noncommercial License 1.0.0 · <https://polyformproject.org/licenses/noncommercial/1.0.0>",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "26d46f7a8aca"
+   }
+  ],
+  "estado": "FICHERO_SIN_VERBO"
+ },
+ {
+  "slug": "krayin/laravel-crm",
+  "n_ramas": 5,
+  "ramas_probadas": [
+   "master"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "MIT",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»"
+    ],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 1078,
+    "titulo": "MIT License · Copyright 2010-2025, Webkul Software",
+    "ruta": "LICENSE",
+    "rama": "master",
+    "sha12": "a76aa4a4405c"
+   }
+  ],
+  "estado": "CONCEDE"
+ },
+ {
+  "slug": "hcengineering/platform",
+  "n_ramas": 68,
+  "ramas_probadas": [
+   "main"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "EPL-2.0",
+    "via_familia": "TITULO",
+    "CONCEDE": false,
+    "verbos": [],
+    "punteros": [],
+    "niegan": [],
+    "AGREGA_terceros": false,
+    "bytes": 14197,
+    "titulo": "Eclipse Public License - v 2.0 · THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS ECLIPSE",
+    "ruta": "LICENSE",
+    "rama": "main",
+    "sha12": "8c349f80764d"
+   }
+  ],
+  "estado": "FICHERO_SIN_VERBO"
+ },
+ {
+  "slug": "apache/ofbiz",
+  "n_ramas": 42,
+  "ramas_probadas": [
+   "20111115ScreenWidgetRedesign"
+  ],
+  "hallazgos": [
+   {
+    "familia_NOMBRADA": "Apache-2.0",
+    "via_familia": "TITULO",
+    "CONCEDE": true,
+    "verbos": [
+     "MIT/ISC: «Permission is hereby granted»",
+     "ISC: «Permission to use, copy, modify»",
+     "Apache §2: «each Contributor (hereby) grants»",
+     "OSL/AFL: «Licensor (hereby) grants You»",
+     "EUPL: «hereby grants … a worldwide, royalty-free»"
+    ],
+    "punteros": [
+     "«You may obtain a copy of the License at»",
+     "«is licensed under the …»"
+    ],
+    "niegan": [
+     "«All rights reserved» sin verbo"
+    ],
+    "AGREGA_terceros": true,
+    "bytes": 167330,
+    "titulo": "========================================================================= · The source code that makes up The Apache Ope",
+    "ruta": "LICENSE",
+    "rama": "20111115ScreenWidgetRedesign",
+    "sha12": "c1b8a312d29b"
+   }
+  ],
+  "estado": "CONCEDE"
+ }
+]

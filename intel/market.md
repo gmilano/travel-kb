@@ -561,6 +561,38 @@ que conozcan. **No es un precio de software; es la medida del dolor que el softw
 
 ### North America
 
+#### Pasada 129 (2026-12-30) — sobra adopción y falta confianza, y eso cambia el entregable
+
+**Adopción medida.** El uso de IA generativa entre viajeros estadounidenses está en **33 %**
+(ChatGPT, Gemini), y un sondeo de marzo de 2026 lo reparte por generación: **millennials 74 %**,
+**Gen Z 72 %** y **baby boomers 27 %, el doble que el año anterior**. **Las plataformas de IA
+genéricas dominan: 64 % de penetración entre quienes usan IA y 81 % las señala como la herramienta
+más útil para planificar** — *es decir, el viajero norteamericano no entra por la web de la marca.*
+
+🔴 **El dato que define el entregable de la región, y es el reverso del de adopción:** un sondeo de
+**Greetwell sobre 1.000 viajeros de ocio** encuentra que **el 55 % recibió al menos una mala
+recomendación** de la IA y **el 27 % recibió precios, horarios u otros datos incorrectos**.
+🔑 **Con 33 % de uso y 55 % de error percibido, el cuello de botella de North America NO es la
+adopción: es la verificación.** Lo que hay que construir es **trazabilidad de la recomendación**, no
+otro planificador.
+
+**Regulación.** El movimiento federal va hacia **un estándar nacional único**: la Casa Blanca publicó
+**recomendaciones legislativas para un marco nacional de IA en marzo de 2026**, que la prensa
+sectorial lee como una vía para **aligerar** el despliegue en viaje. Sigue en pie lo medido por la
+128: las **órdenes 6(b) de la FTC de 28 oct 2026** obligan a reconstruir **qué señales entraron en
+qué precio**, con plazo de 45 días. **Esto último es ingeniería del motor de precios, no política.**
+🔴 **Un informe atribuye a la FTC una guía que exigiría consentimiento explícito antes de compartir
+datos con anunciantes; no se ha podido corroborar contra fuente primaria de la FTC y queda marcado
+[sin verificar].**
+
+**Jugadores.** Google llevó la **reserva agéntica de hotel a pruebas en vivo en EE. UU. en agosto de
+2026** [sin verificar: fuente secundaria]. En operación: **Frontier Airlines** con los módulos
+predictivos de **AVIATAR**, y **Accor** con **IDeaS G3** de *revenue management* en toda su cartera.
+**Sustrato abierto de la región, ya verificado por esta KB:** `usdot-jpo-ode/wzdx` y
+`WSDOT/wzdx.models` (**CC0-1.0**, 7.048 B) para afectación de ruta, y `vradarserver/standing-data`
+(**CC0-1.0**) como padrón de aviación.
+
+
 ### Añadido pasada 128 (2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expediente**
 
 La 127 dejó la pregunta acotada: *«¿norma DOT/FTC sobre precios algorítmicos en aviación, o sólo
@@ -4186,7 +4218,7 @@ hoy sobre [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-s
 | [`data-liberation-project/aphis-inspection-reports`](https://github.com/data-liberation-project/aphis-inspection-reports) | **19** | 🔴 **NINGÚN FICHERO DE LICENCIA EN LA RAÍZ** (`HEAD e81ac24c68c5`) | **2026-12-23** | Datos y PDF de inspección del APHIS, liberados |
 | [`dungnotnull/pet-farm-biosafety-monitor-agent-skill`](https://github.com/dungnotnull/pet-farm-biosafety-monitor-agent-skill) | 5 | **MIT**, `LICENSE` **1.096 B**, `sha12 a5368d946409` | 2026-07-29 | Motor de bioseguridad de criadero + *harness* de agente |
 | [`bqhorsfall/PESTCAST`](https://github.com/bqhorsfall/PESTCAST) | 2 | **MIT**, `LICENSE` **1.072 B**, `sha12 ad0ebb9db6ff` | 2026-06-30 | Riesgo de introducción de mosca de la fruta para APHIS PPQ |
-| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | **CC-BY (Creative Commons), 7.048 B**, `sha12 a2010f343487` — **NO es MIT y el instrumento lo dejó SOLO** | 2023-12-21 | Datos de viaje de mascota del APHIS |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0-1.0**, **7.048 B**, `sha12 a2010f343487` — **corregido en la pasada 129 (`129-P1`): esos bytes con esa huella SON el texto canónico del CC0 de SPDX, leído de los 16 cuerpos cacheados** | 2023-12-21 | Datos de viaje de mascota del APHIS |
 
 🔑 **`83-R1` — EL MECANISMO DE NA NO ES IMPLEMENTAR, ES LIBERAR.** El artefacto de más masa de la región
 **no presta el trámite: extrae del regulador lo que el regulador publica mal.** 📌 **Es el mismo mecanismo
@@ -4813,6 +4845,38 @@ pasada halló **un solo puente norteamericano** (`OneBusAway/onebusaway-gtfs-rea
 Apache-2.0, **56 meses sin push**) frente a **siete europeos**.
 
 ### EMEA
+
+#### Pasada 129 (2026-12-30) — el dinero ya se mueve, y la norma es variable de diseño
+
+**Adopción medida.** El **EMEA Ticket to Travel Report** de Marriott Bonvoy, sobre **más de 22.000
+adultos en 11 mercados**, da **más de la mitad** de viajeros EMEA que ya han usado IA para planificar
+o investigar un viaje, y la franja que más crece es la mayor: **29 % de los de 55-64 años en 2026,
+frente al 18 % de 2024**. Del lado de la oferta, el **ATM Yearbook 2026** ordena las barreras de los
+propietarios hoteleros: **privacidad y seguridad del dato 46 %**, **coste 42 %** e **integración con
+sistemas heredados 40 %**. 🔑 **Las tres son de ingeniería, no de modelo — y las tres son
+exactamente lo que vende un estudio.**
+
+🥇 **Capital, que es el dato nuevo de esta pasada:** las *startups* de IA de viaje europeas
+levantaron **158 M USD en los tres primeros trimestres de 2026**, **más del 20 % de toda la
+financiación de riesgo europea revelada del año** en el sector. **No es un mercado en exploración:
+es un mercado con dinero asignado.**
+
+**Regulación.** Sigue mandando el **`Reglamento (UE) 2026/1744`**, confirmado por la 128 con nueve
+fuentes (DOUE 24 jul 2026, vigor 27 jul 2026, 36 artículos, anexo XIV nuevo) y que **modifica el
+`2018/1139` de aviación civil**. 🔴 **El texto primario sigue sin alcanzarse desde este entorno, y
+esta pasada lo cierra por TERCERA vía con cinco códigos en la mano** (`129-P6`): `eur-lex.europa.eu`,
+`op.europa.eu`, `boe.es`, `lexparency.org` y `legislation.gov.uk` devuelven **403
+`connect_rejected`** en el proxy de agente, y `WebFetch` devuelve `ENOTFOUND`. 🔑 **Dos de esos cinco
+NO son dominios de la UE: el bloqueo es la lista de permitidos de esta sesión, no una propiedad de
+la UE.** **Antes de comprometer una fecha del anexo XIV con un cliente hay que leerla en el DOUE.**
+
+**Jugadores y sustrato.** **Finnair** aparece citada como la primera aerolínea en crear un *Native
+Order* sobre **Nevio**. Y la amenaza estructural que Skift lleva señalando: **el hotel independiente
+europeo corre el riesgo de ser invisible en las respuestas de un agente antes incluso de competir por
+la reserva**. **Sustrato abierto verificado para atacarlo:** `y8y-hq/llms-txt-for-hotels`
+(**CC0-1.0**, 181 B, leído), y ahora **`public-transport/transitous`** con su padrón GTFS multi-país
+**CC0-1.0** confirmado esta pasada — **los dos permisivos, los dos leídos del fichero.**
+
 
 ### Añadido pasada 128 (2026-12-30) — EMEA: 🥇🥇🥇 **el número de reglamento que la 127 dejó como rumor de despacho EXISTE, se confirma por nueve fuentes y un enlace directo a EUR-Lex — y este entorno no puede abrirlo, con el código en la mano**
 
@@ -10089,6 +10153,39 @@ copyleft.** ⇒ `Patrón 202`.
 
 ### APAC
 
+#### Pasada 129 (2026-12-30) — la empresa ya está convencida; el hueco es de integración
+
+**Adopción medida, y el contraste que importa.** Booking.com sitúa en **64 %** los viajeros APAC que
+usan IA al planificar o durante el viaje. Pero el dato que separa a esta región de todas las demás es
+**el lado empresa**: según Expedia, **el 79 % de los negocios de viaje de APAC ya usa IA y el 97 %
+piensa usarla**. 🔑 **En North America y EMEA hay que convencer a la dirección; en APAC ya está
+convencida y lo que falta es ejecución.** Los obstáculos que el propio informe nombra son
+**sistemas heredados** y **contenido localizado débil** — *trabajo de integración y de datos, que es
+contratable hoy.*
+
+**Cifras previas, conservadas con su fecha:** Phocuswright daba **39 %** de uso para investigación y
+planificación en 2025, y una medición de finales de 2025 daba **58 %** de viajeros activos en
+mercados clave. **Las tres cifras (39 → 58 → 64) son de metodologías distintas y no forman una serie:
+se dejan juntas para que nadie las encadene como si lo fueran.**
+
+**Regulación.** El hecho firme y fechado sigue siendo de **competencia, no de IA**: el regulador
+chino declaró que **Trip.com Group infringió la ley antimonopolio y le impuso una sanción de
+763 M USD (27 jul 2026)**. En etiquetado, lo medido por la 128 sigue vigente y **es lo más exigente
+del mundo**: metadato embebido en el artefacto (**China CAC, desde 1 sep 2025**), etiqueta visible
+(**Corea desde 22 ene 2026**, **India desde 20 feb 2026**). 🔴 **Las tres jurisdicciones piden la
+marca EN EL ARTEFACTO: un banner de página no cumple.**
+🔴 **Hueco declarado, no silenciado:** las consultas de esta pasada **no devolvieron un marco
+regulatorio de IA propio para Singapur, Japón ni Australia** aplicado a viaje. **No se infiere que no
+exista: se declara que no se encontró, y queda nominado.**
+
+**Jugadores y sustrato.** Las **OTA chinas** exportan su modelo —contenido, pagos, alianzas y ahora
+reserva por IA— **a APAC primero**, y las *superapps* aprovechan la frecuencia de uso diaria para
+fidelizar. **Fliggy** publicó una *skill* de viaje para que terceros añadan reserva a sus agentes, y
+esta pasada **verifica su repositorio leyendo el fichero: `alibaba-flyai/flyai-skill`, MIT, 1.070 B,
+`sha12 f55627ee87d8`, 1.322★**. 🥇 **Es, con `agoda-com/api-agent` (MIT, 304★), la evidencia de que
+en APAC quien abre código es el incumbente, no el retador** — lo contrario de lo que pasa en EMEA.
+
+
 ### Añadido pasada 128 (2026-12-30) — APAC: 🥇🥇 **el hueco (c) se CIERRA con dos regímenes que ya obligan, y la región pasa a tener TRES calendarios técnicos distintos mientras Europa aún discute el suyo**
 
 La 127 dejó *«India y Corea del Sur»* como hueco nominativo. **Cerrado, y con fechas en vigor.**
@@ -14839,6 +14936,42 @@ plano aéreo —donde APAC pesa más— es precisamente el que **no tiene ni un 
 (`ssim ndc` y `padis ndc converter` ⇒ `total_count` **0** los dos).
 
 ### LATAM
+
+#### Pasada 129 (2026-12-30) — la familiaridad más alta del mundo y la conversión más baja: el hueco es el PAGO
+
+**Adopción medida.** LATAM encabeza el mundo en **familiaridad** con la IA: **89 % de los
+encuestados dice saber cómo funciona** (Statista, post patrocinado por Booking.com — **[parcialmente
+verificado]**: la cifra es consistente con el resto de la serie, pero la fuente es patrocinada).
+Skift añade que **la fuerte dependencia regional de la búsqueda** está acelerando la adopción del
+descubrimiento por IA.
+
+🔴 **Y el dato que convierte eso en un encargo concreto: las reservas referidas por IA siguen por
+debajo del 1-2 % del volumen incluso en los mayores jugadores** (Skift). 🔑 **Léanse las dos cifras
+juntas: 89 % de familiaridad y <2 % de reserva. En LATAM lo que falta NO es alfabetización —es la más
+alta medida del planeta— sino el CIERRE DE LA COMPRA.** Es el mismo *«el agente planifica, el humano
+paga»* que abre `intel/trends.md`, pero aquí el numerador es más alto que en ninguna otra región, así
+que **el tramo que falta es el más corto y el mejor pagado: pago, confianza y responsabilidad sobre
+la compra.**
+
+**Tamaño de mercado.** La IA en turismo de América Latina iría de **~93,7 M USD en 2024 a 372,6 M USD
+en 2029** (MarketsandMarkets). 🔴 **[sin verificar]: es una página comercial de una consultora de
+informes y no se cita como dato establecido.** Se publica con su marca porque una cifra marcada es
+información y el silencio parece cobertura.
+
+**Sector público, que en esta región va por delante del privado.** **Perú es el caso más claro y es
+verificable:** **MINCETUR y PROMPERÚ integraron un asistente de viaje con IA directamente en la
+plataforma oficial `peru.travel`.** **Chile** tiene la *Chile Travel App* con asistente e
+información geolocalizada (🔴 **las fuentes dan fechas de lanzamiento inconsistentes entre sí** y se
+registra así). 🔑 **Un Estado que ya puso el agente en producción es la mejor referencia de
+engagement que existe en la región: el comprador ya demostró que compra esto.**
+
+**Jugadores privados.** **Rappi** empuja viaje apoyándose en fidelización, personalización e IA
+(PhocusWire). 🔴 **Hueco declarado:** las consultas de esta pasada **no devolvieron ninguna norma de
+IA específica de viaje para Brasil, México ni Chile**; lo único que apareció fue el **candado
+constitucional mexicano** ya medido por la 128. **No se infiere ausencia de norma: se declara que la
+búsqueda no la encontró**, y queda nominado para la 130 — por tercera pasada consecutiva, porque
+**el único modo de que un hueco regional deje de parecer cobertura es escribirlo.**
+
 
 ### Añadido pasada 128 (2026-12-30) — LATAM: 🥇 **el hueco (d) se CIERRA a medias y con el identificador en la mano: hay cuatro iniciativas vivas, ninguna es ley, y la que más avanzó lleva número del SENADO, no de Diputados**
 
@@ -27745,3 +27878,43 @@ repetir.** `## Opportunities by region` en **560**; `### Global` **sigue sin exi
 (`grep -c = 0`). Serie de ruido **#68** desde `max(campo 23, máximo local LEÍDO 67) + 1`.
 Patrones **249, 250, 251**; recetas **P128-1..3**. **`travel` no tiene `Makefile`** — `make gate` y
 `make accuse` serían controles fabricados.
+
+## Pasada 129 (2026-12-30) — lectura cruzada de regiones: la cifra agregada de adopción esconde CUATRO encargos distintos
+
+Las cuatro consultas regionales obligadas de esta pasada devolvieron, como viene pasando desde hace
+quince pasadas, **inteligencia de mercado y cero repositorios nuevos verificables** (`129-P7`,
+CONTROL declarado de antemano, **excluido del marcador**). Lo que sí devolvieron, puesto junto, dice
+algo que ninguna de las cuatro dice por separado:
+
+| Región | Adopción de consumidor | Qué falla | El encargo que se deriva |
+|---|---|---|---|
+| **North America** | **33 %** usa IA generativa | **55 %** recibió una mala recomendación | **Verificación y trazabilidad** de lo recomendado |
+| **EMEA** | **> 50 %** ha planificado con IA | Privacidad 46 %, coste 42 %, *legacy* 40 % | **Integración y cumplimiento**, con 158 M USD ya invertidos |
+| **APAC** | **64 %** | *Legacy* y contenido localizado; **empresa ya convencida (79 %/97 %)** | **Ejecución e integración**, más etiquetado del artefacto |
+| **LATAM** | **89 % de familiaridad**, la más alta | **Reserva por IA < 1-2 %** | **El tramo de pago y de confianza** |
+
+🔑 **El error que esta tabla existe para impedir: tratar «la adopción de IA en viaje» como una sola
+variable.** Las cuatro regiones están en el mismo punto de la curva de *conocimiento* y en cuatro
+puntos distintos de la curva de *ejecución*. **Un pliego que llegue a LATAM con el discurso de
+alfabetización llega tarde; uno que llegue a North America con más inspiración empeora el problema
+medido.**
+
+🔴 **Y lo que esta pasada NO pudo colocar, escrito en lugar de omitido:** no se encontró marco
+regulatorio de IA aplicado a viaje para **Singapur, Japón ni Australia** (APAC) ni para **Brasil,
+México ni Chile** más allá del candado constitucional mexicano (LATAM). **Son seis huecos informados,
+no seis coberturas.** Quedan nominados.
+
+### 🔧 Higiene de esta pasada
+
+**Una sola corrección EN SITIO, enumerada y a propósito**, que no es un borrado accidental: la celda
+de `mak4lab/aphis-pet-travel-data` bajo la cabecera *«concesión leída del fichero»* decía
+**CC-BY (Creative Commons)** citando **7.048 B / `a2010f343487`**, que son los bytes del **CC0
+canónico**. Corregida con la convención de tachado de esta KB. **Es la ÚNICA contradicción real de
+las 109 filas censadas** (`129-P1`, y la v1 del clasificador decía 4: tres eran artefactos míos).
+**En los demás ficheros, cero borrados**, probado con el test de multiplicidad de líneas y **no** con
+`--numstat` (`127-D8`, `128-D6`). **Anclas medidas inmediatamente antes de escribir, nunca heredadas**
+(`128-D3`), e **inserción de `market.md` DE ABAJO ARRIBA**. Serie de ruido **#69** desde
+`max(campo 23, máximo local LEÍDO 68) + 1` — **el campo va 45 ids por debajo, decimoquinta pasada.**
+Patrones **252, 253, 254, 255**; recetas **P129-1..3**. Ids: **`129-Pn` / `129-Dn` / `129-Mn`** —
+**no existen `NN-Gn`, `NN-Fn` ni `NN-Rn`.** **`travel` no tiene `Makefile`.** Sobre sellado en
+`a2fc2a1`, **antes de la primera búsqueda**, y **no anotado**.
