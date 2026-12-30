@@ -10,6 +10,23 @@ updated: 2026-11-30
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
+## Estado al 2026-12-30 (pasada 123)
+
+> 🔴 **LO PRIMERO QUE HAY QUE SABER, MEDIDO EN LA PASADA 123 Y QUE CORRIGE A ESTE PROPIO FICHERO:**
+> **`QloApps` NO es «OSL-3.0 el core + AFL-3.0 los módulos».** De sus **61 módulos**, los **24** que
+> contienen la funcionalidad hotelera —incluido **`hotelreservationsystem`, el motor de reserva**—
+> traen un **EULA comercial de Webkul Software Pvt. Ltd.** que **PROHÍBE las obras derivadas**, se
+> cobra **por compra**, ata la licencia **a un dominio** y se litiga en **Delhi, bajo ley de la
+> India**. **CERO de ellos son AFL-3.0.** Los 37 módulos AFL son los **bloques de tienda heredados
+> de PrestaShop**.
+> ⇒ **La recomendación «la extensión propietaria va en un módulo, no en el core» apunta al único
+> sitio donde derivar está prohibido.** Usar **`Receta P123-1`** en su lugar.
+> ⇒ **Si el cliente necesita derivar el núcleo hotelero, la única opción permisiva verificada es
+> [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms)** (**Apache-2.0** re-verificada,
+> `license.txt`, 11.358 B, **188★**, rama por defecto **`develop`**).
+> 🔴 **Y no se lea una licencia sin decir de qué RAMA:** `aiconec/garp-hotel` da **AGPL-3.0 en
+> `main`** y **Apache-2.0 en `develop`**. Ver `Patrón 233`–`Patrón 236`.
+
 ## Estado al 2026-11-30
 
 Reescritura completa. El contenido anterior databa del 2026-07-02 y tenía filas de ejemplo
@@ -152,14 +169,17 @@ travel-kb/
 │                 #   pago, visibilidad, plano terrestre + brechas medidas
 ├── verticals/     # Plataformas reales customizables con AI (QloApps, Odoo, HAIP, Kamra)
 ├── intel/         # Mercado y tendencias, con oportunidades por región
-└── compose/       # 49 recetas + 17 patrones concretos con repos nombrados
+└── compose/       # recetas + patrones concretos con repos nombrados (hasta `Patrón 236`
+│                 #   y `Receta P123-4`), instrumentos y sobres de predicciones por pasada
 ```
 
 ## Uso
 
 1. **Nuevo engagement**: `intel/market.md` (sección de la región del cliente) + `repos/foundations.md`
 2. **Proponer solución AI**: `agents/top.md` + `compose/patterns.md`
-3. **Antes de comprometer una licencia**: `agents/top.md` → "Verificar antes de usar"
+3. **Antes de comprometer una licencia**: `agents/top.md` → "Verificar antes de usar", y
+   **`Receta P123-2`** (resolver la rama por defecto con `ls-remote --symref` ANTES de leer el
+   fichero, y buscar el título de familia en TODO el cuerpo, no en la primera línea)
 4. **Antes de prometer un alcance**: `compose/patterns.md` → "Lo que NO conviene prometer"
 
 ---
