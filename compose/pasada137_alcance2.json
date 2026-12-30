@@ -1,0 +1,132 @@
+{
+ "medido_real": 14,
+ "medido_contaminado": 100,
+ "no_cuenta_sola": [
+  "excluding"
+ ],
+ "disparos": {
+  "excluding": 6,
+  "ruta": 11,
+  "portions": 2,
+  "excepto": 1,
+  "dual": 2
+ },
+ "partidos": {
+  "Bahmni_openmrs-module-bahmniapps": {
+   "excluding": [
+    "LICENSE",
+    "excluding"
+   ],
+   "ruta": [
+    "README.md",
+    "folder: `ui/app/` to under"
+   ]
+  },
+  "Jxck-S_plane-notify": {
+   "portions": [
+    "LICENSE",
+    "Portions of its text"
+   ],
+   "excepto": [
+    "LICENSE",
+    "except as granted"
+   ]
+  },
+  "Matdata-eu_slides-telematics-xsd-source-issues": {
+   "dual": [
+    "LICENSE",
+    "licensed under either"
+   ]
+  },
+  "Project-OSRM_osrm-backend": {
+   "ruta": [
+    "README.md",
+    "file, but multiple `berlin-latest.osrm.*` files, i.e. `berlin-latest.o"
+   ]
+  },
+  "ZUGFeRD_mustangproject": {
+   "ruta": [
+    "NOTICE",
+    "codelist-resolve/ under"
+   ],
+   "excluding": [
+    "LICENSE",
+    "excluding"
+   ]
+  },
+  "billpwchan_flyprint": {
+   "ruta": [
+    "README.md",
+    "code](https://github.com/billpwchan/flyprint/tree/v1.5.1) under"
+   ]
+  },
+  "gadec-uk_departures-board": {
+   "ruta": [
+    "README.md",
+    "file should be uploaded via */update*. The other .bin files are not"
+   ]
+  },
+  "interline-io_transitland-lib": {
+   "excluding": [
+    "LICENSE",
+    "excluding"
+   ],
+   "ruta": [
+    "README.md",
+    "files will be created in `testdata/server/tmp`; these are excluded"
+   ]
+  },
+  "n8n-io_n8n": {
+   "portions": [
+    "LICENSE.md",
+    "Portions of this software"
+   ],
+   "excluding": [
+    "LICENSE.md",
+    "not licensed"
+   ],
+   "ruta": [
+    "LICENSE.md",
+    "code files that contain \".ee.\" in their filename or \".ee\" in their dir"
+   ]
+  },
+  "novuhq_novu": {
+   "ruta": [
+    "README.md",
+    "Code of Conduct](https://github.com/novuhq/novu/blob/main/CODE_OF_COND"
+   ]
+  },
+  "openmobilityfoundation_mobility-data-specification": {
+   "excluding": [
+    "LICENSE",
+    "not licensed"
+   ],
+   "ruta": [
+    "README.md",
+    "CODE OF CONDUCT](https://github.com/openmobilityfoundation/governance/"
+   ]
+  },
+  "phax_phive-rules": {
+   "excluding": [
+    "LICENSE",
+    "excluding"
+   ],
+   "ruta": [
+    "README.md",
+    "file \"SG INV example 07 - Foreign buyer.xml\" of the Singapore 2026.12 "
+   ]
+  },
+  "planarnetwork_gb-transit": {
+   "ruta": [
+    "README.md",
+    "file, and out of `src/` because it is not"
+   ]
+  },
+  "sebastienrousseau_camt053": {
+   "dual": [
+    "LICENSE",
+    "dual-licensed"
+   ]
+  }
+ }
+}

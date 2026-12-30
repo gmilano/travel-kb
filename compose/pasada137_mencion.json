@@ -1,0 +1,447 @@
+{
+ "n": 38,
+ "clases": {
+  "CONCESION_PROPIA": 27,
+  "DECLARACION_DE_README": 11
+ },
+ "filas": [
+  {
+   "cuerpo": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+   "repo": "0lucamarangon-qhse_green-claims-it",
+   "fichero": "LICENSE",
+   "familia": "MIT",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator-cli__main__README.md",
+   "repo": "CMSgov_hpt-validator-cli",
+   "fichero": "README.md",
+   "familia": "CC0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator__main__README.md",
+   "repo": "CMSgov_hpt-validator",
+   "fichero": "README.md",
+   "familia": "CC0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "cuerpo": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "repo": "CarregaErvilhas_nap-dashboard",
+   "fichero": "LICENSE",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "CONCEDE": true,
+   "NO_FACTURABLE": true,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "IamWarlock_opentravel-crm__main__README.md",
+   "repo": "IamWarlock_opentravel-crm",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "SebAlbert_osm2railML__master__LICENSE",
+   "repo": "SebAlbert_osm2railML",
+   "fichero": "LICENSE",
+   "familia": "GPL",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "TelivityAI_haip_THIRD_PARTY_LICENSES",
+   "repo": "TelivityAI_haip",
+   "fichero": "THIRD_PARTY_LICENSES",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "TelivityAI_haip__main__THIRD_PARTY_LICENSES",
+   "repo": "TelivityAI_haip",
+   "fichero": "THIRD_PARTY_LICENSES",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "Y-66_Traveler__master__README.md",
+   "repo": "Y-66_Traveler",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "ZeroPass_dmrtd__master__README.md",
+   "repo": "ZeroPass_dmrtd",
+   "fichero": "README.md",
+   "familia": "LGPL",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "andya901_generic-ota-hotel-api-service__master__README.md",
+   "repo": "andya901_generic-ota-hotel-api-service",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "apljacob_travel-agent__main__README.md",
+   "repo": "apljacob_travel-agent",
+   "fichero": "README.md",
+   "familia": "CC-BY-NC-4.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": true,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "billpwchan_flyprint__main__README.md",
+   "repo": "billpwchan_flyprint",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "cascadiacollections_citibike.php__master__README.md",
+   "repo": "cascadiacollections_citibike.php",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__main__README.md",
+   "repo": "drazen-citrus_tourist-guides-registry",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__master__README.md",
+   "repo": "drazen-citrus_tourist-guides-registry",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__main__README.md",
+   "repo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework",
+   "fichero": "README.md",
+   "familia": "CC-BY-4.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENCE"
+   ]
+  },
+  {
+   "cuerpo": "gotify_server__master__README.md",
+   "repo": "gotify_server",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "headwaymaps_headway__master__README.md",
+   "repo": "headwaymaps_headway",
+   "fichero": "README.md",
+   "familia": "AGPL-3.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "hsdn_metar-taf__master__README.md",
+   "repo": "hsdn_metar-taf",
+   "fichero": "README.md",
+   "familia": "GPL",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "huizhi2026new_huitravel-mcp__main__README.md",
+   "repo": "huizhi2026new_huitravel-mcp",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "kelvinn_capparselib__master__LICENSE",
+   "repo": "kelvinn_capparselib",
+   "fichero": "LICENSE",
+   "familia": "MPL-1.1",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "komoot_photon__master__README.md",
+   "repo": "komoot_photon",
+   "fichero": "README.md",
+   "familia": "Apache-2.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "legalize-dev_legalize-eu__main__README.md",
+   "repo": "legalize-dev_legalize-eu",
+   "fichero": "README.md",
+   "familia": "CC0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "lexifina_european-union-law__main__LICENSE",
+   "repo": "lexifina_european-union-law",
+   "fichero": "LICENSE",
+   "familia": "CC0",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "liketrek_TREK_NOTICE.md",
+   "repo": "liketrek_TREK",
+   "fichero": "NOTICE.md",
+   "familia": "ODbL",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "liketrek_TREK__main__NOTICE.md",
+   "repo": "liketrek_TREK",
+   "fichero": "NOTICE.md",
+   "familia": "ODbL",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "mater1996_travel-planning__main__README.md",
+   "repo": "mater1996_travel-planning",
+   "fichero": "README.md",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": true,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "medusajs_medusa__master__README.md",
+   "repo": "medusajs_medusa",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE"
+   ]
+  },
+  {
+   "cuerpo": "moizkamran_ExcursioX__developMain__README.md",
+   "repo": "moizkamran_ExcursioX",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "n8n-io_n8n__master__README.md",
+   "repo": "n8n-io_n8n",
+   "fichero": "README.md",
+   "familia": "Sustainable-Use",
+   "CONCEDE": false,
+   "NO_FACTURABLE": true,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__main__README.md",
+   "repo": "noi-techpark_transmodel-api",
+   "fichero": "README.md",
+   "familia": "AGPL-3.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__master__README.md",
+   "repo": "noi-techpark_transmodel-api",
+   "fichero": "README.md",
+   "familia": "AGPL-3.0",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "openscope_openscope__master__README.md",
+   "repo": "openscope_openscope",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "cuerpo": "swlines_CIFReader__master__LICENCE",
+   "repo": "swlines_CIFReader",
+   "fichero": "LICENCE",
+   "familia": "GPL",
+   "CONCEDE": true,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "LICENCE"
+   ]
+  },
+  {
+   "cuerpo": "valhalla_valhalla__master__README.md",
+   "repo": "valhalla_valhalla",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "CONCESION_PROPIA",
+   "concesion_propia": [
+    "COPYING",
+    "LICENSE.md"
+   ]
+  },
+  {
+   "cuerpo": "yealexchen_flyai__main__README.md",
+   "repo": "yealexchen_flyai",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  },
+  {
+   "cuerpo": "yealexchen_flyai__master__README.md",
+   "repo": "yealexchen_flyai",
+   "fichero": "README.md",
+   "familia": "MIT",
+   "CONCEDE": false,
+   "NO_FACTURABLE": false,
+   "clase": "DECLARACION_DE_README",
+   "concesion_propia": []
+  }
+ ],
+ "sin_repo": [],
+ "controles": 11,
+ "positivos": 7
+}

@@ -1,0 +1,1305 @@
+{
+ "prediccion": 14,
+ "medido": 100,
+ "disparos": {
+  "portions": 49,
+  "excepto": 14,
+  "excluding": 52,
+  "reuse_spdx": 8,
+  "dual": 2,
+  "directorio": 1,
+  "ruta_ee": 1
+ },
+ "ruido": [
+  "reuse_spdx"
+ ],
+ "partidos": {
+  "0lucamarangon-qhse_green-claims-it": [
+   "portions"
+  ],
+  "AxelUser_carry-fit": [
+   "portions"
+  ],
+  "Azure-Samples_azure-ai-travel-agents": [
+   "portions"
+  ],
+  "Bahmni_openmrs-module-bahmniapps": [
+   "excepto",
+   "excluding"
+  ],
+  "ClickHouse_adsb.exposed": [
+   "excluding"
+  ],
+  "EyeVisionsNL_AIS-catcher-VTS-rijnmond-blok-layer": [
+   "excluding"
+  ],
+  "Felix-au_SyncZen-Cloud": [
+   "portions"
+  ],
+  "GIScience_openrouteservice": [
+   "excluding"
+  ],
+  "IamWarlock_opentravel-crm": [
+   "portions"
+  ],
+  "Jxck-S_plane-notify": [
+   "excepto",
+   "portions"
+  ],
+  "Kamra-PMS_kamra-pms": [
+   "excluding"
+  ],
+  "LetsFG_LetsFG": [
+   "portions"
+  ],
+  "Matdata-eu_slides-telematics-xsd-source-issues": [
+   "dual",
+   "portions"
+  ],
+  "MissiaL_travel-search-ru-mcp": [
+   "portions"
+  ],
+  "MobilityData_gbfs": [
+   "excepto"
+  ],
+  "MobilityData_mobility-database-catalogs": [
+   "excluding"
+  ],
+  "OCA_l10n-brazil": [
+   "excluding"
+  ],
+  "OCA_l10n-mexico": [
+   "excluding"
+  ],
+  "Qloapps_QloApps": [
+   "excluding"
+  ],
+  "SauloCruz_TipPool": [
+   "excluding"
+  ],
+  "SebAlbert_osm2railML": [
+   "excluding"
+  ],
+  "Speicherstadt_belegt": [
+   "excepto",
+   "excluding"
+  ],
+  "SuperQuentin_UnitSportSwitzerland": [
+   "portions"
+  ],
+  "TadaSoftware_PyNFe": [
+   "excluding"
+  ],
+  "TaskarCenterAtUW_AccessMap": [
+   "directorio"
+  ],
+  "TaskarCenterAtUW_workspaces-backend": [
+   "portions"
+  ],
+  "TelivityAI_haip": [
+   "excluding"
+  ],
+  "TracksideTransport_gtfs-mcp": [
+   "portions"
+  ],
+  "Trunks820_Yuntu": [
+   "portions"
+  ],
+  "ZUGFeRD_mustangproject": [
+   "excluding"
+  ],
+  "ZhenyuanPAN822_medbill-remedy-workbench": [
+   "portions"
+  ],
+  "adamf_jetway": [
+   "portions"
+  ],
+  "adamf_wholesky": [
+   "portions"
+  ],
+  "arielff3_br-health-kit": [
+   "portions"
+  ],
+  "asdfghj1237890_mini-macau": [
+   "portions"
+  ],
+  "atlas-doc_atlas-flight-booking-skill": [
+   "excluding"
+  ],
+  "automationsmanufaktur-labs_open-invoice-germany": [
+   "excluding"
+  ],
+  "billpwchan_flyprint": [
+   "portions"
+  ],
+  "borski_travel-hacking-toolkit": [
+   "portions"
+  ],
+  "cascadiacollections_citibike.php": [
+   "portions"
+  ],
+  "chris-dworschak_acled.api": [
+   "excepto",
+   "excluding"
+  ],
+  "cleven12_tanzania-tourism-cms": [
+   "portions"
+  ],
+  "contentauth_c2pa-rs": [
+   "portions"
+  ],
+  "cotletdev_omio-api-mcp-server": [
+   "excluding"
+  ],
+  "digital-druid_hoteldruid": [
+   "excluding"
+  ],
+  "embabel_embabel-agent": [
+   "excluding"
+  ],
+  "enroute-mobi_ara": [
+   "excluding"
+  ],
+  "erenariel_konaklamaflow": [
+   "portions"
+  ],
+  "flaviorighi_ha-flight-prices": [
+   "portions"
+  ],
+  "gotify_server": [
+   "portions"
+  ],
+  "gtfs-zone_gtfs-zone-feed-list": [
+   "excluding"
+  ],
+  "headwaymaps_headway": [
+   "excluding"
+  ],
+  "hove-io_navitia": [
+   "excluding"
+  ],
+  "huizhi2026new_huitravel-mcp": [
+   "portions"
+  ],
+  "hyperknot_openfreemap": [
+   "portions"
+  ],
+  "interline-io_transitland-lib": [
+   "excluding"
+  ],
+  "ivannikolovbg_repull-channel-manager": [
+   "excluding"
+  ],
+  "jembi_openhim-core-js": [
+   "excepto",
+   "excluding"
+  ],
+  "jpatokal_openflights": [
+   "excluding"
+  ],
+  "judsonmitchell_ClinicCases": [
+   "portions"
+  ],
+  "kelvinn_capparselib": [
+   "excluding"
+  ],
+  "ledgersmb_LedgerSMB": [
+   "excluding"
+  ],
+  "liketrek_TREK": [
+   "excluding"
+  ],
+  "mborsetti_airportsdata": [
+   "portions"
+  ],
+  "medusajs_medusa": [
+   "portions"
+  ],
+  "mgoberfield_GIFTs": [
+   "excluding"
+  ],
+  "motis-project_motis": [
+   "portions"
+  ],
+  "muchaisam_Tours-Travel": [
+   "excluding"
+  ],
+  "muneeb-io_skycargo-oss": [
+   "portions"
+  ],
+  "n8n-io_n8n": [
+   "excluding",
+   "portions",
+   "ruta_ee"
+  ],
+  "nick-knowles_NeTEx-XML": [
+   "excepto",
+   "excluding"
+  ],
+  "novuhq_novu": [
+   "portions"
+  ],
+  "odoo_odoo": [
+   "excluding"
+  ],
+  "open-condo-software_condo": [
+   "portions"
+  ],
+  "openmobilityfoundation_mobility-data-specification": [
+   "excluding"
+  ],
+  "openmrs_openmrs-core": [
+   "excepto",
+   "excluding"
+  ],
+  "openscope_openscope": [
+   "portions"
+  ],
+  "openstr-protocol_protocol": [
+   "excluding"
+  ],
+  "peeraseepat-cell_open-hotel-pms": [
+   "portions"
+  ],
+  "phax_phive-rules": [
+   "excepto",
+   "excluding"
+  ],
+  "realtimetrains_nr-reference-data": [
+   "excluding"
+  ],
+  "rmickel81_SES-Hospedajes-API": [
+   "excepto",
+   "excluding"
+  ],
+  "rneubauer_apx": [
+   "portions"
+  ],
+  "ryersondmp_sa11y": [
+   "excepto",
+   "excluding",
+   "portions"
+  ],
+  "sansastra_Anomaly-Detection": [
+   "portions"
+  ],
+  "schwehr_libais": [
+   "excluding"
+  ],
+  "sebastienrousseau_camt053": [
+   "dual",
+   "portions"
+  ],
+  "senatroxx_OpenKos": [
+   "excluding"
+  ],
+  "sozialhelden_wheelmap-frontend": [
+   "portions"
+  ],
+  "spdx_license-list-data": [
+   "excepto",
+   "excluding",
+   "portions"
+  ],
+  "stayingapi_hotel-mcp": [
+   "portions"
+  ],
+  "swlines_CIFReader": [
+   "excluding"
+  ],
+  "tbsalling_aismessages": [
+   "excepto",
+   "excluding"
+  ],
+  "thiagodsti_partiu": [
+   "portions"
+  ],
+  "valhalla_valhalla": [
+   "portions"
+  ],
+  "virajmishra1_wander-agent": [
+   "portions"
+  ],
+  "wiedehopf_readsb": [
+   "excluding"
+  ],
+  "wiedehopf_tar1090": [
+   "excepto",
+   "excluding"
+  ],
+  "wmixvideo_nfe": [
+   "excluding"
+  ],
+  "zainalshanan_thebookingkit": [
+   "portions"
+  ]
+ },
+ "evidencia": {
+  "0lucamarangon-qhse_green-claims-it": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "AxelUser_carry-fit": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "Azure-Samples_azure-ai-travel-agents": {
+   "portions": [
+    [
+     "LICENSE.md",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "Bahmni_openmrs-module-bahmniapps": {
+   "excepto": [
+    [
+     "LICENSE",
+     "Except as provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "ClickHouse_adsb.exposed": {
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "EyeVisionsNL_AIS-catcher-VTS-rijnmond-blok-layer": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "Felix-au_SyncZen-Cloud": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "GIScience_openrouteservice": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ],
+    [
+     "LICENSE.LESSER",
+     "excluding"
+    ]
+   ]
+  },
+  "IamWarlock_opentravel-crm": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "Jxck-S_plane-notify": {
+   "excepto": [
+    [
+     "LICENSE",
+     "except as granted"
+    ]
+   ],
+   "portions": [
+    [
+     "LICENSE",
+     "Portions of its text"
+    ]
+   ]
+  },
+  "Kamra-PMS_kamra-pms": {
+   "excluding": [
+    [
+     "license.txt",
+     "excluding"
+    ]
+   ]
+  },
+  "LetsFG_LetsFG": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "Matdata-eu_slides-telematics-xsd-source-issues": {
+   "dual": [
+    [
+     "LICENSE",
+     "licensed under either"
+    ]
+   ],
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "MissiaL_travel-search-ru-mcp": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "MobilityData_gbfs": {
+   "excepto": [
+    [
+     "LICENSE",
+     "Except as otherwise"
+    ]
+   ]
+  },
+  "MobilityData_mobility-database-catalogs": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "OCA_l10n-brazil": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "OCA_l10n-mexico": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "Qloapps_QloApps": {
+   "excluding": [
+    [
+     "LICENSE.md",
+     "excluding"
+    ],
+    [
+     "LICENSE.md",
+     "excluding"
+    ]
+   ]
+  },
+  "SauloCruz_TipPool": {
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "SebAlbert_osm2railML": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "Speicherstadt_belegt": {
+   "excepto": [
+    [
+     "LICENSE",
+     "except as expressly provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "SuperQuentin_UnitSportSwitzerland": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "TadaSoftware_PyNFe": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "TaskarCenterAtUW_AccessMap": {
+   "directorio": [
+    [
+     "README.md",
+     "files in the `data/` directory"
+    ]
+   ]
+  },
+  "TaskarCenterAtUW_workspaces-backend": {
+   "portions": [
+    [
+     "LICENSE.template",
+     "portions of the Software"
+    ],
+    [
+     "LICENSE.template",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "TelivityAI_haip": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "TracksideTransport_gtfs-mcp": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "Trunks820_Yuntu": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "ZUGFeRD_mustangproject": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "ZhenyuanPAN822_medbill-remedy-workbench": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "adamf_jetway": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "adamf_wholesky": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "arielff3_br-health-kit": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "asdfghj1237890_mini-macau": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "atlas-doc_atlas-flight-booking-skill": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "automationsmanufaktur-labs_open-invoice-germany": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "billpwchan_flyprint": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "borski_travel-hacking-toolkit": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "cascadiacollections_citibike.php": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ],
+    [
+     "README.md",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "chris-dworschak_acled.api": {
+   "excepto": [
+    [
+     "LICENSE.md",
+     "Except for the"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE.md",
+     "not licensed"
+    ]
+   ]
+  },
+  "cleven12_tanzania-tourism-cms": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "contentauth_c2pa-rs": {
+   "portions": [
+    [
+     "LICENSE-MIT",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "cotletdev_omio-api-mcp-server": {
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "digital-druid_hoteldruid": {
+   "excluding": [
+    [
+     "COPYING",
+     "excluding"
+    ]
+   ]
+  },
+  "embabel_embabel-agent": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "enroute-mobi_ara": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "erenariel_konaklamaflow": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "flaviorighi_ha-flight-prices": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "gotify_server": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "gtfs-zone_gtfs-zone-feed-list": {
+   "excluding": [
+    [
+     "LICENSE.txt",
+     "excluding"
+    ]
+   ]
+  },
+  "headwaymaps_headway": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "hove-io_navitia": {
+   "excluding": [
+    [
+     "COPYING",
+     "excluding"
+    ]
+   ]
+  },
+  "huizhi2026new_huitravel-mcp": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "hyperknot_openfreemap": {
+   "portions": [
+    [
+     "LICENSE.md",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "interline-io_transitland-lib": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "ivannikolovbg_repull-channel-manager": {
+   "excluding": [
+    [
+     "LICENSE.md",
+     "excluding"
+    ]
+   ]
+  },
+  "jembi_openhim-core-js": {
+   "excepto": [
+    [
+     "LICENSE",
+     "Except as provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "jpatokal_openflights": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "judsonmitchell_ClinicCases": {
+   "portions": [
+    [
+     "README.md",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "kelvinn_capparselib": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "ledgersmb_LedgerSMB": {
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "liketrek_TREK": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "mborsetti_airportsdata": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "medusajs_medusa": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "mgoberfield_GIFTs": {
+   "excluding": [
+    [
+     "COPYING",
+     "excluding"
+    ]
+   ]
+  },
+  "motis-project_motis": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "muchaisam_Tours-Travel": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "muneeb-io_skycargo-oss": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "n8n-io_n8n": {
+   "excluding": [
+    [
+     "LICENSE.md",
+     "not licensed"
+    ]
+   ],
+   "portions": [
+    [
+     "LICENSE.md",
+     "Portions of this software"
+    ]
+   ],
+   "ruta_ee": [
+    [
+     "LICENSE.md",
+     "\".ee"
+    ]
+   ]
+  },
+  "nick-knowles_NeTEx-XML": {
+   "excepto": [
+    [
+     "LICENSE.md",
+     "except as expressly provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE.md",
+     "excluding"
+    ]
+   ]
+  },
+  "novuhq_novu": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "odoo_odoo": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ],
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "open-condo-software_condo": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "openmobilityfoundation_mobility-data-specification": {
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "openmrs_openmrs-core": {
+   "excepto": [
+    [
+     "LICENSE",
+     "Except as provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "openscope_openscope": {
+   "portions": [
+    [
+     "LICENSE.md",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "openstr-protocol_protocol": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "peeraseepat-cell_open-hotel-pms": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "phax_phive-rules": {
+   "excepto": [
+    [
+     "README.md",
+     "except for the"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "realtimetrains_nr-reference-data": {
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "rmickel81_SES-Hospedajes-API": {
+   "excepto": [
+    [
+     "LICENSE",
+     "Except for the"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "rneubauer_apx": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "ryersondmp_sa11y": {
+   "excepto": [
+    [
+     "LICENSE.md",
+     "except as expressly provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE.md",
+     "not licensed"
+    ]
+   ],
+   "portions": [
+    [
+     "LICENSE.md",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "sansastra_Anomaly-Detection": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "schwehr_libais": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "sebastienrousseau_camt053": {
+   "dual": [
+    [
+     "LICENSE",
+     "dual-licensed"
+    ],
+    [
+     "README.md",
+     "dual-licensed"
+    ]
+   ],
+   "portions": [
+    [
+     "LICENSE-MIT",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "senatroxx_OpenKos": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "sozialhelden_wheelmap-frontend": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "spdx_license-list-data": {
+   "excepto": [
+    [
+     "text_AGPL-3.0-only.txt",
+     "except as expressly provided"
+    ],
+    [
+     "text_GPL-3.0-only.txt",
+     "except as expressly provided"
+    ],
+    [
+     "text_LGPL-3.0-only.txt",
+     "except as expressly provided"
+    ],
+    [
+     "text_MPL-2.0.txt",
+     "Except as provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "text_AGPL-3.0-only.txt",
+     "excluding"
+    ],
+    [
+     "text_Apache-2.0.txt",
+     "excluding"
+    ],
+    [
+     "text_GPL-3.0-only.txt",
+     "excluding"
+    ],
+    [
+     "text_LGPL-3.0-only.txt",
+     "excluding"
+    ],
+    [
+     "text_MPL-2.0.txt",
+     "excluding"
+    ]
+   ],
+   "portions": [
+    [
+     "text_MIT.txt",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "stayingapi_hotel-mcp": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "swlines_CIFReader": {
+   "excluding": [
+    [
+     "LICENCE",
+     "excluding"
+    ]
+   ]
+  },
+  "tbsalling_aismessages": {
+   "excepto": [
+    [
+     "LICENSE",
+     "Except for the"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "thiagodsti_partiu": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "valhalla_valhalla": {
+   "portions": [
+    [
+     "COPYING",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "virajmishra1_wander-agent": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  },
+  "wiedehopf_readsb": {
+   "excluding": [
+    [
+     "COPYING",
+     "excluding"
+    ]
+   ]
+  },
+  "wiedehopf_tar1090": {
+   "excepto": [
+    [
+     "LICENSE",
+     "except as expressly provided"
+    ]
+   ],
+   "excluding": [
+    [
+     "LICENSE",
+     "not licensed"
+    ]
+   ]
+  },
+  "wmixvideo_nfe": {
+   "excluding": [
+    [
+     "LICENSE",
+     "excluding"
+    ]
+   ]
+  },
+  "zainalshanan_thebookingkit": {
+   "portions": [
+    [
+     "LICENSE",
+     "portions of the Software"
+    ]
+   ]
+  }
+ }
+}

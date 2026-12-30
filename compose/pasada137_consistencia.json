@@ -1,0 +1,17 @@
+{
+ "pares_por_fichero": 36,
+ "pares_por_repo": 37,
+ "repos_sin_fichero_comun": [
+  "headwaymaps_headway"
+ ],
+ "claves_comparadas": 16,
+ "json_comparados": [
+  "pasada135_denominador.json",
+  "pasada135_fantasmas.json",
+  "pasada136_corpus.json",
+  "pasada136_medida.json",
+  "pasada136_symref.json",
+  "pasada137_censo.json"
+ ],
+ "fallos": []
+}

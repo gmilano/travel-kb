@@ -1,0 +1,421 @@
+{
+ "filas": [
+  {
+   "cuerpo": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+   "repo": "0lucamarangon-qhse_green-claims-it",
+   "fichero": "LICENSE",
+   "tipo_cuerpo": "CONCESION",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "concesion propia, familia solo MENCIONADA en ella"
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator-cli__main__README.md",
+   "repo": "CMSgov_hpt-validator-cli",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "CC0",
+   "concesion_propia": [
+    "LICENSE.md"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "CMSgov_hpt-validator__main__README.md",
+   "repo": "CMSgov_hpt-validator",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "CC0",
+   "concesion_propia": [
+    "LICENSE.md"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "repo": "CarregaErvilhas_nap-dashboard",
+   "fichero": "LICENSE",
+   "tipo_cuerpo": "CONCESION",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "concesion propia, familia solo MENCIONADA en ella"
+  },
+  {
+   "cuerpo": "IamWarlock_opentravel-crm__main__README.md",
+   "repo": "IamWarlock_opentravel-crm",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "SebAlbert_osm2railML__master__LICENSE",
+   "repo": "SebAlbert_osm2railML",
+   "fichero": "LICENSE",
+   "tipo_cuerpo": "CONCESION",
+   "familia": "GPL",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "concesion propia, familia solo MENCIONADA en ella"
+  },
+  {
+   "cuerpo": "TelivityAI_haip_THIRD_PARTY_LICENSES",
+   "repo": "TelivityAI_haip",
+   "fichero": "THIRD_PARTY_LICENSES",
+   "tipo_cuerpo": "TERCEROS",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "LICENCIA DE TERCEROS (no del repo)"
+  },
+  {
+   "cuerpo": "TelivityAI_haip__main__THIRD_PARTY_LICENSES",
+   "repo": "TelivityAI_haip",
+   "fichero": "THIRD_PARTY_LICENSES",
+   "tipo_cuerpo": "TERCEROS",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "LICENCIA DE TERCEROS (no del repo)"
+  },
+  {
+   "cuerpo": "Y-66_Traveler__master__README.md",
+   "repo": "Y-66_Traveler",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "ZeroPass_dmrtd__master__README.md",
+   "repo": "ZeroPass_dmrtd",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "LGPL",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "andya901_generic-ota-hotel-api-service__master__README.md",
+   "repo": "andya901_generic-ota-hotel-api-service",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "apljacob_travel-agent__main__README.md",
+   "repo": "apljacob_travel-agent",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "CC-BY-NC-4.0",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "billpwchan_flyprint__main__README.md",
+   "repo": "billpwchan_flyprint",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "cascadiacollections_citibike.php__master__README.md",
+   "repo": "cascadiacollections_citibike.php",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__main__README.md",
+   "repo": "drazen-citrus_tourist-guides-registry",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "drazen-citrus_tourist-guides-registry__master__README.md",
+   "repo": "drazen-citrus_tourist-guides-registry",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__main__README.md",
+   "repo": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "CC-BY-4.0",
+   "concesion_propia": [
+    "LICENCE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "gotify_server__master__README.md",
+   "repo": "gotify_server",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "headwaymaps_headway__master__README.md",
+   "repo": "headwaymaps_headway",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "AGPL-3.0",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "hsdn_metar-taf__master__README.md",
+   "repo": "hsdn_metar-taf",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "GPL",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "huizhi2026new_huitravel-mcp__main__README.md",
+   "repo": "huizhi2026new_huitravel-mcp",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "kelvinn_capparselib__master__LICENSE",
+   "repo": "kelvinn_capparselib",
+   "fichero": "LICENSE",
+   "tipo_cuerpo": "CONCESION",
+   "familia": "MPL-1.1",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "concesion propia, familia solo MENCIONADA en ella"
+  },
+  {
+   "cuerpo": "komoot_photon__master__README.md",
+   "repo": "komoot_photon",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "Apache-2.0",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "legalize-dev_legalize-eu__main__README.md",
+   "repo": "legalize-dev_legalize-eu",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "CC0",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "lexifina_european-union-law__main__LICENSE",
+   "repo": "lexifina_european-union-law",
+   "fichero": "LICENSE",
+   "tipo_cuerpo": "CONCESION",
+   "familia": "CC0",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "concesion propia, familia solo MENCIONADA en ella"
+  },
+  {
+   "cuerpo": "liketrek_TREK_NOTICE.md",
+   "repo": "liketrek_TREK",
+   "fichero": "NOTICE.md",
+   "tipo_cuerpo": "NOTICE",
+   "familia": "ODbL",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "LICENCIA DE TERCEROS (no del repo)"
+  },
+  {
+   "cuerpo": "liketrek_TREK__main__NOTICE.md",
+   "repo": "liketrek_TREK",
+   "fichero": "NOTICE.md",
+   "tipo_cuerpo": "NOTICE",
+   "familia": "ODbL",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "LICENCIA DE TERCEROS (no del repo)"
+  },
+  {
+   "cuerpo": "mater1996_travel-planning__main__README.md",
+   "repo": "mater1996_travel-planning",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "PolyForm-Noncommercial-1.0.0",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "medusajs_medusa__master__README.md",
+   "repo": "medusajs_medusa",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "moizkamran_ExcursioX__developMain__README.md",
+   "repo": "moizkamran_ExcursioX",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "n8n-io_n8n__master__README.md",
+   "repo": "n8n-io_n8n",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "Sustainable-Use",
+   "concesion_propia": [
+    "LICENSE.md"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__main__README.md",
+   "repo": "noi-techpark_transmodel-api",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "AGPL-3.0",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "noi-techpark_transmodel-api__master__README.md",
+   "repo": "noi-techpark_transmodel-api",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "AGPL-3.0",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "openscope_openscope__master__README.md",
+   "repo": "openscope_openscope",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "LICENSE.md"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "swlines_CIFReader__master__LICENCE",
+   "repo": "swlines_CIFReader",
+   "fichero": "LICENCE",
+   "tipo_cuerpo": "CONCESION",
+   "familia": "GPL",
+   "concesion_propia": [
+    "LICENCE"
+   ],
+   "celda_publicable": "concesion propia, familia solo MENCIONADA en ella"
+  },
+  {
+   "cuerpo": "valhalla_valhalla__master__README.md",
+   "repo": "valhalla_valhalla",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [
+    "COPYING",
+    "LICENSE.md"
+   ],
+   "celda_publicable": "verificable: leer la concesion propia"
+  },
+  {
+   "cuerpo": "yealexchen_flyai__main__README.md",
+   "repo": "yealexchen_flyai",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  },
+  {
+   "cuerpo": "yealexchen_flyai__master__README.md",
+   "repo": "yealexchen_flyai",
+   "fichero": "README.md",
+   "tipo_cuerpo": "README",
+   "familia": "MIT",
+   "concesion_propia": [],
+   "celda_publicable": "DECLARACION DE README"
+  }
+ ],
+ "cruce": {
+  "CONCESION|True": 6,
+  "README|True": 17,
+  "TERCEROS|True": 2,
+  "README|False": 11,
+  "NOTICE|True": 2
+ },
+ "celdas": {
+  "concesion propia, familia solo MENCIONADA en ella": 6,
+  "verificable: leer la concesion propia": 17,
+  "LICENCIA DE TERCEROS (no del repo)": 4,
+  "DECLARACION DE README": 11
+ },
+ "alcanzabilidad": {
+  "NOTICE": 10,
+  "CONCESION": 178,
+  "TERCEROS": 2,
+  "OTRO": 13,
+  "README": 202
+ }
+}
