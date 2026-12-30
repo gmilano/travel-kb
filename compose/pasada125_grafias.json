@@ -1,0 +1,46 @@
+{
+ "afirmacion_literal_del_script_124": "Las 21 grafias EXACTAS leidas de compose/lector_concesion_v2.py",
+ "n_declarado_por_el_script": 21,
+ "n_real_en_el_script": 22,
+ "n_real_en_v2": 36,
+ "grafias_de_v2_QUE_EL_SCRIPT_NO_TIENE": [
+  "license",
+  "license.md",
+  "license.txt",
+  "licence",
+  "licence.md",
+  "licence.txt",
+  "License",
+  "License.md",
+  "License.txt",
+  "Licence",
+  "Licence.txt",
+  "COPYRIGHT",
+  "docs/LICENSE",
+  "LICENSE.APACHE2"
+ ],
+ "n_falta_en_sh": 14,
+ "grafias_del_script_QUE_V2_NO_TIENE": [],
+ "filas_marcadas_fuera_de_21": [
+  {
+   "slug": "Kamra-PMS/kamra-pms",
+   "ruta": "license.txt",
+   "esta_en_v2": true,
+   "esta_en_lista_del_script_124": false
+  },
+  {
+   "slug": "TaskarCenterAtUW/workspaces-backend",
+   "ruta": "LICENSE.template",
+   "esta_en_v2": false,
+   "esta_en_lista_del_script_124": false
+  }
+ ],
+ "control_positivo_LICENSE_no_marcada": {
+  "n": 23,
+  "todas_marcadas_no": true
+ },
+ "control_negativo_grafia_inventada": {
+  "__NO_EXISTE__ en V2": false,
+  "__NO_EXISTE__ en SH": false
+ }
+}
