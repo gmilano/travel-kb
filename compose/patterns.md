@@ -15230,3 +15230,133 @@ subcarpetas**: `.htaccess` e `index.php` **no son módulos** y contarlos infla e
 | *«el repo está muerto, `search/repositories` no lo ve»* | **El buscador excluye forks.** `ls-remote` resuelve los dos forks que el buscador no ve |
 | *«no tiene licencia, probamos `main` y `master`»* | **La rama por defecto del PMS insignia de este vertical es `develop`**, y `Patrón 228` ya tiene **cuatro** instancias |
 | *«es una licencia artesanal / desconocida»* por la primera línea | **4 falsos positivos de 5**: el título `PolyForm` vive en la línea 1, 3, 5 u 8 (`Patrón 236`) |
+
+## Patrón 237 — el repositorio cuya CARDINALIDAD de concesión es dos, archivado en una celda de capacidad uno
+
+**Qué es.** Un repositorio entrega **dos o más ficheros de concesión con títulos de familias
+distintas** en la misma raíz y la misma rama. Todo lector de un solo fichero devuelve un valor
+**correcto del fichero que abrió y falso del repositorio**, y **no tiene forma de saber que eligió**.
+
+**Instancia cobrada (pasada 124).** `GIScience/openrouteservice@main` trae `LICENSE`
+(*GNU GENERAL PUBLIC LICENSE v3*) **y** `LICENSE.LESSER` (*GNU LESSER GENERAL PUBLIC LICENSE v3*).
+Tres lectores, tres caminos: el instrumento de la 124 → `GPL-3.0` (tomó `head -1`); la **API de
+GitHub** → `GPL-3.0`; **este corpus** → `LGPL-3.0`.
+
+🔴 **La trampa de segundo orden, que es la que vale:** mi instrumento y la API **fallaron igual, por
+el mismo sesgo de orden**. **Dos fuentes que coinciden no se corroboran cuando pueden fallar por el
+mismo motivo.** Un «lo confirman dos canales» aquí habría publicado el valor incompleto con doble
+sello.
+
+**Cómo se detecta.** `git ls-tree HEAD --name-only | grep -icE 'licen|copying|notice'` **antes** de
+leer ninguna: **si el conteo es > 1, el repositorio no tiene UNA licencia y la celda no puede
+cerrarse sin decir cuál se eligió.**
+
+**Qué NO es.** No es un error del corpus: `GPL` + `LESSER` es la forma canónica de distribuir la
+LGPL (la LGPL se define como la GPL más permisos). **Es un desajuste entre la cardinalidad del
+objeto y la del esquema.**
+
+## Patrón 238 — la rama por defecto FUERA de `main`/`master` no es una rareza: es el 30 % de un estrato insignia
+
+**Qué es.** `Patrón 228` (rama por defecto que no es `main` ni `master`) se contaba instancia a
+instancia — cuatro hasta la 123. Medido sobre un estrato nombrado de 30 filas insignia en la pasada
+124: **9 de 30, el 30 %.**
+
+| rama | n | ejemplo |
+|---|---|---|
+| `develop` | 2 | `Qloapps/QloApps`, `Kamra-PMS/kamra-pms` |
+| **`19.0` / `20.0`** | 3 | `OCA/l10n-brazil`, `OCA/l10n-mexico`, `odoo/odoo` |
+| `dev` / `dev-2.x` | 2 | `hove-io/navitia`, `opentripplanner/OpenTripPlanner` |
+| `beta` | 1 | `sozialhelden/wheelmap-frontend` |
+| `developMain` | 1 | `moizkamran/ExcursioX` |
+
+🔴 **La familia de VERSIÓN (`19.0`, `20.0`) es la peor y es nueva:** no se adivina probando nombres
+plausibles. **Sólo sale de `git ls-remote --symref <url> HEAD`.**
+
+🔑 **Por qué el error no se anuncia:** un 404 por *rama* inexistente y un 404 por *fichero* ausente
+**son el mismo 404**. Un sondeo que prueba `main`, luego `master`, y concluye *«no tiene licencia»*
+se equivoca en **tres de cada diez filas de este estrato** y **lo escribe con la misma cara con la
+que escribe un acierto**.
+
+**Regla.** **Resolver la rama ANTES de clonar, nunca al revés.**
+
+## Patrón 239 — el nombre del fichero no dice si concede, y falla en las DOS direcciones
+
+**Qué es.** Clasificar un fichero de concesión por su **nombre** produce errores simétricos, y el
+corpus de la flota tiene ya las dos mitades medidas:
+
+| dirección | instancia | medida |
+|---|---|---|
+| **nombre de plantilla, NO concede** | `retail` pasada 89 | **14 ficheros** `YEAR: 2026` / `COPYRIGHT HOLDER: …`, **43–64 B**, sin grant alguno |
+| **nombre de plantilla, SÍ concede** | `travel` pasada 124 | `TaskarCenterAtUW/workspaces-backend` → **`LICENSE.template`**, **1.074 B, MIT íntegra con titular nombrado**, y **es el único fichero de concesión del repo** |
+
+⇒ **La única prueba es el tamaño y la línea de título, nunca la grafía.** Un filtro que excluya
+`*.template` pierde una concesión real; uno que los acepte todos admite ficheros de parámetros.
+
+🔴 **Corolario de caja, cobrado dos veces:** `Kamra-PMS/kamra-pms` concede en **`license.txt`
+MINÚSCULA**. Las 21 grafías de `lector_concesion_v2.py` incluyen `LICENSE.txt` y **son sensibles a
+la caja**. `122-D4` ya anotó esto mismo y **no se arregló**; ha vuelto a costar una fila.
+
+---
+
+## Pasada 124 (2026-12-30) — tres recetas, y la primera es un control contra la corroboración falsa
+
+### `Receta P124-1` — 🥇🥇🥇 Cerrar una celda de licencia sin que la cardinalidad te mienta
+
+**Cuándo.** Siempre que se vaya a escribir un valor de licencia en una tabla de este corpus.
+
+```bash
+S="GIScience/openrouteservice"
+# 1) la rama, PRIMERO y por symref -- nunca adivinada (Patron 238)
+RAMA=$(git ls-remote --symref "https://github.com/$S" HEAD \
+       | sed -n 's|^ref: refs/heads/\([^\t ]*\).*|\1|p')
+D=$(mktemp -d)
+git clone -q --filter=tree:0 --no-checkout --depth 1 --branch "$RAMA" "https://github.com/$S" "$D"
+
+# 2) CONTAR las candidatas ANTES de abrir ninguna  (Patron 237)
+CAND=$(git -C "$D" ls-tree HEAD --name-only | grep -iE 'licen|copying|notice')
+N=$(printf '%s\n' "$CAND" | grep -c .)
+[ "$N" -gt 1 ] && echo "🔴 CARDINALIDAD $N -- la celda NO puede cerrarse con un solo valor"
+
+# 3) abrir TODAS, con bytes y titulo  (Patron 239: el nombre no decide)
+for R in $CAND; do
+  echo "--- $R  ($(git -C "$D" cat-file -s "$(git -C "$D" rev-parse "HEAD:$R")") B)"
+  git -C "$D" show "HEAD:$R" | head -8      # 8 lineas: el titulo vive en la 1,3,5 u 8 (Patron 236)
+done
+rm -rf "$D"
+```
+
+🔴 **El paso 2 es el que esta pasada NO tenía y le costó `124-D1`.** Contar antes de leer es lo
+único que separa *«la licencia es GPL»* de *«hay dos ficheros y elegí el primero por orden
+alfabético»*.
+🔴 **No se use la API como segundo canal de confirmación:** en la 124 la API y el instrumento
+**fallaron igual**. Para corroborar hace falta un canal que falle **distinto** — y el único medido
+que lo hace es **abrir el segundo fichero**.
+
+### `Receta P124-2` — Distinguir un repositorio RENOMBRADO de uno AUSENTE
+
+**Cuándo.** `search/repositories` devuelve **422** para un slug que el corpus publica.
+
+| `raw.githubusercontent.com` | buscador | veredicto | instancia |
+|---|---|---|---|
+| **200** | 422 | **RENOMBRADO** — sígase el destino | `retail` 89: `pytorch/torchrec` → `meta-pytorch/torchrec` |
+| **404** | 422 | **AUSENTE** — borrado o privado | `travel` 124: `Gribadan/RentTools` |
+
+```bash
+S="Gribadan/RentTools"
+curl -s -o /dev/null -w '%{http_code}\n' "https://raw.githubusercontent.com/$S/main/README.md"
+gh api -X GET search/repositories -f q="repo:$S" --jq '.total_count'
+```
+🔑 **Los dos casos dan 422 y significan lo contrario. El único bit que los separa es el `raw`.**
+🔴 `curl -sI` es **403** en esta sesión (**decimoséptima pasada**): úsese
+`curl -s -o /dev/null -w '%{http_code}'`.
+
+### `Receta P124-3` — 🔴 Lo que NO conviene prometer, versión «canal nuevo»
+
+| No prometer | Por qué, medido en la 124 |
+|---|---|
+| *«el canal `tree:0` jubila el sondeo de grafías»* | **Lo mejora en 2 de 30 (6,7 %), no en el grueso.** `124-P3` quedó **REFUTADA a una fila del bar** |
+| *«probamos `main` y `master`, no tiene licencia»* | **Falso en el 30 % de este estrato** (`Patrón 238`), y el 404 no lo anuncia |
+| *«lo confirman dos canales»* | **La API y mi lector fallaron IGUAL** en `openrouteservice` (`Patrón 237`) |
+| *«es un `.template`, no es una concesión»* | **1.074 B de MIT íntegra**, y el único grant del repo (`Patrón 239`) |
+| *«el buscador da 422, el repo murió»* | **422 también es un renombrado.** Hace falta el `raw` (`Receta P124-2`) |
+| *«los 10 candidatos de la búsqueda son hallazgos»* | **Los 10 ya estaban en el corpus.** El buscador está devolviendo este mismo KB |

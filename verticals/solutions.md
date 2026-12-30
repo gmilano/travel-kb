@@ -2917,6 +2917,12 @@ distintos en la interfaz.** Un equipo que los trate como uno solo incumplirá el
 
 ## Pasada 60 (2026-12-14) — dónde se enchufa la procedencia del dato meteorológico en una vertical
 
+> 🔴 **MARCA DE RETRACTACIÓN — pasada 124 (`124-P1`).** Este bloque recomienda **el módulo**
+> como sitio de la extensión de QloApps. **`Patrón 233` invalidó la premisa y `Receta P123-1`
+> la reemplaza:** el motor de reserva (`modules/hotelreservationsystem`) se entrega bajo un
+> **EULA comercial de Webkul Software Pvt. Ltd. que prohíbe las obras derivadas**, no bajo la
+> AFL-3.0 que este fichero publica. **Léase con `Receta P123-1` al lado.**
+
 **El dato de clima entra en el producto de viaje por tres sitios y en los tres el deber se pierde por el
 mismo motivo: nadie es dueño del crédito.**
 
@@ -3254,6 +3260,12 @@ el único canal usado para leer bytes fue `git clone --filter=blob:none --no-che
 
 ## Plataformas verticales — addendum de la pasada 70 (2026-12-14)
 
+> 🔴 **MARCA DE RETRACTACIÓN — pasada 124 (`124-P1`).** Este bloque recomienda **el módulo**
+> como sitio de la extensión de QloApps. **`Patrón 233` invalidó la premisa y `Receta P123-1`
+> la reemplaza:** el motor de reserva (`modules/hotelreservationsystem`) se entrega bajo un
+> **EULA comercial de Webkul Software Pvt. Ltd. que prohíbe las obras derivadas**, no bajo la
+> AFL-3.0 que este fichero publica. **Léase con `Receta P123-1` al lado.**
+
 **El encargo del KB pide «plataformas reales que se puedan personalizar con IA encima, como Odoo para ERP».
 Esta pasada mide si el vertical de viaje tiene su Odoo. La respuesta es matizada y la cifra es dura.**
 
@@ -3514,6 +3526,12 @@ investigación de seguridad (`TETRA_burst` Apache-2.0). Si el criterio de un est
 en esta industria ese cuadrante está casi vacío, y conviene saberlo antes de prometerlo.**
 
 ## Añadido pasada 78 (2026-12-19) — plataformas reales del vertical contractual, con la cláusula que decide
+
+> 🔴 **MARCA DE RETRACTACIÓN — pasada 124 (`124-P1`).** Este bloque recomienda **el módulo**
+> como sitio de la extensión de QloApps. **`Patrón 233` invalidó la premisa y `Receta P123-1`
+> la reemplaza:** el motor de reserva (`modules/hotelreservationsystem`) se entrega bajo un
+> **EULA comercial de Webkul Software Pvt. Ltd. que prohíbe las obras derivadas**, no bajo la
+> AFL-3.0 que este fichero publica. **Léase con `Receta P123-1` al lado.**
 
 El criterio de este fichero es el de Odoo o Moodle: **sistemas reales, desplegables, personalizables con IA
 encima.** En `travel` el vertical se parte entre el **PMS/motor de reservas** (hay plataformas grandes) y el
@@ -4562,6 +4580,12 @@ dudoso). El campo no tiene sesgo: no tiene SEÑAL.**
 
 ## 2026-12-29 — pasada 105: el estrato de **CHANNEL MANAGER**, que esta KB nombraba y no tenía
 
+> 🔴 **MARCA DE RETRACTACIÓN — pasada 124 (`124-P1`).** Este bloque recomienda **el módulo**
+> como sitio de la extensión de QloApps. **`Patrón 233` invalidó la premisa y `Receta P123-1`
+> la reemplaza:** el motor de reserva (`modules/hotelreservationsystem`) se entrega bajo un
+> **EULA comercial de Webkul Software Pvt. Ltd. que prohíbe las obras derivadas**, no bajo la
+> AFL-3.0 que este fichero publica. **Léase con `Receta P123-1` al lado.**
+
 Trece pasadas de recetas de esta KB citan *«channel manager»* como pieza del plano hotelero —QloApps lo trae
 dentro— **sin una sola fila propia de código de channel manager independiente**. La aguja de artefacto
 `hotel channel manager` (`total_count` **80**) lo destapa. **Licencia leída del fichero con el lector extendido.**
@@ -5343,3 +5367,82 @@ familia aparece en la línea **1, 3, 5 u 8** — y **la etiqueta `PolyForm` que 
 CORRECTA en 9 de 10** (`compose/pasada123_artesanal_v2.py`).
 🔑 **«Licencia artesanal» es una categoría real y esta KB tiene UNA, no cinco: `plane-notify`, que
 lo dice de sí misma en su primera línea.** Ver `123-P3` (**REFUTADA en 1**, cota ≥ 3) y `123-D1`.
+
+---
+
+## Pasada 124 (2026-12-30) — 🥇🥇🥇 UN REPOSITORIO CON **DOS** FICHEROS DE CONCESIÓN DE **FAMILIAS DISTINTAS**, Y TRES LECTORES INDEPENDIENTES ELIGIERON DISTINTO: LA PREGUNTA «¿QUÉ LICENCIA TIENE?» TIENE DOS RESPUESTAS DENTRO DEL PROPIO REPOSITORIO
+
+> **Serie de ruido `#64`.** Medido con `compose/pasada124_canal_tree0.sh` sobre el estrato congelado
+> de 30 filas de este mismo fichero. **Cero blobs de código.**
+
+### El caso
+
+[`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) — **2.020★**, rama por
+defecto `main`, *push* **2026-12-28** (vivo) — **entrega DOS ficheros de concesión en la raíz**:
+
+| fichero | línea de título, leída |
+|---|---|
+| `LICENSE` | `GNU GENERAL PUBLIC LICENSE — Version 3, 29 June 2007` |
+| `LICENSE.LESSER` | `GNU LESSER GENERAL PUBLIC LICENSE — Version 3, 29 June 2007` |
+
+(y además un `NOTICE.md`). **Tres lectores independientes, tres elecciones:**
+
+| lector | devuelve | cómo eligió |
+|---|---|---|
+| **el instrumento de esta pasada** | **GPL-3.0** | 🔴 tomó `head -1` de las candidatas; `LICENSE` precede alfabéticamente a `LICENSE.LESSER` |
+| **la API de GitHub** (`search/repositories`) | **GPL-3.0** | tercero, criterio no publicado |
+| **este corpus**, `verticals/solutions.md:257` | **LGPL-3.0** | pasadas anteriores, leyendo fichero |
+
+🔑 **Lo que esto NO es: no es que el corpus esté mal.** El par `GPL` + `LESSER` **es la forma
+canónica en que se distribuye la LGPL**, porque la LGPL se define como la GPL más permisos
+adicionales. **Lo que esto SÍ es: un repositorio cuya cardinalidad de concesión es DOS, archivado en
+un corpus cuya celda de licencia tiene capacidad UNO.** Cualquier lector de un solo fichero devuelve
+un valor correcto *del fichero que abrió* y falso *del repositorio*, **y no tiene forma de saber que
+eligió.** ⇒ **`Patrón 237`.**
+
+🔴 **Y el dato que lo vuelve accionable: la API cometió EXACTAMENTE el mismo error que mi
+instrumento.** Dos lectores construidos por separado, con el mismo sesgo de orden, dando el mismo
+valor incompleto. **Que dos fuentes coincidan no es corroboración cuando las dos pueden fallar por
+el mismo motivo.** El único método que resuelve es **listar TODAS las candidatas y contarlas antes
+de leer ninguna** — que es lo que esta pasada no hizo y la 125 debe hacer.
+
+### 🔵 El campo `license` de la API, re-medido esta pasada: **inservible en 4 de 10**
+
+| slug | API dice | fichero leído dice |
+|---|---|---|
+| `GIScience/openrouteservice` | `GPL-3.0` | **dos ficheros**, GPL **y** LGPL |
+| `opentripplanner/OpenTripPlanner` | `NOASSERTION` | **LGPL** (`LICENSE`, legible) |
+| `odoo/odoo` | `NOASSERTION` | **LGPL** (`LICENSE`, legible) |
+| `moizkamran/ExcursioX` | `null` | **no hay fichero** (aquí el `null` acierta) |
+
+⇒ **`NOASSERTION` sobre un `LICENSE` perfectamente legible, dos veces.** **La lectura del fichero
+resolvió los tres casos que la API no supo nombrar.** Decimoséptima pasada de flota con la misma
+conclusión: **el campo `license` de la API es una aserción de tercero, no una licencia.**
+
+### ✅ Nominación 1, EJECUTADA: las cuatro recetas que recomendaban el módulo están marcadas
+
+`124-M1` midió la composición **antes** de fijar ningún número —y por eso esta pasada no selló una
+cota imposible—: de **4.572 bloques** en los ocho ficheros, **197 mencionan QloApps**, y el conjunto
+que la nominación quería marcar tiene **exactamente 4 miembros**, los cuatro en este fichero:
+
+| bloque marcado | cabecera |
+|---|---|
+| `verticals/solutions.md:2918` | *Pasada 60 — dónde se enchufa la procedencia del dato meteorológico* |
+| `verticals/solutions.md:3255` | *Plataformas verticales — addendum de la pasada 70* |
+| `verticals/solutions.md:3516` | *Añadido pasada 78 — plataformas reales del vertical contractual* |
+| `verticals/solutions.md:4563` | *Pasada 105 — el estrato de CHANNEL MANAGER* |
+
+(líneas **medidas antes** de insertar; la inserción fue **de abajo arriba** y
+`compose/pasada124_marca.py` **verificó las cuatro cabeceras y abortaba si alguna no coincidía** —
+las cuatro coincidieron.)
+
+**`124-P1` ACIERTO.** Re-corrido el clasificador **sin tocarlo**:
+`A_RECOMIENDA_MODULO_SIN_AVISO` **4 → 0**, y `B_RECOMIENDA_MODULO_CON_AVISO` **14 → 18**.
+🔑 **Las otras tres clases no se movieron ni una unidad (34, 32, 113 antes y después): los cuatro
+bloques fueron exactamente a donde debían y ninguno más se tocó.** Esa conservación es la
+verificación, no el 0.
+
+🔴 **Lo que la marca NO arregla:** el bloque de **4563** sigue diciendo en su prosa *«Extender
+QloApps (OSL-3.0 núcleo + AFL-3.0 módulos)»* y el de **2918** sigue publicando *«Módulo de ficha de
+destino y motor de reserva»*. **La marca los encabeza con la retractación; no reescribe la frase.**
+Reescribir 197 bloques es trabajo de otra pasada y **se nomina, no se simula.**

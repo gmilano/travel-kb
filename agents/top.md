@@ -8502,3 +8502,59 @@ Webkul Software Pvt. Ltd.** que **prohíbe las obras derivadas** y se litiga en 
 la India**, no bajo la AFL-3.0 que esta KB lleva 122 pasadas publicando.
 **Medición completa, con el reparto de los 61 módulos, en `verticals/solutions.md` de esta pasada.**
 ⇒ **Cualquier receta de este corpus que diga «extiende QloApps con un módulo» hay que releerla.**
+
+---
+
+## Pasada 124 (2026-12-30) — 🔴 CERO FILAS NUEVAS, SEGUNDA PASADA CONSECUTIVA, Y ESTA VEZ LOS DIEZ CANDIDATOS YA ESTABAN AQUÍ
+
+> **Serie de ruido `#64`.** **Una pasada, un id** (convención de `travel`, re-medida contando las
+> ocurrencias de `#50`…`#63`; `rotation.json` dice `travel: 23`, **40 por debajo** del máximo local
+> `#63`, y leer el campo solo habría re-emitido ids ya usados — **octava vez en la flota**).
+
+**Las ocho consultas obligadas se corrieron: cuatro globales y una por región.** De ellas salieron
+**diez repositorios candidatos**. **Los diez ya están en este corpus**, medido con `grep -ric` sobre
+los ocho ficheros antes de verificar nada:
+
+| candidato surgido de la búsqueda | menciones ya en el corpus |
+|---|---|
+| `yealexchen/flyai` | 132 |
+| `minical/minical` | 30 |
+| `TelivityAI/haip` | 47 |
+| `Trunks820/Yuntu` | 48 |
+| `michaelpersonal/trip-optimizer` | 48 |
+| `virajmishra1/wander-agent` | 42 |
+| `pydevcasts/travelai` | 41 |
+| `zero-to-mastery/travel-guide` | 29 |
+| `mater1996/travel-planning` | 20 |
+| `unseen1980/awesome-travel` | 12 |
+
+⇒ **`124-P5` REFUTADA en 0** (la cota pedía **≥ 2 repositorios nuevos** verificados por lectura de
+fichero **y** de dominio travel). **`124-P4` ACIERTO en 0**: las cuatro consultas regionales no
+devolvieron **ni un repositorio**, sólo prensa sectorial y casas de análisis — **décima saturación
+regional consecutiva**.
+
+🔑 **Los dos canales de descubrimiento llevan DOS pasadas seguidas agotados a la vez.** La 123 fue
+la primera; ésta lo confirma, y con una señal más dura: **no es que lo encontrado no pase el filtro
+de licencia o de dominio — es que lo encontrado YA ESTÁ ESCRITO.** El buscador está devolviendo
+el propio corpus.
+
+### 🔴 Lo que esta pasada NO escribe, y por qué se dice en vez de callarse
+
+**Cero filas nuevas en esta tabla.** No se añade ninguna de las diez: no son hallazgos, son
+re-descubrimientos. **Tampoco se añaden las generalistas** que la consulta global devolvió con
+estrella alta (`OpenHands` 86,9k★ MIT, `browser-use` 93k★, `MetaGPT` 69,9k★): **no son de travel**,
+y la lección de `retail` pasada 89 —`usestrix/strix` y `langchain-ai/openwiki` entraron por una
+consulta de industria sin ser de la industria— se aplica aquí **por tercera vez**.
+**Padding con licencia verificada sigue siendo padding.**
+
+**Fuentes de la pasada que NO se convirtieron en fila, nombradas:** `aiagentsdirectory.com`,
+`dev.to`, `flowith.io`, `trendshift.io`, `nocobase.com`, `sourceforge.net`. 🔴 **La consulta global
+advirtió por sí sola que una de ellas (`flowith`) empareja nombres de proyecto con repositorios
+equivocados.** **Un directorio que enlaza mal no es una fuente de filas.**
+
+### ✅ Lo que sí se midió sobre las filas YA publicadas: el canal `tree:0` sobre 30 de ellas
+
+Ver `repos/foundations.md` y `verticals/solutions.md` de esta pasada. **28 de 30 resuelven y traen
+concesión legible sin bajar un solo blob de código**; **2 no** (`moizkamran/ExcursioX`, sin fichero
+de concesión en la raíz, y `Gribadan/RentTools`, que ha desaparecido). **9 de 30 (30 %) tienen la
+rama por defecto FUERA de `main`/`master`** — ver `Patrón 238`.

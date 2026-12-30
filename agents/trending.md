@@ -14,6 +14,33 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 124: 🥇🥇🥇 **Los dos canales de búsqueda llevan DOS pasadas agotados a la vez, y esta vez la señal es más dura: los DIEZ candidatos que devolvieron las ocho consultas YA ESTABAN en el corpus. El buscador está devolviendo este mismo KB**
+
+> **Serie de ruido #64.** 🔴 **El id NO se lee del campo de flota:** `rotation.json` dice
+> `travel: 23` y el máximo ETIQUETADO en los ficheros es **`#63`** ⇒ se publica desde
+> `max(23, 63) + 1 = 64`. **Octava vez en la flota que leer el campo solo habría re-emitido ids ya
+> usados** (40 por debajo). **Una pasada, un id** — convención de `travel`, re-medida contando las
+> ocurrencias de `#50`…`#63`, no heredada de `retail` (un id por fichero).
+
+**`124-P5` REFUTADA en 0** (la cota pedía ≥ 2 agentes nuevos verificados por lectura de fichero y de
+dominio travel) · **`124-P4` ACIERTO en 0**, **décima saturación regional consecutiva**: las cuatro
+consultas regionales no devolvieron **ni un repositorio**, sólo prensa sectorial.
+
+**Los diez candidatos y sus menciones previas en el corpus**, medidas con `grep -ric` antes de
+verificar nada: `yealexchen/flyai` **132** · `Trunks820/Yuntu` **48** ·
+`michaelpersonal/trip-optimizer` **48** · `TelivityAI/haip` **47** · `virajmishra1/wander-agent`
+**42** · `pydevcasts/travelai` **41** · `minical/minical` **30** · `zero-to-mastery/travel-guide`
+**29** · `mater1996/travel-planning` **20** · `unseen1980/awesome-travel` **12**.
+
+🔴 **Tampoco se escriben las generalistas de estrella alta** que la consulta global devolvió
+(`OpenHands` 86,9k★ MIT, `browser-use` 93k★, `MetaGPT` 69,9k★): **no son de travel.** Tercera
+aplicación de la lección de `retail` 89. **Padding con licencia verificada sigue siendo padding.**
+
+🔑 **Y una advertencia que vino en la propia respuesta del buscador:** uno de los directorios
+devueltos (`flowith.io`) **empareja nombres de proyecto con repositorios equivocados**. **Un
+directorio que enlaza mal no es una fuente de filas.**
+
+
 ## 2026-12-30 — pasada 123: 🥇🥇🥇 **Los dos canales de búsqueda están agotados a la vez por primera vez (`123-P5` REFUTADA en 0, `123-P4` ACIERTO en 0) — y el hallazgo llegó de LEER UN DIRECTORIO, no de buscar: el motor de reserva del PMS insignia de este vertical prohíbe las obras derivadas**
 
 > **Serie de ruido #63.** 🔴 **El id NO se lee del campo de flota: `rotation.json` dice

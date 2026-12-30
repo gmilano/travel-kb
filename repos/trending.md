@@ -13,6 +13,41 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 124: 🥇🥇🥇 **El 30 % de un estrato insignia no vive en `main` ni en `master` — y un repositorio con DOS ficheros de concesión de familias distintas hizo que mi lector y la API de GitHub se equivocaran IGUAL, que es la peor forma de coincidir**
+
+> **Serie de ruido #64.** `124-P1` **ACIERTO** (4 → 0, con las otras tres clases intactas) ·
+> `124-P2` **REFUTADA en 0 de 30** · `124-P3` **REFUTADA en 2 de 30** (cota ≥ 3, **a una fila**) ·
+> `124-P4` **ACIERTO en 0** (décima saturación regional) · `124-P5` **REFUTADA en 0**.
+> **Control positivo impreso ANTES de gastar los 30:** el canal `tree:0` contó **61 subcarpetas** en
+> `Qloapps/QloApps@develop/modules/` — **exactamente lo que midió la pasada 123 con otro
+> instrumento.** Estrato **congelado antes de medir** en `compose/pasada124_estrato.json`.
+
+**`Patrón 238` — la rama por defecto fuera de `main`/`master` es el 30 %, no una rareza:** `develop`
+(2), **`19.0`/`20.0` (3)**, `dev`/`dev-2.x` (2), `beta` (1), `developMain` (1). 🔴 **La familia de
+VERSIÓN es nueva y no se adivina probando nombres: sólo sale de `ls-remote --symref`.** Un sondeo que
+prueba `main` y `master` y concluye *«no tiene licencia»* **se equivoca en 3 de cada 10 filas de este
+estrato, y el 404 de rama es indistinguible del 404 de fichero.**
+
+**`Patrón 237` — cardinalidad DOS en una celda de capacidad UNO:**
+`GIScience/openrouteservice@main` (**2.020★**, vivo) trae `LICENSE` (**GPL-3.0**) **y**
+`LICENSE.LESSER` (**LGPL-3.0**). Mi instrumento devolvió GPL (tomó `head -1`), **la API de GitHub
+devolvió GPL también**, y este corpus publica LGPL. 🔑 **Los dos primeros fallaron por el MISMO sesgo
+de orden: que dos canales coincidan no es corroboración cuando pueden fallar por el mismo motivo.**
+⇒ `124-D1`, y `Receta P124-1` añade el paso que faltaba: **contar las candidatas antes de abrir
+ninguna.**
+
+**El campo `license` de la API, inservible en 4 de 10 filas re-medidas:** `NOASSERTION` sobre un
+`LICENSE` legible **dos veces** (`opentripplanner/OpenTripPlanner`, `odoo/odoo`), `GPL-3.0`
+incompleto en `openrouteservice`, `null` en `ExcursioX`. **Decimoséptima pasada de flota con la
+misma conclusión.**
+
+**Dos filas corregidas:** `moizkamran/ExcursioX` publica **MIT** y **no tiene fichero de concesión**
+en `developMain` (12 entradas en la raíz, ninguna; API `null`; **33 meses** sin *push*) ·
+`Gribadan/RentTools` publica **MIT** y **ha desaparecido** (`raw` **404** + buscador **422**).
+🔑 **`raw` 200 + 422 = RENOMBRADO; `raw` 404 + 422 = AUSENTE. Los dos dan 422 y significan lo
+contrario** (`Receta P124-2`).
+
+
 ## 2026-12-30 — pasada 123: 🥇🥇🥇 **Una misma `license.txt` da AGPL-3.0 en `main` y Apache-2.0 en `develop` del MISMO repositorio — y un 200 sobre la rama equivocada no se anuncia como lo hace un 404. Más: `Patrón 228` sube a cuatro instancias y las tres nuevas son PMS hotelero**
 
 > **Serie de ruido #63.** `123-P1` **ACIERTO en 12 de 30** (cota ≥ 10) · `123-P2` **REFUTADA en 19

@@ -25620,3 +25620,181 @@ ACIERTO y se refutó). **Predecir mal y medir bien es el resultado útil.**
    que el `README` de QloApps se anuncia «Open Source and Free» mientras su motor de reserva prohíbe
    derivar. Este repositorio no se anuncia de ninguna manera, que es la otra forma de no decirlo.**
    **Bloqueo nombrado, decisión del dueño.**
+
+## Añadido 2026-12-30 (pasada 124) — 🥇🥇🥇 Dos lectores independientes se equivocaron IGUAL sobre la misma licencia, que es la peor forma de coincidir; el 30 % de un estrato insignia no vive en `main` ni en `master`; y dos métodos contaron CUATRO cada uno sin compartir ni un miembro
+
+### 1. 🥇🥇🥇 `Patrón 237`: un repositorio con DOS concesiones de familias distintas, y la API de GitHub cometió MI MISMO error
+
+`GIScience/openrouteservice@main` (**2.020★**, *push* 2026-12-28) entrega **`LICENSE`** con título
+*GNU GENERAL PUBLIC LICENSE v3* **y `LICENSE.LESSER`** con título *GNU LESSER GENERAL PUBLIC LICENSE
+v3*. Tres lectores, tres caminos: **mi instrumento → `GPL-3.0`** (tomó `head -1`; `LICENSE` precede
+alfabéticamente), **la API de GitHub → `GPL-3.0`**, **este corpus → `LGPL-3.0`**.
+
+🔑 **Lo que importa no es quién acierta — el par GPL + LESSER es la forma canónica de distribuir la
+LGPL, así que el corpus está bien. Lo que importa es que mi lector y la API fallaron por el MISMO
+sesgo de orden.** Si esta pasada hubiera usado la API como «segundo canal de confirmación», habría
+publicado el valor incompleto **con doble sello**. ⇒ **Dos fuentes que coinciden no se corroboran
+cuando pueden fallar por el mismo motivo.** El único canal que falla distinto es **abrir el segundo
+fichero**. `Receta P124-1` añade el paso que faltaba: **contar las candidatas antes de abrir
+ninguna.**
+
+### 2. 🥇🥇🥇 `Patrón 238`: la rama por defecto fuera de `main`/`master` es el **30 %** de un estrato insignia, no una rareza
+
+`Patrón 228` se contaba instancia a instancia —cuatro hasta la 123—. Medido sobre los **30 slugs
+congelados** del estrato: **9 de 30**. `develop` (2), **`19.0`/`20.0` (3)**, `dev`/`dev-2.x` (2),
+`beta` (1), `developMain` (1).
+🔴 **La familia de VERSIÓN es nueva y es la peor: `19.0` y `20.0` no se adivinan probando nombres
+plausibles, sólo salen de `ls-remote --symref`.**
+🔑 **Y el error no se anuncia:** un 404 por rama inexistente y un 404 por fichero ausente **son el
+mismo 404**. Un sondeo `main` → `master` → *«no tiene licencia»* **se equivoca en 3 de cada 10 filas
+de este estrato con la misma cara con la que acierta.**
+
+### 3. 🥇🥇 Nominación 1 EJECUTADA, y `124-P1` ACIERTO — pero el valor está en la conservación, no en el cero
+
+Las **4** recetas que recomendaban el módulo como sitio de la extensión de QloApps están **marcadas**
+(`verticals/solutions.md` **2918**, **3255**, **3516**, **4563**), insertadas **de abajo arriba** con
+verificación previa de las cuatro cabeceras y aborto si alguna no coincidía. Re-corrido el
+clasificador **sin tocarlo**: `A_RECOMIENDA_MODULO_SIN_AVISO` **4 → 0** y
+`B_RECOMIENDA_MODULO_CON_AVISO` **14 → 18**.
+🔑 **El 0 no prueba nada por sí solo —podría venir de un clasificador roto—. Lo que prueba es que
+`C`, `D` y `E` no se movieron ni una unidad (34, 32, 113 antes y después): los cuatro bloques fueron
+exactamente a donde debían y ninguno más se tocó.**
+
+### 4. 🥇🥇 `124-M1`: contar la composición ANTES de poner el número evitó, por SEGUNDA pasada seguida, una cota imposible
+
+La nominación 1 traía su propio aviso (*«aplíquese la lección de `123-M1`»*) y lo necesitaba: de
+**4.572 bloques**, **197 mencionan QloApps**, y el conjunto que la nominación quería marcar tiene
+**exactamente 4 miembros**. **Una cota de «≥ 10» o «≥ 20» habría fallado por construcción sobre un
+denominador de 4** — el error de la 122 que destapó `123-M1`, una pasada después.
+**`124-M2`** midió además que el estrato que la nominación 2 estimó en *«~20 filas»* **tiene 244
+candidatos: 16× su propia estimación.** 🔑 **Una nominación que estima su denominador a ojo entrega
+una cota con el presupuesto mal puesto.**
+
+### 5. 🔴 Los dos canales de búsqueda, agotados a la vez por SEGUNDA pasada — y la señal es más dura que en la 123
+
+**`124-P4` ACIERTO en 0** (décima saturación regional: las cuatro consultas regionales no devolvieron
+**ni un repositorio**, sólo prensa sectorial y casas de análisis) · **`124-P5` REFUTADA en 0**.
+🔑 **La 123 midió 0 porque lo encontrado no pasaba el filtro. Esta pasada mide 0 porque lo encontrado
+YA ESTÁ ESCRITO:** los **diez** candidatos globales tienen entre **12 y 132 menciones** previas en el
+corpus. **El buscador está devolviendo este mismo KB.** Y una advertencia que vino en la propia
+respuesta: un directorio devuelto (`flowith.io`) **empareja nombres de proyecto con repositorios
+equivocados**.
+
+### 6. `Patrón 239`: el nombre del fichero falla en las DOS direcciones, y la flota tiene ya las dos mitades
+
+**`124-P3` REFUTADA en 2 de 30**, a **una fila** del bar. Las dos son concesiones reales:
+`Kamra-PMS/kamra-pms` concede en **`license.txt` MINÚSCULA** (las 21 grafías incluyen `LICENSE.txt`
+y **son sensibles a la caja** — `122-D4` ya lo anotó y **no se arregló**), y
+`TaskarCenterAtUW/workspaces-backend` en **`LICENSE.template`**: **1.074 B de MIT íntegra con titular
+nombrado, y el único fichero de concesión del repo.**
+🔑 **Es la INVERSA exacta de `retail` 89**, donde 14 ficheros con nombre de plantilla (43–64 B) **no
+concedían nada**. ⇒ **El nombre no decide; deciden el tamaño y la línea de título.**
+**El canal `tree:0` mejora el sondeo de grafías en 6,7 %, no en el grueso: `Receta P124-3` lo dice
+para que nadie prometa que lo jubila.**
+
+### 7. 🔴 Dos filas corregidas, y la firma que las distingue
+
+`moizkamran/ExcursioX` publica **MIT** y **no trae fichero de concesión en la raíz** de
+`developMain` (12 entradas, ninguna; API `license` = `null`; **22★**; **33 meses** sin *push*).
+`Gribadan/RentTools` publica **MIT** y **ha desaparecido**.
+🔑 **`raw` 200 + buscador 422 = RENOMBRADO** (`retail` 89: `pytorch/torchrec`) · **`raw` 404 +
+buscador 422 = AUSENTE** (`RentTools`). **Los dos dan 422 y significan lo contrario; el único bit que
+los separa es el `raw`** (`Receta P124-2`). **`RentTools` no se ha movido: se ha ido.**
+
+### 8. 🔧 Cinco defectos, los cinco míos, y el segundo es el que vale
+
+- **`124-D1`** 🔑 **EL QUE VALE, JUNTO AL D2: `head -1` sobre varias candidatas devolvió la mitad GPL
+  de un par LGPL**, y produjo el único `cambia=SI` de la tabla — **un falso positivo contra el
+  corpus, que estaba bien.** Lo agravante: **la API de GitHub devolvió el mismo valor incompleto**,
+  así que **la verificación cruzada habría confirmado el error**. Corregido en `Receta P124-1`:
+  contar antes de abrir. **`124-P2` se puntúa en 0, no en 1.**
+- **`124-D2`** 🔑 **DOS MÉTODOS CONTARON `4` Y NO COMPARTEN NI UN MIEMBRO.** El `grep` por línea de
+  la nominación 1 devolvió **4 líneas** (`repos/trending.md:60`, `verticals/solutions.md:2437`,
+  `intel/trends.md:25413`, `compose/patterns.md:15219`); el análisis por bloque devolvió **4 bloques
+  de clase `A`** (`verticals/solutions.md` 2918/3255/3516/4563). **Intersección: CERO.**
+  🔴 **Si esta pasada se hubiera quedado en el `grep`, habría publicado el número CORRECTO por el
+  motivo EQUIVOCADO y habría marcado los cuatro bloques que no eran.** **Una coincidencia en el
+  recuento no es una coincidencia en el conjunto**, y nada lo habría delatado porque el total
+  cuadraba.
+- **`124-D3`** **mi barrido sólo miró la RAÍZ.** `SIN_CONCESION_EN_RAIZ` **no es «no concede»**: una
+  concesión puede vivir en `docs/`, `LICENSES/` o en un **badge del README** (el cuarto canal que
+  `retail` 89 documentó). **Para `ExcursioX` se escribe «sin fichero en la raíz», no «sin
+  licencia».** **Límite declarado, no medido.**
+- **`124-D4`** la función de familia tiene **rama de respaldo blanda** (`MIT?`, `Apache?`,
+  `DESCONOCIDA`) que podría pasar por medida. **No disparó en ninguna de las 28** (las 28 resolvieron
+  por título explícito), **pero estaba ahí y se declara**: una etiqueta con interrogación dentro de
+  una tabla publicada es una medida con una duda escondida.
+- **`124-D5`** `column -t` **no existe en este entorno** y el primer volcado de la tabla falló con
+  `exit 127`. **Coste real: cero** (el TSV ya estaba escrito en disco). **Se anota porque un fallo de
+  formateo a mitad de una tubería es indistinguible de un fallo de medida si el fichero no se ha
+  escrito antes.**
+
+### 🔧 Higiene de esta pasada
+
+- **Convenciones RE-MEDIDAS EN CÓDIGO para `travel`, no heredadas de `retail`** (el marcador de la
+  flota lo exige): español, **`pasada NN`**; cinco ficheros **al EOF**; los dos `trending.md`
+  **PREPENDIDOS en las líneas 17 y 16, MEDIDAS** con `sed -n '1,20p' | cat -n` y **verificadas por
+  el instrumento, que exigía encontrar la cabecera de la 123 y abortaba si no**;
+  `intel/market.md` con las **cuatro regiones verificadas antes de insertar** (más los dos
+  controles) **y aborto si alguna no coincidía** — las seis coincidieron, **desfase 0, décima
+  pasada**. **`travel` no tiene `Makefile`: `make gate` aquí sería un control FABRICADO.**
+- **Serie de ruido `#64`**, publicada desde `max(campo 23, máximo local leído 63) + 1`.
+  **Octava vez en la flota que leer el campo solo habría re-emitido ids ya usados** (40 por debajo).
+- **Patrones: el máximo escrito y el máximo citado coincidían en 236** (la desincronización que
+  denunció `123-M2` quedó resuelta) ⇒ esta pasada escribe **237, 238 y 239**.
+- **Control positivo impreso ANTES de gastar los 30 clones:** el canal contó **61 subcarpetas** en
+  `Qloapps/QloApps@develop/modules/` — **exactamente la medida de la 123 con otro instrumento.**
+  **Control negativo:** los 4.375 bloques sin QloApps no entraron al conjunto de `124-M1`.
+- **Cero borrados en los ocho ficheros de contenido.** `verticals/solutions.md` recibió además
+  **4 líneas insertadas** (las marcas de retractación), contadas aparte.
+- **Lo que esta pasada NO puede decir:** la **nominación 3 de la 124** (barrido de `Patrón 234` por
+  rama) **no se intentó** y se re-nomina sin simular · la **nominación 5 de la 101** (ceguera de la
+  API sobre los 236 de `99-M3`): **vigesimonovena pasada sin medir, declarado y no prometido** · el
+  **ritmo de commits** sigue sin ser verificable en un clon `--depth 1`.
+
+**SCORECARD: 2 ACIERTO (`P1`, `P4`) · 3 REFUTADA (`P2`, `P3`, `P5`).**
+🔑 **Mismo 2 de 5 que la 123, y por el mismo motivo: las dos que acerté enseñaron poco (`P1`
+confirmó mi propio arreglo, `P4` fue la décima saturación) y el valor vino de las refutaciones y de
+los dos defectos. `P2` se refutó CONTRA MI PROPIO INSTRUMENTO —igual que `123-P3`— y de ahí salió
+`Patrón 237`; `P3` se quedó a una fila y de ahí salió `Patrón 239`.** De mis cinco predicciones
+declaradas en el sobre **acerté cuatro**; la fallada (`P3`, que predije ACIERTO) **es la que produjo
+el patrón más reutilizable.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 125
+
+1. 🥇🥇🥇 **CONTAR LA CARDINALIDAD DE CONCESIÓN EN TODO EL ESTRATO, NO SÓLO EN LA PRIMERA
+   CANDIDATA.** `124-D1` demuestra que un lector de un fichero y la API fallan igual. *Pregunta
+   acotada y falsable: sobre los mismos 30 slugs congelados, ¿cuántos tienen **más de un** fichero
+   de concesión en la raíz, y en cuántos de ésos las familias **DIFIEREN**?* **Séllese el bar tras
+   contar la composición, nunca antes.** 🔴 **El instrumento ya existe** (`pasada124_canal_tree0.sh`):
+   sólo hay que **quitar el `head -1`**. Coste: 30 clones `tree:0`, cero blobs.
+2. 🥇🥇🥇 **ARREGLAR LA CAJA EN `lector_concesion_v2.py` Y MEDIR LO QUE RECUPERA.** `122-D4` lo anotó,
+   no se arregló, y en la 124 **ha vuelto a costar una fila** (`license.txt`). *Pregunta: con
+   comparación insensible a la caja, ¿cuántos de los slugs que el corpus tiene archivados como «sin
+   concesión en N grafías» pasan a tener una?* **Bar tras contar cuántos hay archivados así.**
+   🔴 **CERO RED** si se mide sobre lo ya guardado.
+3. 🥇🥇 **BARRER `Patrón 238` SOBRE UN ESTRATO MAYOR Y RE-SONDEAR LOS «SIN LICENCIA».** El 30 % medido
+   aquí implica que **toda conclusión de «no tiene licencia» tomada probando sólo `main` y `master`
+   es sospechosa.** *Pregunta: de las filas que este corpus archiva como sin concesión, ¿cuántas
+   tienen rama por defecto fuera de `main`/`master`?* **Resuélvase la rama por `ls-remote --symref`
+   ANTES de nada.**
+4. 🥇 **BARRER `Patrón 234` (divergencia por rama) SOBRE LAS FILAS YA PUBLICADAS.** Nominación 3 de
+   la 124, **no intentada, se re-nomina sin simular.** *¿En cuántas filas con licencia publicada
+   existe el MISMO fichero en otra rama, y en cuántas de ésas el título DIFIERE?* 🔴 **El caso
+   cobrado iba en la dirección cara (AGPL donde la rama por defecto dice Apache).**
+5. ⬜ **AÑADIR ESPAÑOL Y PORTUGUÉS AL LECTOR DE FAMILIAS.** **Degradada de 🥇 a ⬜ CON MEDIDA, no por
+   olvido:** la 124 la midió en el estrato de 30 y **las 28 concesiones legibles traen título en
+   INGLÉS, incluidas las cuatro de facturación de Brasil, México y Alemania.** **El sesgo no se
+   observa aquí.** No está cerrada —este estrato no es el corpus— pero **ya no se nomina a ciegas.**
+6. ✅ **CERRADO, NO RE-NOMINAR:** la **nominación 1 de la 124** (marcar las recetas del módulo:
+   **hecho — 4 bloques marcados, `124-P1` ACIERTO, conservación verificada en las otras tres
+   clases**) · la **nominación 2** (canal `tree:0` por las filas insignia: **hecho — `124-P2`
+   REFUTADA en 0 tras corregir `124-D1`, `124-P3` REFUTADA en 2 de 30, y salieron `Patrón 237`,
+   `238` y `239`**). **No re-nominar sin un fichero y un número de línea.**
+7. ⬜ **LA NOMINACIÓN 5 DE LA 101** (ceguera de la API sobre los 236 de `99-M3`): **vigesimonovena
+   pasada sin medir.** Declarado, no prometido.
+8. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — QUINCUAGÉSIMA SEGUNDA pasada.** Decenas de miles
+   de filas bajo **ninguna concesión**. 🔑 **Y la 124 le añade filo: esta pasada ha publicado que la
+   API de GitHub no sabe nombrar la licencia de `odoo/odoo` ni de `OpenTripPlanner` (`NOASSERTION`
+   sobre un `LICENSE` legible). Este repositorio no le daría ni eso que nombrar.**
+   **Bloqueo nombrado, decisión del dueño.**

@@ -8814,3 +8814,84 @@ fork es la respuesta ESPERADA.** Esta KB ya cargaba una línea sin explicar de l
 **Antes de declarar un repo muerto hay que preguntárselo a `ls-remote`, no al buscador.**
 Ver `123-D2`: el instrumento de esta pasada **se equivocó en ese mismo flag en 2 de 9** porque leyó
 una cadena `jq` en vez de `total_count`.
+
+---
+
+## Pasada 124 (2026-12-30) — 🥇🥇🥇 EL CANAL `tree:0` SOBRE 30 FILAS INSIGNIA: EL SONDEO DE GRAFÍAS TENÍA UN PUNTO CIEGO REAL PERO PEQUEÑO (2 DE 30), Y EL HALLAZGO GORDO ES OTRO — **EL 30 % DE ESTAS FILAS NO VIVE EN `main` NI EN `master`**
+
+> **Serie de ruido `#64`.** Estrato **congelado antes de medir** en
+> `compose/pasada124_estrato.json`; instrumento `compose/pasada124_canal_tree0.sh`; salida íntegra
+> en `compose/pasada124_canal_tree0.tsv`. **Cero blobs de código bajados**: sólo el árbol de la raíz
+> y **un** fichero de concesión a demanda por repositorio (`Receta P123-3`).
+
+**Qué se midió.** La nominación 2 de la 123 pedía pasar el canal nuevo `--filter=tree:0` por las
+filas insignia y contar cuántas licencias cambian. Se hizo sobre **30 slugs congelados** —filas de
+tabla de `verticals/solutions.md` con slug y token de licencia en la misma línea, deduplicadas, las
+30 primeras en orden de aparición—. **Resultado: 28 de 30 resuelven y entregan concesión legible.**
+
+### Control positivo, impreso ANTES de gastar los 30
+
+`Qloapps/QloApps@develop` listó **61 subcarpetas** en `modules/` filtrando por `$2=="tree"`.
+**La pasada 123 midió exactamente 61.** ⇒ **El canal reproduce una medida de otra pasada con otro
+instrumento.** El control se imprimió antes de leer un solo veredicto.
+
+### 🔴 `124-P3` REFUTADA en **2 de 30** — a UNA fila del bar, y las dos son reales
+
+La cota pedía **≥ 3 de 30** con el fichero de concesión en una ruta **fuera de las 21 grafías** de
+`compose/lector_concesion_v2.py`. Salieron **dos**, y las dos se abrieron y se confirmaron
+**concesiones de verdad**, no ficheros de parámetros:
+
+| slug | ruta | por qué el sondeo de 21 grafías la pierde | contenido real |
+|---|---|---|---|
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **`license.txt`** | 🔴 **MINÚSCULAS.** Las 21 grafías incluyen `LICENSE.txt` y son **sensibles a la caja** | `Apache License, Version 2.0` — **concesión completa** |
+| [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/workspaces-backend) | **`LICENSE.template`** | grafía inexistente en la lista | **MIT completa, 1.074 B, con titular nombrado** y **es el ÚNICO fichero de concesión del repo** |
+
+🔑 **La primera es `122-D4` otra vez**: aquella pasada ya anotó *«las grafías son sensibles a
+MAYÚSCULAS»* y añadió `.LESSER`; **la caja siguió sin arreglarse y ha costado una fila aquí.**
+🔑 **La segunda es la INVERSA exacta del hallazgo de `retail` pasada 89**, donde 14 ficheros con
+nombre de plantilla (`YEAR: 2026` / `COPYRIGHT HOLDER: …`, 43–64 B) **no eran concesiones**. Aquí un
+fichero llamado `.template` **sí lo es, y es el único que hay**. ⇒ **El nombre del fichero no decide
+si concede: hay que abrirlo en las dos direcciones.** Ver `Patrón 239`.
+
+### 🥇🥇🥇 `Patrón 238`, el hallazgo que la cota no pedía: **9 de 30 (30 %) no están en `main` ni en `master`**
+
+| rama por defecto | n | repositorios |
+|---|---|---|
+| `main` | 15 | — |
+| `master` | 5 | — |
+| **`develop`** | 2 | `Qloapps/QloApps`, `Kamra-PMS/kamra-pms` |
+| **`19.0`** | 2 | `OCA/l10n-brazil`, `OCA/l10n-mexico` |
+| **`20.0`** | 1 | `odoo/odoo` |
+| **`dev`** | 1 | `hove-io/navitia` |
+| **`dev-2.x`** | 1 | `opentripplanner/OpenTripPlanner` |
+| **`beta`** | 1 | `sozialhelden/wheelmap-frontend` |
+| **`developMain`** | 1 | `moizkamran/ExcursioX` |
+
+🔴 **`Patrón 228` llevaba CUATRO instancias contadas de una en una. Medido sobre un estrato
+nombrado, la tasa es del 30 %.** Un sondeo que prueba `main` y luego `master` y concluye *«no tiene
+licencia»* **se equivoca en tres de cada diez filas de este estrato** — y **el error no se anuncia**,
+porque un 404 de rama inexistente es indistinguible de un 404 de fichero ausente.
+🔑 **La familia de versión (`19.0`, `20.0`) es nueva y es la peor**: no se adivina probando nombres,
+**sólo se obtiene de `ls-remote --symref`**. Por eso el instrumento de esta pasada resuelve la rama
+**antes** de clonar, y no al revés.
+
+### 🔴 Dos filas publicadas que esta pasada CORRIGE
+
+| slug | lo que el corpus publica | lo medido esta pasada | veredicto |
+|---|---|---|---|
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) (`verticals/solutions.md:35`) | **MIT** | **SIN FICHERO DE CONCESIÓN** en la raíz de `developMain` (listado íntegro: 12 entradas, ninguna de licencia) · API `license` = **`null`** · **22★** · último *push* **2024-03-11** = **33 meses** | 🔴 **MIT NO VERIFICABLE. Retírese la celda.** |
+| [`Gribadan/RentTools`](https://github.com/Gribadan/RentTools) (`verticals/solutions.md:589`) | **MIT** | **NO RESUELVE**: `ls-remote` pide credenciales, `raw` **404**, buscador **422** | 🔴 **DESAPARECIDO** (borrado o privado) |
+
+🔑 **La firma distingue, y esa es la noticia metodológica:** `retail` pasada 89 estableció que
+**`raw` 200 + buscador 422 = RENOMBRADO**. Aquí es **`raw` 404 + buscador 422 = AUSENTE**.
+**Los dos dan 422 en el buscador y significan cosas opuestas; el único bit que los separa es el
+`raw`.** `RentTools` no se ha movido: se ha ido.
+
+### 🔵 La nominación 4 (español y portugués) no disparó en este estrato, y se dice
+
+De las **28 concesiones leídas, las 28 traen título de familia en INGLÉS**. **Cero en español o
+portugués** — incluidos los cuatro repositorios de facturación de LATAM/EMEA del estrato
+(`OCA/l10n-brazil`, `OCA/l10n-mexico`, `wmixvideo/nfe`, `ZUGFeRD/mustangproject`), **que son de
+dominio hispano/lusófono y conceden en inglés igualmente**. ⇒ **El sesgo que la flota lleva cuatro
+pasadas nominando NO se observa aquí.** No está cerrado —este estrato no es el corpus— pero
+**por primera vez tiene una medida en `travel` en vez de una herencia de `retail`.**
