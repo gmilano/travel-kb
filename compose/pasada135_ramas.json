@@ -1,0 +1,73 @@
+{
+ "n_casos": 6,
+ "alias": 5,
+ "canal_distinto": 0,
+ "detalle": {
+  "IamWarlock/opentravel-crm": {
+   "ramas_reales_main": true,
+   "ramas_reales_master": false,
+   "n_ramas": 4,
+   "http_main": "200",
+   "http_master": "200",
+   "sha_main": "96ac177333a4",
+   "sha_master": "96ac177333a4",
+   "es_alias": true,
+   "es_canal_distinto": false
+  },
+  "cgarza880615/erp-agencia-viajes": {
+   "ramas_reales_main": true,
+   "ramas_reales_master": false,
+   "n_ramas": 1,
+   "http_main": "200",
+   "http_master": "200",
+   "sha_main": "2092c40f44a5",
+   "sha_master": "2092c40f44a5",
+   "es_alias": true,
+   "es_canal_distinto": false
+  },
+  "LetsFG/LetsFG": {
+   "ramas_reales_main": true,
+   "ramas_reales_master": false,
+   "n_ramas": 38,
+   "http_main": "200",
+   "http_master": "200",
+   "sha_main": "529dd5bf343f",
+   "sha_master": "529dd5bf343f",
+   "es_alias": true,
+   "es_canal_distinto": false
+  },
+  "borski/travel-hacking-toolkit": {
+   "ramas_reales_main": true,
+   "ramas_reales_master": false,
+   "n_ramas": 26,
+   "http_main": "200",
+   "http_master": "200",
+   "sha_main": "155914d15e16",
+   "sha_master": "155914d15e16",
+   "es_alias": true,
+   "es_canal_distinto": false
+  },
+  "Azure-Samples/azure-ai-travel-agents": {
+   "ramas_reales_main": true,
+   "ramas_reales_master": false,
+   "n_ramas": 74,
+   "http_main": "200",
+   "http_master": "200",
+   "sha_main": "d9a1b1e30d63",
+   "sha_master": "d9a1b1e30d63",
+   "es_alias": true,
+   "es_canal_distinto": false
+  },
+  "Project-OSRM/osrm-backend": {
+   "ramas_reales_main": false,
+   "ramas_reales_master": true,
+   "n_ramas": 14,
+   "http_main": "404",
+   "http_master": "200",
+   "sha_main": null,
+   "sha_master": "df207517bc08",
+   "es_alias": false,
+   "es_canal_distinto": false
+  }
+ }
+}

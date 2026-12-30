@@ -1,0 +1,305 @@
+{
+ "repos_con_par": 41,
+ "master_fantasma": 41,
+ "master_real": 0,
+ "no_resueltos": [],
+ "cuerpos_fantasma": 46,
+ "nombres_corpus": 415,
+ "objetos_distintos_reales": 369,
+ "detalle": {
+  "1012ayush_hospitality-cms": {
+   "slug": "1012ayush/hospitality-cms",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "Ashwinikumar1_NavigoAI_Voice_Agent_ADk": {
+   "slug": "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "Azure-Samples_azure-ai-travel-agents": {
+   "slug": "Azure-Samples/azure-ai-travel-agents",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "Benjamin-de-Pourquery_glint-host-registry": {
+   "slug": "Benjamin-de-Pourquery/glint-host-registry",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "GIScience_openrouteservice": {
+   "slug": "GIScience/openrouteservice",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "IamWarlock_opentravel-crm": {
+   "slug": "IamWarlock/opentravel-crm",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "KXHXK_fieldpilot": {
+   "slug": "KXHXK/fieldpilot",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "LAX0509_prospeccion-datos-abiertos": {
+   "slug": "LAX0509/prospeccion-datos-abiertos",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "LetsFG_LetsFG": {
+   "slug": "LetsFG/LetsFG",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "MENTZSchweiz_ojp-osdm-calculator": {
+   "slug": "MENTZSchweiz/ojp-osdm-calculator",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "OpenTravel_opentravel-specifications": {
+   "slug": "OpenTravel/opentravel-specifications",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "SEMICeu_STR-AP": {
+   "slug": "SEMICeu/STR-AP",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "SebaVarshini_AI_Travel_Itinerary": {
+   "slug": "SebaVarshini/AI_Travel_Itinerary",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "aisstream_aisstream": {
+   "slug": "aisstream/aisstream",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "aisstream_example": {
+   "slug": "aisstream/example",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "arjunprabhulal_adk-python-mcp-client": {
+   "slug": "arjunprabhulal/adk-python-mcp-client",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "borski_travel-hacking-toolkit": {
+   "slug": "borski/travel-hacking-toolkit",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "cgarza880615_erp-agencia-viajes": {
+   "slug": "cgarza880615/erp-agencia-viajes",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "ciaranmccormick_transidate": {
+   "slug": "ciaranmccormick/transidate",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "contextsprite_plugin-transitous": {
+   "slug": "contextsprite/plugin-transitous",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "danpiz_MilhasAlerta": {
+   "slug": "danpiz/MilhasAlerta",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "dinesh2432_AI_Powered_Tourism_Website": {
+   "slug": "dinesh2432/AI_Powered_Tourism_Website",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "drazen-citrus_tourist-guides-registry": {
+   "slug": "drazen-citrus/tourist-guides-registry",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "dsantana77_Master_Cadastur-vs-CNPJ": {
+   "slug": "dsantana77/Master_Cadastur-vs-CNPJ",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "eduardowanderleyde_turismo-brasil-lakehouse": {
+   "slug": "eduardowanderleyde/turismo-brasil-lakehouse",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "esakrissa_hotels_mcp_server": {
+   "slug": "esakrissa/hotels_mcp_server",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "etalab_transport-profil-netex-fr": {
+   "slug": "etalab/transport-profil-netex-fr",
+   "tiene_master": false,
+   "tiene_main": false,
+   "resuelto": true
+  },
+  "iZiTTMarvin_OpenTravelQA": {
+   "slug": "iZiTTMarvin/OpenTravelQA",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "jacoco-jambo_unofficial-eudi-hub-de-transparency-api-viewer": {
+   "slug": "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "jerramirez1_proyectornt": {
+   "slug": "jerramirez1/proyectornt",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "martincito306_rnt-turismo-bi": {
+   "slug": "martincito306/rnt-turismo-bi",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "megumi-ben_marco-polo.skill": {
+   "slug": "megumi-ben/marco-polo.skill",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "nbellocam_travel-agent": {
+   "slug": "nbellocam/travel-agent",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "noi-techpark_transmodel-api": {
+   "slug": "noi-techpark/transmodel-api",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "poznan-ai-transit_ztm-mcp-server": {
+   "slug": "poznan-ai-transit/ztm-mcp-server",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "prhost_fnrh-sdk": {
+   "slug": "prhost/fnrh-sdk",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "public-transport_transitous": {
+   "slug": "public-transport/transitous",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "qandos-git_AFRD-arabic-fake-reviews-dataset": {
+   "slug": "qandos-git/AFRD-arabic-fake-reviews-dataset",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "shouzhuoshouzhuo_FloatTrip": {
+   "slug": "shouzhuoshouzhuo/FloatTrip",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "yealexchen_flyai": {
+   "slug": "yealexchen/flyai",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  },
+  "yichunfu5-prog_travel-agent": {
+   "slug": "yichunfu5-prog/travel-agent",
+   "tiene_master": false,
+   "tiene_main": true,
+   "resuelto": true
+  }
+ },
+ "lista_fantasma": [
+  "1012ayush_hospitality-cms__master__README.md",
+  "Ashwinikumar1_NavigoAI_Voice_Agent_ADk__master__README.md",
+  "Azure-Samples_azure-ai-travel-agents__master__LICENSE.md",
+  "Azure-Samples_azure-ai-travel-agents__master__README.md",
+  "Benjamin-de-Pourquery_glint-host-registry__master__README.md",
+  "GIScience_openrouteservice__master__README.md",
+  "IamWarlock_opentravel-crm__master__LICENSE",
+  "IamWarlock_opentravel-crm__master__README.md",
+  "KXHXK_fieldpilot__master__README.md",
+  "LAX0509_prospeccion-datos-abiertos__master__README.md",
+  "LetsFG_LetsFG__master__LICENSE",
+  "LetsFG_LetsFG__master__README.md",
+  "MENTZSchweiz_ojp-osdm-calculator__master__README.md",
+  "OpenTravel_opentravel-specifications__master__README.md",
+  "SEMICeu_STR-AP__master__README.md",
+  "SebaVarshini_AI_Travel_Itinerary__master__README.md",
+  "aisstream_aisstream__master__README.md",
+  "aisstream_example__master__README.md",
+  "arjunprabhulal_adk-python-mcp-client__master__README.md",
+  "borski_travel-hacking-toolkit__master__LICENSE",
+  "borski_travel-hacking-toolkit__master__README.md",
+  "cgarza880615_erp-agencia-viajes__master__LICENSE.md",
+  "cgarza880615_erp-agencia-viajes__master__README.md",
+  "ciaranmccormick_transidate__master__README.md",
+  "contextsprite_plugin-transitous__master__README.md",
+  "danpiz_MilhasAlerta__master__README.md",
+  "dinesh2432_AI_Powered_Tourism_Website__master__README.md",
+  "drazen-citrus_tourist-guides-registry__master__README.md",
+  "dsantana77_Master_Cadastur-vs-CNPJ__master__README.md",
+  "eduardowanderleyde_turismo-brasil-lakehouse__master__README.md",
+  "esakrissa_hotels_mcp_server__master__README.md",
+  "etalab_transport-profil-netex-fr__master__README.md",
+  "iZiTTMarvin_OpenTravelQA__master__README.md",
+  "jacoco-jambo_unofficial-eudi-hub-de-transparency-api-viewer__master__README.md",
+  "jerramirez1_proyectornt__master__README.md",
+  "martincito306_rnt-turismo-bi__master__README.md",
+  "megumi-ben_marco-polo.skill__master__README.md",
+  "nbellocam_travel-agent__master__README.md",
+  "noi-techpark_transmodel-api__master__README.md",
+  "poznan-ai-transit_ztm-mcp-server__master__README.md",
+  "prhost_fnrh-sdk__master__README.md",
+  "public-transport_transitous__master__README.md",
+  "qandos-git_AFRD-arabic-fake-reviews-dataset__master__README.md",
+  "shouzhuoshouzhuo_FloatTrip__master__README.md",
+  "yealexchen_flyai__master__README.md",
+  "yichunfu5-prog_travel-agent__master__README.md"
+ ]
+}

@@ -27273,3 +27273,154 @@ que le dice a un agente qué puede decidir sin un humano, y dos no.**
    fichero titulado CC BY-NC concede con la frase del MIT, y que leerlo por el canal equivocado
    invita a facturar sobre lo que no se puede. Este repositorio no declara nada en absoluto, así
    que no hay canal correcto con el que leerlo.** **Bloqueo nombrado, decisión del dueño.**
+
+## Añadido 2026-12-30 (pasada 135) — nueve licencias que prohíben facturar estaban archivadas en el cajón de «no encontramos nada», y la causa es que un canal del lector distingue mayúsculas y el otro no
+
+### 1. 🥇🥇🥇 La caja del patrón selecciona por MODELO DE NEGOCIO, no por licencia
+
+`concede()` busca con `re.M | re.S`. `familia()`, en el mismo fichero, busca con `re.I` y lo
+documenta («Insensible a caja»). **Los dos canales del mismo lector discrepan sobre si la caja
+importa.** El patrón `Licensor (hereby )?grants You` exige `L` y `You` en mayúscula; la **PolyForm
+Noncommercial 1.0.0** escribe *«The licensor grants you a copyright license»*.
+
+Con `re.I`: **9 veredictos cambian de los 396, los 9 hacia «concede», 0 regresiones**. Y los nueve
+son **5 × PolyForm Noncommercial**, **2 × Elastic License 2.0**, **1 × licencia source-available
+propia** y **1 × Sustainable Use mixta (`n8n-io/n8n`)**. **Nueve de nueve son source-available o no
+comerciales; ninguna es open source.**
+
+🔑 **No es casualidad y por eso es un patrón y no un bug:** las licencias source-available modernas
+se redactan en prosa minúscula; los textos OSI clásicos, en la capitalización canónica contra la
+que se escribieron los patrones. ⇒ **La sensibilidad a caja del lector selecciona a favor del open
+source y en contra de justo lo que a un estudio le cuesta dinero.** `Patrón 240`.
+
+Y el modo de fallo es el peor: los nueve caían en `CONCEDE=False, familia=None`, **el mismo cajón
+que «no encontramos nada»**. *Desconocido* invita a mirar; *no comercial* avisa de no construir.
+**Son respuestas opuestas archivadas juntas** — la cabecera del pase 89 de `retail`, reproducida en
+el corpus de `travel` con otra causa y otro canal.
+
+### 2. 🔴 La prosa de esta KB acierta donde su instrumento falla, y eso es peor de lo que suena
+
+`verticals/solutions.md:4557` publica *«🔴 PolyForm Noncommercial 1.0.0»* de `erp-agencia-viajes`:
+**correcto, escrito a mano**. Ninguno de los nueve está entre las 102 celdas contradichas.
+⇒ **El defecto es exclusivamente del aparato de medida.** Pero **toda** medición automática de esta
+KB —residuos, denominadores, la auditoría de las 102 celdas, cada cota de familia de nueve
+pasadas— pasa por el instrumento. **La prosa escrita a mano ha estado tapando el agujero del
+medidor**, y eso hace que el agujero sólo se vea cuando alguien compara los dos. **Tercera pasada
+consecutiva en que el defecto está en el MEDIDOR y no en el campo** (`127-R4`).
+
+### 3. 🥇🥇 Un desacuerdo entre canales es, por defecto, una pregunta de ALCANCE
+
+`135-P1` cableó el lector de tres canales (`compose/lector_concesion_v7.py`) y resolvió los **5**
+desacuerdos. **En 4 de los 5 el fichero describe más de un proyecto y cada canal elige uno
+distinto:** `mustangproject` trae avisos de **jempbox** (byte 11762) y **Adobe** (15610) anexados a
+su Apache-2.0; `openfreemap` lleva el BSD-3 de **OpenMapTiles**, una dependencia, mientras su propia
+sección dice `## Licence of this repo → MIT`; `sa11y` trae el MIT de **tota11y / Khan Academy** y su
+propio texto dice **GPL v2.0**; `ushahidi/platform` casa «GPLv3» en una frase sobre *«Data Provider
+modules»* (byte 1199) mientras su concesión propia es **AGPL-3.0** (byte 189).
+
+⇒ `Patrón 241`: **la pregunta que decide no es «qué familia es» sino «qué bytes son de ESTE
+repositorio».** 🔴 **El caso caro: el canal del título publicaba la licencia de una dependencia
+como si fuera la del proyecto.** Y es la tercera vez que esta flota llega al mismo sitio por tres
+caminos distintos (membresía del corpus en `retail` 89, alcance del módulo en la 133, alcance del
+párrafo aquí).
+
+### 4. 🥇🥇 `main` y `master` nunca fueron dos ramas
+
+`raw.githubusercontent.com` sirve **`master` como alias de la rama por defecto aunque no exista**
+(200, byte-idéntico) y **no sirve `main` como alias** (`Project-OSRM/osrm-backend`: `main` → 404).
+Una rama inventada da 404. **El alias es asimétrico.**
+
+⇒ **36 de los 396 cuerpos del corpus sellado son el mismo objeto contado dos veces** —
+`master` no existe en **41 de 41** repositorios implicados, y hay **0** casos de dos ramas reales.
+**El denominador central de esta KB estaba inflado un 10,0 %: 396 nombres ⇒ 360 objetos reales.**
+
+🔑 **Por qué tardó nueve pasadas:** el control que cualquiera habría corrido —*¿sirve raw una rama
+inventada?*— **pasa**. Hacía falta la pregunta exacta, *¿existe `master` en ESTE repositorio?*, y
+sólo la contesta `ls-remote`, que es el canal que el barrido no usaba. `Patrón 242`.
+🔴 **Y el instrumento de esta pasada reprodujo el defecto que descubrió:** 11 de los 21 cuerpos que
+trajo eran fantasmas propios. Queda escrito porque **es lo que hace cualquiera que escriba este
+bucle sin hacer antes la pregunta de la rama.**
+
+### 5. 🔴 Dos defectos propios, el mismo malentendido por lados opuestos
+
+`135-D3`: v7 hacía **CONTRADECIR `GPL` con `GPL-3.0`** y sacó **11 desacuerdos donde hay 5**. Un
+nombre de familia **sin versión** es *silencio* sobre la versión, no una afirmación. Y el error
+**inverso** es el de la 134, que con `startswith(f6[:4])` hacía equivalentes `GPL-3.0` y `GPL-2.0`
+y **callaba** los desacuerdos de versión. 🔑 **Una versión ausente y una versión distinta no son el
+mismo caso, y ningún prefijo los distingue.** v7 pasa a tres estados: `ACUERDO · REFINA ·
+CONTRADICE`. Segundo filo, cazado por un control: la regla de prefijo hacía `MIT → MIT-0` =
+REFINA, y **`MIT-0` es MIT sin atribución**, o sea menos obligaciones — error hacia lo permisivo.
+
+`135-D2`: **por poco publico una acusación falsa contra un instrumento que funciona.** Usar
+`V6.CTRL_MIT` como control del canal `articulado` lo hacía salir `MIT-0`; parecía un defecto grave
+de la 134. **Era falso:** la fixture está **truncada** y no contiene la cláusula de atribución,
+porque se escribió para `concede()`, al que esa cláusula le da igual. ⇒ **Una fixture de control
+del canal A no es control del canal B.** Lo cazó probar contra los textos reales del corpus.
+
+### 6. 🥇🥇 Para regulación, el dominio oficial bate a la consulta regional — y el gap declarado era del canal
+
+`135-P5` sellaba **≥ 2 de Brasil/México/Chile con norma fechada y oficial**: salieron **3 de 3**, y
+además **Perú**, que es el hallazgo grande — **Ley 31814 con reglamento aprobado (DS 115-2025-PCM,
+9-sep-2025, vigente desde ~enero de 2026): la única norma de IA de las cuatro regiones que está a
+la vez EN VIGOR y REGLAMENTADA**, mientras la UE tiene el alto riesgo **aplazado a 2-dic-2027**
+(Reglamento (UE) 2026/1744, verificado en EUR-Lex).
+
+🔴 **Y el corolario:** esta KB publicó **dos pasadas seguidas** que «en LATAM no hay texto», con el
+gap honestamente anotado. **El gap era del canal, no de la región.** 🔑 **Un gap declarado es
+información sólo si además se probó otro canal; si no, es la ignorancia del canal con buena letra.**
+
+### 7. El estado del vertical al cierre de 2026: el 2 % que no se mueve
+
+**83 %** de los negocios usan IA generativa, **61 %** experimenta con agentic (Phocuswright, **una**
+encuesta repetida por cinco fuentes), **~60 %** de viajeros la usan — y **~2 % reserva a través de
+IA**, con **35 %** dispuesto a confiarle credenciales de pago. **La brecha no se movió en todo
+2026.** El agente planifica; el humano paga. **El valor del encargo está en preparar la
+transacción, no en cerrarla.**
+
+### 8. 🔴 Cuarto canal de declaración, y es el más barato y el más raro
+
+**10 de 405 cuerpos** traen `SPDX-License-Identifier:`. A **3 los nombra sólo ese canal**. Y
+produce dos avisos: **`noi-techpark/transmodel-api` declara `CC0-1.0` mientras su título dice
+`AGPL-3.0`** (los dos extremos del espectro: otro caso de alcance, **sin resolver**), y
+**`sebastienrousseau/camt053` declara `Apache-2.0 OR MIT`** mientras esta KB publica sólo
+`Apache-2.0`, **tirando la mitad buena de una licencia dual.** Y un **quinto** canal:
+`moizkamran/ExcursioX` declara MIT en su README **enlazando a un `LICENSE` que da 404**.
+
+### 🥇 NOMINACIONES PARA LA PASADA 136
+
+1. 🥇🥇🥇 **AMPLIAR EL VOCABULARIO Y LA CAJA A LA VEZ, NUNCA POR SEPARADO.** Añadir `re.I` a
+   `concede()` **y** las familias que hoy no existen en `familia()`: `PolyForm-Noncommercial`,
+   `PolyForm-Small-Business`, `Elastic License 2.0`, `Sustainable Use License`, `Business Source
+   License`/`BUSL`, `SSPL`, `Commons Clause`, y la línea `SPDX-License-Identifier:`.
+   *Bar: los **9** cuerpos salen con **familia NOMBRADA** (no sólo `CONCEDE=True`), **0 regresiones**
+   sobre los 99 ya clasificados `CONCESION`, y un control positivo y uno negativo por familia nueva.*
+   **CERO RED.** 🔴 **Añadir `re.I` a secas los mueve de un cajón equivocado a otro incompleto:
+   arreglar el clasificador sin ampliar el vocabulario sólo reetiqueta** — la lección del pase 89.
+2. 🥇🥇 **RE-ENUMERAR EL CORPUS SIN LOS FANTASMAS Y RE-PUBLICAR TODO DENOMINADOR QUE LOS INCLUYA.**
+   `135-D1` deja **360** objetos reales frente a **396** publicados. *Bar: `compose/denominadores.py`
+   imprime los dos números para cada medida, y **ninguna cota de la 136 se sella sobre 396**.*
+   **CERO RED.** Y **arreglar los barridos**: rama por defecto con `ls-remote --symref`, una sola
+   sonda — **la mitad de peticiones y el doble de verdad**.
+3. 🥇🥇 **RESOLVER LOS DOS CASOS DE ALCANCE QUE QUEDAN ABIERTOS.** `noi-techpark/transmodel-api`
+   (`SPDX: CC0-1.0` vs título `AGPL-3.0`) y `sebastienrousseau/camt053` (dual `Apache-2.0 OR MIT`
+   publicada como simple). *Bar: para cada uno, **qué bytes son del código y cuáles de la
+   documentación**, citado por fichero y línea, y la celda **desmentida** si procede.* **CERO RED.**
+4. 🥇 **EL CANAL DE DOMINIO OFICIAL, ASCENDIDO A OBLIGACIÓN.** Tres pasadas seguidas batiendo a la
+   consulta regional. *Bar: ninguna afirmación regulatoria se publica en la 136 sin cita de dominio
+   oficial; y las 4 consultas regionales mandadas se corren igual, pero su rendimiento se **mide y
+   se escribe** (cuántas afirmaciones publicables produjo cada canal).*
+   🔴 **Pendiente concreto**: si la Comisión Europea ha emitido ya la decisión que podría adelantar
+   el Anexo III antes del 2-dic-2027.
+5. 🔴 **LA ROTACIÓN — y esta vez con la prueba delante.** `135-P7` la cerró en **7 (`technology`)**
+   y lo verificó con `ls-remote`. **Las pasadas 130–134 NO la avanzaron**, y por eso `travel` se
+   corrió **seis veces seguidas** mientras once industrias esperaban. *Bar para la 136, sea de la
+   industria que sea: leer `rotation.json`, trabajar la industria que diga, y **empujar el fichero
+   de rotación en su propio commit ANTES de dar la pasada por cerrada**.*
+6. ⬜ **RETIRADA: la nominación 2 de la 135** (los 6 BSD sin título y los 3 `openimis`). **Cerrada
+   por `135-P2`: residuo 12 → 1, y el 1 es el conjunto de validación de SPDX.** No re-nominar.
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEXAGÉSIMA TERCERA pasada.** Decenas de miles de
+   filas bajo **ninguna concesión**. 🔑 **El filo de esta pasada: acaba de publicar que su propio
+   instrumento archiva nueve licencias no comerciales como «no encontramos nada», y que la
+   diferencia entre «desconocido» y «prohibido facturar» es lo que un lector necesita saber. Este
+   repositorio no declara nada en absoluto — es exactamente el caso que acaba de describir, aplicado
+   a sí mismo.** **Bloqueo nombrado, decisión del dueño.**

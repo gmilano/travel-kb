@@ -1,0 +1,101 @@
+{
+ "Azure-Samples_azure-ai-travel-agents__main__LICENSE.md": {
+  "titulo": "MIT",
+  "articulado": "MIT",
+  "concede": true,
+  "RELACION": "ACUERDO",
+  "familia_publicable": "MIT",
+  "bytes": 1140,
+  "niega": []
+ },
+ "Azure-Samples_azure-ai-travel-agents__main__README.md": {
+  "titulo": null,
+  "articulado": null,
+  "concede": false,
+  "RELACION": "ACUERDO",
+  "familia_publicable": null,
+  "bytes": 13488,
+  "niega": []
+ },
+ "IamWarlock_opentravel-crm__main__LICENSE": {
+  "titulo": "MIT",
+  "articulado": "MIT",
+  "concede": true,
+  "RELACION": "ACUERDO",
+  "familia_publicable": "MIT",
+  "bytes": 1067,
+  "niega": []
+ },
+ "IamWarlock_opentravel-crm__main__README.md": {
+  "titulo": "MIT",
+  "articulado": null,
+  "concede": false,
+  "RELACION": "ACUERDO",
+  "familia_publicable": "MIT",
+  "bytes": 2011,
+  "niega": []
+ },
+ "LetsFG_LetsFG__main__LICENSE": {
+  "titulo": "MIT",
+  "articulado": "MIT",
+  "concede": true,
+  "RELACION": "ACUERDO",
+  "familia_publicable": "MIT",
+  "bytes": 2173,
+  "niega": []
+ },
+ "LetsFG_LetsFG__main__README.md": {
+  "titulo": null,
+  "articulado": null,
+  "concede": false,
+  "RELACION": "ACUERDO",
+  "familia_publicable": null,
+  "bytes": 14642,
+  "niega": []
+ },
+ "borski_travel-hacking-toolkit__main__LICENSE": {
+  "titulo": "MIT",
+  "articulado": "MIT",
+  "concede": true,
+  "RELACION": "ACUERDO",
+  "familia_publicable": "MIT",
+  "bytes": 1075,
+  "niega": []
+ },
+ "borski_travel-hacking-toolkit__main__README.md": {
+  "titulo": null,
+  "articulado": null,
+  "concede": false,
+  "RELACION": "ACUERDO",
+  "familia_publicable": null,
+  "bytes": 48440,
+  "niega": []
+ },
+ "cgarza880615_erp-agencia-viajes__main__LICENSE.md": {
+  "titulo": null,
+  "articulado": null,
+  "concede": false,
+  "RELACION": "ACUERDO",
+  "familia_publicable": null,
+  "bytes": 5419,
+  "niega": []
+ },
+ "cgarza880615_erp-agencia-viajes__main__README.md": {
+  "titulo": null,
+  "articulado": null,
+  "concede": false,
+  "RELACION": "ACUERDO",
+  "familia_publicable": null,
+  "bytes": 5436,
+  "niega": []
+ },
+ "moizkamran_ExcursioX__developMain__README.md": {
+  "titulo": "MIT",
+  "articulado": null,
+  "concede": false,
+  "RELACION": "ACUERDO",
+  "familia_publicable": "MIT",
+  "bytes": 1450,
+  "niega": []
+ }
+}

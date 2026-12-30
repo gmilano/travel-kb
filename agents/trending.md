@@ -14,6 +14,167 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 135: 🥇🥇🥇 **La sensibilidad a MAYÚSCULAS del lector no deja fuera nueve ficheros cualesquiera: deja fuera CASI EXACTAMENTE las licencias SOURCE-AVAILABLE y NO COMERCIALES, que son las únicas que a un estudio le cuestan dinero**
+
+> **Serie de ruido #75.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 74) + 1`.
+> 🔴 **El campo `travel` de `rotation.json` dice 23 y el máximo local publicado es 74: va 51 ids
+> por debajo, VIGÉSIMA PRIMERA pasada consecutiva.**
+> 🔑 **Y medido al abrir, antes de publicar nada: esta KB lleva DOS series con la misma forma
+> tipográfica.** `Serie de ruido #N` (la viva, cabeza #74) y `Censo de ruido #N` (cabeza #241).
+> Un `grep -o 'ruido #[0-9]*'` ingenuo devuelve **241** y habría saltado la serie viva **167
+> ids**. Es `obligación 124` medida por segunda vez — y esta vez *antes* del daño, no después.
+
+### 1. 🥇🥇🥇 Dos letras de caja separan «te concede una licencia» de «sin concesión localizable»
+
+`concede()` busca con `re.M | re.S` y **SIN `re.I`**. `familia()`, en el mismo fichero y para el
+mismo cuerpo, busca con `re.I` y lo dice en su propia cadena de documentación («Insensible a
+caja»). **Los dos canales del MISMO lector discrepan sobre si la caja importa**, y nada lo había
+notado en nueve pasadas porque todos los textos canónicos vienen en la capitalización canónica.
+
+El patrón `Licensor (hereby )?grants You` exige `L` y `You` en mayúscula. La **PolyForm
+Noncommercial License 1.0.0** escribe *«The licensor **grants you** a copyright license»*.
+
+Añadir `re.I` cambia **9 veredictos de los 396 cuerpos sellados, los 9 hacia «concede», 0
+regresiones** (`compose/pasada135_caja.py`, control positivo y negativo al lado — `89-D2`). Y lo
+que importa no es el 9, es **qué son los nueve**:
+
+| cuerpo | lo que realmente es |
+|--------|---------------------|
+| `MikkoParkkola/trvl` | **PolyForm Noncommercial 1.0.0** |
+| `abenassi/argentina-data-mcp` | **PolyForm Noncommercial 1.0.0** |
+| `jeangnc/us-visa-bot` | **PolyForm Noncommercial 1.0.0** |
+| `mater1996/travel-planning` | **PolyForm Noncommercial 1.0.0** |
+| `CarregaErvilhas/nap-dashboard` | **PolyForm-Noncommercial-1.0.0** (por línea SPDX) |
+| `SauloCruz/TipPool` | **Elastic License 2.0** |
+| `cotletdev/omio-api-mcp-server` | **Elastic License 2.0** |
+| `Jxck-S/plane-notify` | **Plane Notify Source-Available License 1.0** (licencia propia) |
+| `n8n-io/n8n` | *«Portions of this software are licensed as follows»* (Sustainable Use, mixta) |
+
+🔑 **Nueve de nueve son SOURCE-AVAILABLE o NO COMERCIALES. Ninguna es open source.** La causa no
+es casual: esa familia de licencias se redacta en prosa minúscula moderna («The licensor grants
+you…»), mientras los textos OSI clásicos gritan en la capitalización contra la que se escribieron
+los patrones. ⇒ **La sensibilidad a caja del lector selecciona A FAVOR del open source y EN CONTRA
+de justo las licencias que un estudio no puede usar.** `Patrón 240`.
+
+🔴 **Y el modo de fallo es el peor disponible:** los nueve caían en `CONCEDE=False, familia=None`,
+es decir **el mismo cajón que «no encontramos nada»**. Un estudio que lee «desconocido» va y
+mira; «no comercial, no construyas encima» no lo lee nunca. Es la cabecera del pase 89 de
+`retail` (*`UNKNOWN` y PROPRIETARY son respuestas OPUESTAS archivadas en el mismo cajón*),
+**reproducida de forma independiente en el corpus de `travel`, con otra causa y otro canal**.
+
+### 2. 🔴 El filo: la prosa de esta KB acierta donde su instrumento falla
+
+**Las celdas publicadas de los nueve NO están mal.** `verticals/solutions.md:4557` dice de
+`cgarza880615/erp-agencia-viajes`: *«🔴 PolyForm Noncommercial 1.0.0 · 5.419 B · `main/LICENSE.md`»*
+— **correcto, escrito a mano, leyendo**. Ninguno de los nueve aparece entre las 102 celdas
+contradichas (comprobado contra `pasada134_filas.json`).
+
+⇒ 🔑 **El defecto es SÓLO del aparato de medida, y por eso es peor de lo que parece:** toda
+medición automática de esta KB —residuos, denominadores, la auditoría de las 102 celdas, cada
+cota de familia de nueve pasadas— pasa por el instrumento, y **el instrumento misclasifica
+sistemáticamente la familia no comercial** mientras la prosa escrita a mano la acierta. La prosa
+ha estado tapando el agujero del medidor. **Tercera pasada consecutiva de esta KB en que el
+defecto está en el MEDIDOR y no en el campo** (`127-R4`).
+
+**Se MIDE y se NOMINA, no se adopta** (`128-P1`): añadir `re.I` a secas mueve los nueve de un
+cajón equivocado («no concede») a otro incompleto («concede, familia desconocida»), porque
+`familia()` **no tiene ni una entrada** para PolyForm, Elastic ni Sustainable Use (`grep -ci
+polyform` sobre el lector = **0**). Arreglar el clasificador sin ampliar el VOCABULARIO sólo
+reetiqueta. Nominación 1 de la 136, con las cadenas exactas.
+
+### 3. 🥇🥇 Los 5 desacuerdos del lector de tres canales: 4 de 5 no son errores de clasificación, son errores de ALCANCE
+
+`135-P1` cableó `compose/lector_concesion_v7.py` (título · articulado · concede + bandera
+`DESACUERDO`). Sobre los 396: **5 contradicciones**, las mismas 5 que nombró la 134. Esta pasada
+**las resuelve las 5**, con el byte y la cláusula que deciden:
+
+| cuerpo | título | articulado | **quién acierta** | la cláusula que decide |
+|--------|--------|-----------|-------------------|------------------------|
+| `Hsuant/LifeLens` | CC-BY-NC-4.0 | MIT-0 | **TÍTULO** | concede *«subject to the following conditions»*, y la condición **2 es NonCommercial**; cierra con *«For commercial licensing inquiries, please contact»* |
+| `ZUGFeRD/mustangproject` | Apache-2.0 | BSD-3 | **TÍTULO** | el `BSD_BASE` está en el **byte 11762**, bajo `Copyright (c) 2006-2007, www.jempbox.org`; el MIT en el 15610, bajo **Adobe Systems**. Son AVISOS DE TERCEROS anexados |
+| `hyperknot/openfreemap` | BSD-3 | MIT | 🔴 **ARTICULADO** | el propio fichero titula `## Licence of this repo` → `MIT License` (byte 3083). El BSD-3 que publicaba el título es de **OpenMapTiles, una DEPENDENCIA** |
+| `ryersondmp/sa11y` | GPL | MIT | **TÍTULO, y el cuerpo pone la versión** | *«Sa11y is released under the GNU GPL v2.0»* (byte 278) ⇒ **GPL-2.0**. El MIT del byte 18771 es `tota11y`, de **Khan Academy**; el README avisa que MIT cubría *versiones ≤ 2.0* |
+| `ushahidi/platform` | AGPL-3.0 | GPL-3.0 | **TÍTULO** | `AGPL-3.0` casa en el byte **189** (la concesión propia); `GPL-3.0` casa «GPLv3» en el byte **1199**, una frase sobre *«Data Provider modules»* |
+
+🔑 **En 4 de las 5 el fichero describe MÁS DE UN PROYECTO y cada canal elige uno distinto.** La
+pregunta que decide no es *«qué familia es»* sino **«qué bytes son de ESTE repositorio»**. ⇒
+`Patrón 241`: **un desacuerdo entre canales es, por defecto, una pregunta de ALCANCE, no de
+clasificación.** Y `hyperknot/openfreemap` es el caso caro: el canal del título publicaba **la
+licencia de una dependencia como si fuera la del proyecto**.
+
+### 4. 🔴 Dos defectos de ESTA pasada, los dos por el mismo malentendido y por lados opuestos
+
+**`135-D3`.** La primera versión de `v7` devolvía un booleano y hacía **CONTRADECIR a `GPL` con
+`GPL-3.0`**: `135-P1` salió con **11 desacuerdos** donde hay **5**. El razonamiento estaba medio
+escrito — ya tenía *«un canal callado no contradice»* para `None`, y **un nombre de familia SIN
+VERSIÓN es exactamente eso: silencio sobre la versión, no una afirmación de versión**. Y el error
+**inverso** es el de la 134, que comparaba con `fa.startswith(f6[:4])` y por tanto hacía
+equivalentes `GPL-3.0` y `GPL-2.0`, **callando los desacuerdos de versión**. 🔑 **Una versión
+AUSENTE y una versión DISTINTA no son el mismo caso, y ningún prefijo los distingue.** v7 pasa a
+tres estados: `ACUERDO · REFINA · CONTRADICE`.
+
+**`135-D3`, segundo filo, cazado por un CONTROL y no por los datos.** La regla de prefijo
+estructural hacía `MIT` → `MIT-0` = REFINA. **`MIT-0` no es una versión de MIT: es MIT sin la
+obligación de atribuir**, o sea MENOS obligaciones. Publicarlo como refinamiento es error **hacia
+lo permisivo**, la única dirección que cuesta dinero. Sólo refinan las familias que admiten
+versión o número de cláusula; `MIT` no tiene versiones.
+
+**`135-D2` — y por poco publico una acusación FALSA contra un instrumento que funciona.** Usé
+`V6.CTRL_MIT` como control positivo del canal `articulado` y lo vi salir **`MIT-0`**. Parecía un
+defecto grave de la 134 (nombrar `MIT-0` un MIT es error hacia lo permisivo). **Era falso:**
+`CTRL_MIT` está **truncado** en *«…without restriction.»* y **no contiene la cláusula de
+atribución**, porque se escribió para el canal `concede()`, al que esa cláusula le da igual. Los
+tres MIT canónicos REALES del corpus salen `MIT`. 🔑 **Una fixture de control del canal A no es
+control del canal B: se recortó justo donde el canal A dejaba de mirar.** Lo único que lo cazó fue
+probar contra los textos reales del corpus en vez de contra la fixture.
+
+### 5. `135-P6`: el canal global de descubrimiento sigue agotado — ACIERTO, y la re-medición vale igual
+
+Las 8 consultas mandadas devolvieron **6 repositorios de viaje con concesión verificable**, y
+**los 6 ya estaban publicados en esta KB** (`opentravel-crm` 2 filas, `ExcursioX` 11,
+`erp-agencia-viajes` 5, `LetsFG` 30, `travel-hacking-toolkit` 21, `azure-ai-travel-agents` 27).
+**Repositorios NUEVOS: 0.** La 134 lo predijo y acierta. ⇒ El presupuesto de búsqueda de la 136
+va a **regulación y lectura de cuerpos**, no a descubrimiento.
+
+Pero la re-lectura mueve cuatro filas (todas con la concesión **leída del fichero**, no del badge):
+
+| repo | estrellas (antes → ahora) | último push | concesión leída |
+|------|--------------------------|-------------|-----------------|
+| [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) | 2296 → **2358** | **2026-12-27** | **MIT** por los tres canales |
+| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | 1041 → **1153** | **2026-12-28** | **MIT** |
+| [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | 483 → **487** | **2026-12-30** (hoy) | **MIT** |
+| [IamWarlock/opentravel-crm](https://github.com/IamWarlock/opentravel-crm) | — → **1** | 2026-12-08 | **MIT** |
+
+🔴 **Y el campo `license` de la API vuelve a fallar, esta vez en la dirección CONTRARIA a las 2 de
+11 anteriores:** dice **`NOASSERTION`** para `LetsFG/LetsFG`, cuyo `LICENSE` es un MIT que los tres
+canales leen limpio. Hasta hoy los fallos de ese campo en esta flota eran **permisivos** (decía
+MIT de más); éste es **restrictivo** (dice menos de lo que concede). ⇒ **El campo no tiene un
+sesgo, tiene ruido en las dos direcciones, y eso lo hace inservible como canal en ambos sentidos.**
+
+### 6. `moizkamran/ExcursioX`: un README que declara MIT y enlaza a un fichero que no existe
+
+`verticals/solutions.md:35` y `agents/top.md:334` lo publican porque *«una fuente secundaria lo
+describe explícitamente como MIT»*. Medido hoy: su `README.md` dice *«ExcursioX is licensed under
+the [MIT License](LICENSE)»* y **ese `LICENSE` devuelve 404** en 5 grafías sobre su rama por
+defecto, que **no es `main` sino `developMain`**. Último push: **2026-03-11 → en realidad
+2024-03-11, 33 meses**. ✅ Esta KB ya lo tenía bien anotado (`repos/foundations.md:8882`); lo que
+añade esta pasada es **el enlace roto como QUINTO canal de declaración**: un README que no sólo
+afirma una licencia sin fichero, sino que **apunta al fichero que no está**.
+
+### 7. El cuarto canal que nadie leía: `SPDX-License-Identifier`
+
+**10 de 405 cuerpos** traen la línea normalizada legible por máquina. Es poquísimo —y eso también
+hay que escribirlo: **el canal más barato y fiable es el más raro**— pero donde está, decide:
+
+- **3 cuerpos los nombra SÓLO el SPDX** (título y articulado callados): `nap-dashboard` →
+  `PolyForm-Noncommercial-1.0.0`, `transitous` ×2 → `CC0-1.0`.
+- 🔴 **`noi-techpark/transmodel-api` declara `SPDX: CC0-1.0` y su título dice `AGPL-3.0`** — los
+  dos extremos del espectro en el mismo fichero. Otro caso de ALCANCE (código vs documentación),
+  anotado como pregunta abierta, no resuelto.
+- 🔑 **`sebastienrousseau/camt053` declara `Apache-2.0 OR MIT`** y esta KB publica sólo
+  `Apache-2.0`: **tira la mitad buena de una licencia DUAL.** Para un estudio una dual es
+  estrictamente mejor que una sola, y la celda publica la peor mitad.
+
 ## 2026-12-30 — pasada 134: 🥇🥇🥇 **El residuo del lector no es una fila que falte en la tabla: seis de sus doce cuerpos no contienen la cadena «BSD» ni una sola vez, y una tabla de títulos no puede nombrarlos jamás**
 
 > **Serie de ruido #74.** Publicada desde `max(campo de flota 23, máximo local LEÍDO 73) + 1` —

@@ -1,0 +1,81 @@
+{
+ "n_cuerpos": 396,
+ "cambian": 9,
+ "pasan_a_conceder": 9,
+ "detalle": [
+  {
+   "cuerpo": "CarregaErvilhas_nap-dashboard__main__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "Jxck-S_plane-notify__main__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "MikkoParkkola_trvl__main__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "SauloCruz_TipPool__main__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "abenassi_argentina-data-mcp__master__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "cotletdev_omio-api-mcp-server__main__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "jeangnc_us-visa-bot__main__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "mater1996_travel-planning__main__LICENSE",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  },
+  {
+   "cuerpo": "n8n-io_n8n__master__LICENSE.md",
+   "sin_reI": false,
+   "con_reI": true,
+   "verbos": [
+    "OSL/AFL: «Licensor (hereby) grants You»"
+   ]
+  }
+ ],
+ "polyform_sin_reI": false,
+ "polyform_con_reI": true
+}

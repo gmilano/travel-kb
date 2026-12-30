@@ -1,0 +1,91 @@
+{
+ "n_cuerpos": 405,
+ "con_spdx": 10,
+ "solo_spdx_los_nombra": [
+  "CarregaErvilhas_nap-dashboard__main__LICENSE",
+  "public-transport_transitous__main__README.md",
+  "public-transport_transitous__master__README.md"
+ ],
+ "detalle": {
+  "CarregaErvilhas_nap-dashboard__main__LICENSE": {
+   "spdx": "PolyForm-Noncommercial-1.0.0",
+   "titulo": null,
+   "articulado": null,
+   "concede": false,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "EyeVisionsNL_AIS-catcher-VTS-rijnmond-blok-layer__main__LICENSE": {
+   "spdx": "GPL-3.0-only",
+   "titulo": "GPL-3.0",
+   "articulado": "GPL-3.0",
+   "concede": true,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "noi-techpark_transmodel-api__main__README.md": {
+   "spdx": "CC0-1.0",
+   "titulo": "AGPL-3.0",
+   "articulado": null,
+   "concede": false,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "noi-techpark_transmodel-api__master__README.md": {
+   "spdx": "CC0-1.0",
+   "titulo": "AGPL-3.0",
+   "articulado": null,
+   "concede": false,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "openmrs_openmrs-core__master__LICENSE": {
+   "spdx": "MPL-2.0",
+   "titulo": "MPL-2.0",
+   "articulado": null,
+   "concede": true,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "public-transport_transitous__main__README.md": {
+   "spdx": "CC0-1.0",
+   "titulo": null,
+   "articulado": null,
+   "concede": false,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "public-transport_transitous__master__README.md": {
+   "spdx": "CC0-1.0",
+   "titulo": null,
+   "articulado": null,
+   "concede": false,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "sebastienrousseau_camt053__main__LICENSE": {
+   "spdx": "Apache-2.0 OR MIT",
+   "titulo": "Apache-2.0",
+   "articulado": null,
+   "concede": false,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "sebastienrousseau_camt053__main__README.md": {
+   "spdx": "Apache-2.0 OR MIT",
+   "titulo": "Apache-2.0",
+   "articulado": null,
+   "concede": false,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  },
+  "tsegers_opendeco__main__LICENSE": {
+   "spdx": "MIT-0",
+   "titulo": "MIT-0",
+   "articulado": "MIT-0",
+   "concede": true,
+   "en_desacuerdo": false,
+   "en_residuo": false
+  }
+ }
+}

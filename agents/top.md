@@ -9282,3 +9282,59 @@ es *«fully open source under the MIT license»*, y el fichero **no lo dice en 8
 (todo 404 salvo `README.md`); `search/repositories` no lo indexa aunque `ls-remote` dice que
 vive. **La celda publicada en la línea 1858 de este fichero sigue diciendo lo correcto —
 «declarada MIT, NO verificada por mí»— y se deja como está.**
+
+## Pasada 135 (2026-12-30) — cero agentes nuevos, y la razón está medida: lo que el lector archivaba como «sin concesión» eran nueve licencias NO COMERCIALES
+
+**Agentes nuevos añadidos esta pasada: 0.** No es una pasada floja de búsqueda: las **8 consultas
+mandadas** se corrieron (4 globales + 4 regionales) y devolvieron **6 repositorios de viaje con
+concesión verificable**, de los cuales **los 6 ya estaban publicados en esta KB**. `135-P6` sellaba
+exactamente esa predicción y **acierta**. 🔑 **Se escribe el 0 en vez de rellenar**: dos candidatos
+que la consulta global devolvió (`usestrix/strix`, agente de pentest, y utilidades de documentación
+generalistas) **no son travel**, y padding con una licencia verificada sigue siendo padding
+(lección del pase 89 de `retail`).
+
+### Re-medición de cuatro filas ya publicadas (concesión LEÍDA del fichero, no del badge)
+
+| Nombre | Repo | Licencia | Stars | Último push | Qué cambia |
+|--------|------|----------|-------|-------------|------------|
+| LetsFG | [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) | **MIT** (los 3 canales de acuerdo) | 2358 | 2026-12-27 | 2296 → 2358 ⭐. 🔴 La API dice **`NOASSERTION`** de un MIT limpio |
+| travel-hacking-toolkit | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | **MIT** | 1153 | 2026-12-28 | 1041 → 1153 ⭐, vivo |
+| azure-ai-travel-agents | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** | 487 | **2026-12-30** | push **de hoy**; sigue siendo el mejor punto de partida «arquitectura de cliente» |
+| opentravel-crm | [IamWarlock/opentravel-crm](https://github.com/IamWarlock/opentravel-crm) | **MIT** | 1 | 2026-12-08 | ⭐ real = **1**: vivo pero embrionario. **No es una base, es una semilla** |
+
+🔴 **El campo `license` de la API falla otra vez, y por primera vez en la dirección RESTRICTIVA.**
+Dice `NOASSERTION` de `LetsFG/LetsFG`, cuyo `LICENSE` leen los tres canales como MIT limpio. Los 2
+fallos de 11 anteriores de esta flota eran **permisivos** (concedía de más). ⇒ **El campo no tiene
+sesgo: tiene ruido en las dos direcciones**, y eso lo inhabilita como canal en ambos sentidos.
+
+### 🥇🥇🥇 El hallazgo que vale más que cualquier fila nueva
+
+El lector de esta KB archivaba **9 de los 396 cuerpos** en `CONCEDE=False, familia=None` —el mismo
+cajón que *«no encontramos nada»*— y los nueve son:
+
+**5 × PolyForm Noncommercial 1.0.0** · **2 × Elastic License 2.0** · **1 × licencia
+source-available propia** (`Jxck-S/plane-notify`) · **1 × Sustainable Use mixta** (`n8n-io/n8n`).
+
+**Nueve de nueve son source-available o no comerciales. Ninguna es open source.** La causa:
+`concede()` busca **sin `re.I`** mientras `familia()` busca **con `re.I`**, y esa familia de
+licencias se redacta en minúscula moderna (*«The licensor grants you…»*) frente a la
+capitalización canónica contra la que se escribieron los patrones. ⇒ **La sensibilidad a caja
+selecciona a favor del open source y en contra de lo único que a un estudio le cuesta dinero**
+(`Patrón 240`, `compose/pasada135_caja.py`).
+
+✅ **Las celdas publicadas de los nueve están BIEN** —escritas a mano, leyendo— y ninguna aparece
+entre las 102 contradichas. **El defecto es sólo del aparato de medida**, lo que lo hace peor de lo
+que parece: todas las cotas de familia de nueve pasadas pasaron por él.
+
+### Lo que un estudio debe tomar de aquí
+
+1. **Antes de proponer un repo como base, leer el fichero — y leer de quién es cada párrafo.** En
+   **4 de los 5** desacuerdos medidos esta pasada el fichero describe **más de un proyecto**
+   (`mustangproject` trae avisos de *jempbox* y *Adobe*; `openfreemap` el BSD-3 de *OpenMapTiles*;
+   `sa11y` el MIT de *Khan Academy*). `Patrón 241`.
+2. **`CONCEDE=False` en esta KB no significa «sin licencia»**: hasta la 136 puede significar
+   «PolyForm no comercial» o «Elastic 2.0». **Contrastar contra `verticals/solutions.md`, que lo
+   tiene bien.**
+3. **Un README que dice «MIT» no es una concesión.** `moizkamran/ExcursioX` enlaza a un `LICENSE`
+   que da **404** en 5 grafías sobre su rama por defecto (`developMain`), y lleva **33 meses** sin
+   un push.

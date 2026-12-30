@@ -28699,3 +28699,190 @@ anteriores se tocó**; consolidar exige **BORRAR**, y esta KB lleva 134 pasadas 
 borrados**: **bloqueo nombrado, decisión del dueño, NO ejecutado.**
 **Toda cifra de proveedor va marcada [sin verificar]; toda inferencia va marcada como
 inferencia; y el límite de canal de `imda.gov.sg` queda declarado arriba.**
+
+## Market size — pasada 135 addendum: la cifra de adopción que esta KB venía citando es de UNA encuesta, y el dato que decide no es la adopción sino el PAGO
+
+Las fuentes de esta pasada convergen en tres números y **ninguno es un tamaño de mercado**:
+
+- **83 %** de los negocios de viaje usan IA generativa «de alguna forma» y **88 %** reportan
+  impacto positivo; **61 %** de los ejecutivos ya experimentan o escalan **sistemas agentic**
+  (Phocuswright, *Travel Innovation and Technology Trends 2026*). 🔴 **Es UNA encuesta**, citada de
+  segunda mano por casi todos los artículos del sector: cuando cinco fuentes dan el mismo 61 %, no
+  son cinco mediciones, es una.
+- **~60 %** de los viajeros de 2026 usan IA en algún punto del viaje (PwC, vía terceros), y **más
+  del 60 %** de Gen Z y millennials la usan para inspiración e itinerario (Simon-Kucher).
+- 🔑 **Y el número que de verdad ordena el vertical: ~2 % reserva a través de IA, y sólo un 35 %
+  confiaría credenciales de pago a una plataforma de IA** (Phocuswright, vía recopilación de
+  diciembre de 2026).
+
+⇒ **La brecha no se ha movido en todo 2026: el agente planifica y el humano todavía paga.** Es el
+hecho nº 1 de `intel/trends.md` y esta pasada lo confirma con la cifra de pago, no con la de uso.
+**Para un encargo: el valor está en la capa que PREPARA la transacción —itinerario, re-booking,
+soporte, pricing— no en cerrarla.** Quien venda «checkout agentic» en 2027 vende a un 2 % de
+mercado y a un 35 % de confianza.
+
+## Opportunities by region — pasada 135 (2026-12-30): tres de las cuatro regiones tienen ya una norma de IA FECHADA Y CITABLE, y LATAM —la que esta KB declaraba vacía— tiene la única que está EN VIGOR y REGLAMENTADA
+
+### North America
+
+**Regulación: no hay marco federal.** Lo que hay es un mosaico estatal y una presión específica
+sobre **precios**, que es exactamente donde vive el margen del vertical:
+
+- **Surveillance pricing:** **Maryland** promulgó la **primera prohibición estatal (abril de
+  2026)** y **Connecticut** siguió en **mayo de 2026**. El Congreso ha interpelado a aerolíneas
+  sobre fijación de tarifas con IA.
+- **California AI Transparency Act**, en vigor **enero de 2026**: obliga a **declarar el contenido
+  generado por IA** en contextos de consumo.
+- ~**38 estados** han adoptado **100+ leyes** de IA; se discute preempción federal.
+- **Canadá:** el proyecto federal **está parado**; se gobierna por protección de datos y
+  reguladores sectoriales.
+
+**Jugadores nombrados en las fuentes:** Delta (**class action** por precios con IA, que niega),
+Sabre, Fetcherr, Booking.com, Expedia, Airbnb, y la **FAA** (predicción de congestión; contrato con
+Air Space Intelligence).
+
+**Oportunidad para el estudio:** 🥇 **auditoría de precios explicable.** Un motor de pricing que
+no pueda **mostrar por qué** un precio es el que es queda expuesto en dos frentes a la vez
+(prohibiciones de surveillance pricing + litigio civil). Es trabajo de **trazabilidad y
+explicación**, no de modelo. Encaja con `Receta P135-2`.
+🔴 **Riesgo del encargo:** la obligación cambia **por estado**, así que el entregable es un
+**mapa de reglas por jurisdicción**, no una política única.
+
+### EMEA
+
+**La única región con obligación vinculante y calendario, y esta pasada se verifica en EUR-Lex, no
+en blogs** — porque las fuentes secundarias se contradecían abiertamente:
+
+- **Reglamento (UE) 2026/1744** («Digital Omnibus on AI»): **publicado el 24 de julio de 2026**, en
+  vigor el **27 de julio de 2026**.
+- **Alto riesgo del Anexo III aplazado al 2 de diciembre de 2027** (tope duro; el mecanismo liga la
+  aplicación a la disponibilidad de estándares, con 6 meses de margen desde la confirmación de la
+  Comisión, **pero sin pasar de esa fecha**). **Anexo I: 2 de agosto de 2028.** La fecha original
+  del Anexo III era el **2 de agosto de 2026** (art. 113 del AI Act).
+- ✅ **Lo que NO se aplazó y es lo que toca a un agente de viaje:** la **transparencia del
+  artículo 50** y la **alfabetización en IA del artículo 4** **siguen en vigor**. El marcado de
+  contenido generado por IA se aplazó al **2 de diciembre de 2026** sólo para sistemas puestos en
+  el mercado antes del 2 de agosto de 2026.
+- **Sanciones** de hasta el **3 % del volumen de negocio global** para empresas de viaje.
+
+🔴 **Corrección a las fuentes secundarias:** varias publicaron que el AI Act está «plenamente
+aplicado al sector viaje desde mediados de 2026». **Es falso y en la dirección cara**: haría
+diseñar hoy contra obligaciones de alto riesgo que no aplican hasta **diciembre de 2027**, y
+**descuidar las de transparencia, que sí aplican ya**.
+
+**Jugadores:** **Amadeus Nevio** como plataforma de referencia — **Finnair** fue la primera con
+*Native Order* sobre ella, seguida de **Air France-KLM**, **Lufthansa Group** y **British
+Airways**. **Booking Holdings** se declara «extremadamente partidaria» del AI Act.
+
+**Oportunidad:** 🥇 **la capa de transparencia del art. 50 como producto**, entregable **ya** y con
+fecha de sanción conocida. Y **migración a Nevio**: cuatro grupos aéreos grandes la han adoptado,
+lo que crea trabajo de integración de *order management* con agentes encima.
+
+### APAC
+
+**La región donde más leyes han ENTRADO EN VIGOR, y ninguna es del sector viaje:**
+
+- **Corea del Sur — AI Basic Act: en vigor el 22 de enero de 2026.**
+- **Vietnam:** su ley **en vigor el 1 de marzo de 2026**.
+- **Taiwán:** **AI Basic Act aprobada en diciembre de 2025.**
+- **China:** el régimen más prescriptivo (recomendación algorítmica, deepfakes, IA generativa);
+  quien provee servicios con IA de alto impacto debe **notificarlo al usuario por adelantado**.
+- **Singapur:** vía voluntaria — **Model AI Governance Framework for Agentic AI (enero de 2026)** y
+  **AI Verify**. 🔑 **Sigue siendo el único documento de las cuatro regiones que describe
+  checkpoints de un agente QUE ACTÚA**, y por eso se usa como plantilla de diseño en
+  `Receta P135-3`, no por ser de Singapur.
+- **Japón:** directrices nacionales **voluntarias**. **Malasia:** consulta pública sobre un
+  *AI Governance Bill* el **10 de julio de 2026**. **Australia:** consulta sobre *guardrails*
+  obligatorios. **India:** declina regular por ahora.
+
+**Jugadores de viaje nombrados:** **FCM** y **TruTrip** (finalistas del *Innovation Faceoff* del
+Business Travel Show Asia Pacific, Singapur, 14–15 de abril de 2026).
+
+**Oportunidad:** 🥇 **corporate travel multi-país.** El propio argumento del sector —ruteo
+multi-carrier, entornos regulatorios distintos país por país, reserva multilingüe, husos que
+obligan a operar 24/7— **es la descripción de un problema de orquestación de agentes**. Y el
+cumplimiento es, literalmente, **un mapa de cuatro regímenes distintos** (KR y VN vinculantes, CN
+prescriptivo, SG/JP voluntarios).
+🔴 **Gap declarado, segunda pasada seguida:** **ninguna de estas normas es específica de viaje**;
+se aplican por ser IA, no por ser turismo.
+
+### LATAM
+
+🥇🥇🥇 **Esta KB venía publicando, dos pasadas seguidas, que «en LATAM no hay texto». ES FALSO, y
+la refutación la trae una consulta a dominio oficial, no una consulta regional.**
+
+- 🥇 **PERÚ — Ley 31814 CON REGLAMENTO APROBADO Y EN VIGOR.** El **Decreto Supremo
+  N.° 115-2025-PCM**, publicado el **9 de septiembre de 2025**, reglamenta la ley: **6 títulos, 36
+  artículos y 6 disposiciones complementarias finales**, con **entrada en vigencia a los 90 días
+  hábiles de la publicación** (es decir, **vigente desde ~enero de 2026**). Clasifica los usos
+  **por nivel de riesgo**, **prohíbe** los que vulneran derechos fundamentales, somete los de
+  **riesgo alto** a condiciones estrictas y exige **transparencia algorítmica, supervisión humana y
+  auditorías de seguridad**. Autoridad: **PCM / Secretaría de Gobierno y Transformación Digital**.
+  ⇒ **Es la única norma de IA de las cuatro regiones de esta KB que está a la vez EN VIGOR y
+  REGLAMENTADA.** Europa tiene la obligación vinculante pero con el alto riesgo **aplazado a
+  diciembre de 2027**; Perú ya tiene artículos aplicables.
+- **BRASIL — PL 2338/2023, con urgencia aprobada el 16 de diciembre de 2026** (art. 155 del
+  reglamento de la Cámara), **relator en plenario el diputado Aguinaldo Ribeiro (PP-PB)**. Las
+  sesiones del **16, 17 y 21 de diciembre** terminaron **sin llegar al punto**. Decenas de enmiendas
+  de plenario (derechos de autor y entrenamiento; sacar generación y moderación de contenido de la
+  categoría de alto riesgo). ⚠️ **Cuidado con el número: existe un `PL 2338/2025` distinto y sin
+  relación, en Finanzas y Tributación.**
+- **MÉXICO — sin dictamen, y con plazo PRORROGADO.** En **julio de 2026** la Comisión de Ciencia,
+  Tecnología e Innovación de la Cámara de Diputados prorrogó el dictamen de la **Ley General de
+  IA** (expediente **7550**, PAN) y de la **Ley General para la Regulación y Uso Ético de la IA**
+  (expediente **8136**, PRI) **hasta el 31 de agosto de 2027**. Hay además iniciativas para
+  reformar el **artículo 73 constitucional**. En **enero de 2026** Secihti y la Agencia de
+  Transformación Digital publicaron una **declaración de ética** (Principios de Chapultepec) **sin
+  fuerza de ley**.
+- **CHILE — Boletín 16821-19, en SEGUNDO trámite constitucional en el Senado.** Mensaje
+  presidencial del **7 de mayo de 2024**, refundido con el boletín 15869-19; oficio a Cámara
+  revisora el **13 de octubre de 2025**; sesiones de la Comisión de Desafíos del Futuro en
+  **abril y mayo de 2026**; y una entrada de **diciembre de 2026** que hace presente la urgencia de
+  **«discusión inmediata»**. Chile lanzó además **Latam-GPT**, primer modelo abierto entrenado con
+  datos latinoamericanos.
+- **Otros:** **El Salvador** tiene ley de IA orientada a fomento. **Colombia** fue por política
+  pública (**CONPES 4144**, febrero de 2025). Sin ley vinculante: Argentina, Uruguay.
+
+**Oportunidad:** 🥇 **Perú como jurisdicción de referencia para diseñar, no sólo para vender.** Es
+el único mercado LATAM donde hoy se puede escribir una matriz de cumplimiento **contra artículos
+vigentes** en vez de contra un proyecto. Un agente de reserva diseñado para el reglamento peruano
+—clasificación por riesgo, supervisión humana, trazabilidad— **es defendible en Brasil, México y
+Chile el día que aprueben**, y **ya es vendible en Perú**.
+🔴 **Gap que sigue abierto y se declara:** **ninguna de estas normas es del sector viaje**, y **no
+se encontró ni una norma turística de IA fechada en ningún país LATAM**. La única fuente que
+mezclaba viaje y IA (estafas con deepfakes contra turistas en Brasil y Perú) **tiene fechas
+inconsistentes con las fuentes regulatorias y se descarta como no verificada.**
+
+## Pasada 135 (2026-12-30) — lectura cruzada de regiones
+
+1. 🥇🥇🥇 **El canal que funciona para regulación NO es la consulta regional: es el dominio
+   oficial.** Las 4 consultas regionales mandadas devolvieron sobre todo blogs SEO con fechas
+   contradictorias. Las 4 consultas a dominio oficial (`camara.leg.br`, `diputados.gob.mx`,
+   `bcn.cl`/`camara.cl`, `gob.pe`) devolvieron **número de boletín, fecha y estado de
+   tramitación**. **`135-P5` sellaba ≥ 2 de 3 países y salieron 3 de 3, más Perú de regalo, que es
+   el hallazgo grande.** ⇒ **Tercera pasada consecutiva en que `allowed_domains` contra dominios
+   oficiales bate a la consulta regional. Deja de ser una táctica y pasa a ser el canal por
+   defecto para regulación.**
+2. 🔴 **Y el corolario incómodo: la consulta regional mandada no vio la norma peruana en dos
+   pasadas.** Esta KB declaró «LATAM sin texto» **dos veces**, con el gap honestamente anotado —
+   y el gap era **del canal, no de la región**. 🔑 **Un gap declarado es información sólo si además
+   se prueba otro canal; si no, es la ignorancia del canal, con buena letra.**
+3. **El calendario regulatorio del vertical, ordenado por lo que obliga HOY:** Perú (vigente y
+   reglamentado) → UE art. 50 y art. 4 (vigentes) → Corea del Sur (22-ene-2026) → Vietnam
+   (1-mar-2026) → California (ene-2026) → Maryland/Connecticut (abr/may-2026) → **UE Anexo III
+   (2-dic-2027)** → UE Anexo I (2-ago-2028).
+4. **Ninguna de las cuatro regiones tiene una norma de IA ESPECÍFICA de viaje.** Lo que alcanza a
+   un agente de reserva le alcanza **por ser IA**: transparencia (UE, CA, CN), precios (MD, CT),
+   riesgo (PE, KR, VN). **Diseñar por obligación transversal y no esperar un texto sectorial.**
+
+### 🔧 Higiene de esta pasada
+
+- **Denominador corregido:** el corpus de cuerpos son **360 objetos reales**, no 396 (**10,0 % de
+  inflación** por cuerpos `__master__` fantasma). Las dos cifras se publican.
+- **`compose/denominadores.py`** queda versionado: imprime todos los denominadores que esta pasada
+  publica, para que la 136 no vuelva a citar un número contado en un script que no está en el repo.
+- **Fuentes de regulación: todas de dominio oficial** (EUR-Lex, `camara.leg.br`, `gob.pe`,
+  `diputados.gob.mx`, `camara.cl`). Las cifras de adopción son **de encuesta** y se marcan como
+  tales, con el aviso de que varias fuentes repiten **una sola** medición.
+- 🔴 **Lo que NO se verificó:** si la Comisión Europea ha emitido ya la decisión de confirmación que
+  podría adelantar el Anexo III antes de diciembre de 2027. **Queda nominado.**

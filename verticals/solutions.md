@@ -5853,3 +5853,50 @@ comercial** (`ClickHouse/adsb.exposed`, `tbsalling/aismessages`, `chris-dworscha
 `134-P3` las cuenta: **12 celdas** de `verticals/solutions.md` llevan hoy marcador de
 no-concesión sobre repositorios cuyo fichero **sí concede**. **Contadas y nominadas, no
 reescritas** (`128-P1`). Lista completa con línea en `compose/pasada134_filas.json`.
+
+## Pasada 135 (2026-12-30) — las verticales que un estudio NO puede usar están bien escritas en esta tabla y mal archivadas en su instrumento
+
+**Verticales nuevas añadidas: 0.** La consulta mandada `open source platform travel ERP CRM MIT
+Apache` devolvió exactamente los mismos candidatos travel-específicos que esta KB ya publica
+(`opentravel-crm`, `ExcursioX`, `erp-agencia-viajes`) más las bases generalistas ya listadas
+(**Apache OFBiz** Apache-2.0, **Krayin** MIT, **Dolibarr** GPLv3, **ERPNext** GPLv3,
+**Twenty** AGPL-3.0). **Ninguna vertical de viaje nueva con concesión permisiva.** Se escribe el 0.
+
+### 🔑 El hallazgo de esta pasada es sobre ESTA tabla, y es bueno para ella
+
+`verticals/solutions.md:4557` publica de `cgarza880615/erp-agencia-viajes`:
+*«🔴 PolyForm Noncommercial 1.0.0 · 5.419 B · `main/LICENSE.md`»*. **Es correcto.** Lo escribió
+alguien leyendo el fichero.
+
+El **lector de esta KB**, sobre **ese mismo fichero**, devuelve `CONCEDE=False, familia=None` — es
+decir, lo archiva junto a *«no encontramos nada»*. Y no es un caso: son **nueve**, y son
+**5 × PolyForm Noncommercial**, **2 × Elastic 2.0**, **1 × source-available propia** y
+**1 × Sustainable Use**. Causa: `concede()` busca **sin `re.I`** y PolyForm escribe *«The licensor
+**grants you** a copyright license»* donde el patrón exige `Licensor … grants You`.
+
+⇒ **La tabla escrita a mano acierta y el aparato que la audita falla**, justo en la clase de
+licencia que decide si un estudio puede facturar. Mientras eso no se arregle (nominación 1 de la
+136), **esta tabla es la fuente de verdad sobre licencias no comerciales, no el instrumento.**
+
+### Verticales re-verificadas, con la rama por defecto RESUELTA
+
+| Plataforma | Repo | Concesión LEÍDA | Stars | Último push | Veredicto para un estudio |
+|------------|------|-----------------|-------|-------------|---------------------------|
+| opentravel-crm | [IamWarlock/opentravel-crm](https://github.com/IamWarlock/opentravel-crm) | **MIT** (3 canales) | **1** | 2026-12-08 | 🟡 **Semilla, no base.** 1 estrella, features «planeadas». Sirve de referencia de modelo de datos de agencia, no de punto de partida |
+| ExcursioX | [moizkamran/ExcursioX](https://github.com/moizkamran/ExcursioX) | 🔴 **NINGUNA** | 22 | **2024-03-11** | 🔴 **No usar.** README declara MIT y enlaza a un `LICENSE` que da **404** en 5 grafías sobre `developMain`. **33 meses sin push** |
+| erp-agencia-viajes | [cgarza880615/erp-agencia-viajes](https://github.com/cgarza880615/erp-agencia-viajes) | 🔴 **PolyForm Noncommercial 1.0.0** | 2 | 2026-09-27 | 🔴 **No facturable.** Único ERP/CRM de agencia con IA integrada en español, y la licencia prohíbe el uso comercial. **Leer su código enseña; venderlo no se puede** |
+| Apache OFBiz | [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** | — | v24.09.07 (jun-2026) | ✅ **La base generalista más defendible** del segmento si el equipo es Java |
+| Krayin CRM | [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | **MIT** | — | — | ✅ Base CRM permisiva (PHP/Laravel) sobre la que montar la capa de agente |
+
+### 🔴 Las trampas de licencia que los listados repiten y conviene no copiar
+
+- **YetiForce** se publica en los comparadores como «MIT». Su propia documentación dice
+  **«licencia propia basada en MIT con condiciones adicionales»**. ⇒ **No es MIT a secas**, y es la
+  misma trampa de *alcance* que la 133 midió en un fichero titulado `MIT License (code only)`.
+- **PHPTravels «travel CRM open source»** es un **producto comercial con código fuente incluido**,
+  no una licencia open source. El listado lo mezcla con las demás filas.
+- **Twenty** (AGPL-3.0) y **ERPNext** (GPLv3) aparecen en las listas de «MIT/Apache». No lo son.
+
+🔑 **Regla, medida tres pasadas seguidas:** *el titular de un comparador no es un canal de
+licencia.* Lo único que cuenta es el **fichero del repositorio, con la rama por defecto resuelta,
+y leyendo de quién es cada párrafo.*

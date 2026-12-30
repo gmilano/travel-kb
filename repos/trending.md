@@ -13,6 +13,75 @@ updated: 2026-12-30
 
 
 
+## 2026-12-30 — pasada 135: 🥇🥇 **`main` y `master` NO son dos ramas: `raw` sirve `master` como ALIAS de la rama por defecto aunque no exista, y 36 de los 396 cuerpos de este corpus son el MISMO objeto contado dos veces**
+
+> **Serie de ruido #75** (publicación canónica en `agents/trending.md`).
+
+### 1. 🥇🥇 El alias es ASIMÉTRICO, y eso es lo que lo hizo invisible nueve pasadas
+
+Esta KB lleva pasadas barriendo grafías de fichero **«× 2 ramas (`main`, `master`)»**. Medido hoy:
+
+| sonda | resultado |
+|-------|-----------|
+| `master` sobre un repo cuya única rama es `main` | **200**, cuerpo **byte-idéntico** al de `main` |
+| `main` sobre un repo cuya única rama es `master` (`Project-OSRM/osrm-backend`) | **404** |
+| una rama inventada (`noexiste-135`, `refs-basura`) | **404** |
+
+⇒ `raw.githubusercontent.com` **sirve `master` como alias de la rama por defecto y NO sirve `main`
+como alias**. No es que acepte cualquier cosa —el control negativo da 404—: acepta
+**específicamente `master`**. ⇒ `Patrón 242`.
+
+🔑 **Por eso no se veía:** el control que cualquiera habría corrido (`¿sirve raw una rama
+inventada?`) **pasa**. Hace falta la pregunta exacta — *¿existe `master` en ESTE repositorio?*— y
+esa sólo la contesta `ls-remote`, que es el canal que el barrido no usaba.
+
+### 2. Los 36 cuerpos fantasma, y por qué NO es el error de `89-D4`
+
+`compose/pasada135_fantasmas.py` cruza el corpus consigo mismo:
+
+- **36 pares `(repo, fichero)`** del corpus sellado están archivados bajo `__main__` **y**
+  `__master__`, y los **36 son byte-idénticos**.
+- De los **41 repositorios** implicados (contando el barrido de esta pasada), **`master` NO EXISTE
+  en 41 de 41 — el 100 %**. Casos con dos ramas reales de contenido idéntico: **0**.
+- ⇒ **396 nombres ⇒ 360 objetos distintos reales.** El denominador central de esta KB está
+  **inflado exactamente un 10,0 %**.
+
+🔴 **La identidad de bytes NO habría bastado, y aquí está la diferencia con `89-D4` de `retail`**,
+donde un recuento de contenido duplicado se publicó como doble recuento y se pasó **17×**: allí el
+cuerpo más repetido era el texto **verbatim de la GPL-3.0**, enviado por 45 repositorios
+distintos — **45 concesiones reales, no una contada 45 veces**. Aquí la agrupación es por
+**`(owner_repo, FICHERO)`** —mismo repositorio, mismo nombre de fichero— y queda **una sola
+pregunta** que decide: *¿existe la rama?* **Se contestó con `ls-remote`, repo por repo, antes de
+llamarlo duplicado.**
+
+### 3. 🔴 Y el instrumento de esta pasada cometió el mismo defecto que descubrió
+
+`compose/pasada135_fetch.sh`, en su primera versión, barrió `main` **y** `master`: de los **21
+cuerpos** que trajo, **11 eran fantasmas creados por mí**, en el mismo barrido que servía para
+encontrar el problema. Se corrigió —el script resuelve ahora la rama por defecto con
+`ls-remote --symref` y sonda **una sola**— y se borraron los 11. 🔑 **Queda escrito porque es el
+dato más útil del hallazgo: el defecto no es una torpeza de una pasada vieja, es lo que hace
+cualquiera que escriba este bucle sin hacer antes la pregunta de la rama.**
+
+### 4. La rama por defecto no siempre se llama `main` ni `master`
+
+`moizkamran/ExcursioX` tiene **53 ramas** y la suya por defecto es **`developMain`**. Un barrido de
+dos nombres fijos no la habría tocado nunca; la encontró `ls-remote --symref`. ⇒ **Resolver la
+rama por defecto no es una optimización para ahorrar peticiones: es la diferencia entre sondar el
+repositorio y sondar otra cosa.** (Y a la mitad de las peticiones: 11 grafías × 1 rama en vez de
+× 2.)
+
+### 5. Los repos re-verificados esta pasada, con la rama resuelta
+
+| repo | rama por defecto | grafía que respondió | concesión LEÍDA | estrellas | último push |
+|------|------------------|----------------------|-----------------|-----------|-------------|
+| [LetsFG/LetsFG](https://github.com/LetsFG/LetsFG) | `main` | `LICENSE` | **MIT** (3 canales de acuerdo) | 2358 | 2026-12-27 |
+| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | `main` | `LICENSE` | **MIT** | 1153 | 2026-12-28 |
+| [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | `main` | `LICENSE.md` | **MIT** | 487 | **2026-12-30** |
+| [IamWarlock/opentravel-crm](https://github.com/IamWarlock/opentravel-crm) | `main` | `LICENSE` | **MIT** | 1 | 2026-12-08 |
+| [cgarza880615/erp-agencia-viajes](https://github.com/cgarza880615/erp-agencia-viajes) | `main` | `LICENSE.md` | 🔴 **PolyForm Noncommercial 1.0.0** | 2 | 2026-09-27 |
+| [moizkamran/ExcursioX](https://github.com/moizkamran/ExcursioX) | **`developMain`** | **ninguna (11 grafías)** | 🔴 **NINGUNA — el README enlaza a un `LICENSE` que da 404** | 22 | **2024-03-11** |
+
 ## 2026-12-30 — pasada 134: 🥇🥇 **El aviso corto de la FSF pasa a conceder en los 8 repositorios, y el que se resistía fallaba por un ESPACIO LITERAL escrito dentro del arreglo del salto de línea**
 
 > **Serie de ruido #74** (publicación canónica en `agents/trending.md`).

@@ -16832,3 +16832,139 @@ las cuatro regiones que describe **checkpoints de un agente que actúa**. En EME
 vinculante pero habla de **transparencia**; en Norteamérica y LATAM **no hay texto**. Usar el de
 IMDA como plantilla de diseño es defendible en los cuatro mercados; esperar a que cada uno
 publique el suyo, no.
+
+## Receta P135-1 — Puerta de licencia que distingue «desconocido» de «prohibido facturar»
+
+**El problema que resuelve, medido:** el lector de esta KB archiva **9 cuerpos** en
+`CONCEDE=False, familia=None` —el cajón de *«no encontramos nada»*— y los nueve son **PolyForm
+Noncommercial (×5), Elastic 2.0 (×2), una source-available propia y Sustainable Use**. Para un
+estudio, *desconocido* y *prohibido facturar* son respuestas **opuestas**, y hoy salen por la
+misma salida.
+
+**Piezas concretas:**
+- `compose/lector_concesion_v7.py` (esta pasada) — tres canales + bandera `DESACUERDO`.
+- `compose/pasada135_spdx.py` — el cuarto canal, `SPDX-License-Identifier:`.
+- `compose/pasada135_caja.py` — la medida de `re.I` (9 veredictos, 0 regresiones).
+- `compose/pasada135_fetch.sh` — barrido con **rama por defecto resuelta**.
+
+**Cableado, en este orden** (el orden es el hallazgo, no un detalle):
+
+1. **`SPDX-License-Identifier:` primero.** Es normalizado y legible por máquina. Si existe, **gana**
+   — salvo que contradiga al título, y entonces es una pregunta de alcance (ver paso 5).
+   *Cobertura real medida: **10 de 405 cuerpos (2,5 %)**. El canal más fiable es el más raro;
+   no se puede depender de él, pero cuesta cero consultarlo.*
+2. **Título** (`V6.familia`, con `re.I`).
+3. **Articulado** (`ART.articulado`) — nombra por cláusula lo que no se titula. **6 BSD de este
+   corpus no contienen la cadena «BSD» ni una vez**: ninguna tabla de títulos los nombrará jamás.
+4. **Concesión** (`V6.concede`) — 🔴 **con `re.I`, y sólo a la vez que se añaden las familias
+   nuevas al vocabulario.** Añadir la caja sola mueve los nueve de un cajón equivocado a otro
+   incompleto.
+5. **Tres salidas, no dos:** `ACUERDO` → publicar · `REFINA` → publicar **el nombre más
+   específico** (`GPL` + «GPLv3» ⇒ `GPL-3.0`; para un estudio `GPL-2.0` y `GPL-3.0` **no son
+   compatibles**, así que la versión no es adorno) · `CONTRADICE` → **no publicar ninguna celda** y
+   emitir la pregunta de alcance.
+6. **Cuarta salida obligatoria: `NO_COMERCIAL`.** Si la familia resuelta es PolyForm, Elastic,
+   BUSL, SSPL, Commons Clause o CC-\*-NC ⇒ **bandera roja explícita**, nunca `None`.
+
+🔴 **Lo que NO hay que hacer:** usar el campo `license` de la API de GitHub. En esta flota ha
+fallado **3 de 12** filas, **2 hacia lo permisivo** y **1 hacia lo restrictivo** (`NOASSERTION`
+sobre el MIT limpio de `LetsFG/LetsFG`). **No tiene sesgo: tiene ruido en las dos direcciones.**
+
+## Receta P135-2 — Auditoría de precios explicable para Norteamérica
+
+**Por qué ahora, con fecha:** **Maryland** prohibió el *surveillance pricing* en **abril de 2026** y
+**Connecticut** en **mayo de 2026**; la **California AI Transparency Act** obliga desde **enero de
+2026** a declarar el contenido generado por IA; hay **class action contra Delta** por precios con
+IA y el Congreso ha interpelado a aerolíneas. ~**38 estados**, **100+ leyes**.
+
+**Piezas:**
+- **Motor de reglas por jurisdicción**, no una política única: la obligación cambia por estado.
+- [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) (**Apache-2.0**) como
+  back-office con trazabilidad, si el equipo es Java; o
+  [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) (**MIT**) en PHP.
+- **Registro de decisión por cotización**: entradas del modelo, segmento aplicado, regla que fijó el
+  precio y **quién la aprobó**. Append-only.
+- Capa de agente sobre [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents)
+  (**MIT**, push **2026-12-30**) — es la referencia multiagente sobre MCP más viva del vertical.
+
+**El entregable no es un modelo, es una respuesta:** *«¿por qué este precio, para esta persona, en
+este estado, hoy?»*, contestable **sin abrir el modelo**. 🔑 Un motor que no puede contestarla queda
+expuesto en dos frentes a la vez: prohibición estatal **y** litigio civil.
+
+## Receta P135-3 — Agente de reserva para LATAM diseñado contra el reglamento PERUANO
+
+**El cambio de esta pasada:** LATAM dejó de ser «sin texto». **Perú — Ley 31814 + Decreto Supremo
+N.° 115-2025-PCM** (publicado **9-sep-2025**, vigente **~enero de 2026**): **6 títulos, 36
+artículos**, clasificación **por nivel de riesgo**, **prohibición** de usos que vulneren derechos
+fundamentales, **riesgo alto** bajo condiciones estrictas, y exigencias de **transparencia
+algorítmica, supervisión humana y auditorías de seguridad**. Autoridad: **PCM / Secretaría de
+Gobierno y Transformación Digital**.
+
+**Por qué se diseña contra Perú y no contra Singapur ni contra la UE:**
+- La UE tiene la obligación vinculante, pero **el alto riesgo está aplazado al 2-dic-2027**
+  (Reglamento (UE) 2026/1744). Hoy sólo obligan **transparencia (art. 50)** y **alfabetización
+  (art. 4)**.
+- Singapur describe **checkpoints de un agente que actúa**, pero es **voluntario**.
+- **Perú es el único de los cuatro que tiene artículos vigentes Y reglamento.** ⇒ Es la única
+  jurisdicción donde se puede escribir una matriz de cumplimiento **contra artículos**, no contra un
+  proyecto de ley.
+
+**Cableado:**
+1. **Clasificar el caso de uso por riesgo antes de escribir código**, con la taxonomía del
+   reglamento peruano. Un agente que **reserva y cobra** no está en el mismo nivel que uno que
+   **sugiere itinerarios**.
+2. **Supervisión humana en el punto significativo** = **el pago y toda cancelación no
+   reembolsable** (coincide con lo que exige el marco de IMDA, `Receta P134-3`).
+3. **Trazabilidad por acción** contra el back-office, para la auditoría de seguridad que el
+   reglamento pide.
+4. **Transparencia algorítmica**: decir que es IA **antes** de la interacción — lo cual **también**
+   satisface el art. 50 de la UE, el requisito chino de notificación previa y la ley de California.
+5. **Base técnica permisiva:** [`motis-project/motis`](https://github.com/motis-project/motis)
+   (**MIT**) o [`valhalla/valhalla`](https://github.com/valhalla/valhalla) (**MIT**) para ruteo;
+   [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) (**MIT**, 2358★, push 2026-12-27) para
+   búsqueda de vuelo/hotel agent-native.
+
+🔴 **Lo que NO se puede usar en un encargo facturable:**
+[`cgarza880615/erp-agencia-viajes`](https://github.com/cgarza880615/erp-agencia-viajes) es el **único
+ERP/CRM de agencia con asistente IA en español** y su licencia es **PolyForm Noncommercial 1.0.0**.
+**Leer su modelo de datos enseña; venderlo encima no se puede.** Y
+[`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) **no tiene concesión ninguna**: su
+README enlaza a un `LICENSE` que da **404**, y lleva **33 meses** sin push.
+
+**Argumento de venta, y es real:** un agente diseñado contra el reglamento peruano **ya es vendible
+en Perú** y **es defendible en Brasil, México y Chile el día que aprueben** — Brasil con urgencia
+aprobada el **16-dic-2026**, Chile en **segundo trámite** con «discusión inmediata» en diciembre de
+2026, México con dictamen **prorrogado al 31-ago-2027**.
+
+## Receta P135-4 — Barrido de concesión que no se miente a sí mismo
+
+**El defecto que evita, medido esta pasada:** `raw.githubusercontent.com` sirve **`master` como
+alias de la rama por defecto aunque no exista**, y **no** sirve `main` como alias. Barrer
+«× 2 ramas» **duplica exactamente los repositorios con `main` por defecto**: **36 de los 396 cuerpos
+de este corpus son el mismo objeto contado dos veces (10,0 % de inflación)**.
+
+```bash
+# 1. RESOLVER la rama. No adivinarla.
+branch=$(git ls-remote --symref "https://github.com/$slug" HEAD \
+         | sed -n 's|^ref: refs/heads/\([^\t ]*\).*|\1|p' | head -1)
+# 2. UNA sonda por grafía. 11 grafias x 1 rama, no x 2.
+for f in LICENSE LICENSE.md LICENSE.txt LICENCE LICENCE.md COPYING COPYING.md \
+         LICENSE-MIT LICENSE-APACHE NOTICE README.md; do
+  code=$(curl -s -o /dev/null -w '%{http_code}' \
+         "https://raw.githubusercontent.com/$slug/$branch/$f")   # `curl -sI` es 403 en esta flota
+  [ "$code" = 200 ] && curl -s "https://raw.githubusercontent.com/$slug/$branch/$f" -o "cuerpos/${slug//\//_}__${branch}__${f}"
+done
+```
+
+**Tres controles obligatorios antes de creerse una ausencia:**
+1. **Una rama inventada tiene que dar 404.** Si da 200, el canal sirve cualquier cosa y nada de lo
+   medido vale.
+2. **`ls-remote --heads`** para saber si la rama existe de verdad. **Es la única pregunta que
+   distingue un duplicado de una concesión**, y es la que el barrido no hacía.
+3. **La grafía británica `LICENCE` y `COPYING` entran en el barrido.** Esta flota ha publicado dos
+   repos Apache-2.0 como «sin licencia» por sondar cuatro grafías: `gs1/GS1DigitalLinkToolkit.js`
+   trae **`LICENCE`** y `swlines/CIFReader` también.
+
+🔑 **Y la rama por defecto no siempre se llama `main` ni `master`:** `moizkamran/ExcursioX` tiene
+**53 ramas** y la suya es **`developMain`**. Resolverla no es ahorrar peticiones: es la diferencia
+entre sondar el repositorio y sondar otra cosa.
