@@ -13,6 +13,81 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 162: 🥇🥇🥇 **Las «82 filas que recomiendan repos archivados» son 73 recomendaciones y 86 líneas del PROPIO INFORME de la 161 — y 32 de las 73 ya imprimían su fecha de muerte**
+
+> **Serie de ruido #102.** Repos de infraestructura: **cero filas nuevas**; esta pasada no añade
+> catálogo, lo **arregla**. **58 filas marcadas `🔴 ARCHIVADO` y 5 migraciones escritas, con cero líneas
+> añadidas o borradas** en los tres ficheros de recomendación (`git diff --numstat`: `16/16`, `32/32`,
+> `13/13`).
+
+### 1. El denominador de la nominación 1 mezclaba el informe con la enfermedad
+
+La 161 publicó *«60 de los 70 archivados están en fila de tabla de un fichero de recomendación»* y
+nominó arreglar **«las 82 filas»**. Releído hoy, slug a slug y línea a línea:
+
+| Qué se cuenta | N |
+|---|---|
+| Líneas de tabla que citan uno de los 60 slugs archivados | **178** |
+| …que están en una tabla de **RECOMENDACIÓN** | **73** (49 slugs) |
+| …que están en una tabla de **INFORME** de la propia KB | **86** |
+| …clase residual, publicada con su tamaño | **19** |
+
+🔑 **Las tres cabeceras más frecuentes de las 178 son las tablas de salida del censo de la 161**:
+`| Slug (en fila de tabla aquí) | ★ | Último push | Nota |` (**26**),
+`| Archivado (recomendado aquí) | ★ | Último push | Sucesor vivo verificado |` (**16**) y
+`| Plataforma (en fila aquí) | ★ | Último push | Consecuencia |` (**9**) — **51 líneas que son el
+informe del problema, contadas como el problema.** La causa es tratar *«la línea empieza por `|`»* como
+*«la línea recomienda»*. **La superficie real de arreglo son 73 líneas, no 82 ni 178.**
+
+### 2. 🥇 32 de las 73 **ya publicaban** más de 12 meses de parón, en la propia celda que recomendaba
+
+| Medida sobre las 73 filas de recomendación | N |
+|---|---|
+| Ya llevaban marca de archivado / abandono | **15** |
+| **Publicaban una fecha de push con > 12 meses de parón** | **32** |
+| No publicaban fecha ninguna | **24** |
+
+**El dato estaba impreso en la celda y nadie lo leyó.** `google/transitfeed` llevaba escrito
+*«último empuje 2022-09-28: histórico, no base»* **y seguía en la tabla de fundaciones**. Esto es peor
+que no tener el dato: es tenerlo, publicarlo y recomendar igual.
+
+### 3. Sucesores, **leídos de los bytes** — 10, y `161-G1` cerrada
+
+| Archivado | ★ | Sucesor vivo | Concesión **leída del fichero** | ★ |
+|---|---|---|---|---|
+| `apache/incubator-kie-optaplanner` | 3.509 | [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (`LICENSE.txt`, 11.358 B) | 1.915 |
+| ″ (segundo descendiente vivo) | — | [`kiegroup/optaplanner`](https://github.com/kiegroup/optaplanner) | **Apache-2.0** (11.358 B) | 501 |
+| [`osmdroid/osmdroid`](https://github.com/osmdroid/osmdroid) | 3.081 | [`maplibre/maplibre-native`](https://github.com/maplibre/maplibre-native) | **BSD-2-Clause** (`LICENSE.md`, 1.374 B) | 2.385 |
+| `apache/ofbiz` | 805 | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (11.906 B, rama `trunk`) | 1.194 |
+| `google/transitfeed` | 684 | [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (`LICENSE`, 11.327 B) | 440 |
+| `CUTR-at-USF/gtfs-realtime-validator` | 99 | [`MobilityData/gtfs-realtime-validator`](https://github.com/MobilityData/gtfs-realtime-validator) | **Apache-2.0** (620 B) ⚠️ **es FORK y la API dice `NOASSERTION`** | 69 |
+| `ryantenney/passkit4j` | 81 | [`alexandercerutti/passkit-generator`](https://github.com/alexandercerutti/passkit-generator) | **MIT** (`LICENSE`, 1.076 B) | 1.285 |
+| `duffelhq/duffel-api-python` | 20 | [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | **MIT** (1.062 B) — **sustitución de lenguaje, probado `DISTINTO`** | 61 |
+| `google/transit` *(no canónico)* | — | [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | **Apache-2.0** (11.328 B) — **probado `MISMO_REPO`** | 1.120 |
+| — *(complemento del plano GTFS)* | — | [`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs) | **Apache-2.0** (11.357 B) | 358 |
+
+✅ **`161-G1` QUEDA CERRADA.** `osmdroid/osmdroid` (3.081★, archivado, sin sucesor localizado en la 161)
+**sí tiene sustituto**: **MapLibre Native**, BSD-2-Clause leída de `LICENSE.md`, push 2026-12-30, y
+`platform/android/README.md` responde **200** con *«a library for embedding interactive map views …
+onto Android devices»* — **es de verdad la vista de mapa Android, no una pieza web que se le parece.**
+Migrada en `repos/foundations.md:5007` y `verticals/solutions.md:2898`.
+
+🔴 **Sin sucesor vivo, y dicho:** `jpsingleton/Huxley` → `jpsingleton/Huxley2` **también está archivado**
+(EUPL-1.2, push 2024-12-21). **El sucesor obvio estaba muerto también**, que es exactamente el error que
+una migración por parecido de nombre comete sin avisar.
+
+### 4. La prosa no acumula más repos muertos que las tablas — y la diferencia es **un repositorio**
+
+Barridos los **99 slugs que sólo viven en prosa** (catálogo 2.093; en fila de tabla 1.994), con
+`fork:true` incluido: **89 resueltos, 4 archivados = 4,5 %**, contra el **3,6 %** de las filas de tabla.
+
+🔑 **La cota se cumple por UN repositorio** (4 observados contra 3,2 esperados). **Se publica como lo que
+es: un empate, no un hallazgo.** Archivados en prosa:
+[`department-for-transport-BODS/reference-data-service`](https://github.com/department-for-transport-BODS/reference-data-service)
+(MIT, 2★), [`pengelana/VTL`](https://github.com/pengelana/VTL) (MIT, 1★),
+`GZCIM/ibge-mcp-server` (0★) y `transitive-bullshit/create-react-library` (**4.742★**, no es de viaje).
+**0 forks entre los 99: el agujero de forks está concentrado en las filas de tabla.**
+
 ## 2026-12-31 — pasada 161: 🥇🥇🥇 **La base permisiva que esta KB recomienda SÍ es permisiva entera — y una organización de GDS completa se apagó: `amadeus4dev`, 18 de 18 archivados**
 
 > **Serie de ruido #101.** Infraestructura y plataforma. Sobre sellado en `9476d7b` antes de la primera

@@ -394,7 +394,7 @@ reciente.** Lo que pasa es que no tiene forma de MCP, así que no aparece buscan
 | [public-transport/db-hafas](https://github.com/public-transport/db-hafas) | ISC | 81 | 2025-01-17 | Cliente HAFAS de DB. **Dormido ~22 meses**; reemplazado por `db-vendo-client`. | Solo referencia histórica |
 | [schildbach/public-transport-enabler](https://github.com/schildbach/public-transport-enabler) | **GPL-3.0** (`COPYING`, 32473B) | 456 | 2026-11-22 | El equivalente Java de `hafas-client`, con más redes cubiertas. Muy vivo. | Como servicio separado — **GPL-3.0, no se embebe** |
 | [hove-io/navitia](https://github.com/hove-io/navitia) | **AGPL-3.0** (`COPYING`, 34520B) | 456 | 2026-11-10 | Motor de planificación multimodal de grado operador (el que corre Île-de-France Mobilités). | Como servicio, nunca embebido |
-| [juliuste/interrail](https://github.com/juliuste/interrail) | ISC (`license`, 730B) | 34 | 2020-10-12 | Cliente de la API Interrail/Eurail: estaciones y rutas paneuropeas. **Dormido 6 años.** | No sin reescritura — se cita por ser el único del nicho |
+| [juliuste/interrail](https://github.com/juliuste/interrail) | ISC (`license`, 730B) | 34 | 2020-10-12 | Cliente de la API Interrail/Eurail: estaciones y rutas paneuropeas. **Dormido 6 años.** | No sin reescritura — se cita por ser el único del nicho 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 
 #### ⚠️ La licencia del endpoint: un tercer paso de diligencia, no un segundo
 
@@ -1547,7 +1547,7 @@ equivocarse genera responsabilidad**.
 | Repo | Licencia (bytes leídos) | ★ / forks | Último push | Para qué sirve en este plano |
 |---|---|---|---|---|
 | [google/or-tools](https://github.com/google/or-tools) | **Apache-2.0** (12.419 B) | 14.470★ / 2.570f | 2026-11-27 | CP-SAT: el motor con el que se resuelve de verdad un rostering con restricciones duras |
-| [apache/incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner) | **Apache-2.0** (16.989 B) | 3.512★ / 972f | 2026-07-14 | ⚠️ **Es un repo MOVIDO**: su propia descripción dice que OptaPlanner se trasladó a `incubator-kie-drools`. **El repo más estrellado del piso es un cartel de redirección** |
+| [apache/incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner) | **Apache-2.0** (16.989 B) | 3.512★ / 972f | 2026-07-14 | ⚠️ **Es un repo MOVIDO**: su propia descripción dice que OptaPlanner se trasladó a `incubator-kie-drools`. **El repo más estrellado del piso es un cartel de redirección** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) ⇒ **MIGRAR a [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver)** (Apache-2.0 leída en `LICENSE.txt`, 11.358 B; 1.915★; push 2026-12-28). También vivo: `kiegroup/optaplanner` (Apache-2.0, 501★). |
 | [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (11.358 B) | 1.886★ / 245f | **2026-11-28** | El sucesor vivo de OptaPlanner (fork de sus autores). Trae *quickstarts* de *employee scheduling* y rutas. **Push de ayer** |
 | [optapy/optapy](https://github.com/optapy/optapy) | **Apache-2.0** (11.357 B) | 307★ / 28f | 2023-10-02 | Binding Python de OptaPlanner. **Muerto hace tres años**: no es la vía Python |
 | [PyJobShop/PyJobShop](https://github.com/PyJobShop/PyJobShop) | **MIT** (1.065 B) | 181★ / 32f | 2026-08-14 | Programación con restricciones sobre OR-Tools para scheduling de producción; vivo |
@@ -2009,7 +2009,7 @@ Las otras colisiones medidas, porque cada una cuesta una hora si no está escrit
 | [beetlebugorg/chartplotter](https://github.com/beetlebugorg/chartplotter) | MIT (`LICENSE`, 1071 B) | 7★/0f | 2026-11-01 | Go | Hornea ENC de NOAA (S-57 o S-101) a portrayal S-101. Del mismo autor que `tile57`. |
 | [hoffmang9/enc-sync](https://github.com/hoffmang9/enc-sync) | Apache-2.0 (`LICENSE`, 11343 B) | 1★/0f | 2026-11-02 | Rust | Sincroniza cartas ENC de NOAA para OpenCPN con filtro por área. La pieza de actualización que las otras no traen. |
 | [Esri/nautical-chart-symbols](https://github.com/Esri/nautical-chart-symbols) | Apache-2.0 **en metadatos y sin archivo** en 4 ramas × 7 nombres | 21★/2f | 2025-01-30 | Lua | Simbología ENC para ArcGIS Maritime. Séptima forma de la puerta: declarada en metadatos, sin fichero. |
-| [pirpyn/pyAISm](https://github.com/pirpyn/pyAISm) | MIT (`LICENSE`, 1079 B) | 24★/7f | 2019-03-14 | Python | Decodificador AIS mínimo, **sin dependencias**. Parado hace siete años, pero AIVDM no cambió: sirve como lector de último recurso. |
+| [pirpyn/pyAISm](https://github.com/pirpyn/pyAISm) | MIT (`LICENSE`, 1079 B) | 24★/7f | 2019-03-14 | Python | Decodificador AIS mínimo, **sin dependencias**. Parado hace siete años, pero AIVDM no cambió: sirve como lector de último recurso. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [FATHOM5CORP/ais](https://github.com/FATHOM5CORP/ais) | MIT (`LICENSE`, 1092 B) | 21★/6f | 2019-01-02 | Go | Tipos y métodos AIS para *data science*. El único AIS en Go con licencia; parado hace casi ocho años. |
 | [sansastra/Anomaly-Detection](https://github.com/sansastra/Anomaly-Detection) | MIT | 36★/9f | 2021-06-13 | Python | Detección de **apagado del AIS** (on-off switching). La única anomalía AIS con licencia permisiva; la alternativa fuerte (`GeoTrackNet`, 173★) es `NOASSERTION`. |
 
@@ -2042,7 +2042,7 @@ abierta aparece sólo del lado del formato.
 | Repo | Licencia (byte-read) | ★ | `pushed_at` | Para qué sirve en este plano |
 |---|---|---|---|---|
 | [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0 — declarada SÓLO en el README; fichero `LICENSE` AUSENTE (probado 2 ramas × 9 nombres)** | **71** | 2026-09-14 | El modelo de datos del pasaporte de baterías del proyecto Battery Pass (WP4, Circulor GmbH). Es **el esquema** donde vive la capacidad, la química y la conformidad. ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
-| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** 11.504 B `33255181dfdb` | 50 | 2025-09-18 | Visor de pasaportes digitales de producto bajo gobernanza **Eclipse Tractus-X**. La única pieza del plano con custodio institucional. |
+| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** 11.504 B `33255181dfdb` | 50 | 2025-09-18 | Visor de pasaportes digitales de producto bajo gobernanza **Eclipse Tractus-X**. La única pieza del plano con custodio institucional. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [`aarushkx/batris-project`](https://github.com/aarushkx/batris-project) | **MIT** 1.069 B `1e5eaad05a91` — *Team Ascend* | 13 | 2026-09-10 | Trazabilidad y fiabilidad de batería para pasaporte de EV. Joven y permisivo. |
 | [`ODATANO/NIGHTPASS`](https://github.com/ODATANO/NIGHTPASS) | **AUSENTE — probada**, sin concesión en README | 10 | 2026-11-26 | App de consumidor del DPP del Reglamento (UE) 2023/1542, con servicio SAP CAP y tres niveles de divulgación. **Inservible como base.** |
 | [`astepe/sds_parser`](https://github.com/astepe/sds_parser) | **MIT** 1.066 B `23a86317e7c8` — *Aris Stepe, 2019* | **35** | 2023-10-04 | El repo **más estrellado con licencia permisiva** de toda la cadena DG/SDS. Extrae datos de hojas de seguridad. **Sin push desde 2023.** |
@@ -3107,7 +3107,7 @@ contenido, `wc -c < fichero` + `sha256sum` para licencias).
 |---|---|---|---|---|
 | [`anhanga-tech/simulador-sabre`](https://github.com/anhanga-tech/simulador-sabre) | MIT | 0 | 2026-09-06 | **Como especificación de interfaz, no como código.** Documenta que los SSR (`UMNR`, `VGML`, `WCHR`) «seguem o padrão IATA, válido para qualquer GDS». Un HTML sin dependencias: se lee en una tarde. |
 | [`AlanMFortunaR/PNRGOVParser`](https://github.com/AlanMFortunaR/PNRGOVParser) | Unlicense (1 211 B, `6b0382b16279`) | 0 | 2023-10-04 | **Sólo por el fixture.** `Examples/example1.pnr` son 97 líneas de PNRGOV EDIFACT real con `SSR+DOCS`, `SSR+INFT`, `SSR+BSCT`, `FQTV`, `FQTS`. Dominio público, así que el fixture es reutilizable sin condiciones. No hay parser que heredar. |
-| [`apostille-me/apme-api`](https://github.com/apostille-me/apme-api) | MIT (1 069 B, `2fe55bdfa333`) | 0 | 2026-09-30 | **La única base permisiva viva y con fuentes del plano adyacente** (61 ficheros, Rust). Es la pieza de *legalización* del documento notarial para que cruce fronteras — y **no sabe nada de menores** (grep literal: 0). Hueco de producto, no de tecnología. |
+| [`apostille-me/apme-api`](https://github.com/apostille-me/apme-api) | MIT (1 069 B, `2fe55bdfa333`) | 0 | 2026-09-30 | **[medido 2026-11-23] La única base permisiva viva y con fuentes del plano adyacente** (61 ficheros, Rust). Es la pieza de *legalización* del documento notarial para que cruce fronteras — y **no sabe nada de menores** (grep literal: 0). Hueco de producto, no de tecnología. |
 | [`massimosbarbaro/unaccompanied-minors-monitoring-db`](https://github.com/massimosbarbaro/unaccompanied-minors-monitoring-db) | MIT (1 073 B, `8dff3ea002fb`) | 0 | 2026-10-15 | **Como modelo de datos.** `docs/schema.md` y 132 ficheros de formularios exportados; trae `CITATION.cff` y `.zenodo.json`, así que está pensado para citarse. El motor es **MS Access** (`database/MSNA.accdb`): el esquema es el activo, el runtime no. |
 | [`resolvists/pfa_gl_minor_travel_authorization_letter`](https://github.com/resolvists/pfa_gl_minor_travel_authorization_letter) | AGPL-3.0 raíz (34 523 B, `8486a10c4393`) + **GPL-3.0 en `en/`** (35 106 B, `59fe68519eb3`) | 0 | 2026-07-22 | **Como diseño del documento, no como dependencia.** Plantilla LaTeX parametrizada (`variables.tex`). Con dos copyleft contradictorios en dos rutas, importarlo es un riesgo innecesario: leer la estructura y escribir la propia. Patrón 37 de este KB. |
 
@@ -3150,7 +3150,7 @@ que el deber exige —el certificado— **no tiene esquema abierto en ninguna re
 | [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | MIT (1 087 B, `165b16f08276`) | 96 | **2025-04-02** | **La pieza clave y la más frágil**: vóxeles sobre IFC con **análisis de distancia de evacuación** — justo la aritmética que pide NFPA 101 cap. 28, el NFTC 203 coreano y el GB 55037-2022 chino. MIT, reutilizable sin condiciones, y **~20 meses sin push**. Riesgo de mantenimiento, no de licencia. |
 | [`opensourceBIM/BIMserver`](https://github.com/opensourceBIM/BIMserver) | **AGPL-3.0** (34 520 B, `76a97c878c9c`) | 1 783 | 2026-03-13 | Servidor de modelos. **Decisión de arquitectura: AGPL alcanza el uso en red**, así que exponerlo como SaaS a un cliente obliga a liberar el servicio. Para un encargo cerrado, descartar o aislar por proceso. |
 | [`MariaLysiukq/ifc_checker`](https://github.com/MariaLysiukq/ifc_checker) | MIT (1 069 B, `f679d81d0619`) | 0 | 2026-11-16 | Validador de salud IFC + COBie con **arquitectura de plugins para reglas**. Permisivo, vivo y pensado para que le cuelguen reglas: **el punto de enganche limpio de todo el plano.** |
-| [`iaac-maai/structure_compliance_check`](https://github.com/iaac-maai/structure_compliance_check) | **Apache-2.0 canónico** (11 357 B, `c71d239df917`; normalizado `283ea6cc2997`) | 1 | 2026-02-19 | Precedente de chequeo normativo sobre CTE español. Vale como **patrón de implementación**, no como motor. |
+| [`iaac-maai/structure_compliance_check`](https://github.com/iaac-maai/structure_compliance_check) | **Apache-2.0 canónico** (11 357 B, `c71d239df917`; normalizado `283ea6cc2997`) | 1 | 2026-02-19 | Precedente de chequeo normativo sobre CTE español. Vale como **patrón de implementación**, no como motor. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [`osama-ata/Awesome-AECO`](https://github.com/osama-ata/Awesome-AECO) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Índice curado de herramientas AECO. **CC0 = dominio público**, así que la lista se puede incorporar como dato. Vivo por `ls-remote`, **422 en `search/repositories`**. |
 
 ### Lo que NO existe, medido y no supuesto
@@ -3696,7 +3696,7 @@ prohibición expresa de uso comercial.** El substrato se consume **por API, no p
 | camply | [juftin/camply](https://github.com/juftin/camply) | **MIT** canónico (`fe2a9817987f`) | 240 ficheros. **La base de facto.** Proveedores múltiples, reintentos con backoff exponencial (`RETRY_API_MULTIPLIER`, `RETRY_MAX_API_ATTEMPTS: 10`), notificaciones. ⛔ **credencial compartida embebida** | 657 |
 | recreation-gov-campsite-checker | [banool/recreation-gov-campsite-checker](https://github.com/banool/recreation-gov-campsite-checker) | **Apache-2.0** canónico (`0ffddef9e48f`) | 22 ficheros. Implementación mínima y legible: **el mejor material de LECTURA del plano**; parado desde 2024-08 | 362 |
 | opencamp cli | [opencamp-hq/cli](https://github.com/opencamp-hq/cli) | **MIT** canónico | 16 ficheros, vivo (2026-10-24). El más pequeño que sigue mantenido | 22 |
-| recgov_daemon | [rmjacobson/recgov_daemon](https://github.com/rmjacobson/recgov_daemon) | **MIT** canónico | 9 ficheros. **El patrón de demonio**: conjunto variable de sitios, consulta periódica | 6 |
+| recgov_daemon | [rmjacobson/recgov_daemon](https://github.com/rmjacobson/recgov_daemon) | **MIT** canónico | 9 ficheros. **El patrón de demonio**: conjunto variable de sitios, consulta periódica | 6 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | Campertron | [ShaunAnthonyHathaway/Campertron](https://github.com/ShaunAnthonyHathaway/Campertron) | **MIT** canónico | 883 ficheros, **commit de hoy**. El más activo | 4 |
 
 ### Nivel 2 — la capa agentic y la capa de pago, que tienen UNA pieza cada una
@@ -4432,7 +4432,7 @@ la sonda de 404 + testigo. Enumerar el árbol prueba la ausencia; 404 repetidos 
 | [`amadeus4dev/amadeus-node`](https://github.com/amadeus4dev/amadeus-node) | ✅ MIT · 1.085 B · 859 ch · off 5,5% · `eaf9b7a559ea` | **225** | 2025-02-19 | 🔴 **true** |
 | [`amadeus4dev/amadeus-java`](https://github.com/amadeus4dev/amadeus-java) | ✅ MIT · 1.092 B · 859 ch · off 5,5% · `eaf9b7a559ea` | 111 | 2025-01-13 | 🔴 **true** |
 | [`amadeus4dev/amadeus-ruby`](https://github.com/amadeus4dev/amadeus-ruby) | ✅ MIT · 1.092 B · 859 ch · off 5,5% · `eaf9b7a559ea` | n/d (422) | n/d | 🔴 **true** (vía UI/API) |
-| [`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) | MIT (badge) | 20 | 2024-09-09 | 🔴 **true** |
+| [`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) | MIT (badge) | 20 | 2024-09-09 | 🔴 **true** ⇒ **SUSTITUCIÓN DE LENGUAJE, no migración:** [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) (MIT leída, 1.062 B; 61★) es el ÚNICO SDK vivo de los cinco. **Probado `DISTINTO` por HEAD: no es el mismo repositorio renombrado.** |
 | [`duffelhq/duffel-api-ruby`](https://github.com/duffelhq/duffel-api-ruby) | MIT (badge) | 6 | 2024-09-09 | 🔴 **true** |
 | [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ MIT · **1.062 B** · 859 ch · off 3,6% · `eaf9b7a559ea` | 61 | **2026-12-04** | 🟢 false — **el único vivo** |
 
@@ -4914,9 +4914,9 @@ se puede republicar el contenido, se republica el CONTINENTE.**
 
 | Repo | Licencia (por bytes) | ★ | Push | Qué cimenta |
 |---|---|---|---|---|
-| [svoop/aixm](https://github.com/svoop/aixm) | **MIT**, `LICENSE.txt` 1.068 B / `c7d5bd200895` | **6** | 2026-03-02 | Implementación de **AIXM** y **OFMX** en Ruby. **El cimiento del plano: convierte publicación aeronáutica en objetos.** |
-| [svoop/aipp](https://github.com/svoop/aipp) | **MIT**, `LICENSE.txt` 1.068 B / `c7d5bd200895` | **14** | 2026-03-02 | *Parser* de publicaciones AIP → AIXM/OFMX. **Es la tubería que ataca el problema real: el AIP se publica en PDF.** |
-| [svoop/notam](https://github.com/svoop/notam) | **MIT**, `LICENSE.txt` 1.078 B / `4f5310cc7554` | **22** | 2026-03-02 | *Parser* de NOTAM. **El mismo autor cubre las tres capas del plano — esquema, publicación y aviso— con licencia uniforme.** |
+| [svoop/aixm](https://github.com/svoop/aixm) | **MIT**, `LICENSE.txt` 1.068 B / `c7d5bd200895` | **6** | 2026-03-02 | Implementación de **AIXM** y **OFMX** en Ruby. **El cimiento del plano: convierte publicación aeronáutica en objetos.** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
+| [svoop/aipp](https://github.com/svoop/aipp) | **MIT**, `LICENSE.txt` 1.068 B / `c7d5bd200895` | **14** | 2026-03-02 | *Parser* de publicaciones AIP → AIXM/OFMX. **Es la tubería que ataca el problema real: el AIP se publica en PDF.** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
+| [svoop/notam](https://github.com/svoop/notam) | **MIT**, `LICENSE.txt` 1.078 B / `4f5310cc7554` | **22** | 2026-03-02 | *Parser* de NOTAM. **El mismo autor cubre las tres capas del plano — esquema, publicación y aviso— con licencia uniforme.** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [devladpopov/aixm-parser](https://github.com/devladpopov/aixm-parser) | **MIT**, `LICENSE` 1.067 B / `5b6dd7b835d0` | **6** | 2026-09-09 | *Parser* TypeScript de **AIXM 5.1.1** con modelo temporal y geometría GML. **El más nuevo y el único con modelo temporal.** |
 | [jlmcgraw/processFaaData](https://github.com/jlmcgraw/processFaaData) | **GPL-3.0**, `LICENSE` 35.149 B / `3972dc9744f6` | **34** | 2026-06-17 | Convierte el **NASR** de la FAA (ciclo de 28 días) en SQLite. 🥇 **El cimiento del lado ABIERTO, y es el control que refuta `R56-2`.** |
 | [faa-swim/fns-client](https://github.com/faa-swim/fns-client) | **Apache-2.0**, `LICENSE` 11.357 B / `c71d239df917` | **27** | 2024-03-28 | Cliente JMS del **Federal NOTAM System** sobre SWIM. 🥇 **Lo publica el propio regulador, con licencia permisiva.** |
@@ -5004,7 +5004,7 @@ Todas las filas **leídas por bytes** (`git clone --depth 1 --no-checkout` + `ls
 | [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | BSD-2-Clause | 8.291 | Motor de ruteo en C++. **La salida permisiva** frente a Nominatim (GPL-3.0) |
 | [gboeing/osmnx](https://github.com/gboeing/osmnx) | MIT | 5.935 | Descarga, modela y analiza redes de calles desde OSM. **Permisivo y de referencia académica** |
 | [osm-search/Nominatim](https://github.com/osm-search/Nominatim) | GPL-3.0 | 4.593 | El geocodificador canónico. **GPL ⇒ se sirve como servicio aparte, no se enlaza** |
-| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | Apache-2.0 | 3.081 | Herramientas OSM para Android. **La opción permisiva en móvil** |
+| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | Apache-2.0 | 3.081 | Herramientas OSM para Android. **La opción permisiva en móvil** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) ⇒ **MIGRAR a [`maplibre/maplibre-native`](https://github.com/maplibre/maplibre-native)** (BSD-2-Clause leída en `LICENSE.md`, 1.374 B; 2.385★; push 2026-12-30; `platform/android/` confirmado). **Cierra `161-G1`.** |
 | [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap) | NOASSERTION | 6.709 | Alojamiento de mapas libre con estilos propios. 🔴 **Badge sin resolver: léanse los bytes antes de prometer nada** |
 | [tilemill-project/tilemill](https://github.com/tilemill-project/tilemill) | BSD-3-Clause | 3.144 | Estudio de diseño cartográfico |
 | [streetcomplete/StreetComplete](https://github.com/streetcomplete/StreetComplete) | GPL-3.0 | 5.192 | Editor de OSM para Android/iOS. **Producto, no librería** |
@@ -5320,9 +5320,9 @@ en su propia lista de *medido y no virgen*).
 | [`swagger-api/swagger-ui`](https://github.com/swagger-api/swagger-ui) | ✅ **Apache-2.0** (insignia) | 29.115 | `main` | Render de la especificación. Acepta ambos peldaños. |
 | [`OpenAPITools/openapi-generator`](https://github.com/OpenAPITools/openapi-generator) | ✅ **Apache-2.0** (insignia) | 26.903 | `master` | Genera SDK desde el contenedor. **Es la pieza que paga el precio de un catálogo en dos peldaños.** |
 | [`Redocly/redoc`](https://github.com/Redocly/redoc) | ✅ **MIT** (insignia) | 26.062 | `main` | Documentación de referencia desde OpenAPI/Swagger. |
-| [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | ✅ **MIT** · 1.085 B · `2a000f317ab8` (**2018**) | 261 | `master` | Cliente de las APIs *Self-Service*. **Mismo dueño que el corpus y CUERPO DE LICENCIA DISTINTO** — ver `R65-3`. |
-| [`amadeus4dev/amadeus-node`](https://github.com/amadeus4dev/amadeus-node) | ✅ **MIT** · 1.085 B · `2a000f317ab8` (**2018**) | 225 | `master` | Cliente Node. Byte-idéntico al de Python. |
-| [`amadeus4dev/amadeus-java`](https://github.com/amadeus4dev/amadeus-java) | ✅ **MIT** · 1.092 B · `ffbb9a8778bf` (**2017**) | 111 | `master` | Cliente Java. Byte-idéntico **al del corpus**, no al de Python. |
+| [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | ✅ **MIT** · 1.085 B · `2a000f317ab8` (**2018**) | 261 | `master` | Cliente de las APIs *Self-Service*. **Mismo dueño que el corpus y CUERPO DE LICENCIA DISTINTO** — ver `R65-3`. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
+| [`amadeus4dev/amadeus-node`](https://github.com/amadeus4dev/amadeus-node) | ✅ **MIT** · 1.085 B · `2a000f317ab8` (**2018**) | 225 | `master` | Cliente Node. Byte-idéntico al de Python. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
+| [`amadeus4dev/amadeus-java`](https://github.com/amadeus4dev/amadeus-java) | ✅ **MIT** · 1.092 B · `ffbb9a8778bf` (**2017**) | 111 | `master` | Cliente Java. Byte-idéntico **al del corpus**, no al de Python. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ **MIT** · 1.062 B · `af09b8f51184` | 61 | `main` | Cliente oficial de Duffel (emisor EMEA, Reino Unido). |
 | [`airheartdev/duffel`](https://github.com/airheartdev/duffel) | ✅ **Apache-2.0** · 11.358 B · `cfc7749b96f6` | 15 | `main` | Cliente Go de Duffel, de **tercero**, con concesión de patente. |
 | [`OAI/sig-travel`](https://github.com/OAI/sig-travel) | 🔴 **SIN FICHERO DE LICENCIA** | 10 | `main` | El grupo de trabajo de viaje **de la propia OpenAPI Initiative**. **Se lee, NO se importa.** |
@@ -5610,7 +5610,7 @@ copyleft entero).** Toda fila verificada con `git ls-remote --symref` después d
 | --- | --- | --- | --- | --- | --- |
 | [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) | **1.880** | **CC0-1.0** | — | `master` | el índice del vertical: APIs, datasets, software y research de transporte |
 | [`public-transport/transitous`](https://github.com/public-transport/transitous) | **795** | 🔴 **CORREGIDA EN SU SITIO POR LA 142: «ninguna (insignia `NONE`)» es FALSO y la insignia no es el canal.** Declara por **REUSE**: `REUSE.toml` **200** y **cinco** `LICENSES/*.txt` **200** en `main` (`MIT`, `Apache-2.0`, `GPL-3.0-or-later`, `AGPL-3.0-or-later`, `CC0-1.0`). 🔑 **Y el CÓDIGO es `AGPL-3.0-or-later`**, leído de la cabecera SPDX de `src/metadata.py`, **no `MIT`** — ver `Patrón 297`. | Python/Lua | `main` (re-resuelta hoy con `ls-remote --symref`) | enrutamiento de transporte público libre y federado; **importable sólo como SERVICIO SEPARADO: enlazar el código obliga a publicar el fuente** |
-| [`google/transitfeed`](https://github.com/google/transitfeed) | **684** | **Apache-2.0** | Python | `master` | lectura/validación/escritura de GTFS. ⚠️ **último empuje 2022-09-28: histórico, no base** |
+| [`google/transitfeed`](https://github.com/google/transitfeed) | **684** | **Apache-2.0** | Python | `master` | lectura/validación/escritura de GTFS. ⚠️ **último empuje 2022-09-28: histórico, no base** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) ⇒ **MIGRAR a [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator)** (Apache-2.0 leída en `LICENSE`, 11.327 B; 440★; push 2026-12-29). |
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **654** | **MIT** | C++ | `master` | enrutamiento multimodal + geocodificación + teselas; **la base MIT más seria del plano** |
 | [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) | **506** | **MIT** | TypeScript | `main` | importar, validar, consultar y exportar GTFS Schedule y Realtime a SQLite/PostgreSQL/MySQL |
 | [`MobilityData/gtfs-realtime-bindings`](https://github.com/MobilityData/gtfs-realtime-bindings) | **446** | **Apache-2.0** | JavaScript | `master` | bindings generados del `.proto` de GTFS-Realtime para varios lenguajes |
@@ -6067,7 +6067,7 @@ un estudio debe saber **antes de elegir**:
 
 | Si necesitas… | Empieza por | Licencia **por bytes** | Por qué, y qué te ata |
 |---|---|---|---|
-| **Decodificar ACARS** | [`TLeconte/acarsdec`](https://github.com/TLeconte/acarsdec) | **LGPL-2.0, sólo en cabeceras de fuente** | **384★, fila 1 del plano.** 🥇 **La insignia dice «sin licencia» y es FALSO: es LGPL-2.0 y SE PUEDE ENLAZAR.** Un estudio que lea la insignia descarta el mejor punto de partida que existe |
+| **Decodificar ACARS** | [`TLeconte/acarsdec`](https://github.com/TLeconte/acarsdec) | **LGPL-2.0, sólo en cabeceras de fuente** | **384★, fila 1 del plano.** 🥇 **La insignia dice «sin licencia» y es FALSO: es LGPL-2.0 y SE PUEDE ENLAZAR.** Un estudio que lea la insignia descarta el mejor punto de partida que existe 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | …pero con fichero de licencia explícito | [`f00b4r0/acarsdec`](https://github.com/f00b4r0/acarsdec) | **GPL-2.0** (17.895 B) | *Fork* mantenido **más estricto que el original**: pasa de LGPL a GPL plana ⇒ **enlazar deja de ser libre** |
 | **Decodificar VDL Mode 2** | [`szpajder/dumpvdl2`](https://github.com/szpajder/dumpvdl2) | **GPL-3.0** (35.147 B) | 266★; el decodificador VDL-2 de referencia. El token `vdl2` (26 repos, máximo 1★) **no lo encuentra**: hay que saber el nombre |
 | **Interpretar *payloads*** | [`szpajder/libacars`](https://github.com/szpajder/libacars) | **MIT** (1.076 B) | **La única pieza PERMISIVA del núcleo ACARS.** Mismo autor que `dumpvdl2` y **licencia distinta**: el autor eligió por capa — librería permisiva, aplicación copyleft |
@@ -6264,7 +6264,7 @@ que arrancan en fechas distintas), **aparecería al menos una lista mantenida en
 
 | Repo | Licencia | ★ | Empujado | Qué es |
 |---|---|---:|---|---|
-| [cre8/eudi-hub-monitor](https://github.com/cre8/eudi-hub-monitor) | **Apache-2.0** canónica | 0 | **2026-12-23** | **Rastreador, buscador y estadísticas** del registro de transparencia de partes usuarias |
+| [cre8/eudi-hub-monitor](https://github.com/cre8/eudi-hub-monitor) | **Apache-2.0** canónica | 0 | **2026-12-23** | **Rastreador, buscador y estadísticas** del registro de transparencia de partes usuarias 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer](https://github.com/jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer) | 🔴 **SIN CONCESIÓN** | 0 | 2026-12-17 | Visor y **export CSV** del registro **alemán**, al día, **no oficial** |
 
 ⇒ 📌 **`63-R3` de `retail` («el código abierto aparece donde la regla es una ENUMERACIÓN QUE SE MUEVE, no donde
@@ -6741,10 +6741,10 @@ cuerpo con 20 grafías × 2 ramas** (obligación 87):
 | [etalab/transport-profil-netex-fr](https://github.com/etalab/transport-profil-netex-fr) | 🔴 **SIN CONCESIÓN** (40 sondas) | 27 | 2026-12-24 | el **perfil NeTEx francés**, publicado por el Estado | 🔴 **no se puede usar** |
 | [etalab/netex-france-formation](https://github.com/etalab/netex-france-formation) | 🔴 **SIN CONCESIÓN** (40 sondas) | 10 | 2026-05-14 | formación en NeTEx **financiada por la DGITM** | 🔴 **no se puede usar** |
 | [BISONNL/NeTEx-NL](https://github.com/BISONNL/NeTEx-NL) | 🔴 **SIN CONCESIÓN** (40 sondas) | 11 | 2026-12-01 | el **perfil neerlandés** | 🔴 **no se puede usar** |
-| [TransmodelEcosystem/NeTEx-Profile-EPIP](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 🔴 **SIN CONCESIÓN** (40 sondas) | 12 | 2026-05-03 | XSD del perfil europeo EPIP (NeTEx v1.3.1) | 🔴 **no se puede usar** |
+| [TransmodelEcosystem/NeTEx-Profile-EPIP](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 🔴 **SIN CONCESIÓN** (40 sondas) | 12 | 2026-05-03 | XSD del perfil europeo EPIP (NeTEx v1.3.1) | 🔴 **no se puede usar** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [oeg-upm/transmodel-ontology](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **SIN CONCESIÓN** (40 sondas) | 13 | 2021-02-17 | ontología de Transmodel | 🔴 **no**, y además **5 años sin push** |
 | [public-transport/european-transport-feeds](https://github.com/public-transport/european-transport-feeds) | 🔴 **SIN CONCESIÓN** (40 sondas) | 60 | 2023-11-09 | la web «lista de feeds europeos de transporte» | 🔴 **no**, y **3 años sin push** |
-| [nick-knowles/NeTEx-XML](https://github.com/nick-knowles/NeTEx-XML) | **GPL-3.0 de CEN** (32.557 B, `e6291d7c4a87`) | 10 | 2017-03-28 | copia del XML Schema de NeTEx | 🔴 **no**, y **9 años sin push** |
+| [nick-knowles/NeTEx-XML](https://github.com/nick-knowles/NeTEx-XML) | **GPL-3.0 de CEN** (32.557 B, `e6291d7c4a87`) | 10 | 2017-03-28 | copia del XML Schema de NeTEx | 🔴 **no**, y **9 años sin push** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [dbinfrago/openstation-docs](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (11.344 B, `21a84bedec7f`, medido 2026-12-31) | 39 | 2026-11-30 | **documentación** del modelo NeTEx de la API OpenStation de DB InfraGO | ✅ **como especificación**: es el único permisivo del plano |
 
 **Las otras 18 de las 34 filas NO SON DEL PLANO:** `Pennyw0rth/NetExec` (**6.173★, una herramienta de
@@ -6955,7 +6955,7 @@ tabla**. 🔑 **La línea 42 de este fichero lleva pasadas diciendo que la norma
 | Repo | Licencia (LEÍDA) | Stars | Último push | Por qué importa | ¿Base para AI? |
 |---|---|---:|---|---|---|
 | [MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.327 B vía `master:LICENSE`) | 439 | 2026-12-23 | El validador canónico de GTFS, del mismo cuerpo que mantiene el catálogo mundial. **Si un pipeline ingiere feeds, esto es la puerta de calidad, y es permisivo** | Sí — tool de validación para un agente de ingesta |
-| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (11.906 B vía `master:LICENSE`) | 1.192 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso entra:** las ocho consultas confirman por enésima vez que **no existe un ERP de travel open source permisivo**, y OFBiz es la base genérica sobre la que construirlo sin copyleft | Sí — back-office de agencia/tour operador bajo licencia que admite módulos cerrados |
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (11.906 B vía `master:LICENSE`) | 1.192 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso entra:** las ocho consultas confirman por enésima vez que **no existe un ERP de travel open source permisivo**, y OFBiz es la base genérica sobre la que construirlo sin copyleft | Sí — back-office de agencia/tour operador bajo licencia que admite módulos cerrados 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** (18.657 B vía `main:LICENSE.txt`) | 204 | 2026-12-28 | Directorio abierto de feeds y operadores. **Uno de los CUATRO catálogos de los que se compone el censo de 17.079 registros** | Como DATOS, no como código — CC-BY obliga atribución ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [munimtechnologies/gtfs-world-expiry](https://github.com/munimtechnologies/gtfs-world-expiry) | **Apache-2.0** (11.357 B vía `main:LICENSE`) | 0 | 2026-11-27 | Mide la CADUCIDAD de los feeds del mundo: `feed_end_date`, `days_left`, clase de expiración, sobre 3.615 feeds | 🔴 **Como detector de obsolescencia, SÍ. Como censo de feeds, NO — ver abajo** |
 | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | 🔴 **AGPL-3.0** (34.523 B vía `main:LICENSE.txt`) | 1 | 2026-12-28 | **El censo de verdad: 17.079 registros, 8.420 feeds, 6.958 con URL descargable, con `country_code`, `bbox`, `state` y contenido verificado.** Unión de 4 catálogos (`md` 6.869 · `tl` 5.013 · `transitous` 3.944 · `ntd` 1.253) | 🔴 **Como DATOS sí; el CÓDIGO es AGPL-3.0 — copyleft de red.** Los datos llevan su propia atribución por catálogo (CC-BY-4.0 · CC0-1.0 · dominio público EE. UU.) ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
@@ -7545,12 +7545,12 @@ REPOSITORIOS DE CÓDIGO**, y una consulta de dato etiquetado es una consulta dis
 | Corpus / dataset | Repo | Licencia **leída del fichero** | Por qué es cimiento | Región del artefacto |
 |---|---|---|---|---|
 | **ATIS** | `github.com/howl-anderson/ATIS_dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **El benchmark canónico de NLU de vuelos** (*Airline Travel Information System*): intención + *slot filling* sobre consultas de vuelo. Es el conjunto contra el que se mide cualquier parser de petición de viaje | Global |
-| **Frames** | `github.com/Maluuba/frames` | ✅ **MIT** · 1.131 B · `331e739440e7` · `master/LICENSE.txt` | 🥇 **Diálogo orientado a objetivo para RESERVA de viaje**, con estado de diálogo anotado. Es el corpus que permite evaluar un agente que *negocia* el viaje, no sólo que lo busca | Global |
+| **Frames** | `github.com/Maluuba/frames` | ✅ **MIT** · 1.131 B · `331e739440e7` · `master/LICENSE.txt` | 🥇 **Diálogo orientado a objetivo para RESERVA de viaje**, con estado de diálogo anotado. Es el corpus que permite evaluar un agente que *negocia* el viaje, no sólo que lo busca | Global 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | **Skytrax reviews** | `github.com/quankiquanki/skytrax-reviews-dataset` | ✅ **CC0** · 6.556 B · `6a1ee543e528` · `master/LICENSE` | Reseñas de **aerolínea, aeropuerto, asiento y lounge** de Skytrax. **CC0 = dominio público**: es el corpus de reseñas de aviación más usable que hay en este estrato | Global |
 | **IndoHotelABSA** | `github.com/robotumbel/IndoHotelABSA` | ✅ **MIT** · 1.290 B · `7a3e9adaddd4` · `main/LICENSE` | **Primer benchmark a gran escala de ABSA (sentimiento por aspecto) hotelero en INDONESIO.** Cinco autores firmados en el propio fichero de licencia | **APAC** |
 | **AFRD** (reseñas falsas árabes) | `github.com/qandos-git/AFRD-arabic-fake-reviews-dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **Primer conjunto patrón-oro de detección de reseña falsa en ÁRABE**, tres dominios. 🔴 **Sin concesión no es usable, y es exactamente el corpus que un engagement de EMEA necesitaría** | **EMEA** |
 | **Chinese-Muslim-Travel** | `github.com/salaamalykum/Chinese-Muslim-Travel` | 🔴 **«MIT» de 45 B SIN PÁRRAFO OPERATIVO — NO CONCEDE NADA** · `3c55a9a28a9f` · `main/LICENSE` | Corpus RAG de viaje musulmán en chino nativo, sin traducir. **Ver el hallazgo de abajo: esta fila es la que destapó la concesión vacía** | **APAC** |
-| **tesseractMRZ** | `github.com/DoubangoTelecom/tesseractMRZ` | ✅ **BSD-3-Clause** · 1.523 B · `2b43756e513c` · `master/LICENSE` | Lectura de **MRZ de pasaporte** (zona legible por máquina) con Tesseract. Conecta el estrato de datos con el **plano de identidad del viajero** que esta KB ya publica | Global |
+| **tesseractMRZ** | `github.com/DoubangoTelecom/tesseractMRZ` | ✅ **BSD-3-Clause** · 1.523 B · `2b43756e513c` · `master/LICENSE` | Lectura de **MRZ de pasaporte** (zona legible por máquina) con Tesseract. Conecta el estrato de datos con el **plano de identidad del viajero** que esta KB ya publica | Global 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | **Tcomp** | `github.com/ellisp/Tcomp-r-package` | ⚠️ **GPL-3.0** · 35.141 B · `589ed823e9a8` · `master/LICENSE` | Los **datos de la Tourism Forecasting Competition**: 1.311 series de demanda turística. Es el conjunto de referencia de *forecasting* del vertical. **Copyleft: no forkear dentro de un entregable cerrado** | Global |
 | **turkey-travel-places** | `github.com/Small-Voyage/turkey-travel-places` | ⚠️ **CC-BY-4.0** · 18.657 B · `9ba9550ad484` · `main/LICENSE` | Catálogo de lugares de viaje de Turquía. **CC-BY-4.0 obliga a ATRIBUIR**, lo cual es viable en un producto pero hay que diseñarlo | **EMEA** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | **TRIP(U)** | `github.com/jc-datarchitect/trip-u` | ✅ **MIT** · 1.085 B · `848a39d0b840` · `main/LICENSE` | Recomendación de viaje por emoción, **con patrón-oro propio incluido**. Pequeño, pero trae su conjunto de evaluación, que es justo lo que falta en este estrato | Global |
@@ -7939,7 +7939,7 @@ esta KB tenía **2 de los 16 artefactos reales** que las dos agujas devuelven.
 | Repo | Licencia (verificada) | Stars | Último push | Por qué importa | ¿Base para AI? |
 |------|----------------------|-------|-------------|-----------------|----------------|
 | [openTdataCH/ojp-demo-app-src](https://github.com/openTdataCH/ojp-demo-app-src) | **MIT** (`LICENSE.txt`@main, 1.121 B) | 20 | 2026-12-11 | GUI de referencia de OJP: el ejemplo ejecutable de cómo se arma una petición | ✅ el mejor punto de entrada al protocolo |
-| [andaryjo/trias-client](https://github.com/andaryjo/trias-client) | **ISC** (`LICENSE.md`@main, 720 B) | 21 | 2023-10-10 | Cliente Node.js ligero de APIs TRIAS | ✅ envoltorio directo para una herramienta de agente |
+| [andaryjo/trias-client](https://github.com/andaryjo/trias-client) | **ISC** (`LICENSE.md`@main, 720 B) | 21 | 2023-10-10 | Cliente Node.js ligero de APIs TRIAS | ✅ envoltorio directo para una herramienta de agente 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [openTdataCH/ojp-ios](https://github.com/openTdataCH/ojp-ios) | **MIT** (`LICENSE`@main, 1.122 B) | 10 | 2026-11-03 | SDK de OJP para iOS/Apple | ⚠️ cliente nativo, no servidor |
 | [openTdataCH/ojp-js](https://github.com/openTdataCH/ojp-js) | **MIT** (`LICENSE`@main, 1.068 B) | 7 | 2026-12-04 | SDK JavaScript de OJP | ✅ el que se enchufa a una capa MCP |
 | [JonasJoKuJonas/homeassistant-trias](https://github.com/JonasJoKuJonas/homeassistant-trias) | **MIT** (`LICENSE`@main, 1.062 B) | 7 | **2026-12-18** | Salidas en tiempo real vía TRIAS, integrado en Home Assistant | ✅ ejemplo vivo de TRIAS → herramienta |
@@ -7956,7 +7956,7 @@ esta KB tenía **2 de los 16 artefactos reales** que las dos agujas devuelven.
 |---|---|---|
 | [VDVde/OJP](https://github.com/VDVde/OJP) | **CEN/TS 17118:2017**, la norma | 🔴 **NINGUNA** |
 | [VDVde/TRIAS](https://github.com/VDVde/TRIAS) | **VDV 431-2**, la norma | 🔴 **NINGUNA** |
-| [openmove/ojp-middleware](https://github.com/openmove/ojp-middleware) | OJP → OpenTripPlanner | 🔴 **NINGUNA** |
+| [openmove/ojp-middleware](https://github.com/openmove/ojp-middleware) | OJP → OpenTripPlanner | 🔴 **NINGUNA** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 
 🔑 **Quinto caso del mismo patrón en dos pasadas** (con `openTdataCH/siri-sx` y
 `hfjelstad/Profile_Documentation_SIRI` de la 109): **el emisor de la norma publica en abierto y NO concede;
@@ -8137,7 +8137,7 @@ Sólo una aguja trae. ⇒ `Patrón 180`.
 | [`tutu-wallet/passes-android`](https://github.com/tutu-wallet/passes-android) | **Apache-2.0** (`main/LICENSE`) | 197 | **2026-12-23** | **Núcleo de manejo de pases**: parseo PKPASS **y verificación de firma**. Activo. | 🥇 Sí — es el que VALIDA |
 | [`alvinbaena/passkit`](https://github.com/alvinbaena/passkit) | **MIT** (`master/LICENSE`) | 121 | 2026-08-19 | Crea pases de Apple Wallet en **Go**. | Sí — servicio de emisión |
 | [`tomasmcguinness/dotnet-passbook-validator`](https://github.com/tomasmcguinness/dotnet-passbook-validator) | **MIT** (`master/LICENSE`) | 109 | 2026-10-22 | **Comprueba la validez** de un `.pkpass`: firma y contenido contra el certificado. | 🥇 Sí — control de admisión |
-| [`ryantenney/passkit4j`](https://github.com/ryantenney/passkit4j) | **Apache-2.0** (`master/LICENSE`) | 81 | 2022-01-15 | Generador en **Java**. ⚠️ sin push desde 2022. | Sí, con reserva |
+| [`ryantenney/passkit4j`](https://github.com/ryantenney/passkit4j) | **Apache-2.0** (`master/LICENSE`) | 81 | 2022-01-15 | Generador en **Java**. ⚠️ sin push desde 2022. | Sí, con reserva 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [`devartis/passbook`](https://github.com/devartis/passbook) | **MIT** (`master/LICENSE.txt`) | 297 | 2023-12-31 | Librería **Python** para crear `.pkpass`. ⚠️ sin push desde 2023. | Sí, con reserva |
 | [`frozon/passbook`](https://github.com/frozon/passbook) | **MIT** (`master/LICENSE`) | 231 | 2023-01-18 | Gema **Ruby**. ⚠️ sin push desde 2023. | Sí, con reserva |
 | [`oscartrevio/passlet`](https://github.com/oscartrevio/passlet) | **MIT** (`main/LICENSE`) | 15 | **2026-12-22** | 🥇 **API unificada para Apple Wallet Y Google Wallet** — el único del estrato que cubre las dos tiendas. | Sí — neutralidad de plataforma |
@@ -8184,7 +8184,7 @@ que ya existe; `.pkpass` es donde un agente **pone** algo en el bolsillo del via
 | [aclong/transx_to_linebyline](https://github.com/aclong/transx_to_linebyline) | **MIT** | 0 | 2021-04-28 | Convierte TransXChange a formato línea-por-línea para simular vehículos individuales. | Sí — generación de escenarios |
 | [aclong/download-transxchange-data](https://github.com/aclong/download-transxchange-data) | **MIT** | 0 | 2020-06-02 | Descarga desde Traveline por FTP. ⚠️ Requiere cuenta de Traveline: **la norma es abierta y el acceso no.** | Como ingesta, con la reserva anotada |
 | [smalltown2kt/dft_bods_timetablexml](https://github.com/smalltown2kt/dft_bods_timetablexml) | **BSD** (la API precisa `BSD-3-Clause`) | 0 | 2026-04-22 | Geoprocesa el TransXChange abierto del BODS del Department for Transport británico. | Sí — dato público ya georreferenciado |
-| [ciaranmccormick/transidate](https://github.com/ciaranmccormick/transidate) | 🔴 **SIN CONCESIÓN** en 44 rutas | 2 | 2023-11-29 | **El único validador que cubre TransXChange y NeTEx a la vez.** Exactamente lo que haría falta y sin concesión. | No, sin concesión |
+| [ciaranmccormick/transidate](https://github.com/ciaranmccormick/transidate) | 🔴 **SIN CONCESIÓN** en 44 rutas | 2 | 2023-11-29 | **El único validador que cubre TransXChange y NeTEx a la vez.** Exactamente lo que haría falta y sin concesión. | No, sin concesión 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [mtransitapps/mtransit-for-android](https://github.com/mtransitapps/mtransit-for-android) | **Apache-2.0** | 45 | 2026-12-29 | App multi-agencia de transporte público (GTFS + GBFS) en producción en Canadá. **Apache-2.0 en una aplicación terminada: la excepción de este estrato.** | Sí |
 
 **Son 12 filas y las 12 son repositorios reales medidos hoy.** 🔴 **Y lo que esta sonda NO trajo,
@@ -8238,7 +8238,7 @@ de interfaces** (VDV). Las dos están en abierto, las dos son casi enteramente p
 | [derhuerst/vdv-451-reader](https://github.com/derhuerst/vdv-451-reader) | **ISC** | 3 | VDV 451 | Lector en streaming del mismo formato |
 | [OpenDataVBB/vdv-453-client](https://github.com/OpenDataVBB/vdv-453-client) | **ISC** | 8 | VDV 453/454 | Suscripción al tiempo real |
 | [OpenDataVBB/gtfs-rt-feed](https://github.com/OpenDataVBB/gtfs-rt-feed) | **ISC** | 6 | VDV 454 → GTFS-RT | **El puente entre la norma nacional y la global** |
-| [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | **Apache-2.0** | 3 | VDV 736 → GTFS-RT | El aviso al pasajero (SIRI-SX) |
+| [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | **Apache-2.0** | 3 | VDV 736 → GTFS-RT | El aviso al pasajero (SIRI-SX) 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [OPENER-next/osm2vdv462](https://github.com/OPENER-next/osm2vdv462) | **MIT** | 5 | VDV 462 | Padrón de paradas desde OpenStreetMap ⚖️ Obligación sobre el DATO (no sobre esta licencia): consume datos de **OpenStreetMap**, cuya **ODbL** obliga a **atribuir la fuente en el producto** y a **publicar la base derivada** si se redistribuye. **La licencia de este repositorio es otra y está en su propia celda: el deber viaja con el DATO, no con el código.** |
 | [OneBusAway/onebusaway-vdv-modules](https://github.com/OneBusAway/onebusaway-vdv-modules) | **Apache-2.0** | 15 | VDV (varias) | Librerías de lectura, del proyecto OneBusAway |
 | [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | **MIT** | 9 | VDV 300 / 301 | El bus **a bordo** del vehículo, sobre Arduino |
@@ -8291,7 +8291,7 @@ trabaja**, y el resultado parte el vertical en dos planos.
 | [Transporter-Project/transxchange-to-gtfs](https://github.com/Transporter-Project/transxchange-to-gtfs) | ✅ **MIT** | `master/LICENSE.md` · 1104 B | 3 | 2015-02-15 | TransXChange XML → GTFS CSV | sí; **sin push desde 2015 (131 meses)** |
 | [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | 🔴 **EUPL** | `main/LICENSE.txt` · 13 649 B | 13 | 2026-12-28 | NeTEx → GTFS | sí, **pero EUPL-1.2** |
 | [OpenDataVBB/gtfs-rt-feed](https://github.com/OpenDataVBB/gtfs-rt-feed) | ✅ **ISC** | `main/license.md` · 727 B | 6 | 2026-12-04 | VDV-454 ↔ GTFS Schedule → GTFS-RT | **sí, sin condiciones** |
-| [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | ✅ **Apache-2.0** | `main/LICENSE.md` · 11 345 B | 3 | 2026-07-18 | VDV-736 (aviso) → GTFS-RT | **sí, con patente** |
+| [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | ✅ **Apache-2.0** | `main/LICENSE.md` · 11 345 B | 3 | 2026-07-18 | VDV-736 (aviso) → GTFS-RT | **sí, con patente** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [entur/kishar](https://github.com/entur/kishar) | 🔴 **EUPL** | `master/LICENSE.txt` · 13 649 B | 12 | 2026-12-28 | SIRI → GTFS-RT | sí, **pero EUPL-1.2** |
 | [OneBusAway/onebusaway-gtfs-realtime-from-siri-cli](https://github.com/OneBusAway/onebusaway-gtfs-realtime-from-siri-cli) | ✅ **Apache-2.0** 🔴 *(API: `NOASSERTION`)* | `master/LICENSE.txt` · 547 B | 13 | 2022-04-11 | SIRI → GTFS-RT (CLI) | **sí**; 56 meses sin push |
 
@@ -8326,8 +8326,8 @@ copyleft.**
 |---|---|---|---|---|---|---|
 | [pedrordgs/RailML-Utilities](https://github.com/pedrordgs/RailML-Utilities) | ✅ **MIT** 🔴 *(la API dice `None`)* | `master/LICENSE` · 1072 B | 15 | 2021-06-23 | Validador de railML | **sí, sin condiciones**; 66 meses sin push |
 | [tomjamesis/RailML](https://github.com/tomjamesis/RailML) | ✅ **Apache-2.0** | `master/LICENSE` · 11 357 B | 2 | 2022-12-08 | Pila completa para varias versiones del estándar | **sí, con patente** |
-| [Matdata-eu/raillML-to-ERA](https://github.com/Matdata-eu/raillML-to-ERA) | ✅ **Apache-2.0** | `main/LICENSE` · 11 357 B | 5 | 2026-03-06 | **railML 3 → el registro de infraestructura de la ERA** (la agencia ferroviaria europea) | **sí, con patente** — y es el puente a norma de la UE |
-| [sesam-community/railml-elements](https://github.com/sesam-community/railml-elements) | ✅ **Apache-2.0** | `master/LICENSE` · 11 357 B | 1 | 2023-07-17 | Extrae elementos de lotes de ficheros railML | **sí, con patente** |
+| [Matdata-eu/raillML-to-ERA](https://github.com/Matdata-eu/raillML-to-ERA) | ✅ **Apache-2.0** | `main/LICENSE` · 11 357 B | 5 | 2026-03-06 | **railML 3 → el registro de infraestructura de la ERA** (la agencia ferroviaria europea) | **sí, con patente** — y es el puente a norma de la UE 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
+| [sesam-community/railml-elements](https://github.com/sesam-community/railml-elements) | ✅ **Apache-2.0** | `master/LICENSE` · 11 357 B | 1 | 2023-07-17 | Extrae elementos de lotes de ficheros railML | **sí, con patente** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [keepsky/Railml_simulator](https://github.com/keepsky/Railml_simulator) | ✅ **MIT** | `main/LICENSE` · 1072 B | 0 | 2026-01-29 | Simulador sobre railML | **sí, sin condiciones** |
 | [keepsky/Railml_editor](https://github.com/keepsky/Railml_editor) | ✅ **MIT** | `main/LICENSE` · 1067 B | 0 | 2026-03-19 | Editor de railML | **sí, sin condiciones** |
 | [stefan-panescu/py-qt-railml-cad](https://github.com/stefan-panescu/py-qt-railml-cad) | ✅ **MIT** | `main/LICENSE.md` · 1065 B | 0 | 2026-10-29 | CAD de topología en PyQt | **sí, sin condiciones** |
@@ -9230,7 +9230,7 @@ equivoca de unidad. ⇒ `Patrón 255`.
 
 | Repo | Licencia (LEÍDA) | Stars | Último push | Por qué importa | ¿Base para AI? |
 |------|----------|-------|-------------|-----------------|----------------|
-| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (`trunk/LICENSE`, **11.906 B**) | 1.194 | **2026-12-26** | ERP/CRM de la ASF: pedidos, catálogo, contabilidad, almacén. **Sustrato de back-office de turoperador bajo la licencia más cómoda que existe** | Sí — modelo de datos estable sobre el que montar *tools* |
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (`trunk/LICENSE`, **11.906 B**) | 1.194 | **2026-12-26** | ERP/CRM de la ASF: pedidos, catálogo, contabilidad, almacén. **Sustrato de back-office de turoperador bajo la licencia más cómoda que existe** | Sí — modelo de datos estable sobre el que montar *tools* 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | **MIT** (`LICENSE`, **1.078 B**, `sha12 a76aa4a4405c`) | **24.465** | 2026-12-28 | CRM Laravel permisivo, el de licencia más limpia del segmento | Sí — MIT sin condiciones |
 
 🔴 **Trampa de slug medida, y habría mandado a un cliente a un repositorio muerto:**
@@ -11737,3 +11737,57 @@ están archivados.**
 🔑 **Para una propuesta: el camino abierto hacia Amadeus ya no es un SDK mantenido por Amadeus.** Hay que
 asumir cliente propio contra su API REST, o un `duffel`/agregador vivo, y **decirlo antes de estimar**.
 Esto no es un hallazgo de catálogo: es un riesgo de integración que cambia una cifra de esfuerzo.
+
+## 2026-12-31 — pasada 162: 30 filas de este fichero marcadas `🔴 ARCHIVADO` en la celda, 4 migraciones escritas, y `161-G1` cerrada con MapLibre Native
+
+> **Serie de ruido #102.** Sobre sellado en `4fe43b5` antes de la primera consulta. **Cero filas nuevas:
+> esta pasada no amplía el catálogo, lo corrige.** `git diff --numstat` sobre este fichero: **32/32** —
+> treinta y dos líneas modificadas, **ninguna añadida ni borrada**.
+
+### 1. Lo que se ha escrito en la fila, no en la narrativa
+
+De las **88 líneas de tabla** de este fichero que citan un slug archivado, **36 están bajo cabecera de
+recomendación**; de ésas, **6 ya llevaban marca** y **30 se han marcado ahora**. El marcador va **dentro
+de la última celda**, de modo que el número de columnas no cambia (comprobado por el propio script antes
+de escribir: `assert new.count('|') == before`).
+
+### 2. Las cuatro migraciones, con la concesión leída del fichero
+
+| Fila | Era | Pasa a ser | Concesión **leída** | Prueba |
+|---|---|---|---|---|
+| `:1550` | `apache/incubator-kie-optaplanner` (3.509★, archivado) | **`TimefoldAI/timefold-solver`** (1.915★) | **Apache-2.0**, `LICENSE.txt`, 11.358 B | — |
+| `:5007` | `osmdroid/osmdroid` (3.081★, archivado) | **`maplibre/maplibre-native`** (2.385★) | **BSD-2-Clause**, `LICENSE.md`, 1.374 B | `platform/android/README.md` → **200** |
+| `:5613` | `google/transitfeed` (684★, archivado) | **`MobilityData/gtfs-validator`** (440★) | **Apache-2.0**, `LICENSE`, 11.327 B | — |
+| `:4435` | `duffelhq/duffel-api-python` (20★, archivado) | **`duffelhq/duffel-api-javascript`** (61★) | **MIT**, 1.062 B | 🔴 `DISTINTO` por HEAD ⇒ **no es renombre** |
+
+🔑 **La cuarta fila contradice a la 161 y por eso se escribe distinto.** La nominación la listaba como
+*«sucesor verificado»*; la prueba de HEAD dice `DISTINTO`. **Es una sustitución de lenguaje**: `duffelhq`
+apagó **4 de sus 5 SDKs** en septiembre de 2024 y conserva sólo JavaScript. Para un cliente eso no es
+«migra el import», es **«cambia de lenguaje o asume un SDK muerto»**.
+
+### 3. ✅ `161-G1` CERRADA — y por qué MapLibre Native y no otra cosa
+
+`161-G1` quedó abierta como *«`osmdroid/osmdroid` (3.081★) archivado SIN SUCESOR LOCALIZADO»*, con el
+encargo de **nombrar sustituto vivo con licencia leída o retirarlo de las dos filas**.
+
+[`maplibre/maplibre-native`](https://github.com/maplibre/maplibre-native) — **BSD-2-Clause** leída de
+`LICENSE.md` (1.374 B), **2.385★**, push **2026-12-30** — y la comprobación que impide confundirlo con
+una pieza web de nombre parecido: **`platform/android/README.md` responde 200** y dice *«MapLibre Native
+for Android is a library for embedding interactive map views … onto Android devices»*. **Es la vista de
+mapa Android.** Migrado aquí (`:5007`) y en `verticals/solutions.md:2898`.
+
+### 4. 🔴 El canal que fundó este fichero tiene un agujero con forma de fork
+
+`gh api search/repositories` **excluye los forks por defecto**. Entre los 51 slugs que la 161 llamó
+«invisibles», **9 son forks vivos y canónicos** y uno de ellos —`FATMAP/liftie`— **está archivado**, de
+modo que **el censo de la 161 nunca pudo verlo**. **Añadir `fork:true` cuesta nueve caracteres y cierra
+el agujero**; todas las sondas de esta pasada lo llevan.
+
+### 5. Lo que sigue roto y se dice aquí, no en una nominación
+
+- 🔴 **[`pydevcasts/travelai`](https://github.com/pydevcasts/travelai) está en fila de este fichero y
+  NO RESUELVE** (`ls-remote` no-cero, `search` no lo conoce). No es un archivado: **no existe.**
+- 🔴 **`jpsingleton/Huxley` no tiene sucesor vivo:** `jpsingleton/Huxley2` **también está archivado**
+  (EUPL-1.2, push 2024-12-21). **Migrar por parecido de nombre habría recomendado otro repo muerto.**
+- 🔴 **`amadeus4dev` (4 en el censo, 18 de 18 según la 161) y `svoop` (3) no tienen sustituto abierto
+  nombrable**; se quedan marcados, no migrados. **Un sustituto que no existe no se inventa.**

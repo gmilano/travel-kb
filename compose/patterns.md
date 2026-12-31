@@ -21369,3 +21369,131 @@ de hoy.
 🔑 **Un SDK archivado no deja de funcionar el día que se archiva: deja de recibir el cambio de la API a la
 que envuelve.** En un vertical donde el proveedor versiona la API por su cuenta, eso es una **fecha de
 caducidad sin fecha**, y es exactamente lo que hay que poner sobre la mesa antes de firmar un alcance.
+
+## Patrón 393 — Un `repo:` que no devuelve nada no dice «no existe»: dice «no es el nombre canónico»
+
+`gh api search/repositories` indexa **sólo el nombre canónico**. Un `repo:viejo/nombre` sobre un
+repositorio renombrado devuelve **HTTP 422** (*«the listed users and repositories cannot be searched
+either because the resources do not exist **or you do not have permission to view them**»*), mientras
+`git ls-remote` sobre el **mismo** nombre devuelve HEAD sin rechistar, porque **el transporte git sigue la
+redirección de renombre de GitHub en silencio**.
+
+**Los dos canales juntos son un discriminador de tres valores:**
+
+| `search repo:X` | `ls-remote X` | Veredicto |
+|---|---|---|
+| devuelve X | exit 0 | **canónico y vivo** |
+| 422 / vacío | **exit 0** | **RENOMBRADO** — X redirige; el canónico es otro |
+| 422 / vacío | no-cero | **borrado o privado** |
+
+🔴 **Y ninguno de los dos, por separado, lo dice.** `ls-remote` solo diría «vivo» de un nombre muerto
+desde hace años; `search` solo diría «no existe» de `facebook/prophet`. **Medido: `facebook/prophet` da
+422 en `search` y 200 en `raw` y exit 0 en `ls-remote`.**
+
+## Patrón 394 — `search/repositories` EXCLUYE LOS FORKS, y un fork puede estar archivado
+
+El índice de `search/repositories` **omite los forks por defecto**. Consecuencia para cualquier censo
+construido sobre ese canal: **los forks no aparecen ni como vivos ni como muertos — no aparecen.**
+
+```bash
+# mal: el fork es indistinguible de un repo inexistente
+gh api -X GET search/repositories -f q="repo:$slug"
+# bien: nueve caracteres
+gh api -X GET search/repositories -f q="repo:$slug fork:true"
+```
+
+**Medido en esta KB:** 9 de 51 slugs dados por «invisibles» eran forks vivos, uno de ellos
+(`FATMAP/liftie`) con **`archived: true`**. **Un repositorio archivado escondido en el punto ciego del
+instrumento que busca repositorios archivados.**
+
+## Patrón 395 — Probar un renombre por IDENTIDAD DE HEAD, no por parecido de nombre
+
+Un nombre nuevo «que se parece» no es evidencia. **El HEAD sí**: si `ls-remote` devuelve el mismo SHA en
+los dos nombres, es el mismo repositorio, porque dos repositorios distintos no comparten HEAD.
+
+```bash
+a=$(git ls-remote "https://github.com/$viejo" HEAD | awk '{print $1}')
+b=$(git ls-remote "https://github.com/$nuevo" HEAD | awk '{print $1}')
+[ -n "$a" ] && [ -n "$b" ] && [ "$a" = "$b" ] && echo MISMO_REPO
+```
+
+**Exige los tres controles en la misma corrida**: un renombre conocido (positivo), dos repos vivos
+distintos (negativo) y un destino imposible (negativo). **Un control negativo solo es control si algo
+positivo pasa a su lado** (`161-D2`).
+
+🔴 **Límite, declarado:** esto **verifica** un candidato, no lo **encuentra**. Con los tres canales de
+este entorno **el nombre canónico de un slug redirigido no es legible** (`gh api repos/{slug}` → 403;
+el transporte git no expone la cabecera `Location`). ⇒ `162-G1`.
+
+## Patrón 396 — Antes de contar «filas que recomiendan X», clasificar la CABECERA de la tabla
+
+En una KB que publica a la vez recomendaciones y auditorías, *«la línea empieza por `|`»* **no** significa
+*«la línea recomienda»*. Medido aquí: de 178 líneas de tabla que citaban un repo archivado, **86 eran las
+tablas de informe que la propia KB había escrito para denunciarlo**, y las tres cabeceras más frecuentes
+eran literalmente `| Slug (en fila de tabla aquí) | …`.
+
+**Receta:** para cada fila, resolver su cabecera (la línea anterior al separador `|---|`) y clasificarla
+por su **columna de valor** (*«¿Base para AI?»*, *«Caso de uso»*, *«Para qué sirve»*) frente a su
+**columna de juicio** (*«Veredicto»*, *«Lo que publica la celda»*, *«Sucesor vivo»*). **Publicar la clase
+residual con su tamaño**: si el cajón de sastre es mayor que las clases nombradas, la tasa no mide nada y
+sólo el suelo es defendible.
+
+## Receta P162-1 — Marcar un catálogo entero sin tocar una sola línea de más
+
+1. `censo.tsv` con `slug, archived, stars, pushed_at, licencia, rama` (una barrida, `fork:true`).
+2. Para cada slug archivado, **las líneas de tabla que lo citan** — no los ficheros, las líneas.
+3. Resolver la **cabecera** de cada línea (`Patrón 396`) y quedarse con las de recomendación.
+4. Descartar las que **ya** llevan marca (`grep -iE "archivad|abandonad|deprecat|sin manteni"`).
+5. Escribir el marcador **dentro de la última celda**, con `assert new.count('|') == before` **antes** de
+   guardar, y comprobar con `git diff --numstat` que el fichero sale **N/N**: *«ninguna línea añadida ni
+   borrada»* es la única prueba barata de que no se rompió una tabla.
+
+**Instrumento:** `compose/code/p162-filas/marca_archivados.py`; entrada, `a_marcar.tsv`.
+**Resultado:** 58 filas marcadas y 5 migraciones en tres ficheros, `16/16 + 32/32 + 13/13`.
+
+## Receta P162-2 — Qué decirle a un cliente de viaje sobre un SDK de proveedor
+
+Medido dos veces: **`amadeus4dev` 18 de 18 archivados** (pasada 161) y **`duffelhq` 4 de 5** (ésta).
+**No es casualidad de un proveedor: es cómo se mantiene el acceso a inventario de viaje.**
+
+```
+[Tu aplicación]
+      ↓  ← elige ESTE lenguaje, no el de tu equipo
+[el ÚNICO SDK que el proveedor mantiene]   duffelhq/duffel-api-javascript (MIT, vivo)
+      ↓
+[API del proveedor]  ← aquí está el inventario; cambia cuando el proveedor quiere
+```
+
+**Regla para una propuesta:** antes de prometer un SDK, barrer **toda la organización** del proveedor con
+`archived` y contar vivos/totales. Si la proporción es 1 de 5, **el lenguaje lo elige el proveedor**, y
+eso es una línea de riesgo del contrato, no un detalle de implementación.
+
+## Receta P162-3 — Sustituir una vista de mapa Android sin perder el white-label
+
+```
+[osmdroid/osmdroid]  Apache-2.0, 3.081★  🔴 ARCHIVADO desde 2024-11
+        ↓  sustituir por
+[maplibre/maplibre-native]  BSD-2-Clause (LICENSE.md, 1.374 B), 2.385★, push 2026-12-30
+        ├── platform/android/   ← comprobado 200: es vista de mapa Android, no una pieza web
+        └── teselas: cualquier servidor MVT propio o de terceros
+        ↓
+[tu visor]  + control de atribución  ← lo que osmdroid aportaba y hay que reimplementar
+```
+
+🔑 **BSD-2-Clause es MÁS permisiva que la Apache-2.0 que sustituye** (no arrastra cláusula de patentes ni
+de marcas): **el entregable white-label no pierde nada**. Lo que sí hay que rehacer es el **control de
+atribución** que `osmdroid` traía hecho — y que es la vía por la que un visor cumple con el proveedor de
+teselas sin escribir una línea.
+
+## Receta P162-4 — Fechar un superlativo, o no publicarlo
+
+Toda afirmación de unicidad o primacía **caduca**, y esta KB publicó *«el único marco agentic del mundo»*
+**siete meses después de ser falsa**. Medido en los ocho entregables: **547 afirmaciones sobre el mundo**
+con superlativo, de las cuales **el 74 % no lleva en su línea la fecha en que fue cierta**.
+
+**Regla operativa:** un superlativo se publica con **la fecha de medición pegada**, en la misma celda o la
+misma frase — *«el único marco agentic del mundo **(medido 2026-01; falso desde 2026-05-08)**»* — o no se
+publica. **Las categorías más perecederas, medidas aquí:** `el más estrellado` (**77** ocurrencias; las
+estrellas cambian a diario), `la única región …` (**135**) y `el mayor GDS del …` (**6**).
+
+**Instrumento:** `compose/code/p162-superlativos/clasifica_superlativos.sh`.

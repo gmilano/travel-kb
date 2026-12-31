@@ -31836,3 +31836,177 @@ un `grep` antes de escribir.
    entregables; **a cada uno, fecha en que fue cierto, o se reescribe.** Cero red.
 8. 🔴 **La licencia del propio `gmilano/travel-kb`**, que no publica concesión de ningún tipo. **Bloqueo
    nombrado, decisión del dueño**, enésima pasada.
+
+## Añadido 2026-12-31 (pasada 162) — **el instrumento que busca repositorios muertos tenía un punto ciego con forma de fork, y uno de los muertos estaba escondido justo ahí**
+
+> **Serie de ruido #102.** Sobre sellado en `4fe43b5` **antes de la primera `WebSearch` y de la primera
+> edición de celda**. **El sobre no se anota.** Esta pasada **no añade catálogo: lo arregla** — 58 filas
+> marcadas, 5 migraciones, 4 superlativos fechados, **cero líneas añadidas o borradas** en los cinco
+> ficheros editados.
+
+### 1. 🥇🥇🥇 `search/repositories` excluye los forks, y por eso un archivado era invisible al censo que buscaba archivados
+
+El canal sobre el que esta KB construyó su censo de 1.940 repositorios **omite los forks del índice por
+defecto**. Barridos con **`fork:true`** los 51 slugs que la 161 dejó como «invisibles»: **9 son forks
+vivos y canónicos** — `flightaware/dump1090` (1.161★), `jekkos/opensourcepos` (93★), `khaeru/sdmx` (49★)…
+— **y uno de los nueve, `FATMAP/liftie`, está `archived: true`**.
+
+🔑 **La 161 no clasificó mal ese repositorio: el canal nunca se lo enseñó.** Toda medición de `archived`,
+estrellas o `pushed_at` de esta KB hereda el agujero. **El remedio son nueve caracteres.** ⇒ `Patrón 394`.
+
+### 2. 🥇🥇🥇 Los «24 renombrados» eran 24 renombres, 9 forks sanos y 18 borrados — tres causas en un cajón
+
+La nominación 2 pedía *«RESOLVER LOS 24 RENOMBRADOS. Lista completa en `invisibles161.tsv`»*. **Ese
+fichero tiene 51 slugs.** Resueltos con dos canales (`search` + `ls-remote`): **24 `NO_CANON`**,
+**9 `FORK`**, **18 `IDO`**. **El 24 era correcto y el motivo no estaba escrito**; los otros 27 estaban mal
+archivados, y quien ejecutara la nominación habría buscado nombre nuevo para nueve repos sanos.
+
+🔑 **El discriminador no es ninguno de los dos canales, es la PAREJA** (`Patrón 393`): `search` 422 +
+`ls-remote` exit 0 ⇒ **renombrado**; `search` 422 + `ls-remote` no-cero ⇒ **borrado**. Por separado,
+`ls-remote` llamaría «vivo» a un nombre muerto hace años y `search` llamaría «inexistente» a
+`facebook/prophet`.
+
+### 3. 🥇🥇 El slug más citado de esta KB tiene destino **probado** — y la 161 había acertado al no escribirlo
+
+**153 ficheros citan `yealexchen/flyai`.** La 161 avisó: *«`alibaba-flyai/flyai` es un CANDIDATO, no el
+destino… la 162 no debe heredarlo como si estuviera resuelto.»* **No se heredó: se probó por identidad de
+HEAD** (`Patrón 395`), con un control positivo y dos negativos en la misma corrida.
+
+| Viejo | Nuevo | Veredicto |
+|---|---|---|
+| `yealexchen/flyai` | `alibaba-flyai/flyai` | ✅ `MISMO_REPO` (`214bfcc6…`) |
+| `google/transit` | `MobilityData/gtfs` | ✅ `MISMO_REPO` (`68a4380e…`) |
+| `duffelhq/duffel-api-python` | `duffelhq/duffel-api-javascript` | ❌ `DISTINTO` |
+
+**La tercera fila corrige a la 161 en la otra dirección:** venía listada como *«sucesor verificado»* y
+**no es un renombre**, es una sustitución de lenguaje.
+
+### 4. 🔴 El destino probado no concede nada en fichero: su MIT vive en el README
+
+**14 grafías × 2 ramas** sobre `alibaba-flyai/flyai`: **cero ficheros de concesión**. El `README.md` dice
+*«FlyAI is fully open source under the MIT license»* y tiene una sección `## License` con el cuerpo `MIT`.
+**El cuarto canal de declaración otra vez** — y esta vez sobre la fila que más pesa del catálogo.
+**Para un estudio que entrega, «MIT según el README» y «MIT según `LICENSE`» no son el mismo riesgo.**
+
+### 5. 🥇 Las «82 filas» eran 73 recomendaciones y 86 líneas del propio informe
+
+| Qué se cuenta | N |
+|---|---|
+| Líneas de tabla que citan uno de los 60 archivados | **178** |
+| Bajo cabecera de **recomendación** | **73** (49 slugs) |
+| Bajo cabecera de **informe de esta KB** | **86** |
+| Residual, publicada con su tamaño | **19** |
+
+**Las tres cabeceras más frecuentes de las 178 son las tablas de salida del censo de la 161.** Contar el
+informe como la enfermedad infla el problema y hace irrefutable el arreglo. ⇒ `Patrón 396`.
+
+**Y la mitad que de verdad importa:** **32 de las 73 ya publicaban más de 12 meses de parón en la propia
+celda que recomendaba** (15 ya llevaban marca; 24 no publicaban fecha alguna). `google/transitfeed`
+llevaba escrito *«último empuje 2022-09-28: histórico, no base»* **y seguía en la tabla de fundaciones**.
+🔑 **Tener el dato, publicarlo y recomendar igual es peor que no tenerlo.**
+
+### 6. ✅ `161-G1` cerrada: MapLibre Native, y es MÁS permisiva que lo que sustituye
+
+`osmdroid/osmdroid` (3.081★, archivado desde 2024-11) **sí tiene sustituto**:
+`maplibre/maplibre-native`, **BSD-2-Clause leída de `LICENSE.md`** (1.374 B), 2.385★, push 2026-12-30, con
+**`platform/android/README.md` → 200** confirmando que es la vista de mapa Android y no una pieza web
+homónima. **BSD-2-Clause no arrastra cláusula de patentes ni de marcas: el white-label no pierde nada.**
+
+🔴 **Y el caso contrario, dicho:** `jpsingleton/Huxley` → `Huxley2` **también archivado**. **Migrar por
+parecido de nombre habría recomendado otro muerto.**
+
+### 7. `duffelhq` apagó 4 de sus 5 SDKs: la firma de `amadeus4dev`, medida por segunda vez
+
+**18 de 18 en `amadeus4dev` (161); 4 de 5 en `duffelhq` (ésta), todos en septiembre de 2024, y sólo
+JavaScript vivo.** 🔑 **No es la política de un proveedor: es cómo se mantiene el acceso a inventario de
+viaje.** Consecuencia de contrato, no de implementación: **el lenguaje lo elige el proveedor.**
+⇒ `Receta P162-2`.
+
+### 8. Los superlativos: 547 afirmaciones sobre el mundo, el 74 % sin fecha — y el bar no midió nada
+
+**Recuento bruto: 3.330** sintagmas con superlativo en los ocho entregables. Clasificados:
+**547 MUNDO**, **590 INTERNO** (*«la primera vez que»*, *«la primera búsqueda»*), **2.193 RESIDUAL**.
+De las 546 líneas distintas con afirmación sobre el mundo, **406 (74 %) no llevan fecha en su línea**.
+
+🔴 **La clase residual es mayor que las dos nombradas juntas, así que la TASA no es defendible: sólo el
+SUELO lo es.** La cota pedía ≥ 25 afirmaciones y midió 547 — **22 veces el bar**, que es exactamente el
+error de `retail` p89 (`89-P1`): una cota que se cumple al doble no mide nada. **Se declara así en el
+marcador, no se cobra como acierto limpio.**
+
+**Lo accionable sí es accionable:** *«el único marco agentic del mundo»* seguía publicado **en presente**
+en `intel/market.md:31029` después de que la 161 lo declarase falso desde el 2026-05-08. **Corregido
+aquí, con las dos fechas pegadas**, junto a otras tres celdas (`repos/foundations.md:3110`,
+`verticals/solutions.md:3490`, `intel/market.md:9038`). ⇒ `Receta P162-4`.
+
+### 9. La prosa no está más podrida que las tablas, y la diferencia es un repositorio
+
+99 slugs viven **sólo en prosa** (catálogo 2.093; 1.994 en fila de tabla). Barridos con `fork:true`:
+**89 resueltos, 4 archivados = 4,5 %** contra el **3,6 %** de las filas. 🔑 **La cota se cumple por UN
+repositorio** (4 observados, 3,2 esperados): **se publica como empate, no como hallazgo.**
+
+### 10. Seis defectos, y cuatro los imprimió un control antes de tocar un dato
+
+- **`162-D1` — un error de API contado como resultado, y clasificó 41 slugs al revés.** `gh api` escribe el
+  cuerpo del **422 en STDOUT**, así que `[ -n "$respuesta" ]` es verdadero para un error y **las 41
+  respuestas fallidas se archivaron como `CANON`**. Arreglado comprobando la **FORMA** (tabulador +
+  booleano `fork`), no la no-vacuidad. **Familia de `89-D8` en `retail`: un canal que cuenta sus propios
+  errores como éxitos.**
+- **`162-D2` — «vivo al nombre publicado» escrito antes de que un control lo desmintiera.** Al ver 33
+  `ls-remote` exit 0 se concluyó *«no fueron renombrados, están vivos a su nombre»*. **El control
+  `All-Hands-AI/OpenHands` —renombre conocido— también da exit 0**, porque **el transporte git sigue la
+  redirección en silencio**. La conclusión era falsa y **no llegó a publicarse porque el control se corrió
+  antes.** 🔑 **`ls-remote` exit 0 significa «resuelve», nunca «es el nombre canónico».**
+- **`162-D3` — un recuento de 3.676 que no medía nada.** El primer barrido de superlativos usó
+  `grep -ohi` sin acotar el sintagma: contaba subcadenas en cualquier contexto. Acotado a
+  *superlativo + 1–2 palabras* baja a **3.330**, y aun así **el 66 % cae en el residual**.
+- **`162-D4` — el remedio heredado sigue sin servir, 18.ª pasada.** La rotación manda
+  `curl -s -o /dev/null -w '%{http_code}'` en vez de `curl -sI`; **sobre `github.com` devuelve 403 para
+  todo** y no discrimina. **Los que sí discriminan, re-verificados antes de sellar:** `git ls-remote`
+  (0/no-cero), `raw.githubusercontent.com` (200/404) y `gh api search/repositories`.
+- **`162-D5` — `column` no existe en este entorno** y se llevó por delante una tabla de salida. Trivial,
+  pero es la tercera utilidad ausente que esta KB descubre en caliente.
+- **`162-D6` — el campo `license` de la API volvió a mentir, dos veces**, las dos en dirección permisiva:
+  `NOASSERTION` sobre `MobilityData/gtfs-realtime-validator` cuyo `LICENSE` (620 B) **sí es Apache**, y
+  `null` sobre `TLeconte/acarsdec`. **El campo `license` es una aserción de tercero, no una concesión.**
+
+### 11. Huecos abiertos, nombrados
+
+- **`162-G1` — el nombre canónico de un slug redirigido NO es legible desde aquí.** `gh api repos/{slug}`
+  es 403; el transporte git no expone `Location`; `search` sólo indexa el canónico. **La prueba de HEAD
+  verifica un candidato, no lo encuentra**, así que los 24 renombres **sólo se resuelven uno a uno**.
+- **`162-G2` — 8 dominios de regulador, 6 jurisdicciones, 18 pasadas sin fuente primaria.** Y esta pasada
+  mide la consecuencia: **APAC y LATAM vuelven a quedarse sin ninguna norma citable**. **Configuración, no
+  investigación.**
+- **`162-G3` — `pydevcasts/travelai` está recomendado en dos ficheros y no resuelve.** No está archivado:
+  no está.
+- **`162-G4` — la licencia del propio `gmilano/travel-kb`**, que no publica concesión de ningún tipo.
+
+## Nominaciones para la pasada 163
+
+1. 🥇🥇🥇 **RE-CENSAR EL CATÁLOGO ENTERO CON `fork:true`** (`162-D2` / `Patrón 394`). El censo de la 161
+   son **1.940 de 1.992** y **no vio ni un fork**; esta pasada encontró 9 en una muestra de 51, uno de
+   ellos archivado. **Cota: el censo con `fork:true` sube el total resuelto por encima de 1.980 y
+   aparecen ≥ 3 archivados nuevos que ninguna pasada ha visto.** ~250 consultas, cero red nueva de
+   análisis. 🔴 **No re-nominar sin dar el número de forks encontrados.**
+2. 🥇🥇 **RESOLVER LOS 24 `NO_CANON`, UNO A UNO Y POR HEAD.** Lista en
+   `compose/code/p162-renombre/invisibles162.tsv`; instrumento y controles en `prueba_renombre.sh`.
+   Prioridad por citas: **`telivity-otaip/haip` (23)**, **`webkul/hotelcommerce` (18)**,
+   `facebook/prophet`, `eurocontrol/pybada`, `nabeelio/phpvms`. **Bar: `MISMO_REPO` o nada.**
+   ✅ **`yealexchen/flyai` y `google/transit` quedan CERRADOS: no re-nominar.**
+3. 🥇 **REPUNTAR LAS 153 CITAS DE `yealexchen/flyai` Y LAS 39 DE `google/transit`.** El destino está
+   probado; falta escribirlo en las celdas. **Cero red.** 🔴 **Y escribir junto al de `flyai` que su MIT
+   es una declaración de README, no un fichero de concesión** (`14 grafías × 2 ramas` = cero).
+4. 🔴 **RETIRAR LAS FILAS QUE NO RESUELVEN**, empezando por `pydevcasts/travelai` (`162-G3`) y los **18
+   `IDO`**. **Una fila que recomienda un repositorio inexistente es peor que una fila ausente.**
+5. **FECHAR LOS SUPERLATIVOS RESTANTES** (`Receta P162-4`). Esta pasada fechó 4 de **406 líneas sin
+   fecha**. Bar: las **77 ocurrencias de `el más estrellado`** primero, que son las que caducan a diario.
+   🔴 **Y arreglar la taxonomía antes de volver a medir la tasa: con un residual del 66 % sólo el suelo es
+   publicable.**
+6. **BARRER `archived` SOBRE TODA LA ORGANIZACIÓN de cada proveedor de inventario citado** (`Receta
+   P162-2`). Medido 2 de 2 (`amadeus4dev` 18/18, `duffelhq` 4/5). Bar: **≥ 5 organizaciones barridas** y
+   la proporción viva/total publicada en la fila de cada SDK.
+7. ⬜ **`159-G1` (`11.041 B / 6fd8d5f09ee1`) — CUARTA pasada nominada y cuarta sin hacerse.** El sobre de
+   la 162 declaró que si no se resolvía **se retira la nominación y con ella las 25 celdas**. **No se ha
+   resuelto. ⇒ La 163 RETIRA las 25 celdas o nombra la fuente; no cabe una quinta nominación.**
+8. 🔴 **PEDIR AL DUEÑO LOS 8 DOMINIOS DE REGULADOR** (`162-G2`, 18.ª pasada) y **la licencia de
+   `gmilano/travel-kb`** (`162-G4`). **Las dos son decisión del dueño, no de una pasada de ingesta.**

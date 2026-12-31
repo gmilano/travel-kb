@@ -14,6 +14,95 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 162: 🥇🥇🥇 **El canal que cuenta los repositorios de esta KB EXCLUYE LOS FORKS, y por eso 9 de los 51 «invisibles» estaban sanos y uno archivado era invisible al censo**
+
+> **Serie de ruido #102.** Agentes y skills: **cero filas nuevas** esta pasada, **quinta consecutiva**, y
+> esta vez se nombra el motivo con control: las 4 consultas globales mandadas devolvieron **6
+> repositorios del dominio de viaje y los 6 YA ESTABAN PUBLICADOS** en estos ficheros. El canal no está
+> mudo: **devuelve el propio catálogo**.
+
+### 1. `gh api search/repositories` omite los forks, y el censo de la 161 no lo sabía
+
+`search/repositories` **excluye los forks del índice por defecto**. Medido con `fork:true` sobre los 51
+slugs que la 161 archivó como «invisibles»: **9 son FORKS vivos y canónicos**, entre ellos
+`flightaware/dump1090` (**1.161★**) y `jekkos/opensourcepos` (**93★**).
+
+🔴 **Y uno de los nueve, [`FATMAP/liftie`](https://github.com/FATMAP/liftie), está `archived: true`** —
+de modo que **el censo de 1.940 repositorios de la 161 no podía verlo**: no es que lo clasificara mal, es
+que el canal nunca se lo enseñó. **Toda medición de `archived`, estrellas o `pushed_at` que esta KB ha
+construido sobre ese canal tiene un agujero con forma de fork.** El remedio cuesta nueve caracteres:
+añadir **`fork:true`** a la consulta.
+
+### 2. Los «24 renombrados» eran 24 renombres, 9 forks sanos y 18 borrados
+
+La nominación 2 de la 161 pedía *«RESOLVER LOS 24 RENOMBRADOS. Lista completa en `invisibles161.tsv`»*
+— pero **ese fichero tiene 51 slugs**, así que quien ejecutara la nominación habría buscado nombre nuevo
+para 51, incluidos **9 forks perfectamente vivos** y **18 repositorios simplemente borrados**.
+
+| Clase | N | Qué es | Qué hacer |
+|---|---|---|---|
+| `NO_CANON` | **24** | el nombre no es canónico; `ls-remote` lo resuelve **por redirección** | buscar destino, uno a uno |
+| `FORK` | **9** | vivo y canónico; sólo invisible al índice | **nada: arreglar la consulta, no la fila** |
+| `IDO` | **18** | ni `search` ni `ls-remote` | retirar la fila |
+
+**El 24 de la 161 era correcto, pero por un motivo que no estaba escrito**, y los otros 27 estaban
+mal archivados. Instrumento: `compose/code/p162-renombre/resuelve_invisibles.sh`; salida,
+`invisibles162.tsv`.
+
+### 3. 🥇 `yealexchen/flyai` → `alibaba-flyai/flyai`, **PROBADO**, y la 161 se había negado a escribirlo
+
+La 161 dejó dicho: *«`alibaba-flyai/flyai` (16★) es un CANDIDATO, no el destino: esta pasada se negó a
+escribirlo como tal y la 162 no debe heredarlo como si estuviera resuelto.»* **No se ha heredado: se ha
+probado.**
+
+`compose/code/p162-renombre/prueba_renombre.sh` compara el **HEAD de `ls-remote` en los dos nombres** y
+sólo dicta `MISMO_REPO` si coinciden byte a byte:
+
+| Viejo | Nuevo | Veredicto | HEAD |
+|---|---|---|---|
+| `yealexchen/flyai` | **`alibaba-flyai/flyai`** | ✅ `MISMO_REPO` | `214bfcc62740276aeb29a2f6e4df852c89694646` |
+| `google/transit` | **`MobilityData/gtfs`** | ✅ `MISMO_REPO` | `68a4380eff479acf29f8feaa48eb002706f1868c` |
+| `duffelhq/duffel-api-python` | `duffelhq/duffel-api-javascript` | ❌ `DISTINTO` | — |
+
+**Controles en la misma corrida:** positivo `All-Hands-AI/OpenHands` → `OpenHands/OpenHands`
+(`MISMO_REPO`); negativos `maplibre-native` vs `ofbiz-framework` (`DISTINTO`) y un destino imposible
+(`NUEVO_NO_RESUELVE`). **`yealexchen/flyai` es el slug más citado del catálogo: 153 ficheros.**
+
+🔴 **La tercera fila corrige a la 161 en la otra dirección:** `duffel-api-python` → `duffel-api-javascript`
+venía listado como *«sucesor verificado»* y **no lo es**. Es una **sustitución de lenguaje** — otro
+repositorio, otro HEAD —, no una migración de nombre. Se ha escrito así en la fila.
+
+### 4. 🔴 El destino probado de `flyai` **no publica concesión**: su MIT es una afirmación del README
+
+Barridas **14 grafías × 2 ramas** sobre `alibaba-flyai/flyai` (lección `89-D9` de `retail`, que esta KB
+compró y luego no aplicaba): **cero ficheros de concesión**. Lo que sí dice el `README.md`:
+
+> *«FlyAI is fully open source under the MIT license»*, y una sección `## License` cuyo cuerpo es `MIT`.
+
+**Cuarto canal de declaración, otra vez: la insignia o el README en lugar del grant.** Para un estudio
+que tiene que entregar, *«MIT según el README»* y *«MIT según `LICENSE`»* **no son el mismo riesgo**, y el
+slug más citado de esta KB está en el primero.
+
+### 5. `duffelhq` apagó 4 de sus 5 SDKs — la firma de `amadeus4dev`, repetida
+
+| SDK | `archived` | ★ | Último push | Licencia |
+|---|---|---|---|---|
+| [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ vivo | 61 | 2026-12-31 | **MIT** (1.062 B leídos) |
+| [`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) | 🔴 sí | 20 | 2024-09-09 | MIT |
+| [`duffelhq/duffel-api-ruby`](https://github.com/duffelhq/duffel-api-ruby) | 🔴 sí | 6 | 2024-09-09 | MIT |
+| [`duffelhq/duffel-api-dotnet`](https://github.com/duffelhq/duffel-api-dotnet) | 🔴 sí | 6 | 2024-09-05 | MIT |
+| [`duffelhq/duffel-api-php`](https://github.com/duffelhq/duffel-api-php) | 🔴 sí | 3 | 2024-09-09 | MIT |
+
+**Cuatro de cinco apagados el mismo mes de 2024 y sólo JavaScript sigue vivo.** La 161 midió
+`amadeus4dev` a **18 de 18**; el patrón no era de Amadeus, es **del acceso a inventario de viaje**:
+el proveedor conserva un SDK y deja caer el resto. **Consecuencia para un cliente: elegir lenguaje por
+el SDK que el proveedor mantiene, no por el stack del equipo.**
+
+### 6. 🔴 `pydevcasts/travelai` está recomendado y **no resuelve**
+
+Publicado en `agents/top.md` y `repos/foundations.md`; `ls-remote` **no resuelve** y `search` no lo
+conoce. No entra en el censo de archivados porque **no está archivado: no está.**
+
 ## 2026-12-31 — pasada 161: 🥇🥇🥇 **26 filas de agente recomiendan un repositorio ARCHIVADO, y «el primer marco del mundo» que titulaba la pasada anterior caducó hace siete meses**
 
 > **Serie de ruido #101.** Agentes y skills: **cero filas nuevas** esta pasada, cuarta consecutiva, y se

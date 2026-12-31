@@ -925,7 +925,7 @@ pieza, con licencia verificada por bytes en `repos/foundations.md`:
 
 | Zona de aterrizaje | Licencia | Qué aporta | Límite honesto |
 |---|---|---|---|
-| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** (11.504 B `33255181dfdb`) | La única pieza del plano con **custodio institucional** (Eclipse Tractus-X) y licencia permisiva. Visor de pasaporte digital de producto. | Es un **visor de DPP industrial**, no un motor de aceptación. Sin push desde **2025-09-18**. |
+| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** (11.504 B `33255181dfdb`) | La única pieza del plano con **custodio institucional** (Eclipse Tractus-X) y licencia permisiva. Visor de pasaporte digital de producto. | Es un **visor de DPP industrial**, no un motor de aceptación. Sin push desde **2025-09-18**. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0** (sólo en README) | **El esquema** donde viven química, capacidad y conformidad: el insumo que el plano necesita y que hoy nadie tiene. | **Borrador autodeclarado**, "demonstration purposes only", **"subject to change without notice"**. No contratable. ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [`CSOAI-ORG/meok-iata-dgr-air-cargo-mcp`](https://github.com/CSOAI-ORG/meok-iata-dgr-air-cargo-mcp) | **MIT** (1.089 B `1c9416eae30e`) | Oráculo MCP de DGR / Anexo 18 / instrucciones de embalaje de litio. | **Carga, no cabina.** Y 0★: una persona, un mes de vida pública. |
 
@@ -1171,7 +1171,7 @@ plataformas de transporte genéricas, y el módulo de carga aérea no está en n
 
 | Plataforma | Repo | Licencia | ★ | ¿Sirve de base? |
 |---|---|---|---|---|
-| **Apache OFBiz** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** | 1.155 | **Sí** — la única con tracción y licencia permisiva. Trae pedidos, inventario y envíos; **no** trae guía aérea ni manifiesto |
+| **Apache OFBiz** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** | 1.155 | **Sí** — la única con tracción y licencia permisiva. Trae pedidos, inventario y envíos; **no** trae guía aérea ni manifiesto 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | **ERPNext** | [`frappe/erpnext`](https://github.com/frappe/erpnext) | **GPL-3.0** | 41.815 | **No para un entregable propietario.** Tiene módulo de stock y entregas |
 | **Fleetbase** | [`fleetbase/fleetbase`](https://github.com/fleetbase/fleetbase) | **AGPL-3.0** | 5.050 | **No** — copyleft con disparador de red, igual de inservible que el OSL-3.0 de la pasada 22 |
 | **dambro-freightbroker** | [`mdambro/dambro-freightbroker`](https://github.com/mdambro/dambro-freightbroker) | **Apache-2.0** | 0 | Sólo como referencia: TMS de corretaje, 0★ |
@@ -1347,7 +1347,7 @@ aeroportuario hay que ir a la capa Doc 29.
 | [QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** en el núcleo, **AFL-3.0** en módulos de terceros | PMS + motor de reservas + sitio del hotel, autoalojado y sin comisión | Todo lo de fidelización. **Y revisar licencia módulo por módulo** |
 | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | Programa de puntos completo con libro mayor inmutable y expiración | La **valuación**: precio de venta independiente, tasa de *breakage*, cronograma de ingreso diferido |
 | [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0, 10.786 B `bdc57b11386c` | Clasifica el pasivo (`promotional` / `stored_value`) y reporta saldo pendiente | El cálculo contable y el mapeo a IFRS 15. El repo es de **restaurantes**, no de viajes |
-| [Apache OFBiz](https://github.com/apache/ofbiz-framework) | Apache-2.0 | ERP abierto con contabilidad general donde asentar el ingreso diferido | El módulo de fidelización: OFBiz no modela millas |
+| [Apache OFBiz](https://github.com/apache/ofbiz-framework) | Apache-2.0 | ERP abierto con contabilidad general donde asentar el ingreso diferido | El módulo de fidelización: OFBiz no modela millas 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [Odoo Community](https://github.com/odoo/odoo) | **LGPL-3.0** (no MIT) | `loyalty` nativo para retail y e-commerce | Aviación/hotelería y la valuación. La LGPL condiciona el empaquetado |
 
 ### La advertencia de licencia de esta pasada: QloApps no es permisivo
@@ -1820,7 +1820,7 @@ no al repositorio: verificar antes de prometer reutilización.
 
 | Plataforma | Repo | Licencia real | Estado | Rol posible |
 |---|---|---|---|---|
-| **ClinicCases** | https://github.com/judsonmitchell/ClinicCases | **MIT**, en `MIT-LICENSE.txt` 1 136 B `e86c4d75cdd5`; **GitHub dice NOASSERTION** | 61*, 980 archivos, último commit 2023-09-30 | La base más madura y permisiva: expediente, documentos, contactos, plazos. Hay que **añadirle** el reloj del art. 11 |
+| **ClinicCases** | https://github.com/judsonmitchell/ClinicCases | **MIT**, en `MIT-LICENSE.txt` 1 136 B `e86c4d75cdd5`; **GitHub dice NOASSERTION** | 61*, 980 archivos, último commit 2023-09-30 | La base más madura y permisiva: expediente, documentos, contactos, plazos. Hay que **añadirle** el reloj del art. 11 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | ClinicCases en Docker | https://github.com/peculater/cliniccases-compose | ninguna | 3*, 2020-07-23 | Despliegue reproducible; sin licencia, tratar como referencia |
 | Sitio público de ClinicCases | https://github.com/judsonmitchell/cliniccases-site | Apache-2.0 | 1*, 2015-06-23 | Sólo marketing |
 | **Tipstaff** (UK MoJ) | https://github.com/ministryofjustice/Tipstaff | **NINGUNA** | 0*, 551 archivos, 2026-11-13 | Modelo de datos de **ejecución** (pasaportes, fuerzas policiales, órdenes) reutilizable **si se licenciara** |
@@ -2783,7 +2783,7 @@ anotado, porque cambia la recomendación de partida.**
 |---|---|---|---|---|---|---|
 | **Kamra PMS** | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | 🥇 **Apache-2.0** | **137** | **2026-12-14 (hoy)** | PMS hotelero libre: recepción, motor de reserva, sin canon ni precio por habitación. 🥇 **Primer PMS hotelero PERMISIVO medido por esta KB** — Globant puede construir encima sin recíproca | Global |
 | **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | ⚠️ **OSL-3.0** (copyleft) | **14.628** | 2026-12-10 | PMS + motor de reserva + web, sobre PrestaShop. El más grande con diferencia, pero **OSL-3.0 obliga recíproca en el servicio en red** | Global |
-| **Rooms** | [windingtree/rooms](https://github.com/windingtree/rooms) | **MIT** | **8** | 2022-07-25 | Interfaz ligera de inventario para hoteles y alojamientos. ⚠️ **Cuatro años sin push: referencia, no cimiento** | Global |
+| **Rooms** | [windingtree/rooms](https://github.com/windingtree/rooms) | **MIT** | **8** | 2022-07-25 | Interfaz ligera de inventario para hoteles y alojamientos. ⚠️ **Cuatro años sin push: referencia, no cimiento** | Global 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 
 ⚠️ **Lectura honesta del contraste:** la búsqueda web de esta pasada concluía que *«no existe PMS
 hotelero MIT o Apache»*. **Es falso y el censo lo refuta**: `Kamra-PMS` es Apache-2.0, con 137★ y push
@@ -2895,7 +2895,7 @@ correcta y no puede contradecirse.**
 |---|---|---|
 | [osm-search/Nominatim](https://github.com/osm-search/Nominatim) | GPL-3.0 | Geocodificación autoalojada. **Se despliega como SERVICIO SEPARADO** y se consume por HTTP: así la GPL no alcanza al entregable del cliente. **Su política de uso exige `User-Agent` propio** — y esta pasada mide que **sólo el 38 % de las apps de visor lo fija** |
 | [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | BSD-2-Clause | Ruteo. **Permisivo: sí se puede enlazar y entregar cerrado.** La elección por defecto frente a OTP (LGPL) |
-| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | Apache-2.0 | Capa de mapa en Android. **Trae control de atribución**, que es la vía por la que un visor cumple sin escribir una línea |
+| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | Apache-2.0 | Capa de mapa en Android. **Trae control de atribución**, que es la vía por la que un visor cumple sin escribir una línea 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) ⇒ **MIGRAR a [`maplibre/maplibre-native`](https://github.com/maplibre/maplibre-native)** (BSD-2-Clause leída, 2.385★, Android confirmado). **Cierra `161-G1`.** |
 | [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap) | NOASSERTION | Alojamiento de teselas sin clave. 🔴 **Badge sin resolver** |
 | [gboeing/osmnx](https://github.com/gboeing/osmnx) | MIT | Análisis de red de calles en Python. **La pieza de análisis permisiva** |
 | [Aruvaro-Chulvi/OFFLINED](https://github.com/Aruvaro-Chulvi/OFFLINED) | EULA propietaria | Distribución sin conexión (mapas + Wikipedia + GeoNames). **No se importa: se copia su `licenses/INVENTORY.md`** |
@@ -3481,13 +3481,13 @@ bytes**, y **clase de publicador declarada** — porque en este plano la clase d
 | **Signal K Server** | [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | **Apache-2.0** (`LICENSE` 10.172 B → 9.129 B, **sin apéndice**) | 454 | **Es** el bus de datos del buque: árbol JSON + REST + WebSocket sobre NMEA/AIS/GPS. **La mejor base permisiva del plano y la única con ecosistema de plugins** | comunidad |
 | **OpenCPN** | [OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) | `GPL-2.0` (API) — ⚠️ **`UNRESOLVED`**: 404 en 3 rutas, cuatro locus no recorridos | 1.535 | Chartplotter de escritorio con plugins. **Copyleft: condiciona el producto, no sólo el módulo** | comunidad |
 | **AIS-catcher** | [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) | **GPL-3.0** (35.149 B) | 829 | La captación: SDR → AIVDM → red. **Tiene sistema de plugins propio** (`AIS-Catcher-PLUGINS`, sin licencia) | **C3** |
-| **aisstream.io** | [aisstream/aisstream](https://github.com/aisstream/aisstream) | ⛔ **SIN CONCESIÓN EN 4 LOCUS** | 238 | Feed global por websocket. ⚠️ **Integrable por API, NO reutilizable como código** | **C2** |
+| **aisstream.io** | [aisstream/aisstream](https://github.com/aisstream/aisstream) | ⛔ **SIN CONCESIÓN EN 4 LOCUS** | 238 | Feed global por websocket. ⚠️ **Integrable por API, NO reutilizable como código** | **C2** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | **AIShub** | [mplattu/aishub-collector](https://github.com/mplattu/aishub-collector) | **MIT** (1.068 B → **1.032 B / `7c9b48b52dec`**) | 13 | Red cooperativa de receptores: **se aporta cobertura y se recibe el agregado**. El recolector a MySQL es MIT | **C2/C3** |
 
 ### 🔴 LA FORMA DE LICENCIA DE ESTA CAPA, Y POR QUÉ DECIDE LA PROPUESTA
 
 **Las dos piezas de más estrellas del plano (OpenCPN 1.535★ GPL-2.0 y AIS-catcher 829★ GPL-3.0) son
-copyleft, y la única base permisiva con ecosistema (Signal K, Apache-2.0) tiene 454★ — tres veces menos.**
+copyleft, y la única base permisiva con ecosistema **medida al 2026-11-21** (Signal K, Apache-2.0) tenía 454★ — tres veces menos.**
 ⇒ 📌 **El camino que elige un estudio que ordena por estrellas es el que le obliga a abrir su producto. La
 recomendación es EXPLÍCITA: Signal K como bus + `libais`/`libaisdemod` como decodificación, y AIS-catcher
 SÓLO como proceso separado detrás de una frontera de red, nunca enlazado.** La receta está en `P76-1`.
@@ -4244,7 +4244,7 @@ cerrado algo que le obliga a liberar su SaaS.**
 
 | plataforma | repo | ★ | concesión LEÍDA | ¿se puede cerrar el derivado? | para qué sirve aquí |
 |---|---|---|---|---|---|
-| **Apache OFBiz** | [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | **Apache-2.0** — `trunk:LICENSE`, 13.759 B | ✅ **SÍ** | El único ERP permisivo del listado. No es de viaje: hay que construir los flujos encima |
+| **Apache OFBiz** | [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | **Apache-2.0** — `trunk:LICENSE`, 13.759 B | ✅ **SÍ** | El único ERP permisivo del listado. No es de viaje: hay que construir los flujos encima 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | **EspoCRM** | [espocrm/espocrm](https://github.com/espocrm/espocrm) | 3.762 | **AGPL-3.0** — `master:LICENSE.txt`, 34.522 B | 🔴 NO (red) | CRM extensible; sirve de capa de cliente para una agencia |
 | **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **14.725** | 🔴 **OSL-3.0** — `develop:LICENSE.md`, 10.365 B | 🔴 NO (red, vía §5) | **PMS + motor de reservas hotelero.** Lo más parecido a un «Odoo hotelero» que existe |
 | **Transitous** | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🥇 **AGPL-3.0-or-later (código) + CC0-1.0 (`feeds/**.json`)** | ⚠️ **los DATOS sí** | Agregador de feeds. **El censo es dominio público aunque el código sea AGPL** |
@@ -4902,7 +4902,7 @@ alta que esta KB ha medido tras `TransXChange` 28/28 y `HAFAS` 1,000).
 | Parser `ModuleInventory xstatus` | [LassiHeikkila/xstatusParsing](https://github.com/LassiHeikkila/xstatusParsing) | **MIT** (`main/LICENSE`, 1071 B) | 0 | JS | Leer el estado de los módulos embarcados |
 | Implantación de operador | [keolis-metropole-orleans/ITxPT](https://github.com/keolis-metropole-orleans/ITxPT) | **MIT** (`main/LICENSE.md`, 1080 B) | 2 | — | **Un operador real (Keolis Métropole Orléans) publicando su integración** |
 | Banco de pruebas de servicios | [LMontalbano/Tests_Services_ITxPT](https://github.com/LMontalbano/Tests_Services_ITxPT) | **MIT** (`main/LICENSE.md`, 1080 B) | 1 | — | Validar conformidad de servicios ITxPT |
-| Esquemas OTA de backoffice | [RuterNo/ota-schemas](https://github.com/RuterNo/ota-schemas) | 🔴 **sin fichero en 52 rutas** | 1 | — | Mensajes over-the-air entre PTA backoffice y vehículo (**Ruter, Oslo**) |
+| Esquemas OTA de backoffice | [RuterNo/ota-schemas](https://github.com/RuterNo/ota-schemas) | 🔴 **sin fichero en 52 rutas** | 1 | — | Mensajes over-the-air entre PTA backoffice y vehículo (**Ruter, Oslo**) 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | Especificación de arquitectura | [ITxPT/S03](https://github.com/ITxPT/S03) | 🔴 **sin fichero en 52 rutas** | 4 | — | La **cuenta oficial de la asociación**, y no concede |
 
 🔴 **La fila que un estudio tiene que leer primero es la última: `ITxPT/S03` es la cuenta oficial de
@@ -5814,7 +5814,7 @@ salud— y su concesión es MIT leída del fichero. 🔴 **Y se marca lo que es:
 
 | Plataforma | Repo | Licencia LEÍDA | ★ | Último push | Para qué sirve aquí |
 |---|---|---|---|---|---|
-| **Apache OFBiz** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** ✅ (`LICENSE@master`) | 1.194 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso sigue entrando:** las ocho consultas de esta pasada vuelven a confirmar que **no existe un ERP de travel open source permisivo** |
+| **Apache OFBiz** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** ✅ (`LICENSE@master`) | 1.194 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso sigue entrando:** las ocho consultas de esta pasada vuelven a confirmar que **no existe un ERP de travel open source permisivo** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | **Krayin CRM** | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | **MIT** ✅ (`LICENSE@master`) | 24.467 | 2026-12-28 | CRM Laravel permisivo: la capa de cliente de una agencia, sin copyleft. **+24k★ y push de anteayer** |
 
 **Ninguna de las dos es nueva en esta KB** y **no se añade ninguna fila**: se re-verifican porque
@@ -5917,7 +5917,7 @@ puede cobrar por entregarla**.
 | [`n8n-io/n8n`](https://github.com/n8n-io/n8n) (216.049★) | orquestación de flujos, el pegamento por defecto entre PMS/OTA/CRM y agentes | **`Sustainable Use License`** | 🔴 **NO** — y además excluye por **ruta**: ficheros con `.ee.` en el nombre o `.ee` en el directorio **no están bajo la SUL**, y el contenido de ramas distintas de la principal **no está licenciado** |
 | [`IamWarlock/opentravel-crm`](https://github.com/IamWarlock/opentravel-crm) | CRM específico de viaje | MIT (vía README, **no** fichero propio) | ✅ sí, con la reserva de que la declaración vive en el README |
 | [`medusajs/medusa`](https://github.com/medusajs/medusa) | motor de reserva/carrito reutilizable para paquetes | MIT | ✅ sí |
-| [`apache/ofbiz`](https://github.com/apache/ofbiz) | ERP completo, módulos de reserva y facturación | Apache-2.0 — ⚠️ **declarada por terceros, fichero NO leído** (no está en el corpus) | ✅ probable, **verificar antes de proponer** |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | ERP completo, módulos de reserva y facturación | Apache-2.0 — ⚠️ **declarada por terceros, fichero NO leído** (no está en el corpus) | ✅ probable, **verificar antes de proponer** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | CRM ligero PHP para agencia pequeña | MIT — ⚠️ **declarada por terceros, fichero NO leído** | ✅ probable, **verificar antes de proponer** |
 | [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | ruteo multimodal | **`GPL-3.0`** (`LICENSE`) **+ `LGPL`** (`LICENSE.LESSER`) **+ Apache-2.0** en `NOTICE.md` (atribuciones de terceros) | ⚠️ copyleft fuerte — **tres ficheros, tres respuestas** |
 | [`headwaymaps/headway`](https://github.com/headwaymaps/headway) | stack de mapas autoalojado | 🥇 **`Apache-2.0` el servidor y la web app** · **`AGPL-3.0` sólo la app iOS** (`clients/ios/LICENSE`) | ✅ **SÍ el servidor y la web** · ⚠️ sólo iOS es copyleft de red |
@@ -6442,7 +6442,7 @@ permisiva o con `NOASSERTION`.**
 | phpVMS | [`nabeelio/phpvms`](https://github.com/nabeelio/phpvms) | `main` | ✅ **BSD-3-Clause**, 1.508 B | ✅ **Sí**, con atribución y cláusula de no-endoso |
 | openScope | [`openscope/openscope`](https://github.com/openscope/openscope) | 🔴 **`develop`** | ✅ **MIT**, `LICENSE.md`, 1.184 B | ✅ **Sí** |
 | Krayin CRM | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | 🔴 **`2.2`** | ✅ **MIT**, 1.078 B | ✅ **Sí** — **la rama por defecto es una VERSIÓN, no una rama de línea** |
-| Apache OFBiz | [`apache/ofbiz`](https://github.com/apache/ofbiz) | 🔴 **`trunk`** | ✅ **Apache-2.0**, 13.759 B (+ `NOTICE` 166 B, que **no** es concesión) | ✅ **Sí** |
+| Apache OFBiz | [`apache/ofbiz`](https://github.com/apache/ofbiz) | 🔴 **`trunk`** | ✅ **Apache-2.0**, 13.759 B (+ `NOTICE` 166 B, que **no** es concesión) | ✅ **Sí** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | Navitia | [`hove-io/navitia`](https://github.com/hove-io/navitia) | 🔴 **`dev`** | ⚠️ **AGPL-3.0**, `COPYING`, 34.520 B | ⚠️ **Con obligación de red**: AGPL alcanza al SaaS |
 | cron-alloggiati-web | [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) | 🔴 **`dev`** | ⚠️ **AGPL-3.0**, 34.523 B | ⚠️ **Obligación de red.** Automatiza el padrón **Alloggiati** italiano |
 | DatiAlloggiatiWeb | [`lob3l/DatiAlloggiatiWeb`](https://github.com/lob3l/DatiAlloggiatiWeb) | `main` | 🔴 **NADA**: 20 grafías, `LICENSES/`, README — nada | 🔴 **NO.** Sin concesión no hay permiso |
@@ -6989,3 +6989,44 @@ un hallazgo, es una propiedad del mercado.**
 ⚠️ **Dato de método, de esta pasada:** la rama por defecto de `krayin/laravel-crm` es **`2.2`** y la de
 `hcengineering/platform` (Huly) es **`develop`**. **Probar `main` y parar habría dado «sin fichero de
 licencia» en los dos.** La rama se resuelve con `ls-remote --symref`; no se adivina.
+
+## 2026-12-31 — pasada 162: 12 plataformas marcadas en la fila, la vista de mapa Android por fin tiene sustituto, y la pregunta de la nominación 3 se resuelve en la dirección buena
+
+> **Serie de ruido #102.** Sobre sellado en `4fe43b5` antes de la primera consulta y de la primera
+> edición de celda. `git diff --numstat`: **13/13** — trece líneas modificadas, ninguna añadida ni
+> borrada.
+
+### 1. Las 12 filas marcadas
+
+De las **32 líneas de tabla** de este fichero que citan un slug archivado, **15 están bajo cabecera de
+recomendación** (*«¿Sirve de base?»*, *«Rol posible»*, *«Para qué sirve aquí»*); **3 ya llevaban marca**
+y **12 se han marcado ahora** con `🔴 ARCHIVADO (censo p161/p162, verificado 2026-12-31)` **dentro de la
+última celda**.
+
+### 2. ✅ `osmdroid` tiene sustituto — y es permisivo
+
+La nominación 3 de la 161 planteaba la disyuntiva honesta: *«o se nombra sustituto vivo con licencia
+leída, o se retira de las dos filas y se dice que no hay»*. **Hay.**
+
+| Pieza | Repo | Concesión **leída del fichero** | ★ | Último push | Android |
+|---|---|---|---|---|---|
+| Vista de mapa (sustituto) | [`maplibre/maplibre-native`](https://github.com/maplibre/maplibre-native) | **BSD-2-Clause** (`LICENSE.md`, 1.374 B) | 2.385 | 2026-12-30 | ✅ `platform/android/` (200) |
+| Vista de mapa (retirada) | [`osmdroid/osmdroid`](https://github.com/osmdroid/osmdroid) | Apache-2.0 | 3.081 | **2024-11-20** | 🔴 **ARCHIVADO** |
+
+**BSD-2-Clause es más permisiva que la Apache-2.0 que sustituye** (sin cláusula de patentes ni de marcas),
+así que **un entregable white-label no pierde nada en el cambio** — que es la pregunta que un estudio
+hace de verdad.
+
+### 3. Lo que un cliente debe saber de las plataformas marcadas
+
+**No todas las filas marcadas hay que tirarlas.** Una plataforma archivada con código permisivo sigue
+siendo **un punto de partida forkeable**; lo que ya no es, es **una dependencia**. La distinción que esta
+KB no estaba haciendo y ahora escribe en la celda:
+
+- **Archivado + permisivo + completo** ⇒ sirve de **base a forkear**, con el coste de mantenimiento
+  asumido por quien lo tome (`apache/ofbiz` ya migrado a `ofbiz-framework`; `osmdroid` → MapLibre).
+- **Archivado + es un SDK de proveedor** ⇒ **no sirve de nada**: el inventario está detrás de una API que
+  el proveedor cambia (`amadeus4dev`, `duffelhq`). **Aquí hay que elegir el lenguaje que el proveedor
+  mantiene.**
+- **No resuelve** ⇒ se retira. `pydevcasts/travelai` está en esta familia y sigue citado en
+  `agents/top.md` y `repos/foundations.md`.
