@@ -10571,3 +10571,74 @@ medio.** ⇒ `Patrón 341` confirmado con evidencia, y `Patrón 348`.
 contradictorias, **50 (69,4 %) no llevan NINGUNA fecha de lectura en su línea**. Para esas 50 la pregunta
 *«¿contradicción o relicenciamiento?»* **no se puede responder sin releer los bytes**. **Sólo 2 de los 15
 supervivientes son fechables por los dos lados** (`kamra-pms` y `gtfs-zone/gtfs-zone-feed-list`).
+
+## Pasada 153 (2026-12-31) — 🥇🥇🥇 **La KB escribió la regla que le faltaba 109 veces en prosa y nunca editó el bloque que los instrumentos copian: las tres cotas de "arreglar el lector" salieron REFUTADAS y las tres enseñaron más que la que acertó**
+
+> **Ruido #93.** Toda concesión de esta sección fue **leída de los bytes el 2026-12-31** con el lector
+> **v4.1** (`compose/code/p153-grafias/lector_v4_1_153.py`) y lleva su fecha y su tamaño en la celda.
+> Muestra **ALEATORIA de 150** sobre los **1.084** slugs de `repos/foundations.md`, semilla **153**
+> sellada en el sobre antes de la primera sonda (`152-D7`: un tramo alfabético no es una muestra).
+
+**El marcador de esta pasada es 3 ACIERTO — 3 REFUTADA, y las tres refutaciones las imprimió una
+cláusula que yo mismo sellé contra mi propio sesgo.** `153-P3` llevaba una mitad `(b)` que exigía
+*verificar a mano ≥ 1 miembro de cada clase emitida*; sin esa mitad, esta pasada habría publicado
+**«147 de 150 indexados, 0 `422` transitorios, clasificación limpia»** — y una de las tres muertes es
+**falsa**.
+
+### 1. 🔴 `153-P1` REFUTADA: el único acierto de la grafía 16 **ya estaba en este fichero**
+
+El barrido encontró exactamente **1 de 150** cuerpos servidos **sólo** en `license.txt`:
+`bgyuds72/haji-umroh`, **MIT**, **1.114 B**, con las **15 grafías de `Patrón 343` en 404**.
+🔴 **Y está publicado en `agents/top.md:8108` desde una pasada anterior, con los mismos 1.114 B y la
+misma lectura.** El bar sellado pedía *«un caso **nuevo**»* ⇒ **0 casos nuevos** ⇒ **REFUTADA**.
+
+🔑 **Es `152-P5` en un disfraz nuevo, y sólo lo atrapó `grep` sobre mis propios ficheros ANTES de
+puntuar.** Un hallazgo que la KB ya tiene no es un hallazgo: es una medida de que la KB no se lee.
+
+### 2. 🥇 Lo que sí valía estaba en el bucle de al lado: **la extensión también tiene caja**
+
+De los 150, **22 quedaron como «ausencia» tras 17 grafías**. Cruzándolas con el campo `license` de la
+API —el canal que esta KB desconfía por oficio— **4 de las 22 declaraban licencia**. Sondeando esas:
+
+| Repo | Grafía que ningún barrido de esta KB había probado | Bytes | Licencia **por bytes** | Veredicto |
+|---|---|---|---|---|
+| [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | **`LICENSE.TXT`** (extensión en MAYÚSCULA) | 1.297 B | **BSD-2-Clause** | 🔴 **ausencia FALSA publicada por mi propio barrido** |
+| [OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) | 27 grafías probadas, ninguna en 200 | — | API dice `GPL-2.0` | ⬜ **sin resolver — hueco declarado `153-G1`** |
+| [nvaccess/nvda](https://github.com/nvaccess/nvda) | 27 grafías probadas, ninguna en 200 | — | API dice `NOASSERTION` | ⬜ **sin resolver — hueco declarado `153-G1`** |
+
+🔑 **La fila de `osrm-backend` que esta KB ya publicaba (`repos/foundations.md:5004` y `:5844`,
+BSD-2-Clause) era CORRECTA: la que estaba mal era mi sonda.** `153-D5`: **el campo `license` de la API
+acertó exactamente donde los bytes fallaron.** `retail` midió su fallo permisivo, la 152 midió el
+restrictivo, y la 153 mide el caso que invierte la moraleja: **la autoridad no es ningún canal, y eso
+corta en las dos direcciones.**
+
+### 3. 🥇🥇 Un sexto canal de declaración: **`setup.py`, y con la palabra clave en británico**
+
+`supercoderz/pyflightdata` (**85★**, push **2026-09-25**) da **404 en las 17 grafías sobre su rama por
+defecto** y la API dice **`MIT`**. La concesión vive en **`setup.py`**, en la línea **`licence='MIT'`**
+— **la palabra clave escrita a la británica**, que `setuptools` acepta como alias — más una cabecera
+`# MIT License` con el texto de permiso completo en comentarios.
+
+⇒ Extiende `Patrón 348` (`152-G2`, que midió el `DESCRIPTION` de R) a un **sexto canal**: *metadato del
+empaquetador*. **Canales conocidos hasta hoy: (1) fichero de concesión, (2) campo `license` de la API,
+(3) badge del README, (4) licencia por MÓDULO, (5) metadato de paquete (`DESCRIPTION`), (6) `setup.py`.**
+
+### Filas nuevas publicadas esta pasada — **4 de 9 candidatos, con los 5 rechazos y su motivo**
+
+| Nombre | Repo | Licencia (leída de los bytes) | Stars | Último push | Descripción |
+|--------|------|-------------------------------|-------|-------------|-------------|
+| pyflightdata | [supercoderz/pyflightdata](https://github.com/supercoderz/pyflightdata) | **MIT** (canal 6: `setup.py` → `licence='MIT'`; **sin fichero de concesión**) | 85 | 2026-09-25 | Librería Python de datos de vuelo sobre Flightradar24. Útil como fuente de estado de vuelo cuando no hay presupuesto de GDS |
+| go-opensky-api | [invander/go-opensky-api](https://github.com/invander/go-opensky-api) | **MIT** (`LICENSE` 1.064 B) | 4 | 2026-03-30 | Cliente Go de OpenSky Network. Sólo datos históricos, **no** vectores de estado — su propio README lo acota |
+| aerodatabox | [lucasbstn/aerodatabox](https://github.com/lucasbstn/aerodatabox) | **BSD-3-Clause** (`LICENSE` 1.457 B) | 0 | 2024-07-23 | Cliente Dart/Flutter de AeroDataBox generado de su OpenAPI. **0★ y 2 años sin push**: se publica como referencia de esquema, no como dependencia |
+| jomres | [WoollyinWalesIT/jomres](https://github.com/WoollyinWalesIT/jomres) | ⚖️ **GPL-2.0** (`LICENSE` 18.092 B, texto verbatim) | 39 | 2024-10-30 | Motor de reservas + PMS como plugin de WordPress/Joomla. **Copyleft: modelo de dominio, no entregable** |
+
+**Rechazos declarados (5):**
+
+- `ipeaGIT/gtfstools` — **`422` estable, README en 200**: vivo y **RENOMBRADO de dueño** a
+  `ipea/gtfstools`, que **esta KB ya tiene**. Mismo patrón `ipeaGIT` → `ipea` que la 152 midió para
+  `flightsbr`. **No es una fila nueva: es la misma.**
+- `junzis/pyopensky`, `opspawn/Google-Flights-MCP-Server`, `ben4mn/amadeus-mcp` — **`422` estable en 3
+  lecturas Y README en 404 en `main` y `master`**: no existen por ningún canal. Los devolvió el
+  buscador.
+- `ColombiaTransit/colombia-mbtiles` — **vivo** (1★, push 2026-11-15) y **sin concesión en 17 grafías**;
+  la API dice `SIN_SPDX`. **Sin grant no hay entregable**, por muy pertinente que sea al canal LATAM.

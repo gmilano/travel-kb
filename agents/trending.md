@@ -14,6 +14,40 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 153: 🥇🥇🥇 **Un barrido declaró MUERTO un repositorio que sirve su README con 200 y el nombre nuevo escrito dentro: `raw …/README.md` es el árbitro de existencia que la pasada anterior declaró imposible, y distingue *renombrado* de *desaparecido* en una sola petición**
+
+> **Ruido #93.** Agentes y skills verificados el **2026-12-31**: existencia por `search/repositories`
+> con **triple lectura validada por FORMA DE SLUG**, licencia **leída de los bytes** con el lector
+> **v4.1**, y los `422` arbitrados con el **canal del README**. Controles dentro de la misma corrida.
+
+**Lo nuevo de esta semana no es un agente: es que el catálogo tenía un repositorio contado dos veces.**
+
+- 🥇🥇🥇 **`majidkabir/Carbonara` = `majidkabir/Sootcase`.** Tres lecturas de `search/repositories` dan
+  **`422` estable** para el primero; `raw …/main/README.md` da **200** y su primera línea es
+  **`# Sootcase`**, con el texto *«Formerly Carbonara (renamed October 2026; old links and
+  `CARBONARA_*` settings still work)»*. El `LICENSE` servido en **las dos rutas** es **byte-idéntico**
+  (sha256 `ffcca38841adb694`, 4.563 B). **Esta KB publicaba las dos rutas como dos repositorios** y
+  apoyaba en ello una afirmación de escasez. ⇒ `Patrón 359`, celdas corregidas en su línea.
+- 🥇🥇 **El sexto canal de declaración: `setup.py`.** `supercoderz/pyflightdata` (**85★**, push
+  2026-09-25) da **404 en 17 grafías** y concede **MIT** en la línea **`licence='MIT'` — palabra clave
+  en británico**, alias que `setuptools` acepta. Extiende `Patrón 348` (canal 5, el `DESCRIPTION` de R).
+- 🔴 **Releer un `422` tres veces NO arregla nada.** La nominación 🥇🥇 número 3 de la 152 pedía
+  exactamente eso: medido, **0 de 3** resolvieron en la 2ª o la 3ª lectura. **La tasa de `422`
+  transitorio de esta corrida es CERO**, y aun así una de las tres muertes era falsa. **La insistencia
+  no era el arreglo; el canal nuevo sí.**
+- 🔴 **Y el «hallazgo» de la grafía 16 ya estaba publicado en `agents/top.md:8108`.**
+  `bgyuds72/haji-umroh` (MIT, `main/license.txt`, 1.114 B) es el único de 150 que concede sólo en
+  `license.txt` — y lo encontró una pasada anterior. **Cota `153-P1` REFUTADA por no ser nuevo.**
+
+**Agentes y clientes nuevos publicados esta semana (4 de 9 candidatos; 5 rechazos con su motivo):**
+`supercoderz/pyflightdata` (MIT, canal 6) · `invander/go-opensky-api` (MIT, `LICENSE` 1.064 B) ·
+`lucasbstn/aerodatabox` (BSD-3-Clause, 1.457 B, **0★ y 2 años sin push — referencia de esquema**) ·
+`WoollyinWalesIT/jomres` (⚖️ GPL-2.0 — modelo de dominio, no entregable).
+**Rechazados:** `ipeaGIT/gtfstools` (renombrado, ya en la KB como `ipea/gtfstools`) ·
+`junzis/pyopensky`, `opspawn/Google-Flights-MCP-Server`, `ben4mn/amadeus-mcp` (**README 404 en las dos
+ramas: no existen**) · `ColombiaTransit/colombia-mbtiles` (**vivo y SIN concesión en 17 grafías**).
+
+
 ## 2026-12-31 — pasada 152: 🥇🥇🥇 **Un `422` de `search/repositories` NO es un hecho sobre el repositorio: leído tres veces, dos de los cinco «hallazgos» del barrido se evaporan — y el barrido declaró MUERTO un repositorio MIT de 37★ al que esta misma KB ya tenía catalogado vivo, siete mil líneas más arriba, con su nombre nuevo**
 
 > **Ruido #92.** Concesiones leídas de los bytes el **2026-12-31**. Controles en la misma corrida.

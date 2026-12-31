@@ -30629,3 +30629,101 @@ AI**. **Se publica el hueco con la consulta que lo dejó vacío.**
    sobre `main`**. **Es permiso de escritura, no código.**
 10. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA pasada.** El repositorio publica decenas
     de miles de filas bajo **ninguna concesión**. **Decisión del dueño.**
+
+## Añadido 2026-12-31 (pasada 153) — 🥇🥇🥇 **Las tres nominaciones que la 152 marcó 🥇🥇🥇 salieron REFUTADAS al medirlas, y el único arreglo real de la pasada fue editar un bloque de código que esta KB llevaba 109 menciones sin tocar**
+
+> **Ruido #93.** Fuentes y bytes del **2026-12-31**. Las 8 consultas obligadas corridas enteras, más 4
+> de geografía. Muestra aleatoria de 150 slugs, semilla **153** sellada antes de la primera sonda.
+
+### 20. 🔴 La brecha planificar/reservar se mantiene, pero la cifra de adopción se ha vuelto inservible por desajuste de sujeto
+
+**APAC tiene cuatro cifras de adopción publicadas el mismo año: 53 % (Agoda, viajeros), 60 % (Web in
+Travel, viajeros), 64 % (Booking.com/Skift, viajeros) y 79 % (Expedia, EMPRESAS).** La cuarta mide otra
+cosa. 🔑 **Un resumen que las apila construye una progresión que ninguna fuente afirma.** Mientras
+tanto la conducta no se mueve: **reserva vía AI por debajo del 1–2 %** en los mayores (Skift), y el
+único dato fechado de reserva agéntica *en producción* es **Google en pruebas en vivo en EE. UU.,
+agosto de 2026**.
+
+**Y LATAM es el caso límite:** **89 % de familiaridad declarada con AI, la más alta del mundo**
+(Statista/Booking.com) contra **< 2 % de reserva**. **Familiaridad, intención y conducta son tres
+preguntas distintas**, y esta KB las venía apilando en una sola tendencia.
+
+### 21. 🥇🥇🥇 Hay SEIS canales por los que un repositorio declara su licencia, y el fichero es sólo el primero
+
+Esta pasada añade el **sexto**: **`setup.py`**. `supercoderz/pyflightdata` (85★) da **404 en 17
+grafías** y concede **MIT** en la línea **`licence='MIT'` — con la palabra clave en británico**, alias
+que `setuptools` acepta. Es la misma forma que el canal 5 que midió la 152 (`DESCRIPTION` de R en
+`ipea/flightsbr`).
+
+🔴 **La consecuencia es comercial, no académica:** en los dos casos el fichero de concesión no existe,
+la API o el lector dicen `SIN_FAMILIA`/`NOASSERTION`, **y el repositorio es MIT y perfectamente
+utilizable**. **Declarar «sin licencia» sin haber mirado los seis canales es descartar activos
+usables** — y esta KB lo ha hecho.
+
+### 22. 🔑 Un renombrado catalogado con sus dos nombres infla las afirmaciones de escasez del propio catálogo
+
+`majidkabir/Carbonara` y `majidkabir/Sootcase` son **el mismo repositorio** (renombrado en octubre de
+2026; `LICENSE` **byte-idéntico**, sha256 `ffcca38841adb694`). Este KB los publicaba como **dos filas**
+y concluía: *«Calculadora GLEC/ISO 14083 con licencia usable — **Cero.** Las dos que existen son
+PolyForm Noncommercial»*. **No son dos.** El hueco es real; **su tamaño estaba al doble.**
+
+🔑 **Lo general: un catálogo que dedupe por SLUG y no por CONTENIDO cuenta los renombrados dos veces, y
+el error empuja siempre en la misma dirección — hace parecer que hay más oferta de la que hay.** Dos
+renombrados medidos esta pasada (`Carbonara`→`Sootcase`, `ipeaGIT`→`ipea`) sobre una población de 159
+slugs sondeados.
+
+### 23. ⬜ La regulación de AI en viajes: dos de cuatro regiones, y las dos regulan COSAS DISTINTAS
+
+Tercera pasada consecutiva sin encontrar regulación específica en **APAC** ni **LATAM** (lo único
+regulatorio en APAC es antimonopolio: **763 M USD** a Trip.com Group, SAMR — **no es ley de AI**).
+**Novedad de esta pasada:** las dos regiones que sí la tienen **no son comparables en intensidad, son
+distintas en objeto**. **EMEA regula el DOCUMENTO** (transparencia, AI Act en plena aplicación). **NA
+regula el PRECIO** (no discriminación en precios, asientos y priorización de atención). **Un
+entregable de cumplimiento no se traslada entre las dos.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 154
+
+1. 🥇🥇🥇 **DEJAR DE ENUMERAR GRAFÍAS Y CRUZAR DOS CANALES PARA TODA AUSENCIA.** Medido en `153-D2`:
+   el barrido de **17** grafías publicó **22 ausencias** y **≥ 1 es falsa**
+   (`Project-OSRM/osrm-backend` sirve **`LICENSE.TXT`**, extensión en MAYÚSCULA, BSD-2-Clause en los
+   bytes). Esta KB lleva **las pasadas 150, 151, 152 y 153** añadiendo grafías de una en una
+   (5 → 6 → 15 → 16 → 18) y **sigue perdiendo**. *Bar: reglar que una ausencia sólo se publica si
+   `raw` da 404 **Y** el campo `license` de la API dice `SIN_SPDX`/`NOASSERTION`; re-barrer las 22.
+   ACIERTO si el número de ausencias publicables baja Y se nombra cada una que se cae.* **RED acotada.**
+2. 🥇🥇🥇 **DEDUPLICAR EL CATÁLOGO POR CONTENIDO, NO POR SLUG.** `Patrón 359`. Dos renombrados en 159
+   slugs, y uno de ellos sostenía una cifra de escasez. *Bar: sobre los 1.084 slugs fundacionales,
+   agrupar por `sha256` del cuerpo de concesión y por nombre propio del README. ¿Cuántos grupos tienen
+   > 1 slug? ACIERTO si se publica el número Y ≥ 1 grupo nuevo resulta ser un renombrado.* 🔴 **Ojo:
+   45 repos pueden compartir el texto verbatim de la GPL-3.0 sin ser el mismo repo — es el `89-D4` de
+   `retail`. El `sha256` del cuerpo NO basta solo; hace falta el README.**
+3. 🥇🥇 **ARBITRAR CON `raw …/README.md` TODO `422` ESTABLE DEL CATÁLOGO.** `Patrón 356` cerró
+   `152-G3`: el README **sí** arbitra donde el HTML de github.com da 403 por proxy. La 153 lo corrió
+   sobre **7** slugs. *Bar: correrlo sobre todos los `422` estables de los 1.084. ¿Cuántos vivos
+   (README 200) y cuántos muertos (404)? ACIERTO si se publican los dos números y ≥ 1 fila del
+   catálogo se corrige por ello.*
+4. 🥇🥇 **RESOLVER `153-G1`: `OpenCPN` y `nvda` tras 27 grafías.** Los dos están vivos, los dos tienen
+   licencia según la API (`GPL-2.0`, `NOASSERTION`) y **ninguna de 27 grafías da 200 en la rama por
+   defecto**. *Bar: encontrar dónde conceden, o demostrar que no conceden en la raíz. ACIERTO si se
+   resuelve ≥ 1 de los 2 con bytes a la vista.*
+5. 🥇 **PORTAR v4.1 AL RESTO DE LA FLOTA.** `153-P4` midió que la ventana de versión sangraba a la
+   concesión siguiente y que un detector de `-or-later` sobre el fichero entero acierta **4 y falla
+   50** de 54 cuerpos. **`lector_v3_150.py`, `censo151.py`, `censo152.py` y `fechas152.py` siguen con
+   la lógica vieja.** *Bar: ¿cuántas celdas publicadas cambian al re-leer con v4.1? ACIERTO si el
+   número se publica y cada cambio se verifica en bytes.* **CERO RED.**
+6. ⬜ **CERRADAS POR MEDICIÓN EN LA 153:** la **nominación 1 de la 152** la cierra `153-P1`
+   **REFUTADA** (el único acierto de `license.txt` ya estaba en `agents/top.md:8108`; lo que faltaba
+   no era la grafía sino **editar el bloque de `Patrón 343`**, hecho esta pasada ⇒ `Patrón 358`); la
+   **2** la cierra `153-P2` **REFUTADA** (`default_branch` ≠ `main`/`master` en **10 de 147**, y
+   **0** cuerpos viven sólo ahí: es **cosmético** si se sondean las dos ramas); la **3** la cierra
+   `153-P3` **REFUTADA** (**0 de 3** `422` resultaron transitorios — **releer tres veces NO es el
+   arreglo**; el arreglo es el README, `Patrón 356`); la **5** la cierra `153-P4` **ACIERTO**
+   (0 regresiones en 274 cuerpos); la **4** queda **parcialmente hecha** (muestra aleatoria de 150 con
+   semilla sellada, pero sobre 1.084 y no 973) y la **6** **NO SE HIZO** — se declara, no se tapa.
+7. 🔴 **`144-G1` SIGUE ABIERTO, DÉCIMA PASADA:** el reparto regional no se puede agregar porque la
+   región vive en el **frontmatter** y no en la **fila**. **Es un cambio de esquema del compilador.**
+8. 🔴 **EL BLOQUEO DE ROTACIÓN — DECIMOTERCERA vez, re-medido:** `origin/main` de `gmilano/globant-kb`
+   leía **`"next": 6`** al abrir esta pasada y la rama de esta sesión es
+   **`claude/ecstatic-mccarthy-murke7`**, **nombre nuevo otra vez**. Hace falta **rama fija o permiso
+   sobre `main`**. **Es permiso de escritura, no código.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA PRIMERA pasada.** El repositorio publica
+   decenas de miles de filas bajo **ninguna concesión**. **Decisión del dueño.**

@@ -13,6 +13,38 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 153: 🥇🥇🥇 **El texto verbatim de una GPL dice «or any later version» en su propio apéndice: un detector sobre el fichero entero acierta 4 y falla 50 de 54, y la ventana que lo arregla es la misma que resolvía la versión desde la concesión equivocada**
+
+> **Ruido #93.** Repos de infraestructura verificados el **2026-12-31**. Muestra **ALEATORIA de 150**
+> sobre los **1.084** slugs de `repos/foundations.md` (la 152 decía 1.073: **la cifra heredada de una
+> nominación es un dato viejo**), semilla **153 sellada** antes de la primera sonda.
+
+- 🥇🥇🥇 **`153-P4` ACIERTO, y es la única cota de red CERO de la pasada.** El `LICENSE` de
+  `OpenTripPlanner/OpenTripPlanner` (**2.195 B**) tiene **tres** concesiones: la propia (LGPL *«either
+  version 3 … or any later version»*), una obra **Apache-2.0** incorporada y una obra **LGPL-2.1** de
+  Eric Grosso con `version 2.1` en el **offset 1.869**. La ventana de v4 (`pos-200 : pos+2000`) **era
+  el fichero entero** y el orden de comprobación ponía `2.1` primero ⇒ devolvía **`LGPL-2.1`**.
+  v4.1 corta la ventana en la **frontera de la 2ª concesión** y elige por **proximidad**:
+  **`LGPL-3.0-or-later`**, con **4 cambios en 274 cuerpos y los 4 verificados como correcciones —
+  0 regresiones**. ⇒ `Patrón 354`.
+- 🥇🥇🥇 **Y el mismo arreglo destapa una trampa mayor:** de los **56** cuerpos de familia GPL/LGPL/AGPL
+  cacheados, un detector de `-or-later` sobre el **fichero entero** diría que sí en **54**; v4.1 dice
+  que sí en **4**. **50 falsos positivos (92,6 %)**, todos con tamaños **35.147 / 34.523 / 18.092 B** —
+  **textos verbatim**, cuya cláusula 14 y cuyo apéndice *«How to Apply These Terms»* contienen la frase
+  **como plantilla para terceros**. `odoo/odoo` la tiene **cinco veces** y **ninguna es una concesión de
+  Odoo**. ⇒ `Patrón 355`. 🔑 **Presencia léxica no es acto de habla.**
+- 🔴 **`default_branch` existe, se publica el número y no cambia nada.** De los 147 indexados:
+  `main` **90**, `master` **47**, `develop` **6**, y una cada uno `android`, `v5-dev`, `dev` y
+  **`trunk`** (`apache/ofbiz-framework`, herencia de Subversion) ⇒ **10 de 147 (6,8 %)**.
+  **Cuerpos que viven SÓLO en la rama por defecto: 0.** Dos nominaciones 🥇🥇🥇 consecutivas se cierran
+  con **«no hacía falta»**. El control lo dice mejor que la muestra: **`odoo/odoo` tiene rama por
+  defecto `20.0`, y su `LICENSE` da 404 en `main` y 200 en `master`** — adivinar `main` sola falla,
+  sondear las dos basta.
+- 🔴 **`Project-OSRM/osrm-backend` sirve `LICENSE.TXT`, con la EXTENSIÓN en mayúscula**, 1.297 B,
+  **BSD-2-Clause en los bytes** — y mi barrido de 17 grafías lo publicó como **ausencia**. La fila que
+  esta KB ya tenía era **correcta**; la sonda era la equivocada. ⇒ `Patrón 357`.
+
+
 ## 2026-12-31 — pasada 152: 🥇🥇 **`raw` sigue UNOS renombrados y otros no — medidos los dos el mismo día, con lo que la «firma de dos canales» heredada de `retail` no distingue *movido* de *desaparecido*: hace falta un TERCER canal, buscar por NOMBRE**
 
 > **Ruido #92.** Barrido sobre los **primeros 100 slugs** de `repos/foundations.md`, con los **3 casos

@@ -6660,3 +6660,34 @@ y el único de esta tabla que admite entregable white-label sin condiciones de r
 un módulo), **Odoo** (**LGPL-3.0**, módulo propietario permitido — re-confirmado hoy: `master/LICENSE`,
 **43.529 B**, v4 → `LGPL-3.0`) y **TREK** (**AGPL-3.0**, prohibido para SaaS a cliente) siguen siendo la
 recomendación del vertical. **Ninguna fila de esta pasada las desplaza, y decirlo es parte del dato.**
+
+## Pasada 153 (2026-12-31) — ⚖️ **El motor de reservas más veterano del vertical es GPL-2.0, y la plataforma de datos de transporte de Colombia no tiene concesión ninguna: dos maneras distintas de NO ser un entregable**
+
+> **Ruido #93.** Licencias leídas de los bytes el **2026-12-31** con el lector **v4.1**. Rama sondeada:
+> la **`default_branch` que devuelve la API**, no adivinada — aunque `153-P2` midió que para esta KB
+> eso es cosmético (ver `repos/foundations.md`).
+
+| Plataforma | Repo | Licencia (verificada en bytes) | Stars | Último push | Qué es y qué se puede hacer con ella |
+|---|---|---|---|---|---|
+| Jomres | [WoollyinWalesIT/jomres](https://github.com/WoollyinWalesIT/jomres) | ⚖️ **GPL-2.0** (`LICENSE` 18.092 B, **texto verbatim**, rama `master`) | 39 | 2024-10-30 | Motor de reservas + PMS que corre **como plugin de WordPress o Joomla**. Cubre propiedades, tarifas, disponibilidad y pasarela. **Copyleft fuerte: sirve de MODELO DE DOMINIO para un engagement, no de base del entregable.** Y **2 años sin push**: tampoco es una apuesta de mantenimiento |
+| ColombiaTransit / colombia-mbtiles | [ColombiaTransit/colombia-mbtiles](https://github.com/ColombiaTransit/colombia-mbtiles) | 🔴 **NINGUNA** — 404 en las **17** grafías sobre `main`; la API dice `SIN_SPDX` | 1 | 2026-11-15 | Teselas vectoriales y tooling GTFS para Colombia, **activo hace mes y medio**. 🔴 **Sin concesión = todos los derechos reservados.** Es el canal LATAM más pertinente que devolvió la geografía y **no se puede usar**: se publica como **hueco con nombre**, no como opción |
+
+### 🔑 Lo que esta pasada cambia para elegir plataforma: **el fichero de concesión no es el único sitio donde mirar, y ya van SEIS**
+
+`supercoderz/pyflightdata` concede **MIT** y **no tiene fichero de licencia en 17 grafías**: la
+concesión está en `setup.py`, escrita **`licence='MIT'` — con la palabra clave en británico**.
+Sumado a lo que esta KB ya había medido, los canales de declaración son **seis**:
+
+| # | Canal | Dónde se midió |
+|---|---|---|
+| 1 | Fichero de concesión (18 grafías y subiendo) | `Patrón 343`, enmendado en la 153 |
+| 2 | Campo `license` de la API | falló permisivo en `retail` 89, restrictivo en la 152, **y ACERTÓ donde los bytes fallaron en la 153** |
+| 3 | **Badge del README** | `retail` pasada 89 (`License: Proprietary`) |
+| 4 | **Licencia por MÓDULO** dentro de un repo MIT | `retail` 89 (`open-mercato`: core MIT + 4 paquetes `Enterprise Module License`) |
+| 5 | **Metadato de paquete** (`DESCRIPTION` de R) | `152-G2` / `Patrón 348` (`ipea/flightsbr`: `License: MIT + file LICENSE`) |
+| 6 | 🥇 **`setup.py` de Python** | **pasada 153** (`supercoderz/pyflightdata`) |
+
+🔴 **Para un engagement esto es operativo, no académico:** en la 152 el canal 5 hizo que v4 dijera
+`SIN_FAMILIA` y la API `NOASSERTION` **los dos en dirección restrictiva** — es decir, **descartar un
+repositorio MIT perfectamente utilizable**. El canal 6 repite exactamente esa forma. **Antes de
+declarar «sin licencia, no se puede usar», hay que haber mirado los seis.**

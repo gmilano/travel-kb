@@ -651,7 +651,7 @@ ningún repo permisivo encontrado.
 | Repo | Licencia | Último commit | Por qué no |
 |---|---|---|---|
 | https://github.com/majidkabir/Sootcase | **PolyForm Noncommercial 1.0.0** | 2026-11-23 | Se describe como "open freight CO₂e calculator" y sigue GLEC/ISO 14083, pero **prohíbe uso comercial**. Una consultora no puede usarlo en engagement. Activo hoy mismo — la trampa es que parece la mejor opción. |
-| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-11-23 | Mismo autor, misma licencia, mismo veredicto. Su propio README aclara que no está certificado contra ISO 14083. |
+| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2026.** Su README servido en esta misma ruta dice *«Sootcase — Formerly Carbonara (renamed October 2026)»* y su `LICENSE` es **byte-idéntico** al de `Sootcase` (4.563 B, sha256 `ffcca38841adb694`). `search/repositories` da **422 estable en 3 lecturas** para este slug y **200** para `Sootcase`. **Esta fila y la de arriba contaban UN repositorio DOS VECES.** |
 | https://github.com/branliu0/flight-calculator | **SIN archivo de licencia** | 2020-05-25 | Sin licencia = todos los derechos reservados. Muerto hace 6 años. |
 | https://github.com/muhammad7hadii/flight-emissions-app | **SIN archivo de licencia** | 2026-10-24 | Activo, pero sin licencia y su propio README dice que no es un modelo regulatorio ni operacional. Educativo. |
 | https://github.com/hdykiel/emissions | Apache-2.0 | 2022-01-04 | Licencia correcta, pero WIP declarado y muerto desde 2022. |
@@ -686,7 +686,7 @@ integrar.**
 | Librería permisiva de emisiones de **hotel** (ISO 14083 / HCMI / CHSB) | **Cero.** Ningún repo MIT/Apache de huella de alojamiento. El vertical mide el vuelo y no mide la cama. |
 | Cobertura **puerta a puerta** ISO 14083 en un repo permisivo | **Cero.** TIM cubre sólo el tramo aéreo y lo dice; los repos multimodales permisivos (`J0ANMM`) están muertos. |
 | Implementación OSS de cumplimiento **CORSIA** o **EU ETS** (cálculo de obligación, cancelación de EEU) | **Cero.** Hay modelos de estimación, no hay herramienta de cumplimiento. Es software de compliance y vive cerrado. |
-| Calculadora GLEC/ISO 14083 con licencia comercialmente usable | **Cero.** Las dos que existen (`Sootcase`, `Carbonara`) son PolyForm Noncommercial. |
+| Calculadora GLEC/ISO 14083 con licencia comercialmente usable | **Cero.** 🔴 **Corregido en la pasada 153: NO son dos, es UNA.** `Sootcase` y `Carbonara` son **el mismo repositorio** (renombrado en octubre de 2026, `LICENSE` byte-idéntico), y es **PolyForm Noncommercial**. El hueco es real; **su tamaño estaba inflado al doble por un renombrado contado como dos repos.** |
 | Servidor MCP de emisiones **sin API key de terceros** | **Cero.** `timcp` necesita key de Google; `climatiq-mcp-server` necesita key de Climatiq. El único camino sin key es embeber `flightyco2` (MIT) como librería. |
 
 ### ⚠️ Lo que esta sesión NO pudo verificar, dicho en voz alta
@@ -11086,3 +11086,94 @@ publica **en AGPL-3.0**, y eso lo deja **fuera de un entregable SaaS a cliente**
 Airbnb/Booking **y extrae datos de pasaporte del huésped**, o sea el **plano de identidad** de esta KB.
 🔑 **`repos/foundations.md:1508` ya lo publicaba vivo.** **La KB sostenía «muerto» y «vivo» del mismo
 repositorio, en el mismo fichero, a 7.376 líneas de distancia.** La celda **se editó en su sitio**.
+
+## Pasada 153 (2026-12-31) — 🥇🥇🥇 **Un repositorio renombrado y catalogado con sus DOS nombres es UN repositorio contado DOS VECES — y esta KB apoyaba una afirmación de escasez sobre ese doble conteo**
+
+> **Ruido #93.** Concesiones leídas de los bytes el **2026-12-31** con el lector **v4.1**. Controles
+> (positivo `odoo/odoo`, negativo un slug inventado) **dentro de la misma corrida que produce los
+> números** (`143-D2`). Muestra aleatoria de **150** sobre **1.084** slugs, semilla **153** sellada.
+
+### 🔑 El hallazgo que paga la pasada: `Carbonara` y `Sootcase` son **el mismo repositorio**
+
+`153-P3(b)` obligaba a verificar a mano cada clase emitida. De los **3** slugs que el barrido dio como
+`NO_INDEXADO` tras **tres** lecturas, uno resultó **vivo**:
+
+| Canal | `majidkabir/Carbonara` |
+|---|---|
+| `search/repositories`, 3 lecturas | **`422` estable** — *«the listed users and repositories cannot be searched»* |
+| `raw …/main/LICENSE` | **200**, 4.563 B |
+| `raw …/main/README.md` | **200** — y su primera línea dice **`# Sootcase`** |
+| Texto literal del README | ***«Formerly Carbonara (renamed October 2026; old links and `CARBONARA_*` settings still work).»*** |
+| `sha256` del `LICENSE` servido en **ambas** rutas | **`ffcca38841adb694…` — BYTE-IDÉNTICO** |
+| `majidkabir/Sootcase` por API | **200**, 1★, push **2026-12-18**, rama `main` |
+
+🔴 **Y este fichero publicaba las dos rutas como DOS repositorios distintos**, en dos filas contiguas
+(`:653` y `:654`), con la misma licencia y la misma fecha — la fila de `Carbonara` llegaba a razonar
+*«Mismo autor, misma licencia, mismo veredicto»*: **la KB vio el parecido y concluyó «mismo autor»
+donde el dato era «mismo repositorio»**.
+
+🔴 **El daño no era una fila de más, era una CIFRA.** La línea `:689` afirmaba: *«Calculadora
+GLEC/ISO 14083 con licencia comercialmente usable — **Cero.** Las dos que existen (`Sootcase`,
+`Carbonara`) son PolyForm Noncommercial»*. **No son dos. Es una.** El hueco sigue siendo real, pero
+**su tamaño estaba inflado al doble por un renombrado contado dos veces**. ⇒ `Patrón 359`.
+
+**Celdas corregidas EN SU LÍNEA esta pasada (2):** `repos/foundations.md:654` (la fila) y
+`repos/foundations.md:689` (la cifra). `152-P1` dictó la regla y aquí se aplica: **el bar de una
+corrección es la CELDA citada por fichero y línea, nunca un censo global.**
+
+### 🥇🥇 El tercer canal que la 152 declaró imposible: **`raw …/README.md`**
+
+`152-G3` cerró con *«`422` + `raw` 200 no demuestra renombrado, y desde este entorno no se puede
+arbitrar: `https://github.com/<slug>` da **403** en los 4 casos probados, incluido uno vivo (es el
+proxy)»*. **Es cierto para el HTML de github.com y FALSO para `raw`.** Medido sobre los 3
+`NO_INDEXADO` del barrido más 4 candidatos:
+
+| `422` estable + README en `raw` | Significado | Casos medidos |
+|---|---|---|
+| README **200** | **VIVO**, y el README **se nombra a sí mismo** con el slug nuevo | **2** (`majidkabir/Carbonara` → `Sootcase`; `ipeaGIT/gtfstools` → `ipea/gtfstools`) |
+| README **404** en `main` **y** `master` | **NO EXISTE** por ningún canal | **5** (`beans69584/around-nippon`, `nirholas/x402-campsites`, `junzis/pyopensky`, `opspawn/Google-Flights-MCP-Server`, `ben4mn/amadeus-mcp`) |
+
+🔑 **`LICENSE` no sirve de árbitro y `README.md` sí**, porque un repositorio puede no tener concesión y
+seguir vivo — pero **casi ninguno vive sin README, y un renombrado SIRVE SU README NUEVO EN LA RUTA
+VIEJA, con el nombre nuevo escrito dentro**. ⇒ `Patrón 356`. **`152-G3` queda CERRADO.**
+
+### 🔴 `153-P2` REFUTADA: `default_branch` existe, se publica el número, y **no cambia nada**
+
+Dos nominaciones 🥇🥇🥇 seguidas pedían usar `default_branch` de la API en vez de adivinar
+`main`/`master`. **(a)** Medido sobre los **147** indexados de la muestra:
+
+| Rama por defecto | Cuántos |
+|---|---|
+| `main` | 90 |
+| `master` | 47 |
+| `develop` | 6 |
+| `android` · `v5-dev` · `dev` · `trunk` | 1 cada una |
+
+**10 de 147 (6,8 %)** tienen rama por defecto distinta de `main`/`master`. Entre ellos
+`apache/ofbiz-framework` → **`trunk`** (herencia de Subversion) y `aveao/passauf` → **`android`**.
+
+**(b)** 🔴 **Cuerpos que viven SÓLO en la rama por defecto: `0` de 10.** Para los 9 que tienen
+concesión, el **mismo fichero con la misma grafía** se sirve también en `main` o en `master`.
+
+🔑 **Veredicto honesto: con `main` Y `master` sondeadas, `default_branch` es COSMÉTICO para esta KB.**
+La inferencia cara de `152-D5` —*«la rama explicaba la ausencia de Kamra y era la grafía»*— **se
+generaliza: era la grafía, otra vez.** El control lo dice más claro que la muestra: **`odoo/odoo` tiene
+rama por defecto `20.0`, su `LICENSE` da 404 en `main` y 200 en `master`.** Adivinar `main` sola habría
+fallado; sondear las dos basta. **Dos pasadas de nominación 🥇🥇🥇 se cierran con «no hacía falta», y
+eso también es un resultado.**
+
+### Ausencias tras 17 grafías: **22 de 147**, y al menos **1 es falsa**
+
+`polachok/atpco-types`, `Naresh1401/hotel-revenue-management`, `IATA-Cargo/ONE-Record-Adoption`,
+`traines-source/db-hafas-gtfs-stops-mapping`, `trafikverket/railML-implementation-ertms-interlocking`,
+`OpenTravel/opentravel-specifications`, `farrel/RCAP`, `nightingaleproject/ruby-ije`,
+`UICrail/EDIFACT_to_GTFS_with_attributes`, `ciaranmccormick/transidate`,
+`shashank0208/airline_revenue_management`, `nicocha/CSCA-masterlist`,
+`danbillingsley/TransXChange2GTFS`, `antoncuranz/kompass`, `0chu0/Triply-travel-planner`,
+`AccessMap/accessmap`, `sdmx-twg/vtl`, `OpenTestBed/itb-plugin-hcert-decoder`, `OAI/sig-travel`,
+**`OpenCPN/OpenCPN`**, **`nvaccess/nvda`**, **`Project-OSRM/osrm-backend`**.
+
+🔴 **`Project-OSRM/osrm-backend` sirve `LICENSE.TXT` (extensión en MAYÚSCULA), 1.297 B, BSD-2-Clause
+leído de los bytes.** Es **grafía 18** y mi barrido la publicó como ausencia. ⇒ `Patrón 357`.
+⬜ **`OpenCPN` y `nvda` siguen sin resolver tras 27 grafías** y su campo `license` de la API dice
+`GPL-2.0` y `NOASSERTION`: **hueco `153-G1`, declarado y no tapado.**

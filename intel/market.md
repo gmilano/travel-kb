@@ -31693,3 +31693,121 @@ aleatorio y ahí está el hallazgo:**
 - **El bloqueo de rotación se midió, no se narró:** `git show origin/main:rotation.json` de
   `gmilano/globant-kb` leía **`"next": 6`** al abrir esta pasada y la rama de esta sesión es
   **`claude/ecstatic-mccarthy-y4i875`** — **nombre nuevo otra vez, duodécima vez consecutiva**.
+
+## Tamaño de mercado — pasada 153 addendum: la cifra de adopción APAC existe en tres versiones que no se tocan, y la de reserva en una sola
+
+> **Ruido #93.** Fuentes del **2026-12-31**. Cada cifra lleva su fuente; lo que sólo aparece en blog de
+> proveedor va marcado **[sin verificar]**. Las 4 consultas regionales obligadas y 4 de geografía se
+> corrieron el mismo día y con el mismo presupuesto.
+
+**La brecha planificar/reservar, re-medida y ahora con el rango de desacuerdo encima:**
+
+| Región | *Planifica* con AI | Fuente | *Reserva* con AI | Fuente |
+|---|---|---|---|---|
+| **NA** | ~**25 %** («casi un cuarto»), uso triplicado 2023→2025 | Deloitte, *Travel Outlook 2026* | **< 1–2 %** del volumen en los mayores | Skift |
+| **EMEA** | **> 50 %**; **> 70 %** en 18–24 a.; **29 %** en 55–64 (desde 18 % en 2024) | Marriott Bonvoy 2026, 22.000+ adultos, 11 mercados | **50 %** *«abierto a»* reservar alojamiento — **intención, no conducta** | Marriott Bonvoy 2026 |
+| **APAC** | 🔴 **53 % · 60 % · 64 % · 79 %** — cuatro cifras, cuatro fuentes | Agoda (53 %, desde 33 %) · Web in Travel (60 %) · Booking.com/Skift (64 %) · Expedia (79 %, **empresas**, no viajeros) | **89 %** quiere **la última palabra** en la reserva de hotel | Agoda *Asia Travel Pulse* |
+| **LATAM** | **89 %** declara familiaridad con AI — **la más alta del mundo** | Statista, patrocinado por Booking.com | **< 1–2 %** (global, no desglosado) | Skift |
+
+🔑 **El desacuerdo APAC no es ruido de encuesta: es un DESAJUSTE DE SUJETO.** El 79 % de Expedia mide
+**empresas de viaje que usan AI**; el 53 % de Agoda mide **viajeros**. **Citarlos en la misma frase
+—como hacen varios resúmenes— construye una tendencia que ninguna de las dos fuentes afirma.** Y el
+par que de verdad decide una arquitectura es **LATAM**: *máxima familiaridad declarada del mundo (89 %)*
+contra *reserva por debajo del 2 %*. **Familiaridad no es intención y la intención no es conducta: son
+tres preguntas distintas y la KB las venía apilando.**
+
+**Cifra de inversión, nueva:** las startups europeas de AI en viajes levantaron **158 M USD en los tres
+primeros trimestres de 2026**, **más del 20 % de todo el venture europeo declarado del año** en el
+vertical (Skift). Es la primera cifra de *capital* regional que esta KB puede citar con fuente.
+
+## Oportunidades por región — pasada 153 (2026-12-31): el canal que devuelve repositorios y el canal que devuelve empresas no son el mismo canal, y el prompt pide el equivocado
+
+> **`153-P5` ACIERTO en sus dos mitades.** **(a)** Las **4 consultas regionales obligadas**
+> (`AI travel {región} 2026 adoption regulation players`) devolvieron **0 slugs** — **decimosexta vez
+> consecutiva**. **(b)** Las **4 consultas con forma de GEOGRAFÍA**, el mismo día, devolvieron **9
+> candidatos nuevos**, de los que **4 se publicaron** tras leer sus bytes y **5 se rechazaron con su
+> motivo escrito**. La 151 explicó la causa y sigue siendo la misma: **el prompt pide «players», y
+> «players» son EMPRESAS. Las empresas no tienen repositorio.**
+
+### North America
+
+- **Regulación, y es la noticia estructural:** el marco federal único sigue en marcha (recomendaciones
+  legislativas de la Casa Blanca, marzo 2026). El foco declarado de la autoridad norteamericana es
+  **la no discriminación en precios, asignación de asientos y priorización de atención** (Skift Data +
+  AI Summit). 🔑 **Eso es auditoría de modelo de pricing, no cumplimiento documental como en EMEA:
+  son dos entregables distintos y se venden a dos compradores distintos.**
+- **Señal de conducta, no de encuesta:** Google puso la **reserva agéntica de hotel en pruebas en vivo
+  en EE. UU. en agosto de 2026**. Es el único dato de *reserva* agéntica en producción que esta KB ha
+  podido fechar.
+- **Oportunidad concreta:** un cliente de NA que quiera prepararse para la auditoría de pricing
+  necesita **trazabilidad de decisión por reserva**. Con lo que esta KB tiene verificado, eso se monta
+  sobre **`Project-OSRM/osrm-backend` (BSD-2-Clause, 8.291★)** para el coste de trayecto y una capa de
+  registro propia. **No hay repo abierto de auditoría de pricing en el vertical** — hueco declarado.
+
+### EMEA
+
+- **El AI Act en plena aplicación**, más la guía de la Comisión sobre **obligaciones de transparencia**
+  (julio 2026). Las barreras que declaran los propios hoteleros son **privacidad y seguridad del dato
+  (46 %)**, **coste (42 %)** e **integración con sistemas legados (40 %)** (Marriott Bonvoy 2026).
+- 🔑 **La barrera número 3 es la que un estudio puede resolver y las otras dos no.** «Integración con
+  legados» en hostelería significa PMS: y aquí EMEA está bien servida de open source —
+  **`Qloapps/QloApps`** (OSL-3.0), **`WoollyinWalesIT/jomres`** (GPL-2.0, nuevo esta pasada) y
+  **`Kamra-PMS/kamra-pms`** (Apache-2.0, la única permisiva de las tres).
+- **Oportunidad concreta:** capa de transparencia conforme al AI Act **sobre** un PMS existente. La
+  licencia manda: **sólo `kamra-pms` (Apache-2.0) permite entregar derivado cerrado**; las otras dos
+  obligan a devolver.
+
+### APAC
+
+- **La región con mayor adopción declarada y la peor cobertura open source del vertical.** La 152 midió
+  que la consulta de geografía para Japón devolvió **3 slugs y los 3 caían**. Esta pasada **no mejora
+  el dato**: ninguno de los 9 candidatos nuevos es de origen APAC.
+- **Regulación: nada específico de AI en viajes, por segunda pasada consecutiva.** Lo único regulatorio
+  concreto sigue siendo de **competencia** (**763 M USD** a Trip.com Group por antimonopolio, SAMR),
+  que **no es ley de AI**. **Se publica el hueco con la consulta que lo dejó vacío.**
+- **Oportunidad concreta:** el **89 % que quiere la última palabra** (Agoda) es un requisito de
+  producto, no una objeción: **el patrón ganador en APAC es *human-in-the-loop obligatorio en el
+  commit*, no reserva autónoma.** Se monta con cualquiera de los MCP verificados de esta KB **cortando
+  el flujo antes del pago** — que es exactamente `Receta P153-3`.
+
+### LATAM
+
+- **El canal público sigue siendo el más vivo**, y esta pasada añade el dato nacional que faltaba:
+  **MINCETUR y PROMPERÚ integraron un asistente conversacional en el propio `Peru.travel`**, que su
+  gobierno presenta como **el primero oficial de Sudamérica integrado en una plataforma nacional de
+  turismo**. La 151 midió que el canal LATAM era **municipal, no estatal** (4 de 4 ciudades, 0 de 4
+  estados): **Perú es la primera excepción estatal medida.**
+- **Regulación: no se encontró regulación de AI específica de viajes**, tercera pasada consecutiva.
+  **Se declara como hueco, no como cobertura.**
+- 🔴 **Y el dato incómodo de esta pasada es de código, no de mercado:**
+  **`ColombiaTransit/colombia-mbtiles`** está **activo** (push 2026-11-15) y **no tiene concesión
+  alguna en 17 grafías**. **El activo LATAM más pertinente que devolvió la geografía es legalmente
+  inutilizable.** Para un encargo en Colombia hay que **negociar licencia con el autor o reconstruir
+  desde GTFS público** — y eso es presupuesto, no un `git clone`.
+- **Oportunidad concreta:** **`ipea/gtfstools` (MIT, Brasil)** sigue siendo la mejor base permisiva de
+  la región. Ojo al renombrado: **`ipeaGIT/gtfstools` da `422` y `ipea/gtfstools` da 200** — mismo
+  patrón de cambio de dueño que `flightsbr`. **Citar el slug viejo es citar un 404 futuro.**
+
+## Pasada 153 — lectura cruzada entre regiones
+
+**El reparto de esta pasada vuelve a ser desigual, y la desigualdad es el dato:** de **9 candidatos
+nuevos**, **0 son de origen APAC** y **1 es de LATAM** (y ese no tiene licencia). **EMEA y NA se llevan
+todo lo publicable.** Es la misma forma que midió la 152 y **no se corrige buscando más: se corrige
+diciendo que un encargo APAC no se sirve con open source del vertical.**
+
+🔑 **La regulación sólo es localizable en dos de cuatro regiones, y ahora se puede decir en qué se
+diferencian las dos que la tienen:** EMEA regula **el documento** (transparencia, AI Act) y NA regula
+**el precio** (no discriminación). **Un entregable de cumplimiento EMEA no sirve en NA y viceversa** —
+la KB venía tratando «regulación» como una sola variable con dos valores de intensidad, y son **dos
+variables distintas**.
+
+### 🔧 Higiene de esta pasada
+
+- **Las 4 consultas regionales obligadas se corrieron enteras** y se publican como **0 slugs**, con la
+  causa nombrada (desajuste de categoría, `Patrón` de la 151). **Un cero medido no es silencio.**
+- **APAC y LATAM: regulación de AI en viajes NO ENCONTRADA.** Se publica el hueco **con la consulta que
+  lo dejó vacío**, no la ausencia de sección.
+- **Toda cifra de proveedor va marcada.** Las cuatro cifras de adopción APAC se publican **con su
+  desacuerdo visible** en vez de elegir la más alta.
+- **`144-G1` sigue abierto, décima pasada:** la región vive en el **frontmatter** y no en la **fila**,
+  así que este reparto **no se puede agregar por consulta**. Es un cambio de esquema del compilador.

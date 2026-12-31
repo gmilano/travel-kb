@@ -1,0 +1,9 @@
+ipeaGIT/gtfstools
+supercoderz/pyflightdata
+junzis/pyopensky
+WoollyinWalesIT/jomres
+invander/go-opensky-api
+lucasbstn/aerodatabox
+opspawn/Google-Flights-MCP-Server
+ben4mn/amadeus-mcp
+colombiatransit/colombia-mbtiles

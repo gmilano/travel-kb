@@ -19518,6 +19518,32 @@ LICENSE  LICENSE.md  LICENSE.txt  LICENCE  LICENCE.md  COPYING  COPYING.txt
 License  License.md  license  license.md  LICENSE-MIT  MIT-LICENSE  Licence  NOTICE
 ```
 
+> 🔴 **ENMENDADO EN LA PASADA 153 — las 15 de arriba son INSUFICIENTES y esta KB lo sabía.**
+> La 152 midió que `Kamra-PMS/kamra-pms` concede en **`license.txt`** y lo escribió en
+> `agents/top.md`; la 153 contó **109 menciones** de `license.txt` en minúscula en los `.md` de este
+> repositorio — **incluida una línea que dicta la regla palabra por palabra**
+> (`agents/top.md:1105`: *«La grafía que faltaba es `license.txt`: todo en minúscula y con
+> extensión»*) — **y este bloque de código seguía listando 15.** 🔑 **Un caso escrito en PROSA 109
+> veces no es una REGLA hasta que se edita el BLOQUE que los instrumentos copian.** ⇒ `Patrón 358`.
+>
+> Y la 153 midió que **tampoco bastan 17**: `Project-OSRM/osrm-backend` sirve **`LICENSE.TXT`**
+> — **la EXTENSIÓN también tiene caja** — 1.297 B, **BSD-2-Clause leído de los bytes**, y el barrido
+> de 17 grafías de la 153 lo publicó como **ausencia**. ⇒ `Patrón 357`.
+
+**La lista enmendada (18), y la razón por la que seguirá siendo corta:**
+
+```
+LICENSE  LICENSE.md  LICENSE.txt  LICENSE.TXT  LICENCE  LICENCE.md  COPYING  COPYING.txt
+License  License.md  License.txt  license  license.md  license.txt  licence.txt
+LICENSE-MIT  MIT-LICENSE  Licence  NOTICE
+```
+
+🔑 **No es una LISTA, es un ESPACIO DE PERMUTACIONES DE CAJA** (`licen[cs]e` × `{LICENSE,License,license}`
+× `{"",.md,.txt,.TXT,.rst,.markdown}`), y enumerarlo a mano es perder la carrera: esta KB lleva
+**pasadas 150, 151, 152 y 153** añadiendo grafías de una en una (5 → 6 → 15 → 16 → 18). **La salida no
+es una grafía más: es dejar de usar `raw` como único canal de AUSENCIA** y cruzarlo siempre con el
+campo `license` de la API, que en la 153 acertó exactamente donde los bytes fallaron (`153-D5`).
+
 **El control que lo valida.** No basta con que aparezca una concesión nueva: hace falta que **una
 ausencia conocida siga siendo ausencia**. La ausencia que la pasada 150 publicó de
 `dingtom336-gif/flyai-plan-japan-travel` se re-sondeó a las 30 y **se sostiene: 30 de 30 dan 404**.
@@ -19936,3 +19962,204 @@ NORTH AMERICA    -> (vacio en codigo nuevo, medido)
 público en **AGPL-3.0** porque lo paga el fondo público; LATAM publica **MIT/GPL-3.0** con dato de
 gobierno; NA y APAC no publican. **Antes de prometer un entregable white-label, mirar de qué región sale
 la pieza.**
+
+> **Ruido #93.** Patrones **354–359** y recetas **P153-1..3** medidos el **2026-12-31**. Los cuerpos
+> citados están cacheados en `compose/code/p153-grafias/cuerpos153/` y en `compose/code/p150-concesion/`;
+> `Patrón 354` y `Patrón 355` se midieron con **CERO red** sobre **274** cuerpos ya en disco.
+
+## Patrón 354 — La ventana que resuelve la VERSIÓN de una concesión se corta donde empieza la concesión SIGUIENTE, y dentro gana la PROXIMIDAD, no un orden de lista
+
+**Problema.** `lector_v4_151.py` resolvía la versión en `txt[pos-200 : pos+2000]` — **2.200
+caracteres** — y comprobaba `2.1`, luego `3`, luego `2`, **en ese orden fijo**. Para
+`OpenTripPlanner/OpenTripPlanner` (`LICENSE`, **2.195 B**, o sea *el fichero entero*) devolvía
+**`LGPL-2.1`**.
+
+**La medición.** Ese cuerpo tiene **TRES** concesiones: la propia (*«Lesser General Public License …
+either version 3 … or (at your option) any later version»*, offset ~60), una obra **Apache-2.0**
+incorporada (línea 23) y una obra **LGPL-2.1** incorporada de Eric Grosso (línea 42, **`version 2.1` en
+el offset 1.869**). La ventana llegaba a 2.087 y **el `2.1` caía dentro**; el orden fijo lo ponía
+primero. **v4 devolvía la versión de la concesión equivocada.**
+
+**El arreglo, y hacen falta las dos mitades:**
+
+```python
+FRONTERA_2A_CONCESION = re.compile(
+    r"incorporates?\s+work\s+covered\s+by"
+    r"|portions?\s+of\s+this\s+(?:software|program)"
+    r"|the\s+following\s+(?:copyright\s+and\s+permission\s+notice|licen[cs]es?\s+appl)"
+    r"|third[-\s]?party\s+(?:components?|licen[cs]es?|notices?)", re.I)
+
+def _ventana_version(txt, pos):          # (a) LÍMITE: una concesión acaba donde empieza otra
+    fin = min(len(txt), pos + 2000)
+    corte = FRONTERA_2A_CONCESION.search(txt, pos)
+    if corte is not None and corte.start() < fin: fin = corte.start()
+    return txt[max(0, pos - 200):fin]
+
+def _gpl_version(txt, pos):              # (b) PROXIMIDAD: gana el offset más bajo
+    v = _ventana_version(txt, pos); mejor = None
+    for rx, suf in VERSIONES:
+        m = re.search(rx, v, re.I)
+        if m and (mejor is None or m.start() < mejor[0]): mejor = (m.start(), suf)
+    return mejor[1] if mejor else ""
+```
+
+**Medido:** OTP pasa de `LGPL-2.1` a **`LGPL-3.0-or-later`**, y de **274** cuerpos cacheados **cambian
+4**, los **4 verificados en bytes como CORRECCIONES**: **0 regresiones** (`153-P4` **ACIERTO**).
+
+🔑 **Un orden de comprobación fijo es una preferencia disfrazada de regla.** Es el mismo defecto que
+`151-D6` arregló en `_cc_variant` con el banner de Creative Commons, y reaparece cada vez que un lector
+elige por lista en vez de por evidencia.
+
+## Patrón 355 — El texto verbatim de una licencia GPL contiene «or any later version» en su propio apéndice, así que un detector sobre el fichero entero acierta 4 y falla 50
+
+**La medición, sobre los 274 cuerpos cacheados (56 de familia GPL/LGPL/AGPL):**
+
+| Detector de `-or-later` | Diría que sí |
+|---|---|
+| Ingenuo — busca la frase en **el fichero entero** | **54 de 56** |
+| v4.1 — la busca **sólo en la ventana acotada de `Patrón 354`** | **4 de 56** |
+| ⇒ **Falsos `-or-later` evitados** | **50 (92,6 % de los positivos ingenuos)** |
+
+**Por qué.** Los 50 falsos tienen tamaños **35.147 / 34.523 / 18.092 B**: son **textos verbatim** de la
+GPL-3.0, AGPL-3.0 y GPL-2.0. La frase vive (a) en la **cláusula 14**, que habla de versiones futuras
+que publique la FSF, y (b) en el apéndice **«How to Apply These Terms to Your New Programs»**, que es
+**una PLANTILLA para terceros**. Caso trabajado: `odoo/odoo` (`LICENSE`, 43.529 B) tiene
+`any later version` en los offsets **7193, 7324, 37226, 37356 y 40548** y la concesión se empareja en
+el **87**. **Ninguna de las cinco es una concesión de Odoo.**
+
+🔑 **El fichero CONTIENE las palabras y no HACE la afirmación.** Misma familia que el fichero de
+PARÁMETROS de `retail` (`YEAR:` / `COPYRIGHT HOLDER:`) y que el banner de CC de `151-D6`: **presencia
+léxica no es acto de habla.**
+
+## Patrón 356 — `raw …/README.md` ES el árbitro de existencia que `152-G3` declaró imposible, y un renombrado sirve su README NUEVO en la ruta VIEJA
+
+**Problema.** `search/repositories` devuelve **`422` estable** tanto para un repositorio que **no
+existe** como para uno **renombrado**, y `152-G3` cerró diciendo que desde este entorno no se puede
+arbitrar porque `https://github.com/<slug>` da **403 en los 4 casos probados, incluido uno vivo**.
+**Eso es cierto del HTML de github.com y FALSO de `raw`.**
+
+**La regla:**
+
+| `422` estable (3 lecturas) + | Veredicto | Medido en la 153 |
+|---|---|---|
+| `raw …/README.md` → **200** | **VIVO y RENOMBRADO.** El README **se nombra con el slug nuevo** | **2** |
+| `raw …/README.md` → **404** en `main` **y** `master` | **NO EXISTE** por ningún canal | **5** |
+
+**Caso trabajado.** `majidkabir/Carbonara`: API `422` × 3, `raw …/main/README.md` **200**, y su primera
+línea es **`# Sootcase`**, seguida de *«Formerly Carbonara (renamed October 2026; old links and
+`CARBONARA_*` settings still work)»*. El `LICENSE` servido en las dos rutas es **byte-idéntico**
+(sha256 `ffcca38841adb694`, 4.563 B).
+
+🔴 **`LICENSE` NO sirve de árbitro y `README.md` sí**, porque un repositorio puede estar vivo sin
+conceder nada — pero casi ninguno vive sin README. **`152-G3` queda CERRADO.**
+
+## Patrón 357 — La EXTENSIÓN también tiene caja: `LICENSE.TXT` es la grafía 18, y enumerar grafías de una en una es una carrera que esta KB lleva cuatro pasadas perdiendo
+
+`Project-OSRM/osrm-backend` (8.291★) sirve **`LICENSE.TXT`** —extensión en **MAYÚSCULA**— **1.297 B**,
+**BSD-2-Clause leído de los bytes**. El barrido de **17** grafías de la 153 lo publicó como
+**ausencia**.
+
+**La progresión de esta KB: 5 → 6 → 15 → 16 → 18 grafías, en las pasadas 150, 151, 152 y 153.** No es
+una lista: es un **espacio de permutaciones de caja**
+(`licen[cs]e` × `{LICENSE, License, license}` × `{"", .md, .txt, .TXT, .rst, .markdown}`).
+
+🔑 **La salida no es la grafía 19: es dejar de usar `raw` como ÚNICO canal de AUSENCIA.** Una ausencia
+sólo se publica si `raw` da 404 **y** el campo `license` de la API dice `SIN_SPDX`/`NOASSERTION`. En la
+153 ese cruce es lo que destapó las 3 ausencias sospechosas de entre 22 — **la API acertó donde los
+bytes fallaron**.
+
+## Patrón 358 — Un caso escrito en PROSA 109 veces no es una REGLA hasta que se edita el bloque que los instrumentos copian
+
+**La medición.** `grep -rn 'license\.txt'` sobre los `.md` de este repositorio (sin los sobres):
+**109 ocurrencias**, en al menos tres ficheros, **incluida `agents/top.md:1105`, que dicta la regla
+palabra por palabra**: *«La grafía que faltaba es `license.txt`: todo en minúscula y con extensión»*.
+**Y el bloque de código de `Patrón 343` seguía listando 15 grafías, sin `license.txt`.**
+
+Consecuencia medida: `cachea152.sh` y `barrido153.sh` **copiaron la lista de 15 del bloque**, no la
+prosa — y la 152 volvió a publicar `0 de 30` para `Kamra-PMS/kamra-pms`, que concede en `license.txt`.
+
+🔑 **La prosa documenta; el bloque ejecuta.** Un hallazgo que se escribe en la narrativa y no en la
+regla **se vuelve a descubrir cada pasada y cuesta una cota cada vez** — esta KB gastó la nominación
+🥇🥇🥇 número 1 de la 152 **redescubriendo lo que ya tenía escrito 109 veces**.
+**Arreglado en esta pasada: el bloque de `Patrón 343` está enmendado a 18 grafías.**
+
+## Patrón 359 — Un repositorio renombrado y catalogado con sus dos nombres es UNO contado DOS VECES, y el error siempre infla la oferta
+
+`majidkabir/Carbonara` y `majidkabir/Sootcase` ocupaban **dos filas contiguas** de
+`repos/foundations.md` (`:653` y `:654`) con la misma licencia y la misma fecha; la fila de `Carbonara`
+razonaba *«Mismo autor, misma licencia, mismo veredicto»* — **vio el parecido y concluyó «mismo autor»
+donde el dato era «mismo repositorio»**.
+
+🔴 **El daño no fue una fila de más, fue una cifra:** `:689` afirmaba *«Calculadora GLEC/ISO 14083 con
+licencia comercialmente usable — **Cero.** Las dos que existen son PolyForm Noncommercial»*.
+**Es UNA.** El hueco era real y **su tamaño estaba al doble.**
+
+🔑 **Un catálogo que deduplica por SLUG y no por CONTENIDO cuenta los renombrados dos veces, y el sesgo
+tiene SIGNO: hace parecer que hay más oferta de la que hay** — justo al revés de lo que un estudio
+necesita saber. **Pero el `sha256` del cuerpo no basta solo:** 45 repositorios pueden compartir el texto
+verbatim de la GPL-3.0 sin ser el mismo repo (`89-D4` de `retail`). **Hace falta cuerpo + nombre propio
+del README.**
+
+## Receta P153-1 — Adjudicar la concesión de un repositorio, con los SEIS canales y en este orden
+
+```
+1. raw …/<default_branch>/<18 grafías de Patrón 343 enmendado>   -> bytes. Es la autoridad.
+2. Si las 18 dan 404, NO publicar ausencia todavía:
+   2a. campo `license` de search/repositories  -> si dice SPDX, hay concesión en otra parte
+   2b. setup.py / pyproject.toml / DESCRIPTION / package.json  -> canales 5 y 6
+         ojo: `licence=` en BRITÁNICO es alias válido en setuptools
+   2c. badge del README                                        -> canal 3
+   2d. subpaquetes con licencia propia                         -> canal 4
+3. Sólo si 1 y 2 fallan los dos: publicar AUSENCIA, nombrando las 18 grafías y la rama.
+4. Leer la familia con lector_v4_1_153.py (Patrón 354): ventana cortada en la 2ª concesión,
+   versión por PROXIMIDAD, `-or-later` SÓLO si la cláusula vive en la MISMA concesión (Patrón 355).
+5. Fechar la celda (152-P3): sin fecha, «contradicción vs relicenciamiento» es indecidible.
+```
+
+🔴 **Nunca al revés.** Empezar por el campo `license` de la API falló permisivo en `retail` 89 y
+restrictivo en la 152. Empezar por los bytes falló en la 153 (`osrm-backend`). **La autoridad son los
+bytes; el cruce con la API es el control que dice cuándo los bytes no se encontraron.**
+
+## Receta P153-2 — Decidir si un slug del catálogo está vivo, renombrado o muerto
+
+```
+api  = gh api -X GET search/repositories -f q="repo:$slug" --jq '.items[0]|…'
+# 152-D3: el JSON de error 422 sale por STDOUT. Validar por FORMA DE SLUG, nunca con [ -n "$api" ]:
+printf '%s' "$api" | grep -qE '^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+\t' || api=""
+
+si api no vacío                      -> INDEXADO. Usar su default_branch (gratis) y seguir.
+si api vacío tras 3 lecturas:
+    readme = curl -s -o /tmp/r -w '%{http_code}' raw…/$slug/{main,master}/README.md
+    readme 200 -> VIVO Y RENOMBRADO (Patrón 356). LEER el README: se nombra con el slug nuevo.
+                  Buscar ese nombre en el catálogo ANTES de publicar fila (Patrón 359).
+    readme 404 en las dos ramas -> NO EXISTE. Publicar como tal, con los dos canales citados.
+```
+
+🔴 **`curl -sI` no está roto (`Patrón 305`), pero se usa `-o /dev/null -w '%{http_code}'`.**
+🔴 **Releer un `422` tres veces NO arregla nada: la 153 midió 0 de 3 transitorios.** El arreglo es el
+canal del README, no la insistencia.
+
+## Receta P153-3 — Qué montar por región, con la licencia y la conducta que de verdad te vas a encontrar
+
+```
+NORTH AMERICA — la autoridad mira el PRECIO (no discriminación en tarifa/asiento/atención)
+   Project-OSRM/osrm-backend (BSD-2-Clause, 8.291★)  -> coste de trayecto, salida permisiva
+   + capa PROPIA de registro de decisión por reserva  -> no hay repo abierto de auditoría de pricing
+   Entregable: trazabilidad por reserva. NO es el entregable de EMEA.
+
+EMEA — la autoridad mira el DOCUMENTO (AI Act, transparencia) · barrera nº3 = legados (40 %)
+   Kamra-PMS/kamra-pms (Apache-2.0, license.txt)      -> ÚNICO PMS permisivo: permite derivado cerrado
+   Qloapps/QloApps (OSL-3.0) / WoollyinWalesIT/jomres (GPL-2.0) -> modelo de dominio, NO entregable
+   Entregable: capa de transparencia SOBRE el PMS. La licencia decide si se puede entregar.
+
+APAC — máxima adopción declarada, PEOR cobertura open source del vertical (0 de 9 candidatos)
+   89 % quiere LA ÚLTIMA PALABRA en la reserva (Agoda) -> no es objeción, es requisito
+   Cualquier MCP verificado de esta KB, CORTANDO EL FLUJO ANTES DEL PAGO
+   Entregable: human-in-the-loop OBLIGATORIO en el commit. NO reserva autónoma.
+
+LATAM — canal público vivo (Peru.travel, primer asistente estatal medido) · municipal según la 151
+   ipea/gtfstools (MIT, Brasil)                       -> mejor base permisiva de la región
+   🔴 CITAR `ipea/`, NUNCA `ipeaGIT/`: el slug viejo da 422 (Patrón 356)
+   🔴 ColombiaTransit/colombia-mbtiles: VIVO y SIN CONCESIÓN en 17 grafías -> negociar o reconstruir
+   Entregable: presupuestar la licencia, no asumir el git clone.
+```
