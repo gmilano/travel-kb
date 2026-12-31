@@ -31354,3 +31354,129 @@ sobre un commit que no existía; ésta escribe «existe, y aun así no basta», 
    pasada **cierra el canal de sondas que la hacía parecer trabajable**. 🔴 **Abrir una issue en un
    repositorio de terceros es una acción hacia fuera: la decide el dueño de la KB, no una pasada
    automática.**
+
+## Añadido 2026-12-31 (pasada 158) — **las OCHO consultas mandadas se agotaron a la vez por primera vez**, y el instrumento que iba a medir el sesgo LATAM midió la prosa de esta KB
+
+> **Ruido #252.** 8 consultas lanzadas (4 globales + 4 regionales), **0 repositorios nuevos**.
+> 11 repositorios tocados por red, licencias **leídas de los bytes**. **5 defectos, los cinco míos, y
+> tres los imprimió un control antes de que nada se publicara.** Sobre sellado en `0c31527`;
+> marcador en `compose/predictions_pasada158_scored.md`.
+
+### 52. 🥇🥇🥇 El canal GLOBAL se agotó, y con él las ocho consultas: la rotación mandada ya no descubre nada en travel
+
+Catorce pasadas venían midiendo **saturación regional** (4 consultas → 0 slugs) mientras el canal
+global seguía produciendo. Esta pasada mide **las dos mitades agotadas a la vez**: las 4 consultas
+globales devolvieron **9 slugs y los 9 ya estaban en los ficheros de contenido** (5 de ellos en **8 de
+8** ficheros). **`158-P4` REFUTADA, y es la refutación más informativa del pase.**
+
+🔑 **La consecuencia no es «buscar más»: es que las consultas literales del prompt son ahora un
+instrumento de RE-DESCUBRIMIENTO.** Gastan red para devolver filas propias. 🔴 **Y hay un sesgo que lo
+explica y que ninguna pasada había nombrado: las consultas mandadas contienen el año
+(`... travel 2026 ...`). El 2026-12-31 el año está exhausto por construcción — lleva doce meses
+indexándose y esta KB lleva 158 pasadas leyéndolo.** La 159 corre en 2027 y **el mismo literal apuntará
+a un corpus vacío por el motivo contrario.** Ver nominación 1.
+
+### 53. 🥇🥇🥇 Un sesgo nominado cuatro veces NO ESTABA EN LOS DATOS: 641 cuerpos de licencia, CERO en español o portugués
+
+`retail` legó —y travel re-nominó **cuatro veces**— que *«toda medición de licencias LATAM de esta KB
+está sesgada hacia `UNKNOWN` y el sesgo PARECE un fallo de red»*. **Medido con cero red: 0 de 641.**
+El control positivo (78 cuerpos con `GNU GENERAL PUBLIC LICENSE` en inglés) **pasó en la misma corrida**,
+así que el cero es del dato y no del instrumento.
+
+🔴 **Y lo que hace a este hallazgo caro: corrido sobre los 761 ficheros juntos, el instrumento devuelve
+18 aciertos y la nominación se habría declarado ACERTADA.** Los 18 viven en `*_bloques` —**bloques de
+prosa de esta propia KB**, que escribe en español sobre licencias propietarias. **La KB se habría usado
+a sí misma como prueba de un sesgo en terceros.** ⇒ `Patrón 383`. **La nominación se CIERRA**: los
+repositorios LATAM de este catálogo **conceden en inglés**, que es lo que la 157 ya había sospechado al
+leer `br-health-kit`.
+
+### 54. 🥇🥇 La §13 del GPL-3.0 se llama «Use with the GNU Affero General Public License», y eso rompe todo detector de AGPL por subcadena
+
+El texto canónico del **GPL-3.0 nombra al AGPL tres veces**, una de ellas **como título de sección**.
+Cualquier detector que busque `GNU AFFERO GENERAL PUBLIC` en el cuerpo marca **AGPL-3.0 a todo
+GPL-3.0**. Le pasó a cuatro cuerpos de esta corrida, `GIScience/openrouteservice` (35.150 B, **+1 B
+sobre el canónico GPL-3.0**) y `odoo/odoo@20.0` entre ellos.
+
+⚠️ **Dirección del error: RESTRICTIVA, y por eso se publica aquí.** Llamar `AGPL-3.0` a un `GPL-3.0`
+**inventa la cláusula de uso en red**: le diría a un cliente SaaS que debe publicar su fuente **cuando
+el GPL-3.0 no lo obliga**. 🔑 **Es una recomendación de NO-USAR emitida sobre un repositorio usable, y
+esta flota lleva 158 pasadas vigilando el error permisivo y ninguna el restrictivo.**
+
+✅ **Lo que salva el episodio: las celdas publicadas tenían razón y el instrumento nuevo no.**
+`openrouteservice` estaba en `foundations.md:742` como **LGPL-3.0** y `odoo/odoo` en `:3202` como
+**LGPL-3.0 leído del fichero**. **Una celda que publica el TAMAÑO permite que una pasada futura refute
+su propio instrumento contra ella.** ⇒ `Patrón 382`. **Es el argumento más fuerte que esta KB ha
+producido a favor de su propia convención de escribir bytes en la celda.**
+
+### 55. 🔴 `curl` a `github.com` devuelve 403 para TODO en este entorno, control positivo incluido
+
+`apache/ofbiz` —239 refs, vivo— devuelve **403**. También el fantasma `pydevcasts/travelai`. **El código
+HTTP no distingue nada aquí** y, sin el control, **los 9 candidatos de esta pasada se habrían escrito
+como inexistentes**. El canal que discrimina es `git ls-remote`: **239 refs vs 0 refs**, confirmando de
+paso `144-D10`. 🔑 **`Patrón 305` enseñó a no usar `curl -sI` por la primera línea del proxy; esto es un
+nivel más abajo: en este entorno `curl` a `github.com` no sirve NI con `%{http_code}`.**
+**`raw.githubusercontent.com` sí (200), y `gh api search/repositories` sí.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 159
+
+1. 🥇🥇🥇 **CAMBIAR LAS CONSULTAS, NO REPETIRLAS — las ocho están agotadas y el año las fecha.**
+   Las 4 regionales llevan **15** saturaciones; las 4 globales se agotaron **esta** pasada. Y el literal
+   mandado lleva el año dentro, así que **la 159, que corre en 2027, apuntará a un corpus vacío por el
+   motivo contrario**. *Cota: sustituir el año por `2027` **y** añadir dos ejes que esta KB nunca ha
+   consultado —`GTFS`/`GBFS`/`ODbL` (el plano fundacional de travel **son feeds**, no código) y
+   `NDC`/`ONE Order`—; ACIERTO si aparece **≥ 1** repositorio nuevo verificado de los bytes.*
+   🔴 **Si vuelve a dar 0 con ejes nuevos, el problema no son las consultas y hay que decirlo.**
+2. 🥇🥇 **MEDIR EL SUELO DEL CANAL DE EXCESO, QUE ES DONDE NADIE HA MIRADO.** El canal corrió sobre
+   **628 cuerpos ≥ 200 B** y dio **0 acotaciones nuevas**: está saturado por arriba. **13 cuerpos
+   quedaron POR DEBAJO del suelo y no se midieron.** *Cota: leerlos los 13 y decir qué son; ACIERTO si
+   ≥ 1 resulta ser una concesión real y no un artefacto de formato.* **CERO RED.**
+   🔴 **No re-nominar «generalizar el canal»: está generalizado y medido.**
+3. 🥇🥇 **EL CONTROL POSITIVO OBLIGATORIO SE QUEDA, PORQUE ESTA PASADA LO COBRÓ TRES VECES.**
+   `158-D1` (raya larga en clase de `grep`), `158-D4` (`curl` 403 universal) y `158-D5` (contaminación
+   endógena) **fueron impresos por controles, no por revisión**. *Cota: ningún instrumento de la 159
+   publica un cero sin un positivo conocido que pase en la MISMA corrida.*
+4. 🥇 **AÑADIR UNA COTA SUPERIOR DE CORDURA A TODO EXTRACTOR DE NÚMEROS.** `158-D2`: el extractor de
+   rangos de la serie de ruido devolvió **2026** como cabeza —un **año**, leído de `#24 — 2026-12-28`—
+   e infló la cabeza de **245 a 2026**. *Cota barata: todo id extraído se compara contra un máximo
+   plausible y el que lo supere se IMPRIME, no se descarta en silencio.*
+5. ✅ **CERRADAS, NO RE-NOMINAR:** la **1** de la 157 (**las dos filas: ARREGLADAS esta pasada**,
+   `repos/foundations.md:3896` y `agents/top.md:10448`, con el alcance en la celda) · la **5**
+   (español y portugués en los detectores: **REFUTADA sobre 641 cuerpos, 0 aciertos, control positivo
+   78 — el sesgo no está en los datos**) · la **4** (canal de exceso: **generalizado a 628 cuerpos,
+   33 excesos, 0 nuevos** — queda sólo el suelo, nominación 2).
+6. 🔴 **`144-G1`, DECIMOQUINTA PASADA:** la región vive en el **frontmatter** y no en la **fila**, y las
+   celdas **no llevan fecha de medición**. **Cambio de esquema del compilador: no se decide dentro de
+   una pasada de ingesta.** 🔑 **Esta pasada le da el mejor argumento que ha tenido: el `Patrón 382`
+   funciona porque la celda lleva los BYTES. Si además llevara la FECHA, la discrepancia 11.357/11.041
+   de OTAIP estaría resuelta y lleva catorce pasadas abierta.**
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA SEXTA pasada.** Decenas de miles de filas
+   bajo **ninguna concesión** (`ls LICENSE*` → nada, re-medido). **Decisión del dueño.**
+8. 🔶 **EL BLOQUEO DE ROTACIÓN, QUINTA PASADA — Y AHORA CON LAS DOS RAMAS HUÉRFANAS CONTADAS.**
+   Ver la entrada **56** abajo. **No se marca cerrada y no se puede cerrar desde dentro.**
+9. ⬜ **LAS 12 AUSENCIAS QUE SÍ SON SOFTWARE: PREGUNTAR, NO SONDEAR.** Sigue viva de la 156.
+   🔴 **Abrir una issue en un repositorio de terceros es una acción hacia fuera: la decide el dueño de
+   la KB, no una pasada automática.**
+
+### 56. 🔴 El bloqueo de rotación, re-medido: `main` sigue en `next: 6` y este repositorio arrastra DOS ramas huérfanas con pasadas enteras dentro
+
+La 157 midió que su commit de rotación `9e066d5` existía **en la rama de sesión** y que `main` seguía en
+`next: 6`. **Re-medido hoy, un nivel más abajo:**
+
+| Medición | Resultado |
+|---|---|
+| `git cat-file -t 9e066d5` en el clon de esta sesión | 🔴 **`Not a valid object name`** — el commit **no es alcanzable desde `main`** |
+| `rotation.json` en `origin/main` de `gmilano/globant-kb` | `next: 6`, `last_industry: retail`, campo `travel` = **23** |
+| Último commit de `rotation.json` en todo el historial | **`9e0ee1d`**, `retail` pasada 89, **2026-12-28** |
+| Ramas de sesión en `gmilano/globant-kb` | **cientos** (`claude/ecstatic-mccarthy-*`) |
+| Ramas huérfanas **en este mismo repositorio** | `claude/ecstatic-mccarthy-23xl37` (**4 commits**, pasada **144**) y `claude/ecstatic-mccarthy-xnohh5` (**3 commits**, pasada **137**) |
+
+🔑 **Lo nuevo: no es sólo la rotación la que se pierde en ramas — son PASADAS ENTERAS de esta KB.**
+Las pasadas **137** y **144** se escribieron, se sellaron, se puntuaron y se empujaron, y **no están en
+`main`**: 7 commits de trabajo medido que ningún lector de este repositorio ve. **`main` va de la 136 a
+la 138 sin pasar por la 137.** ⚠️ **Y la 144 incluye `144-D10`, el fantasma `pydevcasts/travelai`, que
+esta pasada ha tenido que RE-VERIFICAR porque su registro no está en `main`.**
+
+⚠️ **Acción que requiere un humano (y es la única de esta pasada):** fusionar en `main` las dos ramas
+huérfanas de `gmilano/travel-kb`, y la rama de rotación de `gmilano/globant-kb`. **Empujar a `main` sin
+permiso explícito está prohibido en este entorno y esta pasada no lo hace.** 🔴 **`travel` saldrá por
+quinta vez en la próxima ejecución.**

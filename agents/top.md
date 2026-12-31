@@ -10445,7 +10445,7 @@ Las diez discrepancias que la 149 dejó nombradas, re-leídas con `lector_v3_150
 | [`scrapinghub/extruct`](https://github.com/scrapinghub/extruct) | BSD-3-Clause | `SIN-CONCESION` | **BSD-3-Clause** (1.509 B) | ✅ la KB tenía razón |
 | [`zoranbosnjak/asterix-specs`](https://github.com/zoranbosnjak/asterix-specs) | BSD-3-Clause | `SIN-CONCESION` | **BSD-3-Clause** (1.522 B) | ✅ la KB tenía razón |
 | [`python-metar/python-metar`](https://github.com/python-metar/python-metar) | BSD | `SIN-CONCESION` | **BSD (1 condición)** (1.088 B) | ✅ misma familia; v3 es más preciso |
-| [`apache/ofbiz`](https://github.com/apache/ofbiz) | Apache-2.0 | `Creative Commons` | **Apache-2.0** @33 (13.759 B) | ✅ la KB tenía razón |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | Apache-2.0 | `Creative Commons` | 🔶 **Apache-2.0 + APENDICE DE COMPONENTES** @33 (**13.759 B = 11.357 canonicos + 2.402 B**) | 🔶 **la familia si, el alcance NO**: los 2.402 B de exceso son el apendice que empaqueta componentes **EPL-1.0 y MIT**; va en el anexo de licencias de la propuesta |
 | [`ryersondmp/sa11y`](https://github.com/ryersondmp/sa11y) | GPL-2.0 | `MIT License` | **GPL-2.0** @466 (21.244 B) | ✅ la KB tenía razón |
 | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0 core + AFL-3.0 módulos** | `Open Software License` | **OSL** @1 (10.365 B) | ✅ **defecto de MI CENSO**: la fila publicada dice OSL, el censo cosechó «MIT» |
 | [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | **CC BY-NC-SA 4.0** | `Creative Commons` | **CC-BY-NC-SA-4.0** (20.276 B) | ✅ **defecto de MI CENSO**; la KB es MÁS precisa que el censo |
@@ -10905,3 +10905,61 @@ OTAIP. Hoy las tres grafías miden **11.357 B**. La lectura de 11.041 B (`6fd8d5
 `agents/top.md:6144` y `repos/foundations.md:6636` **no es re-verificable porque la celda no lleva
 fecha de medición** — `144-G1`, decimocuarta pasada. **El hueco se declara en vez de resolverse a
 ojo.**
+
+## 2026-12-31 — pasada 158: 🥇🥇🥇 El único agente de viaje que el roundup global llamó «MIT» NO CONCEDE NADA EN NINGÚN FICHERO, ni él ni su upstream
+
+> **Ruido #246.** Agentes verificados el **2026-12-31**: existencia por `git ls-remote`, ficha por
+> `search/repositories`, **licencia leída de los BYTES** en la rama resuelta con `ls-remote --symref`.
+> Sobre sellado en `0c31527`. **0 filas nuevas de 9 candidatos** — ver `158-P4`, REFUTADA.
+
+### 🔴 El hallazgo: `flyai` declara MIT en PROSA y no lo concede en ningún sitio
+
+La primera consulta global (`top open source AI agents travel 2026 github MIT`) devolvió **un solo**
+candidato travel-específico presentado como *«fully open source under the MIT license»*:
+`yealexchen/flyai`. **Leído, no concede nada.**
+
+| Canal de declaración | `yealexchen/flyai` | `alibaba-flyai/flyai` (su upstream) |
+|---|---|---|
+| Fichero de concesión, **10 grafías** (`LICENSE`, `LICENSE.md`, `.txt`, `LICENCE`, `LICENCE.md`, `.txt`, `COPYING`, `COPYING.txt`, `license`, `LICENSE-MIT`) | 🔴 **NINGUNO (404 en las 10)** | 🔴 **NINGUNO (404 en las 10)** |
+| `package.json` → campo `license` | 🔴 **AUSENTE** | — |
+| `README.md`, línea 35 | *«FlyAI is fully open source under the MIT license»* | — |
+| `README.md`, sección `## License` | `MIT` (una palabra, línea 97) | — |
+| GitHub `license.spdx_id` | 🔴 **no indexado (422)** | 🔴 **`null`** |
+| `git ls-remote` | **4 refs** (vive, con `refs/pull/2`) | **4 refs**, 16★, 2f, `pushed_at` 2026-04-01 |
+
+🔑 **Una frase de README y un encabezado `## License` no son una concesión.** No hay titular, no hay
+año, no hay texto de licencia: no hay nada que un cliente pueda aceptar. **`flyai` NO entra en
+ninguna tabla de recomendación de esta KB como MIT.** Es el **quinto canal de declaración** que esta
+flota encuentra —tras fichero, API, insignia de README y módulo— y el primero en el que **las dos
+puntas de la cadena (copia y upstream) fallan igual**.
+
+### ⚠️ Y corrige una regla HEREDADA de `retail`: `raw` 200 + `search` 422 NO es firma de renombre
+
+`retail` pasada 89 estableció *«`raw` 200 + `search` 422 es una FIRMA DE RENOMBRE»*. Aplicada aquí
+habría dicho que `yealexchen/flyai` es el nombre viejo de otro repositorio. **No lo es:** su propio
+`README` apunta a `github.com/alibaba-flyai/flyai` —**otro DUEÑO**—, que existe por separado, está
+indexado y tiene su propia ficha. La firma es **ambigua entre RENOMBRE y COPIA**, y el discriminante
+es barato: **¿la URL de git del README nombra a otro dueño?** Si sí, es copia. ⇒ `Patrón 381`.
+🔴 **Una regla medida en otra industria se verifica antes de aplicarse, no después.**
+
+### Fichas re-verificadas de los 9 candidatos (ninguno nuevo: los 9 ya estaban en fila)
+
+| Agente | Concesión **leída de los bytes** | ★ / forks | `pushed_at` | Qué es |
+|---|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (`LICENSE@main`, **1.070 B**) | 1.324 / 90 | 2026-11-30 | *Skill* de Fliggy para añadir búsqueda y reserva de vuelo a un agente. **La pieza MIT seria de este grupo.** |
+| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) | ⛔ **GPL-2.0** (`LICENSE@main`, **18.092 B = canónico exacto**) | 2.675 / 315 | 2026-12-25 | Multiagente de planificación 文旅: busca en Xiaohongshu, clima, hoteles y ruta en mapa. **El más estrellado del plano — y GPL-2.0: fuera de entregable cerrado.** |
+| [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (`LICENSE@main`, 1.073 B) | 281 / 11 | **2026-12-29** | Agente de viaje «de salida a salida» (plugin `dsh`). **El más recientemente empujado del grupo.** |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | ✅ **MIT** (`LICENSE@main`, 1.066 B) | 54 / 14 | 2026-11-23 | Motor de planificación con **scheduling determinista de ruta** y POIs verificados. 🔑 **Lo interesante: separa el cálculo determinista de la generación del LLM.** |
+| [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | ✅ **Apache-2.0** (`LICENSE@main`, **11.357 B = canónico exacto, licencia PLANA**) | 26 / 3 | 2026-10-13 | Planificador de viaje de ejemplo con Vercel AI SDK. **Referencia de *context engineering*, no producto.** |
+| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (`LICENSE@main`, 1.069 B) | 11 / 2 | 2026-10-04 | Servidor MCP de datos de viaje (vuelos, hoteles, visados, clima, millas). **75 herramientas, sin API keys.** |
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | ✅ **MIT** (`LICENSE@main`, 1.070 B) | 7 / 0 | 2026-09-01 | Agente de viaje Python. **Sin descripción en la API.** Demo, no base. |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (404 en 10 grafías) | — (**422, no indexado**) | — | Copia de `alibaba-flyai/flyai`. **README dice MIT; el repositorio no lo concede.** |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (404 en 10 grafías, rama `master`) | 36 / 2 | 2026-04-02 | Patrón *autoresearch* para optimizar planes. GitHub `spdx_id` = **`null`**, coherente con la ausencia. |
+
+### 🔧 Control que esta pasada corrió antes de creerse la tabla
+
+🔴 **`curl` a `github.com` devuelve `403` para TODO en este entorno, incluido el control positivo
+`apache/ofbiz`** (que existe y tiene 239 refs). **El código HTTP no es un canal de existencia aquí.**
+Sin el control, los 9 candidatos habrían quedado escritos como «no existen». El canal que **sí**
+discrimina es `git ls-remote`: separó limpiamente el fantasma conocido `pydevcasts/travelai`
+(**0 refs**, confirmando `144-D10`) de `apache/ofbiz` (**239 refs**). ⇒ `158-D4`.

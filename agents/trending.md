@@ -14,6 +14,57 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 158: 🥇🥇 **El canal GLOBAL también se agotó: 4 consultas, 9 slugs, los 9 YA EN FILA. Es la primera vez que las ocho consultas devuelven cero repositorios nuevos**
+
+> **Ruido #247.** Agentes y skills verificados el **2026-12-31**: existencia por `ls-remote`, ficha
+> por `search/repositories`, **licencia leída de los bytes**. **0 filas nuevas de 9 candidatos.**
+> Sobre sellado en `0c31527`.
+
+### Lo que se midió
+
+`158-P4` selló *«las 4 consultas globales devuelven ≥ 1 repositorio nuevo, de travel, con la licencia
+leída de los bytes»*. **REFUTADA: 0 nuevos.** Los 9 candidatos que devolvieron las consultas globales
+están **todos** ya escritos en los ficheros de contenido de esta KB:
+
+| Slug devuelto por la consulta global | ¿Ya en los 8 ficheros de contenido? |
+|---|---|
+| `alibaba-flyai/flyai-skill` | ✅ en **8 de 8** |
+| `carlyrichmond/context-engineering-ai-agent` | ✅ en **8 de 8** |
+| `1sdv/TripStar` | ✅ en **8 de 8** |
+| `michaelpersonal/trip-optimizer` | ✅ en **8 de 8** |
+| `yealexchen/flyai` | ✅ en **8 de 8** |
+| `virajmishra1/wander-agent` | ✅ en **7 de 8** |
+| `Trunks820/Yuntu` | ✅ en **7 de 8** |
+| `Danceiny/gotry` | ✅ en **7 de 8** |
+| `RajveerSingh-24/ai_travel_agent` | ✅ en **4 de 8** |
+
+🔑 **Esto NO es un fracaso de la pasada: es el cierre de un canal.** `retail` pasada 89 midió
+*«regional saturado, global NO agotado»* y esta pasada mide, en travel, **las dos mitades saturadas a
+la vez**. 🔴 **Consecuencia para la 159: seguir lanzando las mismas 8 consultas literales es gastar
+red para re-encontrar filas propias.** El cambio que hay que hacer está nominado abajo: **cambiar las
+consultas, no repetirlas.**
+
+### ⚠️ Lo que sí cambió: las FICHAS, aunque no los slugs
+
+Un slug que ya está en fila **no es un dato congelado**. Re-medido hoy:
+
+- **`Danceiny/gotry` empujó el 2026-12-29** — hace dos días. **281★.** Es el agente de viaje MIT con
+  movimiento más reciente del catálogo.
+- **`1sdv/TripStar` 2.675★ / 315 forks** y `pushed_at` **2026-12-25**: sigue siendo el más estrellado
+  del plano de agentes de viaje **y sigue siendo GPL-2.0**. Su `LICENSE` mide **18.092 B**, que es el
+  **canónico exacto** de GPL-2.0 ⇒ **licencia plana, sin apéndice, sin excepción**. **No hay resquicio
+  que negociar: o se aísla como proceso separado o no entra.**
+- **`alibaba-flyai/flyai-skill` 1.324★** con MIT de **1.070 B** leída del fichero. **Es la única pieza
+  de este grupo que un estudio puede empaquetar sin condiciones.**
+
+### 🔴 Ausencias re-probadas (y por qué se escriben en vez de omitirse)
+
+**Dos de los nueve no conceden nada en 10 grafías**: `yealexchen/flyai` y
+`michaelpersonal/trip-optimizer` (rama `master`, resuelta con `ls-remote --symref` **antes** de leer).
+En el segundo, GitHub informa `license.spdx_id` = **`null`**, **coherente** con la ausencia. En el
+primero, GitHub **ni siquiera indexa el repositorio** (422) mientras `raw` sirve `README.md` y
+`package.json` con **200** — ver `Patrón 381` en `compose/patterns.md`.
+
 ## 2026-12-31 — pasada 157: 🥇🥇🥇 **La contradicción que dos pasadas cargaron como nominación 🥇🥇🥇 no existía: el número de línea citado no contiene la frase, y la frase es la KB CITANDO a una fuente para refutarla**
 
 > **Ruido #97.** Agentes y skills verificados el **2026-12-31**: refs por `git ls-remote`, ficha por

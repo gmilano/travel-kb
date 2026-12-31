@@ -20778,3 +20778,133 @@ DESNUDO = re.compile(r'`([A-Za-z0-9][\w.-]*)/([\w.-]+)`')
 
 **Implementación:** `compose/code/p157-ausencia/censo157_v2.py`. **Resultado:** 4 filas marcadas → **2
 genuinas** (corregidas) **+ 2 falsos positivos míos**, cada uno de una de las trampas de arriba.
+
+## Patrón 381 — `raw` 200 + `search` 422 es AMBIGUO entre RENOMBRE y COPIA; el discriminante es a quién apunta la URL de git del README
+
+> **Ruido #253.** Patrón nuevo de la pasada 158, y **corrige una regla heredada de `retail`**.
+
+`retail` pasada 89 estableció: *«`raw` 200 + `search` 422 ES UNA FIRMA DE RENOMBRE»* (`raw` sigue el
+renombre de GitHub; el índice de búsqueda no). **Aplicada tal cual en travel, da un diagnóstico falso.**
+
+**El caso:** `yealexchen/flyai` sirve `README.md` y `package.json` con **200** por `raw`, tiene **4 refs**
+por `ls-remote` (incluido `refs/pull/2`), y `gh api search/repositories` devuelve **422**. La regla
+heredada diría *«es el nombre viejo de otro repositorio»*. **No lo es:** su propio README apunta a
+`github.com/alibaba-flyai/flyai`, **otro DUEÑO**, que existe por separado, **está indexado** (16★, 2f,
+`pushed_at` 2026-04-01) y tiene ficha propia. **Son dos repositorios, no un nombre viejo y uno nuevo.**
+
+```bash
+# Discriminante, 1 llamada, sin API de repos (que aquí es 403):
+curl -s "https://raw.githubusercontent.com/$SLUG/$BR/README.md" \
+  | grep -ioE "github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+" | sort -u
+# ¿nombra a OTRO dueño?  -> COPIA / fork
+# ¿sólo se nombra a sí mismo, o a nadie? -> RENOMBRE sigue siendo la hipótesis viva
+```
+
+⚠️ **Control obligatorio antes de leer el 422 como señal:** que el canal de búsqueda funcione en la
+misma corrida. Aquí `repo:Trunks820/Yuntu` devolvió `total_count` = **1**. Sin eso, un 422 es
+indistinguible de un canal caído. 🔴 **Una regla medida en otra industria se VERIFICA antes de
+aplicarse. `retail` la midió sobre renombres reales y acertó; el error sería creer que la firma sólo
+tiene una causa.**
+
+## Patrón 382 — Escribir los BYTES en la celda es lo que permite que una pasada futura refute su propio instrumento
+
+**El episodio que lo prueba** (pasada 158): un detector de familia nuevo clasificó
+`GIScience/openrouteservice` y `odoo/odoo@20.0` como **AGPL-3.0**. Las celdas publicadas decían
+**LGPL-3.0** en los dos casos. **Ganaron las celdas, y se pudo demostrar en segundos** porque la celda
+lleva el tamaño:
+
+| Celda publicada | Bytes en la celda | Canónico de la familia que el instrumento afirmaba | Veredicto |
+|---|---|---|---|
+| `foundations.md:742` `openrouteservice` → **LGPL-3.0** | **35.150 B** | AGPL-3.0 = 34.523 B | 🔴 instrumento: +627 B «de exceso» **sobre el denominador equivocado**; 35.150 es **GPL-3.0 (35.149) + 1 B** |
+| `foundations.md:3202` `odoo/odoo` → **LGPL-3.0** | **43.529 B** | AGPL-3.0 = 34.523 B | 🔴 el cuerpo dice *«published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»* |
+
+🔑 **Sin el tamaño en la celda, la única forma de arbitrar habría sido volver a la red, y el instrumento
+nuevo habría tenido la última palabra por ser el más reciente.** ⇒ **la convención de esta KB de
+escribir `familia (N B, sha)` en cada celda no es decoración: es el mecanismo de arbitraje.**
+🔴 **Y señala lo que FALTA: la celda no lleva FECHA. Por eso la discrepancia 11.357/11.041 B del
+`LICENSE` de OTAIP lleva catorce pasadas sin poder decidirse** (`144-G1`).
+
+## Patrón 383 — Un corpus de PROSA PROPIA mezclado con un corpus de CUERPOS convierte cualquier barrido léxico en una confirmación de sí mismo
+
+**El caso (pasada 158):** barrido de términos de familia en **español y portugués** para medir un sesgo
+LATAM nominado cuatro veces.
+
+| Corpus barrido | Qué contiene | Ficheros | Aciertos ES/PT | Lectura |
+|---|---|---|---|---|
+| Todo junto (`*_cuerpos` + `*_bloques`) | mezcla | 761 | **18** | ✅ *«el sesgo existe»* — **FALSO** |
+| Sólo `*_cuerpos` | **concesiones de TERCEROS** | **641** | 🔴 **0** | el sesgo **no está en los datos** |
+| Sólo `*_bloques` | **prosa de esta KB** | 120 | **16** | los 18 eran **nuestro propio español** |
+
+**La KB escribe en español sobre licencias propietarias.** Buscar `PROPIETARIO` en un corpus que
+contiene su propia prosa **encuentra la prosa**. ⇒ **Regla: todo barrido léxico declara su corpus y
+separa lo PROPIO de lo AJENO antes de contar, y publica los dos números.**
+
+```python
+# Regla operativa, 3 líneas:
+cuerpos = [f for f in todos if '_cuerpos' in f]   # AJENO: concesiones de terceros
+bloques = [f for f in todos if '_bloques' in f]   # PROPIO: prosa de esta KB
+assert control_positivo(cuerpos) > 0, "cero del instrumento, no del dato"
+```
+
+🔑 **Es `Patrón 380` (el párrafo que documenta un error se relee como el error) en su forma de CORPUS, y
+el tercer caso consecutivo de contaminación endógena en esta KB.** 🔴 **Un barrido que confirma la
+hipótesis que lo encargó merece la pregunta: ¿de dónde salieron los aciertos?**
+
+## Receta P158-1 — Cerrar el puente entre una noticia de adopción regional y una fila del catálogo
+
+**Único caso medido en travel (pasada 158), y vale como método.** La consulta de APAC devolvió:
+*«Fliggy lanzó en marzo de 2026 una skill `flyai` para añadir reserva de viaje a un agente»*. **Esa
+skill es una fila de este catálogo.**
+
+1. **Del titular al slug.** Buscar el nombre del producto como slug: `alibaba-flyai/flyai-skill`.
+2. **Verificar existencia por `ls-remote`** (no por `curl`, que aquí es 403 universal): **21 refs**.
+3. **Resolver rama por defecto** con `ls-remote --symref` → `main`.
+4. **Leer la concesión de los BYTES** en 10 grafías → `LICENSE@main`, **1.070 B**, familia `MIT License`.
+5. **Contrastar con la ficha**: `search/repositories` → **1.324★ / 90f**, `pushed_at` **2026-11-30**.
+6. **Separar del homónimo**: `yealexchen/flyai` **no es** lo mismo y **no concede nada** (`Patrón 381`).
+
+**Qué habilita en una propuesta APAC:** *«el canal de reserva de Fliggy tiene una skill MIT
+empaquetable»* — con licencia leída, estrellas y fecha de empuje, **no con un titular**.
+⚠️ **Y lo que NO habilita:** que exista la skill no dice que el inventario sea accesible fuera de China.
+**Eso no se midió y no se escribe.**
+
+## Receta P158-2 — Pasar una plataforma de back-office a una propuesta con el apéndice separado del canónico
+
+Para **Odoo** y **Apache OFBiz**, las dos genéricas que esta KB recomienda como back-office de agencia:
+
+1. **Leer el `LICENSE` de los bytes**, en la rama por defecto **resuelta** (ojo: `apache/ofbiz` es
+   **`trunk`**, no `main`).
+2. **Restar el canónico de la familia**: Apache-2.0 = **11.357 B**; GPL-3.0 = **35.149 B**;
+   GPL-2.0 = **18.092 B**; AGPL-3.0 = **34.523 B**.
+3. **Si el exceso supera ~200 B, LEER EL DELTA.** No es formato: es alcance.
+   - `apache/ofbiz`: **13.759 − 11.357 = 2.402 B** → apéndice con componentes **EPL-1.0 y MIT**.
+   - `odoo/odoo@20.0`: **43.529 B** → preámbulo LGPL + GPL íntegro + *«some external libraries and
+     contributions bundled with Odoo may be published under other GPL-compatible licenses»*.
+4. **Escribir el alcance EN LA CELDA**, no al pie del fichero. 🔴 **Las dos filas que la 157 nominó
+   llevaban el alcance medido y narrado en la prosa, y la celda seguía diciendo «plana».**
+5. **Llevar un ANEXO DE LICENCIAS a la propuesta**, no una nota al pie.
+
+⚠️ **Por debajo de ~200 B el canal mide formato (saltos de línea, apéndice «How to apply»), no alcance.**
+**13 cuerpos de este corpus quedan bajo ese suelo y no se han leído nunca** — nominación 2 de la 159.
+
+## Receta P158-3 — Verificar una afirmación de licencia que viene de un roundup, en 4 canales y sin la API de repos
+
+**Para cualquier candidato que una búsqueda presente como «open source bajo licencia X».**
+`yealexchen/flyai` llegó como *«fully open source under the MIT license»* y **no concede nada**.
+
+| # | Canal | Comando | Qué prueba |
+|---|---|---|---|
+| 1 | **Fichero de concesión** | `curl -s -o f -w '%{http_code}' raw.../$BR/{10 grafías}` | 🥇 **el único que CONCEDE** |
+| 2 | **Metadatos de paquete** | `curl -s raw.../package.json \| jq .license` | declaración del autor |
+| 3 | **Prosa del README** | `grep -inE "licen\|MIT\|apache"` | **intención, no concesión** |
+| 4 | **Ficha de la API** | `gh api search/repositories -f q="repo:$SLUG" --jq .items[0].license.spdx_id` | **afirmación de tercero** |
+
+**Orden de autoridad, medido: 1 > 2 > 4 > 3.** Y los dos avisos que esta flota ha pagado:
+- 🔴 **El campo `license` de la API es una AFIRMACIÓN DE TERCERO** y `retail` lo midió mal en **2 de 11**
+  filas, **las dos en dirección permisiva**. En travel, `odoo/odoo` sale `NOASSERTION` y es **LGPL-3.0**.
+- 🔴 **`curl` a `github.com` (el HTML) es 403 para TODO en este entorno, control positivo incluido.**
+  La existencia se prueba con **`git ls-remote`** (239 refs vs 0 refs separó `apache/ofbiz` del fantasma
+  `pydevcasts/travelai`).
+
+**Veredicto que esta receta produce:** si el canal 1 da 404 en las 10 grafías y el 2 está ausente,
+**la respuesta es «SIN CONCESIÓN», por mucho que el 3 diga MIT** — y eso es lo que se escribe en la fila.

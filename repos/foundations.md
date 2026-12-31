@@ -3893,7 +3893,7 @@ como patrón del vertical, no como coincidencia.**
 | [dudanogueira/tiss](https://github.com/dudanogueira/tiss) | **MIT** (1.095 B, `8b68ad7b5d46`) | **18★** / 4f | ⚠️ **2017-03-23** | El repo más estrellado del padrón TISS brasileño: análisis y validación. **Nueve años quieto, y sigue siendo el primero.** | Sí — MIT, pero vendorizar con commit fijado |
 | [abinoam/tiss_validator](https://github.com/abinoam/tiss_validator) | **MIT** (**1.089 B**, `d5ddf57d3659`) | 10★ / 2f | ⚠️ **2017-03-22** | Valida XML contra los XSD del TISS de la ANS. Es la pieza de **conformidad** del riel brasileño. | Sí |
 | [dalencar/ans-tiss](https://github.com/dalencar/ans-tiss) | **BSD-2-Clause** (1.321 B, `c5a70ea6fcf5`) | 7★ / 0f | ⚠️ 2016-10-20 | Clases generadas del webservice TISS. Útil como referencia del contrato SOAP, no como dependencia. | Sí |
-| [arielff3/br-health-kit](https://github.com/arielff3/br-health-kit) | **MIT** (1.596 B, `ab777ed1f0fa`). **GitHub informa `NOASSERTION` y SE EQUIVOCA.** | 3★ / 0f | 2026-08-26 | Toolkit TypeScript de salud brasileña: **CID-10, TUSS, SIGTAP, TISS, ANS** en una sola librería. Es el catálogo, que es la mitad del problema de una autorización. | Sí — MIT verificado |
+| [arielff3/br-health-kit](https://github.com/arielff3/br-health-kit) | 🔶 **MIT ACOTADA AL CODIGO** (1.596 B, `ab777ed1f0fa`). **GitHub informa `NOASSERTION` y SE EQUIVOCA** —pero la MIT **no concede NINGUN derecho sobre el DATO**: CID-10, TUSS, SIGTAP, TISS y ANS son catalogos de terceros con sus propios terminos. | 3★ / 0f | 2026-08-26 | Toolkit TypeScript de salud brasileña: **CID-10, TUSS, SIGTAP, TISS, ANS** en una sola librería. Es el catálogo, que es la mitad del problema de una autorización. | 🔶 Codigo si; **dato NO** — ir a los `metadata.json` de cada version del dataset |
 | [Ohnitiel/Validador-TISS](https://github.com/Ohnitiel/Validador-TISS) | ⛔ **GPL-3.0** (35.129 B, `605e9047a563`) | 6★ / 0f | 2024-11-27 | Validador XML TISS más reciente que los MIT de 2017. **Pero GPL-3.0: no entra en un entregable propietario.** Aísla como proceso separado o usa los MIT. | No para producto cerrado |
 
 ### El riel de elegibilidad de EE. UU. — hay MIT nuevo y el más estrellado no sirve
@@ -11487,3 +11487,63 @@ componentes EPL-1.0 y MIT, y eso va en el anexo de licencias de la propuesta, no
 Y `arielff3/br-health-kit` da **código MIT y NINGÚN derecho sobre el dato**: quien lo reutilice en un
 encargo LATAM debe ir a los `metadata.json` de cada versión del dataset. **Las dos cosas cambian lo que
 se puede prometer, y ninguna de las dos estaba publicada.**
+
+## 2026-12-31 — pasada 158: las dos filas que la 157 nombró, ARREGLADAS, y el corpus de cuerpos separado del corpus de PROSA PROPIA
+
+> **Ruido #248.** **Cero red** en todo lo de esta sección. Sobre sellado en `0c31527`.
+
+### ✅ `158-P1`: las dos ediciones de una línea, hechas (nominación 1 de la 157)
+
+La 157 dejó dos celdas nombradas **con fichero y línea**, y una obligación: *«no re-nominar como clase
+por medir: está medida, son dos filas»*. **Las dos citas eran correctas** —se verificó la frase antes
+de tocar nada, porque la 157 había acusado a la 155/156 justamente de citar líneas que no contenían lo
+que decían:
+
+| Celda | Decía | Dice ahora |
+|---|---|---|
+| `repos/foundations.md:3896` `arielff3/br-health-kit` | **MIT** plana (1.596 B) | 🔶 **MIT ACOTADA AL CÓDIGO** — *«no concede NINGÚN derecho sobre el DATO: CID-10, TUSS, SIGTAP, TISS y ANS son catálogos de terceros con sus propios términos»*; columna de entregable: **«Código sí; dato NO»** |
+| `agents/top.md:10448` `apache/ofbiz` | **Apache-2.0** plana @33 (13.759 B) | 🔶 **Apache-2.0 + APÉNDICE DE COMPONENTES** (**13.759 = 11.357 canónicos + 2.402 B**), con los componentes **EPL-1.0 y MIT** nombrados y mandados al anexo de licencias |
+
+🔑 **Las dos acotaciones ya estaban MEDIDAS y NARRADAS al pie de este fichero desde la 157; lo que no
+estaban era EN LA CELDA.** Ese es el defecto exacto: *una medición que vive en la prosa y no en la
+fila no la lee quien usa la tabla.* El alcance de `ofbiz` se **re-verificó de los bytes** en esta misma
+corrida como control positivo del lector (`LICENSE@trunk`, **13.759 B**, familia `Apache License`) —
+la rama por defecto de `apache/ofbiz` es **`trunk`**, no `main`, resuelta con `ls-remote --symref`.
+
+### 🥇🥇 `158-P5` REFUTADA: no hay ni un cuerpo de licencia en español o portugués. Cuatro pasadas nominaron un sesgo que no está donde se decía
+
+Deuda heredada de `retail` y nominada **cuatro veces** (*«toda medición de licencias LATAM de esta KB
+está sesgada hacia `UNKNOWN` y el sesgo PARECE un fallo de red»*). **Medido, cero red:**
+
+| Corpus | Qué es | Cuerpos | Control positivo (GPL inglés) | Aciertos ES/PT |
+|---|---|---|---|---|
+| `*_cuerpos` | **cuerpos de licencia de TERCEROS** | **641** | **78** ✅ | 🔴 **0** |
+| `*_bloques` | **PROSA DE ESTA KB** | 120 | 4 | **16** |
+
+Términos barridos: `PROPIETARIO`, `PROPRIETÁRIO`, `TODOS LOS DERECHOS RESERVADOS`,
+`TODOS OS DIREITOS RESERVADOS`, `Licencia Pública General`, `Licença Pública Geral`,
+`Reservados todos los derechos`.
+
+🔑 **Los 16 «aciertos» son esta KB escribiendo en español sobre licencias.** `verticals_solutions.md`,
+`compose_patterns.md`, `agents_top.md`, `market_EMEA.md`: **bloques de prosa propia**, no concesiones.
+🔴 **Corrido sobre los 761 ficheros juntos, el instrumento devuelve 18 aciertos y la nominación se
+declara ACERTADA — confirmando un sesgo que no existe, con el propio texto de la KB como prueba.**
+Es contaminación **endógena**, la misma clase que la 157 midió en su censo. ⇒ `Patrón 383`.
+
+**La consecuencia correcta no es «añadir español al detector»:** es que **los repositorios LATAM de
+este catálogo conceden EN INGLÉS**. La 157 ya lo había visto en el único artefacto LATAM que publicó
+(`br-health-kit`, cuyo `LICENSE` acota el dato **en inglés**) y lo escribió como sospecha. **Ahora
+está medido sobre 641 cuerpos: la nominación se CIERRA.** ⚠️ **Lo que queda abierto es otra cosa y más
+pequeña: si algún día entra un cuerpo en español, el detector seguirá sin verlo. Se arregla cuando
+entre, no antes.**
+
+### 🔧 Los dos ceros falsos que imprimieron los controles antes de que nada se publicara
+
+Obligación 3 de la 157 (*«ningún instrumento publica un cero sin un control positivo que pase en la
+MISMA corrida»*), **y las dos veces salvó el resultado**:
+
+- **`158-D1`** — `grep -E` con la clase `[–—-]` **no casó la raya larga** y el extractor de rangos
+  devolvió **0 de 59**. El control `#241–#245`, que **se sabe** que existe porque está escrito en
+  `agents/trending.md:481`, **falló** ⇒ el cero era del instrumento. Reescrito en Python: **59 rangos**.
+- **`158-D4`** — `curl` a `github.com` devuelve **403 para TODO**, control positivo incluido. **Sin
+  control, los 9 candidatos de esta pasada se habrían escrito como inexistentes.**

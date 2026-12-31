@@ -6845,3 +6845,46 @@ vertical devolvió como **MIT**— tiene la rama por defecto en **`developMain`*
 7 grafías** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `LICENCE.txt`, `COPYING`,
 `COPYING.LESSER`). **El README puede decir MIT; el repositorio no lo concede en ningún fichero que esta
 sonda alcance.** No se publica como MIT.
+
+## 2026-12-31 — pasada 158: lo que `Odoo` y `OFBiz` conceden de verdad, con el apéndice separado del canónico
+
+> **Ruido #250.** **Cero red** salvo la re-lectura de `apache/ofbiz`. Sobre sellado en `0c31527`.
+
+Las dos plataformas genéricas que esta KB recomienda como back-office de agencia y tour operador
+—**Odoo** y **Apache OFBiz**— tienen **la familia bien publicada y el ALCANCE no**. Esta pasada separa
+las dos cosas con los bytes delante, porque es lo que cambia un anexo de propuesta.
+
+| Plataforma | Concesión del core | Bytes del `LICENSE` | **Qué hay ADEMÁS del canónico** | ¿Entregable white-label? |
+|---|---|---|---|---|
+| **Odoo** [`odoo/odoo`](https://github.com/odoo/odoo) | **LGPL-3.0** | **43.529 B** @`20.0` | preámbulo LGPL + **texto íntegro del GPL-3.0** (la LGPL es *«a set of additional permissions on top of the GPL»*) + 🔶 *«Some external libraries and contributions bundled with Odoo may be published under other GPL-compatible licenses»* | 🔶 Sí vía **addon**, nunca forkeando el core. ⚠️ **Odoo Enterprise NO es esto** |
+| **Apache OFBiz** [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | **13.759 B** @`trunk` | 🔶 **+2.402 B de apéndice** que empaqueta componentes **EPL-1.0 y MIT** | ✅ Sí, **con anexo de licencias** |
+
+### 📌 Dónde encaja, y qué NO prometer
+
+**Odoo y OFBiz son el back-office, no el plano de viaje.** Ninguno de los dos trae GDS, NDC, GTFS ni
+*revenue management*: eso es el trabajo real del encargo y está en `repos/foundations.md`. Lo que sí
+resuelven es CRM, facturación, contabilidad y proveedores de una agencia o tour operador.
+
+🔴 **Lo que NO conviene prometer, y es nuevo de esta pasada:** *«Odoo es LGPL, así que el entregable es
+LGPL»*. **El core lo es; lo empaquetado con él puede no serlo**, y el propio `LICENSE` lo dice en una
+frase que la familia de la celda se come. **Para un entregable cerrado hay que enumerar los
+componentes del árbol**, no leer una celda. Mismo patrón, misma frase, para OFBiz: la fila de esta KB
+decía *«Apache-2.0 ✅ la KB tenía razón»* **habiendo medido los 13.759 B** — tenía razón en la familia y
+no había mirado los 2.402 B de diferencia. ⇒ `Receta P158-2`.
+
+### 🔴 Lo que sigue sin existir en el vertical, re-probado y escrito en vez de omitido
+
+La consulta vertical (`open source platform travel ERP CRM MIT Apache`) **vuelve a no devolver ninguna
+plataforma travel-específica bajo MIT o Apache** — **cuarta pasada consecutiva**. Lo que devuelve:
+
+- **Apache OFBiz** — Apache-2.0 ✅ pero **ERP genérico**, no travel.
+- **Icaro** (SourceForge, agencias y tour operadores) — **GPLv2**, no MIT/Apache; y **no está en GitHub**.
+- **TravelCRM** (PyPI, Pyramid) — **la fuente no declara licencia**; no se publica como nada.
+- **PHPTRAVELS** — *«núcleo open source con niveles de pago»*: **es material de marketing de un
+  proveedor comercial**, no una concesión verificable. **No entra.**
+
+🔑 **La lectura, cuarta vez igual: en travel el ERP/CRM vertical bajo licencia permisiva NO EXISTE.**
+Lo que existe es **ERP genérico permisivo (OFBiz) + PMS vertical con licencia incómoda (QloApps
+OSL-3.0, Icaro GPLv2)**. Un encargo elige entre *«genérico y libre, y me construyo el vertical»* o
+*«vertical y atado»*. **Esa frase es el entregable de esta sección y no ha cambiado en cuatro
+pasadas.**

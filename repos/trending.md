@@ -13,6 +13,75 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 158: 🥇🥇🥇 **El detector de AGPL de esta pasada marcó AGPL a TODO GPL-3.0, porque la §13 del propio GPL-3.0 se llama «Use with the GNU Affero General Public License»**
+
+> **Ruido #249.** Repos de infraestructura medidos el **2026-12-31**. **Cero red** en el censo de
+> cuerpos: 628 cuerpos locales ≥ 200 B. **Control positivo dentro de la corrida.** Sobre en `0c31527`.
+
+### 🔴 El defecto, que es de familia y es caro
+
+Un detector de familia que busca la cadena `GNU AFFERO GENERAL PUBLIC` **en cualquier parte del
+cuerpo** clasifica como **AGPL-3.0** a **todos** los cuerpos **GPL-3.0**. Causa medida, no supuesta:
+
+```
+$ grep -c -i "GNU Affero General Public License" <cuerpo GPL-3.0 canónico>
+3
+$ grep -i -m1 -A2 "Affero" <cuerpo GPL-3.0 canónico>
+  13. Use with the GNU Affero General Public License.
+```
+
+**El texto canónico del GPL-3.0 nombra al AGPL tres veces, y una de ellas es un TÍTULO DE SECCIÓN.**
+
+⚠️ **Y la dirección del error es RESTRICTIVA, que aquí es la que cuesta dinero al revés:** llamar
+`AGPL-3.0` a un `GPL-3.0` **inventa la cláusula de uso en red**. A un cliente que va a ofrecer el
+software como servicio se le diría *«tienes que publicar tu fuente»* **cuando el GPL-3.0 no lo
+obliga**. 🔴 **Es una recomendación de no-usar emitida sobre un repositorio usable.**
+
+**A quién le pasó en esta corrida, con los bytes delante:**
+
+| Cuerpo | Mi etiqueta 🔴 | Familia **real** | Bytes | Prueba |
+|---|---|---|---|---|
+| `GIScience/openrouteservice` `LICENSE@main` | `AGPL-3.0` | **GPL-3.0** | **35.150 B** | canónico GPL-3.0 = **35.149 B** ⇒ +1 B |
+| `odoo/odoo` `LICENSE@20.0` | `AGPL-3.0` | **LGPL-3.0** | **43.529 B** | el cuerpo dice *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»* |
+| `spdx/license-list-data` `text/LGPL-3.0-only.txt` | `AGPL-3.0` | **LGPL-3.0** | 42.098 B | el nombre del fichero **lo dice** |
+| `EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer` `LICENSE@main` | `AGPL-3.0` | **GPL-3.0** | 35.188 B | +39 B sobre el canónico GPL-3.0 |
+
+✅ **Lo que esta KB ya tenía BIEN y el detector roto habría «corregido» a peor:** `openrouteservice`
+está publicado en `repos/foundations.md:742` como **LGPL-3.0** (resuelto con `LICENSE` + `LICENSE.LESSER`),
+y `odoo/odoo` en `repos/foundations.md:3202` como **LGPL-3.0** *«leído del `LICENSE` (43.529 B)»*.
+🔑 **Las celdas publicadas resistieron a un instrumento nuevo y roto. Esa es la prueba de que leer los
+bytes y escribir el tamaño en la celda sirve: un año después, otra pasada puede refutar su propio
+instrumento contra la celda vieja.** ⇒ `Patrón 382`.
+
+### El canal de exceso de tamaño, generalizado a todo el corpus (nominación 4, **no sellada**)
+
+Corrido sobre **628 cuerpos ≥ 200 B** (13 por debajo del suelo, **no medidos**: ahí el canal mide
+formato, no alcance). **Control positivo: 29 cuerpos en el canónico EXACTO de Apache-2.0 (11.357 B).**
+**33 cuerpos con exceso > 200 B.**
+
+🔴 **Resultado honesto: 0 acotaciones NUEVAS.** La nominación pedía **≥ 2 no conocidas** y los cabezas
+de lista estaban **todos ya publicados correctamente** por esta KB:
+
+| Cuerpo | Exceso | Qué es el exceso | ¿Nuevo? |
+|---|---|---|---|
+| `odoo/odoo@20.0` | +9.006 B sobre AGPL (**mal denominador**) | preámbulo LGPL + **texto íntegro del GPL** + aviso de componentes empaquetados | ❌ ya en `foundations.md:3202` |
+| `interline-io/transitland-lib` | +911 B | 🔑 **preámbulo de DOBLE LICENCIA**: *«open-source for use by all under the GPLv3 / also available under a flexible commercial license from Interline»* | ❌ ya en `foundations.md:432` |
+| `ZUGFeRD/mustangproject` | +6.739 B | Apache-2.0 + apéndice | ❌ fuera del vertical |
+| `ryersondmp/sa11y` | +3.152 B | GPL-2.0 + apéndice | ❌ ya en `agents/top.md` |
+| `apache/ofbiz` | **+2.402 B** | apéndice de componentes **EPL-1.0 y MIT** | ✅ **escrito en la celda ESTA pasada** (`158-P1`) |
+
+🔑 **El canal no está roto: está SATURADO, que es distinto.** Cinco pasadas de leer bytes dejaron el
+catálogo en un estado donde el exceso ya está explicado en la celda. **No re-nominar «generalizar el
+canal»: nominar el suelo, que es donde no se ha mirado.**
+
+### Lo que `odoo/odoo` concede de verdad, por si una propuesta lo necesita hoy
+
+**LGPLv3** sobre el core (*«Since the LGPL is a set of additional permissions on top of the GPL, the
+text of the GPL is included at the bottom as well»*) **+ un aviso que importa**: *«Some external
+libraries and contributions bundled with Odoo may be published under other GPL-compatible licenses.»*
+⚠️ **Eso es un ANEXO de licencias en la propuesta, igual que `apache/ofbiz`.** Y **Odoo Enterprise no
+es esto**: el `LICENSE` del repositorio cubre el core comunitario.
+
 ## 2026-12-31 — pasada 157: 🥇🥇🥇 **El arreglo de la ceguera de formato ERA TAMBIÉN CIEGO: hay una TERCERA grafía, `` `dueño/repo` `` desnudo, y la fila que la 156 mandó borrar está escrita en ella**
 
 > **Ruido #97.** Repos de infraestructura verificados el **2026-12-31**. Censo **enumerado de los
