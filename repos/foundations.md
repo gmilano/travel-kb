@@ -10918,3 +10918,80 @@ que la fuente secundaria es la propia consulta obligada del prompt de ingesta.**
 | Repo | celda vieja (v2) | **celda nueva (v3)** | evidencia |
 |---|---|---|---|
 | [`entur/netex-gtfs-converter-java`](https://github.com/entur/netex-gtfs-converter-java) | `Creative Commons` | **EUPL** @79 (`LICENSE.txt`, 13.793 B) | v2 cosechó *«Creative Commons»* **del apéndice de licencias COMPATIBLES de la propia EUPL**. El texto que concede, en el offset 79, es *«European Union Public Licence»*. 🔑 **Una licencia que NOMBRA a otras en su anexo envenena a cualquier lector que busque nombres.** |
+
+## Pasada 151 (2026-12-31) — **El lector v4 adjudica 6 contradicciones de esta KB sin tocar la red, y 3 de las 6 son celdas que hay que CORREGIR, no matizar**
+
+> **Ruido #91.** Concesiones leídas en bytes (cuerpos cacheados en la 150), el 2026-12-31.
+
+El censo con papel de celda (`151-P3`) dejó **16 slugs** con más de una familia registrada en
+celdas de **DATO**. El lector **v4** (`151-P1`) tiene cuerpo cacheado para **6** de los 16 y los
+resuelve **con cero red**. Tres de los seis **contradicen lo que esta KB publica hoy**:
+
+| Repo | lo que dice esta KB | **lo que dicen los bytes (v4, 2026-12-31)** | celdas a corregir |
+|---|---|---|---|
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `LGPL-3.0` en tres sitios, `GPL-3.0` en uno | **`GPL-3.0`** — el cuerpo (35.150 B) abre con *«GNU GENERAL PUBLIC LICENSE Version 3»*, offset 1 | 🔴 **`agents/top.md:8608`, `repos/foundations.md:742`, `verticals/solutions.md:257`** dicen `LGPL-3.0` y están **mal**. `repos/foundations.md:9466` ya dice `GPL-3.0`. |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `CC-BY-3.0` en cinco sitios, `CC-BY-4.0` en uno | **`CC-BY-3.0`** — *«Creative Commons Legal Code / Attribution 3.0 Unported»*, offset 0 | 🔴 **`repos/foundations.md:9550`** dice `CC-BY-4.0` y está **mal**. Las otras cinco están bien. |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | `CC0` en un sitio, `CC-BY` en otro | **`CC0`** — *«CC0 1.0 Universal»* en el offset **28**, y *«Creative Commons Attribution»* **no aparece en el fichero** (7.048 B) | 🔴 **`repos/foundations.md:7719`** dice `CC-BY` y está **mal**. **`repos/foundations.md:6373` dice `CC0` y es CORRECTA.** `CC0` **no** obliga a atribuir y `CC-BY` **sí**: confundirlas inventa un deber que no existe. |
+
+Y tres que **no son contradicciones sino la misma familia a dos precisiones** — la celda sin
+versión es *«una celda a medias»* (`150-D4`), no un error:
+
+| Repo | celdas | **v4 (bytes)** | qué pasa |
+|---|---|---|---|
+| [`hsdn/metar-taf`](https://github.com/hsdn/metar-taf) | `GPL` / `GPL-3.0` | **`GPL-3.0`** (frase en offset 119) | la celda `GPL` a secas se completa a `GPL-3.0` |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `GPL` / `GPL-3.0` | **`GPL-3.0`** (frase en offset 101) | ídem |
+| [`NOAA-EMC/NCEPLIBS-bufr`](https://github.com/NOAA-EMC/NCEPLIBS-bufr) | `LGPL` / `LGPL-3.0` | **`LGPL-3.0`** (frase en offset 480) | ídem |
+
+🔑 **Las dos primeras las resuelve exactamente la regla que `151-P1` añadió**: su cuerpo nunca
+escribe *«GNU General Public License»* al principio, escribe **la frase genérica de concesión**
+(*«This program is free software: you can redistribute it and/or modify it under the terms of
+the…»*) y **la familia aparece DESPUÉS, en la ventana**. El lector v3 no tenía esa frase y por eso
+estos dos cuerpos dependían de un nombre completo que aparece tarde o no aparece.
+
+### 🔴 `151-D6` — la regla estrella del lector es TÓXICA cuando el vocabulario contiene un BANNER, y casi publica una instrucción para corromper una celda correcta
+
+La fila de `aphis-pet-travel-data` de arriba **estuvo escrita al revés hasta el último control**, y
+conviene que quede escrito **cómo**, porque el modo de fallo es nuevo en esta KB.
+
+La regla estrella de v3 —**gana la frase de concesión con el OFFSET DE BYTE MÁS BAJO**— es correcta
+**entre frases que conceden**. Pero el vocabulario incluía **`Creative Commons Legal Code`**, que
+**no concede nada: es el BANNER con el que abren TODOS los ficheros de Creative Commons**, CC0 y
+CC-BY por igual. Medido en el cuerpo real (7.048 B):
+
+| cadena | offset |
+|---|---|
+| `Creative Commons Legal Code` (banner) | **0** |
+| `CC0 1.0 Universal` (la licencia de verdad) | **28** |
+| `Creative Commons Attribution` | **no aparece** |
+
+**El banner del offset 0 le gana siempre al nombre real que está 28 bytes más abajo**, y entonces
+el resolvedor de variantes arranca con la etiqueta `CC-BY` por defecto y devuelve `CC-BY` sobre un
+**CC0**.
+
+🔑 **Y el daño no era una celda mal leída: era una INSTRUCCIÓN DE EDICIÓN para cambiar una celda
+CORRECTA (`CC0`) por una INCORRECTA (`CC-BY`).** Una celda mal leída se corrige en la siguiente
+pasada; una instrucción de edición equivocada **propaga el error a mano y con confianza**.
+🔴 **Lo atrapó el campo `license` de la API de GitHub al discrepar — el mismo campo que esta KB
+tiene catalogado como «afirmación de tercero» y que en esta misma pasada acertó por segunda vez.**
+**Un canal que esta KB desconfía con razón sigue sirviendo como DETECTOR DE DESACUERDO, y ésa es la
+única función que hay que darle.** ⇒ `Patrón 344`.
+
+**Control añadido, y es el que faltaba:** dos cuerpos CC enfrentados —`Creative Commons Legal Code`
++ `CC0 1.0 Universal` contra `Creative Commons Legal Code` + `Attribution 3.0 Unported`— que ahora
+dan **`CC0`** y **`CC-BY-3.0`**. **Ningún control anterior tenía dos cuerpos que compartieran la
+primera línea, y por eso cinco controles en verde no vieron nada.**
+
+### 🔴 Un repo fundacional que esta KB publica en 5 ficheros y que **ya no existe**
+
+[`pydevcasts/travelai`](https://github.com/pydevcasts/travelai) aparece en `agents/top.md`,
+`agents/trending.md`, `repos/foundations.md`, `repos/trending.md` e `intel/trends.md`. Hoy:
+
+- `gh api search/repositories -f q=repo:pydevcasts/travelai` → **HTTP 422** (*«the resources do
+  not exist or you do not have permission to view them»*).
+- `raw.githubusercontent.com/pydevcasts/travelai/{main,master}/README.md` → **404 y 404**.
+
+🔑 **422 + 404 NO es la firma de un RENOMBRADO.** `retail` midió en su pasada 89 que un renombrado
+da **`raw` 200 + `search` 422**, porque `raw` sigue el renombrado y el índice de búsqueda no.
+**Aquí `raw` también da 404: el repositorio está BORRADO o es PRIVADO, no movido.** ⇒ `151-G2`:
+la firma de dos canales distingue *movido* de *desaparecido*, y esta KB tiene 1.012 slugs
+fundacionales sin barrer con ella.
