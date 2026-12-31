@@ -6543,3 +6543,33 @@ el único fundacional nuevo es [`apache/ofbiz-framework`](https://github.com/apa
 (**Apache-2.0**, 1.194★, push del 2026-12-26), que es **ERP genérico y no de travel** y por eso vive en
 `repos/foundations.md`. **Sexta pasada consecutiva sin un «Odoo de travel» permisivo**, y se dice en vez
 de callarse.
+
+## Pasada 149 (2026-12-31) — El vertical no gana plataformas esta pasada, y gana algo más útil: **dos modos por los que una plataforma puede no tener licencia legible aunque sirva un fichero de licencia**
+
+> **Censo de ruido #89.** Cabeza por continuidad con la 148 (`#88`, 8 de 8).
+> Celdas de ausencia leídas el **2026-12-31** (`Receta P142-2`).
+
+**Las 4 consultas globales obligadas (`open source platform travel ERP CRM MIT Apache` entre ellas) no
+trajeron ninguna plataforma vertical nueva** — sexta pasada consecutiva. Lo que devolvieron fue
+`Apache OFBiz` (ya catalogado), `ERPNext` (GPL-3.0, ya catalogado), `Odoo` (ya catalogado), e `Icaro`
+y `Travilo`, **que siguen sin repositorio público verificable** (leído 2026-12-31). **No se escriben
+filas por eso.**
+
+### Lo que sí aporta esta pasada al vertical: la licencia que no está en el fichero de licencia
+
+| plataforma / repo | qué sirve | por qué un estudio NO puede cerrarlo desde el fichero |
+|---|---|---|
+| [`visa/trusted-agent-protocol`](https://github.com/visa/trusted-agent-protocol) **224★** — protocolo de **pago agentic**, pieza directa de cualquier agente de viaje que reserve | `main/LICENSE.md` de **398 B** | 🔴 **No hay concesión: hay un PUNTERO.** *«you agree to the terms and conditions contained in the Visa Developer Center Terms of Use»*. **Clickwrap por referencia a un contrato que puede cambiar sin tocar el repositorio.** Frente a `AP2`, `ACP` y `UCP`, que sí son Apache-2.0, es el único del grupo que no se puede evaluar leyendo el repo. |
+| [`hcengineering/platform`](https://github.com/hcengineering/platform) — plataforma de gestión tipo ERP/CRM (Huly), candidata real de personalización | `main/LICENSE`, **14.197 B**, **Eclipse Public License v2.0** | ⚠️ **EPL-2.0 es copyleft DÉBIL de ámbito de fichero con cláusula de patentes y requisito de poner a disposición el fuente**: ni «permisiva» ni GPL. **Está ausente del vocabulario sellado de esta KB**, así que sale `SIN_FAMILIA` — *desconocida* cuando en realidad es *conocida y condicionada*. |
+
+🔑 **Los dos casos son el mismo error del catálogo en direcciones opuestas: el primero parece tener
+licencia y no tiene; el segundo tiene una perfectamente nombrable y el catálogo no sabe nombrarla.**
+Para la propuesta de un estudio, los dos terminan en la misma casilla —«revisar con legal»— **y por
+motivos que no se parecen en nada**.
+
+### Quinta familia *source-available* y el recuento vivo del vertical
+
+Sin altas nuevas. El recuento de familias no permisivas catalogadas en el vertical sigue en **cinco**
+(`PolyForm Noncommercial`, `BSL`, `Elastic License`, `SSPL`, `Sustainable Use License`), **más dos
+clases nuevas que no son familias sino MODOS DE DECLARACIÓN**: el **puntero externo** (Visa) y el
+**cuerpo sin nombre** (5 MIT medidos esta pasada sin la palabra `MIT` en el fichero).

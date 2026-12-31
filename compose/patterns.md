@@ -19055,3 +19055,160 @@ las plataformas horizontales.
    asistente nacional, y sí hay **Latam-GPT** (modelo abierto con datos latinoamericanos, febrero de
    2026) y posición de *pionero* en **ILIA 2025**. **Es el país con más capacidad declarada y menos
    asistente desplegado de los ocho.**
+
+## Patrón 329 — En una KB que publica sus propios errores, una celda NO es una afirmación
+
+> **Censo de ruido #89** (pasada 149). Cabeza por continuidad con la 148 (`#88`, presente en 8 de 8
+> entregables). Los cinco patrones y las tres recetas de abajo son de esta pasada.
+
+**Comprado con:** `149-P1`, tres de diez discrepancias (`Qloapps/QloApps`, `tbsalling/aismessages`,
+`cropinghigh/sdrpp-tetra-demodulator`), **una de ellas marcada `❌` por la propia KB**.
+
+Un extractor que toma *«el primer token de familia de la fila»* no distingue estos tres objetos:
+
+| lo que contiene la fila | lo que significa | lo que el extractor lee |
+|---|---|---|
+| `**OSL-3.0** (10.365 B)` | la afirmación vigente | `OSL-3.0` ✅ |
+| `` `None` ❌ `` → `` **`OSL-3.0`** ✅ `` | una corrección: el valor viejo y el nuevo | el que aparezca primero |
+| `**AGPL-3.0** ❌` | **el valor RETIRADO**, publicado como registro del error | `AGPL-3.0`, como si fuera la afirmación |
+
+🔑 **El fallo es específico de esta clase de KB y por eso no está en ningún manual: cuanto mejor documenta
+una KB sus errores, más munición le da a un censo ingenuo para acusarla de cometerlos.**
+
+**Regla:** antes de usar un censo de celdas, **resuélvanse las marcas**: `❌` degrada la celda a *valor
+retirado*, `✅` la promueve a *vigente*, y una fila con ambas es **un par, no dos afirmaciones**. Una celda
+sin marca en un fichero que contiene marcas **no es neutral: es ambigua**, y debe imprimirse para auditoría
+en vez de contarse.
+
+## Patrón 330 — Un instrumento validado sólo contra los fallos que lo motivaron no está validado contra nada
+
+**Comprado con:** `lector_v2_148.sh`, descrito por la nominación 8 como *«con el arreglo ya escrito y
+probado 6/6»*, al que *«sólo falta correrlo sobre la KB entera»*. Se corrió: **6 de 6 en sus seis casos de
+origen, 6 FALLOS de 10 fuera de ellos.**
+
+El lector se construyó a partir de `148-D2` (`PERMITTED` contiene `MIT`) y `148-D3` (la GPL-2.0 no contiene
+`GPL`). Sus reglas R1–R5 resuelven exactamente esos dos. **Lo que no se preguntó es qué OTRAS familias
+rompen las mismas reglas** — y las rompen cuatro más (BSD sin token, orden del bucle, licencia retirada,
+familia ausente del vocabulario).
+
+**Regla:** la prueba de un arreglo **no son los casos que lo motivaron**; son **los casos vecinos que la
+nueva regla ahora toca**. Escríbase, para cada regla nueva, *«¿qué entra ahora en esta rama que antes no
+entraba?»* — y pruébese **eso**. **Un marcador de 6/6 sobre los 6 que lo parieron es una tautología con
+forma de medición.**
+
+## Patrón 331 — Un control negativo publicado se convierte en dato y se invierte
+
+**Comprado con:** `149-D1`. La 148 usó `zzz-no-existe-jamas-9999/xyz` como centinela de novedad
+(`grep -rlF` debe dar **0**) **y lo escribió en tres entregables al documentarlo**. En la 149 el mismo
+centinela da **3**.
+
+🔑 **El control no se degradó ni se rompió: se publicó. Y un centinela publicado mide exactamente lo
+contrario de lo que significa**, con el agravante de que **sigue pareciendo un control**.
+
+**Regla:** el centinela se **genera en el momento de usarlo** (sufijo de reloj o aleatorio) y **jamás se
+escribe entero en un fichero que el propio `grep` barre**. Si hay que documentarlo, **pártase**: el prefijo
+en una celda y el sufijo en otra, de modo que ninguna cadena completa exista en el corpus. Y **vaya siempre
+con un positivo al lado** (`89-D2`): un `0` solo no distingue un corpus limpio de un `grep` roto.
+
+## Patrón 332 — La familia se clasifica por FRASE DE CONCESIÓN, no por nombre
+
+**Comprado con:** `149-P3`. **5 de los 11 `SIN_FAMILIA` son MIT indiscutible**: contienen *«Permission is
+hereby granted, free of charge»* y **no contienen `MIT` en ninguna parte salvo dentro de «li*mit*ation»**.
+Entre ellos el **SDK oficial de Duffel**, una de las APIs de reserva aérea más usadas del sector.
+
+| familia | frase que la identifica sin ambigüedad | ¿aparece el nombre en el cuerpo? |
+|---|---|---|
+| MIT | *«Permission is hereby granted, free of charge»* | **a menudo NO** |
+| BSD-2/3 | *«Redistribution and use in source and binary forms»* | **a menudo NO** |
+| Apache-2.0 | *«Licensed under the Apache License, Version 2.0»* | sí, en el título |
+| ISC | *«Permission to use, copy, modify, and/or distribute this software for any purpose»* | **a menudo NO** |
+| Unlicense | *«This is free and unencumbered software released into the public domain»* | **NO** |
+
+**Regla:** resuélvase primero por **frase de concesión** (ancla larga, sin ambigüedad léxica), luego por
+**nombre desplegado en la región de título**, y **sólo al final** por abreviatura con frontera de palabra.
+🔴 **Y `«All rights reserved»` NO es una frase de no-concesión: está en el cuerpo canónico de BSD.** La
+no-concesión exige una frase que **niegue el permiso** (*«No permission is granted»*, *«Não é concedida
+permissão»*), no una que reserve la titularidad.
+
+## Patrón 333 — Una poda de grafías se valida contra lo que la KB ya publicó, no contra las sondas que ahorra
+
+**Comprado con:** `149-P5`. **8 de 30** ausencias (**26,7 %**) eran falsas, y **para 4 de las 8 la
+respuesta correcta ya estaba publicada en esta misma KB**, con grafía y recuento de bytes, por pasadas
+anteriores.
+
+**La justificación de la poda era de coste** (`148-D7`: *«8 de 10 grafías pagaron cero, ~1.600 sondas»*) y
+**el coste es real**. Lo que la poda no midió es su **tasa de falsa ausencia**, que es el único número que
+decide si podar es correcto.
+
+**Regla:** antes de podar un canal, **córrase el canal completo contra las filas que la KB ya tiene
+resueltas** — es gratis, es local, y es un control positivo perfecto porque las respuestas están escritas.
+🔑 **Una poda cuyo coste se mide en sondas y cuyo beneficio no se mide en celdas correctas es un ahorro
+contable que se paga en datos falsos.** Y recuérdese la asimetría: **una sonda de más cuesta 200 ms; una
+falsa ausencia publicada cuesta que un estudio descarte un repositorio utilizable** — o peor, que lo use
+creyéndolo sin licencia.
+
+## Receta P149-1 — Auditar la matriz de licencias de una KB sin creerle ni al lector ni al censo
+
+**Problema:** se quiere saber si una KB publica licencias equivocadas. Los dos instrumentos disponibles
+—el lector de bytes y el censo de celdas— **pueden equivocarse los dos**, y sus errores **se parecen a un
+hallazgo**.
+
+**Cableado concreto, en este orden:**
+
+1. **Censo local, cero red** (`censo149.py` en `compose/code/p149-matriz/`): extrae `(slug, familia)` de
+   las filas de tabla. **Resuélvanse las marcas `❌`/`✅` ANTES de emitir el par** (`Patrón 329`) — esta
+   pasada no lo hizo y pagó 3 de 10.
+2. **Muestra determinista**, nunca aleatoria sin semilla: `awk 'NR%4==1'`. Reproducible por la pasada
+   siguiente sin guardar estado.
+3. **Los tres controles de sonda ANTES de la población** (`89-D2`): positivo que debe dar concesión,
+   negativo inventado que debe dar 404 en todas las grafías, y **negativo-con-positivo-al-lado**.
+4. **Lectura de bytes con 6 grafías × 2 ramas** —`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`,
+   `COPYING`, `LICENSE-MIT`— **sin podar** (`Patrón 333`), y clasificación **por frase** (`Patrón 332`).
+5. **Escalera de permisividad explícita** y comparación **por dirección**, no por igualdad.
+6. 🔴 **ADJUDICACIÓN OBLIGATORIA: ábranse las N discrepancias una por una y decídase, para cada una, si
+   el equivocado es la KB, el lector o el censo.** Sin este paso el entregable publica el error del
+   instrumento como error de la KB. **En esta pasada: 6 lector, 3 censo, 1 alcance, 0 KB.**
+
+**Lo que cuesta:** ~1.600 sondas y, en esta pasada, **el 100 % del valor estuvo en el paso 6**, que es
+gratis.
+
+## Receta P149-2 — Vender el agente donde el comprador público ya paga el canal
+
+**Hallazgo que la sostiene** (`149-P4`): de 6 asistentes turísticos nacionales de LATAM, **sólo Colombia
+reporta WhatsApp**; los demás son chat web. **Pero Perú (`iPerú`, +51 944-492-314, 24 h / 365 días) y
+Chile (`Turismo Atiende`, Sernatur) operan WhatsApp ATENDIDO POR HUMANOS** junto a un asistente AI que
+vive en la web.
+
+**La composición, con las piezas nombradas:**
+
+- **Canal:** el número de WhatsApp oficial que **ya existe, ya tiene tráfico y ya tiene plantilla**. No
+  hay que venderlo ni darlo de alta.
+- **Orquestación:** un agente con *handoff* explícito — el mismo *handoff* que **Booking Holdings declara
+  ante el AI Act como medida de cumplimiento** (*«deriva a humanos las consultas que llegan por asistente
+  de voz»*). **En EMEA es obligación; en LATAM ya es la operación.**
+- **Retrieval:** la fuente oficial del destino, que es lo que diferencia a `Peru.travel` (*«fuentes
+  acreditadas»*, sobre tecnología de **Mindtrip**) de un chatbot genérico.
+- **Pago:** 🔴 **fuera de alcance en la v1, y a propósito.** En North America **~2 % reserva vía AI** y
+  **35 % confiaría credenciales**; **Google dejó el *merchant of record* en el hotel** y **OpenAI se
+  replegó a descubrimiento en marzo de 2026**. **Un agente público que intente cobrar en la v1 se come el
+  único problema que los tres gigantes decidieron no comerse.**
+- **Conformidad:** Perú exige **supervisión humana en alto riesgo** por reglamento de la `Ley 31814` —
+  que es **exactamente el *handoff* de arriba**. La misma pieza satisface la norma y hace el producto.
+
+**Por qué gana a construir el asistente nacional de cero:** el asistente ya está construido en 6 de 8
+países y **lo construyó un proveedor extranjero** (Mindtrip en Perú y Costa Rica). **La plaza libre no es
+el asistente: es el canal atendido que nadie ha automatizado.**
+
+## Receta P149-3 — Qué hacer cuando el fichero de licencia no contiene una licencia
+
+**Dos clases medidas esta pasada, con sus casos:**
+
+| clase | caso | qué hacer en una propuesta |
+|---|---|---|
+| **PUNTERO** (clickwrap por referencia) | [`visa/trusted-agent-protocol`](https://github.com/visa/trusted-agent-protocol), `LICENSE.md` de **398 B** → *«Visa Developer Center Terms of Use»* | 🔴 **Trátese como SIN CONCESIÓN y dígase por qué.** El contrato **vive fuera del repositorio y puede cambiar sin un commit**, así que ni un *pin* de versión protege. Si la pieza es necesaria —y en pago agentic lo es—, **la alternativa se nombra**: `AP2`, `ACP` y `UCP` son Apache-2.0. |
+| **ALCANCE EN MITADES** | [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it): *«Questo repository usa due licenze»* — MIT para `scripts/`, Creative Commons para el contenido | ⚠️ **La celda «MIT» no es falsa, es INCOMPLETA.** Regístrese **con el ámbito pegado** (`MIT (sólo scripts/)`), porque un estudio que forkee el repositorio por sus DATOS no está bajo MIT. Familia de `nexscope` (`MIT License (code only)`) de `retail`, **cuarta lengua**. |
+
+**Regla general de las dos:** **la ausencia de concesión y la presencia de un fichero de concesión son
+independientes.** Un catálogo necesita **dos columnas** —*«¿hay fichero?»* y *«¿concede?»*— porque
+colapsarlas en una produce las dos peores celdas posibles: *«sin licencia»* para un MIT sin nombre, y
+*«con licencia»* para un puntero a un contrato que nadie leyó.

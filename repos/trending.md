@@ -13,6 +13,23 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 149: 🥇🥇 **Podar grafías de licencia fabricó 8 falsas ausencias sobre 30, y para 4 de ellas la respuesta correcta YA ESTABA PUBLICADA en esta KB — la KB es su propio control positivo y es gratis**
+
+> **Ruido #89.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+
+- ✅ **`149-P5` ACIERTO**: 8 de 30 `NINGUNA` (**26,7 %**) sirven concesión en `COPYING`, `LICENCE` o
+  `LICENSE-MIT`. **La poda de `148-D7` queda RETIRADA en la misma pasada que la selló.**
+- 🔴 **`osm-search/Nominatim`** — el geocodificador que sostiene media capa de mapas del sector —
+  **GPL-3.0 en `master/COPYING`, 34.674 B**, leído hoy. Una poda a la grafía americana lo publica como
+  «sin licencia».
+- 🔴 **`songyouwei/ABSA-PyTorch`: `master/`**`LICENCE`** (BRITÁNICA), 1.067 B, MIT.** Esta KB lo publicaba
+  como **«NO HAY ARCHIVO»** en dos entregables. **Celda corregida esta pasada**, con la vieja citada.
+- 🔑 **`Patrón 333`**: una poda se valida contra las celdas que la KB ya publicó, no contra las sondas que
+  ahorra.
+- ⬜ **Canal obligado**: regional **0 slugs** (`149-P6` ACIERTO, con control de novedad **fresco** — el de
+  la 148 estaba contaminado, ver `149-D1`); global **0 repos nuevos en dominio** de 9 candidatos
+  (`149-P7` REFUTADA, quinta pasada de doble cero).
+
 ## 2026-12-31 — pasada 148: 🥇🥇🥇 **Las OCHO consultas obligadas del prompt de ingesta salieron a cero en sus dos mitades — y las globales no fallaron por no devolver nada, sino porque TODO lo que devolvieron ya estaba publicado aquí desde la pasada 87**
 
 > **Censo de ruido #88** (publicación canónica en `agents/trending.md`).

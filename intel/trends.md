@@ -29985,3 +29985,250 @@ industrias no se tocan.**
     contó la PALABRA y la pregunta era por la PROMESA**, que es la familia de `Patrón 301` por tercera vez
     en una sola pasada. **La deuda que la nominación denunciaba era real pero MENOS DE LA MITAD de grande
     de lo que suponía, y su propio instrumento la sobreestimó.**
+
+## Añadido 2026-12-31 (pasada 149) — La nominación 🥇🥇🥇 corrió entera y encontró cero; el falsador de una línea que iba al lado encontró la única celda falsa. Y el instrumento que la flota daba por probado falla en 6 de cada 10
+
+> **Censo de ruido #89.** Cabeza por continuidad con la 148 (`#88`, presente en **8 de 8** entregables).
+> Celdas de ausencia leídas el **2026-12-31** (`Receta P142-2`).
+
+### 1. El marcador, y por qué 2-de-7 es la mejor pasada desde la 142
+
+**2 ACIERTO — 5 REFUTADA.** `149-P5` y `149-P6` aciertan; `149-P1`, `149-P2`, `149-P3`, `149-P4` y
+`149-P7` refutan. 🔑 **Y las cinco refutaciones enseñaron, mientras el único acierto caro (`149-P1`, 1.600
+sondas) no enseñó nada sobre lo que fue a medir.** La 148 escribió que *«3 ACIERTO 3 REFUTADA es un pase
+mejor que el 6-de-6 de la 143»*; esta pasada lo lleva un paso más lejos: **el reparto de aciertos no mide
+la pasada, mide la anchura de los bares.**
+
+### 2. 🥇🥇🥇 `149-P1` REFUTADA — las diez discrepancias, abiertas una por una
+
+El bar sellado decía: *«¿salen no vacías las dos columnas — **celdas publicadas** más permisivas que los
+bytes, y **celdas publicadas** más restrictivas?»*. El instrumento devolvió **7 y 3**. **Al abrir las diez,
+ninguna es una celda publicada por esta KB que esté mal.**
+
+| adjudicación | n | casos |
+|---|---|---|
+| **defecto del LECTOR** (la KB tenía razón) | **6** | 4 × BSD-3-Clause, `apache/ofbiz`, `ryersondmp/sa11y` |
+| **defecto de MI CENSO** (la KB tenía razón y a veces ya lo decía con `❌`) | **3** | `Qloapps/QloApps`, `tbsalling/aismessages`, `cropinghigh/sdrpp-tetra-demodulator` |
+| **licencia con ALCANCE** (ninguna de las dos mitades es falsa) | **1** | `0lucamarangon-qhse/green-claims-it` |
+| **filas mal publicadas por esta KB** | **0** | — |
+
+⇒ **Por el sustantivo del propio bar, las columnas están vacías y la cota se marca REFUTADA**, aunque el
+recuento crudo diga 7 y 3. **Tercera pasada consecutiva en que el sustantivo decide el veredicto.**
+
+### 3. 🔴 Los cuatro modos de fallo del lector v2, cada uno con su caso leído hoy
+
+1. **BSD sin el token `BSD`.** El cuerpo canónico de BSD-3-Clause abre con *«Copyright (c) … All rights
+   reserved.»* y **no contiene `BSD` con frontera de palabra**. La regla R4 (*«no-concesión explícita»*)
+   dispara con *«All rights reserved»* y fila **la licencia más permisiva del catálogo como PROHIBICIÓN**.
+   Cuatro casos: [`cdvcz/datex2`](https://github.com/cdvcz/datex2) (1.514 B),
+   [`python-metar/python-metar`](https://github.com/python-metar/python-metar) (1.088 B),
+   [`scrapinghub/extruct`](https://github.com/scrapinghub/extruct) (1.509 B),
+   [`zoranbosnjak/asterix-specs`](https://github.com/zoranbosnjak/asterix-specs) (1.522 B).
+   🔴 **Es `89-D3` de `retail`, que esta KB citó como lección prestada en dos sobres y acaba de cometer.**
+2. **El ORDEN del bucle de nombres decide, no la concesión.** `fam_of()` recorre el fichero **entero**
+   buscando nombres desplegados en una lista ordenada, y `Creative Commons` va **antes** que
+   `Apache License`. [`apache/ofbiz`](https://github.com/apache/ofbiz) sirve un `master/LICENSE` de 13.759
+   B cuyo **título dice `Apache License Version 2.0`**, que nombra Apache **5 veces** y Creative Commons
+   **1 vez** (incidental): **sale `CC-BY`**.
+3. **El lector leyó la licencia RETIRADA.** [`ryersondmp/sa11y`](https://github.com/ryersondmp/sa11y)
+   sirve `master/LICENSE.md` (21.244 B) que empieza `# Sa11y - License` y dice: *«Sa11y is released under
+   the GNU GPL v2.0 license. **Previous versions (v2.0 and below) were released under the MIT license**»*.
+   Región de título sin familia ⇒ R2 falla ⇒ R5 engancha `MIT License` ⇒ **MIT**, con `General Public
+   License` apareciendo **13 veces** en el mismo fichero. 🔑 **Clase nueva: un fichero de concesión que
+   narra su propio versionado, y un clasificador sin noción de tiempo lee la historia como estado.**
+4. **Familias enteras fuera del vocabulario.** `EPL-2.0` ([`hcengineering/platform`](https://github.com/hcengineering/platform),
+   14.197 B) sale `SIN_FAMILIA`. **Segunda pasada seguida con una familia entera invisible** (`PolyForm`
+   fue `148-D4`).
+
+🔑 **Y el titular de los cuatro juntos: la nominación 8 describía este lector como *«con el arreglo ya
+escrito y probado 6/6»*, al que *«sólo falta correrlo sobre la KB entera»*. Se corrió, y acierta 6 de 6
+en los seis casos de los que nació y falla 6 de 10 fuera de ellos.** ⇒ `Patrón 330`.
+
+### 4. 🔑 El defecto que me corrigió a mí: una celda no es una afirmación
+
+Mi censo extrajo *«familia registrada»* tomando el primer token de familia de la fila. **En una KB cuyo
+método es publicar sus propios errores, una fila puede contener (a) la afirmación de la KB, (b) el valor
+equivocado que está retirando, marcado `❌`, o (c) el correcto marcado `✅` — y las tres se leen igual.**
+
+- [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps): mi censo leyó `MIT`. **La KB publica `OSL-3.0`
+  en tres sitios**, uno de ellos una tabla de corrección que literalmente dice `None ❌` → `OSL-3.0 ✅`.
+  Los bytes (`master/LICENSE.md`, 10.365 B) dicen **Open Software License v3.0**: **la KB acierta.**
+- [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages): mi censo leyó `GPL`. **La KB publica
+  `CC BY-NC-SA 4.0`** con el **NonCommercial** resaltado, en tres sitios. Los bytes (20.276 B) dicen
+  *«Attribution-NonCommercial-ShareAlike 4.0 International»*: **la KB acierta.**
+- [`cropinghigh/sdrpp-tetra-demodulator`](https://github.com/cropinghigh/sdrpp-tetra-demodulator): mi censo
+  leyó `AGPL-3.0` — **de una celda que la propia KB marca `❌`**. La KB publica `GPL-3.0 (35.149 B)` y los
+  bytes lo confirman: **la KB acierta, y mi instrumento cosechó su corrección como su error.**
+
+⇒ `Patrón 329`. 🔴 **El censo de arriba también contó 31 slugs con «más de una familia registrada» y los
+presentó como contradicción interna: una parte de esos 31 son pares corrección-corregido, no
+contradicciones.** **La cifra se publica con ese aviso y no se usa.**
+
+### 5. ✅ `149-P5` ACIERTO — podar grafías no arriesga falsas ausencias, las fabrica
+
+**8 de 30** `NINGUNA` (**26,7 %**) sirven concesión en `COPYING`, `LICENCE` o `LICENSE-MIT`.
+**La poda de `148-D7` queda retirada en la misma pasada que la selló** — que es para lo que se selló el
+falsador al lado. 🔴 **Y lo decisivo: para 4 de las 8, la respuesta correcta YA ESTABA PUBLICADA en esta
+KB, con grafía y bytes** (`libdivecomputer`, `airsim/airrac`, `schildbach/public-transport-enabler`,
+`contentauth/c2pa-cpp`). ⇒ `Patrón 333`: **la KB es su propio control positivo y es gratis.**
+
+**La única celda genuinamente falsa de la pasada:**
+[`songyouwei/ABSA-PyTorch`](https://github.com/songyouwei/ABSA-PyTorch) (2.112★, archivado) se publicaba
+como **«NO HAY ARCHIVO»** en dos entregables. Sirve **MIT** en `master/`**`LICENCE`** (grafía británica),
+1.067 B, con la frase de concesión. **Las otras 4 grafías dan 404 en `master` y las 5 en `main`.**
+**Celda corregida esta pasada en los dos ficheros, con la vieja citada.**
+
+### 6. 🔑 El residuo no es ignorancia ni prohibición: es un cuerpo sin nombre — `149-P3` REFUTADA
+
+El bar pedía **≥ 10 %** del residuo como `SIN-CONCESION` leída. Medido: **4 de 45 = 8,9 %** ⇒ **REFUTADA**.
+🔴 **Y tras la adjudicación la cifra real es 0 %: las 4 eran los BSD del modo de fallo 1.** La clase
+*existe* —la 148 la probó con `raabesmps/mes-certo`, portugués, *«Não é concedida permissão»*— **pero en
+una muestra de 271 no apareció ni una vez, y el detector que la busca tuvo 100 % de falsos positivos.**
+
+**Lo que SÍ domina el residuo: 5 de 11 `SIN_FAMILIA` son MIT indiscutible** —contienen *«Permission is
+hereby granted, free of charge»* y **no contienen `MIT` en ningún sitio salvo dentro de «li*mit*ation»**:
+[`CDOT-CV/Work_Zone`](https://github.com/CDOT-CV/Work_Zone),
+[`dataforgoodfr/exotic-trade-monitor`](https://github.com/dataforgoodfr/exotic-trade-monitor),
+[`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) (**SDK oficial de Duffel**),
+[`hybridgroup/go-haystack`](https://github.com/hybridgroup/go-haystack) y
+[`joeyates/metar-parser`](https://github.com/joeyates/metar-parser). ⇒ `Patrón 332`: **se clasifica por
+FRASE DE CONCESIÓN, no por nombre de familia.** **Cierra la nominación 8 al revés de como estaba escrita:
+el arreglo no es un vocabulario más grande.**
+
+### 7. `149-P2` REFUTADA por un pelo en las dos patas, y se dice el margen
+
+Aguja castellana de **otra** industria (`gestion de inventario`), 30 + 30:
+
+| pata del bar | sellado | medido | |
+|---|---|---|---|
+| techo de estrellas del lote por `updated` | **< 10** | **10** | ❌ por **1 estrella** |
+| mediana `pushed_at`: lote `stars` más viejo que lote `updated` | **≥ 2 años** | **727 días** (2025-01-03 vs 2026-12-31) | ❌ por **3 días** |
+
+**REFUTADA.** 🔑 **Y el fenómeno está clarísimo igual: techo 10★ contra 340★, rango 2026-only contra
+2018–2026, y sólo 1 slug de 30 en común entre los dos lotes.** **El bar sellado dice que no y se respeta:
+no se mueve un bar después de ver los datos.** Lo que se publica es el margen, para que la 150 lo re-selle
+con la cota en el sitio correcto — probablemente **techo ≤ 10** y **≥ 600 días**.
+
+### 8. `149-P4` REFUTADA en 1 de 6 — y la arquitectura que suponía estaba al revés
+
+De los 6 asistentes nacionales confirmados, **sólo `ColombIA` (Colombia) reporta WhatsApp** (+80 idiomas,
+comunicado de MinCIT). `gaIA` (Embratur) vive en el **ícono lateral del portal**; `Kúul` (Visit México) es
+**chat web**; `Mr. Sloth` (ICT Costa Rica) es chat web **de 2019, pre-LLM**; Peru.travel es **portal**; y
+**República Dominicana sigue sin nombre, proveedor ni canal identificados** (leído 2026-12-31).
+
+🔑 **El patrón WhatsApp es SUBNACIONAL o de EVENTO:** `Xoli` (CDMX, Mundial 2026), `Balam` (Chiapas),
+`MarIA` (Porto de Galinhas) y el asistente de **Carnaval de Río** de Embratur (+55 21 99694-4409).
+🔴 **Y la clase que no estaba en la pregunta: WhatsApp ATENDIDO POR HUMANOS al lado de un asistente AI
+web** — `iPerú` (+51 944-492-314, 24 h / 365 días) y `Turismo Atiende` de Sernatur. **Dos países.** Es la
+entrada más barata medida en LATAM y está desarrollada en `intel/market.md`.
+
+### 9. 🔴 `149-D1` — un control negativo publicado se convierte en dato y se invierte
+
+El control de novedad de la 148 era el slug inventado `zzz-no-existe-jamas-9999/xyz`, que debía dar **0**
+ficheros en `grep -rlF`. **Hoy da 3** — `agents/trending.md`, `repos/trending.md` e `intel/trends.md` —
+**porque la 148 escribió el control en sus propios entregables al documentarlo.**
+
+🔑 **El control no se rompió: se publicó. Y al publicarse pasó a medir lo contrario de lo que significa.**
+`149-P6` se re-corrió con un control **fresco, generado en el momento y nunca escrito en los ficheros**:
+**0**, con dos positivos al lado (`1sdv/TripStar` y `osm-search/Nominatim`, **5 ficheros cada uno**).
+⇒ `Patrón 331`. **Afecta a toda la flota: cualquier KB que documente su centinela lo quema.**
+
+### 10. Dos modos de declaración nuevos para el catálogo
+
+- **PUNTERO:** [`visa/trusted-agent-protocol`](https://github.com/visa/trusted-agent-protocol) (224★)
+  sirve `main/LICENSE.md` de **398 B** que **no concede nada**: *«you agree to the terms and conditions
+  contained in the Visa Developer Center Terms of Use»*. **Clickwrap por referencia a un contrato externo
+  que puede cambiar sin tocar el repositorio.** Para un estudio es **peor que la ausencia, porque parece
+  presencia** — y es pieza directa de pago agentic, junto a `AP2`/`ACP`/`UCP`, que sí son Apache-2.0.
+- **ALCANCE EN DOS MITADES, declarado en italiano:**
+  [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) abre
+  *«Questo repository usa due licenze. 1. Script (cartella `scripts/`): licenza MIT»* y pone el contenido
+  bajo Creative Commons. **La celda `MIT` de esta KB no es falsa: es INCOMPLETA**, y el lector eligió la
+  otra mitad. **Familia de `nexscope` (`MIT License (code only)`) de `retail`, ahora en una cuarta lengua.**
+
+### 11. Aviso de denominador sobre la prensa del sector
+
+**91 %** usa AI para **planificar** (Klook, 11.000 viajeros, vía OAG) · **~50 %** de **uso declarado** en
+EE. UU., estancado · **~2 %** **reserva** vía AI y **35 %** confiaría **credenciales de pago**
+(Phocuswright). 🔑 **Las tres circulan en los mismos artículos y son de objetos distintos; la última es el
+denominador que decide si un agente que reserva tiene mercado, y es 45× más pequeña que la primera.**
+`Patrón 315` aplicado a fuentes ajenas. **Esta KB publica las tres y no deriva ninguna tasa.**
+
+### 12. Límites de fuente, declarados
+
+- 🔴 **`curl` NO alcanza hosts fuera de GitHub** (`www.sernatur.cl` → **403 `connect_rejected`**).
+  **Impidió sellar la nominación 6 (Chile, fuente primaria): un instrumento que no puede correr no se
+  sella** (`Patrón 301`). **Noveno hueco con causa medida, no narrada.**
+- ✅ **VIVOS:** `gh api search/repositories` (`default_branch`, `stargazers_count`, `license.spdx_id`,
+  `pushed_at`), `raw.githubusercontent.com` (200/404 con control negativo), `git ls-remote`, y las **8**
+  consultas obligadas de `WebSearch`.
+- ✅ `curl -s -o /dev/null -w '%{http_code}'` es la forma correcta; `-I` devuelve el CONNECT del túnel
+  (`Patrón 305`).
+- 🔴 **MEDIDO ESTA PASADA: `curl` a `github.com` devuelve 403 para las 28 URL nuevas de la pasada** — es
+  la política de red de la sesión bloqueando el HTML de GitHub, **no un 404**. 🔑 **Un gate de
+  verificación de URL que use `github.com` da 403 en el 100 % de las filas y, leído sin cuidado, las
+  declara a todas rotas.** La verificación de existencia se hace contra **`raw.githubusercontent.com`**
+  (las 28 traen un 200 con grafía y bytes) o contra `gh api search/repositories`. **El prompt de ingesta
+  pide literalmente `curl -sI` contra la URL del repo: en esta sesión ese gate es inservible en las dos
+  dimensiones, el método y el host.**
+- 🔴 `gh api repos/{slug}` sigue dando **403**, y **`gmilano/travel-kb` hubo que adjuntarlo con
+  `add_repo(access:push)`** antes de poder empujar. **Presupuéstese ese paso.**
+
+### 13. 🔴 Apéndice — el bloqueo de rotación, medido por NOVENA pasada consecutiva
+
+`origin/main` de `gmilano/globant-kb` se **leyó, no se narró**: sigue en **`next: 6`** (`travel`), con
+`last_industry: retail` y `last_updated: 2026-12-28`. **Las pasadas 141 a 149 han procesado la misma
+industria.** La causa está medida y es de permisos: esta sesión sólo puede empujar a la rama
+`claude/ecstatic-mccarthy-7ilww4`, **y el nombre de esa rama CAMBIA en cada sesión** (la 148 reportó
+`claude/ecstatic-mccarthy-95km3a`), así que la `rotation.json` que escribe **nunca llega a `main`**.
+🔑 **Que el nombre cambie cada vez es información nueva: no basta con integrar una rama una vez; hace falta
+una rama fija o permiso sobre `main`.** **Mientras tanto, once industrias no se tocan.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 150
+
+1. 🥇🥇🥇 **RE-ESCRIBIR `fam_of()` PARA QUE CLASIFIQUE POR FRASE DE CONCESIÓN Y NO POR NOMBRE**
+   (`Patrón 332`), y **volver a correr la matriz de `149-P1` con el lector arreglado**. *Bar: sobre los
+   mismos 271 slugs, ¿cuántas de las 10 discrepancias sobreviven? ACIERTO si ≤ 2; REFUTADA si ≥ 3.*
+   🔴 **La muestra, el instrumento viejo y la adjudicación ya están en `compose/code/p149-matriz/`: la
+   150 mide el ARREGLO, no vuelve a medir el problema.** **RED: ~1.600 sondas, o cero si se cachean los
+   cuerpos.**
+2. 🥇🥇🥇 **AUDITAR EL CENSO CONTRA LAS MARCAS `❌` / `✅` ANTES DE VOLVER A USARLO** (`Patrón 329`).
+   *Bar: de los 31 slugs con «más de una familia registrada», ¿cuántos son pares corrección-corregido y
+   cuántos contradicción real? ACIERTO si se separan los dos grupos con su marca citada.* **CERO RED.**
+   🔴 **Hasta que esto se haga, ninguna cifra derivada del censo de familias es publicable.**
+3. 🥇🥇 **RE-SELLAR `149-P2` CON EL BAR EN SU SITIO.** Refutada por **1 estrella** y **3 días**.
+   *Bar propuesto: techo **≤ 10**★ y mediana **≥ 600 días**, en DOS agujas de dos industrias distintas.*
+   **Si acierta, la regla «`stars` ordena por antigüedad donde nadie tiene estrellas» vale para las doce.**
+   **RED: 4 consultas.**
+4. 🥇🥇 **AÑADIR `EPL`, `OSL`, `AFL` Y `CDDL` AL VOCABULARIO, Y MEDIR CUÁNTAS CELDAS MUEVEN.**
+   Dos pasadas seguidas con una familia entera invisible (`PolyForm` en la 148, `EPL` ahora).
+   *Bar: ≥ 1 celda de `SIN_FAMILIA` se resuelve por cada familia añadida.* **CERO RED si se cachean.**
+5. 🥇🥇 **EL CANAL WhatsApp HUMANO COMO ENTRADA DE PRODUCTO.** `149-P4` encontró **iPerú** y **Turismo
+   Atiende**: WhatsApp atendido por personas, con tráfico y plantilla, sin agente detrás.
+   *Bar: de los 8 países sellados en la 148, ¿cuántos tienen canal WhatsApp HUMANO oficial de turismo?
+   ACIERTO si ≥ 4.* 🔑 **Es la única nominación de esta KB cuyo hallazgo es una línea de venta y no un
+   defecto.** **RED: hasta 8 consultas.**
+6. 🔴 **NUNCA MÁS ESCRIBIR EL CENTINELA DE NOVEDAD EN UN ENTREGABLE** (`Patrón 331`, `149-D1`).
+   **Generarlo en el momento y citarlo sólo con el slug partido** (p. ej. `zzz-…-9999` + `/xyz` en celdas
+   distintas) **o no citarlo.** **Afecta a las doce industrias.**
+7. 🔴 **EL HUECO DE CHILE (`148-G1`), DÉCIMA PASADA:** sigue sin fuente primaria y la causa es **la
+   política de red de la sesión**, no el sitio. **Decisión de configuración, no de código.**
+8. 🔴 **`144-G1` SIGUE ABIERTO, SEXTA PASADA:** el reparto regional no se puede agregar porque la región
+   vive en el frontmatter y no en la fila.
+9. 🔴 **CORREGIR EL PROMPT DE INGESTA, séptima pasada pidiéndolo.** (a) `-I` devuelve el CONNECT del túnel:
+   pídase `%{http_code}` contra `raw`. (b) **Las 8 consultas obligadas llevan CINCO pasadas a cero en
+   `travel`** (`Patrón 328`): **añádase la enumeración por `updated` como canal obligado.** **Decisión del
+   dueño del prompt.**
+10. 🔴 **EL BLOQUEO DE ROTACIÓN — NOVENA vez, y ahora con el dato que faltaba: el nombre de la rama
+    `claude/*` CAMBIA cada sesión.** Hace falta **rama fija o permiso sobre `main`**; integrar una rama
+    suelta no arregla la siguiente pasada. **Es permiso de escritura, no código.**
+11. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEPTUAGÉSIMA SÉPTIMA pasada.** Decisión del dueño.
+12. ⬜ **RETIRADAS, cerradas por medición:** la **nominación 1 de la 148** la cierra `149-P1`
+    **REFUTADA**: la matriz se corrió y las dos columnas, leídas por el sustantivo del bar, están vacías —
+    **el trabajo útil no era correr el lector, era auditarlo**. La **nominación 3 de la 148** la cierra
+    `149-P3` **REFUTADA en 8,9 % (0 % tras adjudicación)**: la clase existe pero no domina el residuo;
+    **lo que domina es el cuerpo sin nombre**. La **nominación 4 de la 148** la cierra `149-P4`
+    **REFUTADA en 1 de 6**, con la arquitectura **invertida**: WhatsApp es subnacional y de evento, no
+    nacional. La **nominación 8 de la 148** (clasificador por token del nombre) **se cierra con el
+    diagnóstico corregido**: no era un vocabulario pequeño, era el **modo de coincidencia y el orden del
+    bucle** — y el arreglo que la nominación daba por probado es el que falló 6 de 10.

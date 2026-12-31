@@ -496,7 +496,7 @@ vieja.
 
 | Nombre | Repo | Licencia (archivo leído) | Stars | Último push | Estado |
 |--------|------|--------------------------|-------|-------------|--------|
-| ABSA-PyTorch | [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | **NO HAY ARCHIVO** — GitHub declara `MIT`. Ver trampa abajo. | 2112 | 2023-06-12 | **ARCHIVADO.** El repo más estrellado de todo el plano, y no se puede licenciar con certeza. |
+| ABSA-PyTorch | [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | 🟢 **MIT** — `master/`**`LICENCE`** (grafía británica), 1.067 B, leído 2026-12-31 (`149-P5`). ~~**NO HAY ARCHIVO**~~ era FALSO: la concesión existe y la celda vieja nació de sondar sólo la grafía americana. | 2112 | 2023-06-12 | **ARCHIVADO.** El repo más estrellado de todo el plano, y no se puede licenciar con certeza. |
 | Aspect-Based-Sentiment-Analysis (Scala) | [ScalaConsultants/Aspect-Based-Sentiment-Analysis](https://github.com/ScalaConsultants/Aspect-Based-Sentiment-Analysis) | Apache-2.0 (`LICENSE`, 11357B) | 585 | 2026-09-07 | **El único de la capa con push en 2026.** Pipeline con interpretabilidad (pesos de atención por aspecto). La pieza utilizable. |
 | ABSA-BERT-pair | [HSLCY/ABSA-BERT-pair](https://github.com/HSLCY/ABSA-BERT-pair) | MIT (`LICENSE`, 1062B) | 519 | 2022-01-04 | NAACL-2019. Licencia limpia, 5 años sin push. |
 | BERT-for-RRC-ABSA | [howardhsu/BERT-for-RRC-ABSA](https://github.com/howardhsu/BERT-for-RRC-ABSA) | Apache-2.0 (`LICENSE`, 11357B) | 461 | 2021-02-05 | Post-entrenamiento sobre reseñas (*review reading comprehension*). El más cercano al dominio. **Casi 6 años sin push.** |
@@ -10364,3 +10364,65 @@ esta flota daba por sentada: `retail` midió el campo equivocándose **2 de 11 y
 permisivo**; aquí se equivoca **1 de 200 y hacia lo conservador**. 🔑 **La dirección del error de un campo
 de terceros es una propiedad de la POBLACIÓN, no del campo** — y en esta población el tercero fue el
 único control que atrapó mi error permisivo. ⇒ `Patrón 322`.
+
+## Pasada 149 (2026-12-31) — La nominación estrella encontró **cero** filas mal publicadas, y el falsador barato de al lado encontró la única que había: un `LICENCE` británico que esta KB lleva publicado como «NO HAY ARCHIVO»
+
+> **Censo de ruido #89.** Cabeza por continuidad con la 148 (`#88`, presente en **8 de 8** entregables).
+> Todas las celdas de ausencia de este bloque llevan su fecha de lectura: **2026-12-31**
+> (`Receta P142-2`).
+
+**`149-P1` REFUTADA, y la refutación es el hallazgo más caro de esta KB en veinte pasadas.** La
+nominación 1 pedía correr el lector v2 sobre la KB entera y publicar **cuántas celdas se mueven hacia lo
+permisivo y cuántas hacia lo restrictivo**. Se corrió sobre una muestra determinista de **271** de los
+**1.083** slugs con celda de familia (**cada cuarto**, `NR % 4 == 1`). El instrumento devolvió **7 hacia
+lo permisivo y 3 hacia lo restrictivo** — las dos columnas no vacías, que era el bar literal.
+
+🔑 **Y al abrir las diez, NINGUNA es una fila mal publicada por esta KB.** **Seis son defectos del
+lector**, **tres son defectos de mi propio censo** y **una es una licencia con alcance**. El bar decía
+*«celdas **publicadas** más permisivas que los bytes»*: **de esas, hay cero**, así que las columnas que el
+bar nombra están **vacías** y la cota se marca **REFUTADA** aunque el recuento crudo dijera lo contrario.
+**Tercera pasada consecutiva en que el SUSTANTIVO del bar decide el veredicto** (`Patrón 301`).
+
+### La única fila genuinamente mal publicada de la pasada, y la encontró `149-P5`
+
+| repo | lo que esta KB publica | lo que dicen los bytes, leídos hoy | acción |
+|---|---|---|---|
+| [`songyouwei/ABSA-PyTorch`](https://github.com/songyouwei/ABSA-PyTorch) **2.112★**, archivado 2023-06-12 | **«NO HAY ARCHIVO»** (API dice `MIT`) — celda publicada en dos entregables | 🟢 **MIT** real: `master/`**`LICENCE`** (grafía **BRITÁNICA**), **1.067 B**, *«MIT License — Copyright (c) 2018 Yury Soong»*, frase de concesión presente | **CELDA CORREGIDA ABAJO** |
+
+**Las otras cuatro grafías dan 404 en `master` y las cinco dan 404 en `main`** (leído 2026-12-31). **La
+concesión existía en una sola grafía y era la que la poda de esta pasada había quitado.** 🔴 **Es
+`89-D9` de `retail` confirmado dentro de los datos publicados de `travel`, no como advertencia prestada.**
+
+### Las dos familias que ningún vocabulario de esta KB puede nombrar
+
+| repo | fichero | lo que es | por qué el lector lo archiva mal |
+|---|---|---|---|
+| [`hcengineering/platform`](https://github.com/hcengineering/platform) | `main/LICENSE`, 14.197 B | **Eclipse Public License v2.0** | 🔴 **`EPL` NO ESTÁ en el vocabulario sellado** — ni por nombre desplegado ni por abreviatura. Sale `SIN_FAMILIA`, igual que `PolyForm` en la 148 (`148-D4`). **Segunda familia entera invisible en dos pasadas seguidas.** |
+| [`visa/trusted-agent-protocol`](https://github.com/visa/trusted-agent-protocol) **224★** | `main/LICENSE.md`, **398 B** | **NINGUNA: es un PUNTERO.** *«By using, downloading, or installing this code, you agree to the terms and conditions contained in the Visa Developer Center Terms of Use»* | 🔑 **Un fichero de concesión que no contiene concesión, sólo un enlace a un contrato externo.** Es la clase «fichero-parámetro» de `retail` en traje nuevo: **clickwrap por referencia**. Para un estudio es **peor que la ausencia**, porque parece presencia. |
+
+### Los cinco cuerpos MIT que el lector no ve porque no se NOMBRAN
+
+Cinco de los 11 `SIN_FAMILIA` **son MIT sin discusión**: contienen *«Permission is hereby granted, free of
+charge»* **y no contienen la palabra `MIT` en ningún sitio** salvo dentro de *«li**mit**ation»*.
+
+| repo | fichero | frase de concesión | token `MIT` con frontera |
+|---|---|---|---|
+| [`CDOT-CV/Work_Zone`](https://github.com/CDOT-CV/Work_Zone) | `main/LICENSE.md`, 1.048 B | ✅ presente | ❌ **0** |
+| [`dataforgoodfr/exotic-trade-monitor`](https://github.com/dataforgoodfr/exotic-trade-monitor) | `main/LICENSE`, 1.058 B | ✅ presente | ❌ **0** |
+| [`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) | `main/LICENSE`, 1.067 B | ✅ presente | ❌ **0** |
+| [`hybridgroup/go-haystack`](https://github.com/hybridgroup/go-haystack) | `main/LICENSE`, 1.071 B | ✅ presente | ❌ **0** |
+| [`joeyates/metar-parser`](https://github.com/joeyates/metar-parser) | `main/`**`COPYING`**, 1.053 B | ✅ presente | ❌ **0** |
+
+🔑 **Cierra la nominación 8 (`Patrón 317`) con la evidencia que le faltaba, y la cierra al revés de como
+estaba escrita: el arreglo NO es un vocabulario de nombres más grande, es dejar de clasificar por NOMBRE y
+clasificar por FRASE DE CONCESIÓN.** `duffelhq/duffel-api-python` es el **SDK oficial de Duffel**, una de
+las APIs de reserva aérea más usadas del sector: esta KB lo tenía como familia ilegible y es **MIT
+plano**.
+
+### Hygiene: lo que esta pasada NO publica
+
+**Cero filas nuevas de agente.** Las 4 consultas globales obligadas devolvieron **0 repositorios nuevos en
+dominio** (`149-P7` REFUTADA, **quinta** pasada de doble cero) y las 4 regionales **0 slugs nuevos**
+(`149-P6` ACIERTO). Lo único nuevo que trajeron fue `langflow-ai/langflow`, que **no es de travel** y por
+tanto **no se escribe aquí**: la obligación sellada prohíbe exactamente ese relleno. **Menos filas reales
+siempre es mejor que relleno con licencia verificada al lado.**

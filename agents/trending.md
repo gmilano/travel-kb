@@ -14,6 +14,29 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 149: 🥇🥇🥇 **La nominación estrella corrió sobre 271 slugs y encontró CERO filas mal publicadas — seis de sus diez «hallazgos» eran defectos del lector, tres eran defectos de mi censo, y la única celda realmente falsa la encontró el falsador barato de al lado**
+
+> **Ruido #89.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+
+- 🔴 **El lector v2 que la nominación 8 daba por «ya escrito y probado 6/6» falla en 6 de 10 al primer
+  contacto con una población diversa.** Los 6/6 eran los 6 casos de los que nació. ⇒ `Patrón 330`:
+  *un instrumento validado sólo contra los fallos que lo motivaron no está validado contra nada.*
+- 🔴 **Cuatro BSD-3-Clause filadas como «SIN-CONCESION»**: el cuerpo canónico de BSD dice *«All rights
+  reserved»* y **no contiene el token `BSD`** (`cdvcz/datex2`, `python-metar/python-metar`,
+  `scrapinghub/extruct`, `zoranbosnjak/asterix-specs`, los cuatro leídos hoy). **Es `89-D3` de `retail`,
+  que esta KB citó como lección prestada y acaba de cometer.**
+- 🔴 **`apache/ofbiz` filado `CC-BY` por UNA mención incidental de Creative Commons en un fichero cuyo
+  título dice `Apache License Version 2.0` y que la nombra 5 veces.** El bucle de nombres recorre el
+  fichero ENTERO y **su ORDEN decide**: quien aparezca antes en la lista gana, no quien sea la concesión.
+- 🔴 **`ryersondmp/sa11y` filado MIT leyendo su propia HISTORIA**: el fichero dice *«Sa11y is released
+  under the GNU GPL v2.0. Previous versions (v2.0 and below) were released under the MIT license»*.
+  **El lector leyó la licencia RETIRADA.** Clase nueva: un fichero de licencia que narra su versionado.
+- 🔑 **Y el defecto que me corrigió a mí: mi censo cosechó las CORRECCIONES de esta KB y las reportó como
+  sus errores.** `Qloapps/QloApps`, `tbsalling/aismessages` y `cropinghigh/sdrpp-tetra-demodulator`
+  salieron como «mal publicados» cuando la KB publica **OSL-3.0**, **CC BY-NC-SA 4.0** y **GPL-3.0**
+  correctamente — y en un caso la celda que mi censo leyó estaba marcada **`❌`** por la propia KB.
+  ⇒ `Patrón 329`: *en una KB cuyo método es publicar sus propios errores, una celda no es una afirmación.*
+
 ## 2026-12-31 — pasada 148: 🥇🥇🥇 **Un mismo lector de licencias se equivocó en las DOS direcciones en la MISMA corrida: filó una CC-BY-3.0 como MIT y una GPL-2.0 como «Proprietary» — y el campo de GitHub que esta KB lleva 60 pasadas desconfiando fue lo único que atrapó la primera**
 
 > **Censo de ruido #88.** Cabeza nueva: **`#88`**, por **continuidad con la 147 (`#87`)**, medida por

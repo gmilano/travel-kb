@@ -31055,3 +31055,147 @@ es exactamente donde esta KB lleva 17 pasadas midiendo que **no hay motor de pro
 - **Celdas de ausencia con fecha** (`Receta P142-2`): Chile **sin fuente primaria al 2026-12-31**;
   Argentina **agente conversacional no operativo al 2026-12-31**; nombre y proveedor del asistente
   dominicano **no identificados al 2026-12-31**.
+
+## Tamaño de mercado — pasada 149 addendum: las cifras de adopción siguen midiendo PLANIFICACIÓN y se citan como si midieran RESERVA
+
+Esta pasada no añade ninguna cifra de tamaño. Añade un **aviso de denominador** sobre las que ya están
+publicadas, porque las 8 consultas obligadas devolvieron tres cifras de «adopción» que no son del mismo
+objeto:
+
+| cifra leída (2026-12-31) | de qué objeto es | lo que NO es |
+|---|---|---|
+| **91 %** de viajeros usan AI para planificar (encuesta Klook, 11.000 viajeros, vía OAG) | **planificación**, autodeclarada | no es reserva ni pago |
+| **~50 %** de adopción AI en viajes en EE. UU., *estancada* (atribuido a Phocuswright) | **uso declarado**, EE. UU. | no es transacción |
+| **~2 %** reserva a través de AI, **35 %** confiaría credenciales de pago a una plataforma AI (atribuido a Phocuswright) | **reserva** y **confianza de pago** | 🔑 **es el denominador que importa y es 45× más pequeño que el primero** |
+
+🔴 **`Patrón 315` aplicado a la prensa del sector, no a mis propios scripts: 91 % y 2 % se publican en los
+mismos artículos y describen objetos distintos.** Cualquier propuesta que cite «91 % de adopción» para
+justificar un agente que RESERVA está usando el numerador de la planificación con el denominador de la
+transacción. **Esta KB publica las tres y no deriva ninguna tasa de ellas.**
+
+## Oportunidades por región — pasada 149 (2026-12-31): la plaza no está en construir el asistente nacional, está en el canal que el comprador público YA tiene atendido por humanos
+
+### North America
+
+**Lo medido.** El bloqueo es de **confianza de pago, no de capacidad**: ~2 % reserva vía AI contra ~50 %
+de uso declarado, y **35 % confiaría credenciales de pago** a una plataforma AI. **Google** lanzó reserva
+de **hotel** dentro de AI Mode en EE. UU. en **agosto de 2026**, con el hotel o la plataforma como
+*merchant of record* — **y no ha lanzado vuelos**. **OpenAI** abrió *checkout* en el chat en septiembre de
+2025 y en **marzo de 2026 lo movió a apps socias**, replegándose a descubrimiento. **Airbnb** sitúa su
+agente de viaje en **el primer semestre de 2027**.
+
+**Regulación: estado por estado y con litigio vivo.** No hay marco federal; **38 estados** con **100+**
+leyes de AI. **Maryland** prohibió el *surveillance pricing* en **abril de 2026**, **Connecticut** en
+**mayo**; la **California AI Transparency Act** rige desde **enero de 2026**. Hay **investigación del
+Congreso** sobre precios aéreos con AI y una demanda colectiva, **Forman v. Delta / Fetcherr / Sabre**,
+que **Delta niega**. **Canadá:** proyecto federal de AI **estancado**.
+
+**🎯 La oportunidad.** **El *merchant of record* es la pieza en disputa, y Google ya eligió dejarla en el
+hotel.** Un estudio que sepa poner el agente **del lado del proveedor** —no del buscador— vende la
+posición que Google acaba de dejar libre. Segundo frente: **precio dinámico defendible**, con trazas
+auditables por estado, porque el litigio ya está en curso y el cumplimiento es por jurisdicción.
+
+### EMEA
+
+**Lo medido.** Las reglas de **transparencia del AI Act** ya aplican desde agosto; las de **alto riesgo**
+llegan después. **El Reino Unido va por reguladores sectoriales existentes**, no por ley única. Exposición
+citada: **hasta el 3 % de la facturación global**. **El control fronterizo entra en la categoría de alto
+riesgo** —lo que alcanza a los sistemas automatizados con los que el pasajero interactúa— y el **precio
+dinámico** está bajo escrutinio de protección al consumidor. **Booking Holdings** se declara
+*«extremely supportive»* del AI Act y dice llevar años en cumplimiento, **derivando a humanos las consultas
+que llegan por asistente de voz**. Adopción: **~30 % más interanual** según la responsable de AWS EMEA,
+que describe el panorama regulatorio como *«un puzle al que le siguen moviendo las piezas»*.
+
+**🎯 La oportunidad.** **La derivación a humano que Booking declara como cumplimiento es, en realidad, la
+arquitectura.** Vender *handoff* auditable —agente que sabe cuándo callarse, con traza de por qué— es
+producto, no limitación. Y **el alto riesgo de frontera convierte cualquier agente que toque
+identidad/entrada en un encargo de conformidad**, no de experiencia: es el encargo más caro y el menos
+disputado.
+
+### APAC
+
+**Lo medido.** Es la región con **más obligaciones ya en vigor**, y son **divergentes**: **Corea del Sur**,
+*AI Basic Act* en vigor el **22 de enero de 2026**, **con alcance a proveedores extranjeros con usuarios
+coreanos**; **Vietnam**, ley de AI desde el **1 de marzo de 2026** (alto riesgo debe cumplir antes del **1
+de marzo de 2027**); **Taiwán**, *AI Basic Act* desde el **14 de enero de 2026**, de momento **principios
+para el Estado, sin deberes directos para empresas**; **China**, reglas vinculantes de algoritmos, síntesis
+profunda y AI generativa, con **etiquetado desde el 1 de septiembre de 2025**; **India**, etiquetado desde
+el **20 de febrero de 2026**; **Singapur**, marcos **voluntarios** (AI Verify) y guías MAS para finanzas en
+**octubre de 2027**; **Japón**, guía voluntaria; **Malasia**, consulta de proyecto de gobernanza, en
+parlamento **a principios de 2027**; **Australia**, consulta sobre guardarraíles obligatorios.
+Adopción citada: **61 %** de empresas de viajes experimentando o escalando AI agentic (Phocuswright 2026,
+**vía blog de proveedor — cifra tratada como direccional**).
+
+**🎯 La oportunidad.** **La razón estructural por la que APAC va delante es la misma que hace cara la
+entrada: ruteo multi-aerolínea, multi-idioma, muchas zonas horarias y un regulador distinto por país.**
+Eso es exactamente un encargo de **motor de cumplimiento por jurisdicción** montado una vez y
+re-parametrizado: el alcance extraterritorial coreano obliga a tenerlo aunque el cliente no sea coreano.
+
+### LATAM
+
+**Lo medido, y el hueco declarado primero.** 🔴 **La consulta regional obligada
+(`AI travel LATAM 2026 adoption regulation players`) NO devolvió prácticamente nada específico de viajes**:
+devolvió regulación y adopción de AI en general, y un solo artículo sectorial (protecciones de Brasil
+frente a estafas con AI a turistas). **Un informe de la propia región afirma que no existe dato de
+adopción a nivel de empresa para ningún país latinoamericano.** **Se escribe el hueco porque el silencio
+parece cobertura.**
+
+**Regulación:** **Perú** (`Ley 31814`) y **El Salvador** fueron los primeros, con enfoques opuestos —
+Perú **basado en riesgo**, con reglamento que fija prácticas prohibidas, **supervisión humana obligatoria
+en alto riesgo** y *sandboxes*; El Salvador prioriza innovación. **Brasil**, `PL 2338/2023` en la Cámara de
+Diputados, con voto esperado **tras las elecciones de octubre de 2026** — texto aún modificable.
+**Chile**, proyecto basado en riesgo en borrador, y **Latam-GPT lanzado en febrero de 2026**. **México**,
+ley federal aún propuesta, pero **las reformas de 2026 ya promulgadas son la primera obligación vinculante
+con efecto de cumplimiento directo**. **Colombia**, enfoque de política primero (**CONPES 4144**).
+**Restricción principal, según la región: densidad de talento senior**, no capital.
+
+**🎯 La oportunidad — y esta pasada la CORRIGE.** `149-P4` midió **1 de 6**: de los seis asistentes
+turísticos nacionales confirmados, **sólo Colombia (`ColombIA`, MinCIT/Fontur) reporta WhatsApp como canal
+del asistente oficial**, en +80 idiomas. Los demás son **chat en el sitio web**: `gaIA` (Embratur, ícono
+lateral del portal), `Kúul` (Visit México), `Mr. Sloth` (ICT Costa Rica, de 2019 y pre-LLM),
+Peru.travel (Mindtrip), y República Dominicana **sin canal, nombre ni proveedor identificados**.
+
+🔑 **El patrón WhatsApp existe y es SUBNACIONAL o de EVENTO, no nacional:** `Xoli` (CDMX, Mundial 2026),
+`Balam` (Chiapas, +52 961 136 4640), `MarIA` (Porto de Galinhas, municipal) y el asistente de **Embratur
+para el Carnaval de Río** (+55 21 99694-4409). **La nominación 4 suponía lo contrario y el bar la
+refutó.**
+
+🔴 **Y el hallazgo que vale el encargo: dos países tienen WhatsApp ATENDIDO POR HUMANOS justo al lado de
+un asistente AI que vive en la web.** **`iPerú`** (+51 944-492-314, 24 h, 365 días) y **`Turismo Atiende`**
+de Sernatur en Chile (videollamada, correo, teléfono y WhatsApp). **El comprador público ya pagó el canal,
+ya tiene el tráfico y ya tiene la plantilla; lo que no tiene es el agente detrás.** Es la entrada más
+barata que esta KB ha medido en LATAM: **no hay que vender el canal, sólo lo que lo atiende** — y el
+*handoff* a humano que EMEA exige por regulación **aquí ya existe como operación**.
+
+## Pasada 149 — lectura cruzada entre regiones
+
+1. **La misma pieza se llama distinto en cada región y es la misma venta.** En **EMEA** el *handoff* a
+   humano es **cumplimiento** (Booking lo declara como tal); en **LATAM** es **la operación que ya está
+   montada** (iPerú, Turismo Atiende); en **North America** es **la confianza de pago que falta** (2 %
+   reserva, 35 % confiaría credenciales). 🔑 **Tres regiones, tres motivos, un solo producto: el agente que
+   sabe cuándo pasar la mano, con traza.**
+2. **El *merchant of record* es la frontera comercial real, no el modelo.** Google lo dejó en el hotel
+   (North America, agosto de 2026) y OpenAI se replegó a descubrimiento (marzo de 2026). **Mientras el
+   pago no sea del agente, el agente es un canal de captación** — y eso define de qué lado de la mesa se
+   vende.
+3. **APAC regula a proveedores extranjeros; LATAM no tiene dato de empresa; EMEA cobra el 3 %.** Para un
+   estudio global, **el coste de cumplimiento se decide en APAC** (alcance extraterritorial coreano),
+   **el riesgo económico en EMEA** y **el riesgo de litigio en North America** (Forman v. Delta). **LATAM
+   es la única de las cuatro donde el obstáculo medido es talento, no norma.**
+4. 🔴 **Las cuatro regiones se escribieron las cuatro. LATAM dio el hueco más grande** —cero resultados
+   sectoriales en la consulta obligada— **y aun así es la región con la oportunidad mejor localizada de la
+   pasada**, porque el dato vino de `149-P4`, no del canal obligado. **El canal obligado está agotado para
+   esta industria por quinta pasada** (`Patrón 328`).
+
+### 🔧 Higiene de esta pasada
+
+- **Ruido #89**, por continuidad con `#88` (presente en 8 de 8 entregables), **no desde el máximo bajo
+  etiqueta** (`#245`, numeración abandonada de las pasadas 76–77) **ni desde el campo de flota de
+  `rotation.json`** (sigue en `23`, **65 ids por debajo**).
+- **Cuatro `###` de región, ningún `### Global`**, como mide la convención de `travel`.
+- **Toda celda de ausencia lleva fecha de lectura 2026-12-31.** Chile sigue **sin fuente primaria**: el
+  canal HTTP a `www.sernatur.cl` devuelve **403 `connect_rejected`** por política de red de esta sesión,
+  **no por el sitio** (`C7`). **Noveno hueco declarado con su causa medida.**
+- **Las dos cifras contradictorias sobre República Dominicana (43 % y 27 %) siguen publicadas las dos y no
+  se usa ninguna**, igual que en la 148.
+- **Ninguna referencia nueva en forma `fichero:línea`** (`Patrón 319`): todas van como slug + contenido.

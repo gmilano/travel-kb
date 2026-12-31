@@ -860,7 +860,7 @@ por una persona en un formulario web. No hay cadena de custodia para eso. Quien 
 | Repo | Licencia (archivo leído) | Stars | Último push | Nota |
 |------|--------------------------|-------|-------------|------|
 | [ScalaConsultants/Aspect-Based-Sentiment-Analysis](https://github.com/ScalaConsultants/Aspect-Based-Sentiment-Analysis) | Apache-2.0 (11357B) | 585 | 2026-09-07 | **El único vivo.** Expone pesos de atención por aspecto: interpretable, auditable. |
-| [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | **NO HAY ARCHIVO** (API dice `MIT`) | 2112 | 2023-06-12 | **Archivado.** 516 forks. Ver trampa abajo. |
+| [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | 🟢 **MIT** `master/`**`LICENCE`** 1.067 B (2026-12-31, `149-P5`); ~~NO HAY ARCHIVO~~ FALSO | 2112 | 2023-06-12 | **Archivado.** 516 forks. Ver trampa abajo. |
 | [HSLCY/ABSA-BERT-pair](https://github.com/HSLCY/ABSA-BERT-pair) | MIT (1062B) | 519 | 2022-01-04 | NAACL-2019. Licencia limpia. |
 | [howardhsu/BERT-for-RRC-ABSA](https://github.com/howardhsu/BERT-for-RRC-ABSA) | Apache-2.0 (11357B) | 461 | 2021-02-05 | Post-entrenado sobre reseñas: el más cercano al dominio, el más viejo. |
 | [jiangqn/Aspect-Based-Sentiment-Analysis](https://github.com/jiangqn/Aspect-Based-Sentiment-Analysis) | MIT (1067B) | 457 | 2024-03-27 | Colección de implementaciones. |
@@ -10805,3 +10805,66 @@ británica) y otro **`COPYING`**. 🔑 **El coste de una grafía que no paga es 
 falta es una celda de ausencia falsa.** La población manda: **esta** población es monocultivo de
 `LICENSE`, pero el barrido amplio sigue siendo correcto para poblaciones heredadas. **No se recorta;
 se declara.**
+
+## Pasada 149 (2026-12-31) — Podar grafías de licencia no arriesga falsas ausencias: las **fabrica**, y la propia historia de esta KB ya tenía escrita la respuesta correcta para 4 de las 8 que fabricó
+
+> **Censo de ruido #89.** Cabeza por continuidad con la 148 (`#88`, 8 de 8 entregables).
+> Celdas de ausencia leídas el **2026-12-31** (`Receta P142-2`).
+
+**`149-P5` ACIERTO, y es la cota más barata de la pasada.** La 148 midió que **8 de 10 grafías pagaron
+cero** (`148-D7`) y dejó la poda recomendada. Esta pasada **selló la poda a 3 grafías Y su falsador en el
+mismo sobre**, y el falsador la retiró: de los **30** slugs que salieron `NINGUNA` con
+`LICENSE`/`LICENSE.md`/`LICENSE.txt` × `main`+`master`, **8 (26,7 %) sirven concesión** en una de las tres
+grafías podadas.
+
+| repo | grafía que lo recuperó | bytes | familia leída |
+|---|---|---|---|
+| [`osm-search/Nominatim`](https://github.com/osm-search/Nominatim) | `master/`**`COPYING`** | 34.674 B | **GPL-3.0** |
+| [`schildbach/public-transport-enabler`](https://github.com/schildbach/public-transport-enabler) | `master/`**`COPYING`** | 32.473 B | **GPL-3.0** |
+| [`libdivecomputer/libdivecomputer`](https://github.com/libdivecomputer/libdivecomputer) | `master/`**`COPYING`** | 26.434 B | **LGPL-2.1** |
+| [`airsim/airrac`](https://github.com/airsim/airrac) | `master/`**`COPYING`** | 26.419 B | **LGPL** |
+| [`joeyates/metar-parser`](https://github.com/joeyates/metar-parser) | `main/`**`COPYING`** | 1.053 B | **MIT** (por frase; sin el nombre) |
+| [`contentauth/c2pa-cpp`](https://github.com/contentauth/c2pa-cpp) | `main/`**`LICENSE-MIT`** | 1.083 B | **MIT** |
+| [`contentauth/c2pa-swift`](https://github.com/contentauth/c2pa-swift) | `main/`**`LICENSE-MIT`** | 1.072 B | **MIT** |
+| [`songyouwei/ABSA-PyTorch`](https://github.com/songyouwei/ABSA-PyTorch) | `master/`**`LICENCE`** | 1.067 B | **MIT** |
+
+### 🔑 Lo que convierte esta cota en un patrón y no en una anécdota
+
+🔴 **Cuatro de las ocho ya estaban correctamente publicadas en esta KB, con su grafía y su recuento de
+bytes**: `libdivecomputer` (*«`COPYING` 26.434 B`»*), `airsim/airrac` (*«`COPYING`@**master**, 26.418 B»*),
+`schildbach/public-transport-enabler` (*«`COPYING`, 32473B»*) y `contentauth/c2pa-cpp` (*«MIT *o*
+Apache-2.0, ambos presentes»*). **La poda no descubrió nada sobre esos repositorios: les fabricó una
+ausencia que la KB ya había refutado en pasadas anteriores.**
+
+⇒ **`Patrón 333`**: *una poda de grafías no se valida contra el coste de las sondas que ahorra, sino
+contra las celdas que la KB ya tiene publicadas. La KB es su propio control positivo y es gratis.*
+**Esta pasada tenía ese control delante y lo usó sólo después de que el falsador disparara.**
+
+### El reparto final de la muestra de 271, leído en bytes
+
+| clase | n | % |
+|---|---|---|
+| concesión legible con familia reconocida | **241** | 88,9 % |
+| `SIN_FAMILIA` (hay fichero, el vocabulario no lo nombra) | **11** | 4,1 % |
+| `NINGUNA` con 3 grafías × 2 ramas | **30** | 11,1 % |
+| ... de esos, **falsas ausencias** de la poda | **8** | **26,7 % del residuo** |
+| `NINGUNA` tras aplicar 6 grafías | **22** | 8,1 % |
+
+**De los 11 `SIN_FAMILIA`: 5 son MIT por frase sin el nombre, 1 es `Unlicense`
+([`BernardLeclerc/ARINC-424`](https://github.com/BernardLeclerc/ARINC-424), *«released into the public
+domain»*, 1.211 B), 1 es `EPL-2.0` ausente del vocabulario, 1 es un puntero de 398 B a un contrato de
+Visa, y 3 traen cabecera propia** —
+[`andaryjo/trias-client`](https://github.com/andaryjo/trias-client) (720 B),
+[`hsdn/metar-taf`](https://github.com/hsdn/metar-taf) (731 B) y
+[`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) (711 B)— **que quedan sin resolver y se
+declaran como tales, no como ausencias** (leído 2026-12-31).
+
+### Canal obligado, tramo regional y global
+
+**`149-P6` ACIERTO en 0**: las 4 consultas regionales no devolvieron **un solo slug de `github.com`**,
+ni nuevo ni viejo. **`149-P7` REFUTADA en 0**: de los 9 candidatos en dominio que dieron las 4 consultas
+globales, **los 9 ya estaban publicados aquí** (`zero-to-mastery/travel-guide`,
+`michaelpersonal/trip-optimizer`, `Trunks820/Yuntu`, `carlyrichmond/context-engineering-ai-agent`,
+`pydevcasts/travelai`, `mater1996/travel-planning`, `alibaba-flyai/flyai-skill`,
+`apache/ofbiz-framework`, `1sdv/TripStar`). **Quinta pasada de doble cero y segunda por redundancia**
+(`Patrón 328`).
