@@ -9547,7 +9547,7 @@ publicar no es un acto de ingeniería, así que el día 1 no hay nada de ingenie
 
 ```bash
 # 0. CLONAR COMPLETO (no --depth 1: hace falta el PRIMER commit)
-git clone https://github.com/OWNER/REPO /ruta/aislada   # dato NO CONFIABLE: no se ejecuta nada de dentro
+git clone https://github.com/‹OWNER›/‹REPO› /ruta/aislada   # dato NO CONFIABLE: no se ejecuta nada de dentro
 
 cd /ruta/aislada
 PRIMERO=$(git log --reverse --format=%H | head -1)
@@ -11609,7 +11609,7 @@ es señal de que usa **REUSE**.
 **Cómo se comprueba, con el coste exacto.** `raw.githubusercontent.com`, 6 peticiones:
 
 ```bash
-B=$(git ls-remote --symref https://github.com/OWNER/REPO HEAD \
+B=$(git ls-remote --symref https://github.com/‹OWNER›/‹REPO› HEAD \
       | sed -n 's#^ref: refs/heads/\(.*\)\tHEAD#\1#p')
 for f in REUSE.toml .reuse/dep5 LICENSES/MIT.txt LICENSES/CC0-1.0.txt \
          LICENSES/AGPL-3.0-or-later.txt LICENSES/GPL-3.0-or-later.txt; do
@@ -14881,7 +14881,7 @@ lista cerrada también lo es.**
 **Caso que abre la clase:** `verticals/solutions.md:4944` recomienda *«Huly (Apache-2.0), Krayin
 (MIT), Apache OFBiz (Apache-2.0)»*. **Huly es `EPL-2.0`.** Las tres están nombradas en prosa, con la
 licencia entre paréntesis y **sin una sola URL de `github.com`** ⇒ el operador de corpus (que exige
-`github.com/owner/repo`) **nunca las admitió en un denominador**, y por eso **ninguna de las 121
+`github.com/‹owner›/‹repo›`) **nunca las admitió en un denominador**, y por eso **ninguna de las 121
 pasadas las verificó**.
 
 **Tamaño de la clase, medido sin red:** **41** afirmaciones `Nombre (LICENCIA)` en líneas sin URL,
@@ -17115,7 +17115,7 @@ repositorios de 221**. De esas coincidencias, **86 eran el articulado de licenci
 2. **Una conjunción no evidencia nada.** `excluding`, `except`, `not licensed` son conectores: viven
    en cualquier texto legal. **Exige ADYACENCIA A UNA RUTA** (`[\w-]+/[\w*./-]*` o `\.[a-z]{2,4}`)
    antes de contar un disparo como alcance.
-3. **Y descuenta también el ENLACE MARKDOWN**: `](https://github.com/owner/repo/blob/...)` contiene
+3. **Y descuenta también el ENLACE MARKDOWN**: `](https://github.com/‹owner›/‹repo›/blob/...)` contiene
    barras y hace pasar por «ruta» un `CODE_OF_CONDUCT`. 3 de los 14 finales eran eso.
 
 **Cómo se cablea** (lo que quedó en `compose/pasada137_alcance2.py`):
@@ -17216,7 +17216,7 @@ aunque la rama **no exista** (medido en la 135, re-medido en la 136 sobre un rep
 **La receta.**
 
 ```bash
-git ls-remote --symref https://github.com/OWNER/REPO HEAD   # funciona desde este entorno
+git ls-remote --symref https://github.com/‹OWNER›/‹REPO› HEAD   # funciona desde este entorno
 # ref: refs/heads/develop	HEAD   <- ESTA es la rama por defecto
 ```
 
@@ -17260,7 +17260,7 @@ dice que la reparación necesita dos tratamientos distintos.**
 
 ```bash
 # 1. la rama por defecto REAL, una sonda por repositorio
-git ls-remote --symref https://github.com/OWNER/REPO HEAD
+git ls-remote --symref https://github.com/‹OWNER›/‹REPO› HEAD
 # 2. ¿es el cuerpo archivado el de esa rama? compara BYTES, no cabeceras
 curl -s "https://raw.githubusercontent.com/OWNER/REPO/RAMA/FICHERO" | sha256sum
 sha256sum corpus/OWNER_REPO__ramavieja__FICHERO
@@ -17280,7 +17280,7 @@ sha256sum corpus/OWNER_REPO__ramavieja__FICHERO
 **Lo que cuesta si no se hace:** se renombra un cuerpo al nombre de una rama que sirve otra cosa, y
 a partir de ahí **el nombre del fichero miente con toda la autoridad de un dato verificado**.
 
-## Patrón 283 — Un barrido de alcance escrito contra la prosa cuenta SINTAXIS MARKDOWN: `](https://github.com/owner/repo` es un token con forma de ruta
+## Patrón 283 — Un barrido de alcance escrito contra la prosa cuenta SINTAXIS MARKDOWN: `](https://github.com/‹owner›/‹repo›` es un token con forma de ruta
 
 **La 137 descontó el ARTICULADO de las licencias estándar** (*«copies or substantial portions of the
 Software»*, la cláusula NOTICE de Apache) y dejó el recuento en 14. **Dejó en pie la sintaxis de
@@ -17924,7 +17924,7 @@ publicar `MIT` desde un README.** De los cinco conflictos resueltos hoy, **cuatr
 CONTRA la celda que afirmaba familia.**
 
 ```
-1. git ls-remote --symref https://github.com/OWNER/REPO HEAD     # SIN tubería: el rc es de git
+1. git ls-remote --symref https://github.com/‹OWNER›/‹REPO› HEAD     # SIN tubería: el rc es de git
      -> la rama por defecto REAL (odoo/odoo es `20.0`, no `main`)
 2. curl -s -o /dev/null -w '%{http_code}'  …/RAMA/LICENSE        # NUNCA curl -sI (devuelve 200 sobre un 404)
      200 -> leer el CUERPO, no el nombre del fichero
@@ -18280,7 +18280,7 @@ Una celda que publica `CC BY 3.0` y dice «sin concesión de X» está describie
 **Canal medido antes de numerar:** `grep -rilE 'prosa sin URL|cuenta slugs por URL'` → **0**.
 
 **Síntoma.** Se arregla el defecto *«una línea con dos slugs no puede tener un veredicto»* contando
-slugs con un ancla de URL (`github.com/owner/repo`) y exigiendo exactamente uno. La regla es correcta
+slugs con un ancla de URL (`github.com/‹owner›/‹repo›`) y exigiendo exactamente uno. La regla es correcta
 y **sigue atribuyendo mal**, porque un segundo repositorio puede estar nombrado sin enlace:
 
 ```
@@ -20295,8 +20295,8 @@ y, barridas las 19 `SIN_SPDX` enteras, **no tiene falsos negativos en esa poblac
 
 ```
 1. Extraer slugs SOLO de FILAS DE TABLA, no del fichero entero.
-   118-D7 / 154-D3: `git clone https://github.com/OWNER/REPO` esta en un BLOQUE DE CODIGO y
-   «slugs `github.com/owner/repo` distintos» es la descripcion de un FORMATO. No son datos.
+   118-D7 / 154-D3: `git clone https://github.com/‹OWNER›/‹REPO›` esta en un BLOQUE DE CODIGO y
+   «slugs `github.com/‹owner›/‹repo›` distintos» es la descripcion de un FORMATO. No son datos.
 2. Plegar a minusculas y agrupar  (Patron 365)      -> duplicado por CAJA
 3. Resolver renombrados con raw …/README.md         (Patron 356 + 362: probar las 4 cajas)
 4. NO agrupar por sha256 del cuerpo para esto: 27 repos comparten un texto MIT verbatim
@@ -20572,3 +20572,209 @@ distinto en cada una**, así que el entregable que se factura también.
 las fuentes de esta pasada, y **no se encontró regulación de IA específica de viajes a nivel de país ni
 en APAC ni en LATAM**. **Los tres huecos están escritos como huecos en `intel/market.md`.** 🔑 **Un hueco
 declarado se puede cerrar la pasada que viene; un silencio se parece demasiado a cobertura.** Ruido #96.
+
+## Patrón 376 — La concesión ACOTADA se detecta por BYTES DE MÁS, no por frases: exceso sobre el texto canónico de la familia
+
+> **Ruido #97.** Patrones **376–380** y recetas **P157-1…3** de la pasada 157 (2026-12-31).
+> Todo lo que citan está medido en esta pasada; las licencias, **leídas de los bytes**.
+
+**El problema.** Un repositorio concede MIT o Apache y **añade una cláusula que recorta el alcance** —el
+dato queda fuera, una carpeta va por otra licencia, hay un addendum comercial. Buscar la frase es caro y
+falso: el propio texto verbatim contiene *«excluding»*, *«does not apply»*, *«for the avoidance of
+doubt»*.
+
+**La regla.** Si el **título** nombra una familia cuyo texto canónico tiene **tamaño FIJO** y el fichero
+**mide más**, algo se le añadió. **Cero red si los cuerpos ya están descargados.**
+
+```
+familia      canónico   título que la identifica
+Apache-2.0    11.357 B  "Apache License"
+GPL-3.0       35.149 B  "GNU GENERAL PUBLIC LICENSE"
+AGPL-3.0      34.523 B  "GNU AFFERO GENERAL PUBLIC LICENSE"
+LGPL-3.0       7.652 B  "GNU LESSER GENERAL PUBLIC LICENSE"
+GPL-2.0       18.092 B  "GNU GENERAL PUBLIC LICENSE"
+MIT            1.070 B  "MIT License"          <- UMBRAL, no igualdad
+```
+
+**Las dos condiciones sin las cuales el patrón es ruido:**
+1. **SUELO de ~200 B.** Por debajo, el exceso es el apéndice *«How to apply the Apache License»*
+   (`openlr` +608, `ofbiz-framework` +549, `freeboard-sk` +205: **formato**, no alcance).
+2. **LEER el delta, no contarlo.** El exceso dice *«hay algo»*, no *«hay una acotación»*.
+
+⚠️ **MIT y BSD no tienen tamaño fijo**: la línea de copyright varía con el titular. Para esas dos el
+patrón da **umbral** (margen 300 B). Para Apache, GPL, AGPL y LGPL el tamaño **sí** es fijo.
+
+**Implementación:** `compose/code/p157-ausencia/delta157.py`. **Medido:** 468 cuerpos → 4 acotaciones
+reales (`apache/ofbiz`, `LetsFG/LetsFG`, `green-claims-it`, `arielff3/br-health-kit`).
+
+## Patrón 377 — Un cero no es una medición si no pasa un control POSITIVO en la MISMA corrida
+
+**Dos casos en una sola pasada, por causas distintas y con el mismo aspecto:**
+
+| Caso | El cero decía | La causa real |
+|---|---|---|
+| `157-D2` | *«0 de 15 ausencias conceden licencia»* | `git ls-remote` y `curl` **se comen el `stdin` del `while read`**: el bucle no procesó **nada** |
+| `157-D4` | *«0 filas afirman una ausencia desmentida»* | El instrumento no veía la **tercera grafía** de slug, en la que está escrita la fila conocida |
+
+**La regla, en dos partes:**
+1. **Todo instrumento que pueda devolver cero lleva en la misma corrida un positivo CONOCIDO.** Si el
+   positivo no sale, el cero es del instrumento.
+2. **En `bash`, el bucle que hace red se blinda el `stdin`:**
+
+```bash
+while read -r slug <&3; do
+  git ls-remote --symref "https://github.com/$slug" HEAD </dev/null
+  curl -s -o "$out" -w '%{http_code}' "$url" </dev/null
+done 3< entrada.txt
+```
+
+🔑 **`89-D2` de `retail` ya escribió «un control negativo sólo es un control si algo POSITIVO pasa a su
+lado». Leerlo no bastó: esta pasada lo pagó dos veces.**
+
+## Patrón 378 — La grafía DESNUDA de un slug se resuelve contra una AUTORIDAD; admitirla por forma mete rutas
+
+**El problema.** Esta KB escribe un repositorio de **tres** maneras: `https://github.com/‹o›/‹r›`,
+`` `github.com/‹o›/‹r›` `` y **`` `‹o›/‹r›` `` desnudo**. Un censo que exige las dos primeras no ve la
+tercera; uno que admite la tercera **por su forma** se traga `packages/*/data/`, `plugins/birt/…`,
+`main/LICENSE` y la plantilla `‹owner›/‹repo›`.
+
+**Medido sobre los ocho entregables:**
+
+| | |
+|---|---|
+| Formas `` `o/r` `` distintas | **3.139** |
+| …que son repositorios | **1.677 (53,4 %)** |
+| …que son rutas, paquetes o plantillas | **1.462 (46,6 %)** |
+
+**La regla:** la **autoridad** es el conjunto de slugs vistos **con prefijo `github.com/`** (2.084 aquí).
+Un `` `o/r` `` desnudo cuenta como slug **sólo si ya está en la autoridad**. Así **la forma no decide
+nada** — que es la lección de `89-D7` de `retail` y de `154-D3`.
+
+🔴 **Y la autoridad hay que limpiarla:** contiene la plantilla `‹owner›/‹repo›` porque el corpus escribe
+`github.com/‹owner›/‹repo›` **como DESCRIPCIÓN DE FORMATO** en ≥ 12 sitios. Ver `Patrón 380`.
+
+## Patrón 379 — Los controles negativos se eligen por las familias que el corpus CONTIENE, no por las dos más comunes
+
+Un detector de alcance con 16 patrones se probó contra **Apache y MIT** y pareció afinado. Marcaba el
+**21 % del corpus**.
+
+| Ampliación del control | Qué apareció |
+|---|---|
+| Apache + MIT (2 familias) | 3 patrones boilerplate: `excluding` (×3 Apache), `applies only to` (×1 Apache), `limited to the` (×1 MIT) |
+| **+ GPL-3, AGPL-3, LGPL-3, GPL-2 (6 familias)** | un **cuarto**: `does not apply` |
+| **+ leer los aciertos** → CC BY 4.0 y ODbL | *«for the avoidance of doubt»* y *«does not cover»* son **boilerplate de CC y de ODbL** |
+
+🔑 **El arreglo no fue tocar la lista de patrones: fue cubrir las familias.** Con dos familias el
+detector daba 97 de 468; con todas, 24. 🔴 **Y hay que leer los aciertos aunque los controles pasen:
+`trainline-eu/stations` salió por el boilerplate de la ODbL, no por su acotación real a `stations.csv`
+— acertó por el motivo equivocado.**
+
+## Patrón 380 — El párrafo que DOCUMENTA un error se relee como el error (modo de fallo dominante de esta KB)
+
+**Tres casos consecutivos, tres pasadas:**
+
+| Pasada | Qué se documentó | Cómo se releyó |
+|---|---|---|
+| 152 / 155 | *«Ojo: `‹owner›/‹repo›` NO es un slug»* | la plantilla **cosechada como slug** desde el bloque que advertía de ella |
+| 156 (`156-D2`, `d2b826a`) | el ejemplo `github.com/‹x›/‹y›`, escrito en cuatro entregables **al documentar la ceguera de formato** | contado por el censo **como entidad** |
+| **157** | `repos/trending.md:908` **cita a la búsqueda para refutarla** | leído como **aserción de la KB** ⇒ *«la KB se contradice»*, nominación 🥇🥇🥇 durante **dos pasadas** |
+
+**La regla, en tres partes:**
+1. **Antes de acusar al corpus de contradecirse, leer el PÁRRAFO, no la línea.** Una cita y su
+   refutación caben en veinte líneas y el `grep` devuelve una.
+2. **Verificar el número de línea citado.** `repos/trending.md:885` **no contiene** la frase que dos
+   pasadas le atribuyeron; está en `:908`.
+3. **Marcar el metalenguaje** para que ningún instrumento lo lea como dato.
+
+🔑 **El coste aquí no fue una celda: fueron dos pasadas de prioridad máxima resolviendo algo ya
+resuelto.**
+
+## Receta P157-1 — Montar la frontera humano/agente con la puerta DEL COMERCIANTE, sobre un PMS que ya opera
+
+**Para qué.** Cuatro reguladores distintos (ver `intel/market.md` → *Pasada 157*) están pidiendo el mismo
+artefacto: **un registro de por qué el sistema ofreció el precio que ofreció**. Esta receta lo construye.
+
+```
+[1] PMS QUE YA OPERA        Kamra-PMS/kamra-pms  Apache-2.0  (113★)        ← o HAIP, o QloApps
+         ↓  (MCP / API tipada del propio PMS)
+[2] PATRÓN DE LA FRONTERA   anthropics/commerce-agents  Apache-2.0        ← examples/travel/
+         ↓     MERCHANT_REQUIRE_HOST_APPROVAL=0|1   · tarjeta de previsualización
+[3] LIBRO DE EFECTOS        TelivityAI/otaip  @otaip/core  Apache-2.0      ← InMemoryEffectLedger,
+         ↓                 FileEffectLedger, issueBoundApprovalToken (HMAC, un solo uso)
+[4] GEO / RUTEO             valhalla  MIT  ·  photon  Apache-2.0
+         ↓
+[5] ENTREGA                 el agente PROPONE; el comerciante APLICA desde la tarjeta
+```
+
+**Cómo se enchufa, y el punto exacto:**
+1. `examples/travel/` arranca con `python scripts/run_demo.py travel --all` → API `:8001`, tienda
+   `:3001`, portal `:3101`. **El catálogo y los widgets del portal no necesitan clave**; sólo el chat.
+2. **Dejar `MERCHANT_REQUIRE_HOST_APPROVAL` en su valor por defecto**: una aprobación dicha en el chat
+   **no** aplica el cambio; lo aplica el botón de la tarjeta. **Ésa es la frontera, y es una variable de
+   entorno, no un párrafo de la propuesta.**
+3. **El libro de efectos sale de `@otaip/core`, no de `commerce-agents`**: `commerce-agents` demuestra la
+   puerta y **no** persiste el porqué. `issueBoundApprovalToken` liga la aprobación al efecto.
+4. Sustituir el catálogo de demo por el inventario del PMS **manteniendo la forma con fecha** del
+   ejemplo (`present_itinerary`, ventanas de tarifa): es lo que hace comparables los movimientos.
+
+⚠️ **Licencias, las cuatro leídas de los bytes:** `commerce-agents` **Apache-2.0** (11.358 B) ·
+`otaip` **Apache-2.0** (11.357 B) · `kamra-pms` **Apache-2.0** · `valhalla` **MIT**. **Nada copyleft en
+el camino.** 🔴 **`commerce-agents` es una REFERENCIA: la cobertura secundaria dice que no acepta PRs y
+que no hay SLA *[sin verificar]*. Se forkea y se mantiene, no se depende de upstream.**
+
+## Receta P157-2 — Pasar la licencia de un candidato por tres canales antes de ponerla en una propuesta
+
+**Para qué.** Esta pasada midió el **séptimo** canal de licencia de terceros que falla, y el error va
+**siempre en dirección permisiva**: AGPL-3.0 publicada como MIT.
+
+```bash
+# 1) EXISTENCIA y RAMA -- nunca adivinar la rama
+sym=$(git ls-remote --symref "https://github.com/$slug" HEAD </dev/null)
+rama=$(printf '%s' "$sym" | sed -n 's#^ref: refs/heads/\([^\t]*\).*#\1#p' | head -1)
+
+# 2) BYTES -- todas las grafias que den 200, SIN parar en la primera (156-D3)
+for g in LICENSE LICENSE.md LICENSE.txt LICENCE LICENCE.txt COPYING COPYING.LESSER COPYING.LGPL; do
+  curl -s -o "c_$g" -w '%{http_code}' "https://raw.githubusercontent.com/$slug/$rama/$g" </dev/null
+done
+# 3) FAMILIA por TITULO, no por mencion (156-D4): el texto GPL-2 contiene la palabra "Lesser"
+# 4) ALCANCE: restar el canonico de la familia -> Patron 376
+```
+
+**Lo que cada canal acertó y falló esta pasada:**
+
+| Canal | Veredicto |
+|---|---|
+| Resultado de **búsqueda** | 🔴 **1 de 2 falsa**: iDURAR «MIT» es **AGPL-3.0** (34.230 B) |
+| Campo `license` de la **API** | correcto en `commerce-agents` (Apache-2.0) y en `corteza` |
+| **Badge** del README | ya medido como poco fiable en pasadas anteriores |
+| **Bytes del fichero** | ✅ **el único que no falló** |
+| **Exceso de tamaño** | ✅ encuentra lo que los bytes por sí solos no dicen: el **alcance** |
+
+🔑 **Regla de propuesta: una licencia entra en un documento de cliente sólo con tamaño, `sha256`, ruta y
+rama. Sin eso es una cita, no un dato.**
+
+## Receta P157-3 — Auditar el propio corpus en busca de afirmaciones que él mismo desmiente
+
+**Para qué.** Una KB que crece por acumulación publica, antes o después, una fila que afirma una ausencia
+que otra fila desmiente. **Esta pasada encontró dos, de una sola afirmación publicada en dos ficheros.**
+
+```python
+# 1) AUTORIDAD: slugs vistos CON prefijo github.com/  (la forma no decide -> Patron 378)
+CALIF   = re.compile(r'(?:https://github\.com/|`github\.com/)([A-Za-z0-9][\w.-]*)/([\w.-]+)')
+# 2) La grafia DESNUDA solo cuenta si YA esta en la autoridad
+DESNUDO = re.compile(r'`([A-Za-z0-9][\w.-]*)/([\w.-]+)`')
+# 3) Lenguaje de ausencia ... y EXCLUIR la narrativa que documenta el error (Patron 380)
+# 4) CONTROL POSITIVO conocido en la misma corrida (Patron 377), o el 0 es del instrumento
+```
+
+**Las tres trampas, todas pisadas esta pasada:**
+1. **El instrumento se cuenta a sí mismo**: el texto que documenta el error contiene los slugs. Hay que
+   excluir la narrativa **y decir cuántas líneas se excluyeron** (aquí: 9).
+2. **La autoridad se contamina con el metalenguaje**: la plantilla `‹owner›/‹repo›` está en ella porque el corpus
+   describe el FORMATO `github.com/‹owner›/‹repo›` en ≥ 12 sitios ⇒ falso positivo en
+   `intel/trends.md:30880`.
+3. **La misma frase tiene dos sentidos**: en `compose/patterns.md:698`, *«Ningún entregable»* significa
+   *«ningún entregable aborda esta cuestión»*, no *«ningún entregable publica este slug»*.
+
+**Implementación:** `compose/code/p157-ausencia/censo157_v2.py`. **Resultado:** 4 filas marcadas → **2
+genuinas** (corregidas) **+ 2 falsos positivos míos**, cada uno de una de las trampas de arriba.

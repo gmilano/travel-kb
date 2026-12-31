@@ -10805,3 +10805,103 @@ principal está en `github.com/telivity-otaip/otaip`, con un espejo en `Telivity
 publicado como **11.357 B** en cinco filas y como **11.041 B** en una (`agents/top.md:6530`). **Medido
 hoy: 11.357 B.** O el fichero cambió entre pasadas o una fila está mal; **no se decide sin fecha de
 medición en la celda**, que es `144-G1` otra vez.
+
+## Pasada 157 (2026-12-31) — 🥇🥇🥇 **Un proveedor de modelos publica un vertical de viaje Apache-2.0 con la puerta de aprobación DEL LADO DEL COMERCIANTE, que es justo la pieza que esta KB lleva 157 pasadas nombrando sin una fila de código**
+
+> **Ruido #97.** Agentes verificados el **2026-12-31**: existencia y nº de refs por `git ls-remote`,
+> estrellas y `pushed_at` por `search/repositories`, y **licencia leída de los bytes**, no del badge.
+> **1 fila nueva de 8 candidatos; 7 rechazos con su motivo.** Sobre sellado en `1b877ab` **antes** de la
+> primera búsqueda.
+
+### 🥇🥇🥇 La fila nueva: `anthropics/commerce-agents`
+
+| Agente | Repo | Licencia (leída) | ★ | Último push | Qué trae |
+|---|---|---|---|---|---|
+| **Claude Commerce Agents — vertical `travel`** | [`anthropics/commerce-agents`](https://github.com/anthropics/commerce-agents) | ✅ **Apache-2.0** · `main/LICENSE` · **11.358 B** · `sha256 cfc7749b96f6` · título *«Apache License»* | **3.646** | **2026-12-11** | Implementación de referencia de **dos** agentes (tienda y comerciante) sobre **un mismo catálogo**, con **cuatro verticales ejecutables**. El de viaje es **`examples/travel/` — «ACME Travel»**: catálogo con **fecha** de estancias, vuelos y experiencias; extensión `present_itinerary`; del lado del hotelero, **calendario de ocupación y movimientos de tarifa por ventana de fechas**. |
+
+**Lo que se midió en el ÁRBOL y no se leyó en una nota de prensa** (la cobertura secundaria se
+contradecía sobre cuál es el cuarto vertical):
+
+| `examples/<v>/README.md` | HTTP |
+|---|---|
+| `retail` | **200** |
+| **`travel`** | **200** |
+| `telecom` | **200** |
+| `entertainment` | **200** |
+| `ticketing` | 🔴 **404** |
+
+🔑 **El cuarto vertical es `entertainment`, no `ticketing`.** Dos fuentes secundarias afirmaban cada
+una una cosa; **el árbol decide y costó cinco peticiones.**
+
+🥇🥇🥇 **Por qué esta fila importa más que su tamaño.** `intel/trends.md` abre desde la pasada 1 con
+*«el agente planifica; el humano todavía paga»*, y cada receta de esta KB nombra el **corte en el pago**
+y el **merchant of record** como la decisión de arquitectura del vertical. Este repositorio **trae esa
+puerta implementada y del lado del comerciante**: `MERCHANT_REQUIRE_HOST_APPROVAL` decide si una
+aprobación dicha en el chat aplica un cambio, y **por defecto no la aplica** — el cambio de tarifa se
+aplica desde la tarjeta de previsualización, no desde la conversación. **No es un agente de reserva
+más: es el primer sustrato permisivo donde la frontera humano/agente está en el código y no en el
+párrafo de una propuesta.**
+
+📌 **Para un encargo:** `examples/travel/` arranca con `python scripts/run_demo.py travel --all`
+(API `:8001`, tienda `:3001`, portal `:3101`). El catálogo y los widgets del portal **no necesitan
+clave**; sólo el chat la necesita. ⚠️ **Es una referencia, no un producto**: la cobertura secundaria
+afirma que el repositorio **no acepta pull requests** y que **no hay SLA** sobre el código. *[sin
+verificar: no se comprobó en el repositorio]*.
+
+### Los 7 rechazos, con su motivo
+
+| Candidato | Por qué NO entra |
+|---|---|
+| [`cortezaproject/corteza`](https://github.com/cortezaproject/corteza) | ✅ **Apache-2.0 verificada en bytes** (`2026.9.x/LICENSE`, 11.358 B) — **pero NO es del vertical de viaje.** Plataforma low-code CRM/ERP genérica. Va a `verticals/solutions.md` como sustrato, **no aquí**. 🔴 **Contarla para la cota habría sido padding con licencia verificada, que es padding.** |
+| [`idurar/idurar-erp-crm`](https://github.com/idurar/idurar-erp-crm) | 🔴 **La búsqueda afirmó «MIT» y los bytes dicen AGPL-3.0** (`master/LICENSE`, **34.230 B**, título *«GNU AFFERO GENERAL PUBLIC LICENSE»*). Ni MIT ni del vertical. Ver el defecto abajo. |
+| [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | **MIT confirmada en bytes** (`2.2/LICENSE`, 1.078 B) — la búsqueda acertó aquí. **Ya publicado** en esta KB y no es del vertical. |
+| [`IamWarlock/opentravel-crm`](https://github.com/IamWarlock/opentravel-crm) | **MIT verificada** (1.067 B) y **sí es del vertical** — pero **ya está publicado** en 4 entregables. Slug nuevo para la búsqueda, no para la KB. |
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | Rama por defecto **`developMain`**; **sin concesión en 7 grafías**. Ya publicado en 7 entregables. |
+| [`cgarza880615/erp-agencia-viajes`](https://github.com/cgarza880615/erp-agencia-viajes) | Ya publicado en 7 entregables. |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | Ya publicado — **y esta pasada le encuentra una acotación que la KB no publicaba.** Ver `verticals/solutions.md`. |
+
+### 🔴 El campo `license` de terceros, séptima medición — y esta vez el tercero es la BÚSQUEDA
+
+Las seis mediciones anteriores de esta KB acusaban al **campo `license` de la API de GitHub**. Esta
+pasada mide otro canal: **la licencia que afirma el resultado de búsqueda**. De las dos afirmaciones
+comprobables que devolvió la consulta vertical obligada —*«Krayin CRM e iDURAR son las dos MIT»*—
+**una es cierta y la otra es falsa**, y la falsa lo es **en la dirección permisiva**: AGPL-3.0
+presentada como MIT. 🔑 **Es la misma dirección del error que la API comete, en un canal distinto: el
+sesgo no está en el proveedor del dato, está en que nadie abre el fichero.**
+
+### 🔴 `OTAIP`: tres grafías, UNA canónica, y la contradicción que esta KB se atribuía NO EXISTÍA
+
+La nominación 2 de la 155, cargada otra vez por la 156, decía que *«`repos/trending.md:885` y
+`agents/top.md:6550` dicen lo contrario sobre el mismo repositorio»*. **Medido:**
+
+- **`repos/trending.md:885` no habla de OTAIP.** Es una fila de control de la pasada 140 sobre
+  `MikkoParkkola/trvl`. **El número de línea citado no contiene lo que se le atribuye.**
+- La frase está en **`repos/trending.md:908`**, y **no es una afirmación de esta KB**: es la KB
+  **citando a la fuente secundaria y refutándola en la línea siguiente** — *«La búsqueda afirmaba
+  que… Medido, esa afirmación es falsa en la parte que importa»*, y cierra con *«confirma que la
+  celda que esta KB ya publica (`TelivityAI/otaip`) es el nombre CANÓNICO y que la fuente secundaria
+  se equivocaba»*.
+
+🔑 **Los dos ficheros concluían LO MISMO. Lo que había era un párrafo que documenta un error, leído
+como si fuera el error.** Es `152`, es `156-D2` y es la corrección `d2b826a` de la propia 156: **en
+esta KB, documentar una equivocación la reintroduce como dato.** ⇒ `Patrón 380`.
+
+**La grafía canónica, re-resuelta esta pasada y dejada en UNA sola afirmación:**
+
+| Grafía | `raw main/LICENSE` | refs | `search/repositories` | Veredicto |
+|---|---|---|---|---|
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | **200** · 11.357 B · `c71d239df917` | **202** | ✅ indexada · `fork=false` · 50★ | ✅ **CANÓNICA** |
+| `telivity-otaip/otaip` | 200 · 11.357 B · `c71d239df917` | **202** | 🔴 422 | **Alias de renombre** — mismas 202 refs |
+| `shakguru/otaip` | 200 · 11.357 B · `c71d239df917` | **2** | ítem vacío | **Copia de arranque.** 🔴 **Queda REGISTRADA aquí, que es lo que la nominación pedía:** 2 refs frente a 202, `HEAD` distinto. **No entra en ninguna tabla de recomendación.** |
+
+⚠️ **Control que esta pasada corrió antes de creerse la tabla:** `raw` **sí** honra el segmento de
+rama. `TelivityAI/otaip` sirve `main` **y** `master` con los mismos 11.357 B, pero
+`rama-que-no-existe-157` da **404**, y el control cruzado `motis-project/motis` da **404 en `main` y
+200 en `master`**. **Sin ese control, «sirve las dos ramas» habría sido indistinguible de «raw ignora
+la rama», y toda celda `@main` de esta KB habría quedado sin verificar.**
+
+🔴 **Lo que esta pasada NO pudo decidir:** la discrepancia **11.357 B / 11.041 B** del `LICENSE` de
+OTAIP. Hoy las tres grafías miden **11.357 B**. La lectura de 11.041 B (`6fd8d5f09ee1`) de
+`agents/top.md:6144` y `repos/foundations.md:6636` **no es re-verificable porque la celda no lleva
+fecha de medición** — `144-G1`, decimocuarta pasada. **El hueco se declara en vez de resolverse a
+ojo.**

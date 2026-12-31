@@ -1,0 +1,6 @@
+slugs publicados en los ocho (ambas grafias): 2084
+lineas con lenguaje de ausencia: 33  (+7 excluidas por narrativa)
+
+=== FILAS QUE AFIRMAN UNA AUSENCIA QUE EL PROPIO CORPUS DESMIENTE: 0 ===
+
+=== lineas de ausencia SIN slug desmentido (no son defecto): 33 ===

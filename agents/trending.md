@@ -14,6 +14,50 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 157: 🥇🥇🥇 **La contradicción que dos pasadas cargaron como nominación 🥇🥇🥇 no existía: el número de línea citado no contiene la frase, y la frase es la KB CITANDO a una fuente para refutarla**
+
+> **Ruido #97.** Agentes y skills verificados el **2026-12-31**: refs por `git ls-remote`, ficha por
+> `search/repositories`, **licencia leída de los bytes**. **1 fila nueva de 8 candidatos.** Sobre
+> sellado en `1b877ab` **antes** de la primera búsqueda.
+
+- 🥇🥇🥇 **`157-P3`: la nominación 2 era un espejismo de lectura, y se gastaron DOS pasadas en él.**
+  Decía que `repos/trending.md:885` y `agents/top.md:6550` se contradicen sobre la grafía canónica de
+  OTAIP. **`:885` es una fila de control de la pasada 140 sobre `MikkoParkkola/trvl` y no menciona
+  OTAIP.** La frase vive en **`:908`** y allí la KB **cita a la búsqueda para refutarla** acto seguido:
+  *«Medido, esa afirmación es falsa en la parte que importa»*. **Los dos ficheros concluían lo mismo.**
+  ⇒ `Patrón 380`. 🔑 **Tercera vez en tres pasadas que el párrafo que documenta un error se lee como el
+  error** (`152`, `156-D2`, `d2b826a`). **Esta clase ya no es una anécdota: es el modo de fallo
+  dominante de esta KB.**
+- 🥇🥇🥇 **La fila nueva es `anthropics/commerce-agents` (Apache-2.0, 11.358 B leídos, 3.646★, push
+  2026-12-11) y trae la puerta de aprobación DEL COMERCIANTE.** `examples/travel/` = *ACME Travel*:
+  catálogo con fecha, `present_itinerary`, calendario de ocupación y movimientos de tarifa por ventana.
+  **`MERCHANT_REQUIRE_HOST_APPROVAL` decide si una aprobación dicha en el chat aplica el cambio, y por
+  defecto NO lo aplica.** 🔑 **Es la primera vez en 157 pasadas que el corte humano/agente que esta KB
+  predica está en el código de un sustrato permisivo, y no en el párrafo de una propuesta.**
+- 🥇🥇 **El cuarto vertical se midió en el árbol porque las fuentes secundarias se contradecían:**
+  `examples/{retail,travel,telecom,entertainment}` dan **200** y `examples/ticketing` da **404**.
+  **Cinco peticiones zanjaron lo que dos blogs afirmaban de dos maneras.**
+- 🥇🥇 **Séptima medición del canal de licencia de terceros, y el tercero ya no es la API: es la
+  BÚSQUEDA.** De las dos afirmaciones comprobables de la consulta vertical —*«Krayin e iDURAR son las
+  dos MIT»*— **Krayin SÍ** (1.078 B, bytes) e **iDURAR NO: AGPL-3.0, 34.230 B**. 🔴 **El error va en
+  dirección permisiva, igual que el de la API. El sesgo no es del proveedor del dato: es de no abrir
+  el fichero.**
+- 🔴 **`157-P4` REFUTADA a 0, y es el resultado útil de la pasada.** Las **cuatro grafías** que la
+  nominación 3 mandaba añadir (`LICENCE.txt`, `LICENCE.md`, `COPYING.LESSER`, `COPYING.LGPL`) sobre
+  **las 15 ausencias publicadas**: **135 sondas, 0 concesiones**, con **15 de 15 repositorios
+  alcanzados** (rama resuelta y refs contadas, para que el cero no se parezca a un fallo de red).
+  **Controles vivos:** `motis` → MIT 200; `IfcOpenShell` → `COPYING` **y** `COPYING.LESSER` los dos
+  recogidos (la regla de *no parar en el primer 200*, `156-D3`); `trainline-eu/stations` →
+  `LICENCE.txt` 25.317 B; slug inventado → `NO_RESUELVE`. 🔑 **El canal de GRAFÍAS ESTÁ AGOTADO: la
+  156 añadió una y ganó una; la 157 añadió cuatro y ganó cero. Nominación 5 tenía razón y ahora hay
+  número.**
+- 🥇 **`shakguru/otaip` queda REGISTRADA** (2 refs frente a 202, `HEAD` distinto, `LICENSE` byte a byte
+  idéntico): es una copia de arranque, no un espejo, y **no entra en ninguna tabla de recomendación.**
+  La nominación pedía registrarla o declarar por qué no; se registra.
+- 🔴 **`shakguru`, `telivity-otaip` y `TelivityAI` sirven las tres `main` y `master`** — y eso **sólo
+  significa algo porque el control negativo pasó**: `rama-que-no-existe-157` da 404, y
+  `motis-project/motis` da 404 en `main` y 200 en `master`. **`raw` sí honra la rama.**
+
 ## 2026-12-31 — pasada 156: 🥇🥇🥇 **La KB publicó «18 slugs que ningún entregable publica» en el MISMO fichero que los publica. El censo exige `https://` y los estratos de dataset escriben `` `github.com/dueño/repo` `` desnudo: 18 de 18 estaban ahí**
 
 > **Ruido #96.** Agentes y skills verificados el **2026-12-31**: grafía canónica por `full_name`,

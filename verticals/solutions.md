@@ -5167,7 +5167,7 @@ propuesta.
 ### 🔴 Por qué ninguna de las 121 pasadas lo detectó: la clase `Patrón 227`
 
 Las tres están nombradas **EN PROSA**, con la licencia **pegada entre paréntesis**, y **sin una sola
-URL de `github.com`**. El operador de corpus de esta KB exige `github.com/owner/repo` para admitir un
+URL de `github.com`**. El operador de corpus de esta KB exige `github.com/‹owner›/‹repo›` para admitir un
 slug. ⇒ **estas tres afirmaciones de licencia nunca entraron en ningún denominador, y por eso
 ninguna pasada de verificación las tocó.**
 
@@ -6709,7 +6709,7 @@ motivo de cada descarte:
 | **Huly** [`hcengineering/platform`](https://github.com/hcengineering/platform) | *«fully open-source under the **Apache License 2.0**»* | 🔴 **`LICENSE` = 14.197 B, `Eclipse Public License - v 2.0`** | **YA CLASIFICADA y el buscador se equivoca.** EPL-2.0 es copyleft **por fichero**: lo que se modifica de la plataforma se publica. **No es Apache.** |
 | **Krayin CRM** [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | *«fully open-source under the MIT license»* | ✅ **`LICENSE` = 1.078 B, `MIT License`** — confirmado | **YA CLASIFICADA.** Aquí el buscador acierta. |
 | **Apache OFBiz** [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | ERP bajo Apache-2.0 | Apache-2.0, **ya en el catálogo** (cuerpo cacheado desde la 153) | **YA CLASIFICADA.** |
-| **iCaro** | *«travel agency and tour operator application»* — reservas, pagos, documentación, proveedores | **GPLv2**, y **no está en GitHub: vive en SourceForge** | ⬜ **No entra**: el operador de corpus de esta KB exige `github.com/owner/repo`. **Se declara en vez de omitirlo.** |
+| **iCaro** | *«travel agency and tour operator application»* — reservas, pagos, documentación, proveedores | **GPLv2**, y **no está en GitHub: vive en SourceForge** | ⬜ **No entra**: el operador de corpus de esta KB exige `github.com/‹owner›/‹repo›`. **Se declara en vez de omitirlo.** |
 | **TravelCRM** (PyPI `travelcrm`) | CRM Pyramid para agencias de viaje | **licencia no mostrada en la ficha** | ⬜ **Sin concesión legible desde el canal que la nombra.** |
 | **Travilo** · **PHPTravels** | booking, ticketing, B2B, visados, CRM | **Travilo sin licencia visible; PHPTravels es producto COMERCIAL** con fuente incluido por plan | 🔴 **No son open source**; PHPTravels además **se publicita como «travel CRM open source»**. |
 
@@ -6790,3 +6790,58 @@ Browser Use) y **ERP/CRM genéricos** (Krayin MIT, Huly Apache-2.0, ERPNext GPL-
 vertical.** Un CRM MIT al que hay que escribirle los módulos de viaje encima **no es una solución
 vertical de viajes**: es un punto de partida genérico que esta KB ya tiene catalogado. **Se rechazan
 los seis con el motivo escrito, y la tabla de arriba tiene una fila porque se encontró una.**
+
+## Pasada 157 (2026-12-31) — ✅ **Dos plataformas genéricas verificadas en bytes, y una de ellas desmiente a la fuente que la recomendó — más la acotación que `apache/ofbiz` llevaba sin publicar**
+
+> **Ruido #97.** Verificado el **2026-12-31**: rama por `git ls-remote --symref`, **licencia leída de los
+> bytes**. Sobre sellado en `1b877ab`.
+
+### Lo que entra al estrato genérico (el hueco que Odoo cubre en esta KB)
+
+Este fichero admite plataformas **no específicas de viaje** cuando cubren el hueco real del vertical
+—*«no existe ERP/CRM de travel open source maduro»*— igual que [`odoo/odoo`](https://github.com/odoo/odoo).
+Las dos de esta pasada entran por esa puerta y **no** por la de `agents/top.md`.
+
+| Plataforma | Repo | Licencia (leída de los bytes) | Rama por defecto | Para qué sirve en un encargo de viaje |
+|---|---|---|---|---|
+| **Corteza** | [`cortezaproject/corteza`](https://github.com/cortezaproject/corteza) | ✅ **Apache-2.0** · `LICENSE` **11.358 B** · `sha256 cfc7749b96f6` · título *«Apache License»* | **`2026.9.x`** | Plataforma low-code con CRM y modelador de datos propios. **La alternativa Apache-2.0 a Odoo (LGPL-3.0)** cuando el cliente exige una permisiva sin copyleft de ningún grado: back-office de agencia o de tour operador modelado a medida, con la capa agentic encima. |
+| **iDURAR** | [`idurar/idurar-erp-crm`](https://github.com/idurar/idurar-erp-crm) | 🔴 **AGPL-3.0** · `master/LICENSE` **34.230 B** · título *«GNU AFFERO GENERAL PUBLIC LICENSE»* | `master` | ERP/CRM de facturación sobre MERN. **Se publica con la licencia CORREGIDA: la fuente que lo recomendó afirmaba «MIT».** AGPL-3.0 = **copyleft de red**: ofrecerlo como servicio obliga a publicar el fuente modificado. **Útil para piloto interno; revisar con legales antes de un SaaS a cliente.** |
+
+🔴 **La corrección importa más que la fila.** La consulta vertical obligada devolvió *«Krayin CRM e
+iDURAR son las dos MIT-licensed»*. **Leídos los bytes: Krayin SÍ** (`2.2/LICENSE`, **1.078 B**, *«MIT
+License»*) **e iDURAR NO** (**AGPL-3.0**). 🔑 **Una de dos afirmaciones de licencia de la búsqueda era
+falsa, y en la dirección permisiva — la misma dirección en que falla el campo `license` de la API.
+Séptima medición de esta clase en esta KB y la primera sobre el canal «resultado de búsqueda».**
+
+### 🥇🥇 `apache/ofbiz`: Apache-2.0 **y** componentes EPL-1.0 empaquetados
+
+| Repo | Lo que esta KB publica | Lo que dicen los 13.759 B del `LICENSE` |
+|---|---|---|
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | *«Apache-2.0 @33 (13.759 B) ✅ la KB tenía razón»* (`agents/top.md:10448`) | Apache-2.0 canónico (**11.357 B**) **+ 2.402 B** de declaraciones de terceros: *«This product bundles "Webhelp for DocBook", which is available under the "MIT" License»*, y **Eclipse Public License v1.0 para `plugins/birt/`** |
+
+**La familia estaba bien y el ALCANCE no.** La KB midió el tamaño correcto y no lo restó del canónico.
+📌 **Para una propuesta:** OFBiz sigue siendo recomendable como back-office genérico Apache-2.0, **pero
+el anexo de licencias tiene que listar los componentes EPL-1.0 y MIT que empaqueta.** Ver el canal del
+exceso de tamaño en `repos/foundations.md` → *Pasada 157*.
+
+### 🥇🥇🥇 El sustrato de referencia que cambia la conversación del corte en el pago
+
+[`anthropics/commerce-agents`](https://github.com/anthropics/commerce-agents) (**Apache-2.0**, 11.358 B
+leídos, **3.646★**, push **2026-12-11**) no es un PMS ni un ERP, así que **no sustituye a QloApps, Kamra
+ni HAIP** — pero su `examples/travel/` (*ACME Travel*) es **la primera implementación permisiva donde la
+puerta de aprobación del comerciante es código y no prosa**: `MERCHANT_REQUIRE_HOST_APPROVAL` decide si
+una aprobación dicha en el chat aplica un movimiento de tarifa, y **por defecto no lo aplica** — se
+aplica desde la tarjeta de previsualización.
+
+📌 **Dónde encaja:** encima de un PMS que ya opera (Kamra, HAIP, QloApps) como **patrón de la frontera
+humano/agente**, no como la plataforma. ⚠️ **Es una referencia, no un producto.** La cobertura
+secundaria dice que no acepta pull requests y que no hay SLA *[sin verificar: no comprobado en el
+repositorio]*.
+
+### 🔴 Lo que NO se pudo verificar y se escribe en vez de omitirlo
+
+[`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) —CRM de viaje MERN que la consulta
+vertical devolvió como **MIT**— tiene la rama por defecto en **`developMain`** y **no sirve concesión en
+7 grafías** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `LICENCE.txt`, `COPYING`,
+`COPYING.LESSER`). **El README puede decir MIT; el repositorio no lo concede en ningún fichero que esta
+sonda alcance.** No se publica como MIT.

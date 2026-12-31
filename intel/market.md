@@ -32197,3 +32197,146 @@ que 0 y lejos de resolver.** `156-P4` queda **REFUTADA** y el canal sigue abiert
   grafías de OTAIP) + 6 (controles) ≈ **146**. **Tope sellado: 150.**
 - **Cero red:** `156-P1` entera, sobre los 8 entregables y los 1.084 slugs heredados.
 - **Toda cifra de este bloque se contó con un comando antes de escribirla.**
+
+## Tamaño de mercado — pasada 157 addendum: la fuente que sostiene la cifra insignia de esta KB **no resuelve desde este entorno**, y van nueve pasadas de límite de red declarado
+
+> **Ruido #97.** Medido el **2026-12-31** con `getent hosts` + `curl`, no estimado.
+
+| Dominio | Resolución DNS | Consecuencia |
+|---|---|---|
+| `www.phocuswright.com` | 🔴 **NO RESUELVE** (`getaddrinfo`) | 🥇🥇 **Primera vez que se mide explícitamente.** Las cifras insignia de esta KB —*«52 % planifica con AI y 2 % reserva»*, *«83 % de los negocios de viaje usan genAI»*, *«61 % de los ejecutivos experimentan o escalan agentic»*— son **TODAS de Phocuswright** y **ninguna es verificable desde aquí**. Siguen siendo las mejores que hay; **son SECUNDARIAS y se marcan como tales.** |
+| `travel-europe.europa.eu` · `home-affairs.ec.europa.eu` · `digital-strategy.ec.europa.eu` | 🔴 **NO RESUELVEN** | EES, ETIAS y **las fechas del AI Act** son de fuente secundaria. **Novena pasada consecutiva.** |
+| `www.icao.int` · `www.bsi.bund.de` | 🔴 **NO RESUELVEN** | Ancla de confianza del documento de viaje: secundaria. |
+| `github.com` · `raw.githubusercontent.com` | ✅ resuelven (`140.82.112.4` · `185.199.108.133`) | **Lo único PRIMARIO de esta pasada son los bytes de licencia y el árbol de los repositorios.** |
+
+🔑 **La asimetría que esta tabla hace visible y que conviene no olvidar al leer el resto del fichero:
+todo lo que esta KB afirma sobre CÓDIGO está medido; todo lo que afirma sobre MERCADO está citado.**
+🔴 **Antes de comprometer una cifra de mercado con un cliente hay que confirmarla contra el informe
+original.** Se deja escrito en lugar de omitirlo: un límite declarado es información; el silencio parece
+cobertura.
+
+## Oportunidades por región — pasada 157 (2026-12-31): la brecha ya no es «planificar vs reservar», es **quién responde cuando el precio lo movió un agente** — y eso tiene regulador distinto en cada región
+
+### North America
+
+**Adopción.** La adopción estadounidense **se estancó en torno al 50 %** y la reserva por AI sigue en
+**~2 %**; sólo **35 % confiaría credenciales de pago a una plataforma de AI** *[Phocuswright vía
+agregador — dominio no alcanzable desde este entorno]*. **Google** añadió **reserva de hotel dentro de
+AI Mode en EE.UU.** y **no** ha lanzado la de vuelo; **OpenAI** movió el checkout a apps de socios en
+**marzo de 2026**; **Airbnb** anuncia agente propio para el **primer semestre de 2027** *[prensa
+secundaria]*.
+
+**Regulación — y aquí está la oportunidad.** No hay marco federal; **38 estados** han aprobado **más de
+100 leyes de AI**, con preempción federal en discusión. Lo específico del vertical: **Maryland prohibió
+el *surveillance pricing* en abril de 2026**, **Connecticut en mayo**, y hubo **investigación del
+Congreso sobre precios de aerolíneas fijados con AI** *[secundario]*.
+
+🥇 **Oportunidad.** **La capa de *handoff* agente → motor de reservas con trazabilidad de POR QUÉ se
+ofreció cada precio.** Un estado que prohíbe el precio personalizado obliga a **demostrar que no lo
+hubo**, y eso es un registro de decisiones, no una política de privacidad. `anthropics/commerce-agents`
+(Apache-2.0) **trae la tarjeta de previsualización y la aprobación del comerciante**; lo que falta —y es
+el encargo— es **el libro de efectos que un regulador pueda leer**.
+
+### EMEA
+
+**Regulación: la región donde las fechas ya pasaron.** Las obligaciones de **transparencia del artículo
+50 del AI Act aplican desde el 2 de agosto de 2026**, y el **etiquetado del 50(2) para sistemas ya en el
+mercado desde el 2 de diciembre de 2026** — **ambas fechas están en el pasado al escribir esto**. El
+**Digital Omnibus, Reglamento (UE) 2026/1744**, aplazó los requisitos de alto riesgo de los sistemas
+autónomos del Anexo III a **2 de diciembre de 2027** y a **agosto de 2028**. Multas de hasta el **3 % de
+la facturación global** *[todo ello de fuente secundaria: los dominios de la UE no resuelven desde este
+entorno]*.
+
+**Jugadores.** Las aerolíneas llevan la delantera en *AI retailing*: **Finnair**, primera aerolínea del
+mundo con un *Native Order* sobre **Nevio**; **Air France-KLM**; **Lufthansa Group en sus nueve
+aerolíneas**; **British Airways** con *Dynamic Offer Pricing*. **Booking Holdings** se declaró
+*«extremely supportive»* del AI Act. En MENA, Google reporta **70–80 % de uso de AI para investigación**
+y **menos del 1 % de reservas con genAI** *[secundario]*.
+
+🥇 **Oportunidad.** **El etiquetado del 50(2) es trabajo de retrofit sobre sistemas que YA están en
+producción, y su fecha venció hace cuatro semanas.** No es un proyecto de modelo: es inventario de
+superficies conversacionales, marcado y evidencia. Encima, la infraestructura de identidad del huésped
+sigue siendo **`eu-digital-identity-wallet`** (librerías **Apache-2.0**, apps **EUPL-1.2** — ⚠️ no
+forkear las apps).
+
+### APAC
+
+**Regulación: cuatro modelos distintos, y escritos.** **Corea** — *AI Framework Act* **en vigor desde el
+22 de enero de 2026**. **Vietnam** — *AI Law* **en vigor desde el 1 de marzo de 2026**. **China** —
+obligaciones por **tipo de servicio** (algoritmos de recomendación, síntesis profunda, genAI, etiquetado
+de contenido). **Japón** — promoción sin sanciones. **Singapur** — *IMDA Model AI Governance Framework
+for Agentic AI* (**enero de 2026**), voluntario pero **escrito, y sus exigencias describen un agente de
+reserva**. **Malasia** — consulta pública sobre un *AI Governance Bill* (**10 de julio de 2026**).
+**Australia** — consulta sobre guardarraíles obligatorios. **India** — etiquetado dentro de las reglas
+sectoriales existentes; Google reporta **85 % de uso de AI para investigación** *[secundario]*.
+
+🔴 **HUECO DECLARADO, y es el mismo de la pasada anterior.** Las cuatro consultas no devolvieron **ni un
+jugador del vertical de viaje nombrado, ni una cifra de adopción de aerolínea u OTA de la región**. Lo
+que hay es regulación general de AI con el vertical ausente. **Se escribe: para APAC esta KB tiene
+derecho regulatorio y NO tiene inteligencia de mercado de viaje.** Un dato que falta y se nombra vale
+más que una inferencia; el silencio habría parecido cobertura.
+
+🥇 **Oportunidad.** **Corea y Vietnam son las dos únicas jurisdicciones del mundo con ley de AI
+vinculante y en vigor sobre un agente de reserva.** Un cumplimiento construido una vez ahí es el más
+exigente que existe hoy y se reutiliza en EMEA. **Y el marco de Singapur, por voluntario que sea, es la
+única especificación pública escrita PARA agentes**: sirve de lista de requisitos de producto aunque no
+obligue.
+
+### LATAM
+
+**Regulación.** **Perú y El Salvador son los dos únicos países de la región con ley específica de AI en
+vigor** — la peruana **basada en riesgo, al estilo del AI Act**; la salvadoreña orientada a innovación.
+**Brasil**: el **PL 2338/2023** sigue pendiente, con votación esperada después de las elecciones de
+octubre de 2026. **Chile**: propuestas con *sandboxes* y apoyo a pymes. **Colombia**: política nacional
+**CONPES 4144** (febrero de 2025). Un estudio de la **Universidad de los Andes (2026)** contabiliza
+**716 instrumentos** regulatorios y propuestas en **23 países y territorios** — y advierte que eso
+produce **incertidumbre, no gobernanza** *[secundario]*.
+
+**Adopción.** En el índice **ILIA 2025** sólo **Chile, Brasil y Uruguay** superan los 60 puntos.
+**Latam-GPT** se lanzó en **febrero de 2026** como primer modelo abierto entrenado con datos
+latinoamericanos. 🔴 **No se encontró ni un dato de adopción a nivel de empresa para ningún país de la
+región, ni una sola fuente sobre adopción de AI por aerolíneas u OTAs latinoamericanas. Declarado como
+hueco.**
+
+🥇 **Oportunidad, y esta pasada la sostiene con un artefacto, no con una narrativa.**
+[`arielff3/br-health-kit`](https://github.com/arielff3/br-health-kit) es **MIT en el código y NO concede
+nada sobre el dato**: los datasets bajo `packages/*/data/` son datos públicos de **Ministério da Saúde,
+DATASUS, ANS y RNDS** y **siguen bajo los términos de su fuente original**, declarados uno a uno en el
+`metadata.json` de cada versión. 🔑 **Es el patrón LATAM entero en un fichero de licencia: el código se
+regala y el dato público viene con condiciones propias.** Quien monte un agente sobre dato público
+brasileño —sanitario, de transporte o de turismo— **tiene ahí el modelo de cómo se declara, y la
+advertencia de que la licencia del repositorio no es la licencia del dato.**
+
+## Pasada 157 — lectura cruzada entre regiones
+
+1. 🥇🥇🥇 **La pregunta cambió de región a región, pero es la misma: ¿quién responde del precio?** North
+   America lo pregunta por **prohibición estatal del precio personalizado**; EMEA por **etiquetado con
+   fecha vencida**; APAC por **ley vinculante en dos países**; LATAM por **la licencia del dato**.
+   **Cuatro reguladores distintos pidiendo el mismo artefacto: un registro de por qué el sistema ofreció
+   lo que ofreció.** 📌 **Eso es un entregable de ingeniería reutilizable en las cuatro, y es la lectura
+   más accionable de esta pasada.**
+2. 🥇🥇 **El único sustrato permisivo que implementa la frontera es de un proveedor de modelos, no del
+   vertical.** `anthropics/commerce-agents` trae la aprobación del comerciante en código
+   (`MERCHANT_REQUIRE_HOST_APPROVAL`, **que por defecto no aplica el cambio**), mientras los PMS y los
+   motores de reserva del vertical siguen sin traerla. **La capa que el regulador va a pedir llegó desde
+   fuera del sector.**
+3. 🔴 **Dos de las cuatro regiones tienen hueco de mercado declarado, no cobertura.** APAC no devolvió
+   jugadores ni cifras del vertical; LATAM no devolvió adopción a nivel de empresa. **Se escriben como
+   huecos. Un informe que presentara las cuatro regiones con el mismo aplomo estaría mintiendo en dos.**
+4. **La saturación regional cumple DIECIOCHO pasadas** (`157-P6`a): **0 repositorios nuevos** de las
+   cuatro consultas regionales obligadas, **y las cuatro sí dieron inteligencia** — que es exactamente
+   para lo que siguen sirviendo. 🔴 **La mitad global de la cota FALLÓ** (1 repositorio del vertical, no
+   ≥ 2) **y no se rellenó con los dos genéricos verificados que había a mano.**
+
+### 🔧 Higiene de esta pasada
+
+- **Cifras de mercado:** todas marcadas por fuente. Las de Phocuswright, UE, ICAO y BSI son
+  **SECUNDARIAS por imposibilidad de red medida hoy**, no por descuido.
+- **Cifras de código:** primarias. **11** repositorios tocados por red; licencias **leídas de los bytes**
+  con tamaño y `sha256`; **15 de 15** ausencias con alcance probado por `ls-remote`.
+- **Huecos declarados:** 2 (APAC sin jugadores del vertical; LATAM sin adopción por empresa).
+- **Padding rechazado:** 2 filas (`cortezaproject/corteza`, `idurar/idurar-erp-crm`) con licencia
+  verificada **que no entraron en `agents/top.md` por no ser del vertical**.
+- **Región en el frontmatter y no en la fila:** `144-G1` sigue abierto, **decimocuarta pasada**. Esta
+  pasada **tampoco** lo cierra y **tampoco** fecha las celdas que publica — y por eso no pudo decidir la
+  discrepancia 11.357 B / 11.041 B del `LICENSE` de OTAIP. **Nominado otra vez abajo.**

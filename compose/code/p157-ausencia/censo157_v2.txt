@@ -1,0 +1,28 @@
+AUTORIDAD (slugs con prefijo github.com/)      : 2084
+formas `o/r` DESNUDAS distintas en el corpus   : 3139
+   de ellas, RESUELVEN contra la autoridad     : 1677 (53.4 %)
+   NO resuelven (rutas, plantillas, paquetes)  : 1462  <- las que admitir por FORMA habria metido
+
+=== FILAS QUE AFIRMAN UNA AUSENCIA QUE EL PROPIO CORPUS DESMIENTE: 4 ===
+    (+7 lineas excluidas por ser narrativa de las pasadas 155/156/157)
+
+repos/foundations.md:11297  -- desmiente 6:
+     * baturin/wikivoyage-listings
+     * howl-anderson/atis_dataset
+     * kiwix/kiwix-tools
+     * maluuba/frames
+     * pirate/wikipedia-mirror
+     * quankiquanki/skytrax-reviews-dataset
+   > | **No aparecen en NINGUNO de los 8 entregables** | **18** | `Maluuba/frames`, `howl-anderson/ATIS_dataset`, `kiwix/kiwix-tools`, `pirate/wikipedia-mi
+
+repos/trending.md:51  -- desmiente 1:
+     * maluuba/frames
+   > De los 21 de diferencia, **18 no aparecen en NINGUNO de los 8 entregables** (`Maluuba/frames`,
+
+intel/trends.md:30880  -- desmiente 1:
+     * owner/repo
+   > los 1.084 que no aparecen en NINGUNO de los 8 entregables** y **uno que es la plantilla `owner/repo`** —
+
+compose/patterns.md:698  -- desmiente 1:
+     * seanchangx/thsr-sniper
+   > | "Arrancamos el tramo terrestre de APAC con el repo mejor licenciado que encontramos" | `SeanChangX/THSR-Sniper` es Apache-2.0 real **y resuelve el c

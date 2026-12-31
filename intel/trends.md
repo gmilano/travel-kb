@@ -22280,7 +22280,7 @@ no sea aquel del que se extrajo.**
 - **`104-D9`** 🔴 **Y el arreglo de `104-D8` tenía a su vez dos falsos positivos, los dos sobre contenido
   PREEXISTENTE y correcto:** (a) marcaba `| repo | <valor> |`, que **no es una cabecera sino una fila de tabla
   TRANSPUESTA** —si no hay separador debajo, no es cabecera—; (b) marcaba
-  *«slugs `github.com/owner/repo` distintos en los 8 ficheros»*, que es **la descripción de un FORMATO dentro de
+  *«slugs `github.com/‹owner›/‹repo›` distintos en los 8 ficheros»*, que es **la descripción de un FORMATO dentro de
   un `code span`**, no un slug de relleno. 🔑 **Tres iteraciones de la misma puerta y las tres cazaron sólo sus
   propios falsos positivos** — exactamente lo que la 101 midió con sus cinco intentos (`101-D`). **La puerta
   final no encontró ni un defecto en el contenido de esta pasada, y eso es lo que debe decirse: pasó, no
@@ -24837,8 +24837,8 @@ ejemplo* usaba `your-?\w*` y marcó **`yourlabpt/pwa_gorjetas`**, el identificad
 un repositorio que esta KB publica con su MIT de 1078 B y su hash. **El segmento de dueño se ancla
 entero.** ·
 **`118-D7`** — y el séptimo invierte el error: el mismo detector marcaba
-`git clone https://github.com/OWNER/REPO` **dentro de un bloque de código** y la frase *«slugs
-`github.com/owner/repo` distintos»* **en prosa**. 🔑 **El compilador lee FILAS DE TABLA: un comando de
+`git clone https://github.com/‹OWNER›/‹REPO›` **dentro de un bloque de código** y la frase *«slugs
+`github.com/‹owner›/‹repo›` distintos»* **en prosa**. 🔑 **El compilador lee FILAS DE TABLA: un comando de
 ejemplo y la descripción de un FORMATO no son datos.** **12 coincidencias de esa clase, cero defectos
 reales.**
 
@@ -25209,7 +25209,7 @@ Huly es `EPL-2.0` ❌** (`main:LICENSE`, 14.197 B, línea 1 *«Eclipse Public Li
 
 **La causa de que sobreviviera 121 pasadas es estructural:** las tres están nombradas **en prosa**,
 con la licencia **entre paréntesis**, y **sin una sola URL de `github.com`**. El operador de corpus
-exige `github.com/owner/repo` ⇒ **nunca entraron en un denominador y ninguna pasada las verificó.**
+exige `github.com/‹owner›/‹repo›` ⇒ **nunca entraron en un denominador y ninguna pasada las verificó.**
 **Tamaño de la clase, cero red: 41 afirmaciones `Nombre (LICENCIA)` sin URL, 28 nombres distintos,
 de las cuales 11 son ruido del operador al leerlas a mano ⇒ ~30 reales sobre ~17 productos**
 (`QloApps`, `Kamra`, `Dolibarr`, `ERPNext`, `Frappe HRMS`, `Fleetbase`, `Icaro`, `MapLibre GL JS`,
@@ -30877,7 +30877,7 @@ La 154 publicó *«población fundacional **re-censada esta pasada**: 1.084 slug
 153, así que es reproducible y no heredada**»*. Un `md5sum` de los dos ficheros devuelve
 **`3ee3bdddd5c5f3a317719e780429122d` para ambos**: son el mismo fichero, byte a byte. **No hubo
 re-censo.** Y re-enumerado de verdad, el censo de `repos/foundations.md` es **1.062**, con **18 slugs de
-los 1.084 que no aparecen en NINGUNO de los 8 entregables** y **uno que es la plantilla `owner/repo`** —
+los 1.084 que no aparecen en NINGUNO de los 8 entregables** y **uno que es la plantilla `‹owner›/‹repo›`** —
 la trampa que `154-D3` había escrito en su propio aviso.
 
 🔑 **La lección general, y vale fuera de esta KB:** *«da lo mismo que la vez anterior»* es una prueba de
@@ -31132,3 +31132,201 @@ la cota rebajada a lo que se midió, no a lo que se deseaba.**
    `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública General`, `Licença Pública Geral`.
    **Toda medición de licencias LATAM de esta KB está sesgada hacia `UNKNOWN` y el sesgo PARECE un fallo
    de red.**
+
+## Añadido 2026-12-31 (pasada 157) — el modo de fallo dominante de esta KB ya tiene nombre y tres casos consecutivos: **el párrafo que documenta un error se relee como el error**; el canal de grafías queda medido como AGOTADO; y aparece un canal nuevo que no busca frases sino BYTES DE MÁS
+
+> **Ruido #97.** Verificado el **2026-12-31**. Sobre sellado en `1b877ab` **antes** de la
+> primera búsqueda y de la primera sonda de red de contenido. **Cero red** en las entradas 42, 45 y 46.
+
+### 41. 🥇🥇🥇 Una nominación 🥇🥇🥇 cargada por dos pasadas que descansaba sobre una línea que no dice lo que se le atribuye
+
+La nominación 2 (de la 155, recargada por la 156) afirmaba que esta KB **se contradice a sí misma** sobre
+la grafía canónica de OTAIP, citando `repos/trending.md:885` contra `agents/top.md:6550`. Medido:
+
+- **`repos/trending.md:885` no menciona OTAIP.** Es una fila de control de la pasada **140** sobre
+  `MikkoParkkola/trvl`. **El número de línea citado está a ~23 líneas de la frase y no la contiene.**
+- La frase sí existe, en **`:908`**, y **no es una afirmación de la KB**: es la KB **citando a la
+  búsqueda para refutarla inmediatamente** — *«La búsqueda afirmaba que “el código principal está en
+  `telivity-otaip/otaip`, con un espejo en `TelivityAI/otaip`”. Medido, esa afirmación es falsa en la
+  parte que importa»* — y cerrando con *«confirma que la celda que esta KB ya publica
+  (`TelivityAI/otaip`) es el nombre CANÓNICO»*.
+
+🔑 **No había contradicción. Había una cita refutada leída como aserción.** ⇒ `Patrón 380`. 🔴 **Tercer
+caso consecutivo de la misma clase**: `152` (la plantilla `‹owner›/‹repo›` cosechada del bloque que advertía
+de ella), `156-D2` + `d2b826a` (el ejemplo `github.com/‹x›/‹y›` escrito en cuatro entregables **al documentar
+la ceguera de formato**, contado luego como entidad), y ahora éste. **Tres pasadas, tres veces, y cada vez
+el instrumento confundió el metalenguaje con el dato.** 🥇 **Lo que lo hace grave es que aquí el coste no
+fue un id ni una celda: fueron DOS PASADAS de prioridad máxima dedicadas a resolver algo ya resuelto.**
+
+### 42. 🥇🥇🥇 El arreglo de la ceguera de formato era, él mismo, ciego — y la fila que mandaba borrar está escrita en la grafía que no ve
+
+La 156 añadió `` `github.com/‹o›/‹r›` `` al censo junto a `https://github.com/‹o›/‹r›` y dio la clase por
+cerrada. **Hay una tercera grafía: el slug DESNUDO entre comillas invertidas.** Y
+`repos/foundations.md:11297` —la fila que la nominación 1 mandaba borrar **porque el censo la leía como
+dato**— **está escrita exactamente así**: `` `Maluuba/frames` ``, `` `howl-anderson/ATIS_dataset` ``,
+sin `github.com` delante.
+
+🔑 **El censo arreglado seguía sin ver la fila que existe para arreglar.** Y lo que lo delató no fue una
+relectura: fue que **el caso conocido tenía que salir del instrumento y no salió**.
+
+🔴 **La tercera grafía NO puede admitirse por forma**, y esto es lo que la hace interesante en vez de
+trivial: de **3.139** formas `` `o/r` `` distintas en los ocho entregables, **sólo 1.677 (53,4 %) son
+repositorios**; **1.462 (46,6 %)** son rutas y paquetes (`packages/*/data/`, `plugins/birt/…`,
+`main/LICENSE`). **Admitir por forma habría metido 1.462 entidades falsas** — `89-D7` de `retail`,
+`154-D3`, la plantilla `‹owner›/‹repo›`. **La regla correcta es resolver la grafía desnuda contra una
+AUTORIDAD** de slugs vistos con prefijo `github.com/` (**2.084**), de modo que **la forma no decida
+nada**. ⇒ `Patrón 378`.
+
+🥇 **Y la misma afirmación falsa estaba en un SEGUNDO entregable que la nominación no nombraba**
+(`repos/trending.md:51`). **Corregidas las dos; re-medido: 0 genuinas.** 🔑 **Arreglar sólo el fichero
+que la nominación citaba habría cerrado la clase con la mitad del defecto vivo.**
+
+### 43. 🥇🥇 Dos ceros en una misma pasada, los dos del instrumento y no del mundo
+
+- **`157-D2`:** la sonda de `157-P4` imprimió **cero filas**. Causa: `git ls-remote` y `curl` **consumen
+  el `stdin` del `while read`**, así que el bucle **no procesó ningún slug**. El cero era indistinguible
+  de *«ninguna de las 15 ausencias concede licencia»*, que es justo lo que la cota medía.
+- **`157-D4`:** el censo de `157-P2` imprimió **cero filas** por la tercera grafía de la entrada 42.
+
+**Los dos se cazaron por la misma razón: un control POSITIVO en la misma corrida.** ⇒ `Patrón 377`.
+🔑 **`89-D2` de `retail` dejó escrito que «un control negativo sólo es un control si algo POSITIVO pasa a
+su lado». Esta pasada lo pagó dos veces en una hora y confirma que la lección no se hereda leyéndola.**
+
+### 44. 🥇🥇 El canal de GRAFÍAS de fichero de licencia está agotado, y ahora hay número
+
+La nominación 3 mandaba barrer las ausencias con cuatro grafías más (`LICENCE.txt`, `LICENCE.md`,
+`COPYING.LESSER`, `COPYING.LGPL`). Resultado: **135 sondas sobre 15 ausencias, 0 concesiones**, con
+**15 de 15 repositorios alcanzados** (rama resuelta por `--symref` y refs contadas, para que el cero no
+se confunda con un fallo de red) y **cuatro controles vivos**: `motis` → MIT 200; `IfcOpenShell` →
+`COPYING` **y** `COPYING.LESSER` ambos recogidos (regla de *no parar en el primer 200*, `156-D3`);
+`trainline-eu/stations` → `LICENCE.txt` 25.317 B (el caso de `156-D5`); slug inventado → `NO_RESUELVE`.
+
+🔑 **La 156 añadió una grafía y ganó una. La 157 añadió cuatro y ganó cero.** La nominación 5 decía
+*«dejar de añadir grafías»* como intuición; **ahora es una medición y el canal se cierra.** 🔴 **Lo que
+queda de las 12 ausencias que sí son software real no es una sonda más: es preguntar, y esta pasada
+declaró que no abre issues en repositorios de terceros.**
+
+### 45. 🥇🥇 Un canal nuevo que no busca frases: el EXCESO DE TAMAÑO sobre el texto canónico
+
+Si el título nombra una familia cuyo texto canónico tiene **tamaño fijo** y el fichero mide **más**,
+algo se le añadió. **Cero red, 468 cuerpos ya descargados.** Encuentra **`apache/ofbiz`** (+2.402 B:
+EPL-1.0 y MIT empaquetados), **`LetsFG/LetsFG`** (+1.103 B: *«Booking fee: 1 % of booking value»*),
+**`green-claims-it`** (+1.012 B: doble licencia por carpeta) y **`arielff3/br-health-kit`** (+526 B: el
+dato excluido). ⇒ `Patrón 376`.
+
+⚠️ **Con suelo y con lectura del delta**: por debajo de ~200 B el exceso es el apéndice *«How to apply»*
+de Apache (`openlr` +608, `ofbiz-framework` +549, `freeboard-sk` +205 son **formato**, no alcance).
+**MIT y BSD no tienen tamaño fijo** —la línea de copyright varía— así que ahí el canal da umbral, no
+igualdad. **Límite declarado antes de usarlo, no descubierto al fallar.**
+
+### 46. 🥇🥇 El defecto no era la lista de patrones: era el juego de controles negativos
+
+El detector de frases arrancó con 16 patrones, y **3 disparan DENTRO del texto verbatim**: `excluding`
+(×3 en Apache-2.0), `applies only to` (×1 en Apache-2.0), `limited to the` (×1 en MIT) ⇒ **97 de 468
+falsos**. Un **cuarto** (`does not apply`, ×1 en GPL-3.0, AGPL-3.0 y el `COPYING` de IfcOpenShell)
+**sólo apareció al ampliar los controles negativos de DOS familias a SEIS**. Y **Creative Commons**
+(18.650 B) y **ODbL** (25.317 B) **sólo al LEER los aciertos**: las dos llevan *«for the avoidance of
+doubt»* y *«does not cover»* como boilerplate.
+
+🔑 **Con dos familias de control el detector parecía afinado y marcaba el 21 % del corpus. El arreglo no
+fue tocar los patrones: fue cubrir todas las familias que el corpus contiene.** ⇒ `Patrón 379`.
+🔴 **Y una consecuencia incómoda: `trainline-eu/stations` salió por el boilerplate de la ODbL, no por su
+acotación real a `stations.csv`. Acertó por el motivo equivocado.**
+
+### 47. 🥇 La licencia que afirma la BÚSQUEDA, primera medición: 1 de 2 falsa y en dirección permisiva
+
+Seis pasadas de esta KB midieron el campo `license` de la API de GitHub. Esta mide otro canal. La
+consulta vertical obligada devolvió *«Krayin CRM e iDURAR son las dos MIT-licensed»*. Leídos los bytes:
+**Krayin SÍ** (`2.2/LICENSE`, 1.078 B, *«MIT License»*) e **iDURAR NO** — **AGPL-3.0**, `master/LICENSE`,
+**34.230 B**, título *«GNU AFFERO GENERAL PUBLIC LICENSE»*.
+
+🔑 **AGPL-3.0 presentada como MIT es el error en la dirección que más caro sale: copyleft de red
+publicado como permisiva.** Es **la misma dirección** en que falla la API. **El sesgo no es del proveedor
+del dato; es de que nadie abre el fichero.**
+
+### 48. ⬜ La frontera humano/agente llegó al código, y llegó desde fuera del vertical
+
+[`anthropics/commerce-agents`](https://github.com/anthropics/commerce-agents) (**Apache-2.0**, 11.358 B
+leídos, 3.646★, push 2026-12-11) trae `examples/travel/` — *ACME Travel*: catálogo con fecha,
+`present_itinerary`, calendario de ocupación y movimientos de tarifa por ventana— y, sobre todo,
+**`MERCHANT_REQUIRE_HOST_APPROVAL`: una aprobación dicha en el chat sólo aplica el cambio si esa variable
+lo permite, y por defecto NO lo permite.**
+
+🔑 **Esta KB abre con *«el agente planifica; el humano todavía paga»* desde la pasada 1 y lleva 157
+pasadas nombrando el corte en el pago sin una fila de código que lo implemente. La fila existe desde
+hace tres semanas y no la publica el vertical: la publica un proveedor de modelos.** 🔴 **Y el cuarto
+vertical hubo que medirlo en el árbol porque dos fuentes secundarias decían cosas distintas:
+`examples/{retail,travel,telecom,entertainment}` → 200, `examples/ticketing` → 404.**
+
+### 49. ⬜ La asimetría de evidencia de esta KB, medida por primera vez en su punto más incómodo
+
+`www.phocuswright.com` **no resuelve desde este entorno** (`getaddrinfo`), igual que los dominios de la
+UE, `www.icao.int` y `www.bsi.bund.de` — **novena pasada consecutiva** de límite de red declarado. Y
+Phocuswright es **la fuente de las cifras insignia** de esta KB: el 52 %/2 %, el 83 %, el 61 %.
+
+🔑 **Todo lo que esta KB afirma sobre CÓDIGO está medido; todo lo que afirma sobre MERCADO está citado,
+y la fuente principal de lo citado no es alcanzable desde aquí.** **No invalida las cifras —son las
+mejores que hay— pero cambia cómo deben aparecer en una propuesta.**
+
+### 50. 🥇🥇🥇 La plantilla sobrevivía en MAYÚSCULAS dentro de bloques de código, y la NORMALIZACIÓN a minúscula es lo que la volvía indistinguible
+
+Esta pasada se propuso, para la 158, *«barrer el metalenguaje»*. **Se hizo aquí, y el barrido tardó
+cuatro intentos porque la plantilla se esconde en cuatro sitios distintos:**
+
+| Dónde estaba | Cuántas | Forma |
+|---|---|---|
+| Prosa que describe el formato del censo | **14** | `` `github.com/‹owner›/‹repo›` `` |
+| Mi propio texto de esta pasada, escrito **al documentar la clase** | **~12** | ídem — 🔴 **`d2b826a` otra vez, en vivo** |
+| Descripción de **sintaxis markdown** (`Patrón 283` y la línea que cita) | **2** | `` `](https://github.com/‹owner›/‹repo›` `` |
+| 🥇🥇🥇 **Ejemplos de comando, en MAYÚSCULAS, dentro de bloques de código** | **8** | `git clone https://github.com/‹OWNER›/‹REPO›` |
+
+🔑 **Las ocho últimas son el hallazgo.** `154-D3` ya había escrito *«`OWNER/REPO` y `owner/repo` NO son
+slugs»* — **nombró las dos grafías y ninguna herramienta pudo separarlas, porque toda autoridad de slugs
+NORMALIZA A MINÚSCULA y ahí las dos colapsan sobre la misma clave.** 🔴 **El aviso estaba escrito desde
+hacía tres pasadas y era inaplicable por construcción: no se puede excluir «la mayúscula» de un conjunto
+que ya pasó todo a minúscula.**
+
+**Resultado, medido:** la autoridad baja de **2.087 a 2.086** entradas y **ya no contiene ninguna
+plantilla** (`owner/repo`, `x/y`, `o/r`: las cuatro comprobadas, las cuatro ausentes). Las **27**
+menciones desnudas que quedan en prosa **son inofensivas por `Patrón 378`**: una forma desnuda sólo
+cuenta si la autoridad la respalda, y ya no la respalda. ✅ **Era la nominación 2 de la 158 y se cierra
+en la 157.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 158
+
+1. 🥇🥇🥇 **ARREGLAR LAS DOS FILAS QUE ESTA PASADA NOMBRA, QUE SON EDICIONES DE UNA LÍNEA.**
+   `repos/foundations.md:3896` publica `arielff3/br-health-kit` como **MIT plana** cuando su `LICENSE`
+   excluye el dato; `agents/top.md:10448` publica `apache/ofbiz` como **Apache-2.0 plana** habiendo
+   medido los 13.759 B. *Cota: las dos celdas llevan el alcance, y `delta157.py` corrido de nuevo no
+   encuentra ninguna otra acotación publicada como plana. ACIERTO si las dos están arregladas y el
+   recuento baja a 0.* **CERO RED.** 🔴 **No re-nominar como «clase por medir»: está medida, son dos
+   filas, y están nombradas con fichero y línea.**
+2. ✅ **CERRADA EN LA PROPIA 157 — NO RE-NOMINAR: barrido el metalenguaje.** La plantilla estaba en **cuatro** sitios (prosa del censo **14**, mi texto de esta pasada **~12**, sintaxis markdown **2** y 🥇 **ejemplos de comando en MAYÚSCULAS dentro de bloques de código, 8**). **La autoridad pasa de 2.087 a 2.086 entradas y no contiene ninguna plantilla** (`owner/repo`, `x/y`, `o/r`, comprobadas una a una). 🔑 **Lo que lo hacía irresoluble: `154-D3` nombró `OWNER/REPO` y `owner/repo` como no-slugs, pero toda autoridad normaliza a minúscula y ahí las dos colapsan.** *Cota para la 158, barata: `owner/repo` sigue ausente de la autoridad.*
+3. 🥇🥇 **CONTROL POSITIVO OBLIGATORIO EN TODO INSTRUMENTO QUE PUEDA DEVOLVER CERO.** Esta pasada tuvo
+   **dos ceros falsos en una hora** (`157-D2` por `stdin`, `157-D4` por la tercera grafía).
+   *Cota: ningún instrumento de la 158 publica un cero sin un positivo conocido que pase en la MISMA
+   corrida; ACIERTO si cada cero publicado cita su control.* 🔴 **`89-D2` de `retail` ya lo escribió y
+   no bastó con leerlo.**
+4. 🥇🥇 **GENERALIZAR EL CANAL DEL EXCESO DE TAMAÑO AL CORPUS ENTERO, CON SUELO.** `Patrón 376` corrió
+   sobre 468 cuerpos. *Cota: correrlo sobre todos los cuerpos que la KB tenga, con suelo de 200 B y
+   lectura obligatoria del delta; ACIERTO si aparecen ≥ 2 acotaciones nuevas NO conocidas.* **CERO
+   RED.** ⚠️ **Y contar aparte el apéndice de Apache: por debajo del suelo el canal mide formato.**
+5. 🥇 **AÑADIR ESPAÑOL Y PORTUGUÉS A LOS DETECTORES DE FAMILIA** (deuda heredada de `retail`, cuarta
+   pasada nominada): `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública General`,
+   `Licença Pública Geral`. **Toda medición de licencias LATAM de esta KB sigue sesgada hacia `UNKNOWN`
+   y el sesgo PARECE un fallo de red.** 🔑 **Esta pasada le da un motivo nuevo: el único artefacto LATAM
+   que publicó (`br-health-kit`) acota el dato EN INGLÉS; el sesgo no se ha medido todavía donde duele.**
+6. 🔴 **`144-G1`, DECIMOCUARTA PASADA:** la región vive en el **frontmatter** y no en la **fila**, y las
+   celdas no llevan **fecha de medición**. **Por eso esta pasada NO pudo decidir la discrepancia
+   11.357 B / 11.041 B del `LICENSE` de OTAIP.** **Cambio de esquema del compilador: no se decide dentro
+   de una pasada de ingesta.**
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA QUINTA pasada.** Decenas de miles de filas
+   bajo **ninguna concesión** (`ls LICENSE*` → nada, re-medido). **Decisión del dueño.**
+8. ✅ **CERRADAS, NO RE-NOMINAR:** la **2** de la 155/156 (contradicción de OTAIP: **no existía**; grafía
+   canónica resuelta y `shakguru/otaip` registrada) · la **3** (grafías británicas: **barridas, 0 de
+   135, canal agotado**) · la **8** (campo `travel` de rotación: **corregido a 97 y verificado leyendo
+   el remoto; el sha está en el marcador**).
+9. ⬜ **LAS 12 AUSENCIAS QUE SÍ SON SOFTWARE: PREGUNTAR, NO SONDEAR.** Sigue viva de la 156, y esta
+   pasada **cierra el canal de sondas que la hacía parecer trabajable**. 🔴 **Abrir una issue en un
+   repositorio de terceros es una acción hacia fuera: la decide el dueño de la KB, no una pasada
+   automática.**

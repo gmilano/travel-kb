@@ -13,6 +13,51 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 157: 🥇🥇🥇 **El arreglo de la ceguera de formato ERA TAMBIÉN CIEGO: hay una TERCERA grafía, `` `dueño/repo` `` desnudo, y la fila que la 156 mandó borrar está escrita en ella**
+
+> **Ruido #97.** Repos de infraestructura verificados el **2026-12-31**. Censo **enumerado de los
+> ficheros**, con el **control positivo conocido** dentro de la corrida. **Cero red** en `157-P2` y
+> `157-P5`. Sobre sellado en `1b877ab`.
+
+- 🥇🥇🥇 **La 156 arregló `https://github.com/‹o›/‹r›` vs `` `github.com/‹o›/‹r›` `` y declaró cerrada la
+  clase. Falta una tercera: el slug DESNUDO entre comillas invertidas, sin `github.com` delante.** Y la
+  fila `repos/foundations.md:11297` —**la que la nominación 1 mandaba borrar por ser la que el censo
+  leía como dato**— **está escrita exactamente así**: `` `Maluuba/frames` ``,
+  `` `howl-anderson/ATIS_dataset` ``. 🔑 **El censo arreglado seguía sin ver la fila que existe para
+  arreglar, y mi primera versión devolvió `0 filas` con cara de buena noticia.**
+- 🥇🥇🥇 **El cero lo delató el CONTROL POSITIVO, no una relectura.** `censo157.py` v1 imprimió
+  *«FILAS QUE AFIRMAN UNA AUSENCIA QUE EL PROPIO CORPUS DESMIENTE: 0»*. Como el caso conocido **tenía
+  que salir y no salió**, el 0 era del instrumento. ⇒ `Patrón 377`. **Dos veces en esta misma pasada:
+  la sonda de `157-P4` devolvió 0 filas porque `git ls-remote` y `curl` se comían el `stdin` del
+  `while read` y el bucle no procesó NADA** (`157-D2`). **Un cero sin un positivo al lado no es una
+  medición.**
+- 🥇🥇 **Y la tercera grafía NO se puede admitir por forma.** De **3.139** formas `` `o/r` `` distintas en
+  los ocho entregables, **sólo 1.677 (53,4 %) son repositorios**; las otras **1.462 (46,6 %)** son rutas
+  y paquetes (`packages/*/data/`, `plugins/birt/…`, `main/LICENSE`). **Admitir por forma habría metido
+  1.462 entidades falsas** — es `89-D7` de `retail`, `154-D3` y la plantilla `‹owner›/‹repo›` que la 155 ya
+  cosechó. **La regla que sí funciona: resolver la grafía desnuda contra una AUTORIDAD de slugs vistos
+  CON prefijo `github.com/` (2.084).** ⇒ `Patrón 378`.
+- 🥇🥇 **La misma afirmación falsa estaba en un SEGUNDO entregable que la nominación no nombraba.**
+  `repos/trending.md:51` repetía *«18 no aparecen en NINGUNO de los 8 entregables»*. **Corregidas las
+  dos; re-medido después: 0 filas genuinas.** 🔑 **La nominación citaba un solo fichero y la 156 habría
+  dado la clase por cerrada arreglando la mitad.**
+- 🔴 **`157-P2` REFUTADA a 2 de ≥ 3, y la cota estaba mal contada por mí.** Conté **filas**; la unidad
+  real es **afirmaciones**: era **UNA** afirmación de la 155 publicada en **DOS** ficheros. **La cota
+  habría acertado con una unidad y falla con otra, y la que elegí al sellar es la que falla.**
+- 🥇🥇 **Canal nuevo y barato: el EXCESO DE TAMAÑO sobre el texto canónico de la familia.**
+  `delta157.py`, cero red, sobre **468 cuerpos ya descargados**. Encuentra las concesiones ACOTADAS sin
+  buscar frases: si el título nombra una familia de tamaño FIJO y el fichero mide más, **algo se le
+  añadió**. Halla `apache/ofbiz` (**+2.402 B**: licencias de terceros empaquetadas),
+  `LetsFG/LetsFG` (**+1.103 B**: addendum comercial), `green-claims-it` (**+1.012 B**: doble licencia) y
+  `arielff3/br-health-kit` (**+526 B**: el dato excluido). ⇒ `Patrón 376`. ⚠️ **Con suelo y con lectura
+  del delta: por debajo de ~200 B el exceso es el apéndice de Apache, no alcance** (`openlr` +608,
+  `freeboard-sk` +205, `ofbiz-framework` +549 son todos formato).
+- 🔴 **Mi detector de frases, en cambio, arrancó con 3 patrones de 16 que disparan DENTRO del texto
+  verbatim** (`excluding` ×3 en Apache, `applies only to` ×1 en Apache, `limited to the` ×1 en MIT):
+  **97 de 468 falsos.** Un cuarto (`does not apply`) **sólo apareció al ampliar los controles negativos
+  de DOS familias a SEIS**, y **CC y ODbL sólo al leer los aciertos**. ⇒ `Patrón 379`. 🔑 **El defecto
+  no era la lista de patrones: era el juego de controles.**
+
 ## 2026-12-31 — pasada 156: 🥇🥇🥇 **Cinco pasadas buscaron fuera 18 repositorios que estaban dentro. `https://github.com/‹dueño›/‹repo›` y `` `github.com/‹dueño›/‹repo›` `` son el mismo repositorio y el censo sólo contaba el primero — 46 slugs del catálogo son invisibles por eso**
 
 > **Ruido #96.** Repos de infraestructura verificados el **2026-12-31**. Censo **enumerado de los
@@ -36,7 +81,7 @@ updated: 2026-12-31
   queda REFUTADA en `travel`.**
 
 
-## 2026-12-31 — pasada 155: 🥇🥇🥇 **El fichero de población que la 154 publicó como «re-censado y reproducible» es el de la 153 con el MISMO `md5`, y contiene 18 slugs que ningún entregable de esta KB publica — más la plantilla `owner/repo` que su propio aviso prohibía**
+## 2026-12-31 — pasada 155: 🥇🥇🥇 **El fichero de población que la 154 publicó como «re-censado y reproducible» es el de la 153 con el MISMO `md5`, y contiene 18 slugs que ningún entregable de esta KB publica — más la plantilla `‹owner›/‹repo›` que su propio aviso prohibía**
 
 > **Ruido #95.** Repos de infraestructura verificados el **2026-12-31**. Censo re-enumerado **sobre los
 > ficheros**, no heredado. **Cero red** en el censo y en el lector v4.2.
@@ -48,9 +93,9 @@ cifra que la 153, **así que es reproducible y no heredada**»*. Un `md5sum` lo 
 es la herencia disfrazada de verificación. ⇒ `Patrón 368`.
 
 🥇🥇 **`155-D2`.** Re-enumerado `repos/foundations.md` con el regex de siempre: **1.062**, no 1.084.
-De los 21 de diferencia, **18 no aparecen en NINGUNO de los 8 entregables** (`Maluuba/frames`,
+De los 21 de diferencia, 🔴 **la 155 afirmó que «18 no aparecen en NINGUNO de los 8 entregables» y la afirmación era FALSA** — corregido por la **pasada 157**, que la encontró aquí además de en `repos/foundations.md:11297`, el único sitio que la nominación 1 nombraba. Los 18 (`Maluuba/frames`,
 `howl-anderson/ATIS_dataset`, `kiwix/kiwix-tools`, `pirate/wikipedia-mirror`…), 2 viven en otro fichero,
-y **1 es la plantilla `owner/repo`**, cosechada de un bloque de código de `compose/patterns.md:17118`.
+y **1 es la plantilla `‹owner›/‹repo›`**, cosechada de un bloque de código de `compose/patterns.md:17118`.
 🔴 **`154-D3` escribió el aviso — «`owner/repo` NO es un slug» — y el dato no se limpió.**
 ⇒ `Patrón 369`. **Censo honesto de ese fichero hoy, plegado por caja: `1.059`.**
 

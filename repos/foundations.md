@@ -2688,7 +2688,7 @@ pass 23 de retail aplicó al 422, aplicada a mi propia conclusión.
 Clon *blobless* y disperso — barato y suficiente para leer la raíz de un repo grande:
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/OWNER/REPO dir
+git clone --depth 1 --filter=blob:none --sparse https://github.com/‹OWNER›/‹REPO› dir
 git -C dir sparse-checkout set --no-cone '/*'
 ls -A dir | grep -iE '^(licen[cs]e|copying|unlicense|notice)[^/]*$'   # sufijos permitidos
 ```
@@ -7208,7 +7208,7 @@ alimenta del fichero de la RAÍZ, así que donde la concesión vive en otra ruta
 
 | denominador | valor | qué cuenta |
 |---|---|---|
-| **`98-M1`** | **1.710** | slugs `github.com/owner/repo` distintos en los 8 ficheros |
+| **`98-M1`** | **1.710** | slugs `github.com/‹owner›/‹repo›` distintos en los 8 ficheros |
 | **`98-M2`** | **105** | el estrato: citados por **≥5 de los 8 ficheros**, sin tope |
 | **`98-M3`** | **105** | 🥇 **existen: 105 de 105 = 100,00 %** (`git ls-remote --symref` resuelve) |
 | **`98-M4`** | **92** | resolvieron ≥1 licencia: **92 de `98-M3` = 105, el 87,6 %** |
@@ -7280,7 +7280,7 @@ que *«el escalón de 4 ficheros añade 131»*. **Medido con la misma definició
 
 | identificador | definición | valor |
 |---|---|---|
-| `99-M1` | slugs `github.com/owner/repo` distintos en los 8 ficheros | **1.712** |
+| `99-M1` | slugs `github.com/‹owner›/‹repo›` distintos en los 8 ficheros | **1.712** |
 | `99-M2` | estrato ≥5 de los 8 ficheros, sin tope de tamaño | **105** |
 | `99-M3` | estrato ≥4 de los 8 ficheros, sin tope | **236** |
 | `99-M4` | afirmaciones de huella auditadas (19 canal 1 + 7 canal 2) | **26** |
@@ -11286,7 +11286,7 @@ mismo es la *definición* de heredado. 🔑 **La coincidencia de dos cifras no e
 dos salen del mismo fichero. Es la forma que tiene la herencia de disfrazarse de verificación.**
 ⇒ `Patrón 368`.
 
-### `155-D2` 🥇🥇 — **18 de los 1.084 no aparecen en NINGÚN entregable, y uno es la plantilla `owner/repo`**
+### `155-D2` 🥇🥇 — **18 de los 1.084 no aparecen en NINGÚN entregable, y uno es la plantilla `‹owner›/‹repo›`**
 
 Re-enumerada la población de `repos/foundations.md` con el mismo regex de siempre
 (`https://github\.com/<owner>/<repo>`), salen **1.062**, no 1.084. Los **21 de diferencia** se buscaron
@@ -11294,7 +11294,7 @@ uno a uno en los 8 entregables:
 
 | Clase | Cuántos | Ejemplos |
 |---|---|---|
-| **No aparecen en NINGUNO de los 8 entregables** | **18** | `Maluuba/frames`, `howl-anderson/ATIS_dataset`, `kiwix/kiwix-tools`, `pirate/wikipedia-mirror`, `quankiquanki/skytrax-reviews-dataset`, `baturin/wikivoyage-listings` |
+| 🔴 **CORREGIDA POR LA PASADA 157 — la afirmación era FALSA.** Lo que esta fila decía (*«No aparecen en NINGUNO de los 8 entregables»*) quedó desmentido: los 18 **están publicados**, con fila completa, y la 156 lo midió. **La fila se reescribe en vez de borrarse para conservar qué se afirmó, pero deja de afirmarlo.** Clase real: **publicados sin esquema `https://`** | **18 → 0 ausentes** | ninguno: `Maluuba/frames` → `repos/foundations.md`; `howl-anderson/ATIS_dataset` → **:7547**; `CVxTz/travel_dataset` → **:7557**; `kiwix/kiwix-tools` → **:4952** |
 | Viven en OTRO fichero, no en `foundations.md` | 2 | `minical/minical` (`repos/trending.md:5128`), `quankiquanki/…` (`:1655`) |
 | 🔴 **Es una PLANTILLA, no un slug** | 1 | **`owner/repo`**, cosechado de un bloque de código en `compose/patterns.md:17118` |
 
@@ -11429,3 +11429,61 @@ README concede sobre `stations.csv`, no sobre el repositorio; publicar «`trainl
 ODbL-1.0» a secas sería la familia de error de `nexscope` (*MIT (code only)*) que `retail` midió en su
 pasada 89. (2) **ODbL obliga a publicar toda modificación del conjunto**: es copyleft de datos y **no se
 empotra en un producto cerrado**.
+
+## Pasada 157 (2026-12-31) — 🥇🥇🥇 **El canal del EXCESO DE TAMAÑO: 468 cuerpos ya descargados, cero red, y encuentra la concesión ACOTADA sin buscar una sola frase**
+
+> **Ruido #97.** Cero red en esta sección: todo sale de los **468 cuerpos de licencia** que las pasadas
+> 150–157 ya tienen en `compose/code/*/cuerpos*/`. Sobre sellado en `1b877ab`.
+
+### El instrumento, y de dónde salió
+
+`arielff3/br-health-kit` publica un `LICENSE` de **1.596 B** cuyo texto es **MIT** (canónico **1.070 B**)
+**más 526 B** de una cláusula que excluye el dato. El canal de **frases** lo encontró, pero encontró
+también 23 falsos de boilerplate de **seis** familias distintas. **El exceso de tamaño no necesita
+frases.**
+
+| Familia | Tamaño canónico | Título que la identifica |
+|---|---|---|
+| Apache-2.0 | **11.357 B** | *Apache License* |
+| GPL-3.0 | **35.149 B** | *GNU GENERAL PUBLIC LICENSE* |
+| AGPL-3.0 | **34.523 B** | *GNU AFFERO GENERAL PUBLIC LICENSE* |
+| LGPL-3.0 | **7.652 B** | *GNU LESSER GENERAL PUBLIC LICENSE* |
+| GPL-2.0 | **18.092 B** | *GNU GENERAL PUBLIC LICENSE* |
+| MIT | **1.070 B** | *MIT License* |
+
+⚠️ **Límite declarado del canal, no descubierto después:** **MIT y BSD no tienen tamaño fijo** — la línea
+de copyright varía con el nombre del titular. Para esas dos el canal da un **umbral** (margen 300 B), no
+una igualdad. Para Apache, GPL, AGPL y LGPL el tamaño **sí** es fijo.
+
+### Lo que encuentra, con el delta leído (no sólo contado)
+
+| Repo | Familia | Fichero | Exceso | Qué hay en el exceso | ¿ACOTADA? |
+|---|---|---|---|---|---|
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | Apache-2.0 | 13.759 B | **+2.402 B** | **Declaraciones de licencia de terceros empaquetados**: *«This product bundles "Webhelp for DocBook", which is available under the "MIT" License»*, y **EPL-1.0 para `plugins/birt/`** | ✅ **SÍ — y esta KB la publica PLANA** |
+| [`arielff3/br-health-kit`](https://github.com/arielff3/br-health-kit) | MIT | 1.596 B | **+526 B** | *«The datasets under `packages/*/data/` are public data from Brazilian government bodies… They remain under the terms of their original sources»* — Ministério da Saúde, DATASUS, ANS, RNDS | ✅ **SÍ — y esta KB la publica PLANA (`:3896`)** |
+| [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | MIT | 2.173 B | **+1.103 B** | **`COMMERCIAL USE ADDENDUM`**: *«Booking fee: 1 % of booking value (minimum $1 USD per booking)»* | ✅ sí — **ya publicada como acotada** (`agents/top.md:38`) |
+| [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | MIT | 2.082 B | **+1.012 B** | *«Questo repository usa due licenze»*: `scripts/` **MIT**, todo lo demás **CC BY 4.0** | ✅ sí — **ya publicada como doble** (`agents/top.md:4761`) |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | LGPL-3.0 | 43.529 B | +35.877 B | GPL-3 **y** LGPL-3 concatenadas | conocido, ya publicado |
+| [`nvaccess/nvda`](https://github.com/nvaccess/nvda) | GPL-3.0 | 53.408 B | +18.259 B | cabecera autoritativa (`Patrón 367`) | conocido |
+| `tomtom-international/openlr` · `SignalK/freeboard-sk` · `apache/ofbiz-framework` | Apache-2.0 | — | +608 / +205 / +549 | 🔴 **apéndice *«How to apply the Apache License»* — FORMATO, no alcance** | ❌ no |
+| `ThatDesert/bcbp` | GPL-3.0 | 35.821 B | +672 | párrafos de cierre estándar de la GPL | ❌ no |
+
+🔑 **`157-P5` REFUTADA a 2 de ≥ 3**, y la refutación es la buena noticia: de las cuatro acotaciones
+reales que el canal encuentra, **esta KB ya publicaba dos de ellas, incluida la más difícil** —el 1 % por
+reserva de `LetsFG`, que está redactado como *petición* («we ask that you contact us») y deja la
+concesión MIT intacta. **La nominación suponía una clase extendida y sin medir; medida sobre 468 cuerpos
+con ocho familias de control negativo, son DOS filas.**
+
+🔴 **Las dos que sí hay que arreglar, nombradas para que la 158 pueda EDITAR FILAS y no narrar:**
+**`repos/foundations.md:3896`** (`br-health-kit`, MIT plana ⇒ el dato queda fuera) y la celda de
+**`apache/ofbiz`** en `agents/top.md:10448`, que dice *«Apache-2.0 @33 (13.759 B) ✅ la KB tenía razón»*
+—**midió los 13.759 B y aun así llamó plana a la licencia.** 🔑 **Tener el tamaño correcto y no restarlo
+del canónico es el defecto exacto que este canal existe para cazar.**
+
+### 📌 Consecuencia para un encargo
+
+`apache/ofbiz` es **Apache-2.0** y sigue siendo recomendable como back-office genérico — **pero empaqueta
+componentes EPL-1.0 y MIT, y eso va en el anexo de licencias de la propuesta, no en una nota al pie.**
+Y `arielff3/br-health-kit` da **código MIT y NINGÚN derecho sobre el dato**: quien lo reutilice en un
+encargo LATAM debe ir a los `metadata.json` de cada versión del dataset. **Las dos cosas cambian lo que
+se puede prometer, y ninguna de las dos estaba publicada.**
