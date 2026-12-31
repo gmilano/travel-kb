@@ -1,0 +1,438 @@
+{
+ "controles": [
+  {
+   "control": "los 8 ficheros se leen",
+   "ok": true,
+   "detalle": "{\"agents/top.md\": 10169, \"repos/foundations.md\": 10629, \"verticals/solutions.md\": 6416, \"agents/trending.md\": 8546, \"repos/trending.md\": 9286, \"intel/market.md\": 30642, \"intel/trends.md\": 29417, \"compose/patterns.md\": 18551}"
+  },
+  {
+   "control": "control POSITIVO: agents/top.md:8090 trae >=2 slugs",
+   "ok": true,
+   "detalle": "| 🔴 `flyai` (otro, no el de Fliggy) | [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN concesión en 52 rutas** | — | — | — | Asistent"
+  },
+  {
+   "control": "control NEGATIVO: la linea 2 no trae slug",
+   "ok": true,
+   "detalle": "industry: travel"
+  },
+  {
+   "control": "las 26 refs se clasifican sin residuo",
+   "ok": true,
+   "detalle": "{'A_tasa_con_denominador': 5, 'B_solo_recuento': 17, 'C_ninguno': 4}"
+  }
+ ],
+ "notas": [
+  "la nominacion 4 de la 145 habla de 11 filas; el censo mide 27 filas de tabla con >=2 slugs en los tres entregables"
+ ],
+ "A26": {
+  "A_tasa_con_denominador": 5,
+  "B_solo_recuento": 17,
+  "C_ninguno": 4
+ },
+ "A26_detalle": {
+  "A_tasa_con_denominador": [
+   {
+    "ref": "agents/top.md:9944",
+    "texto": "> **slugs distintos: `238` → `161`. 77 slugs (32,4 %) no tienen NI UNA celda que afirme su ausencia.**",
+    "pares": [],
+    "pct": [
+     "32,4"
+    ]
+   },
+   {
+    "ref": "intel/market.md:30419",
+    "texto": "- **`144-P1` dejó el denominador correcto: 161 slugs / 200 celdas**, no 238 / 300. **Las tasas",
+    "pares": [
+     [
+      "238",
+      "300."
+     ]
+    ],
+    "pct": []
+   },
+   {
+    "ref": "intel/trends.md:29019",
+    "texto": "### 1. 🥇🥇🥇 `144-P1` REFUTADA en 200 — y 77 de 238 slugs no tienen ni una celda que afirme su ausencia",
+    "pares": [
+     [
+      "77",
+      "238"
+     ]
+    ],
+    "pct": []
+   },
+   {
+    "ref": "intel/trends.md:29024",
+    "texto": "> **300 celdas → `200`. 238 slugs → `161`. El 32,4 % de los slugs y el 33,3 % de las celdas no",
+    "pares": [],
+    "pct": [
+     "32,4",
+     "33,3"
+    ]
+   },
+   {
+    "ref": "intel/trends.md:29129",
+    "texto": "200 celdas** en lugar de 238 / 300. **Las pasadas 142 y 143 publicaron tasas sobre el denominador",
+    "pares": [
+     [
+      "238",
+      "300."
+     ]
+    ],
+    "pct": []
+   }
+  ],
+  "B_solo_recuento": [
+   {
+    "ref": "agents/top.md:9886",
+    "texto": "## Pasada 144 (2026-12-31) — la población de ausencia re-enumerada con una regla explícita: de 238 slugs quedan 161, y un tercio del denominador que esta KB lleva tres pasadas dividiendo no existe"
+   },
+   {
+    "ref": "agents/top.md:9913",
+    "texto": "**307** celdas, no 300 — y eso **no** es un error del censo de la 142: corrida sobre `8758f8e^`, que"
+   },
+   {
+    "ref": "agents/top.md:9914",
+    "texto": "es el estado en el que `censo142.py` se ejecutó de verdad, da **300 celdas y 238 slugs clavados**."
+   },
+   {
+    "ref": "repos/foundations.md:10334",
+    "texto": "| filas de tabla con slug de `github.com` | **3.134** |"
+   },
+   {
+    "ref": "repos/foundations.md:10335",
+    "texto": "| filas que **afirman ausencia de concesión y traen slug** | **292** → **300 celdas** |"
+   },
+   {
+    "ref": "repos/foundations.md:10461",
+    "texto": "(**Sustainable Use License**, fuera del vocabulario heredado) y `y8y-hq/llms-txt-for-hotels`"
+   },
+   {
+    "ref": "repos/foundations.md:10462",
+    "texto": "(**CC0**, fuera del vocabulario heredado). 🔑 **El censo de 300 celdas de la 142 contiene al menos"
+   },
+   {
+    "ref": "intel/trends.md:28696",
+    "texto": "habría devuelto 3 y habría parecido que no hay población.** La población real: **238 slugs / 300"
+   },
+   {
+    "ref": "intel/trends.md:28720",
+    "texto": "permanente y era cierta el día que se escribió. *Bar: de los 238 slugs del censo, predicción"
+   },
+   {
+    "ref": "intel/trends.md:28781",
+    "texto": "La nominación 1 de la 142 pedía *«convertir las 300 celdas de ausencia en celdas fechadas y medir"
+   },
+   {
+    "ref": "intel/trends.md:28782",
+    "texto": "cuántas han CADUCADO»*. El bar sellado fue *«cuántos de los 238 slugs tienen HOY fichero de"
+   },
+   {
+    "ref": "intel/trends.md:28917",
+    "texto": "- **`143-D8`** — **el denominador «238 slugs de ausencia» está inflado:** al menos **7** de los 17"
+   },
+   {
+    "ref": "intel/trends.md:28918",
+    "texto": "medidos **no tienen ninguna celda que afirme ausencia**. Toda tasa calculada sobre 238 —incluida la"
+   },
+   {
+    "ref": "intel/trends.md:28940",
+    "texto": "Al menos 7 de los 17 medidos no tienen celda que afirme ausencia, así que **el 238 no es el"
+   },
+   {
+    "ref": "intel/trends.md:28966",
+    "texto": "fichero de entrada de 238 repositorios, y **la ausencia de una ruta adivinada no es la ausencia de"
+   },
+   {
+    "ref": "compose/patterns.md:17999",
+    "texto": "*«cuántos de los 238 slugs tienen HOY un fichero de concesión»*."
+   },
+   {
+    "ref": "compose/patterns.md:18307",
+    "texto": "**Problema medido.** 11 de las 300 celdas de ausencia (`144-P1`) salen de la población porque su línea"
+   }
+  ],
+  "C_ninguno": [
+   {
+    "ref": "agents/trending.md:97",
+    "texto": "### Defectos propios, y el que más vale para la flota"
+   },
+   {
+    "ref": "repos/foundations.md:10382",
+    "texto": ""
+   },
+   {
+    "ref": "repos/foundations.md:10511",
+    "texto": ""
+   },
+   {
+    "ref": "repos/trending.md:209",
+    "texto": "exactamente a los dos tokens sellados y a nada más. **Se declara y no se re-puntúa: arreglar el"
+   }
+  ]
+ },
+ "filas_ambiguas": 27,
+ "filas_ambiguas_detalle": [
+  {
+   "ref": "agents/top.md:329",
+   "slugs": [
+    "wiedehopf/readsb",
+    "wiedehopf/tar1090"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "agents/top.md:5561",
+   "slugs": [
+    "epam/statgpt",
+    "epam/statgpt-backend"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "agents/top.md:7027",
+   "slugs": [
+    "jpatokal/openflights",
+    "public-transport/transitous"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "agents/top.md:7031",
+   "slugs": [
+    "junzis/pyModeS",
+    "tomtom-international/openlr",
+    "wmixvideo/nfe",
+    "yenbuilds/flightfabric-desktop"
+   ],
+   "n": 4
+  },
+  {
+   "ref": "agents/top.md:7032",
+   "slugs": [
+    "entur/netex-gtfs-converter-java",
+    "gtfs-zone/gtfs-zone-feed-list"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "agents/top.md:8090",
+   "slugs": [
+    "alibaba-flyai/flyai-skill",
+    "yealexchen/flyai"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "agents/top.md:8986",
+   "slugs": [
+    "All-Hands-AI/OpenHands",
+    "Shubhamsaboo/awesome-llm-apps",
+    "browser-use/browser-use"
+   ],
+   "n": 3
+  },
+  {
+   "ref": "repos/foundations.md:1750",
+   "slugs": [
+    "avclqyz/visor-chile-alerta",
+    "fabianodin23-lab/senapred-monitor",
+    "ranieto/archivo-senapred"
+   ],
+   "n": 3
+  },
+  {
+   "ref": "repos/foundations.md:3564",
+   "slugs": [
+    "Algy-setiawan/Sistem-Informasi-Haji-dan-Umroh-Panmas-Travel",
+    "JSOS-SA/jedco-smart-ops",
+    "RaselEmran/Hajj-Travel-Management-laravel",
+    "jivimuz/Haji-Umrah-Management-System",
+    "rafiudd/hajiku-api",
+    "tawafmesar/UmrahEasier"
+   ],
+   "n": 6
+  },
+  {
+   "ref": "repos/foundations.md:3666",
+   "slugs": [
+    "oijauregui/ehdsimaging-r4",
+    "oijauregui/ehdsimaging-r5"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "repos/foundations.md:3956",
+   "slugs": [
+    "jinzo/esm-parser",
+    "mbolaric/esm-parser"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "repos/foundations.md:5167",
+   "slugs": [
+    "martinmroz/iata_bcbp",
+    "martinmroz/iata_bcbp_ffi"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "repos/foundations.md:6078",
+   "slugs": [
+    "MidnightBlueLabs/TETRA_burst",
+    "MidnightBlueLabs/TETRA_crypto"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "repos/foundations.md:9996",
+   "slugs": [
+    "OCA/l10n-brazil",
+    "OCA/l10n-mexico"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "repos/foundations.md:10518",
+   "slugs": [
+    "AccessMap/accessmap",
+    "AccessMap/accessmap-webapp"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:258",
+   "slugs": [
+    "sozialhelden/a11yjson",
+    "sozialhelden/wheelmap-frontend"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:267",
+   "slugs": [
+    "TaskarCenterAtUW/workspaces-backend",
+    "TaskarCenterAtUW/workspaces-frontend"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:2219",
+   "slugs": [
+    "openimis/openimis-be_py",
+    "openimis/openimis-dist_dkr",
+    "openimis/openimis-fe_js"
+   ],
+   "n": 3
+  },
+  {
+   "ref": "verticals/solutions.md:3343",
+   "slugs": [
+    "epam/statgpt",
+    "epam/statgpt-backend"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:3890",
+   "slugs": [
+    "TelivityAI/otaip",
+    "telivity-otaip/haip"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:4170",
+   "slugs": [
+    "graphhopper/graphhopper",
+    "valhalla/valhalla"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:4789",
+   "slugs": [
+    "Kamra-PMS/kamra-pms",
+    "OCA/pms"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:5586",
+   "slugs": [
+    "WSDOT/wzdx.models",
+    "usdot-jpo-ode/wzdx"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:5588",
+   "slugs": [
+    "Traewelling/transitous-licenses",
+    "public-transport/transitous"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:5942",
+   "slugs": [
+    "PrefectHQ/prefect",
+    "apache/airflow"
+   ],
+   "n": 2
+  },
+  {
+   "ref": "verticals/solutions.md:5990",
+   "slugs": [
+    "openimis/openimis-be_py",
+    "openimis/openimis-dist_dkr",
+    "openimis/openimis-fe_js"
+   ],
+   "n": 3
+  },
+  {
+   "ref": "verticals/solutions.md:6046",
+   "slugs": [
+    "openimis/openimis-be_py",
+    "openimis/openimis-dist_dkr",
+    "openimis/openimis-fe_js"
+   ],
+   "n": 3
+  }
+ ],
+ "slugs_distintos_8_ficheros": 2047,
+ "slugs_en_fila_de_tabla_entregables": 1790,
+ "sin_medir_celdas": 32,
+ "sin_medir_slugs_distintos": 26,
+ "sin_medir_slugs": [
+  "Aryan-Jhaveri/mcp-statcan",
+  "ClickHouse/adsb.exposed",
+  "KDE/itinerary",
+  "MobilityData/gbfs-json-schema",
+  "OFA-Sys/Chinese-CLIP",
+  "ano-kuhanathan/eurostat-mcp",
+  "apache/ofbiz",
+  "caiyunapp/mcp-caiyun-weather",
+  "camunda/camunda",
+  "cquest/aixmParser",
+  "cyanheads/eurostat-mcp-server",
+  "cyanheads/imf-mcp-server",
+  "cyanheads/oecd-mcp-server",
+  "darkrei08/cron-alloggiati-web",
+  "gmb-eudi/go-eudi-rpcert",
+  "google/transit",
+  "hove-io/navitia",
+  "kat-djc/aphis-inspection-citations-flags",
+  "krayin/laravel-crm",
+  "lob3l/DatiAlloggiatiWeb",
+  "markchweya/sdmx-data-mcp",
+  "melodyne/laf-server",
+  "nabeelio/phpvms",
+  "openscope/openscope",
+  "opentraveldata/opentraveldata",
+  "stayingapi/airbnb-api"
+ ],
+ "denominador_A": 286,
+ "controles_resumen": "4/4"
+}
