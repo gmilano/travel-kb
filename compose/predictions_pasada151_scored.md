@@ -3,7 +3,9 @@
 **Sobre sellado:** `be088bb`, commiteado **antes** de la primera búsqueda y de la primera sonda.
 **No anotado:** `git diff be088bb -- compose/predictions_pasada151.md` = **vacío**, verificado antes
 y después del commit de contenido.
-**Contenido:** `6543a85` — 8 entregables, **+810 líneas, CERO borrados**. **Ruido #91.**
+**Contenido:** `6543a85`, **corregido dentro de la pasada por `5b725c5`** — 8 entregables,
+**+888 líneas netas contra `70a1cbf`, CERO borrados en los ocho** (las líneas retiradas por
+`5b725c5` son las que esta misma pasada había escrito, no contenido previo). **Ruido #91.**
 
 ## Resultado: **2 ACIERTO · 4 REFUTADA** — y los dos aciertos llevan reserva escrita
 
@@ -21,7 +23,7 @@ REFUTACIONES (`151-P3` dio `Patrón 340`; `151-P5` dio el corte ciudad/estado; `
 `151-D4`) y del defecto que ningún control atrapó (`151-D6`). Las dos cotas que acertaron
 acertaron flojo y las dos lo dicen.**
 
-## Seis defectos — y el sexto es de otra categoría
+## Ocho defectos — y los tres últimos son de otra categoría
 
 **`151-D1`** — El comparador de regresiones reportó *«0 regresiones, 247 idénticas, 1 mejora»*
 cuando el `diff` directo mostraba **4 cambios**. Clasificó **la recuperación estrella**
@@ -71,11 +73,50 @@ Ese campo está catalogado en esta KB como *«afirmación de tercero»* y se equ
 dirección permisiva. **Sigue sin ser autoridad — pero es un DETECTOR DE DESACUERDO gratuito, y ésa
 es la función que hay que darle: no decide, obliga a volver a los bytes.** ⇒ `Patrón 344`.
 
-**Lo que los seis tienen en común:** `D1`, `D2`, `D3`, `D4` y `D5` son **defectos de instrumento
-que se ven comparando dos salidas**. `D6` **no se ve así**: cambia la **variante** dentro de la
+**`151-D7`** 🔑 **IGUAL DE GRAVE QUE `D6`, Y MÁS BARATO DE REPETIR.** La sección de
+`repos/foundations.md` se escribió acusando a **3 celdas** de estar mal publicadas. Verificadas una
+a una: **2 de las 3 acusaciones eran FALSAS y la KB tenía razón.**
+
+- **`GIScience/openrouteservice`** sirve en la raíz de `main` **`LICENSE` (GPL-3.0, 200)** *+*
+  **`LICENSE.LESSER` (LGPL-3.0, 200)** *+* **`NOTICE.md` (200)**. La celda decía `LGPL-3.0` **y lo
+  explicaba**, leída con **3 blobs**. **El lector v4 tenía 1 cuerpo cacheado de 3 y devolvió
+  `GPL-3.0`: verdad de ESE FICHERO, falso del REPOSITORIO.**
+- **`mak4lab/aphis-pet-travel-data`** llevaba bien **desde la pasada 106** (7.048 B, `sha12
+  a2010f343487`): las dos filas son **correcciones aplicadas**, no datos en conflicto. **La
+  «contradicción» era el rastro de una corrección que funcionó.**
+
+🔑 **La asimetría es DIRECCIONAL: el lector parcial da UNA respuesta confiada donde el catálogo dio
+una MATIZADA, y en una tabla comparativa la confiada PARECE la correcta. Un auditor más tonto que
+lo auditado no mide: acusa.** ⇒ `Patrón 345`.
+
+🔴 **Y la ironía es el hallazgo, no el adorno:** esta misma pasada construyó el lector
+**multi-ámbito** porque *«un fichero puede conceder dos veces»* (`151-P2`, `Patrón 339`) y después
+**auditó el catálogo con la vía de UNA sola familia**. **La lección estaba escrita en el mismo
+fichero, el mismo día, doscientas líneas más arriba. Tener el patrón escrito no es tenerlo
+aplicado** — y es el tercer defecto de esta pasada (`D3`, `D6`, `D7`) en el que **el instrumento
+sabía la regla y no la aplicó en una de sus dos vías.**
+
+**`151-D8`** — El clasificador de papel **no reconoce `⛔`, `~~tachado~~` ni la flecha `→`**, así
+que contó como **DATO** las dos filas de `aphis-pet-travel-data`, que dicen
+`⛔ ~~CC-BY~~ → **CC0**`. **Tachado y flecha son marcas de corrección tan válidas como una palabra,
+y más compactas: por eso se usan.** Sin ellas, el censo de `151-P3` **sobrevalora** su residuo.
+
+**Lo que tienen en común:** `D1`, `D2`, `D3`, `D4` y `D5` son **defectos de instrumento
+que se ven comparando dos salidas**. `D6`, `D7` y `D8` **no se ven así**. `D6` cambia la **variante** dentro de la
 familia, y **ningún recuento agregado se mueve**. **Un control que no enfrenta el caso ambiguo no
 controla el caso ambiguo: cinco controles en verde no vieron nada porque ninguno tenía dos cuerpos
 que compartieran la primera línea.**
+
+## El saldo real de la auditoría de celdas, que es lo que se lleva la 152
+
+**3 candidatas → 1 error real → 2 acusaciones falsas.** Lo único que hay que editar es
+**`repos/foundations.md:9550`** (`CC-BY-4.0` → **`CC-BY-3.0`**). **Lo que NO hay que tocar está
+escrito con nombre y línea en la nominación 1**, porque *«no lo toques»* es una instrucción tan
+accionable como *«corrígelo»* y mucho más fácil de perder.
+
+🔑 **Cuatro pasadas narraron contradicciones; la 151 las nombró; y al verificarlas descubrió que
+nombrarlas mal es peor que narrarlas.** **El valor de la pasada no es la lista: es el paso de
+verificación que la redujo a un tercio.**
 
 ## Tres huecos
 
