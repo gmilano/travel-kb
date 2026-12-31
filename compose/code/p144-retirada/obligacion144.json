@@ -1,0 +1,30 @@
+{
+ "denominador": 352,
+ "dicen": 33,
+ "por_familia": {
+  "CC-BY": 69,
+  "MPL-2.0": 28,
+  "AGPL-3.0": 148,
+  "CC-BY-NC": 11,
+  "EUPL-1.2": 50,
+  "ODbL": 6,
+  "CC-BY-SA": 14,
+  "OSL-3.0": 39
+ },
+ "por_fichero": {
+  "agents/top.md": 75,
+  "repos/foundations.md": 162,
+  "verticals/solutions.md": 115
+ },
+ "tabla_obligaciones": {
+  "CC-BY": "Atribuir en la UI del producto: credito visible + enlace a la licencia",
+  "CC-BY-SA": "Atribuir EN LA UI y licenciar la obra derivada bajo la MISMA licencia",
+  "ODbL": "Compartir la BASE DE DATOS derivada bajo ODbL y atribuir la fuente",
+  "ODC-BY": "Atribuir la fuente de datos en el producto",
+  "AGPL-3.0": "Entregar el codigo fuente AL USUARIO DE RED: afecta a todo SaaS",
+  "OSL-3.0": "Copyleft que se dispara por uso en red (External Deployment)",
+  "EUPL-1.2": "Copyleft con compatibilidad y 23 versiones linguisticas vinculantes",
+  "MPL-2.0": "Publicar la fuente de CADA FICHERO modificado",
+  "CC-BY-NC": "🔴 NO COMERCIAL: inutilizable en un entregable de cliente"
+ }
+}

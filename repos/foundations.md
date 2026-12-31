@@ -10462,3 +10462,65 @@ apéndice no corrige, DUPLICA** — y lo que la nominación 1 llamaba *«celdas 
 7 slugs cuyas celdas no afirman ausencia**, así que **el denominador «238 slugs de ausencia» está
 inflado** y toda tasa calculada sobre él —incluida la de esta pasada— lo está. **Población a
 re-enumerar con una regla de pertenencia explícita antes de volver a dividir por 238.**
+
+---
+
+## Pasada 144 (2026-12-31) — la re-enumeración de la población de ausencia: la verdad queda ACOTADA, no resuelta
+
+**`144-P1` REFUTADA: el sobre selló `255` de 300 y la regla sellada (a)+(b)+(c) deja pasar `295` de
+307.** La regla era mucho menos destructiva de lo previsto, y **por eso la refutación vale: obligó a
+buscar las condiciones que la regla no tenía.**
+
+### Desglose de la regla SELLADA (obligación cumplida: sin esto la cota no se puntúa)
+
+| condición | caen | las que caen |
+|---|---|---|
+| **(b)** el slug no es el sujeto de la línea | **8** | `agents/top.md:8090` (sujeto `yealexchen/flyai`) · `repos/foundations.md:797` (`AccessMap/accessmap`) · `:1749` ×2 (`fabianodin23-lab/senapred-monitor`) · `verticals/solutions.md:267` y `:5484` (`TaskarCenterAtUW/workspaces-backend`) · `:3318` (`wmo-im/iwxxm`) · `:3372` (`DATEX-II-EU/Extensions`) |
+| **(c)** afirma RESTRICCIÓN, no ausencia | **4** | `agents/top.md:9359` (`n8n-io/n8n`, *«**NO** sin licencia comercial»*) · `repos/foundations.md:2509` (`docusealco/docuseal`) · `:2510` (`documenso/documenso`) · `:2511` (`espocrm/espocrm`) |
+| **pasan** | **295** | ⇒ **fuera de `[245,275]`: REFUTADA** |
+
+✅ **La condición (b) acertó exactamente**: `143-D6` valía 8 celdas, ni una más.
+🔴 **La condición (c) se estimó 7 veces alta**: valía 4, no ~30.
+
+### Las cuatro condiciones que el sobre NO selló, y que son el 14,4 %
+
+| condición descubierta | filas | id |
+|---|---|---|
+| **(d)** la fila **CITA** una celda de esta KB (`fichero.md:NNN`) | **15** | `144-D1` ⇒ `Patrón 307` |
+| **(e)** la fila es la **columna «antes»** de una tabla de corrección | **24** | `144-D2` ⇒ `Patrón 309` |
+| **(f)** el veredicto es **de la API o del badge**, no del repo | **2** | `144-D2` |
+| **(g)** la ausencia es de **otro repo nombrado en prosa** / **otro sustantivo** | **2** | `144-D5` |
+
+### 🔴 Y el arreglo SOBRECORRIGE: dos instrumentos que discrepan ACOTAN la verdad
+
+La regla de (e) —*«¿hay un campo POSTERIOR con familia?»*— **mira por un solo lado**, igual que
+`143-D5`: `repos/foundations.md:3557` y `:7164` traen la familia **antes** de la cadena y en el mismo
+campo, y salieron «afirmación viva» siendo correcciones ya hechas ⇒ **`144-D3`, que es `143-D5`
+cometido en la pasada que lo audita, por tercera vez en la historia de esta KB.**
+
+**El arreglo simétrico —*«¿hay familia en cualquier parte de la fila?»*— ROMPIÓ UN CONTROL:**
+`verticals/solutions.md:2610`, la única celda realmente retirable, dice *«la API lo etiqueta `MIT`
+pero no hay fichero»* — **la familia está en la fila porque la fila la NIEGA.** El control estaba
+impreso antes del veredicto y **falló en rojo** ⇒ `144-D4`.
+
+| regla | población de ausencia «viva» | inflación del denominador heredado |
+|---|---|---|
+| frontera por la derecha (sólo campos posteriores) | **256** de 299 | **14,4 %** |
+| frontera simétrica (familia en cualquier campo) | **229** de 299 | **23,4 %** |
+
+🔑 **Ninguna de las dos es la respuesta. La relación entre la familia y la afirmación —afirmada,
+NEGADA o entrecomillada— no la decide la presencia de un token.** ⇒ `Patrón 310`.
+**La respuesta a la nominación 1 es un INTERVALO: la población real de afirmaciones vivas de ausencia
+está entre `229` y `256` filas de las 299 que casan el vocabulario — y el denominador heredado (292,
+300, 307 o 238 según qué se cuente) está inflado entre un 14,4 % y un 23,4 %.**
+🔴 **Toda tasa que esta KB haya publicado sobre ausencias lo está en esa misma proporción**, incluidas
+las de la 142 y la 143 — y **la de esta pasada.**
+
+### 🥇 Lo que sí queda cerrado, con número
+
+- **La condición (b) de `143-D6` está MEDIDA y es exactamente 8.** No hace falta re-nominarla.
+- **`144-D6`: la lista `refs_ausencia` de `clase143.json` está incompleta.** Suma 19; hoy se miden
+  **21** para los mismos 9 slugs. La que falta: **`repos/foundations.md:3557`** (`bgyuds72/haji-umroh`),
+  una celda sustantiva sobre un **badge MIT falso cuyo titular es BCIT (CodeIgniter), no el dueño**.
+  🔑 **Una lista nominal publicada con `fichero:línea` también puede estar incompleta, y nadie lo
+  comprueba porque trae líneas.**

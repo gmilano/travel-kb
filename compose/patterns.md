@@ -18205,3 +18205,206 @@ las filas llegaban con otro número de campos mucho antes de que el `0 de 238` p
 🔑 **Un positivo y un negativo no bastan si el negativo también puede pasar con el instrumento
 apagado.** Por eso el `NEG` de repo vivo + ruta falsa: distingue *«la ruta no existe»* de
 *«no pregunté nada»*.
+
+## Patrón 307 — Una KB append-only que se AUDITA A SÍ MISMA cuenta sus filas de auditoría como las afirmaciones que citan
+
+**Medido en la 144, y es el único patrón de esta serie que se descubrió porque un control de
+reproducción falló.** El censo de la 142 contó **300** celdas de ausencia; el mismo instrumento da
+**307** hoy. Las 8 nuevas **las escribió la pasada 143**, y las 8 son **filas de auditoría que CITAN
+una celda de ausencia**, no filas que afirmen una.
+
+Para cualquier regex de ausencia, la cita y la afirmación son **indistinguibles**: las dos contienen
+la cadena. **Y la cita es más visible que el original**, porque una tabla de contradicción pone el
+veredicto en negrita.
+
+**Regla operativa:** una celda que contiene una referencia `fichero.md:NNN` es una **CITA**, no una
+afirmación. Medido sobre toda la población: **15 de 307 (5,0 %)**. **Y 6 de las 8 «celdas de ausencia»
+de `MobilityData/gbfs` + `mgoberfield/GIFTs` eran exactamente eso**, lo que explica por qué esos dos
+slugs encabezaban la clase B: **eran los más auditados, no los más rotos.**
+
+🔑 **Cuanto mejor se audita una KB append-only, más crece la población que su auditoría diagnostica.
+Sin la condición de cita, la métrica mide el esfuerzo de auditoría y lo informa como deuda.**
+
+## Patrón 308 — Un censo sobre un corpus append-only sólo es válido EN SU COMMIT
+
+`censo142.json` **reproduce al byte** en `8758f8e`, el commit donde se corrió: 300 celdas, 292 filas,
+238 slugs. En `HEAD` da 307 / 299 / 238. **El instrumento no está roto y el censo no está mal: lo que
+caduca es su validez.**
+
+```bash
+# sellar un censo sobre un corpus que crece: el SHA va DENTRO del censo
+git rev-parse HEAD > censo_NN.sha
+python3 -I censo_NN.py > censo_NN.json
+# y cualquier pasada posterior lo reproduce ASI, no sobre HEAD:
+git show "$(cat censo_NN.sha)":agents/top.md > /tmp/snap/agents/top.md
+```
+
+🔑 **Un censo sin su SHA es una fotografía sin fecha.** Cuatro pasadas citaron «las 300 celdas» como si
+fuera una constante del repositorio, y era una constante **de un commit**.
+✅ **Beneficio lateral medido:** reproducir el censo en ocho commits mostró que **la 142 RETIRÓ una
+celda** (300 → 299). Es la reparación que la 143 se acreditó en prosa, y aquí aparece como número.
+
+## Patrón 309 — El veredicto no vive en la FILA: vive en un CAMPO de la fila, y el campo decide lo que significa
+
+Cuatro pasadas describieron `Patrón 294` contando **filas**. Una fila de tabla markdown tiene
+**campos**, y en esta KB el campo que dice «sin concesión» es, el **8,0 %** de las veces, la columna
+**«lo que decíamos»** de una tabla de corrección cuya columna siguiente trae la familia verdadera.
+
+| ejemplo | campo 3 | campo 4 | retirar el campo 3 |
+|---|---|---|---|
+| `agents/top.md:7062` | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **`CC-BY-3.0`** | **BORRA LA PRUEBA de que la corrección ocurrió** |
+| `agents/top.md:7063` | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **`GPL-3.0-or-later`** | ídem |
+
+Reparto del campo donde vive la cadena, sobre 299 filas: **campo 2 → 115 · campo 3 → 130 · campo 4 →
+18 · campo 5 → 19 · campo 6 → 13 · campo 7 → 4.**
+
+🔑 **La nominación 2 pedía retirar 9 «celdas» y de las 21 medidas sólo 1 era retirable. Las otras 20
+eran la columna «antes», una cita, el veredicto de la API o la ausencia de otro repo.**
+🔴 **Ejecutar la nominación tal como estaba escrita habría destruido información en 20 celdas, y las
+cuatro pasadas que la escribieron la marcaron con 🥇🥇🥇.**
+
+## Patrón 310 — Arreglar una frontera por UN SOLO lado falla por el otro, y el arreglo simétrico SOBRECORRIGE: dos instrumentos que discrepan ACOTAN la verdad
+
+`143-D5` arregló una frontera por la derecha (`SIN LICENCIA\b(?!\s+comercial)`). La 144 construyó la
+regla de corrección mirando **sólo los campos POSTERIORES** a la cadena, y **falló por la izquierda**:
+`repos/foundations.md:3557` y `:7164` traen la familia **antes**, en el mismo campo ⇒ `144-D3`,
+**`143-D5` cometido en la pasada que lo audita.**
+
+El arreglo simétrico —*«familia en cualquier parte de la fila»*— **rompió un control impreso antes del
+veredicto**: `verticals/solutions.md:2610` dice *«la API lo etiqueta `MIT` pero **no hay fichero**»* —
+**la familia está en la fila porque la fila la NIEGA** ⇒ `144-D4`.
+
+| regla | población «viva» | inflación |
+|---|---|---|
+| frontera por la derecha | **256** de 299 | 14,4 % |
+| frontera simétrica | **229** de 299 | 23,4 % |
+
+🔑 **Ninguna de las dos es la respuesta. Afirmada, NEGADA o entrecomillada son tres relaciones
+distintas entre una familia y una cadena de ausencia, y la presencia de un token no las distingue.**
+**Regla operativa: cuando dos reglas razonables discrepan, PUBLICAR EL INTERVALO.** La población real
+está **entre 229 y 256**, y eso es más honesto que cualquiera de los dos extremos presentado como dato.
+
+## Patrón 311 — Un vocabulario de familias en inglés/SPDX es ciego AL IDIOMA EN QUE LA PROPIA KB ESCRIBE SUS VEREDICTOS
+
+La nominación 8, repetida **cuatro pasadas**, pedía añadir español y portugués *«porque todo resultado
+sobre repos iberoamericanos está sesgado hacia `SIN CONCESIÓN`»*. **Se hizo y se midió: cambian 16
+celdas de veredicto, y de las 16 exactamente UNA es de procedencia iberoamericana confirmada**
+(`prhost/fnrh-sdk`, Ministério do Turismo de Brasil).
+
+**Las otras 15 son repos de cualquier parte** (`lyestarzalt/x-dispatch` ×4, `Aruvaro-Chulvi/OFFLINED`,
+`sozialhelden/accessibility-cloud`, `branliu0/flight-calculator`, `ICD-API/...`, `Nishfox/...`,
+`RCushmaniii/...`) **cuyas celdas dicen `PROPIETARIA` porque ESTA KB TRABAJA EN ESPAÑOL.**
+
+🔑 **La causa diagnosticada era falsa y el remedio pedido era correcto.** El vocabulario no estaba
+sesgado contra Iberoamérica: **estaba ciego al idioma de sus propios veredictos.** Un instrumento
+escrito en inglés no puede leer una KB escrita en español, **y el síntoma es idéntico a un fallo de
+descarga.**
+**Apariciones del vocabulario ibero en celda: 64** (`DOMINIO PÚBLICO` 31 · `PROPIETARIO` 18 · resto 15).
+
+## Patrón 312 — `SIN CONCESIÓN` y `PROPIETARIO` son SINÓNIMOS en la decisión de bloqueo y OPUESTOS en la ruta de remediación
+
+`travel` 143 los leyó como la misma respuesta operativa; `retail` 89 escribió que son opuestas.
+**Ninguna lo había medido. Son 8 celdas reales (de 9 que casan) y las dos industrias tenían razón a
+medias.**
+
+| pregunta | `SIN CONCESIÓN` | `PROPIETARIO` |
+|---|---|---|
+| ¿entregable hoy? | 🔴 No | 🔴 No ← **idénticas: por eso `travel` las leía sinónimas** |
+| ¿se puede pedir licencia? | 🟠 incierto, puede no haber interlocutor | ✅ sí, hay titular y canal |
+| ¿puede cambiar solo? | ✅ sí, suele ser un olvido | 🔴 no, es deliberado ← **opuestas: por eso `retail` las leía opuestas** |
+| acción del estudio | **abrir issue / contactar** | **presupuestar o reemplazar** |
+
+🔑 **Dos veredictos pueden ser indistinguibles en la decisión que bloquea y opuestos en la que
+desbloquea. Clasificarlos juntos o separados depende de QUÉ DECISIÓN se esté tomando**, y por eso la
+discrepancia entre industrias duró 55 pasadas sin resolverse: **las dos preguntaban cosas distintas.**
+
+## Receta P144-1 — Separar una AFIRMACIÓN de la CITA de una afirmación, en una KB que se audita
+
+**El problema que resuelve:** `Patrón 307` — la población diagnosticada crece cuando se la diagnostica.
+
+```bash
+# (d) la fila CITA una celda de esta KB  ->  no es una afirmacion
+CITA='\b(agents|repos|verticals|intel|compose)/[a-z_]+\.md:[0-9]+'
+
+# controles POR LA MISMA REGEX, impresos ANTES del veredicto (`Patron 304`)
+printf '%s\n' \
+  '| x | `agents/top.md:6488` **SIN CONCESIÓN** | github.com/a/b |   # POS -> cita' \
+  '| z | github.com/e/f | 🔴 **SIN LICENCIA** · no hay fichero |     # NEG -> no cita' \
+| grep -nE "$CITA"      # debe imprimir la 1 y NO la 2
+```
+
+🔑 **La referencia `fichero.md:NNN` es la firma de una cita y está en la propia fila: no hace falta
+red, ni historial, ni heurística de redacción.**
+🔴 **Y hay que aplicarla ANTES de contar, no después**, porque una vez agregada la cifra la cita y la
+afirmación ya no se distinguen.
+
+## Receta P144-2 — Entregar la OBLIGACIÓN DE PRODUCTO, no sólo la licencia
+
+**El problema que resuelve:** **352 filas** de esta KB citan un repo cuya familia impone una
+obligación que **el cliente ve en pantalla**, y **319 (90,6 %) no la dicen.**
+
+| familia | n | columna que falta en la tabla |
+|---|---|---|
+| `AGPL-3.0` | 148 | *«fuente al usuario de red — afecta al SaaS, no a la distribución»* |
+| `CC-BY` | 69 | *«crédito visible en la UI + enlace a la licencia»* |
+| `EUPL-1.2` | 50 | *«23 versiones lingüísticas igualmente vinculantes»* |
+| `OSL-3.0` | 39 | *«External Deployment: se dispara por uso en red»* |
+| `MPL-2.0` | 28 | *«fuente de cada fichero modificado»* |
+| `CC-BY-SA` | 14 | *«derivado bajo la MISMA licencia»* |
+| `CC-BY-NC` | 11 | 🔴 *«no comercial: nunca en entregable de cliente»* |
+| `ODbL` | 6 | *«compartir la BASE DERIVADA»* |
+
+```
+[tabla de repos]  columna 'Licencia'  ->  insertar columna 'Obligación de producto'
+                                          y, si la familia es CC-BY* / ODbL / ODC-BY,
+                                          una fila en el componente de créditos de la UI
+```
+
+🔑 **En travel el plano fundacional son DATOS (GTFS, GBFS, OSM), y la obligación de los datos no es
+sobre el código: es sobre la PANTALLA y sobre la BASE DERIVADA.** Un estudio que lee sólo «licencia»
+incumple atribución sin haber tocado una línea de copyleft.
+
+## Receta P144-3 — Distinguir `GPL-3.0` de `AGPL-3.0` POR BYTES, sin red
+
+**El problema que resuelve:** `jvde-github/AIS-catcher` está publicado en esta KB como **`GPL-3.0`**
+(`repos/foundations.md:7092`) y como **`AGPL-3.0`** (`repos/trending.md:2868`). **Se resuelve con los
+bytes que la propia KB ya publicó.**
+
+| bytes del texto íntegro | familia | casos en esta KB |
+|---|---|---|
+| **35.149 B** | **`GPL-3.0`** | `jvde-github/AIS-catcher` |
+| **34.520 B** | **`AGPL-3.0`** | `docusealco/docuseal` |
+| **34.522 B** | **`AGPL-3.0`** | `espocrm/espocrm` |
+| **34.523 B** | **`AGPL-3.0`** | `documenso/documenso` · `maicen/bim-guard` |
+
+**AIS-catcher mide 35.149 B ⇒ `GPL-3.0`; la celda de `repos/trending.md:2868` es la equivocada.**
+
+🔑 **El tamaño del texto íntegro es un discriminador EXACTO entre las dos, y esta KB tenía los dos
+grupos de bytes publicados en celdas distintas sin haberlos comparado nunca.**
+🔴 **Cuidado: sólo vale para el texto ÍNTEGRO.** Un `LICENSE.md` de **711 B** (`mgoberfield/GIFTs`) es
+el **aviso**, no la licencia — `143-D9` — y un fichero de **1.052–1.114 B** es casi siempre MIT.
+
+## Receta P144-4 — Retirar una celda de ausencia EN SU SITIO sin romper la tabla
+
+**El problema que resuelve:** cuatro pasadas describieron `Patrón 294` y ninguna retiró una celda;
+la 144 retira **una** y el procedimiento es lo reutilizable.
+
+```bash
+F=verticals/solutions.md; L=2610
+awk -v n=$L 'NR==n{print NF}' FS='|' "$F"        # 1. campos ANTES  -> 7
+# 2. sustituir SOLO el veredicto, citando de donde sale la familia
+#    «🔴 SIN LICENCIA · la API lo etiqueta MIT pero no hay fichero»
+#  ->«✅ MIT · MIT-LICENSE@master, 1.052 B (fuente: agents/trending.md:66, pasada 143)»
+awk -v n=$L 'NR==n{print NF}' FS='|' "$F"        # 3. campos DESPUES -> 7  (debe coincidir)
+sed -n "${L}p" "$F" | grep -ciE 'sin licencia|sin concesi|no hay fichero'   # 4. -> 0
+```
+
+**Las cuatro condiciones, y las cuatro son obligatorias:**
+1. la celda es una **afirmación viva** (no cita, no columna «antes», no veredicto de la API);
+2. la familia que la sustituye **ya está publicada** en otra celda **y se cita con `fichero:línea`**;
+3. el **recuento de campos `|` no cambia**;
+4. **no sobrevive ningún token de ausencia** en la celda tocada.
+
+🔑 **No se borra la fila: se sustituye el veredicto.** 🔴 **Y nunca sin la condición 2: retirar una
+celda sin citar la fuente de lo que la reemplaza es cambiar un dato sin fuente, que es peor que la
+celda caducada.**

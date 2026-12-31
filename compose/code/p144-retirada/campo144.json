@@ -1,0 +1,3603 @@
+{
+ "filas": 299,
+ "reparto": {
+  "AFIRMACION VIVA": 256,
+  "COLUMNA «antes» de tabla de correccion": 24,
+  "VEREDICTO DE LA API, no del repo": 2,
+  "CITA de otra celda": 15,
+  "OTRO SUSTANTIVO (de patente)": 1,
+  "AUSENCIA DE OTRO REPO": 1
+ },
+ "vivas": 256,
+ "lista_vivas": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 160,
+   "slugs": [
+    "y8y-hq/llms-txt-for-hotels"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 161,
+   "slugs": [
+    "Inari-Kira-Isla/aeo-demo-travel-food"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 317,
+   "slugs": [
+    "Haohao-end/Ctrip-Style-AI-Travel-Assistant"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 320,
+   "slugs": [
+    "JourniOne-ai/JourniOne-Planning-Skills"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 321,
+   "slugs": [
+    "tananaev/passport-reader"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 322,
+   "slugs": [
+    "ZeroPass/dmrtd"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 334,
+   "slugs": [
+    "moizkamran/ExcursioX"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 485,
+   "slugs": [
+    "SayamAlt/Fake-Reviews-Detection"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 488,
+   "slugs": [
+    "kavgan/OpinRank"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 623,
+   "slugs": [
+    "markswendsen-code/mcp-delta"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 745,
+   "slugs": [
+    "tule2236/Airbnb-Dynamic-Pricing-Optimization"
+   ],
+   "campo_aus": 3,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1098,
+   "slugs": [
+    "chaochenxuanhua-boop/japan-resort-minpaku-map"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1165,
+   "slugs": [
+    "tomasslakotko/easa-ftl-checker"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1170,
+   "slugs": [
+    "CSID-DGU/ASCP"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1529,
+   "slugs": [
+    "tg12/phantomtide"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1531,
+   "slugs": [
+    "IliasChatzip/FuelEU-ghg-calculator"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1532,
+   "slugs": [
+    "EU-maritime/PaxListConverter-PHP"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1561,
+   "slugs": [
+    "mikey92/gate-check"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1566,
+   "slugs": [
+    "SGO-88/DG-AI-Checker"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1855,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1871,
+   "slugs": [
+    "sLikitha7/airport-slot-allocation"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1872,
+   "slugs": [
+    "shadowdragon9494/Gates-Optimization"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1873,
+   "slugs": [
+    "baptistemrsl22/airport-ground-operations-optimization"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1874,
+   "slugs": [
+    "Adrianaalonso/p1_heur-stica"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1875,
+   "slugs": [
+    "ashokolarov/GateOptimization"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1876,
+   "slugs": [
+    "rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 1877,
+   "slugs": [
+    "Aadya2007/AI-Airport-Gate-Optimization-Simulator"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2023,
+   "slugs": [
+    "CD-debug/aurora-crm"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2024,
+   "slugs": [
+    "ARYA-RAY-0/stayledger"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2114,
+   "slugs": [
+    "JuicyKebab/amiowedcompensation"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2115,
+   "slugs": [
+    "iLanis-agent/delaypay"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2117,
+   "slugs": [
+    "digomes87/SkyPulse"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2118,
+   "slugs": [
+    "klaschukk/flightpunctuality.online"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2295,
+   "slugs": [
+    "shoon94parkk-del/mileway-award-monitor"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2296,
+   "slugs": [
+    "eduard0vieira/award-tool"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2297,
+   "slugs": [
+    "MadeByMars/alaska-awards"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2298,
+   "slugs": [
+    "kanderson06/flight-award-tracker"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2388,
+   "slugs": [
+    "auroradsm-dev/mypettravel"
+   ],
+   "campo_aus": 2,
+   "n_campos": 8,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2389,
+   "slugs": [
+    "andersonor124/AnimalRelocation"
+   ],
+   "campo_aus": 2,
+   "n_campos": 8,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2390,
+   "slugs": [
+    "zxcg770/PetFly"
+   ],
+   "campo_aus": 2,
+   "n_campos": 8,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2392,
+   "slugs": [
+    "ankushsharma838/pawport"
+   ],
+   "campo_aus": 2,
+   "n_campos": 8,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2393,
+   "slugs": [
+    "Sangeetha1106/pet-transport"
+   ],
+   "campo_aus": 2,
+   "n_campos": 8,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2394,
+   "slugs": [
+    "PawsibleTransportation/Furflight-Pet-Transport"
+   ],
+   "campo_aus": 2,
+   "n_campos": 8,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2517,
+   "slugs": [
+    "AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2750,
+   "slugs": [
+    "minutenotary/travel-consent-letter"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2753,
+   "slugs": [
+    "sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2755,
+   "slugs": [
+    "MariachiMES/UACTracker3000"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2757,
+   "slugs": [
+    "rszarf-1/eurostat-asylum-minors-dashboard"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2758,
+   "slugs": [
+    "devsharmacodes/UAC-Care-System"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2759,
+   "slugs": [
+    "iremotenotary1/family-travel-consent-resources"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2760,
+   "slugs": [
+    "Junior2099/Travel-authorization"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2761,
+   "slugs": [
+    "ali384744/unaccompanied_minors_backend"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2856,
+   "slugs": [
+    "pefp96-web/fire-safety-tools"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2858,
+   "slugs": [
+    "kpaeye/Firesafetrack"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2859,
+   "slugs": [
+    "audreeedale/Fire-Equipment-Inspection"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2860,
+   "slugs": [
+    "Shravannaik285/SafeguradPro"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2907,
+   "slugs": [
+    "maicen/bim-guard"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2908,
+   "slugs": [
+    "Batool-Jaber/ifc-compliance-checker"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2909,
+   "slugs": [
+    "beachlifeindeathwill-byte/ifc-compliance-rag"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2915,
+   "slugs": [
+    "Jayashini/FiremeX"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2916,
+   "slugs": [
+    "EawagPHH/QMRA_Legionella"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2917,
+   "slugs": [
+    "awilson12/legionella_models"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2954,
+   "slugs": [
+    "Crunchospitality/tip-out-truth"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2957,
+   "slugs": [
+    "ameetra/tip_pooling"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2958,
+   "slugs": [
+    "LemanSachs29/FAIRTIP-API"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2959,
+   "slugs": [
+    "paolaphuerta/Tip-Management-System-"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2960,
+   "slugs": [
+    "Isaacsan02/tip-pool-calculator"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2961,
+   "slugs": [
+    "ivanaguirre171017-prog/tippool"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 2962,
+   "slugs": [
+    "juanjoseaguilarte/propinas"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3092,
+   "slugs": [
+    "magnusdv/dvir"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3097,
+   "slugs": [
+    "ICD-API/electronic-death-certificate-format"
+   ],
+   "campo_aus": 3,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3098,
+   "slugs": [
+    "gt-health/SmartHubVRDRExport"
+   ],
+   "campo_aus": 3,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3262,
+   "slugs": [
+    "OpenSnowMap-org/mapnik-opensnowmap.org"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3264,
+   "slugs": [
+    "blip456/openskimap-planner"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3265,
+   "slugs": [
+    "AntonyM71/ski-altitude-explorer"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3266,
+   "slugs": [
+    "Baptiste-Sys32/Lift-Co"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3269,
+   "slugs": [
+    "aleccaputo/ski-lift"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3575,
+   "slugs": [
+    "ggearheart/recgov-lottery"
+   ],
+   "campo_aus": 3,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3617,
+   "slugs": [
+    "satou-aaaaa/otoshimono-kimari"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3618,
+   "slugs": [
+    "Gaku1205/hakata-lost-found-auction"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3922,
+   "slugs": [
+    "Kinglong84/TachoVision-Pro"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3939,
+   "slugs": [
+    "skanderk/driver-breaks"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3940,
+   "slugs": [
+    "Vols40/561_2006_expert"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4051,
+   "slugs": [
+    "ritikarawlani/smart-icvp-tests"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4121,
+   "slugs": [
+    "remidb1910-max/aviation-mcp"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4208,
+   "slugs": [
+    "kylechoidev/truestars-vn"
+   ],
+   "campo_aus": 4,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4209,
+   "slugs": [
+    "NguyenNhat4/Travel-Recommend-System"
+   ],
+   "campo_aus": 4,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4210,
+   "slugs": [
+    "Experience-Team/dnsw"
+   ],
+   "campo_aus": 4,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4211,
+   "slugs": [
+    "anhthuanhp/huyens-hotels-stays"
+   ],
+   "campo_aus": 4,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4212,
+   "slugs": [
+    "skanditravels/SKANDI-TRAVELS"
+   ],
+   "campo_aus": 4,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4213,
+   "slugs": [
+    "GHBhaumika/tourism-accommodation-grading-ml"
+   ],
+   "campo_aus": 4,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4480,
+   "slugs": [
+    "gs-ysingh/travel-mcp-server"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4481,
+   "slugs": [
+    "prakashsanker/flights-mcp-server"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4487,
+   "slugs": [
+    "alibaba-flyai/flyai"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4586,
+   "slugs": [
+    "Jens-Horstmann/Buhlmann-ZHL-16"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4587,
+   "slugs": [
+    "oliverjohnstone/npm-buhlmann-ZH-L16"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4891,
+   "slugs": [
+    "openraildata/kafka-client-rdm-darwin"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5008,
+   "slugs": [
+    "wiseman/osm-mcp"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5111,
+   "slugs": [
+    "gestion-alojamiento/hospederias"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5112,
+   "slugs": [
+    "MarioRubioDev/partesviajeros"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5113,
+   "slugs": [
+    "XPablo-97/ses-hospedajes"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5153,
+   "slugs": [
+    "abdelrhmanhesham1/gate-buddy-backend"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5192,
+   "slugs": [
+    "AlchemyGeek/NavLog2FMS"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5194,
+   "slugs": [
+    "terenty-rezman/falcon7x_fms_flight_plans"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5195,
+   "slugs": [
+    "javirs200/fmsConverter"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5340,
+   "slugs": [
+    "prakashsanker/flights-mcp-server"
+   ],
+   "campo_aus": 3,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5341,
+   "slugs": [
+    "tanayshah11/travel-mcp-server"
+   ],
+   "campo_aus": 3,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5343,
+   "slugs": [
+    "ppiova/TravelMCP"
+   ],
+   "campo_aus": 3,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5383,
+   "slugs": [
+    "datasets/airport-codes"
+   ],
+   "campo_aus": 3,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5386,
+   "slugs": [
+    "wiedehopf/tar1090-db"
+   ],
+   "campo_aus": 3,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5469,
+   "slugs": [
+    "urbanis/gbfs-paris-scooters-analysis"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5527,
+   "slugs": [
+    "mariow/aviation-weather-mcp"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5528,
+   "slugs": [
+    "mangobanaani/metarmcp"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5529,
+   "slugs": [
+    "browoz/weatherradar-mcp"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5704,
+   "slugs": [
+    "shuji-bonji/s1000d-stack"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5755,
+   "slugs": [
+    "aisstream/aisstream"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5757,
+   "slugs": [
+    "aisstream/example"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5873,
+   "slugs": [
+    "locupleto/mcp-youtube-history"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5875,
+   "slugs": [
+    "riolaf05/google-data-portability-api-wrapper"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5876,
+   "slugs": [
+    "rbmr/linkedin-tools"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5879,
+   "slugs": [
+    "buynov/member-data-portability-api-macos"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5939,
+   "slugs": [
+    "megumi-ben/marco-polo.skill"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5944,
+   "slugs": [
+    "mr-cn/fliggy-mcp"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5945,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6069,
+   "slugs": [
+    "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6367,
+   "slugs": [
+    "eduardowanderleyde/turismo-brasil-lakehouse"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6368,
+   "slugs": [
+    "Nicksantos698/api-cadastur-ma"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6369,
+   "slugs": [
+    "dsantana77/Master_Cadastur-vs-CNPJ"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6413,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6414,
+   "slugs": [
+    "LAX0509/prospeccion-datos-abiertos"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6415,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6488,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6632,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6680,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6740,
+   "slugs": [
+    "contextsprite/plugin-transitous"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6741,
+   "slugs": [
+    "dinesh2432/AI_Powered_Tourism_Website"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6846,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7336,
+   "slugs": [
+    "yichunfu5-prog/travel-agent"
+   ],
+   "campo_aus": 3,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7337,
+   "slugs": [
+    "0chu0/Triply-travel-planner"
+   ],
+   "campo_aus": 3,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7338,
+   "slugs": [
+    "Ashwinikumar1/NavigoAI_Voice_Agent_ADk"
+   ],
+   "campo_aus": 3,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7439,
+   "slugs": [
+    "amith-vp/indian-railway-mcp"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7475,
+   "slugs": [
+    "esakrissa/hotels_mcp_server"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7477,
+   "slugs": [
+    "Y-66/Traveler"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7545,
+   "slugs": [
+    "arjunprabhulal/adk-python-mcp-client"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7603,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7604,
+   "slugs": [
+    "aatudoz/Digital-Travel-Credential-PKI-Simulation"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7904,
+   "slugs": [
+    "iZiTTMarvin/OpenTravelQA"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8052,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8932,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "campo_aus": 3,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8985,
+   "slugs": [
+    "danatoku/travelcrm-suite"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 9016,
+   "slugs": [
+    "shouzhuoshouzhuo/FloatTrip"
+   ],
+   "campo_aus": 6,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 9017,
+   "slugs": [
+    "nbellocam/travel-agent"
+   ],
+   "campo_aus": 6,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 9359,
+   "slugs": [
+    "n8n-io/n8n"
+   ],
+   "campo_aus": 3,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 655,
+   "slugs": [
+    "branliu0/flight-calculator"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 656,
+   "slugs": [
+    "muhammad7hadii/flight-emissions-app"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 799,
+   "slugs": [
+    "sozialhelden/accessibility-cloud"
+   ],
+   "campo_aus": 1,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 879,
+   "slugs": [
+    "SayamAlt/Fake-Reviews-Detection"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1066,
+   "slugs": [
+    "Lex-van-Os/Beltline"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1109,
+   "slugs": [
+    "bchhaglani/Baggage-tracking"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1110,
+   "slugs": [
+    "ParameswarKanuparthi/Baggage-Tracking-using-IoT"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1563,
+   "slugs": [
+    "weiran-aitech/shift_schedule"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1749,
+   "slugs": [
+    "fabianodin23-lab/senapred-monitor",
+    "ranieto/archivo-senapred",
+    "avclqyz/visor-chile-alerta"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 1767,
+   "slugs": [
+    "farrel/RCAP"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2046,
+   "slugs": [
+    "ODATANO/NIGHTPASS"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2049,
+   "slugs": [
+    "vladvuc/sds-extract"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2112,
+   "slugs": [
+    "nicocha/CSCA-masterlist"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2115,
+   "slugs": [
+    "theinfinityway/csca"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2509,
+   "slugs": [
+    "docusealco/docuseal"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2510,
+   "slugs": [
+    "documenso/documenso"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2511,
+   "slugs": [
+    "espocrm/espocrm"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2762,
+   "slugs": [
+    "shoon94parkk-del/mileway-award-monitor"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2763,
+   "slugs": [
+    "eduard0vieira/award-tool"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2764,
+   "slugs": [
+    "MadeByMars/alaska-awards"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2765,
+   "slugs": [
+    "kanderson06/flight-award-tracker"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2787,
+   "slugs": [
+    "reibuehl/AnimalRFIDTagReader"
+   ],
+   "campo_aus": 1,
+   "n_campos": 8,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 2992,
+   "slugs": [
+    "Cyb3rlinx/reclaim"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3472,
+   "slugs": [
+    "andredarcie/awesome-gtfs"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3557,
+   "slugs": [
+    "bgyuds72/haji-umroh"
+   ],
+   "campo_aus": 1,
+   "n_campos": 2,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3645,
+   "slugs": [
+    "CMSgov/hospital-price-transparency"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3747,
+   "slugs": [
+    "groundcobra009/hourei-mcp-server"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3748,
+   "slugs": [
+    "kissge/elaws-history"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3749,
+   "slugs": [
+    "lwhb/lawhub"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 3905,
+   "slugs": [
+    "arcward/edx12"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4537,
+   "slugs": [
+    "talifire/OpenSky2025_Airport_Slot_Adherence"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4765,
+   "slugs": [
+    "junzis/aircraft-db"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 4847,
+   "slugs": [
+    "openraildata/network-rail-gis"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5225,
+   "slugs": [
+    "pventon/ICAO-ATS-and-OLDI-Message-Parser"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5226,
+   "slugs": [
+    "sv18/arinc424"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5327,
+   "slugs": [
+    "OAI/sig-travel"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5328,
+   "slugs": [
+    "traveltime-dev/traveltime-openapi-specification"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5515,
+   "slugs": [
+    "wiedehopf/tar1090-db"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5684,
+   "slugs": [
+    "wmo-im/iwxxm"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5685,
+   "slugs": [
+    "wmo-im/iwxxm-translation"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5692,
+   "slugs": [
+    "blchoy/iwxxm-java"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5721,
+   "slugs": [
+    "sdmx-twg/sdmx-rest"
+   ],
+   "campo_aus": 3,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6098,
+   "slugs": [
+    "polachok/atpco-types"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6099,
+   "slugs": [
+    "iata/standards"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6131,
+   "slugs": [
+    "OpenBankingUK/read-write-api-specs"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6171,
+   "slugs": [
+    "demoiselle/signer"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6173,
+   "slugs": [
+    "LacunaSoftware/PkiSuiteSamples"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6267,
+   "slugs": [
+    "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6484,
+   "slugs": [
+    "dsantana77/Master_Cadastur-vs-CNPJ"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6485,
+   "slugs": [
+    "eduardowanderleyde/turismo-brasil-lakehouse"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6512,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6513,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6564,
+   "slugs": [
+    "MinisteroTurismo/OpenData"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6618,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6639,
+   "slugs": [
+    "SEMICeu/STR-AP"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6640,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6687,
+   "slugs": [
+    "OpenTravel/opentravel-specifications"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6740,
+   "slugs": [
+    "etalab/transport-profil-netex-fr"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6741,
+   "slugs": [
+    "etalab/netex-france-formation"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6742,
+   "slugs": [
+    "BISONNL/NeTEx-NL"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6743,
+   "slugs": [
+    "TransmodelEcosystem/NeTEx-Profile-EPIP"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6744,
+   "slugs": [
+    "oeg-upm/transmodel-ontology"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6745,
+   "slugs": [
+    "public-transport/european-transport-feeds"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6927,
+   "slugs": [
+    "philbob500/transitous-cli"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7164,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7546,
+   "slugs": [
+    "howl-anderson/ATIS_dataset"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7550,
+   "slugs": [
+    "qandos-git/AFRD-arabic-fake-reviews-dataset"
+   ],
+   "campo_aus": 2,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7834,
+   "slugs": [
+    "KoDesigns/open-apis"
+   ],
+   "campo_aus": 6,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7851,
+   "slugs": [
+    "oeg-upm/transmodel-ontology"
+   ],
+   "campo_aus": 5,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8174,
+   "slugs": [
+    "MENTZSchweiz/ojp-osdm-calculator"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8186,
+   "slugs": [
+    "ciaranmccormick/transidate"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8230,
+   "slugs": [
+    "traines-source/db-hafas-gtfs-stops-mapping"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8244,
+   "slugs": [
+    "CatoLynx/pyIBISv2"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8364,
+   "slugs": [
+    "UICrail/EDIFACT_to_GTFS_with_attributes"
+   ],
+   "campo_aus": 1,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9368,
+   "slugs": [
+    "planarnetwork/raptor"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9369,
+   "slugs": [
+    "planarnetwork/gb-transit"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9467,
+   "slugs": [
+    "Project-OSRM/osrm-backend"
+   ],
+   "campo_aus": 1,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9983,
+   "slugs": [
+    "etalab/transport-profil-netex-fr"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9984,
+   "slugs": [
+    "moizkamran/ExcursioX"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 35,
+   "slugs": [
+    "moizkamran/ExcursioX"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 267,
+   "slugs": [
+    "TaskarCenterAtUW/workspaces-backend",
+    "TaskarCenterAtUW/workspaces-frontend"
+   ],
+   "campo_aus": 1,
+   "n_campos": 2,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 352,
+   "slugs": [
+    "Lex-van-Os/Beltline"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1382,
+   "slugs": [
+    "Bouyagui-diakite/CargoFlow"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1383,
+   "slugs": [
+    "M5Csoftware/ita-web-frontend"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1384,
+   "slugs": [
+    "anirudhatalmale6-alt/air-cargo-lms"
+   ],
+   "campo_aus": 2,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 1824,
+   "slugs": [
+    "peculater/cliniccases-compose"
+   ],
+   "campo_aus": 4,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2267,
+   "slugs": [
+    "tchophel/fds"
+   ],
+   "campo_aus": 5,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2609,
+   "slugs": [
+    "llathrop/Dive_Service_Management"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2610,
+   "slugs": [
+    "Badfishdivers/dchq-core"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2611,
+   "slugs": [
+    "ErikRFerreira/dive-shop-management"
+   ],
+   "campo_aus": 1,
+   "n_campos": 5,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2797,
+   "slugs": [
+    "public-transport/transitous"
+   ],
+   "campo_aus": 5,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3028,
+   "slugs": [
+    "pventon/ICAO-ATS-and-OLDI-Message-Parser"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3372,
+   "slugs": [
+    "DATEX-II-EU/Extensions",
+    "DATEX-II-EU/datexiimodel"
+   ],
+   "campo_aus": 2,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3482,
+   "slugs": [
+    "aisstream/aisstream"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3746,
+   "slugs": [
+    "ivanzlu/logihub-ai"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3790,
+   "slugs": [
+    "eduardowanderleyde/turismo-brasil-lakehouse"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3807,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3809,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3873,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "campo_aus": 1,
+   "n_campos": 4,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4598,
+   "slugs": [
+    "1012ayush/hospitality-cms"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 4837,
+   "slugs": [
+    "andya901/generic-ota-hotel-api-service"
+   ],
+   "campo_aus": 2,
+   "n_campos": 6,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5484,
+   "slugs": [
+    "TaskarCenterAtUW/workspaces-backend",
+    "TaskarCenterAtUW/workspaces-frontend"
+   ],
+   "campo_aus": 2,
+   "n_campos": 3,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 5678,
+   "slugs": [
+    "tourgeek/tourgeek"
+   ],
+   "campo_aus": 6,
+   "n_campos": 7,
+   "fam_despues": false,
+   "cita": false,
+   "de_patente": false,
+   "sobre_api": false,
+   "otro_repo": false
+  }
+ ]
+}

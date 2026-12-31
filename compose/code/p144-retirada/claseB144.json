@@ -1,0 +1,106 @@
+{
+ "total": 21,
+ "reparto": {
+  "AFIRMACION": 12,
+  "NO-SUJETO": 2,
+  "CITA": 7
+ },
+ "retirables": [
+  {
+   "slug": "MobilityData/gbfs",
+   "fichero": "agents/top.md",
+   "linea": 7062,
+   "campos": 5,
+   "cita": false,
+   "sujeto": "MobilityData/gbfs"
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "fichero": "agents/top.md",
+   "linea": 7063,
+   "campos": 5,
+   "cita": false,
+   "sujeto": "mgoberfield/GIFTs"
+  },
+  {
+   "slug": "pedrordgs/RailML-Utilities",
+   "fichero": "agents/top.md",
+   "linea": 8068,
+   "campos": 5,
+   "cita": false,
+   "sujeto": "pedrordgs/RailML-Utilities"
+  },
+  {
+   "slug": "bgyuds72/haji-umroh",
+   "fichero": "agents/top.md",
+   "linea": 8108,
+   "campos": 4,
+   "cita": false,
+   "sujeto": "bgyuds72/haji-umroh"
+  },
+  {
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "fichero": "agents/top.md",
+   "linea": 8109,
+   "campos": 4,
+   "cita": false,
+   "sujeto": "iUltimateLP/ArduinoIBIS"
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "fichero": "agents/top.md",
+   "linea": 8110,
+   "campos": 4,
+   "cita": false,
+   "sujeto": "mgoberfield/GIFTs"
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "fichero": "agents/top.md",
+   "linea": 8111,
+   "campos": 4,
+   "cita": false,
+   "sujeto": "MobilityData/gbfs"
+  },
+  {
+   "slug": "bgyuds72/haji-umroh",
+   "fichero": "repos/foundations.md",
+   "linea": 3557,
+   "campos": 2,
+   "cita": false,
+   "sujeto": "bgyuds72/haji-umroh"
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "fichero": "repos/foundations.md",
+   "linea": 5260,
+   "campos": 4,
+   "cita": false,
+   "sujeto": "MobilityData/gbfs"
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "fichero": "repos/foundations.md",
+   "linea": 7164,
+   "campos": 6,
+   "cita": false,
+   "sujeto": "MobilityData/gbfs"
+  },
+  {
+   "slug": "Badfishdivers/dchq-core",
+   "fichero": "verticals/solutions.md",
+   "linea": 2610,
+   "campos": 5,
+   "cita": false,
+   "sujeto": "Badfishdivers/dchq-core"
+  },
+  {
+   "slug": "jvde-github/AIS-catcher",
+   "fichero": "verticals/solutions.md",
+   "linea": 3481,
+   "campos": 6,
+   "cita": false,
+   "sujeto": "jvde-github/AIS-catcher"
+  }
+ ]
+}

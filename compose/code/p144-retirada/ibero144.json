@@ -1,0 +1,124 @@
+{
+ "cambian": 16,
+ "ibero": 0,
+ "apariciones": {
+  "DOMINIO PÚBLICO": 31,
+  "PROPIETARIO": 18,
+  "TODOS LOS DERECHOS RESERVADOS": 5,
+  "PROPIETARIA": 10
+ },
+ "lista": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 825,
+   "token": "propietario",
+   "ibero_region": false,
+   "texto": "| [causa-prima-ai/scribo-mcp](https://github.com/causa-prima-ai/scribo-mcp) (7★) | «free, AI-native EN 16931-compliant e-invoicing» | *«All rights res"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3097,
+   "token": "todos los derechos reservados",
+   "ibero_region": false,
+   "texto": "| https://github.com/ICD-API/electronic-death-certificate-format | `spdx = null` | **nada** en `LICENSE*`, `COPYING*`, `NOTICE*` ni README | **sin lic"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 3099,
+   "token": "propietario",
+   "ibero_region": false,
+   "texto": "| https://github.com/rickjeffsolutions/repatria-desk | `spdx = null` | README: **«Proprietary … All rights reserved»** | **el producto del plano, y es"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 4307,
+   "token": "Propietario",
+   "ibero_region": false,
+   "texto": "| [`RCushmaniii/expat-driver-license-prep`](https://github.com/RCushmaniii/expat-driver-license-prep) | 🔴 **ANTI-CONCESIÓN.** `LICENSE` de **767 B** q"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5190,
+   "token": "PROPIETARIA",
+   "ibero_region": false,
+   "texto": "| [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | TypeScript | 🔴 **PROPIETARIA**, 1.416 B `10b2a187783b` — la API la badgea `NOA"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5877,
+   "token": "PROPIETARIA",
+   "ibero_region": false,
+   "texto": "| Gestor de TikTok | [`Nishfox/SentineL-TikTok-Manager`](https://github.com/Nishfox/SentineL-TikTok-Manager) | 🔴🔴 **PROPIETARIA A MEDIDA** (1.348 B, `"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 6976,
+   "token": "PROPIETARIA",
+   "ibero_region": false,
+   "texto": "| [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | `<raiz>/LICENSE` | `PROPIETARIA` | la **misma** declaración… |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 7110,
+   "token": "PROPIETARIA",
+   "ibero_region": false,
+   "texto": "| 🔴 [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | — | «dos licencias» | 🔴 **CERO licencias** | `LICENSE` = **PROPIETARIA** y `"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 8932,
+   "token": "todos los derechos reservados",
+   "ibero_region": false,
+   "texto": "| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | «optimiza planes de viaje» | **404 en las 15 grafías**, `ls-"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 9838,
+   "token": "PROPIETARIO",
+   "ibero_region": false,
+   "texto": "| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | `agents/top.md:6415` **SIN CONCESIÓN** | `repos/foundations.md:7228` **PROPIETARIO** | 🔑 *"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 655,
+   "token": "todos los derechos reservados",
+   "ibero_region": false,
+   "texto": "| https://github.com/branliu0/flight-calculator | **SIN archivo de licencia** | 2020-05-25 | Sin licencia = todos los derechos reservados. Muerto hace"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 799,
+   "token": "todos los derechos reservados",
+   "ibero_region": false,
+   "texto": "| [sozialhelden/accessibility-cloud](https://github.com/sozialhelden/accessibility-cloud) | La plataforma de intercambio de dato de accesibilidad físi"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5010,
+   "token": "propietaria",
+   "ibero_region": false,
+   "texto": "| [Aruvaro-Chulvi/OFFLINED](https://github.com/Aruvaro-Chulvi/OFFLINED) | **EULA propietaria** | 60 | 🥇 **El inventario de licencias mejor hecho del p"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7228,
+   "token": "PROPIETARIA",
+   "ibero_region": false,
+   "texto": "| 🔴 **declara AUSENCIA explícitamente** | 2 | `lyestarzalt/x-dispatch` (PROPIETARIA + UNLICENSED) · [prhost/fnrh-sdk](https://github.com/prhost/fnrh-s"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 2901,
+   "token": "propietaria",
+   "ibero_region": false,
+   "texto": "| [Aruvaro-Chulvi/OFFLINED](https://github.com/Aruvaro-Chulvi/OFFLINED) | EULA propietaria | Distribución sin conexión (mapas + Wikipedia + GeoNames)."
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3029,
+   "token": "PROPIETARIA",
+   "ibero_region": false,
+   "texto": "| [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | 🔴 **PROPIETARIA**, 1.416 B (leída por bytes) | ✅ `main` | 🔴 **El despacho de r"
+  }
+ ]
+}

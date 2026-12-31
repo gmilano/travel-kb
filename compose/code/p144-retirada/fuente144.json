@@ -1,0 +1,486 @@
+{
+ "Badfishdivers/dchq-core": [
+  {
+   "fichero": "agents/trending.md",
+   "linea": 52,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 66,
+   "familias": [
+    "MIT"
+   ]
+  }
+ ],
+ "MobilityData/gbfs": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 8195,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 48,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 328,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5261,
+   "familias": [
+    "APACHE-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5262,
+   "familias": [
+    "APACHE-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5263,
+   "familias": [
+    "APACHE-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5551,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5586,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 6685,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7360,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7684,
+   "familias": [
+    "CC-BY"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9549,
+   "familias": [
+    "CC-BY-4.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 126,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2759,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4219,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4462,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4463,
+   "familias": [
+    "APACHE-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4464,
+   "familias": [
+    "APACHE-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4465,
+   "familias": [
+    "APACHE-2.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 8902,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 3595,
+   "familias": [
+    "APACHE-2.0"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18649,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 18657,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 22519,
+   "familias": [
+    "CC-BY"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 24559,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 28836,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9212,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12896,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 12911,
+   "familias": [
+    "CC-BY-3.0"
+   ]
+  }
+ ],
+ "bgyuds72/haji-umroh": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 8192,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 49,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 65,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 6810,
+   "familias": [
+    "MIT"
+   ]
+  }
+ ],
+ "iUltimateLP/ArduinoIBIS": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 8193,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 50,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8243,
+   "familias": [
+    "MIT"
+   ]
+  }
+ ],
+ "jvde-github/AIS-catcher": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 5753,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea": 5756,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 51,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7092,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2868,
+   "familias": [
+    "AGPL-3.0"
+   ]
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 6282,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 20552,
+   "familias": [
+    "AGPL-3.0",
+    "GPL-3.0"
+   ]
+  }
+ ],
+ "mgoberfield/GIFTs": [
+  {
+   "fichero": "agents/top.md",
+   "linea": 8194,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea": 47,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 5686,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 7167,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9550,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9743,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9770,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9774,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 9777,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 720,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2650,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2710,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 2760,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea": 4075,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea": 3316,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea": 3869,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 13625,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea": 24558,
+   "familias": [
+    "GPL-3.0"
+   ]
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 9361,
+   "familias": [
+    "GPL-3.0"
+   ]
+  }
+ ],
+ "pedrordgs/RailML-Utilities": [
+  {
+   "fichero": "agents/trending.md",
+   "linea": 53,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea": 8326,
+   "familias": [
+    "MIT"
+   ]
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea": 14116,
+   "familias": [
+    "MIT"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,0 @@
-odoo/odoo master LICENSE
-MobilityData/gbfs master LICENSE
-GIScience/openrouteservice main LICENSE
-public-transport/transitous main NO-EXISTE-143.txt
-gmilano/no-existe-143-xyz main LICENSE

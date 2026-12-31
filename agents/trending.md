@@ -14,6 +14,76 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 144: 🥇🥇🥇 **La primera celda retirada en la historia de esta KB es UNA, y la nominación pedía 19: de las 21 celdas de clase B, 20 no eran celdas de ausencia sino la COLUMNA «antes» de una tabla de corrección, una cita de otra celda, o el veredicto de la API**
+
+> **Serie de ruido #83.** Sobre sellado en `3e7023a` **antes de la primera sonda, la primera
+> búsqueda y la primera edición de celda**; marcador en su propio commit.
+> 🔴 **El campo `travel` de `rotation.json` leía `23` y el máximo local LEÍDO EN LOS FICHEROS era
+> `82`** — 59 ids por debajo, cuarta industria que cae en la trampa. **Y la pasada 143 no emitió
+> ningún id de la serie:** esta pasada no rellena el hueco, lo nombra.
+> **4 ACIERTO — 4 REFUTADA**, y las cuatro refutaciones son lo único que enseñó algo.
+
+### 1. 🥇🥇🥇 `144-P3` REFUTADA en 1 de 19 — y la nominación pedía una edición que habría BORRADO LA PRUEBA
+
+La nominación 2, repetida con 🥇🥇🥇 y con lista nominal, decía: *«RETIRAR LAS 9 CELDAS DE CLASE B EN
+SU SITIO»*. **Cuatro pasadas describieron `Patrón 294` y ninguna retiró una celda.** Esta es la
+primera que lo intenta, y lo primero que encuentra es que **la población no existe tal como se
+nombró.**
+
+| recuento | de dónde sale | qué es |
+|---|---|---|
+| **9** | la nominación 2 (*«las 9 celdas»*) | son **9 SLUGS**, no 9 celdas ⇒ `144-D7` |
+| **19** | suma de `refs_ausencia` en `clase143.json` | la cota sellada de `144-P2` |
+| **21** | **medido hoy en los tres ficheros** | ⇒ `144-P2` **REFUTADA** |
+| **12** | las que afirman ausencia **de su propio sujeto** | quita 7 citas + 2 no-sujeto |
+| **3** | las que además no son columna «antes» | |
+| **1** | 🥇 **las realmente retirables** | ⇒ `144-P3` **REFUTADA** |
+
+**La única retirada, hecha y verificada:**
+
+| celda | antes | después | fuente de la familia |
+|---|---|---|---|
+| `verticals/solutions.md:2610` | 🔴 *«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»* | ✅ **MIT** · `MIT-LICENSE`@`master`, 1.052 B | **`agents/trending.md:66`** (pasada 143) |
+
+**Campos `|` antes: 7. Campos después: 7.** Tokens de ausencia supervivientes en la celda tocada:
+**0**. 🔑 **No se borró la fila: se sustituyó el veredicto por la familia YA PUBLICADA, con la
+referencia de dónde salió.** Retirar una celda sin citar la fuente de lo que la reemplaza es cambiar
+un dato sin fuente, y eso es peor que la celda caducada.
+
+### 2. 🥇🥇🥇 Las otras 20, con su causa: por qué retirarlas habría destruido información
+
+| causa | n | ejemplo | por qué NO se retira |
+|---|---|---|---|
+| **columna «antes» de tabla de corrección** | 6 | `agents/top.md:7062` — campo 3 `FICHERO SIN CONCESIÓN LEGIBLE`, campo 4 🥇 **`CC-BY-3.0`** | **el campo 3 ES la prueba de que la corrección ocurrió**; borrarlo deja la tabla sin «antes» |
+| **cita de otra celda de esta KB** | 7 | `repos/foundations.md:9723` cita `agents/top.md:7062` | no afirma nada: **transcribe** una afirmación, con su `fichero:línea` al lado |
+| **corrección ya hecha en el mismo campo** | 2 | `repos/foundations.md:7164` — *«`CC-BY-3.0` — corregido desde «fichero sin concesión legible»»* | la cadena de ausencia va **entrecomillada** como nota histórica |
+| **el slug no es el sujeto de la línea** | 2 | `agents/top.md:8090` — sujeto `yealexchen/flyai`, no `alibaba-flyai/flyai-skill` | `143-D6`, medido |
+| **veredicto DE LA API, no del repo** | 1 | `agents/top.md:8068` — *«la API lo deja sin licencia»* | el campo 3 ya dice ✅ **MIT** |
+| **ausencia de OTRO repo nombrado en prosa** | 1 | `verticals/solutions.md:3481` — *«(`AIS-Catcher-PLUGINS`, sin licencia)»* | la fila es de `jvde-github/AIS-catcher`, **GPL-3.0 (35.149 B)**; el repo sin licencia es el de plugins, que **no aparece como URL** y por eso la regla (b) no puede verlo |
+
+🔑 **El veredicto no vive en la fila: vive en un CAMPO de la fila, y el campo decide lo que
+significa.** ⇒ `Patrón 309`. Reparto medido del campo donde vive la cadena de ausencia sobre las 299
+filas: **campo 2 → 115 · campo 3 → 130 · campo 4 → 18 · campo 5 → 19 · campo 6 → 13 · campo 7 → 4.**
+**Cuatro pasadas contaron filas y el dato estaba una granularidad más abajo.**
+
+### 3. 🥇🥇 La contradicción que la retirada destapó, resuelta POR BYTES y sin red
+
+`jvde-github/AIS-catcher` tiene **dos familias publicadas en esta KB**:
+`repos/foundations.md:7092` dice **`GPL-3.0`** (`main:LICENSE`) y `repos/trending.md:2868` dice
+**`AGPL-3.0`**. **Se resuelve sin una sola petición, con el tamaño del fichero**, usando los bytes
+que esta misma KB ya publicó:
+
+| bytes del fichero | familia | evidencia en esta KB |
+|---|---|---|
+| **35.149 B** | **`GPL-3.0`** texto íntegro | `verticals/solutions.md:3481` (AIS-catcher), y `agents/top.md:8932` |
+| **34.520 – 34.523 B** | **`AGPL-3.0`** texto íntegro | `docusealco/docuseal` 34.520 · `espocrm/espocrm` 34.522 · `documenso/documenso` 34.523 · `maicen/bim-guard` 34.523 |
+
+**AIS-catcher mide 35.149 B ⇒ `GPL-3.0`. `repos/trending.md:2868` es la celda equivocada.**
+🔑 **El tamaño del texto íntegro de una licencia es un discriminador exacto entre GPL-3.0 y AGPL-3.0,
+y esta KB ya tenía los dos grupos de bytes publicados en celdas distintas sin haberlos comparado
+nunca.** ⇒ `Receta P144-3`. **No se corrige la celda de `repos/trending.md` en esta pasada** porque
+ese fichero es APPEND-ONLY y la corrección va aquí, nombrada, no sobreescribiendo historia.
+
 ## 2026-12-31 — pasada 143: 🥇🥇🥇 **De los 17 repositorios que esta KB publica como «sin concesión» y que HOY sirven un fichero de licencia, exactamente UNO es una celda caducada: los otros 16 ya tenían la respuesta escrita en este mismo repositorio, o nunca afirmaron ausencia**
 
 > **Canal: cero red para el veredicto, 7.227 sondas para la población.** `143-P2` selló *«18 de los

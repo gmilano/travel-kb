@@ -30257,3 +30257,138 @@ silencio se parece demasiado a la cobertura.**
   llegan a producción; tamaños LATAM por país y CAGR `25,9 %`.
 - 🔴 **Un acierto de bar que no mide lo que la pregunta pedía se declara como tal:** `143-P2` acertó
   en 15 dentro de `[8,40]` y **respondió 1 de 17** a la pregunta real. Ver `Patrón 301`.
+
+---
+
+## Tamaño de mercado — addendum de la pasada 144 (2026-12-31)
+
+| cifra | valor | fuente | estado |
+|---|---|---|---|
+| Viajeros APAC que usan AI al planificar o durante el viaje | **64 %** | Booking.com, vía Skift (2026-04-27) | 🟠 **dato de proveedor** |
+| Empresas de viaje de APAC que usan AI hoy / planean usarla | **79 % / 97 %** | *Future of APAC Travel 2026*, Expedia Group | 🟠 **dato de proveedor** |
+| Viajeros EMEA que usan AI para planificar (11 mercados, 22.000 adultos) | **50 %**, desde **26 %** en 2024 | Marriott Bonvoy 2026 EMEA | 🟠 **dato de proveedor** |
+| Viajeros EMEA de 55–64 años que usan AI | **29 %**, desde 18 % en 2024 | ídem | 🟠 **dato de proveedor** |
+| Barrera nº 1 para hoteleros EMEA | **privacidad y seguridad del dato, 46 %**; coste **42 %** | ídem | 🟠 **dato de proveedor** |
+| Viajeros de EE. UU. que usan AI para planificar / que reservan con ella | **52 % / 2 %** | Phocuswright 2026 (publicado por esta KB desde la 1.ª pasada) | ✅ analista |
+| **Reservas REFERIDAS por AI en los mayores actores** | **< 1–2 % del volumen** | Skift, 2026 | ✅ **el dato que contradice a todos los anteriores** |
+| Mercado AI-en-turismo de **LATAM** | **93,7 M USD (2024) → 372,6 M USD (2029)**, 25,9 % CAGR | MarketsandMarkets | 🔴 **[sin verificar]** proyección de proveedor |
+| Startups europeas de travel AI, capital levantado 9M 2026 | **158 M USD** | Skift Data + AI Summit Europe | 🟠 analista de evento |
+| Multa a Trip.com Group por abuso de posición (SAMR) | **763 M USD** (2026-07-27) | regulador chino, vía prensa sectorial | ✅ **acto regulatorio, no AI** |
+
+🔑 **La cifra que ordena a todas las demás es la última de las verificables: adopción declarada del
+50–91 % frente a reservas referidas por AI por debajo del 1–2 %.** Entre *«uso AI para planificar»* y
+*«AI completó mi compra»* hay dos órdenes de magnitud, y **todo el gasto de proveedor se anuncia sobre
+el primer número.** Esto reproduce, con fuentes nuevas, la tendencia 1 de esta KB (*«el agente
+planifica; el humano todavía paga»*) **catorce meses después y sin que el cociente se mueva.**
+
+## Oportunidades por región — pasada 144 (2026-12-31): la obligación de licencia que el entregable debe mostrar en pantalla, región por región
+
+### North America
+
+- **Adopción vs conversión, el hueco donde está el trabajo.** Deloitte: el uso de Gen AI para
+  planificar **se triplicó entre 2023 y 2025**. Phocuswright 2026: los agentes **podrían** reservar el
+  **15–50 %** de los billetes aéreos en dos años — **proyección**, frente a **< 1–2 %** de reservas
+  referidas medidas hoy. 🔑 **La oportunidad no es construir el planificador: es el TRAMO DE CIERRE**
+  (autorización de pago, responsabilidad si la compra sale mal, *merchant of record*).
+- **Regulación que ABRE en vez de cerrar.** El marco de la Casa Blanca de **marzo de 2026** empuja
+  hacia **un estándar federal único**; el foco del regulador está en **discriminación de precio, de
+  asignación de asiento y de prioridad en atención**. ⇒ **Entregable: trazas de decisión por
+  pasajero**, no explicabilidad genérica del modelo.
+- **Actores en la mesa:** United, Hilton, Airbnb, Priceline, Spotnana, Booking Holdings; **Google puso
+  en pruebas la reserva agentic de hotel en EE. UU. en agosto de 2026.**
+- **Obligación de producto, concreta:** el plano de datos de NA es **GTFS/GBFS**, y `MobilityData/gbfs`
+  es **`CC-BY-3.0`** (19.467 B, `master/LICENSE`) ⇒ **atribución VISIBLE EN LA UI**. 🔴 **148 filas de
+  esta KB citan repos `AGPL-3.0`**: en un despliegue SaaS para una aerolínea o una OTA, eso obliga a
+  entregar fuente al usuario de red.
+
+### EMEA
+
+- **Es la región donde la AI de travel tiene que cruzar fronteras, y la licencia es parte del
+  problema.** Dato propio de esta pasada: **`EUPL-1.2` aparece en 50 filas entregables** de esta KB —
+  es la licencia de la administración pública europea y **sus 23 versiones lingüísticas son igualmente
+  vinculantes**. 🔑 **Es el único caso del corpus en el que la licencia no tiene un texto
+  canónico único, y ninguna celda de esta KB lo decía.**
+- **Regulación:** **AI Act** entrando en aplicación plena, más las **guías de transparencia de la
+  Comisión Europea de julio de 2026**. **Límite de entorno, declarado desde la pasada 139 y vigente:**
+  los dominios oficiales de la UE (`travel-europe.europa.eu`, `home-affairs.ec.europa.eu`) **no son
+  alcanzables desde este entorno de ingesta**; todo lo de EES/ETIAS sigue siendo **fuente secundaria**.
+- **Visibilidad como riesgo estructural:** los hoteles independientes europeos *«arriesgan ser
+  invisibles en las respuestas de AI antes de competir por una reserva»*. ⇒ **Entregable: alimentación
+  estructurada del hotel independiente** (`y8y-hq/llms-txt-for-hotels`, **`CC0`** — sin obligación de
+  atribución, el único del corpus que no la tiene).
+- **Capital:** **158 M USD** en 9M 2026 en startups europeas de travel AI; **Accor** desplegando
+  **IDeaS G3**; **Finnair**, primera aerolínea con *Native Order* sobre **Nevio**.
+
+### APAC
+
+- **La región con la adopción declarada más alta y la menos regulada en materia de AI.**
+  **64 %** de viajeros y **79 %** de empresas; Agoda: **63 %** declara que usará AI en su próximo
+  viaje. Phocuswright describe la adopción como *«progresión natural»* más que ruptura.
+- 🔴 **HUECO INFORMADO, y es el principal de esta pasada:** la consulta regional de APAC
+  (`AI travel APAC 2026 adoption regulation players`) **no devolvió ni una norma nacional de AI
+  aplicada a viajes.** El único acto regulatorio recuperable es **antimonopolio, no AI**: la multa de
+  **763 M USD a Trip.com Group** (SAMR, julio 2026). **No es que APAC no regule: es que esta consulta
+  no lo alcanza, y se escribe así en vez de dejar el silencio pareciendo cobertura.**
+- **Actores:** las OTA chinas exportando *mobile-first* + pagos + reserva con AI; **Fliggy** con la
+  *skill* `flyai`; superapps apalancando frecuencia de uso; Booking.com, Expedia, Agoda, HBX.
+- **Obligación de producto: 🔴 APAC es la ÚNICA de las cuatro regiones sin un repositorio de
+  obligación de atribución entre los que esta KB publica como base.** El plano asiático del corpus es
+  casi todo código permisivo o propietario; **no hay un `CC-BY` regional equivalente a GBFS**, y eso
+  es un hueco de DATO ABIERTO, no de licencia.
+
+### LATAM
+
+- **El despliegue público es real y es el diferencial de la región.** **MINCETUR y PROMPERÚ integraron
+  un asistente de viaje con AI en la plataforma oficial `Peru.travel`** — administración pública, no
+  OTA. **Rappi** (origen colombiano) empuja travel desde el *super app* con fidelidad y
+  personalización. 🔴 **Las fuentes discrepan sobre la fecha de la app de Chile** (una la da en
+  septiembre de 2026, otra no la fecha): **se deja la discrepancia escrita, no se elige.**
+- **Dato propio, y corrige una afirmación de tres pasadas de esta KB:** la nominación 8 sostenía que
+  *«todo resultado de familia sobre repos iberoamericanos está sesgado hacia `SIN CONCESIÓN`»*.
+  **Medido: de las 16 celdas que cambian de veredicto al añadir español y portugués al vocabulario,
+  exactamente UNA es de procedencia iberoamericana confirmada** — `prhost/fnrh-sdk`, **SDK PHP de la
+  API FNRH del Ministério do Turismo de Brasil**. 🔑 **El sesgo afirmado no está en los repos: está en
+  que esta KB escribe sus PROPIOS veredictos en español y su vocabulario de familias está en
+  inglés/SPDX** ⇒ `Patrón 311`.
+- **Regulación: 🔴 HUECO INFORMADO.** La consulta regional de LATAM **no devolvió ninguna norma de AI
+  aplicada a viajes en la región.** Lo único que apareció fue una mención del **AI Act europeo**, que
+  no aplica. **El PL 2338/2023 de Brasil y las leyes nacionales de protección de datos quedan FUERA de
+  lo que esta consulta alcanza y se declaran como no medidas, no como inexistentes.**
+- **Contexto que modera las proyecciones:** el récord de reservas de 2025 en la región fue **en torno a
+  la mitad efecto del tipo de cambio**, no de más viajeros. **La proyección de 93,7 → 372,6 M USD
+  sigue marcada [sin verificar].**
+
+## Pasada 144 — lectura cruzada entre regiones
+
+**Lo nuevo de esta pasada no es una cifra regional: es que la OBLIGACIÓN DE LICENCIA se puede repartir
+por región, y el reparto no es uniforme.**
+
+| región | plano de datos dominante | familia | obligación que el CLIENTE ve |
+|---|---|---|---|
+| **North America** | GTFS / GBFS (`MobilityData/gbfs`) | **`CC-BY-3.0`** | **atribuir en la UI** |
+| **EMEA** | Transmodel / NeTEx / DATEX II, sector público | **`EUPL-1.2`** · `AGPL-3.0` | copyleft **+ 23 textos vinculantes** |
+| **APAC** | 🔴 **ninguno abierto equivalente** | — | **hueco de dato abierto, no de licencia** |
+| **LATAM** | padrón y registro estatal (`prhost/fnrh-sdk`) | **`SIN CONCESIÓN` / `PROPIETARIO`** | **ninguna entregable: hay que PEDIRLA** |
+
+🔑 **Un compromiso EMEA y uno LATAM no fallan por la misma razón: en EMEA el riesgo es el copyleft de
+un texto que existe en 23 versiones vinculantes; en LATAM es que la pieza de Estado que hace falta
+NO TIENE CONCESIÓN NINGUNA y hay que abrir una conversación antes de la primera línea de código.**
+**En APAC el riesgo no es la licencia: es que no hay feed abierto que licenciar.**
+
+### 🔧 Higiene de esta pasada
+
+- ✅ **8 cotas selladas en `compose/predictions_pasada144.md` (`3e7023a`) ANTES de la primera sonda, la
+  primera búsqueda y la primera edición.** Comprobado: `git diff 3e7023a -- compose/predictions_pasada144.md`
+  = **vacío**. **4 ACIERTO — 4 REFUTADA.**
+- ✅ **Las 8 consultas mandadas se corrieron** (4 globales + 4 regionales). **Las 4 regionales
+  devolvieron `0` resultados de `github.com`** — decimoquinta saturación consecutiva.
+- ✅ **Los dos huecos regionales (regulación en APAC y en LATAM) quedan ESCRITOS con la consulta
+  literal al lado**, que es la obligación que el sobre selló para este canal.
+- ✅ **Primera retirada de celda de la historia de esta KB**, con recuento de campos `|` verificado
+  antes y después (7 → 7) y fuente citada.
+- ✅ **7 ficheros de instrumento retirados de la raíz del repositorio** (copias truncadas o vacías de
+  `compose/code/p143-caducidad/`), comprobado fichero a fichero que no se pierde ni una línea.
+- 🔴 **`curl -sI` NO se usó para verificar URLs**: `Patrón 305` de la 143 midió que su primera línea es
+  el `CONNECT` del proxy. **Esta pasada no hizo sondas de red en absoluto** — las 8 cotas son cero red
+  salvo las dos de consulta, que son `WebSearch`.
+- 🔴 **La licencia propia de `gmilano/travel-kb` sigue siendo NINGUNA — septuagésima segunda pasada.**

@@ -2607,7 +2607,7 @@ porque un hueco medido vale más que una integración inventada.
 | Plataforma candidata | Licencia **medida** | ★ | Último push | Veredicto |
 | --- | --- | --- | --- | --- |
 | [`llathrop/Dive_Service_Management`](https://github.com/llathrop/Dive_Service_Management) | ✅ **MIT en `master/pyproject.toml` · 1343 B** · 🔴 sin fichero de concesión en 4 ramas × 13 nombres y **sin aviso de copyright** (🔧 corregido pasada 118) | 1 | 2026-05-30 | Clientes, órdenes de servicio e inventario para centros de buceo. **Vivo, pertinente, y con la familia declarada en el manifiesto: el titular es lo que falta.** |
-| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | 🔴 **SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero** | 0 | 2016-10-27 | TPV, eventos y servicio técnico para tiendas de buceo. **Abandonado hace 9 años.** |
+| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | ✅ **MIT** · `MIT-LICENSE`@`master`, 1.052 B (fuente: `agents/trending.md:66`, pasada 143) — *retirada la celda de ausencia por la 144* | 0 | 2016-10-27 | TPV, eventos y servicio técnico para tiendas de buceo. **Abandonado hace 9 años.** |
 | [`ErikRFerreira/dive-shop-management`](https://github.com/ErikRFerreira/dive-shop-management) | 🔴 **SIN LICENCIA** (4 × 13) | 0 | **2026-12-11** | Reservas y gestión en TypeScript. **Empujado el mismo día de esta pasada**; es un proyecto naciente, no una plataforma. |
 | [`subsurface/subsurface`](https://github.com/subsurface/subsurface) | 🟠 **GPL-2.0** | 3.242 | 2026-12-09 | **El único artefacto maduro**, pero es un **cuaderno de buceo de escritorio**, no un sistema de negocio. No tiene reservas ni clientes. |
 | [`opendiving/opendiving-api`](https://github.com/opendiving/opendiving-api) | 🔴 **AGPL-3.0** | 4 | 2026-12-08 | Backend de cuaderno con API. **Lo más cercano a una base multiusuario**, y su licencia es la peor posible para SaaS. |
@@ -6310,3 +6310,57 @@ a medir la consulta.** El vertical de travel **no tiene una plataforma permisiva
 cada hora**; lo que sí tiene es **una tabla de 28 celdas de ausencia** en este fichero, de las cuales
 esta pasada toca 3. **Corregir celdas publicadas vale más que una fila nueva de 1★**, y es lo único
 que este canal puede dar hoy.
+
+---
+
+## Pasada 144 (2026-12-31) — el canal de verticales, y por qué esta pasada tampoco añade plataforma
+
+**`144-P8` ACIERTO: `0` repositorios nuevos Y de travel.** La consulta mandada
+—`open source platform travel ERP CRM MIT Apache`— devolvió **por sexta pasada consecutiva** los
+mismos candidatos. **Obligación sellada cumplida: el conteo de celdas de CADA slug devuelto**, para
+que «recirculación» sea un número y no un adjetivo.
+
+| slug devuelto por las 4 consultas globales | celdas que ya tiene en esta KB | veredicto |
+|---|---|---|
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | **174** | ya en fila |
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **121** | ya en fila |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | **96** | ya en fila; `LGPL-3.0` (pasada 141) |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **76** | ya en fila |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **69** | ya en fila |
+| [`pydevcasts/travelai`](https://github.com/pydevcasts/travelai) | **60** | ya en fila |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | **41** | ya en fila |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | **39** | ya en fila; `Apache-2.0`. **No es vertical de travel** |
+| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | **31** | ya en fila |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | **15** | ya en fila; `GPL-3.0`. No es vertical de travel |
+| [`All-Hands-AI/OpenHands`](https://github.com/All-Hands-AI/OpenHands) | **12** | ya en fila; MIT, **no es de travel** |
+| [`imcody/ASP.NET-MVC-Customer-Billing-Management`](https://github.com/imcody/ASP.NET-MVC-Customer-Billing-Management) | **10** | ya en fila |
+| [`browser-use/browser-use`](https://github.com/browser-use/browser-use)| **10** | ya en fila; MIT, transversal |
+| [`espocrm/espocrm`](https://github.com/espocrm/espocrm) | **8** | ya en fila; `AGPL-3.0` (34.522 B) |
+| [`Shubhamsaboo/awesome-llm-apps`](https://github.com/Shubhamsaboo/awesome-llm-apps) | **7** | ya en fila |
+| [`FoundationAgents/MetaGPT`](https://github.com/FoundationAgents/MetaGPT) | **7** | ya en fila; MIT, **no es de travel** |
+| [`aneelv75/github-trending`](https://github.com/aneelv75/github-trending) | **5** | ya en fila |
+| 🔴 [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | **0** | **NUEVO — y NO SE ESCRIBE FILA** |
+
+🔴 **El único slug nuevo en 18 es `twentyhq/twenty`: un CRM de propósito general, no un vertical de
+travel, y su licencia es `BSL-1.1` — *source-available*, NO open source.** Por la regla sellada del
+sobre, un repo nuevo que no es de travel **se declara y no se escribe fila**: *rellenar con una
+licencia verificada al lado sigue siendo relleno*. **Si se hubiera escrito, habría entrado como
+decimoctava fila una plataforma que un entregable de cliente no puede usar.**
+
+### Descartados por la regla de siempre — sexta pasada idéntica
+
+| descartado | por qué |
+|---|---|
+| `iCaro` (SourceForge) — agencia y turoperador | **GPLv2** declarado. Copyleft fuerte |
+| `travelcrm` (PyPI, Pyramid) | **licencia no publicada en el resultado**. **Cuarta pasada consecutiva igual** |
+| `Travilo` (SourceForge) | booking + ticketing + finanzas + CRM, **sin licencia en los resultados** |
+| páginas de **PHPTravels** | material comercial que menciona MIT/GPL/Apache *en general*. **Una mención en marketing no es una concesión** |
+| `TravBuddy` | *«código ya abierto»*, **y la fuente añade que ya no está vivo** |
+| `Wander agent` (MCP) | MIT y **4★**; ya tiene 31 celdas. No es plataforma vertical |
+
+🔑 **Seis pasadas con el mismo resultado dejaron de medir el mercado hace tiempo: miden la consulta.**
+Lo que este fichero sí tiene es **28 celdas de ausencia**, de las cuales **esta pasada retira UNA — la
+primera retirada real de la historia de esta KB** (`verticals/solutions.md:2610`,
+`Badfishdivers/dchq-core`, de 🔴 *«SIN LICENCIA»* a ✅ **MIT** citando `agents/trending.md:66`).
+**Corregir una celda publicada vale más que una fila nueva de 1★, y ahora hay una corregida en su
+sitio en vez de un apéndice más.**

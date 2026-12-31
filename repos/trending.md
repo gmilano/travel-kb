@@ -13,6 +13,85 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 144: 🥇🥇 **El censo de 300 celdas de la 142 se reproduce EXACTO en su propio commit (`8758f8e`) y da 307 hoy — y las 8 que sobran las escribió la pasada 143, que es la que diagnosticó que estas celdas sobran**
+
+> **Cero red.** Medido sobre los tres entregables con celda (`agents/top.md`,
+> `repos/foundations.md`, `verticals/solutions.md`) en **ocho commits** del historial.
+
+### 1. 🥇🥇 El censo es correcto y aun así irreproducible: la trazabilidad commit a commit
+
+El sobre de la 144 selló *«las 300 celdas de `censo142.json`»* como población. El control de
+reproducción **FALLÓ a la primera: 307, no 300.** El instrumento no estaba roto — **el corpus se
+había movido debajo.**
+
+| commit | qué es | celdas | filas | slugs |
+|---|---|---|---|---|
+| `145d34f` | ingest de la **141** | **300** | **292** | 238 |
+| `3a0c004` | apéndice de la 141 | **300** | **292** | 238 |
+| **`8758f8e`** | **sello de la 142** ← *el censo se corrió aquí* | **🥇 300** | **🥇 292** | **🥇 238** |
+| `4f4438e` | ingest de la **142** | 299 | 291 | 238 |
+| `dc6711d` | marcador de la 142 | 299 | 291 | 238 |
+| `6b6c45f` | sello de la 143 | 299 | 291 | 238 |
+| **`07cfbeb`** | **ingest de la 143** | **🔴 307** | **🔴 299** | 238 |
+| `af768d0` | marcador de la 143 (HEAD) | 307 | 299 | 238 |
+
+🔑 **`censo142.json` reproduce al byte en el commit donde se corrió.** Lo que caduca no es el
+instrumento: es **la validez de un censo sobre un corpus APPEND-ONLY.** ⇒ `Patrón 308`.
+✅ **La 142 RETIRÓ una celda** (300 → 299): es la reparación de `noi-techpark/transmodel-api` que la
+143 se acreditó, y aquí aparece como un número en el historial, no como una afirmación.
+
+### 2. 🥇🥇🥇 Las 8 que la 143 añadió, nominales — y las 8 son filas de AUDITORÍA
+
+| celda nueva | fichero | qué es la fila |
+|---|---|---|
+| `michaelpersonal/trip-optimizer` | `agents/top.md:9832` | tabla de contradicción: cita `agents/top.md:1855` **MIT** vs `:6488` **SIN CONCESIÓN** |
+| `Y-66/Traveler` | `agents/top.md:9833` | ídem, cita `:7477` vs `:8196` |
+| `andya901/generic-ota-hotel-api-service` | `agents/top.md:9834` | ídem, cita `:8376` vs `verticals/solutions.md:4837` |
+| `moizkamran/ExcursioX` | `agents/top.md:9835` | ídem, cita `:334` vs `repos/foundations.md:9984` |
+| `Project-OSRM/osrm-backend` | `agents/top.md:9837` | ídem, cita `repos/foundations.md:5003` vs `:9467` |
+| `prhost/fnrh-sdk` | `agents/top.md:9838` | ídem, cita `:6415` **SIN CONCESIÓN** vs `repos/foundations.md:7228` **PROPIETARIO** |
+| `noi-techpark/transmodel-api` | `repos/foundations.md:6707` | cita `agents/top.md:9468` |
+| `Badfishdivers/dchq-core` | `verticals/solutions.md:6281` | cita `verticals/solutions.md:2610` |
+
+🔴 **Las 8 son filas que CITAN una celda de ausencia, no filas que afirmen una.** Para cualquier
+regex de ausencia la cita y la afirmación son **indistinguibles**: las dos contienen la cadena.
+🔑 **Una KB append-only que se audita a sí misma hace crecer la población que diagnostica, y crece
+exactamente cuando la diagnostica.** ⇒ `Patrón 307`. **La señal que las separa está en la propia
+fila: la cita trae una referencia `fichero.md:NNN`.** Medido sobre toda la población: **15 de 307
+celdas (5,0 %) son citas** — 6 en `agents/top.md`, 8 en `repos/foundations.md`, 1 en
+`verticals/solutions.md`. ⇒ `Receta P144-1`.
+
+### 3. 🥇🥇 Y 6 de las 8 «celdas de ausencia» de `MobilityData/gbfs` eran sus propias citas
+
+`clase143.json` atribuye **8 celdas de ausencia** a `MobilityData/gbfs` y **4** a
+`mgoberfield/GIFTs`. De esas, son filas de auditoría: **`repos/foundations.md:9723`, `:9729`,
+`:9766`, `:9771`** (gbfs) y **`:9724`, `:9728`** (GIFTs). **4 de 8 y 2 de 4.**
+🔑 **El slug con más «celdas de ausencia» de toda la clase B es el que más se había auditado a sí
+mismo**, y por eso encabezaba la lista. ✅ **Y queda resuelta la trampa que el sobre declaró**:
+`clase143.json` da `familias_ya_publicadas = []` para gbfs, pero con el vocabulario ANCHO
+(`Patrón 302`) la familia **sí** está publicada —`agents/top.md:8195`, `repos/foundations.md:328`,
+`:5260`, `:7164`: **`CC-BY-3.0`, `master/LICENSE`, 19.467 B**— así que la trampa **no se pisó**:
+el vocabulario heredado no la veía, no es que no existiera.
+
+### 4. 🔧 Higiene: 7 ficheros de instrumento sueltos en la raíz del repositorio, retirados
+
+La 143 dejó commiteados en la **raíz** `ctl.txt`, `ctl_res.txt`, `p2_barrido.txt`, `p2_hits.txt`,
+`p2_repos.txt`, `p2_tareas.txt` y `pob143.txt`. **Los siete son copias TRUNCADAS o VACÍAS** de
+ficheros que ya están completos en `compose/code/p143-caducidad/`:
+
+| fichero en la raíz | líneas en la raíz | líneas en `p143-caducidad/` |
+|---|---|---|
+| `p2_barrido.txt` | **1** | **1.180** |
+| `p2_tareas.txt` | **0** | **1.180** |
+| `pob143.txt` | **0** | **236** |
+| `p2_hits.txt` | **0** | **16** |
+| `p2_repos.txt` | **0** | **15** |
+| `ctl.txt` · `ctl_res.txt` | 5 · 5 | 5 · 5 (idénticos) |
+
+**Se retiran de la raíz. No se pierde ni una línea**, y queda comprobado fichero a fichero antes de
+borrar. 🔑 **El directorio por pasada existe precisamente para que el instrumento no viva en la
+raíz**; la 143 escribió en los dos sitios y publicó la copia peor.
+
 ## 2026-12-31 — pasada 143: 🥇🥇 **El vocabulario de familias de licencia que tres pasadas heredaron no contiene `CC0`, `CC-BY` ni `EUPL` — y en travel el plano fundacional NO es código, son feeds: 449 apariciones en celda que ningún instrumento de esta KB podía ver**
 
 > **Cero red.** Medido sobre los tres entregables con celda (`agents/top.md`,

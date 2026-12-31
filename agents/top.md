@@ -9882,3 +9882,68 @@ Controles: **3 de 4**. 🔑 **Un control positivo anclado en un DEFECTO caduca e
 arregla; un control debe anclarse en una ESTRUCTURA.** ⇒ `Patrón 303`. **El número se publica con el
 fallo declarado, no a pesar de él** — y el control negativo (`trip-optimizer`, que debía morir)
 **acertó**, que es lo que permite leer el 10 como un 10 y no como un artefacto.
+
+---
+
+## Pasada 144 (2026-12-31) — la obligación de PRODUCTO, puesta al lado del repo
+
+**`144-P4` REFUTADA: el sobre selló `0` filas que enuncien la obligación y son `33`.** La nominación 4
+afirmaba *«ninguna celda de esta KB lo dice»*; **es falso, y el denominador que la refutación obliga a
+publicar es el hallazgo.**
+
+| medida | valor |
+|---|---|
+| filas entregables que citan un repo de **familia con obligación de producto** | **352** |
+| de ellas, filas que **enuncian** la obligación | **33** (9,4 %) |
+| 🔴 **filas que traen la obligación y NO la dicen** | **319 (90,6 %)** |
+
+Reparto por fichero: `agents/top.md` **75** · `repos/foundations.md` **162** ·
+`verticals/solutions.md` **115**.
+
+### La tabla de obligaciones — lo que el CLIENTE ve, no lo que el código obliga
+
+| familia | filas | obligación de PRODUCTO | ¿entregable propietario de cliente? |
+|---|---|---|---|
+| **`AGPL-3.0`** | **148** | Entregar el código fuente **al usuario de red**: se dispara con el SaaS, no con la distribución | 🔴 **No**, salvo aislamiento por proceso/red |
+| **`CC-BY`** (3.0/4.0) | **69** | **Atribuir en la UI**: crédito visible + enlace a la licencia, en el producto | ✅ Sí, con crédito en pantalla |
+| **`EUPL-1.2`** | **50** | Copyleft; **las 23 versiones lingüísticas son igualmente vinculantes** | 🟠 Con cuidado: compatibilidad explícita |
+| **`OSL-3.0`** | **39** | Copyleft que se dispara por **External Deployment** (uso en red) | 🔴 **No** en el core; sí en módulo `AFL-3.0` |
+| **`MPL-2.0`** | **28** | Publicar la fuente de **cada fichero modificado** (no del producto) | ✅ Sí, aislando los ficheros tocados |
+| **`CC-BY-SA`** | **14** | Atribuir **y** licenciar la obra derivada bajo la **misma** licencia | 🔴 **No** para contenido derivado |
+| **`CC-BY-NC`** | **11** | 🔴 **No comercial** | 🔴 **Nunca** en un entregable de cliente |
+| **`ODbL`** | **6** | Compartir la **base de datos derivada** bajo ODbL + atribuir la fuente | 🔴 **No** si la BD se entrega |
+
+🔑 **`CC-BY` y `ODbL` son el plano de DATOS de travel (GTFS, GBFS, OSM) y su obligación no es sobre el
+código: es sobre la PANTALLA y sobre la BASE DERIVADA.** Un estudio que lee sólo la columna
+«licencia» entrega atribución incumplida sin haber tocado una línea de código copyleft.
+⇒ `Receta P144-2`.
+
+## Pasada 144 — `SIN CONCESIÓN` vs `PROPIETARIO`: la respuesta a una discrepancia entre industrias
+
+**`144-P5` ACIERTO: sellado `4`, medido `9`** (zona `[1,12]`). `travel` 143 los leía como **la misma
+respuesta**; `retail` 89 escribió que son **opuestas**. **Ninguna de las dos lo había medido.**
+
+Las 9 celdas donde los dos veredictos aparecen juntos: `agents/top.md:3097`, `:8932`, `:8985`,
+`:9838` · `repos/foundations.md:655`, `:799`, `:3164` · `verticals/solutions.md:1771`, `:1809`.
+🔴 **Una de las 9 es un falso positivo declarado:** `verticals/solutions.md:1809` dice *«Desplegable
+**sin licencia propietaria**»*, que significa lo **contrario** — la frontera por la derecha de
+`143-D5` tampoco cubría `propietaria`. **Son 8 reales de 9, y el veredicto no se mueve.**
+
+### La respuesta: sinónimos en el BLOQUEO, opuestos en la REMEDIACIÓN
+
+| pregunta del estudio | `SIN CONCESIÓN` (no hay fichero) | `PROPIETARIO` (hay EULA / «all rights reserved») |
+|---|---|---|
+| ¿se puede entregar al cliente hoy? | 🔴 **No** | 🔴 **No** |
+| base legal | **no hay concesión ⇒ todos los derechos reservados** | **concesión explícita que lo prohíbe** |
+| ¿se puede pedir licencia? | 🟠 **Incierto**: puede no haber proceso ni interlocutor | ✅ **Sí**: hay titular y, casi siempre, un canal comercial |
+| ¿puede cambiar solo? | ✅ **Sí**: a menudo es un olvido; un *issue* lo resuelve en días | 🔴 **No**: es una decisión deliberada |
+| ¿qué hace el estudio? | **abrir issue / contactar al autor** antes de descartar | **presupuestar la licencia o reemplazar** |
+
+🔑 **Las dos industrias tenían razón a medias: la decisión de BLOQUEO es idéntica (y por eso `travel`
+143 las leía como sinónimas) y la RUTA DE REMEDIACIÓN es opuesta (y por eso `retail` 89 las leía como
+opuestas).** ⇒ `Patrón 312`. **El conteo no contestaba la pregunta; la contestó la tabla de dos
+columnas que la obligación sellada exigía.**
+**Caso guía, el que abrió la discrepancia:** `prhost/fnrh-sdk` (SDK PHP de la API FNRH del
+**Ministério do Turismo de Brasil**, `agents/top.md:6415` **SIN CONCESIÓN** · `repos/foundations.md:7228`
+**PROPIETARIO**). **Es un SDK de una API oficial del Estado brasileño: hay interlocutor, luego la ruta
+es «pedir», no «reemplazar».**
