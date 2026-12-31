@@ -12,7 +12,8 @@ DELIV = ["agents/top.md","agents/trending.md","repos/foundations.md","repos/tren
 pat_con = re.compile(r'https://github\.com/([A-Za-z0-9][A-Za-z0-9._-]*)/([A-Za-z0-9][A-Za-z0-9._-]*)')
 pat_tod = re.compile(r'(?:https?://)?\bgithub\.com/([A-Za-z0-9][A-Za-z0-9._-]*)/([A-Za-z0-9][A-Za-z0-9._-]*)')
 BAD = {"apps","sponsors","features","topics","orgs","about","settings","marketplace"}
-PLANTILLA = {"owner/repo","user/repo","org/repo","owner/name","usuario/repo"}
+PLANTILLA = {"owner/repo","user/repo","org/repo","owner/name","usuario/repo",
+             "x/y","X/Y","dueño/repo"}   # 156-D9: la plantilla la introdujo ESTA pasada
 AUT = {}
 for ln in open("compose/code/p155-caja-y-cabecera/caja155.tsv", encoding="utf-8"):
     c = ln.rstrip("\n").split("\t")

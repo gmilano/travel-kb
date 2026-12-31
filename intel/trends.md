@@ -30977,7 +30977,7 @@ propiedad del canal de búsqueda, no del hemisferio.** Es la decimosexta saturac
 > red. **6 cotas: 1 ACIERTO · 1 PARTIDA · 4 REFUTADA.** 🔑 **Y el valor de la pasada está en tres de las
 > cuatro refutaciones**, no en el acierto.
 
-### 34. 🥇🥇🥇 La ceguera de formato: `https://github.com/x/y` y `` `github.com/x/y` `` son el mismo repositorio
+### 34. 🥇🥇🥇 La ceguera de formato: `https://github.com/‹dueño›/‹repo›` y `` `github.com/‹dueño›/‹repo›` `` son el mismo repositorio
 
 `155-D2` publicó **«18 slugs que ningún entregable de esta KB publica»**. Los **18 están publicados**, en
 `repos/foundations.md`, con fila completa de licencia, bytes, `sha` y ruta. El censo —el de la 154, el de

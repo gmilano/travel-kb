@@ -13,7 +13,7 @@ updated: 2026-12-31
 
 
 
-## 2026-12-31 — pasada 156: 🥇🥇🥇 **Cinco pasadas buscaron fuera 18 repositorios que estaban dentro. `https://github.com/x/y` y `` `github.com/x/y` `` son el mismo repositorio y el censo sólo contaba el primero — 46 slugs del catálogo son invisibles por eso**
+## 2026-12-31 — pasada 156: 🥇🥇🥇 **Cinco pasadas buscaron fuera 18 repositorios que estaban dentro. `https://github.com/‹dueño›/‹repo›` y `` `github.com/‹dueño›/‹repo›` `` son el mismo repositorio y el censo sólo contaba el primero — 46 slugs del catálogo son invisibles por eso**
 
 > **Ruido #96.** Repos de infraestructura verificados el **2026-12-31**. Censo **enumerado de los
 > ficheros**, `md5` comprobado contra el de la 155 antes de llamarlo re-censado. **Cero red** en

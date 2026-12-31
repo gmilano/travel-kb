@@ -20,7 +20,7 @@ refutada de `P1`**: `P2` devolvió el diagnóstico de `retail` REFUTADO (y por e
 con controles vivos una generalización que llevaba una pasada en reserva, y `P6` **se refutó a sí misma**.
 🔴 **El único ACIERTO (`P5`) es el que menos enseña: lleva diecisiete pasadas midiendo lo mismo.**
 
-## Ocho defectos, y dos de ellos son acusaciones mías contra un tercero
+## Nueve defectos, dos son acusaciones mías contra un tercero y el último lo introduje AL DOCUMENTAR LOS OTROS
 
 - **`156-D1`** 🥇🥇🥇 **DECLARADO EN EL SOBRE, PRE-SELLO, CERO RED.** La nominación 8 de la 155 está
   marcada `✅ CERRADA` con la frase *«Esta pasada lo corrige a 95 en el commit de rotación. **Era una
@@ -62,6 +62,18 @@ con controles vivos una generalización que llevaba una pasada en reserva, y `P6
   que **no renderizan como tabla**. **PRE-EXISTENTES, fuera de mis hunks** (verificado con
   `git diff --unified=0`). Se anotan porque un compilador que lea filas de tabla **no verá esas filas**.
 
+- **`156-D9`** 🥇🥇 **CORRECCIÓN DENTRO DE LA PASADA.** Al redactar `Patrón 372` escribí el ejemplo
+  `` `https://github.com/x/y` `` en **cuatro entregables**, y **`x/y` tiene la forma exacta de un slug**:
+  el censo lo cuenta como entidad y no estaba en el conjunto `PLANTILLA`. 🔑 **Es la trampa que esta misma
+  pasada documenta, introducida por el párrafo que la documenta** — `155-D2` encontró `owner/repo` dentro
+  de un censo publicado y su propio aviso la nombraba sin limpiarla; yo añadí una nueva **mientras
+  explicaba esa**. **Lo cazó la verificación final de URLs, no la redacción.** Arreglado con
+  `‹dueño›/‹repo›`, que **no puede casar `[A-Za-z0-9]`**, y `PLANTILLA` ampliada en el instrumento para
+  que la 157 no lo herede. **Comprobación tras el arreglo: 0 plantillas contables nuevas en los ocho.**
+  🔴 **Y la lección general: un ejemplo dentro de la prosa de una KB NO es prosa — es dato, porque el
+  compilador no distingue.** ⇒ es `89-D7` de `retail` y `155-D3`, cuarta reaparición, ahora en la
+  REDACCIÓN en vez de en el instrumento.
+
 ## Huecos abiertos
 
 - **`156-G1`** 🔴 **La KB sigue publicando cifras de censo calculadas con el instrumento roto**, entre
@@ -100,7 +112,8 @@ con controles vivos una generalización que llevaba una pasada en reserva, y `P6
 - **Sondas de red:** 74 (`156-P3`) + ~36 (`156-P2`) + ~30 (candidatos y grafías de OTAIP) + 6 (controles)
   ≈ **146**. **Tope sellado: 150. No se rebasó.**
 - **CERO RED:** `156-P1` entera (8 entregables, 1.084 slugs heredados, 25 clasificados) y `156-D1`.
-- **Patrones nuevos:** **372–375** (4). **Recetas:** `P156-1..3`. **Defectos:** 8. **Huecos:** 4 nuevos.
+- **Patrones nuevos:** **372–375** (4). **Recetas:** `P156-1..3`. **Defectos:** **9** (el 9.º,
+  introducido y corregido dentro de la pasada). **Huecos:** 4 nuevos.
 - **Filas nuevas publicadas: 1** (`trainline-eu/stations`, en `agents/top.md`, `repos/foundations.md` y
   `verticals/solutions.md`), de **8** candidatos; **7 rechazos declarados con su motivo**, seis de ellos
   por **estar ya publicados o no ser del vertical**. 🔑 **Una fila real gana a siete de relleno.**

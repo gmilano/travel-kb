@@ -20545,7 +20545,7 @@ la frase *«reproducible y no heredado»*).
    ¿sólo filas de tabla?), qué se descuenta (owners reservados, `.git`, plantillas) y **con qué autoridad
    se pliega la caja** (un fichero de grafías verificadas, nunca TitleCase adivinado — `155-D4`).
 2. **Enumerar del fichero y comparar `md5` con el censo anterior ANTES de escribir «re-censado».**
-3. **`grep` el objeto por su forma MÁS CORTA** (aquí `github.com/x/y` sin esquema) y comparar con el
+3. **`grep` el objeto por su forma MÁS CORTA** (aquí `github.com/‹dueño›/‹repo›` sin esquema) y comparar con el
    recuento del instrumento. **La diferencia es la ceguera de formato** (`Patrón 372`).
 4. **Clasificar la diferencia en clases EXHAUSTIVAS con fichero y línea**, o con el comando que demuestra
    la ausencia. Clases usadas: `PUBLICADO_SIN_ESQUEMA`, `VIVE_EN_OTRO_FICHERO`, `SIGUE_EN_FUNDACIONAL`,

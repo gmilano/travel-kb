@@ -11356,7 +11356,7 @@ raíz + badge del README + `LICENSES/` de REUSE + 6 ficheros de empaquetado + 24
 **más ejecutada, no menos**. ⇒ `Patrón 371`: **un cuerpo de licencia más corto que el canónico puede ser
 el canónico ya aplicado; antes de llamarlo modificado hay que mirar QUÉ falta.**
 
-## Pasada 156 (2026-12-31) — 🥇🥇🥇 **El censo fundacional no tenía 18 ausencias: tenía UNA ceguera de formato. `https://github.com/x/y` y `` `github.com/x/y` `` son el mismo repositorio y el instrumento sólo contaba el primero**
+## Pasada 156 (2026-12-31) — 🥇🥇🥇 **El censo fundacional no tenía 18 ausencias: tenía UNA ceguera de formato. `https://github.com/‹dueño›/‹repo›` y `` `github.com/‹dueño›/‹repo›` `` son el mismo repositorio y el instrumento sólo contaba el primero**
 
 > **Ruido #96.** Censo **re-enumerado DE LOS FICHEROS** con la regla de pertenencia escrita en el sobre
 > `4d1eb5c` **antes** de enumerar. **Cero red** en toda la medición de `156-P1`.
