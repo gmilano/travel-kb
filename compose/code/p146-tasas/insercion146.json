@@ -1,0 +1,72 @@
+{
+ "controles": [
+  {
+   "fichero": "agents/top.md",
+   "modo": "APPEND",
+   "lineas_antes": 10169,
+   "lineas_despues": 10215,
+   "ganadas": 46,
+   "ok": true
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "modo": "APPEND",
+   "lineas_antes": 10629,
+   "lineas_despues": 10688,
+   "ganadas": 59,
+   "ok": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "modo": "APPEND",
+   "lineas_antes": 6416,
+   "lineas_despues": 6454,
+   "ganadas": 38,
+   "ok": true
+  },
+  {
+   "fichero": "intel/market.md",
+   "modo": "APPEND",
+   "lineas_antes": 30642,
+   "lineas_despues": 30770,
+   "ganadas": 128,
+   "ok": true
+  },
+  {
+   "fichero": "intel/trends.md",
+   "modo": "APPEND",
+   "lineas_antes": 29417,
+   "lineas_despues": 29586,
+   "ganadas": 169,
+   "ok": true
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "modo": "APPEND",
+   "lineas_antes": 18551,
+   "lineas_despues": 18689,
+   "ganadas": 138,
+   "ok": true
+  },
+  {
+   "fichero": "agents/trending.md",
+   "modo": "PREPEND@17",
+   "lineas_antes": 8546,
+   "lineas_despues": 8595,
+   "ganadas": 49,
+   "destino_era_la_145": true,
+   "destino": "## 2026-12-31 — pasada 145: 🥇🥇🥇 **El par «161 slugs / 200 celdas» que la nominac",
+   "ok": true
+  },
+  {
+   "fichero": "repos/trending.md",
+   "modo": "PREPEND@16",
+   "lineas_antes": 9286,
+   "lineas_despues": 9364,
+   "ganadas": 78,
+   "destino_era_la_145": true,
+   "destino": "## 2026-12-31 — pasada 145: 🥇🥇 **Las ocho mitades de los cuatro pares partidos, ",
+   "ok": true
+  }
+ ]
+}

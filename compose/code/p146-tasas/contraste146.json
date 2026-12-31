@@ -1,0 +1,683 @@
+{
+ "n": 26,
+ "veredictos": {
+  "CONFIRMA": 17,
+  "LA CELDA NO DECLARA FAMILIA": 9
+ },
+ "filas": [
+  {
+   "slug": "Aryan-Jhaveri/mcp-statcan",
+   "familia_leida": "MIT",
+   "ruta": "main/LICENSE",
+   "bytes": 1070,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "MIT"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:5566",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| **StatCan MCP** | [`Aryan-Jhaveri/mcp-statcan`](https://github.com/Aryan-Jhaveri/mcp-statcan) | 8 | MIT (insignia) | ⚠️ no leído | 7.000+ tablas de Statistics Canada | North America |"
+    }
+   ]
+  },
+  {
+   "slug": "ClickHouse/adsb.exposed",
+   "familia_leida": "CC (por cuerpo)",
+   "ruta": "main/LICENSE",
+   "bytes": 16696,
+   "celdas": 4,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:9134",
+     "declara": [],
+     "dice_no_leida": false,
+     "texto": "| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | `main/LICENSE` (16.696 B) | *Creative Commons Attribution-**NonCommercial**-ShareAlike 4.0* | «concede», familia **sin nombr"
+    },
+    {
+     "ref": "agents/top.md:9178",
+     "declara": [],
+     "dice_no_leida": false,
+     "texto": "| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) `main/LICENSE` | *Creative Commons Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», **sin nombre** | *"
+    },
+    {
+     "ref": "repos/foundations.md:5641",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | **475** | insignia `NOASSERTION` (blob **no leído**, hueco declarado) | JavaScript | `main` | visualización y analítica de A"
+    },
+    {
+     "ref": "repos/foundations.md:9770",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| `repos/foundations.md:5640` | [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | `NOASSERTION` | **None** | `LICENSE@main` |"
+    }
+   ]
+  },
+  {
+   "slug": "KDE/itinerary",
+   "familia_leida": "Apache-2.0 + CC0-1.0 + BSD-3-Clause (REUSE)",
+   "ruta": "master/LICENSES/ + REUSE.toml",
+   "bytes": 0,
+   "celdas": 2,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:5170",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [KDE/itinerary](https://github.com/KDE/itinerary) | **El consumidor de referencia**: aplicación de itinerario y pases de embarque, no clonada en esta pasada | — | badge `NOASSERTION`, **no leída por"
+    },
+    {
+     "ref": "verticals/solutions.md:2999",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [KDE/itinerary](https://github.com/KDE/itinerary) | badge `NOASSERTION`, **no leída por bytes** | ✅ resuelve | 🥇 **El consumidor vertical del plano**: gestiona itinerario *y* pases de embarque. Es e"
+    }
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs-json-schema",
+   "familia_leida": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11358,
+   "celdas": 2,
+   "declara_en_celdas": [
+    "Apache-2.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:5262",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [MobilityData/gbfs-json-schema](https://github.com/MobilityData/gbfs-json-schema) | **Apache-2.0**, 11.358 B `cfc7749b96f6` | 33 | **9 versiones de esquema** + `testFixtures` + bindings Go/Java/Rust"
+    },
+    {
+     "ref": "repos/foundations.md:5553",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [`MobilityData/gbfs-json-schema`](https://github.com/MobilityData/gbfs-json-schema) | esquemas JSON de validación por versión de GBFS | insignia no leída | `master` | ✅ |"
+    }
+   ]
+  },
+  {
+   "slug": "OFA-Sys/Chinese-CLIP",
+   "familia_leida": "MIT",
+   "ruta": "master/MIT-LICENSE.txt",
+   "bytes": 1264,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "MIT"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:3767",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [OFA-Sys/Chinese-CLIP](https://github.com/OFA-Sys/Chinese-CLIP) | **MIT** (por API; **no leído por bytes — se dice**) | **6.065** | — | El mismo problema cuando la denuncia se escribe en chino | Sí,"
+    }
+   ]
+  },
+  {
+   "slug": "ano-kuhanathan/eurostat-mcp",
+   "familia_leida": "MIT",
+   "ruta": "main/LICENSE",
+   "bytes": 1056,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "MIT"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:5564",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| **Eurostat MCP** | [`ano-kuhanathan/eurostat-mcp`](https://github.com/ano-kuhanathan/eurostat-mcp) | 11 | MIT (insignia) | ⚠️ no leído | acceso al catálogo de Eurostat, **donde vive `tour_occ_*`** |"
+    }
+   ]
+  },
+  {
+   "slug": "apache/ofbiz",
+   "familia_leida": "Apache-2.0",
+   "ruta": "trunk/LICENSE",
+   "bytes": 13759,
+   "celdas": 3,
+   "declara_en_celdas": [
+    "Apache-2.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "verticals/solutions.md:4247",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| **Apache OFBiz** | [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | **Apache-2.0** — `trunk:LICENSE`, 13.759 B | ✅ **SÍ** | El único ERP permisivo del listado. No es de viaje: hay que constru"
+    },
+    {
+     "ref": "verticals/solutions.md:5920",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`apache/ofbiz`](https://github.com/apache/ofbiz) | ERP completo, módulos de reserva y facturación | Apache-2.0 — ⚠️ **declarada por terceros, fichero NO leído** (no está en el corpus) | ✅ probable,"
+    },
+    {
+     "ref": "verticals/solutions.md:6296",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`apache/ofbiz`](https://github.com/apache/ofbiz) | **36** | ya en fila; `Apache-2.0`. **No es vertical de travel** |"
+    }
+   ]
+  },
+  {
+   "slug": "caiyunapp/mcp-caiyun-weather",
+   "familia_leida": "MIT",
+   "ruta": "main/LICENSE",
+   "bytes": 1099,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "MIT"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:5060",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": true,
+     "texto": "| `mcp-caiyun-weather` — proveedor APAC | https://github.com/caiyunapp/mcp-caiyun-weather | MIT (no leída por bytes) | 49 | Caiyun (CN) | — | — |"
+    }
+   ]
+  },
+  {
+   "slug": "camunda/camunda",
+   "familia_leida": "Camunda License 1.0 (FUENTE DISPONIBLE) + partes Apache-2.0",
+   "ruta": "README -> licenses/",
+   "bytes": 0,
+   "celdas": 2,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:2514",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [camunda/camunda](https://github.com/camunda/camunda) | `spdx = null` — **sin medir** | 4.371 | 2026-12-03 | BPMN para el flujo de adjudicación | **Sin determinar; no usar hasta leerla** |"
+    },
+    {
+     "ref": "verticals/solutions.md:1254",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [camunda/camunda](https://github.com/camunda/camunda) | `spdx = null`, **no leída** | 4.371 | BPMN del flujo de adjudicación y escalamiento al regulador | Licencia sin determinar: no usar hasta leer"
+    }
+   ]
+  },
+  {
+   "slug": "cquest/aixmParser",
+   "familia_leida": "WTFPL-2.0",
+   "ruta": "master/LICENSE.txt",
+   "bytes": 484,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "WTFPL"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:4924",
+     "declara": [
+      "WTFPL"
+     ],
+     "dice_no_leida": true,
+     "texto": "| [cquest/aixmParser](https://github.com/cquest/aixmParser) | ⚠️ **WTFPL — POR BADGE, NO POR BYTES** (única fila de la tabla no leída por `cat-file`; se declara así en vez de igualarla a las demás) | "
+    }
+   ]
+  },
+  {
+   "slug": "cyanheads/eurostat-mcp-server",
+   "familia_leida": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11317,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "Apache-2.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:5565",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| **Eurostat MCP Server** | [`cyanheads/eurostat-mcp-server`](https://github.com/cyanheads/eurostat-mcp-server) | 11 | Apache-2.0 (insignia) | ⚠️ no leído | busca y consulta el catálogo de Eurostat (e"
+    }
+   ]
+  },
+  {
+   "slug": "cyanheads/imf-mcp-server",
+   "familia_leida": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11317,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "Apache-2.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:5568",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| **IMF MCP** | [`cyanheads/imf-mcp-server`](https://github.com/cyanheads/imf-mcp-server) | 5 | Apache-2.0 (insignia) | ⚠️ no leído | **SDMX 3.0** del FMI, cientos de flujos en 190 países | Global |"
+    }
+   ]
+  },
+  {
+   "slug": "cyanheads/oecd-mcp-server",
+   "familia_leida": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 11317,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "Apache-2.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:5567",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| **OECD MCP** | [`cyanheads/oecd-mcp-server`](https://github.com/cyanheads/oecd-mcp-server) | 5 | Apache-2.0 (insignia) | ⚠️ no leído | 1.500+ conjuntos de la OCDE | Global |"
+    }
+   ]
+  },
+  {
+   "slug": "darkrei08/cron-alloggiati-web",
+   "familia_leida": "AGPL-3.0",
+   "ruta": "dev/LICENSE",
+   "bytes": 34523,
+   "celdas": 2,
+   "declara_en_celdas": [
+    "AGPL-3.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "verticals/solutions.md:3873",
+     "declara": [
+      "AGPL-3.0"
+     ],
+     "dice_no_leida": true,
+     "texto": "| [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) *(6 repos)* | 🔴 **AGPL-3.0** *(por la API; no leída al cuerpo esta pasada)* | **Archivo y recuperación autorizada "
+    },
+    {
+     "ref": "verticals/solutions.md:3893",
+     "declara": [
+      "AGPL-3.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) *(6 repos)* | 🔴 **AGPL-3.0** *(por la API)* | Archivo y recuperación de recibos de Alloggiati: flujo completo | 🔴 "
+    }
+   ]
+  },
+  {
+   "slug": "gmb-eudi/go-eudi-rpcert",
+   "familia_leida": "MIT",
+   "ruta": "develop/LICENSE",
+   "bytes": 1083,
+   "celdas": 2,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:6068",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [gmb-eudi/go-eudi-rpcert](https://github.com/gmb-eudi/go-eudi-rpcert) | (no leída esta pasada) | — | — | Paquete Go de certificados de parte usuaria | Sí — cliente en Go |"
+    },
+    {
+     "ref": "repos/foundations.md:6246",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [gmb-eudi/go-eudi-rpcert](https://github.com/gmb-eudi/go-eudi-rpcert) | ⚠️ **no leída esta pasada** | — | — | Paquete Go de certificados de parte usuaria |"
+    }
+   ]
+  },
+  {
+   "slug": "google/transit",
+   "familia_leida": "Apache-2.0",
+   "ruta": "master/LICENSE",
+   "bytes": 11328,
+   "celdas": 1,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:5555",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [`google/transit`](https://github.com/google/transit) | la especificación GTFS (estático y realtime), el otro suelo del vertical | insignia no leída | `master` | ✅ |"
+    }
+   ]
+  },
+  {
+   "slug": "hove-io/navitia",
+   "familia_leida": "AGPL-3.0",
+   "ruta": "dev/COPYING",
+   "bytes": 34520,
+   "celdas": 10,
+   "declara_en_celdas": [
+    "AGPL-3.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:9867",
+     "declara": [
+      "AGPL-3.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`hove-io/navitia`](https://github.com/hove-io/navitia) | `AGPL-3.0` · `NO LEÍDO` *(muere al retirar `no leído`)* |"
+    },
+    {
+     "ref": "repos/foundations.md:396",
+     "declara": [
+      "AGPL-3.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [hove-io/navitia](https://github.com/hove-io/navitia) | **AGPL-3.0** (`COPYING`, 34520B) | 456 | 2026-11-10 | Motor de planificación multimodal de grado operador (el que corre Île-de-France Mobilité"
+    },
+    {
+     "ref": "repos/foundations.md:5566",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [`hove-io/navitia`](https://github.com/hove-io/navitia) | — | no leída | no leído | `dev` | ⚠️ histórico AGPL — **léase el blob antes de prometer nada** |"
+    },
+    {
+     "ref": "repos/foundations.md:5619",
+     "declara": [
+      "AGPL-3.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`hove-io/navitia`](https://github.com/hove-io/navitia) | **457** | 🔴 **AGPL-3.0** | Python | ⚠️ **`dev`** | plataforma de movilidad completa; **AGPL ⇒ se despliega como servicio, no se embebe** |"
+    }
+   ]
+  },
+  {
+   "slug": "kat-djc/aphis-inspection-citations-flags",
+   "familia_leida": "MIT (codigo) + CC-BY-SA-4.0 (datos) + dominio publico (informes)",
+   "ruta": "README",
+   "bytes": 0,
+   "celdas": 1,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:6374",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [`kat-djc/aphis-inspection-citations-flags`](https://github.com/kat-djc/aphis-inspection-citations-flags) | 2 | **NONE** (insignia; no leída por canal `git`) | — | 2026-12-14 | citaciones del APHIS "
+    }
+   ]
+  },
+  {
+   "slug": "krayin/laravel-crm",
+   "familia_leida": "MIT",
+   "ruta": "2.2/LICENSE",
+   "bytes": 1078,
+   "celdas": 8,
+   "declara_en_celdas": [
+    "MIT"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:9261",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | 24.467 | 2026-12-28 | MIT | **MIT** ✅ `LICENSE@master` | **sí** |"
+    },
+    {
+     "ref": "repos/foundations.md:9234",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | **MIT** (`LICENSE`, **1.078 B**, `sha12 a76aa4a4405c`) | **24.465** | 2026-12-28 | CRM Laravel permisivo, el de licencia más limpia del "
+    },
+    {
+     "ref": "verticals/solutions.md:5160",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| Krayin | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | `MIT` | ✅ **`MIT`** — `master:LICENSE`, 1.078 B | ✅ correcta |"
+    },
+    {
+     "ref": "verticals/solutions.md:5627",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| **Krayin CRM** | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | **MIT** (`LICENSE` 1.078 B) | **24.465** | PHP/Laravel, MySQL | CRM de agencia de viajes sin condición de copyleft. *"
+    }
+   ]
+  },
+  {
+   "slug": "lob3l/DatiAlloggiatiWeb",
+   "familia_leida": "NADA EN NINGUN CANAL",
+   "ruta": "-",
+   "bytes": 0,
+   "celdas": 1,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "verticals/solutions.md:3874",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [`lob3l/DatiAlloggiatiWeb`](https://github.com/lob3l/DatiAlloggiatiWeb) | *(no leída)* | **Los datos de referencia de AlloggiatiWeb en JSON** | Mantenimiento: es una foto fechada, no un servicio |"
+    }
+   ]
+  },
+  {
+   "slug": "markchweya/sdmx-data-mcp",
+   "familia_leida": "Apache-2.0",
+   "ruta": "main/LICENSE",
+   "bytes": 880,
+   "celdas": 2,
+   "declara_en_celdas": [
+    "Apache-2.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:5570",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| **SDMX Data MCP** | [`markchweya/sdmx-data-mcp`](https://github.com/markchweya/sdmx-data-mcp) | 3 | `NOASSERTION` | ⚠️ no leído | descubre y recupera estadística oficial de **cualquier** servicio SD"
+    },
+    {
+     "ref": "agents/top.md:9589",
+     "declara": [
+      "Apache-2.0"
+     ],
+     "dice_no_leida": true,
+     "texto": "| [`markchweya/sdmx-data-mcp`](https://github.com/markchweya/sdmx-data-mcp) | **`PARAFRASIS`** (no `TITULO`, no `CABECERA`) | ✅ **Apache-2.0** — *«licensed under the Apache License, Version 2.0»*, cue"
+    }
+   ]
+  },
+  {
+   "slug": "melodyne/laf-server",
+   "familia_leida": "NADA EN NINGUN CANAL",
+   "ruta": "-",
+   "bytes": 0,
+   "celdas": 1,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:3621",
+     "declara": [],
+     "dice_no_leida": false,
+     "texto": "| **laf-server** | [melodyne/laf-server](https://github.com/melodyne/laf-server) | ⛔ **NONE** (vía API; no leído por bytes) | El más estrellado genuinamente on-plane en chino. Modela `认领打赏` — **reclam"
+    }
+   ]
+  },
+  {
+   "slug": "nabeelio/phpvms",
+   "familia_leida": "BSD-3-Clause",
+   "ruta": "main/LICENSE",
+   "bytes": 1508,
+   "celdas": 1,
+   "declara_en_celdas": [],
+   "veredicto": "LA CELDA NO DECLARA FAMILIA",
+   "detalle": [
+    {
+     "ref": "verticals/solutions.md:3024",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [nabeelio/phpvms](https://github.com/nabeelio/phpvms) | badge de la API, **no leída por bytes** | ✅ `ls-remote` → `main` | **Gestión completa de aerolínea** (rutas, flota, tripulación, vuelos). El e"
+    }
+   ]
+  },
+  {
+   "slug": "openscope/openscope",
+   "familia_leida": "MIT",
+   "ruta": "develop/LICENSE.md",
+   "bytes": 1184,
+   "celdas": 5,
+   "declara_en_celdas": [
+    "MIT"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:2241",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": true,
+     "texto": "| [openscope/openscope](https://github.com/openscope/openscope) | **847** (224f) | **MIT en sustancia**, `NOASSERTION` en GitHub (`LICENSE.md`, 1.184 B, sha256 `8747989c477b`) | **2023-01-18** | 2026-"
+    },
+    {
+     "ref": "repos/foundations.md:9706",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": true,
+     "texto": "| `agents/top.md:2241` | [`openscope/openscope`](https://github.com/openscope/openscope) | `NOASSERTION` | **MIT** | `LICENSE.md@master` |"
+    },
+    {
+     "ref": "repos/foundations.md:9784",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": true,
+     "texto": "| `repos/trending.md:7066` ⚠`movida` | [`openscope/openscope`](https://github.com/openscope/openscope) | `NOASSERTION` | **MIT** | `LICENSE.md@master` |"
+    },
+    {
+     "ref": "repos/foundations.md:9992",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`openscope/openscope`](https://github.com/openscope/openscope) | `develop` | `MIT` | `MIT` | ✅ confirma |"
+    }
+   ]
+  },
+  {
+   "slug": "opentraveldata/opentraveldata",
+   "familia_leida": "CC-BY-4.0 (DATO)",
+   "ruta": "README",
+   "bytes": 0,
+   "celdas": 6,
+   "declara_en_celdas": [
+    "CC-BY-4.0"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "repos/foundations.md:5395",
+     "declara": [
+      "CC-BY-4.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) | **CC-BY-4.0** | 🔴 **NO hay `LICENSE`** — está en el `# Licensing` del README; **la insignia dice `NONE`** | 301 | "
+    },
+    {
+     "ref": "repos/foundations.md:5427",
+     "declara": [
+      "CC-BY-4.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | **301** | 🔴 `NONE` | **CC-BY-4.0, declarada SÓLO en el README** (`R66-5`) | **Vivo y diario**: `HEAD` `d8d1ca110"
+    },
+    {
+     "ref": "repos/foundations.md:5479",
+     "declara": [
+      "CC-BY-4.0"
+     ],
+     "dice_no_leida": false,
+     "texto": "| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | 301 | 🔴 `NONE` | **CC-BY-4.0** | README, `# Licensing` ⚖️ Obligación de producto: **atribuir en la interfaz del "
+    },
+    {
+     "ref": "repos/foundations.md:5556",
+     "declara": [],
+     "dice_no_leida": true,
+     "texto": "| [`opentraveldata/opentraveldata`](https://github.com/opentraveldata/opentraveldata) | padrón POR de referencia aeroportuaria, **⛔ ya medido en las pasadas 67 y 68** | insignia no leída | `master` | "
+    }
+   ]
+  },
+  {
+   "slug": "stayingapi/airbnb-api",
+   "familia_leida": "MIT",
+   "ruta": "main/LICENSE",
+   "bytes": 1067,
+   "celdas": 1,
+   "declara_en_celdas": [
+    "MIT"
+   ],
+   "veredicto": "CONFIRMA",
+   "detalle": [
+    {
+     "ref": "agents/top.md:1046",
+     "declara": [
+      "MIT"
+     ],
+     "dice_no_leida": true,
+     "texto": "| Airbnb API (StayingAPI) | [`stayingapi/airbnb-api`](https://github.com/stayingapi/airbnb-api) | MIT — ⚠️ **declarada por la API de GitHub, no leída del archivo** en esta pasada | 4★ | push 2026-07-2"
+    }
+   ]
+  }
+ ]
+}

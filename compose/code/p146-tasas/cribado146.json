@@ -1,0 +1,315 @@
+{
+ "n_entrada": 24,
+ "falla_cordura": 3,
+ "sin_contexto_licencia": 20,
+ "con_contaminante": 6,
+ "contaminantes_por_tipo": {
+  "bytes": 2,
+  "escala_de_mapa": 1,
+  "cubo_de_estrellas": 1,
+  "ciudades": 2
+ },
+ "sobreviven": 2,
+ "supervivientes": [
+  {
+   "ref": "intel/trends.md:28783",
+   "num": "15",
+   "den": "238",
+   "pct": 6.3,
+   "pasa_cordura": true,
+   "contexto_licencia": true,
+   "contaminantes": [],
+   "sobrevive": true,
+   "texto": "concesión»*: **15 de 238**, dentro de `[8,40]`. **Acierto limpio y casi vacío.**"
+  },
+  {
+   "ref": "intel/trends.md:29019",
+   "num": "77",
+   "den": "238",
+   "pct": 32.4,
+   "pasa_cordura": true,
+   "contexto_licencia": true,
+   "contaminantes": [],
+   "sobrevive": true,
+   "texto": "### 1. 🥇🥇🥇 `144-P1` REFUTADA en 200 — y 77 de 238 slugs no tienen ni una celda que afirme su ausencia"
+  }
+ ],
+ "todas": [
+  {
+   "ref": "agents/top.md:2597",
+   "num": "1.610",
+   "den": "200",
+   "pct": 805.0,
+   "pasa_cordura": false,
+   "contexto_licencia": true,
+   "contaminantes": [
+    "bytes"
+   ],
+   "sobrevive": false,
+   "texto": "| DarkPatternGuard | [`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) | **MIT**, 1.087 B, sha256 `7c206c3a11d2` | n/d (422) | n/d (422) | Fork del corpus `ec-darkpattern`: 2.0"
+  },
+  {
+   "ref": "agents/top.md:2878",
+   "num": "1",
+   "den": "200",
+   "pct": 0.5,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [
+    "escala_de_mapa"
+   ],
+   "sobrevive": false,
+   "texto": "**escala** (1/200, etc.) del texto, recorta los símbolos de la **tabla de leyenda** como plantillas,"
+  },
+  {
+   "ref": "repos/foundations.md:2708",
+   "num": "150",
+   "den": "161",
+   "pct": 93.2,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "Por tanto **la Directiva 2002/49/CE, el Reglamento (UE) 598/2014, la Part 150/161 de la FAA y la AIC"
+  },
+  {
+   "ref": "repos/foundations.md:2948",
+   "num": "1.610",
+   "den": "200",
+   "pct": 805.0,
+   "pasa_cordura": false,
+   "contexto_licencia": true,
+   "contaminantes": [
+    "bytes"
+   ],
+   "sobrevive": false,
+   "texto": "| [`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) | **MIT**, 1.087 B, sha `7c206c3a11d2` | n/d (422) | n/d | n/d | Fork del corpus anterior, **partido por página de origen** "
+  },
+  {
+   "ref": "repos/foundations.md:10401",
+   "num": "0",
+   "den": "238",
+   "pct": 0.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "**0 de 238 con los controles en verde** porque el lote partía los campos por la letra `t`."
+  },
+  {
+   "ref": "agents/trending.md:3070",
+   "num": "6",
+   "den": "200",
+   "pct": 3.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [
+    "cubo_de_estrellas"
+   ],
+   "sobrevive": false,
+   "texto": "de los 288 es **2 de ≥1.000★ · 6 de 200–999★ · 36 de 20–199★ · 50 de 5–19★ · 101 de 1–4★ · 93 de 0★**"
+  },
+  {
+   "ref": "agents/trending.md:4959",
+   "num": "270",
+   "den": "300",
+   "pct": 90.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "| `correo` | **VALIDA** | **270/300 = 90 %** | **33 %** | **1 de 11** |"
+  },
+  {
+   "ref": "agents/trending.md:7364",
+   "num": "59",
+   "den": "200",
+   "pct": 29.5,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [
+    "ciudades"
+   ],
+   "sobrevive": false,
+   "texto": "| EMEA | ~1.409 comuni italianos (blog sectorial, sin confirmar) + 59 de 200 ciudades alemanas comparadas (Steuerzahlerbund) + 3 councils escoceses aprobados | **16** | **8** | La única región con eco"
+  },
+  {
+   "ref": "repos/trending.md:215",
+   "num": "0",
+   "den": "238",
+   "pct": 0.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "La primera versión del barrido devolvió **0 de 238** con los **controles en verde 5/5**. La causa:"
+  },
+  {
+   "ref": "intel/market.md:30419",
+   "num": "238",
+   "den": "300.",
+   "pct": 79.3,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "- **`144-P1` dejó el denominador correcto: 161 slugs / 200 celdas**, no 238 / 300. **Las tasas"
+  },
+  {
+   "ref": "intel/trends.md:1994",
+   "num": "59",
+   "den": "200",
+   "pct": 29.5,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [
+    "ciudades"
+   ],
+   "sobrevive": false,
+   "texto": "EE. UU. según el State Tax Research Institute vía Avalara, 59 de 200 ciudades alemanas, y el 2 %"
+  },
+  {
+   "ref": "intel/trends.md:9756",
+   "num": "270",
+   "den": "300",
+   "pct": 90.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "| `correo` | **VALIDA** | 270/300 | **90 %** | **33 %** | **1 de 11** |"
+  },
+  {
+   "ref": "intel/trends.md:11003",
+   "num": "180",
+   "den": "200",
+   "pct": 90.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "(heredada, **cumplida y rentable**: delató que 180 de 200 evaluaciones eran sólo `C1`+`C5`)."
+  },
+  {
+   "ref": "intel/trends.md:18876",
+   "num": "301",
+   "den": "200",
+   "pct": 150.5,
+   "pasa_cordura": false,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "search/repositories`, `raw.githubusercontent.com` (301/200), `git ls-remote`, `git clone --depth 1`,"
+  },
+  {
+   "ref": "intel/trends.md:28723",
+   "num": "238",
+   "den": "300",
+   "pct": 79.3,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "ya contada (238/300): no hay que volver a contarla.** **Es el barrido más barato que queda y el"
+  },
+  {
+   "ref": "intel/trends.md:28783",
+   "num": "15",
+   "den": "238",
+   "pct": 6.3,
+   "pasa_cordura": true,
+   "contexto_licencia": true,
+   "contaminantes": [],
+   "sobrevive": true,
+   "texto": "concesión»*: **15 de 238**, dentro de `[8,40]`. **Acierto limpio y casi vacío.**"
+  },
+  {
+   "ref": "intel/trends.md:28842",
+   "num": "0",
+   "den": "238",
+   "pct": 0.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "El barrido devolvió **0 de 238 con controles 5/5**. Causa: `IFS=$\"\\t\"` dentro del lote."
+  },
+  {
+   "ref": "intel/trends.md:29019",
+   "num": "77",
+   "den": "238",
+   "pct": 32.4,
+   "pasa_cordura": true,
+   "contexto_licencia": true,
+   "contaminantes": [],
+   "sobrevive": true,
+   "texto": "### 1. 🥇🥇🥇 `144-P1` REFUTADA en 200 — y 77 de 238 slugs no tienen ni una celda que afirme su ausencia"
+  },
+  {
+   "ref": "intel/trends.md:29129",
+   "num": "238",
+   "den": "300.",
+   "pct": 79.3,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "200 celdas** en lugar de 238 / 300. **Las pasadas 142 y 143 publicaron tasas sobre el denominador"
+  },
+  {
+   "ref": "intel/trends.md:29161",
+   "num": "161",
+   "den": "200",
+   "pct": 80.5,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "**REFUTACIÓN y número** (161 / 200). La **nominación 2** la cierra `144-P2` **con el hallazgo de"
+  },
+  {
+   "ref": "compose/patterns.md:18004",
+   "num": "15",
+   "den": "238",
+   "pct": 6.3,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "medido   : 15 de 238  → ACIERTO dentro de [8,40]"
+  },
+  {
+   "ref": "compose/patterns.md:18073",
+   "num": "0",
+   "den": "238",
+   "pct": 0.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "El barrido de `143-P2` devolvió **0 de 238 con los controles en verde 5/5**."
+  },
+  {
+   "ref": "compose/patterns.md:18204",
+   "num": "0",
+   "den": "238",
+   "pct": 0.0,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "las filas llegaban con otro número de campos mucho antes de que el `0 de 238` pareciera un hallazgo."
+  },
+  {
+   "ref": "compose/patterns.md:18491",
+   "num": "161",
+   "den": "200",
+   "pct": 80.5,
+   "pasa_cordura": true,
+   "contexto_licencia": false,
+   "contaminantes": [],
+   "sobrevive": false,
+   "texto": "citar el `.json` que lo imprimió.** El `161 / 200` de la 144 no puede, y por eso esta pasada estuvo"
+  }
+ ]
+}

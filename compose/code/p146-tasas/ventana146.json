@@ -1,0 +1,223 @@
+{
+ "ventana_lineas": 6,
+ "n": 24,
+ "por_ventana": {
+  "SIN_SUSTANTIVO": 12,
+  "AMBAS_EN_LA_VENTANA": 7,
+  "SLUG": 3,
+  "CELDA": 2
+ },
+ "por_linea": {
+  "SIN_SUSTANTIVO": 21,
+  "AMBAS_EN_LA_LINEA": 2,
+  "CELDA": 1
+ },
+ "recuperadas": 9,
+ "por_denominador_y_naturaleza": {
+  "161|SIN_SUSTANTIVO": 1,
+  "200|CELDA": 1,
+  "200|SIN_SUSTANTIVO": 8,
+  "200|SLUG": 1,
+  "238|AMBAS_EN_LA_VENTANA": 4,
+  "238|CELDA": 1,
+  "238|SIN_SUSTANTIVO": 1,
+  "238|SLUG": 2,
+  "300|AMBAS_EN_LA_VENTANA": 1,
+  "300|SIN_SUSTANTIVO": 2,
+  "300.|AMBAS_EN_LA_VENTANA": 2
+ },
+ "detalle": [
+  {
+   "ref": "agents/top.md:2597",
+   "num": "1.610",
+   "den": "200",
+   "texto": "| DarkPatternGuard | [`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) | **MIT**, 1.087 B, sha256 `7c206c3a11d2` | n/d (422) | n/d (422) | Fork del corpus `ec-darkpattern`: 2.029 filas de 956 ids de origen,",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "agents/top.md:2878",
+   "num": "1",
+   "den": "200",
+   "texto": "**escala** (1/200, etc.) del texto, recorta los símbolos de la **tabla de leyenda** como plantillas,",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "repos/foundations.md:2708",
+   "num": "150",
+   "den": "161",
+   "texto": "Por tanto **la Directiva 2002/49/CE, el Reglamento (UE) 598/2014, la Part 150/161 de la FAA y la AIC",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "repos/foundations.md:2948",
+   "num": "1.610",
+   "den": "200",
+   "texto": "| [`slasert/DarkPatternGuard`](https://github.com/slasert/DarkPatternGuard) | **MIT**, 1.087 B, sha `7c206c3a11d2` | n/d (422) | n/d | n/d | Fork del corpus anterior, **partido por página de origen** (1.610/200/219 de 2.029 filas,",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "repos/foundations.md:10401",
+   "num": "0",
+   "den": "238",
+   "texto": "**0 de 238 con los controles en verde** porque el lote partía los campos por la letra `t`.",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "AMBAS_EN_LA_VENTANA"
+  },
+  {
+   "ref": "agents/trending.md:3070",
+   "num": "6",
+   "den": "200",
+   "texto": "de los 288 es **2 de ≥1.000★ · 6 de 200–999★ · 36 de 20–199★ · 50 de 5–19★ · 101 de 1–4★ · 93 de 0★**",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "agents/trending.md:4959",
+   "num": "270",
+   "den": "300",
+   "texto": "| `correo` | **VALIDA** | **270/300 = 90 %** | **33 %** | **1 de 11** |",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "agents/trending.md:7364",
+   "num": "59",
+   "den": "200",
+   "texto": "| EMEA | ~1.409 comuni italianos (blog sectorial, sin confirmar) + 59 de 200 ciudades alemanas comparadas (Steuerzahlerbund) + 3 councils escoceses aprobados | **16** | **8** | La única región con ecosistema |",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "repos/trending.md:215",
+   "num": "0",
+   "den": "238",
+   "texto": "La primera versión del barrido devolvió **0 de 238** con los **controles en verde 5/5**. La causa:",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "intel/market.md:30419",
+   "num": "238",
+   "den": "300.",
+   "texto": "- **`144-P1` dejó el denominador correcto: 161 slugs / 200 celdas**, no 238 / 300. **Las tasas",
+   "naturaleza": "AMBAS_EN_LA_LINEA",
+   "nat_ventana": "AMBAS_EN_LA_VENTANA"
+  },
+  {
+   "ref": "intel/trends.md:1994",
+   "num": "59",
+   "den": "200",
+   "texto": "EE. UU. según el State Tax Research Institute vía Avalara, 59 de 200 ciudades alemanas, y el 2 %",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "intel/trends.md:9756",
+   "num": "270",
+   "den": "300",
+   "texto": "| `correo` | **VALIDA** | 270/300 | **90 %** | **33 %** | **1 de 11** |",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "intel/trends.md:11003",
+   "num": "180",
+   "den": "200",
+   "texto": "(heredada, **cumplida y rentable**: delató que 180 de 200 evaluaciones eran sólo `C1`+`C5`).",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "intel/trends.md:18876",
+   "num": "301",
+   "den": "200",
+   "texto": "search/repositories`, `raw.githubusercontent.com` (301/200), `git ls-remote`, `git clone --depth 1`,",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SLUG"
+  },
+  {
+   "ref": "intel/trends.md:28723",
+   "num": "238",
+   "den": "300",
+   "texto": "ya contada (238/300): no hay que volver a contarla.** **Es el barrido más barato que queda y el",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "AMBAS_EN_LA_VENTANA"
+  },
+  {
+   "ref": "intel/trends.md:28783",
+   "num": "15",
+   "den": "238",
+   "texto": "concesión»*: **15 de 238**, dentro de `[8,40]`. **Acierto limpio y casi vacío.**",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "AMBAS_EN_LA_VENTANA"
+  },
+  {
+   "ref": "intel/trends.md:28842",
+   "num": "0",
+   "den": "238",
+   "texto": "El barrido devolvió **0 de 238 con controles 5/5**. Causa: `IFS=$\"\\t\"` dentro del lote.",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SLUG"
+  },
+  {
+   "ref": "intel/trends.md:29019",
+   "num": "77",
+   "den": "238",
+   "texto": "### 1. 🥇🥇🥇 `144-P1` REFUTADA en 200 — y 77 de 238 slugs no tienen ni una celda que afirme su ausencia",
+   "naturaleza": "AMBAS_EN_LA_LINEA",
+   "nat_ventana": "AMBAS_EN_LA_VENTANA"
+  },
+  {
+   "ref": "intel/trends.md:29129",
+   "num": "238",
+   "den": "300.",
+   "texto": "200 celdas** en lugar de 238 / 300. **Las pasadas 142 y 143 publicaron tasas sobre el denominador",
+   "naturaleza": "CELDA",
+   "nat_ventana": "AMBAS_EN_LA_VENTANA"
+  },
+  {
+   "ref": "intel/trends.md:29161",
+   "num": "161",
+   "den": "200",
+   "texto": "**REFUTACIÓN y número** (161 / 200). La **nominación 2** la cierra `144-P2` **con el hallazgo de",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SIN_SUSTANTIVO"
+  },
+  {
+   "ref": "compose/patterns.md:18004",
+   "num": "15",
+   "den": "238",
+   "texto": "medido   : 15 de 238  → ACIERTO dentro de [8,40]",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "AMBAS_EN_LA_VENTANA"
+  },
+  {
+   "ref": "compose/patterns.md:18073",
+   "num": "0",
+   "den": "238",
+   "texto": "El barrido de `143-P2` devolvió **0 de 238 con los controles en verde 5/5**.",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "SLUG"
+  },
+  {
+   "ref": "compose/patterns.md:18204",
+   "num": "0",
+   "den": "238",
+   "texto": "las filas llegaban con otro número de campos mucho antes de que el `0 de 238` pareciera un hallazgo.",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "CELDA"
+  },
+  {
+   "ref": "compose/patterns.md:18491",
+   "num": "161",
+   "den": "200",
+   "texto": "citar el `.json` que lo imprimió.** El `161 / 200` de la 144 no puede, y por eso esta pasada estuvo",
+   "naturaleza": "SIN_SUSTANTIVO",
+   "nat_ventana": "CELDA"
+  }
+ ]
+}
