@@ -6633,7 +6633,7 @@ pasa a ser un BIEN COMÚN que alguien tiene que publicar.** Y lo publica la Comi
 | repo | concesión (cuerpo) | ★ | para qué sirve de base |
 |---|---|---:|---|
 | [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) | 🔶 **EUPL-1.2** (13.676 B, huella `6dbd2484fc11`) | **7** | 🥇🥇🥇 **El cimiento del plano.** Especificaciones de API del **Punto de Entrada Digital Único** (componente STR **armonizado a escala UE**; CA/AMA/STA/LSA/LMA como *guidance*) **más una implementación de referencia** desplegable. API **v1.11.0**, 13,9 MB, `pushed_at` **2026-12-17** |
-| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | **50** | Orquestación de ~75 agentes de viaje con interfaz `Agent` común. **La capa de arriba de la `Receta 197`** |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`, medido 2026-12-31) | **50** | Orquestación de ~75 agentes de viaje con interfaz `Agent` común. **La capa de arriba de la `Receta 197`** |
 | [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (10.464 B, `62a4a01002cd`) | — | Hermano del anterior, dominio hotel |
 | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (1.032 B, `69539425723b`) | **1.320** | Búsqueda y reserva de vuelo, hotel y atracción como *skill*. **Control positivo de la huella: reproduce `69539425723b` por n=19** |
 | [`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia) | ✅ **MIT** (1.032 B, `69539425723b`) | 0 | Único consumidor conocido del BDSR: **fabrica el histórico que el emisor no guarda**. Sustrato de serie temporal, no de integración |
@@ -6682,7 +6682,7 @@ el resultado no admite matiz: **`gtfs` da 7.836 repositorios en bruto, 421 con �
 
 | repo | qué es | concesión (cuerpo) | ★ | push |
 |---|---|---|---:|---|
-| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | la especificación GTFS | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | **1.119** | 2026-12-22 |
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | la especificación GTFS | **Apache-2.0** (11.328 B, `9ebd66b7d7dd`, medido 2026-12-31) | **1.119** | 2026-12-22 |
 | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | la especificación GBFS | 🔑 **CC-BY-3.0 Unported** (19.300 B, `105f4be5336d`) | **933** | 2026-12-17 ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [`TransmodelEcosystem/NeTEx`](https://github.com/TransmodelEcosystem/NeTEx) | CEN/TS 16614, el estándar **obligatorio** europeo | **GPL-3.0** (34.759 B, `53389460d754`) | 146 | 2026-12-22 |
 | [`OpenTravel/opentravel-specifications`](https://github.com/OpenTravel/opentravel-specifications) | esquemas OTA 1.0 y 2.0 | 🔴 **SIN CONCESIÓN** (40 sondas) | 7 | 2026-12-23 |
@@ -6700,10 +6700,10 @@ mitades del mismo plano (GTFS y GBFS) se conceden de forma distinta y hay que de
 |---|---|---:|---|---|
 | [`public-transport/transitous`](https://github.com/public-transport/transitous) | 🔴 **SIN CONCESIÓN** (40 sondas) | **794** | 2026-12-28 | **ruteo libre y abierto de transporte público… sin un permiso que lo diga** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un barrido de GRAFÍAS DE FICHERO no lo encuentra. **La concesión está en un DIRECTORIO, no en un nombre de fichero** (`Patrón 296`). 🔴 **Y AMPLIADA POR LA 142, porque la corrección de la 141 cita el fichero equivocado:** `LICENSES/MIT.txt` **200** NO dice que `transitous` sea MIT. El directorio `LICENSES/` es el **conjunto de licencias USADAS en el árbol** (aquí **cinco**: MIT, Apache-2.0, GPL-3.0-or-later, AGPL-3.0-or-later, CC0-1.0), no la concesión del código. **El código es `AGPL-3.0-or-later`**, leído hoy de la cabecera SPDX de `src/metadata.py`. ⇒ `Patrón 297`. |
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** (1.032 B, `69539425723b`) | 666 | 2026-12-28 | 🥇 **el único ≥500★ permisivo del plano**; ruteo multimodal |
-| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (`6fd8d5f09ee1`) | 439 | 2026-12-23 | el validador canónico |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (`4ca8bf86d222`, medido 2026-12-31) | 439 | 2026-12-23 | el validador canónico |
 | [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | 2026-12-27 | directorio abierto de feeds y operadores ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [`hove-io/transit_model`](https://github.com/hove-io/transit_model) | **AGPL-3.0** (34.138 B, `f737833d40ed`) | 74 | 2026-12-28 | Rust; ⚠️ **AGPL: contamina un servicio en red** |
-| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (`6fd8d5f09ee1`) | 39 | 2026-11-30 | 🥇 **lo publica el gestor de infraestructura del Estado alemán** |
+| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (`21a84bedec7f`, medido 2026-12-31) | 39 | 2026-11-30 | 🥇 **lo publica el gestor de infraestructura del Estado alemán** |
 | [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | **EUPL-1.2** (13.767 B, `09ac4fdb5ce9`) | 3 | 2026-12-03 | bindings C# tipados de NeTEx/SIRI |
 | [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 🔴 **CORREGIDA EN SU SITIO POR LA 142: «SIN CONCESIÓN (40 sondas)» es FALSO, y esta misma KB ya lo sabía — `agents/top.md:9468` (pasada 138) confirma su REUSE.** `main/REUSE.toml` **200** + `LICENSES/AGPL-3.0-or-later.txt` **200** + `LICENSES/CC0-1.0.txt` **200**. **El CÓDIGO es `AGPL-3.0-or-later`** (cabecera SPDX de `src/main.go`, leída hoy); el `REUSE.toml` sólo concede **`CC0-1.0` a infraestructura y configuración** (`.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**`), **no al código**. ⇒ `Patrón 297`. | 2 | 2026-11-26 | envoltorio NeTEx/SIRI sobre Open Data Hub |
 
@@ -6745,7 +6745,7 @@ cuerpo con 20 grafías × 2 ramas** (obligación 87):
 | [oeg-upm/transmodel-ontology](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **SIN CONCESIÓN** (40 sondas) | 13 | 2021-02-17 | ontología de Transmodel | 🔴 **no**, y además **5 años sin push** |
 | [public-transport/european-transport-feeds](https://github.com/public-transport/european-transport-feeds) | 🔴 **SIN CONCESIÓN** (40 sondas) | 60 | 2023-11-09 | la web «lista de feeds europeos de transporte» | 🔴 **no**, y **3 años sin push** |
 | [nick-knowles/NeTEx-XML](https://github.com/nick-knowles/NeTEx-XML) | **GPL-3.0 de CEN** (32.557 B, `e6291d7c4a87`) | 10 | 2017-03-28 | copia del XML Schema de NeTEx | 🔴 **no**, y **9 años sin push** |
-| [dbinfrago/openstation-docs](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | 39 | 2026-11-30 | **documentación** del modelo NeTEx de la API OpenStation de DB InfraGO | ✅ **como especificación**: es el único permisivo del plano |
+| [dbinfrago/openstation-docs](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (11.344 B, `21a84bedec7f`, medido 2026-12-31) | 39 | 2026-11-30 | **documentación** del modelo NeTEx de la API OpenStation de DB InfraGO | ✅ **como especificación**: es el único permisivo del plano |
 
 **Las otras 18 de las 34 filas NO SON DEL PLANO:** `Pennyw0rth/NetExec` (**6.173★, una herramienta de
 pentesting**), `NetExec-Lab` (549★), `rodneyviana/netext` (255★, extensión de WinDbg),
@@ -11547,3 +11547,34 @@ MISMA corrida»*), **y las dos veces salvó el resultado**:
   `agents/trending.md:481`, **falló** ⇒ el cero era del instrumento. Reescrito en Python: **59 rangos**.
 - **`158-D4`** — `curl` a `github.com` devuelve **403 para TODO**, control positivo incluido. **Sin
   control, los 9 candidatos de esta pasada se habrían escrito como inexistentes.**
+
+## 2026-12-31 — pasada 159: los cuatro repos fundacionales de datos de transporte, re-medidos de los BYTES, y la huella que los unía era un artefacto
+
+> **Serie de ruido #99.** Existencia y refs por `git ls-remote`; rama por defecto **resuelta** con
+> `ls-remote --symref`, no supuesta; licencia leída de los **BYTES**; ficha por
+> `gh api search/repositories`. Sobre sellado en `0afa6b6` antes de la primera `WebSearch`.
+
+Tres de las cuatro filas corregidas en esta pasada son **fundacionales de transporte público**, y es el
+estrato que esta KB declara desde la pasada 1 como *«la capa fundacional de travel no es AI»*. Por eso
+importa que la licencia de ese estrato estuviera publicada con una huella que no es de nadie.
+
+| Repo | Licencia (leída de los bytes) | Stars | Último push | Rama | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|---|
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | **Apache-2.0** (11.328 B, `9ebd66b7d7dd`, medido 2026-12-31) | **1.120** | 2026-12-22 | `master` | La especificación GTFS: el contrato de datos de horarios de transporte del planeta | ⚠️ **Es la ESPECIFICACIÓN, no código**: se lee, no se enchufa |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.327 B, `4ca8bf86d222`, medido 2026-12-31) | **440** | 2026-12-29 | `master` | Valida un feed **antes** de ingerirlo; CLI, web y Docker | ✅ Puerta de calidad delante de cualquier agente que lea horarios |
+| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (11.344 B, `21a84bedec7f`, medido 2026-12-31) | **40** | 2026-11-30 | `main` | Modelo NeTEx de la API OpenStation, publicado por **el gestor de infraestructura ferroviaria del Estado alemán** | ⚠️ **Documentación**: sirve de especificación, no de dependencia |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | **Apache-2.0** (11.357 B, `c71d239df917`, medido 2026-12-31) | **50** | 2026-12-29 | `main` | ~75 agentes de viaje tras una interfaz `Agent` común | ✅ La capa de orquestación de arriba |
+
+**Las cuatro filas son reales, verificadas hoy y con la fecha en la celda.** No se añade ninguna quinta:
+el canal global no devolvió repositorio nuevo alguno y **rellenar con una licencia verificada sigue
+siendo rellenar**.
+
+### 🔴 Lo que sigue sin existir en el estrato fundacional, re-probado y escrito en vez de omitido
+
+- **No hay ERP ni CRM de viaje bajo MIT/Apache.** La consulta mandada de verticales se corrió entera.
+  Lo que devuelve es **marketing de proveedor** (PHPTravels y similares, que venden extensiones
+  propietarias sobre código abierto) o **copyleft**: `Icaro` es **GPL-2.0**, `ERPNext` es **GPL-3.0**.
+  El único permisivo real del estrato sigue siendo **`apache/ofbiz`** (Apache-2.0), que **no es de
+  viaje** — es un marco ERP general. **Cuarta pasada que se mide y cuarta que sale lo mismo.**
+- **`Travilo` y `TravelCRM` no publican licencia alcanzable** desde este entorno: viven en SourceForge y
+  PyPI y la consulta no devolvió fichero de concesión. **No se publican como permisivos.**

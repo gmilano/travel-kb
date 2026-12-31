@@ -31480,3 +31480,89 @@ esta pasada ha tenido que RE-VERIFICAR porque su registro no está en `main`.**
 huérfanas de `gmilano/travel-kb`, y la rama de rotación de `gmilano/globant-kb`. **Empujar a `main` sin
 permiso explícito está prohibido en este entorno y esta pasada no lo hace.** 🔴 **`travel` saldrá por
 quinta vez en la próxima ejecución.**
+
+## Añadido 2026-12-31 (pasada 159) — **una huella de licencia compartida por cuatro repositorios no era prueba de cuerpo canónico sino el síntoma de una lectura propagada**, y la rotura de la serie de ruido resulta ser la NORMA HISTÓRICA y no el accidente de una pasada
+
+> **Serie de ruido #99.** Sobre sellado en `0afa6b6` antes de la primera `WebSearch`. Esta pasada
+> escribe **sólo dos tendencias numeradas (`57` y `58`)** porque **`59`–`64` ya existen** en este mismo
+> fichero (líneas 1615–1694, de una era de numeración anterior). **El límite se declaró en el sobre para
+> que no se lea como pereza.**
+
+### 57. 🥇🥇🥇 Una huella compartida es una lectura propagada, no cuatro mediciones
+
+`11.041 B / 6fd8d5f09ee1` estaba publicada en **23 celdas** y atribuida a **cuatro** repositorios
+(`TelivityAI/otaip`, `MobilityData/gtfs-validator`, `MobilityData/gtfs`, `dbinfrago/openstation-docs`).
+Releídos hoy de los bytes: **11.357 / 11.327 / 11.328 / 11.344**, con **cuatro sha256 distintos**, y
+**ninguno es 11.041**.
+
+🔑 **El razonamiento que la KB hacía estaba invertido.** Usaba la coincidencia de huella como prueba de
+que el cuerpo era el canónico (*«la misma huella que `TelivityAI/otaip`, que sí está indexado»*). Pero
+**cuatro ficheros Apache-2.0 independientes coincidiendo al byte es la excepción**: difieren por la
+sangría del título (30 B), por el salto de línea final (**1 B exacto** entre los dos `MobilityData`) y
+por el relleno del apéndice (`Copyright [yyyy] [name of copyright owner]` → `Copyright 2024 DB InfraGO
+AG`). **La coincidencia era la anomalía, y se leyó como confirmación.**
+
+⇒ **`Patrón 384`**: tamaño y hash **anclan una re-verificación** (y por eso funcionó: son los que
+permitieron refutar las 23 celdas) pero **no identifican una familia de licencia**. Una huella repetida
+entre repos distintos **se audita, no se cita**.
+
+**Cierra `144-G1` tras quince pasadas, y la pregunta estaba mal planteada:** no era *«¿11.357 o 11.041
+para OTAIP?»*, era *«¿de quién es 11.041?»* — y la respuesta medida es **de ninguno de los cuatro**. De
+dónde salió sigue sin establecerse (`159-G1`): **no es «Apache-2.0 sin apéndice»**, porque el cuerpo
+hasta `END OF TERMS AND CONDITIONS` mide **10.174 B** y el apéndice **1.183 B**.
+
+**Lo accionable:** 8 celdas corregidas **con la fecha de medición en la celda**, que es lo que `144-G1`
+pedía desde la pasada 144. **Las tres filas restantes viven en secciones archivadas de los dos ficheros
+APPEND-ONLY y se nombran con número de línea en vez de editarse**, porque reescribir una sección
+archivada destruye el registro que el fichero existe para guardar.
+
+### 58. 🥇🥇 La rotura de la convención de la serie de ruido es RECURRENTE, y mi propia cota la acusó mal
+
+El sobre selló (`159-P1`) que los ocho ids de la pasada 158 (`#246`–`#253`) serían **los únicos** del
+corpus con presencia **1/8**. **REFUTADA: son 44 ids.** La forma `8/8` —un solo id presente en los ocho
+entregables— **sólo la cumplen 13 ids (`#71`, `#74`, `#84`, `#88`–`#97`)** y es, por tanto, **la
+convención NUEVA**, no la histórica. Los 44 restantes se reparten en bloques regularmente espaciados
+(`#153`, `#158`, `#163`… de cinco en cinco), que es la firma de las eras en que cada pasada consumía **un
+id por fichero**.
+
+🔑 **Así que la 158 no inventó una rotura: volvió al estilo antiguo.** Lo que **sí** hizo, y queda
+verificado, es **colisionar**: emitió `#246`–`#253` cuando **`#246`–`#252` ya estaban publicados por la
+pasada 80** bajo el rótulo `Ruido medido — serie local de travel #246–#252`
+(`repos/trending.md:4296`, comprobado con `git show 7adef03:`). **Siete ids re-emitidos, y `#98` —el que
+le tocaba por la correspondencia `pasada NN → #(NN−60)`— saltado.**
+
+🔴 **Y el mecanismo es el que la pasada 84 ya había dejado escrito:** el sobre de la 158 **midió
+`Ruido #` → 97 correctamente** y aun así publicó desde `#246`, porque tomó **el máximo ENTRE RÓTULOS**
+en vez del **máximo DENTRO del rótulo vivo**. ⇒ **`Patrón 385`.** **La regla de flota
+`max(campo, máximo local) + 1` es ACTIVAMENTE DAÑINA en un corpus con varias series**: el máximo local es
+`#646`, de una **excursión que la pasada 76 ya repudió**, y `#632` ni siquiera es un id — es el **NAIC
+Travel Insurance Model Act #632**.
+
+⚠️ **Límite del instrumento, declarado (`159-D3`): la sonda mide REDACCIÓN, no emisión.** Cuenta en
+cuántos entregables aparece la frase `ruido #N`, así que un id emitido con otra grafía cuenta como
+ausente. **El `1/8` de los 44 es un SUELO de la rotura, no su medida.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 160
+
+1. 🥇🥇🥇 **Auditar la huella de licencia de TODO el catálogo con la pregunta de `Patrón 384`:** ¿qué
+   otras huellas están **compartidas entre repos distintos**? Esta pasada midió cuatro repos de 23
+   celdas; el catálogo publica cientos de filas con `(N B, hash)`. **Cota: agrupar por hash y abrir todo
+   grupo con ≥ 2 slugs.** **CERO RED** para la agrupación; red sólo para re-medir los grupos. 🔴 **No
+   re-nominar sin dar el número de grupos encontrados.**
+2. 🥇🥇 **Escribir la FECHA DE MEDICIÓN en toda celda que publique bytes.** Esta pasada la puso en 8; el
+   catálogo tiene cientos sin ella y **sin fecha ninguna celda es refutable** — que es la causa raíz de
+   que `144-G1` durase quince pasadas. **Cambio de esquema del compilador: lo decide el dueño, no una
+   pasada de ingesta.**
+3. 🔴 **Fijar UN rótulo para la serie de ruido y escribirlo en el README**, con la correspondencia
+   `pasada NN → #(NN−60)` explícita. Tres rótulos vivos y una excursión repudiada han producido ya **dos**
+   pasadas con colisión (la 74–75 y la 158). **Mientras no esté escrito, cada pasada vuelve a decidirlo.**
+4. **Explicar `11.041 B`** (`159-G1`). Zero red si se busca primero en el histórico de la propia KB: el
+   número tuvo que salir de alguna lectura real.
+5. 🔴 **Consulta dirigida a la regulación de IA de Brasil, México y Chile** (`159-G4`) y a la de APAC
+   (`159-G3`). **Dos de cuatro regiones no tienen marco localizable y la consulta mandada no lo
+   encuentra**: hace falta una consulta distinta, no otra pasada de la misma.
+6. ⬜ **Las ocho consultas mandadas llevan dos pasadas devolviendo cero repositorios nuevos.** La
+   nominación no es «buscar más», es **cambiar el canal**: proponer al dueño sustituir las 8 consultas
+   por descubrimiento desde dependencias de los repos ya catalogados. **Decisión del dueño.**
+7. ✅ **`144-G1` queda CERRADA** por la tendencia 57. **No re-nominar sin un fichero y un número de
+   línea.**

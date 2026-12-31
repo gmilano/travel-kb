@@ -3919,7 +3919,7 @@ ECOSISTEMA**, y es el más maduro que esta KB ha censado en el vertical.
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **motor de ruteo multimodal en producción** + geocoding + teselas | **MIT** (1.032 B) | 666 | ✅ **el mejor punto de partida permisivo del vertical** |
 | [`public-transport/transitous`](https://github.com/public-transport/transitous) | servicio de ruteo público, federado, operando | 🔴 **SIN CONCESIÓN** | 794 | ⚠️ **no adoptable hasta que concedan** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un barrido de GRAFÍAS DE FICHERO no lo encuentra. **La concesión está en un DIRECTORIO, no en un nombre de fichero** (`Patrón 296`). |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | plataforma de movilidad completa, usada por operadores reales | **AGPL-3.0** (33.447 B, `9beab70a2fed`) | 457 | ⚠️ **AGPL: contamina el servicio en red** |
-| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | validación operativa de feeds (CLI, web, Docker) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | 439 | ✅ se enchufa en el ingest |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | validación operativa de feeds (CLI, web, Docker) | **Apache-2.0** (11.327 B, `4ca8bf86d222`, medido 2026-12-31) | 439 | ✅ se enchufa en el ingest |
 | [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | directorio operativo de feeds y operadores del mundo | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | ✅ como censo de partida ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 
 🔑 **COMPARACIÓN QUE ESTE VERTICAL NECESITABA Y NO TENÍA:** el vertical del **padrón obligatorio** (pasadas
@@ -6888,3 +6888,24 @@ Lo que existe es **ERP genérico permisivo (OFBiz) + PMS vertical con licencia i
 OSL-3.0, Icaro GPLv2)**. Un encargo elige entre *«genérico y libre, y me construyo el vertical»* o
 *«vertical y atado»*. **Esa frase es el entregable de esta sección y no ha cambiado en cuatro
 pasadas.**
+
+## 2026-12-31 — pasada 159: la puerta de calidad del feed, con su licencia por fin re-verificable
+
+> **Serie de ruido #99.** Licencia leída de los **BYTES** en la rama resuelta con `ls-remote --symref`;
+> ficha por `gh api search/repositories`. Sobre sellado en `0afa6b6`.
+
+La celda de `MobilityData/gtfs-validator` en la tabla de arriba publicaba **11.041 B / `6fd8d5f09ee1`**,
+una huella que **no coincide con este repositorio ni con los otros tres que la llevaban**. Hoy mide
+**11.327 B / `4ca8bf86d222`** y la celda lleva la **fecha de medición**, así que la próxima pasada puede
+refutarla sin volver a abrir `144-G1`.
+
+| Plataforma | Repo | Licencia (verificada de los bytes) | Stars | Stack | Caso de uso |
+|---|---|---|---|---|---|
+| GTFS Validator | [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.327 B, `4ca8bf86d222`, medido 2026-12-31) | **440** | Java 17, CLI + web + Docker | Validar un feed de horarios **antes** de que un agente lo lea |
+| Apache OFBiz | [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** (`trunk/LICENSE`, 13.759 B, re-leído en la 158) | **805** | Java, entidad/servicio | Back-office (pedido, catálogo, contabilidad) bajo una agencia o un operador |
+
+🔴 **Y lo que un cliente preguntará primero, dicho sin adornos: no existe un PMS ni un ERP de viaje bajo
+licencia permisiva.** La capa que opera un hotel o una agencia está, en abierto, bajo **copyleft**
+(`Icaro` GPL-2.0, `ERPNext` GPL-3.0) o detrás de un proveedor que vende los módulos. **La vía
+practicable sigue siendo OFBiz como base permisiva general + la capa de viaje construida encima**, y eso
+es una decisión de producto, no un hallazgo de catálogo. **Se dice en vez de omitirse.**

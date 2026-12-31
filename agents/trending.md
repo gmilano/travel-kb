@@ -14,6 +14,45 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 159: 🥇🥇🥇 **El agente de viaje que los roundups globales llaman «MIT» sigue sin conceder nada, y la skill que SÍ concede es otra — re-verificado de los bytes, no citado de la 158**
+
+> **Serie de ruido #99.** Agentes y skills verificados el **2026-12-31**: existencia y refs por
+> `git ls-remote`, rama por defecto **resuelta** con `--symref`, **licencia leída de los BYTES**.
+> **0 filas nuevas de 11 candidatos.** Sobre sellado en `0afa6b6` antes de la primera `WebSearch`.
+
+**Segunda pasada consecutiva con las OCHO consultas mandadas a cero.** Las 4 globales devolvieron 11
+slugs de `github.com` y **los 11 ya estaban en los entregables** (`yealexchen/flyai` 8/8,
+`mater1996/travel-planning` 8/8, `michaelpersonal/trip-optimizer` 8/8,
+`carlyrichmond/context-engineering-ai-agent` 8/8, `alibaba-flyai/flyai-skill` 8/8, `1sdv/TripStar` 8/8,
+`virajmishra1/wander-agent` 7/8, `zero-to-mastery/travel-guide` 7/8, `apache/ofbiz` 7/8,
+`pydevcasts/travelai` 6/8, `OrbisAPI/travel-mcp` 5/8). Las 4 regionales devolvieron **0 slugs** —
+**decimosexta** saturación regional consecutiva.
+
+### 🔧 La única verificación nueva: no citar a la pasada anterior, releer
+
+La 158 publicó que `yealexchen/flyai` **declara MIT en prosa y no concede en ningún fichero**. Esta
+pasada **no lo cita: lo vuelve a medir**, porque una afirmación heredada sin re-medición es exactamente
+lo que produjo las 23 celdas con huella falsa de esta misma pasada.
+
+| Repo | Refs | Rama | Fichero de concesión | Resultado |
+|---|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | 21 | `main` | `LICENSE` **200** | ✅ **MIT real**, 1.070 B, `f55627ee87d8` |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 4 | `main` | **404 en 5 grafías** (`LICENSE`, `.md`, `.txt`, `LICENCE`, `COPYING`) | 🔴 **no concede nada** — confirmado |
+
+🔑 **La distinción importa para una propuesta y se pierde en todo roundup:** el repo que los listados
+globales nombran como «el agente de viaje MIT» **no tiene grant**, y la pieza con grant real
+(`flyai-skill`, la skill de reserva de Fliggy) **es otra y hace otra cosa**. ⇒ `Receta P159-2`.
+
+### 🔴 Dos filas de ESTE fichero publican una huella refutada hoy, y NO se tocan
+
+`agents/trending.md:4317` (`dbinfrago/openstation-docs`) y `:4336` (`TelivityAI/otaip`) publican
+`6fd8d5f09ee1`, que **no es la huella de ninguno de los dos** (medido: `21a84bedec7f` / 11.344 B y
+`c71d239df917` / 11.357 B). **Están en una sección fechada ya archivada de un fichero APPEND-ONLY, así
+que se nombran con número de línea en vez de reescribirse**: reescribir una sección archivada destruye el
+registro que este fichero existe para guardar. **La corrección se aplicó donde sí se puede: 8 celdas en
+`agents/top.md`, `repos/foundations.md` y `verticals/solutions.md`.** ⇒ `Patrón 386`.
+
+
 ## 2026-12-31 — pasada 158: 🥇🥇 **El canal GLOBAL también se agotó: 4 consultas, 9 slugs, los 9 YA EN FILA. Es la primera vez que las ocho consultas devuelven cero repositorios nuevos**
 
 > **Ruido #247.** Agentes y skills verificados el **2026-12-31**: existencia por `ls-remote`, ficha

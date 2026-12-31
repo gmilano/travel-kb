@@ -20908,3 +20908,169 @@ Para **Odoo** y **Apache OFBiz**, las dos genéricas que esta KB recomienda como
 
 **Veredicto que esta receta produce:** si el canal 1 da 404 en las 10 grafías y el 2 está ausente,
 **la respuesta es «SIN CONCESIÓN», por mucho que el 3 diga MIT** — y eso es lo que se escribe en la fila.
+
+## Patrón 384 — Una huella de licencia COMPARTIDA entre repositorios distintos es una lectura propagada, no una confirmación
+
+> **Serie de ruido #99.** Derivado de una medición de esta pasada: 23 celdas, 4 repositorios, 4 cuerpos
+> releídos de los bytes, **0 coincidencias con la huella publicada**.
+
+**El error que previene.** Esta KB usaba la coincidencia de huella entre filas como prueba de que el
+cuerpo leído era el Apache-2.0 canónico. Es un razonamiento invertido: **cuatro ficheros de licencia
+independientes que coinciden al byte son la excepción**, porque el texto varía por motivos cosméticos que
+no tocan la concesión.
+
+**Las tres causas de variación, medidas:**
+
+| Causa | Ejemplo medido | Δ bytes |
+|---|---|---|
+| Sangría del título | `otaip` centra `Apache License` con 34 espacios; `gtfs-validator` con 4 | **30 B** |
+| Salto de línea final | `MobilityData/gtfs` (11.328) vs `gtfs-validator` (11.327) | **1 B** |
+| Relleno del apéndice | `Copyright [yyyy] [name of copyright owner]` → `Copyright 2024 DB InfraGO AG` | **variable** |
+
+**La regla, en dos mitades que hay que sostener a la vez:**
+
+1. ✅ **El par `(bytes, sha256)` SIGUE siendo el ancla correcta de re-verificación** (`Patrón 382`). Es
+   literalmente lo que permitió refutar 23 celdas. **No se deroga.**
+2. 🔴 **Pero NO es una identidad de familia de licencia.** Dos repos con el mismo hash **no** están
+   «confirmados» entre sí, y dos con hash distinto **no** tienen licencias distintas.
+
+**Cómo se aplica:** agrupar el catálogo por hash y **abrir todo grupo con ≥ 2 slugs**. Un grupo grande no
+es una familia bien medida: es un candidato a lectura propagada. **Y toda celda con bytes lleva FECHA de
+medición**, sin la cual no es refutable — causa raíz de que `144-G1` durase quince pasadas.
+
+## Patrón 385 — En un corpus con varias series de ids, `max(campo, máximo local) + 1` es ACTIVAMENTE DAÑINA; primero se resuelve el RÓTULO VIVO
+
+**La regla de flota** (*«publicar desde `max(noise_series_next, máximo local LEÍDO EN LOS FICHEROS) + 1`,
+nunca desde el campo solo»*) nació de cuatro industrias donde el campo mentía y el fichero acertaba. **En
+`travel` acierta el campo y miente el fichero**, y aplicarla al pie de la letra ha producido ya **dos**
+colisiones.
+
+**Los tres falsos máximos de este corpus, todos medidos:**
+
+- **`#646`** — final de una **excursión de las pasadas 74–75 que la pasada 76 ya repudió** al reanudar en
+  `#232 = #231 + 1`. Está **623 por encima** de la línea viva.
+- **`#632`** — ni siquiera es un id: es el **NAIC Travel Insurance Model Act #632**, un número de ley
+  modelo que vive en la prosa de `intel/trends.md` y `compose/patterns.md`.
+- **`#1901`** — un **recuento de estrellas**.
+
+**El procedimiento correcto, en este orden:**
+
+1. **Censar las REDACCIONES** del rótulo antes de medir nada (en `travel`: `Serie de ruido`,
+   `Censo de ruido`, `Ruido medido — serie local de travel`, y `Ruido #` a secas).
+2. **Atribuir cada rango a su pasada** con `git show <commit>:<fichero>`, y **descartar las excursiones
+   repudiadas**.
+3. **Tomar el máximo DENTRO del rótulo vivo**, no entre rótulos.
+4. **Contar por PRESENCIA en los ocho entregables**, que es lo que distingue un id emitido de un id
+   citado.
+
+🔑 **Lo que hace a este patrón caro de aprender:** el sobre de la pasada 158 **midió `Ruido #` → 97
+correctamente** y aun así publicó desde `#246`. **No falló la medición: falló el paso 3.** Y la pasada 84
+ya lo había dejado escrito 74 pasadas antes.
+
+## Patrón 386 — Cómo corregir un dato DENTRO de un fichero APPEND-ONLY sin destruir el registro
+
+**El conflicto.** `agents/trending.md` y `repos/trending.md` son **APPEND-ONLY**: su valor es la historia
+fechada. Pero una sección archivada puede contener un **dato erróneo publicado como dato** — aquí, tres
+filas con la huella `6fd8d5f09ee1` refutada.
+
+**Las dos salidas malas:** reescribir la fila archivada **destruye la tendencia que el fichero existe para
+registrar** (y borra la prueba de que el error ocurrió); dejarla y callarse **publica un dato falso**.
+
+**La salida practicable, aplicada en esta pasada:**
+
+1. **Corregir sólo donde el fichero NO es append-only.** Aquí: `agents/top.md` (2),
+   `repos/foundations.md` (4), `verticals/solutions.md` (1) — **8 celdas**.
+2. **Nombrar las filas archivadas con FICHERO Y NÚMERO DE LÍNEA** en la sección nueva, con el valor viejo
+   y el medido. Aquí: `repos/trending.md:3922`, `agents/trending.md:4317`, `:4336`.
+3. **No tocar la prosa histórica tampoco en los ficheros editables.** Los párrafos que *narran* la
+   discrepancia (`agents/top.md:10805`, `:10903`) **se dejan intactos**: son el registro del error, no el
+   error.
+4. **El instrumento lleva un control de identidad**: no toca una línea que **no nombre el slug acusado**
+   (`corrige_huella.py`, 8 de 8). 🔑 **Sin ese control, un `sed` global sobre la huella habría reescrito
+   también la prosa histórica y las filas archivadas** — exactamente el daño que el patrón evita.
+
+## Receta P159-1 — Auditar una afirmación de licencia sin la API de repos, y dejarla refutable
+
+**Cuándo.** Un *roundup*, un badge o una celda heredada afirma una licencia y hay que decidir si entra en
+una propuesta.
+
+**Límites de entorno que la receta asume (medidos, no supuestos):** `gh api repos/{slug}` es **403**;
+`curl -sI` es **403** (17 pasadas); **`curl` a `github.com` es 403 para TODO**, control positivo incluido
+(`158-D4`), así que **el código HTTP no prueba existencia**.
+
+```bash
+# 1. EXISTENCIA — y la rama por defecto se RESUELVE, no se supone
+br=$(git ls-remote --symref https://github.com/$SLUG HEAD \
+      | awk '/^ref:/{sub("refs/heads/","",$2); print $2}')
+refs=$(git ls-remote https://github.com/$SLUG | wc -l)   # 0 refs = no legible
+
+# 2. LOS BYTES, en la rama resuelta, por raw (que sí responde 200)
+curl -s -o L -w '%{http_code}' "https://raw.githubusercontent.com/$SLUG/$br/LICENSE"
+wc -c < L; sha256sum L | cut -c1-12
+
+# 3. LA CELDA: concesión + bytes + huella + FECHA  (sin la fecha no es refutable)
+#    **Apache-2.0** (11.327 B, `4ca8bf86d222`, medido 2026-12-31)
+```
+
+**Controles obligatorios en la MISMA corrida:** uno **positivo** (`apache/ofbiz` → 239 refs) y uno
+**negativo**. ⚠️ **Y el límite del negativo, declarado:** `git ls-remote` ante un repo inexistente **pide
+credenciales**, así que **no distingue «no existe» de «privado»** (familia de `95-D4` y `158-D4`).
+
+**Si `LICENSE` da 404, NO se concluye «sin licencia»:** barrer grafías (`LICENSE.md`, `.txt`, **`LICENCE`
+británica**, `COPYING`) **y** los manifiestos (`package.json`, `DESCRIPTION`, `pyproject.toml`,
+`Cargo.toml`, `pom.xml`) **y** el badge del README. **Aplicado esta pasada:**
+`alibaba-flyai/flyai-skill` → **MIT real, 1.070 B, `f55627ee87d8`** (`main`); `yealexchen/flyai` →
+**404 en las 5 grafías**, confirmando que declara MIT **en prosa** y no concede en ningún fichero.
+
+## Receta P159-2 — Enchufar un agente a un canal de reserva que YA existe (el único puente APAC→código de esta KB)
+
+**Cuándo.** Cliente APAC que **ya tiene IA desplegada** (79 % de las empresas de viaje de la región) y
+pide la segunda generación: no un planificador, sino **reservar de verdad**. Es la región donde el plano
+de mercado y el de código de esta KB se tocan.
+
+```
+[Agente / superapp del cliente]
+        ↓  skill incrustable
+alibaba-flyai/flyai-skill    MIT (1.070 B, f55627ee87d8, medido 2026-12-31)   ← la reserva
+        ↓  interfaz `Agent` comun
+TelivityAI/otaip             Apache-2.0 (11.357 B, c71d239df917, medido 2026-12-31)  ← ~75 agentes
+        ↓  back-office permisivo
+apache/ofbiz                 Apache-2.0 (13.759 B, @trunk)   ← pedido, catalogo, contabilidad
+```
+
+**Dónde se enchufa exactamente.** `flyai-skill` aporta **el canal de reserva de Fliggy incrustable en un
+agente de terceros**, que es la pieza que esta KB lleva 159 pasadas nombrando («el corte en el pago»)
+sin una fila de código. `otaip` aporta la orquestación por encima. OFBiz recoge el pedido por debajo.
+
+🔴 **Lo que NO se promete:** `yealexchen/flyai` —el repo que los *roundups* globales llaman «el agente de
+viaje MIT»— **no concede nada en ningún fichero** (re-verificado hoy, 404 en 5 grafías, `main`, 4 refs).
+**No entra en una propuesta, y menos como «MIT».** La pieza con grant real es `flyai-skill`, que es otra.
+
+## Receta P159-3 — Instrumentar la defensa de precio, que es lo que el regulador de North America está mirando
+
+**Cuándo.** Cliente de North America, la **única** de las cuatro regiones cuya dirección regulatoria
+apunta a **menos** fricción (marco nacional de IA recomendado en marzo de 2026) **mientras los conflictos
+sobre precio crecen**, con el foco en **discriminación de precio, asiento y prioridad de atención**.
+
+**La pieza escasa no es el planificador — es el REGISTRO PROBATORIO.**
+
+```
+[Consulta del agente]          [Consulta de una persona]
+        ↓                               ↓
+        └──────── mismo endpoint ───────┘
+                      ↓
+        registro append-only con (hora, precio, asiento, canal)
+                      ↓
+MobilityData/gtfs-validator   Apache-2.0 (11.327 B, 4ca8bf86d222, medido 2026-12-31)
+   ← puerta de calidad del feed ANTES de que el agente lo lea
+```
+
+**Por qué el validador está aquí y no en una receta de datos:** si el feed que lee el agente y el que lee
+el canal humano **no se validaron igual**, la diferencia de precio puede venir del **dato**, no de una
+política — y entonces no hay nada que defender porque no se puede distinguir. **Validar primero es lo que
+hace auditable la acusación.**
+
+⚠️ **Lo que esta receta NO puede citar:** **ninguna fuente primaria de regulador fue alcanzable desde
+este entorno** (14.ª pasada consecutiva). Todo lo regulatorio de arriba es **prensa sectorial**, y va a
+una propuesta **como contexto, nunca como requisito legal citado**. 🔑 **Un requisito legal en una
+propuesta se cita de la fuente primaria o no se cita.**

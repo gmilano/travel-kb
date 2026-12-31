@@ -6527,7 +6527,7 @@ en 20 grafías × 2 ramas, nunca la insignia ni el campo `license` de la API.
 
 | Agente / plataforma | Repo | Licencia (cuerpo) | ★ | Qué es, y para qué sirve de base |
 |---|---|---|---:|---|
-| **Open Travel AI Platform (OTAIP)** | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (cuerpo 11.041 B, huella `6fd8d5f09ee1`) | **50** | **Orquestación de agentes específica de viaje**: ~75 agentes repartidos por las etapas del ciclo de la transacción, interfaz `Agent` común desde `@otaip/core`, agentes **sin estado, testeables y componibles**. `pushed_at` **2026-12-28** (hoy). **La pieza de composición más sustancial que entra en esta KB en varias pasadas** |
+| **Open Travel AI Platform (OTAIP)** | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (cuerpo 11.357 B, huella `c71d239df917`, medido 2026-12-31) | **50** | **Orquestación de agentes específica de viaje**: ~75 agentes repartidos por las etapas del ciclo de la transacción, interfaz `Agent` común desde `@otaip/core`, agentes **sin estado, testeables y componibles**. `pushed_at` **2026-12-28** (hoy). **La pieza de composición más sustancial que entra en esta KB en varias pasadas** |
 | **HAIP (Hotel AI Platform)** | [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (cuerpo 10.464 B, huella `62a4a01002cd`) | — | Proyecto hermano del anterior, centrado en hotel. **Apache-2.0 leída al cuerpo**; el índice **no sirve su ficha** (ver abajo) |
 | **Skill de vuelo/hotel/atracción** | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | **1.320** | Búsqueda y reserva empaquetada como *skill* instalable. **Sigue siendo el artefacto de viaje más estrellado del censo.** ⚠️ `G88-6`: **no se puede afirmar que el propietario sea Alibaba** |
 
@@ -6601,7 +6601,7 @@ concesión leída:
 
 | repo | concesión (cuerpo) | ★ | push | para qué sirve en un encargo |
 |---|---|---:|---|---|
-| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | **439** | 2026-12-23 | validar un feed antes de ingerirlo; CLI, web, Docker |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.327 B, `4ca8bf86d222`, medido 2026-12-31) | **439** | 2026-12-23 | validar un feed antes de ingerirlo; CLI, web, Docker |
 | [`motis-project/motis`](https://github.com/motis-project/motis) | **MIT** (1.032 B, `69539425723b`) | **666** | 2026-12-28 | ruteo multimodal + geocoding + teselas, **permisivo** |
 | [`BlinkTagInc/node-gtfs`](https://github.com/BlinkTagInc/node-gtfs) | **MIT** (1.042 B, `1673fc9bcd58`) | **507** | 2026-12-21 | importar/consultar GTFS en SQLite o Postgres |
 | [`cascadiacollections/citibike`](https://github.com/cascadiacollections/citibike) | **MIT** (1.032 B, `69539425723b`) | 41 | 2026-12-28 | cliente GBFS tipado, ejemplo mínimo de consumo |
@@ -10963,3 +10963,86 @@ es barato: **¿la URL de git del README nombra a otro dueño?** Si sí, es copia
 Sin el control, los 9 candidatos habrían quedado escritos como «no existen». El canal que **sí**
 discrimina es `git ls-remote`: separó limpiamente el fantasma conocido `pydevcasts/travelai`
 (**0 refs**, confirmando `144-D10`) de `apache/ofbiz` (**239 refs**). ⇒ `158-D4`.
+
+## 2026-12-31 — pasada 159: 🥇🥇🥇 **Una huella de licencia publicada en 23 celdas y atribuida a CUATRO repositorios no coincide con NINGUNO de los cuatro, y el hecho de que fuese COMPARTIDA era ya la señal del error**
+
+> **Serie de ruido #99.** Agentes verificados el **2026-12-31**: existencia y nº de refs por
+> `git ls-remote`, ficha por `gh api search/repositories`, y **licencia leída de los BYTES** en la rama
+> resuelta con `ls-remote --symref`. Sobre sellado en `0afa6b6` **antes** de la primera `WebSearch`.
+> **0 filas nuevas de 11 candidatos** — las ocho consultas mandadas no devolvieron ni un repositorio que
+> no estuviera ya en fila. **8 celdas CORREGIDAS**, que es el trabajo real de esta pasada.
+
+### 🔴 El hallazgo: `11.041 B / 6fd8d5f09ee1` no es la licencia de nadie
+
+`144-G1` llevaba **quince pasadas** sin poder arbitrar si el `LICENSE` de OTAIP medía **11.357 B** o
+**11.041 B**, porque la celda no llevaba **fecha de medición**. Esta pasada lo arbitra, y **la pregunta
+estaba mal planteada**: la huella `6fd8d5f09ee1` / 11.041 B no estaba sólo en la fila de OTAIP, estaba
+en **23 celdas repartidas entre CUATRO repositorios**. Releídos hoy, byte a byte:
+
+| Repo | Rama (resuelta) | Bytes HOY | sha256 (12) | La KB publicaba |
+|---|---|---|---|---|
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | `main` | **11.357** | `c71d239df917` | 11.041 / `6fd8d5f09ee1` 🔴 |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | `master` | **11.327** | `4ca8bf86d222` | 11.041 / `6fd8d5f09ee1` 🔴 |
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | `master` | **11.328** | `9ebd66b7d7dd` | 11.041 / `6fd8d5f09ee1` 🔴 |
+| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | `main` | **11.344** | `21a84bedec7f` | 11.041 / `6fd8d5f09ee1` 🔴 |
+
+**Cuatro tamaños distintos, cuatro hashes distintos, y ninguno es `11.041 B`.** Los cuatro son
+Apache-2.0 de verdad — la concesión es idéntica y se leyó entera en los cuatro.
+
+🔑 **Lo que lo delata es la propia COMPARTICIÓN.** La KB razonaba *desde* la huella compartida como
+prueba de cuerpo canónico (`agents/top.md:6550`: *«la misma huella `6fd8d5f09ee1` que `TelivityAI/otaip`,
+que sí está indexado»*). **Cuatro ficheros de licencia independientes que coinciden al byte son la
+excepción, no la regla: medido hoy, los cuatro difieren.** Una huella repetida en cuatro filas no es
+cuatro mediciones, es **una lectura propagada**.
+
+### Por qué difieren, que es lo que convierte esto en regla y no en anécdota
+
+Medido con `diff` sobre los cuerpos descargados:
+
+1. **La sangría del título.** `otaip` centra `Apache License` con 34 espacios; `gtfs-validator` la pone
+   con 4. **Misma licencia, 30 bytes de diferencia.**
+2. **El salto de línea final.** `MobilityData/gtfs` (11.328) y `gtfs-validator` (11.327) difieren en
+   **exactamente 1 byte**: `\ No newline at end of file`.
+3. **El hueco del apéndice, relleno.** `openstation-docs` sustituye
+   `Copyright [yyyy] [name of copyright owner]` por `Copyright 2024 DB InfraGO AG` y añade una línea en
+   blanco al principio.
+
+⇒ **`Patrón 384`.** **El tamaño y el sha256 de un Apache-2.0 NO son una identidad de licencia**: varían
+con la sangría, el salto final y el relleno del apéndice mientras la concesión no cambia. Siguen siendo
+el **ancla de re-verificación** que `Patrón 382` defiende —y esta pasada lo prueba, porque es
+exactamente lo que permitió refutar las 23 celdas—, pero **no son familia**.
+
+⚠️ **Lo que NO se pudo establecer, y se escribe en vez de rellenarse:** de dónde salió `11.041 B`.
+No es «Apache-2.0 sin apéndice» — **medido: el cuerpo hasta `END OF TERMS AND CONDITIONS` son 10.174 B
+y el apéndice 1.183 B**, así que la resta no da 11.041 por ningún lado. **Queda como `159-G1`.**
+
+### Las 8 celdas corregidas, con la FECHA que `144-G1` llevaba quince pasadas pidiendo
+
+`agents/top.md:6530`, `:6604` · `repos/foundations.md:6636`, `:6685`, `:6703`, `:6706`, `:6748` ·
+`verticals/solutions.md:3922`. Instrumento: `compose/code/p159-huella/corrige_huella.py`, que **no toca
+una línea que no nombre el slug acusado** (control que pasó 8 de 8).
+
+🔴 **Tres filas quedan SIN corregir a propósito**: `repos/trending.md:3922`, `agents/trending.md:4317` y
+`:4336`. Están dentro de secciones fechadas **ya archivadas** de los dos ficheros **APPEND-ONLY**, y
+reescribir una sección archivada destruiría el registro que el fichero existe para guardar. **Se nombran
+aquí, con número de línea, en vez de editarse en silencio.**
+
+### Las once candidatas del canal global, y por qué ninguna es fila nueva
+
+Las 8 consultas mandadas devolvieron 11 slugs de `github.com`. **Los 11 ya estaban en los entregables**
+(medido por `grep` sobre los ocho, control positivo `apache/ofbiz` = 7/8, control negativo
+`qqzzyx/no-existe-159` = 0/8): `yealexchen/flyai` **8/8**, `mater1996/travel-planning` **8/8**,
+`michaelpersonal/trip-optimizer` **8/8**, `carlyrichmond/context-engineering-ai-agent` **8/8**,
+`alibaba-flyai/flyai-skill` **8/8**, `1sdv/TripStar` **8/8**, `virajmishra1/wander-agent` **7/8**,
+`zero-to-mastery/travel-guide` **7/8**, `apache/ofbiz` **7/8**, `pydevcasts/travelai` **6/8**,
+`OrbisAPI/travel-mcp` **5/8**. **Segunda pasada consecutiva con las ocho consultas a cero.**
+
+### 🔧 Control que esta pasada corrió antes de creerse la tabla
+
+El campo `license.spdx_id` de la API dijo **`Apache-2.0` en los cuatro**, y esta vez **coincide con los
+bytes 4 de 4**. Se apunta porque esta KB lleva varias pasadas midiéndole fallos (2 de 11 en `retail`,
+2 de 23 en la 95): **un tercero que acierta cuatro veces sigue siendo un tercero, y las celdas llevan los
+bytes propios, no su palabra.** Fichas frescas: otaip **50★/19f** (`pushed_at` 2026-12-29),
+gtfs-validator **440★/139f** (2026-12-29), gtfs **1.120★/236f** (2026-12-22), openstation-docs
+**40★/1f** (2026-11-30). ⚠️ **Tres de los cuatro recuentos de estrellas que la KB publicaba subieron en
+1 (439→440, 1.119→1.120, 39→40): la ficha envejece aunque el slug no cambie.**

@@ -13,6 +13,48 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 159: 🥇🥇🥇 **Cuatro repos de infraestructura compartían una huella de licencia, y era el síntoma: releídos hoy dan cuatro hashes distintos y ninguno es el publicado**
+
+> **Serie de ruido #99.** Repos de infraestructura medidos el **2026-12-31**: rama resuelta con
+> `ls-remote --symref`, cuerpo por `raw` (200), tamaño y `sha256` propios. Sobre en `0afa6b6`, antes de
+> la primera `WebSearch`. **Controles positivo y negativo en la misma corrida.**
+
+El estrato fundacional de `travel` —GTFS, validación de feed, NeTEx— publicaba su licencia con la huella
+**`11.041 B / 6fd8d5f09ee1`** repetida en **23 celdas** y **cuatro repositorios**. Releídos de los bytes:
+
+| Repo | Rama | Bytes HOY | sha256 (12) | Publicado | ★ (hoy) |
+|---|---|---|---|---|---|
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | `master` | **11.328** | `9ebd66b7d7dd` | 11.041 🔴 | 1.120 |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | `master` | **11.327** | `4ca8bf86d222` | 11.041 🔴 | 440 |
+| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | `main` | **11.344** | `21a84bedec7f` | 11.041 🔴 | 40 |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | `main` | **11.357** | `c71d239df917` | 11.041 🔴 | 50 |
+
+**Los cuatro son Apache-2.0 de verdad.** Lo que no existe es la huella que los unía. **Y la unión era el
+síntoma**: cuatro ficheros Apache-2.0 independientes **no** coinciden al byte — difieren por sangría del
+título (**30 B**), salto de línea final (**1 B exacto** entre los dos `MobilityData`) y relleno del
+apéndice (`Copyright 2024 DB InfraGO AG` en lugar del hueco `[yyyy] [name of copyright owner]`).
+⇒ `Patrón 384`.
+
+### Lo que cambió aunque los slugs no
+
+**Tres de los cuatro recuentos de estrellas subieron en 1** (439→**440**, 1.119→**1.120**, 39→**40**) y
+`otaip` y `gtfs-validator` tienen `pushed_at` de **2026-12-29**. 🔑 **La ficha envejece aunque el
+catálogo no descubra nada nuevo: dos pasadas con el canal de búsqueda a cero no significan dos pasadas
+sin trabajo de verificación.**
+
+### 🔧 Controles, y el límite de uno de ellos
+
+Positivo: `apache/ofbiz` → **239 refs** (vivo). Negativo: un slug inventado →
+⚠️ **`git ls-remote` PIDE CREDENCIALES ante un repo inexistente**, así que **no distingue «no existe» de
+«privado»** — familia de `95-D4` y `158-D4`, y se declara en vez de contarse como control que pasa.
+**`gh api search/repositories` sí discrimina: devuelve 422 con `resources do not exist or you do not have
+permission`** — mismo límite, dicho por la API. **El campo `license.spdx_id` acertó 4 de 4 esta vez**, y
+aun así las celdas llevan los bytes propios.
+
+🔴 **`repos/trending.md:3922` publica la huella refutada y NO se corrige**: está en una sección archivada
+de un fichero **APPEND-ONLY**. Se nombra con número de línea. ⇒ `Patrón 386`.
+
+
 ## 2026-12-31 — pasada 158: 🥇🥇🥇 **El detector de AGPL de esta pasada marcó AGPL a TODO GPL-3.0, porque la §13 del propio GPL-3.0 se llama «Use with the GNU Affero General Public License»**
 
 > **Ruido #249.** Repos de infraestructura medidos el **2026-12-31**. **Cero red** en el censo de
