@@ -9882,3 +9882,134 @@ Controles: **3 de 4**. 🔑 **Un control positivo anclado en un DEFECTO caduca e
 arregla; un control debe anclarse en una ESTRUCTURA.** ⇒ `Patrón 303`. **El número se publica con el
 fallo declarado, no a pesar de él** — y el control negativo (`trip-optimizer`, que debía morir)
 **acertó**, que es lo que permite leer el 10 como un 10 y no como un artefacto.
+
+## Pasada 144 (2026-12-31) — la población de ausencia re-enumerada con una regla explícita: de 238 slugs quedan 161, y un tercio del denominador que esta KB lleva tres pasadas dividiendo no existe
+
+> **Serie de ruido #83** — ver `agents/trending.md`, publicación canónica.
+> **Cero red para el veredicto.** Sobre sellado en `4ddae0e` antes de la primera sonda.
+> **Ninguna fila nueva, quinta pasada consecutiva**, y la razón está medida en `144-P6` y `144-P7`:
+> el canal regional devuelve 0 repositorios y el global devuelve 9 que ya están aquí.
+
+`143-D8` midió que *«al menos 7 de los 17»* slugs sondeados no tenían celda que afirmara ausencia y
+concluyó que **el 238 no es el denominador de nada**. `144-P1` escribió la regla de pertenencia
+**antes** de contar y la aplicó a la población entera.
+
+**La regla, tal como quedó sellada:**
+
+| conjunto | qué exige | por qué |
+|---|---|---|
+| **R1** | la línea con `lstrip()` empieza por `\|` | es una celda, no prosa |
+| **R2** | la línea lleva **exactamente UN** slug de `github.com/` | `143-D6`: el veredicto pertenece a un solo sujeto |
+| **R3** | casa la `AUS` de `clase143.py` **copiada literal**, con frontera por la derecha | `143-D5`: `SIN LICENCIA` ≠ `sin licencia comercial` |
+
+**Controles por la misma ruta de código, impresos antes del veredicto: 4/4.**
+Dos positivos (`verticals/solutions.md:3481` entra; `trip-optimizer` con *«404 en las 15 grafías»*
+entra) y dos negativos (`agents/top.md:8090` **sale por R2** — la línea lleva `yealexchen/flyai` **y**
+`alibaba-flyai/flyai-skill`; y la fila sintética *«No sin licencia comercial»* **sale por R3**).
+
+### El resultado, contra la población EXACTA que el sobre nombró
+
+**La reproducción es exacta, y hubo que ir a buscarla al commit correcto.** Corrida sobre `HEAD` da
+**307** celdas, no 300 — y eso **no** es un error del censo de la 142: corrida sobre `8758f8e^`, que
+es el estado en el que `censo142.py` se ejecutó de verdad, da **300 celdas y 238 slugs clavados**.
+
+| estado | sha | filas con slug | filas de ausencia | **celdas** |
+|---|---|---|---|---|
+| fin de la pasada 141 = **cuando corrió `censo142.py`** | `8758f8e^` | 3.132 | 292 | **300** ✅ |
+| contenido de la pasada 142 | `4f4438e` | 3.141 | 291 | **299** |
+| contenido de la pasada 143 | `07cfbeb` | 3.168 | 299 | **307** |
+| hoy | `HEAD` | 3.168 | 299 | **307** |
+
+🔑 **El denominador sellado por la 142 no coincide con NINGÚN commit de la propia pasada 142: coincide
+con el final de la 141.** El censo se corre *antes* del sobre, el contenido se appendea *después*, y
+entre los dos el corpus se mueve. **Esto no es un patrón nuevo: es `Patrón 174` («un denominador de
+corpus caduca en el commit de CONTENIDO de su propia pasada»), y lo único que la 144 añade es que
+caduca también HACIA ATRÁS.** Se cita y **no se le pone número nuevo** (`Patrón 300`).
+
+**`144-P1` — sellado `258` de 300 · ACIERTO `[240,276]` · medido `200` → 🔴 REFUTADA.**
+
+| | celdas | % |
+|---|---|---|
+| **SOBREVIVEN R1∧R2∧R3** | **200** | 66,7 % |
+| fuera **sólo por R3** (no afirma ausencia con frontera) | **85** | 28,3 % |
+| fuera **sólo por R2** (línea ambigua) | **11** | 3,7 % |
+| fuera **por las dos** | **4** | 1,3 % |
+| **suma** | **300** | **100 %** |
+
+🔴 **Ninguna celda cae fuera sin causa nombrada: no hay clase residual «OTRA»**, que es la lección
+que `retail` 89 compró cara y que este sobre adoptó explícitamente antes de contar.
+
+**Y el número que importa para toda tasa que esta KB publique:**
+
+> **slugs distintos: `238` → `161`. 77 slugs (32,4 %) no tienen NI UNA celda que afirme su ausencia.**
+
+La 143 estimó *«al menos 7 de 17»* sobre una muestra sesgada (los que hoy sirven fichero).
+**Sobre la población entera el defecto es de un tercio, no de un 41 % de 17.** Las tasas de las
+pasadas 142 y 143 —y las de esta— **están todas calculadas sobre 238 o sobre 300**, y ahora se sabe
+por cuánto: **el denominador correcto es 161 slugs / 200 celdas.**
+
+### Las dos causas, con ejemplos citados
+
+**R3 — 85 celdas que la regex de la 142 metió y no afirman ausencia con frontera.** La `AUSENCIA` de
+`censo142.py` casa `sin\s+(archivo\s+de\s+)?licencia` **sin ningún lookahead**, así que recoge filas
+que describen la ausencia en prosa narrativa o que la citan. Ejemplos: `agents/top.md:320`
+([`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills),
+cuya fila habla de **1.189★ y crecimiento**, no de licencia) y `agents/top.md:321`
+([`tananaev/passport-reader`](https://github.com/tananaev/passport-reader), 458★).
+
+**R2 — 11 celdas en 5 líneas con dos slugs cada una**, y el reparto del veredicto es imposible:
+`agents/top.md:8090` (`yealexchen/flyai` + `alibaba-flyai/flyai-skill`),
+`repos/foundations.md:797` (`AccessMap/accessmap` + `AccessMap/accessmap-webapp`),
+`verticals/solutions.md:3372` (`DATEX-II-EU/Extensions` + `datexiimodel`),
+`verticals/solutions.md:5484` (`TaskarCenterAtUW/workspaces-backend` + `-frontend`) y
+`verticals/solutions.md:3318` (`wmo-im/iwxxm` + **`wmo-im/BUFR4`**).
+
+🔴 **Ese último es un `143-D6` que la 143 no vio**: su tabla de clase B nombró **un** slug
+afectado (`alibaba-flyai/flyai-skill`) y hay **dos** (`144-D3`).
+
+### La obligación de producto, al lado del repo por primera vez
+
+**`144-P4` — sellado `114` filas · ACIERTO `[80,150]` · medido `103` → ✅ ACIERTO.** Controles 4/4
+(`CC-BY-4.0` y `ODbL-1.0` cuentan; `CC0-1.0` y **`MIT-0`** no).
+
+**103 filas entregables citan hoy un repo cuya familia impone una obligación de PRODUCTO** —
+atribuir en la interfaz (`CC-BY*`) o compartir la base derivada (`ODbL`, `ODC-BY`):
+`CC-BY-4.0` 55 · `CC-BY-3.0` 11 · `CC-BY` 11 · `CC-BY-SA-4.0` 10 · `OpenStreetMap` 9 ·
+`CC-BY-NC` 7 · `ODbL` 7 · `CC-BY-NC-4.0` 6 · `CC-BY-SA` 5 · `ODbL-1.0` 3.
+
+> 🔴 **De esas 103 filas, las que NOMBRAN la obligación en su texto son `0`.** Se declaró en el sobre
+> que se esperaba 0 **para que no pareciera un hallazgo después**, y el 0 salió.
+> 🔑 **Esta KB sabe decir qué licencia tiene cada repo y no dice ni una vez qué obliga a hacer en el
+> producto.** Un estudio que entregue un itinerario sobre `google/travel-impact-model` (CC-BY-4.0)
+> **debe atribuir en la UI del cliente**, y ninguna de las 103 filas lo advierte. ⇒ `Receta P144-2`.
+
+🔴 **La nominación 4 afirmaba que *«es de las cuatro regiones menos APAC»* y eso NO se puede
+verificar desde los entregables: de las 103 filas, `99` no traen columna de región** y sólo 4 dicen
+EMEA. **La región vive en el frontmatter (`region: Global`) de los ocho ficheros, no en la fila**
+(`144-G1`). La afirmación regional de la nominación queda **sin medir, y se dice**.
+
+### `SIN CONCESIÓN` y `PROPIETARIO`: dos industrias, dos lecturas, y ahora una medición
+
+**`144-P5` — sellado `23` filas · ACIERTO `[8,45]` · medido `6` → 🔴 REFUTADA** (y el bar se declaró
+ancho en el sobre, así que un ACIERTO aquí no habría valido nada; la refutación tampoco vale por el
+número, vale por lo que hay dentro).
+
+Filas con **sólo** ausencia: **267**. Con **sólo** propietario: **43**. Con **las dos juntas: 6.**
+Y las 6 dicen lo mismo:
+
+| celda | lo que dice |
+|---|---|
+| `agents/top.md:3097` | *«**sin licencia de verdad** = todos los derechos reservados. **No usar**»* |
+| `agents/top.md:8932` | *«**Sin concesión = todos los derechos reservados.** No se…»* |
+| `agents/top.md:8985` | *«El roundup dice «distributed under the MIT License». No hay fichero.» Sin conce…* |
+| `agents/top.md:9838` | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) — *«las DOS dicen «no se puede usar»»* |
+| `repos/foundations.md:655` | *«Sin licencia = todos los derechos reservados. Muerto hace 6 años.»* |
+| `repos/foundations.md:799` | *«**Sin archivo de licencia** → todos los derechos reservados.»* |
+
+🔑 **Veredicto, y resuelve la discrepancia con `retail` 89 en vez de elegir bando: las dos lecturas
+son ciertas y hablan de ejes distintos.** **Operativamente son SINÓNIMOS** — las 6 filas de esta KB
+convergen en *«no se puede usar»*, **6 de 6, sin una sola excepción**, y por eso no cambian la
+decisión del estudio. **Epistémicamente son OPUESTOS** — y ahí `retail` tiene razón: `SIN CONCESIÓN`
+dice *«no sé»* y `PROPIETARIO` dice *«sé que está cerrado»*. **La consecuencia práctica es que se
+archivan juntos y se re-sondean distinto: una ausencia CADUCA** (la 143 midió 1 de 17 y esta pasada
+retiró esa misma clase de celda en `dchq-core`) **y una declaración propietaria NO.** ⇒ `Receta P144-3`.

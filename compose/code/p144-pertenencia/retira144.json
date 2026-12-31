@@ -1,0 +1,81 @@
+{
+ "clasificacion": {
+  "VIVA": 11,
+  "REGISTRO": 8,
+  "AMBIGUA": 2
+ },
+ "total": 21,
+ "plan": [
+  {
+   "f": "agents/top.md",
+   "i": 7063,
+   "slug": "mgoberfield/GIFTs",
+   "fam": "GPL-3.0-or-later",
+   "linea": "| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 17 | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **GPL-3.0-or-later** | `LICENSE.md` (711 B) es el **AVISO** GPL, que **no lleva título** con `Version N` pegado; y el lector **paraba en la primera grafía que respondía**, sin llegar a `COPYING` —**dos posiciones más abajo en la misma lista**— que trae la GPL-3.0 íntegra (`97-D6`) |"
+  },
+  {
+   "f": "agents/top.md",
+   "i": 8110,
+   "slug": "mgoberfield/GIFTs",
+   "fam": "GPL-3.0-or-later",
+   "linea": "| 🔴 [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | sin concesión | 🔴 **GPL-3.0** en `master/LICENSE.md` · 711 B **y** `master/COPYING` · 32 473 B | 🔴 **PERMISIVA: se habría embarcado GPL-3.0 creyéndolo sin licencia** |"
+  },
+  {
+   "f": "agents/top.md",
+   "i": 7062,
+   "slug": "MobilityData/gbfs",
+   "fam": "CC-BY-3.0",
+   "linea": "| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **933** | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **CC-BY-3.0** | **el legalcode de Creative Commons NO contiene la cadena contigua `Creative Commons Attribution 3.0`**: su título son DOS líneas (`Creative Commons Legal Code` + `Attribution 3.0 Unported`). La API dice `NOASSERTION` sobre el mismo fichero ⇒ **los dos canales ciegos a la vez** (`97-D5`) |"
+  },
+  {
+   "f": "agents/top.md",
+   "i": 8111,
+   "slug": "MobilityData/gbfs",
+   "fam": "CC-BY-3.0",
+   "linea": "| 🔴 [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | sin concesión | 🔴 **CC-BY-3.0** en `master/LICENSE` · 19 467 B | **licencia de CONTENIDO sobre una ESPECIFICACIÓN: no es software permisivo** |"
+  },
+  {
+   "f": "repos/foundations.md",
+   "i": 5260,
+   "slug": "MobilityData/gbfs",
+   "fam": "CC-BY-3.0",
+   "linea": "| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **CC BY 3.0**, 19.467 B `e6bc9e9c4747` | 933 | La especificación. **Obra creativa, no código: atribuir y derivar, SIN concesión de patente** |"
+  },
+  {
+   "f": "agents/top.md",
+   "i": 8108,
+   "slug": "bgyuds72/haji-umroh",
+   "fam": "MIT",
+   "linea": "| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | sin concesión | ✅ **MIT** en `main/license.txt` · 1114 B (**grafía en minúscula**) | restrictiva |"
+  },
+  {
+   "f": "agents/top.md",
+   "i": 8109,
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "fam": "MIT",
+   "linea": "| [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | sin concesión | ✅ **MIT** en `main/LICENSE` · 1073 B | restrictiva |"
+  },
+  {
+   "f": "verticals/solutions.md",
+   "i": 3481,
+   "slug": "jvde-github/AIS-catcher",
+   "fam": "GPL-3.0",
+   "linea": "| **AIS-catcher** | [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) | **GPL-3.0** (35.149 B) | 829 | La captación: SDR → AIVDM → red. **Tiene sistema de plugins propio** (`AIS-Catcher-PLUGINS`, sin licencia) | **C3** |"
+  },
+  {
+   "f": "verticals/solutions.md",
+   "i": 2610,
+   "slug": "Badfishdivers/dchq-core",
+   "fam": "MIT",
+   "linea": "| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | 🔴 **SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero** | 0 | 2016-10-27 | TPV, eventos y servicio técnico para tiendas de buceo. **Abandonado hace 9 años.** |"
+  },
+  {
+   "f": "agents/top.md",
+   "i": 8068,
+   "slug": "pedrordgs/RailML-Utilities",
+   "fam": "MIT",
+   "linea": "| [pedrordgs/RailML-Utilities](https://github.com/pedrordgs/RailML-Utilities) | `None` | ✅ **MIT** | `master/LICENSE` · 1072 B | **Es el repo MÁS ESTRELLADO del estrato railML (15★) y la API lo deja sin licencia** |"
+  }
+ ],
+ "controles": "4/4"
+}

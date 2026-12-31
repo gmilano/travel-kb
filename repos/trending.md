@@ -13,6 +13,92 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 144: 🥇🥇 **El 73,6 % de las declaraciones de la capa de datos de travel caen en celdas que el instrumento lee como «no nombra familia»: 331 de 450 apariciones, y `repos/foundations.md` se lleva 201 de ellas**
+
+> **Serie de ruido #83** (publicación canónica en `agents/trending.md`).
+> **Cero red.** Medido sobre los tres entregables con celda, con `EXTRA` copiado literal de
+> `vocab143.py` y `V_141` copiado literal de `fam143.py`.
+
+La 143 contó **449 apariciones** de familias que el vocabulario heredado no ve y dejó escrita la
+pregunta que no respondió. `144-P3` la responde: de esas apariciones, **¿cuántas están en una celda
+cuyo conjunto `FAM(V_141)` es VACÍO?** — es decir, cuántas veces el instrumento dice *«esta celda no
+nombra familia»* sobre una celda que **sí la nombra**, sólo que con la licencia del plano fundacional
+de travel.
+
+- **Sellado: `162` de 449 · ACIERTO `[120,205]`.**
+- **Medido: `331` de 450 → REFUTADA, y por casi el doble del borde superior.**
+- **`73,6 %` de las declaraciones de la capa de datos son invisibles al instrumento.**
+
+**Control de reproducción, impreso antes del veredicto: 450, no 449.** La diferencia es **una**
+aparición de `CC-BY` suelta (29 → 30) **que escribió la propia pasada 143** al publicar su tabla.
+Como sella el sobre, **la cota se puntúa contra el denominador reproducido (450) y no contra uno
+ajustado a posteriori.** Los cuatro controles de clasificación: **4/4**.
+
+| familia | apariciones INVISIBLES | de un total de |
+|---|---|---|
+| **`EUPL-1.2`** | **59** | 69 |
+| **`CC0-1.0`** | **51** | 89 |
+| **`CC-BY-4.0`** | **46** | 55 |
+| `GPL-2.0` | 39 | 48 |
+| `CC0` (suelto) | 26 | 33 |
+| `Unlicense` | **18** | 18 |
+| `UPL-1.0` | **16** | 16 |
+| `CC-BY` (suelto) | 12 | 30 |
+| `CC-BY-3.0` | 8 | 12 |
+| `CC BY` (con espacio) | 6 | 11 |
+
+🔑 **`Unlicense` y `UPL-1.0` son invisibles el 100 % de las veces**: ninguna de sus 34 apariciones
+comparte celda con una familia que `V_141` reconozca. **Para este instrumento, un repositorio en
+dominio público y uno bajo la Universal Permissive License no tienen licencia.**
+
+**Reparto por fichero — y el reparto es el hallazgo de industria:**
+
+| fichero | apariciones invisibles |
+|---|---|
+| **`repos/foundations.md`** | **201** |
+| `agents/top.md` | 76 |
+| `verticals/solutions.md` | 54 |
+
+🔑 **El fichero FUNDACIONAL se lleva el 60,7 % de la ceguera, y es exactamente lo que `Patrón 302`
+predijo**: el plano de partida de travel no es código, son **feeds y datos** —GTFS, GBFS, OSM,
+ourairports, modelos de emisiones— y eso se concede con **CC0, CC-BY y ODbL**, no con MIT ni Apache.
+**El instrumento está ciego justo donde esta industria tiene sus cimientos.**
+
+### Diez celdas citadas, con la familia que `V_141` no ve
+
+| celda | repo | familia invisible |
+|---|---|---|
+| `agents/top.md:91` | [`google/travel-impact-model`](https://github.com/google/travel-impact-model) | **CC-BY-4.0** (18.658 B) |
+| `agents/top.md:93` | [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) | **Unlicense** — dominio público (1.211 B) |
+| `agents/top.md:516` | [`c2pa-org/specifications`](https://github.com/c2pa-org/specifications) | **CC-BY-4.0** (18.650 B) |
+| `agents/top.md:827` | [`gflohr/e-invoice-eu`](https://github.com/gflohr/e-invoice-eu) | **WTFPL v2** |
+| `agents/top.md:1527` | [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | **CC BY-NC-SA 4.0** |
+| `agents/top.md:1742` | [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B) |
+| `agents/top.md:1944` | [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | **UPL-1.0** (1.873 B) |
+| `agents/top.md:1945` | [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** (los MISMOS 1.873 B) |
+| `agents/top.md:2293` | [`intUnderflow/rewardflights`](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0** (25.289 B) |
+| `agents/top.md:2387` | [`Mrwwwwwwww/PetWaymark`](https://github.com/Mrwwwwwwww/PetWaymark) | **CC-BY-4.0** en los datos (989 B) |
+
+### El canal REGIONAL, octava saturación consecutiva
+
+`144-P6` selló **0** repositorios regionales nuevos. **Medido: 0 → ACIERTO.**
+🔴 **Y se escribe región por región, porque un hueco declarado es información y el silencio parece
+cobertura.** Las cuatro consultas `AI travel {región} 2026 adoption regulation players` devolvieron
+**cero repositorios de código, las cuatro**: North America → sólo analistas (Deloitte, Skift,
+Phocuswright) y encuestas de consumidor; EMEA → Skift, Marriott Bonvoy, plataforma de turismo de la
+UE; APAC → Expedia, Agoda, Booking.com, MarketsandMarkets; LATAM → travel2latam, Skift, Expansión y
+**dos asistentes de gobierno sin repositorio público** (Peru.travel de MINCETUR/PROMPERÚ, y la app
+nacional de Chile). **El canal regional devuelve mercado, no código, y lleva ocho pasadas haciéndolo.**
+
+### Higiene de repositorio, medida y arreglada
+
+🔴 **Siete salidas de instrumento de la 143 estaban TRACKEADAS en la raíz del repositorio**
+(`ctl.txt`, `ctl_res.txt`, `p2_barrido.txt`, `p2_hits.txt`, `p2_repos.txt`, `p2_tareas.txt`,
+`pob143.txt`) **y las siete DIFIEREN de sus copias en `compose/code/p143-caducidad/`** salvo
+`ctl.txt`. Movidas con `git mv` a `compose/code/p143-caducidad/fuga_raiz_143/`: **no se borran**,
+porque son la salida real de una corrida y difieren de la copia (`144-D8`).
+
+
 ## 2026-12-31 — pasada 143: 🥇🥇 **El vocabulario de familias de licencia que tres pasadas heredaron no contiene `CC0`, `CC-BY` ni `EUPL` — y en travel el plano fundacional NO es código, son feeds: 449 apariciones en celda que ningún instrumento de esta KB podía ver**
 
 > **Cero red.** Medido sobre los tres entregables con celda (`agents/top.md`,

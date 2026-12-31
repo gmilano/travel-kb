@@ -2607,7 +2607,7 @@ porque un hueco medido vale más que una integración inventada.
 | Plataforma candidata | Licencia **medida** | ★ | Último push | Veredicto |
 | --- | --- | --- | --- | --- |
 | [`llathrop/Dive_Service_Management`](https://github.com/llathrop/Dive_Service_Management) | ✅ **MIT en `master/pyproject.toml` · 1343 B** · 🔴 sin fichero de concesión en 4 ramas × 13 nombres y **sin aviso de copyright** (🔧 corregido pasada 118) | 1 | 2026-05-30 | Clientes, órdenes de servicio e inventario para centros de buceo. **Vivo, pertinente, y con la familia declarada en el manifiesto: el titular es lo que falta.** |
-| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | 🔴 **SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero** | 0 | 2016-10-27 | TPV, eventos y servicio técnico para tiendas de buceo. **Abandonado hace 9 años.** |
+| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | ✅ **MIT** · `MIT-LICENSE@master` · 1.053 B · sha256-12 `39f4b945f9c7` · © Beanflow Ltd. **[144]** — *la celda decía «no hay fichero»; el fichero existe, con la familia DELANTE del nombre* | 0 | 2016-10-27 | TPV, eventos y servicio técnico para tiendas de buceo. **Abandonado hace 9 años.** |
 | [`ErikRFerreira/dive-shop-management`](https://github.com/ErikRFerreira/dive-shop-management) | 🔴 **SIN LICENCIA** (4 × 13) | 0 | **2026-12-11** | Reservas y gestión en TypeScript. **Empujado el mismo día de esta pasada**; es un proyecto naciente, no una plataforma. |
 | [`subsurface/subsurface`](https://github.com/subsurface/subsurface) | 🟠 **GPL-2.0** | 3.242 | 2026-12-09 | **El único artefacto maduro**, pero es un **cuaderno de buceo de escritorio**, no un sistema de negocio. No tiene reservas ni clientes. |
 | [`opendiving/opendiving-api`](https://github.com/opendiving/opendiving-api) | 🔴 **AGPL-3.0** | 4 | 2026-12-08 | Backend de cuaderno con API. **Lo más cercano a una base multiusuario**, y su licencia es la peor posible para SaaS. |
@@ -6310,3 +6310,57 @@ a medir la consulta.** El vertical de travel **no tiene una plataforma permisiva
 cada hora**; lo que sí tiene es **una tabla de 28 celdas de ausencia** en este fichero, de las cuales
 esta pasada toca 3. **Corregir celdas publicadas vale más que una fila nueva de 1★**, y es lo único
 que este canal puede dar hoy.
+
+## Pasada 144 (2026-12-31) — una celda de este fichero cambia de veredicto, y es la ÚNICA de las 19 que la nominación mandó retirar que resultó ser una afirmación viva
+
+> **Serie de ruido #83** — ver `agents/trending.md`. **Ninguna plataforma vertical nueva: sexta
+> pasada consecutiva**, y la consulta obligada `open source platform travel ERP CRM MIT Apache`
+> volvió a devolver lo mismo que las cinco anteriores (ver *Lo que el canal devolvió* abajo).
+
+`144-P2` ejecutó la nominación 2 de la 143 al pie de la letra y midió **1 de 19** contra un bar de
+`[12,18]`. **De las 21 celdas enumeradas (la tabla de la 143 contó 19), 8 son el REGISTRO de una
+corrección ya hecha, 2 son ambiguas y de las 11 vivas sólo una afirmaba algo falso.**
+La única está en este fichero y ya está retirada **en su sitio**:
+
+| celda | decía | dice ahora |
+|---|---|---|
+| `verticals/solutions.md:2610` | 🔴 *«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»* | ✅ **MIT** · `MIT-LICENSE@master` · 1.053 B · `sha256-12 39f4b945f9c7` · © *Beanflow Ltd.* **[144]** |
+
+**Comprobación mecánica sellada en el sobre, y cumplida:** la fila conserva **6 caracteres `|`**
+antes y después, y el fichero **6.313 líneas** antes y después. Sonda única, con
+`curl -s -o /dev/null -w '%{http_code}'` y **no** con `-I` (`Patrón 305`): `MIT-LICENSE@master`
+**200 / 1.053 B**, `LICENSE@master` **404**, `MIT-LICENSE@main` **404**.
+🔑 **La familia va DELANTE del nombre del fichero**, que es por lo que ninguna de las grafías
+canónicas la encuentra — el mismo modo que `bgyuds72/haji-umroh` con su `license.txt` en minúscula.
+
+🔴 **Y la segunda celda de `dchq-core` NO se tocó, a propósito.** `verticals/solutions.md:6281` cita
+la primera (*«`verticals/solutions.md:2610` — 🔴 «SIN LICENCIA…»»*): **es el acta, no la afirmación.
+Retirarla habría borrado la prueba de que la corrección se hizo** (`Patrón 307`).
+
+### La celda de este fichero que la regla R2 no puede repartir
+
+`verticals/solutions.md:3318` lleva **dos** slugs normativos en una línea —
+[`wmo-im/iwxxm`](https://github.com/wmo-im/iwxxm) y [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4)
+— con `🔴 **sin licencia** · **MIT** (1.083 B)` en la misma celda. **No se puede saber de cuál de los
+dos es cada veredicto sin abrir los dos ficheros.** La 143 metió `wmo-im/BUFR4` en su tabla de clase
+B como si fuera retirable; **no lo es, y es el segundo caso de `143-D6`, que la 143 contó como uno
+solo** (`144-D3`). **Deuda de edición nombrada con línea: una fila por repositorio.**
+
+### Lo que el canal devolvió, sexta pasada igual
+
+| fuente | qué es | por qué no entra |
+|---|---|---|
+| `PHPTravels` | material comercial de proveedor que menciona MIT/GPL/Apache *en general* | **sexta pasada**: una mención genérica en marketing no es una concesión |
+| `travelcrm` (PyPI, Pyramid) | CRM de agencia de viajes | **licencia no publicada en el resultado, cuarta pasada consecutiva** |
+| `iCaro` (SourceForge) | sistema de agencia y turoperador | **GPLv2**: copyleft fuerte, no es base para un entregable propietario |
+| `Travilo` (SourceForge) | booking + ticketing + B2B + CRM | **sin licencia en los resultados** |
+| `Huly` ([`hcengineering/platform`](https://github.com/hcengineering/platform)) | plataforma de gestión, **Apache-2.0** | **genérica, no de travel** — y ya está en esta KB |
+| `Krayin` ([`krayin/laravel-crm`](https://github.com/krayin/laravel-crm)) | CRM Laravel, **MIT** | **genérica, no de travel** — y ya está en esta KB |
+| `Apache OFBiz` | framework ERP, **Apache-2.0** | **genérico** — y ya está en esta KB |
+
+🔑 **Sexta pasada con el mismo resultado, y la lectura no cambia: este canal mide la consulta, no el
+mercado.** El vertical de travel **no tiene una plataforma permisiva nueva que descubrir cada hora**.
+Lo que sí tiene, y esta pasada lo cuantifica por primera vez, es **9 filas de este fichero que citan
+un repo con obligación de PRODUCTO sin decir cuál es** (de 103 en total, `144-P4`) y **28 celdas de
+ausencia** de las que la 144 toca una. **Corregir celdas publicadas sigue valiendo más que una fila
+nueva de 1★.**

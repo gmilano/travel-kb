@@ -30257,3 +30257,177 @@ silencio se parece demasiado a la cobertura.**
   llegan a producción; tamaños LATAM por país y CAGR `25,9 %`.
 - 🔴 **Un acierto de bar que no mide lo que la pregunta pedía se declara como tal:** `143-P2` acertó
   en 15 dentro de `[8,40]` y **respondió 1 de 17** a la pregunta real. Ver `Patrón 301`.
+
+## Tamaño de mercado — addendum de la pasada 144 (2026-12-31)
+
+> **Serie de ruido #83.** **Convención de evidencia de este fichero, heredada y en pie:** cada cifra
+> lleva su fuente, y lo que sólo aparece en material de proveedor se marca **[sin verificar]** en
+> lugar de presentarse como dato.
+
+Las 4 consultas regionales y las 4 globales de esta pasada **no devolvieron ninguna cifra de tamaño de
+mercado nueva**. Lo que sí devolvieron, y se registra porque cambia cómo hay que leer las cifras que
+este fichero ya publica:
+
+| cifra | fuente | lectura |
+|---|---|---|
+| AI en turismo **LATAM**: ~**93,7 M USD** (2024) → **372,6 M USD** (2029), CAGR **25,9 %** | MarketsandMarkets | **[sin verificar]** — metodología no pública en el extracto |
+| AI en turismo **APAC**: CAGR **33,2 %** (2024-2029) | MarketsandMarkets | **[sin verificar]** — misma casa, mismo límite |
+| Startups de travel AI en **Europa**: **158 M USD** en los 3 primeros trimestres de 2026, **>20 %** del venture europeo revelado del año | citada vía prensa sectorial | **[sin verificar]** — no se localizó la fuente primaria |
+| Reservas referidas por AI: **<1–2 %** del volumen en los mayores actores | Skift | 🔑 **la cifra más útil del addendum, y es un FRENO** |
+
+🔴 **El contraste que hay que llevarse a una reunión de cliente:** la adopción declarada por el viajero
+está entre el **33 %** (EE.UU., plataformas generativas) y el **67 %** (APAC), y **la reserva atribuida
+a AI sigue por debajo del 2 %**. **Todo lo que esta KB publica sobre «agentes de viaje» vive en ese
+hueco**, y el hueco es el mismo que la tendencia 1 de `intel/trends.md` describe desde el 2026-11-21:
+*«el agente planifica; el humano todavía paga»*. **Trece meses después, el dato no se ha movido.**
+
+## Oportunidades por región — pasada 144 (2026-12-31): la obligación de producto que 103 filas de esta KB citan y ninguna nombra
+
+> 🔴 **Límite de medición declarado antes de las cuatro secciones (`144-G1`): de las 103 filas
+> entregables que citan un repo con obligación de producto, `99` NO traen columna de región** y sólo 4
+> dicen EMEA. **La región de este KB vive en el frontmatter, no en la fila.** Por tanto **el reparto
+> regional de la obligación NO está medido**, y lo que sigue es *dónde la obligación muerde*, razonado
+> desde la regulación y el tipo de dato de cada región, **no contado**. Se dice en vez de omitirlo.
+
+### North America
+
+**Adopción, con su fuente:** las plataformas generativas (ChatGPT, Gemini) llegan al **33 %** de los
+viajeros estadounidenses; entre quienes usan AI, las plataformas independientes tienen **64 %** de uso
+y **81 %** las valora como la herramienta más útil; millennials **74 %**, Gen Z **72 %** (encuestas
+sectoriales 2026). **Y el contrapeso, de la misma familia de fuentes: 55 % recibió al menos una
+recomendación mala y 27 % precios u horarios incorrectos.**
+
+**Regulación:** la Casa Blanca publicó en marzo de 2026 recomendaciones legislativas para un marco
+federal de AI, que empuja hacia **un estándar único** en lugar de cincuenta. 🔴 **Una afirmación que
+circula y que NO se pudo confirmar contra fuente primaria: que la FTC exigiría consentimiento
+explícito antes de compartir dato de cliente con anunciantes terceros. Se registra como no verificada
+y no se usa para recomendar nada.**
+
+**Oportunidad, y es la de esta pasada:** la obligación `CC-BY` de **atribuir en la interfaz** es más
+barata de cumplir aquí que en ningún otro sitio —no hay requisito de idioma ni de formato— **y es
+exactamente donde un entregable de Globant puede diferenciarse sin coste**: el cálculo de emisiones
+con [`google/travel-impact-model`](https://github.com/google/travel-impact-model) (**CC-BY-4.0**, 195★)
+es la pieza más citada de esta KB y **obliga al cliente a atribuir**. Entregarlo con la atribución ya
+puesta en el componente de UI convierte un riesgo legal en una línea de código. ⇒ `Receta P144-2`.
+
+**Players:** Google movió la reserva agentic de hotel a prueba en vivo en EE.UU. (agosto 2026);
+Frontier Airlines en mantenimiento predictivo; Accor desplegando revenue management por IDeaS.
+
+### EMEA
+
+**Adopción:** el informe EMEA de Marriott Bonvoy 2026 (**>22.000 adultos, 11 mercados**) mide que
+**la mitad** de los viajeros de EMEA usa AI para planificar, **desde el 26 % de hace dos años**.
+**Barreras entre hoteleros:** privacidad y seguridad del dato **46 %**, coste **42 %**, integración con
+sistemas heredados **40 %**.
+
+**Regulación:** el **EU AI Act** es el factor dominante y entra en aplicación plena.
+🔴 **Y el límite de entorno de esta KB sigue vigente y se repite porque es material: los dominios
+oficiales de la UE (`travel-europe.europa.eu`, `home-affairs.ec.europa.eu`) NO son alcanzables desde
+este entorno de ingesta.** Todo lo que este KB dice de **EES y ETIAS** es **fuente secundaria** y
+**debe confirmarse contra el sitio oficial antes de comprometer una fecha con un cliente.**
+
+**Oportunidad, con la medición de esta pasada detrás:** EMEA es la única región que **sí** aparece en
+la columna de región de las filas con obligación de producto (**4 de 103**), y las familias que
+dominan aquí son las más exigentes: **`EUPL-1.2`** tiene **59 apariciones invisibles** al instrumento
+de licencias de esta KB (85,5 % de las suyas), y la EUPL es **recíproca**. 🔑 **El caso que esta KB ya
+publica y que vale como plantilla de conversación con un cliente europeo: `gematik/api-ncpeh` protege
+la ESPECIFICACIÓN con EUPL-1.2 mientras la misma agencia regala el SIMULADOR en Apache-2.0 — se puede
+derivar del simulador y no de la especificación sin heredar reciprocidad.** Léase artefacto por
+artefacto, no proyecto por proyecto.
+
+**Players:** Trip.com declara **~400 %** de crecimiento interanual en volumen de pedido asistido por
+AI; Finnair, primera aerolínea en crear un *Native Order* sobre Nevio.
+
+### APAC
+
+**Adopción, y es la más alta del mundo con fuentes que no coinciden entre sí:** Booking.com vía SCMP
+da **67 %**; Skift titula **64 %**; Agoda (*2027 Asia Travel Pulse*) mide **53 % planifica con AI** y
+**89 % quiere la última palabra en la reserva de hotel**; RateGain afirma **70 %** **[sin verificar,
+dato de proveedor]**. **Otra lectura publicada: 93 % quiere AI en sus planes y sólo 8 % confía
+plenamente en ella.** 🔑 **La dispersión 53–70 % no es ruido: cada encuesta pregunta por una etapa
+distinta del viaje. Úsese el rango, nunca una cifra sola.**
+
+**Regulación:** 🔴 **es el hueco real de esta región y se escribe como hueco.** Las cuatro consultas no
+devolvieron **ninguna** norma nacional de AI aplicada a travel. El único comentario localizado dice que
+la gobernanza sigue *«fragmentada, inconsistente y por detrás de la curva de adopción»*. **Para un
+engagement en APAC hay que hacer búsqueda específica por país (China, Singapur, Japón, Australia); esta
+KB no la tiene y no la finge.**
+
+**Oportunidad:** es la región donde la obligación de producto **menos** muerde, y por una razón
+estructural que esta pasada permite nombrar: el plano de datos que APAC consume es mayoritariamente
+**propietario de superapp** (Fliggy, Trip.com, Agoda), no feed abierto con `CC-BY`. **El riesgo aquí no
+es la atribución: es que no hay nada abierto que atribuir.** Los agentes de travel de APAC que esta KB
+publica —`yealexchen/flyai` (sobre Fliggy MCP), `Trunks820/Yuntu`, `jianhao-travel-planner`— son **MIT
+en el código y dependientes de un backend cerrado**. 🔑 **La pieza vendible es el planificador
+determinista y verificable, no el dato.**
+
+### LATAM
+
+**Adopción:** un estudio patrocinado por Booking.com mide que **LATAM lidera el mundo en familiaridad
+con AI: 89 %** declara conocerla y saber cómo funciona. Skift añade que la fuerte dependencia regional
+del buscador **crea las condiciones para una adopción rápida del descubrimiento guiado por AI**.
+🔴 **Y la contención, de la misma casa: las reservas referidas por AI siguen bajo el 1–2 %.**
+*Expansión* (México, 2026-10) añade el dato operativo: **retail y salud van por delante de travel**, y
+las empresas *«arrastran sistemas rezagados»*.
+
+**Regulación:** 🔴 **hueco declarado, igual que en APAC.** Ninguna de las consultas devolvió norma de AI
+aplicada a travel en Brasil, México o Chile. **La única referencia regulatoria que aparece en los
+resultados LATAM es el EU AI Act, que no aplica.** **Se escribe que no se encontró, no se rellena.**
+
+**Players con repositorio o producto público:** **Perú** integró un asistente de viaje con AI en el
+portal oficial `Peru.travel` (MINCETUR / PROMPERÚ) y **Chile** tiene app nacional con asistente,
+geolocalización e información personalizada. 🔴 **Ninguno de los dos publica repositorio: no hay fila
+que escribir, y se dice.** Del lado privado, **Rappi** empujó travel en la región con foco en lealtad,
+personalización y AI (PhocusWire, enero 2026); **Civitatis** discute modelos *AI-powered, human-led*.
+
+**Oportunidad, y es la que esta pasada deja medida como deuda, no como promesa:** **todo resultado de
+familia de licencia sobre repositorios iberoamericanos de esta KB está sesgado hacia `SIN CONCESIÓN`**,
+porque el vocabulario `FAM` no contiene `PROPIETARIO` en sus variantes ni `TODOS LOS DERECHOS
+RESERVADOS`, `Licencia Pública General` ni `Licença Pública Geral`. **Cuarta pasada nombrándolo.**
+🔑 **El sesgo PARECE un fallo de descarga**, y por eso es peligroso: un engagement LATAM que consulte
+esta KB verá *«sin licencia»* donde puede haber una concesión escrita en español. **Hasta que la
+nominación 8 se corra, toda fila LATAM de este KB se lee con esa advertencia delante.**
+
+## Pasada 144 (2026-12-31) — lectura cruzada entre regiones
+
+**Lo que las cuatro regiones comparten, y es el resultado de industria de esta pasada:** el plano
+fundacional de travel se concede con **datos**, no con código — `CC0`, `CC-BY`, `ODbL`, `Unlicense`,
+`EUPL` — y el instrumento de licencias de esta KB **no ve el 73,6 % de esas declaraciones**
+(`144-P3`: 331 de 450, con **201 en `repos/foundations.md`**). **Esa ceguera no es regional: es de la
+industria entera**, y se manifiesta distinto en cada región por el tipo de dato que cada una consume:
+feeds públicos con atribución en **North America** y **EMEA**, backend propietario de superapp en
+**APAC**, y **LATAM** con el sesgo de idioma encima.
+
+**Lo que las separa, ordenado por lo que un engagement tiene que hacer distinto:**
+
+| | riesgo dominante | lo que hay que entregar de más |
+|---|---|---|
+| **North America** | marco federal en movimiento; desconfianza medida del consumidor (55 % malas recomendaciones) | atribución `CC-BY` ya puesta en el componente de UI |
+| **EMEA** | **EU AI Act** + reciprocidad `EUPL-1.2` | **árbol SPDX por artefacto**, no tabla por proyecto |
+| **APAC** | 🔴 **gobernanza no localizada** — hueco declarado | búsqueda regulatoria por país, antes de prometer |
+| **LATAM** | 🔴 **sin norma localizada** + **sesgo de idioma en la propia KB** | leer las celdas LATAM con la advertencia de `FAM` delante |
+
+🔑 **Y la lectura que une el mercado con la medición: las cuatro regiones declaran adopción de entre el
+33 % y el 67 %, y ninguna pasa del 2 % en reserva atribuida a AI. El cuello no es el modelo ni la
+regulación — es quién responde si la compra sale mal.** Esta KB lleva 144 pasadas acumulando piezas
+para ese hueco; lo que `144-P4` mide es que **ni una sola de las 103 filas que recomiendan un repo con
+obligación de producto dice qué obliga a hacer** — es decir, **el entregable traslada al cliente un
+deber que el entregable no nombra.** **Ese, y no la falta de repos nuevos, es el hueco de valor.**
+
+### 🔧 Higiene de esta pasada
+
+- **`144-P1` dejó el denominador correcto: 161 slugs / 200 celdas**, no 238 / 300. **Las tasas
+  publicadas por las pasadas 142 y 143 siguen en pie sobre el denominador viejo** y están nominadas
+  para re-emisión (nominación 1 de la 145). **No se re-escriben aquí: cambiarlas sin medir cuáles
+  cambian sería exactamente el error que esta pasada denuncia.**
+- **Una celda retirada en su sitio** (`verticals/solutions.md:2610`, `Badfishdivers/dchq-core`), con
+  columnas contadas (**6 `|` antes y después**) y líneas contadas (**6.313 antes y después**).
+- **Siete ficheros de instrumento de la 143 movidos con `git mv`** de la raíz del repositorio a
+  `compose/code/p143-caducidad/fuga_raiz_143/`. **No borrados: seis difieren de su copia.**
+- 🔴 **Deudas de edición nombradas con fichero y línea, para que la 145 no tenga que buscarlas:** cinco
+  filas con dos repositorios (`Receta P144-1`), 103 filas sin obligación de producto (`Receta P144-2`)
+  y **`AIS-Catcher-PLUGINS`, del que esta KB afirma ausencia de licencia sin haberlo sondeado nunca**.
+- 🔴 **El `region:` del frontmatter de los ocho ficheros sigue siendo `Global`**, que es correcto para
+  un fichero cuyo contenido cubre las cuatro regiones, **y es también la razón por la que el reparto
+  regional de `144-P4` no se puede medir** (`144-G1`). **El vocabulario cerrado de cinco valores se
+  respeta: no se inventa un `region: LATAM` por sección.**

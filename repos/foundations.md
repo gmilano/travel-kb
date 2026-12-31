@@ -10462,3 +10462,82 @@ apéndice no corrige, DUPLICA** — y lo que la nominación 1 llamaba *«celdas 
 7 slugs cuyas celdas no afirman ausencia**, así que **el denominador «238 slugs de ausencia» está
 inflado** y toda tasa calculada sobre él —incluida la de esta pasada— lo está. **Población a
 re-enumerar con una regla de pertenencia explícita antes de volver a dividir por 238.**
+
+## Pasada 144 (2026-12-31) — el fichero fundacional se lleva 201 de las 331 cegueras de familia, y es la consecuencia directa de que el plano de partida de travel sean datos y no código
+
+> **Serie de ruido #83** — ver `agents/trending.md`.
+> **Cero red.** **Ninguna fila fundacional nueva, quinta pasada seguida**, y la razón está medida:
+> las 4 consultas regionales devuelven **0 repositorios** y las 4 globales devuelven **9 que ya
+> están publicados aquí**.
+
+`144-P3` midió dónde hace daño la ceguera que `Patrón 302` describió. La respuesta es **este
+fichero**: de las **331** apariciones de la capa de datos que caen en una celda que el instrumento
+lee como *«no nombra familia»*, **201 (60,7 %) están en `repos/foundations.md`**, contra 76 en
+`agents/top.md` y 54 en `verticals/solutions.md`.
+
+🔑 **No es casualidad de reparto: es la tesis de este fichero, medida.** La cabecera dice desde hace
+pasadas que *«la capa fundacional de travel **no es AI** — es routing, datos geoespaciales y
+documento»*. **Esa frase, que se escribió como orientación editorial, es ahora un resultado
+numérico: el 60,7 % de la ceguera del instrumento de licencias está en el fichero de los cimientos,
+porque los cimientos se conceden con `CC0`, `CC-BY` y `ODbL`.**
+
+### Las familias del plano fundacional, y su tasa de invisibilidad
+
+| familia | invisibles / apariciones | tasa |
+|---|---|---|
+| **`Unlicense`** | **18 / 18** | **100,0 %** |
+| **`UPL-1.0`** | **16 / 16** | **100,0 %** |
+| `EUPL-1.2` | 59 / 69 | 85,5 % |
+| `CC-BY-4.0` | 46 / 55 | 83,6 % |
+| `GPL-2.0` | 39 / 48 | 81,3 % |
+| `CC0` (suelto) | 26 / 33 | 78,8 % |
+| `CC-BY-3.0` | 8 / 12 | 66,7 % |
+| `CC0-1.0` | 51 / 89 | 57,3 % |
+| `CC-BY` (suelto) | 12 / 30 | 40,0 % |
+
+🔴 **`Unlicense` y `UPL-1.0` al 100 %.** Ninguna de sus 34 apariciones comparte celda con una familia
+que `V_141` reconozca, así que **para el instrumento heredado un repositorio en dominio público no
+tiene licencia** — el veredicto exactamente opuesto al correcto, y en la dirección peligrosa
+(`Patrón 306` mide el caso inverso). Afecta a filas fundacionales reales:
+[`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) (534★,
+`Unlicense`, 1.211 B) y las dos de Riege —
+[`riege/one-record-converter`](https://github.com/riege/one-record-converter) y
+[`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) — que comparten **los mismos 1.873 B
+de `UPL-1.0`** (`sha256 a217930c3503`), el conversor de referencia de **ONE Record** y de **CargoXML**,
+es decir **el estándar de carga aérea de IATA**.
+
+### La población de ausencia de este fichero, re-enumerada
+
+`144-P1` re-contó la población entera con regla explícita: **238 slugs → 161**, **300 celdas → 200**.
+De las **11 celdas que salen por R2** (línea con dos slugs y veredicto no repartible), **dos pares
+son de este fichero y los dos son pares fundacionales legítimos**, no errores de escritura:
+
+| celda | los dos slugs | por qué están juntos |
+|---|---|---|
+| `repos/foundations.md:797` | [`AccessMap/accessmap`](https://github.com/AccessMap/accessmap) + [`AccessMap/accessmap-webapp`](https://github.com/AccessMap/accessmap-webapp) | router accesible: motor y webapp del **mismo proyecto** |
+| `verticals/solutions.md:5484` | [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/workspaces-backend) + `workspaces-frontend` | *«sigue siendo medio stack»*: backend y frontend |
+
+🔑 **La regla R2 es correcta y aun así tira información útil.** Un par backend/frontend o
+motor/webapp **merece una fila por repositorio**, no una fila compartida: así el veredicto tiene un
+sujeto y la celda es contable. ⇒ `Receta P144-1`. **Es trabajo de edición, no de red, y está
+nombrado con fichero y línea para que la 145 lo pueda hacer sin volver a buscarlo.**
+
+### El agujero que R2 no tapa
+
+🔴 **`verticals/solutions.md:3481` demuestra que contar slugs por URL no basta.** La fila publica
+**`GPL-3.0` (35.149 B)** para [`jvde-github/AIS-catcher`](https://github.com/jvde-github/AIS-catcher)
+y su prosa dice *«Tiene sistema de plugins propio (`AIS-Catcher-PLUGINS`, **sin licencia**)»*.
+**El segundo repositorio no lleva enlace, así que no es un slug para R2, y la ausencia que afirma la
+celda es SUYA, no de `AIS-catcher`.** ⇒ `144-D2` / **`Patrón 309`**.
+**Consecuencia fundacional concreta y accionable: `AIS-Catcher-PLUGINS` es una dependencia de plano
+real de la que esta KB afirma ausencia de licencia sin haberla verificado nunca** — no tiene fila, no
+tiene sonda y no tiene fichero leído. **Se deja nombrada como deuda, no como dato.**
+
+### Estado de la nominación 8 (español y portugués en `FAM`) — corrida como higiene, no como cota
+
+El sobre declaró que **no** se sellaría: no tiene bar numérico sin definir población primero.
+Medido sobre los tres entregables, `propietari[ao]` ya está en `V_141` y aparece en **43 filas**
+sin ausencia y **6 con ella**. **Lo que falta sigue faltando** — `TODOS LOS DERECHOS RESERVADOS`,
+`Licencia Pública General`, `Licença Pública Geral` — y **sigue sin población definida sobre la que
+predecir**, así que se re-nomina con el prerrequisito delante en vez de volver a pedirla a secas.
+**Cuarta pasada pidiéndolo.**

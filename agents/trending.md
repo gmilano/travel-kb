@@ -14,6 +14,83 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 144: 🥇🥇🥇 **De las 19 celdas que la 143 mandó retirar «porque la KB ya sabía la respuesta», exactamente UNA era una afirmación viva: 18 son el REGISTRO de que la corrección ya se hizo, y retirarlas habría borrado la prueba**
+
+> **Serie de ruido #83.** Publicada desde `max(campo de flota 23, máximo local LEÍDO por ETIQUETA 82) + 1`.
+> 🔴 **La 143 no publicó ninguna: la serie sigue en #82 desde la 142** (`144-D6`).
+> **Cero red para el veredicto; una sola sonda (`%{http_code}`, no `-I`) antes de tocar una celda publicada.**
+> Sobre sellado en `4ddae0e` **antes de la primera sonda y de la primera búsqueda**.
+
+`144-P2` selló la nominación 2 de la 143 al pie de la letra: *«retirar las 9 celdas de clase B en su
+sitio, no por apéndice»*, bar **15 de 19**. **Medido: 1.** **REFUTADA**, y la refutación es el hallazgo.
+
+### La clasificación que la nominación no tenía, y que cambia la respuesta
+
+Enumeradas con la regla de pertenencia de `144-P1`, las celdas de los 9 slugs son **21**, no 19
+(la propia tabla de la 143 contó de menos). Se reparten así:
+
+| clase | qué es | celdas | ¿retirar? |
+|---|---|---|---|
+| **REGISTRO** | la fila **CITA** una ausencia ya corregida: tabla de auditoría con `fichero:línea` en la 1.ª columna, o columna *«lo que el lector devolvía antes»* | **8** | 🔴 **NO — es la prueba** |
+| **VIVA** | la celda **afirma** la ausencia hoy | **11** → de las que **10** las ve la `AUS` sellada | sólo tras leerlas |
+| **AMBIGUA** | dos o más slugs en la línea (`143-D6`) | **2** | no |
+
+Y al **leer las 10** una por una antes de editar, **9 resultaron no ser afirmaciones**:
+
+- **`agents/top.md:7062`, `:7063`** (pases 97) y **`:8068`, `:8108`, `:8109`, `:8110`, `:8111`**
+  (pase 117) son **TABLAS DE CORRECCIÓN de cinco columnas**: `| repo | ★ | veredicto VIEJO | familia NUEVA ✅ | explicación |`.
+  La cadena `sin concesión` vive en **la columna del veredicto viejo**. Ejemplo literal:
+  `| mgoberfield/GIFTs | 17 | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **GPL-3.0-or-later** | … |`.
+  🔑 **Retirar esa cadena no corrige nada: destruye la tabla que documenta la corrección.**
+- **`repos/foundations.md:5260`** — 🔴 **FALSO POSITIVO, y es un defecto de la regex que el sobre me
+  mandó copiar literal.** La celda ya publica **`CC BY 3.0`**; lo que casó fue
+  **«atribuir y derivar, SIN concesión de patente»**. **Eso no es ausencia de licencia: es una
+  afirmación sobre el ALCANCE de una licencia que existe.** La `AUS` de `clase143.py` sólo lleva
+  lookahead para `del autor (modo`, así que `de patente` pasa. ⇒ `144-D1` y **`Patrón 308`**.
+  🔑 **Es la familia de `143-D5` —frontera por la derecha— dentro de la mismísima regex que la 143
+  escribió para arreglar fronteras por la derecha.**
+- **`verticals/solutions.md:3481`** — 🔴 **el segundo falso positivo, y abre un agujero nuevo.** La
+  fila publica **`GPL-3.0` (35.149 B)** para `jvde-github/AIS-catcher`; lo que casó fue
+  *«Tiene sistema de plugins propio (`AIS-Catcher-PLUGINS`, **sin licencia**)»*. **La ausencia es de
+  OTRO repositorio, nombrado en PROSA y SIN URL**, así que `R2` —que cuenta slugs por
+  `github.com/`— **no puede verlo**. ⇒ `144-D2` y **`Patrón 309`**. **El arreglo de `143-D6` está
+  incompleto: una línea puede llevar un segundo repositorio sin enlace.**
+
+### La única retirada, hecha y verificada
+
+| celda | decía | dice ahora | comprobación |
+|---|---|---|---|
+| `verticals/solutions.md:2610` · [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | 🔴 *«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»* | ✅ **MIT** · `MIT-LICENSE@master` · **1.053 B** · `sha256-12 39f4b945f9c7` · © *Beanflow Ltd.* **[144]** | **6 `|` antes y 6 después**, 6.313 líneas antes y después |
+
+Sonda: `MIT-LICENSE@master` **200**; `LICENSE@master` **404**; `MIT-LICENSE@main` **404**.
+**La familia va DELANTE del nombre del fichero**, que es por lo que las grafías canónicas no lo ven
+(`Patrón 270`). 🔴 **Y una discrepancia que se publica en vez de taparse: la 143 escribió
+*«1.052 B, sha12 `0fc34b7d2e58`»* y yo leo **1.053 B / `39f4b945f9c7`**. Dos instrumentos, dos
+huellas, el mismo fichero: una huella sin la FUNCIÓN nombrada al lado no es comparable entre
+pasadas** (`144-D7`). La mía es `sha256`, primeros 12.
+
+### Lo que esto le hace a `Patrón 294`
+
+Cuatro pasadas describieron `Patrón 294` y la 143 lo escribió como negligencia: *«ninguna ha
+retirado una sola celda»*. 🔑 **Medido: no había casi nada que retirar.** El apéndice **sí** había
+corregido, y lo que quedaba en pie era el acta de la corrección, no la afirmación.
+⇒ **`Patrón 307`**. **La nominación pedía un trabajo que habría dejado la KB peor, y lo único que lo
+mostró fue abrir las diez líneas antes de tocarlas.**
+
+### Agentes y skills: el canal global, octava pasada seguida sin fila nueva
+
+`144-P7` selló **1** repositorio nuevo publicable. **Medido: 0** → **ACIERTO** en `[0,3]`.
+Las 4 consultas globales devolvieron **9 repositorios de travel y los 9 ya están en esta KB**, con
+licencia leída del fichero: `yealexchen/flyai` (el primer resultado de la consulta de agentes, y
+**el mismo slug de `143-D6`**), `Trunks820/Yuntu`, `zero-to-mastery/travel-guide`,
+`mater1996/travel-planning`, `pydevcasts/travelai`, `VirajMishra1/wander-agent`,
+`JourniOne-ai/JourniOne-Planning-Skills`, `michaelpersonal/trip-optimizer` (que esta KB publica como
+404 en 15 grafías) y `TelivityAI/otaip`.
+🔴 **Y la trampa de `89-P5` (`retail`) se declaró en el sobre y disparó:** la consulta de agentes
+devolvió `OpenHands`, `browser-use` y `MetaGPT` — **MIT los tres, verificables, y NINGUNO es de
+travel.** **No se escriben en el entregable: padding con licencia verificada sigue siendo padding.**
+
+
 ## 2026-12-31 — pasada 143: 🥇🥇🥇 **De los 17 repositorios que esta KB publica como «sin concesión» y que HOY sirven un fichero de licencia, exactamente UNO es una celda caducada: los otros 16 ya tenían la respuesta escrita en este mismo repositorio, o nunca afirmaron ausencia**
 
 > **Canal: cero red para el veredicto, 7.227 sondas para la población.** `143-P2` selló *«18 de los

@@ -18205,3 +18205,170 @@ las filas llegaban con otro número de campos mucho antes de que el `0 de 238` p
 🔑 **Un positivo y un negativo no bastan si el negativo también puede pasar con el instrumento
 apagado.** Por eso el `NEG` de repo vivo + ruta falsa: distingue *«la ruta no existe»* de
 *«no pregunté nada»*.
+
+## Patrón 307 — En un fichero append-only, una celda que CITA un veredicto retirado es el ACTA de la corrección, no la afirmación: retirarla borra la prueba
+
+**Canal medido antes de numerar** (`Patrón 300`): `grep -rilE 'borrar.*prueba|cita.*veredicto'` sobre
+`compose/patterns.md` y los entregables → **0 ficheros** para el primero. `Patrón 294` describe el
+problema inverso (la corrección por apéndice que no corrige) y **no cubre éste**.
+
+**Síntoma.** Una nominación lista *N* celdas que *«afirman ausencia»* de un repositorio cuya familia
+la KB ya publica, y manda retirarlas. Al abrirlas, la mayoría son filas de tablas de corrección:
+
+```
+| repo | ★ | veredicto VIEJO            | familia NUEVA        | explicación |
+| GIFTs| 17| `FICHERO SIN CONCESIÓN...` | 🥇 **GPL-3.0-or-later** | ...      |
+```
+
+o filas de auditoría cuya primera columna es una referencia `fichero.md:NNN`. **La cadena de ausencia
+está ahí porque es el dato histórico que la tabla compara, no porque nadie siga afirmándolo.**
+
+**Medida de la 144.** `144-P2`: 21 celdas enumeradas sobre 9 slugs → **8 REGISTRO · 11 VIVA · 2
+AMBIGUA**, y de las 11 vivas **sólo 1** afirmaba algo falso. Bar sellado `[12,18]`, medido **1**.
+
+**Receta.**
+
+1. **Clasifíquese antes de editar**, con dos detectores baratos y sus controles:
+   - `AUDIT = ^\s*\|\s*`?[\w/.-]+\.md:\d+`?\s*\|` — la 1.ª columna es una referencia.
+   - `CORREC = corregid[oa]\s+desde|«[^»]*(sin concesi|SIN LICENCIA)[^»]*»` — el veredicto va
+     **entrecomillado**, que es la marca tipográfica de la cita.
+2. **Léase la línea entera de cada candidato.** Los dos detectores no cazaron 7 de las 9 no
+   retirables de la 144; **las cazó abrir el fichero**.
+3. **Una tabla de corrección no se edita: se cita.** Si hay que marcar algo, se marca en la celda
+   **VIVA**, nunca en la que la documenta.
+
+🔑 **La lección de fondo: «cuatro pasadas lo describieron y ninguna lo arregló» puede significar que
+no había nada que arreglar.** Antes de acusar de negligencia a las pasadas anteriores, cuéntese
+cuántas de las celdas acusadas siguen vivas.
+
+## Patrón 308 — Una cláusula sobre el ALCANCE de una concesión no es una ausencia de concesión
+
+**Canal medido antes de numerar:** `grep -rilE 'concesi.n de patente|alcance de la concesi'` → **0**.
+
+**Síntoma.** Un vocabulario de ausencia con frontera por la derecha casa igualmente:
+
+```
+«atribuir y derivar, SIN concesión de patente»     <- hay licencia; se describe su ALCANCE
+«🔴 SIN CONCESIÓN en 52 rutas»                      <- no hay licencia
+```
+
+La primera es **`CC-BY-3.0` publicada y leída**; la segunda es una ausencia real. **La misma regex
+devuelve lo mismo para las dos.**
+
+**Medida de la 144 (`144-D1`).** La `AUS` de `clase143.py` lleva lookahead sólo para
+`sin concesi[oó]n(?!\s+del\s+autor\s+\(modo)`. **`de patente` pasa**, y `repos/foundations.md:5260`
+entró en la lista de celdas a retirar siendo una celda correcta.
+🔴 **Es la familia de `143-D5` —frontera por la derecha— dentro de la propia regex que la 143
+escribió para arreglar fronteras por la derecha.** El sobre de la 144 mandó copiarla **literal**, que
+es lo correcto, y por eso el defecto se heredó y se pudo ver.
+
+**Receta.** Al vocabulario de ausencia se le añade el complemento que distingue alcance de ausencia:
+
+```python
+AUS = re.compile(r'sin concesi[oó]n(?!\s+del\s+autor\s+\(modo'
+                 r'|\s+de\s+patente'          # <- alcance de una licencia QUE EXISTE
+                 r'|\s+de\s+marca'
+                 r'|\s+expresa\s+de\s+patente)|...', re.I)
+```
+
+🔑 **Y la guarda que de verdad funciona no es la regex: es preguntar si la celda nombra una familia.
+Una celda que publica `CC BY 3.0` y dice «sin concesión de X» está describiendo esa licencia.**
+**Ninguna ausencia real convive con una familia leída del fichero en la misma celda.**
+
+## Patrón 309 — Una regla que cuenta sujetos por URL es ciega a un repositorio nombrado en PROSA
+
+**Canal medido antes de numerar:** `grep -rilE 'prosa sin URL|cuenta slugs por URL'` → **0**.
+
+**Síntoma.** Se arregla el defecto *«una línea con dos slugs no puede tener un veredicto»* contando
+slugs con un ancla de URL (`github.com/owner/repo`) y exigiendo exactamente uno. La regla es correcta
+y **sigue atribuyendo mal**, porque un segundo repositorio puede estar nombrado sin enlace:
+
+```
+| AIS-catcher | [jvde-github/AIS-catcher](https://github.com/...) | **GPL-3.0** (35.149 B) | 829 |
+  La captación: SDR → AIVDM → red. **Tiene sistema de plugins propio**
+  (`AIS-Catcher-PLUGINS`, sin licencia) | C3 |
+```
+
+**Un slug por URL ⇒ la regla acepta la línea. Dos repositorios en el texto ⇒ el veredicto de ausencia
+es del segundo.** (`144-D2`, medido sobre `verticals/solutions.md:3481`.)
+
+**Receta.**
+
+1. **Cuéntense también los nombres en `backticks` con forma `Owner-Cosa` o `cosa/cosa`** dentro de la
+   fila, y **márquese la fila para auditoría** en vez de excluirla: un nombre en prosa puede ser un
+   directorio, un paquete o un plugin, no siempre un repositorio.
+2. **Imprímase el candidato ambiguo**, como hizo `89-D7` de `retail` con `devkindhq/shop.md`:
+   un repositorio **puede** llamarse `AIS-Catcher-PLUGINS` y entonces la fila necesita su propia fila.
+3. 🔑 **Un repositorio del que esta KB afirma ausencia de licencia y que no tiene fila, ni sonda, ni
+   fichero leído, es una DEUDA, no un dato.** Escríbase como deuda.
+
+## Receta P144-1 — Partir en dos la fila que lleva dos repositorios, antes de volver a contar ausencias
+
+**Problema medido.** 11 de las 300 celdas de ausencia (`144-P1`) salen de la población porque su línea
+lleva dos slugs, y **los pares no son errores**: son motor + webapp, o backend + frontend, o la
+especificación + su modelo. La regla R2 es correcta y aun así **tira información útil**.
+
+**Las cinco líneas, con su par, para que no haya que volver a buscarlas:**
+
+| línea | par |
+|---|---|
+| `agents/top.md:8090` | `yealexchen/flyai` + `alibaba-flyai/flyai-skill` |
+| `repos/foundations.md:797` | `AccessMap/accessmap` + `AccessMap/accessmap-webapp` |
+| `verticals/solutions.md:3318` | `wmo-im/iwxxm` + `wmo-im/BUFR4` |
+| `verticals/solutions.md:3372` | `DATEX-II-EU/Extensions` + `DATEX-II-EU/datexiimodel` |
+| `verticals/solutions.md:5484` | `TaskarCenterAtUW/workspaces-backend` + `workspaces-frontend` |
+
+**Receta.** Una fila por repositorio, cada una con **su** licencia leída de **su** fichero, y en la
+columna de notas el enlace al hermano. **Comprobación mecánica, la misma que `144-P2`: el número de
+`|` de cada fila nueva debe ser el de la cabecera de su tabla**, y el fichero gana exactamente tantas
+líneas como repositorios se separan. **Cero red para la partición; una sonda por repositorio nuevo
+para su licencia.**
+
+## Receta P144-2 — Poner la OBLIGACIÓN DE PRODUCTO al lado de la licencia, no sólo la familia
+
+**Problema medido (`144-P4`).** **103 filas entregables** citan un repo cuya familia impone una
+obligación de producto. **Las que la nombran: `0`.**
+
+| familia | lo que el cliente TIENE que hacer en su producto |
+|---|---|
+| `CC-BY` · `CC-BY-3.0` · `CC-BY-4.0` | **atribuir en la interfaz** donde se muestre el dato derivado |
+| `CC-BY-SA` | atribuir **y** publicar la obra derivada bajo la misma licencia |
+| `CC-BY-NC*` | atribuir **y** 🔴 **no usarlo en producto comercial** |
+| `ODbL-1.0` · `ODC-BY` | **compartir la base de datos derivada** (share-alike de DATOS, no de código) |
+| `OpenStreetMap` (ODbL por referencia) | atribución de OSM visible **y** share-alike de la base derivada |
+| `CC0-1.0` · `PDDL` · `MIT-0` | **nada**: son el contraste que hace útil a la tabla |
+
+**Receta.** En la columna de licencia de cada fila entregable, detrás de la familia, una marca corta:
+
+```
+| repo | **CC-BY-4.0** (18.658 B) ⚖️ atribuir en UI | ... |
+| repo | **ODbL-1.0** (25.289 B) ⚖️ compartir BD derivada | ... |
+| repo | **MIT-0** (939 B) ✅ sin obligación | ... |
+```
+
+🔑 **Caso concreto y caro: un itinerario que calcule emisiones con
+[`google/travel-impact-model`](https://github.com/google/travel-impact-model) (`CC-BY-4.0`) obliga al
+CLIENTE a atribuir en su propia interfaz.** Esta KB lleva 144 pasadas recomendando ese repo y no lo ha
+dicho ni una vez. **Es el hueco de entregable más grande que la 143 encontró y sigue abierto; lo que
+la 144 añade es el número y la lista de filas.**
+
+## Receta P144-3 — `SIN CONCESIÓN` y `PROPIETARIO` se archivan juntos y se re-sondean distinto
+
+**Problema medido (`144-P5`).** `travel` los leía como la misma respuesta; `retail` 89 escribió que
+son opuestas. **Medido: las dos lecturas son ciertas y hablan de ejes distintos.**
+
+| eje | `SIN CONCESIÓN` | `PROPIETARIO` | ¿iguales? |
+|---|---|---|---|
+| **decisión del estudio hoy** | no se puede usar | no se puede usar | ✅ **SÍ** — 6 de 6 celdas convergen |
+| **lo que se sabe** | *«no sé»* | *«sé que está cerrado»* | 🔴 **NO — opuestos** |
+| **¿caduca?** | **SÍ**: el fichero puede aparecer | **NO**: la declaración es un acto del dueño | 🔴 **NO** |
+
+**Receta.**
+
+1. **En el entregable, la misma consecuencia**: ninguno entra en una recomendación. No hace falta
+   distinguirlos para decidir.
+2. **En el re-sondeo, listas separadas.** Una ausencia **se vuelve a sondear** —la 143 midió 1 de 17
+   caducadas y la 144 retiró una (`Badfishdivers/dchq-core`)—; **una declaración propietaria no se
+   re-sondea**, se re-lee sólo si el dueño publica algo nuevo.
+3. 🔑 **Nunca se cuenten juntos en un denominador.** Una tasa de *«ausencias caducadas»* que incluya
+   propietarios declarados mide dos cosas distintas y baja sola.
