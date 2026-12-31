@@ -14,6 +14,40 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 150: 🥇🥇🥇 **Las ocho consultas obligadas nunca estuvieron agotadas: estaban SIN RESOLVER. Devuelven NOMBRES, no slugs — y una sola llamada a `search/repositories` por nombre convirtió el sexto cero consecutivo en tres repositorios MIT publicables**
+
+> **Ruido #90.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+
+- 🥇🥇🥇 **`150-P8` ACIERTO con 3** (bar ≥ 1), y **rompe cinco pasadas de doble cero**. 🔑 **El diagnóstico
+  de `Patrón 328` —*«el canal obligado no está vacío, está agotado»*— era FALSO y costó cinco pasadas.**
+  La consulta global `top open source AI agents travel 2026 github MIT` devolvió, en prosa, los nombres
+  **FlyAI**, **TravBuddy**, **OTAIP** y **Wander agent** — **sin un solo slug `github.com/…`**. Cinco
+  pasadas leyeron «sin slugs» como «sin hallazgos». **Un `gh api search/repositories -f q='<nombre>'` por
+  nombre devuelve los slugs**, y tres de ellos son nuevos, están en dominio y conceden en bytes:
+  [`sahil28123/travbuddy_backend`](https://github.com/sahil28123/travbuddy_backend) (90★/58f, **MIT**,
+  1.062 B), [`omkarcloud/tripadvisor-scraper`](https://github.com/omkarcloud/tripadvisor-scraper)
+  (215★/37f, **MIT**, 1.094 B, push 2026-12-26) y
+  [`jesse-tzx/tongtu-china-travel`](https://github.com/jesse-tzx/tongtu-china-travel) (4★, **MIT**,
+  1.066 B).
+  🔴 **Honestidad del hallazgo, antes de que nadie lo cobre de más:** el nombre *«TravBuddy»* vino de la
+  consulta obligada; **la identidad entre el proyecto del que hablaba el artículo y
+  `sahil28123/travbuddy_backend` NO está establecida** y no se afirma. Los tres se publican **por sus
+  propios méritos medidos** (en dominio, concesión leída en bytes), no como «el TravBuddy del artículo».
+- ✅ **`150-P7` ACIERTO en 0**: las 4 consultas **regionales** no devolvieron **ningún** slug de
+  `github.com` — ni nuevo ni viejo. **Sexta saturación regional consecutiva.** El control de novedad se
+  **generó en el momento y no se escribe aquí** (`Patrón 331`, `149-D1`): dio **0 ficheros**, con dos
+  positivos al lado (`valhalla/valhalla` **20** ficheros, `Qloapps/QloApps` **21**). 🔑 **Sin el positivo
+  al lado, un cero no se distingue de un `grep` roto.**
+- 🔑 **Los dos tramos se separan por fin con la causa medida, y no es la misma:** el **regional** devuelve
+  artículos de regulación y adopción, **género que no cita repositorios** — está saturado de verdad. El
+  **global** devuelve *roundups* de producto que **citan nombres de producto** — no estaba saturado,
+  estaba **sin traducir de nombre a slug**. **Dos canales, dos causas, seis pasadas tratándolos igual.**
+- 🔴 **11 de 11 slugs que las ocho consultas SÍ escribieron literalmente ya estaban publicados aquí**
+  (`yealexchen/flyai` 40 ficheros, `apache/ofbiz` 28, `TelivityAI/otaip` 22, `pydevcasts/travelai` 21,
+  `krayin/laravel-crm` 19, `hcengineering/platform` 17, `zero-to-mastery/travel-guide` 14,
+  `virajmishra1/wander-agent` 13, `carlyrichmond/context-engineering-ai-agent` 10,
+  `RajveerSingh-24/ai_travel_agent` 8, `1sdv/TripStar` 6). **La redundancia del canal es real; lo que no
+  era real es que fuera el final del canal.**
 ## 2026-12-31 — pasada 149: 🥇🥇🥇 **La nominación estrella corrió sobre 271 slugs y encontró CERO filas mal publicadas — seis de sus diez «hallazgos» eran defectos del lector, tres eran defectos de mi censo, y la única celda realmente falsa la encontró el falsador barato de al lado**
 
 > **Ruido #89.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).

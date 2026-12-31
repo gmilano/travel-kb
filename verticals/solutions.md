@@ -6573,3 +6573,32 @@ Sin altas nuevas. El recuento de familias no permisivas catalogadas en el vertic
 (`PolyForm Noncommercial`, `BSL`, `Elastic License`, `SSPL`, `Sustainable Use License`), **más dos
 clases nuevas que no son familias sino MODOS DE DECLARACIÓN**: el **puntero externo** (Visa) y el
 **cuerpo sin nombre** (5 MIT medidos esta pasada sin la palabra `MIT` en el fichero).
+
+## Pasada 150 (2026-12-31) — La plataforma que el buscador vende como **Apache-2.0** sirve **EPL** en sus bytes, y aparece una **tercera** clase de fichero de licencia que no concede nada: el **ÍNDICE**
+
+> **Ruido #90.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+
+### Una plataforma entra en la lista, y entra con la licencia corregida
+
+| Plataforma | Repo | Licencia (verificada en bytes) | Stack | Caso de uso en travel |
+|---|---|---|---|---|
+| **Huly Platform** | [`hcengineering/platform`](https://github.com/hcengineering/platform) | 🔴 **EPL** (`LICENSE`, 14.197 B leídos el 2026-12-31) — **NO Apache-2.0**, que es lo que reporta la consulta obligada del prompt | TypeScript, Node, Postgres/Mongo | Back-office de agencia y tour operador: proyectos, tickets, CRM, documentos y chat en un solo producto. Compite con la pila **Odoo + módulos** de más arriba. ⚖️ **EPL es copyleft POR FICHERO con cláusula de patentes: un módulo propietario SÍ es posible, pero cualquier fichero de Huly que se modifique hay que ofrecerlo. Es más estricta que la LGPL-3.0 de Odoo para el mismo encargo y más laxa que la AGPL-3.0 de TREK.** |
+
+🔑 **Para el estudio, la frase operativa es ésta:** de las cinco plataformas que esta KB cataloga para el
+back-office del vertical, **la licencia ordena así, de más edificable a menos: Odoo (LGPL-3.0) → QloApps
+(OSL-3.0 core / AFL-3.0 módulos) → Huly (EPL) → TREK (AGPL-3.0)**. **El punto de extensión cambia con la
+licencia: en Odoo y QloApps va en un MÓDULO; en Huly va en un FICHERO NUEVO, nunca en uno existente; en
+TREK no va en ningún sitio si el entregable es un SaaS a cliente.**
+
+### 🔴 Tercera clase de fichero de licencia que NO concede: el **ÍNDICE**
+
+`Receta P149-3` catalogó dos clases —**PUNTERO** (clickwrap por referencia) y **ALCANCE EN MITADES**—. Esta
+pasada aparece la tercera, y la encontró el falsador `150-P2` y no la cota estrella:
+
+| clase | caso medido el 2026-12-31 | qué hacer en una propuesta |
+|---|---|---|
+| **ÍNDICE** (el fichero de licencia es un *directorio* de otras licencias) | [`backmarket-oss/dac7`](https://github.com/backmarket-oss/dac7), `LICENSE.md` de **922 B**: *«All the Python code (./cli) is released under the Apache License 2.0»*, *«All the schemas … are released under the Etalab-2.0 license»*, lo mismo para `./examples` | 🔴 **Ni «Apache-2.0» ni «sin licencia»: son TRES concesiones en tres ficheros distintos, y el `LICENSE.md` de la raíz no es ninguna de ellas.** El lector v2 publicaba `Apache-2.0` (cosechado del nombre) y habría puesto bajo Apache **los esquemas fiscales franceses, que son Etalab-2.0**. ⚖️ **`Etalab-2.0` no está en NINGÚN vocabulario de esta KB ni de la flota** — es la licencia abierta del Estado francés, permisiva con **obligación de atribución a la fuente**. |
+
+**Regla general de las tres clases:** **un catálogo necesita una columna «¿qué ÁMBITO cubre esta
+concesión?» además de «¿hay fichero?» y «¿concede?».** Dos columnas bastaban para el puntero; el índice
+exige la tercera, porque **la respuesta correcta no es una licencia, es un mapa de rutas a licencias.**

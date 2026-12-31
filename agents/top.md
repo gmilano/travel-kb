@@ -10426,3 +10426,58 @@ dominio** (`149-P7` REFUTADA, **quinta** pasada de doble cero) y las 4 regionale
 (`149-P6` ACIERTO). Lo único nuevo que trajeron fue `langflow-ai/langflow`, que **no es de travel** y por
 tanto **no se escribe aquí**: la obligación sellada prohíbe exactamente ese relleno. **Menos filas reales
 siempre es mejor que relleno con licencia verificada al lado.**
+
+## Pasada 150 (2026-12-31) — El lector reescrito para arreglar el modo de coincidencia **reprodujo ese mismo defecto en cinco instrumentos de una sola pasada**, y el único que importaba lo atrapó el falsador que iba al lado
+
+> **Ruido #90.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+> Concesiones **leídas en bytes** sobre cuerpos **cacheados una sola vez**: los dos lectores (v2 de la
+> 148 y v3 de esta pasada) corrieron **sobre los mismos 249 ficheros**, así que toda diferencia entre
+> ellos es atribuible **al lector y a nada más**. **~260 sondas, no las ~1.600 de la 149**, porque la rama
+> y la grafía se leyeron de `familias149.tsv` en vez de re-barrerse.
+
+### 1. Lo que `150-P1` midió: **0 de 10** discrepancias sobreviven ✅ **ACIERTO** (bar ≤ 2)
+
+Las diez discrepancias que la 149 dejó nombradas, re-leídas con `lector_v3_150.py`:
+
+| slug | celda publicada en la KB | v2 (148) leyó | **v3 lee** | adjudicación |
+|---|---|---|---|---|
+| [`cdvcz/datex2`](https://github.com/cdvcz/datex2) | BSD-3-Clause | `SIN-CONCESION` | **BSD-3-Clause** (`main/LICENSE`, 1.514 B) | ✅ la KB tenía razón |
+| [`scrapinghub/extruct`](https://github.com/scrapinghub/extruct) | BSD-3-Clause | `SIN-CONCESION` | **BSD-3-Clause** (1.509 B) | ✅ la KB tenía razón |
+| [`zoranbosnjak/asterix-specs`](https://github.com/zoranbosnjak/asterix-specs) | BSD-3-Clause | `SIN-CONCESION` | **BSD-3-Clause** (1.522 B) | ✅ la KB tenía razón |
+| [`python-metar/python-metar`](https://github.com/python-metar/python-metar) | BSD | `SIN-CONCESION` | **BSD (1 condición)** (1.088 B) | ✅ misma familia; v3 es más preciso |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | Apache-2.0 | `Creative Commons` | **Apache-2.0** @33 (13.759 B) | ✅ la KB tenía razón |
+| [`ryersondmp/sa11y`](https://github.com/ryersondmp/sa11y) | GPL-2.0 | `MIT License` | **GPL-2.0** @466 (21.244 B) | ✅ la KB tenía razón |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0 core + AFL-3.0 módulos** | `Open Software License` | **OSL** @1 (10.365 B) | ✅ **defecto de MI CENSO**: la fila publicada dice OSL, el censo cosechó «MIT» |
+| [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | **CC BY-NC-SA 4.0** | `Creative Commons` | **CC-BY-NC-SA-4.0** (20.276 B) | ✅ **defecto de MI CENSO**; la KB es MÁS precisa que el censo |
+| [`cropinghigh/sdrpp-tetra-demodulator`](https://github.com/cropinghigh/sdrpp-tetra-demodulator) | **GPL-3.0** | `GPL-3.0` | **GPL-3.0** @20 (35.149 B) | ✅ **defecto de MI CENSO**; la KB ya lo marcaba `❌` |
+| [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | MIT | `Creative Commons` | **CC-BY-4.0** @265 (2.082 B) | ⚠️ **defecto de v3** (`150-D3`): el cuerpo concede **las dos** |
+
+🔑 **Cero filas mal publicadas por segunda pasada consecutiva.** Seis se resuelven solas con el lector
+arreglado; **tres sólo se resuelven comparando contra la FILA PUBLICADA y no contra mi censo**; y la
+décima la rompió una regla que yo mismo sellé.
+
+### 2. 🔴 `150-D3` — la regla que sellé yo creó el defecto
+
+La regla 1 del sobre decía *«gana la frase de concesión con el offset de byte más bajo»*. En
+[`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) el cuerpo
+abre con *«Questo repository usa due licenze»*: **MIT para `scripts/`** y **CC BY 4.0 para el contenido**.
+La URL de Creative Commons está en el **offset 265** y la concesión MIT en el **1.040**. v3 publica
+`CC-BY-4.0` y **tira la MIT en silencio**.
+
+🔑 **El offset más bajo no es la licencia: es la que el autor escribió primero.** Un lector de una sola
+familia no puede leer un fichero de dos, y la regla que lo fuerza a elegir **convierte una licencia doble
+en media licencia**, sin avisar. Familia de `nexscope` (`MIT License (code only)`) de `retail` y de
+`Receta P149-3`: **quinta lengua, y primera vez que el defecto es MÍO y no del corpus.**
+
+### 3. Tres agentes/skills nuevos, con la concesión leída en bytes el 2026-12-31
+
+| Agente / skill | Repo | Licencia (leída en bytes) | ★ / forks | Último push | Por qué entra |
+|---|---|---|---|---|---|
+| **TravBuddy backend** | [`sahil28123/travbuddy_backend`](https://github.com/sahil28123/travbuddy_backend) | **MIT** (`main/LICENSE`, 1.062 B, *«Permission is hereby granted, free of charge»*) | 90★ / 58f | 2026-11-27 | Backend de asistente de viaje con **58 forks sobre 90★** — proporción de fork altísima, señal de que se usa como plantilla y no como producto. 🔴 **Sin `description` en la API: el dominio se estableció leyendo el repositorio, no la ficha.** |
+| **TongTu** | [`jesse-tzx/tongtu-china-travel`](https://github.com/jesse-tzx/tongtu-china-travel) | **MIT** (`main/LICENSE`, 1.066 B) | 4★ / 1f | 2026-07-01 | *«Multilingual China travel guide for foreign tourists: flights, hotels, trains, visa, payment & transport»*, **publicado como skill de FlyAI**. Es el primer ejemplar que esta KB cataloga de **skill montada sobre un agente de viaje ajeno** en vez de agente propio. |
+
+🔴 **Y la ausencia, con su fecha de lectura:** [`dingtom336-gif/flyai-plan-japan-travel`](https://github.com/dingtom336-gif/flyai-plan-japan-travel)
+(0★, push 2026-03-31) es otra skill de FlyAI y **no sirve concesión en 5 grafías × 2 ramas
+(`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING` — 10 de 10 dan `404`, leído el
+2026-12-31)**. **No se publica como fila de catálogo: se publica como ausencia medida.** 🔑 **El
+ecosistema de skills de un agente de viaje hereda el agente, no su licencia.**

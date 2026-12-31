@@ -13,6 +13,53 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 150: 🥇🥇 **El mismo defecto de MODO DE COINCIDENCIA apareció en CINCO instrumentos distintos de UNA pasada — la pasada que se selló precisamente para arreglarlo**
+
+> **Ruido #90.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+
+- 🥇🥇 **`150-P2` REFUTADA con 1** (bar 0), y **es el único hallazgo de la pasada que no se podía obtener
+  sin el falsador**. Reescribir el lector para que clasifique **por frase de concesión** le quitó un canal
+  que v2 sí tenía: **la ABREVIATURA.**
+  [`openimis/openimis-fe_js`](https://github.com/openimis/openimis-fe_js) (`LICENSE.md`, 1.852 B) dice
+  literalmente *«This program is free software: you can redistribute it and/or modify it under the terms
+  of the **GNU AGPL v3** License»* — **la frase que concede está ahí, y el nombre de la familia está
+  ABREVIADO.** v2 lo acertaba con `grep -qwF AGPL`; **v3 lo pierde y devuelve `SIN_FAMILIA`.**
+  🔑 **El diseño correcto no es «frase en vez de nombre»: es «localizar la FRASE, y resolver la FAMILIA en
+  el texto que la ACOMPAÑA, aceptando abreviaturas».** La 149 dio por probado el arreglo contrario y esta
+  pasada lo refuta en la dirección opuesta.
+- 🔴 **`150-D1` — el instrumento devolvió `NINGUNA` en 271 de 271 Y EL CONTROL POSITIVO PASÓ.** El
+  cacheador nombró los ficheros con `tr '/' '__'`, que **traduce CARACTERES y no cadenas**: `SET2` se
+  trunca a la longitud de `SET1`, así que `/` → **`_`** (uno solo). El lector buscaba `owner__repo` y en
+  disco había `owner_repo`. **No abrió un solo fichero.** 🔑 **El control positivo pasó porque leía una
+  ruta escrita A MANO (`ctrl/pos`) y no la ruta que resuelve la corrida real: un control que esquiva el
+  código bajo prueba no es un control** (`89-D2` de `retail`, cuarta encarnación). **Guarda añadida: el
+  lector cuenta e imprime cuántos cuerpos ABRIÓ de verdad y compara contra las filas con rama registrada.**
+  🔴 **Y el daño que habría hecho es el peor posible: 271 repositorios publicados como «sin licencia».**
+- 🔴 **`150-D2` — la frase de concesión viene PARTIDA POR SALTO DE LÍNEA y el detector no la encontraba.**
+  Los ficheros BSD reales escriben *«…binary forms, with or without\nmodification, are permitted…»*. Mi
+  regex exigía un espacio donde había un `\n`, el detector de concesión fallaba, **y entonces ganaba la
+  cláusula de reserva**: `All rights reserved` ⇒ `SIN-CONCESION` para **tres BSD-3-Clause permisivas**
+  ([`cdvcz/datex2`](https://github.com/cdvcz/datex2),
+  [`python-metar/python-metar`](https://github.com/python-metar/python-metar),
+  [`zoranbosnjak/asterix-specs`](https://github.com/zoranbosnjak/asterix-specs)). **El error INVERSO, el
+  peligroso, y la regla 2 del sobre —*«reserva sólo si no hay concesión»*— funcionó: lo que falló fue el
+  detector que la alimenta.** Arreglo: **normalizar el espacio en blanco ANTES de buscar.**
+- 🔴 **`150-D4` — la versión se escribe en MINÚSCULA y abreviada, y un matcher literal la pierde.**
+  `_gpl_version` buscaba `Version 3` con mayúscula. [`hsdn/metar-taf`](https://github.com/hsdn/metar-taf)
+  y [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) dicen *«either **version** 3 of the
+  License»*; [`NOAA-EMC/NCEPLIBS-bufr`](https://github.com/NOAA-EMC/NCEPLIBS-bufr) dice *«GNU Lesser
+  General Public License **v3.0**»*. **Las tres declaran su versión con toda claridad y las tres volvieron
+  sin versión** — que en un catálogo de licencias es una celda a medias. Arreglado: `re.I` + `v3.0`.
+  🔴 **El arreglo se aplicó DESPUÉS de leer los veredictos y se comprueba que no mueve ninguno: cambia
+  exactamente 3 celdas, las tres de sufijo de versión** (`diff` publicado en `compose/code/p150-concesion/`).
+- 🔴 **`150-D5` — y el quinto, en el instrumento que auditaba a los otros.** El vocabulario de marcas de
+  corrección de `auditoria150.py` no incluía las frases con que ESTA KB se autocorrige en castellano
+  (*«mi lector dijo»*, *«mi detector dijo»*, *«se equivocó»*, *«no AGPL»*, *«dos licencias»*). **5 de 32
+  slugs parecían contradicciones y eran correcciones.**
+- 🔑 **El titular de la pasada: `D1`, `D2`, `D3`, `D4` y `D5` son EL MISMO defecto —un matcher literal
+  contra un corpus variable— en CINCO instrumentos distintos, escritos todos en la pasada que se selló
+  para arreglar ese defecto** (`Patrón 330`, `Patrón 332`). **No es mala suerte: es que la clase de
+  defecto es la clase de trabajo.**
 ## 2026-12-31 — pasada 149: 🥇🥇 **Podar grafías de licencia fabricó 8 falsas ausencias sobre 30, y para 4 de ellas la respuesta correcta YA ESTABA PUBLICADA en esta KB — la KB es su propio control positivo y es gratis**
 
 > **Ruido #89.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).

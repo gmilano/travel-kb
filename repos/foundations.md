@@ -10868,3 +10868,53 @@ globales, **los 9 ya estaban publicados aquí** (`zero-to-mastery/travel-guide`,
 `pydevcasts/travelai`, `mater1996/travel-planning`, `alibaba-flyai/flyai-skill`,
 `apache/ofbiz-framework`, `1sdv/TripStar`). **Quinta pasada de doble cero y segunda por redundancia**
 (`Patrón 328`).
+
+## Pasada 150 (2026-12-31) — **9 de los 11 cuerpos «sin familia» SÍ conceden**, y 8 de los 9 los resolvió la regla de la FRASE, no el vocabulario nuevo que la nominación pedía
+
+> **Ruido #90.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+
+### `150-P4` ❌ **REFUTADA** — y la refutación es más útil que el acierto habría sido
+
+**Bar sellado:** añadir `EPL`, `OSL`, `AFL` y `CDDL` al vocabulario y comprobar que **cada una** de las
+cuatro resuelve **≥ 1** de los **11** cuerpos `SIN_FAMILIA` de la 149.
+**Medido: `EPL` 1 · `OSL` 0 · `AFL` 0 · `CDDL` 0** ⇒ **REFUTADA.**
+
+Pero el mismo lector resolvió **9 de los 11**, y **sólo 1 de los 9 vino del vocabulario nuevo**:
+
+| Repo | lector v2 (148) | **v3 (150)** | bytes | qué lo resolvió |
+|---|---|---|---|---|
+| [`hcengineering/platform`](https://github.com/hcengineering/platform) | `SIN_FAMILIA` | **EPL** | 14.197 B | 🥇 **vocabulario nuevo** — la única de las cuatro familias que pagó |
+| [`BernardLeclerc/ARINC-424`](https://github.com/BernardLeclerc/ARINC-424) | `SIN_FAMILIA` | **Unlicense** | 1.211 B | frase: *«free and unencumbered software released into the public domain»* |
+| [`CDOT-CV/Work_Zone`](https://github.com/CDOT-CV/Work_Zone) | `SIN_FAMILIA` | **MIT** | 1.048 B | frase de concesión, sin el nombre «MIT» en el cuerpo |
+| [`dataforgoodfr/exotic-trade-monitor`](https://github.com/dataforgoodfr/exotic-trade-monitor) | `SIN_FAMILIA` | **MIT** | 1.058 B | frase de concesión |
+| [`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) | `SIN_FAMILIA` | **MIT** | 1.067 B | frase de concesión |
+| [`hybridgroup/go-haystack`](https://github.com/hybridgroup/go-haystack) | `SIN_FAMILIA` | **MIT** | 1.071 B | frase de concesión |
+| [`andaryjo/trias-client`](https://github.com/andaryjo/trias-client) | `SIN_FAMILIA` | **ISC** | 720 B | frase: *«Permission to use, copy, modify, and/or distribute… for any purpose»* |
+| [`hsdn/metar-taf`](https://github.com/hsdn/metar-taf) | `SIN_FAMILIA` | **GPL-3.0** | 731 B | aviso corto GPL: *«either version 3 of the License»* |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `SIN_FAMILIA` | **GPL-3.0** | 711 B | aviso corto GPL |
+| [`NOAA-EMC/NCEPLIBS-bufr`](https://github.com/NOAA-EMC/NCEPLIBS-bufr) | `SIN_FAMILIA` | **LGPL-3.0** | 996 B | *«releasing this code under the GNU Lesser General Public License v3.0»* |
+| [`visa/trusted-agent-protocol`](https://github.com/visa/trusted-agent-protocol) | `SIN_FAMILIA` | **SIN-CONCESIÓN (puntero)** | 398 B | ✅ coincide con lo que la KB ya publicó en `Receta P149-3` |
+
+🔑 **El residuo `SIN_FAMILIA` no era un problema de vocabulario: era de MODO DE COINCIDENCIA.** La
+nominación 4 pidió cuatro familias exóticas y el corpus tenía **cinco MIT, dos GPL, una LGPL, una ISC y
+una Unlicense sin su nombre escrito**. Tres familias de las cuatro añadidas **no aparecen ni una vez** en
+los 11. **Añadir vocabulario a un lector que busca nombres no arregla un lector que busca nombres.**
+
+⚖️ **`hcengineering/platform` (Huly) es EPL — y eso importa para un encargo:** la **Eclipse Public
+License** es *copyleft de fichero* con **cláusula de patentes** y **obligación de ofrecer el fuente de los
+módulos modificados**. Un buscador la reporta como *«fully open-source under the Apache License 2.0»*
+(consulta obligada `open source platform travel ERP CRM MIT Apache`, 2026-12-31). **Los bytes dicen EPL.**
+🔴 **Decimocuarta vez que esta KB mide una licencia que una fuente secundaria reporta mal, y la primera en
+que la fuente secundaria es la propia consulta obligada del prompt de ingesta.**
+
+### Un repo fundacional nuevo, con concesión leída en bytes
+
+| Repo | Licencia (leída) | ★ / forks | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---|---|
+| [`omkarcloud/tripadvisor-scraper`](https://github.com/omkarcloud/tripadvisor-scraper) | **MIT** (`master/LICENSE`, 1.094 B, *«Permission is hereby granted, free of charge»*) | 215★ / 37f | **2026-12-26** | Extracción de hoteles, restaurantes, ratings, reseñas y contacto de Tripadvisor. **Es el plano de ADQUISICIÓN DE DATO que esta KB venía nombrando en cada receta de rating y reseña sin una sola fila de código.** | Sí — alimenta un agente de recomendación con el corpus de reseñas; 🔴 **la licencia MIT cubre el CÓDIGO, no el DATO extraído: los términos de uso de Tripadvisor son un contrato aparte y viajan con el DATO, igual que la ODbL de OSM en las filas de ruteo de arriba.** |
+
+### 🔴 Y una corrección a `entur/netex-gtfs-converter-java`, por el mismo arreglo
+
+| Repo | celda vieja (v2) | **celda nueva (v3)** | evidencia |
+|---|---|---|---|
+| [`entur/netex-gtfs-converter-java`](https://github.com/entur/netex-gtfs-converter-java) | `Creative Commons` | **EUPL** @79 (`LICENSE.txt`, 13.793 B) | v2 cosechó *«Creative Commons»* **del apéndice de licencias COMPATIBLES de la propia EUPL**. El texto que concede, en el offset 79, es *«European Union Public Licence»*. 🔑 **Una licencia que NOMBRA a otras en su anexo envenena a cualquier lector que busque nombres.** |

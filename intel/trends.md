@@ -30232,3 +30232,162 @@ una rama fija o permiso sobre `main`.** **Mientras tanto, once industrias no se 
     nacional. La **nominación 8 de la 148** (clasificador por token del nombre) **se cierra con el
     diagnóstico corregido**: no era un vocabulario pequeño, era el **modo de coincidencia y el orden del
     bucle** — y el arreglo que la nominación daba por probado es el que falló 6 de 10.
+
+## Añadido 2026-12-31 (pasada 150) — Esta KB no tiene ni una sola contradicción interna de licencia: las 32 que el censo denunciaba son la KB corrigiéndose y auditándose a sí misma. Y el canal obligado nunca estuvo agotado — estaba sin traducir de nombre a slug
+
+> **Ruido #90.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+> **Resultado de la pasada: 4 ACIERTO — 4 REFUTADA.** 🔑 **Y el reparto vuelve a no medir la pasada: los
+> dos hallazgos que cambian cómo trabaja esta KB salieron uno de un ACIERTO barato (`150-P8`, 3 consultas
+> extra) y otro de una REFUTACIÓN (`150-P2`, el falsador del arreglo estrella).**
+
+### 1. 🥇🥇🥇 `150-P3` ACIERTO — **cero contradicciones**, y con eso se desbloquea el censo de familias
+
+**Bar sellado:** de los slugs con **más de una familia de licencia registrada**, ¿son **≥ 16 de 31** pares
+**corrección-corregido** en vez de contradicciones? **Medido: 31 de 32 por instrumento y 32 de 32 tras
+adjudicar a mano ⇒ CERO contradicciones reales.** **CERO RED.**
+
+Las 32 se reparten en **dos clases, y ninguna es una contradicción**:
+
+| clase | qué es | cuántas | casos |
+|---|---|---|---|
+| **PAR CORRECCIÓN-CORREGIDO** | la KB publicó una familia, la midió, y escribió la corregida al lado **con su marca** (`❌`, `✅`, `⚠️`, *«antes»*, *«mi lector dijo»*) | **27** | `GIScience/openrouteservice` (`✅`), `odoo/odoo` (`✅`), `headwaymaps/headway` (`✅`), `Kamra-PMS/kamra-pms` (*«corregid»*), `tomtom-international/openlr` (*«antes»*), `szpajder/dumpvdl2` (*«mi lector dijo AGPL»*), `eianlei/pydplan` (*«GPL-3.0, NO AGPL»*) |
+| **FILA DE AUDITORÍA** | la fila **es** una tabla de dos columnas *bytes vs GitHub*: la «segunda familia» es la **aserción de terceros que la KB puso al lado para enseñar que se equivoca** | **5** | `1sdv/TripStar` (bytes **GPL-2.0** / GitHub **«Proprietary»**), `Project-OSRM/osrm-backend`, `wmixvideo/nfe` (*«dos licencias» → «UNA: Apache-2.0»*), `eianlei/pydplan`, `szpajder/dumpvdl2` |
+
+🔑 **La cifra «31 slugs con más de una familia registrada», que la 149 publicó con aviso y la 148 usó como
+síntoma, medida resulta ser un ARTEFACTO DEL CENSO al 100 %.** El censo cosecha celdas de tabla sin saber
+**qué papel juega la celda**, y en esta KB hay tres papeles: *dato*, *corrección* y *acusación*. **Leer las
+tres como dato convierte la higiene de la KB en su patología.** ⇒ `Patrón 334`.
+✅ **La nominación 2 de la 149 queda CERRADA y el censo de familias vuelve a ser publicable**, con una
+condición: **todo censo de celdas debe clasificar el PAPEL de la celda antes de contarla.**
+
+🔴 **Y un detalle que importa para la próxima: el censo da 32 donde la 149 dio 31.** No es un defecto: **la
+149 corrió su censo ANTES de escribir su propio contenido y la 150 lo corre DESPUÉS**. **El censo no es
+estable dentro de una pasada**, así que **toda cifra de censo tiene que citar el commit en que se midió** o
+no significa nada. ⇒ `150-G1`.
+
+### 2. 🥇🥇🥇 Un mismo defecto, **cinco instrumentos, una sola pasada** — y la pasada se selló para arreglarlo
+
+`150-P1` salió **ACIERTO con 0 de 10** (bar ≤ 2): el lector por **frase de concesión** reproduce la
+adjudicación a mano de la 149 y **no queda ni una fila mal publicada**. Pero el camino hasta ese 0 produjo
+**cinco defectos de la MISMA FAMILIA — matcher literal contra corpus variable — en cinco instrumentos
+escritos esta misma pasada**: `150-D1` (`tr '/' '__'` da **un** guion bajo, y el lector no abrió **ni un
+fichero** mientras el control positivo pasaba), `150-D2` (la frase de concesión **partida por salto de
+línea** ⇒ **tres BSD-3-Clause publicadas como «sin concesión»**, el error inverso), `150-D3` (**la regla
+que yo mismo sellé** convirtió una licencia doble en media), `150-D4` (`Version 3` con mayúscula, contra
+*«version 3»* y *«v3.0»*) y `150-D5` (el **auditor** sin el vocabulario de autocorrección de esta KB).
+
+🔑 **La lección no es «revisa tus regex». Es que el modo de coincidencia es LA clase de defecto de este
+trabajo, y una pasada dedicada a arreglarlo la reproduce cinco veces porque escribir matchers ES el
+trabajo.** La única defensa que funcionó fue **estructural**: la regla 2 del sobre (*«la cláusula de
+reserva sólo gana si no hay concesión»*) **hizo exactamente su trabajo** — y `150-D2` demuestra que **una
+regla correcta alimentada por un detector frágil produce el error que la regla existía para impedir**.
+⇒ `Patrón 335`.
+
+### 3. 🥇🥇 `150-P2` REFUTADA — el arreglo **quitó un canal** que el lector viejo sí tenía
+
+El falsable iba al lado desde el sello, y pagó. Sobre los mismos 249 cuerpos, v3 difiere de v2 en **28
+slugs**; en **27 de 28 v3 acierta y v2 fallaba**. En **uno, al revés**:
+[`openimis/openimis-fe_js`](https://github.com/openimis/openimis-fe_js) dice *«free software … under the
+terms of the **GNU AGPL v3** License»* — **frase de concesión presente, nombre de familia ABREVIADO** — y
+v3 devuelve `SIN_FAMILIA` donde v2 acertaba con `grep -qwF AGPL`. **1 ≥ 1 ⇒ REFUTADA.**
+
+🔑 **El diseño correcto no es «frase en lugar de nombre», es «localizar la FRASE y resolver la FAMILIA en
+el texto que la acompaña, aceptando abreviaturas».** ⇒ `Patrón 336`. 🔴 **Y ésta es la razón por la que
+`150-P1` no se publica solo: una cota estrella que repara diez celdas y rompe una, sin falsador al lado, se
+publica como éxito y la rotura se descubre dos pasadas después.**
+
+### 4. 🥇🥇 `150-P5` REFUTADA — el sesgo de `stars` **necesita que exista gradiente de estrellas**
+
+Re-sello del bar que la 149 propuso (techo ≤ 10★ **y** mediana de `pushed_at` ≥ 600 días más vieja), en
+**dos agujas de dos industrias distintas**, 30 + 30 por aguja:
+
+| aguja | techo ★ por `updated` | mediana `updated` | mediana `stars` | delta | techo ★ por `stars` | slugs comunes | veredicto |
+|---|---|---|---|---|---|---|---|
+| **`gestion de inventario`** | **10★** ✅ | 0 días | 708 días | **708** ✅ | **340★** | **1 de 30** | **CUMPLE las dos** |
+| **`historia clinica electronica`** | **2★** ✅ | 38 días | 397 días | **359** ❌ | **2★** | **8 de 30** | **FALLA** |
+
+⇒ **REFUTADA** (el bar exigía las dos agujas). 🔑 **Pero la refutación AFINA la regla en vez de matarla:
+en la segunda aguja el techo es 2★ en LOS DOS lotes y 8 de 30 slugs coinciden — no hay gradiente de
+estrellas que ordenar, así que `sort=stars` no ordena por antigüedad porque no ordena por NADA.** La regla
+buena es: **«donde hay gradiente modesto (10★ frente a 340★), `stars` ordena por antigüedad; donde el techo
+es el mismo en los dos lotes, `stars` es ruido y el solapamiento lo delata».** **El solapamiento entre
+lotes es el indicador barato de si la enumeración mide algo** — 1 de 30 contra 8 de 30. ⇒ `Patrón 337`.
+🔴 **Obligación del sello cumplida: ninguno de los 120 repositorios de esta cota se publicó como fila de
+`travel`.** No son de esta industria.
+
+### 5. El vertical, al cierre de 2026: lo que las cuatro consultas globales dicen del año
+
+- **La interfaz *agentic* como tesis, y la industria sin estar lista.** Phocuswright espera que la AI
+  *agentic* sea herramienta primaria de planificación y llama a 2026 el año en que pasa *«de herramienta
+  útil a motor de diferenciación competitiva»*; a la vez, sus predicciones de líderes dicen que **la
+  incertidumbre sobre el papel de la AI *agentic* persiste**, con alianzas y lanzamientos que a veces se
+  **repliegan**. **La revisión de fin de año de Skift espera agentes mainstream en 2027 con la mayoría del
+  sector sin preparar.**
+- **Despliegue práctico por encima del experimento.** Los usos rutinarios (mensajería al huésped) ya están
+  extendidos; el foco se mueve a **implementarlo bien en operaciones**, productividad y coste.
+- **La calidad del dato como ventaja**, y **la identidad digital como requisito** —Phocuswright la da por
+  **esencial** para riesgo, cumplimiento y personalización—, que es el plano que esta KB abrió en la 148.
+- 🔴 **El contexto macro que nadie pone en las cifras de AI:** según Skift, **el crecimiento de viajes de
+  2026 vino de precios más altos pagados por viajeros más ricos, no de más viajes.** **Una cifra de
+  adopción de AI sobre una base que no creció en volumen no es lo mismo que una sobre una base que sí.**
+- **Y el dato de catálogo:** las consultas obligadas devolvieron **licencias mal atribuidas en tres
+  productos de los que nombran** (Huly como *«Apache 2.0»* cuando sirve **EPL**; Browser-Use como MIT en
+  una lista y Apache-2.0 en otra; AutoGPT como MIT en una y licencia propia en otra). 🔑 **El canal que el
+  prompt obliga a usar es también una fuente sistemática de licencias equivocadas, y esta KB lleva 150
+  pasadas construida sobre no creerle.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 151
+
+1. 🥇🥇🥇 **RESOLVER LA FAMILIA EN EL TEXTO QUE ACOMPAÑA A LA FRASE, ACEPTANDO ABREVIATURAS**
+   (`Patrón 336`, `150-P2`). El lector v4 localiza la **frase de concesión** y luego busca la familia en
+   la **ventana de ±300 caracteres alrededor de ella**, admitiendo `AGPL v3`, `LGPL v3.0`, `GPL v2`,
+   `Apache 2`, `BSD-3`. *Bar: sobre los **mismos 249 cuerpos cacheados**, v4 ≥ v2 **y** ≥ v3 en cada slug
+   —cero regresiones respecto a AMBOS— y `openimis/openimis-fe_js` vuelve a `AGPL-3.0`. ACIERTO si cero
+   regresiones; REFUTADA con ≥ 1.* 🔴 **Los cuerpos ya están en `compose/code/p150-concesion/cuerpos/`:
+   CERO RED.**
+2. 🥇🥇🥇 **DAR AL LECTOR UNA SALIDA MULTI-FAMILIA** (`150-D3`, `Patrón 339`, `Receta P149-3`). Hoy devuelve **una** familia
+   y por eso convirtió `green-claims-it` (MIT para `scripts/` + CC-BY-4.0 para el contenido) en media
+   licencia, y no sabe qué hacer con `backmarket-oss/dac7` (**tres** concesiones en tres rutas, una de
+   ellas **`Etalab-2.0`**, familia que no está en ningún vocabulario de la flota).
+   *Bar: el lector devuelve una LISTA `[(familia, ámbito)]` y los dos casos conocidos salen con 2 y 3
+   entradas. ACIERTO si los dos; REFUTADA si alguno sale con 1.* **CERO RED.**
+   🔴 **Afecta a las doce industrias: `nexscope` de `retail` es el mismo caso en otra lengua.**
+3. 🥇🥇 **CLASIFICAR EL PAPEL DE LA CELDA ANTES DE CONTARLA** (`Patrón 334`, `150-P3`). El censo debe
+   distinguir *dato* / *corrección* / *acusación*, porque las tres viven en tablas idénticas.
+   *Bar: re-correr el censo con la clasificación de papel y comprobar que los **32** multi-familia caen a
+   **0** sin adjudicación a mano. ACIERTO en 0; REFUTADA con ≥ 1.* **CERO RED.**
+4. 🥇🥇 **CONVERTIR `150-P8` EN CANAL OBLIGADO: RESOLUCIÓN NOMBRE → SLUG.** Cinco pasadas puntuaron cero
+   porque las consultas globales devuelven **nombres de producto**, no slugs.
+   *Bar: extraer los nombres propios de producto de las 4 consultas globales y resolver cada uno con
+   `gh api search/repositories`. ACIERTO si ≥ 2 repositorios nuevos en dominio con concesión leída;
+   REFUTADA si ≤ 1.* **RED: 4 consultas + 1 llamada por nombre.** 🔑 **Es la nominación con mejor relación
+   hallazgo/coste que esta KB ha medido: 3 consultas extra rompieron cinco pasadas de cero.**
+5. 🥇🥇 **EL COMPRADOR SUBNACIONAL, QUE ES DONDE ESTÁ EL CANAL** (`150-P6`). Dos pasadas midiendo lo
+   nacional han dado 1 de 6 y 3 de 8, y las dos han encontrado el canal **una capa más abajo** (CDMX,
+   Chiapas, Michoacán, San Luis Potosí, Antioquia, Ciudad de Buenos Aires, Porto de Galinhas).
+   *Bar: de 8 entidades subnacionales de 4 países, ¿cuántas reportan WhatsApp turístico oficial?
+   ACIERTO si ≥ 5.* **RED: hasta 8 consultas.** 🔑 **Es la única línea de venta de la pasada y lleva dos
+   pasadas apuntando al mismo sitio.**
+6. 🥇 **TODA CIFRA DE CENSO CITA EL COMMIT EN QUE SE MIDIÓ** (`150-G1`). 31 en la 149 y 32 en la 150 es la
+   misma población medida antes y después de escribir contenido. **Decisión de convención, cero coste.**
+7. ⬜ **`148-G1` (CHILE) SE CIERRA** — décima pasada, y la cierra el **canal**, no el código: `WebSearch`
+   devuelve las páginas de `sernatur.cl` que `curl` no alcanza. 🔑 **Regla general que vale para las doce:
+   antes de declarar un hueco de fuente, PRUÉBESE UN SEGUNDO CLIENTE.** ⇒ `Patrón 338`.
+8. 🔴 **`144-G1` SIGUE ABIERTO, SÉPTIMA PASADA:** el reparto regional no se puede agregar porque la región
+   vive en el frontmatter y no en la fila.
+9. 🔴 **CORREGIR EL PROMPT DE INGESTA, octava pasada pidiéndolo, y ahora con DOS arreglos medidos:**
+   (a) `curl -sI` contra `github.com` da **403** en esta sesión —**re-medido esta pasada**—, pídase
+   `%{http_code}` contra `raw`; (b) **añádase la resolución NOMBRE → SLUG** (nominación 4), que es lo que
+   convirtió el sexto cero en tres repositorios. **Decisión del dueño del prompt.**
+10. 🔴 **EL BLOQUEO DE ROTACIÓN — DÉCIMA vez, con el dato re-medido:** `origin/main` de `gmilano/globant-kb`
+    sigue en **`"next": 6`** y la rama de esta sesión es **`claude/ecstatic-mccarthy-g6weta`**, **nombre
+    nuevo otra vez**. Hace falta **rama fija o permiso sobre `main`**. **Es permiso de escritura, no código.**
+11. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEPTUAGÉSIMA OCTAVA pasada.** Decisión del dueño.
+12. ⬜ **RETIRADAS, cerradas por medición:** la **nominación 1 de la 149** la cierra `150-P1` **ACIERTO en
+    0 de 10** — el lector arreglado reproduce la adjudicación a mano, y **la nominación 2 de la 149** la
+    cierra `150-P3` **con cero contradicciones**, lo que **desbloquea el censo**. La **nominación 3** la
+    cierra `150-P5` **REFUTADA**, pero con la regla afinada y un indicador nuevo (**solapamiento entre
+    lotes**). La **nominación 4** la cierra `150-P4` **REFUTADA**: de las cuatro familias pedidas sólo
+    `EPL` pagó, y **8 de los 9 cuerpos resueltos los resolvió la FRASE** — **la nominación pidió
+    vocabulario donde el problema era el modo de coincidencia**. La **nominación 6** (nunca publicar el
+    centinela) **se cumplió y el control volvió a dar 0 con dos positivos al lado**.

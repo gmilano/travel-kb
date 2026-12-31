@@ -19212,3 +19212,206 @@ el asistente: es el canal atendido que nadie ha automatizado.**
 independientes.** Un catálogo necesita **dos columnas** —*«¿hay fichero?»* y *«¿concede?»*— porque
 colapsarlas en una produce las dos peores celdas posibles: *«sin licencia»* para un MIT sin nombre, y
 *«con licencia»* para un puntero a un contrato que nadie leyó.
+
+## Pasada 150 (2026-12-31) — patrones y recetas
+
+> **Ruido #90.** Ausencias leídas el 2026-12-31 (`Receta P142-2`).
+> Seis patrones y tres recetas, **cinco de los seis comprados con un DEFECTO de esta misma pasada**.
+
+## Patrón 334 — Un censo de celdas clasifica el PAPEL de la celda antes de contarla
+
+**Comprado con:** `150-P3`. Los **32** slugs con *«más de una familia de licencia registrada»* resultaron
+ser, **32 de 32**, o **pares corrección-corregido** (27) o **filas de auditoría** (5) — **cero
+contradicciones reales**. En esta KB una celda de licencia juega **tres papeles distintos dentro de tablas
+idénticas**: *dato* (lo que la KB afirma), *corrección* (lo que la KB afirmaba antes, con su `❌`/`✅` al
+lado) y **acusación** (la aserción de un tercero puesta al lado para enseñar que se equivoca — p. ej.
+`1sdv/TripStar` con *bytes* `GPL-2.0` frente a *GitHub* `«Proprietary»`).
+
+🔑 **Un censo que lee los tres papeles como dato convierte la HIGIENE de la KB en su PATOLOGÍA**, y publica
+como síntoma precisamente la prueba de que la KB funciona. **Dos pasadas (148 y 149) usaron esa cifra con
+aviso; medida, era un artefacto del censo al 100 %.**
+
+**Cómo se aplica:** antes de contar una celda, mírese la **fila entera**: si contiene una marca de
+corrección (`❌`, `✅`, `⚠️`, *«antes»*, *«corregido»*, *«mi lector dijo»*, *«se equivocó»*) o si la fila es
+una tabla de dos columnas *medido vs reportado*, **la celda no es un dato de catálogo**. **Y el vocabulario
+de marcas se escribe en el idioma de la KB** (`150-D5`: el auditor falló 5 de 32 por no tener las frases
+castellanas con que esta KB se autocorrige).
+
+## Patrón 335 — Una regla correcta alimentada por un detector frágil produce el error que la regla existía para impedir
+
+**Comprado con:** `150-D2`. La regla 2 del sobre de la 150 decía *«la cláusula de reserva sólo produce
+`SIN-CONCESION` si NO se encontró ninguna frase de concesión»* — escrita exactamente para no repetir
+`89-D3` de `retail`, donde el *«All rights reserved»* del preámbulo BSD se leyó como prohibición. **La
+regla funcionó. El detector que la alimenta, no**: las frases de concesión vienen **partidas por salto de
+línea** en los ficheros reales (*«…binary forms, with or without\nmodification, are permitted…»*), el
+detector no encontró la concesión, y **entonces la cláusula de reserva ganó legítimamente** — publicando
+`SIN-CONCESION` para **tres BSD-3-Clause permisivas**.
+
+🔑 **El error no estaba en la lógica de prioridad sino un nivel más abajo, y por eso la lógica de prioridad
+no podía verlo.** ⚠️ **Corolario operativo: una regla de prioridad entre clases NO es una defensa si
+cualquiera de las clases se detecta con un matcher literal.** Normalícese el espacio en blanco **antes** de
+buscar, y pruébese el detector contra un cuerpo real de cada familia, **no contra un fixture escrito a
+mano** (`150-D1`: el control positivo pasó mientras el lector no abría **ni un fichero**).
+
+## Patrón 336 — Localizar la FRASE, resolver la FAMILIA en el texto que la acompaña, aceptando abreviaturas
+
+**Comprado con:** `150-P2` **REFUTADA**. `Patrón 332` dijo *«clasifíquese por frase de concesión, no por
+nombre»* y el lector v3 lo implementó literalmente — **y perdió un canal que el lector viejo sí tenía**:
+[`openimis/openimis-fe_js`](https://github.com/openimis/openimis-fe_js) dice *«This program is free
+software: you can redistribute it and/or modify it under the terms of the **GNU AGPL v3** License»*. **La
+frase que concede está ahí; el nombre de la familia está abreviado.** v2 lo acertaba con un `grep -w AGPL`;
+v3 devolvió `SIN_FAMILIA`.
+
+🔑 **La frase y el nombre no son alternativas: son dos mitades de una misma lectura.** La frase dice **que
+se concede**; el nombre adyacente dice **bajo qué términos**. El diseño correcto es: **localícese la frase
+de concesión, y resuélvase la familia en la ventana de texto que la acompaña, admitiendo `AGPL v3`,
+`LGPL v3.0`, `GPL v2`, `Apache 2`, `BSD-3`.** 🔴 **Y la lección de método: la 149 dio este arreglo por
+probado en una nominación 🥇🥇🥇; una pasada después se refuta en la dirección contraria. Un arreglo sin
+falsador al lado se publica como éxito y la rotura aparece dos pasadas después.**
+
+## Patrón 337 — `stars` sólo ordena por antigüedad donde EXISTE gradiente de estrellas, y el solapamiento entre lotes lo delata gratis
+
+**Comprado con:** `150-P5` **REFUTADA**. Dos agujas, 30 + 30 cada una, enumeradas por `updated` y por
+`stars`:
+
+| aguja | techo ★ `updated` | techo ★ `stars` | delta de mediana `pushed_at` | **slugs comunes** |
+|---|---|---|---|---|
+| `gestion de inventario` | 10★ | **340★** | **708 días** | **1 de 30** |
+| `historia clinica electronica` | 2★ | **2★** | 359 días | **8 de 30** |
+
+🔑 **Donde el techo es el mismo en los dos lotes, `sort=stars` no ordena por antigüedad porque no ordena
+por nada**, y el **solapamiento** lo dice antes y más barato que cualquier mediana: **1 de 30 significa que
+las dos enumeraciones ven poblaciones distintas; 8 de 30 significa que ven casi la misma.**
+
+**Cómo se aplica:** antes de interpretar una enumeración por `stars`, **cuéntese el solapamiento con la
+enumeración por `updated`**. Es una línea de `comm` y **cero red adicional**. Si el solapamiento es alto,
+**la enumeración por estrellas no aporta población nueva** y la comparación de antigüedad no significa nada.
+
+## Patrón 338 — Antes de declarar un hueco de fuente, pruébese un SEGUNDO CLIENTE
+
+**Comprado con:** el cierre de `148-G1` a la **décima** pasada. Nueve pasadas de esta KB declararon *«Chile
+sigue sin fuente primaria»* porque el cliente HTTP devuelve **403 `connect_rejected`** contra
+`www.sernatur.cl`. La causa medida era la **política de red de la sesión, no el sitio** — y aun así el
+hueco se re-declaró nueve veces. **Esta pasada `WebSearch` devolvió las propias páginas de `sernatur.cl`**,
+con el número de WhatsApp, el correo, las **seis** rutas de contacto y el horario.
+
+🔑 **«Mi `curl` no llega» y «no hay fuente» son afirmaciones distintas, y nueve pasadas las escribieron
+como si fueran la misma.** **El mismo día, `150-P8` enseñó la versión de catálogo del mismo error: cinco
+pasadas leyeron «la consulta no devolvió slugs» como «no hay repositorios».** ⚠️ **Regla, y vale para las
+doce industrias: un cero de UN canal no es un cero del mundo. Decláresele siempre con el nombre del cliente
+pegado —*«`curl` da 403»*, no *«no hay fuente»*— y pruébese un segundo canal antes de contarlo como hueco.**
+
+## Patrón 339 — Un lector que devuelve UNA familia no puede leer un fichero que concede DOS
+
+**Comprado con:** `150-D3`, y es un defecto creado por una regla sellada en el mismo sobre que lo produjo.
+La regla decía *«gana la frase de concesión con el offset de byte más bajo»* — razonable contra un lector
+cuyo bucle de nombres decidía por orden de vocabulario (`Patrón 330`), y **falsa en cuanto el fichero
+concede dos veces**. En [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it)
+el cuerpo abre con *«Questo repository usa due licenze»*: **MIT para `scripts/`** (offset ~1.040) y
+**CC BY 4.0 para el contenido** (offset 265). v3 publica `CC-BY-4.0` y **tira la MIT en silencio**.
+
+**Las tres clases de fichero que no se dejan leer con una sola familia, medidas por esta KB:**
+
+| clase | caso | forma correcta de la celda |
+|---|---|---|
+| **ALCANCE EN MITADES** | `0lucamarangon-qhse/green-claims-it` | `MIT (sólo scripts/)` + `CC-BY-4.0 (contenido)` |
+| **PUNTERO** | [`visa/trusted-agent-protocol`](https://github.com/visa/trusted-agent-protocol), 398 B → *Visa Developer Center Terms of Use* | `SIN CONCESIÓN (puntero a contrato externo)` |
+| **ÍNDICE** | [`backmarket-oss/dac7`](https://github.com/backmarket-oss/dac7), 922 B → Apache-2.0 en `./cli`, **`Etalab-2.0`** en `./schemas` y `./examples` | **tres** entradas con su ruta; ⚠️ `Etalab-2.0` no está en ningún vocabulario de la flota |
+
+🔑 **El offset más bajo no es «la licencia»: es la que el autor escribió primero.** La salida del lector
+tiene que ser una **lista `[(familia, ámbito)]`**, no un escalar, porque **colapsarla produce las dos peores
+celdas posibles: «sin licencia» para un MIT sin nombre, y una licencia permisiva para un repositorio cuyos
+DATOS son de otra.**
+
+## Receta P150-1 — Auditar un lector de licencias sin pagar la red dos veces
+
+**El problema:** comparar dos lectores exige que las diferencias sean **del lector** y no de la red, la
+rama o la grafía. La 149 gastó **~1.626 sondas** y aun así cinco de sus diez verificaciones fueron
+**errores de transcripción de rama** (`149-D4`).
+
+**El montaje, medido esta pasada en ~260 sondas (6× más barato):**
+
+1. **Léase la rama y la grafía del TSV que el instrumento viejo ya registró**, nunca a mano.
+   `familias149.tsv` guarda `slug · rama · grafía · bytes · familia`: una sola sonda por slug, no seis.
+2. **Cachéense los cuerpos a disco UNA vez** (`cuerpos/<slug con `/`→`_`>`), y **córranse los dos lectores
+   sobre esos mismos ficheros.** Toda diferencia es atribuible al lector.
+   🔴 **Nómbrese el fichero con el MISMO código que luego lo busca.** `tr '/' '__'` da **un** guion bajo
+   (`tr` traduce **caracteres**, y `SET2` se trunca a la longitud de `SET1`); `str.replace('/','__')` de
+   Python da **dos**. `150-D1` perdió los 271 cuerpos por esa diferencia de un carácter.
+3. **Póngase una GUARDA DE APERTURA**: el lector **cuenta e imprime cuántos cuerpos abrió** y lo compara
+   contra las filas con rama registrada. 🔑 **Sin ella, un lector que no abre nada devuelve `NINGUNA` en
+   todo y se parece exactamente a una población sin licencia** — y los controles positivos **no lo
+   atrapan** si leen una ruta escrita a mano.
+4. **Séllese el falsador en el mismo sobre que el arreglo** (`150-P2`): *«¿en cuántos slugs el lector viejo
+   tenía razón y el nuevo se equivoca?»*, con bar **0**. Es lo único que encontró que v3 había **perdido el
+   canal de las abreviaturas**.
+5. **Adjúdíquese contra la FILA PUBLICADA, no contra el censo.** Tres de las diez discrepancias de la 149
+   eran del censo y **la KB ya tenía razón, a veces con su `❌` escrito al lado**.
+
+**Coste medido:** ~260 sondas, 0 consultas, y **toda re-lectura posterior sale gratis** porque los cuerpos
+quedan en `compose/code/p150-concesion/cuerpos/`.
+
+## Receta P150-2 — Sacarle repositorios a una consulta que no devuelve repositorios
+
+**El problema:** las 4 consultas globales obligadas del prompt de ingesta llevaban **cinco pasadas a cero**
+y la KB había concluido que el canal estaba **agotado** (`Patrón 328`). **No lo estaba: estaba sin
+traducir.**
+
+**Los tres pasos, y el tercero es el que paga:**
+
+1. **Córranse las 4 consultas globales** tal como las manda el prompt.
+2. **Extráiganse los slugs literales que la prosa escriba como URL de GitHub** (el patrón es el dominio seguido de dueño y repositorio; **no se escribe aquí con forma de slug, porque un compilador lo recogería como entidad** — la lección de `nombre` en `retail`) y píseselos por el control de novedad
+   (`grep -rlF` sobre los ocho entregables, **con un centinela generado en el momento y dos positivos al
+   lado**). Esta pasada: **11 de 11 ya publicados**. **Aquí es donde cinco pasadas pararon.**
+3. 🥇 **Extráiganse además los NOMBRES PROPIOS DE PRODUCTO de la prosa** —*FlyAI*, *TravBuddy*, *OTAIP*,
+   *Wander agent*— **y resuélvase cada uno con `gh api -X GET search/repositories -f q='<nombre>'`.**
+   Los *roundups* de producto citan **marcas**, no URLs. Esta pasada **tres de los slugs resueltos eran
+   nuevos, estaban en dominio y concedían en bytes**:
+   [`omkarcloud/tripadvisor-scraper`](https://github.com/omkarcloud/tripadvisor-scraper) (215★, MIT,
+   1.094 B), [`sahil28123/travbuddy_backend`](https://github.com/sahil28123/travbuddy_backend) (90★, MIT,
+   1.062 B) y [`jesse-tzx/tongtu-china-travel`](https://github.com/jesse-tzx/tongtu-china-travel) (4★, MIT,
+   1.066 B).
+
+🔴 **Las dos obligaciones que hacen honesto el paso 3:** (a) **la identidad entre el producto del que habla
+el artículo y el slug que devuelve la búsqueda NO está establecida** y no se afirma — los repositorios se
+publican **por sus propios méritos medidos**, no como «el X del artículo»; (b) **un repositorio fuera del
+dominio de la industria no se publica aunque tenga licencia verificada** (`krayinhq/krayin` salió NUEVO y
+**no se publicó**: es un CRM genérico).
+
+🔑 **Relación hallazgo/coste: 3 consultas extra rompieron cinco pasadas de cero.** Compárese con `149-P1`:
+~1.600 sondas, cero hallazgos.
+
+## Receta P150-3 — Vender la traza, tres veces, con el mismo artefacto
+
+**Lo que midió la pasada:** las tres regiones con dato piden **la misma pieza por tres motivos distintos**,
+y ninguna la pide por su nombre.
+
+| región | quién obliga | qué obliga de verdad | el argumento de venta |
+|---|---|---|---|
+| **North America** | Maryland (abril 2026) y Connecticut (mayo 2026) prohíben el *surveillance pricing*; investigación del Congreso sobre tarifa aérea con AI; *class action* contra **Delta** | **demostrar qué señales entraron en el precio mostrado — y cuáles NO** | *«su agente ya existe; lo que no tiene es la prueba de que su precio no dependió del perfil»* |
+| **EMEA** | `AI Act` (transparencia ya en vigor, alto riesgo después); multas de hasta **3 %** de facturación global | **que la reserva pase por operador licenciado, o el viajero PIERDE UK261 / EU261 e insolvencia** | 🔑 *«la conformidad es la característica»*: se **exhibe al viajero**, no se esconde en el expediente |
+| **APAC** | `AI Basic Act` coreana (**22-01-2026**) y Ley de AI vietnamita (**01-03-2026**), las dos integrales y por niveles | **expediente por jurisdicción**, y **Singapur regala el FORMATO** con **AI Verify** | *«entregamos el agente ya empaquetado como evidencia AI Verify»* — sirve para Corea, Vietnam y Australia |
+
+**Cómo se compone, con las piezas de esta KB:**
+
+```
+[Agente de itinerario]        las filas de agents/top.md    (MIT / Apache-2.0 verificadas en bytes)
+          ↓
+[Capa de DECISIÓN trazada]    registro por consulta: señales de entrada, señales excluidas,
+                              ranking producido, y el hash del modelo y del prompt
+          ↓
+[Plataforma que ya opera]     Odoo (LGPL-3.0) · QloApps (OSL-3.0 core / AFL-3.0 módulos) ·
+                              Huly (EPL, NO Apache-2.0: leído en bytes el 2026-12-31)
+          ↓
+[Handoff a humano con traza]  EMEA lo exige · LATAM ya lo tiene montado (Sernatur, iPerú, ICT)
+```
+
+🔴 **El punto de extensión lo decide la licencia, y por eso va aquí y no en una nota al pie:** en **Odoo** y
+**QloApps** la capa de traza va en un **MÓDULO**; en **Huly** va en un **FICHERO NUEVO y nunca en uno
+existente** (EPL es copyleft por fichero); en **TREK** (AGPL-3.0) **no va en ningún sitio si el entregable
+es un SaaS a cliente**.
+
+**Y el *merchant of record* sigue fuera de alcance, a propósito:** Google dejó el pago en el hotel (agosto
+de 2026, y **no lanzó vuelo**), OpenAI se replegó a descubrimiento (marzo de 2026) y **Airbnb pone su
+agente en 2027**. **Un agente que intente cobrar se come el único problema que los tres gigantes
+decidieron no comerse.**
