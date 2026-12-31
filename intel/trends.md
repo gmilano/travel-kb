@@ -30727,3 +30727,141 @@ entregable de cumplimiento no se traslada entre las dos.**
    sobre `main`**. **Es permiso de escritura, no código.**
 9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA PRIMERA pasada.** El repositorio publica
    decenas de miles de filas bajo **ninguna concesión**. **Decisión del dueño.**
+
+## Añadido 2026-12-31 (pasada 154) — 🥇🥇🥇 **La deduplicación por `sha256` del cuerpo encontró CERO duplicados en 413 cuerpos, y un `tolower` de una línea encontró CINCO: el duplicado de este catálogo nunca estuvo en el contenido, estaba en la CAJA DEL DUEÑO**
+
+> **Ruido #94.** Pasada 154 de `travel`. **4 ACIERTO — 1 REFUTADA — 1 PARTIDA** sobre seis cotas
+> selladas en `compose/predictions_pasada154.md` (`a789c03`), commiteado **antes de la primera búsqueda
+> y de la primera sonda de red**. Instrumentos en `compose/code/p154-dos-canales/`.
+
+### 24. 🥇🥇🥇 El duplicado del catálogo vive en la CAJA, no en el contenido — y el canal barato ganó por 5 a 0
+
+La nominación 2 de la 153 (🥇🥇🥇) pedía **agrupar por `sha256` del cuerpo de concesión** para encontrar
+repositorios contados dos veces. Corrida entera sobre los **413 cuerpos en disco**: **289 hashes
+distintos**, **23 grupos con más de un slug**, y tras separar los dos tipos como obligaba el sobre:
+**20 grupos son texto estándar verbatim** (99 slugs; el mayor agrupa **27**) y **3 llevan nombre
+propio**. **De esos 3, CERO son duplicados reales.** ⇒ **`154-P5` REFUTADA.**
+
+Mientras tanto, **plegar el catálogo a minúsculas —una línea, cero red— encuentra 5 repositorios
+publicados bajo dos grafías de dueño**: `LetsFG`, `QloApps`, `OpenTripPlanner`, `wander-agent` y
+`OpenTravel Specifications`. **Los slugs de GitHub resuelven sin distinguir caja**, así que cada pareja
+es **un repositorio contado dos veces**, y las 10 grafías están **en filas de tabla reales**. 4 de las 5
+caen dentro de los 1.084 fundacionales ⇒ **la población real de ese fichero es 1.080**.
+
+🔑 **Es la cuarta vez que esta KB mide lo mismo con distinto disfraz: la nominación cara corre entera y
+encuentra cero, y el falsador barato de al lado encuentra todo lo que había** (la 149 con las filas mal
+publicadas, la 153 con `license.txt`, y ahora la 154). ⇒ `Patrón 365`.
+
+### 25. 🥇🥇 Una concesión puede estar fuera del alcance de CUALQUIER barrido de raíz, y el canal que la encuentra es el fichero de EMPAQUETADO
+
+`153-G1` dejó dos repositorios *«vivos, con licencia, y sin poder leerla»* tras **27 grafías**. Los dos
+conceden, y ninguno donde un barrido de raíz puede mirar:
+
+- **`nvaccess/nvda` → `copying.txt`** (minúscula **y** con extensión, 53.408 B): **la grafía 19**. La
+  lista de 18 lleva `COPYING` y `COPYING.txt` y **no la forma en minúscula con extensión**. 🔑 **No se
+  encontró adivinando la grafía 19: la encontró `pyproject.toml`, cuya línea 22 dice
+  `license = {file = "copying.txt"}`.** **De los seis canales, el de empaquetado es el único que da la
+  RUTA en vez de obligar a enumerarla** ⇒ `Patrón 360`.
+- **`OpenCPN/OpenCPN` → `data/license.txt`** (29.486 B, GPL-2.0): **un subdirectorio**, y el repositorio
+  **no tiene `README.md` en la raíz** ⇒ `Patrón 361`.
+
+⚠️ **Y la concesión de `nvda` no es la que esta KB habría publicado:** es **GPL-2.0-or-later con DOS
+EXCEPCIONES** («Non-GPL Components in Plugins and Drivers» y «Microsoft Distributable Code»), declaradas
+en una cabecera que **el propio fichero declara autoritativa sobre las cabeceras de los ficheros
+fuente**. **La excepción de plugins es accionable: es permiso explícito para plugin propietario sobre
+núcleo GPL.**
+
+### 26. 🔑 El coste de `Patrón 355`, medido: la ventana que mató 50 falsos `-or-later` ciega al lector ante la cabecera donde la versión SÍ está
+
+`lector_v4_1_153.py` devuelve **`GPL-2.0` a secas** para `nvda`, perdiendo el `-or-later` **y las dos
+excepciones**. La causa no es el vocabulario y está medida en offsets: la frase autoritativa
+(*«version 2 or later, with two special exceptions»*) vive en el **offset 71**, en prosa; la frase de
+concesión a la que v4.1 ancla (*«you can redistribute»*) vive en el **offset 48.643**, **dentro del
+apéndice *«How to Apply These Terms»*, que es plantilla**.
+
+🔑 **El arreglo NO es ensanchar la ventana** —eso resucita los 50 falsos que la 153 mató—. **Es que un
+fichero que se declara AUTORITATIVO en su cabecera tiene su versión en esa cabecera, no en el
+apéndice.** ⇒ `Patrón 363`. **Los dos efectos son el mismo cambio visto desde dos cuerpos distintos, y
+por eso la 153 no podía verlo: su población eran 54 cuerpos GPL verbatim, y éste no lo es.**
+
+### 27. ⚖️ Siete conjuntos de datos del plano fundacional son `CC0` y esta KB les atribuía una obligación de ATRIBUIR que no existe
+
+El porte de v4.1 a la flota (`154-P4`) cambia **16 de 413 cuerpos** = **12 repositorios distintos**,
+**los 12 verificados en bytes, los 12 correcciones, 0 regresiones**. El grupo mayor son **7 pasos de
+`CC-BY` a `CC0`**, los 7 con **`CC0 1.0` literal en sus bytes**: `vradarserver/standing-data`,
+`itsleeds/openraildata`, `mak4lab/aphis-pet-travel-data`,
+`Traewelling/transitous-wikidata-operator-matching`, `ddoeppner/awesome-one-record` y
+`uscensusbureau/us-census-bureau-data-api-mcp`.
+
+**`CC0` es dedicación al dominio público; `CC-BY` obliga a atribuir en el producto.** Esta KB publicaba
+**la obligación más cara de las dos** sobre el plano donde `travel` **no es AI sino dato**. Y el resto
+del porte añade matiz real: `backmarket-oss/dac7` pasa de `SIN_FAMILIA` a **Apache-2.0 en el código +
+Etalab-2.0 en los datos**, que es la asimetría código/dato que esta KB lleva midiendo desde la 151.
+
+### 28. ⬜ La regulación de AI en viajes: **cuatro regiones, cuatro instrumentos distintos, y ninguno regula el viaje**
+
+Medido esta pasada en las cuatro: **no existe regulación de AI específica de viajes en ninguna.** Lo que
+existe es regulación de AI que lo atraviesa, y **el instrumento que llega primero cambia por región**:
+**North America → el PRECIO** (recomendaciones legislativas federales de marzo de 2026; escrutinio sobre
+discriminación en tarifa y asiento); **EMEA → el AI Act**; **APAC → etiquetado obligatorio en China
+(desde septiembre de 2025, 346 servicios registrados ante la CAC) frente a vía voluntaria en Japón y
+Singapur**; **LATAM → la ley de DATOS PERSONALES** (Chile 21.719 vigente el 1-12-2026; la ANPD
+brasileña convertida en agencia plena el 25-2-2026), **no una ley de AI**, salvo Perú, que sí tiene ley
+general con reglamento desde septiembre de 2025.
+
+🥇 **Y el único marco del mundo escrito específicamente para AGENTES está en APAC, no en EMEA:** el
+*Model AI Governance Framework for Agentic AI* de **Singapur, enero de 2026**. **Es más específico para
+lo que este estudio construye que el AI Act, que es horizontal.** La OCDE, sobre economías APEC, añade
+el dato que cierra la sección: **las estrategias de AI dedicadas al turismo siguen siendo RARAS**.
+
+🔴 **Hueco declarado:** no se halló **ninguna** norma de AI de turismo en LATAM; la única fuente que lo
+afirmaba no la corrobora nadie y queda **[sin verificar]**. **Un hueco declarado es información.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 155
+
+1. 🥇🥇🥇 **PLEGAR EL CATÁLOGO POR CAJA Y ARREGLAR LAS 5 PAREJAS EN SU LÍNEA.** `Patrón 365`. Esta
+   pasada las **nombra con fichero y línea** y **no reescribe ninguna fila**. *Bar: editar las 10
+   grafías a una sola por repositorio y re-censar. ACIERTO si el censo fundacional baja de 1.084 a
+   1.080 y el del catálogo baja en 5, verificado con `tolower | uniq -d` devolviendo sólo los
+   marcadores de posición.* **CERO RED.** 🔴 **Ojo: `OWNER/REPO` y `owner/repo` NO son slugs** (ver
+   `154-D3`).
+2. 🥇🥇🥇 **LA CABECERA AUTORITATIVA MANDA SOBRE EL APÉNDICE.** `Patrón 363`, medido en `nvda` con dos
+   offsets (71 contra 48.643). *Bar: implementar en v4.2 que una cabecera de ≤ 2.000 B que diga
+   «version N or later» y se declare autoritativa gana al apéndice, y **re-correr los 54 cuerpos GPL
+   verbatim de la 153 como falsador en la misma corrida**. ACIERTO si `nvda` sale
+   `GPL-2.0-or-later` Y los 54 siguen sin disparar.* **CERO RED.** 🔴 **Sin el falsador de los 54 al
+   lado, este cambio resucita los 50 falsos que la 153 mató: no se sella uno sin el otro.**
+3. 🥇🥇 **EL CANAL DE EMPAQUETADO DA LA RUTA; ENUMERAR GRAFÍAS NO.** Medido: `pyproject.toml:22`
+   resolvió lo que **27 grafías** no pudieron. *Bar: barrer `pyproject.toml`, `setup.py`, `package.json`,
+   `DESCRIPTION`, `Cargo.toml` y `composer.json` sobre las **20 ausencias publicables** y extraer el
+   campo de licencia o la RUTA que nombre. ACIERTO si ≥ 1 ausencia se cae con una ruta leída en bytes.*
+   🔴 **Dejar de añadir grafías de una en una: la 150, 151, 152, 153 y 154 lo han hecho (5→6→15→16→18→19)
+   y la caja siempre gana.**
+4. 🥇🥇 **LA CONCESIÓN EN SUBDIRECTORIO.** `Patrón 361`: `OpenCPN` concede en `data/license.txt` y
+   ningún barrido de raíz lo ve. *Bar: sobre las 20 ausencias publicables, probar `data/`, `doc/`,
+   `docs/`, `legal/`, `licenses/` y `res/` × las 4 grafías más frecuentes. ACIERTO si ≥ 1 concede en
+   subdirectorio.* **RED acotada: 20 × 24 sondas.**
+5. 🥇 **EL ÁRBITRO DE EXISTENCIA ES SENSIBLE A LA CAJA.** `154-D5`: `README.md` da **404** y
+   `readme.md` da **200** en el mismo commit de `nvda`. **`Patrón 356` declararía muerto un repositorio
+   vivo.** *Bar: re-correr el árbitro sobre todo `422` estable probando las 4 cajas de README.
+   ACIERTO si ≥ 1 «muerto» del catálogo revive.*
+6. ⬜ **CERRADAS POR MEDICIÓN EN LA 154:** la **nominación 1 de la 153** la cierra `154-P1`
+   **(a) ACIERTO / (b) REFUTADA** — la regla de dos canales **baja las ausencias de 22 a 20** y, barridas
+   las 19 `SIN_SPDX` enteras con 18 grafías + badge + `LICENSES/`, **no tiene falsos negativos en esta
+   población**; la **4** la cierra `154-P2` **ACIERTO** (los dos resueltos con bytes); la **5** la cierra
+   `154-P4` **ACIERTO** (16 de 413, 12 repos, 0 regresiones); la **2** la cierra `154-P5` **REFUTADA**
+   (0 duplicados reales por `sha256`), **y la sustituye la nominación 1 de arriba, que mide el mismo
+   objeto por el eje correcto**; la **3** (árbitro README sobre todo `422` estable) **NO SE HIZO** — se
+   declara, no se tapa, y reaparece ampliada en la nominación 5.
+7. 🔴 **`144-G1` SIGUE ABIERTO, UNDÉCIMA PASADA:** la región vive en el **frontmatter** y no en la
+   **fila**, así que las cuatro secciones regionales de `intel/market.md` **no se pueden agregar**. **Es
+   un cambio de esquema del compilador, no de esta KB.**
+8. 🔴 **EL BLOQUEO DE ROTACIÓN — DECIMOCUARTA vez, re-medido:** `origin/main` de `gmilano/globant-kb`
+   leía **`"next": 6`** al abrir esta pasada y la rama de esta sesión es
+   **`claude/ecstatic-mccarthy-0rffv9`**, **nombre nuevo otra vez**. **Es permiso de escritura, no
+   código.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA SEGUNDA pasada.** El repositorio publica
+   decenas de miles de filas bajo **ninguna concesión**. **Decisión del dueño.**
+10. 🔴 **EL CAMPO `travel` DE `noise_series_by_industry` SIGUE EN 23**, con la cabeza viva en **#94**:
+    **71 ids por debajo**. **La 146 ya lo denunció y el campo no se corrigió.** *Bar: corregirlo a 94 en
+    el mismo commit de rotación.* **Es una línea de JSON.**

@@ -10642,3 +10642,63 @@ empaquetador*. **Canales conocidos hasta hoy: (1) fichero de concesión, (2) cam
   buscador.
 - `ColombiaTransit/colombia-mbtiles` — **vivo** (1★, push 2026-11-15) y **sin concesión en 17 grafías**;
   la API dice `SIN_SPDX`. **Sin grant no hay entregable**, por muy pertinente que sea al canal LATAM.
+
+## Pasada 154 (2026-12-31) — 🥇🥇🥇 **Los dos repositorios que 27 grafías no pudieron leer conceden los dos, y ninguno de los dos concede donde un barrido de raíz puede mirar: uno en `copying.txt` y otro en un SUBDIRECTORIO**
+
+> **Ruido #94.** Agentes y skills verificados el **2026-12-31**. Existencia por `search/repositories`
+> **y por `git ls-remote` cuando la API no indexa**; licencia **leída de los bytes** con
+> `lector_v4_1_153.py`. **Todo candidato se buscó en el catálogo de 2.089 slugs ANTES de puntuarlo**
+> (`153-D1`). Instrumentos en `compose/code/p154-dos-canales/`.
+
+### `153-G1` cerrado: los dos conceden, y los dos fuera del alcance de cualquier barrido de raíz
+
+`153-G1` dejó `OpenCPN/OpenCPN` y `nvaccess/nvda` como *«vivos, con licencia, y sin poder leerla»*
+tras **27 grafías**. Los dos quedan resueltos esta pasada, **con los bytes a la vista**, y la razón por
+la que 27 grafías fallaron es distinta en cada uno:
+
+| Repo | Dónde concede | Bytes | Familia leída de los bytes | Por qué 27 grafías no lo vieron |
+|---|---|---|---|---|
+| [`nvaccess/nvda`](https://github.com/nvaccess/nvda) | **`copying.txt`** @`master` | **53.408** | **GPL-2.0-or-later ⚠️ con DOS EXCEPCIONES** | **La grafía 19: `copying.txt`, minúscula Y con extensión.** La lista de 18 lleva `COPYING` y `COPYING.txt`, **no la forma en minúscula con extensión** ⇒ `Patrón 360` |
+| [`OpenCPN/OpenCPN`](https://github.com/OpenCPN/OpenCPN) | **`data/license.txt`** @`master` | **29.486** | **GPL-2.0** (*«This program is distributed under the terms of the GPL v2»*, línea 3) | **Vive en un SUBDIRECTORIO.** Ninguna grafía de raíz, en ninguna caja, lo alcanza; y el repositorio **no tiene `README.md` en la raíz** ⇒ `Patrón 361` |
+
+🔑 **El canal que resolvió `nvda` no fue una grafía número 19 adivinada: fue `pyproject.toml`**, cuya
+**línea 22** dice `license = {file = "copying.txt"}`. **El fichero de empaquetado NOMBRA la ruta de la
+concesión**, y es el único canal de los seis que da la ruta en vez de obligar a enumerarla.
+
+⚠️ **`nvda` no es GPL-2.0 a secas y esta KB no debe publicarlo así.** Su primera línea dice
+*«NVDA is available under the GNU General Public License version 2 or later, **with two special
+exceptions**»*, y el propio fichero se declara autoritativo: *«In the case of any discrepancy between
+the license information in this file and license headers in individual source code files, the terms
+outlined in this document take precedence»*. Las excepciones son **«Non-GPL Components in Plugins and
+Drivers»** y **«Microsoft Distributable Code»**. **Para un encargo, la excepción de plugins es
+exactamente la parte que decide si se puede entregar un plugin propietario.**
+
+🔴 **Y `lector_v4_1_153.py` devuelve `GPL-2.0` a secas para ese cuerpo** — pierde el `-or-later` **y
+pierde las dos excepciones. La causa está medida**, y no es el vocabulario: la frase autoritativa vive
+en el **offset 71**, en una cabecera en prosa, mientras que la frase de concesión a la que v4.1 ancla
+(*«you can redistribute»*) vive en el **offset 48.643**, dentro del apéndice *«How to Apply These
+Terms»*, que es **plantilla**. ⇒ `Patrón 363`. **Es el coste medido de `Patrón 355`:** cortar la ventana
+mató **50 falsos `-or-later`** y a cambio ciega al lector ante la cabecera donde la versión sí está.
+
+### Fila nueva del canal global obligado: 1 de 1 publicada, con la concesión leída
+
+| Agente | Repo | Licencia (leída) | Stars | Rama | Qué hace |
+|---|---|---|---|---|---|
+| **Journey-Jolt** | [`satendra03/Journey-Jolt`](https://github.com/satendra03/Journey-Jolt) | **MIT** (`LICENSE`, **1.079 B**, *«Copyright (c) 2025 Satendra Kumar Parteti»*) | 80 | `master` | Planificador de viaje: app Flutter + backend Python/FastAPI, con eventos en tendencia. **MIT limpio: es base de PoC sin fricción de licencia.** |
+
+**De 4 candidatos nuevos que trajo el canal global, se publica 1.** Los otros 3, con el motivo:
+
+- `Azure-Samples/azure-ai-travel-agents` (MIT, 487★) — **ya en el catálogo**, no es hallazgo.
+- `LetsFG/LetsFG` (2.359★) — **ya en el catálogo, y dos veces** (ver `Patrón 365` abajo).
+- `ashishpatel26/500-AI-Agents-Projects` (MIT, **41.581★**) — **nuevo al catálogo y NO SE PUBLICA**:
+  es una **lista de casos de uso de 500 agentes de todas las industrias**, no un agente de travel.
+  🔴 **`retail` 89 midió que rellenar con una licencia verificada sigue siendo rellenar.** 41.581
+  estrellas no lo hacen del vertical.
+
+### 🔴 Celda de esta KB que no coincide con sus bytes
+
+`valhalla/valhalla` se publica aquí y en `repos/foundations.md` como *«`LICENSE.md` es un puntero de
+**45 bytes** a `COPYING`»*. **El fichero mide 44 B** (`wc -c` sobre el cuerpo descargado esta pasada;
+contenido: `For license information see [here](COPYING)` + salto de línea). **La lectura de familia no
+cambia** —`COPYING` sigue siendo MIT literal— **pero la cifra que la celda ofrece COMO EVIDENCIA está
+equivocada en 1**, y una cifra de bytes sólo sirve si se puede reproducir.

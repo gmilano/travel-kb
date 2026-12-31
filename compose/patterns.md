@@ -20163,3 +20163,168 @@ LATAM — canal público vivo (Peru.travel, primer asistente estatal medido) · 
    🔴 ColombiaTransit/colombia-mbtiles: VIVO y SIN CONCESIÓN en 17 grafías -> negociar o reconstruir
    Entregable: presupuestar la licencia, no asumir el git clone.
 ```
+
+> **Ruido #94.** Patrones **360–365** y recetas **`P154-1..3`**, medidos en la pasada 154 del
+> **2026-12-31**. Instrumentos en `compose/code/p154-dos-canales/`. Sobre sellado: `a789c03`.
+
+## Patrón 360 — La grafía 19 es `copying.txt`, y el canal que la encuentra no es la lista: es `pyproject.toml`
+
+**Problema.** `nvaccess/nvda` da `NOASSERTION` en el campo `license` de la API y **404 en 27 grafías**
+de la rama por defecto (`153-G1`). La lista enmendada de 18 lleva `COPYING` y `COPYING.txt` —
+**no la forma en minúscula con extensión**.
+
+**La medición.** El cuerpo está en **`copying.txt`**, **53.408 B**, `master`. Pero no se encontró
+enumerando: se encontró leyendo **`pyproject.toml`**, cuya **línea 22** dice literalmente:
+
+```toml
+license = {file = "copying.txt"}
+```
+
+🔑 **De los seis canales de `Receta P153-1`, el de EMPAQUETADO es el único que devuelve la RUTA de la
+concesión en vez de obligar a adivinarla.** Los otros cinco responden *«hay licencia»* o *«no la
+encuentro»*; éste responde *«está AQUÍ»*.
+
+**Regla.** Antes de añadir la grafía 20 a la lista, **leer el fichero de empaquetado**:
+`pyproject.toml`, `setup.py` (`license=` y el británico `licence=`), `package.json`, `DESCRIPTION`,
+`Cargo.toml`, `composer.json`. **Enumerar grafías es una carrera que esta KB lleva cinco pasadas
+perdiendo (5 → 6 → 15 → 16 → 18 → 19) porque el eje de la CAJA es infinito. Pedir la ruta no.**
+
+## Patrón 361 — Una concesión puede vivir en un SUBDIRECTORIO, y entonces ninguna grafía de raíz la alcanza
+
+**La medición.** `OpenCPN/OpenCPN` concede en **`data/license.txt`**, **29.486 B**, cuya tercera línea
+dice *«This program is distributed under the terms of the GPL v2»*. **Ninguna grafía de raíz, en ninguna
+caja, lo encuentra**, y el repositorio **tampoco tiene `README.md` en la raíz**, así que el árbitro de
+existencia de `Patrón 356` tampoco lo ve.
+
+**Regla.** Una ausencia en raíz **no es una ausencia** hasta barrer `data/`, `doc/`, `docs/`, `legal/`,
+`licenses/` y `res/`. 🔑 **Y el coste de no hacerlo es asimétrico: un repositorio GPL-2.0 publicado como
+«sin concesión» parece MÁS usable de lo que es, no menos.**
+
+## Patrón 362 — El árbitro de existencia de `Patrón 356` es SENSIBLE A LA CAJA
+
+**La medición.** En `nvaccess/nvda@master`, **`README.md` da 404 y `readme.md` da 200** (2.871 B), **el
+mismo commit**. `Patrón 356` prueba `README.md` en `main` y `master` y, con esas dos sondas, **habría
+declarado MUERTO un repositorio vivo con 53 KB de licencia dentro**.
+
+**Regla.** El árbitro prueba **`README.md`, `readme.md`, `Readme.md` y `README.rst`** antes de concluir
+404. 🔑 **La misma caja que costó las grafías 16, 18 y 19 ataca también al INSTRUMENTO que esta KB usa
+para decidir si un repositorio existe. Un defecto de caja en el árbitro no produce una celda mal
+leída: produce una MUERTE FALSA.**
+
+## Patrón 363 — La cabecera que un fichero declara AUTORITATIVA manda sobre el apéndice, y está a 48 KB de él
+
+**Problema.** `lector_v4_1_153.py` devuelve `GPL-2.0` a secas para `nvda`, perdiendo el `-or-later` **y
+dos excepciones que son la parte accionable de la concesión**.
+
+**La medición, en offsets:**
+
+| Qué | Offset | Qué dice |
+|---|---|---|
+| frase **autoritativa** | **71** | *«GNU General Public License version 2 or later, with two special exceptions»* |
+| frase de concesión a la que v4.1 **ancla** | **48.643** | *«This program is free software: you can redistribute it…»*, **dentro del apéndice «How to Apply These Terms», que es PLANTILLA** |
+
+Y el propio fichero se declara árbitro: *«In the case of any discrepancy between the license information
+in this file and license headers in individual source code files, the terms outlined in this document
+take precedence»*.
+
+**Regla.** Si los primeros **≤ 2.000 B** contienen una frase de familia **con versión** y el fichero se
+declara autoritativo, **esa cabecera gana**. 🔴 **Y el cambio NO se sella sin su falsador al lado: los
+54 cuerpos GPL verbatim de la 153 deben seguir dando 4 y no 54, o se han resucitado los 50 falsos
+`-or-later` que `Patrón 355` mató.** 🔑 **El arreglo correcto de `Patrón 355` y su coste son el mismo
+cambio visto desde dos cuerpos distintos.**
+
+## Patrón 364 — Una tasa de cambio del 100 % es la firma de un desajuste de FORMA, no un resultado
+
+**La medición.** El porte de v4.1 a la flota imprimió **«413 de 413 cuerpos cambian de veredicto»**.
+Es falso: `fam_of_v3` devuelve una **TUPLA** `('LGPL-3.0', 87, 'GNU LESSER GENERAL PUBLIC LICENSE')` y
+`familias_v4` devuelve una **CADENA**. Comparadas como cadenas, **todo difiere**. El número real es
+**16**.
+
+**Regla.** Antes de difiere dos lectores, **imprimir `repr()` de un retorno de cada uno**. 🔑 **Esta KB
+ya tenía la regla —validar por FORMA, nunca por «no vacío» (`152-D3`)— y la tenía escrita para el JSON
+de un `422`. El defecto reapareció sobre un retorno de PYTHON, donde nadie la estaba aplicando.**
+🔴 **Y el valor halagador otra vez: «cambia toda la flota» es un titular espectacular, y era un bug de
+una línea.**
+
+## Patrón 365 — El duplicado de un catálogo vive en la CAJA DEL DUEÑO antes que en el `sha256` del cuerpo
+
+**La medición, los dos canales sobre el mismo objeto:**
+
+| Canal | Coste | Encontró |
+|---|---|---|
+| `sha256` del cuerpo de concesión, 413 cuerpos | caro (requiere los cuerpos en disco) | **23 grupos**, de los cuales **20 son texto estándar verbatim** (99 slugs, el mayor con 27) y **3 con nombre propio** ⇒ **0 duplicados reales** |
+| `tolower` sobre la lista de slugs | **una línea, cero red** | **5 repositorios publicados bajo dos grafías de dueño** |
+
+Las 5: `LetsFG/LetsFG`·`letsfg/LetsFG` · `Qloapps/QloApps`·`qloapps/QloApps` ·
+`OpenTripPlanner/OpenTripPlanner`·`opentripplanner/OpenTripPlanner` ·
+`VirajMishra1/wander-agent`·`virajmishra1/wander-agent` ·
+`OpenTravel/OpenTravel-Specifications`·`OpenTravel/opentravel-specifications`.
+
+**Regla.** **Los slugs de GitHub resuelven sin distinguir mayúsculas: dos grafías son UN repositorio.**
+Plegar a minúsculas **antes** de contar cualquier población. 🔴 **Pero NO deduplicar a ciegas:
+`OWNER/REPO` y `owner/repo` caen en el mismo pliegue y no son slugs, son un comando de ejemplo y la
+descripción de un formato** (`118-D7`, re-medido en `154-D3`).
+
+🔑 **Es `Patrón 359` por el eje de la CAJA en vez del eje del RENOMBRADO, y el error va en la misma
+dirección: infla la oferta que esta KB ofrece.**
+
+## Receta P154-1 — Adjudicar la concesión, con el canal de EMPAQUETADO movido de sexto a SEGUNDO
+
+```
+1. raw …/<default_branch>/<19 grafias>  -> bytes. Es la autoridad.
+2. NUEVO (Patron 360): fichero de EMPAQUETADO, que da la RUTA y no una pista:
+     pyproject.toml | setup.py (license= y el britanico licence=) | package.json
+     | DESCRIPTION | Cargo.toml | composer.json
+   -> si nombra un fichero, pedirlo DIRECTAMENTE. Resolvio lo que 27 grafias no pudieron.
+3. SUBDIRECTORIOS (Patron 361): data/ doc/ docs/ legal/ licenses/ res/ x 4 grafias.
+4. Si todo lo anterior da 404, NO publicar ausencia todavia:
+     4a. campo `license` de search/repositories -> si dice SPDX, hay concesion en otra parte
+     4b. badge del README   (probar README.md, readme.md, Readme.md, README.rst -- Patron 362)
+     4c. LICENSES/ de REUSE (Patron 331)
+     4d. subpaquetes con licencia propia
+5. Solo si 1-4 fallan TODOS: publicar AUSENCIA, nombrando grafias, rutas y rama.
+6. Leer la familia con v4.1 + Patron 363: la CABECERA autoritativa (<=2.000 B) gana al apendice.
+7. Fechar la celda (152-P3).
+```
+
+🔴 **La regla de dos canales de la 154, medida: una ausencia sólo se publica si `raw` da 404 **Y** el
+campo `license` de la API dice `SIN_SPDX`/`NOASSERTION`.** Bajó las ausencias publicables de **22 a 20**
+y, barridas las 19 `SIN_SPDX` enteras, **no tiene falsos negativos en esa población**.
+
+## Receta P154-2 — Contar una población de repositorios sin contar ninguno dos veces
+
+```
+1. Extraer slugs SOLO de FILAS DE TABLA, no del fichero entero.
+   118-D7 / 154-D3: `git clone https://github.com/OWNER/REPO` esta en un BLOQUE DE CODIGO y
+   «slugs `github.com/owner/repo` distintos» es la descripcion de un FORMATO. No son datos.
+2. Plegar a minusculas y agrupar  (Patron 365)      -> duplicado por CAJA
+3. Resolver renombrados con raw …/README.md         (Patron 356 + 362: probar las 4 cajas)
+4. NO agrupar por sha256 del cuerpo para esto: 27 repos comparten un texto MIT verbatim
+   y el grupo de 27 no es un repositorio contado 27 veces (retail 89-D4, re-medido aqui).
+5. Publicar el numero plegado Y el sin plegar, con la diferencia nombrada repo a repo.
+```
+
+## Receta P154-3 — Qué ofrecer por región cuando ninguna región regula el viaje
+
+```
+North America -> el instrumento es el PRECIO.
+   Entregable: trazabilidad de decision de pricing (que senales entraron en la tarifa,
+   y que ninguna es atributo protegido). Comprador: COMPLIANCE, no producto.
+EMEA -> el instrumento es el AI Act, y los frenos medidos son de INGENIERIA:
+   privacidad 46 %, coste 42 %, integracion con legados 40 %.
+   Entregable: capa de acceso tipado (MCP) sobre el PMS que ya opera, dato residente en UE.
+   Es el patron base de esta KB respondiendo literalmente a las tres barreras.
+APAC -> dos modelos opuestos, hay que elegir:
+   China    -> etiquetado y trazabilidad de contenido generado, como requisito de entrada.
+   JP / SG  -> el Model AI Governance Framework for Agentic AI de Singapur (enero 2026)
+               COMO PLANTILLA DE GOBERNANZA ENTREGABLE. Es el unico marco del mundo escrito
+               para AGENTES: usarlo tambien FUERA de APAC, porque no hay equivalente.
+LATAM -> el instrumento NO es una ley de AI: es la de DATOS PERSONALES
+   (Chile 21.719 desde 2026-12-01; ANPD brasilena como agencia plena desde 2026-02-25).
+   Entregable: EL MISMO trabajo de residencia y minimizacion que pide EMEA, con otra
+   justificacion legal => se reutiliza entre las dos regiones.
+   Referencia citable en licitacion: Peru.travel (MINCETUR + PROMPERU).
+```
+
+🔑 **El entregable de CUMPLIMIENTO no se reutiliza entre regiones; el TRABAJO DE DATO sí.** Es la única
+pieza de las cuatro que se cobra dos veces.

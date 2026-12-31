@@ -6691,3 +6691,43 @@ Sumado a lo que esta KB ya había medido, los canales de declaración son **seis
 `SIN_FAMILIA` y la API `NOASSERTION` **los dos en dirección restrictiva** — es decir, **descartar un
 repositorio MIT perfectamente utilizable**. El canal 6 repite exactamente esa forma. **Antes de
 declarar «sin licencia, no se puede usar», hay que haber mirado los seis.**
+
+## Pasada 154 (2026-12-31) — ⚖️ **El buscador vende Huly como «fully open-source under the Apache License 2.0» y sus bytes dicen `Eclipse Public License - v 2.0`: tercera pasada seguida en que la afirmación de licencia de un TERCERO falla sobre una plataforma del vertical**
+
+> **Ruido #94.** Plataformas re-verificadas el **2026-12-31** leyendo **el fichero de licencia**, no la
+> insignia ni el resumen del buscador. La consulta vertical obligada del prompt
+> (*open source platform travel ERP CRM MIT Apache*) se corrió entera.
+
+### La consulta vertical obligada: **ninguna plataforma vertical nueva**, y hay que decirlo
+
+La consulta devuelve, por tercera pasada consecutiva, **plataformas genéricas que esta KB ya tiene
+clasificadas** más candidatas de travel que **no son entregables**. **Cero altas.** El reparto, con el
+motivo de cada descarte:
+
+| Candidata | Lo que dice el buscador | Lo que dicen los bytes / el registro | Veredicto |
+|---|---|---|---|
+| **Huly** [`hcengineering/platform`](https://github.com/hcengineering/platform) | *«fully open-source under the **Apache License 2.0**»* | 🔴 **`LICENSE` = 14.197 B, `Eclipse Public License - v 2.0`** | **YA CLASIFICADA y el buscador se equivoca.** EPL-2.0 es copyleft **por fichero**: lo que se modifica de la plataforma se publica. **No es Apache.** |
+| **Krayin CRM** [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | *«fully open-source under the MIT license»* | ✅ **`LICENSE` = 1.078 B, `MIT License`** — confirmado | **YA CLASIFICADA.** Aquí el buscador acierta. |
+| **Apache OFBiz** [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | ERP bajo Apache-2.0 | Apache-2.0, **ya en el catálogo** (cuerpo cacheado desde la 153) | **YA CLASIFICADA.** |
+| **iCaro** | *«travel agency and tour operator application»* — reservas, pagos, documentación, proveedores | **GPLv2**, y **no está en GitHub: vive en SourceForge** | ⬜ **No entra**: el operador de corpus de esta KB exige `github.com/owner/repo`. **Se declara en vez de omitirlo.** |
+| **TravelCRM** (PyPI `travelcrm`) | CRM Pyramid para agencias de viaje | **licencia no mostrada en la ficha** | ⬜ **Sin concesión legible desde el canal que la nombra.** |
+| **Travilo** · **PHPTravels** | booking, ticketing, B2B, visados, CRM | **Travilo sin licencia visible; PHPTravels es producto COMERCIAL** con fuente incluido por plan | 🔴 **No son open source**; PHPTravels además **se publicita como «travel CRM open source»**. |
+
+🔑 **La lección no es «el buscador miente»: es que FALLA EN LAS DOS DIRECCIONES y no se puede usar su
+dirección para decidir cuándo comprobar.** `retail` 89 lo midió **permisivo** (dio `NOASSERTION` a un
+MIT limpio), la 152 **restrictivo**, la 153 lo vio **acertar donde los bytes fallaban** (`153-D5`), y la
+154 lo ve **inventar permisividad** sobre Huly. **Hay que leer el fichero siempre, y el canal del
+tercero sólo sirve como control de si el fichero se ENCONTRÓ.**
+
+### Dos plataformas del vertical que conceden donde nadie las mira
+
+De `154-P2`, y las dos son **modelo de dominio, no entregable**:
+
+| Plataforma | Concesión real | Qué aporta a un encargo de travel |
+|---|---|---|
+| [`OpenCPN/OpenCPN`](https://github.com/OpenCPN/OpenCPN) | **GPL-2.0** en **`data/license.txt`** (29.486 B) — **un subdirectorio** | Plotter de navegación marítima maduro: **modelo de dominio de rutas náuticas, cartas y AIS**. GPL-2.0 ⇒ no se entrega enlazado a propietario. |
+| [`nvaccess/nvda`](https://github.com/nvaccess/nvda) | **GPL-2.0-or-later ⚠️ con dos excepciones** en **`copying.txt`** (53.408 B) | Lector de pantalla de referencia. **La excepción *«Non-GPL Components in Plugins and Drivers»* es la pieza accionable**: permite **plugins propietarios** sobre un núcleo GPL. **Es el patrón de asimetría de QloApps (core OSL / módulos AFL) en otro vertical** — y es el único modo conocido de entregar extensión cerrada sobre base copyleft. |
+
+🔴 **Y una grafía de esta tabla está publicada dos veces por caja del dueño**: `Qloapps/QloApps`
+(`repos/trending.md:4700`) y `qloapps/QloApps` (`verticals/solutions.md:3221`) **son el mismo
+repositorio**. Ver `Patrón 365` en `repos/foundations.md`.

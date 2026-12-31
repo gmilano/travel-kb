@@ -14,6 +14,52 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 154: 🥇🥇🥇 **El canal que resuelve una licencia ilegible no es la grafía número 19: es `pyproject.toml`, que da la RUTA — `license = {file = "copying.txt"}` resolvió lo que 27 grafías no pudieron**
+
+> **Ruido #94.** Agentes y skills verificados el **2026-12-31**: existencia por `search/repositories`
+> **y por `git ls-remote` cuando la API no indexa**, licencia **leída de los bytes** con
+> `lector_v4_1_153.py`. **Todo candidato comprobado contra el catálogo de 2.089 slugs ANTES de
+> puntuarlo** (`153-D1`). **4 ACIERTO — 1 REFUTADA — 1 PARTIDA** sobre el sobre `a789c03`.
+
+**Lo nuevo de esta semana en agentes y skills de travel: 1 fila, de 4 candidatos.**
+
+| Agente | Repo | Licencia (leída en bytes) | Stars | Por qué entra |
+|---|---|---|---|---|
+| **Journey-Jolt** | [`satendra03/Journey-Jolt`](https://github.com/satendra03/Journey-Jolt) | **MIT** — `LICENSE`, **1.079 B**, *«Copyright (c) 2025 Satendra Kumar Parteti»* | 80 | Planificador de viaje Flutter + FastAPI con eventos en tendencia. **MIT limpio, rama `master`.** |
+
+**Y 3 candidatos descartados, con el motivo escrito:**
+
+- `Azure-Samples/azure-ai-travel-agents` (MIT, 487★) — **ya en el catálogo**.
+- `LetsFG/LetsFG` (2.359★) — **ya en el catálogo, y DOS VECES**: también como `letsfg/LetsFG`.
+  ⇒ `Patrón 365`.
+- `ashishpatel26/500-AI-Agents-Projects` (MIT, **41.581★**) — **nuevo, y NO SE PUBLICA**: es una lista
+  de 500 casos de uso de todas las industrias, **no un agente de travel**. 🔴 **41.581 estrellas no lo
+  hacen del vertical; rellenar con licencia verificada sigue siendo rellenar** (`retail` 89).
+
+### `153-G1` CERRADO: los dos repositorios ilegibles conceden, y ninguno en la raíz
+
+| Repo | Dónde | Bytes | Familia |
+|---|---|---|---|
+| [`nvaccess/nvda`](https://github.com/nvaccess/nvda) | **`copying.txt`** (grafía **19**: minúscula **y** extensión) | 53.408 | **GPL-2.0-or-later ⚠️ con DOS EXCEPCIONES** |
+| [`OpenCPN/OpenCPN`](https://github.com/OpenCPN/OpenCPN) | **`data/license.txt`** — **SUBDIRECTORIO** | 29.486 | **GPL-2.0** |
+
+⚠️ **La excepción de `nvda` es accionable, no una nota al pie:** *«Non-GPL Components in Plugins and
+Drivers»* **permite plugin propietario sobre núcleo GPL** — el patrón de asimetría de QloApps
+(core OSL / módulos AFL) en otro vertical.
+
+🔴 **Y el árbitro de existencia falló aquí mismo:** `README.md` da **404** y `readme.md` da **200** en
+el mismo commit de `nvda`. **`Patrón 356` habría declarado muerto un repositorio vivo con 53 KB de
+licencia dentro.** ⇒ `Patrón 362`.
+
+### 🔴 Dos defectos de esta pasada que imprimieron un número halagador
+
+- **«413 de 413 cuerpos cambian de veredicto»** — falso. `fam_of_v3` devuelve una **TUPLA** y
+  `familias_v4` una **CADENA**; comparadas como cadenas todo difiere. **El número real es 16.**
+  **Una tasa del 100 % es la firma de un desajuste de forma, no un resultado** ⇒ `Patrón 364`.
+- **El marcador de la 153 dice que la API afirmaba licencia en «4 de las 22» ausencias.** Su propio
+  TSV dice **2** (SPDX real), o 3 contando `NOASSERTION`, **que es la ausencia de una concesión, no
+  una concesión. Ninguna lectura da 4.** Sellado antes de medir para que no se pudiera recolocar.
+
 ## 2026-12-31 — pasada 153: 🥇🥇🥇 **Un barrido declaró MUERTO un repositorio que sirve su README con 200 y el nombre nuevo escrito dentro: `raw …/README.md` es el árbitro de existencia que la pasada anterior declaró imposible, y distingue *renombrado* de *desaparecido* en una sola petición**
 
 > **Ruido #93.** Agentes y skills verificados el **2026-12-31**: existencia por `search/repositories`

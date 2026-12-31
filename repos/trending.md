@@ -13,6 +13,54 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 154: 🥇🥇🥇 **La deduplicación por `sha256` del cuerpo encontró CERO duplicados en 413 cuerpos; un `tolower` de una línea encontró CINCO. El duplicado de este catálogo nunca estuvo en el contenido: estaba en la CAJA DEL DUEÑO**
+
+> **Ruido #94.** Repos de infraestructura verificados el **2026-12-31**. Población fundacional
+> re-censada: **1.084 slugs** — **misma cifra que la 153**, reproducible y no heredada. Cuerpos en
+> disco: **413**. **`154-P4` y `154-P5` corrieron con CERO RED.**
+
+### El canal caro perdió 5 a 0 contra el barato
+
+| Canal | Coste | Encontró |
+|---|---|---|
+| `sha256` del cuerpo × 413 cuerpos | requiere los cuerpos en disco | **289 hashes**, **23 grupos multi-slug** → **20 son texto estándar verbatim** (99 slugs; el mayor agrupa **27**) y **3 con nombre propio** ⇒ **0 duplicados reales** |
+| `tolower` sobre la lista de slugs | **una línea, cero red** | **5 repositorios publicados bajo DOS grafías de dueño** |
+
+**Las 5 parejas, todas en filas de tabla reales:** `LetsFG/LetsFG`·`letsfg/LetsFG` ·
+`Qloapps/QloApps`·`qloapps/QloApps` · `OpenTripPlanner/OpenTripPlanner`·`opentripplanner/OpenTripPlanner` ·
+`VirajMishra1/wander-agent`·`virajmishra1/wander-agent` ·
+`OpenTravel/OpenTravel-Specifications`·`OpenTravel/opentravel-specifications`.
+**4 de las 5 están dentro de los 1.084 ⇒ la población real de `repos/foundations.md` es 1.080.**
+⇒ `Patrón 365`. **`154-P5` REFUTADA.**
+
+🔴 **Y los 3 grupos «con nombre propio» eran 2 falsos positivos MÍOS más un no-duplicado:**
+`Copyright (c) 2026 contributors` es un **MARCADOR DE POSICIÓN**, no un nombre propio; **The Unlicense**
+faltaba en mi lista de textos estándar; y `contentauth/c2pa-cpp` (20★) con `contentauth/c2patool`
+(191★) son **dos repositorios reales y distintos de Adobe** que comparten el `LICENSE-MIT` de la casa.
+
+### El porte de v4.1 a la flota: **16 de 413 cuerpos, 12 repos, 0 regresiones** — y 7 cambian la obligación
+
+Los 12 verificados en bytes, los 12 correcciones. El grupo mayor: **7 pasos de `CC-BY` a `CC0`**, los 7
+con **`CC0 1.0` literal** en el cuerpo — `vradarserver/standing-data`, `itsleeds/openraildata`,
+`mak4lab/aphis-pet-travel-data`, `Traewelling/transitous-wikidata-operator-matching`,
+`ddoeppner/awesome-one-record`, `uscensusbureau/us-census-bureau-data-api-mcp`.
+**`CC0` es dominio público; `CC-BY` obliga a atribuir en el producto.** Esta KB publicaba **la
+obligación más cara** sobre el plano donde `travel` **no es AI sino dato**. Además
+`backmarket-oss/dac7` pasa de `SIN_FAMILIA` a **Apache-2.0 (código) + Etalab-2.0 (datos)**.
+
+### Las 19 ausencias `SIN_SPDX` aguantan — y el control positivo iba en la misma corrida
+
+Barridas las **19** con **18 grafías × rama + badge README + `LICENSES/`**: **19 de 19 ausentes**, 0 con
+`LICENSES/`, 2 con README 404. **La regla de dos canales no tiene falsos negativos aquí.**
+🔴 **«19 de 19 ausentes» es la forma exacta que tendría un instrumento roto**, así que el positivo corrió
+**con el mismo código**: `odoo/odoo@20.0/LICENSE` **43.529 B**, `osrm-backend@master/LICENSE.TXT`
+**1.297 B**, `valhalla@master/LICENSE.md` **44 B**. Negativo `pydevcasts/travelai`: **404 en las 18 y
+404 en README en las dos ramas**. **Sin el positivo al lado el resultado no vale nada** (`89-D2`).
+
+⚠️ **Celda de esta KB que no cuadra con sus bytes:** `valhalla/valhalla` se publica como *«puntero de
+**45 bytes** a `COPYING`»*; **mide 44 B**. La familia no cambia; **la cifra ofrecida como evidencia sí
+está mal, y una cifra de bytes sólo sirve si se reproduce.**
+
 ## 2026-12-31 — pasada 153: 🥇🥇🥇 **El texto verbatim de una GPL dice «or any later version» en su propio apéndice: un detector sobre el fichero entero acierta 4 y falla 50 de 54, y la ventana que lo arregla es la misma que resolvía la versión desde la concesión equivocada**
 
 > **Ruido #93.** Repos de infraestructura verificados el **2026-12-31**. Muestra **ALEATORIA de 150**

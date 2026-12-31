@@ -11177,3 +11177,90 @@ eso también es un resultado.**
 leído de los bytes.** Es **grafía 18** y mi barrido la publicó como ausencia. ⇒ `Patrón 357`.
 ⬜ **`OpenCPN` y `nvda` siguen sin resolver tras 27 grafías** y su campo `license` de la API dice
 `GPL-2.0` y `NOASSERTION`: **hueco `153-G1`, declarado y no tapado.**
+
+## Pasada 154 (2026-12-31) — 🥇🥇🥇 **Siete repositorios de DATOS que esta KB publicaba como `CC-BY` son `CC0`: la obligación de atribuir que les atribuíamos no existe, y el canal caro de deduplicación encontró CERO duplicados donde un `tolower` de una línea encontró CINCO**
+
+> **Ruido #94.** Población fundacional re-censada esta pasada: **1.084 slugs** distintos con forma
+> `github.com/<owner>/<repo>` — **la misma cifra que la 153**, así que es reproducible y no heredada.
+> Cuerpos en disco: **413**. **`154-P4` y `154-P5` corrieron con CERO RED.**
+
+### `154-P4` — El porte de v4.1 a la flota: **16 de 413 cuerpos cambian, 12 repositorios distintos, 0 regresiones**
+
+`153-P4` arregló la ventana de versión y dejó `lector_v3_150.py`, `censo151.py`, `censo152.py` y
+`fechas152.py` con la lógica vieja. Releídos los **413** cuerpos con los dos lectores, **16 cuerpos
+cambian de veredicto** —**12 repositorios distintos**, porque este corpus almacena algunos repos bajo
+dos convenciones de nombre de fichero—. **Los 12 se verificaron en los bytes y los 12 son correcciones:**
+
+| v3 (publicado) | v4.1 (leído) | Repos | Verificación en bytes |
+|---|---|---|---|
+| `CC-BY` | **`CC0`** | **7** | los 7 cuerpos dicen **`CC0 1.0`** literal |
+| `GPL-3.0` | `GPL-3.0-or-later` | 2 | *«either version 3 of the License, or any later version»* |
+| `LGPL-2.1` | `LGPL-3.0-or-later` | 1 | `OpenTripPlanner`, las dos ramas (`master`, `dev-2.x`) |
+| `SIN_FAMILIA` | `Apache-2.0 + Etalab-2.0 ×2` | 1 | `backmarket-oss/dac7`: Apache en el código, **Etalab** en los datos |
+| `SIN_FAMILIA` | `AGPL-3.0` | 1 | `openimis/openimis-fe_js` |
+| `CC-BY-4.0` | `MIT + CC-BY-4.0` | 1 | código MIT, documentación CC-BY |
+
+🔑 **El grupo de 7 es el que importa para un encargo, y cambia la obligación en la dirección BUENA:**
+
+| Repo | Era | Es | Qué cambia para el estudio |
+|---|---|---|---|
+| [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | CC-BY | **CC0** | datos de aeronaves y rutas: **sin deber de atribución** |
+| [`itsleeds/openraildata`](https://github.com/itsleeds/openraildata) | CC-BY | **CC0** | datos ferroviarios UK |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | CC-BY | **CC0** | requisitos de viaje con mascota |
+| [`Traewelling/transitous-wikidata-operator-matching`](https://github.com/Traewelling/transitous-wikidata-operator-matching) | CC-BY | **CC0** | operadores de transporte ↔ Wikidata |
+| [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | CC-BY | **CC0** | corpus ONE Record (carga aérea) |
+| [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | CC-BY | **CC0** | MCP del censo de EE.UU. |
+| [`OpenATSGmbH/jASTERIX`](https://github.com/OpenATSGmbH/jASTERIX) *(grupo verbatim)* | — | — | *(no cambia; aparece abajo)* |
+
+**CC0 es una dedicación al dominio público y CC-BY obliga a atribuir en el producto.** Esta KB llevaba
+publicada la obligación más cara de las dos sobre **seis conjuntos de datos del plano fundacional**, que
+es justo el plano donde `travel` no es AI sino **dato**.
+
+### `154-P5` — **REFUTADA**: el `sha256` del cuerpo encontró 0 duplicados reales en 413 cuerpos
+
+Agrupados los 413 cuerpos por `sha256`: **289 hashes distintos**, **23 grupos con más de un slug**.
+Separados como mandaba el sobre (y como obliga `89-D4` de `retail`):
+
+- **(i) 20 grupos son TEXTO ESTÁNDAR VERBATIM**, y cubren **99 slugs**. El mayor agrupa **27 slugs**
+  bajo un solo hash. **No son evidencia de nada:** 27 repositorios que envían el mismo texto MIT no son
+  un repositorio contado 27 veces.
+- **(ii) 3 grupos llevan algo parecido a un nombre propio** — y **ninguno de los 3 es un duplicado real**:
+
+| Grupo | Slugs | Veredicto |
+|---|---|---|
+| `b94006f3f61a` | `4Lexsss/mrz-parser-js` + `aitooling9/mrz-ocr-cleanup-tool` | 🔴 **falso positivo MÍO**: el titular es `Copyright (c) 2026 contributors` — **un MARCADOR DE POSICIÓN, no un nombre propio** |
+| `6b0382b16279` | `AlanMFortunaR/PNRGOVParser` + `BernardLeclerc/ARINC-424` | 🔴 **falso positivo MÍO**: el cuerpo es **The Unlicense verbatim**, un texto estándar que faltaba en mi lista |
+| `89375a50de90` | `contentauth/c2pa-cpp` (20★) + `contentauth/c2patool` (191★) | **dos repositorios REALES y DISTINTOS** de la misma organización (Adobe), *«C++ binding for C2PA»* y *«Command line tool…»*. Comparten el `LICENSE-MIT` de la casa. **No es duplicado.** |
+
+### 🥇 Y el duplicado SÍ existe — vive en la CAJA DEL DUEÑO, no en el `sha256`
+
+Un `tolower` de una línea sobre el catálogo encuentra lo que 413 hashes no encontraron. **Los slugs de
+GitHub resuelven sin distinguir mayúsculas, así que estas son 5 parejas que son UN SOLO repositorio
+contado DOS VECES**, y las 5 están en **filas de tabla reales**, no en prosa:
+
+| Repositorio | Las dos grafías publicadas | Dónde |
+|---|---|---|
+| LetsFG | `LetsFG/LetsFG` · `letsfg/LetsFG` | `agents/top.md:8947` |
+| QloApps | `Qloapps/QloApps` · `qloapps/QloApps` | `verticals/solutions.md:3221`, `repos/trending.md:4700` |
+| OpenTripPlanner | `OpenTripPlanner/OpenTripPlanner` · `opentripplanner/OpenTripPlanner` | `repos/foundations.md:20`, `agents/top.md:8707` |
+| wander-agent | `VirajMishra1/wander-agent` · `virajmishra1/wander-agent` | `agents/top.md:5701`, `:6487` |
+| OpenTravel Specifications | `OpenTravel/OpenTravel-Specifications` · `OpenTravel/opentravel-specifications` | `agents/top.md:7866`, `repos/foundations.md:6688` |
+
+🔑 **Es `Patrón 359` por el eje de la CAJA en vez del eje del RENOMBRADO, y el error va en la misma
+dirección: infla la oferta.** **4 de las 5 están dentro de los 1.084 fundacionales**, así que la
+población real de ese fichero es **1.080**, no 1.084. ⇒ `Patrón 365`.
+
+### Las 19 ausencias `SIN_SPDX`, barridas enteras: **las 19 aguantan**
+
+`154-P1(b)` se selló como falsador contra mí mismo y **salió REFUTADA, que aquí es la buena noticia**:
+barridas las **19** con **18 grafías × rama por defecto + badge del README + `LICENSES/` de REUSE**,
+**ninguna sirve concesión**: 19 de 19 `AUSENTE_EN_18`, 17 con README sin badge de licencia, 2 con
+README 404, **0 con directorio `LICENSES/`**. **La regla de dos canales no tiene falsos negativos en
+esta población.**
+
+🔴 **Y «19 de 19 ausentes» es exactamente la forma que tendría un instrumento roto**, así que el control
+positivo corrió **en la misma corrida y con el mismo código**: `odoo/odoo@20.0/LICENSE` **43.529 B**,
+`Project-OSRM/osrm-backend@master/LICENSE.TXT` **1.297 B**, `valhalla/valhalla@master/LICENSE.md`
+**44 B** — **leídos y guardados en disco**. El negativo, `pydevcasts/travelai`, da **404 en las 18
+grafías y 404 en el README en las dos ramas**. **Sin el positivo al lado, este resultado no vale nada**
+(`89-D2` de `retail`).
