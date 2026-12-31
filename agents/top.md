@@ -10282,3 +10282,85 @@ los 4 probados) y por la propia respuesta de `search/repositories`. **Control ne
 **Los 6 repos de esta sección son NUEVOS en esta KB** (`grep -rilF` sobre los ocho entregables → **0**
 para los 6). **Ninguno cuenta para `147-P4`**: no vinieron del canal obligado, y mezclar las dos fuentes
 sería exactamente el relleno que la obligación sellada prohíbe.
+
+## Pasada 148 (2026-12-31) — La fracción edificable de lo iberoamericano es **~13 %**, medida a N=230 en dos idiomas, y el obstáculo para leerla no era el vocabulario sino el MODO DE COINCIDENCIA
+
+> **Censo de ruido #88.** Cabeza por continuidad con la 147 (`#87`, presente en 7 de 8 entregables).
+> Todas las celdas de ausencia de este bloque llevan su fecha de lectura: **2026-12-31**
+> (`Receta P142-2`).
+
+**`148-P1` ACIERTO.** De **200** repositorios de la aguja lusófona `roteiro de viagem` enumerados por
+`updated` (de **326** que declara `total_count`), **25 sirven una concesión leída en bytes = 12,5 %**,
+dentro del bar sellado `[10 %, 20 %]`. **1.770 sondas exactas.** La aguja castellana
+`itinerario de viaje` da **5 de 30 = 16,7 %** (`148-P2`). **~13 % de lo iberoamericano es edificable**, y
+es la primera tasa de esta KB cuyo numerador y denominador son del mismo objeto en **dos** poblaciones
+independientes.
+
+### Las nueve filas nuevas que hacen algo nombrable
+
+Las 21 filas nuevas con fichero están en `compose/code/p148-agujas/familias_v2_148.tsv`. **Aquí van sólo
+las que resuelven un problema que se pueda nombrar**; las otras doce son planificadores personales de 0★
+y **ascenderlas a esta tabla sería relleno con la licencia verificada puesta** — que es relleno igual.
+
+| agente / repo | licencia **leída del fichero** (bytes) | ★ | `pushed_at` | qué aporta a un encargo |
+|---|---|---|---|---|
+| [`educbraga/agentes-de-ia-com-langgraph`](https://github.com/educbraga/agentes-de-ia-com-langgraph) | **MIT** (1.070) | 0 | 2026-04-24 | El **esqueleto de agente** ya escrito en LangGraph: destino → clima por API → itinerario de 1 día |
+| [`DalgonaFox/ViajaAI`](https://github.com/DalgonaFox/ViajaAI) | **MIT** (1.079) | 0 | 2026-07-09 | Generación de itinerario con **Gemini API** desde web |
+| [`kaioleite8/itinera`](https://github.com/kaioleite8/itinera) | **MIT** (1.077) | 0 | 2026-11-29 | Itinerario + **mapa de transporte público** + gastos, **funciona sin internet** |
+| [`victoraugustovalle/TripFlow`](https://github.com/victoraugustovalle/TripFlow) | **MIT** (1.071) | 1 | 2026-08-22 | **API** de grupo: participantes, **gastos divididos**, checklist, reservas |
+| [`elisbragaa/otimizacao-roteiros`](https://github.com/elisbragaa/otimizacao-roteiros) | **MIT** (1.067) | 0 | 2026-09-17 | **Optimización de ruta diaria** entre atracciones — el único de 200 que resuelve un problema de ORDEN |
+| [`asousa-dev/roteirize`](https://github.com/asousa-dev/roteirize) | **MIT** (1.069) | 0 | 2026-08-30 | Ordena atracciones por **proximidad, horario y duración** |
+| [`ramoneirao/guIA-viagens`](https://github.com/ramoneirao/guIA-viagens) | **MIT** (1.070) | 1 | 2026-03-11 | Agente de generación automática de itinerarios personalizados |
+| [`leomoraessantdev/tripwf-mobile`](https://github.com/leomoraessantdev/tripwf-mobile) | **MIT** (1.106) | 0 | 2026-08-14 | Companion móvil **offline-first**: importa itinerario por enlace, registra visitas y fotos |
+| [`gregori/travel-planner`](https://github.com/gregori/travel-planner) | **Apache-2.0** (11.357) | 0 | 2026-08-16 | Plan de viaje desde un prompt — **el único Apache-2.0 de los 200** |
+
+✅ **Cierra el «caso caro» de la 147.** Aquella pasada publicó que *el único repositorio de los 30 que
+nombraba un modelo (Gemini) no tenía concesión de ningún tipo* y lo llamó el repositorio que *«daría
+ganas de partir de él y exactamente el que no se puede tocar»*. **A N=200 hay DOS que nombran su pila
+(LangGraph y Gemini) y las DOS son MIT.** 🔑 **Era un artefacto del tamaño de muestra, no una propiedad
+de la población** — y lo dice la misma aguja, sólo que diez veces más larga.
+
+### 🔴 Verificar antes de usar — cuatro trampas NUEVAS, y dos apuntan en direcciones opuestas
+
+| repo | lo que REALMENTE concede | lo que un lector por subcadena contesta | consecuencia para un estudio |
+|---|---|---|---|
+| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) **2.675★** | **GPL-2.0** (`LICENSE`, 18.092 B, *«GNU GENERAL PUBLIC LICENSE Version 2»*) | **«Proprietary»** | 🔴 De *«copyleft, usable con cuidado»* a *«no se abre»*. **El repositorio más estrellado del tramo global, mal filado.** |
+| [`oriongroh-groh/oriongroh-groh.github.io`](https://github.com/oriongroh-groh/oriongroh-groh.github.io) | **CC-BY-3.0** (`LICENSE.txt`, 17.128 B) | **«MIT»** | 🔴 **Dirección permisiva.** CC-BY **obliga atribución** y **no es licencia de software**: para código es la respuesta equivocada dos veces. |
+| [`mater1996/travel-planning`](https://github.com/mater1996/travel-planning) **354★** | **PolyForm Noncommercial 1.0.0** (4.626 B) | **«sin familia»** | 🔴 **NONCOMERCIAL: inutilizable en un encargo de cliente, punto.** Y el campo de la API dice `NOASSERTION`: **sólo los bytes lo nombran.** |
+| [`raabesmps/mes-certo`](https://github.com/raabesmps/mes-certo) | **NADA**: *«Todos os direitos reservados… Não é concedida permissão para copiar, modificar, distribuir»* (988 B, **PT arriba, EN abajo**) | **«sin familia»** | ⚠️ **«Desconocida» y «prohibida» son respuestas OPUESTAS archivadas en el mismo cajón.** Es un **plugin WordPress para agencias de viaje** — justo lo que un estudio buscaría forkear. |
+
+🔴 **Y corrige a la pasada 140 de esta misma KB con un contraejemplo.** La 140 midió, contra un
+denominador de **182 ficheros de concesión**, que **CERO** estaban en español o portugués, y dejó escrita
+la regla *«una concesión es un instrumento jurídico y el mundo la escribe en inglés»*. **`mes-certo`
+sirve un fichero de concesión cuya primera mitad es portuguesa.** La regla de la 140 no era falsa: era
+**cierta de su población**, que estaba enumerada desde slugs ya publicados aquí — es decir, desde el
+sesgo que la 147 acababa de encontrar. 🔑 **Arreglar el vocabulario y seguir enumerando mal da el mismo
+cero.** ⇒ `Patrón 325` y `Receta P148-1`.
+
+### El lector corregido, y por qué el vocabulario no era el problema
+
+`compose/code/p148-agujas/lector_v2_148.sh` repara **6 de 6** casos. **No añade ni una familia al
+vocabulario sellado**; cambia **cómo se busca**:
+
+1. **Nombre desplegado antes que abreviatura.** El cuerpo de la GPL-2.0 contiene el token `GPL`
+   **cero veces** con frontera de palabra y *«General Public License»* **diez**.
+2. **Frontera de palabra siempre.** `PERMITTED` contiene `MIT`, y la jerga legal va **en mayúsculas**,
+   así que ni siquiera distinguir mayúsculas salva.
+3. **`Proprietary` jamás es palabra-llave de familia.** La GPL dice *«proprietary»* **dos veces** —
+   nombrando a su **enemigo**. Sólo clasifica una **frase de no-concesión** explícita.
+4. **Familias *source-available* y no inglesas por nombre desplegado**: PolyForm, Business Source,
+   Elastic, Sustainable Use, SSPL, *«Todos os direitos reservados»*, *«Todos los derechos reservados»*.
+
+### 🔑 El cruce que esta KB no esperaba: el campo de la API acertó 199 de 200
+
+Cruzado **sin gastar una sonda** (las dos columnas ya estaban medidas), `license.spdx_id` contra la
+concesión leída en bytes: **199 de 200 de acuerdo**. El único desacuerdo es
+`oriongroh-groh/oriongroh-groh.github.io`, donde **la API dijo `NOASSERTION` y mi lector dijo `MIT`** —
+**la API tenía razón y yo no**.
+
+🔴 **Esto NO deroga la regla de leer el fichero**, porque `NOASSERTION` no dice *qué* concede y
+`PolyForm Noncommercial` llega a esta KB sólo por los bytes. Lo que sí deroga es la **dirección** que
+esta flota daba por sentada: `retail` midió el campo equivocándose **2 de 11 y las dos hacia lo
+permisivo**; aquí se equivoca **1 de 200 y hacia lo conservador**. 🔑 **La dirección del error de un campo
+de terceros es una propiedad de la POBLACIÓN, no del campo** — y en esta población el tercero fue el
+único control que atrapó mi error permisivo. ⇒ `Patrón 322`.

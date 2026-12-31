@@ -18844,3 +18844,214 @@ Las tres MIT son pequeñas y hacen cosas distintas, y por eso se componen entre 
 🔴 **No se propone aquí ningún motor de reserva «conforme»: `147` midió que North America regula
 discriminación, EMEA el AI Act, APAC la competencia y LATAM nada medible, y un expediente no sirve para
 otro régimen** (nominación 4 de la 148).
+
+
+> **Censo de ruido #88** — pasada 148 (2026-12-31). Se escribe aquí a propósito: la **147 dejó este
+> fichero en `#86`, saltándose `#87`**, y la convención de `travel` (`139-D1`) es **un id por PASADA,
+> repetido en CADA fichero que la pasada toca**. Patrones **322–328** y recetas **P148-1..3** de abajo
+> pertenecen a ese censo.
+
+## Patrón 322 — Un clasificador que se equivoca en las DOS direcciones no se audita mirando una dirección
+
+**Medido en la 148 sobre la misma corrida del mismo lector:** `oriongroh-groh/oriongroh-groh.github.io`
+(**CC-BY-3.0** → filada **MIT**, error **permisivo**) y `1sdv/TripStar` (**GPL-2.0** → filada
+**«Proprietary»**, error **restrictivo**). **Las dos filas salieron del mismo `grep`, en la misma
+ejecución, con el mismo vocabulario.**
+
+Esta flota llevaba doce pasadas auditando en **una** dirección —*«¿estaremos declarando permisivo algo que
+no lo es?»*— porque esa es la que hace daño comercial. **Auditar sólo esa dirección deja pasar la otra, y
+la otra también cuesta: una GPL-2.0 filada como propietaria descarta un repositorio de 2.675★ que era
+usable con cuidado.**
+
+⇒ **Regla:** un informe de clasificación de licencias publica **la matriz**, no la tasa: cuántas filas
+se movieron hacia lo permisivo **y** cuántas hacia lo restrictivo. Una tasa de acierto del 99 % con los
+dos errores compensándose **no es auditable**.
+
+⇒ **Corolario, y es incómodo:** en la 148 **el único control que atrapó el error permisivo fue el campo
+`license.spdx_id` de la API**, que esta KB lleva 60 pasadas tratando como *«afirmación de un tercero»*.
+**Un tercero en desacuerdo es un control gratis**; desconfiar de él no es lo mismo que ignorarlo.
+
+## Patrón 323 — La jerga legal va en MAYÚSCULAS, y `PERMITTED` contiene `MIT`
+
+`grep -oiE 'MIT|Apache|GPL|…'` sobre el cuerpo de una **Creative Commons Attribution 3.0** devuelve
+**`MIT` diez veces**: nueve en minúscula y **una en mayúscula**, dentro de `PERMITTED`, en los párrafos
+que las licencias escriben enteros en capitales. **Con `grep -w`: cero.**
+
+⇒ **El fallo no se arregla distinguiendo mayúsculas**, que es el arreglo intuitivo: la jerga legal está
+en mayúsculas precisamente ahí. **Se arregla con frontera de palabra, siempre, sin excepción.**
+
+⇒ Familia de `147-D1` (un `#NNN` sin la forma de rango lee sólo el extremo izquierdo) y de
+`146-D4`/`Patrón 317`: **una grafía que no se nombra a sí misma es invisible por construcción.**
+
+## Patrón 324 — Un vocabulario de ABREVIATURAS no puede leer una licencia que deletrea su nombre
+
+El cuerpo de la **GNU General Public License Version 2** contiene:
+
+| token | veces (con frontera de palabra) |
+|---|---|
+| `GPL` | **0** |
+| `General Public License` | **10** |
+| `proprietary` | **2** — *«program proprietary»*, *«proprietary programs»* |
+
+**Las dos apariciones de `proprietary` están en el alegato de la GPL CONTRA el software propietario.**
+Un lector que busca abreviaturas y deja `Proprietary` como palabra-llave **cae por todas las ramas y
+aterriza en el nombre del enemigo de la licencia**.
+
+⇒ **Regla:** resolver primero el **nombre desplegado** (*«General Public License»*, *«Creative
+Commons»*, *«PolyForm Noncommercial»*), y leer la **versión en la región de título** (heredado de
+`111-D2`/`111-D3`). Las abreviaturas van **al final** y **con frontera**. **`Proprietary` nunca es
+palabra-llave de familia**: sólo clasifica una **frase de no-concesión** explícita.
+
+## Patrón 325 — «Desconocida» y «prohibida» son respuestas opuestas archivadas en el mismo cajón
+
+Dos repositorios de la 148 salieron **«sin familia»** y los dos eran **prohibiciones**:
+
+- `mater1996/travel-planning` (354★) → **PolyForm Noncommercial 1.0.0**: el uso comercial **no está
+  concedido**, y `license.spdx_id` dice `NOASSERTION`.
+- `raabesmps/mes-certo` → **988 B bilingües**: *«Todos os direitos reservados… Não é concedida permissão
+  para copiar, modificar, distribuir»*.
+
+Aguas abajo, **«sin familia» se lee como *«habría que mirarlo»***. **Las dos celdas decían *«no se
+toca»*.** Para un estudio la diferencia es la diferencia entre una tarea de auditoría y un riesgo legal.
+
+⇒ **Regla:** el residuo de un clasificador de licencias **se reporta como DOS clases** —*sin leer* y
+*leída y sin concesión*— y la segunda **nunca** vive en el mismo cubo que la primera. (Refina
+`Patrón 272`, que había identificado el residuo como sumidero pero no lo había partido.)
+
+## Patrón 326 — Un léxico de dominio que contiene la palabra de la consulta no puede fallar
+
+**`148-P2`** midió *«¿están en dominio los 30 primeros?»* con un léxico que incluía `viaj`, para una
+consulta que era `itinerario de viaje`. Resultado: **30/30 en los dos órdenes**, los 30 por el mismo
+token. **GitHub garantiza que el término de la consulta aparezca**, así que el veredicto estaba decidido
+antes de correr el instrumento.
+
+⇒ **Regla:** el léxico de dominio **excluye los tokens de la consulta que lo alimenta**, o el test se
+mide sobre una población que **no** vino de esa consulta. Si no se puede hacer ninguna de las dos,
+**el test no mide dominio: mide que el buscador funciona.**
+
+⇒ Familia de `Patrón 301` (escribir bar y pregunta en dos líneas y subrayar el sustantivo de cada una).
+**Octava pasada de la misma forma, y esta vez el sustantivo lo escribió quien selló el bar.**
+
+## Patrón 327 — El recuento de estrellas de un resumen de búsqueda no es un dato
+
+La consulta global de la 148 afirmó que `mater1996/travel-planning` tiene *«unas 32k estrellas»*.
+**Tiene 354.** Error de **~90×**. En la misma tanda, el buscador ofreció `pydevcasts/travelai` (**HTTP
+422**: no existe o no es visible) y recomendó `apache/ofbiz` —**último push el 2020-04-27**, con su
+propia descripción diciendo que el desarrollo se mudó— en vez del vivo `apache/ofbiz-framework`
+(**1.194★**, push del **2026-12-26**).
+
+⇒ **Regla:** de un resultado de búsqueda se toma **el slug y nada más**. ★, licencia, actividad y
+**existencia** se resuelven contra `gh api search/repositories` y `raw`. **Tres de tres afirmaciones
+numéricas o de estado fueron falsas en una sola tanda.**
+
+## Patrón 328 — Un canal de consultas puede saturarse en sus DOS mitades, y entonces el instrumento propio es el único canal
+
+Cuarta pasada consecutiva de doble cero en `travel`, y la primera en que el tramo **global** falla por
+**redundancia** y no por vacío: los cuatro candidatos verificables **ya estaban publicados en esta KB**,
+tres desde la **pasada 87**. Las cuatro regionales se corrieron en **modo extendido** a propósito, para
+que el cero no fuera culpa de un instrumento barato: **0 slugs de `github.com`**.
+
+Lo único que produjo material nuevo fue **`gh api search/repositories` ordenado por `updated`** — **200
+repositorios, 21 nuevos, 25 concesiones leídas en bytes**.
+
+⇒ **Regla operativa:** cuando las dos mitades del canal obligado saturan, **la pasada no se declara
+vacía: se cambia de canal**, y se dice en el entregable cuál produjo qué. ⇒ **Y para el dueño del
+prompt:** las ocho consultas obligadas ya no producen hallazgos en esta industria; **la enumeración por
+recencia sí.**
+
+## Receta P148-1 — Leer una concesión sin que el lector elija a su enemigo
+
+**Instrumento:** `compose/code/p148-agujas/lector_v2_148.sh` (**6 de 6 casos reparados**). **No añade ni
+una familia al vocabulario**: cambia el orden y el modo. Los cinco pasos, en orden:
+
+1. **Resolver la rama ANTES** (`Receta P146-1`). Con población enumerada por API es **gratis**:
+   `default_branch` viene en cada item (`Patrón 320`). **Medido en la 148: `apache/ofbiz-framework` vive
+   en `trunk`**, ni `main` ni `master`.
+2. **Familias GNU por nombre desplegado y en la REGIÓN DE TÍTULO** (4 líneas), con la versión leída ahí
+   mismo: *«Affero General Public License»* → AGPL; *«Lesser…»* → LGPL; *«General Public License»* +
+   *«Version 2»* → **GPL-2.0**.
+3. **Resto de familias por nombre desplegado y texto completo**, incluidas las *source-available*:
+   `PolyForm Noncommercial`, `Business Source License`, `Elastic License`, `Sustainable Use License`,
+   `Server Side Public License`, `Creative Commons`, `Open Database License`, `European Union Public
+   Licence`, `Mozilla Public License`, `Apache License`, `BSD 3-Clause`, `MIT License`.
+4. **Abreviaturas al final y SIEMPRE con `grep -w`** (`Patrón 323`).
+5. **No-concesión explícita, en tres idiomas**, como clase **propia** y no como residuo (`Patrón 325`):
+   *«No permission is granted»*, *«All rights reserved»*, **«Todos os direitos reservados»**, **«Todos
+   los derechos reservados»**, **«Não é concedida permissão»**, **«No se concede permiso»**.
+
+🔴 **Y el paso cero, que es el que la 140 de esta KB no tenía:** antes de concluir *«el mundo no escribe
+concesiones en este idioma»*, comprobar **de dónde salió la población**. La 140 enumeró desde slugs ya
+publicados aquí y midió **0 de 182 en portugués**; la 148 enumeró por `updated` y el **primer** fichero
+no inglés apareció en 200. **Arreglar el vocabulario y seguir enumerando mal da el mismo cero.**
+
+## Receta P148-2 — Cómo se compone la capa iberoamericana edificable, con los repos nombrados
+
+**El dato de partida, medido:** ~**13 %** de la población iberoamericana de itinerarios trae concesión
+(**25 de 200** en portugués, **5 de 30** en castellano), **casi toda MIT y casi toda de 0★**. No hay una
+pieza grande que forkear: **hay piezas chicas que se componen.** Las cuatro capas, con lo que pone cada
+una:
+
+1. **Esqueleto de agente** — [`educbraga/agentes-de-ia-com-langgraph`](https://github.com/educbraga/agentes-de-ia-com-langgraph)
+   (**MIT**). Ya trae el grafo **LangGraph**: *destino → clima por API → itinerario de 1 día*. Es la
+   pieza que normalmente se escribe a mano el primer día de un encargo.
+2. **Orden del día** — [`elisbragaa/otimizacao-roteiros`](https://github.com/elisbragaa/otimizacao-roteiros)
+   (**MIT**) para la ruta diaria óptima entre atracciones, y
+   [`asousa-dev/roteirize`](https://github.com/asousa-dev/roteirize) (**MIT**) para ordenar por
+   proximidad, horario y duración. 🔑 **Son los dos únicos de 230 repositorios que resuelven un problema
+   de ORDEN y no de presentación.**
+3. **Estado del grupo y del dinero** — [`victoraugustovalle/TripFlow`](https://github.com/victoraugustovalle/TripFlow)
+   (**MIT**): API de participantes, **gastos divididos**, checklist y reservas. Es la capa que convierte
+   un itinerario en algo que varias personas usan a la vez.
+4. **Operación sin red** — [`kaioleite8/itinera`](https://github.com/kaioleite8/itinera) (**MIT**, mapa
+   de transporte público y uso sin internet) y
+   [`leomoraessantdev/tripwf-mobile`](https://github.com/leomoraessantdev/tripwf-mobile) (**MIT**,
+   companion offline-first que importa el itinerario por enlace). **En viaje real la conectividad es el
+   primer supuesto que se rompe**, y estas dos ya lo asumen.
+5. **La capa de datos la pone esta KB, no esa población**:
+   [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) (ruteo),
+   [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) o
+   [`valhalla/valhalla`](https://github.com/valhalla/valhalla) (multimodal), y **GTFS/GBFS/OSM**
+   (`CC0`/`CC-BY`/`ODbL`, ver `Patrón 302`).
+
+🔴 **Lo que NO se mete en esta composición, con el nombre y el motivo:**
+`mater1996/travel-planning` (354★, **PolyForm Noncommercial** — el propósito comercial no está
+concedido), `1sdv/TripStar` (2.675★, **GPL-2.0** — entra sólo si el cliente acepta copyleft en el
+entregable), `raabesmps/mes-certo` (**sin concesión alguna**, y es plugin WordPress para agencias, justo
+lo que daría ganas de forkear), y `oriongroh-groh/oriongroh-groh.github.io` (**CC-BY-3.0**: el contenido
+se ingiere **con crédito**, el motor necesita su propia concesión).
+
+**Lo que sigue faltando y el mercado sigue pidiendo: la transacción.** Ninguna de las nueve piezas la
+tiene, y la 148 midió por qué el hueco no se cierra solo: Google abrió reserva de **hotel** en AI Mode y
+**no** la de vuelo, y el checkout pagado con IA sigue **por debajo del 1–2 %**.
+
+## Receta P148-3 — Disputar la plaza de proveedor del comprador público de LATAM
+
+**El hallazgo que la hace posible (`148-P3`, 6 de 8):** seis países de LATAM tienen asistente
+conversacional oficial de turismo —**Perú, México, Colombia, Costa Rica, Brasil y República
+Dominicana**— y **la plaza de proveedor la ocupa, en al menos dos de ellos (Perú y Costa Rica), la misma
+startup estadounidense: Mindtrip.** **Argentina anunció su agente conversacional y aún no lo opera.**
+
+**Por qué es la plaza más disputable de las cuatro regiones:** el licitador es **público** (pliego
+replicable país a país), el titular **no tiene escala local**, y el contraste regional lo confirma — en
+EMEA la capa equivalente la tienen **Amadeus Nevio** con cuatro grupos aéreos encima, y en North America
+las plataformas horizontales.
+
+**Cómo se arma la propuesta, con lo que esta KB ya tiene medido:**
+
+1. **El diferencial no es el modelo, es el IDIOMA Y EL CANAL.** **ColombIA** opera por **WhatsApp** en
+   **+80 idiomas** y **Balam** (Chiapas) también por WhatsApp. 🔑 **El canal del comprador público de la
+   región es WhatsApp, no la web**, y eso cambia la arquitectura del entregable.
+2. **La pieza de agente ya existe y es MIT** (`Receta P148-2`, capa 1): no se cotiza como desarrollo
+   desde cero.
+3. **El régimen se nombra o no se promete** (medido en `148-P4`: **57 de 72** artefactos de este fichero ya lo nombran):
+   **Perú** tiene ley de IA **basada en riesgo**; **Colombia, Brasil, Chile, Uruguay y Argentina no
+   tienen ley específica**, y hay **716 instrumentos** entre 23 países. **Una propuesta que diga
+   «conforme» sin decir a qué, en esta región, no dice nada.**
+4. **No prometer la reserva.** La brecha planificar-reservar es la misma en las cuatro regiones, y en
+   LATAM el dato propio es de República Dominicana: **43 % (o 27 %, el medio se contradice)** de turistas
+   usó IA para reservar. **El entregable honesto termina antes del pago o lo entrega al merchant of
+   record** — sin cambios desde la primera pasada de esta KB.
+5. **Chile es el hueco de entrada, no un cliente confirmado** (`148-G1`): no hay fuente primaria de
+   asistente nacional, y sí hay **Latam-GPT** (modelo abierto con datos latinoamericanos, febrero de
+   2026) y posición de *pionero* en **ILIA 2025**. **Es el país con más capacidad declarada y menos
+   asistente desplegado de los ocho.**

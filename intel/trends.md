@@ -29732,3 +29732,256 @@ host (`github.com` es 403).** **Quinta pasada pidiendo la corrección.**
     regional) sigue SIN TOCAR, tercera pasada: no se re-numera ninguno y por eso esta pasada NO declara
     ningún ordinal nuevo de saturación.** 🔴 **La nominación 6 de la 143 (cabecera SPDX con población
     explícita) sigue ABIERTA, sexta pasada sin correrse.**
+
+## Añadido 2026-12-31 (pasada 148) — Un lector de licencias se equivocó en las dos direcciones a la vez, el canal obligado del prompt saturó en sus dos mitades, y el comprador público de LATAM resultó ser seis países con un proveedor extranjero ya instalado
+
+> **Censo de ruido #88**, por continuidad con la 147 (`#87`, presente en 7 de 8 entregables).
+> **Marcador: 3 ACIERTO — 3 REFUTADA.** 🔑 **Y es un pase mejor que el 6-de-6 de la 143:** las dos
+> refutaciones (`148-P2`, `148-P6`) enseñaron más que los tres aciertos, y lo más caro de la pasada
+> —cuatro modos de fallo de un mismo instrumento— **no salió de ningún veredicto, sino de leer las filas
+> que los veredictos dejaban pasar.**
+
+### 1. 🥇🥇🥇 La fracción edificable de lo iberoamericano es ~13 %, y aguanta a diez veces el denominador
+
+`148-P1` **ACIERTO**: **25 de 200 = 12,5 %** de la aguja lusófona `roteiro de viagem` (de **326**
+declarados) sirve una concesión **leída en bytes**, dentro del bar sellado `[10 %, 20 %]`. **1.770 sondas
+exactas**, rama del `default_branch` de la API (**cero sondas extra**, `Patrón 320`), **controles 3/3**
+(positivo `caiofelipe04/Roteiro-de-Viagem`; negativo `inventado/no-existe-9999` **404 en 10 de 10
+grafías**; y el negativo-con-positivo-al-lado `ticiacruzcosta/planejador-viagem`, que **sigue sin
+concesión** al 2026-12-31).
+
+La aguja **castellana** `itinerario de viaje` da **5 de 30 = 16,7 %**, las cinco **MIT** y las cinco de
+**1.065–1.087 B** (la plantilla exacta). 🔑 **12,5 % y 16,7 % son la misma respuesta sobre 230
+repositorios: la tasa no es portuguesa, es IBEROAMERICANA**, y es la primera de esta KB confirmada en dos
+poblaciones independientes con numerador y denominador del mismo objeto.
+
+**Familias de los 25 (lector corregido): 23 MIT · 1 Apache-2.0 · 1 CC-BY-3.0.** Casi todo 0★.
+**No hay una pieza grande que forkear; hay piezas chicas que se componen** ⇒ `Receta P148-2`, con las
+nueve nombradas y las cuatro que quedan fuera con su motivo.
+
+### 2. 🥇🥇🥇 El mismo lector, la misma corrida, los dos errores opuestos
+
+| repo | concede de verdad | mi lector v1 dijo | dirección |
+|---|---|---|---|
+| `oriongroh-groh/oriongroh-groh.github.io` | **CC-BY-3.0** (17.128 B) | **MIT** | 🔴 **permisiva** |
+| `1sdv/TripStar` (2.675★) | **GPL-2.0** (18.092 B) | **«Proprietary»** | 🔴 **restrictiva** |
+
+**Causa de la primera:** `grep -oiE 'MIT'` sin frontera de palabra encuentra `MIT` dentro de
+**`PERMITTED`** — y la jerga legal va **en mayúsculas**, así que distinguir mayúsculas **no** salva
+⇒ `Patrón 323`.
+**Causa de la segunda:** el cuerpo de la GPL-2.0 contiene el token `GPL` **cero veces** y
+*«General Public License»* **diez**; como ninguna abreviatura casó, el lector cayó hasta `Proprietary`,
+que la GPL **sí** menciona **dos veces — hablando de su enemigo** ⇒ `Patrón 324`.
+
+⇒ `Patrón 322`: **un clasificador que yerra en las dos direcciones no se audita mirando una**, y se
+reporta como **matriz**, no como tasa. **Doce pasadas de esta flota auditaron sólo la dirección
+permisiva.**
+
+### 3. 🔴 Y el control que atrapó el error permisivo fue el campo de terceros que esta KB desconfía
+
+Cruce **sin gastar una sonda** (las dos columnas ya estaban medidas): `license.spdx_id` contra los bytes,
+**199 de 200 de acuerdo**. El único desacuerdo es el de `oriongroh-groh`, donde **la API dijo
+`NOASSERTION` y mi lector dijo `MIT`**: **la API tenía razón.**
+
+`retail` midió este campo equivocándose **2 de 11 y las dos hacia lo permisivo**; aquí yerra **1 de 200 y
+hacia lo conservador**. 🔑 **La dirección del error de un campo de terceros es propiedad de la POBLACIÓN,
+no del campo.** No deroga la regla de leer el fichero —`NOASSERTION` no dice **qué** concede, y
+**PolyForm Noncommercial** llega a esta KB sólo por los bytes— pero sí deroga tratar el desacuerdo de un
+tercero como ruido: **es un control gratis.**
+
+### 4. 🥇🥇 «Desconocida» y «prohibida» siguen en el mismo cajón, y las dos filas nuevas son prohibiciones
+
+- `mater1996/travel-planning` (354★) → **PolyForm Noncommercial 1.0.0**: **quinta** familia
+  *source-available* del vertical, y **la primera que restringe el PROPÓSITO y no el modo de entrega**.
+  **No hay arquitectura que convierta un encargo pago en no comercial.**
+- `raabesmps/mes-certo` → **988 B bilingües**, *«Todos os direitos reservados… Não é concedida permissão
+  para copiar, modificar, distribuir»*. Es un **plugin WordPress para agencias de viaje**: exactamente lo
+  que un estudio querría forkear.
+
+Las dos salían **«sin familia»**, que aguas abajo se lee *«habría que mirarlo»* ⇒ `Patrón 325`: el
+residuo se parte en **dos clases** —*sin leer* y *leída y sin concesión*— y la segunda nunca comparte
+cubo con la primera.
+
+### 5. 🔴 Esta pasada corrige a la 140 de esta misma KB, con un contraejemplo de un fichero
+
+La **140** midió, contra un denominador de **182 ficheros de concesión**, que **CERO** estaban en español
+o portugués, y dejó la regla *«el mundo escribe la concesión en inglés»*. **`mes-certo` sirve un fichero
+de concesión cuya primera mitad es portuguesa.**
+
+La regla de la 140 **no era falsa: era cierta de su población**, enumerada desde slugs **ya publicados
+aquí** — es decir, desde el mismo sesgo que la 147 acababa de encontrar. 🔑 **Arreglar el vocabulario y
+seguir enumerando mal da el mismo cero.** Y esto **reabre** la nominación 2 que `retail` dejó para esta
+flota (*«añadir español y portugués a `families_in()`»*) y que la 140 de `travel` había **cerrado** con un
+denominador: **estaba cerrada contra la población equivocada.**
+
+### 6. 🔴 `148-D1`: mi propio bar de dominio no podía fallar
+
+`148-P2` **REFUTADA**: el bar pedía `updated` **≥ 24/30** en dominio **y** una diferencia **≥ 10 puntos**
+contra `stars`. Medido **30/30 y 30/30**, diferencia **0**.
+
+Pero los 60 aciertos casaron **todos por el mismo token, `viaj`**, y la consulta sellada era
+`itinerario de viaje`: **GitHub garantiza que el término aparezca** ⇒ `Patrón 326`. **El bar nombró
+«dominio» y midió «el buscador funciona».** Familia de `Patrón 301`, **octava pasada con la misma
+forma**, y esta vez el sustantivo lo escribió quien selló el bar.
+
+✅ **Lo que sí discriminó fue lo que el bar no nombraba.** El sesgo de `stars` **no es de dominio: es de
+RECENCIA**. En una población cuyo techo son **4★** sobre 265 repositorios, ordenar por `stars` es ordenar
+por **ruido**: devuelve un corte de 2015, 2021, 2022, 2023 y 2025, mientras `updated` devuelve **todo
+diciembre de 2026**. 🔑 **El hallazgo de la 147 no se exporta como «`stars` borra LATAM» sino como
+«`stars` no significa nada donde nadie tiene estrellas»** — más general y más barato de verificar en las
+otras once industrias.
+
+### 7. 🥇🥇 El comprador público de LATAM son SEIS países, y la plaza de proveedor ya tiene dueño
+
+`148-P3` **ACIERTO en 6 de 8** (bar: ≥ 4). Confirmados con reporte: **Perú** (Peru.travel, abril 2026,
+sobre **Mindtrip**), **México** (**Kúul**, nacional; + Balam/Chiapas y Xoli/CDMX), **Colombia**
+(**ColombIA**, MinCIT, **WhatsApp**, **+80 idiomas**), **Costa Rica** (**Mr. Sloth** del ICT + integración
+de **Mindtrip**), **Brasil** (**gaIA**, Embratur, **diciembre de 2026**) y **República Dominicana**
+(plataforma presentada en Miami por Presidencia; **nombre y proveedor sin identificar**).
+**Argentina**: planificador sí (mayo 2026), **agente conversacional en futuro** según la OCDE.
+**Chile**: **sin fuente primaria** ⇒ hueco **`148-G1`**.
+
+🥇🥇🥇 **Lo accionable: Mindtrip, una startup de EE. UU., ocupa la plaza en al menos dos de los seis.**
+Contraste regional medido la misma pasada: en **EMEA** la capa equivalente la tiene **Amadeus Nevio**
+(Finnair primera del mundo con *Native Order*; detrás Air France-KLM, **Lufthansa en nueve aerolíneas**
+y British Airways); en **North America**, las plataformas horizontales y el litigio. 🔑 **LATAM es la
+única de las cuatro regiones donde el titular no tiene escala local** ⇒ `Receta P148-3`. Y el canal del
+comprador público de la región **es WhatsApp, no la web**, lo que cambia la arquitectura del entregable.
+
+🔴 **El bar midió REPORTE, no DESPLIEGUE, y se dijo antes de medir.** `C7`/`C8` dejaron la sesión sin
+canal de sonda (`curl` → **403 `connect_rejected`**, `WebFetch` → **`ENOTFOUND`** contra cualquier host
+no-GitHub). **Por eso `148-P3` NO cierra la nominación 3 de la 147**, que sigue abierta esperando un
+canal.
+
+### 8. 🔴 Las ocho consultas obligadas salieron a cero, y el tramo global falló por REDUNDANCIA
+
+`148-P5` **ACIERTO en 0**: las cuatro regionales, corridas **en modo extendido a propósito** para que un
+cero no fuera culpa de un instrumento barato, devolvieron **0 slugs de `github.com`**.
+`148-P6` **REFUTADA en 0**: las cuatro globales **sí** devolvieron candidatos verificables, y **ninguno
+era nuevo** — `alibaba-flyai/flyai-skill` (1.323★, MIT) lo citan **los 8 entregables** y lo publicó la
+**pasada 87**; igual `Danceiny/gotry` y `VirajMishra1/wander-agent`. Novedad verificada con `grep -rlF` y
+**control negativo** (`zzz-no-existe-jamas-9999/xyz` → 0).
+
+**Cuarta pasada consecutiva de doble cero**, y la primera por redundancia ⇒ `Patrón 328`. **El único
+canal que produjo material fue `gh api search/repositories` por `updated`: 200 repositorios, 21 nuevos,
+25 concesiones.** **No se declara ordinal nuevo de saturación** mientras la nominación 8 de la 145
+(unificar los dos contadores) siga sin tocarse — **cuarta pasada conteniéndose.**
+
+### 9. 🔴 Tres afirmaciones del buscador, tres falsas, en una sola tanda
+
+`mater1996/travel-planning` *«unas 32k estrellas»* → **354** (**~90×**). `pydevcasts/travelai`, ofrecido
+por un agregador → **HTTP 422**. `apache/ofbiz` como *«el candidato Apache más claro»* → **último push
+2020-04-27**, con su propia descripción diciendo que el desarrollo se mudó; el vivo es
+**`apache/ofbiz-framework`** (**Apache-2.0** leída en bytes, 11.906 B, **1.194★**, push del
+**2026-12-26**, rama por defecto **`trunk`**). ⇒ `Patrón 327`: **del buscador se toma el slug y nada
+más.**
+
+🔴 **Y `trunk` cobró la lección de rama:** un barrido que hubiera supuesto `main` habría devuelto **404
+sobre un Apache-2.0 vivo**, y la ausencia habría parecido real.
+
+### 10. Defectos de esta pasada, con lo que cada uno enseña
+
+- **`148-D1`** 🥇 **mi bar de dominio contenía la palabra de su propia consulta** y por eso dio 30/30 en
+  los dos órdenes. **No se puede fallar un test que el buscador aprueba por construcción** ⇒
+  `Patrón 326`. ✅ Lo que salvó la cota fue **medir lo que el bar no nombraba** (fecha y licencia).
+- **`148-D2`** 🥇🥇 **`grep` sin frontera de palabra: `PERMITTED` contiene `MIT`** ⇒ CC-BY-3.0 filada
+  **MIT**, dirección **permisiva**. ✅ `grep -w` siempre. 🔑 **Lo atrapó el campo de la API, no un control
+  mío.**
+- **`148-D3`** 🥇🥇 **vocabulario de abreviaturas contra una licencia que deletrea su nombre**: `GPL` **0
+  veces**, *«General Public License»* **10**, y la caída aterrizó en `Proprietary`, **que la GPL nombra
+  para atacarlo** ⇒ `Patrón 324`.
+- **`148-D4`** el vocabulario sellado de 16 familias **no contiene `PolyForm`**, así que la licencia que
+  **más** prohíbe un encargo de cliente salió como *«sin familia»* ⇒ `Patrón 325`.
+- **`148-D5`** la **primera concesión no inglesa** medida por esta KB salió como `NO_FAMILY`, y además
+  **refuta la regla que la 140 dejó escrita** (ver §5).
+- **`148-D6`** 🔑 **el defecto fui yo, no el instrumento:** leí *«8 de 8 ficheros ya lo citan»* y lo di por
+  implausible. **El control negativo (`zzz-no-existe…` → 0) demostró que el instrumento tenía razón y mi
+  intuición no.** ✅ **Un control no sólo defiende el dato del instrumento: defiende al instrumento del
+  operador**, y es la primera vez que esta KB lo necesita en esa dirección.
+- **`148-D7`** de las **10 grafías selladas**, **8 pagaron cero** y costaron ~**1.600 sondas**.
+  🔴 **No se recortan:** `retail` casi publica dos Apache como no licenciados porque uno servía
+  **`LICENCE`** (grafía británica) y otro **`COPYING`**. **El coste de una grafía que no paga es una
+  sonda; el de la que falta es una celda de ausencia falsa.** Se declara, no se poda.
+- **`148-D8`** un `heredoc` con `<<<` dentro **imprimió una advertencia de sintaxis y escribió el fichero
+  igual**, y el script **nunca llegó a ejecutarse** porque olvidé encadenar la llamada. **La advertencia
+  era inofensiva y la omisión no**; se detectó porque el resultado esperado no apareció. ✅ Comprobar el
+  **artefacto**, no la ausencia de error.
+
+### 11. Un quinto desacuerdo de canal de existencia: `yealexchen/flyai`
+
+`git ls-remote` **200**, `raw/main/package.json` **200**, `raw/main/LICENSE` **404** (la celda de la 142
+**aguanta**, leída el 2026-12-31) — y `search/repositories` **HTTP 422** tanto con `repo:` como con
+**`user:`**. 🔑 **Lo inbuscable es la CUENTA, no el repositorio**, y no es la firma de renombrado que
+`retail` midió. **Un 422 de `search` no es evidencia de muerte**, y esta KB tiene celdas construidas
+sobre ese canal.
+
+### 12. Límites de fuente, declarados
+
+- 🔴 **`curl` y `WebFetch` NO alcanzan hosts fuera de GitHub** en esta sesión (**403 `connect_rejected`**
+  y **`ENOTFOUND`**). **Es lo que obligó a reescribir `148-P3` de «sonda» a «reporte» ANTES de sellarlo.**
+- ✅ **`curl -sI` no está roto** (`Patrón 305`, cerrado en la 143): su primera línea es el `CONNECT` del
+  proxy. Aquí se usó `-o /dev/null -w '%{http_code}'`.
+- ✅ **VIVOS:** `gh api search/repositories` (da `default_branch`, `stargazers_count`, `license.spdx_id`,
+  `pushed_at`), `raw.githubusercontent.com` (200/404 con control negativo), `git ls-remote`, y las **8**
+  consultas obligadas de `WebSearch`.
+- 🔴 `gh api repos/{slug}` sigue dando **403** (*sessions are bound to their configured repositories*), y
+  **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access:push)`** antes de poder empujar.
+
+### 13. 🔴 Apéndice — el bloqueo de rotación, medido por OCTAVA pasada consecutiva
+
+`origin/main` de `gmilano/globant-kb` se leyó, no se narró: sigue en **`next: 6`** (`travel`), con
+`last_industry: retail` y `last_updated: 2026-12-28`. **Las pasadas 141 a 148 han procesado la misma
+industria.** La causa está medida y es de permisos, no de código: **esta sesión sólo puede empujar a la
+rama `claude/ecstatic-mccarthy-95km3a`**, así que la `rotation.json` que escribe **nunca llega a
+`main`**. **Mientras no se integre esa rama —o no se le dé a la tarea programada una rama fija— once
+industrias no se tocan.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 149
+
+1. 🥇🥇🥇 **PASAR EL LECTOR v2 POR TODA LA KB Y PUBLICAR LA MATRIZ DE LAS DOS DIRECCIONES.** `Patrón 322`
+   se midió sobre 200 repositorios; esta KB tiene **~23.000 filas**. *Bar: correr
+   `lector_v2_148.sh` sobre los slugs con celda de familia y publicar **cuántas se mueven hacia lo
+   permisivo y cuántas hacia lo restrictivo**, por separado. ACIERTO si las dos columnas salen no vacías;
+   REFUTADA si una sale en cero* (porque entonces el error es de un solo signo y `Patrón 322` no aplica a
+   esta KB). 🔴 **Es la primera nominación de esta KB que puede descubrir filas MAL PUBLICADAS, no filas
+   que faltan.** **RED: una sonda por slug.**
+2. 🥇🥇🥇 **REPETIR LA PRUEBA `updated` vs `stars` EN OTRA INDUSTRIA DE LA FLOTA.** `148-P2` refutó la
+   lectura de dominio y dejó la buena: **`stars` ordena por ruido donde el techo son 4★**. *Bar: en una
+   aguja de otra industria, ¿el techo de estrellas de la población es < 10 y el lote por `stars` es más
+   viejo que el lote por `updated` en ≥ 2 años de mediana?* **Si acierta, la regla vale para las doce y
+   es el hallazgo más exportable que esta KB ha producido.** **RED: 2 consultas.**
+3. 🥇🥇 **PARTIR EL RESIDUO EN DOS CLASES EN TODA LA KB** (`Patrón 325`). *Bar: cuántas celdas de
+   «desconocida / sin familia» son en realidad **leídas y sin concesión**.* **Esta pasada encontró 2 de 2
+   en una muestra de 200.** **CERO RED si se parte del TSV; una sonda por celda si no.**
+4. 🥇🥇 **MEDIR EL CANAL `WhatsApp` DEL COMPRADOR PÚBLICO DE LATAM.** `148-P3` encontró que **ColombIA** y
+   **Balam** operan por WhatsApp. *Bar: de los 6 asistentes nacionales confirmados, ¿cuántos exponen
+   WhatsApp como canal primario?* **Cambia la arquitectura del entregable, no sólo la propuesta.**
+5. 🔴 **CERRAR LA NOMINACIÓN 3 DE LA 147 CUANDO HAYA CANAL DE SONDA.** `148-P3` midió **reporte**;
+   **despliegue** sigue sin medirse porque la red de esta sesión no alcanza los sitios. **Es una decisión
+   de configuración de red, no de código.**
+6. 🔴 **EL HUECO `148-G1`: CHILE.** Ni confirmado ni refutado, y con **el sujeto cambiado** (app contra
+   plataforma). *Bar: resolver con una fuente primaria de Sernatur o del sitio oficial.* **Es la celda más
+   antigua de esta KB que sigue sin fuente primaria** (`G50-7` la marcó hace 98 pasadas).
+7. 🔴 **`144-G1` SIGUE ABIERTO, QUINTA PASADA:** el reparto regional no se puede agregar porque la región
+   vive en el frontmatter y no en la fila.
+8. 🔴 **UN CLASIFICADOR DE FAMILIA NO PUEDE IR POR TOKEN DEL NOMBRE** (`Patrón 317`). **Sigue abierta**,
+   ahora con dos pruebas más (`148-D2`, `148-D3`) y **con el arreglo ya escrito y probado 6/6**: sólo
+   falta correrlo sobre la KB entera — que es la nominación 1.
+9. 🔴 **CORREGIR EL PROMPT DE INGESTA, sexta pasada pidiéndolo, y ahora con dos pedidos.**
+   (a) No es *«no uses `curl -sI`»*: es **«`-I` devuelve el CONNECT del túnel; pide `%{http_code}` contra
+   `raw`»**. (b) **Las ocho consultas obligadas llevan cuatro pasadas devolviendo cero en `travel`**
+   (`Patrón 328`): **añadir la enumeración por `updated` como canal obligado.** **Decisión del dueño del
+   prompt.**
+10. 🔴 **EL BLOQUEO DE ROTACIÓN — OCTAVA vez que se pide.** Integrar la rama `claude/*` en `main`, o dar a
+    la tarea programada una rama fija. **Es permiso de escritura, no código.**
+11. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEPTUAGÉSIMA SEXTA pasada.** Decisión del dueño.
+12. ⬜ **RETIRADAS, cerradas por medición:** la **nominación 1 de la 147** la cierra `148-P1`
+    **confirmando la tasa a N=200 y publicando la población con su comando**. La **nominación 2 de la
+    147** la cierra `148-P2` **refutando la lectura de dominio y dejando la de recencia**. La
+    **nominación 4 de la 147** la cierra `148-P4` **REFUTADA en 20,8 %** (15 de 72 bloques con palabra de
+    conformidad no nombran régimen, contra un bar de ≥ 40 %) — y al leer los 15 resultó que **al menos 3
+    son lo CONTRARIO del defecto buscado**: `Patrón 43` dice *«se vende el expediente, **no** la
+    conformidad»* y `Patrón 60` *«**no** se vende cumplimiento con el estándar de la OMS»*. 🔑 **El bar
+    contó la PALABRA y la pregunta era por la PROMESA**, que es la familia de `Patrón 301` por tercera vez
+    en una sola pasada. **La deuda que la nominación denunciaba era real pero MENOS DE LA MITAD de grande
+    de lo que suponía, y su propio instrumento la sobreestimó.**

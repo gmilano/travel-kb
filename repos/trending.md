@@ -13,6 +13,68 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 148: 🥇🥇🥇 **Las OCHO consultas obligadas del prompt de ingesta salieron a cero en sus dos mitades — y las globales no fallaron por no devolver nada, sino porque TODO lo que devolvieron ya estaba publicado aquí desde la pasada 87**
+
+> **Censo de ruido #88** (publicación canónica en `agents/trending.md`).
+
+**`148-P5` ACIERTO en `0 de 4`.** Las cuatro consultas regionales (`AI travel {región} 2026 adoption
+regulation players`, corridas en modo **extendido** a propósito, para que un cero no fuera culpa de un
+instrumento barato) devolvieron **0 slugs de `github.com`**. Sigue siendo la misma saturación que esta
+KB lleva publicando; **no se declara ordinal nuevo** mientras la nominación 8 de la 145 (unificar los dos
+contadores) siga sin tocarse.
+
+**`148-P6` REFUTADA en `0`, y la forma de la refutación es lo nuevo.** Las cuatro consultas globales
+**sí** devolvieron candidatos verificables. **Ninguno es nuevo.** Verificado con `grep -rlF` sobre los
+ocho entregables, **con control negativo** (`zzz-no-existe-jamas-9999/xyz` → **0 ficheros**, así que el
+instrumento sabe decir «no está»):
+
+| candidato devuelto por la consulta global | ★ reales | licencia **leída en bytes** | ficheros de esta KB que YA lo citan |
+|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **1.323** | **MIT** (1.070 B) | **8 de 8** — publicado por la **87** con 1.320★ |
+| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) | **2.675** | **GPL-2.0** (18.092 B) | 3 |
+| [`mater1996/travel-planning`](https://github.com/mater1996/travel-planning) | **354** | **PolyForm Noncommercial 1.0.0** (4.626 B) | 6 |
+| [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **281** | **MIT** (1.073 B) | 7 — publicado por la **87** |
+| [`VirajMishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | **11** | **MIT** (1.069 B) | 7 — publicado por la **87** |
+
+🔑 **Cuarta pasada consecutiva de doble cero, y la primera en la que el tramo global falla por
+REDUNDANCIA y no por vacío.** La consecuencia es operativa y va dirigida al dueño del prompt: **las ocho
+consultas obligadas ya no producen hallazgos en `travel`**. Lo único que produjo material nuevo esta
+pasada fue **`gh api search/repositories` ordenado por `updated`** — el instrumento de la KB, no la
+consulta del prompt. ⇒ `Patrón 328`.
+
+### 🔴 Tres cosas que la prosa del buscador afirmó y la API desmintió
+
+1. **`mater1996/travel-planning` «tiene unas 32k estrellas».** Tiene **354**. **Error de ~90×.** ⇒
+   `Patrón 327`: **el recuento de estrellas en un resumen de búsqueda no es un dato**; está a una
+   llamada de `search/repositories` de ser verificable y a ninguna de ser inventado.
+2. **`pydevcasts/travelai`**, ofrecido por un agregador: `repo:` devuelve **HTTP 422**. **No existe o no
+   es visible.** Una URL que no resuelve **no es un hallazgo**.
+3. **`apache/ofbiz` como «el candidato Apache más claro».** Ese repositorio tiene el **último push el
+   2020-04-27** y su propia descripción dice *«Main development has moved to the ofbiz-frameworks
+   repository»*. El vivo es [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework)
+   (**Apache-2.0** leída en bytes, **11.906 B**, **1.194★**, push del **2026-12-26**, rama por defecto
+   **`trunk`** — no `main` ni `master`). **El buscador recomendó el cadáver y no el vivo.**
+
+### 🔴 Un quinto desacuerdo de canal de existencia: `yealexchen/flyai`
+
+Este repositorio está **publicado en esta KB** (la 142 lo midió con 15 celdas MIT y sin fichero de
+concesión). Hoy:
+
+| canal | resultado |
+|---|---|
+| `git ls-remote` | **200** — devuelve `214bfcc…` |
+| `raw.githubusercontent.com/.../main/package.json` | **200** |
+| `raw.../main/LICENSE` | **404** (la celda de la 142 **aguanta**, leída el 2026-12-31) |
+| `gh api search/repositories -f q='repo:yealexchen/flyai'` | **HTTP 422** |
+| `gh api search/repositories -f q='user:yealexchen'` | **HTTP 422** — **la CUENTA entera es inbuscable** |
+
+🔑 **No es la firma de renombrado que `retail` midió** (ahí `raw` seguía al repo nuevo y el índice se
+quedaba atrás). **Aquí lo inbuscable es el PROPIETARIO, no el repositorio**, y git y `raw` sirven
+normalmente. **Un 422 de `search` no es evidencia de muerte**, y esta KB tiene ocho pasadas de celdas
+construidas sobre ese canal.
+
+---
+
 ## 2026-12-31 — pasada 147: 🥇🥇🥇 **El quinto canal de declaración de licencia no aparece ni una vez en 30 repositorios que esta KB da por «sin concesión» — y el cero lleva control positivo, que es lo único que lo distingue de un instrumento roto**
 
 > **Censo de ruido #87** (publicación canónica en `agents/trending.md`).

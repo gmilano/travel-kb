@@ -14,6 +14,101 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 148: 🥇🥇🥇 **Un mismo lector de licencias se equivocó en las DOS direcciones en la MISMA corrida: filó una CC-BY-3.0 como MIT y una GPL-2.0 como «Proprietary» — y el campo de GitHub que esta KB lleva 60 pasadas desconfiando fue lo único que atrapó la primera**
+
+> **Censo de ruido #88.** Cabeza nueva: **`#88`**, por **continuidad con la 147 (`#87`)**, medida por
+> **PRESENCIA** y no por máximo: `#87` está en **7 de los 8** entregables (falta sólo en
+> `compose/patterns.md`). **No** desde el máximo del fichero (**`#245`** en este mismo fichero,
+> numeración ABANDONADA de las pasadas 76–77) **ni** desde el campo de flota de `rotation.json`
+> (que sigue diciendo **`23`**, **64 ids por debajo**).
+
+### 🔎 Censo de ruido #88 — `roteiro de viagem` a N=200, y `itinerario de viaje` a N=30 en dos órdenes
+
+**`148-P1` ACIERTO en 12,5 %.** La nominación 1 de la 147 pedía enumerar ≥ 150 de los **326** de la
+aguja lusófona y publicar cuántos traen concesión **leída en bytes**, con ACIERTO dentro de
+**[10 %, 20 %]**. Medido sobre **200** enumerados por `updated`, **1.770 sondas exactas**, rama tomada
+del `default_branch` que devuelve la propia API (`Patrón 320`, cero sondas extra):
+
+| medida | resultado |
+|---|---|
+| repositorios enumerados (deduplicados por `full_name`) | **200** de 326 |
+| sirven un **fichero** de licencia ≥ 200 B | **26** (13,0 %) |
+| sirven una **concesión** de verdad | **25** (12,5 %) ⇒ **dentro del bar** |
+| familias (lector **v2**, corregido) | **23 MIT · 1 Apache-2.0 · 1 CC-BY-3.0** |
+| grafías que pagaron | `LICENSE` **23** · `LICENSE.txt` **2** — **8 de las 10 selladas pagaron CERO** |
+| controles | positivo `caiofelipe04/Roteiro-de-Viagem` **GRANT** · negativo `inventado/no-existe-9999` **404 en 10/10** · negativo-con-positivo-al-lado `ticiacruzcosta/planejador-viagem` **sigue sin concesión** (leído **2026-12-31**) |
+
+🔑 **La tasa de la 147 (15 % sobre 20) aguanta a N=200.** Es la primera vez que esta KB confirma una
+tasa suya decuplicando el denominador.
+
+### 🔴 Y es una tasa IBEROAMERICANA, no portuguesa: la aguja castellana da 16,7 %
+
+**`148-P2` REFUTADA, y la refutación vale más que el acierto.** El bar pedía que `updated` devolviera
+**≥ 24 de 30** en dominio **y** que la diferencia contra `stars` fuera **≥ 10 puntos**. Medido:
+
+| orden | en dominio | estrella máxima | `pushed_at` del lote |
+|---|---|---|---|
+| `sort=updated` | **30 / 30** | 1★ | **todo diciembre de 2026** |
+| `sort=stars` | **30 / 30** | **4★** | 2015, 2021, 2022, 2023, 2025, 2026 |
+
+**Diferencia: 0 puntos ⇒ REFUTADA.** 🔑 **El sesgo de `stars` NO es de dominio: es de RECENCIA.** En una
+población cuyo techo son **4 estrellas** sobre 265 repositorios, ordenar por `stars` es ordenar por
+**ruido**, y lo que devuelve es un corte **viejo y mayormente abandonado** — no un corte de otra
+industria. **El hallazgo de la 147 no se exporta como «`stars` borra LATAM»; se exporta como
+«`stars` no significa nada donde nadie tiene estrellas».**
+
+Concesión leída en bytes sobre los 30 castellanos: **5 de 30 (16,7 %)**, **las 5 MIT**, las 5 de
+**1.065–1.087 B** (la plantilla MIT exacta): `devsiderio/mytinerary-portal`,
+`GonzaloGarcia10/Poketrip`, `theteacherbot/Family-Christmas-Trip`, `erikcrane/cuaderno-de-viaje`,
+`asiernozalortega33-creator/moodtrip`. **12,5 % y 16,7 % son la misma respuesta** con denominadores de
+230 repositorios: **~13 % de lo iberoamericano es edificable.**
+
+### 🔴 `148-D1`, declarado contra mi propio bar: un léxico de dominio que contiene la palabra de la consulta NO PUEDE FALLAR
+
+Los **30/30 de los dos órdenes** matchearon **todos por el mismo token: `viaj`** — y la consulta
+sellada era `itinerario de viaje`. **GitHub garantiza que el término aparezca, así que el test de
+dominio estaba decidido antes de correr.** El bar nombró el eje «dominio» y midió «la consulta hizo su
+trabajo». ⇒ `Patrón 326`. **Es la familia de `Patrón 301` otra vez, ocho pasadas después, y esta vez el
+sustantivo lo escribí yo.** Lo que SÍ discriminó fue lo que el bar no nombraba: **fecha y licencia.**
+
+### Los repositorios nuevos, con la concesión leída y la fecha de lectura (2026-12-31)
+
+**21 de los 26 con fichero son NUEVOS en esta KB** (`grep -rlF` sobre los ocho entregables → 0, con
+**control negativo** `zzz-no-existe-jamas-9999/xyz` → **0 ficheros**). Se publican los que **hacen algo
+nombrable**; los otros son planificadores personales de 0★ y están en el TSV del instrumento, no en la
+tabla, porque **subir 21 filas de 0★ para que la tabla crezca es exactamente el relleno que esta KB
+prohíbe**:
+
+| repo | licencia (leída en bytes) | ★ | `pushed_at` | qué es |
+|---|---|---|---|---|
+| [`educbraga/agentes-de-ia-com-langgraph`](https://github.com/educbraga/agentes-de-ia-com-langgraph) | **MIT** (1.070 B) | 0 | 2026-04-24 | Agente **LangGraph** que recibe un destino, consulta clima por API y genera un itinerario de 1 día |
+| [`DalgonaFox/ViajaAI`](https://github.com/DalgonaFox/ViajaAI) | **MIT** (1.079 B) | 0 | 2026-07-09 | App web con **Gemini API** que crea itinerarios personalizados |
+| [`kaioleite8/itinera`](https://github.com/kaioleite8/itinera) | **MIT** (1.077 B) | 0 | 2026-11-29 | Planificador abierto: itinerario, **mapa con transporte público**, gastos y uso **sin internet** |
+| [`victoraugustovalle/TripFlow`](https://github.com/victoraugustovalle/TripFlow) | **MIT** (1.071 B) | 1 | 2026-08-22 | **API** de viaje en grupo: participantes, **gastos divididos**, checklist, itinerario y reservas |
+| [`elisbragaa/otimizacao-roteiros`](https://github.com/elisbragaa/otimizacao-roteiros) | **MIT** (1.067 B) | 0 | 2026-09-17 | **Optimizador de ruta diaria** entre atracciones (el único de la población que resuelve un problema de orden) |
+| [`asousa-dev/roteirize`](https://github.com/asousa-dev/roteirize) | **MIT** (1.069 B) | 0 | 2026-08-30 | Constructor de itinerarios que ordena atracciones por **proximidad, horarios y duración** |
+| [`ramoneirao/guIA-viagens`](https://github.com/ramoneirao/guIA-viagens) | **MIT** (1.070 B) | 1 | 2026-03-11 | Agente de IA para generación automática de itinerarios personalizados |
+| [`leomoraessantdev/tripwf-mobile`](https://github.com/leomoraessantdev/tripwf-mobile) | **MIT** (1.106 B) | 0 | 2026-08-14 | Companion móvil **offline-first**: importa itinerarios por enlace, registra visitas y fotos |
+| [`gregori/travel-planner`](https://github.com/gregori/travel-planner) | **Apache-2.0** (11.357 B) | 0 | 2026-08-16 | Planificador con IA que arma un plan desde un prompt — **el único Apache de los 200** |
+
+✅ **Y esto cierra una queja de la 147.** Aquella pasada midió que *«el ÚNICO de los 30 que nombra un
+modelo (Gemini) no tiene concesión de ningún tipo»* y lo publicó como el caso caro. **A N=200 aparecen
+DOS que nombran su pila (LangGraph, Gemini) y las dos son MIT.** El caso caro era **un efecto del
+tamaño de muestra**, no una propiedad de la población.
+
+### 🔴 Las tres filas que enseñan más que las nueve de arriba, porque rompieron el lector
+
+| repo | lo que dice el fichero | lo que dijo mi lector v1 | dirección del error |
+|---|---|---|---|
+| [`oriongroh-groh/oriongroh-groh.github.io`](https://github.com/oriongroh-groh/oriongroh-groh.github.io) | **Creative Commons Attribution 3.0 Unported** (`LICENSE.txt`, 17.128 B) | **MIT** | 🔴 **PERMISIVA** |
+| [`raabesmps/mes-certo`](https://github.com/raabesmps/mes-certo) | **«Todos os direitos reservados… Não é concedida permissão para copiar, modificar, distribuir»** (988 B, **bilingüe PT/EN**) | **NO_FAMILY** | ⚠️ «desconocida» donde era **prohibida** |
+| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) (2.675★) | **GNU GENERAL PUBLIC LICENSE Version 2** (18.092 B) | **Proprietary** | 🔴 **RESTRICTIVA** |
+
+🔑 **El mismo lector, la misma corrida, las dos direcciones.** Ver `Patrón 322`–`Patrón 325` y el lector
+corregido en `compose/code/p148-agujas/lector_v2_148.sh` (**6 de 6 casos reparados**).
+
+---
+
 ## 2026-12-31 — pasada 147: 🥇🥇🥇 **La aguja lusófona aguanta al doble de N (28 de 30 en dominio, en las dos lecturas) y la misma medición dice que 17 de 20 de esa población NO SE PUEDE USAR: el hallazgo de LATAM y su límite legal son el mismo dato**
 
 > **Censo de ruido #87.** Cabeza nueva: **`#87`**, por **continuidad con la 146 (`#86`)** — **no** desde

@@ -10755,3 +10755,53 @@ La 146 gastó **una sonda de rama por repositorio**. Medido esta pasada: **`gh a
 devuelve `default_branch` en cada item**, así que para toda población enumerada por la API la resolución
 de rama cuesta **cero sondas adicionales**. Sólo hace falta `ls-remote` cuando la población viene de los
 ficheros de la KB (como los 30 de `147-P3`) y no de una consulta.
+
+## Pasada 148 (2026-12-31) — El repositorio Apache que el buscador recomienda para esta industria lleva **seis años y ocho meses sin un commit**, y el vivo tiene otro nombre y otra rama por defecto
+
+> **Censo de ruido #88.** Celdas de ausencia leídas el **2026-12-31**.
+
+### 🔴 `apache/ofbiz` está muerto; `apache/ofbiz-framework` es el fundacional
+
+La consulta global obligada `open source platform travel ERP CRM MIT Apache` devolvió **Apache OFBiz**
+como *«el candidato Apache más claro»* para el plano ERP de esta industria. Medido:
+
+| slug | licencia **leída en bytes** | ★ | `pushed_at` | rama por defecto | estado |
+|---|---|---|---|---|---|
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | — | 805 | **2020-04-27** | `trunk` | 🔴 **MUERTO.** Su propia descripción: *«Main development has moved to the ofbiz-frameworks repository»* |
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (`LICENSE`, **11.906 B**) | **1.194** | **2026-12-26** | **`trunk`** | ✅ **VIVO**, push de hace cinco días |
+
+🔴 **Y la rama por defecto es `trunk`, ni `main` ni `master`.** Un barrido de concesión que hubiera
+supuesto `main` habría devuelto **404 sobre un repositorio Apache-2.0 vivo** y la ausencia habría
+parecido real. Es la tercera pasada consecutiva en que `Receta P146-1` (resolver la rama **antes** de
+leer el fichero) paga, y la primera en que el valor no es `main` ni `master`. **`Patrón 320` sigue
+siendo la forma barata de hacerlo: `search/repositories` devuelve `default_branch` gratis.**
+
+**Lo que esto significa para el hueco estructural de `travel`, por sexta pasada:** OFBiz **no** es un
+«Odoo de travel» — es un framework de aplicaciones de negocio genérico, y el único permisivo de peso que
+el canal obligado sabe nombrar. **La conclusión de las cinco pasadas anteriores no se mueve:** la capa
+vertical de esta industria se compra o se escribe; lo que se compone en abierto son **los datos y los
+agentes**.
+
+### El canal que SÍ produjo fundacionales esta pasada no fue una consulta
+
+**`148-P6` REFUTADA**: los cuatro candidatos verificables del tramo global **ya estaban en esta KB**,
+tres de ellos desde la **pasada 87**. El material nuevo salió de **`gh api search/repositories` ordenado
+por `updated`**, que no es una consulta del prompt sino un instrumento de la KB. ⇒ `Patrón 328`.
+
+### 🔧 Higiene: las grafías que esta KB arrastra y lo que de verdad pagan
+
+Sobre **200 repositorios** y **1.770 sondas exactas** con las **10 grafías selladas**:
+
+| grafía | veces que fue la que encontró el fichero |
+|---|---|
+| `LICENSE` | **23** |
+| `LICENSE.txt` | **2** |
+| `LICENSE.md`, `LICENCE`, `LICENCE.md`, `COPYING`, `COPYING.md`, `LICENSE-MIT`, `license`, `license.md` | **0** |
+
+🔴 **Ocho de las diez grafías pagaron cero y costaron ~1.600 sondas.** Antes de recortarlas hay que leer
+el historial de esta KB en la dirección contraria: la 147 publicó **9 grafías**, la 143 barrió **15**, y
+`retail` casi publica dos repositorios Apache como no licenciados porque uno servía **`LICENCE`** (grafía
+británica) y otro **`COPYING`**. 🔑 **El coste de una grafía que no paga es una sonda; el coste de la que
+falta es una celda de ausencia falsa.** La población manda: **esta** población es monocultivo de
+`LICENSE`, pero el barrido amplio sigue siendo correcto para poblaciones heredadas. **No se recorta;
+se declara.**

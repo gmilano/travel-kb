@@ -30903,3 +30903,155 @@ la **aerolínea y la cadena** (equidad y mantenimiento).
 - **Ninguna cifra de esta sección se convirtió en tasa.** Lección de `146-D2` / `Patrón 315`: aquí hay
   pares de números de **objetos distintos** (adopción de viajeros contra reservas referidas) y **no se
   dividieron entre sí**, aunque la tentación narrativa era exactamente ésa.
+
+## Tamaño de mercado — pasada 148 addendum: las cifras nuevas son de encuesta y de analista de pago, y la única que cambia una decisión es un PLAZO que se movió
+
+> **Censo de ruido #88.** Toda cifra de pago, de marca o patrocinada va marcada como tal.
+
+| cifra | fuente y naturaleza | para qué sirve |
+|---|---|---|
+| **Art. 50 del AI Act (transparencia) aplica desde el 2 de agosto de 2026**; **alto riesgo del Anexo III diferido al 2 de diciembre de 2027** por el *Digital Omnibus*, y la IA embebida en producto regulado a **2028** | normativa UE (secundaria, dos fuentes en conflicto; se adopta la del aplazamiento) | 🔑 **La única cifra de este bloque que cambia una decisión de arquitectura hoy** |
+| multas de hasta el **3 % de la facturación global** por incumplimiento en travel | Phocuswire (prensa sectorial) | dimensiona el riesgo, no el mercado |
+| **~50 %** de viajeros EE. UU. planifica con IA / **~2 %** reserva con IA / **35 %** daría credenciales de pago | Phocuswright, citada **de segunda mano** por un sitio sectorial | la brecha planificar-reservar, por séptima pasada |
+| **60 %** de los viajeros de vacaciones 2026 usa IA durante el proceso | **PwC**, citada por un agregador de diciembre de 2026 | adopción EMEA |
+| **61 %** de las empresas de viaje experimenta o escala agentic AI | Phocuswright 2026, citada por un **blog de proveedor**, no verificada contra el original | ⚠️ **cifra de proveedor: se publica etiquetada** |
+| **49 %** de 500 responsables de IT/telecom de EMEA ponen IA/ML como prioridad de comunicaciones 2026 | encuesta **Bandwidth-Cavell** (patrocinada por proveedor) | ⚠️ **patrocinada** |
+| **43 %** de los turistas llegados a República Dominicana usó IA para reservar vuelo y alojamiento en noviembre | Revista Mercado; **el titular del mismo medio dice 27 %** | ⚠️ **el medio se contradice consigo mismo: se publican las dos y ninguna se usa** |
+| contrato de la **FAA** de **875 M USD** para predicción de congestión (junio 2026) | prensa sectorial | comprador público de NA, fuera del plano del viajero |
+
+🔴 **Ninguna cifra de este bloque se convirtió en tasa.** En particular **no se dividió el 60 % de PwC
+(viajeros EMEA que usan IA) por el «<1–2 %» de checkout pagado con IA**: son **objetos distintos**
+—personas contra transacciones— y la tentación narrativa era exactamente ésa. Lección de `146-D2` /
+`Patrón 315`, aplicada por tercera pasada.
+
+## Oportunidades por región — pasada 148 (2026-12-31): el comprador público de LATAM dejó de ser una hipótesis y se midió en 8 países — y la plaza de proveedor ya la está ocupando una startup de EE. UU.
+
+**`148-P3` ACIERTO en 6 de 8.** El bar sellado medía **reporte**, no **despliegue** (`C7`/`C8` dejaron
+esta sesión sin canal de sonda: `curl` da **403 `connect_rejected`** y `WebFetch` **`ENOTFOUND`** contra
+cualquier host que no sea GitHub). **Un cero de este bar no es ausencia de asistente: es ausencia de
+reporte.** Se dice antes del dato, no después.
+
+### North America
+
+**Qué compra:** la **defensa frente a la acusación de precio**, no el concierge. Es la región donde la
+IA de viaje ya está **en un tribunal y en un parlamento**: hay una acción colectiva contra **Delta** por
+sus herramientas de precio con **Fetcherr** y **Sabre**, el Congreso ha interpelado a las aerolíneas por
+la fijación de tarifas con IA, y **Maryland** (abril de 2026) y **Connecticut** (mayo de 2026)
+prohibieron el *surveillance pricing* a nivel estatal.
+
+**La forma del encargo:** **no hay marco federal**, así que el entregable es **multiestado**: la
+**California AI Transparency Act** rige desde enero de 2026 y cada estado añade el suyo. 🔑 **El artefacto
+vendible es un expediente que demuestre qué entró en el precio y qué no** — y es el mismo artefacto que
+el `Patrón 16` de esta KB ya describe, sólo que ahora tiene demandante.
+
+**Lo que se abrió:** **Google** metió reserva de hotel dentro de **AI Mode** en EE. UU. (agosto de 2026)
+y **no** la de vuelos; **OpenAI** movió el checkout a **apps de socio** (marzo de 2026); **Airbnb**
+anuncia agente de viaje para el **primer semestre de 2027**. **El hueco está en vuelos**, y lleva dos
+años abierto. **Canadá**: proyecto federal de IA **estancado**. **México**: plan nacional de IA
+articulado sobre un **superordenador público** — comprador público, pero de infraestructura.
+
+### EMEA
+
+**Qué compra:** **plazo**. Y el plazo **se movió**: la transparencia del **Art. 50** aplica desde el **2
+de agosto de 2026**, pero las obligaciones de **alto riesgo** del Anexo III se difirieron al **2 de
+diciembre de 2027** (y a **2028** para IA embebida en producto regulado). 🔴 **Una propuesta que venda
+«conformidad AI Act» con el calendario viejo está vendiendo urgencia que ya no existe — y una que dé el
+plazo nuevo por relajado se come el Art. 50, que YA aplica.**
+
+**Quién ocupa la plaza:** **Amadeus Nevio** se la está llevando en la capa de orden: **Finnair** fue la
+**primera aerolínea del mundo** en crear un *Native Order* con Nevio, y detrás van **Air France-KLM**,
+**Lufthansa Group en sus nueve aerolíneas** y **British Airways** en *Dynamic Offer Pricing*.
+🔑 **En EMEA la plaza de proveedor la tiene un gigante de travel-tech, no una startup** — y eso fija la
+posición vendible del estudio: **integración y conformidad alrededor de Nevio**, no sustitución.
+
+**Postura del comprador:** **Booking Holdings** se declara *«extremely supportive»* del AI Act — el
+mayor OTA de la región **no** está litigando contra la norma, está acomodándose a ella.
+
+### APAC
+
+**Qué compra:** **cumplimiento país por país**, porque aquí no hay un AI Act: hay **seis calendarios**.
+**Corea del Sur**: *AI Basic Act* **en vigor desde el 22 de enero de 2026**, y **alcanza a proveedores
+extranjeros con usuarios coreanos** — es el que más afecta a un producto desplegado desde fuera.
+**Vietnam**: los sistemas de alto riesgo deben cumplir **antes del 1 de marzo de 2027**. **Singapur**:
+**IMDA** publicó en **enero de 2026** un *Model AI Governance Framework for Agentic AI* — **el único
+marco del mundo escrito específicamente para agentes**, y por tanto el documento más barato de citar en
+una propuesta agentic. **Malasia**: consulta pública del *AI Governance Bill* (**10 de julio de 2026**).
+**Australia**: consulta sobre barandas obligatorias. **China e India**: **etiquetado obligatorio** de
+contenido generado. **Japón**: guía voluntaria.
+
+🔴 **Y la regulación de APAC sigue golpeando por COMPETENCIA, no por IA** — la multa de **763 M USD** a
+Trip.com que esta KB publica es **antimonopolio**. **Un expediente de conformidad de IA no sirve frente a
+una autoridad de competencia**, y `148-P4` midió cuántos artefactos de esta KB lo confundían (ver abajo:
+**menos de los que la nominación suponía**).
+
+### LATAM
+
+**El comprador público es real, es recurrente y está MEDIDO.** De los 8 países sellados:
+
+| país | asistente conversacional oficial | evidencia |
+|---|---|---|
+| **Perú** | ✅ **Peru.travel**, abril de 2026, sobre tecnología de **Mindtrip** (startup de EE. UU.) | prensa estatal (*El Peruano*) + prensa sectorial múltiple |
+| **México** | ✅ **Kúul** (Visit México, alcance nacional) + **Balam** (Chiapas, WhatsApp) + **Xoli** (CDMX, ES/EN) | prensa nacional 2026 |
+| **Colombia** | ✅ **ColombIA** (MinCIT/Fontur, por **WhatsApp**, **+80 idiomas**) + **Candelaria** (Bogotá) + asesor virtual de **Medellín.Travel** | comunicado de MinCIT |
+| **Costa Rica** | ✅ **Mr. Sloth** (ICT, en visitcostarica.com) + integración de **Mindtrip** | anuncio del ICT + caso de estudio del proveedor |
+| **Brasil** | ✅ **gaIA** (Embratur, **diciembre de 2026**) + guías **What's Up Rio** y **What's UP, Belém?** | prensa sectorial brasileña |
+| **República Dominicana** | ✅ plataforma de IA de planificación presentada en **Miami**; **nombre y proveedor no identificados** | **Presidencia de la República** |
+| **Argentina** | ◐ **planificador** de itinerarios con IA en Visit Argentina (mayo de 2026, INPROTUR). El **agente conversacional** lo describe la **OCDE en futuro**: *«will be integrated»* | OCDE + Presidencia |
+| **Chile** | ❌ **no se encontró fuente primaria.** El canal de Sernatur (*Turismo Atiende*) es **atención humana** (videollamada, correo, teléfono, WhatsApp); lo de septiembre de 2026 que aparece es un **evento sobre IA** en Ovalle | búsqueda dirigida, 2026-12-31 |
+
+🔴 **La celda de Chile de esta KB sigue sin fuente primaria, y ahora se sabe por qué no la tiene.** El
+hueco `G50-7` ya decía que *«Argentina y Chile vienen de UN recopilatorio sectorial sin fuente
+primaria»*. Una búsqueda dirigida **no la encontró** y además **el sujeto no coincide**: lo publicado aquí
+es *«la app oficial de viaje de Chile incluye asistente»* y el bar preguntaba por **la plataforma
+nacional**. **App y plataforma no son el mismo sujeto, así que este bar no puede cerrar la celda ni
+refutarla.** Queda como hueco **`148-G1`**, con su fecha de lectura.
+
+🥇🥇🥇 **La oportunidad, y es nueva:** **Mindtrip, una startup estadounidense, ocupa la plaza de
+proveedor en AL MENOS DOS de los seis países confirmados** (Perú y Costa Rica). **Argentina anunció el
+agente conversacional y todavía no lo tiene.** 🔑 **El comprador público de LATAM no es un caso aislado
+—son seis— y la plaza la está tomando un proveedor pequeño y extranjero, no un gigante como en EMEA.**
+Para un estudio con presencia regional es la plaza **más disputable de las cuatro regiones**: el
+licitador es público, el pliego es replicable país a país y el titular no tiene escala local.
+
+**Lo que NO hay que prometerle a esa plaza:** **IA específica de viaje con sustento legal propio.** Sólo
+**Perú** y **El Salvador** tienen ley de IA (la peruana es **basada en riesgo**, al estilo del AI Act; la
+salvadoreña prioriza innovación). **Colombia, Brasil, Chile, Uruguay y Argentina no tienen legislación
+específica de IA**; el **PL 2338/2023** brasileño seguía pendiente de dictamen. Y hay **716 instrumentos
+regulatorios de IA entre 23 países** de la región: **fragmentación, no vacío.** **Chile** sí aporta
+infraestructura: **Latam-GPT** (febrero de 2026), modelo abierto entrenado con datos latinoamericanos, y
+**Chile, Brasil y Uruguay** son los únicos *pioneros* del índice **ILIA 2025** (CENIA/CEPAL, >60 puntos).
+
+## Pasada 148 — lectura cruzada entre regiones
+
+**1. La variable que separa a las cuatro ya no es «si regulan» sino QUIÉN TIENE LA PLAZA DE PROVEEDOR.**
+EMEA: **Amadeus Nevio**, con cuatro grupos aéreos encima. North America: las plataformas horizontales
+(**Google**, **OpenAI**, **Airbnb** en 2027) y el litigio. APAC: **el regulador** es el actor más
+nombrable y escribe el único marco agentic del mundo (**IMDA**). LATAM: **una startup de EE. UU. con dos
+países**. 🔑 **Para un estudio, la posición vendible es distinta en cada una: integrar en EMEA, defender
+en North America, certificar en APAC y DISPUTAR en LATAM.**
+
+**2. El plazo volvió a moverse y sólo en una región.** El aplazamiento del alto riesgo al **2 de
+diciembre de 2027** es el único cambio de calendario de esta pasada, y afecta a EMEA. **North America no
+tiene calendario** (tiene estados y demandas), **APAC tiene seis**, **LATAM no tiene ninguno medible**
+por tercera pasada consecutiva.
+
+**3. La brecha planificar-reservar es la misma en las cuatro, y ahora se sabe dónde se cerró primero: en
+el HOTEL.** Google metió reserva de **hotel** en AI Mode y **no** la de vuelo; el checkout de IA pagado
+sigue **por debajo del 1–2 %** en EMEA. **El plano del vuelo sigue sin cerrarse en ninguna región**, que
+es exactamente donde esta KB lleva 17 pasadas midiendo que **no hay motor de prorrateo abierto**.
+
+### 🔧 Higiene de esta pasada
+
+- **Las cuatro regiones se escribieron las cuatro**, vocabulario cerrado de cinco valores respetado y
+  **ninguna sección `### Global`** en este bloque. **Ninguna sección sólo-LATAM**: la de LATAM es la más
+  larga porque es donde cayó el dato medido, y las otras tres llevan hallazgo propio, no relleno.
+- **La región de cada hallazgo está en la PROSA además del frontmatter.** 🔴 **`144-G1` sigue ABIERTO,
+  quinta pasada:** el reparto regional no se puede agregar porque la región vive en el frontmatter y no
+  en la fila.
+- **Ninguna cifra se convirtió en tasa** (ver el addendum). **Dos cifras contradictorias del mismo medio
+  sobre República Dominicana se publican las dos y no se usa ninguna.**
+- **`148-P3` midió REPORTE y no DESPLIEGUE**, y la diferencia está escrita antes del resultado, no
+  después. **No cierra la nominación 3 de la 147**, que sigue abierta esperando un canal de sonda.
+- **Celdas de ausencia con fecha** (`Receta P142-2`): Chile **sin fuente primaria al 2026-12-31**;
+  Argentina **agente conversacional no operativo al 2026-12-31**; nombre y proveedor del asistente
+  dominicano **no identificados al 2026-12-31**.

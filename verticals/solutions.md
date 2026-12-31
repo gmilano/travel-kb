@@ -6497,3 +6497,49 @@ Se dice explícitamente, como hueco informado y no como silencio: **esta pasada 
 las tablas de plataforma de este fichero.** Los 6 repositorios nuevos que sí publica (en `agents/top.md`)
 son **planificadores de itinerario personales de 0★**, no plataformas, y colocarlos aquí sería subirlos de
 categoría para que la tabla pareciera crecer.
+
+## Pasada 148 (2026-12-31) — Una **quinta** familia *source-available* entra en la lista del vertical, y es la primera que dice «no comercial» en el título
+
+> **Censo de ruido #88.** Lecturas del **2026-12-31**.
+
+Esta KB lleva cuatro pasadas manteniendo la lista de licencias propias con las que tropieza el plano
+vertical de `travel`: **`n8n` (Sustainable Use)**, **`open-mercato` (Enterprise Module License)**,
+**`camunda/camunda` (Camunda License 1.0, medida en la 146)** y **Medusa con su
+`ENTERPRISE-LICENSE.md`**. La 148 añade la quinta, y cambia de naturaleza:
+
+| plataforma / repo | familia **leída en bytes** | ★ | ¿entregable white-label? | el recorte, en sus palabras |
+|---|---|---|---|---|
+| [`mater1996/travel-planning`](https://github.com/mater1996/travel-planning) | **PolyForm Noncommercial 1.0.0** (`LICENSE`, 4.626 B) | **354** | 🔴 **NO — y tampoco entregable a secas** | *«PolyForm Noncommercial License 1.0.0»*: el uso comercial **no está concedido**. Para un encargo de cliente **no hay cláusula que negociar dentro de la licencia**. |
+
+🔴 **Las cuatro anteriores restringían el MODO de entrega** (insignia obligatoria, módulos de pago,
+reventa, SaaS). **PolyForm Noncommercial restringe el PROPÓSITO**, que es la única restricción que un
+estudio no puede diseñar alrededor: no hay arquitectura que convierta un encargo pago en no comercial.
+
+⚠️ **Y no lo dice ningún canal salvo los bytes.** `license.spdx_id` devuelve **`NOASSERTION`** para este
+repositorio, y un lector de familias por abreviatura devuelve **«sin familia»** — que aguas abajo se lee
+como *«habría que mirarlo»* y no como *«prohibido»*. Ver `Patrón 325`.
+
+### 🔴 La otra cara, en la capa de contenido: `CC-BY` no es una licencia de software
+
+[`oriongroh-groh/oriongroh-groh.github.io`](https://github.com/oriongroh-groh/oriongroh-groh.github.io)
+publica itinerarios y consejos de destino bajo **Creative Commons Attribution 3.0 Unported**
+(`LICENSE.txt`, 17.128 B). Para esta industria es coherente —la 143 ya midió que **el plano fundacional
+de `travel` son feeds concedidos con `CC0`/`CC-BY`/`ODbL`**— pero la consecuencia operativa es distinta
+de la de una MIT y conviene escribirla en la propuesta, no descubrirla en la auditoría:
+
+- **obliga atribución** en cada uso, incluida la UI del cliente;
+- **no concede patentes ni toca el código**: gobierna el **contenido** (textos, imágenes, itinerarios);
+- y por eso **no responde** la pregunta *«¿puedo redistribuir el software que sirve ese contenido?»*.
+
+**Para una propuesta:** los itinerarios de un dataset `CC-BY` se pueden **ingerir y publicar con
+crédito**; el motor que los sirve necesita **su propia** concesión. **Son dos columnas, no una** —
+y `Receta P142-3` (una fila por RUTA, no por repositorio) es la forma de escribirlo.
+
+### Cero filas nuevas de plataforma vertical, dicho como hueco informado
+
+**Esta pasada no añade ninguna fila a las tablas de plataforma** de este fichero. Los **21** repositorios
+nuevos que publica (en `agents/top.md`) son **planificadores de itinerario de 0–1★**, no plataformas, y
+el único fundacional nuevo es [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework)
+(**Apache-2.0**, 1.194★, push del 2026-12-26), que es **ERP genérico y no de travel** y por eso vive en
+`repos/foundations.md`. **Sexta pasada consecutiva sin un «Odoo de travel» permisivo**, y se dice en vez
+de callarse.
