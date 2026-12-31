@@ -14,6 +14,51 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 152: 🥇🥇🥇 **Un `422` de `search/repositories` NO es un hecho sobre el repositorio: leído tres veces, dos de los cinco «hallazgos» del barrido se evaporan — y el barrido declaró MUERTO un repositorio MIT de 37★ al que esta misma KB ya tenía catalogado vivo, siete mil líneas más arriba, con su nombre nuevo**
+
+> **Ruido #92.** Concesiones leídas de los bytes el **2026-12-31**. Controles en la misma corrida.
+
+- 🥇🥇🥇 **`152-P5` ACIERTO EN LA LETRA Y VACÍA EN EL FONDO** — y se publica así a propósito. La cota
+  pedía *«que el barrido separe las dos clases y nombre ≥ 1 de cada una»*. Lo hizo: `ApertureLabsLtd/RFIDler`
+  y 3 más como `MOVIDO`, `Gribadan/RentTools` como `NO_ESTA`. **Y al menos 3 de esas 5 clasificaciones
+  son FALSAS.** La cota no podía detectarlo porque pedía **separación**, no **acierto** — exactamente
+  como `89-P1` de `retail`. ⇒ `Patrón 353`.
+- 🔴 **El `422` es INTERMITENTE.** `repo:HTenkanen/transx2gtfs` y `repo:HemmaBo-se/hemmabo-mcp-server`
+  dieron `422` durante el barrido y **devuelven su propio slug al releerlos**. Los otros cinco dan `422`
+  **en 3 de 3 lecturas espaciadas**. ⇒ **una sola lectura de `422` no es evidencia de nada**; hay que
+  separar **`422` ESTABLE** de **`422` TRANSITORIO** antes de clasificar. ⇒ `Patrón 350`.
+- 🔴 **Y la dirección del error es la peor:** `Gribadan/RentTools` salió **`NO_ESTA`** (muerto) con
+  `raw` 404 en `main` y `master`. **Está vivo: es el NOMBRE VIEJO de [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io),
+  MIT (`master/LICENSE`, 1.065 B), 37★, empujado HOY** — gestor de alquiler corto que sincroniza
+  calendarios de Airbnb/Booking y **extrae datos de pasaporte del huésped**, o sea el plano de identidad
+  de esta KB. 🔑 **La prueba estaba dentro del mismo fichero:** `repos/foundations.md:1508` ya lo
+  publicaba vivo y `repos/foundations.md:8884` lo publicaba **🔴 DESAPARECIDO**. **La KB sostenía las dos
+  cosas a la vez y nunca unió las dos filas.** ⇒ `Receta P152-2`.
+
+### Re-medición fechada de un agente ya catalogado (no es fila nueva, y se dice)
+
+| Agente | Repo | Concesión LEÍDA | ★ el 2026-11-28 | ★ y push el **2026-12-31** | Veredicto |
+|---|---|---|---|---|---|
+| HemmaBo MCP server | [`HemmaBo-se/hemmabo-mcp-server`](https://github.com/HemmaBo-se/hemmabo-mcp-server) | **Apache-2.0**, `main/LICENSE`, **11.358 B** + `NOTICE` | 5★ | **6★ / 2026-12-31** | ✅ **CONFIRMA**: concesión byte-idéntica un mes después |
+
+**Por qué se re-mide y no se pads:** es la implementación de referencia del **Vacation Rental Protocol**
+(oferta de estancia **firmada con Ed25519**, `did:web`, descubrimiento en `/.well-known/vacation-rental.json`),
+y es la respuesta más concreta que ha aparecido en esta KB a la pregunta de la **tendencia 1**: *«el agente
+planifica, el humano todavía paga, ¿y quién responde si la compra sale mal?»* — **responde la FIRMA de la
+oferta, verificable contra la clave pública del dominio del anfitrión**, no la confianza en la plataforma.
+**Apache-2.0: Globant puede construir encima.**
+
+### La adjudicación que cambia una ausencia por una concesión
+
+| Repo | Lo que medía la sonda de 15 grafías | Lo que hay | Concesión LEÍDA el 2026-12-31 |
+|---|---|---|---|
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **0 de 30 en `200`** → parecía ausencia | **`license.txt`**, minúscula **y** con extensión | **Apache-2.0**, 11.358 B, `sha12 cfc7749b96f6` — `200` en `main`, `master` **y** `develop` |
+
+🔴 **`license.txt` NO está en las 15 grafías de `Patrón 343`**, y esta KB ya había visto el caso:
+`repos/foundations.md:457` dice *«anotó que Kamra PMS publica su texto AGPL en `license.txt` minúscula)
+**pero no la regla**»*. **La lección estaba comprada y sin aplicar.** ⇒ `Patrón 347`.
+
+
 ## 2026-12-31 — pasada 151: 🥇🥇🥇 **La consulta regional obligada pide «players», y «players» son EMPRESAS. Las empresas no tienen repositorio — por eso siete pasadas leyeron «saturación» donde hay un DESAJUSTE DE CATEGORÍA escrito en el propio prompt**
 
 > **Ruido #91.** Concesiones y ausencias leídas el 2026-12-31 (`Receta P151-1`).

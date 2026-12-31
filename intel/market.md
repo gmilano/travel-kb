@@ -31557,3 +31557,139 @@ aleatorio y ahí está el hallazgo:**
 - **El bloqueo de rotación se midió, no se narró:** `origin/main` de `gmilano/globant-kb` leía
   **`"next": 6`** al abrir esta pasada y la rama de trabajo de esta sesión es
   **`claude/ecstatic-mccarthy-ywed4j`** — **nombre nuevo otra vez**, undécima vez consecutiva.
+
+
+## Tamaño de mercado — pasada 152 addendum: la brecha planificar/reservar deja de ser una anécdota y pasa a tener dos cifras que no se tocan
+
+> **Ruido #92.** Investigado el **2026-12-31** con las **8 consultas obligadas** más **4 de geografía**.
+> **Convención de evidencia de esta KB:** lo que sólo aparece en material de proveedor va marcado
+> **[sin verificar]** en vez de presentarse como dato.
+
+- **Uso declarado, lado consumidor:** una encuesta de **Klook a 11.000 viajeros** da **91 % usando
+  herramientas de AI para planificar** (Skift, 2026) **[sin verificar: encuesta de proveedor]**. Convive
+  con la cifra que esta KB ya publicaba (**52 % planifica / 2 % reserva**, Phocuswright 2026).
+- **Uso medido, lado transacción:** **Skift sitúa las reservas referidas por AI por debajo del 1–2 % del
+  volumen** en los mayores operadores. 🔑 **La distancia entre «91 % usa» y «<2 % reserva» es el dato que
+  define el año, y es la misma brecha que la tendencia 1 de esta KB nombró con otras dos cifras.**
+- **Pronóstico, y se marca como pronóstico:** cobertura de Phocuswright 2026 proyecta que los agentes
+  podrían reservar **15–50 % de los billetes aéreos en dos años** **[pronóstico, no medición]**.
+- **Inversión EMEA:** las startups europeas de AI en viaje levantaron **158 M USD en los tres primeros
+  trimestres de 2026**, **más del 20 % de la financiación de riesgo europea declarada** del año (Skift).
+
+## Oportunidades por región — pasada 152 (2026-12-31): el canal de geografía reparte muy desigual, y el reparto es él mismo el dato
+
+### North America
+
+- **Demanda:** Deloitte mide que el uso de AI generativa para planificar **se triplicó de 2023 a 2025**,
+  con los *millennials* al frente. **Google puso en prueba en vivo la reserva hotelera agentic en EE. UU.
+  en agosto de 2026.**
+- **Regulación — y es la región donde se mueve hacia la DESREGULACIÓN:** la Casa Blanca publicó en
+  **marzo de 2026** recomendaciones legislativas para un **marco federal único de AI**; la lectura del
+  sector es que **facilitaría el despliegue**. El foco regulatorio concreto está en **discriminación en
+  precios, asignación de asiento y priorización de atención**, no en el modelo.
+- **Players nombrados:** United, Hilton, Airbnb, Priceline, **Spotnana**, Booking Holdings, Expedia,
+  Google, Meta, Hopper, Carnival.
+- 🔴 **Hueco declarado de esta región en el canal de repositorios:** la consulta de geografía
+  `open source travel United States github license` **no devolvió ni un repositorio nuevo en dominio**:
+  sólo `austinsonger/Travel-Log` (1★, sin push desde **2016**) y punteros a **OpenTravel Alliance** y a
+  **Open Travel Data** (LGPL-2.0), ya catalogados. **Es la región con más players y menos código nuevo —
+  el valor aquí está en integrar, no en adoptar open source.**
+- **Oportunidad para el estudio:** el hueco explotable es **la capa de responsabilidad de la compra**
+  (quién responde si la reserva sale mal), no el planificador. Ver `HemmaBo-se/hemmabo-mcp-server`
+  (Apache-2.0) como pieza de **oferta firmada y verificable**.
+
+### EMEA
+
+- **Demanda:** el informe EMEA 2026 de **Marriott Bonvoy** da **más de la mitad** de los viajeros EMEA ya
+  usando AI para planificar o investigar, y **50 % abiertos a reservar alojamiento** con ella; sube
+  rápido en mayores (**29 % de los de 55–64 años**, desde 18 % en 2024) **[sin verificar: encuesta de
+  cadena hotelera]**.
+- **Regulación:** el **EU AI Act** entra en plena aplicación, y es **la región donde la regulación es la
+  variable dominante**. Las barreras que declaran los hoteleros son operativas: **privacidad y seguridad
+  del dato 46 %, coste 42 %, integración con sistemas heredados 40 %**.
+- **Visibilidad como problema nuevo:** los hoteles independientes europeos **arriesgan ser invisibles en
+  las respuestas de AI antes de llegar a competir por la reserva**. Es un problema de *feed* y de datos
+  estructurados, no de modelo.
+- **Players:** Finnair (primera aerolínea con *Native Order* sobre **Nevio**), Trip.com en expansión,
+  HBX Group, los grandes OTA.
+- ✅ **Y es la región que MÁS código nuevo devolvió:** 3 de las 5 filas nuevas de esta pasada son
+  alemanas — `Traewelling/traewelling` (AGPL-3.0, 411★), `derf/travelynx` (AGPL-3.0, 190★),
+  `schaerfo/dtakt-fahrplan` (MIT, 9★). 🔴 **Pero el ecosistema alemán de transporte público publica en
+  AGPL-3.0**, así que **sirve de modelo de dominio y no de entregable SaaS**.
+- ⚠️ **Límite heredado y re-declarado:** los dominios oficiales de la UE (`travel-europe.europa.eu`,
+  `home-affairs.ec.europa.eu`) **siguen sin ser alcanzables desde este entorno**. Todo lo de EES/ETIAS
+  es de fuente secundaria. **Confirmar contra el sitio oficial antes de comprometer una fecha.**
+
+### APAC
+
+- **Demanda, y es la región con la adopción declarada más alta:** Booking.com sitúa en **64 %** los
+  viajeros APAC que usan AI al planificar o durante el viaje; el informe APAC 2026 de **Expedia** da
+  **79 % de los profesionales ya usándola y 97 % con intención** **[sin verificar: informes de OTA]**.
+  Phocuswright lo describe como **«progresión natural»** más que como salto.
+- **Transacción:** **Trip.com** declara que el volumen de pedidos asistidos por **TripGenie** creció
+  **~400 % interanual** **[sin verificar: cifra de la propia empresa]**. **Es la única cifra de
+  TRANSACCIÓN agentic con orden de magnitud publicada en cualquier región.**
+- 🔴 **Regulación — hueco honesto:** **no se encontró regulación específica de AI en viajes para APAC.**
+  Lo único regulatorio concreto es de **competencia, no de AI**: la **SAMR** china sancionó a
+  **Trip.com Group con 763 M USD** por infracción antimonopolio. **Se deja escrito como hueco: el
+  silencio parece cobertura.** Haría falta una consulta por país (China, Singapur, Japón, Australia).
+- **Players:** Booking.com, Expedia, Agoda, **Fliggy** (*skill* `flyai`), las *superapps*.
+- 🔴 **Hueco de repositorios:** `open source travel Japan github license` devolvió **3 slugs y los 3
+  caen**: `beans69584/around-nippon` **no está** (`422`×3 + 404), `mkfsn/flyjapan` sin concesión y sin
+  push desde 2019, `kalpeshsingh/lost-in-japan` es un **diario personal**. **APAC lidera en adopción y
+  no aparece en el canal de código abierto: el código del vertical asiático es de plataforma cerrada.**
+
+### LATAM
+
+- **Demanda:** un estudio patrocinado por Booking.com da a **Latinoamérica el primer puesto mundial en
+  familiaridad con AI, 89 %** **[sin verificar: patrocinado]**.
+- **Sector público como actor, y es específico de esta región:** **Perú lanzó en abril de 2026 un
+  asistente de AI en su plataforma oficial de turismo**, presentado como el primer asistente
+  conversacional oficial de turismo de Sudamérica; **Chile** opera una app de viaje con asistente y
+  geolocalización. 🔑 **En NA y EMEA el que despliega es la cadena o el OTA; en LATAM aparece el
+  ministerio.** Eso cambia a quién se le vende.
+- **Players:** **Rappi** (*superapp* con juego de viaje sobre fidelidad y personalización), **Decolar**
+  (citada por OpenAI entre los mayores usuarios globales de AI) **[sin verificar]**.
+- **Tamaño:** una consultora proyecta el mercado LATAM de AI en turismo de **93,7 M USD (2024) a
+  372,6 M USD (2029)** **[sin verificar: estimación de proveedor]**.
+- ⚠️ **El matiz que cambia la propuesta:** el récord de reservas brutas de 2025 en la región estuvo
+  **~la mitad explicado por tipo de cambio y no por volumen de viajeros**. **El valor temprano de la AI
+  aquí está en la capa humana y en el back-office, no en el *upsell*.**
+- 🔴 **Regulación — hueco honesto:** **no se encontró regulación de AI en viajes específica de LATAM.**
+- ✅ **Repositorios:** 2 filas nuevas, las dos brasileñas — `cmdalbem/ciclomapa` (GPL-3.0, 91★) y
+  **`ipea/flightsbr` (MIT, 45★), datos oficiales de vuelos y aeropuertos de la ANAC publicados por el
+  Ipea**. **Es la primera vez que el canal de geografía le da a esta KB una fuente de datos de
+  transporte OFICIAL latinoamericana.**
+
+## Pasada 152 — lectura cruzada entre regiones
+
+1. 🔑 **La adopción declarada y la adopción de código abierto van en direcciones opuestas.** APAC lidera
+   en uso (64–97 %) y **no devolvió un solo repositorio publicable**; EMEA va detrás en uso y devolvió
+   **3 de 5**. **Un encargo APAC no se sirve con open source del vertical: se sirve integrando
+   plataformas cerradas.**
+2. 🔑 **El perfil de licencia es regional, medido hoy:** EMEA = **AGPL-3.0** (transporte público
+   financiado con fondos públicos), LATAM = **MIT/GPL-3.0** con **dato oficial de gobierno**, NA = nada
+   nuevo. **La licencia que te vas a encontrar depende de quién paga el software en esa región**, y eso
+   decide si el entregable puede ser un SaaS.
+3. 🔴 **Dos de las cuatro regiones no tienen regulación de AI en viajes localizable** (APAC, LATAM), y
+   una la tiene como variable dominante (EMEA). **Se publica el hueco con el nombre de la consulta que
+   lo dejó vacío**, porque un hueco declarado es información y el silencio parece cobertura.
+4. ⚖️ **La única región con desregulación en marcha es NA** (marco federal único, marzo 2026) **y es la
+   que menos código abierto nuevo ofrece.** Para el estudio: NA = integración y responsabilidad de la
+   compra; EMEA = cumplimiento y visibilidad; APAC = plataforma cerrada; LATAM = sector público y dato.
+
+### 🔧 Higiene de esta pasada
+
+- **Las 8 consultas obligadas se ejecutaron tal como las manda el prompt**, aunque `152-P2` sostenga que
+  4 preguntan por la categoría equivocada. **Se midió el prompt; no se desobedeció.** Las 4 de geografía
+  van **además**, no en lugar de.
+- **Las cuatro regiones escriben lo que encontraron Y lo que no.** Hay `###` para las cuatro y
+  **ninguna sección sólo-LATAM**.
+- **Ninguna cifra de proveedor se presenta como hecho:** 6 marcadas **[sin verificar]** y 1 como
+  **[pronóstico]**.
+- **Toda celda de licencia escrita por esta pasada lleva su fecha de lectura** (`152-P3`).
+- **Ninguna fila de cabecera ni de ejemplo como dato.** De 11 candidatos nuevos se publican **5** y se
+  declaran los **6** rechazados con su motivo.
+- **El bloqueo de rotación se midió, no se narró:** `git show origin/main:rotation.json` de
+  `gmilano/globant-kb` leía **`"next": 6`** al abrir esta pasada y la rama de esta sesión es
+  **`claude/ecstatic-mccarthy-y4i875`** — **nombre nuevo otra vez, duodécima vez consecutiva**.

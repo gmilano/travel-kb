@@ -6638,3 +6638,25 @@ módulos** sigue abierto, pero ya no por ausencia total:
 **Odoo** (LGPL-3.0, módulo propietario permitido) y **TREK** (AGPL-3.0, prohibido para SaaS a
 cliente) siguen siendo la recomendación. **Ninguna de las dos filas de arriba las desplaza, y
 decirlo explícitamente es parte del dato.**
+
+
+## Pasada 152 (2026-12-31) — ⚖️ **Dos plataformas de transporte público EN PRODUCCIÓN, las dos AGPL-3.0: sirven de modelo de dominio y no de entregable**
+
+> **Ruido #92.** Concesiones **leídas de los bytes el 2026-12-31**, con fecha en la celda.
+
+| Plataforma | Repo | Concesión (leída) | ★ / push | Stack | ¿Entregable para cliente? |
+|---|---|---|---|---|---|
+| **Träwelling** | [`Traewelling/traewelling`](https://github.com/Traewelling/traewelling) | **AGPL-3.0** (`LICENSE`, 34.283 B, **2026-12-31**) | **411★** / 2026-12-30 | PHP/Laravel, servicio público vivo | ❌ **NO como SaaS a cliente** — copyleft de red obliga a publicar el fuente modificado. ✅ **Sí** como modelo de dominio y como PoC interno |
+| **travelynx** | [`derf/travelynx`](https://github.com/derf/travelynx) | **AGPL-3.0** (**`COPYING`**, 33.934 B, **2026-12-31**) | 190★ / **2026-12-31** | Perl/Mojolicious | ❌ **NO como SaaS a cliente**. ✅ Sí como referencia de *check-in* con datos en tiempo real |
+| **RentTools.io** | [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io) | **MIT** (`master/LICENSE`, 1.065 B, **2026-12-31**) | **37★** / **2026-12-31** | Gestor de alquiler corto | ✅ **Sí, y es la única permisiva de las tres**: sincroniza Airbnb/Booking, automatiza limpieza y **extrae datos de pasaporte** — toca el plano de identidad, así que **revisar GDPR antes de tocarlo en EMEA** |
+
+✅ **Y re-medido hoy, sin cambiar la recomendación:** **Kamra PMS**
+([`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms)) sigue siendo **Apache-2.0** — `license.txt`,
+**11.358 B**, `sha12 cfc7749b96f6`, **byte-idéntico** a la lectura del 2026-12-10 y servido en `main`,
+`master` **y** `develop`, **leído el 2026-12-31**, **192★**. **Es el PMS permisivo más activo del vertical
+y el único de esta tabla que admite entregable white-label sin condiciones de red.**
+
+🔴 **Lo que NO cambia:** **QloApps** (OSL-3.0 core + **AFL-3.0 módulos** → la extensión propietaria va en
+un módulo), **Odoo** (**LGPL-3.0**, módulo propietario permitido — re-confirmado hoy: `master/LICENSE`,
+**43.529 B**, v4 → `LGPL-3.0`) y **TREK** (**AGPL-3.0**, prohibido para SaaS a cliente) siguen siendo la
+recomendación del vertical. **Ninguna fila de esta pasada las desplaza, y decirlo es parte del dato.**

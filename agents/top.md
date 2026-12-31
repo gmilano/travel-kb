@@ -10526,3 +10526,48 @@ Se publica como ausencia medida y **no** como fila de catálogo.
 **se re-sondeó a 15 grafías × 2 ramas y SE SOSTIENE: 30 de 30 dan `404`.** La grafía nueva
 `License` **no** la rescata. **La ausencia de la 150 era real; la de `Trip-Genie` no lo era.
 El mismo instrumento, ampliado, separa las dos — que es lo que un control debe hacer.**
+
+
+## Pasada 152 (2026-12-31) — 🥇 **La grafía número 16 es `license.txt`, minúscula Y con extensión, y la usa el PMS permisivo más activo del vertical**
+
+> **Ruido #92.** Toda concesión de esta sección fue **leída de los bytes el 2026-12-31** y lleva su
+> fecha en la celda (`152-P3`, convención nueva de esta pasada).
+
+**9 de los 10 supervivientes sin cuerpo cacheado quedan adjudicados** (`152-P4`, cota ≥ 7). La sonda de
+**15 grafías × 2 ramas** resolvió 8; el noveno lo resolvió **una grafía 16**.
+
+| Repo | Concesión **leída del fichero** | Fichero y tamaño | Fecha de lectura | Lo que decía esta KB |
+|---|---|---|---|---|
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** | **`license.txt`** (minúscula **y** `.txt`), 11.358 B, `sha12 cfc7749b96f6` | **2026-12-31** | `AGPL-3.0` · `Apache-2.0` — **y las dos tenían razón: ver abajo** |
+| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) | **GPL-2.0** | `LICENSE`, 18.092 B (`main` y `master`, idénticos) | **2026-12-31** | `GPL-2.0` / `Proprietary` |
+| [`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) | **MPL-2.0** | `LICENSE`, 16.725 B | **2026-12-31** | `GPL-3.0` / `MPL-2.0` |
+| [`gtfs-zone/gtfs-zone-feed-list`](https://github.com/gtfs-zone/gtfs-zone-feed-list) | **AGPL-3.0** | `LICENSE.txt`, 34.523 B | **2026-12-31** | `AGPL-3.0` / `CC-BY-4.0` |
+| [`itsleeds/UK2GTFS`](https://github.com/itsleeds/UK2GTFS) | **GPL-3.0** | `master/LICENSE`, 35.147 B | **2026-12-31** | `AGPL-3.0` / `GPL-3.0` |
+| [`jpatokal/openflights`](https://github.com/jpatokal/openflights) | **AGPL-3.0** | `master/LICENSE`, 34.523 B | **2026-12-31** | `AGPL-3.0` / `ODbL` — **el `ODbL` es del DATO, no del código** |
+| [`open-ndc/ndc-validator`](https://github.com/open-ndc/ndc-validator) | **GPL-2.0** | `master/LICENSE`, 18.047 B | **2026-12-31** | `GPL-2.0` / `GPL-3.0` |
+| [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | **AGPL-3.0** | `LICENSE.md`, 34.523 B | **2026-12-31** | `AGPL-3.0` / `Unlicense` |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **LGPL-3.0-or-later**, y el fichero **INCORPORA obra Apache-2.0** | `LICENSE`, 2.195 B — **byte-idéntico en `master` y en su rama por defecto `dev-2.x`** | **2026-12-31** | `Apache-2.0` · `LGPL` · `LGPL-3.0` — **las tres celdas se explican por ÁMBITO, no por contradicción** |
+
+🔴 **El décimo NO se adjudica y se dice por qué:** [`public-transport/transitous`](https://github.com/public-transport/transitous)
+da **0 de 30** porque su concesión no vive en la raíz, sino en el directorio `LICENSES/` y en cabeceras
+**SPDX** (`Patrón 297`, medido por la 142). **Es ausencia de FICHERO EN LA RAÍZ, no ausencia de concesión.**
+
+### Lo que `Kamra-PMS` enseña, y es la cota `152-P3`
+
+**No es una contradicción: es un RELICENCIAMIENTO documentado, con fecha en los dos lados.**
+
+| Celda | Familia | Fecha de lectura | ★ |
+|---|---|---|---|
+| `repos/trending.md:9502` | **`AGPL-3.0`** | **2026-11-21** | 109 |
+| `verticals/solutions.md:379` | **`Apache-2.0`** | **2026-11-23** | 113 |
+| `repos/foundations.md:2267` · `:2464` · `:2990` · `verticals/solutions.md:2569` | `Apache-2.0`, 11.358 B, `cfc7749b96f6` | 2026-12-02 · 12-03 · 12-10 | 121–133 |
+| **esta pasada** | **`Apache-2.0`**, 11.358 B, `cfc7749b96f6` — **byte-idéntico** | **2026-12-31** | **192** |
+
+🔑 **El censo lo cuenta como contradicción porque compara FAMILIAS sin comparar FECHAS.** Con las fechas
+puestas, la secuencia es limpia: **AGPL-3.0 el 21 de noviembre → Apache-2.0 el 23 → estable un mes y
+medio.** ⇒ `Patrón 341` confirmado con evidencia, y `Patrón 348`.
+
+🔴 **Y la medida que obliga a la convención:** de las **72 celdas** que el censo cuenta como
+contradictorias, **50 (69,4 %) no llevan NINGUNA fecha de lectura en su línea**. Para esas 50 la pregunta
+*«¿contradicción o relicenciamiento?»* **no se puede responder sin releer los bytes**. **Sólo 2 de los 15
+supervivientes son fechables por los dos lados** (`kamra-pms` y `gtfs-zone/gtfs-zone-feed-list`).

@@ -1,0 +1,11 @@
+ipeagit/flightsbr	{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}gh: Validation Failed (HTTP 422)
+wellpinho/mybrazil	wellpinho/mybrazil	0	2024-05-05T18:20:08Z	MIT
+cmdalbem/ciclomapa	cmdalbem/ciclomapa	91	2026-12-28T18:53:46Z	GPL-3.0
+dyegocosta/viagens	DyegoCosta/viagens	2	2017-02-13T14:39:56Z	MIT
+derf/travelynx	derf/travelynx	190	2026-12-31T11:06:27Z	AGPL-3.0
+Traewelling/Traewelling	Traewelling/traewelling	411	2026-12-30T16:06:39Z	AGPL-3.0
+schaerfo/dtakt-fahrplan	schaerfo/dtakt-fahrplan	9	2026-12-27T20:06:08Z	MIT
+beans69584/around-nippon	{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}gh: Validation Failed (HTTP 422)
+mkfsn/flyjapan	mkfsn/flyjapan	2	2019-12-28T09:52:18Z	null
+kalpeshsingh/lost-in-japan	kalpeshsingh/lost-in-japan	0	2023-06-10T00:28:43Z	MIT
+austinsonger/travel-log	austinsonger/Travel-Log	1	2016-09-12T15:37:25Z	MIT

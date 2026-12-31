@@ -19734,3 +19734,205 @@ ciudades** tienen canal de WhatsApp turístico oficial y **0 de 4 estados/provin
 entregable es un SaaS a cliente**; y **`mazvv/travelcrm` es GPL-3.0**, así que sirve como **modelo
 de dominio** y no como base de código. 🔴 **Y si se toca `backmarket-oss/dac7`, recuérdese que sus
 esquemas son `Etalab-2.0` y no Apache: la obligación de atribución viaja con el ESQUEMA.**
+
+
+> **Ruido #92.** Patrones 346–353 y recetas `P152-1..3`, medidos el **2026-12-31**.
+
+## Patrón 346 — Corregir un error no borra la fila que lo DOCUMENTA, y un censo que lee sus propias tablas de auditoría como dato no puede bajar nunca
+
+**Problema.** `152-P1` selló: *corregir `repos/foundations.md:9550` y que el censo baje de 16 a ≤ 15*. La
+celda se corrigió (`CC-BY-4.0` → **`CC-BY-3.0`**, leída de `master/LICENSE`, **19.467 B**, `sha12
+e6bc9e9c4747`, *«Attribution 3.0 Unported»*). **El censo se quedó en 16.**
+
+**La causa.** El `CC-BY-4.0` que quedaba estaba en `repos/foundations.md:10934`, **una fila que describe
+el error que se acababa de arreglar**, bajo la cabecera
+`| Repo | lo que dice esta KB | lo que dice v4 … | veredicto tras verificar |`. **`Patrón 340` dice que el
+papel es de la TABLA — y el clasificador de la 151 no reconoce la cabecera que la PROPIA 151 inventó.**
+
+**La regla.** Una KB que publica auditorías sobre sus propias celdas **tiene dos poblaciones en el mismo
+fichero**, y el clasificador que las separa es una **lista blanca de frases de cabecera**: cada pasada que
+inventa una cabecera nueva lo derrota. ⇒ **El bar de una corrección no puede ser un censo global; tiene
+que ser la CELDA, citada por fichero y línea.**
+
+🔑 **Cerrando el hueco (`compose/code/p152-fecha/censo152.py`) el censo da 15 y `gbfs` desaparece de la
+lista. La corrección era real; el instrumento sellado no podía verla.**
+
+## Patrón 347 — `license.txt` en minúscula Y con extensión es la grafía 16, y la usa el PMS más activo del vertical
+
+**Problema.** La sonda de **15 grafías × 2 ramas** de `Patrón 343` dio **0 de 30** para
+`Kamra-PMS/kamra-pms` — que parece una ausencia medida, y esta KB publica ausencias como dato.
+
+**La medición.** El fichero es **`license.txt`**: *minúscula* **y** *extensión*. La lista de 15 contiene
+`LICENSE.txt` (mayúscula + extensión), `license` (minúscula sin extensión) y `license.md` — **y no la
+combinación minúscula + `.txt`**. Sirve **200 en `main`, `master` y `develop`**, 11.358 B,
+`sha12 cfc7749b96f6` ⇒ **Apache-2.0**.
+
+🔴 **Y la lección estaba comprada:** `repos/foundations.md:457` ya decía *«anotó que Kamra PMS publica su
+texto AGPL en `license.txt` minúscula) **pero no la regla**»*. **Una pasada vio el caso y no subió la
+grafía a la lista.** ⇒ **Un caso anotado que no entra en el instrumento vuelve como ausencia falsa.**
+
+## Patrón 348 — Un `LICENSE` de 34 bytes puede ser un FICHERO DE PARÁMETROS, y la concesión vivir en `DESCRIPTION` (quinto canal)
+
+**Problema.** `ipea/flightsbr` sirve `LICENSE` con **200** en las dos ramas. v4 devuelve **`SIN_FAMILIA`**,
+que un lector interpreta como *«no concede nada»*.
+
+**La medición.** Los 34 bytes enteros son:
+
+```
+YEAR: 2022
+COPYRIGHT HOLDER: Ipea
+```
+
+**No hay concesión porque no hay texto de concesión: es el fichero de PARÁMETROS de la plantilla de
+licencia de GitHub.** La concesión real está en el `DESCRIPTION` del paquete R: **`License: MIT + file
+LICENSE`**. **La API de GitHub devuelve `NOASSERTION` por lo mismo.**
+
+**La regla.** Los canales de declaración conocidos de esta KB eran cuatro (fichero de concesión, cabecera
+**SPDX**, directorio `LICENSES/`, **badge de README**). **El quinto es el metadato del gestor de
+paquetes** — `DESCRIPTION` en R, y por extensión `pyproject.toml`, `package.json`, `Cargo.toml`.
+🔴 **Y la dirección del error aquí es RESTRICTIVA:** un repositorio **MIT** se publicaría como *sin
+concesión*, es decir, **el estudio descartaría un repositorio que sí puede usar.**
+
+## Patrón 349 — Una ventana de ±300 caracteres puede abarcar una SEGUNDA concesión y resolver la versión de la equivocada
+
+**Problema.** El `LICENSE` de `OpenTripPlanner/OpenTripPlanner` (**2.195 B**) dice *«GNU **Lesser** General
+Public License … either **version 3** … or (at your option) any later version»* ⇒ **`LGPL-3.0-or-later`**.
+**v4 devuelve `LGPL-2.1`.**
+
+**La causa.** El mismo fichero **incorpora obra Apache-2.0** (*«This program incorporates work covered by
+the following copyright and permission notice … Licensed under the Apache License, Version 2.0»*). La
+ventana de resolución de familia **cruza el límite entre las dos concesiones** y puede tomar el número de
+versión de la que no es.
+
+**La regla.** La ventana tiene que **cortarse en el límite de la frase de concesión siguiente**, no medirse
+en caracteres. ⇒ **Un fichero de concesión con obra incorporada es MULTI-ÁMBITO aunque conceda una sola
+cosa**, y las tres celdas que esta KB tenía para OTP (`Apache-2.0`, `LGPL`, `LGPL-3.0`) **se explican por
+ámbito y no por contradicción**.
+
+## Patrón 350 — Un `422` de `search/repositories` es INTERMITENTE, y un detector que valida por «no vacío» cuenta los errores de la API como éxitos
+
+**Dos defectos en el mismo canal, medidos el mismo día.**
+
+**(a) El detector.** `gh api --jq` imprime el **JSON de error por STDOUT**. Con
+`api=$(gh api … 2>/dev/null); if [ -n "$api" ]` **todo error 422 se cuenta como ÉXITO**: el primer barrido
+reportó **100 de 100 `INDEXADO`**, o sea *«el catálogo está perfecto»*. **Se valida por FORMA**
+(`grep -qE '^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$'`) y aparecen 5 no indexados en la misma población.
+🔑 **Es `89-D8` de `retail` con otro disfraz: un test de canal que cuenta sus propios errores como aciertos.**
+
+**(b) El `422` mismo.** Releído **3 veces espaciadas**: `repo:HTenkanen/transx2gtfs` y
+`repo:HemmaBo-se/hemmabo-mcp-server` **devuelven su propio slug** (el `422` era transitorio);
+`ipeaGIT/flightsbr`, `pydevcasts/travelai`, `beans69584/around-nippon`, `ApertureLabsLtd/RFIDler` e
+`IBM/cap` dan **`422` en 3 de 3** (estable). ⇒ **Una sola lectura de `422` no es evidencia de nada.**
+
+## Patrón 351 — Una población sellada por orden alfabético no puede contener el caso positivo conocido
+
+`152-P5` selló *«los primeros 100 slugs únicos de `repos/foundations.md`»*. Ordenados, van de
+`0chu0/Triply-travel-planner` a `JSOS-SA/jedco-smart-ops`: **la `p` de `pydevcasts/travelai` —el único
+slug que esta KB sabía muerto— queda fuera por construcción.** **Una muestra que excluye el caso conocido
+no es una muestra: es un tramo.** Se arregló metiendo los tres casos conocidos **en la misma corrida** como
+controles. ⇒ **Sellar la población con semilla aleatoria escrita, o declarar que es un tramo y no una muestra.**
+
+## Patrón 352 — `raw` sigue UNOS renombrados y no otros, así que dos canales no distinguen *movido* de *desaparecido*: hace falta buscar por NOMBRE
+
+`retail` publicó en su pasada 89 que *«`raw` sigue un renombrado y el índice de búsqueda no»*, y esta KB lo
+heredó como firma. **Medidos dos renombrados el mismo día, `raw` se comporta al revés en cada uno:**
+
+| Slug viejo | `repo:` ×3 | `raw main` | `raw master` | Nombre real hoy | Qué cambió | ¿`raw` lo sigue? |
+|---|---|---|---|---|---|---|
+| `ipeaGIT/flightsbr` | `422` ×3 | **200** | **200** | [`ipea/flightsbr`](https://github.com/ipea/flightsbr) (45★) | el **DUEÑO** | ✅ sí |
+| `Gribadan/RentTools` | `422` ×3 | 404 | 404 | [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io) (37★) | el **NOMBRE** | ❌ no |
+
+🔴 **Por eso `Gribadan/RentTools` se publicó como «🔴 DESAPARECIDO» en `repos/foundations.md:8884` cuando
+está vivo, es MIT y se empujó hoy — y `repos/foundations.md:1508` ya lo publicaba vivo con su nombre nuevo.**
+**El tercer canal lo resuelve en una llamada:** buscar `<nombre> in:name` en vez de `repo:<slug>` devuelve
+el slug nuevo en los dos casos. ⚠️ **`github.com/<slug>` por HTML da 403 desde este entorno (proxy), así
+que el renombrado no se puede arbitrar por ahí: se declara.**
+
+## Patrón 353 — Un bar que pide SEPARAR clases se cumple aunque las clases estén mal, igual que uno con clase residual se cumple por concentración
+
+`152-P5` pedía *«que el barrido separe las dos clases y nombre ≥ 1 de cada una»*. **Lo cumplió** —y **3 de
+sus 5 clasificaciones son falsas**: dos `422` transitorios leídos como *movido* y un renombrado real leído
+como *muerto*. **El bar no pedía acierto, pedía separación.** 🔑 **Es el mismo defecto de diseño que
+`89-P1` de `retail` (bar de concentración sobre una taxonomía con clase residual): la cota se cumple por
+la FORMA del resultado y no por su CONTENIDO.** ⇒ **Todo bar de clasificación lleva al lado un bar de
+VERIFICACIÓN de al menos N de las clases emitidas.**
+
+## Receta P152-1 — Adjudicar la concesión de un repositorio, con los cinco canales y en este orden
+
+```
+1. search/repositories -f q=repo:<slug>   -> LEER 3 VECES (Patron 350: el 422 es intermitente)
+                                          -> de aqui sale default_branch GRATIS (no adivinar main/master)
+2. raw <default_branch> + main + master x 16 GRAFIAS:
+     LICENSE LICENSE.md LICENSE.txt LICENCE LICENCE.md COPYING COPYING.txt
+     License License.md license license.md license.txt  <-- la 16 (Patron 347)
+     LICENSE-MIT MIT-LICENSE Licence NOTICE
+3. si 0 de todas -> NO declarar ausencia todavia. Mirar:
+     LICENSES/            (directorio REUSE: el CONJUNTO, no la concesion -- Patron 297)
+     cabeceras SPDX       (src/**: la concesion real de transitous)
+     DESCRIPTION / pyproject.toml / package.json   (quinto canal -- Patron 348)
+     badge del README     (cuarto canal)
+4. leer los BYTES con lector_v4_151.py y publicar: familia + fichero + tamano + sha12 + FECHA
+5. si sigue sin resolver -> buscar "<nombre> in:name": puede estar RENOMBRADO (Patron 352)
+```
+
+**Rendimiento medido en la 152:** paso 2 resolvió **8 de 10**; la grafía 16 del paso 2 resolvió **el
+noveno**; el paso 3 explica **el décimo** (`transitous`). **9 de 10, y el que falta no es una ausencia:
+es un fichero fuera de la raíz.**
+
+## Receta P152-2 — Decidir si un slug publicado está movido, muerto o es ruido del canal
+
+```
+            repo:<slug> leido 3 veces
+                      |
+        +-------------+--------------+
+        |                            |
+  resuelve alguna vez           422 las 3 veces
+  => RUIDO DEL CANAL                 |
+     (transx2gtfs,         +---------+---------+
+      hemmabo-mcp-server)  |                   |
+                      raw 200            raw 404 en TODAS
+                      (default_branch     las ramas
+                       + main + master)         |
+                           |                    |
+                    "<nombre> in:name"    "<nombre> in:name"
+                      |          |          |         |
+                 mismo slug   otro slug   algo      nada
+                      |          |          |         |
+                 SIRVE, NO    RENOMBRADO  RENOMBRADO  NO ESTA
+                 INDEXADO     (dueno)     (nombre)    (borrado/privado)
+                 [RFIDler,    [ipea/      [RentTools  [pydevcasts/travelai,
+                  IBM/cap]     flightsbr]  .io]        around-nippon]
+```
+
+🔴 **Nunca cerrar «DESAPARECIDO» sin el canal de nombre.** La 152 encontró **una celda publicada así sobre
+un repositorio MIT de 37★ empujado el mismo día**, y la prueba estaba **en el mismo fichero, 7.376 líneas
+más arriba**.
+
+## Receta P152-3 — Qué montar por región, con la licencia que de verdad te vas a encontrar
+
+```
+EMEA (DE/AT/CH)  -> Traewelling/traewelling (AGPL-3.0, 411*) | derf/travelynx (AGPL-3.0, 190*)
+                    schaerfo/dtakt-fahrplan (MIT, 9*)
+   USO: modelo de dominio de viaje terrestre y referencia de check-in en tiempo real.
+   NO: entregable SaaS -- AGPL-3.0 es copyleft de RED. El permisivo aqui es el MIT de 9*.
+   ADEMAS: EU AI Act en plena aplicacion + visibilidad del hotel independiente en respuestas de AI.
+
+LATAM (BR)       -> ipea/flightsbr (MIT, 45*, datos ANAC) | cmdalbem/ciclomapa (GPL-3.0, 91*)
+   USO: dato oficial de transporte + movilidad urbana. El comprador puede ser el MINISTERIO
+        (Peru 2026-04, Chile), no la cadena.
+   OJO: el dato de ciclomapa es OSM => ODbL atribuye y obliga sobre la base derivada.
+
+APAC             -> (vacio, medido: 3 slugs devueltos y 3 caen)
+   USO: integrar plataforma cerrada (Trip.com/TripGenie, Fliggy/flyai, Agoda). No hay base abierta.
+
+NORTH AMERICA    -> (vacio en codigo nuevo, medido)
+   USO: la capa de RESPONSABILIDAD DE LA COMPRA, que es el hueco real de la region:
+        HemmaBo-se/hemmabo-mcp-server (Apache-2.0) -> oferta FIRMADA (Ed25519, did:web),
+        verificable contra la clave publica del dominio del anfitrion.
+        + Kamra-PMS/kamra-pms (Apache-2.0, 192*) como PMS white-label sin condicion de red.
+```
+
+⚖️ **La licencia decide el entregable, y el perfil de licencia es REGIONAL:** EMEA publica el transporte
+público en **AGPL-3.0** porque lo paga el fondo público; LATAM publica **MIT/GPL-3.0** con dato de
+gobierno; NA y APAC no publican. **Antes de prometer un entregable white-label, mirar de qué región sale
+la pieza.**

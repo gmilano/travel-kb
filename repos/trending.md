@@ -13,6 +13,47 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 152: 🥇🥇 **`raw` sigue UNOS renombrados y otros no — medidos los dos el mismo día, con lo que la «firma de dos canales» heredada de `retail` no distingue *movido* de *desaparecido*: hace falta un TERCER canal, buscar por NOMBRE**
+
+> **Ruido #92.** Barrido sobre los **primeros 100 slugs** de `repos/foundations.md`, con los **3 casos
+> conocidos dentro de la misma corrida** como control.
+
+- **Resultado del barrido (100 de la población + 3 controles):** **95 `INDEXADO`**, **4 sirven pero no
+  están indexados**, **1 no resuelve**. Los tres controles clasificaron bien:
+  `pydevcasts/travelai` → `NO_ESTA` (**sostiene a la 151**), `ipeaGIT/flightsbr` → `MOVIDO`,
+  `beans69584/around-nippon` → `NO_ESTA`.
+- 🥇🥇 **DOS RENOMBRADOS MEDIDOS EL MISMO DÍA, Y `raw` SE COMPORTA AL REVÉS EN CADA UNO:**
+
+| Slug publicado | `repo:` ×3 | `raw main` | `raw master` | Nombre real hoy | ★ | ¿`raw` sigue el renombrado? |
+|---|---|---|---|---|---|---|
+| `ipeaGIT/flightsbr` | `422` `422` `422` | **200** | **200** | [`ipea/flightsbr`](https://github.com/ipea/flightsbr) (cambió el **DUEÑO**) | 45 | ✅ **sí** |
+| `Gribadan/RentTools` | `422` estable | 404 | 404 | [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io) (cambió el **NOMBRE**) | 37 | ❌ **no** |
+
+🔑 **`retail` publicó en su pasada 89 que *«`raw` sigue un renombrado; el índice de búsqueda no»* y esta KB
+lo heredó como firma.** Medido aquí: **`raw` siguió el cambio de DUEÑO y no siguió el cambio de NOMBRE.**
+**Una regla de dos canales con una excepción del 50 % no es una firma.** ⇒ `Patrón 352`.
+
+- ✅ **El tercer canal SÍ resuelve, y es el que la 150 ya había descubierto para otra cosa:** buscar el
+  **nombre** (`<nombre> in:name`) en vez del slug (`repo:<slug>`) **devuelve el slug nuevo** en los dos
+  renombrados. **La 150 aprendió que las consultas devuelven NOMBRES y no slugs; el mismo canal, al
+  revés, convierte un slug muerto en su nombre vivo.** ⇒ `Receta P152-2`.
+- 🔴 **Y el canal `github.com` NO está disponible desde este entorno para arbitrar:** `curl` contra
+  `https://github.com/<slug>` da **403 en los cuatro casos probados, incluido uno vivo y conocido**. Es
+  el proxy, no los repositorios. **Se deja declarado: el renombrado no se puede confirmar por HTML aquí.**
+
+### Los 4 que sirven pero no están indexados, nombrados
+
+| Slug | `repo:` releído ×3 | `raw` | Lectura |
+|---|---|---|---|
+| [`HTenkanen/transx2gtfs`](https://github.com/HTenkanen/transx2gtfs) | ✅ **resuelve al releer** | `master` 200 | **FALSO `MOVIDO`**. Vivo, **MIT**, 13★, push 2026-08-27. Convierte **TransXChange → GTFS**: es fundacional de verdad para el plano británico |
+| [`HemmaBo-se/hemmabo-mcp-server`](https://github.com/HemmaBo-se/hemmabo-mcp-server) | ✅ **resuelve al releer** | `main` 200 | **FALSO `MOVIDO`**. Vivo, **Apache-2.0**, 6★, push **hoy** |
+| [`ApertureLabsLtd/RFIDler`](https://github.com/ApertureLabsLtd/RFIDler) | `422` ×3 | `master` 200 | Sirve. El canal de nombre apunta a `AdamLaurie/RFIDler` (492★), **otro dueño**: **no resuelto**, se deja abierto |
+| [`IBM/cap`](https://github.com/IBM/cap) | `422` ×3 | `master` 200 | Sirve. El canal de nombre devuelve homónimos sin relación: **no resuelto** |
+
+**Dos de cuatro eran ruido del propio instrumento. Se publican los cuatro, con el nombre, para que la
+153 no vuelva a contarlos como hallazgos.**
+
+
 ## 2026-12-31 — pasada 151: 🥇🥇 **El papel de una celda es propiedad de su TABLA, no de su FILA — y por eso el censo llevaba tres pasadas contando las TABLAS DE AUDITORÍA de esta KB como si fueran sus datos**
 
 > **Ruido #91.** Censo medido sobre el commit `be088bb`, el 2026-12-31. **Cero red.**

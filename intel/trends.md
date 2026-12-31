@@ -30523,3 +30523,109 @@ su licencia**: `jesse-tzx/tongtu-china-travel` es MIT, y `dingtom336-gif/flyai-p
    permiso sobre `main`**. **Es permiso de escritura, no código.**
 9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEPTUAGÉSIMA NOVENA pasada.** El repositorio
    publica decenas de miles de filas bajo **ninguna concesión**. **Decisión del dueño.**
+
+
+## Añadido 2026-12-31 (pasada 152) — 🥇🥇🥇 **«91 % usa AI para planificar» y «menos del 2 % de las reservas vienen de AI» son la misma industria el mismo año, y la pieza que cierra la brecha ya tiene licencia Apache-2.0**
+
+> **Ruido #92.** Fuentes del **2026-12-31**. Las cifras de proveedor van marcadas **[sin verificar]**.
+
+### 14. La brecha planificar/reservar se ensancha en vez de cerrarse, y ahora tiene cuatro cifras
+
+La tendencia 1 de esta KB la abrió con **52 % planifica / 2 % reserva** (Phocuswright 2026). Esta pasada
+añade los dos extremos: **91 % de 11.000 viajeros encuestados por Klook usa AI para planificar**
+**[sin verificar]** y **Skift sitúa las reservas referidas por AI por debajo del 1–2 % del volumen** en los
+mayores operadores. 🔑 **Dos años de adopción masiva declarada no han movido la transacción.** No es un
+problema de modelo: es de **quién responde si la compra sale mal**. Phocuswright lo dice en la dirección
+útil: **la identidad digital será esencial** para riesgo, cumplimiento y personalización.
+
+### 15. La respuesta técnica a la brecha ya existe y es una OFERTA FIRMADA, no un agente mejor
+
+[`HemmaBo-se/hemmabo-mcp-server`](https://github.com/HemmaBo-se/hemmabo-mcp-server) (**Apache-2.0**,
+11.358 B leídos el **2026-12-31**, 6★, empujado hoy) implementa el **Vacation Rental Protocol**: el
+anfitrión publica en su propio dominio una **oferta de estancia firmada con Ed25519**
+(`/.well-known/vacation-rental.json`, JWKS, `did:web`) y el agente **verifica la firma contra la clave
+pública del dominio** antes de mandar al huésped a reservar directo. 🔑 **Invierte el problema: en vez de
+pedirle confianza al agente, le da al agente algo VERIFICABLE.** **Apache-2.0 = construible por el
+estudio.** Está en npm y en el MCP Registry. ⚠️ **6★: es un estándar naciente, no una adopción.**
+
+### 16. El perfil de licencia del vertical es REGIONAL, y eso decide si hay entregable
+
+Medido en esta pasada con el canal de geografía: **EMEA publica en AGPL-3.0** (transporte público
+financiado con fondo público: `Traewelling/traewelling` 411★, `derf/travelynx` 190★), **LATAM en MIT y
+GPL-3.0 y con dato oficial de gobierno** (`ipea/flightsbr`, datos ANAC; `cmdalbem/ciclomapa`), **NA no
+devolvió nada nuevo** y **APAC tampoco**. 🔑 **La licencia que te encuentras depende de quién paga el
+software en esa región.** Para un encargo: **AGPL-3.0 en EMEA significa modelo de dominio, no SaaS.**
+
+### 17. En LATAM el que despliega AI de turismo es el Estado
+
+**Perú** lanzó en **abril de 2026** un asistente conversacional en su plataforma oficial de turismo
+—presentado como el primero oficial de Sudamérica— y **Chile** opera app con asistente y geolocalización.
+🔑 **En NA y EMEA el desplegador es la cadena o el OTA; en LATAM aparece el ministerio.** Cambia el
+comprador, el ciclo de venta y el requisito de transparencia. **Y el récord de reservas brutas de 2025 en
+la región fue ~la mitad tipo de cambio y no volumen**: el valor temprano está en back-office y capa
+humana, no en *upsell*.
+
+### 18. APAC lidera en uso declarado y no existe en el canal de código abierto
+
+**64 % de viajeros APAC** usando AI (Booking.com) y **79 %/97 %** de profesionales (Expedia)
+**[sin verificar]**, con la única cifra de transacción agentic publicada en cualquier región
+(**TripGenie +~400 % interanual**, Trip.com) **[sin verificar]**. Y, medido hoy: **la consulta de
+geografía para Japón devolvió 3 slugs y los 3 caen** (uno no está, uno sin licencia desde 2019, uno es un
+diario personal). 🔑 **Un encargo APAC no se sirve con open source del vertical.**
+
+### 19. 🔴 La regulación de AI en viajes sólo es localizable en dos de cuatro regiones
+
+**EMEA** la tiene como variable dominante (**EU AI Act** en plena aplicación) y **NA** se mueve hacia un
+**marco federal único** (recomendaciones de marzo de 2026, lectura sectorial: facilita el despliegue).
+**APAC y LATAM: no se encontró regulación específica de AI en viajes.** Lo único regulatorio concreto en
+APAC es de **competencia** (**763 M USD** a Trip.com Group por antimonopolio, SAMR), que **no es ley de
+AI**. **Se publica el hueco con la consulta que lo dejó vacío.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 153
+
+1. 🥇🥇🥇 **ARREGLAR LA LISTA DE GRAFÍAS: `license.txt` ES LA 16.** Medido en `152-P4`/`152-D4`:
+   `Kamra-PMS/kamra-pms` dio **0 de 30** con las 15 de `Patrón 343` y su concesión está en
+   **`license.txt`** (minúscula **y** extensión), servida en `main`, `master` **y** `develop`. **Esta KB
+   ya lo tenía anotado como caso en `repos/foundations.md:457` y nunca lo subió a regla.**
+   *Bar: añadida la grafía 16 (y `licence.txt`), ¿cuántas de las ausencias publicadas por las pasadas
+   ≤ 152 se caen? ACIERTO si ≥ 1 ausencia publicada resulta falsa.* **RED acotada.**
+2. 🥇🥇🥇 **USAR `default_branch` DE LA API EN VEZ DE ADIVINAR `main`/`master`.** `search/repositories`
+   **lo devuelve gratis** y esta KB nunca lo ha usado: `OpenTripPlanner` → **`dev-2.x`**,
+   `Kamra-PMS` → **`develop`**, `transx2gtfs` y `RentTools.io` → **`master`**. 🔴 **Y ojo con la
+   inferencia:** en `152-D5` supuse que la rama explicaba la ausencia de Kamra **y era la grafía**;
+   para OTP el fichero es **byte-idéntico** en `master` y en `dev-2.x`. *Bar: de los 1.073 slugs
+   fundacionales, ¿cuántos tienen rama por defecto distinta de `main`/`master`? ACIERTO si se publica el
+   número y ≥ 1 celda de ausencia se cae por esa causa.*
+3. 🥇🥇 **RELEER TODO `422` TRES VECES ANTES DE CLASIFICAR** (`152-D3`, `Patrón 350`). Dos de los cinco
+   «hallazgos» de `152-P5` eran **`422` transitorios** (`transx2gtfs`, `hemmabo-mcp-server`). *Bar:
+   re-barrer los 100 con triple lectura, ¿cuántos de los 95 `INDEXADO` cambian y cuántos de los 5 se
+   caen? ACIERTO si la tasa de `422` transitorio queda medida con un número.*
+4. 🥇🥇 **BARRER LA FIRMA DE TRES CANALES SOBRE LOS 973 SLUGS FUNDACIONALES RESTANTES.** La 152 sólo
+   hizo **100 de 1.073**, y **la población sellada fue el PRIMER CENTENAR ALFABÉTICO**, que por
+   construcción **no podía contener `pydevcasts/travelai`** (`152-D7`). *Bar: muestra ALEATORIA de 150
+   con semilla escrita en el sobre, ¿cuántos renombrados y cuántos desaparecidos? ACIERTO si la muestra
+   es aleatoria, la semilla está sellada y los controles van dentro de la corrida.*
+5. 🥇🥇 **ARREGLAR `152-D6`: v4 RESUELVE LA VERSIÓN DESDE LA CONCESIÓN EQUIVOCADA.** El `LICENSE` de
+   `OpenTripPlanner` (2.195 B) dice *«Lesser General Public License … either version 3 … or (at your
+   option) any later version»* y **v4 devuelve `LGPL-2.1`**, porque la ventana de ±300 caracteres
+   **abarca una SEGUNDA concesión** (obra Apache-2.0 incorporada). *Bar: v4.1 devuelve
+   `LGPL-3.0-or-later` para OTP **sin regresión** en los 249 cuerpos cacheados. ACIERTO si 0 regresiones.*
+   **CERO RED.**
+6. 🥇 **FECHAR LAS 50 CELDAS SIN FECHA** (`152-P3`). De 72 celdas contradictorias, **50 (69,4 %) no
+   llevan fecha** y para esas la pregunta *contradicción vs relicenciamiento* es indecidible. *Bar:
+   ¿cuántas se pueden fechar releyendo los bytes? ACIERTO si ≥ 10 quedan fechadas.*
+7. ⬜ **CERRADAS POR MEDICIÓN EN LA 152:** la **nominación 1 de la 151** la cierra `152-P1`
+   **REFUTADA por instrumento** (la celda SÍ se corrigió y el censo no bajó porque la fila que
+   *documenta* el error vive en una tabla de auditoría que el clasificador de la 151 no reconoce ⇒
+   `152-D1`, `Patrón 346`); la **2** la cierra `152-P2` **ACIERTO** (11 slugs nuevos por geografía
+   contra 0 de las regionales); la **3** la cierra `152-P3` **ACIERTO** (`kamra-pms` fechado por los
+   dos lados); la **4** la cierra `152-P4` **ACIERTO** (9 de 10); la **5** la cierra `152-P5`
+   **ACIERTO EN LA LETRA y vacía en el fondo** ⇒ `Patrón 353`.
+8. 🔴 **`144-G1` SIGUE ABIERTO, NOVENA PASADA:** el reparto regional no se puede agregar porque la
+   región vive en el **frontmatter** y no en la **fila**. **Es un cambio de esquema del compilador.**
+9. 🔴 **EL BLOQUEO DE ROTACIÓN — DUODÉCIMA vez, re-medido:** `origin/main` de `gmilano/globant-kb` leía
+   **`"next": 6`** al abrir esta pasada y la rama de esta sesión es
+   **`claude/ecstatic-mccarthy-y4i875`**, **nombre nuevo otra vez**. Hace falta **rama fija o permiso
+   sobre `main`**. **Es permiso de escritura, no código.**
+10. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA pasada.** El repositorio publica decenas
+    de miles de filas bajo **ninguna concesión**. **Decisión del dueño.**

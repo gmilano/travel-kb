@@ -8881,7 +8881,7 @@ porque un 404 de rama inexistente es indistinguible de un 404 de fichero ausente
 | slug | lo que el corpus publica | lo medido esta pasada | veredicto |
 |---|---|---|---|
 | [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) (`verticals/solutions.md:35`) | **MIT** | **SIN FICHERO DE CONCESIÓN** en la raíz de `developMain` (listado íntegro: 12 entradas, ninguna de licencia) · API `license` = **`null`** · **22★** · último *push* **2024-03-11** = **33 meses** | 🔴 **MIT NO VERIFICABLE. Retírese la celda.** |
-| [`Gribadan/RentTools`](https://github.com/Gribadan/RentTools) (`verticals/solutions.md:589`) | **MIT** | **NO RESUELVE**: `ls-remote` pide credenciales, `raw` **404**, buscador **422** | 🔴 **DESAPARECIDO** (borrado o privado) |
+| [`Gribadan/RentTools`](https://github.com/Gribadan/RentTools) (`verticals/solutions.md:589`) | **MIT** | `raw` **404** en `main` y `master`, buscador **422 en 3 de 3 lecturas** | ⛔ ~~**DESAPARECIDO** (borrado o privado)~~ → ✅ **RENOMBRADO: es el nombre viejo de [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io)** — **MIT** leída de `master/LICENSE` (**1.065 B**), **37★**, empujado el **2026-12-31**. 🔑 **Esta misma KB ya lo publicaba vivo en `repos/foundations.md:1508` y muerto aquí, a la vez.** Resuelto por el TERCER canal (`RentTools in:name`), no por los dos de la firma — `152-P5`, `Patrón 352`, **leído el 2026-12-31** |
 
 🔑 **La firma distingue, y esa es la noticia metodológica:** `retail` pasada 89 estableció que
 **`raw` 200 + buscador 422 = RENOMBRADO**. Aquí es **`raw` 404 + buscador 422 = AUSENTE**.
@@ -9547,7 +9547,7 @@ filas nombradas y no narrativa:
 | Repositorio | Celdas | Familia LEÍDA del fichero |
 |---|---|---|
 | [`odoo/odoo`](https://github.com/odoo/odoo) | **8** | `LGPL-3.0` |
-| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | **7** | `CC-BY-4.0` ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | **7** | `CC-BY-3.0` (**leída de los bytes el 2026-12-31**: único fichero de concesión, `master/LICENSE`, 19.467 B, `sha12 e6bc9e9c4747`, *«Attribution 3.0 Unported»*; `main/LICENSE` da 404. Corrige `CC-BY-4.0` de la pasada ≤151 — `152-P1`) ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | **6** | `GPL-3.0` |
 | [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | **5** | `MIT` |
 | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | 4 | — |
@@ -11029,3 +11029,60 @@ da **`raw` 200 + `search` 422**, porque `raw` sigue el renombrado y el índice d
 **Aquí `raw` también da 404: el repositorio está BORRADO o es PRIVADO, no movido.** ⇒ `151-G2`:
 la firma de dos canales distingue *movido* de *desaparecido*, y esta KB tiene 1.012 slugs
 fundacionales sin barrer con ella.
+
+
+## Pasada 152 (2026-12-31) — 🥇🥇🥇 **Las 4 consultas regionales obligadas devolvieron 0 slugs por decimoquinta vez; 4 consultas con forma de GEOGRAFÍA, el mismo día y el mismo presupuesto, devolvieron 11 slugs nuevos para esta KB**
+
+> **Ruido #92.** Concesiones **leídas de los bytes el 2026-12-31**, con la fecha en cada celda.
+
+**`152-P2` ACIERTO.** El prompt de ingesta manda `AI {industria} {región} {año} adoption regulation players`.
+**«Players» son EMPRESAS y las empresas no tienen repositorio** (`Patrón 342`, nominación 2 de la 151,
+**novena pasada pidiéndolo**). Medido hoy, los dos canales por separado:
+
+| Canal | Consultas | Slugs de `github.com` devueltos | Nuevos para esta KB |
+|---|---|---|---|
+| **Regionales obligadas** (`adoption regulation players` × NA/EMEA/APAC/LATAM) | 4 | **0** | **0** — decimoquinta saturación consecutiva |
+| **Globales obligadas** (agents MIT · trending · ERP/CRM · trends) | 4 | ~14 | **0** — todas ya catalogadas (`apache/ofbiz`, `krayin/laravel-crm`, `hcengineering/platform`, `zero-to-mastery/travel-guide`, `opentraveldata`…) |
+| **Geografía** (`open source travel {país} github license` × BR/DE/JP/US) | 4 | 11 | **11** |
+
+🔑 **No es que el vertical esté agotado: es que cuatro de las ocho consultas preguntan por una categoría
+que no tiene repositorios.** La diferencia no es el tema, es el **sustantivo**: `players` → empresas,
+`github license` → ficheros de concesión.
+
+### Filas nuevas, con la concesión leída del fichero (5 de las 11 superan el piso; las otras 6 se declaran abajo)
+
+| Repo | Concesión **leída** | Fichero / tamaño | ★ | Último push | Región | Por qué entra |
+|---|---|---|---|---|---|---|
+| [`Traewelling/traewelling`](https://github.com/Traewelling/traewelling) | **AGPL-3.0** | `LICENSE`, 34.283 B | **411** | **2026-12-30** | **EMEA** (DE) | Servicio de *check-in* de transporte público **en producción real**, no un PoC. Modelo de dominio de viaje terrestre: trayecto, parada, estado en vivo. ⚠️ **AGPL-3.0 = copyleft de red: prohibido para un SaaS a cliente sin publicar el fuente** |
+| [`derf/travelynx`](https://github.com/derf/travelynx) | **AGPL-3.0** | **`COPYING`**, 33.934 B | **190** | **2026-12-31** | **EMEA** (DE) | *Journey logger* con datos en tiempo real de DE/CH/AT/LU. 🔴 **Su concesión está en `COPYING`, no en `LICENSE`** — la grafía que esta KB ya había pagado dos veces |
+| [`cmdalbem/ciclomapa`](https://github.com/cmdalbem/ciclomapa) | **GPL-3.0** | `master/LICENSE`, 32.422 B | **91** | **2026-12-28** | **LATAM** (BR) | Mapas de bici **interactivos de ciudades brasileñas** sobre OpenStreetMap. Plano de movilidad urbana del viajero. ⚖️ **El dato es OSM: la `ODbL` obliga a atribuir y a publicar la base derivada** |
+| [`ipea/flightsbr`](https://github.com/ipea/flightsbr) (publicado antes como `ipeaGIT/flightsbr`) | **MIT**, y **NO está en el `LICENSE`** | `DESCRIPTION` dice `License: MIT + file LICENSE`; el `LICENSE` son **34 B de PARÁMETROS** | **45** | 2026-11-20 | **LATAM** (BR) | **Datos de vuelos y aeropuertos de Brasil (ANAC)**, paquete R del **Ipea**, instituto federal brasileño. Fuente oficial de un mercado LATAM grande |
+| [`schaerfo/dtakt-fahrplan`](https://github.com/schaerfo/dtakt-fahrplan) | **MIT** | `LICENSE`, 1.070 B | 9 | **2026-12-27** | **EMEA** (DE) | Planificador del **Deutschlandtakt**. 9★ es poco: entra como **referencia de modelo horario**, no como base de plataforma |
+
+🔴 **Lectura para un encargo, y es lo contrario de lo que esta KB esperaba del canal nuevo:** **4 de las 5
+filas son copyleft (AGPL-3.0 ×2, GPL-3.0) o casi simbólicas**. El ecosistema alemán de transporte público
+publica **en AGPL-3.0**, y eso lo deja **fuera de un entregable SaaS a cliente** sin publicar el fuente.
+**El canal de geografía encuentra repositorios reales; no encuentra repositorios permisivos.**
+
+### Las 6 que NO entran, con el motivo (no se rellena con ellas)
+
+| Repo | Medido | Motivo del rechazo |
+|---|---|---|
+| [`wellpinho/mybrazil`](https://github.com/wellpinho/mybrazil) | MIT, **0★**, push **2024-05-05** | 0★ y 19 meses sin push |
+| [`DyegoCosta/viagens`](https://github.com/DyegoCosta/viagens) | MIT, 2★, push **2017-02-13** | 9 años sin push |
+| [`mkfsn/flyjapan`](https://github.com/mkfsn/flyjapan) | **sin concesión** en el campo de la API, 2★, push 2019 | Sin licencia y abandonado |
+| [`kalpeshsingh/lost-in-japan`](https://github.com/kalpeshsingh/lost-in-japan) | MIT, 0★, 2023 | **Es un diario de viaje personal**, no software de industria |
+| [`austinsonger/Travel-Log`](https://github.com/austinsonger/Travel-Log) | MIT, 1★, push **2016-09-12** | 10 años sin push |
+| [`beans69584/around-nippon`](https://github.com/beans69584/around-nippon) | **`422` ×3 + `raw` 404 ×2** | **No está**: borrado o privado |
+
+**Cinco filas reales de once candidatos. Se dice que son cinco.**
+
+### Y una corrección de celda, hecha en su línea y no por apéndice
+
+`repos/foundations.md:8884` publicaba [`Gribadan/RentTools`](https://github.com/Gribadan/RentTools) como
+**🔴 DESAPARECIDO (borrado o privado)**. **Está vivo con otro nombre:**
+[`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io), **MIT** (`master/LICENSE`, 1.065 B),
+**37★**, empujado el **2026-12-31** — gestor de alquiler corto que sincroniza calendarios de
+Airbnb/Booking **y extrae datos de pasaporte del huésped**, o sea el **plano de identidad** de esta KB.
+🔑 **`repos/foundations.md:1508` ya lo publicaba vivo.** **La KB sostenía «muerto» y «vivo» del mismo
+repositorio, en el mismo fichero, a 7.376 líneas de distancia.** La celda **se editó en su sitio**.
