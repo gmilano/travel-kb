@@ -6902,10 +6902,43 @@ refutarla sin volver a abrir `144-G1`.
 | Plataforma | Repo | Licencia (verificada de los bytes) | Stars | Stack | Caso de uso |
 |---|---|---|---|---|---|
 | GTFS Validator | [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | **Apache-2.0** (11.327 B, `4ca8bf86d222`, medido 2026-12-31) | **440** | Java 17, CLI + web + Docker | Validar un feed de horarios **antes** de que un agente lo lea |
-| Apache OFBiz | [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** (`trunk/LICENSE`, 13.759 B, re-leído en la 158) | **805** | Java, entidad/servicio | Back-office (pedido, catálogo, contabilidad) bajo una agencia o un operador |
+| Apache OFBiz | 🔴 `apache/ofbiz` **ARCHIVADO 2020-04-27** → usar [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (el espejo medía `trunk/LICENSE` 13.759 B en la 158; **el apéndice hay que releerlo en el repo vivo**, `160-G1`) | **1.194** (espejo: 805) | Java, entidad/servicio | Back-office (pedido, catálogo, contabilidad) bajo una agencia o un operador |
 
 🔴 **Y lo que un cliente preguntará primero, dicho sin adornos: no existe un PMS ni un ERP de viaje bajo
 licencia permisiva.** La capa que opera un hotel o una agencia está, en abierto, bajo **copyleft**
 (`Icaro` GPL-2.0, `ERPNext` GPL-3.0) o detrás de un proveedor que vende los módulos. **La vía
 practicable sigue siendo OFBiz como base permisiva general + la capa de viaje construida encima**, y eso
 es una decisión de producto, no un hallazgo de catálogo. **Se dice en vez de omitirse.**
+
+## 2026-12-31 — pasada 160: el párrafo de cierre de arriba nombraba un repositorio ARCHIVADO
+
+> **Serie de ruido #100.** Sobre sellado en `58d55ce` antes de la primera `WebSearch`.
+
+El párrafo inmediatamente anterior dice, de la voz de esta KB, que *«la vía practicable sigue siendo OFBiz
+como base permisiva general + la capa de viaje construida encima»*. **La vía sigue siendo correcta. El
+repositorio que nombraba, no.**
+
+[`apache/ofbiz`](https://github.com/apache/ofbiz) tiene **`archived: true`**, último push **2020-04-27** y
+una descripción que lo dice con todas las letras: *"Main development has moved to the ofbiz-frameworks
+repository."* El repo vivo es [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) —
+**Apache-2.0, 1.194★, push de hoy mismo (2026-12-31)**— con
+[`apache/ofbiz-plugins`](https://github.com/apache/ofbiz-plugins) (199★) para los componentes de negocio.
+
+🔑 **La recomendación de producto no cambia; cambia el slug al que apunta.** Y el motivo por el que el
+error sobrevivió es instructivo: **esta KB lee licencia, estrellas y `pushed_at`, y nunca había leído
+`archived`** — el campo más barato de la respuesta. ⇒ **`Patrón 388`.** 🔴 **Y no fue falta de información:
+`apache/ofbiz-framework` ya aparece 13 veces en los entregables. El dato vivo y la conclusión muerta
+convivían en el mismo repositorio.**
+
+⚠️ **Lo que esto NO resuelve (`160-G1`):** la concesión de `ofbiz` medía **13.759 B** = 11.357 canónicos
+**+ 2.402 B de apéndice de componentes** (con EPL-1.0 y MPL dentro). **Esa medición es del espejo y no se
+hereda**: hay que releer el apéndice en `ofbiz-framework` antes de prometerle a un cliente que el
+back-office entero es permisivo. **Heredar una medición entre dos slugs distintos es exactamente el error
+de las 23 celdas de la 159.**
+
+**Y lo que un cliente pregunta primero, otra vez sin adornos:** **sigue sin existir un PMS ni un ERP de
+viaje bajo licencia permisiva.** Lo que opera un hotel o una agencia está, en abierto, bajo **copyleft**
+(`Icaro` GPL-2.0, `ERPNext` GPL-3.0, `odoo/odoo` GPL-3.0) o detrás de un proveedor que vende los módulos
+(PHPTravels). **Quinta pasada que se mide y quinta con el mismo resultado.** La vía practicable es
+**`apache/ofbiz-framework` como base permisiva general + capa de viaje encima**, y eso es una decisión de
+producto, no un hallazgo de catálogo.

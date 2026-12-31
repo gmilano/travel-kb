@@ -6646,8 +6646,8 @@ direcciones: se lee el cuerpo, y punto.**
 
 **Para montar un agente sobre datos de transporte público europeos, el sustrato OBLIGATORIO por el
 `2017/1926` es inadoptable y el VOLUNTARIO es permisivo.** Si el encargo necesita capa agentic propietaria:
-**se entra por GTFS** —`motis-project/motis` MIT (1.032 B, `69539425723b`, 666★) y
-`MobilityData/gtfs-validator` Apache-2.0 (11.041 B, `6fd8d5f09ee1`)— **y se trata NeTEx como formato de
+**se entra por GTFS** —`motis-project/motis` MIT (1.032 B, `69539425723b`, **668★** el 2026-12-31) y
+`MobilityData/gtfs-validator` Apache-2.0 (**11.327 B**, `4ca8bf86d222`, medido 2026-12-31)— **y se trata NeTEx como formato de
 ENTRADA del cliente, nunca como base de código.** La traducción existe y está acotada:
 `entur/netex-gtfs-converter-java` **EUPL-1.2** (13.768 B, `09ac4fdb5ce9`) — **copyleft débil de fichero, que
 se puede usar como herramienta externa sin contaminar el producto, pero no como librería embebida sin
@@ -11046,3 +11046,65 @@ bytes propios, no su palabra.** Fichas frescas: otaip **50★/19f** (`pushed_at`
 gtfs-validator **440★/139f** (2026-12-29), gtfs **1.120★/236f** (2026-12-22), openstation-docs
 **40★/1f** (2026-11-30). ⚠️ **Tres de los cuatro recuentos de estrellas que la KB publicaba subieron en
 1 (439→440, 1.119→1.120, 39→40): la ficha envejece aunque el slug no cambie.**
+
+## 2026-12-31 — pasada 160: 🥇🥇🥇 **Las dos huellas más repetidas del catálogo son las dos distribuciones RÍO ARRIBA de Apache-2.0, y están a UN BYTE la una de la otra**
+
+> **Serie de ruido #100.** Sobre sellado en `58d55ce` **antes** de la primera `WebSearch` y de la primera
+> edición de celda. Auditoría de **cero red** sobre los ocho entregables + **dos lecturas de red** para
+> arbitrarla (`apache/.github` y `apache.org/licenses`, las dos **200**).
+
+La pasada 159 refutó 23 celdas y dejó escrito `Patrón 384` sobre esta premisa: *«cuatro ficheros
+Apache-2.0 independientes coincidiendo al byte **es la excepción**… la coincidencia era la anomalía, y se
+leyó como confirmación»*. **Medida sobre el catálogo entero, la premisa es falsa.**
+
+Agrupando **toda** celda con forma `(N B, \`hash\`)` de los ocho entregables por huella, y atribuyendo cada
+una al slug **que está en su propia fila** (lección `89-G2` de `retail`): **591 huellas distintas, 1.681
+pares (huella, repositorio), y 107 huellas atribuidas a más de un repositorio.** Las dos mayores:
+
+| Huella | Bytes | Repos en esta KB | Qué es **realmente**, leído hoy de la red |
+|---|---|---|---|
+| `c71d239df917` | **11.357** | **43** | el `LICENSE` de **`apache/.github`** — 200, 11.357 B, `sha256` = `c71d239df917` **exacto** |
+| `cfc7749b96f6` | **11.358** | **16** | **`apache.org/licenses/LICENSE-2.0.txt`** — 200, 11.358 B, idéntico al de `kubernetes/kubernetes` |
+| `4c0d170ba033` | **11.355** | 0 | `elastic/elasticsearch` — **una tercera talla canónica**, que esta KB no cataloga |
+| `6fd8d5f09ee1` | **11.041** | 5 | 🔴 **de nadie.** Cinco slugs la citan y **ninguna lectura la reproduce** |
+
+🔑 **Las dos huellas que más se repiten en este catálogo no son una anomalía: son el fichero de río
+arriba, sin tocar, y se diferencian en UN BYTE (un salto de línea final).** 59 de los repositorios
+catalogados embarcan una de las dos. ⇒ **`Patrón 387`.** La conclusión de `Patrón 384` —*«tamaño y hash
+anclan una re-verificación pero no identifican una familia»*— **se sostiene y sale reforzada**; lo que cae
+es su premisa. **Los cuatro repos que la 159 miró eran los que habían MODIFICADO el fichero** (sangría del
+título, relleno del apéndice), y de cuatro desviados se concluyó que coincidir era raro.
+
+### Qué significa ahora una huella compartida, por familia
+
+De las **107** huellas multi-repo: **41 MIT**, **22 Apache-2.0**, **10 GPL-3.0**, **7 AGPL-3.0**,
+**6 EUPL-1.2**, **4 CC-BY-4.0**, 2 MPL-2.0, 2 CC0-1.0, 1 Unlicense, 1 GPL-2.0, 1 CC-BY-3.0, y **10 sin
+familia nombrada en la fila**. 🔴 **Mi propia cota `160-P1(b)` selló que los cuerpos cortos
+(MIT/BSD/ISC) serían MAYORÍA: son 41 de 107, el 38,3 % — PLURALIDAD, no mayoría. REFUTADA la mitad (b),
+y se dice aquí porque la cifra que sellé era la que me convenía.**
+
+### Las fichas, releídas hoy por `search/repositories` (el canal que sí responde)
+
+| Repo | Licencia (API) | ★ hoy | push | Nota |
+|---|---|---|---|---|
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | Apache-2.0 | **50** | 2026-12-29 | sin cambio |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | Apache-2.0 | **440** | 2026-12-29 | **11.327 B / `4ca8bf86d222`** |
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | Apache-2.0 | **1.120** | 2026-12-22 | **11.328 B / `9ebd66b7d7dd`** |
+| [`motis-project/motis`](https://github.com/motis-project/motis) | MIT | **668** | **2026-12-31** | 666 → **668** |
+| [`traccar/traccar`](https://github.com/traccar/traccar) | Apache-2.0 | **8.510** | **2026-12-31** | `cfc7749b96f6`, la de `apache.org` |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | Apache-2.0 | **192** | **2026-12-31** | 🔴 la KB publica **113★**: **+79** |
+
+⚠️ **`Kamra-PMS/kamra-pms` pasó de 113★ a 192★** desde que esta KB lo censó. **La ficha envejece aunque el
+slug no cambie, y a este ritmo envejece rápido.**
+
+### Lo que el canal mandado devolvió: **nada nuevo, tercera pasada seguida**
+
+Las 4 consultas globales devolvieron 12 slugs de agente de viaje. **Los 12 ya estaban publicados**
+(`yealexchen/flyai` 8/8, `alibaba-flyai/flyai-skill` 8/8, `1sdv/TripStar` 8/8,
+`carlyrichmond/context-engineering-ai-agent` 8/8, `Azure-Samples/azure-ai-travel-agents` 8/8,
+`michaelpersonal/trip-optimizer` 8/8, `VirajMishra1/wander-agent` 7/8, `Trunks820/Yuntu` 7/8,
+`zero-to-mastery/travel-guide` 7/8, `pydevcasts/travelai` 6/8, `RajveerSingh-24/ai_travel_agent` 4/8,
+`luffy666code/meituan-travel-mcp` 2/8). **Control positivo `apache/ofbiz` 7/8; control negativo
+`qqzzyx/no-existe-160` 0/8.** 🔴 **Cláusula anti-padding aplicada: no se escribe NI UNA fila nueva.**
+`OpenHands`, `browser-use` y `langchain` volvieron a aparecer como «agentes de viaje» en los roundups
+globales y **no son de viaje**; ya están nombrados en esta KB y no ascienden a fila.

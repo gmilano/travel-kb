@@ -21074,3 +21074,154 @@ hace auditable la acusación.**
 este entorno** (14.ª pasada consecutiva). Todo lo regulatorio de arriba es **prensa sectorial**, y va a
 una propuesta **como contexto, nunca como requisito legal citado**. 🔑 **Un requisito legal en una
 propuesta se cita de la fuente primaria o no se cita.**
+
+## Patrón 387 — Una huella de licencia COMPARTIDA por muchos repositorios es el fichero de RÍO ARRIBA, no una lectura propagada; la anomalía es el repositorio que lo MODIFICÓ
+
+> **Serie de ruido #100.** Derivado de una medición de esta pasada: 591 huellas, 1.681 pares
+> (huella, repositorio), **107 huellas multi-repo**, y las dos mayores arbitradas **leyendo la red**.
+
+`Patrón 384` (pasada 159) concluyó, de cuatro repositorios, que *«cuatro ficheros Apache-2.0 independientes
+coincidiendo al byte es la excepción»*. **Con el catálogo entero delante, es al revés.**
+
+- `c71d239df917` / **11.357 B** = el `LICENSE` de **`apache/.github`**, verificado hoy (200, `sha256`
+  exacto). Lo embarcan **43** repositorios de este catálogo.
+- `cfc7749b96f6` / **11.358 B** = **`apache.org/licenses/LICENSE-2.0.txt`**, idéntico al de
+  `kubernetes/kubernetes`. Lo embarcan **16**. **Difiere del anterior en UN BYTE.**
+
+**Regla operativa, en dos líneas:**
+
+1. **Una huella con n alto es el fichero sin tocar.** No se audita: se **reconoce**, y se guarda la
+   constante con nombre (`11.357 = apache/.github`, `11.358 = apache.org`).
+2. **Lo que se audita es n = 1 con talla RARA.** Ahí vive el apéndice relleno (`Copyright 2024 DB InfraGO
+   AG`), el ámbito recortado (`MIT License (code only)`) y el módulo con licencia propia.
+
+🔑 **Y el corolario que invierte el reflejo heredado: coincidir es barato, DIFERIR es la señal.** Ordenar
+las huellas por n ascendente pone arriba exactamente las filas que hay que leer a mano.
+
+⚠️ **Pero `Patrón 384` acierta en lo esencial y esta pasada lo refuerza: el tamaño NO identifica una
+familia.** Apache-2.0 circula en **cuatro tallas canónicas medidas** — **11.355** (`elastic/elasticsearch`),
+**11.357** (`apache/.github`), **11.358** (`apache.org`), **13.575** (`tensorflow/tensorflow`). **Un número
+de bytes no distingue «Apache-2.0» de «Apache-2.0 + apéndice de componentes».**
+
+## Patrón 388 — `archived` es el QUINTO canal de declaración, el más barato, y el único que invalida una RECOMENDACIÓN entera
+
+Los cuatro canales que esta KB ya conocía: el **fichero de concesión**, la **insignia del README**, el campo
+**`license` de la API** y el **`LICENSE` por rama**. Falta el quinto, y **viene en la misma respuesta que la
+KB ya pedía**: **`archived`**.
+
+```
+gh api -X GET search/repositories -f q="repo:a/b repo:c/d ... (8 por consulta)" \
+  --jq '.items[] | [.full_name, (.archived|tostring), (.license.spdx_id//"null"),
+                    (.stargazers_count|tostring), ((.pushed_at//"null")[0:10])] | @tsv'
+```
+
+**Medido en esta pasada: 55 slugs, `archived: true` → 1.** Y ese 1 era
+[`apache/ofbiz`](https://github.com/apache/ofbiz) — **la única base permisiva que esta KB recomendaba**,
+congelada desde **2020-04-27**, con su propia descripción diciendo *"Main development has moved to the
+ofbiz-frameworks repository."*
+
+🔑 **Los otros cuatro canales corrigen una CELDA. Éste corrige una RECOMENDACIÓN**, que es el artefacto que
+llega al cliente. ⚠️ **Y el aviso que lo hace doloroso: el repo vivo (`apache/ofbiz-framework`) ya estaba
+citado 13 veces en los entregables.** **No falló el descubrimiento: falló que nadie releyó la conclusión.**
+**Un canal barato no sirve de nada si se corre sólo sobre filas nuevas: hay que correrlo sobre las
+RECOMENDACIONES.**
+
+## Patrón 389 — Un control de clase multibyte sin CONTEXTO POSTERIOR devuelve un acierto FALSO
+
+En locale **C**, `[oó]` es un conjunto de **bytes** `{o, 0xC3, 0xB3}` y casa **uno**; `ó` ocupa **dos**. Así
+que `Patr[oó]n` **no puede casar `Patrón`** — y sobre `compose/patterns.md` casa **0 de 359** rótulos.
+
+**Lo que hace falta recordar no es eso, es cómo se comprueba.** El control ingenuo
+`grep -cE 'caf[eé]' <<< 'café'` devuelve **1** y parece confirmar que la clase funciona. **Es falso: ha
+casado el primer byte de `é` y nada le exigía qué viene después.**
+
+| Comprobación | Resultado | Lectura |
+|---|---|---|
+| `grep -cE 'caf[eé]'` | **1** | 🔴 **acierto falso** — casa `caf`+`0xC3` |
+| `grep -cE 'caf[eé]$'` | **0** | ✅ la verdad: no puede casar |
+| `grep -cE 'caf.{1,2}$'` | 1 | ✅ la forma correcta en motor de bytes |
+| `python3 -c "re.search('caf[eé]$', s)"` | 1 | ✅ `re` sobre `str` opera en **codepoints** |
+
+**Reglas:** (1) **todo control de clase multibyte lleva ancla o contexto posterior obligatorio**; (2) en
+`grep`/`awk` se usa **`.{1,2}`**, no la clase; (3) **antes de llamar defectuoso a un `[eé]`, hay que mirar
+qué MOTOR lee la línea** — en Python 3 es correcto. 🔴 **Sin la regla (3) este mismo análisis iba a publicar
+«26 instrumentos defectuosos» cuando los 26 son `.py` y están BIEN.**
+
+## Receta P160-1 — Auditar las huellas de licencia de TODO un catálogo sin red, y que la clave sea la fila
+
+```bash
+# 1. PARES (huella, slug) con el slug que esta EN LA PROPIA FILA (leccion 89-G2).
+#    Nada de "el slug mas cercano": eso mezcla tablas.
+awk -f compose/code/p160-huellas/agrupa_huellas.awk \
+    agents/top.md agents/trending.md repos/foundations.md repos/trending.md \
+    verticals/solutions.md intel/market.md intel/trends.md compose/patterns.md \
+  | sort -u > pares.tsv
+
+# 2. FILTRAR por FORMA, y aplicar el filtro AL CAMPO, no al registro (160-D3):
+#    'owner/repo' y 'dir/file.ext' son LA MISMA FORMA (87-D1 / 89-D7).
+awk -F'\t' '$2 ~ /^(main|master|trunk|lib|src|docs|repos|agents|intel)\//{next}
+            $2 ~ /\.(md|txt|ts|js|json|py|sh)$/{next} {print}' pares.tsv > limpio.tsv
+
+# 3. ORDENAR POR n ASCENDENTE: arriba quedan las filas que hay que leer a mano.
+cut -f1,2 limpio.tsv | sort -u | cut -f1 | uniq -c | sort -n
+```
+
+**Dónde se enchufa:** antes de prometerle a un cliente que una pila es permisiva. **Qué entrega:** la lista
+corta de repositorios que **modificaron** su concesión —apéndice relleno, ámbito recortado, módulo
+comercial— que son los únicos que hay que leer a mano. **Coste: cero red.**
+⚠️ **El paso 2 es el que más duele si se salta**: aplicado al registro entero en vez de al campo, el tercer
+campo (siempre un `*.md`) hace casar **todas** las filas y **borra 1.681 de 1.681** imprimiendo la lista
+completa de slugs legítimos bajo el rótulo «descartados». **Parece un hallazgo.**
+
+## Receta P160-2 — Migrar la base permisiva de back-office de un espejo archivado al repositorio vivo
+
+```
+[ERP permisivo, VIVO]   apache/ofbiz-framework   Apache-2.0  1.194*  push 2026-12-31
+        + componentes    apache/ofbiz-plugins     Apache-2.0    199*
+        ↓   (NO usar apache/ofbiz: archived=true, push 2020-04-27)
+[Capa de viaje encima]   reserva, tarifa, disponibilidad  ← construida, no heredada
+        ↓
+[PMS si el encargo es hotelero]  Kamra-PMS/kamra-pms  Apache-2.0  192*  push 2026-12-31
+        ↓
+[Dato de transporte]    MobilityData/gtfs  Apache-2.0 1.120*   +  gtfs-validator  Apache-2.0 440*
+[Ruteo multimodal]      motis-project/motis  MIT  668*  push 2026-12-31
+[Telemetría de flota]   traccar/traccar  Apache-2.0  8.510*
+```
+
+**Pasos:** (1) sustituir toda referencia a `apache/ofbiz` por **`apache/ofbiz-framework`**; (2) **releer el
+apéndice de concesión en el repo vivo** —el espejo medía 13.759 B = 11.357 canónicos + **2.402 B** con
+**EPL-1.0 y MPL** dentro, y **esa medición NO se hereda entre slugs distintos** (`160-G1`); (3) validar el
+feed con `gtfs-validator` **antes** de que lo lea un agente; (4) si entra NeTEx, tratarlo como **formato de
+entrada del cliente** y convertir con `entur/netex-gtfs-converter-java` (**EUPL-1.2**, copyleft débil de
+fichero: herramienta externa sí, librería embebida sólo tras revisar el artículo 5).
+
+🔴 **Lo que esta receta NO puede prometer: sigue sin existir un PMS ni un ERP de VIAJE bajo licencia
+permisiva** (quinta pasada que se mide). `Icaro` es GPL-2.0, `ERPNext` GPL-3.0, `odoo/odoo` GPL-3.0,
+PHPTravels vende la licencia comercial al lado de su edición «open source». **La vía es base genérica
+permisiva + capa de viaje propia, y eso es una decisión de producto.**
+
+## Receta P160-3 — Hacer que un agente de viaje pase el marco de AGENTIC AI de IMDA, que es lo que un cliente de APAC va a pedir
+
+El *Model AI Governance Framework for Agentic AI* de **IMDA** (2026-05-20, act. 2026-06-05) pide tres cosas
+que se entregan con artefactos, no con prosa: **qué puede ACCEDER el agente, qué puede HACER, y A QUIÉN se
+reclama cuando falla.** Traducido a la pila de esta KB:
+
+| Lo que pide el marco | Artefacto que lo entrega |
+|---|---|
+| Declarar los accesos del agente | el manifiesto de herramientas del MCP (p. ej. `TelivityAI/otaip`, Apache-2.0, 50★): **una entrada por herramienta, con el alcance** |
+| Declarar qué puede hacer | separar **lectura** (`gtfs`, `motis`) de **escritura** (reserva, pago) en **dos servidores distintos**, de modo que el permiso sea estructural y no una promesa |
+| Responsabilidad cuando falla | **registro por decisión**: entrada, tarifa leída, tarifa ofrecida, versión del feed (`gtfs-validator` la fecha), y un identificador de reclamación |
+| Transparencia del chatbot (guía de 2026-07-20) | decir que es un agente **en el primer turno**, no en los términos |
+
+**Y el mismo registro sirve para North America**, donde el foco del supervisor es la **no discriminación**
+en precio y asiento: *«demostrar que el sistema no discrimina a clases protegidas»* se responde con la
+columna «tarifa leída / tarifa ofrecida / versión del feed», no con una explicación. 🔑 **Un registro por
+decisión satisface dos reguladores de dos regiones con el mismo artefacto, y hay que construirlo antes de
+que haga falta, porque no se puede reconstruir hacia atrás.**
+
+⚠️ **Lo que esta receta NO puede citar: ninguna fuente primaria de regulador fue alcanzable desde este
+entorno (15.ª pasada).** `imda.gov.sg` y `pdpc.gov.sg` dan **`403 connect_rejected`** por `curl` y
+**`ENOTFOUND`** por `WebFetch` — **política de red de esta sesión, no negativa del emisor**. Todo lo de
+arriba es **prensa jurídica** (Norton Rose Fulbright, Chambers, Allen & Gledhill, Rajah & Tann, IAPP) y va a
+una propuesta **como contexto, nunca como requisito legal citado**. 🔑 **Un requisito legal en una propuesta
+se cita de la fuente primaria o no se cita.**

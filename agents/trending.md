@@ -14,6 +14,45 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 160: 🥇🥇 **El primer marco regulatorio del mundo escrito para AGENTES, y es de APAC — la región que catorce pasadas dieron por muda**
+
+> **Serie de ruido #100.** Agentes y skills: **cero filas nuevas** esta pasada, y se explica por qué.
+> Sobre sellado en `58d55ce` antes de la primera `WebSearch`.
+
+**Las 4 consultas globales mandadas devolvieron 12 slugs de agente y los 12 ya estaban publicados**
+(mínimo 2/8, máximo 8/8; control negativo `qqzzyx/no-existe-160` → 0/8). **Tercera pasada consecutiva con
+el canal global a cero**, y segunda en que la cláusula anti-padding **no tiene nada que rechazar**: ni un
+repo fuera del vertical con licencia verificada se coló. 🔴 **No se escribe ninguna fila. Menos filas
+reales siempre es mejor que relleno.**
+
+### Lo que sí es nuevo, y no es un repositorio: **un marco escrito para agentes**
+
+Cambiando la consulta regional por el **nombre del ÓRGANO** —lo que la nominación 5 de la 159 pedía— APAC
+deja de estar muda:
+
+| Artefacto | Órgano | Fecha | Por qué importa a un agente de viaje |
+|---|---|---|---|
+| **Model AI Governance Framework for Agentic AI** | **IMDA** (Singapur) | **2026-05-20**, actualizado **2026-06-05** | el primer marco pensado para AGENTES, no para modelos: exige **decir qué puede acceder y hacer el agente y a quién reclamar si falla** |
+| Discussion paper on legal responsibility for AI agents | IMDA | 2026-05 | reparto de responsabilidad **cuando el agente actúa**, que es exactamente el hueco de «el agente planifica, el humano paga» |
+| Transparency Guidelines for Generative AI Chatbots | IMDA | **2026-07-20** | voluntarias; aplican al chatbot de reservas |
+| Advisory guidelines on personal data in generative AI | **PDPC** (Singapur) | 2026 | el dato del viajero dentro del modelo |
+
+🔑 **Para una KB cuyo vertical entero se está reconstruyendo sobre agentes, un marco de gobernanza DE
+AGENTES vale más que diez repos de 9 estrellas.** Son **voluntarios** y aun así funcionan como vara en
+compras y contratos. ⚠️ **Todo lo de arriba es FUENTE SECUNDARIA** (Norton Rose, Chambers, Allen &
+Gledhill, Rajah & Tann, IAPP): **`imda.gov.sg` y `pdpc.gov.sg` están los dos BLOQUEADOS por la política
+de red de esta sesión** (`403 connect_rejected` por `curl`, `ENOTFOUND` por `WebFetch`). **15.ª pasada
+consecutiva sin una sola fuente primaria de regulador alcanzable.**
+
+### Fichas de agente releídas hoy
+
+`VirajMishra1/wander-agent` **11★**, MIT, último push **2026-10-04** (dos meses y medio parado).
+`RajveerSingh-24/ai_travel_agent` **7★**, MIT, **2026-09-01**. `michaelpersonal/trip-optimizer` **36★**,
+**licencia `null` en la API** y push **2026-04-02**. 🔴 **`nirbar1985/ai-travel-agent`, con 814★ el mayor
+agente de viaje puro del catálogo, lleva sin push desde 2025-08-21 — 16 meses.** **La estrella no mide
+mantenimiento.**
+
+---
 ## 2026-12-31 — pasada 159: 🥇🥇🥇 **El agente de viaje que los roundups globales llaman «MIT» sigue sin conceder nada, y la skill que SÍ concede es otra — re-verificado de los bytes, no citado de la 158**
 
 > **Serie de ruido #99.** Agentes y skills verificados el **2026-12-31**: existencia y refs por

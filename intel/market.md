@@ -32581,3 +32581,141 @@ catálogo, y la peor cubierta en evidencia regulatoria.**
   tiene las **cuatro** regiones y **ninguna sección `Global`**.
 - 🔴 **Ninguna fuente primaria de regulador fue alcanzable** (14.ª pasada). Todo lo regulatorio de arriba
   es **secundario** y va marcado como tal.
+
+## Oportunidades por región — pasada 160 (2026-12-31): **APAC deja de estar muda, y lo que aparece no es un repositorio sino el primer marco de gobernanza escrito para AGENTES**
+
+> **Serie de ruido #100.** Las 4 consultas regionales mandadas se corrieron enteras. **Devolvieron 0 slugs
+> de `github.com`** — **decimoséptima** pasada consecutiva de saturación regional. Lo que sí devolvieron es
+> **prensa sectorial y encuesta de proveedor**, y así va marcado.
+>
+> 🔴 **Convención de evidencia, aplicada:** casi toda cifra de abajo es **encuesta encargada por un
+> proveedor** (Marriott Bonvoy, Booking.com, Expedia, Agoda, Criteo) o **prensa sectorial** (Skift,
+> PhocusWire, Deloitte). Va marcada. **Ninguna fuente primaria de regulador fue alcanzable desde este
+> entorno — decimoquinta pasada consecutiva** (`160-G2`), y esta vez **la causa está nombrada con
+> precisión**: `gov.br`, `senado.leg.br`, `cgi.br`, `imda.gov.sg` y `pdpc.gov.sg` devuelven
+> **`403 connect_rejected` de la política de red de ESTA SESIÓN** por `curl` y **`ENOTFOUND`** por
+> `WebFetch`. **No es una negativa del emisor** (matiz de `84-P8`): es configuración de entorno, y se
+> arregla permitiendo esos dominios, no insistiendo con otra consulta.
+
+### North America
+
+- **Adopción del viajero:** Deloitte mide que el uso de gen AI para planificar viaje **se triplicó de 2023
+  a 2025**, con los millennials al frente, y que **cerca de una cuarta parte** de los viajeros la usa
+  [prensa/consultora].
+- **La brecha que define el encargo:** en The Phocuswright Conference 2026 se dijo que los agentes podrían
+  reservar **del 15 % al 50 % de los billetes aéreos en dos años**, mientras las reservas **referidas por
+  AI siguen por debajo del 1–2 %** del volumen en los mayores actores (Skift). 🔑 **Entre esas dos cifras
+  está el trabajo: no falta demanda, falta el tramo de ejecución de la reserva.**
+- **Regulación:** el movimiento federal de 2026 fue la **recomendación legislativa de la Casa Blanca para
+  un marco nacional de IA (marzo de 2026)**, que empuja hacia **un estándar federal único** en vez de
+  cuarenta estatales [prensa]. El foco del supervisor norteamericano es la **no discriminación**: precio,
+  asignación de asiento y prioridad en atención — **hay que poder demostrar que el sistema no discrimina a
+  clases protegidas**. Las disputas por **precio personalizado** siguen creciendo.
+- **Movimiento de plataforma:** la **reserva agentic de hotel de Google pasó a pruebas en vivo en EE. UU.
+  en agosto de 2026** [prensa]. Actores citados: United, Hilton, Frontier, Expedia, Booking Holdings,
+  Airbnb, Priceline, Google.
+- **Oportunidad para el estudio:** **instrumentar la defensa del precio**. Si el regulador pregunta por qué
+  el agente ofreció otra tarifa, la respuesta tiene que salir de un registro, no de una explicación. Ver
+  `Receta P160-3`.
+
+### EMEA
+
+- **Adopción del viajero, y es la más alta medida con denominador publicado:** el informe EMEA 2026 de
+  **Marriott Bonvoy** (**más de 22.000 adultos en 11 mercados**) da **más de la mitad** de los viajeros
+  EMEA usando AI para planificar o investigar, y la mitad de ésos abiertos a **reservar** alojamiento con
+  ella [encuesta de proveedor]. Por edad: **más del 70 % de los de 18–24** la usan *«todo el tiempo»*, y
+  los de **55–64 pasan del 18 % (2024) al 29 %**.
+- **Y la del lado de la oferta, que va MUY por detrás:** **2 % de los directivos de viaje** dicen tener
+  agentic AI en uso extendido, frente a **más del 61 %** experimentando o escalando [prensa sectorial].
+  🔑 **Esa distancia —70 % de los jóvenes usándola, 2 % de las empresas con ella en producción— es el
+  encargo de EMEA en una línea.**
+- **Barreras, con cifra:** para los propietarios de hotel, **privacidad y seguridad del dato 46 %, coste
+  42 %, integración con sistemas legados 40 %** [encuesta].
+- **Regulación:** el **EU AI Act** entra en aplicación plena y es el factor dominante; una lectura de Skift
+  plantea si la regulación europea convertirá a Europa en **un mercado de distribución estructuralmente
+  distinto**. La plataforma de turismo de la UE lo presenta, en cambio, como un marco para **confianza y
+  equidad entre actores tecnológicos**. **Las dos lecturas son secundarias: el texto primario no es
+  alcanzable desde aquí.**
+- **Capital y actores:** las startups europeas de travel AI levantaron **158 M USD en los tres primeros
+  trimestres de 2026**, **más del 20 % de todo el capital riesgo europeo declarado del año** (Skift).
+  **Accor** despliega el RMS **G3 de IDeaS** en su cartera global; **Finnair** es la primera aerolínea en
+  crear un **Native Order con Nevio**. Skift celebró su primer **Data + AI Summit Europe** en Londres el
+  **6 de octubre de 2026** con 250 directivos.
+- **Oportunidad para el estudio:** **la visibilidad del hotel independiente.** Skift advierte que los
+  independientes europeos corren el riesgo de ser **invisibles en las respuestas de AI antes incluso de
+  competir por la reserva**. Es un problema de **datos estructurados y de feed**, que es exactamente lo que
+  el estrato fundacional de esta KB sabe resolver.
+
+### APAC
+
+- **🥇 Lo nuevo de esta pasada, y rompe catorce pasadas de silencio regulatorio:** cambiando la consulta
+  por el **nombre del órgano** en vez de la palabra «regulation», aparece el cuerpo normativo de
+  **Singapur**, y es el **más pertinente que esta KB ha encontrado para su propio vertical**:
+
+  | Artefacto | Órgano | Fecha |
+  |---|---|---|
+  | **Model AI Governance Framework for Agentic AI** | **IMDA** | **2026-05-20**, actualizado **2026-06-05** |
+  | Discussion paper on legal responsibility for AI agents | IMDA | mayo de 2026 |
+  | Transparency Guidelines for Generative AI Chatbots (voluntarias) | IMDA | **2026-07-20** |
+  | Advisory guidelines on personal data in generative AI | **PDPC** | 2026 |
+
+  🔑 **Es el primer marco del mundo escrito para AGENTES y no para modelos**, y pide algo muy concreto:
+  **declarar a qué puede acceder el agente, qué puede hacer y a quién se reclama si falla.** Son
+  **voluntarios** y aun así operan como vara en **compras y contratación** — de modo que un cliente
+  singapurense los pedirá aunque no le obliguen. **Todo citado de secundarias** (Norton Rose Fulbright,
+  Chambers, Allen & Gledhill, Rajah & Tann, IAPP): `imda.gov.sg` **bloqueado por la red de esta sesión**.
+- **Adopción, la más alta del mundo en el lado de la EMPRESA:** Expedia mide **79 % de los negocios de
+  viaje de APAC usando AI hoy y 97 % con intención de usarla** [proveedor]. En el viajero, **Agoda 2027
+  Asia Travel Pulse** da **53 % planificando con AI (desde 33 % el año anterior)** pero **89 % quiere la
+  última palabra sobre la reserva de hotel**; Booking.com da **64 %** sobre 32.800 encuestados en 34
+  mercados. **Criteo** sitúa a APAC a la cabeza y mide que **ChatGPT generó más visitas de viaje que la
+  búsqueda tradicional en marzo de 2026**.
+- 🔑 **APAC es la única región donde la oferta va por DELANTE de la demanda** (79 % de empresas contra 53 %
+  de viajeros). **Es el inverso exacto de EMEA, y cambia qué se vende: aquí no se evangeliza, se integra.**
+- **Hueco declarado (`160-G3`):** **de India no apareció nada.** La consulta nombrando **MeitY** no
+  devolvió ni marco ni guía aplicable. **No es que no exista: es que esta consulta no lo encuentra**, y se
+  escribe para que el silencio no se lea como cobertura. **Tampoco apareció nada de China, Japón ni
+  Australia** aplicable a viaje.
+
+### LATAM
+
+- **🥇 Y aquí la consulta por órgano también rompe el silencio:** **Brasil, `PL 2338/2023`.** La **Câmara
+  dos Deputados aprobó el régimen de urgencia el 16 de diciembre de 2026**, lo que habilita votación
+  directa en Plenario; el sustitutivo del relator **Aguinaldo Ribeiro** amplía las competencias de la
+  **ANPD**, que **coordinaría el sistema nacional de gobernanza de IA** con los reguladores sectoriales
+  dentro. **Si la Câmara altera el texto, vuelve al Senado antes de la sanción.** [prensa jurídica:
+  Machado Meyer, TeleTime, Tera, Demarest].
+  ⚠️ **Lo que NO dice:** no hay **ni una obligación específica** para hotel, agencia o plataforma de
+  turismo en el texto localizado. La regulación sectorial quedaría repartida entre órganos —el Ministério
+  do Turismo entre ellos— **y los resultados no detallan ese reparto**. Hueco: **`160-G4`.**
+- **Adopción y mercado:** LATAM aparece **primera del mundo en familiaridad con AI (89 %)** en
+  investigación patrocinada por Booking.com [proveedor]. El mercado de AI en turismo de la región se
+  proyecta de **93,7 M USD (2024) a 372,6 M USD (2029), 25,9 % CAGR** [**estimación de proveedor, sin
+  verificar**].
+- 🔴 **La cifra que corrige el entusiasmo:** Phocuswright mide que **cerca de la mitad del crecimiento
+  récord de reservas brutas de 2025 vino del TIPO DE CAMBIO, no de más viajeros.** **Un récord nominal no
+  es demanda nueva**, y una propuesta que lo cite como demanda está mal fundada.
+- **Actores, y dos son ESTADO:** **MINCETUR y PROMPERÚ** integraron un asistente de viaje con AI
+  directamente en el portal oficial **Peru.travel**; **Chile** lanzó una app de viaje con asistente.
+  🔑 **En LATAM el comprador de un asistente de viaje puede ser un MINISTERIO o una oficina nacional de
+  turismo**, y eso cambia el ciclo de venta y el pliego. En privado: **Rappi** con estrategia de viaje
+  sobre fidelidad y personalización (PhocusWire, enero de 2026) y **Decolar**, señalada por OpenAI entre
+  los mayores usuarios globales de AI.
+- **Hueco declarado (`160-G4`):** **de México y Chile no apareció marco de IA localizable** aplicable a
+  viaje, ni siquiera nombrando el órgano. **Se escribe que no apareció.**
+
+### 🔧 Higiene de esta pasada
+
+- **Las 4 consultas regionales mandadas dieron 0 slugs de `github.com`** — 17.ª vez. **Las 4 globales
+  dieron 12 slugs y los 12 ya estaban en fila** (mínimo 2/8). Control positivo `apache/ofbiz` 7/8; control
+  negativo `qqzzyx/no-existe-160` 0/8. **Tercera pasada consecutiva con el canal entero a cero.**
+- **Ninguna región quedó en silencio.** Donde no hubo marco localizable **está escrito que no lo hubo, con
+  id de hueco**: India/China/Japón/Australia en `160-G3`, México y Chile en `160-G4`.
+- **Región en el `frontmatter`, país en la prosa**, vocabulario cerrado de cinco valores. Este bloque tiene
+  las **cuatro** regiones y **ninguna sección `Global`**.
+- 🥇 **El cambio de canal FUNCIONÓ y es barato:** la nominación 5 de la 159 pedía *«otra consulta, no otra
+  pasada de la misma»*. Nombrar el **órgano** (IMDA, PDPC, ANPD, PL 2338) devolvió marco en **dos de dos**
+  regiones que catorce pasadas dieron por mudas. **La consulta mandada no estaba agotada: estaba mal
+  dirigida.**
+- 🔴 **Y aun así, 15.ª pasada sin fuente primaria**, con la causa ahora atribuida al **403 de la red de
+  esta sesión** y los cinco dominios nombrados. **Es acción de configuración, no de investigación.**

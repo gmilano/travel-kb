@@ -11578,3 +11578,48 @@ siendo rellenar**.
   viaje** — es un marco ERP general. **Cuarta pasada que se mide y cuarta que sale lo mismo.**
 - **`Travilo` y `TravelCRM` no publican licencia alcanzable** desde este entorno: viven en SourceForge y
   PyPI y la consulta no devolvió fichero de concesión. **No se publican como permisivos.**
+
+## 2026-12-31 — pasada 160: la base permisiva del vertical **estaba archivada**, y el catálogo ya tenía el repo vivo a trece menciones de distancia
+
+> **Serie de ruido #100.** Sobre sellado en `58d55ce`. Existencia, licencia, estrellas, `pushed_at` **y
+> por primera vez `archived`** por `search/repositories`, agrupando varios `repo:` en una sola consulta.
+
+**El estrato fundacional de travel no es AI** —es ruteo, dato geoespacial y documento— y su única base
+**permisiva de back-office** que esta KB recomendaba lleva **80 meses congelada**.
+
+| Repo | Licencia | Stars | Último push | `archived` | Veredicto |
+|------|----------|-------|-------------|-----------|-----------|
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | 805 | **2020-04-27** | 🔴 **true** | **NO USAR como base.** Espejo congelado; su descripción remite al repo vivo |
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** | **1.194** | **2026-12-31** | false | ✅ **la base real.** ERP permisivo genérico, vivo, con push de hoy |
+| [`apache/ofbiz-plugins`](https://github.com/apache/ofbiz-plugins) | **Apache-2.0** | 199 | 2026-12-29 | false | ✅ los componentes de negocio, por separado |
+
+🔑 **Lo que esto corrige no es un dato, es una recomendación**, y es la recomendación que esta KB da cuando
+un cliente pregunta *«¿sobre qué permisivo monto el back-office de una agencia?»*. La respuesta sigue
+siendo OFBiz; **el slug cambia**, y con él la talla de la concesión: la 158 midió `trunk/LICENSE` =
+**13.759 B** (= **11.357 canónicos + 2.402 B** de apéndice de componentes, EPL-1.0 y MPL incluidos). **Ese
+apéndice hay que volver a leerlo en `ofbiz-framework`: no se hereda la medición entre dos repos distintos,
+que es justo el error que la 159 destapó con las 23 celdas.** Hueco abierto: **`160-G1`.**
+
+### El barrido de `archived`, con su denominador
+
+**55 slugs** de las tablas vivas de `repos/foundations.md`, `verticals/solutions.md` y `agents/top.md`
+(los citados 6 veces o más). **`archived: true` → 1 de 55.** Los más rancios entre los vivos:
+
+| Repo | Licencia (API) | ★ | Último push | Meses parado |
+|---|---|---|---|---|
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | `null` | 22 | 2024-03-11 | **33** |
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | MIT | **814** | 2025-08-21 | **16** |
+| [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | MIT | 9 | 2025-11-06 | 13 |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | **NOASSERTION** | 17 | 2025-12-29 | 12 |
+
+⚠️ **`nirbar1985/ai-travel-agent` es, con 814★, el agente de viaje puro más grande del catálogo y lleva 16
+meses sin un commit.** **La estrella no mide mantenimiento**, y esta KB ordena por estrellas en cinco
+tablas. ⚠️ **`mgoberfield/GIFTs` devuelve `NOASSERTION`**: el campo `license` de la API **no es una
+licencia** (medido mal 2 de 11 veces en `retail`, siempre en dirección permisiva).
+
+### Lo que NO cambió, quinta pasada que se mide
+
+**No hay ERP ni CRM de viaje bajo MIT/Apache.** La consulta mandada de verticales se corrió entera y
+devolvió otra vez **marketing de proveedor** (PHPTravels, con edición «open source» y licencia comercial
+al lado) o **copyleft**: `Icaro` **GPL-2.0**, `ERPNext` **GPL-3.0**, `odoo/odoo` community **GPL-3.0**.
+**Quinta pasada consecutiva con el mismo resultado**, y ya no es un hallazgo: es una propiedad del mercado.

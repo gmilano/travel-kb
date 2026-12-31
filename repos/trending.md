@@ -13,6 +13,44 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 160: 🥇🥇🥇 **La única base permisiva que esta KB recomienda está ARCHIVADA desde 2020, y bastaba leer un campo que nunca se había leído**
+
+> **Serie de ruido #100.** Infraestructura y plataforma. Sobre sellado en `58d55ce` antes de la primera
+> `WebSearch`. Auditoría por `search/repositories` agrupando varios `repo:` en una consulta.
+
+`verticals/solutions.md` cierra diciendo, de su propia voz, que *«la vía practicable sigue siendo OFBiz
+como base permisiva general»* y que *«el único permisivo real del estrato sigue siendo `apache/ofbiz`»*.
+**Leído hoy:**
+
+| Repo | `archived` | Licencia | ★ | Último push | Descripción, literal |
+|---|---|---|---|---|---|
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | 🔴 **`true`** | Apache-2.0 | 805 | **2020-04-27** | *"Main development has moved to the ofbiz-frameworks repository."* |
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | `false` | Apache-2.0 | **1.194** | **2026-12-31** | el ERP vivo |
+| [`apache/ofbiz-plugins`](https://github.com/apache/ofbiz-plugins) | `false` | Apache-2.0 | 199 | 2026-12-29 | los componentes |
+
+🔑 **El repositorio que esta KB nombra como su única base permisiva lleva 80 meses sin un push y el propio
+repositorio lo dice en su descripción.** La rama `trunk` que la 158 resolvió con `--symref` **era la pista
+y se leyó como una peculiaridad de Apache**, no como lo que es: la rama de un espejo congelado.
+
+⇒ **`Patrón 388`: `archived` es un QUINTO CANAL DE DECLARACIÓN** —tras el fichero de concesión, la
+insignia del README, el campo `license` de la API y el `LICENSE` por rama— **y es el más barato de todos.**
+Barrido sobre **55 slugs** de las tablas vivas: **disparó exactamente UNA vez**, y fue en la fila más
+cargada de consecuencia del catálogo. **Un canal que acierta 1 de 55 y acierta en ÉSA no es ruido: es un
+detector.**
+
+⚠️ **Matiz que la medición obliga a dar:** `apache/ofbiz-framework` **ya aparece 13 veces** en
+`repos/foundations.md` y `verticals/solutions.md`. **La KB conocía el repo vivo y seguía recomendando el
+espejo en su párrafo de cierre** — no es ignorancia del dato, es una conclusión que nadie volvió a tocar.
+
+### Y las dos constantes de Apache-2.0, por fin identificadas
+
+`c71d239df917` / **11.357 B** es el `LICENSE` de **`apache/.github`** (200, `sha256` exacto) y lo embarcan
+**43** repositorios de este catálogo. `cfc7749b96f6` / **11.358 B** es
+**`apache.org/licenses/LICENSE-2.0.txt`**, lo embarcan **16**, y **difiere del anterior en UN BYTE**.
+`elastic/elasticsearch` trae una **tercera talla, 11.355 B**. ⇒ **El tamaño en bytes NO identifica
+Apache-2.0: hay al menos cuatro tallas canónicas en circulación (11.355 / 11.357 / 11.358 / 13.575).**
+
+---
 ## 2026-12-31 — pasada 159: 🥇🥇🥇 **Cuatro repos de infraestructura compartían una huella de licencia, y era el síntoma: releídos hoy dan cuatro hashes distintos y ninguno es el publicado**
 
 > **Serie de ruido #99.** Repos de infraestructura medidos el **2026-12-31**: rama resuelta con

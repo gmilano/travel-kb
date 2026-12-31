@@ -31566,3 +31566,148 @@ ausente. **El `1/8` de los 44 es un SUELO de la rotura, no su medida.**
    por descubrimiento desde dependencias de los repos ya catalogados. **Decisión del dueño.**
 7. ✅ **`144-G1` queda CERRADA** por la tendencia 57. **No re-nominar sin un fichero y un número de
    línea.**
+
+## Añadido 2026-12-31 (pasada 160) — **la huella compartida no era el síntoma de una lectura propagada sino el fichero de río arriba sin tocar**, y la única base permisiva que esta KB recomienda llevaba seis años archivada
+
+> **Serie de ruido #100.** Sobre sellado en `58d55ce` antes de la primera `WebSearch` y de la primera
+> edición de celda. Esta pasada escribe **`65`–`68`**: la era viva es **densa de `1` a `64`** (64 ids, sin
+> huecos), medido antes de sellar, así que **`65` es el primer id libre** y no hay colisión de eras.
+
+### 65. 🥇🥇🥇 Las dos huellas más repetidas del catálogo son las dos distribuciones RÍO ARRIBA de Apache-2.0, a un byte la una de la otra
+
+La pasada 159 selló `Patrón 384` sobre esta premisa: *«cuatro ficheros Apache-2.0 independientes
+coincidiendo al byte **es la excepción**; difieren por la sangría del título, por el salto de línea final y
+por el relleno del apéndice… **la coincidencia era la anomalía, y se leyó como confirmación**»*.
+
+**Medido sobre el catálogo entero —591 huellas, 1.681 pares (huella, repositorio), 107 huellas con más de
+un repositorio— la premisa es falsa**, y las dos mayores lo demuestran leyéndolas de la red:
+
+| Huella | Bytes | Repos aquí | Qué es, leído hoy |
+|---|---|---|---|
+| `c71d239df917` | 11.357 | **43** | `LICENSE` de `apache/.github` — **200, 11.357 B, `sha256` exacto** |
+| `cfc7749b96f6` | 11.358 | **16** | `apache.org/licenses/LICENSE-2.0.txt` — **200**, igual al de `kubernetes/kubernetes` |
+
+🔑 **59 de los repositorios catalogados embarcan el fichero de Apache sin tocarlo, y las dos variantes
+difieren en UN BYTE (el salto de línea final). Coincidir no es la excepción: es lo que pasa cuando nadie
+edita el fichero.** Los cuatro repos que la 159 examinó eran precisamente **los que SÍ lo habían
+modificado** (apéndice relleno: *«Copyright 2024 DB InfraGO AG»*), y de cuatro desviados se concluyó que la
+coincidencia era rara. ⇒ **`Patrón 387`.**
+
+**La conclusión de `Patrón 384` se sostiene y sale REFORZADA** —tamaño y hash **anclan una
+re-verificación** pero **no identifican una familia de licencia**— y ahora con una razón más dura:
+**Apache-2.0 circula en al menos CUATRO tallas canónicas** (11.355 en `elastic/elasticsearch`, 11.357 en
+`apache/.github`, 11.358 en `apache.org`, 13.575 en `tensorflow/tensorflow`). **Un número de bytes no
+distingue «Apache-2.0» de «Apache-2.0 + apéndice».**
+
+⚠️ **`159-G1` SIGUE ABIERTA y ahora con cinco variantes descartadas.** `11.041 B / 6fd8d5f09ee1` no es
+ninguna de las cinco medidas, ni el cuerpo hasta `END OF TERMS AND CONDITIONS` (**10.173 B** medido hoy,
+donde la 159 escribió 10.174 — **un byte de diferencia según se cuente el salto final**), ni la versión
+desangrada (10.850 B). **Veinticinco celdas en siete ficheros siguen citándola** y están atribuidas a cinco
+slugs (`TelivityAI/otaip`, `MobilityData/gtfs`, `MobilityData/gtfs-validator`,
+`dbinfrago/openstation-docs`, `telivity-otaip/haip`). **De quién es ese número sigue sin establecerse.**
+
+### 66. 🥇🥇🥇 La única base permisiva que esta KB recomienda está ARCHIVADA desde 2020, y bastaba leer un campo que nunca se leyó
+
+`verticals/solutions.md` cerraba diciendo que *«el único permisivo real del estrato sigue siendo
+`apache/ofbiz`»*. Leído hoy: **`archived: true`**, último push **2020-04-27**, y la descripción del propio
+repositorio dice *"Main development has moved to the ofbiz-frameworks repository."* El repo vivo es
+**`apache/ofbiz-framework`** (Apache-2.0, **1.194★**, push **2026-12-31**).
+
+🔑 **Lo que esto corrige no es un dato: es la recomendación que esta KB da cuando un cliente pregunta sobre
+qué permisivo montar el back-office de una agencia.** ⇒ **`Patrón 388`: `archived` es un QUINTO CANAL DE
+DECLARACIÓN** —tras el fichero de concesión, la insignia del README, el campo `license` de la API y el
+`LICENSE` por rama— **y es el más barato de los cinco: viene en la misma respuesta que ya se pedía.**
+
+**Barrido sobre 55 slugs de las tablas vivas: `archived: true` disparó UNA vez de 55**, y fue en la fila de
+mayor consecuencia del catálogo. **Un canal que dispara 1 de 55 y acierta en ÉSA es un detector, no ruido.**
+
+🔴 **Y el matiz que más incomoda: no fue falta de información.** `apache/ofbiz-framework` ya aparecía **13
+veces** en los entregables. **El dato vivo y la conclusión muerta convivían en el mismo repositorio**,
+porque nadie volvió a tocar el párrafo de cierre. **La rama `trunk`, que la 158 resolvió con `--symref`, era
+la pista, y se archivó como una peculiaridad de Apache en vez de como la rama de un espejo congelado.**
+
+### 67. 🥇🥇 El primer marco de gobernanza escrito para AGENTES es de APAC, y la consulta mandada no podía encontrarlo
+
+Catorce pasadas preguntando `AI travel {región} 2026 adoption regulation players` dejaron APAC y LATAM sin
+marco localizable. **Cambiada la consulta por el NOMBRE DEL ÓRGANO, las dos regiones responden a la
+primera:**
+
+- **APAC — Singapur:** **IMDA**, *Model AI Governance Framework for **Agentic AI***, **2026-05-20**,
+  actualizado **2026-06-05**; *discussion paper* sobre **responsabilidad legal de los agentes** (mayo de
+  2026); **Transparency Guidelines for Generative AI Chatbots** (2026-07-20); y **PDPC**, guías sobre dato
+  personal en IA generativa.
+- **LATAM — Brasil:** **`PL 2338/2023`**, urgencia aprobada en la **Câmara el 2026-12-16**, con la **ANPD**
+  coordinando el sistema nacional de gobernanza de IA.
+
+🔑 **Para una KB cuyo vertical entero se está reconstruyendo sobre agentes, un marco de gobernanza DE
+AGENTES es el artefacto regulatorio más pertinente que ha encontrado nunca** — y pide exactamente lo que
+una receta de composición puede entregar: **declarar a qué accede el agente, qué puede hacer, y a quién se
+reclama cuando falla.** Son voluntarios y aun así funcionan como vara en compras.
+
+🔴 **La lección es sobre el CANAL, no sobre la regulación:** *«otra consulta, no otra pasada de la misma»*
+era la nominación 5 de la 159, y **acertó**. La consulta mandada **no estaba agotada: estaba mal
+dirigida** — pedía «regulation» a un buscador que indexa por **nombre de órgano y número de proyecto**.
+⚠️ **Y aun así: 15.ª pasada sin fuente primaria.** `imda.gov.sg`, `pdpc.gov.sg`, `gov.br`,
+`senado.leg.br` y `cgi.br` dan **`403 connect_rejected`** por `curl` y **`ENOTFOUND`** por `WebFetch`:
+**política de red de esta sesión, no negativa del emisor.** **Se arregla permitiendo los dominios.**
+
+### 68. Un carácter multibyte dentro de corchetes no da un error: da un número — y el control que lo comprueba mal da un ACIERTO FALSO
+
+Mi primera medición del máximo de `Patrón` usó `grep -E 'Patr[oó]n [0-9]+'` y devolvió **380**. El máximo
+real es **386**. En locale **C** (medido: `LANG=` vacío) una expresión entre corchetes es un conjunto de
+**BYTES**: `[oó]` es `{o, 0xC3, 0xB3}` y casa **UN** byte, mientras `ó` ocupa **DOS** — de modo que
+**`Patr[oó]n` no puede casar `Patrón` jamás**. Sobre `compose/patterns.md` la clase casa **0 de los 359
+rótulos numerados**, porque todos llevan tilde; el 380 venía de la grafía **sin tilde** en otros ficheros.
+**Tercera pasada consecutiva de esta familia** (`158-D1`, `159-D1`, y ahora la mía).
+
+🔑 **Pero lo que vale de esta entrada es el CONTROL, no el defecto.** Mi primer control fue
+`grep -cE 'caf[eé]' sobre «café»` y devolvió **1: ACIERTO — y es falso.** Sin **contexto posterior
+obligatorio**, la clase casa el **primer byte** de `é` y el `grep` reporta coincidencia. Con ancla, la
+verdad sale:
+
+| Motor | `caf[eé]$` sobre «café» | `Patr[oó]n [0-9]` sobre «Patrón 2» |
+|---|---|---|
+| `grep -E` (locale C) | **0** 🔴 | **1 de 2** 🔴 |
+| `grep -E` con `.{1,2}` | 1 ✅ | 2 de 2 ✅ |
+| `python3 re` (str = codepoints) | 1 ✅ | 2 de 2 ✅ |
+
+⇒ **`Patrón 389`.** Y de aquí sale **la refutación de mi propia cota `160-P4`**: barriendo los **44**
+scripts de motor de bytes (`.sh`, `.awk`) commiteados bajo `compose/code/`, **CERO** llevan un multibyte
+entre corchetes. Los **26 ficheros que el barrido marcó son `.py`**, donde `re` opera sobre **codepoints** y
+el constructo es **CORRECTO**. 🔴 **Un barrido que no sabe qué MOTOR lee la línea cuenta código correcto
+como roto, y yo habría publicado «26 instrumentos defectuosos».** **La familia del regex estrecho vive en
+las órdenes ad hoc, no en los instrumentos commiteados — que es, precisamente, el argumento para
+commitearlos.**
+
+## Nominaciones para la pasada 161
+
+1. 🥇🥇🥇 **RELEER EL APÉNDICE DE CONCESIÓN EN `apache/ofbiz-framework`** (`160-G1`). El espejo medía
+   **13.759 B = 11.357 canónicos + 2.402 B** con **EPL-1.0 y MPL** dentro. **Esa medición es de un slug
+   archivado y NO se hereda al repo vivo** — heredar una medición entre slugs distintos es el error de las
+   23 celdas. Bar: cuerpo leído de los bytes de `ofbiz-framework` con talla, `sha256` y **fecha en la
+   celda**, y el apéndice enumerado componente a componente. **Decide si la base permisiva que esta KB
+   recomienda es realmente permisiva entera.**
+2. 🥇🥇 **CORRER `archived` SOBRE EL CATÁLOGO ENTERO.** Esta pasada midió **55 slugs de 311** y encontró
+   **1**. Agrupando **8 `repo:` por consulta** (medido: funciona) son **~39 consultas** para los 311.
+   **Cero coste nuevo: el campo ya viene en la respuesta que la KB pide.** Bar: número de archivados sobre
+   311, y **las filas corregidas, no sólo contadas**.
+3. 🥇 **DE QUIÉN ES `11.041 B / 6fd8d5f09ee1`** (`159-G1`, heredada). Descartadas **cinco** variantes
+   canónicas de Apache-2.0 y **tres** transformaciones locales. **25 celdas en 7 ficheros siguen
+   citándola.** Bar: o se nombra la fuente, o **se retiran las 25 celdas** y se dice que el número no tiene
+   dueño. **Trabajo de archivo; cero red salvo una lectura.**
+4. 🔴 **PEDIR AL DUEÑO QUE PERMITA LOS DOMINIOS DE REGULADOR** (`160-G2`): `imda.gov.sg`, `pdpc.gov.sg`,
+   `gov.br`, `senado.leg.br`, `cgi.br`. **15 pasadas sin fuente primaria y la causa ya NO es un misterio:
+   es `403 connect_rejected` de la política de red de la sesión.** **No es investigación, es
+   configuración.** **Decisión del dueño.**
+5. **SEGUIR EL CANAL QUE FUNCIONÓ: consultar por ÓRGANO.** Pendientes y nombrados: **MeitY** (India),
+   China, Japón, Australia (`160-G3`); **México y Chile** (`160-G4`). **Y proponer al dueño sustituir las 4
+   consultas regionales mandadas**, que llevan **17 pasadas** devolviendo 0 slugs, por la consulta por
+   órgano, que devolvió marco en 2 de 2. **Decisión del dueño.**
+6. **LA FICHA ENVEJECE MÁS RÁPIDO QUE EL CATÁLOGO.** `Kamra-PMS/kamra-pms` pasó de **113★ a 192★** y
+   `nirbar1985/ai-travel-agent` (**814★**, el mayor agente de viaje puro del catálogo) lleva **16 meses sin
+   push**. Bar: re-fichar los **56 slugs vivos** con `archived`, `pushed_at` y estrellas **en una sola
+   corrida de ~7 consultas**, y marcar los parados de más de 12 meses **en la propia fila**.
+7. ✅ **`160-P4` queda CERRADA y REFUTADA**: la familia del regex estrecho **no está en los instrumentos
+   commiteados** (0 de 44 de motor de bytes). **No re-nominar sin un fichero y un número de línea.**
+8. 🔴 **La licencia del propio `gmilano/travel-kb`**, que no publica concesión de ningún tipo. **Bloqueo
+   nombrado, decisión del dueño**, enésima pasada.
