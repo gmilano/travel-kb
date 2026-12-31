@@ -1,0 +1,286 @@
+{
+ "total_count_REDERIVADO": 326,
+ "n_clasificados": 30,
+ "heredado_de_146": 248,
+ "filas": [
+  {
+   "slug": "caiofelipe04/Roteiro-de-Viagem",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": "MIT",
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "C12V/roteiro-viagem",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": "MIT",
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "ticiacruzcosta/planejador-viagem",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "oBernardoReis/buenos-aires",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "creativestudiodream-lucas/missao-sudeste-2027",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "LuizFelipe505/roteiro-nara",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "marianejfab/roteiro-viagem",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "durthvader/japao-2027",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "DiegoMatheusS/Roteiro-de-Viagem",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "matheusftorres/europa-2026",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "ProjetoIntegrador-4Semestre/ViaJa",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "marcosdelmonego-cmd/roteiro-viagem-2026-2027",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "dougedss/viajei",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "davigaborim/claude-skills-ptbr",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": "MIT",
+   "dominio_estricto": false,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": "coleccion de skills de Claude Code; una de las tres es 'roteiro de viagem' => capacidad de travel DENTRO de un repo de herramientas, no repo de travel"
+  },
+  {
+   "slug": "nalaurapozz/minha-viagem",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "phTononFerreira/espanha-eclipse-2027",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "Geovane-Maia/roteiro-europa-2027",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "phsbortoli-code/Turquia",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "rparestevesesteves-wq/roteiro-inteligente",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "luizeduardodc-adv/paris-londres-lisboa-2027",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "aquelesartori/guatemala-2026",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "henryymatsumoto-beep/viagem-nordeste-2027",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "danielfrantz12/Thai",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "fernanddes2/roteiro-viagens",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "GotWill/roteiro-guaruja",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "PedroZef/agente-financeiro-com-MCP",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": false,
+   "dominio_inclusivo": false,
+   "motivo_exclusion": "chat de inteligencia financiera; ninguna capacidad de travel => COLISION real de la aguja"
+  },
+  {
+   "slug": "Perrenoudd/guia-viagem",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "Lancellot/vou-ali-react-ts-tailwind",
+   "estrellas": 2,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "nattanlima/viagem-dubai-vietnam-2027",
+   "estrellas": 0,
+   "rama": "master",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  },
+  {
+   "slug": "OsvaldoNeto10/roteiro-pro",
+   "estrellas": 0,
+   "rama": "main",
+   "licencia_API": null,
+   "dominio_estricto": true,
+   "dominio_inclusivo": true,
+   "motivo_exclusion": null
+  }
+ ],
+ "ESTRICTA_en_dominio": 28,
+ "INCLUSIVA_en_dominio": 29,
+ "techo_estrellas": 2,
+ "n_con_0_estrellas": 29,
+ "n_licencia_declarada_API": 3,
+ "ramas": {
+  "main": 29,
+  "master": 1
+ }
+}
