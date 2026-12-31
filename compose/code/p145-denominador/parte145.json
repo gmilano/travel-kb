@@ -1,0 +1,74 @@
+{
+ "partidas": [
+  "repos/foundations.md:797",
+  "verticals/solutions.md:5484",
+  "verticals/solutions.md:3372",
+  "verticals/solutions.md:3318"
+ ],
+ "no_partidas": [
+  {
+   "f": "agents/top.md",
+   "i": 8090,
+   "motivo": "el segundo slug es una REFERENCIA CRUZADA («No confundir con alibaba-flyai/flyai-skill»), no un componente del par. `Receta P144-1` prescribio partir cinco filas y esta no es un par."
+  }
+ ],
+ "controles": [
+  {
+   "ref": "repos/foundations.md:797",
+   "pipes_separador": 4,
+   "pipes_fila_vieja": 4,
+   "pipes_filas_nuevas": [
+    4,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "lineas_antes": 10544,
+   "lineas_despues": 10545,
+   "ganadas": 1,
+   "esperadas": 1,
+   "ok": true
+  },
+  {
+   "ref": "verticals/solutions.md:5484",
+   "pipes_separador": 4,
+   "pipes_fila_vieja": 4,
+   "pipes_filas_nuevas": [
+    4,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "ref": "verticals/solutions.md:3372",
+   "pipes_separador": 5,
+   "pipes_fila_vieja": 5,
+   "pipes_filas_nuevas": [
+    5,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "ref": "verticals/solutions.md:3318",
+   "pipes_separador": 6,
+   "pipes_fila_vieja": 6,
+   "pipes_filas_nuevas": [
+    6,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "lineas_antes": 6367,
+   "lineas_despues": 6370,
+   "ganadas": 3,
+   "esperadas": 3,
+   "ok": true
+  }
+ ],
+ "cota_145_P4": 4
+}

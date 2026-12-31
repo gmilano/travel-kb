@@ -926,7 +926,7 @@ pieza, con licencia verificada por bytes en `repos/foundations.md`:
 | Zona de aterrizaje | Licencia | Qué aporta | Límite honesto |
 |---|---|---|---|
 | [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | **Apache-2.0** (11.504 B `33255181dfdb`) | La única pieza del plano con **custodio institucional** (Eclipse Tractus-X) y licencia permisiva. Visor de pasaporte digital de producto. | Es un **visor de DPP industrial**, no un motor de aceptación. Sin push desde **2025-09-18**. |
-| [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0** (sólo en README) | **El esquema** donde viven química, capacidad y conformidad: el insumo que el plano necesita y que hoy nadie tiene. | **Borrador autodeclarado**, "demonstration purposes only", **"subject to change without notice"**. No contratable. |
+| [`batterypass/BatteryPassDataModel`](https://github.com/batterypass/BatteryPassDataModel) | **CC-BY-4.0** (sólo en README) | **El esquema** donde viven química, capacidad y conformidad: el insumo que el plano necesita y que hoy nadie tiene. | **Borrador autodeclarado**, "demonstration purposes only", **"subject to change without notice"**. No contratable. ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [`CSOAI-ORG/meok-iata-dgr-air-cargo-mcp`](https://github.com/CSOAI-ORG/meok-iata-dgr-air-cargo-mcp) | **MIT** (1.089 B `1c9416eae30e`) | Oráculo MCP de DGR / Anexo 18 / instrucciones de embalaje de litio. | **Carga, no cabina.** Y 0★: una persona, un mes de vida pública. |
 
 ### Lo que NO se tabuló, y por qué
@@ -1892,7 +1892,7 @@ por qué.
 |---|---|---|---|
 | https://github.com/russellporter/openskimap.org | Apache-2.0 canónica | pipeline OSM + Skimap.org → MVT/GeoJSON por pista y remonte | nada del lado de seguridad ni conformidad |
 | https://github.com/pirxpilot/liftie | BSD-3-Clause | **estado de remontes**, el único con adopción real (105★) | es un agregador de estado, no un sistema de control |
-| https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | **sin fichero de licencia** | estilo Mapnik y scripts; datos OSM diarios | el sitio declara GPL para código y CC-BY-SA para contenido, **el repo no lo materializa** |
+| https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | **sin fichero de licencia** | estilo Mapnik y scripts; datos OSM diarios | el sitio declara GPL para código y CC-BY-SA para contenido, **el repo no lo materializa** ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | https://github.com/Maar10Herr/japan-rail-water-atlas | GPL-3.0 + `NOTICE.md` ejemplar | atlas de Japón con **capa de teleférico** entre rail, tranvía, monorraíl y ferry | no es operación: es cartografía |
 
 ⚠️ **`mapnik-opensnowmap.org` es un desajuste sitio/repo:** la web de OpenSnowMap declara GPL para
@@ -2349,7 +2349,7 @@ construir.**
 
 | Pieza | Medido | Lectura |
 |---|---|---|
-| [`WorldHealthOrganization/smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) | **CC-BY-3.0-IGO** (`LICENSE.md`, 1.434 B → **1.421 B norm**, md5 `c7798f415bac`), 2★, 14 refs, empujado 2026-11-18 | 🥇 **La ÚNICA licencia de contenido de la OMS en este plano que permite uso comercial EXPRESAMENTE** («even commercially») |
+| [`WorldHealthOrganization/smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) | **CC-BY-3.0-IGO** (`LICENSE.md`, 1.434 B → **1.421 B norm**, md5 `c7798f415bac`), 2★, 14 refs, empujado 2026-11-18 | 🥇 **La ÚNICA licencia de contenido de la OMS en este plano que permite uso comercial EXPRESAMENTE** («even commercially») ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | Requisito saudí para el Hajj | **Vacuna meningocócica cuadrivalente ACWY OBLIGATORIA**, certificado emitido **≥10 días antes de la llegada** | Es deber **de Anexo 7**, como la fiebre amarilla |
 | Formato aceptado | 🔴 **PAPEL: la cartilla amarilla ESCANEADA y adjunta a la solicitud de visado** | **Ningún resultado confirmó una vía digital aceptada** |
 
@@ -2798,7 +2798,7 @@ repositorios desmiente en una consulta. La ausencia se mide en el censo, no se l
 | **MOTIS** | [motis-project/motis](https://github.com/motis-project/motis) | **MIT** | **654** | — | Enrutamiento multimodal, geocodificación y teselas de mapa. 🥇 **El cimiento permisivo de esta capa** | EMEA |
 | **Navitia** | [hove-io/navitia](https://github.com/hove-io/navitia) | ⚠️ **AGPL-3.0** | **457** | 2026-12-11 | Plataforma de enrutamiento usada en producción en Francia. **AGPL: el SaaS derivado publica fuente** | EMEA |
 | **node-gtfs** | [BlinkTagInc/node-gtfs](https://github.com/BlinkTagInc/node-gtfs) | **MIT** | **506** | — | Importar, validar, consultar y exportar GTFS *Schedule* y *Realtime* a SQLite/PostgreSQL | North America |
-| **Transitland Atlas** | [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** | **201** | **2026-12-14 (hoy)** | 🥇 **Directorio abierto de *feeds* y operadores de movilidad.** Es **DATO** con licencia de dato, y por eso su badge es coherente | Global |
+| **Transitland Atlas** | [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC-BY-4.0** | **201** | **2026-12-14 (hoy)** | 🥇 **Directorio abierto de *feeds* y operadores de movilidad.** Es **DATO** con licencia de dato, y por eso su badge es coherente | Global ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | **awesome-transit** | [MobilityData/awesome-transit](https://github.com/MobilityData/awesome-transit) | **CC0-1.0** | **1.879** | — | Listado comunitario de APIs, apps, *datasets* e investigación de tránsito. Punto de entrada al vertical | Global |
 
 🥇 **El patrón de licencia de esta capa es nítido y es ACCIONABLE: el CÓDIGO de enrutamiento tiende a
@@ -2930,7 +2930,7 @@ mismo motivo: nadie es dueño del crédito.**
 |---|---|---|---|
 | https://github.com/Qloapps/QloApps (default `develop`) | OSL-3.0 / AFL (insignia) | Módulo de ficha de destino y motor de reserva | Plantilla del *front*, no el módulo |
 | https://github.com/TelivityAI/haip | Apache-2.0 | PMS hotelero: parte diario y *housekeeping* | Pantalla del parte, con el proveedor nombrado |
-| https://github.com/open-meteo/open-meteo | AGPL-3.0 | **Autoalojado**: quita el límite no comercial | Sigue debiendo CC BY sobre el dato de origen |
+| https://github.com/open-meteo/open-meteo | AGPL-3.0 | **Autoalojado**: quita el límite no comercial | Sigue debiendo CC BY sobre el dato de origen ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | https://github.com/earthobservations/wetterdienst | MIT 1.304 B | Capa de acceso multi-proveedor | **`provider-credit.ts` — el patrón a copiar** |
 
 🥇 **La recomendación concreta, y sale medida: el crédito NO vive en la plantilla, vive en la CAPA DE
@@ -3060,7 +3060,7 @@ no lo vuelva a buscar.
 | **trip-booking-saga** | [berndruecker/trip-booking-saga-java](https://github.com/berndruecker/trip-booking-saga-java) | **Apache-2.0** | 319 | Patrón Saga sobre la reserva de viaje clásica (vuelo+hotel+coche) | ✅ **Referencia de COMPENSACIÓN: lo que un agente necesita cuando la reserva falla a medias** |
 | **MDS** | [openmobilityfoundation/mobility-data-specification](https://github.com/openmobilityfoundation/mobility-data-specification) | `NOASSERTION` (badge) | 757 | Especificación municipal de movilidad compartida | ⚠️ Es el **deber**; la oferta se construye al lado, no encima |
 | **Mobility Database** | [MobilityData/mobility-feed-api](https://github.com/MobilityData/mobility-feed-api) | Apache-2.0 | 35 | Catálogo de feeds GTFS/GBFS con API | ✅ El índice por el que se entra al plano |
-| **Transitland Atlas** | [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC BY 4.0** | 201 | Directorio abierto de operadores y feeds (DMFR) | ✅ **Dato, no código**: atribuir |
+| **Transitland Atlas** | [transitland/transitland-atlas](https://github.com/transitland/transitland-atlas) | **CC BY 4.0** | 201 | Directorio abierto de operadores y feeds (DMFR) | ✅ **Dato, no código**: atribuir ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 
 🥇 **La lectura de cartera, y es incómoda: en hospitalidad el líder absoluto por estrellas (QloApps, 14.631★)
 es el que PEOR licencia tiene para un encargo de cliente, y la base limpia (Kamra, Apache-2.0) tiene 136★.**
@@ -3315,7 +3315,8 @@ nada, porque dos de ellas son el traductor de un formato obligatorio y una de el
 | **Validador de IWXXM** | [iblsoft/iwxxm-validator](https://github.com/iblsoft/iwxxm-validator) | **Apache-2.0** (11.358 B / `cfc7749b96f6`) | job de validación XSLT/Schematron | ✅ **Embebible.** Es lo que se pone en la puerta de ingesta si el cliente RECIBE IWXXM de un proveedor |
 | **Traductor TAC→IWXXM de referencia** | [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 🔴 **GPL-3.0** (32.473 B / `1b3782ccad7b`) | **proceso batch en contenedor propio** | ⚠️ **Sólo fuera del producto.** Entra TAC, sale IWXXM, el producto consume el resultado — nunca enlazado dentro del servicio que se vende |
 | **Traductor TAC→IWXXM embebible** | [moryakovdv/iwxxmConverter](https://github.com/moryakovdv/iwxxmConverter) | **Apache-2.0** (9.158 B / `7406c86c7a8e`) | biblioteca Java / servicio JAXB | ✅ **La alternativa permisiva a GIFTs** cuando el cliente necesita la conversión DENTRO del producto |
-| **Tablas y esquemas normativos** | [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) · [wmo-im/BUFR4](https://github.com/wmo-im/BUFR4) | 🔴 **sin licencia** · **MIT** (1.083 B / `1840225ada0b`) | artefactos de datos que se vendorizan | ⚠️ **Asimetría a vigilar: las tablas de BUFR son MIT y los esquemas de IWXXM no tienen licencia**, siendo estos últimos los que la norma OBLIGA a usar |
+| **Esquemas normativos IWXXM** | [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) | 🔴 **SIN CONCESIÓN — 0 de 32 rutas, verificado por fichero propio en la 145** (rama por defecto `master`) | artefactos de datos que se vendorizan | 🔴 **Y son los que la norma OBLIGA a usar.** Sin permiso expreso: se leen para entender el modelo, no se redistribuyen en un entregable |
+| **Tablas BUFR4** | [wmo-im/BUFR4](https://github.com/wmo-im/BUFR4) | ✅ **MIT** — `master/LICENSE.md`, **1.083 B leídos en la 145**, *«The MIT License (MIT) Copyright © 2020-2024»* | artefactos de datos que se vendorizan | ✅ Usable y redistribuible. **Fila propia desde la 145: el `MIT (1.083 B)` que la celda vieja publicaba era SUYO, no de IWXXM** (`144-D3` cerrado con los dos blobs leídos por separado) |
 
 🔴 **EL CERO QUE HAY QUE DECIR, y es el mismo patrón que esta KB ya documentó en asistencia en viaje y en
 categorización hotelera: NO EXISTE PLATAFORMA ABIERTA DE METEOROLOGÍA AERONÁUTICA.** No hay un «Odoo del
@@ -3369,7 +3370,8 @@ customizables de verdad, y una no lo es aunque lo parezca.
 | [`tmfg/digitraffic-road`](https://github.com/tmfg/digitraffic-road) — **Digitraffic** (Fintraffic, Finlandia) | el **servicio nacional finlandés de dato vial**: incidentes, obras, meteorología de calzada, aforos, cámaras. **5.083 commits**, último el 2026-12-11 | **EUPL-1.2**, 13.827 B / `6fc9e709ccbf` | es la referencia de arquitectura de NAP completa que existe en abierto. **Aviso: EUPL es copyleft con cláusula de compatibilidad** — se despliega y se extiende, pero una derivada se publica; conviene decidirlo antes, no después |
 | [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) — **WZDx** (USDOT) | la **especificación** de intercambio de datos de obras, publicada como repositorio, **113★**, 1.605 commits | **CC0-1.0**, 7.048 B / `a2010f343487` | 🥇 **dominio público: se puede copiar el esquema dentro de un producto cerrado sin obligación alguna.** Es la base más libre del vertical |
 | [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) — **OpenLR** | referenciación dinámica de localización: traduce «este incidente, en este tramo» entre mapas distintos | **Apache-2.0**, 11.965 B / `1b331f36b0db` | la pieza sin la que un *feed* DATEX II no se cruza con el mapa del cliente. Se integra como biblioteca, con patente expresamente licenciada |
-| [`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions) + [`datexiimodel`](https://github.com/DATEX-II-EU/datexiimodel) | el **modelo UML y las extensiones oficiales** del estándar | 🔴 **SIN FICHERO DE LICENCIA** (`git ls-tree -r HEAD`) | ⚠️ **no es una plataforma: es un documento sin permiso expreso.** Se lee para entender el modelo; lo que se consume son los XSD que publica cada NAP |
+| [`DATEX-II-EU/datexiimodel`](https://github.com/DATEX-II-EU/datexiimodel) | el **modelo UML oficial** del estándar | 🔴 **SIN FICHERO DE LICENCIA — 0 de 32 rutas** (rama por defecto `main`, re-verificado en la 145 con fichero propio) | ⚠️ **no es una plataforma: es un documento sin permiso expreso.** Se lee para entender el modelo; lo que se consume son los XSD que publica cada NAP |
+| [`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions) | las **extensiones oficiales** del estándar, fila propia desde la 145 | 🔴 **SIN FICHERO DE LICENCIA — 0 de 32 rutas** (rama por defecto `main`) | ⚠️ Mismo veredicto que el modelo, y ahora con sujeto propio: **la ausencia es de LOS DOS, medida por separado** |
 
 ### El hueco de plataforma que esta pasada midió y no va a rellenar con relleno
 
@@ -3918,7 +3920,7 @@ ECOSISTEMA**, y es el más maduro que esta KB ha censado en el vertical.
 | [`public-transport/transitous`](https://github.com/public-transport/transitous) | servicio de ruteo público, federado, operando | 🔴 **SIN CONCESIÓN** | 794 | ⚠️ **no adoptable hasta que concedan** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un barrido de GRAFÍAS DE FICHERO no lo encuentra. **La concesión está en un DIRECTORIO, no en un nombre de fichero** (`Patrón 296`). |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | plataforma de movilidad completa, usada por operadores reales | **AGPL-3.0** (33.447 B, `9beab70a2fed`) | 457 | ⚠️ **AGPL: contamina el servicio en red** |
 | [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | validación operativa de feeds (CLI, web, Docker) | **Apache-2.0** (11.041 B, `6fd8d5f09ee1`) | 439 | ✅ se enchufa en el ingest |
-| [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | directorio operativo de feeds y operadores del mundo | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | ✅ como censo de partida |
+| [`transitland/transitland-atlas`](https://github.com/transitland/transitland-atlas) | directorio operativo de feeds y operadores del mundo | **CC-BY-4.0** (18.440 B, `bbc1bc00da26`) | 204 | ✅ como censo de partida ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 
 🔑 **COMPARACIÓN QUE ESTE VERTICAL NECESITABA Y NO TENÍA:** el vertical del **padrón obligatorio** (pasadas
 85–88) lleva **seis pasadas** sin un solo producto operable de terceros; el vertical de la **norma
@@ -3985,7 +3987,7 @@ interfaz, quién se queda el valor, y PUEDE ESE ALGUIEN USARLA LEGALMENTE?** Est
 | **Agregador europeo** | [public-transport/transitous](https://github.com/public-transport/transitous) | **MIT + CC0-1.0 + AGPL-3.0-or-later** (REUSE; cuerpos **1.078 B · 7.048 B · 34.020 B**) — **clase: SOFTWARE el servicio, CONTENIDO las fichas** | 794 | ⚠️ **El AGPL-3.0-or-later del servicio es el eje de la decisión**: si el encargo se ofrece como SaaS al cliente, el fuente modificado se publica. **Las FICHAS de feed son CC0-1.0** (`REUSE.toml`: `path = "feeds/**.json"` → `SPDX-License-Identifier: CC0-1.0`): **la lista se puede tomar entera y sin condiciones.** |
 | **Traducción de cumplimiento** | [cefriel/convergo](https://github.com/cefriel/convergo) | **EUPL-1.2** (13.957 B, `1550fdfe7f01`) | n/d | GTFS → NeTEx/SIRI. Servicio externo; el producto del cliente no se contamina. |
 | **Traducción de consumo** | [entur/netex-gtfs-converter-java](https://github.com/entur/netex-gtfs-converter-java) | **EUPL-1.2** (13.793 B, `a87b08d6b67d`) | 13 | NeTEx → GTFS, y de ahí todo el ecosistema permisivo. |
-| **Datos de ejemplo del perfil** | [entur/profile-examples](https://github.com/entur/profile-examples) | **CC-BY-4.0** (18.657 B, `2ab724713fda`) — **clase: CONTENIDO** | 18 | Fixtures de validación. **Atribución obligatoria; derivadas y uso comercial permitidos.** |
+| **Datos de ejemplo del perfil** | [entur/profile-examples](https://github.com/entur/profile-examples) | **CC-BY-4.0** (18.657 B, `2ab724713fda`) — **clase: CONTENIDO** | 18 | Fixtures de validación. **Atribución obligatoria; derivadas y uso comercial permitidos.** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 
 ### 🔑 La partición de concesión del dueño que mejor concede, medida entera
 
@@ -4023,7 +4025,7 @@ sigue está ordenado por eso y cada fila lleva su concesión leída al cuerpo y 
 | [public-transport/transitous](https://github.com/public-transport/transitous) | Agregador multimodal europeo en producción (servicio público, feeds + enrutado) | **`REUSE.toml`: `feeds/**.json` CC0-1.0** (**BASE DE DATOS**), código **MIT** (1.078 B) y **AGPL-3.0-or-later** (34.020 B) — **clase MIXTA** | **794** | 🥇 **La base más sólida del vertical de transporte público.** **Atajo medido: si el alcance necesita LA LISTA y no los datos, las fichas van bajo CC0-1.0 declarado — se toman enteras, sin atribución.** 🔴 **Pero el componente AGPL obliga a aislarlo como SERVICIO EXTERNO si el producto del cliente es cerrado.** |
 | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | El padrón de padrones: 3.795 fichas de feed del transporte público mundial | **Apache-2.0** del CONTENEDOR (11.357 B, `175792518e4a`) — **clase SOFTWARE**; **sus filas NO** | 358 | **Se forkea y se extiende sin fricción.** 🔴 **Lo que contiene no se redistribuye en bloque: 0 SPDX en 57 puntos mensuales y 1.685 fichas cuyo permiso vive en 327 páginas web.** ⇒ **Úsese como ÍNDICE, nunca como fuente de permiso.** |
 | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill) | Skill de búsqueda y reserva (vuelos, hoteles, atracciones) sobre backend de Fliggy | **MIT** (`LICENSE` 1.070 B, huella `f455e1c24f7d`) — **clase SOFTWARE** | **1.320** | **La capa de distribución, con su límite escrito** (⚠️ **ya estaba en esta KB desde antes de esta pasada: se RE-VERIFICA al byte, no se descubre** — `92-D6`)**:** MIT cubre **el pegamento**; **el inventario de Fliggy es servicio externo con términos propios**. ⇒ **Se compone, no se absorbe.** |
-| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | Conversor OpenStreetMap → NeTEx del operador nacional noruego | **EUPL-1.2** (13.793 B, `cuerpo_b` 13.768 B) — **clase SOFTWARE, COPYLEFT DÉBIL** | 2 | **Resuelve un paso concreto del plano obligado europeo.** EUPL-1.2 es **compatible con uso comercial** y su reciprocidad es **de fichero**, no viral: **se integra, declarando.** |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | Conversor OpenStreetMap → NeTEx del operador nacional noruego | **EUPL-1.2** (13.793 B, `cuerpo_b` 13.768 B) — **clase SOFTWARE, COPYLEFT DÉBIL** | 2 | **Resuelve un paso concreto del plano obligado europeo.** EUPL-1.2 es **compatible con uso comercial** y su reciprocidad es **de fichero**, no viral: **se integra, declarando.** ⚖️ Obligación sobre el DATO (no sobre esta licencia): consume datos de **OpenStreetMap**, cuya **ODbL** obliga a **atribuir la fuente en el producto** y a **publicar la base derivada** si se redistribuye. **La licencia de este repositorio es otra y está en su propia celda: el deber viaja con el DATO, no con el código.** |
 | [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | Guía de actividades por destino | **MIT** (1.072 B, huella `71495ea822f5`) — **clase SOFTWARE** | 120 | **Andamio de catálogo de actividades.** No es motor ni plataforma: se canibaliza el modelo de datos y se tira el resto. |
 
 🔴 **Y lo que esta pasada añade a la lectura de plataformas, que es nuevo:** la pregunta «¿se puede
@@ -5481,7 +5483,8 @@ concesión**, y van etiquetadas como tales: **este corpus no las publica como fi
 | [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) (2.812★, rama **`dev-2.x`**) | **`LICENSE` → LGPL**, fichero único | idem: **`NOASSERTION` en la API** |
 | [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) (2.020★) | **`LICENSE` GPL + `LICENSE.LESSER` LGPL + `NOTICE.md`** | 🟢 **LGPL-3.0 CONFIRMADA.** La API dice `GPL-3.0` y **descalificaría de más** |
 | [`ZUGFeRD/mustangproject`](https://github.com/ZUGFeRD/mustangproject) (535★, rama **`master`**) | **`LICENSE` → Apache-2.0** + `NOTICE` | **facturación electrónica alemana, Apache-2.0**: el tramo fiscal EMEA sí es permisivo |
-| [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/workspaces-backend) (4★) | **`LICENSE.template` → MIT íntegra** | **sigue siendo medio stack**: el [frontend](https://github.com/TaskarCenterAtUW/workspaces-frontend) no tiene licencia |
+| [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/workspaces-backend) (4★) | ✅ **`main/LICENSE.template` → MIT íntegra, 1.074 B leídos en la 145** (*«Copyright (c) 2024 Luciano Garbarino»*) | usable; es **la mitad servidora** del stack |
+| [`TaskarCenterAtUW/workspaces-frontend`](https://github.com/TaskarCenterAtUW/workspaces-frontend) | 🔴 **SIN CONCESIÓN.** La 145 lo sondeó en `main`, `master` **y `develop` — que es su rama por defecto real** (`git ls-remote --symref`) — y en las 9 grafías de `develop`: **0 de 41 rutas** | 🔴 **La mitad cliente del stack NO es redistribuible.** Fila propia desde la 145: el par era asimétrico y la celda única lo escondía en una subordinada |
 
 🔑 **Tres de las seis plataformas insignia de este vertical NO viven en `main` ni en `master`**
 (`develop`, `20.0`, `dev-2.x`). **Un `git clone` sin `--branch` resuelto por `ls-remote --symref`
@@ -6364,3 +6367,49 @@ Lo que sí tiene, y esta pasada lo cuantifica por primera vez, es **9 filas de e
 un repo con obligación de PRODUCTO sin decir cuál es** (de 103 en total, `144-P4`) y **28 celdas de
 ausencia** de las que la 144 toca una. **Corregir celdas publicadas sigue valiendo más que una fila
 nueva de 1★.**
+
+## Pasada 145 (2026-12-31) — tres filas de este fichero se parten en seis, y la asimetría que escondían cambia el veredicto de encargo de dos de ellas
+
+> **Serie de ruido #84–#85** (publicación canónica en `agents/trending.md`). **Cero filas nuevas de
+> plataforma: séptima pasada consecutiva con el mismo resultado de canal.**
+
+### Las tres particiones, con la consecuencia de encargo delante
+
+Las filas `:3318`, `:3372` y `:5484` llevaban **dos repositorios en una celda**. Partidas (`parte145.py`,
+con el número de `|` del separador de cada tabla comprobado antes de escribir y el número de líneas del
+fichero después: **6.367 → 6.370, +3, exactamente los repositorios separados**):
+
+| fila vieja | qué publicaba | qué dice ahora, con los dos ficheros leídos |
+|---|---|---|
+| `:3318` IWXXM + BUFR4 | `🔴 sin licencia · MIT (1.083 B)` **en una celda** | **IWXXM: 0 de 32 rutas. BUFR4: MIT, 1.083 B.** El MIT era de BUFR4; la ausencia, de IWXXM — **y IWXXM es el que la norma obliga a usar** |
+| `:3372` DATEX-II modelo + extensiones | `SIN FICHERO DE LICENCIA` para los dos juntos | **Los dos, por separado: 0 de 32 rutas cada uno.** El veredicto era correcto y ahora tiene sujeto |
+| `:5484` workspaces backend + frontend | `LICENSE.template → MIT` y *«sigue siendo medio stack»* en una subordinada | 🔴 **backend MIT (1.074 B) · frontend 0 de 41 rutas, rama `develop`.** No es «medio stack»: **la mitad cliente no es redistribuible** |
+
+### Nueve filas de este fichero ahora nombran la obligación que heredan
+
+De las 103 anotadas por `145-P5`, **9 están en este fichero**. Y aquí la corrección `145-D4` importa
+más que en ningún otro sitio, porque este fichero recomienda **plataformas que se despliegan**: una
+fila que dice `CC-BY-SA` no obliga a lo mismo que una que **consume datos de OpenStreetMap**. Las
+primeras llevan ahora `⚖️ Obligación de producto`; las segundas, `⚖️ Obligación sobre el DATO (no sobre
+esta licencia)`, que dice explícitamente que **la licencia del repositorio es otra y está en su propia
+celda**.
+
+### Lo que el canal devolvió, séptima pasada igual
+
+| fuente | qué es | por qué no entra |
+|---|---|---|
+| `PHPTravels` | material comercial de proveedor que menciona MIT/GPL/Apache *en general* | **séptima pasada**: una mención genérica en marketing no es una concesión |
+| `HAIP` (SourceForge, Apache-2.0) | PMS hotelero | **ya está en esta KB** |
+| `QloApps` | PMS + booking engine | **ya está en esta KB** (OSL-3.0 core + AFL-3.0 módulos) |
+| `Icaro` (SourceForge) | agencia y turoperador | **GPLv2**: copyleft fuerte, no es base para un entregable propietario |
+| `Travilo` (SourceForge) | booking + ticketing + B2B + CRM | **sin licencia en los resultados, quinta pasada consecutiva** |
+| `tourgeek/tourgeek` | sistema de turoperador open source | **ya está en esta KB** (`verticals/solutions.md:5678`) — el canal lo devuelve como si fuera nuevo |
+| `OpenClaw` · `Hermes` · `OpenHands` · `browser-use` · `LangChain` · `CrewAI` | agentes y frameworks generalistas, MIT/Apache | 🔴 **no son de travel.** La obligación sellada de esta pasada: **un repo verificado que no es de travel NO entra, aunque la licencia esté leída** |
+
+🔑 **Séptima pasada con el mismo resultado y la lectura ya no es «el canal mide la consulta».** Esta
+pasada midió las **ocho** consultas obligadas y **ninguna**, global o regional, devolvió un repositorio
+que esta KB no tuviera (`145-P6`, REFUTADA). **Es la primera vez que las dos mitades del canal
+obligado salen a cero a la vez.** Lo que sí devolvió algo fue **el censo de ruido en portugués**: cuatro
+repositorios verificados leyendo su fichero, ninguno de los cuales llega a 13★. ⇒ el valor de esta KB
+**ya no está en añadir filas, está en corregir las publicadas**, y esta pasada toca **112** (103
+anotadas + 6 nacidas de 3 particiones + 3 bloques de denominador).

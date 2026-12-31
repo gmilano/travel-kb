@@ -88,7 +88,7 @@ que es la mayor parte— está en `repos/foundations.md` → *Datos operativos d
 | traffic | [xoolive/traffic](https://github.com/xoolive/traffic) | MIT (`license.md`, 1069B) | 525 | 2026-11-11 | Procesamiento y análisis de tráfico aéreo: trayectorias, fases de vuelo, limpieza y remuestreo. La pieza que convierte posiciones crudas en algo sobre lo que un agente puede razonar. |
 | FlightRadarAPI | [JeanExtreme002/FlightRadarAPI](https://github.com/JeanExtreme002/FlightRadarAPI) | MIT (1089B) | 442 | 2026-11-20 | SDK **no oficial** de FlightRadar24 (Python, NodeJS, Go). Vivo y mantenido. **Ver advertencia abajo: el riesgo es de ToS, no de licencia.** |
 | flighty-mcp-server | [CPLX/flighty-mcp-server](https://github.com/CPLX/flighty-mcp-server) | MIT (1079B) | 35 | 2026-08-31 | MCP server de seguimiento de vuelos, 12 tools. **El único MCP de estado de vuelo del ecosistema por encima de 10★** — y está en 35★ y sin push desde agosto. |
-| Travel Impact Model | [google/travel-impact-model](https://github.com/google/travel-impact-model) | CC-BY-4.0 (18658B) | 195 | 2026-11-04 | El modelo de emisiones de vuelo que usa Google Flights. Referencia pública de facto para el CO₂e de un itinerario. **CC-BY-4.0 es licencia de contenido, no de software.** |
+| Travel Impact Model | [google/travel-impact-model](https://github.com/google/travel-impact-model) | CC-BY-4.0 (18658B) | 195 | 2026-11-04 | El modelo de emisiones de vuelo que usa Google Flights. Referencia pública de facto para el CO₂e de un itinerario. **CC-BY-4.0 es licencia de contenido, no de software.** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | adsb_deku | [rsadsb/adsb_deku](https://github.com/rsadsb/adsb_deku) | MIT (1071B) | 732 | 2026-01-04 | Decodificador ADS-B en Rust, el permisivo más estrellado del plano. **~10 meses sin push.** |
 | ourairports-data | [davidmegginson/ourairports-data](https://github.com/davidmegginson/ourairports-data) | **Unlicense — dominio público** (1211B) | 534 | 2026-11-23 | Aeropuertos, pistas y frecuencias del mundo en CSV, sin condiciones de uso. Push el mismo día de este ciclo. |
 | airportsdata | [mborsetti/airportsdata](https://github.com/mborsetti/airportsdata) | MIT (1191B) | 172 | 2026-11-21 | Aeropuertos **con huso horario**. GitHub lo marca `NOASSERTION`; el archivo es MIT. Sin huso horario no se computa un umbral de "3 horas de retraso". |
@@ -327,7 +327,7 @@ son las vigentes.
 | [JeanExtreme002/FlightRadarAPI](https://github.com/JeanExtreme002/FlightRadarAPI) | MIT real (1089B leídos), 442★, mantenido | La licencia cubre **el SDK**, no el dato. Es un cliente **no oficial** de FlightRadar24: **riesgo de términos de servicio, no de licencia** — el mismo patrón que los conectores de LetsFG. Piloto interno sí; entregable a cliente, con contrato de datos. |
 | [openskynetwork/opensky-api](https://github.com/openskynetwork/opensky-api) | Bindings GPL-3.0 de una red de datos abierta y académica: parece el acceso gratuito por defecto a posiciones de vuelo | **El código es el problema menor.** Las fuentes consultadas coinciden en que la licencia **de datos** de OpenSky cubre investigación y educación sin fines de lucro, evaluación interna y fines gubernamentales — **uso comercial no licenciado**. Se puede cumplir la GPL perfectamente y seguir sin derecho al dato. ⚠️ No verificado en la fuente primaria: `opensky-network.org` no resuelve DNS desde este entorno. |
 | [wiedehopf/readsb](https://github.com/wiedehopf/readsb) (707★) y [wiedehopf/tar1090](https://github.com/wiedehopf/tar1090) (1979★) | Ambos `NOASSERTION` en GitHub, como `valhalla` y como `airportsdata` — donde esa marca escondía licencias permisivas reales | Aquí `NOASSERTION` esconde lo contrario: **GPL-3.0-or-later** y **GPL-2.0-or-later** respectivamente, leídos del archivo. **Tercera confirmación de la misma regla: `NOASSERTION` no es un veredicto en ninguna dirección — hay que abrir el archivo.** En el mismo barrido, `airportsdata` resultó MIT y estos dos resultaron GPL. |
-| [google/travel-impact-model](https://github.com/google/travel-impact-model) | Repo de Google, 195★, vivo: se lee como una librería de emisiones lista para integrar | Es **CC-BY-4.0**, licencia de **contenido**. Permite uso comercial con atribución —lo cual es bueno— pero Creative Commons desaconseja expresamente sus licencias para software. Para el modelo y sus tablas encaja; para copiar código, consultar con legales. |
+| [google/travel-impact-model](https://github.com/google/travel-impact-model) | Repo de Google, 195★, vivo: se lee como una librería de emisiones lista para integrar | Es **CC-BY-4.0**, licencia de **contenido**. Permite uso comercial con atribución —lo cual es bueno— pero Creative Commons desaconseja expresamente sus licencias para software. Para el modelo y sus tablas encaja; para copiar código, consultar con legales. ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [rsadsb/adsb_deku](https://github.com/rsadsb/adsb_deku) | MIT (1071B leídos), 732★ — el decodificador permisivo más estrellado | **Sin push desde el 2026-01-04 (~10 meses).** Licencia ideal, mantenimiento incierto. El músculo mantenido del segmento (`readsb`, `tar1090`, `ultrafeeder`) es todo GPL. |
 | [visa/trusted-agent-protocol](https://github.com/visa/trusted-agent-protocol) | Repo **de Visa**, 224★, "Trusted Agent Protocol": en toda búsqueda de pago agentic aparece junto a AP2, ACP y UCP, que sí son Apache-2.0. Es el nombre que más tranquiliza a un cliente de pagos | **No es open source.** El `LICENSE.md` tiene **398 bytes** y no contiene ninguna licencia: remite a los *Visa Developer Center Terms of Use* y a los *Trusted Agent Protocol Product Terms*. Leído completo el 2026-11-23. GitHub lo muestra `NOASSERTION`, y **último push 2025-10-28 (~13 meses)**. Es la trampa más peligrosa del plano de pago precisamente porque la marca da confianza: **cuarta confirmación de que `NOASSERTION` obliga a abrir el archivo.** |
 | [google-agentic-commerce/AP2](https://github.com/google-agentic-commerce/AP2) | Apache-2.0 real (11359B leídos), 3283★, de Google, y la referencia que cita toda la prensa de pago agentic | Licencia impecable, pero **sin push desde el 2026-06-17 (~5 meses)** mientras `x402` y `ucp` empujaron esta misma semana. Varias fuentes secundarias mencionan una donación a la FIDO Alliance (abr-2026) que **no se pudo corroborar** desde este entorno. Usar la **especificación** como referencia conceptual; **no** asumir que el repo es un upstream vivo. Su ecosistema propio es humo: los repos que lo implementan por nombre están todos entre 0★ y 2★. |
@@ -513,7 +513,7 @@ integra.
 | Nombre | Repo | Licencia (archivos leídos) | Stars | Último push | Descripción |
 |--------|------|----------------------------|-------|-------------|-------------|
 | c2pa-rs | [contentauth/c2pa-rs](https://github.com/contentauth/c2pa-rs) | **MIT *o* Apache-2.0** (`LICENSE-MIT` 1083B + `LICENSE-APACHE`) — GitHub dice `NOASSERTION` | 454 | 2026-11-23 | Implementación de referencia en Rust: firma y verifica manifiestos de procedencia. **Push el día de este ciclo.** |
-| c2pa-org/specifications | [c2pa-org/specifications](https://github.com/c2pa-org/specifications) | **CC-BY-4.0** (`LICENSE`, 18650B) | 215 | 2026-11-16 | La especificación. Licencia de **contenido, no de software** — mismo matiz que Travel Impact Model en la segunda pasada. |
+| c2pa-org/specifications | [c2pa-org/specifications](https://github.com/c2pa-org/specifications) | **CC-BY-4.0** (`LICENSE`, 18650B) | 215 | 2026-11-16 | La especificación. Licencia de **contenido, no de software** — mismo matiz que Travel Impact Model en la segunda pasada. ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | c2patool | [contentauth/c2patool](https://github.com/contentauth/c2patool) | Apache-2.0 | 174 | 2026-11-20 | CLI para firmar y verificar. La vía más corta a una prueba de concepto. |
 | c2pa-python | [contentauth/c2pa-python](https://github.com/contentauth/c2pa-python) | Apache-2.0 | 110 | 2026-11-18 | Binding Python. El que encaja en un pipeline de datos de travel. |
 | c2pa-js | [contentauth/c2pa-js](https://github.com/contentauth/c2pa-js) | MIT | 44 | 2026-11-23 | Verificación en el browser. **Push el día de este ciclo.** Es el que iría en una ficha de hotel. |
@@ -1524,7 +1524,7 @@ de estrellas de los ocho (121★) es **menos de la mitad** de las de un solo dec
 
 | Repo | Por qué aparece | Por qué no entra |
 |---|---|---|
-| [tbsalling/aismessages](https://github.com/tbsalling/aismessages) | 171★/69f, pusheado el 2026-11-30, **el decodificador AIS de Java más usado del mundo** | **CC BY-NC-SA 4.0** (`LICENSE`, 20276 B leídos). GitHub muestra `NOASSERTION` y no advierte nada. Es una licencia **NO COMERCIAL** aplicada a una biblioteca: queda fuera de **todo** trabajo de cliente, y a diferencia de la GPL **no hay arquitectura que lo resuelva** — no es una obligación de publicar, es una negación del uso comercial. Ver patrón P40. |
+| [tbsalling/aismessages](https://github.com/tbsalling/aismessages) | 171★/69f, pusheado el 2026-11-30, **el decodificador AIS de Java más usado del mundo** | **CC BY-NC-SA 4.0** (`LICENSE`, 20276 B leídos). GitHub muestra `NOASSERTION` y no advierte nada. Es una licencia **NO COMERCIAL** aplicada a una biblioteca: queda fuera de **todo** trabajo de cliente, y a diferencia de la GPL **no hay arquitectura que lo resuelva** — no es una obligación de publicar, es una negación del uso comercial. Ver patrón P40. ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
 | [ais-dotnet/Ais.Net](https://github.com/ais-dotnet/Ais.Net) | 154★/20f, decodificador AIS .NET de asignación cero, push 2026-11-16 | **AGPL-3.0** (`LICENSE`, 34522 B leídos). Como herramienta separada contra una API, sí. Embebido en el producto del cliente, contamina. |
 | [tg12/phantomtide](https://github.com/tg12/phantomtide) | 130★/18f, se describe como «plataforma global de inteligencia marítima», push 2026-11-22 | **Sin archivo de licencia** en 4 ramas × 7 nombres. Sin concesión, no hay permiso. |
 | [CIA-Oceanix/GeoTrackNet](https://github.com/CIA-Oceanix/GeoTrackNet) | 173★/56f, el detector de anomalías AIS más citado (paper en TITS) | `NOASSERTION` y parado desde 2023-12-22. **Cuarta confirmación** del patrón de c13/c16 de la KB de healthcare: el repo de investigación no se licencia, el de producto sí. |
@@ -1739,7 +1739,7 @@ Siete piezas utilizables, con lo que cada una **hace** y lo que **no**. Todas ve
 
 | Pieza | Licencia (**leída**) | ★ | Qué resuelve | Qué NO resuelve |
 |---|---|---|---|---|
-| [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B `9ba9550ad484`) | 0★ | **La norma como dato**: 351 localidades alemanas con tarifa, temporada, zona, bandas de edad, tope, cita literal de la Satzung y **sha256 del PDF** | Un solo país. No declara ni remite |
+| [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B `9ba9550ad484`) | 0★ | **La norma como dato**: 351 localidades alemanas con tarifa, temporada, zona, bandas de edad, tope, cita literal de la Satzung y **sha256 del PDF** | Un solo país. No declara ni remite ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [`benstaydev/japan-stay-tax`](https://github.com/benstaydev/japan-stay-tax) | **MIT** (1.069 B `4db239105de4`) | 1★ | El 宿泊税 por municipio japonés, por banda de precio | Un autor, 1★. **Punto de partida, no dependencia de producción** |
 | [`invopop/gobl`](https://github.com/invopop/gobl) | **Apache-2.0** (11.357 B `c71d239df917`) | **323★** | Emitir el documento fiscal con la línea de tributo, modelo de impuestos por jurisdicción | **No sabe nada de pernoctaciones**: no tiene el concepto de noche, huésped ni exención por edad |
 | [`tmillan123/SES-hospedajes-assistant`](https://github.com/tmillan123/SES-hospedajes-assistant) | **MIT** (1.067 B) | 1★ | Validar el dato de huésped y armar el envío a **SES.HOSPEDAJES** español | Es registro policial, **no** liquidación de tributo |
@@ -2290,7 +2290,7 @@ previo a toda búsqueda web, sobre este KB: `frequent flyer` 0, `mileage` 0, `po
 | Award Travel Finder MCP | [AwardTravelFinder/mcp](https://github.com/AwardTravelFinder/mcp) | MIT, 1.076 B `22458576d982` | 18★ / 0f | 2026-11-30 | 2026-12-01 | Servidor MCP: disponibilidad en 27 aerolíneas y tabla de premios de 23 programas. Lado **reclamante** |
 | LoyaltyOS | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | 7★ / 7f | 2026-12-03 | 2026-12-02 | Motor de puntos con libro mayor inmutable (`expire` 126 ficheros, `ledger` 30, `reverse` 60). `estimatedLiability` existe **sólo para gift cards** |
 | Loyalty Interchange Protocol | [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0, 10.786 B `bdc57b11386c` | sin estrellas publicables (422) | 2026-11-28 | 2026-11-28 | Único repo con **clasificación tipada de pasivo**: `liability_classification: "promotional" \| "stored_value"`. Es un *enum de configuración*, no un cálculo |
-| rewardflights | [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0**, 25.289 B `77d2692c3d64` | 3★ / 0f | 2026-12-01 | 2026-12-01 | Único **dataset** abierto de disponibilidad de premios. 64.004 ficheros, de los que **63.999 son British Airways** y Aer Lingus tiene **uno** |
+| rewardflights | [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0**, 25.289 B `77d2692c3d64` | 3★ / 0f | 2026-12-01 | 2026-12-01 | Único **dataset** abierto de disponibilidad de premios. 64.004 ficheros, de los que **63.999 son British Airways** y Aer Lingus tiene **uno** ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | AwardFlightSearch | [jeremyyma/AwardFlightSearch](https://github.com/jeremyyma/AwardFlightSearch) | MIT, 1.066 B `66dfd0f23e1f` | 0★ / 0f | 2026-10-05 | 2026-10-05 | 6 ficheros. Reproduce el GraphQL interno de Delta con la cookie de sesión del navegador |
 | mileway-award-monitor | [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | Explorador diario de asientos premio de Korean Air vía GitHub Actions. Pieza clave del plano coreano **y no se puede usar** |
 | award-tool | [eduard0vieira/award-tool](https://github.com/eduard0vieira/award-tool) | **sin fichero de licencia** | 1★ / 1f | 2026-12-01 | 2026-12-01 | TypeScript + Playwright sobre American, LATAM, Smiles, Iberia. Cobertura LATAM real, licencia ausente |
@@ -2384,7 +2384,7 @@ Saudita». Terreno virgen.
 
 | Agente / herramienta | Repo | Licencia (leída por bytes + sha256) | ★ / forks | `pushed_at` | Último commit | Ficheros | Qué hace, y qué NO |
 |---|---|---|---|---|---|---|---|
-| PetWaymark | [Mrwwwwwwww/PetWaymark](https://github.com/Mrwwwwwwww/PetWaymark) | **Apache-2.0** código, 11.358 B `cfc7749b96f6` + **CC-BY-4.0 datos**, 989 B `f56cc4c667fe` + NOTICE 356 B `f6f93dbd8bc9` | 0★ / 0f | 2026-10-10 | 2026-10-10 | 235 | **El único del plano con reglas tipadas y fechadas.** 15 ficheros de regla en `data/rules/`. Único que cita la norma vigente. **No** reserva ni cotiza |
+| PetWaymark | [Mrwwwwwwww/PetWaymark](https://github.com/Mrwwwwwwww/PetWaymark) | **Apache-2.0** código, 11.358 B `cfc7749b96f6` + **CC-BY-4.0 datos**, 989 B `f56cc4c667fe` + NOTICE 356 B `f6f93dbd8bc9` | 0★ / 0f | 2026-10-10 | 2026-10-10 | 235 | **El único del plano con reglas tipadas y fechadas.** 15 ficheros de regla en `data/rules/`. Único que cita la norma vigente. **No** reserva ni cotiza ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | mypettravel | [auroradsm-dev/mypettravel](https://github.com/auroradsm-dev/mypettravel) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | 59 | Motor de reglas Expo/Supabase que convierte requisitos en un cronograma con dependencias. **Sólo 3 rulesets reales**, todos Sudáfrica→UE |
 | AnimalRelocation (PetPassage) | [andersonor124/AnimalRelocation](https://github.com/andersonor124/AnimalRelocation) | **sin fichero de licencia** | 0★ / 0f | 2026-11-22 | 2026-11-22 | 37 | Checklist fechado + qué aerolíneas aceptan la ruta. **Único que modela embargo por calor y razas braquicéfalas.** 8 países en `data/countries.ts` |
 | PetFly | [zxcg770/PetFly](https://github.com/zxcg770/PetFly) | **sin fichero de licencia** | 0★ / 0f | 2026-09-14 | 2026-09-15 | 111 | Mercado donde un viajero acompaña a la mascota de otro. RAG con **índice FAISS binario de 454.701 B commiteado** (ver abajo: ahí está el defecto del plano) |
@@ -2511,7 +2511,7 @@ Plano elegido por sondeo anclado de 25 términos **antes** de cualquier búsqued
 | wwf-traffic | https://github.com/wildlife-dynamics/wwf-traffic | BSD-3-Clause (leída: `LICENSE` 1.504 B) | 0 | 2026-10-01 | **El mejor ingenierizado del plano.** Workflow `ecoscope-workflows` que llama la API del Wildlife Trade Portal de TRAFFIC, filtra incidentes a 30 km del límite del Greater Virunga Landscape (Ruanda, Uganda, RDC) y arma un tablero: mapas de incidentes y de especies, serie temporal, tasa de condena, kg de marfil decomisado |
 | wildlife-import-triage | https://github.com/liaobin665/wildlife-import-triage | MIT (leída: `LICENSE` 1.056 B) | 0 | 2026-11-01 | **El más relevante comercialmente.** 17 módulos en `src/`. Modelo de ranking con gradient boosting sobre declaraciones de importación de fauna de EE. UU. + una capa de decisión que convierte el ranking en una **CUOTA DE INSPECCIÓN** bajo una razón explícita coste-de-inspeccionar / coste-de-omitir. Publica curvas de beneficio neto y una «regla de operación» |
 | wildlife-trafficking-detection | https://github.com/chhatrapathisivaji/wildlife-trafficking-detection | MIT (leída: `LICENSE` 1.088 B) | 1 | 2026-06-10 | Clasificación multimodal de avisos de marketplace (imagen + texto + precio + metadatos de vendedor + ubicación). 30 ficheros, con `src/`, `notebooks/`, `models/`, `reports/` |
-| floraguard_crawler | https://github.com/stuartemiddleton/floraguard_crawler | **CC-BY-4.0** (leída: `LICENSE` 18.657 B, «Attribution 4.0 International») — ver modo de fallo 20.º | 2 | 2025-06-19 | Crawler de foros y marketplaces ligados al comercio ilegal de flora, construido sobre el undercrawler de DARPA MEMEX. Financiado por ESRC/Darwin/DEFRA; copyright compartido Univ. Southampton + RBG Kew |
+| floraguard_crawler | https://github.com/stuartemiddleton/floraguard_crawler | **CC-BY-4.0** (leída: `LICENSE` 18.657 B, «Attribution 4.0 International») — ver modo de fallo 20.º | 2 | 2025-06-19 | Crawler de foros y marketplaces ligados al comercio ilegal de flora, construido sobre el undercrawler de DARPA MEMEX. Financiado por ESRC/Darwin/DEFRA; copyright compartido Univ. Southampton + RBG Kew ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | exotic-trade-monitor | https://github.com/dataforgoodfr/exotic-trade-monitor | MIT (leída: `LICENSE` 1.058 B, cuerpo MIT confirmado) | 6 | 2026-12-02 | **El único con actividad de esta semana.** Data For Good Saison 15 (Francia): pipeline `dbt` (`dbt_ETM/`) + notebooks sobre comercio de especies exóticas |
 | SpeciesDatabaseApi | https://github.com/sn4k3/SpeciesDatabaseApi | MIT (leída: `LICENSE.txt` 1.064 B) | 0 | 2023-08-20 | Cliente C# multiproveedor: Species+/CITES junto a IUCN, WoRMS y otros. 150 ficheros |
 | Machine-Learning-for-Global-Wildlife-Trafficking | https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking | **Sin licencia** (verificado: NO existe fichero de licencia en la raíz; GitHub coincide) | 1 | 2021-12-24 | Modela importaciones de fauna y productos derivados a EE. UU. con datos LEMIS + Panjiva. 9 ficheros. **No reutilizable sin permiso del autor** |
@@ -3090,7 +3090,7 @@ de empaquetado**, nunca el badge.
 | Repo | Lo que dice GitHub | Lo que dice el archivo | Veredicto |
 |---|---|---|---|
 | https://github.com/magnusdv/dvir | `spdx = null` → *parece sin licencia* | `DESCRIPTION` → **`License: GPL-3`** | **copyleft viral escondido en el manifiesto R.** Parece libre de licencia y es lo más restrictivo del plano |
-| https://github.com/danieldurrans/Digital-Estate-Emergency-Kit | CC-BY-SA-4.0 | archivo **`LICENCE`** (ortografía británica), 20 138 B `187442db4df3` | licencia **de contenido**, no de software, y **ShareAlike**: documentación reutilizable, código no |
+| https://github.com/danieldurrans/Digital-Estate-Emergency-Kit | CC-BY-SA-4.0 | archivo **`LICENCE`** (ortografía británica), 20 138 B `187442db4df3` | licencia **de contenido**, no de software, y **ShareAlike**: documentación reutilizable, código no ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | https://github.com/nightingaleproject/nightingale | `spdx = null` | README: estrofa Apache **por referencia** a apache.org | Apache-2.0 sustantivo, pero **el EDRS está muerto desde 2023-03-08** |
 | https://github.com/nightingaleproject/blackbird | `spdx = null` | README: *«ASL v2 **or later**»* | **concesión incoherente**: Apache no tiene cláusula «or later» |
 | https://github.com/nightingaleproject/ruby-ije | `spdx = null` | gemspec: `s.license = 'Apache 2.0'` | **cadena no-SPDX** (`Apache 2.0` ≠ `Apache-2.0`): todo parser SPDX la rechaza |
@@ -3257,7 +3257,7 @@ Ningún repositorio de esta tabla sirve al operador obligado. Todos sirven al es
 | https://github.com/pirxpilot/liftie | 105★ / 54f | BSD-3-Clause (`License.md` 1.484 B, `291e5d0e3b82`) | **el único con adopción real del plano**: estado de remontes por estación |
 | https://github.com/russellporter/openskimap.org | 117★ / 15f | Apache-2.0 **canónica** (11.357 B, `c71d239df917`) | front-end y pipeline OSM→MVT/GeoJSON por pista y remonte |
 | https://github.com/Chaim-Gluck/SkiWays | 0★ | MIT (1.068 B, `16983b9d5c9b`) | ruteo A→B combinando pistas y remontes, filtrado por nivel |
-| https://github.com/RHerAle/SkiNav | 0★ | AGPL-3.0 (34.523 B, `0d96a4ff68ad`) + datos ~~CC-BY-SA-4.0~~ → **ODbL** (`main/LICENSE-DATA`, 25.278 B, `607680718977`, **leída esta pasada**) ⚠️ | motor de ruteo, Dijkstra multicriterio, 82 estaciones · 🔴 **corregido pasada 107**: el fichero de datos es la ODC Open Database License (0 menciones de Creative Commons, 8 de ODbL). **La ODbL impone *share-alike* sobre la BASE DE DATOS derivada; CC-BY-SA no es equivalente.** |
+| https://github.com/RHerAle/SkiNav | 0★ | AGPL-3.0 (34.523 B, `0d96a4ff68ad`) + datos ~~CC-BY-SA-4.0~~ → **ODbL** (`main/LICENSE-DATA`, 25.278 B, `607680718977`, **leída esta pasada**) ⚠️ | motor de ruteo, Dijkstra multicriterio, 82 estaciones · 🔴 **corregido pasada 107**: el fichero de datos es la ODC Open Database License (0 menciones de Creative Commons, 8 de ODbL). **La ODbL impone *share-alike* sobre la BASE DE DATOS derivada; CC-BY-SA no es equivalente.** ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | https://github.com/eamag/openski | 0★ | AGPL-3.0 | mapa de esquí mejorable vía OSM |
 | https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | 10★ / 4f | **sin fichero de licencia** (`spdx = null`) | estilo Mapnik y scripts de opensnowmap.org |
 | https://github.com/Maar10Herr/japan-rail-water-atlas | 0★ | GPL-3.0 (35.149 B) + `NOTICE.md` | **la única capa de teleférico de APAC**: atlas de Japón con capa *ropeway* |
@@ -4049,7 +4049,7 @@ tabla completa con hashes normalizados está en `agents/trending.md` de esta fec
 | **(1) Registro de inmunización o profilaxis** | 🔴 **NO** | — el emisor es un centro de vacunación ministerial, y no publica código |
 | Carga útil / perfil FHIR | 🟡 **SÍ, en borrador** | [`WorldHealthOrganization/smart-icvp`](https://github.com/WorldHealthOrganization/smart-icvp) — **`version: 0.3.0`, `status: draft`**, 18 refs |
 | Conformidad | 🟡 **declarada y SIN EMPEZAR** | [`ritikarawlani/smart-icvp-tests`](https://github.com/ritikarawlani/smart-icvp-tests) — «Status: not started», sin licencia |
-| Peregrinación | 🟢 **SÍ, y es la ÚNICA licencia de contenido de la OMS que permite uso comercial** | [`WorldHealthOrganization/smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) — **CC-BY-3.0-IGO**, 14 refs |
+| Peregrinación | 🟢 **SÍ, y es la ÚNICA licencia de contenido de la OMS que permite uso comercial** | [`WorldHealthOrganization/smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) — **CC-BY-3.0-IGO**, 14 refs ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 
 ⇒ 🥇 **La OMS anunció en marzo de 2026 que el ICVP digital es el PRIMER caso de uso del despliegue de
 carteras sanitarias. Medido el mismo día: la especificación de esa carga útil está en `0.3.0` y en
@@ -4758,7 +4758,7 @@ Licencia **decidida por los BYTES del fichero**, nunca por el badge. Vivos por
 | [walterHwhite1/esg-greenwashing-detector](https://github.com/walterHwhite1/esg-greenwashing-detector) | **MIT** (1.070 B → 1.020 B `fe2a9817987f`) | 2 | 2026-10-23 | 🥇🥇 **EL ÚNICO DE TODO EL PLANO QUE MENCIONA AEROLÍNEAS.** Puntúa alegaciones ESG de aerolíneas contra datos reales de emisiones |
 | [Someshog/greenwashing-detection-app](https://github.com/Someshog/greenwashing-detection-app) | **MIT** (1.083 B → 1.020 B `fe2a9817987f`) | 2 | 2026-12-05 | DistilBERT (MNLI) sobre alegaciones de sostenibilidad. **El push más reciente del *tier* permisivo** |
 | [megan-maidoantothao/climate-factchecker-nlp](https://github.com/megan-maidoantothao/climate-factchecker-nlp) | **Apache-2.0** (11.357 B → 10.041 B `7fda3602fdf5`) | 1 | 2026-06-29 | Verifica alegaciones ambientales **contra fuentes autoritativas** — la única pieza de *grounding* del plano |
-| [0lucamarangon-qhse/green-claims-it](https://github.com/0lucamarangon-qhse/green-claims-it) | 🔴 **DOBLE: MIT (`scripts/`) + CC BY 4.0 (todo lo demás)** — badge `NOASSERTION` | 0 | 2026-11-27 | *Skill* italiana para la 2005/29/CE mod. 2024/825. **La licencia que importa está en el `.md`, no en el código** |
+| [0lucamarangon-qhse/green-claims-it](https://github.com/0lucamarangon-qhse/green-claims-it) | 🔴 **DOBLE: MIT (`scripts/`) + CC BY 4.0 (todo lo demás)** — badge `NOASSERTION` | 0 | 2026-11-27 | *Skill* italiana para la 2005/29/CE mod. 2024/825. **La licencia que importa está en el `.md`, no en el código** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [khoa252000/attesta-scanner](https://github.com/khoa252000/attesta-scanner) | 🔴 **NINGUNA** (8 rutas × 2 ramas probadas) | 1 | 2026-12-09 | Escanea las páginas de una tienda buscando **redacción de alegación verde de la UE**. Vivo hace 4 días e **inutilizable** |
 
 🔴 **Ausencia, dicha con los términos a la vista.** De las **11 filas, UNA menciona aerolíneas y
@@ -4880,7 +4880,7 @@ El plano ferroviario británico **sí tiene agentes**, pero su forma es *integra
 
 | Nombre | Repo | Licencia (por bytes salvo nota) | ★ | Push | Descripción | Región |
 |---|---|---|---|---|---|---|
-| departures-board | [gadec-uk/departures-board](https://github.com/gadec-uk/departures-board) | 🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B**, que es **una referencia, no el texto** (badge: `NOASSERTION`) | **188** | 2026-12-05 | Panel de salidas en ESP32 con OLED. 🔴 **NO COMERCIAL: inutilizable en encargo de pago** | EMEA |
+| departures-board | [gadec-uk/departures-board](https://github.com/gadec-uk/departures-board) | 🔴 **CC BY-NC-SA 4.0** — `LICENSE` de **225 B**, que es **una referencia, no el texto** (badge: `NOASSERTION`) | **188** | 2026-12-05 | Panel de salidas en ESP32 con OLED. 🔴 **NO COMERCIAL: inutilizable en encargo de pago** | EMEA ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
 | Huxley | [jpsingleton/Huxley](https://github.com/jpsingleton/Huxley) | **AGPL-3.0** (`LICENSE` 34.501 B / cuerpo `e7ae8b5da177`) | **131** | 2022-12-28 | *Proxy* JSON del SOAP de salidas en vivo de National Rail | EMEA |
 | homeassistant_nationalrail | [jfparis/homeassistant_nationalrail](https://github.com/jfparis/homeassistant_nationalrail) | **AGPL-3.0** (badge) | **62** | 2026-12-10 | Integración de National Rail para Home Assistant | EMEA |
 | nre-darwin-py | [robert-b-clarke/nre-darwin-py](https://github.com/robert-b-clarke/nre-darwin-py) | **BSD-3-Clause** (`LICENSE.txt` 1.484 B / `77e41eb6905b`; 1.ª línea «*Copyright (c) 2014, Robert Clarke*») | **50** | 2025-01-04 | Envoltorio Python de la API Darwin de National Rail Enquiries | EMEA |
@@ -4995,7 +4995,7 @@ licencia tiene el agente, sino **si la atribución del dato llega a la salida qu
 | OSM MCP (Jagan) | [jagan-shanmugam/open-streetmap-mcp](https://github.com/jagan-shanmugam/open-streetmap-mcp) | MIT, 1.090 B `9f7282d76597` / `d48ea3a5ce33` | 238 | S | 🔴 **No** — y es el servidor más estrellado del plano |
 | osmmcp | [NERVsystems/osmmcp](https://github.com/NERVsystems/osmmcp) | MIT, 1.069 B `59406b478251` / `6ef16e3ea8a3` | 33 | S | ✅ `pkg/tools/map_image.go` **añade la atribución al texto que recibe el modelo** |
 | scenic-routing-mcp | [orofarne/scenic-routing-mcp](https://github.com/orofarne/scenic-routing-mcp) | MIT, 1.072 B `5970ed5a6c73` / `061c037a4d73` | 14 | S | ✅ `NOTICES` + `internal/format/attribution.go` — **un módulo dedicado** |
-| openstreetmap-mcp-server | [cyanheads/openstreetmap-mcp-server](https://github.com/cyanheads/openstreetmap-mcp-server) | **Apache-2.0**, 11.317 B `7915fc5b0477` / `7915fc5b0477` | 11 | S | ✅ **La atribución es un CAMPO DE LA DEFINICIÓN DE LA HERRAMIENTA** (`*.tool.ts`) |
+| openstreetmap-mcp-server | [cyanheads/openstreetmap-mcp-server](https://github.com/cyanheads/openstreetmap-mcp-server) | **Apache-2.0**, 11.317 B `7915fc5b0477` / `7915fc5b0477` | 11 | S | ✅ **La atribución es un CAMPO DE LA DEFINICIÓN DE LA HERRAMIENTA** (`*.tool.ts`) ⚖️ Obligación sobre el DATO (no sobre esta licencia): consume datos de **OpenStreetMap**, cuya **ODbL** obliga a **atribuir la fuente en el producto** y a **publicar la base derivada** si se redistribuye. **La licencia de este repositorio es otra y está en su propia celda: el deber viaja con el DATO, no con el código.** |
 | TravelMore | [antocorr/TravelMore](https://github.com/antocorr/TravelMore) | MIT, 1.080 B `5c436a1572e6` / `e374a2a9b81a` | 18 | T | ✅ `server/src/services/geocode.ts` + `client/src/components/MapPanel.tiny.js` |
 | trip-planner | [notetuwu/trip-planner](https://github.com/notetuwu/trip-planner) | MIT, 1.064 B `1989433e7d2a` / `a61b51d1dc46` | 1 | T | ✅ **`web/src/settings/credits.ts` + llega a la EXPORTACIÓN y al repaso del chat** |
 | Travya | [fuseai-fellowship/Travya---Agentic-AI-Powered-Travel-Companion](https://github.com/fuseai-fellowship/Travya---Agentic-AI-Powered-Travel-Companion) | MIT, 1.178 B `750f6b00c410` / `23cc2ab7bdeb` | 4 | T | ✅ **`backend/app/schemas/maps.py` — campo de ESQUEMA de respuesta** |
@@ -5188,7 +5188,7 @@ Un conector que presuma una sola de las dos falla en un tercio del corpus.
 | [der-On/flight-plan-converter](https://github.com/der-On/flight-plan-converter) | JavaScript | ⚠️ **`ISC` SÓLO EN `package.json`** — **no hay fichero `LICENSE`** | 5 | **El corpus de referencia del plano**: `fixtures/xplane_fms/`, y **el único árbol que emite LAS DOS gramatías** | **11** (7 heredadas + 4 XP11) |
 | [fboes/aerofly-missions](https://github.com/fboes/aerofly-missions) | TypeScript | **MIT**, 1.090 B `17009b929e92` | 5 | Convierte planes de simulador a misiones de Aerofly FS4; `src/Tests/fixtures/` con consumidor propio | **5** |
 | [lyestarzalt/x-dispatch](https://github.com/lyestarzalt/x-dispatch) | TypeScript | 🔴 **PROPIETARIA**, 1.416 B `10b2a187783b` — la API la badgea `NOASSERTION` | 83 | **El artefacto mejor construido del plano**: `src/lib/parsers/{apt,fms,nav}` + `schemas.ts` | **4** |
-| [bsilva0x87/x-plane-12](https://github.com/bsilva0x87/x-plane-12) | — (datos) | **CC BY-NC-SA**, 22.743 B `9a4f20dfb837` (no comercial) | 0 | Recursos de aeródromo brasileño **SBBI** con planes por aeronave (C172, C750, SR22, EVOT) | **5** |
+| [bsilva0x87/x-plane-12](https://github.com/bsilva0x87/x-plane-12) | — (datos) | **CC BY-NC-SA**, 22.743 B `9a4f20dfb837` (no comercial) | 0 | Recursos de aeródromo brasileño **SBBI** con planes por aeronave (C172, C750, SR22, EVOT) | **5** ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
 | [AlchemyGeek/NavLog2FMS](https://github.com/AlchemyGeek/NavLog2FMS) | Python | 🔴 **NO HAY FICHERO DE LICENCIA** | 0 | Convierte un *navlog* a `.fms`; trae `tests/fixtures/KAWO-KAWO.fms` | **1** |
 | [billmallard/xplane-fpl-bridge](https://github.com/billmallard/xplane-fpl-bridge) | Python | **Apache-2.0**, 11.358 B `cfc7749b96f6` | 0 | Puente de plan de vuelo hacia X-Plane; `samples/` + workflow de CI | **1** |
 | [terenty-rezman/falcon7x_fms_flight_plans](https://github.com/terenty-rezman/falcon7x_fms_flight_plans) | — (datos) | 🔴 **NO HAY FICHERO DE LICENCIA** | 0 | **Colección desnuda**: 5 planes rusos (URSS, UUWW, ULLI) para el FMS del Falcon 7X, sin una línea de código | **5** |
@@ -5317,7 +5317,7 @@ escribir**. ⚠️ **Las estrellas son del día de la medición; no se promueven
 | TripMate AI | [entbappy/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph](https://github.com/entbappy/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph) | **MIT** | 32 | Planificador multi-agente sobre LangGraph |
 | iata-code-decoder-api | [timrogers/iata-code-decoder-api](https://github.com/timrogers/iata-code-decoder-api) | **MIT** | 31 | API Node/Express que resuelve códigos IATA — la pieza de *lookup* que todo agente de vuelo acaba escribiendo |
 | agent-trip-planner | [Jevon-Zhong/agent-trip-planner](https://github.com/Jevon-Zhong/agent-trip-planner) | **MIT** | 24 | Asistente de viaje Uniapp/Vue3 + FastAPI con WebSocket; descripción en chino |
-| iata-utils | [benct/iata-utils](https://github.com/benct/iata-utils) | **MIT** | 24 | Mapeos y utilidades IATA. ⚠️ **Vendoriza `optd_por_public.csv` de OpenTravelData, que es CC-BY-4.0: la atribución viaja con el CSV, no con el MIT** |
+| iata-utils | [benct/iata-utils](https://github.com/benct/iata-utils) | **MIT** | 24 | Mapeos y utilidades IATA. ⚠️ **Vendoriza `optd_por_public.csv` de OpenTravelData, que es CC-BY-4.0: la atribución viaja con el CSV, no con el MIT** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | AI_Trip_Planner | [eason69113-source/AI_Trip_Planner](https://github.com/eason69113-source/AI_Trip_Planner) | **MIT** | 24 | Agente múltiple sobre LangChain 1.1 + MCP de Amap (Gaode); descripción en chino |
 | flight_finder_and_trip_planner_crewai | [sachs7/flight_finder_and_trip_planner_crewai](https://github.com/sachs7/flight_finder_and_trip_planner_crewai) | **MIT** | 19 | Agente CrewAI de búsqueda de vuelo + itinerario |
 
@@ -5705,7 +5705,7 @@ y `minical/minical` (ambas puertas de acuerdo). **1 de 11 dio 422 en la API y re
 | TravelAI | [1216-dev/TravelAI](https://github.com/1216-dev/TravelAI) | 🔴 **SIN FICHERO** | 0 | 2025-12-01 | Multiagente con itinerario en PDF y exportación de calendario |
 | trip-assistant | [fab-codes/trip-assistant](https://github.com/fab-codes/trip-assistant) | 🔴 **SIN FICHERO** | 1 | 2026-02-21 | Asistente de viaje mínimo |
 | FlyAI | [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO** — ⚠️ **las fuentes web lo declaran «MIT»** | — | — | Asistente personal sobre **Fliggy MCP** (APAC). **El buscador lo recomendó primero y su licencia es la peor documentada del censo** |
-| voyagio | [szilrdmate/voyagio](https://github.com/szilrdmate/voyagio) | 🔴🔴 **CC BY-NC-ND 4.0** (17.528 B, leído) | — | — | ⛔ **NO INCORPORABLE: NonCommercial *y* NoDerivatives.** Ni se puede vender ni se puede modificar |
+| voyagio | [szilrdmate/voyagio](https://github.com/szilrdmate/voyagio) | 🔴🔴 **CC BY-NC-ND 4.0** (17.528 B, leído) | — | — | ⛔ **NO INCORPORABLE: NonCommercial *y* NoDerivatives.** Ni se puede vender ni se puede modificar ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
 
 🔴 **EL HALLAZGO DE HIGIENE DE LA PASADA, Y VA CONTRA EL BUSCADOR, NO CONTRA LOS AUTORES.** De las 9 filas
 reales, **5 no tienen fichero de licencia y 1 es CC BY-NC-ND**. Es decir: **6 de 9 agentes de viaje de este
@@ -5875,7 +5875,7 @@ vienen de `search/repositories`.**
 | Envoltorio de Google | [`riolaf05/google-data-portability-api-wrapper`](https://github.com/riolaf05/google-data-portability-api-wrapper) | 🔴 **SIN FICHERO DE LICENCIA** (rama `master` VIVA) | 0★ | C3 persona | Google | — |
 | Herramientas de LinkedIn | [`rbmr/linkedin-tools`](https://github.com/rbmr/linkedin-tools) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, probada por `pyproject.toml`) | 0★ | C3 persona | LinkedIn | — |
 | Gestor de TikTok | [`Nishfox/SentineL-TikTok-Manager`](https://github.com/Nishfox/SentineL-TikTok-Manager) | 🔴🔴 **PROPIETARIA A MEDIDA** (1.348 B, `29edbc9486a8`): *«Personal Use Only License (Single-User)»*, `All Rights Reserved` | 0★ | C3 persona | TikTok | 🔴 **Prohíbe expresamente uso comercial, de agencia y SaaS. El fichero se llama `LICENSE` y no concede nada** |
-| Importador de perfil | [`getmanfred/linkedin-api-lambda`](https://github.com/getmanfred/linkedin-api-lambda) | ⚠️ **CC-BY-SA-4.0** (20.139 B, `2003829cf643`), licencia de **OBRA, no de software** | **29★** | C2 org | LinkedIn | **El más estrellado del plano.** ShareAlike sobre código: **no se adopta como biblioteca sin revisión legal** |
+| Importador de perfil | [`getmanfred/linkedin-api-lambda`](https://github.com/getmanfred/linkedin-api-lambda) | ⚠️ **CC-BY-SA-4.0** (20.139 B, `2003829cf643`), licencia de **OBRA, no de software** | **29★** | C2 org | LinkedIn | **El más estrellado del plano.** ShareAlike sobre código: **no se adopta como biblioteca sin revisión legal** ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | macOS, portabilidad de miembro | [`buynov/member-data-portability-api-macos`](https://github.com/buynov/member-data-portability-api-macos) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA) | 0★ | C3 persona | LinkedIn | Creado 2026-11-30, empujado 2026-12-09 |
 
 **10 filas, 10 repos reales, 10 ramas medidas, 10 licencias leídas por bytes o declaradas ausentes con su
@@ -7008,7 +7008,7 @@ propia nominación nombró:
 
 | slug | ★ | locus | mapa |
 |---|---|---|---|
-| [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | `3-REUSE.toml` + `5-LICENSES/` | **7 licencias en 12 rutas**: `feeds/**.json` y `website/data/*.json` → **CC0-1.0**; `LICENSES/` → MIT · Apache-2.0 · CC0-1.0 · CC-BY-SA-4.0 · GPL-2.0-or-later · GPL-3.0-or-later · AGPL-3.0-or-later |
+| [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | `3-REUSE.toml` + `5-LICENSES/` | **7 licencias en 12 rutas**: `feeds/**.json` y `website/data/*.json` → **CC0-1.0**; `LICENSES/` → MIT · Apache-2.0 · CC0-1.0 · CC-BY-SA-4.0 · GPL-2.0-or-later · GPL-3.0-or-later · AGPL-3.0-or-later ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 
 ✅ **El parser funciona.** 🔴 **Y el control destapó `97-D3`, que invalida parcialmente mi propio muestreo:
 `transitous` tiene 5 citas y DEBERÍA haber estado en `97-M2`.** No estuvo porque el tope de 60 cayó **dentro**
@@ -7025,7 +7025,7 @@ dentro). Y leídas una a una, **las diez se reparten en SEIS clases que un mapa 
 | clase | slugs | por qué importa |
 |---|---|---|
 | 🥇 **(1) mapa de rutas REAL — dato y código separados** | [jpatokal/openflights](https://github.com/jpatokal/openflights) · [public-transport/transitous](https://github.com/public-transport/transitous) | la respuesta a la pregunta del sobre |
-| **(2) licencia declarada y SIN RUTA** | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | `LICENSES/CC-BY-4.0.txt` existe y **ninguna anotación apunta a él** |
+| **(2) licencia declarada y SIN RUTA** | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | `LICENSES/CC-BY-4.0.txt` existe y **ninguna anotación apunta a él** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | **(3) CONJUNCIÓN (`AND`) con referencia propia** | [jmrplens/phonometry](https://github.com/jmrplens/phonometry) | `MIT AND LicenseRef-EASA-ANP`: **las dos aplican**, y la segunda no es SPDX |
 | 🔴 **(4) CONTRADICCIÓN entre dos rutas** | [datex2-tools/datex2-xml2json](https://github.com/datex2-tools/datex2-xml2json) | `LICENSE.md` dice **OSL-2.1** y `pyproject.toml` dice **EUPL-1.2**. **No es un mapa: es un defecto del repositorio** |
 | **(5) MISMA licencia, otra GRAFÍA** | [tomtom-international/openlr](https://github.com/tomtom-international/openlr) · [wmixvideo/nfe](https://github.com/wmixvideo/nfe) · [junzis/pyModeS](https://github.com/junzis/pyModeS) · [yenbuilds/flightfabric-desktop](https://github.com/yenbuilds/flightfabric-desktop) | `Apache v2.0` / `Apache License, Version 2.0` / `GNU GPL v3` / `AGPL-3.0-only` — **ruido de cadena, no segunda licencia** |
@@ -7059,7 +7059,7 @@ anticipó y declaró refutatorio. **Encontrar la respuesta fuera del sobre no la
 
 | Repo | ★ | decía | **dice** | causa, leída en los bytes |
 |---|---|---|---|---|
-| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **933** | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **CC-BY-3.0** | **el legalcode de Creative Commons NO contiene la cadena contigua `Creative Commons Attribution 3.0`**: su título son DOS líneas (`Creative Commons Legal Code` + `Attribution 3.0 Unported`). La API dice `NOASSERTION` sobre el mismo fichero ⇒ **los dos canales ciegos a la vez** (`97-D5`) |
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **933** | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **CC-BY-3.0** | **el legalcode de Creative Commons NO contiene la cadena contigua `Creative Commons Attribution 3.0`**: su título son DOS líneas (`Creative Commons Legal Code` + `Attribution 3.0 Unported`). La API dice `NOASSERTION` sobre el mismo fichero ⇒ **los dos canales ciegos a la vez** (`97-D5`) ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 17 | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **GPL-3.0-or-later** | `LICENSE.md` (711 B) es el **AVISO** GPL, que **no lleva título** con `Version N` pegado; y el lector **paraba en la primera grafía que respondía**, sin llegar a `COPYING` —**dos posiciones más abajo en la misma lista**— que trae la GPL-3.0 íntegra (`97-D6`) |
 
 🔑 **`GIFTs` es el defecto más caro y más irónico de la pasada: el instrumento escrito para demostrar «no pares
@@ -7473,7 +7473,7 @@ lleva texto añadido sobre el cuerpo MIT. **Se publica el tamaño y la huella pa
 | **harperreed/travel-agent** | `github.com/harperreed/travel-agent` | ✅ **MIT** · 1.068 B · `dd6e5b75158a` · `main/LICENSE` | 8 | 2026-09 | Skill de agente de viaje **basado en gusto** (*taste based*). Pieza de personalización, no de reserva |
 | **WinWin MCP Server** | `github.com/WinWin-travel/MCP-server` | ✅ **MIT** · 1.070 B · `677cb01cdf41` · `main/LICENSE` | 14 | 2026-08 | **Servidor MCP alojado y gratuito** que conecta un agente a inventario de **3 M+ de hoteles**. 🔑 **Es el eslabón de INVENTARIO que las recetas de esta KB venían nombrando sin fila** |
 | **hotels_mcp_server** | `github.com/esakrissa/hotels_mcp_server` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 32 | 2025-03 | Servidor MCP de búsqueda hotelera sobre la **API de Booking.com**. **El repo con más estrellas de los dos servidores MCP y el que NO se puede usar**: sin concesión no hay permiso, y además es el **push más antiguo** de la tabla (2025-03) |
-| **apljacob/travel-agent** | `github.com/apljacob/travel-agent` | ⛔ **CC-BY-NC-4.0 — NO COMERCIAL** · 1.607 B · `e21da67392f1` · `main/LICENSE` | 18 | 2026-05 | Planificador de viaje de 7 fases para Claude Code. 🔴 **CORREGIDO EN LA PASADA 105 (`105-P3b`): esta fila decía `CC-BY` y los bytes dicen `Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)`.** **NO se puede embarcar en un entregable comercial.** La API decía `NOASSERTION`; el lector de la 103 decía `CC-BY` porque su regex casa `Creative Commons Attribution`, que es PREFIJO del título real. **Firma de tamaño, disponible desde siempre en esta misma tabla: un CC-BY-4.0 de verdad mide 18.657 B (`9ba9550ad484`, medido dos veces esta pasada); éste mide 1.607 B.** Ver `Patrón 153` |
+| **apljacob/travel-agent** | `github.com/apljacob/travel-agent` | ⛔ **CC-BY-NC-4.0 — NO COMERCIAL** · 1.607 B · `e21da67392f1` · `main/LICENSE` | 18 | 2026-05 | Planificador de viaje de 7 fases para Claude Code. 🔴 **CORREGIDO EN LA PASADA 105 (`105-P3b`): esta fila decía `CC-BY` y los bytes dicen `Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)`.** **NO se puede embarcar en un entregable comercial.** La API decía `NOASSERTION`; el lector de la 103 decía `CC-BY` porque su regex casa `Creative Commons Attribution`, que es PREFIJO del título real. **Firma de tamaño, disponible desde siempre en esta misma tabla: un CC-BY-4.0 de verdad mide 18.657 B (`9ba9550ad484`, medido dos veces esta pasada); éste mide 1.607 B.** Ver `Patrón 153` ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
 | **Y-66/Traveler** | `github.com/Y-66/Traveler` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 20 | 2026-03 | Sistema de agente de viaje «de grado empresarial» sobre el framework **Agno**. **Se publica por su arquitectura, NO como base a forkear** |
 
 🔴 ~~**LA FILA QUE CAMBIA UNA CLASE ENTERA: `apljacob/travel-agent` CONCEDE **CC-BY** SOBRE CÓDIGO DE AGENTE.**~~
@@ -8108,7 +8108,7 @@ canales de empaquetado.** **Recuperan 8 ⇒ 12,3 % ⇒ `117-P1` REFUTADA contra 
 | [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | sin concesión | ✅ **MIT** en `main/license.txt` · 1114 B (**grafía en minúscula**) | restrictiva |
 | [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | sin concesión | ✅ **MIT** en `main/LICENSE` · 1073 B | restrictiva |
 | 🔴 [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | sin concesión | 🔴 **GPL-3.0** en `master/LICENSE.md` · 711 B **y** `master/COPYING` · 32 473 B | 🔴 **PERMISIVA: se habría embarcado GPL-3.0 creyéndolo sin licencia** |
-| 🔴 [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | sin concesión | 🔴 **CC-BY-3.0** en `master/LICENSE` · 19 467 B | **licencia de CONTENIDO sobre una ESPECIFICACIÓN: no es software permisivo** |
+| 🔴 [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | sin concesión | 🔴 **CC-BY-3.0** en `master/LICENSE` · 19 467 B | **licencia de CONTENIDO sobre una ESPECIFICACIÓN: no es software permisivo** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 
 🔑 **Siete de los ocho errores van en dirección RESTRICTIVA y dos (`GIFTs`, `gbfs`) en la contraria:
 ninguna regla de «fíate de lo escrito» sirve, igual que ninguna de «fíate de la API» (`Patrón 204`).**
@@ -8192,7 +8192,7 @@ al repositorio.**
 | [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | MIT · `main/license.txt` 1114 B | 🔴 **«2014-2017, British Columbia Institute of Technology»** | **otra organización** |
 | [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | MIT · `main/LICENSE` 1073 B | «2025 Jonathan Verbeek» | nombre de persona — **indecidible desde el fichero** |
 | [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | GPL-3.0 · `master/LICENSE.md` 711 B | «2025 Mark Oberfield» | nombre de persona — **indecidible desde el fichero** |
-| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | CC-BY-3.0 · `master/LICENSE` 19 467 B | **ninguno en 1200 B** (es código legal, no aviso) | sin aviso |
+| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | CC-BY-3.0 · `master/LICENSE` 19 467 B | **ninguno en 1200 B** (es código legal, no aviso) | sin aviso ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | [Y-66/Traveler](https://github.com/Y-66/Traveler) | MIT · `master/pyproject.toml` | **ninguno — canal de MANIFIESTO** | sin aviso |
 | [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) | MIT · `main/package.json` | **ninguno — canal de MANIFIESTO** | sin aviso |
 | [llathrop/Dive_Service_Management](https://github.com/llathrop/Dive_Service_Management) | MIT · `master/pyproject.toml` | **ninguno — canal de MANIFIESTO** | sin aviso |
@@ -9134,7 +9134,7 @@ Creative Commons NO COMERCIALES**:
 | [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | `main/LICENSE` (16.696 B) | *Creative Commons Attribution-**NonCommercial**-ShareAlike 4.0* | «concede», familia **sin nombre** |
 | [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | `master/LICENSE` (20.276 B) | *Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», familia **sin nombre** |
 | [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | `master/LICENSE.md` (17.501 B) | *Attribution-**NonCommercial** 4.0 International* | «concede», familia **sin nombre** |
-| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `main/LICENSE` (1.817 B) | *CC BY-**NC** 4.0 License* | «concede», familia **sin nombre** |
+| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `main/LICENSE` (1.817 B) | *CC BY-**NC** 4.0 License* | «concede», familia **sin nombre** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 
 🔑 **La causa es exacta y está en una tabla: `lector_concesion_v5.py` tiene entradas para
 `Attribution 4.0` y `Attribution-ShareAlike 4.0`, y NINGUNA para la familia NonCommercial.**
@@ -9175,10 +9175,10 @@ Las cuatro quedan nombradas, que era la consecuencia que importaba:
 
 | Cuerpo leído | Primera línea | v5 decía | v6 dice |
 |---|---|---|---|
-| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) `main/LICENSE` | *Creative Commons Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-SA-4.0`** |
-| [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) `master/LICENSE` | *Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-SA-4.0`** |
-| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) `master/LICENSE.md` | *Attribution-**NonCommercial** 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-4.0`** |
-| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) `main/LICENSE` | *CC BY-NC 4.0 License* | «concede», **sin nombre** | **`CC-BY-NC-4.0`** |
+| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) `main/LICENSE` | *Creative Commons Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-SA-4.0`** ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
+| [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) `master/LICENSE` | *Attribution-**NonCommercial**-ShareAlike 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-SA-4.0`** ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
+| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) `master/LICENSE.md` | *Attribution-**NonCommercial** 4.0 International* | «concede», **sin nombre** | **`CC-BY-NC-4.0`** ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
+| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) `main/LICENSE` | *CC BY-NC 4.0 License* | «concede», **sin nombre** | **`CC-BY-NC-4.0`** ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
 
 🔑 **Y el sobre acertó dónde estaba el peligro: en el ORDEN de la tabla, no en el patrón.**
 Sellé que *«si pongo las NC detrás de `CC-BY-SA-4.0`, un CC BY-NC-SA se nombrará permisivo»*.
@@ -9855,7 +9855,7 @@ tener razón a la vez y la diferencia no está medida en ninguna de las dos.** Q
 
 | slug | familias en celda |
 |---|---|
-| [`public-transport/transitous`](https://github.com/public-transport/transitous) | `AGPL-3.0` · `Apache-2.0` · `CC-BY-SA` · `GPL-3.0` · `MIT` |
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | `AGPL-3.0` · `Apache-2.0` · `CC-BY-SA` · `GPL-3.0` · `MIT` ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `Apache-2.0` · `GPL-3.0` · `LGPL-3.0` |
 | [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | `AGPL-3.0` · `GPL-3.0` · `OTRA` |
 | [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
@@ -10013,3 +10013,156 @@ decisión del estudio. **Epistémicamente son OPUESTOS** — y ahí `retail` tie
 dice *«no sé»* y `PROPIETARIO` dice *«sé que está cerrado»*. **La consecuencia práctica es que se
 archivan juntos y se re-sondean distinto: una ausencia CADUCA** (la 143 midió 1 de 17 y esta pasada
 retiró esa misma clase de celda en `dchq-core`) **y una declaración propietaria NO.** ⇒ `Receta P144-3`.
+
+## Pasada 145 (2026-12-31) — la población de ausencia de la 144 estaba filtrada por el vocabulario que venía a reemplazar, y las 86 celdas que publicó como «no afirman ausencia» afirman ausencia las 86
+
+> **Serie de ruido #84–#85** (publicación canónica en `agents/trending.md`).
+> **`145-P1` REFUTADA · `145-P2` ACIERTO en 0 · `145-P3` REFUTADA en 26 · `145-P4` ACIERTO en 4
+> · `145-P5` ACIERTO en 103 · `145-P6` REFUTADA.** Sobre sellado en `compose/predictions_pasada145.md`,
+> committeado en `dac88d2` **antes de la primera sonda y de la primera búsqueda**.
+
+### 🥇🥇🥇 El hallazgo: `144-P1` midió una INTERSECCIÓN y la publicó como una re-enumeración
+
+La nominación 1 de la 144 —la de tres medallas— mandaba **re-dividir todas las tasas de ausencia de
+esta KB por «161 slugs / 200 celdas»**. Antes de dividir por un número hay que saber si el número lo
+imprimió un instrumento. `145-P1` lo comprobó corriendo **`pertenencia144.py` VERBATIM** contra `HEAD`:
+
+| origen | slugs | celdas |
+|---|---|---|
+| prosa publicada por la 144 (4 sitios) | **161** | **200** |
+| su propio artefacto `pertenencia144.json` | **160** | **206** |
+| el re-run del mismo código contra `HEAD` | **160** | **205** |
+
+🔑 **Ningún miembro del par publicado coincide con ninguna medición.** El instrumento es reproducible
+—160 slugs las dos veces—; **la prosa no lo es.** La diferencia 206 → 205 sí está explicada: la 144
+retiró una celda de `verticals/solutions.md` *después* de escribir su artefacto. El **161** y el
+**200** no tienen explicación: no los imprimió nada. 🔴 **La pasada 145 iba a dividir toda la KB por
+un par que nunca se midió, y lo iba a hacer porque venía con tres medallas y un `Bar:` delante.**
+
+### 🥇🥇🥇 Y la causa, que es peor que el número: la PUERTA
+
+`144-P1` selló su población como *«las 3.134 filas entregables con slug»* más la regla
+**R1 ∧ R2 ∧ R3**, con `R3` = el vocabulario estricto `AUS` de `clase143.py`. **El código hace otra
+cosa** (`compose/code/p144-pertenencia/pertenencia144.py`, líneas 63-65 y 108):
+
+```python
+f142      = [r for r in filas if AUS_142.search(r["linea"])]   # <-- la PUERTA
+celdas142 = [(r, s) for r in f142 for s in r["slugs"]]
+for r, s in celdas142:          # R2 y R3 sólo se aplican AQUÍ DENTRO
+```
+
+**La población se construye con `AUS_142` —el vocabulario INFLADO que `144-P1` existía para
+reemplazar— y R2 ∧ R3 se aplican sólo dentro de él.** Medido por `puerta145.py`, con el control de
+contención impreso antes del veredicto (`CON ⊆ SIN = True`):
+
+| conjunto | celdas |
+|---|---|
+| `AUS_142` ∧ R1 ∧ R2 | **291** |
+| `AUS_143` ∧ R1 ∧ R2 (la regla **sellada**) | **227** |
+| **intersección — lo que el código corrió, publicado como «200»** | **205** |
+| unión | **313** |
+| sólo `AUS_142`: ciegas para `AUS_143` | **86** |
+| sólo `AUS_143`: ciegas para `AUS_142` | **22** |
+
+🔴 **Ninguno contiene al otro** (`142⊆143 = False`, `143⊆142 = False`). **La «re-enumeración con
+regla explícita» es la intersección de dos vocabularios, cada uno ciego a una clase de ausencia que
+el otro sí ve.**
+
+### 🥇🥇 Las 86 que la 144 contó como «no afirman ausencia» afirman ausencia las 86
+
+Éste es el daño concreto, y se ve sin interpretar nada: basta contar la grafía que las admite.
+
+| grafía que sólo ve `AUS_142` | celdas |
+|---|---|
+| `sin fichero de licencia` | **53** |
+| `sin archivo de licencia` | **9** |
+| `sin fichero de concesión` | **8** |
+| `no hay fichero de licencia` | **6** |
+| `sin licencia` | **4** |
+| `no tiene licencia` | **2** |
+| `no hay archivo de licencia` | **2** |
+| `sin concesión` | **1** |
+| `no tiene fichero de licencia` | **1** |
+
+🔑 **Las 86 son afirmaciones explícitas de ausencia, y `AUS_143` no ve una sola de ellas** porque
+`SIN LICENCIA\b` **no casa con `sin ARCHIVO de licencia`** — la palabra `archivo` se mete en medio, y
+ésa es la grafía más común de esta KB. **El titular de la 144 —*«un tercio del denominador no
+existe»*— no mide un denominador inflado: mide una regex que no sabe leer cómo escribe esta KB.**
+El defecto se encontró porque **un control NEGATIVO falló**: se esperaba que las dos regex vieran
+`sin archivo de licencia` y una no la veía. ⇒ `145-D1`, `145-D2`, **`Patrón 310`**.
+
+### 🥇🥇 Y la asimetría no es simétrica en SIGNIFICADO: `no leído` no es una ausencia
+
+Las 22 que sólo ve `AUS_143` entran por dos tokens: **`no leído` (14)** y **`NO USAR` (8)**.
+**Ninguno de los dos afirma que el dueño no haya concedido nada.** `no leído` dice que **esta KB no
+abrió el fichero**; `NO USAR` es un **veredicto** cuya causa puede ser ausencia, PolyForm o
+propietario. Separadas en tres clases con frontera por la derecha (`vocabulario145.py`, 8/8 controles):
+
+| clase | qué afirma | celdas |
+|---|---|---|
+| **A — AUSENCIA** | el dueño no concedió nada | **286** |
+| **B — SIN MEDIR** | hueco de **esta KB**, no hecho del repo ajeno | **32** |
+| **C — VEREDICTO** | «no usar», causa fuera del token | **10** |
+| **A ∩ B** | | **0** |
+| **B \ A** — dicen «no leído» y **ninguna ausencia** | 🔴 | **32** |
+
+🔑 **`A ∩ B = 0`: ninguna celda dice las dos cosas, así que la confusión no está en los datos, está
+en el vocabulario.** Y es la confusión más cara posible para un estudio: **`SIN MEDIR` es trabajo
+pendiente de esta KB; `AUSENCIA` es un hecho del repositorio ajeno.** Meterlos en el mismo
+denominador hace que el trabajo propio sin hacer parezca un defecto del mercado. ⇒ `145-D6`,
+**`Patrón 311`**, `Receta P145-1`.
+
+**Las 32 celdas `SIN MEDIR` son una cola de trabajo, no un hallazgo**, y varias son de peso:
+[`apache/ofbiz`](https://github.com/apache/ofbiz), [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm),
+[`camunda/camunda`](https://github.com/camunda/camunda), [`OFA-Sys/Chinese-CLIP`](https://github.com/OFA-Sys/Chinese-CLIP)
+y [`cquest/aixmParser`](https://github.com/cquest/aixmParser) —esta última, *«WTFPL por badge, no por
+bytes»*, la única fila de su tabla no leída—. **La lista completa, con fichero y línea, está en
+`compose/code/p145-denominador/vocabulario145.json` (`B_sin_A`).**
+
+### Una fila nueva, y es del canal que las ocho consultas obligadas no tocan
+
+Las cuatro consultas globales y las cuatro regionales del prompt devolvieron **cero** repositorios que
+esta KB no tuviera ya (`145-P6`). **El censo de ruido en portugués devolvió cuatro, verificados leyendo
+su fichero.** Entra uno, el que es de dominio y de agente:
+
+| Agente | Repo | Licencia (**LEÍDA del blob**) | ★ | Rama | Qué es, y qué NO se verificó |
+|---|---|---|---|---|---|
+| **O Roteiro** | [`ogallotti/o-roteiro`](https://github.com/ogallotti/o-roteiro) | ✅ **MIT** — `main/LICENSE`, **1.074 B leídos** (*«Copyright (c) 2026 Vinicius Gallotti»*) | **4** | `main` | **Skill de viaje para agentes de IA** en portugués: app de itinerario local. **Primera fila de esta KB encontrada por el canal de idioma y no por las ocho consultas obligadas.** 🔴 **4★ es un proyecto personal, no una base: entra como espécimen de dominio, no como fundación.** No se midió `pushed_at` ni actividad de issues |
+
+**Los otros tres verificados y NO promovidos aquí** —[`Programou-io/OurTrip`](https://github.com/Programou-io/OurTrip)
+(MIT, 1.079 B, 5★), [`eldermoraes/viagem-app`](https://github.com/eldermoraes/viagem-app) (Apache-2.0,
+11.357 B, 12★) y [`mascenaa/Air`](https://github.com/mascenaa/Air) (MIT, 1.076 B, 5★)— **se publican en
+`agents/trending.md` con su número de estrellas delante.** 🔑 **Son de dominio y están verificados, y
+aun así 4–12★ es trabajo de estudiante: la obligación sellada de esta pasada dice que padding con
+licencia leída sigue siendo padding, y un piso de estrellas es lo que esta KB le reprocha al pipeline
+de julio.**
+
+### Las dos filas que esta pasada parte en `agents/top.md`: ninguna
+
+🔴 **`agents/top.md:8090` NO se partió, y es un hallazgo contra `Receta P144-1`.** La receta nombró
+*«las cinco líneas con dos repositorios»*; esta línea tiene **un solo sujeto**
+([`yealexchen/flyai`](https://github.com/yealexchen/flyai)) y su segundo slug es una **referencia
+cruzada** —*«No confundir con `alibaba-flyai/flyai-skill`»*—. **Partirla habría inventado una fila.**
+`R2` la excluye por el motivo correcto (la línea es ambigua **para una máquina**) y la receta prescribió
+el arreglo equivocado: lo que falta no es partir la fila, es **marcar cuál de los dos slugs es el
+sujeto**. ⇒ `145-D7`, `Receta P145-2`.
+
+**Lo que sí se verificó de esa línea, leyendo los dos ficheros por separado** (`sonda145.sh`, 16 grafías
+× 2 ramas, rama por defecto resuelta con `git ls-remote --symref`):
+`yealexchen/flyai` → **0 de 32 rutas, vivo** (confirma las «52 rutas» publicadas);
+`alibaba-flyai/flyai-skill` → **MIT, 1.070 B leídos** (*«Copyright (c) 2026 alibaba-flyai»*).
+
+### 97 filas de este fichero y de los otros dos ahora dicen QUÉ obliga a hacer el repo que citan
+
+`145-P5`, **ACIERTO en 103 de 103** (`obligacion145.py` + la corrección `obligacion145b.py`). La 144
+midió que **ninguna** de las 103 filas con obligación de producto decía cuál era. Ahora las 103 la
+dicen, con el deber **concreto por familia** y **sin cambiar el número de columnas de ninguna tabla**
+(contado `|` fila a fila, y el número de líneas de los tres ficheros idéntico antes y después).
+
+🔴 **Y la corrección que hizo falta en el camino, `145-D4`:** la lista `OBLIG` que la 144 selló mete
+**`OpenStreetMap` entre las familias de licencia**. No lo es — **es una fuente de datos**. Las filas
+que casan sólo ese token llevan licencia propia **Apache-2.0, MIT, GPL-3.0 o EUPL-1.2**, ninguna ODbL,
+y una de ellas ni siquiera es un repositorio. **Anotarlas como si su concesión obligase en el producto
+era sencillamente falso, y la primera corrida lo escribió en 103 filas antes de que se leyera la
+salida.** Re-escritas con rama propia: **97 `⚖️ Obligación de producto` + 6 `⚖️ Obligación sobre el
+DATO (no sobre esta licencia)`**. ⇒ **`Patrón 312`**.

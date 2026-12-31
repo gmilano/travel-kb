@@ -1,0 +1,54 @@
+[
+ {
+  "f": "agents/top.md",
+  "modo": "append",
+  "antes": 10016,
+  "despues": 10169
+ },
+ {
+  "f": "repos/foundations.md",
+  "modo": "append",
+  "antes": 10545,
+  "despues": 10629
+ },
+ {
+  "f": "verticals/solutions.md",
+  "modo": "append",
+  "antes": 6370,
+  "despues": 6416
+ },
+ {
+  "f": "intel/market.md",
+  "modo": "append",
+  "antes": 30434,
+  "despues": 30642
+ },
+ {
+  "f": "intel/trends.md",
+  "modo": "append",
+  "antes": 29182,
+  "despues": 29417
+ },
+ {
+  "f": "compose/patterns.md",
+  "modo": "append",
+  "antes": 18375,
+  "despues": 18551
+ },
+ {
+  "f": "agents/trending.md",
+  "modo": "prepend",
+  "antes": 8449,
+  "despues": 8546,
+  "cabeza_145": 17,
+  "cabeza_144": 114
+ },
+ {
+  "f": "repos/trending.md",
+  "modo": "prepend",
+  "antes": 9222,
+  "despues": 9286,
+  "cabeza_145": 16,
+  "cabeza_144": 80
+ }
+]
