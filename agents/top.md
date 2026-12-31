@@ -11108,3 +11108,83 @@ Las 4 consultas globales devolvieron 12 slugs de agente de viaje. **Los 12 ya es
 `qqzzyx/no-existe-160` 0/8.** 🔴 **Cláusula anti-padding aplicada: no se escribe NI UNA fila nueva.**
 `OpenHands`, `browser-use` y `langchain` volvieron a aparecer como «agentes de viaje» en los roundups
 globales y **no son de viaje**; ya están nombrados en esta KB y no ascienden a fila.
+
+## 2026-12-31 — pasada 161: 🥇🥇🥇 **26 filas de agente de este fichero recomiendan repositorios ARCHIVADOS, y el canal que lo dice venía gratis en la respuesta que esta KB ya pedía**
+
+> **Serie de ruido #101.** Sobre sellado en `9476d7b` **antes** de la primera `WebSearch` y de la
+> primera edición de celda. Censo de **1.992 slugs en fila de tabla** → **1.940 resueltos (97,4 %)**,
+> **0 lotes en error de API**. Existencia por `git ls-remote`; `archived`, estrellas y `pushed_at` por
+> `gh api search/repositories`; **licencia leída del fichero**, nunca de la insignia.
+
+### Lo que el canal mandado devolvió: **nada nuevo, cuarta pasada seguida**
+
+Las 4 consultas globales devolvieron **9 slugs de agente de viaje. Los 9 ya estaban publicados**
+(`mater1996/travel-planning` 56 ficheros, `michaelpersonal/trip-optimizer` 127,
+`carlyrichmond/context-engineering-ai-agent` 51, `1sdv/TripStar` 31, `pydevcasts/travelai` 83,
+`yealexchen/flyai` 153, `alibaba-flyai/flyai-skill` 133, `Azure-Samples/azure-ai-travel-agents` 34,
+`nirbar1985/ai-travel-agent` 19). **Control positivo `apache/ofbiz-framework` EXISTE; control negativo
+`qqzzyx/no-existe-161` NO EXISTE.** 🔴 **Cláusula anti-padding aplicada: no se escribe NI UNA fila
+nueva.** `langchain`, `langflow`, `crewAI`, `browser-use` y `OpenHands` volvieron a aparecer como
+«agentes de viaje» en los roundups y **no son de viaje**; los cinco ya están nombrados aquí y no
+ascienden a fila.
+
+### 🔴 Las 26 filas de ESTE fichero que apuntan a un repositorio archivado
+
+`archived` es un campo que **ya venía en la respuesta** que esta KB pedía para estrellas y `pushed_at`.
+**Nunca se había leído.** Estas 26 filas de `agents/top.md` recomiendan hoy un repositorio que su dueño
+declaró terminado:
+
+| Slug (en fila de tabla aquí) | ★ | Último push | Nota |
+|---|---|---|---|
+| [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | 2112 | 2023-06-12 | Análisis de sentimiento por aspecto; la base de reseñas de esta KB |
+| [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | 2020-04-27 | Ya migrado a `ofbiz-framework` en la 160 |
+| [amadeus4dev/amadeus-python](https://github.com/amadeus4dev/amadeus-python) | 261 | 2025-03-11 | **SDK oficial de GDS** — ver el bloque de Amadeus abajo |
+| [aisstream/aisstream](https://github.com/aisstream/aisstream) | 239 | 2026-12-18 | Archivado **con push de hace 13 días**: archivar no es abandonar |
+| [aisstream/example](https://github.com/aisstream/example) | 137 | 2026-12-03 | idem |
+| [jpsingleton/Huxley](https://github.com/jpsingleton/Huxley) | 131 | 2022-12-28 | Proxy de datos ferroviarios del Reino Unido |
+| [CUTR-at-USF/gtfs-realtime-validator](https://github.com/CUTR-at-USF/gtfs-realtime-validator) | 99 | 2023-09-14 | **Sucesor vivo: `MobilityData/gtfs-validator`** |
+| [GongRzhe/TRAVEL-PLANNER-MCP-Server](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | 97 | 2025-03-12 | Servidor MCP de planificación |
+| [judsonmitchell/ClinicCases](https://github.com/judsonmitchell/ClinicCases) | 61 | 2023-09-30 | En **tres** entregables a la vez |
+| [USDA/RIDB](https://github.com/USDA/RIDB) | 40 | 2018-10-13 | Reservas en terreno público de EE. UU. |
+| [TrueStarHQ/browser-extension](https://github.com/TrueStarHQ/browser-extension) | 22 | 2025-09-03 | Detección de reseñas falsas |
+| [duffelhq/duffel-api-python](https://github.com/duffelhq/duffel-api-python) | 20 | 2024-09-09 | **Sucesor vivo: `duffelhq/duffel-api-javascript`** (MIT, push **hoy**) |
+| [IATA-Cargo/one-record-server-java](https://github.com/IATA-Cargo/one-record-server-java) | 20 | 2024-05-17 | ONE Record de IATA |
+| [ropensci-archive/citesdb](https://github.com/ropensci-archive/citesdb) | 14 | 2023-05-11 | El propio owner dice `-archive` |
+| [rmjacobson/recgov_daemon](https://github.com/rmjacobson/recgov_daemon) | 6 | 2026-02-15 | |
+| [riege/one-record-ontologymodel](https://github.com/riege/one-record-ontologymodel) | 5 | 2026-11-25 | |
+| [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | 3 | 2026-07-18 | |
+| [vegvesen/datex-client](https://github.com/vegvesen/datex-client) | 2 | 2021-08-19 | |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | 2 | 2025-12-23 | En **tres** entregables |
+| [cascadiacollections/citibike.php](https://github.com/cascadiacollections/citibike.php) | 2 | 2014-03-26 | **153 meses sin push** |
+| [jsontype/for-child-abduction](https://github.com/jsontype/for-child-abduction) | 1 | 2023-07-25 | |
+| [iaac-maai/structure_compliance_check](https://github.com/iaac-maai/structure_compliance_check) | 1 | 2026-02-19 | |
+| [fewieden/AoA-Generator](https://github.com/fewieden/AoA-Generator) | 0 | 2016-05-21 | |
+| [cre8/eudi-hub-monitor](https://github.com/cre8/eudi-hub-monitor) | 0 | 2026-12-25 | Archivado con push de **hace 6 días** |
+| [SynomosAI/chem-hazmat-class-checker](https://github.com/SynomosAI/chem-hazmat-class-checker) | 0 | 2026-11-21 | |
+| [Axxiss/driving-time](https://github.com/Axxiss/driving-time) | 0 | 2014-06-23 | **150 meses sin push** |
+
+🔑 **Tres de estos se archivaron con push de este mismo mes** (`aisstream/aisstream` 2026-12-18,
+`cre8/eudi-hub-monitor` 2026-12-25, `aisstream/example` 2026-12-03). **`archived` y `pushed_at` miden
+cosas distintas y esta KB ordenaba por la segunda**: un repositorio puede estar fresquísimo y cerrado a
+la vez, y `pushed_at` reciente **no** dice que acepte un issue o un parche. Para un encargo, lo que
+importa es si hay alguien al otro lado, y eso lo dice `archived`.
+
+### 🔴 El segundo canal gratis: **422 en `search/repositories` + vivo en `ls-remote` = RENOMBRADO**
+
+De los **52 slugs que el censo no resolvió**, **33 están VIVOS** según `ls-remote`. Separándolos por lo
+que devuelve una consulta individual: **24 dan `HTTP 422`** (*«the listed users and repositories cannot
+be searched»*) y **9 dan `total_count: 0`**. **No son la misma causa:** `422` es *«este nombre ya no
+existe»* → **renombrado**; `0` es *«el nombre es válido pero el repositorio no está indexado»* →
+demasiado nuevo o sin señal. **19 no resuelven ni por `ls-remote`: esos sí están ausentes.**
+
+⚠️ **Y esta KB ya tenía el dato sin leerlo como tal.** `agents/top.md:1858` registra, de
+`yealexchen/flyai`, *«no obtenible (422)»* y *«vive (`ls-remote`), metadatos no»*. **El 422 llevaba
+pasadas archivado como «metadatos no disponibles» cuando significaba «este slug cambió de nombre».**
+`yealexchen/flyai` **está citado en 153 ficheros de esta KB.**
+
+**Renombrado y RESUELTO esta pasada:** `All-Hands-AI/OpenHands` → **[`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands)**
+(**96.790★**, MIT, push 2026-12-31) y `facebook/prophet` → **[`meta/prophet`](https://github.com/meta/prophet)**
+(**20.577★**, MIT, push 2026-12-07). ⚠️ **NO resueltos y declarados así:** `google/transit` (39 ficheros)
+y `yealexchen/flyai` (153) — **existe `alibaba-flyai/flyai` (16★, sin fichero de licencia), pero esta
+pasada NO puede probar que sea el destino del renombrado y no lo escribe como si lo fuera.** Los otros
+20 quedan listados en `repos/trending.md` con su firma.

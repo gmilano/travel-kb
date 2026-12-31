@@ -14,6 +14,60 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 161: 🥇🥇🥇 **26 filas de agente recomiendan un repositorio ARCHIVADO, y «el primer marco del mundo» que titulaba la pasada anterior caducó hace siete meses**
+
+> **Serie de ruido #101.** Agentes y skills: **cero filas nuevas** esta pasada, cuarta consecutiva, y se
+> explica por qué. Sobre sellado en `9476d7b` antes de la primera `WebSearch`.
+
+**Cero filas nuevas, y es una decisión, no una sequía.** Las 4 consultas globales mandadas devolvieron
+**9 slugs de agente de viaje y los 9 ya estaban publicados** (`yealexchen/flyai` 153 ficheros,
+`alibaba-flyai/flyai-skill` 133, `michaelpersonal/trip-optimizer` 127, `pydevcasts/travelai` 83,
+`mater1996/travel-planning` 56, `carlyrichmond/context-engineering-ai-agent` 51,
+`Azure-Samples/azure-ai-travel-agents` 34, `1sdv/TripStar` 31, `nirbar1985/ai-travel-agent` 19).
+**Control positivo `apache/ofbiz-framework` EXISTE; control negativo `qqzzyx/no-existe-161` NO EXISTE.**
+`langchain`, `langflow`, `crewAI`, `browser-use` y `OpenHands` reaparecieron en los roundups como
+«agentes de viaje»: **no son de viaje** y no ascienden a fila. 🔴 **Rellenar con una licencia verificada
+al lado sigue siendo rellenar.**
+
+### 🔴 Lo que sí cambió: 26 de las filas que ya estaban apuntan a un repositorio archivado
+
+| Agente (fila en `agents/top.md`) | ★ | Último push | Sucesor vivo |
+|---|---|---|---|
+| [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | 2112 | 2023-06-12 | — |
+| [amadeus4dev/amadeus-python](https://github.com/amadeus4dev/amadeus-python) | 261 | 2025-03-11 | 🔴 **ninguno: los 18 repos de `amadeus4dev` están archivados** |
+| [aisstream/aisstream](https://github.com/aisstream/aisstream) | 239 | **2026-12-18** | archivado con push de hace 13 días |
+| [jpsingleton/Huxley](https://github.com/jpsingleton/Huxley) | 131 | 2022-12-28 | — |
+| [CUTR-at-USF/gtfs-realtime-validator](https://github.com/CUTR-at-USF/gtfs-realtime-validator) | 99 | 2023-09-14 | ✅ [MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator) (Apache-2.0) |
+| [GongRzhe/TRAVEL-PLANNER-MCP-Server](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | 97 | 2025-03-12 | — |
+| [duffelhq/duffel-api-python](https://github.com/duffelhq/duffel-api-python) | 20 | 2024-09-09 | ✅ [duffel-api-javascript](https://github.com/duffelhq/duffel-api-javascript) (MIT, push hoy) |
+
+*(las 26 completas, con enlace y fecha, en `agents/top.md`)*
+
+🔑 **Tres se archivaron con push de ESTE MES.** `archived` y `pushed_at` miden cosas distintas: un
+repositorio puede estar fresquísimo y cerrado a la vez, y **esta KB ordenaba por `pushed_at`**.
+
+### 🔴 La corrección al titular de la pasada 160
+
+La 160 tituló aquí *«el primer marco regulatorio del mundo escrito para AGENTES»* sobre **IMDA**
+(Singapur, v1.0 enero de 2026). **La primacía en FECHA se sostiene; la exclusividad no.** El
+**2026-05-08**, **CAC + NDRC + MIIT** publicaron en China las *Implementation Opinions* sobre agentes de
+AI: **primer marco NACIONAL dedicado a agentes, escalonado por riesgo**, y **regula la AUTORIDAD del
+agente, no su salida** — que es justo la frontera que separa a un agente que busca vuelos de uno que
+reserva y paga. 🔑 **Un superlativo es un hecho con fecha de caducidad, y éste caducó siete meses antes
+de que lo leyéramos.**
+
+### 🔑 Y una señal que esta KB llevaba pasadas archivando mal
+
+`agents/top.md:1858` registra de `yealexchen/flyai`: *«no obtenible (422)»*, *«vive (`ls-remote`),
+metadatos no»*. **`HTTP 422` + vivo no es «metadatos no disponibles»: es RENOMBRADO.** De los 52 slugs
+que el censo no resolvió, **24 dan 422 y viven** (renombrados), **9 dan `total_count: 0` y viven** (sin
+indexar) y **19 no viven** (ausentes de verdad). Resueltos esta pasada:
+`All-Hands-AI/OpenHands` → **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** (96.790★, MIT)
+y `facebook/prophet` → **[meta/prophet](https://github.com/meta/prophet)** (20.577★, MIT).
+⚠️ **`yealexchen/flyai`, citado en 153 ficheros, sigue SIN resolver**: `alibaba-flyai/flyai` (16★, sin
+fichero de licencia) es **candidato y no se escribe como destino.**
+
+
 ## 2026-12-31 — pasada 160: 🥇🥇 **El primer marco regulatorio del mundo escrito para AGENTES, y es de APAC — la región que catorce pasadas dieron por muda**
 
 > **Serie de ruido #100.** Agentes y skills: **cero filas nuevas** esta pasada, y se explica por qué.

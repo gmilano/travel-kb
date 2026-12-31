@@ -32719,3 +32719,157 @@ catálogo, y la peor cubierta en evidencia regulatoria.**
   dirigida.**
 - 🔴 **Y aun así, 15.ª pasada sin fuente primaria**, con la causa ahora atribuida al **403 de la red de
   esta sesión** y los cinco dominios nombrados. **Es acción de configuración, no de investigación.**
+
+## Oportunidades por región — pasada 161 (2026-12-31): **la consulta por ÓRGANO devolvió marco en SEIS de seis jurisdicciones mudas, y el superlativo que esta KB publicaba sobre APAC caducó hace siete meses**
+
+> **Serie de ruido #101.** Las 4 consultas regionales mandadas se corrieron enteras. **Devolvieron 0
+> slugs de `github.com`** (18.ª pasada), pero sí prensa sectorial, que es de donde sale la adopción de
+> abajo. **El marco regulatorio de este bloque NO viene de la consulta mandada**: viene de la **consulta
+> por órgano** que nominó la 159 y midió la 160, corrida esta vez sobre las **seis jurisdicciones que
+> `160-G3` y `160-G4` dejaron nombradas y pendientes.**
+> **Convención de evidencia:** cada cifra lleva su fuente; lo que sólo aparece en blog o encuesta
+> patrocinada va marcado **[patrocinado]** o **[sin verificar]**, no como dato.
+
+### North America
+
+**Adopción.** Deloitte mide *«casi una cuarta parte»* de los viajeros usando gen AI, con el uso para
+planificar **triplicado de 2023 a 2025** y liderado por millennials. **Pero la reserva no sigue:** Skift
+sitúa las reservas referidas por AI **por debajo del 1–2 % del volumen** en los mayores actores. La
+previsión agresiva es de Phocuswright —**agentes reservando entre el 15 % y el 50 % de los billetes de
+avión en dos años**— y **es una previsión, no una medición**: el rango de 35 puntos es la confesión.
+
+**Jugadores.** United, Hilton, Airbnb, Priceline y Booking Holdings en el escenario de Phocuswright 2026.
+**Google pasó la reserva hotelera agentic a prueba en vivo en EE. UU. en agosto de 2026.** Las aerolíneas
+ya operan AI en **gestión de disrupciones** (recomendación de reacomodo, avisos proactivos).
+
+**Regulación — y aquí está el encargo.** La Casa Blanca publicó **recomendaciones legislativas para un
+marco federal de AI en marzo de 2026**, que empujan hacia un estándar único. Lo que el supervisor mira
+en viaje es **no discriminación**: precio, asignación de asiento y prioridad en atención. 🔑 **Para una
+propuesta en North America, el artefacto que se pide no es una explicación del modelo: es un REGISTRO
+POR DECISIÓN** con tarifa leída, tarifa ofrecida y versión del feed. Construirlo después es imposible:
+no se reconstruye hacia atrás.
+
+**Oportunidad concreta.** `apache/ofbiz-framework` **queda confirmado esta pasada como permisivo entero**
+(Apache-2.0 + Public Domain + MIT, apéndice leído de los bytes) — es la base de back-office recomendable
+sin nota al pie de licencia para un cliente estadounidense que no puede aceptar copyleft.
+
+### EMEA
+
+**Adopción.** El informe EMEA 2026 de Marriott Bonvoy, sobre **más de 22.000 viajeros**, da **~50 % usando
+AI para planificar, frente al 26 % de hace dos años**, y **más del 70 % de los de 18–24 usándola «todo el
+tiempo»** **[patrocinado**: es encuesta de marca, y el salto 26 → 50 en dos años merece confirmación
+independiente**]**. Del lado del operador la cautela es el dato: las barreras declaradas son
+**privacidad y seguridad del dato 46 %, coste 42 % e integración con sistemas heredados 40 %**.
+
+**Jugadores e inversión.** Las startups europeas de AI de viaje levantaron **158 M$ en los tres primeros
+trimestres de 2026**, **más del 20 % de la financiación de riesgo europea revelada del año** en el
+vertical. **Accor** despliega el G3 RMS de IDeaS en su cartera global; **Finnair** se presenta como la
+primera aerolínea con un *Native Order* sobre Nevio.
+
+**Regulación.** El **EU AI Act** entra en aplicación plena y la Comisión publicó **«Guidelines on
+Transparency Obligations for AI Systems» en julio de 2026**. Skift plantea la pregunta estructural que
+importa a un estudio: **si la regulación europea reconfigura la VISIBILIDAD en las respuestas de AI**,
+Europa se convierte en un mercado de distribución estructuralmente distinto.
+
+**Oportunidad concreta.** *«Los hoteles independientes de Europa corren el riesgo de ser invisibles en
+las respuestas de AI antes de competir siquiera por una reserva.»* 🔑 **Eso es un encargo de producto,
+no de marketing**: datos estructurados, `schema.org`, feeds legibles por agente y medición de presencia
+en respuesta. Y el inventario independiente europeo es el segmento donde **QloApps** (núcleo **OSL-3.0**,
+módulos **AFL-3.0**) sigue siendo la base vertical más madura.
+
+### APAC
+
+🥇🥇🥇 **El titular de la pasada, y es una CORRECCIÓN de esta KB.** La 160 publicó que el marco de
+**IMDA** (*Model AI Governance Framework for Agentic AI*, v1.0 en Davos **enero de 2026**, v1.5 el
+2026-05-20) era *«el único marco agentic del mundo»*. **Esa frase es falsa desde el 2026-05-08**, cuando
+**CAC + NDRC + MIIT publicaron conjuntamente en China las *Implementation Opinions* sobre agentes de
+AI** — reseñadas como **el primer marco NACIONAL dedicado a agentes, con supervisión escalonada por
+riesgo**. 🔑 **Y el diseño chino es el que le importa a un agente de viaje: regula la AUTORIDAD del
+agente, no su SALIDA.** Un agente que busca vuelos produce salida; uno que **reserva y paga ejerce
+autoridad**, y es esa distinción la que determina en qué escalón cae. **La primacía de IMDA en FECHA se
+sostiene (enero < mayo); la exclusividad NO.**
+
+**El resto del marco chino, que ya es denso:** las medidas de **etiquetado de contenido generado** y la
+norma nacional obligatoria **GB 45438-2025** rigen desde el **2025-09-01**, y en **abril de 2026** el
+regulador pasó a **ejecución** contra Jianying, Maoxiang y el sitio de Jimeng AI por no implementarlas.
+Las **Anthropomorphic AI Interaction Measures** rigen desde el **2026-07-15** y la **Ley de
+Ciberseguridad reformada** desde el **2026-01-01**. ⚠️ **Una fuente sitúa la entrada en vigor de las
+*Implementation Opinions* el 2026-07-15 y no se pudo confirmar contra el texto oficial: queda
+[sin verificar].**
+
+**Japón** gobierna por **derecho blando**: *AI Guidelines for Business* **v1.2 del 2026-03-31** (MIC +
+METI) y **guía de METI sobre responsabilidad civil v1.0 del 2026-04-09**, actualizada en junio. **No
+son vinculantes y no traen sanción**: muerden por vía de **negligencia y contrato**. 🔑 **Y alcanzan a
+«operadores que utilizan AI» extranjeros que prestan servicio en Japón** — es decir, a un cliente de
+Globant que opere allí sin estar allí.
+
+**India:** las *AI Governance Guidelines* de **MeitY** (2025-11-05) gobiernan **por regulador sectorial**
+y de forma voluntaria, y MeitY abrió **consulta específica sobre agentes** cuyas preguntas son
+exactamente las del vertical: **comercio agentic** —descubrir, armar carrito e **iniciar transacción** en
+nombre del usuario—, con el foco en **transacciones no autorizadas y responsabilidad**.
+**Australia:** 🔴 **cambió de rumbo** — el gobierno **no sigue adelante** con los *mandatory guardrails
+for AI in high-risk settings* de 2024, y el **2026-11-10** anunció **protecciones obligatorias para AI
+frontera** con un **regulador nuevo**, legislación esperada a **principios de 2027**. **Citar los diez
+guardrails de 2024 como obligación vigente es un error**, y es fácil de cometer porque el documento
+sigue publicado.
+
+**Adopción, que en APAC es la más alta del mundo:** Booking.com **64 %**; Expedia **79 % ya usándola y
+97 % con intención**; Agoda **~63 % probable en el próximo viaje** **[las tres, de marca]**.
+**Antimonopolio, no AI:** la SAMR sancionó a **Trip.com Group** por infracción de la ley antimonopolio
+(**763 M$**).
+
+### LATAM
+
+**Adopción.** **Perú** integró en **abril de 2026** un asistente conversacional de viaje en la plataforma
+oficial **Peru.travel** (MINCETUR + PROMPERÚ), presentado por el gobierno como **el primero oficial de
+Sudamérica** en un portal turístico nacional. **Chile** tiene app de viaje con asistente. Un estudio
+patrocinado por Booking.com sitúa a **LATAM primera del mundo en FAMILIARIDAD con AI (89 %)**
+**[patrocinado]** — y **familiaridad no es uso, y uso no es reserva**: Skift sigue midiendo las reservas
+referidas por AI **por debajo del 1–2 %**.
+
+**Mercado.** Una firma proyecta el mercado LATAM de AI en turismo de **93,7 M$ (2024) a 372,6 M$ (2029),
+25,9 % CAGR** — **[sin verificar]**, una sola casa de análisis, y se cita como orden de magnitud.
+
+**Jugadores.** **Decolar** figura entre los mayores usuarios globales de AI según OpenAI; **Rappi**
+construye viaje con fidelización y personalización; **Civitatis** en el lado de actividades.
+
+**Regulación — localizada esta pasada por la consulta por órgano, cerrando `160-G4`.**
+**México NO tiene ley general de AI.** Lo que hay son iniciativas: la **Ley Federal para el Desarrollo
+Ético, Soberano e Inclusivo de la IA**, presentada en la Cámara de Diputados el **2026-07-24**; una del
+**PRI** (Ley General para la Regulación y Uso Ético de la IA) y otra del **PVEM** (2025); y **reformas ya
+aprobadas en febrero de 2026 para sancionar la violencia mediante AI generativa**. **Ninguna aborda
+agentes.** **Chile** va más avanzado: el proyecto que regula los sistemas de AI (**boletín 16821-19**)
+está en **segundo trámite constitucional** en el Senado tras despacho de la Cámara en octubre de 2025 —
+pero 🔴 **el Ejecutivo de Kast presentó en diciembre de 2026 una indicación para SUSTITUIR el texto por
+un marco más flexible de inspiración estadounidense**, criticado por el Centro Nacional de IA. 🔑 **Para
+una propuesta en Chile en 2027, el texto de referencia europeo-inspirado puede no ser el que se apruebe:
+hay que escribir la arquitectura para que soporte las dos.**
+
+**Oportunidad concreta.** Perú demuestra que **el comprador público de turismo compra asistente
+conversacional y lo anuncia**. Es el canal de entrada más limpio de la región, y **no requiere resolver
+el pago agentic**, que es donde el vertical entero sigue atascado.
+
+### 🔧 Higiene de esta pasada
+
+- **Ninguna región quedó en silencio.** Las cuatro tienen adopción con fuente y regulación con órgano
+  nombrado. Donde no hay marco, **está escrito que no lo hay**: México sin ley general, Australia con los
+  guardrails de 2024 **retirados**.
+- **Región en el `frontmatter`, país en la prosa**, vocabulario cerrado de cinco valores. Este bloque
+  tiene las **cuatro** regiones y **ninguna sección `Global`**.
+- 🥇 **`161-P5` (a) ACIERTA por goleada: marco en 6 de 6** (India, China, Japón, Australia, México,
+  Chile) contra una cota de **≥ 3 de 6**. **La consulta por órgano lleva 8 de 8 jurisdicciones en dos
+  pasadas.** 🔑 **Las 4 consultas regionales mandadas llevan 18 pasadas devolviendo 0 slugs; la consulta
+  por órgano devuelve marco casi siempre. El canal mandado no está agotado: está mal dirigido**, y
+  sustituirlo es **decisión del dueño**, no mía.
+- 🔴 **`161-P5` (b) ACIERTA y duele: 16.ª pasada sin una sola fuente primaria de regulador.** Esta vez la
+  causa está **medida sobre 8 dominios de 6 jurisdicciones**, no sobre 2: `imda.gov.sg`, `pdpc.gov.sg`,
+  `meti.go.jp`, `industry.gov.au`, `english.www.gov.cn`, `negd.gov.in`, `camara.cl` y
+  `gaceta.diputados.gob.mx` devuelven **todos** `connect_rejected / HTTP 403` por la **política de red de
+  esta sesión**. **Es configuración, no investigación** (`161-G2`, hereda `160-G2`).
+- ⚠️ **Y `curl` miente dos veces aquí:** `%{http_code}` imprime **`000`** para estos dominios —
+  indistinguible de un *timeout*— porque el 403 lo emite el proxy **fuera de banda**. **Un `000` de este
+  entorno no es «el emisor no respondió».**
+- 🔴 **Todo lo regulatorio de arriba es FUENTE SECUNDARIA** (Norton Rose Fulbright, Clifford Chance,
+  MinterEllison, IAPP, mLex, Caixin, China Briefing, EY, Garrigues, prensa parlamentaria). **Va a una
+  propuesta como contexto, nunca como requisito legal citado.** Un requisito legal se cita de la fuente
+  primaria o no se cita.

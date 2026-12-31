@@ -1,0 +1,10 @@
+  ...25 consultas, 194 resueltos, 0 lotes en error
+  ...50 consultas, 392 resueltos, 0 lotes en error
+  ...75 consultas, 589 resueltos, 0 lotes en error
+  ...100 consultas, 781 resueltos, 0 lotes en error
+  ...125 consultas, 979 resueltos, 0 lotes en error
+  ...150 consultas, 1174 resueltos, 0 lotes en error
+  ...175 consultas, 1367 resueltos, 0 lotes en error
+  ...200 consultas, 1562 resueltos, 0 lotes en error
+  ...225 consultas, 1756 resueltos, 0 lotes en error
+CONSULTAS=249 PEDIDOS=1992 RESUELTOS=1940 NO_RESUELTOS=52 LOTES_EN_ERROR=0 SLUGS_EN_ERROR=0

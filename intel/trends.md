@@ -31711,3 +31711,128 @@ commitearlos.**
    commiteados** (0 de 44 de motor de bytes). **No re-nominar sin un fichero y un número de línea.**
 8. 🔴 **La licencia del propio `gmilano/travel-kb`**, que no publica concesión de ningún tipo. **Bloqueo
    nombrado, decisión del dueño**, enésima pasada.
+
+## Añadido 2026-12-31 (pasada 161) — **la base que esta KB recomienda resultó permisiva entera, el campo que lo habría dicho llevaba 160 pasadas sin leerse, y un superlativo publicado caducó hace siete meses**
+
+> **Serie de ruido #101.** Sobre sellado en `9476d7b` antes de la primera `WebSearch` y de la primera
+> edición de celda. Censo de **1.992 slugs**, **1.940 resueltos**, **0 lotes en error de API**.
+
+### 1. `archived` era un campo gratis en una respuesta que esta KB ya pedía
+
+**70 de 1.940 repositorios del catálogo (3,6 %) están archivados, y 60 de los 70 están en fila de tabla
+de un fichero de recomendación.** El campo viene en la **misma** respuesta de `search/repositories` de la
+que esta KB venía extrayendo estrellas y `pushed_at` desde hace decenas de pasadas. **Coste marginal de
+leerlo: cero.** 🔑 **La lección no es «había repos archivados»: es que el dato estaba dentro de una
+respuesta ya pagada y nadie había mirado ese campo.** Antes de pedir un canal nuevo, conviene enumerar
+los campos de los que ya llegan.
+
+### 2. `archived` y `pushed_at` miden cosas distintas, y esta KB ordenaba por la equivocada
+
+**Tres repos se archivaron con push de este mismo mes**: `aisstream/aisstream` (2026-12-18, 239★),
+`cre8/eudi-hub-monitor` (2026-12-25) y `aisstream/example` (2026-12-03). Un repositorio puede estar
+**fresquísimo y cerrado a la vez**. **`pushed_at` reciente no dice que alguien vaya a aceptar un issue o
+un parche**, y para un encargo lo que importa es si hay alguien al otro lado. Y al revés: **525 de 1.940
+(27,1 %) llevan más de 12 meses sin push y 382 (19,7 %) más de 24**, con un máximo de **191 meses**
+(`efphe/ZaK`, último push 2011-01-06). **La estrella no mide mantenimiento y el push no mide apertura.**
+
+### 3. 🥇 El corte de un monorepo MUEVE la frontera de licencia
+
+`apache/ofbiz-framework` (`trunk`, **11.906 B**, `sha256 cbac9a0fde05`) lleva **+547 B** sobre el
+Apache-2.0 canónico (**11.359 B**, verificado en dos repos independientes). Ese apéndice declara
+**Noto Sans → Apache-2.0** y **timezones → Public Domain**; `ofbiz-plugins` añade **Bootstrap ×2 → MIT**.
+**El EPL-1.0 que la 160 midió venía de `plugins/birt/` en el monorepo ARCHIVADO, y en el repo vivo de
+plugins `birt` y `eclipse` aparecen cero veces.** 🔑 **Una concesión con apéndice está atada al layout
+del árbol: partir el monorepo movió la frontera, y heredar la medición habría atribuido al cliente un
+EPL que no tiene.** La 160 acertó al negarse a heredar — y no podía saber que el error habría sido **en
+contra** del cliente.
+
+### 4. 🔴 Ningún nombre de familia de licencia de 2–4 letras se puede buscar sin `\b`
+
+La 160 escribió que el apéndice traía *«EPL-1.0 y MPL dentro»*. Con límite de palabra hay **cero**
+apariciones de `MPL`, `EPL`, `CDDL`, `GPL`, `LGPL` y `BSD` como token en los dos ficheros. Las cinco
+coincidencias de `mpl` son **`implied` (2), `example`, `complies` y `compliance`**; la única de `epl` es
+**`replaced`**. **Y el texto canónico de Apache-2.0 contiene «compliance» por construcción**, así que
+**toda** licencia Apache-2.0 del mundo da un falso positivo de «MPL» con búsqueda por subcadena.
+`MIT` es igual de malo: casa con **`limited`, `submitted` y `Limitation`**. La mitad «EPL» era cierta
+pero estaba **mal atribuida de slug**; la mitad «MPL» **nunca existió**.
+
+### 5. 🥇 `422` + vivo = **renombrado**; `0` + vivo = **no indexado**. No son la misma causa
+
+De los **52 slugs no resueltos**, **33 viven** según `ls-remote`: **24 dan `HTTP 422`** en consulta
+individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**
+(nombre válido, repositorio sin indexar). **19 no viven: esos sí están ausentes.** Resueltos:
+`All-Hands-AI/OpenHands` → **`OpenHands/OpenHands`** (96.790★, MIT) y `facebook/prophet` →
+**`meta/prophet`** (20.577★, MIT). ⚠️ **Y esta KB ya tenía la señal sin leerla como tal:**
+`agents/top.md:1858` registra de `yealexchen/flyai` *«no obtenible (422)»* — **archivado pasadas enteras
+como «metadatos no disponibles» cuando significaba «cambió de nombre»**, en un slug citado en **153
+ficheros**.
+
+### 6. 🔴 Agrupar `repo:` en una consulta OCULTA el 422 que la consulta individual enseña
+
+La nominación 2 de la 160 recomendaba agrupar **8 `repo:` por consulta** (*«medido: funciona»*). Funciona
+para el caudal, **pero tiene un modo de fallo que la nominación no registró**: con 8 qualifiers, un slug
+renombrado **no provoca error — se omite en silencio** y la consulta devuelve `total=7` tan ricamente.
+**Sola, esa misma consulta devuelve `HTTP 422`.** 🔑 **La agrupación convierte una señal diagnóstica en
+una ausencia muda**, y mi propio censo filó los 52 como un solo cubo «no resueltos» hasta que se
+re-consultaron de uno en uno.
+
+### 7. 🔴🔴 Una organización entera puede apagarse: `amadeus4dev`, 18 de 18 archivados
+
+**Amadeus es el mayor GDS del mundo** y el acceso a GDS es la integración central del vertical.
+`org:amadeus4dev` → **18 indexados, 18 archivados, 0 vivos**: SDK de Python (261★), Node (225★), Java
+(111★), la especificación OpenAPI (43★), ejemplos y guías. **Control: `org:duffelhq` da 6 de 11**, con
+SDK de JavaScript vivo y push de hoy — **la medición distingue, no es un artefacto.** 🔑 **Esto no es un
+hallazgo de catálogo: cambia una cifra de esfuerzo en una propuesta**, porque el camino abierto hacia
+Amadeus ya no es un SDK que Amadeus mantenga.
+
+### 8. 🥇🥇🥇 Un superlativo es una afirmación con FECHA DE CADUCIDAD
+
+Esta KB publicaba que el marco de **IMDA** era *«el único marco agentic del mundo»*. **Falso desde el
+2026-05-08**: CAC + NDRC + MIIT publicaron en China las *Implementation Opinions* sobre agentes, **el
+primer marco nacional dedicado a agentes, escalonado por riesgo**. **La primacía en FECHA de IMDA se
+sostiene (enero < mayo); la EXCLUSIVIDAD no.** Y el diseño chino es el que importa aquí: **regula la
+AUTORIDAD del agente, no su SALIDA** — buscar vuelos produce salida, **reservar y pagar ejerce
+autoridad**. 🔑 **«El único», «el primero» y «el mayor» no son hechos: son hechos CON FECHA. O se
+publican con la fecha en que fueron ciertos y se re-miden, o se convierten en falsedades solas.**
+
+### 9. Antes de publicar un hallazgo sobre un slug, buscarlo en la propia KB
+
+Esta pasada estuvo a punto de publicar como descubrimiento que `valhalla/valhalla` trae un `LICENSE.md`
+de **44 B** que es un **puntero** (*«For license information see [here](COPYING)»*) y que la concesión
+real (**MIT**, 1.135 B) está en `COPYING`. **Ya estaba en `repos/trending.md:4727`, con esa cita
+literal.** Y las dos celdas que parecían atribuir Apache-2.0 a `valhalla` resultaron ser **emparejamientos
+posicionales correctos** de dos repos con dos licencias. 🔑 **En una KB de 134.000 líneas el modo de fallo
+por defecto no es el error: es la REDESCUBRIMIENTO publicado como novedad.** Lo único que lo atrapó fue
+un `grep` antes de escribir.
+
+## Nominaciones para la pasada 162
+
+1. 🥇🥇🥇 **ARREGLAR LAS 60 FILAS ARCHIVADAS, NO VOLVER A CONTARLAS.** Los slugs están nombrados uno a
+   uno en `repos/foundations.md` (47), `agents/top.md` (26) y `verticals/solutions.md` (9), con sucesor
+   verificado donde existe: `incubator-kie-optaplanner` → **`TimefoldAI/timefold-solver`**,
+   `google/transitfeed` → **`MobilityData/gtfs-validator`**, `duffel-api-python` →
+   **`duffel-api-javascript`**. Bar: **marcar `🔴 ARCHIVADO` EN LA PROPIA FILA** y migrar las tres con
+   sucesor. **Cero red nueva: el censo está commiteado en `compose/code/p161-censo/censo161.tsv`.**
+2. 🥇🥇 **RESOLVER LOS 24 RENOMBRADOS.** Lista completa en `compose/code/p161-censo/invisibles161.tsv`.
+   Prioridad por citas: **`yealexchen/flyai` (153 ficheros)**, **`google/transit` (39)**,
+   **`telivity-otaip/haip` (23)**, `webkul/hotelcommerce` (18). Bar: nombre nuevo **probado**, no
+   inferido por parecido. 🔴 **`alibaba-flyai/flyai` (16★) es un CANDIDATO, no el destino: esta pasada se
+   negó a escribirlo como tal y la 162 no debe heredarlo como si estuviera resuelto.**
+3. 🥇 **`161-G1`: `osmdroid/osmdroid` (3.081★) archivado SIN SUCESOR LOCALIZADO**, y está en
+   `repos/foundations.md` y `verticals/solutions.md`. Es la vista de mapa Android del vertical. Bar: o se
+   nombra sustituto vivo con licencia leída, o **se retira de las dos filas** y se dice que no hay.
+4. 🔴 **PEDIR AL DUEÑO QUE PERMITA LOS DOMINIOS DE REGULADOR** (`161-G2`). La lista ya no son 2 dominios
+   sino **8, de 6 jurisdicciones**: `imda.gov.sg`, `pdpc.gov.sg`, `meti.go.jp`, `industry.gov.au`,
+   `english.www.gov.cn`, `negd.gov.in`, `camara.cl`, `gaceta.diputados.gob.mx`. **16 pasadas sin fuente
+   primaria. Es configuración, no investigación. Decisión del dueño.**
+5. **BARRER `archived` SOBRE LOS SLUGS QUE NO ESTÁN EN FILA DE TABLA.** Esta pasada midió los **1.992 de
+   fila**; el catálogo entero son **2.089** y los ~97 restantes viven sólo en prosa. Bar: cerrar el censo
+   al 100 % con **~13 consultas**.
+6. **DE QUIÉN ES `11.041 B / 6fd8d5f09ee1`** (`159-G1`, tercera pasada nominada, **no ejecutada**).
+   **25 celdas en 7 ficheros la citan.** Bar: o se nombra la fuente, o **se retiran las 25 celdas**.
+   🔑 **Lleva tres pasadas nominada y tres sin hacerse: o se hace en la 162 o se retira la nominación.**
+7. 🔴 **AUDITAR LOS SUPERLATIVOS PUBLICADOS.** La frase *«el único marco agentic del mundo»* caducó en
+   7 meses y siguió publicada. Bar: `grep` de «el único», «el primero», «el mayor», «el más» en los ocho
+   entregables; **a cada uno, fecha en que fue cierto, o se reescribe.** Cero red.
+8. 🔴 **La licencia del propio `gmilano/travel-kb`**, que no publica concesión de ningún tipo. **Bloqueo
+   nombrado, decisión del dueño**, enésima pasada.

@@ -11623,3 +11623,117 @@ licencia** (medido mal 2 de 11 veces en `retail`, siempre en dirección permisiv
 devolvió otra vez **marketing de proveedor** (PHPTravels, con edición «open source» y licencia comercial
 al lado) o **copyleft**: `Icaro` **GPL-2.0**, `ERPNext` **GPL-3.0**, `odoo/odoo` community **GPL-3.0**.
 **Quinta pasada consecutiva con el mismo resultado**, y ya no es un hallazgo: es una propiedad del mercado.
+
+## 2026-12-31 — pasada 161: la base permisiva **sí es permisiva entera**, y 47 filas de este fichero recomiendan un repositorio archivado
+
+> **Serie de ruido #101.** Sobre sellado en `9476d7b` antes de la primera `WebSearch`. Licencia leída de
+> los **BYTES** en la rama **resuelta con `ls-remote --symref`**, nunca adivinada; `archived` y
+> `pushed_at` de `search/repositories`. Censo: **1.992 slugs pedidos, 1.940 resueltos, 0 errores de API**.
+
+### 🥇🥇🥇 `apache/ofbiz-framework`: el apéndice leído, y la respuesta es la buena
+
+La 160 migró la base permisiva de back-office del espejo archivado `apache/ofbiz` al repo vivo
+`apache/ofbiz-framework`, pero **midió el cuerpo del espejo** (13.759 B, con *«EPL-1.0 y MPL dentro»*) y
+dejó dicho que esa medición **no se hereda**. Leído hoy de los bytes:
+
+| Slug | Rama | `LICENSE` | `sha256` | Apéndice sobre el canónico |
+|------|------|-----------|----------|----------------------------|
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | `trunk` | **11.906 B** | `cbac9a0fde05` | **+547 B** |
+| [apache/ofbiz-plugins](https://github.com/apache/ofbiz-plugins) | `trunk` | **11.824 B** | `5578810ffaba` | **+465 B** |
+| [apache/ofbiz](https://github.com/apache/ofbiz) 🔴 archivado | `trunk` | **13.759 B** | `67f568adde92` | **+2.400 B** |
+
+**Apache-2.0 canónico = 11.359 B**, medido en **dos repos independientes** (`google-agentic-commerce/AP2`
+y `graphhopper/graphhopper`, `sha256` idéntico). *(La 160 usó 11.357; la diferencia de 2 B es el salto
+de línea final y no cambia nada — pero confirma que **la talla canónica de Apache-2.0 no es una
+constante**, al revés que la de MIT.)*
+
+**Lo que el apéndice del repo VIVO dice, enumerado entero:**
+
+| Componente | Licencia del componente | ¿Permisiva? |
+|---|---|---|
+| «Noto Sans» fonts | **Apache License Version 2.0** | ✅ |
+| «timezones» files | **Public Domain** | ✅ |
+| *(en `ofbiz-plugins`)* «Bootstrap» | **MIT** | ✅ |
+| *(en `ofbiz-plugins`)* «Bootstrap GDPR Cookies» | **MIT** | ✅ |
+
+🥇 **`161-P1` (b) queda REFUTADA, y es la mejor noticia de la pasada: la base permisiva que esta KB
+recomienda ES permisiva entera.** Apache-2.0 + Public Domain + MIT, sin una sola cláusula copyleft ni
+recíproca en todo el stack vivo. **Se puede recomendar a un cliente sin nota al pie**, que es
+exactamente el resultado que el sobre sellado decía NO esperar.
+
+### 🔑 Dónde estaba el EPL-1.0, y por qué el corte del árbol movió la frontera de licencia
+
+El EPL-1.0 **existe** — pero en el **espejo archivado**, y viene de `plugins/birt/` (la tecnología BIRT
+de Eclipse). El monorepo `apache/ofbiz` empaqueta además **MIT** (Date Format 1.2.3, jQuery, Webhelp for
+DocBook) y **Creative Commons Attribution 2.5** (iconos FamFamFam, *que no es una licencia de software*).
+**En `apache/ofbiz-plugins`, el repo vivo que sustituye a ese árbol, `birt` y `eclipse` aparecen CERO
+veces.** El componente se fue.
+
+🔑 **La lección, y es nueva: una concesión con apéndice está atada al LAYOUT DEL ÁRBOL. Partir un
+monorepo en `framework` + `plugins` MUEVE la frontera de licencia, así que una licencia medida sobre el
+monorepo no se hereda a ninguna de las dos mitades — ni para bien ni para mal.** La 160 acertó al negarse
+a heredar la medición; lo que no podía saber es que al heredarla se habría equivocado **en contra** del
+cliente, atribuyendo un EPL que el repo vivo no tiene.
+
+### 🔴 `161-D2`: el «MPL» de la pasada 160 no existe — era `compliance`
+
+La 160 escribió que el apéndice del espejo trae *«EPL-1.0 y MPL dentro»*. Medido con **límite de
+palabra**: en los dos ficheros hay **CERO** apariciones de `MPL`, `EPL`, `CDDL`, `GPL`, `LGPL` o `BSD`
+como token. Las 5 coincidencias de `mpl` son **`implied` (2), `example`, `complies` y `compliance`**, y
+la única de `epl` es **`replaced`**. El EPL sí estaba, pero **deletreado** (*«Eclipse Public License -
+v 1.0»*, línea 241) y **sólo en el espejo**. **La mitad «MPL» de la afirmación era un artefacto de
+subcadena en el texto canónico de Apache-2.0, que contiene «compliance» por construcción.**
+⚠️ **Mismo defecto en `MIT`:** buscarlo como subcadena casa con **`limited`, `submitted` y `Limitation`**,
+que aparecen en toda licencia. **Ningún nombre de familia de 2–4 letras se puede buscar sin `\b`.**
+
+### 🔴 Las 47 filas de ESTE fichero que recomiendan un repositorio archivado
+
+**70 de los 1.940 repositorios resueltos (3,6 %) están archivados, y 60 de los 70 están en fila de tabla
+de un fichero de RECOMENDACIÓN** (`repos/foundations.md` 47, `agents/top.md` 26, `verticals/solutions.md` 9;
+los solapes son repos citados en varios). Los de más consecuencia, **con su sucesor vivo cuando lo hay**:
+
+| Archivado (recomendado aquí) | ★ | Último push | Sucesor vivo verificado |
+|---|---|---|---|
+| [apache/incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner) | **3509** | 2026-07-14 | 🥇 **[TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver)** — 1915★, **Apache-2.0**, push 2026-12-28 |
+| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | **3081** | 2024-11-20 | ❌ ninguno localizado — **hueco `161-G1`** |
+| [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | **2112** | 2023-06-12 | ❌ ninguno localizado |
+| [google/transitfeed](https://github.com/google/transitfeed) | 684 | 2022-09-28 | 🥇 **[MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator)** — 440★, **Apache-2.0**, push 2026-12-29 |
+| [TLeconte/acarsdec](https://github.com/TLeconte/acarsdec) | 384 | 2025-07-31 | ❌ ninguno localizado |
+| [amadeus4dev/amadeus-python](https://github.com/amadeus4dev/amadeus-python) | 261 | 2025-03-11 | 🔴 **ninguno: ver el bloque de Amadeus** |
+| [amadeus4dev/amadeus-node](https://github.com/amadeus4dev/amadeus-node) | 225 | 2025-02-19 | 🔴 ninguno |
+| [amadeus4dev/amadeus-java](https://github.com/amadeus4dev/amadeus-java) | 111 | 2025-01-13 | 🔴 ninguno |
+| [DoubangoTelecom/tesseractMRZ](https://github.com/DoubangoTelecom/tesseractMRZ) | 103 | 2020-01-05 | ❌ ninguno — **capa de documento de viaje** |
+| [auth0-lab/mdl](https://github.com/auth0-lab/mdl) | 91 | 2026-05-21 | ❌ ninguno — mDL / ISO 18013-5 |
+| [google/cap-library](https://github.com/google/cap-library) | 88 | 2019-09-23 | ❌ ninguno — alertas CAP |
+| [ryantenney/passkit4j](https://github.com/ryantenney/passkit4j) | 81 | 2022-01-15 | ❌ ninguno — Apple Wallet |
+| [Maluuba/frames](https://github.com/Maluuba/frames) | 76 | 2019-09-04 | ❌ ninguno — corpus de diálogo de reserva |
+| [openraildata/network-rail-gis](https://github.com/openraildata/network-rail-gis) | 73 | 2024-08-15 | ❌ ninguno |
+| [eclipse-tractusx/digital-product-pass](https://github.com/eclipse-tractusx/digital-product-pass) | 51 | 2025-09-18 | ❌ ninguno |
+| [duffelhq/duffel-api-python](https://github.com/duffelhq/duffel-api-python) | 20 | 2024-09-09 | 🥇 **[duffelhq/duffel-api-javascript](https://github.com/duffelhq/duffel-api-javascript)** — 61★, **MIT**, push **2026-12-31** |
+
+🔑 **Y el patrón de la 160 se repite a escala: el sucesor vivo YA ESTABA en esta KB, sólo que no en la
+fila que recomienda.** `timefold-solver` se nombra en **5 ficheros** y `MobilityData/gtfs-validator` en
+**9**, mientras `repos/foundations.md` sigue recomendando en fila los dos repositorios archivados a los
+que sustituyen. **La prosa de la KB conoce al sucesor y la tabla recomienda al difunto.** Es el mismo
+error que la 160 encontró *«a trece menciones de distancia»* con `ofbiz`, ahora medido en todo el
+catálogo.
+
+### 🔴🔴 La organización `amadeus4dev` entera está archivada: **18 de 18, cero vivos**
+
+Lo más serio del censo para un encargo de viaje. **Amadeus es el mayor GDS del mundo** y el acceso a GDS
+es la integración central de cualquier plataforma de viaje. Medido: `org:amadeus4dev` →
+**`total=18`, `archived:true` = 18, `archived:false` = 0.** Los SDK oficiales de **Python (261★), Node
+(225★), Java (111★)**, la **especificación OpenAPI (43★)**, los ejemplos y las guías: **todo cerrado.**
+
+**Control, para que no sea un artefacto de la medición:** `org:duffelhq` da **6 archivados de 11** —
+tiene repos vivos, incluido el SDK de JavaScript con push de **hoy**. **La medición distingue: Amadeus
+está al 100 %, Duffel no.**
+
+⚠️ **`amadeus4dev/amadeus-ruby` vive según `ls-remote` pero da 422**, así que el recuento `18` es
+*«18 indexados bajo la organización»* y puede haber slugs renombrados fuera de ella. **No se afirma que
+sean exactamente 18 repos: se afirma que de los 18 que el índice atribuye a la organización, los 18
+están archivados.**
+
+🔑 **Para una propuesta: el camino abierto hacia Amadeus ya no es un SDK mantenido por Amadeus.** Hay que
+asumir cliente propio contra su API REST, o un `duffel`/agregador vivo, y **decirlo antes de estimar**.
+Esto no es un hallazgo de catálogo: es un riesgo de integración que cambia una cifra de esfuerzo.

@@ -13,6 +13,83 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 161: 🥇🥇🥇 **La base permisiva que esta KB recomienda SÍ es permisiva entera — y una organización de GDS completa se apagó: `amadeus4dev`, 18 de 18 archivados**
+
+> **Serie de ruido #101.** Infraestructura y plataforma. Sobre sellado en `9476d7b` antes de la primera
+> `WebSearch` y de la primera edición de celda. Censo de **1.992 slugs en fila de tabla**: **1.940
+> resueltos (97,4 %)**, **0 lotes en error de API**, 249 consultas.
+
+### 🥇 `apache/ofbiz-framework`: apéndice leído de los bytes, y la respuesta es la buena
+
+La 160 migró la base del espejo archivado al repo vivo pero **midió el cuerpo del espejo** y dejó abierto
+`160-G1`. Leído hoy:
+
+| Slug | Rama | `LICENSE` | `sha256` | Sobre el canónico |
+|---|---|---|---|---|
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | `trunk` | **11.906 B** | `cbac9a0fde05` | +547 B |
+| [apache/ofbiz-plugins](https://github.com/apache/ofbiz-plugins) | `trunk` | **11.824 B** | `5578810ffaba` | +465 B |
+| [apache/ofbiz](https://github.com/apache/ofbiz) 🔴 | `trunk` | **13.759 B** | `67f568adde92` | +2.400 B |
+
+Apéndice del stack **vivo**, enumerado entero: **Noto Sans → Apache-2.0**, **timezones → Public Domain**,
+**Bootstrap y Bootstrap GDPR Cookies → MIT**. **Cero copyleft, cero reciprocidad.** El **EPL-1.0** venía
+de `plugins/birt/` **en el monorepo archivado**, y en el repo vivo de plugins `birt` y `eclipse` salen
+**cero** veces. 🔑 **Partir un monorepo MUEVE la frontera de licencia; heredar la medición habría
+atribuido al cliente un EPL que no tiene.** **`160-G1` cerrado.**
+
+🔴 **Y el «MPL» de la 160 no existía:** con límite de palabra hay **cero** tokens `MPL`/`EPL`/`CDDL`/
+`GPL`/`BSD` en los dos ficheros. Las 5 coincidencias de `mpl` son `implied` (2), `example`, `complies` y
+**`compliance`** — palabra que **todo** texto Apache-2.0 contiene por construcción.
+
+### 🔴🔴 `amadeus4dev`: 18 indexados, 18 archivados, 0 vivos
+
+| Repo | ★ | Último push | Estado |
+|---|---|---|---|
+| [amadeus4dev/amadeus-python](https://github.com/amadeus4dev/amadeus-python) | 261 | 2025-03-11 | 🔴 archivado |
+| [amadeus4dev/amadeus-node](https://github.com/amadeus4dev/amadeus-node) | 225 | 2025-02-19 | 🔴 archivado |
+| [amadeus4dev/amadeus-code-examples](https://github.com/amadeus4dev/amadeus-code-examples) | 114 | 2024-10-09 | 🔴 archivado |
+| [amadeus4dev/amadeus-java](https://github.com/amadeus4dev/amadeus-java) | 111 | 2025-01-13 | 🔴 archivado |
+| [amadeus4dev/developer-guides](https://github.com/amadeus4dev/developer-guides) | 76 | 2026-07-17 | 🔴 archivado |
+| [amadeus4dev/amadeus-open-api-specification](https://github.com/amadeus4dev/amadeus-open-api-specification) | 43 | 2024-09-30 | 🔴 archivado |
+
+**Control, para que no sea artefacto:** `org:duffelhq` → **6 archivados de 11**, con
+[`duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) (MIT) **vivo y con push de
+hoy**. **La medición distingue.** 🔑 **Un SDK archivado no deja de funcionar al archivarse: deja de
+recibir el cambio de la API que envuelve.** Para el mayor GDS del mundo, eso cambia una cifra de esfuerzo.
+
+### 🔴 Migraciones con sucesor VERIFICADO, que ya estaban en esta KB sin estar en la fila
+
+| Archivado y recomendado | ★ | Sucesor vivo | ★ | Licencia | Último push | ¿Ya citado aquí? |
+|---|---|---|---|---|---|---|
+| [apache/incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner) | 3509 | [TimefoldAI/timefold-solver](https://github.com/TimefoldAI/timefold-solver) | 1915 | Apache-2.0 | 2026-12-28 | **sí, 5 ficheros** |
+| [google/transitfeed](https://github.com/google/transitfeed) | 684 | [MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator) | 440 | Apache-2.0 | 2026-12-29 | **sí, 9 ficheros** |
+| [duffelhq/duffel-api-python](https://github.com/duffelhq/duffel-api-python) | 20 | [duffelhq/duffel-api-javascript](https://github.com/duffelhq/duffel-api-javascript) | 61 | MIT | 2026-12-31 | — |
+
+🔑 **La prosa de esta KB conoce al sucesor y la tabla sigue recomendando al difunto.** Es el error que la
+160 encontró *«a trece menciones de distancia»* con `ofbiz`, ahora medido en todo el catálogo.
+⚠️ **[osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) (3.081★) está archivado y NO se le
+localizó sucesor** — hueco `161-G1`, y está en dos entregables.
+
+### Obsolescencia del catálogo, medida por primera vez entera
+
+**525 de 1.940 (27,1 %) llevan más de 12 meses sin push**; **382 (19,7 %) más de 24**; **máximo 191
+meses** ([efphe/ZaK](https://github.com/efphe/ZaK), último push 2011-01-06). Según la API: **732 MIT, 283
+Apache-2.0, 21 BSD-3-Clause, 16 ISC** frente a **74 GPL-3.0, 61 AGPL-3.0, 19 GPL-2.0, 21 EUPL-1.2** — y
+🔴 **619 de 1.940 (31,9 %) sin aserción utilizable** (`null` 458 + `NOASSERTION` 161). **El campo
+`license` de la API es una aserción de tercero y no es la concesión.**
+
+### Los 24 renombrados, listados para la 162
+
+`HTTP 422` en consulta individual **+ vivo en `ls-remote` = renombrado**. Lista completa commiteada en
+`compose/code/p161-censo/invisibles161.tsv`: `All-Hands-AI/OpenHands` ✅→`OpenHands/OpenHands`,
+`facebook/prophet` ✅→`meta/prophet`, `yealexchen/flyai` (**153 ficheros, sin resolver**), `google/transit`
+(39), `telivity-otaip/haip` (23), `webkul/hotelcommerce` (18), `ApertureLabsLtd/RFIDler`, `IBM/cap`,
+`nabeelio/phpvms`, `eurocontrol/pybada`, `jakehadar/gbfs-client`, `craveup-oss/opensource-loyalty`,
+`danatoku/travelcrm-suite`, `travelswitch/farelens`, `fedeclavero/smn-apis`, `szilrdmate/voyagio`,
+`majidkabir/Carbonara`, `aleccaputo/ski-lift`, `amadeus4dev/amadeus-ruby`, `caiofelipe04/Roteiro-de-Viagem`,
+`anthonyrodrigues443/checkout-auditor`, `maicen/bim-guard`, `osama-ata/Awesome-AECO`,
+`windmar-nav/windmar-demo`.
+
+
 ## 2026-12-31 — pasada 160: 🥇🥇🥇 **La única base permisiva que esta KB recomienda está ARCHIVADA desde 2020, y bastaba leer un campo que nunca se había leído**
 
 > **Serie de ruido #100.** Infraestructura y plataforma. Sobre sellado en `58d55ce` antes de la primera

@@ -6942,3 +6942,50 @@ viaje bajo licencia permisiva.** Lo que opera un hotel o una agencia está, en a
 (PHPTravels). **Quinta pasada que se mide y quinta con el mismo resultado.** La vía practicable es
 **`apache/ofbiz-framework` como base permisiva general + capa de viaje encima**, y eso es una decisión de
 producto, no un hallazgo de catálogo.
+
+## 2026-12-31 — pasada 161: la respuesta de las cinco pasadas, resuelta en la dirección buena — y 9 plataformas de este fichero están archivadas
+
+> **Serie de ruido #101.** Sobre sellado en `9476d7b` antes de la primera `WebSearch`. Licencia leída de
+> los **bytes** en la rama resuelta; `archived` de `search/repositories`.
+
+### 🥇 La base permisiva de back-office **ES permisiva entera** (cierra `160-G1`)
+
+`160-G1` dejó abierto si el apéndice de concesión de `apache/ofbiz-framework` hereda el **EPL-1.0 y MPL**
+que la 160 midió **en el espejo archivado**. Leído de los bytes del repo vivo (`trunk`, 11.906 B,
+`sha256 cbac9a0fde05`) y de `apache/ofbiz-plugins` (11.824 B, `5578810ffaba`), el apéndice entero es:
+**Noto Sans → Apache-2.0**, **timezones → Public Domain**, **Bootstrap y Bootstrap GDPR Cookies → MIT**.
+
+🔑 **Ni copyleft ni reciprocidad en todo el stack vivo.** El EPL-1.0 venía de `plugins/birt/` **en el
+monorepo archivado**, y en el repo vivo de plugins `birt` y `eclipse` aparecen **cero** veces. **El
+corte del árbol en `framework` + `plugins` movió la frontera de licencia**, y heredar la medición del
+monorepo habría atribuido al cliente un EPL que no tiene. **`160-G1` se cierra: la vía
+`apache/ofbiz-framework` + capa de viaje encima es recomendable sin nota al pie de licencia.**
+
+### 🔴 Las 9 plataformas de este fichero que están archivadas
+
+| Plataforma (en fila aquí) | ★ | Último push | Consecuencia |
+|---|---|---|---|
+| [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | **3081** | 2024-11-20 | Vista de mapa Android; **sin sucesor localizado** (`161-G1`) |
+| [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | 2020-04-27 | Ya sustituido arriba por `ofbiz-framework` |
+| [aisstream/aisstream](https://github.com/aisstream/aisstream) | 239 | 2026-12-18 | Archivado **con push de hace 13 días** |
+| [judsonmitchell/ClinicCases](https://github.com/judsonmitchell/ClinicCases) | 61 | 2023-09-30 | En tres entregables |
+| [eclipse-tractusx/digital-product-pass](https://github.com/eclipse-tractusx/digital-product-pass) | 51 | 2025-09-18 | |
+| [windingtree/rooms](https://github.com/windingtree/rooms) | 8 | 2022-07-25 | Inventario hotelero descentralizado |
+| [i2y/rulec](https://github.com/i2y/rulec) | 3 | 2026-10-14 | |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | 2 | 2025-12-23 | |
+| [RuterNo/ota-schemas](https://github.com/RuterNo/ota-schemas) | 1 | 2021-03-05 | Esquemas OTA |
+
+### Y lo que un cliente pregunta primero, otra vez y con el mismo resultado
+
+**Sigue sin existir un PMS ni un ERP de viaje bajo licencia permisiva.** La consulta mandada de
+verticales se corrió entera y devolvió, **sexta pasada consecutiva**, lo mismo: **marketing de
+proveedor** (PHPTravels, con «edición open source» y licencia comercial al lado) o **copyleft**
+(`Icaro` **GPL-2.0**, `ERPNext` **GPL-3.0**, `odoo/odoo` community **GPL-3.0**). Lo permisivo que
+devolvió —**Krayin CRM (MIT)**, **Huly (Apache-2.0)**, **EspoCRM**— **no es de viaje y ya estaba en esta
+KB** (24, 19 y 5 menciones respectivamente); `TravelCRM` y `Travilo`, que sí son de viaje, siguen **sin
+licencia localizable** y llevan aquí 19 y 11 menciones. **Sexta pasada con el mismo resultado: ya no es
+un hallazgo, es una propiedad del mercado.**
+
+⚠️ **Dato de método, de esta pasada:** la rama por defecto de `krayin/laravel-crm` es **`2.2`** y la de
+`hcengineering/platform` (Huly) es **`develop`**. **Probar `main` y parar habría dado «sin fichero de
+licencia» en los dos.** La rama se resuelve con `ls-remote --symref`; no se adivina.

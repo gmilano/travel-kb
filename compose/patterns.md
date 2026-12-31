@@ -21225,3 +21225,147 @@ entorno (15.ª pasada).** `imda.gov.sg` y `pdpc.gov.sg` dan **`403 connect_rejec
 arriba es **prensa jurídica** (Norton Rose Fulbright, Chambers, Allen & Gledhill, Rajah & Tann, IAPP) y va a
 una propuesta **como contexto, nunca como requisito legal citado**. 🔑 **Un requisito legal en una propuesta
 se cita de la fuente primaria o no se cita.**
+
+## Patrón 390 — Una concesión con apéndice está atada al LAYOUT DEL ÁRBOL, y partir un monorepo mueve la frontera de licencia
+
+Una licencia medida sobre un monorepo **no se hereda a ninguna de las mitades** en que se parta, en
+ninguna de las dos direcciones. Medido: `apache/ofbiz` (archivado, monorepo) empaqueta Apache-2.0,
+Public Domain, **MIT**, **CC-BY-2.5** y **EPL-1.0**; el EPL viene de `plugins/birt/`. Al partirse en
+`apache/ofbiz-framework` + `apache/ofbiz-plugins`, el apéndice del framework queda en **Noto Sans
+(Apache-2.0) + timezones (Public Domain)** y el de plugins en **Bootstrap ×2 (MIT)**: **`birt` y
+`eclipse` aparecen cero veces en el repo vivo.**
+
+**Cómo se aplica:** ante un repo con apéndice, **medir el apéndice del slug que se va a usar**, no el del
+slug del que se habló. Y ante una migración de monorepo a repos partidos, **re-leer los dos**. 🔑 **El
+riesgo no es sólo heredar una licencia más permisiva de la real: aquí heredar habría atribuido al cliente
+un EPL-1.0 que el repositorio vivo NO tiene**, y una obligación inventada cuesta igual que una omitida.
+
+## Patrón 391 — `422` y `total_count: 0` son dos causas distintas, y agrupar qualifiers convierte la primera en silencio
+
+En `gh api search/repositories`, con un `repo:` **solo**:
+
+| Señal | `ls-remote` | Significado | Qué hacer |
+|---|---|---|---|
+| `HTTP 422` *«cannot be searched»* | **vive** | **RENOMBRADO**: ese nombre ya no existe | resolver el nombre nuevo antes de citar |
+| `total_count: 0` | **vive** | nombre válido, **sin indexar** (nuevo o sin señal) | citar con `ls-remote` como prueba de existencia |
+| cualquiera | **no vive** | **AUSENTE de verdad** | retirar la fila |
+
+🔴 **El modo de fallo caro: con 8 `repo:` agrupados, el slug renombrado NO da error — se omite en
+silencio** y la consulta devuelve `total=7` sin señal de nada. Medido sobre `All-Hands-AI/OpenHands`:
+agrupado desaparece, solo da `422`, `ls-remote` dice que vive, y el destino real es
+**`OpenHands/OpenHands`** (96.790★). **Agrupar es correcto para el caudal — 249 consultas para 1.992
+slugs — pero el cubo de «no resueltos» hay que re-consultarlo de uno en uno** o se pierde la única señal
+que distingue un renombrado de un muerto.
+
+## Patrón 392 — Un superlativo es una afirmación con fecha de caducidad, y caduca en silencio
+
+*«El único»*, *«el primero»*, *«el mayor»* no son hechos: son hechos **con fecha**. Medido en esta propia
+KB: la frase *«el único marco agentic del mundo»* sobre IMDA (enero de 2026) **fue cierta y dejó de
+serlo el 2026-05-08** con las *Implementation Opinions* chinas, y **siguió publicada siete meses**.
+
+**Regla:** todo superlativo se publica **con la fecha en que se midió** (*«el único marco agentic
+localizable al 2026-01-22»*) y entra en una lista de re-medición. **Si no se puede fechar, no se
+escribe**: se escribe la propiedad sin el superlativo (*«marco específico de agentes, voluntario»*),
+que es lo que el cliente necesita y no caduca. 🔑 **Una afirmación comparativa envejece sin avisar,
+porque nada en el fichero cambia cuando el mundo lo hace.**
+
+## Receta P161-1 — Censar `archived` y la obsolescencia de un catálogo entero con ~250 consultas
+
+**Problema:** un catálogo de miles de slugs en el que no se sabe cuáles recomiendan un repositorio
+muerto. **Coste real medido: 1.992 slugs en 249 consultas, 0 errores, ~12 min.**
+
+```
+[1] enumerar el catálogo       grep -rhE '^\|' <entregables> | grep -oE 'github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+'
+                               ↳ SOLO líneas que empiezan por `|` = filas de tabla = lo que se RECOMIENDA
+[2] agrupar 8 `repo:`/consulta  gh api -X GET search/repositories -f q='repo:a/b repo:c/d ...' -f per_page=100
+[3] extraer de UNA respuesta    jq '.items[] | [.full_name,.archived,.stargazers_count,.pushed_at,
+                                   .license.spdx_id,.default_branch] | @tsv'
+[4] GUARDA: respuesta vacía     has("total_count") → si falla, reintentar 3× (20/40/60 s) y
+    NO es ausencia               mandar el lote a .apierror, NUNCA a .missing
+[5] el cubo no resuelto          re-consultar de UNO EN UNO → 422 = renombrado · 0 = sin indexar
+                                 + `git ls-remote` → vive / no vive
+[6] cruzar con la recomendación  grep -lE "^\|.*github\.com/<slug>([^A-Za-z0-9_.-]|$)" repos/foundations.md ...
+```
+
+**Instrumento commiteado:** `compose/code/p161-censo/censo.sh` (barrido), `analiza.sh` (lectura),
+`censo161.tsv` (1.940 filas), `invisibles161.tsv` (los 52). **El paso [4] no es decorativo:** sin él, un
+429 marca los 8 slugs del lote como inexistentes y la KB publica repos vivos como muertos. Esta corrida
+dio **0 lotes en error**, y por eso los 52 no resueltos **son** un resultado y no un fallo de red.
+
+## Receta P161-2 — Verificar que una base de back-office es permisiva ENTERA, apéndice incluido
+
+Lo que un cliente que no puede aceptar copyleft necesita oír, y cómo se comprueba sin fiarse de la
+insignia:
+
+```
+[1] rama por defecto     git ls-remote --symref https://github.com/apache/ofbiz-framework HEAD
+                         ↳ `trunk`. NO es `main` ni `master`: adivinar da 404 y parece "sin licencia"
+[2] bytes de la concesión curl -s https://raw.githubusercontent.com/apache/ofbiz-framework/trunk/LICENSE
+                         ↳ 11.906 B · sha256 cbac9a0fde05
+[3] canónico de contraste Apache-2.0 = 11.359 B, verificado en DOS repos independientes
+                         (google-agentic-commerce/AP2, graphhopper/graphhopper)
+[4] aislar el apéndice    awk '/^=========/{f=1} f' LICENSE | grep -E 'bundles|available under'
+[5] enumerar componente   Noto Sans → Apache-2.0 · timezones → Public Domain
+    a componente          (+ en ofbiz-plugins: Bootstrap, Bootstrap GDPR Cookies → MIT)
+[6] familias con \b       grep -woiE '(EPL|MPL|CDDL|GPL|LGPL|BSD)' LICENSE   → CERO
+```
+
+**Resultado para una propuesta:** `apache/ofbiz-framework` + `apache/ofbiz-plugins` es
+**Apache-2.0 + Public Domain + MIT, sin una sola cláusula copyleft ni recíproca**. Es la base de
+back-office recomendable **sin nota al pie**. 🔴 **El paso [6] con `\b` es obligatorio: sin él,
+`compliance` —que está en TODO texto Apache-2.0— reporta un «MPL» que no existe.**
+
+## Receta P161-3 — Enchufar un agente de reserva al marco que regula la AUTORIDAD, no la salida
+
+El marco chino de agentes (CAC + NDRC + MIIT, 2026-05-08) escalona por **riesgo de la autoridad
+ejercida**, y el de IMDA (v1.5, 2026-05-20) pide trazabilidad de cadena agentic. **Buscar vuelos produce
+salida; reservar y pagar ejerce autoridad**, y esa frontera es la que hay que hacer explícita **en el
+código**, no en el documento de cumplimiento.
+
+```
+[capa de datos]      MobilityData/gtfs-validator (Apache-2.0, vivo)  ← NO google/transitfeed (ARCHIVADO)
+                     valhalla/valhalla (MIT, en COPYING) · graphhopper/graphhopper (Apache-2.0)
+        ↓
+[planificación]      TimefoldAI/timefold-solver (Apache-2.0, vivo)   ← NO incubator-kie-optaplanner (ARCHIVADO)
+        ↓
+[FRONTERA DE AUTORIDAD]  ────────────────────────────────────────────────────────────
+        ↓                aquí el agente deja de proponer y empieza a comprometer
+[mandato explícito]  google-agentic-commerce/AP2 (Apache-2.0, 11.359 B canónicos verificados)
+                     ↳ el mandato ES el artefacto que el escalón chino pide: qué se autorizó,
+                       con qué límite, por cuánto tiempo, revocable
+        ↓
+[back-office]        apache/ofbiz-framework (Apache-2.0 ENTERO, verificado esta pasada)
+        ↓
+[registro por decisión]  tarifa leída · tarifa ofrecida · versión del feed · mandato aplicado
+```
+
+🔑 **El mismo registro satisface a tres reguladores de tres regiones con un artefacto:** el escalón de
+**autoridad** en China, la **trazabilidad de cadena** de IMDA en APAC, y la prueba de **no
+discriminación** en precio y asiento que mira el supervisor de **North America**. **Hay que construirlo
+antes de que haga falta, porque no se reconstruye hacia atrás.**
+
+⚠️ **Lo que esta receta NO puede citar: ninguna fuente primaria de regulador fue alcanzable (16.ª
+pasada).** Los **8 dominios** de las 6 jurisdicciones dan `connect_rejected / HTTP 403` por **política de
+red de esta sesión**, y `curl` lo reporta como **`000`**, indistinguible de un timeout. Todo lo
+regulatorio de arriba es **prensa jurídica** y va a una propuesta **como contexto, nunca como requisito
+legal citado**.
+
+## Receta P161-4 — Qué decirle a un cliente de viaje sobre el acceso a GDS, a partir de hoy
+
+**Hecho medido:** `org:amadeus4dev` → **18 indexados, 18 archivados, 0 vivos**. Los SDK oficiales de
+Amadeus para Python (261★), Node (225★) y Java (111★), más la especificación OpenAPI (43★), están
+**todos cerrados**. **Control: `org:duffelhq` da 6 de 11**, con `duffel-api-javascript` (MIT) vivo y push
+de hoy.
+
+**Consecuencia para una estimación, dicha antes y no después:**
+
+| Vía | Estado hoy | Lo que implica |
+|---|---|---|
+| SDK oficial de Amadeus | 🔴 archivado en los 3 lenguajes | **no asumir mantenimiento**; el coste de integración sube |
+| Cliente propio contra la API REST de Amadeus | viable | hay que presupuestar **cliente y pruebas**, no sólo integración |
+| `duffelhq/duffel-api-javascript` (MIT) | ✅ vivo, push 2026-12-31 | el camino abierto **vivo** más limpio para vuelo |
+| Agregador comercial | viable | decisión de producto, no de catálogo |
+
+🔑 **Un SDK archivado no deja de funcionar el día que se archiva: deja de recibir el cambio de la API a la
+que envuelve.** En un vertical donde el proveedor versiona la API por su cuenta, eso es una **fecha de
+caducidad sin fecha**, y es exactamente lo que hay que poner sobre la mesa antes de firmar un alcance.
