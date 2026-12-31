@@ -19574,6 +19574,41 @@ cuando el fichero las cita) o un `# Licenses` de cabecera en la misma lista que 
 concesión **tiene este sesgo**, y el sesgo **no se ve en el recuento agregado**: cambia la
 variante, no la familia.
 
+## Patrón 345 — Un auditor que lee UN FICHERO no puede auditar un catálogo que leyó EL REPOSITORIO
+
+**Problema.** Un catálogo de licencias se audita pasando un lector de bytes sobre los cuerpos
+cacheados y comparando con las celdas. Cuando discrepan, el reflejo es creer al lector: acaba de
+mirar los bytes.
+
+**Por qué el reflejo falla.** El lector leyó **un fichero**. El repositorio puede servir **varios**,
+y entonces *«`LICENSE` dice GPL-3.0»* es **verdad del fichero y falso del repositorio**.
+
+**El caso medido.** `GIScience/openrouteservice` sirve en la raíz de `main`: **`LICENSE` (GPL-3.0,
+200) + `LICENSE.LESSER` (LGPL-3.0, 200) + `NOTICE.md` (200)**. La celda de la KB decía `LGPL-3.0`
+**y lo explicaba**, porque se había leído con **3 blobs**. El lector, con **1 cuerpo cacheado**,
+devolvió `GPL-3.0` y **la auditoría estuvo a punto de publicar una instrucción para «corregir» tres
+celdas correctas.**
+
+🔑 **La asimetría es DIRECCIONAL, y ahí está el peligro:** el lector parcial produce **una**
+respuesta confiada donde el catálogo produjo una **matizada**; puestas en una tabla comparativa, la
+confiada **parece** la correcta. **Un auditor más tonto que lo auditado no mide: acusa.**
+
+**Receta.** Antes de llamar «mal publicada» a una celda:
+
+1. **Enumerar todos los ficheros de concesión de la raíz**, no uno. Si hay más de uno, **la
+   pregunta deja de ser «qué familia» y pasa a ser «qué familia sobre qué ámbito»** — que es
+   exactamente para lo que existe la salida multi-familia de `Receta P151-1`.
+2. **Comprobar el PAPEL de la celda** (`Patrón 340`): una «contradicción» puede ser el **rastro de
+   una corrección que funcionó**. `mak4lab/aphis-pet-travel-data` llevaba bien desde la pasada 106.
+3. **Sólo entonces comparar.** En esta pasada, los pasos 1 y 2 habrían parado **2 de 3**
+   acusaciones.
+
+🔴 **La ironía, que es la parte que hay que recordar:** esta misma pasada construyó el lector
+**multi-ámbito** porque *«un fichero puede conceder dos veces»* (`151-P2`, `Patrón 339`) y luego
+**auditó el catálogo con la vía de UNA sola familia**. **La lección estaba escrita en el mismo
+fichero, el mismo día, doscientas líneas más arriba. Tener el patrón escrito no es tenerlo
+aplicado.**
+
 ## Receta P151-1 — Leer una concesión que se declara ABREVIADA, y con ÁMBITO
 
 **Para qué.** Catalogar la licencia de un repositorio cuando el fichero (a) usa la **abreviatura**
@@ -19635,14 +19670,19 @@ re-descargar todo. **No hace falta: la mayoría se adjudica con lo que ya está 
    presupuestada: 10 repos) y *candidatas a relicenciamiento* (⇒ `Patrón 341`, se fechan, no se
    corrigen).
 
-**La salida es una lista de celdas con `fichero:línea`, no un número.** Ejemplo real de esta
-pasada, listo para editar:
+**La salida es una lista de celdas con `fichero:línea`, no un número — y cada una hay que
+VERIFICARLA antes de llamarla error.** Resultado real de esta pasada: **3 candidatas, 1 error real,
+2 acusaciones falsas.**
 
-| Celda | dice | **debe decir** | evidencia |
+| Celda | dice | veredicto | evidencia |
 |---|---|---|---|
-| `agents/top.md:8608` · `repos/foundations.md:742` · `verticals/solutions.md:257` | `LGPL-3.0` | **`GPL-3.0`** | `GIScience/openrouteservice`, 35.150 B, *«GNU GENERAL PUBLIC LICENSE Version 3»* @1 |
-| `repos/foundations.md:9550` | `CC-BY-4.0` | **`CC-BY-3.0`** | `MobilityData/gbfs`, *«Creative Commons Legal Code / Attribution 3.0 Unported»* @0 |
-| `repos/foundations.md:7719` | `CC-BY` | **`CC0`** | `mak4lab/aphis-pet-travel-data`, *«CC0 1.0 Universal»* @28; *«Creative Commons Attribution»* **no aparece**. 🔴 **Esta fila estuvo AL REVÉS hasta el último control: ver `151-D6`. `CC0` no obliga a atribuir y `CC-BY` sí — invertirlas inventa un deber que no existe.** |
+| `repos/foundations.md:9550` | `CC-BY-4.0` | 🔴 **ERROR REAL ⇒ `CC-BY-3.0`** | `MobilityData/gbfs` sirve **un solo** fichero (`master/LICENSE`, verificado a 6 grafías × 2 ramas): *«Creative Commons Legal Code / Attribution 3.0 Unported»* |
+| `agents/top.md:8608` · `repos/foundations.md:742` · `verticals/solutions.md:257` | `LGPL-3.0` | ✅ **CORRECTAS, NO SE TOCAN** | `GIScience/openrouteservice` sirve **tres** ficheros: `LICENSE` (GPL-3.0) **+** `LICENSE.LESSER` (LGPL-3.0) **+** `NOTICE.md`, los tres **200**. **El lector leía uno de tres.** |
+| `repos/foundations.md:6373` · `:7719` | `CC0` | ✅ **CORRECTAS, y además son CORRECCIONES ya aplicadas** | `mak4lab/aphis-pet-travel-data`, leído en bytes en la **pasada 106** (7.048 B, `sha12 a2010f343487`). **v4 reproduce su lectura.** |
+
+🔴 **El paso 3 de arriba tiene por tanto un paso 3-bis obligatorio:** **enumerar TODOS los ficheros
+de concesión de la raíz antes de comparar** (`151-D7`), y **comprobar que la celda es DATO y no
+CORRECCIÓN** (`151-D8`). **Saltárselos convierte una auditoría en una acusación: 2 de 3.**
 
 🔑 **Cuatro pasadas de esta KB narraron «hay contradicciones». Ésta nombra las celdas. La
 diferencia entre las dos cosas es `.lower()`, una cabecera y un lector que ya estaba escrito.**

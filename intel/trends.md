@@ -30469,14 +30469,18 @@ su licencia**: `jesse-tzx/tongtu-china-travel` es MIT, y `dingtom336-gif/flyai-p
 
 ### 🥇 NOMINACIONES PARA LA PASADA 152
 
-1. 🥇🥇🥇 **EDITAR LAS CELDAS QUE YA ESTÁN NOMBRADAS.** `Receta P151-2` deja **5 celdas con
-   `fichero:línea`, familia correcta y evidencia en bytes**: `agents/top.md:8608`,
-   `repos/foundations.md:742` y `verticals/solutions.md:257` (`LGPL-3.0` → **`GPL-3.0`**),
-   `repos/foundations.md:9550` (`CC-BY-4.0` → **`CC-BY-3.0`**) y `repos/foundations.md:7719`
-   (`CC-BY` → **`CC0`**; 🔴 **esta última estuvo escrita al revés hasta el último control de la
-   151: ver `151-D6`, y `repos/foundations.md:6373` es CORRECTA y no se toca**). *Bar: las 5 corregidas y el censo de `censo151b.py` baja de 16 a ≤ 13.
-   ACIERTO si ≤ 13; REFUTADA si > 13.* **CERO RED.** 🔑 **Cuatro pasadas narraron contradicciones.
-   Ésta las nombró. La 152 no tiene excusa para volver a narrarlas.**
+1. 🥇🥇 **EDITAR LA ÚNICA CELDA QUE SOBREVIVIÓ A LA VERIFICACIÓN — Y NO LAS OTRAS CINCO.**
+   `Receta P151-2` empezó con **3 candidatas** y terminó con **1 error real**:
+   **`repos/foundations.md:9550` dice `CC-BY-4.0` y debe decir `CC-BY-3.0`**
+   (`MobilityData/gbfs` sirve **un solo** fichero de concesión y dice *«Attribution 3.0
+   Unported»*). *Bar: corregida esa celda, y el censo de `censo151b.py` baja de 16 a ≤ 15.*
+   **CERO RED.**
+   🔴 **Y LO QUE NO HAY QUE TOCAR, escrito aquí para que nadie lo «arregle»:**
+   `agents/top.md:8608`, `repos/foundations.md:742` y `verticals/solutions.md:257` dicen
+   **`LGPL-3.0` y son CORRECTAS** —`GIScience/openrouteservice` sirve `LICENSE` (GPL-3.0) **y**
+   `LICENSE.LESSER` (LGPL-3.0)—; y `repos/foundations.md:6373` y `:7719` dicen **`CC0` y son
+   CORRECTAS** desde la pasada 106. **Ver `151-D7` y `Patrón 345`: 2 de 3 acusaciones eran
+   falsas porque el auditor leía un fichero de tres.**
 2. 🥇🥇🥇 **ARREGLAR EL PROMPT DE INGESTA — novena pasada pidiéndolo, ahora con el diagnóstico
    exacto.** Las 4 consultas regionales piden `adoption regulation players` y por eso devuelven
    **empresas**. Para repositorios hace falta `open source {industria} {país} github license`.

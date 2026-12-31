@@ -10925,13 +10925,15 @@ que la fuente secundaria es la propia consulta obligada del prompt de ingesta.**
 
 El censo con papel de celda (`151-P3`) dejó **16 slugs** con más de una familia registrada en
 celdas de **DATO**. El lector **v4** (`151-P1`) tiene cuerpo cacheado para **6** de los 16 y los
-resuelve **con cero red**. Tres de los seis **contradicen lo que esta KB publica hoy**:
+resuelve **con cero red**. **Se empezó esta sección acusando a 3 celdas de estar mal publicadas.
+Al verificarlas una a una, 2 de las 3 acusaciones eran FALSAS y la KB tenía razón.** Se publica
+la verificación, no la acusación:
 
-| Repo | lo que dice esta KB | **lo que dicen los bytes (v4, 2026-12-31)** | celdas a corregir |
+| Repo | lo que dice esta KB | lo que dice v4 sobre el cuerpo cacheado | **veredicto tras verificar** |
 |---|---|---|---|
-| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `LGPL-3.0` en tres sitios, `GPL-3.0` en uno | **`GPL-3.0`** — el cuerpo (35.150 B) abre con *«GNU GENERAL PUBLIC LICENSE Version 3»*, offset 1 | 🔴 **`agents/top.md:8608`, `repos/foundations.md:742`, `verticals/solutions.md:257`** dicen `LGPL-3.0` y están **mal**. `repos/foundations.md:9466` ya dice `GPL-3.0`. |
-| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `CC-BY-3.0` en cinco sitios, `CC-BY-4.0` en uno | **`CC-BY-3.0`** — *«Creative Commons Legal Code / Attribution 3.0 Unported»*, offset 0 | 🔴 **`repos/foundations.md:9550`** dice `CC-BY-4.0` y está **mal**. Las otras cinco están bien. |
-| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | `CC0` en un sitio, `CC-BY` en otro | **`CC0`** — *«CC0 1.0 Universal»* en el offset **28**, y *«Creative Commons Attribution»* **no aparece en el fichero** (7.048 B) | 🔴 **`repos/foundations.md:7719`** dice `CC-BY` y está **mal**. **`repos/foundations.md:6373` dice `CC0` y es CORRECTA.** `CC0` **no** obliga a atribuir y `CC-BY` **sí**: confundirlas inventa un deber que no existe. |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `CC-BY-3.0` en cinco celdas, **`CC-BY-4.0`** en `repos/foundations.md:9550` | **`CC-BY-3.0`** | 🔴 **ERROR REAL, y es el único de los tres.** El repositorio sirve **un solo** fichero de concesión —`master/LICENSE`, comprobado contra 6 grafías × 2 ramas— y dice *«Creative Commons Legal Code / Attribution 3.0 Unported»*. **`repos/foundations.md:9550` debe decir `CC-BY-3.0`.** |
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `LGPL-3.0`, y `agents/top.md:8608` **explica por qué**: la raíz trae `LICENSE` (GPL-3.0) **+** `LICENSE.LESSER` (LGPL-3.0) **+** `NOTICE.md` | `GPL-3.0` | ✅ **LA KB TIENE RAZÓN Y EL LECTOR ESTABA LEYENDO UN FICHERO DE TRES.** Verificado: `main/LICENSE` **200**, `main/LICENSE.LESSER` **200**, `main/NOTICE.md` **200**. **La celda `LGPL-3.0` es correcta y las tres celdas que iba a «corregir» no se tocan.** |
+| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | **`CC0`**, y las dos filas (`:6373` y `:7719`) son **CORRECCIONES ya aplicadas**: *«~~CC-BY~~ → **CC0**, 7.048 B, leída de los bytes en la pasada 106»* | **`CC0`** (tras arreglar `151-D6`) | ✅ **LA KB TIENE RAZÓN DESDE LA PASADA 106**, y v4 **reproduce** su lectura. **No hay nada que corregir. El censo las contó como DATO cuando son CORRECCIÓN** (`151-D8`). |
 
 Y tres que **no son contradicciones sino la misma familia a dos precisiones** — la celda sin
 versión es *«una celda a medias»* (`150-D4`), no un error:
@@ -10945,8 +10947,40 @@ versión es *«una celda a medias»* (`150-D4`), no un error:
 🔑 **Las dos primeras las resuelve exactamente la regla que `151-P1` añadió**: su cuerpo nunca
 escribe *«GNU General Public License»* al principio, escribe **la frase genérica de concesión**
 (*«This program is free software: you can redistribute it and/or modify it under the terms of
-the…»*) y **la familia aparece DESPUÉS, en la ventana**. El lector v3 no tenía esa frase y por eso
-estos dos cuerpos dependían de un nombre completo que aparece tarde o no aparece.
+the…»*) y **la familia aparece DESPUÉS, en la ventana**.
+
+### 🔴 `151-D7` — **un lector que lee UN FICHERO no puede auditar un catálogo que leyó EL REPOSITORIO**, y la asimetría apunta siempre a favor del auditor
+
+**1 acusación real de 3.** Las otras dos fallaron por la misma razón, y conviene nombrarla:
+
+- **`openrouteservice` sirve TRES ficheros de concesión** y el cuerpo cacheado era **uno**.
+  **`LICENSE` dice GPL-3.0 y es verdad de ESE FICHERO**, no del repositorio: `LICENSE.LESSER`
+  concede LGPL-3.0 al lado. La KB lo había leído con **3 blobs** y lo dejó escrito en la celda.
+- **`aphis-pet-travel-data`** ya estaba corregida **desde la pasada 106**, leída en bytes, con
+  tamaño canónico y `sha12`. **La «contradicción» era el rastro de una corrección que funcionó.**
+
+🔑 **La asimetría es DIRECCIONAL y por eso es peligrosa: el lector parcial produce UNA respuesta
+confiada donde el catálogo produjo una matizada, y en una tabla comparativa la respuesta confiada
+PARECE la correcta.** Un auditor más tonto que lo auditado **no mide: acusa**.
+
+🔑 **Y la ironía exacta, que es el hallazgo:** esta misma pasada construyó un lector **multi-ámbito**
+(`151-P2`, `Patrón 339`) porque *«un fichero puede conceder dos veces»*… y después **auditó la KB
+con la vía de UNA SOLA familia**. **La lección estaba escrita en el mismo fichero, 200 líneas más
+arriba, el mismo día.** ⇒ `Patrón 345`.
+
+**Regla, para la 152 y para las doce industrias:** antes de llamar «mal publicada» a una celda,
+**(a)** enumerar **todos** los ficheros de concesión de la raíz, no uno; **(b)** comprobar si la
+celda es **DATO** o es **CORRECCIÓN/AUDITORÍA**; y **(c)** sólo entonces comparar. **De 3
+acusaciones, (a) y (b) habrían parado 2.**
+
+### 🔴 `151-D8` — el clasificador de papel no reconoce `⛔`, `~~tachado~~` ni la forma «vieja | nueva» a secas
+
+Las dos filas de `aphis-pet-travel-data` son correcciones y el censo las contó como **DATO**,
+porque la corrección está escrita con **`⛔ ~~CC-BY~~ → CC0`** y con un par de columnas
+`` `CC-BY (Creative Commons)` | **CC0** `` **sin ninguna de las palabras** que busca el
+clasificador (`era`, `antes`, `corrig`, `rectific`, `❌`). **Tachado y flecha son marcas de
+corrección tan válidas como una palabra, y más compactas — por eso se usan.** Añádanse
+`⛔`, `~~…~~` y `→` al vocabulario de `CORRECCION` antes de volver a contar.
 
 ### 🔴 `151-D6` — la regla estrella del lector es TÓXICA cuando el vocabulario contiene un BANNER, y casi publica una instrucción para corromper una celda correcta
 
