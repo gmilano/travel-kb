@@ -6327,7 +6327,7 @@ que «recirculación» sea un número y no un adjetivo.
 | [`odoo/odoo`](https://github.com/odoo/odoo) | **96** | ya en fila; `LGPL-3.0` (pasada 141) |
 | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **76** | ya en fila |
 | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **69** | ya en fila |
-| [`pydevcasts/travelai`](https://github.com/pydevcasts/travelai) | **60** | ya en fila |
+| 🔴 [`pydevcasts/travelai`](https://github.com/pydevcasts/travelai) | **60** | **NO EXISTE** — ver `144-D10` |
 | [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | **41** | ya en fila |
 | [`apache/ofbiz`](https://github.com/apache/ofbiz) | **39** | ya en fila; `Apache-2.0`. **No es vertical de travel** |
 | [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | **31** | ya en fila |
@@ -6364,3 +6364,33 @@ primera retirada real de la historia de esta KB** (`verticals/solutions.md:2610`
 `Badfishdivers/dchq-core`, de 🔴 *«SIN LICENCIA»* a ✅ **MIT** citando `agents/trending.md:66`).
 **Corregir una celda publicada vale más que una fila nueva de 1★, y ahora hay una corregida en su
 sitio en vez de un apéndice más.**
+
+### 🔴 `144-D10` — verifiqué las URLs DESPUÉS de escribirlas, y la comprobación cazó una muerta
+
+El listón de calidad del prompt de ingesta dice **«verifica cada URL ANTES de escribirla»**. Esta
+pasada las verificó **después**, y por eso este apartado existe en vez de no hacer falta.
+
+**`pydevcasts/travelai` NO EXISTE**, confirmado por **cuatro canales independientes**:
+
+| canal | resultado |
+|---|---|
+| `git ls-remote` ×3 | **falla las tres** |
+| `raw.githubusercontent.com/.../main/README.md` | **404** |
+| `raw.githubusercontent.com/.../master/README.md` | **404** |
+| `gh api search/repositories -f q='repo:pydevcasts/travelai'` | **HTTP 422** — *«the resources do not exist»* |
+
+🔑 **No es un rename.** `Patrón` de la 89 de `retail`: un rename da **`raw` 200 + search 422**, porque
+`raw` sigue el renombrado y el índice de búsqueda no. **Aquí `raw` también da 404 en las dos ramas,
+así que el repositorio no está renombrado: ya no está.**
+🔴 **Y esta KB lo cita en 60 celdas.** No se tocan en esta pasada —son 60 celdas en ficheros
+append-only y la retirada necesita su propio bar sellado— pero **queda nombrado con su medición**.
+
+**Control de la medición, porque un 403 uniforme no es un 404:** `curl` sobre `github.com/<slug>`
+devolvió **403 en los 13 slugs**, incluidos `All-Hands-AI/OpenHands`, `FoundationAgents/MetaGPT` y
+`browser-use/browser-use`, que existen sin duda. **Un código idéntico en todos los casos mide el
+proxy, no el recurso** (`Patrón 305` otra vez, por otra puerta). El veredicto de arriba sale de
+`ls-remote` + `raw` + `search`, y **el control negativo —`gmilano/no-existe-144-control-negativo`—
+falló como debía** en el mismo barrido en que los otros 12 pasaron.
+
+⇒ **Nominación 12 para la 145: retirar o marcar las 60 celdas de `pydevcasts/travelai`**, con bar
+sellado y `Receta P144-4`. **Y correr la verificación de URLs ANTES de escribir, no después.**
