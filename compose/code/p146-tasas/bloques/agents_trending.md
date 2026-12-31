@@ -2,7 +2,7 @@
 
 > **Censo de ruido #86.** Cabeza nueva: **`#86`**. Continuidad con la 145 (`#85`), **no** el máximo del
 > fichero (`#245`, numeración abandonada de las pasadas 76–77) **ni** el campo de flota (que sigue
-> diciendo `23`, **63 ids por debajo**).
+> diciendo `23`, **62 ids por debajo**).
 
 **`146-P4` ACIERTO.** Las 8 consultas obligadas, corridas completas —4 globales y 4 regionales, con el
 año **calculado** (`date -u +%Y` → `2026`) y no escrito a mano:

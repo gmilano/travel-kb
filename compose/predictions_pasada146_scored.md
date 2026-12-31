@@ -108,7 +108,7 @@ verificar ese `.json`.**
 
 **Unidad cerrada en `pasada 146`.** Serie de ruido: **`#86`**, publicada desde la **continuidad con la
 145 (`#85`)**. 🔴 **No desde el máximo del fichero (`#245`, numeración abandonada de las pasadas 76–77),
-ni desde el campo de flota (que sigue diciendo `23`, **63 ids por debajo**).** Y una trampa nueva,
+ni desde el campo de flota (que sigue diciendo `23`, **62 ids por debajo**).** Y una trampa nueva,
 nombrada: **`#86` está libre bajo etiqueta de ruido pero NO como token** — aparece en 8 sitios de esta KB
 como **`issue #86` de `gmrtd`**. **La comprobación de libertad se hizo con la etiqueta puesta, no con el
 número suelto.**
