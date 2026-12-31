@@ -31292,6 +31292,29 @@ menciones desnudas que quedan en prosa **son inofensivas por `Patrón 378`**: un
 cuenta si la autoridad la respalda, y ya no la respalda. ✅ **Era la nominación 2 de la 158 y se cierra
 en la 157.**
 
+### 51. 🥇🥇🥇 El arreglo de rotación llevaba tres pasadas «sin existir», y el mecanismo apareció al hacerlo: **se empuja a una rama de sesión que nadie fusiona**
+
+`157-P1` acertó —en `gmilano/globant-kb` la última entrada de `git log -- rotation.json` seguía siendo
+`9e0ee1d`, de `retail` pasada 89— pero el ACIERTO sólo decía *que* no existía, no *por qué*. **El porqué
+se midió al escribir el commit de esta pasada:**
+
+| | |
+|---|---|
+| `HEAD` local tras el commit | `9e066d5` |
+| Remoto, rama de sesión `claude/ecstatic-mccarthy-4077lq` | **`9e066d5`** ✅ el commit **existe y está verificado contra el remoto** |
+| Remoto, **`main`** | `c207cd9` — **`next` = 6, `last_industry` = `retail`, campo `travel` = 23** |
+
+🔑 **El commit de rotación es real y la rotación NO ha avanzado donde se lee.** Este entorno obliga a
+desarrollar en una rama `claude/…` y **prohíbe empujar a `main` sin permiso explícito**; la rama de cada
+sesión muere sin fusionarse. 🔴 **Es exactamente el diagnóstico de `156-D1` —*«el arreglo vivía en un
+repositorio que la 155 nunca abrió»*— un nivel más abajo: no es otro repositorio, es OTRA RAMA del mismo.**
+
+⚠️ **Consecuencia operativa, y es la única acción de esta pasada que un humano tiene que tomar:**
+**`travel` volverá a salir en la próxima ejecución** —será la cuarta vez— **hasta que alguien fusione
+`claude/ecstatic-mccarthy-4077lq` en `main`.** No se marca `✅ CERRADA`: se marca **EMPUJADA Y SIN
+FUSIONAR, con los dos shas delante**, porque eso es lo que es. 🔑 **Tres pasadas escribieron «corregido»
+sobre un commit que no existía; ésta escribe «existe, y aun así no basta», que es más feo y es verdad.**
+
 ### 🥇 NOMINACIONES PARA LA PASADA 158
 
 1. 🥇🥇🥇 **ARREGLAR LAS DOS FILAS QUE ESTA PASADA NOMBRA, QUE SON EDICIONES DE UNA LÍNEA.**
@@ -31324,8 +31347,9 @@ en la 157.**
    bajo **ninguna concesión** (`ls LICENSE*` → nada, re-medido). **Decisión del dueño.**
 8. ✅ **CERRADAS, NO RE-NOMINAR:** la **2** de la 155/156 (contradicción de OTAIP: **no existía**; grafía
    canónica resuelta y `shakguru/otaip` registrada) · la **3** (grafías británicas: **barridas, 0 de
-   135, canal agotado**) · la **8** (campo `travel` de rotación: **corregido a 97 y verificado leyendo
-   el remoto; el sha está en el marcador**).
+   135, canal agotado**) · 🔶 la **8** (campo `travel` de rotación: **corregido a 97, commit `9e066d5`, VERIFICADO contra el
+   remoto — pero en la rama de sesión; `main` sigue en `next` = 6. Ver la entrada 51: EMPUJADA Y SIN
+   FUSIONAR, no cerrada**).
 9. ⬜ **LAS 12 AUSENCIAS QUE SÍ SON SOFTWARE: PREGUNTAR, NO SONDEAR.** Sigue viva de la 156, y esta
    pasada **cierra el canal de sondas que la hacía parecer trabajable**. 🔴 **Abrir una issue en un
    repositorio de terceros es una acción hacia fuera: la decide el dueño de la KB, no una pasada
