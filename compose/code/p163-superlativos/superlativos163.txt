@@ -1,0 +1,229 @@
+agents/top.md:92:deku](https://github.com/rsadsb/adsb_deku) | MIT (1071B) | 732 | 2026-01-04 | Decodificador ADS-B en Rust, el permisivo más estrellado del plano. **~10 meses sin push.** |
+agents/top.md:321:| [tananaev/passport-reader](https://github.com/tananaev/passport-reader) | El lector NFC de pasaporte para Android más estrellado (458★), vivo (push 2026-11-01) | **SIN ARCHIVO DE LICENCIA.** El segmento de identidad tiene piso permisivo, pero no 
+agents/top.md:326:| [Jxck-S/plane-notify](https://github.com/Jxck-S/plane-notify) | **2554★**, el segundo repo más estrellado del tema `adsb`; aparece en toda búsqueda de seguimiento de aeronaves y GitHub lo muestra como `NOASSERTION` | **"Plan
+agents/top.md:331:| [rsadsb/adsb_deku](https://github.com/rsadsb/adsb_deku) | MIT (1071B leídos), 732★ — el decodificador permisivo más estrellado | **Sin push desde el 2026-01-04 (~10 meses).** Licencia ideal, mantenimiento incierto. El músculo mantenido del segme
+agents/top.md:438:| [ctoldigital/axuse](https://github.com/ctoldigital/axuse) | El más estrellado del plano (805★, push 2026-11-03), "accessibility-first browser & computer use for AI agents" | **PolyForm Noncommerc
+agents/top.md:485:mAlt/Fake-Reviews-Detection) | **NINGUNA** — no existe archivo de licencia en la rama default | 109 | 2022-04-14 | El más estrellado de la capa. **Sin licencia = sin derecho de uso.** 4 años sin push. |
+agents/top.md:499:sión existe y la celda vieja nació de sondar sólo la grafía americana. | 2112 | 2023-06-12 | **ARCHIVADO.** El repo más estrellado de todo el plano, y no se puede licenciar con certeza. |
+agents/top.md:750:de viajes es un error de redondeo**, y el repo de viajes más estrellado del plano no tiene licencia.
+agents/top.md:814:p](https://github.com/DoubleH10/zatca-mcp) | Apache-2.0 (`main/LICENSE`) | 5 | 2026-03-03 | ZATCA Arabia Saudita — el más estrellado del plano | EMEA |
+agents/top.md:923:| `kentaroajisaka/labor-law-mcp` | MIT | **67★ 8f** / 2026-09-14 | **El MCP de seguros más estrellado que existe no sirve un producto: sirve la *ley*** (derecho laboral y de seguridad social japonés, API e-Gov + 通達 d
+agents/top.md:1155:**Seis filas, seis repos reales, y el más estrellado tiene 9 estrellas.** No hay padding: esto es
+agents/top.md:1427:Acá hay software usable, con una advertencia de tamaño: **el repo más estrellado de todo el plano
+agents/top.md:1433: B) | 7 | 2026-08-25 | 2026-08-29 | Agente de conciliación de pagos asistido por AI sobre datos de pago de India. **Lo más estrellado del plano.** |
+agents/top.md:1450:   compensación aérea del mundo. **Es, literalmente, el repo más estrellado del plano.**
+agents/top.md:1514:/9f | 2026-07-10 | Optimización de ruta marítima consciente del clima (A\* con viento y ola) para marina mercante. El más estrellado del plano con licencia permisiva. |
+agents/top.md:1791:**El repo más estrellado del plano (13★, 8 forks) no tiene licencia alguna**, y es además el único
+agents/top.md:1854://github.com/nirbar1985/ai-travel-agent) | **MIT** | 813★ / 165f | 2025-08-21 | Agente de viaje sobre LangGraph; **el más estrellado y ~15 meses quieto** |
+agents/top.md:1889:2. **En la plataforma:** el PMS abierto más estrellado del vertical,
+agents/top.md:1999:El repo **más estrellado de GitHub para la palabra `timeshare` no tiene nada que ver con viajes**.
+agents/top.md:2753:](https://github.com/sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program) | **Sin licencia** | 3 | 2026-05-27 | **El más estrellado de todo el plano, con 3 estrellas**, y es análisis del programa UAC de HHS. |
+agents/top.md:2914:i`](https://github.com/Shayanthn/smoke-spark-fire-detection-ai) | MIT (1 074 B, `ba8cda7ad0eb`) | 7 | 2025-12-10 | **El más estrellado del plano, con 7 estrellas.** Detección de fuego y humo por visión. |
+agents/top.md:3399:](https://github.com/nirbar1985/ai-travel-agent) | MIT (API) | 813 | 2025-08-21 | Agente de viaje sobre LangGraph. **El más estrellado del lado «agente de viaje» y lleva ~15 meses sin push:** úsese como referencia de diseño, no como base. |
+agents/top.md:3409:SUBCADENA de la morfología de marca médica inglesa.** Los ocho aciertos más estrellados son
+agents/top.md:3493:  prestación**. Es el repo más estrellado que toqué y **no es del plano**; se nombra para que nadie lo
+agents/top.md:3563:der/campsite-checker](https://github.com/webrender/campsite-checker) | ⛔ **SIN FICHERO** en 11 variantes | El tercero más estrellado del plano y **muerto desde 2018-02**. 116 ★ sobre código inutilizable | 116 |
+agents/top.md:3621:r** | [melodyne/laf-server](https://github.com/melodyne/laf-server) | ⛔ **NONE** (vía API; no leído por bytes) | El más estrellado genuinamente on-plane en chino. Modela `认领打赏` — **reclamo + propina**, que es el premio por otro nombre | **9
+agents/top.md:3705:⛔ **NO ADOPTABLES, y el primero es el más estrellado del plano entero:**
+agents/top.md:3739:material de formación. ⚠️ **Y está parado desde 2018-08-02: ocho años.** (Que el segundo artefacto más estrellado y licenciado del plano sea un juego
+agents/top.md:3823:- [arcward/edx12](https://github.com/arcward/edx12) — **13★, el parser X12 en Go más estrellado del
+agents/top.md:4075:> del plano tiene 66 SIN LICENCIA, y el dataset de aeropuertos más estrellado (1.688★) es AGPL-3.0.**
+agents/top.md:4247://github.com/nirbar1985/ai-travel-agent) | **813** | 167 | MIT (`LICENSE`) | 2025-08-21 | Agente de viaje LangGraph; el más estrellado permisivo del vertical |
+agents/top.md:4476:**MIT** · 1.066 B · 859 ch · off 4,0% · `eaf9b7a559ea` | **813** | 2025-08-21 | Agente de viaje sobre LangGraph. El más estrellado del plano con licencia canónica |
+agents/top.md:4622:| MIT (invariante 1.020 B) | 812 | `main` | 2025-08-21 | Agente de viaje sobre LangGraph. El esqueleto de orquestación más estrellado y permisivo del plano; se le puede colgar el *gate* de franjas como herramienta. |
+agents/top.md:4625:travel-hacking-toolkit | https://github.com/borski/travel-hacking-toolkit | MIT | 1.105 | `main` | 2026-12-08 | El repo más estrellado del censo de agentes de viaje. Búsqueda con efectivo/puntos; permisivo y vivo. |
+agents/top.md:4676:082 B → 1.020 B `fe2a9817987f`) | 7 | 2026-11-10 | Indemnización EU261/UK261 **calculada y trazada** como plugin. El más estrellado *on-plane* de todo el plano — y el censo del plano **no lo encontró** |
+agents/top.md:4793:l PADRÓN DE AERONAVES CIVILES (pasada 55, 2026-12-14) — el *tier* vive donde la publicación se ESTRECHÓ, y el repo más estrellado del plano NO ES CÓDIGO ABIERTO
+agents/top.md:4849:atrae licencias defensivas a medida.** Antes de reutilizar el más estrellado de un plano de datos de
+agents/top.md:4917:-10 | *Skills* de agente para reserva de hotel y vuelo de extremo a extremo, comparando tarifas en vivo. **La pieza MIT más estrellada del plano de reserva.** |
+agents/top.md:4995:anmugam/open-streetmap-mcp) | MIT, 1.090 B `9f7282d76597` / `d48ea3a5ce33` | 238 | S | 🔴 **No** — y es el servidor más estrellado del plano |
+agents/top.md:5313:ipPlanner-Multi-AI-Agents-Project) | **MIT** | 83 | Esqueleto multi-agente de planificación listo para producción; el más estrellado del token con licencia limpia |
+agents/top.md:5482:`f7b70afaf3b7`** | Python | `main` | skills de agente para reserva de hotel y vuelo de extremo a extremo; **es la pieza más estrellada del plano que se puede EMBEBER** |
+agents/top.md:5502:**la plataforma más estrellada del vertical es OSL-3.0** y el plano de DATO es GPL entero. **La inteligencia se
+agents/top.md:5700:agent) | **MIT** (1.066 B → 1.020 B `fe2a9817987f`) | 813 | 2025-08-21 | Agente de itinerario sobre **LangGraph**; el más estrellado del plano y el más antiguo |
+agents/top.md:5878:*CC-BY-SA-4.0** (20.139 B, `2003829cf643`), licencia de **OBRA, no de software** | **29★** | C2 org | LinkedIn | **El más estrellado del plano.** ShareAlike sobre código: **no se adopta como biblioteca sin revisión legal** ⚖️ Obligación de produ
+agents/top.md:5925:   para obras, y en el repo más estrellado del plano.
+agents/top.md:5938: | — | 🥇 **Publicado por Fliggy (Alibaba), la PROPIA PLATAFORMA.** Empuje 2026-11-30. **El agente de viaje abierto más estrellado que esta KB ha medido** |
+agents/top.md:6294:er`** · cuerpo 1.028 B · huella `63d6711a7d39` | **16** | 2026-06-26 | Sistema de seguimiento para transitarios. **El más estrellado escrito PARA el oficio** (y no por el organismo). ⚠️ **12 grafías de raíz en `main` dan 404; la concesión vive e
+agents/top.md:6532:39425723b`) | **1.320** | Búsqueda y reserva empaquetada como *skill* instalable. **Sigue siendo el artefacto de viaje más estrellado del censo.** ⚠️ `G88-6`: **no se puede afirmar que el propietario sea Alibaba** |
+agents/top.md:6890:*355** | 2026-10-08 | `NOASSERTION` ❌ | **NO ES OPEN SOURCE.** 355★ y **prohíbe el uso comercial**: el repositorio más estrellado de esta tabla es el único que un engagement de pago no puede usar |
+agents/top.md:7336:p)**, CLI + web | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** (16 grafías × 2 ramas). **NO EXISTE O ES PRIVADA.** *El más estrellado de los nueve, e inutilizable.* |
+agents/top.md:7411:3. 🥇 **Y el candidato más estrellado del barrido NO es travel:**
+agents/top.md:7545:ent) | 🔴 **SIN CONCESIÓN LEGIBLE** en **36 sondas** (18 grafías × 2 ramas); `api=None` | **36** | 2025-06-01 | El más estrellado del barrido de artefacto que **sí** es de viaje: ADK de Google como **cliente** MCP para búsqueda de vuelo. **Sin per
+agents/top.md:7556:- 🔴 **Tres falsos positivos de dominio entre los 16 más estrellados, y los nombro:**
+agents/top.md:7594:repositorio más estrellado que el barrido devolvió.** La causa es la misma que la 105 midió para la capa base:
+agents/top.md:8137:🔴 **`117-D4`, mío:** `Jxck-S/plane-notify` (2554 ★, el segundo más estrellado del tema `adsb`) no
+agents/top.md:8407:## Pasada 122 (2026-12-30) — cinco agentes nuevos verificados, y el más estrellado del vertical es de Alibaba
+agents/top.md:8424:🔑 **`flyai-skill` es, con 1.322★, el repositorio travel-específico más estrellado que esta KB ha
+agents/top.md:10327:E Version 2»*) | **«Proprietary»** | 🔴 De *«copyleft, usable con cuidado»* a *«no se abre»*. **El repositorio más estrellado del tramo global, mal filado.** |
+agents/top.md:10756:| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) | **2.675** | **GPL-2.0** verbatim (18.092 B) | El más estrellado del barrido **y copyleft fuerte**. Sirve de **modelo de dominio** (multi-agente de turismo cultural con mapa y hotel), 
+agents/top.md:10950:75 / 315 | 2026-12-25 | Multiagente de planificación 文旅: busca en Xiaohongshu, clima, hoteles y ruta en mapa. **El más estrellado del plano — y GPL-2.0: fuera de entregable cerrado.** |
+agents/trending.md:274:- **`1sdv/TripStar` 2.675★ / 315 forks** y `pushed_at` **2026-12-25**: sigue siendo el más estrellado
+agents/trending.md:883:| **#85** | `viagem` | **9.347** | **26** | **~17 de 30 de dominio** y **sin colisión de marca**, pero el repo más estrellado del idioma tiene **26★**. Las dos colisiones sistemáticas, nombradas: **`viagem no tempo`** (viaje en el tiempo — 
+agents/trending.md:2063:«airline OR airport»: es, con diferencia, el repositorio más estrellado que devuelve este canal, y
+agents/trending.md:2544:## 2026-12-30 — pasada 122: 🥇🥇 **El agente travel más estrellado que esta KB ha publicado es de Alibaba y tiene 1.322★ (`flyai-skill`, MIT leído del fichero) — pero lo MIT es el a
+agents/trending.md:3677:### Seis agentes verificados, y el más estrellado lo rechaza el filtro de ADMISIÓN
+agents/trending.md:3688:🔑 **La *skill* de viaje de Fliggy/Alibaba, el repositorio más estrellado del barrido, cae por tener como
+agents/trending.md:3757:poco más. **Tres falsos positivos de dominio entre los 16 más estrellados, nombrados:**
+agents/trending.md:3847:**2.º repo más estrellado de todo el barrido** (`ssili126/tv`, **2.080★**). **La palabra sí es «hotel»** — son
+agents/trending.md:4423:ya lo llamaba *«el agente de viaje abierto más estrellado que esta KB ha medido»*— **y el cuarto NO EXISTE O
+agents/trending.md:4896:### 🥇🥇🥇 El contrafáctico, y es el agente de viaje abierto más estrellado que esta KB ha medido
+agents/trending.md:5287:  extremo. **La pieza más estrellada del plano que de verdad se puede embeber.**
+agents/trending.md:5420:## 2026-12-14 — pasada 67 (plano de la VENDORIZACIÓN): el agente MCP de viaje más estrellado NO SE PUEDE USAR, y la insignia no lo dice
+agents/trending.md:6835:hub.com/Syax89/DDDTachograph_Reader) | **MIT** (1.063 B · `dd8709ad37f8`) | **19** | 2026-12-07 | El analizador `.ddd` más estrellado y vivo: decodificación completa, **verificación de firma**, G1/G2/G2.2 |
+agents/trending.md:6982:- ⛔ **Y lo que NO se movió: `Nico31415/Drowning-Detector`, el repo más estrellado del plano con 174 ★,
+agents/trending.md:7185:| laf-server | [melodyne/laf-server](https://github.com/melodyne/laf-server) | ⛔ **NONE** (API) | El más estrellado genuinamente del plano en chino; modela `认领打赏` (reclamo + propina). **Abandonado: 2019-11-14** | 93 |
+agents/trending.md:7367:nuevo, la forma del artefacto más estrellado dice en qué silla se sentó quien lo escribió.
+agents/trending.md:7413:el más estrellado (54★) son apuntes de *Programming Massively Parallel Processors* «by Hwu, Kirk, and
+agents/trending.md:8009:## 2026-12-03 — vigesimocuarta pasada (plano del tiempo compartido: el repo más estrellado de «timeshare» es un sistema operativo de los años 60, y el reclamo recuperable produjo embudos de leads en vez de a
+agents/trending.md:8243:| `connectis/ricestat` | — | **ningún fichero de licencia en 159** | Sin concesión. El repo más estrellado del plano **no se puede usar** |
+agents/trending.md:8451:—**88★, 76 forks**, el JMRTD más estrellado de GitHub— **no tiene ningún fichero de licencia en
+agents/trending.md:8515:> **El contraste del día, en una línea:** el repo de planificación de viajes más estrellado de la
+agents/trending.md:8562:## 2026-11-30 — decimoséptima pasada (plano de la liquidación interlineal: 7★ es el techo de la capa, y el repo más estrellado es *Bee Movie*)
+agents/trending.md:8882:- `kentaroajisaka/labor-law-mcp` (MIT, **67★ 8f**) — el MCP de seguros más estrellado que existe
+agents/trending.md:8925:cion-electronica-es](https://github.com/cmendezs/mcp-facturacion-electronica-es) | Apache-2.0 | 3 | **2026-11-21** | El más estrellado de la familia, empatado con PL y AE |
+agents/trending.md:9040:tps://github.com/songyouwei/ABSA-PyTorch) | **NO HAY ARCHIVO** — GitHub declara `MIT` | 2112 | 2023-06-12 | **El repo más estrellado que entra a esta KB este ciclo, y entra a la tabla de trampas.** Archivado. Su único rastro de licencia es un badge qu
+agents/trending.md:9050:  en todo GitHub** (uno de ellos entra por la sigla `FTC` y es de robótica). El más estrellado
+agents/trending.md:9074:| Más estrellado en MCP con licencia OSI | [ronantakizawa/a11ymcp](https://github.com/ronantakizawa/a11ymcp) | MIT (motor `axe-core` MPL
+agents/trending.md:9076:| ⚠️ El más estrellado no se puede usar | [ctoldigital/axuse](https://github.com/ctoldigital/axuse) | **PolyForm Noncommercial 1.0.0** | 805 |
+agents/trending.md:9236:/github.com/Jxck-S/plane-notify) | **Source-Available 1.0 — NO open source** (12453B) | 2554 | 2026-11-13 | **El repo más estrellado que entra a esta KB este ciclo, y entra a la tabla de trampas.** Licencia propia derivada de PolyForm Shield + Elastic 
+repos/foundations.md:96:ub.com/rsadsb/adsb_deku) | **MIT** (1071B) | 732 | 2026-01-04 | Decodificador ADS-B en Rust. El decodificador permisivo más estrellado del plano. | Con reserva — **~10 meses sin push**. Licencia impecable, mantenimiento dudoso |
+repos/foundations.md:109:| **GPL-2.0-or-later** (18339B) | 1979 | 2026-11-21 | La interfaz web de referencia para decodificadores ADS-B. El repo más estrellado del plano. GitHub lo reporta `NOASSERTION`. |
+repos/foundations.md:176:tocolo de pago sobre HTTP: revive el código de estado **402 Payment Required**. Es la capa que **mueve el dinero**. El más estrellado y el más activo del plano. |
+repos/foundations.md:880:amAlt/Fake-Reviews-Detection](https://github.com/SayamAlt/Fake-Reviews-Detection) | **NINGUNA** | 109 | 2022-04-14 | El más estrellado de la capa. Sin licencia no hay derecho de uso. |
+repos/foundations.md:1043:** (1070B) | 1085 | 82 | 2026-10-11 | Parser/transformador ETL en streaming, Go. EDI/EDIFACT/X12 entre sus formatos. El más estrellado de la capa |
+repos/foundations.md:1260:/tule2236/Airbnb-Dynamic-Pricing-Optimization) | **243** | **2018-11-14** | **ninguno** | **El repo de precio de viajes más estrellado que existe, y no se puede usar.** |
+repos/foundations.md:1300:wmixvideo/nfe](https://github.com/wmixvideo/nfe) | Apache-2.0 (`master/LICENSE`) | **770** | **2026-11-23** | **El repo más estrellado de todo el plano, y es brasileño.** NF-e en Java, push de hoy |
+repos/foundations.md:1423:IT** (`master/LICENSE`) | 18★ 9f | 2017-07-27 / **2022-11-24** | El antecedente histórico: el paramétrico de demora más estrellado del vertical, **dormido hace 4 años**. Útil como prueba de que la idea no es nueva; inútil como dependencia |
+repos/foundations.md:1550:️ **Es un repo MOVIDO**: su propia descripción dice que OptaPlanner se trasladó a `incubator-kie-drools`. **El repo más estrellado del piso es un cartel de redirección** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) ⇒ **MIGRAR a [`Ti
+repos/foundations.md:1570:](https://github.com/mani-mal/crewml) | **MIT** (1.063 B) | 19★ / 11f | 2021-06-25 | **El repo de tripulación aérea más estrellado del mundo.** Paquete Python de ML para *crew pairing*. Muerto hace cinco años |
+repos/foundations.md:1668:y-iii`](https://github.com/firefly-iii/firefly-iii) | **AGPL-3.0** (34522 B, «GNU AFFERO») | 25.368 | 2026-11-29 | El más estrellado del plano y el **menos usable** para Globant: AGPL alcanza el uso en red. |
+repos/foundations.md:2048:github.com/astepe/sds_parser) | **MIT** 1.066 B `23a86317e7c8` — *Aris Stepe, 2019* | **35** | 2023-10-04 | El repo **más estrellado con licencia permisiva** de toda la cadena DG/SDS. Extrae datos de hojas de seguridad. **Sin push desde 2023.** |
+repos/foundations.md:2093:—**16.071★, el repo de viajes más estrellado que ha medido esta flota**, pusheado **hoy**— es
+repos/foundations.md:2465:Qloapps/QloApps](https://github.com/Qloapps/QloApps) | 14540 | **OSL-3.0** (ya catalogada en esta KB) | 2026-11-20 | El más estrellado del vertical, y también por noche |
+repos/foundations.md:3597:dplum) | Apache-2.0 | 2.840 | **2026-12-04 (hoy)** | Plataforma clínica FHIR-native en TypeScript. **El repo permisivo más estrellado y vivo de toda la capa**; sirve de almacén del expediente de traslado. |
+repos/foundations.md:3605:| [`openemr/openemr`](https://github.com/openemr/openemr) | **GPL-3.0** | 5.658 | **2026-12-04 (hoy)** | El HCE abierto más estrellado y vivo. **BLOQUEADO para producto propietario: copyleft fuerte. Está aquí para que nadie lo proponga por descuido.** 
+repos/foundations.md:3748:b.com/groundcobra009/hourei-mcp-server) | ⛔ **SIN LICENCIA** (0 de 15 variantes en `main`) | **49** | 2025-10-28 | El más estrellado de los tres MCP, **y el único inutilizable** | ⛔ No adoptable |
+repos/foundations.md:3893:://github.com/dudanogueira/tiss) | **MIT** (1.095 B, `8b68ad7b5d46`) | **18★** / 4f | ⚠️ **2017-03-23** | El repo más estrellado del padrón TISS brasileño: análisis y validación. **Nueve años quieto, y sigue siendo el primero.** | Sí — MIT,
+repos/foundations.md:3899:### El riel de elegibilidad de EE. UU. — hay MIT nuevo y el más estrellado no sirve
+repos/foundations.md:3906:CHERO DE LICENCIA** — 8 sondas, 8 fallos | **13★** | 2023-10-08 | Parser, validador y transformador X12 en Go. **El más estrellado del riel y el único legalmente inutilizable.** | **No** |
+repos/foundations.md:3950:(https://github.com/Syax89/DDDTachograph_Reader) | **MIT** (1.063 · `dd8709ad37f8`) | 19 | **2026-12-07** | Python; el más estrellado **vivo** del plano; verificación de firma | **SÍ** |
+repos/foundations.md:4533:cuerpo **1.020 B / `fe2a9817987f`** (tras reparar el normalizador) | 13 | `main` | 2026-02-01 | Lector de SSIM en R. El más estrellado de la capa. |
+repos/foundations.md:4766:| [junzis/aircraft-db](https://github.com/junzis/aircraft-db) | 🔴 **NINGUNA** | **68** | 2020-03-31 | El más estrellado de la capa de datos y **el más inutilizable**: parado desde 2020 y sin licencia |
+repos/foundations.md:5146:thub.com/nirbar1985/ai-travel-agent) | MIT (`LICENSE`, 1.066 B, `49c53a481030`) | 813 | 2025-08-21 | El agente de viaje más estrellado con licencia permisiva **real**; LangGraph. **Sin push desde 2025-08** |
+repos/foundations.md:5166:| [ncredinburgh/iata-parser](https://github.com/ncredinburgh/iata-parser) | El cimiento JVM, el más estrellado del plano | `pom.xml`, `<packaging>jar</packaging>` | Apache-2.0 10.141 B `c8858a5a7644` |
+repos/foundations.md:5482:`mwgg/Airports` —el único MIT limpio y el más estrellado con diferencia— es también el único cuya insignia
+repos/foundations.md:5756:Y paga de inmediato: **tres de los cuatro repositorios más estrellados del plano esconden su licencia ahí**, y
+repos/foundations.md:5758:tercer repositorio más estrellado del plano es copyleft y su insignia dice `NONE`.** Quien lo importe mirando
+repos/foundations.md:6081:alineadas** — el repo más estrellado (`acarsdec`, 384★) esconde su licencia en las cabeceras, la pila más
+repos/foundations.md:6711:**más estrellado sin permiso** que esta KB ha censado en 89 pasadas. **Ausencia AFIRMABLE, no fallo de
+repos/foundations.md:7834:b.com/cdvcz/datex2) | **BSD-3-Clause** | 1.514 B `5a0911deb394` | 11 | ⚠️ **2015-01-26** | DATEX II para Java. **El más estrellado del estrato y el más viejo: ~11,9 años sin push** | Como **substrato de referencia del esquema**, no como dependencia
+repos/foundations.md:7852:ndas en 404) | — | 13 | ⚠️ 2021-02-17 | **Ontología Transmodel que da soporte al modelo NeTEx**, de la UPM. **El más estrellado de los cuatro sin concesión** | 🔴 No como artefacto. **Sí como modelo conceptual para diseñar el esquema de un gr
+repos/foundations.md:7888: **MIT** — `LICENSE`@main, 1.068 B | 7 | 2026-12-21 | Monitor de *situations* (incidencias) del open-data suizo. **El más estrellado del estrato** | ⚠️ parcial: es visor |
+repos/foundations.md:8038:(1.508★, el más estrellado de la aguja), `Trinkle23897/tuixue.online-visa` (954★),
+repos/foundations.md:8062:ub.com/georgesmith46/bcbp) | **MIT** (`master/LICENSE`) | 65 | 2026-09-01 | Codifica **y** decodifica BCBP en JS/TS. El más estrellado del estrato y el único que hace las dos direcciones. | Sí — la pieza de referencia |
+repos/foundations.md:8136:hoffelen/php-pkpass) | **MIT** (`master/LICENSE`) | **985** | 2026-01-02 | Clase PHP para **crear** pases de Wallet. El más estrellado del estrato entero. | Sí — emisión del pase |
+repos/trending.md:5700:- 🔴 **`wiseman/osm-mcp` (91★) no tiene fichero de licencia**: es el segundo servidor más estrellado del
+repos/trending.md:6027:  MARKDOWN.** `sthonnard/ssimparser` (13★, el lector de SSIM más estrellado) daba cuerpo
+repos/trending.md:6050:- ⚠️ **El ordenamiento por estrellas vuelve a mentir, como en `retail`:** el repo más estrellado
+repos/trending.md:6959:proteínas y una lista IPTV) **y el más estrellado de la consulta —79★— es la lista IPTV**. Ordenar por
+repos/trending.md:7005:### El repo más estrellado del riel, y es inutilizable
+repos/trending.md:8561:l**; GPL-2.0-or-later en cabeceras de 51/61 `.py`, **condicionada a uso no comercial** | **1.138★** | 2026-10-25 | El más estrellado del plano y el menos usable. Modo de fallo 17.º |
+repos/trending.md:8824:Pasada 22: el PMS abierto más estrellado del vertical (`Qloapps/QloApps`, 14.538★) es **OSL-3.0** y no
+repos/trending.md:8834:⇒ **Los dos más estrellados de la capa de plataforma suman 46.865★ y ninguno es tomable; el único
+repos/trending.md:8840:03 — vigesimosegunda pasada (plano de la franja: el censo son 13 repos, el mejor activo es un corpus de fixtures y el más estrellado del vertical es OSL-3.0)
+repos/trending.md:8848:| Plataforma PMS abierta | 3 vivos + 1 muerto | **Apache-2.0**, Apache-2.0, **OSL-3.0** | Dos tomables, el más estrellado no |
+repos/trending.md:8906:### El más estrellado del vertical, y la trampa
+repos/trending.md:8928:a pasada (plano del tributo de pernoctación: el censo completo son 23 repos, el mejor es un dataset alemán CC-BY y el más estrellado no tiene licencia)
+repos/trending.md:9143:**De los cinco lectores más estrellados, CUATRO no entran en un entregable propietario** (uno
+repos/trending.md:9144:GPL, uno LGPL-o-pago, uno sin licencia, uno GPL). **El más estrellado del mundo
+repos/trending.md:9210:ds_parser`](https://github.com/astepe/sds_parser) | **MIT** 1.066 B `23a86317e7c8` | **35** | 2023-10-04 | El permisivo más estrellado de la cadena DG/SDS. **Frío desde 2023.** |
+repos/trending.md:9456:**El repo más estrellado del piso de solvers es un cartel de redirección.**
+repos/trending.md:9565:T** (`master/LICENSE`) | 7★ | 2026-11-10 / 2026-11-10 | «EU261/UK261 flight compensation, computed and tracked». El más estrellado del tramo, y tiene **18 días de vida** |
+repos/trending.md:9590:**La medición de la pasada.** Por primera vez en once planos, **el repo más estrellado de la capa
+repos/trending.md:9606:xvideo/nfe](https://github.com/wmixvideo/nfe) | Apache-2.0 (`master/LICENSE`) | 770 | **2026-11-23** | NF-e en Java. El más estrellado del plano y el más permisivo de los grandes |
+repos/trending.md:9666:en los dos repos más estrellados del campo:
+repos/trending.md:9901:### El generador de `llms.txt` más estrellado no tiene licencia y está quieto
+repos/trending.md:9957:090) | **GPL-2.0-or-later** (18339B) — GitHub dice `NOASSERTION` | 1979 | 2026-11-21 | Entra por primera vez. El repo más estrellado del plano de datos de vuelo. |
+repos/trending.md:9964:tps://github.com/rsadsb/adsb_deku) | MIT (1071B) | 732 | 2026-01-04 | Entra por primera vez. El decodificador permisivo más estrellado — y **~10 meses sin push**. |
+verticals/solutions.md:448:  plataforma de facturación open source más estrellada que devuelve cualquier búsqueda, y su
+verticals/solutions.md:821:Buscar la plataforma de este plano por palabra clave devuelve, como **repo más estrellado**
+verticals/solutions.md:1550:  hotelera abierta más estrellada del vertical no es un punto de partida permisivo.
+verticals/solutions.md:1770:| `danieldurrans/Digital-Estate-Emergency-Kit` | 63★, el más estrellado del plano | **CC-BY-SA-4.0**: licencia de **contenido** con ShareAlike. Documentación sí, código no |
+verticals/solutions.md:2010:| [`openemr/openemr`](https://github.com/openemr/openemr) | **GPL-3.0** | 5.658 | 2026-12-04 | El HCE abierto más estrellado. **BLOQUEADO para producto propietario. Figura aquí para que nadie lo proponga por descuido.** |
+verticals/solutions.md:2566:26-12-10** | `develop` | PMS + motor de reserva + web hotelera, linaje PrestaShop. **La plataforma hotelera open source más estrellada que existe.** El agente entra por el motor de reserva |
+verticals/solutions.md:2647:- 🔴 **QloApps por ser el más estrellado.** 14.617★ y **OSL-3.0**: licencia recíproca aprobada por
+verticals/solutions.md:4198:| ★ | **14.725** — **la plataforma más estrellada de este vertical** |
+verticals/solutions.md:4316:La plataforma más estrellada del vertical sigue siendo **QloApps (14.725★, OSL-3.0** con su cláusula de
+verticals/solutions.md:4764:🔴 **`Twenty` (CRM) aparece en los rankings de «ERP/CRM open source más estrellados» bajo
+verticals/solutions.md:5929:**La pieza más estrellada de toda esta tabla — por dos órdenes de magnitud — es la única cuya
+verticals/solutions.md:6763:es el repositorio más estrellado de todo el barrido (**2.675★**, agente multi-agente de turismo cultural
+intel/market.md:169:| Estrellas del más estrellado de los 12 | **3** | ídem. **Sin adopción medible: riesgo de autor único** |
+intel/market.md:2741:`](https://github.com/CMSgov/hospital-price-transparency) | **144 ★**, 21 forks, 2.945 KB, push 2026-11-24. **El repo más estrellado de todo el plano. 🔴 SIN LICENCIA en 11 nombres sondeados y sin mención en su README de 7.501 B.** |
+intel/market.md:3302:retirado) **y la fecha de corte**. ⚠️ Y el aviso comercial que manda: el artefacto más estrellado de
+intel/market.md:3690:agentes se apoyan en **Amadeus, AviationStack y SerpAPI**, y el más estrellado (**102★**) está bajo
+intel/market.md:6430:  (**48★**, el más estrellado de toda la familia, sismos de Italia) y
+intel/market.md:8315:polaca**, *MENTAL BALANCE sp. z o.o.* ⇒ **el repositorio de viaje más estrellado de todo el barrido de
+intel/market.md:8472:  `ncredinburgh` (+0000, **NCR Edinburgh**, el más estrellado del plano con 34★),
+intel/market.md:8891:EUPL-1.2, blob leído), que es **el repositorio más estrellado de toda la capa de agente de dato oficial del
+intel/market.md:10483:  en la pieza agentic de viaje más estrellada del corpus: APAC no sólo adopta, también PUBLICA.**
+intel/market.md:11062:  `GEORank` (Apache-2.0, 542★) —las dos piezas más estrelladas de analítica GEO self-hosted—
+intel/market.md:11380:- `kentaroajisaka/labor-law-mcp` (Japón, **MIT, 67★ 8f**): el MCP de seguros **más estrellado que
+intel/market.md:14129:🔑 **Es, con enorme diferencia, el artefacto agentic de viaje abierto más estrellado que esta KB ha medido en 79
+intel/market.md:14321:  (`LICENSE.md@master`, cuerpo 1.028 B), **16★**: el sistema de seguimiento **más estrellado escrito PARA
+intel/market.md:14461:nuevo verificable** (`89-P9(a)`, **undécima saturación consecutiva**), y el artefacto más estrellado del
+intel/market.md:14798:2-29) — 🥇🥇 **la región que 18 pasadas declararon vacía de repositorios resulta tener los dos agentes de viaje más estrellados de la pasada — y ninguno de los dos concede nada**
+intel/market.md:14818:con filtro `pushed:>2026-10-01` devolvió, en la misma pasada, los dos agentes de viaje más estrellados del
+intel/market.md:16241:plano del comprobante eso se da vuelta.** El repo horizontal fiscal más estrellado de todo el plano
+intel/market.md:17868:(**MIT**, 18★ — **el repo más estrellado del plano entero en cualquier región**),
+intel/market.md:17875:la vida está en 2026.** Los tres más estrellados (18★, 10★, 7★) **no tienen un commit desde 2016–2017**;
+intel/market.md:17975:🔵 **Dato colateral que refuerza el peso de Brasil en el plano: de los 15 repos más estrellados de
+intel/market.md:20657:**CC BY-NC-SA** (NonCommercial). Y el más estrellado del plano —`AdamLaurie/RFIDIOt`, 1.138★— concede
+intel/market.md:22991:  multi-proveedor es también el más estrellado (`WeatherMaster` 3.209★, `jpettitt` 484★,
+intel/market.md:23495:| Antigüedad oculta del consumidor más estrellado | **249 días** tras una etiqueta de hace 33 | medido por contenido |
+intel/market.md:24895: región más adoptante y la menos publicadora; `alibaba-flyai/flyai-skill` **MIT, 1.320★** sigue siendo el artefacto más estrellado del censo |
+intel/market.md:26007:| **APAC** | **los 2 agentes más estrellados de la pasada, los 2 sin concesión** · stack geoespacial **Amap**, no Google | 0 (18.ª) | **2** |
+intel/market.md:30568:| **`viagem`** (portugués) | **9.347** | **26** | **~17 de 30 son de dominio**, y el repo más estrellado del idioma tiene **26★** |
+intel/trends.md:641:`FTC`. El más estrellado (109★) no tiene licencia. El único MIT real está
+intel/trends.md:665:tercera vez que esta KB mide que el repo más estrellado de un plano es el menos
+intel/trends.md:920:más estrellada que devuelve cualquier búsqueda. Su `LICENSE.txt` contiene, en este orden:
+intel/trends.md:2055:«nadie lo usa». Compárese con el plano del tributo (pasada 21), donde el repo más estrellado
+intel/trends.md:2202:dos. La consecuencia operativa ya vale igual: **en travel, el más estrellado del listado casi nunca es
+intel/trends.md:4898:artefacto más estrellado de un plano y sabrás qué silla ocupaba quien lo escribió — esquema (el
+intel/trends.md:5876:## 300. El repo más estrellado de un riel puede ser el único inutilizable, y aquí lo es
+intel/trends.md:5878:**`arcward/edx12`: 13★, el parser X12 en Go más estrellado del riel de elegibilidad, SIN fichero de
+intel/trends.md:6129:igual: 2 de los 22 son basura (un dataset de proteínas, una lista IPTV) y el más estrellado de la consulta
+intel/trends.md:8000:medida. Si es cierto, el repo más estrellado de un plano de datos de transporte es
+intel/trends.md:8905:  **El repositorio más estrellado de la consulta no pertenece al plano.**
+intel/trends.md:9150:  «travel» dentro de «time travel».** **Es el segundo repo más estrellado de la consulta y no pertenece al
+intel/trends.md:9452:  **nueva, numerosa y sin consolidar**. 🔴 **El más estrellado (`jagan-shanmugam`, 238★) NO propaga la
+intel/trends.md:9711:  `travel` 59, aquí). ⇒ **El resultado más estrellado para «agente de clima para viaje» es una broma, y lo
+intel/trends.md:12101:[`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) es **el servidor MCP de viaje más estrellado que
+intel/trends.md:12203:    que caza algo**: `PolyForm Noncommercial` bajo `NOASSERTION` en el MCP de viaje más estrellado, y
+intel/trends.md:12306:- **#194 — el MCP de viaje más estrellado del plano está PROHIBIDO, y la insignia dice «sin determinar».**
+intel/trends.md:13623:*elimina la de binarios**) | 🥇 **Falla en dirección PERMISIVA: el detector dice «desconocida» sobre el analizador más estrellado del plano, y el blob resulta ser MÁS permisivo que BSD-2. Inverso exacto del caso proprietario-en-fichero-LICENSE de `
+intel/trends.md:14033:🔴 **El TERCER repositorio más estrellado del plano es copyleft y su insignia dice `NONE`.** Quien lo importe
+intel/trends.md:14164:   una sola pasada, y una de ellas destapó una GPL con insignia `NONE` en el tercer repositorio más estrellado
+intel/trends.md:15831:🥇 **`alibaba-flyai/flyai-skill` es, con enorme diferencia, el artefacto agentic de viaje abierto más estrellado
+intel/trends.md:16054:habría tirado el agente de reserva abierto más estrellado de esta pasada.
+intel/trends.md:16261:**En la sonda ancha los individuos son MAYORÍA**, y el repositorio más estrellado del plano lo escribe una
+intel/trends.md:19457:  al que **la propia 91 ya llamaba *«el agente de viaje abierto más estrellado que esta KB ha medido»***.
+intel/trends.md:26977:**2.131★**, el repo más estrellado de todo el canal, sin relación con aviación); **«travel»
+intel/trends.md:29316:| **`viagem`** | **9.347** | **26** | ~17 de 30 de dominio, **y el repo más estrellado del idioma tiene 26★**. Sin colisión de marca, **con techo** |
+intel/trends.md:32002:   fecha**. Bar: las **77 ocurrencias de `el más estrellado`** primero, que son las que caducan a diario.
+compose/patterns.md:925:repos en todo GitHub, el único MIT archivado, el más estrellado sin licencia— y **la
+compose/patterns.md:1658:X9812/hermes-plugin-delayclaim) (MIT, 7★, creado 2026-11-10) | MIT | Calcula y sigue la compensación EU261/UK261. El más estrellado del tramo — y tiene semanas de vida: **tratar como código de referencia, no como dependencia estable** |
+compose/patterns.md:2396:/windmar-demo](https://github.com/windmar-nav/windmar-demo) | Apache-2.0 (10762 B) | A\* con viento y ola. Lo permisivo más estrellado del plano (51★). Sirve para la contrafactual que justifica una decisión de velocidad ante un auditor. |
+compose/patterns.md:5625:artefacto abierto más estrellado del plano y clasifica su **FORMA**:
+compose/patterns.md:6224:**La trampa que esta receta evita, y está medida:** los repos TISS más estrellados (**18★, 10★, 7★**)
+compose/patterns.md:7732:- 🔴 **Vendorizar `Qloapps/QloApps` por ser el más estrellado (14.617★).** Es **OSL-3.0**: recíproca y
+compose/patterns.md:7891:  `DECRUX9812/hermes-plugin-delayclaim` (**7★, MIT**, el más estrellado *on-plane* del plano) y
+compose/patterns.md:8128:1. 🔴🔴 **Reutilizar el repositorio más estrellado.** `Jxck-S/plane-notify` (**2.556★**, badge
+compose/patterns.md:8583:- 🔴 **`wiseman/osm-mcp`** (91★) — **sin fichero de licencia**. Segundo servidor más estrellado del plano.
+compose/patterns.md:9390:| «El analizador más estrellado tiene licencia desconocida, lo descartamos» | 🔴 **Error caro: `python-metar` (310★) es `NOASSERTION` por insignia
+compose/patterns.md:12179:**primer repositorio iraní** del corpus y **los dos agentes de viaje más estrellados de la pasada, los dos de
+compose/patterns.md:12416: canales de IPTV **encontrados en hoteles**. 🔴 **La palabra SÍ es «hotel»** | **16 de 288**, y contiene el **2.º más estrellado del barrido** (`ssili126/tv`, 2.080★) |
+compose/patterns.md:14994:el repositorio travel más estrellado del corpus **y no entrega inventario**: es la *skill* que
+compose/patterns.md:16378:| término de viaje | dominio homónimo | el repo más estrellado que devuelve |
+compose/patterns.md:16385:🔑 **El repositorio más estrellado de todo el canal de esta pasada no tiene nada que ver con
+compose/patterns.md:21496:publica. **Las categorías más perecederas, medidas aquí:** `el más estrellado` (**77** ocurrencias; las

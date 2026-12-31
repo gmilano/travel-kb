@@ -1148,7 +1148,7 @@ evento con nombre** (IndiGo, diciembre de 2025).
 | [crewlm/crew-rules](https://github.com/crewlm/crew-rules) | **Apache-2.0** (`main/LICENSE`, 11.357 B) | 1★ / 0f | 2026-09-06 → 2026-10-10 | **La pieza central del plano.** Ontología abierta y neutral de proveedor para describir reglas de tripulación como restricciones declarativas con procedencia. Trae la fuente oficial EASA Rev 24 (03-2026) en PDF **y XML**, FAA 14 CFR 117 (2026) en XML, CASA CAO 48.1. **No evalúa**: su propio README delega la evaluación «a un motor externo separado» |
 | [EJOOSTEROP/crewcal](https://github.com/EJOOSTEROP/crewcal) | **MIT** (`main/LICENSE.txt`, 1.072 B) | 9★ / 1f | 2023-11-21 → 2024-07-20 | **El único LLM del plano que hace un trabajo real y acotado**: convierte el PDF de un roster de tripulación en iCalendar. No razona sobre legalidad: traduce un formato |
 | [vonKrappitz/frms-pilot-scheduler](https://github.com/vonKrappitz/frms-pilot-scheduler) | **Apache-2.0** (`main/LICENSE`, 11.365 B) | 2★ / 0f | 2026-06-06 → 2026-06-07 | Prototipo en Python de un FRMS para una flota pequeña. **Es el único artefacto permisivo de gestión de fatiga del plano** y vivió dos días |
-| [rohinis0926-lab/crewflow-ai](https://github.com/rohinis0926-lab/crewflow-ai) | **MIT** (`main/LICENSE`, 1.072 B) | 0★ / 0f | 2026-09-09 → **2026-09-09** | Agente autónomo de operaciones de tripulación y recuperación de disrupción. Creado y abandonado **el mismo día** |
+| [rohinis0926-lab/crewflow-ai](https://github.com/rohinis0926-lab/crewflow-ai) | **MIT** (`main/LICENSE`, 1.072 B) | 0★ / 0f | 2026-09-09 → **2026-09-09** | Agente autónomo de operaciones de tripulación y recuperación de disrupción. Creado y abandonado **el mismo día** 🔴 **NO RESUELVE — `git ls-remote` exit 128, re-verificado el 2026-12-31 (pasada 163); NO se hereda la clase de la 162, se volvió a medir.** |
 | [sanjayrk2007/AirRecover-AI](https://github.com/sanjayrk2007/AirRecover-AI) | **MIT** (`main/LICENSE`, 1.073 B) | 0★ / 0f | 2026-11-29 → **2026-11-29** | Recuperación de disrupción con OR y reasignación de aeronave. **Creado HOY, el día de esta medición.** Un día de vida |
 | [aliaksei135/FlightDutyTracker](https://github.com/aliaksei135/FlightDutyTracker) | **Apache-2.0** (`master/LICENSE`, 11.357 B) | 2★ / 0f | 2016-12-26 → 2017-04-01 | App Android para que el tripulante lleve su propio cómputo de horas. **Permisivo y muerto desde 2017**: el artefacto más antiguo del plano |
 
@@ -3261,7 +3261,7 @@ Ningún repositorio de esta tabla sirve al operador obligado. Todos sirven al es
 | https://github.com/eamag/openski | 0★ | AGPL-3.0 | mapa de esquí mejorable vía OSM |
 | https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | 10★ / 4f | **sin fichero de licencia** (`spdx = null`) | estilo Mapnik y scripts de opensnowmap.org |
 | https://github.com/Maar10Herr/japan-rail-water-atlas | 0★ | GPL-3.0 (35.149 B) + `NOTICE.md` | **la única capa de teleférico de APAC**: atlas de Japón con capa *ropeway* |
-| https://github.com/blip456/openskimap-planner | 0★ | sin licencia | planificador sobre datos OpenSkiMap |
+| https://github.com/blip456/openskimap-planner | 0★ | sin licencia | planificador sobre datos OpenSkiMap 🔴 **NO RESUELVE — `git ls-remote` exit 128, re-verificado el 2026-12-31 (pasada 163); NO se hereda la clase de la 162, se volvió a medir.** |
 | https://github.com/AntonyM71/ski-altitude-explorer | 0★ | sin licencia | dominios ordenados por km de pista sobre la cota de nieve |
 | https://github.com/Baptiste-Sys32/Lift-Co | 0★ | sin licencia | simulador 3D (Three.js) de góndolas, telesillas, funitels y teleféricos |
 | https://github.com/FATMAP/liftie | — | — (archivado) | fork de liftie; **el endpoint de búsqueda devuelve `null` y `ls-remote` dice ALIVE** |
@@ -3567,7 +3567,7 @@ BSD-3-Clause control `freeCodeCamp` **1.462 B / `f22b1d4d9fce`**.
 | opencamp cli | [opencamp-hq/cli](https://github.com/opencamp-hq/cli) | **MIT** (1.065 B → 1.020 B / `fe2a9817987f`) | 16 ficheros; CLI sobre la API. Vivo (2026-10-24, `Kyle Chadha`) | 22 |
 | find-campsite | [awhitty/find-campsite](https://github.com/awhitty/find-campsite) | **MIT** (`LICENSE` 1.072 B → 1.020 B / `fe2a9817987f`) | Script pequeño y honesto sobre la API; su propio README dice que existe para «ahorrarte minutos de clics». Último commit 2023-08-30 | 32 |
 | node-ridb | [mheadd/node-ridb](https://github.com/mheadd/node-ridb) | **BSD-3-Clause** (`LICENSE` 1.516 B → **1.456 B / `88368f65694a`**) | Módulo Node para RIDB. De 2015, pero es **la licencia más permisiva del plano con texto canónico** | 11 |
-| x402-campsites | [nirholas/x402-campsites](https://github.com/nirholas/x402-campsites) | **Apache-2.0** (11.358 B en crudo → **10.221 B / `0ffddef9e48f`**: **UN byte más en crudo, contenido operativo IDÉNTICO**) | 46 ficheros; búsqueda **cobrada por consulta sobre x402**. **Enlaza este plano con el de pago agentic (pasada 3)** | 8 |
+| x402-campsites | [nirholas/x402-campsites](https://github.com/nirholas/x402-campsites) | **Apache-2.0** (11.358 B en crudo → **10.221 B / `0ffddef9e48f`**: **UN byte más en crudo, contenido operativo IDÉNTICO**) | 46 ficheros; búsqueda **cobrada por consulta sobre x402**. **Enlaza este plano con el de pago agentic (pasada 3)** | 8 🔴 **NO RESUELVE — `git ls-remote` exit 128, re-verificado el 2026-12-31 (pasada 163); NO se hereda la clase de la 162, se volvió a medir.** |
 | recgov_daemon | [rmjacobson/recgov_daemon](https://github.com/rmjacobson/recgov_daemon) | **MIT** (1.067 B → 1.020 B / `fe2a9817987f`) | 9 ficheros; demonio que consulta RIDB por conjunto variable de sitios | 6 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | Campertron | [ShaunAnthonyHathaway/Campertron](https://github.com/ShaunAnthonyHathaway/Campertron) | **MIT** (1.071 B → 1.020 B / `fe2a9817987f`) | 883 ficheros; **commit de HOY, 2026-12-05T09:16:42-07:00**, humano. Lo más vivo del plano | 4 |
 | recdotgov-client | [juftin/recdotgov-client](https://github.com/juftin/recdotgov-client) | **MIT** (1.072 B → 1.020 B / `fe2a9817987f`) | Cliente de API **autogenerado** de RIDB. Útil como tipado, no como producto | 3 |
@@ -11249,3 +11249,114 @@ pesa.
 **Cláusula anti-padding del sobre, cumplida:** aparecieron también `OpenHands`, `browser-use`, `Langflow`
 y `Dify` en los mismos resultados. **No se escribe fila para ninguno: no son de viaje, y rellenar con una
 licencia verificada al lado sigue siendo rellenar.**
+
+## Pasada 163 (2026-12-31) — el nombre canónico SÍ es legible, y lo que lo ocultaba era el canal
+
+> **Serie de ruido #103.** Agentes y skills: **cero filas nuevas**, **sexta pasada consecutiva**, y el
+> motivo se nombra con control: las **4 consultas globales mandadas** devolvieron **8 repositorios del
+> dominio de viaje** y **los 8 ya estaban publicados aquí** (comprobado slug a slug). Lo que esta pasada
+> añade no es catálogo: es **el destino probado de 15 repositorios** que llevaban cuatro pasadas
+> descritos como *«nombre canónico no legible»*.
+
+### 1. 🥇🥇🥇 Los 24 `NO_CANON` sí eran renombres — y la razón publicada durante cuatro pasadas era falsa
+
+La 162 clasificó 24 slugs como `NO_CANON` y escribió, para los 24, la misma frase:
+*«resuelve por redirección; el nombre canónico **NO es legible** con los canales de este entorno»*.
+Entre ellos estaban `facebook/prophet`, `All-Hands-AI/OpenHands`, `IBM/cap` y `webkul/hotelcommerce`.
+
+**Sí es legible.** `repo:owner/name` es **el canal equivocado** para un repositorio renombrado: devuelve
+**HTTP 422** (*«the listed users and repositories cannot be searched either because the resources do not
+exist or you do not have permission to view them»*). El canal correcto es **`<nombre> in:name`**, y el
+destino se **prueba por identidad de HEAD** (`Patrón 395`), nunca por parecido de nombre.
+
+**Resultado sobre los 24, taxonomía sin cajón de sastre, suma de control = 24:**
+
+| Clase | N | Qué significa |
+|---|---|---|
+| `RENOMBRE_PROBADO` | **15** | `ls-remote` del viejo y del nuevo devuelven **el mismo HEAD byte a byte** |
+| `VIVO_SIN_CANDIDATO` | **9** | vive, pero `<nombre> in:name` no ofrece ningún candidato con ese HEAD |
+| `CANON` | **0** | — |
+| `AUSENTE` | **0** | — |
+| `ERROR_API` | **0** | — |
+
+**Los 15 destinos probados, con su HEAD idéntico verificado hoy:**
+
+| Viejo | Nuevo (canónico) | Stars | Licencia | Veredicto |
+|---|---|---|---|---|
+| `All-Hands-AI/OpenHands` | [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | **96.792** | **MIT** | ✅ `MISMO_REPO` |
+| `facebook/prophet` | [`meta/prophet`](https://github.com/meta/prophet) | **20.577** | **MIT** | ✅ `MISMO_REPO` |
+| `nabeelio/phpvms` | [`phpvms/phpvms`](https://github.com/phpvms/phpvms) | — | — | ✅ `MISMO_REPO` |
+| `telivity-otaip/haip` | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | — | — | ✅ `MISMO_REPO` |
+| `webkul/hotelcommerce` | — | — | — | ⚠️ `VIVO_SIN_CANDIDATO` |
+| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | — | — | ✅ `MISMO_REPO` |
+| `eurocontrol/pybada` | [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | — | — | ✅ `MISMO_REPO` |
+| `yealexchen/flyai` | [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | — | — | ✅ `MISMO_REPO` (`214bfcc62740…`) |
+| `ApertureLabsLtd/RFIDler` | [`AdamLaurie/RFIDler`](https://github.com/AdamLaurie/RFIDler) | — | — | ✅ `MISMO_REPO` |
+| `maicen/bim-guard` | [`bim-guard/bim-guard`](https://github.com/bim-guard/bim-guard) | — | — | ✅ `MISMO_REPO` |
+| `osama-ata/Awesome-AECO` | [`awesome-aeco/Awesome-AECO`](https://github.com/awesome-aeco/Awesome-AECO) | — | — | ✅ `MISMO_REPO` |
+| `szilrdmate/voyagio` | [`0xszilard/voyagio`](https://github.com/0xszilard/voyagio) | — | — | ✅ `MISMO_REPO` |
+| `danatoku/travelcrm-suite` | [`djay93/travelcrm-suite`](https://github.com/djay93/travelcrm-suite) | — | — | ✅ `MISMO_REPO` |
+| `fedeclavero/smn-apis` | [`erwin-rs/smn-apis`](https://github.com/erwin-rs/smn-apis) | — | — | ✅ `MISMO_REPO` |
+| `anthonyrodrigues443/checkout-auditor` | [`manasshete/checkout-auditor`](https://github.com/manasshete/checkout-auditor) | — | — | ✅ `MISMO_REPO` |
+| `windmar-nav/windmar-demo` | [`SL-Mar/windmar-demo`](https://github.com/SL-Mar/windmar-demo) | — | — | ✅ `MISMO_REPO` |
+
+🔑 **`yealexchen/flyai` reproduce EXACTAMENTE el HEAD `214bfcc6…` que publicó la 162, y `google/transit`
+el `68a4380e…`, medidos hoy con un instrumento escrito desde cero.** Dos pasadas independientes, mismo
+byte: eso es lo que convierte el renombre en dato y no en opinión.
+
+### 2. 🥇🥇🥇 Y el instrumento que los encontró tiene un punto ciego con forma de cambio de nombre
+
+**Los 15 renombres probados conservan el NOMBRE del repositorio y cambian sólo el DUEÑO. Cero cambian el
+nombre** (medido: 15 conservan / 0 cambian).
+
+No es una propiedad de los renombres: **es una propiedad de mi canal.** `<nombre> in:name` busca por el
+nombre VIEJO, luego **no puede hallar por construcción un renombre que cambie el nombre.**
+
+**La prueba de que el punto ciego está poblado la tenía ya la 162:**
+`google/transit` → **`MobilityData/gtfs`** (`MISMO_REPO`, HEAD `68a4380e…`) — **`transit` → `gtfs`, el
+nombre cambia.** Mi instrumento lo devolvió como `VIVO_SIN_CANDIDATO`.
+
+⇒ **`VIVO_SIN_CANDIDATO` NO significa «no tiene sucesor». Significa «no tiene sucesor QUE CONSERVE EL
+NOMBRE».** Los 9 de esa clase quedan **abiertos**, no cerrados, y así se escriben.
+
+### 3. 🥇🥇 El 422 no discrimina, y cuatro pasadas clasificaron con él
+
+| Consulta | HTTP | `Content-Length` |
+|---|---|---|
+| `repo:gmilano/no-existe-este-repo-163 fork:true` | **422** | **316 B** |
+| `repo:facebook/prophet fork:true` | **422** | **316 B** |
+
+**Un repositorio inexistente y uno de 20.577★ devuelven la MISMA respuesta, byte a byte.** El único canal
+que los separa es `git ls-remote` (**0** / **128**, control positivo y negativo corridos hoy).
+🔴 **`163-D1`: clasificar por el 422 es clasificar por el instrumento, no por el mundo.**
+
+### 4. Nominación 4 ejecutada: 7 filas marcadas en sitio, 3 nombradas y NO tocadas
+
+Los **18 `IDO`** de la 162 se **re-midieron hoy uno a uno con `ls-remote`** — **18 de 18 AUSENTES**; no se
+heredó la clase. De sus filas de tabla, **10 no llevaban marca alguna de muerte**. Se marcan **las 7 que
+viven en los seis ficheros que apendizan al final** (`git diff --numstat` = `3/3`, `3/3`, `1/1`: **cero
+líneas añadidas o borradas**):
+
+| Fichero:línea | Slug |
+|---|---|
+| `intel/market.md:14299` | `Matama17/petpass` |
+| `repos/foundations.md:8769` | `aiconec/garp-hotel` |
+| `agents/top.md:3264` | `blip456/openskimap-planner` |
+| `agents/top.md:3570` | `nirholas/x402-campsites` |
+| `repos/foundations.md:3707` | `nirholas/x402-campsites` |
+| `agents/top.md:1151` | `rohinis0926-lab/crewflow-ai` |
+| `repos/foundations.md:5329` | `traveltime-dev/traveltime-openapi-specification` |
+
+🔴 **Las otras 3 viven DENTRO de las secciones históricas de los dos `trending.md`, que son APPEND-ONLY, y
+NO se tocan** — se nombran aquí para que existan como deuda, no como edición silenciosa:
+`agents/trending.md:9331` y `repos/trending.md:10080` (`atlasforcn/startup-luggage-guardian`),
+`repos/trending.md:5400` (`traveltime-dev/traveltime-openapi-specification`).
+**Marcar en sitio una sección fechada es reescribir la historia que el fichero existe para conservar; el
+conflicto entre «retirar la fila» y «append-only» se resuelve declarándolo, no editando.**
+
+### 5. `pydevcasts/travelai`: re-medido hoy, sigue sin existir — y ya no hay fila que lo recomiende
+
+`ls-remote` **exit 128** (2026-12-31). De sus **97 líneas en los ocho entregables**, **ninguna es hoy una
+fila de tabla que lo recomiende sin marca**: las pasadas anteriores ya lo marcaron. **`162-G3` («está
+recomendado y no resuelve») está CERRADA por trabajo previo, no por esta pasada.** Lo que queda son
+menciones en prosa que documentan su ausencia, y ésas se conservan: **son el registro del fallo.**

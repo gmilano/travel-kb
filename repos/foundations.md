@@ -3704,7 +3704,7 @@ prohibición expresa de uso comercial.** El substrato se consume **por API, no p
 | Pieza | Repo | Licencia | Qué aporta | ★ |
 |---|---|---|---|---|
 | mcp-recreation-gov | [pipeworx-io/mcp-recreation-gov](https://github.com/pipeworx-io/mcp-recreation-gov) | **MIT** canónico, `Copyright (c) 2026 Mojibake Inc.` | **El único servidor MCP del plano.** 9 ficheros; envuelve RIDB v1. **Es el punto de enchufe agentic y nació el 2026-11-09** | 0 |
-| x402-campsites | [nirholas/x402-campsites](https://github.com/nirholas/x402-campsites) | **Apache-2.0** (11.358 B crudo → `0ffddef9e48f`) | 46 ficheros; **búsqueda cobrada POR CONSULTA sobre x402.** Une este plano con el **plano de pago agentic de la pasada 3** | 8 |
+| x402-campsites | [nirholas/x402-campsites](https://github.com/nirholas/x402-campsites) | **Apache-2.0** (11.358 B crudo → `0ffddef9e48f`) | 46 ficheros; **búsqueda cobrada POR CONSULTA sobre x402.** Une este plano con el **plano de pago agentic de la pasada 3** | 8 🔴 **NO RESUELVE — `git ls-remote` exit 128, re-verificado el 2026-12-31 (pasada 163); NO se hereda la clase de la 162, se volvió a medir.** |
 
 ### Nivel 3 — APAC, y es una persona
 
@@ -5326,7 +5326,7 @@ en su propia lista de *medido y no virgen*).
 | [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ **MIT** · 1.062 B · `af09b8f51184` | 61 | `main` | Cliente oficial de Duffel (emisor EMEA, Reino Unido). |
 | [`airheartdev/duffel`](https://github.com/airheartdev/duffel) | ✅ **Apache-2.0** · 11.358 B · `cfc7749b96f6` | 15 | `main` | Cliente Go de Duffel, de **tercero**, con concesión de patente. |
 | [`OAI/sig-travel`](https://github.com/OAI/sig-travel) | 🔴 **SIN FICHERO DE LICENCIA** | 10 | `main` | El grupo de trabajo de viaje **de la propia OpenAPI Initiative**. **Se lee, NO se importa.** |
-| [`traveltime-dev/traveltime-openapi-specification`](https://github.com/traveltime-dev/traveltime-openapi-specification) | 🔴 **SIN FICHERO DE LICENCIA** | 0 | `master` | Un **emisor** publicando su propia especificación **sin licencia alguna**. Es justo el artefacto que un estudio querría vendorizar, y es el que no puede. |
+| [`traveltime-dev/traveltime-openapi-specification`](https://github.com/traveltime-dev/traveltime-openapi-specification) | 🔴 **SIN FICHERO DE LICENCIA** | 0 | `master` | Un **emisor** publicando su propia especificación **sin licencia alguna**. Es justo el artefacto que un estudio querría vendorizar, y es el que no puede. 🔴 **NO RESUELVE — `git ls-remote` exit 128, re-verificado el 2026-12-31 (pasada 163); NO se hereda la clase de la 162, se volvió a medir.** |
 
 **Doce filas, doce repositorios reales. 12/12 verificadas VIVAS con `git ls-remote` DESPUÉS de escribirlas.**
 Dos controles negativos inventados mueren (`gmilano/este-repo-no-existe-control-negativo`,
@@ -8766,7 +8766,7 @@ hospitality**, resueltas con **`git ls-remote --symref` (no con la API, que es 4
 |---|---|---|---|
 | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **`develop`** | **OSL-3.0** el core (`LICENSE.md`, línea 1 *«Open Software License ("OSL") v. 3.0»*) | 14.737 |
 | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **`develop`** | **Apache-2.0** (`license.txt`, minúscula, **11.358 B**) | **188** |
-| [aiconec/garp-hotel](https://github.com/aiconec/garp-hotel) | **`develop`** | **ver el apartado siguiente — depende de la rama** | — |
+| [aiconec/garp-hotel](https://github.com/aiconec/garp-hotel) | **`develop`** | **ver el apartado siguiente — depende de la rama** | — 🔴 **NO RESUELVE — `git ls-remote` exit 128, re-verificado el 2026-12-31 (pasada 163); NO se hereda la clase de la 162, se volvió a medir.** |
 
 🔑 **Cuatro instancias (`trunk`, `develop`×3) y el reparto ya no es aleatorio: los proyectos de
 hospitality de linaje PrestaShop/Frappe usan `develop` por defecto.** **Un sondeo a `main` y
@@ -11791,3 +11791,66 @@ el agujero**; todas las sondas de esta pasada lo llevan.
   (EUPL-1.2, push 2024-12-21). **Migrar por parecido de nombre habría recomendado otro repo muerto.**
 - 🔴 **`amadeus4dev` (4 en el censo, 18 de 18 según la 161) y `svoop` (3) no tienen sustituto abierto
   nombrable**; se quedan marcados, no migrados. **Un sustituto que no existe no se inventa.**
+
+## Pasada 163 (2026-12-31) — `159-G1` se cierra por SUSTITUCIÓN, no por retirada
+
+> **Serie de ruido #103.** Repos de infraestructura: **cero filas nuevas.** Esta pasada no añade base;
+> **cierra la deuda más antigua del fichero** y **reabre una clase que la 162 daba por agotada.**
+
+### 1. 🥇🥇 `11.041 B / 6fd8d5f09ee1` no es de nadie — cinco cuerpos re-leídos hoy, cinco valores distintos
+
+El sobre de la 162 declaró que si la procedencia no se resolvía, **la 163 retira las 25 celdas o nombra la
+fuente**. Se ejecuta la cláusula, y **la respuesta honesta no es retirar: es sustituir.** La licencia que
+esas celdas afirman (**Apache-2.0**) es CORRECTA; lo falso es **la huella**.
+
+Re-leídos de los bytes hoy, por `raw.githubusercontent.com` (200), con `wc -c` y `sha256sum`:
+
+| Repositorio | Rama | Fichero | Bytes | `sha256`(12) |
+|---|---|---|---|---|
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | `main` | `LICENSE` | **11.357** | `c71d239df917` |
+| [`MobilityData/gtfs-validator`](https://github.com/MobilityData/gtfs-validator) | `master` | `LICENSE` | **11.327** | `4ca8bf86d222` |
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | `master` | `LICENSE` | **11.328** | `9ebd66b7d7dd` |
+| [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | `main` | `LICENSE` | **11.344** | `21a84bedec7f` |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) *(era `telivity-otaip/haip`)* | `main` | `LICENSE` | **10.760** | `856482d34bf7` |
+
+**Cinco tamaños distintos, cinco hashes distintos, y NINGUNO es 11.041 B ni `6fd8d5f09ee1`** (control:
+`grep -c '11041\|6fd8d5f09ee1'` sobre la medición = **0**). Los cuatro primeros reproducen **byte a byte**
+lo que midieron la 159 y la 160: tres pasadas independientes, el mismo número.
+
+⇒ **`159-G1` CERRADA.** La huella **no es de ningún repositorio de este corpus**. El quinto cuerpo
+(`haip`, 10.760 B) es un valor que **ninguna pasada había medido** y descarta la última variante viva.
+🔑 **La acción correcta sobre una celda con un dato falso no es borrar la celda: es poner el dato medido.
+Retirar habría destruido una licencia verificada para castigar una huella inventada.**
+
+### 2. 🔴 Dos bases fundacionales viven hoy bajo otro nombre, y el fichero cita el viejo
+
+| Fila de este fichero | Nombre canónico probado | Prueba |
+|---|---|---|
+| `eurocontrol/pybada` | [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | `MISMO_REPO`, HEAD idéntico |
+| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | `MISMO_REPO`, HEAD idéntico |
+
+⚠️ **El segundo cambia de organización a una llamada `-examples`.** Eso **no es un detalle cosmético**: un
+SDK que su emisor mueve a una organización de *ejemplos* está diciendo algo sobre su soporte. **Antes de
+recomendarlo a un cliente, léase ese cambio de dueño como lo que es: una señal de estatus, no una
+redirección.**
+
+### 3. El renombre de `google/transit` reabre una clase que la 162 cerró
+
+`google/transit` → **`MobilityData/gtfs`** (`MISMO_REPO`, HEAD `68a4380e…`): **el nombre del repositorio
+cambia**, no sólo el dueño. Es el contraejemplo que demuestra que el canal `<nombre> in:name` —el que esta
+pasada estrena y con el que probó 15 destinos— **no puede ver los renombres que cambian el nombre**.
+
+⇒ **Los 9 `VIVO_SIN_CANDIDATO` quedan ABIERTOS**, y entre ellos hay dos que este fichero recomienda:
+**`webkul/hotelcommerce`** (18 citas) y **`jakehadar/gbfs-client`**. **No se migran: no hay destino
+probado. Y no se dan por sanos: no hay prueba de que el nombre que publicamos sea el suyo.**
+
+### 4. Lo que sigue roto y se dice aquí, no en una nominación
+
+- 🔴 **Un repositorio renombrado sirve `200 OK` en `info/refs` bajo su nombre VIEJO.** Medido hoy con
+  control positivo: `pytorch/torchrec` (renombrado a `meta-pytorch/torchrec`) y
+  `graphhopper/graphhopper` (canónico) devuelven **ambos 200, sin `301` ni cabecera `Location`**.
+  ⇒ **`git ls-remote` NO puede distinguir «vivo bajo su nombre» de «vivo bajo un nombre viejo».** Cualquier
+  celda de esta KB que afirme lo primero está afirmando lo que este entorno no puede medir.
+- 🔴 **`gmilano/travel-kb` sigue sin publicar concesión de ningún tipo** (`162-G4`, enésima pasada). El
+  repositorio publica ~2.098 slugs y decenas de miles de celdas **bajo ninguna licencia**. **Decisión del
+  dueño; se nombra, no se resuelve.**

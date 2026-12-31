@@ -7030,3 +7030,58 @@ KB no estaba haciendo y ahora escribe en la celda:
   mantiene.**
 - **No resuelve** ⇒ se retira. `pydevcasts/travelai` está en esta familia y sigue citado en
   `agents/top.md` y `repos/foundations.md`.
+
+## Pasada 163 (2026-12-31) — dos verticales de este fichero viven bajo otro nombre, y uno es PERMISIVO
+
+> **Serie de ruido #103.** Plataformas verticales: **cero plataformas nuevas.** Esta pasada **corrige el
+> nombre canónico de dos que ya estaban** y **lee sus concesiones de los bytes**, no del badge.
+
+### 1. 🥇🥇 `phpVMS` — BSD-3-Clause, leída de los bytes, y la KB la citaba como `nabeelio/phpvms`
+
+| Plataforma | Repo canónico (probado) | Licencia (leída de los bytes) | Stack | Caso de uso |
+|------------|-------------------------|-------------------------------|-------|-------------|
+| **phpVMS** | [`phpvms/phpvms`](https://github.com/phpvms/phpvms) *(era `nabeelio/phpvms`)* | **BSD-3-Clause** · `LICENSE`@`main` **1.508 B** · `sha12 f183e7e67e77` | PHP (Laravel), MySQL | Gestión de **aerolínea virtual**: flota, rutas, tripulación, bitácora de vuelos, PIREPs, finanzas |
+
+**Prueba del renombre:** `git ls-remote` de `nabeelio/phpvms` y de `phpvms/phpvms` devuelven **el mismo
+HEAD byte a byte** (`Patrón 395`). **No es parecido de nombre: es el mismo repositorio.**
+
+**Por qué importa para el estudio:** 🥇 **es de las POQUÍSIMAS plataformas verticales de viaje con licencia
+PERMISIVA de verdad.** Las tres cláusulas se leyeron una a una en el cuerpo — retener el aviso, reproducirlo
+en binario y **no usar el nombre del titular para promocionar un derivado**. Esa tercera cláusula es la
+única obligación real: **se puede cerrar el derivado, pero no se puede vender diciendo «basado en phpVMS»
+sin permiso escrito.** Contrástese con el resto del vertical, que es OSL/AGPL.
+
+### 2. `hotelcommerce` — OSL-3.0, y el nombre que publicamos NO está probado
+
+| Plataforma | Repo citado | Licencia (leída de los bytes) | Estatus del nombre |
+|------------|-------------|-------------------------------|--------------------|
+| **HotelCommerce** | [`webkul/hotelcommerce`](https://github.com/webkul/hotelcommerce) | **OSL-3.0** · `LICENSE.md`@`master` **10.365 B** · `sha12 6cec3dc6871d` | ⚠️ **`VIVO_SIN_CANDIDATO`** |
+
+**La licencia sí está verificada; el nombre no.** `repo:webkul/hotelcommerce` devuelve **HTTP 422** y
+`<nombre> in:name` no ofrece ningún candidato con su HEAD. **Vive —`ls-remote` responde y `raw` sirve su
+licencia— pero este entorno no puede probar que `webkul/hotelcommerce` sea su nombre de hoy**, porque un
+repositorio renombrado sigue sirviendo `200` bajo el nombre viejo (medido con control positivo esta pasada).
+
+🔑 **OSL-3.0 lo coloca en la MISMA familia que QloApps, y por la misma razón: los dos son forks de
+PrestaShop.** La asimetría que esta KB ya publica para QloApps —**core OSL-3.0, módulos AFL-3.0**— es el
+patrón del segmento entero, no una rareza de QloApps. **La extensión propietaria va en un módulo.**
+
+### 3. El mapa de licencias del vertical, con lo medido hoy añadido
+
+| Familia | Plataformas | Qué permite al estudio |
+|---|---|---|
+| **BSD-3-Clause** | **phpVMS** | 🥇 derivado cerrado; sólo prohíbe promocionar con el nombre del titular |
+| **OSL-3.0 / AFL-3.0** | QloApps (core/módulos), **HotelCommerce** | copyleft en el core; **la extensión va en módulo** |
+| **AGPL / LGPL / GPL** | TREK, Icaro (GPL-2.0), ERPNext (GPL-3.0) | servicio en red obliga a publicar; revisar antes de SaaS |
+
+### 4. Lo que esta pasada NO resolvió sobre este fichero
+
+- ⚠️ **`danatoku/travelcrm-suite` → [`djay93/travelcrm-suite`](https://github.com/djay93/travelcrm-suite)**
+  (`MISMO_REPO`, HEAD idéntico). **Su concesión sigue sin aparecer**: `LICENSE`, `LICENSE.md`,
+  `LICENSE.txt`, `COPYING`, `LICENCE` y `license` dan **404 en `main`**. La 162 ya había medido 19 grafías
+  en vano. **Renombre resuelto; licencia no. Son dos preguntas distintas y se responden por separado.**
+- 🔴 **El mercado dice que no hay vertical de viaje permisivo y la consulta mandada lo confirma:** la
+  consulta `open source platform travel ERP CRM MIT Apache` devolvió **Icaro (GPL-2.0)**, **Travilo** y
+  **TravelCRM** *sin licencia publicada en la fuente*, y **ERPNext (GPL-3.0)**. **Ni un MIT ni un Apache
+  vertical de viaje.** Es el mismo resultado que las pasadas anteriores, y se escribe como lo que es:
+  **una propiedad del vertical, no una laguna de la búsqueda.**

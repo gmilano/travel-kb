@@ -14296,7 +14296,7 @@ sonda inglesa de esta KB:
 | repositorio | ★ | concesión **leída por canal `git`** | empujado | qué es |
 |---|---:|---|---|---|
 | [`tailsProject/Tails`](https://github.com/tailsProject/Tails) | 1 | 🔴 **ninguna** (`HEAD fdf4d3ca7874`) | 2026-08-10 | 반려동물 동반 여행 서비스 — servicio de viaje con mascota |
-| [`Matama17/petpass`](https://github.com/Matama17/petpass) | 0 | 🔴 **ninguna** (`HEAD b4d93ea3a280`) | 2026-09-21 | 펫패스 — guía de **condiciones de admisión** para viaje con mascota (concurso de datos turísticos 2026) |
+| [`Matama17/petpass`](https://github.com/Matama17/petpass) | 0 | 🔴 **ninguna** (`HEAD b4d93ea3a280`) | 2026-09-21 | 펫패스 — guía de **condiciones de admisión** para viaje con mascota (concurso de datos turísticos 2026) 🔴 **NO RESUELVE — `git ls-remote` exit 128, re-verificado el 2026-12-31 (pasada 163); NO se hereda la clase de la 162, se volvió a medir.** |
 | [`dainlee09/mungyeongro`](https://github.com/dainlee09/mungyeongro) | 0 | 🔴 **ninguna** (`HEAD 0efcd38eaa5f`) | 2026-07-27 | 멍경로 — rutas por Mungyeong con mascota, **sobre la TourAPI de la Korea Tourism Organization** |
 | [`BackSeungBeom/PawCheck`](https://github.com/BackSeungBeom/PawCheck) | 0 | 🔴 **ninguna** (`HEAD 407ea1eedeb4`) | 2026-07-22 | 헛걸음 없는 … — verificador de admisión con mascota |
 | [`13JVV/bangapkkori-overview`](https://github.com/13JVV/bangapkkori-overview) | 0 | 🔴 **ninguna** (`HEAD 9b5f138559a3`) | 2026-11-19 | 반갑꼬리 — app de condiciones de entrada, concurso de datos turísticos 2026 |
@@ -33004,3 +33004,144 @@ que todo artefacto LATAM tiende a caer en `UNKNOWN` **y el sesgo parece un fallo
   (`:9038` y `:31029`); `git diff --numstat` de `intel/market.md`: **2/2**.
 - **Lo que esta pasada NO decide:** la regulación de APAC y LATAM **no es investigable desde aquí**
   mientras `162-G2` siga abierta, y **eso es decisión del dueño, no de una pasada de ingesta.**
+
+## Tamaño de mercado — pasada 163 addendum: la ÚNICA cifra regional que apareció es de LATAM, y es de proveedor
+
+> **Serie de ruido #103.**
+
+| Alcance | Cifra | Fuente | Estatus |
+|---|---|---|---|
+| **LATAM**, AI en turismo | **~93,7 M USD (2024) → ~372,6 M USD (2029)** | MarketsandMarkets, página de geografía | ⚠️ **[estimación de proveedor]** — casa de análisis que vende el informe; **no verificable sin comprarlo** |
+| **EMEA**, capital de riesgo | **158 M USD** levantados por startups de AI de viaje en los **3 primeros trimestres de 2026**, **>20 %** de la financiación europea de riesgo revelada del año | prensa sectorial, 2026 | ⚠️ **[secundaria]** — la proporción del 20 % es la afirmación fuerte y **no trae denominador** |
+| **North America** | — | — | 🔴 **ninguna cifra de tamaño apareció en las 8 consultas** |
+| **APAC** | — | — | 🔴 **ninguna cifra de tamaño apareció en las 8 consultas** |
+
+🔴 **Tercera pasada seguida en que las consultas mandadas NO devuelven una cifra de tamaño de mercado para
+North America ni APAC**, las dos regiones con más actividad publicada. **Se escribe como laguna medida, no
+se rellena con una proyección global dividida por regiones.**
+
+## Oportunidades por región — pasada 163 (2026-12-31): la adopción declarada ya va del 52 % al 91 % según quién mida, la reserva sigue por debajo del 2 %, y APAC y LATAM siguen SIN FUENTE DE REGULACIÓN
+
+### North America
+
+**Adopción.** Deloitte mide que el uso de AI generativa para planificar viaje **se triplicó entre 2023 y
+2025**, con los *millennials* al frente. **Pero la reserva no sigue:** Skift publica que las reservas
+referidas por AI siguen **por debajo del 1–2 % del volumen** en los mayores actores. Google puso la
+**reserva agentic de hotel en pruebas en vivo en EE. UU. en agosto de 2026**.
+
+**Pronóstico, marcado como tal.** Phocuswright plantea que los agentes podrían reservar **entre el 15 % y
+el 50 % de los billetes de avión en dos años**. 🔴 **Un rango de 15 a 50 no es una previsión, es un
+intervalo de ignorancia** — tres veces de ancho. **No se cita a un cliente como cifra de planificación.**
+
+**Regulación.** La Casa Blanca publicó **recomendaciones legislativas para un marco nacional de AI en marzo
+de 2026**; la lectura sectorial es que empuja hacia **un estándar federal único** en vez de un mosaico
+estatal. Una crónica de cumbre añade que el foco de las autoridades norteamericanas está en **impedir la
+discriminación en precio, asignación de asiento y prioridad de atención** — ⚠️ **[fuente secundaria]**, y
+es exactamente la clase de afirmación que esta KB ha aprendido a no dar por primaria.
+
+**Jugadores nombrados en el canal.** United Airlines, Hilton, Airbnb, Priceline, Spotnana, Lola (Booking
+Holdings), Expedia, Google y Meta.
+
+**La oportunidad para el estudio.** **La brecha planificar/reservar es el encargo.** 52 % planifica y <2 %
+reserva: lo que falta no es el modelo, es **la capa de responsabilidad** — quién responde si el agente
+compró mal. Y con el foco regulatorio en **discriminación de precio**, el entregable concreto es
+**trazabilidad de la decisión de precio**: por qué este viajero vio este precio, en un registro auditable.
+**Ese registro es producto, no cumplimiento.**
+
+### EMEA
+
+**Adopción.** El informe EMEA 2026 de Marriott Bonvoy (**>22.000 adultos encuestados**) da **más de la
+mitad** de los viajeros EMEA ya usando AI para planificar o investigar, y **más del 70 % de los de 18–24
+años** usándola *«todo el tiempo»*. **Del lado empresa el contraste es brutal: 2 % declara uso extendido de
+AI agentic, frente a un 61 %+ que experimenta o escala.** Entre hoteleros, las barreras son **privacidad y
+seguridad del dato (46 %)**, **coste (42 %)** e integración de sistemas heredados.
+
+**Regulación — la única región con fuente de verdad.** El **EU AI Act** entra en aplicación plena, y la
+Comisión publicó **directrices de transparencia para sistemas de AI en julio de 2026**, que el sector cita
+ya como referencia de cumplimiento. 🔴 **Límite declarado, 19.ª pasada: los dominios oficiales de la UE no
+se alcanzan desde este entorno. Todo lo anterior es de fuente secundaria. Antes de comprometer una fecha
+con un cliente, léase el texto primario.**
+
+**Jugadores nombrados.** Accor (revenue management con IDeaS), Finnair (pedido agentic sobre Nevio),
+Frontier (módulos AVIATAR), Marriott.
+
+**La oportunidad para el estudio.** 🥇 **La visibilidad del hotel independiente.** El canal avisa de que los
+independientes europeos **arriesgan ser invisibles en las respuestas de AI antes siquiera de competir por
+la reserva**. Eso es un encargo medible —datos estructurados, presencia en el índice que lee el agente— y
+**EMEA es donde un entregable de transparencia se puede defender con el texto de un regulador delante**,
+que es justo lo que ninguna otra región permite hoy.
+
+### APAC
+
+**Adopción — la región que más mide y la que más alto mide.** Cuatro instrumentos distintos:
+
+| Fuente | Cifra | Qué mide exactamente |
+|---|---|---|
+| Klook (11.000 viajeros) | **91 %** | *usan herramientas de AI para planificar* |
+| Expedia Group, informe APAC 2026 | **79 % / 97 %** | **empresas** que usan AI hoy / que planean usarla |
+| Skift (Booking.com) | **64 %** | viajeros que recurren a AI **al planificar o durante el viaje** |
+| Booking.com 2025 | **67 %** | *abiertos* a planificación autónoma — ⚠️ dato de **2025** |
+
+🔑 **Las cuatro cifras NO son comparables y la KB las venía apilando como si lo fueran.** «Usar para
+planificar», «estar abierto a», «empresas que usan» y «usar durante el viaje» son cuatro preguntas. **El
+rango 64–91 % no mide variación regional: mide variación de instrumento.**
+
+**Jugadores.** Trip.com declara **+400 % interanual en volumen de pedidos asistidos por AI** ⚠️ **[cifra del
+propio emisor]**. **Fliggy (Alibaba) publicó una *skill* enchufable para incrustar reserva de viaje en
+agentes** — y **eso tiene artefacto de código verificado en esta KB**:
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill), **MIT** (`LICENSE` **1.070 B**,
+`sha12 f55627ee87d8`), **1.324★**. HBX Group se posiciona como plataforma de ecosistema regional.
+
+🔴 **Regulación: CERO fuente, segunda pasada consecutiva.** La única frase regulatoria del canal es de un
+operador (*«diversidad regulatoria, infraestructura desigual y adopción digital rápida»*), **no de un
+órgano**. **No hay una sola norma de jurisdicción APAC nombrable con fuente.**
+
+**La oportunidad para el estudio.** **APAC es la única región que aporta código al plano abierto** —
+`flyai-skill` con MIT leída de los bytes— y **a la vez la que no tiene regulador citable**. Para un
+encargo APAC eso significa: **el riesgo de cumplimiento no está escrito, luego hay que construirlo como
+política interna del cliente**, no derivarlo de la ley. **Y el punto de entrada técnico es la *skill* de
+Fliggy: es el único artefacto permisivo del canal regional en 20 pasadas.**
+
+### LATAM
+
+**Adopción.** Un estudio patrocinado por Booking.com sitúa a **LATAM a la cabeza mundial en familiaridad
+con AI, con el 89 %** ⚠️ **[patrocinado — «familiaridad» no es uso, y la diferencia es la noticia]**. Skift
+argumenta que **la fuerte dependencia del buscador** crea las condiciones para una adopción rápida del
+descubrimiento guiado por AI; y añade el mismo techo que en el resto: **reservas referidas por AI por
+debajo del 1–2 %**.
+
+**Despliegues de Estado, que es lo distintivo de la región.** 🥇 **Perú: MINCETUR y PROMPERÚ integraron un
+asistente virtual de viaje con AI en la plataforma oficial `Peru.travel`.** **Chile: la app oficial de
+viaje incorpora asistente con AI, geolocalización e información personalizada.** **En ninguna otra región
+el canal devolvió un despliegue de AI de viaje operado por el Estado.**
+
+**Jugadores privados.** Rappi (súper-app) con empuje de viaje sobre lealtad, personalización y AI;
+**Decolar** reconocida por OpenAI como pionera de *travel tech* en LATAM. Una crónica mexicana
+(*Expansión*) apunta que **retail y salud van por delante de viaje** en la región.
+
+🔴 **Regulación: CERO fuente, igual que APAC.** No apareció ni una norma de AI de viaje de jurisdicción
+latinoamericana. Brasil y México tienen actividad legislativa de AI conocida, **pero no la devolvió la
+consulta mandada y por eso no se escribe aquí como dato.**
+
+**La oportunidad para el estudio.** **El comprador público.** Perú y Chile ya operan asistentes oficiales:
+eso es **un cliente con presupuesto, un dominio acotado y una exigencia de neutralidad** (un Estado no
+puede recomendar un hotel por comisión). **Globant tiene domicilio y referencias en la región.** El
+entregable diferencial es **un asistente de destino con criterio de recomendación auditable y publicable**
+— precisamente lo que un operador privado no quiere y un Estado necesita.
+
+### 🔧 Higiene de esta pasada
+
+- **Las 4 consultas regionales mandadas devolvieron 0 slugs de `github.com`** — **20.ª pasada consecutiva**.
+  **Control positivo en la misma corrida:** las 4 consultas **globales** sí devolvieron slugs (**8**, todos
+  ya publicados). ⇒ **El cero regional es propiedad del canal regional, no del buscador.**
+- **Cifras marcadas una a una.** De las 12 cifras de esta sección: **4 de proveedor o patrocinadas**
+  (MarketsandMarkets, Klook, Booking.com ×2), **1 del propio emisor** (Trip.com +400 %), **1 pronóstico con
+  intervalo de 3× de ancho** (Phocuswright 15–50 %), **2 de fuente secundaria sobre regulación**
+  (discriminación de precio en NA, directrices UE de julio). **Ninguna se presenta como establecida.**
+- 🔴 **`162-G2` sigue abierta, 19.ª pasada:** los dominios de regulador de 6 jurisdicciones **no se
+  alcanzan desde este entorno**. **Es configuración de red, no investigación**, y mientras siga así
+  **ninguna afirmación regulatoria de esta KB es primaria.**
+- 🔑 **Lo que esta pasada corrige del mapa:** la KB venía publicando *«la adopción va del 50 % al 79 %
+  según región y medidor»* como si el rango fuera regional. **Con el 91 % de Klook dentro, el rango es
+  52–91 % y lo que lo explica es la PREGUNTA, no la geografía.** La comparación regional de adopción que
+  esta KB publica desde la pasada 155 **no es válida**, y se dice aquí antes de que un *deck* la use.

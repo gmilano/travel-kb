@@ -21497,3 +21497,195 @@ publica. **Las categorías más perecederas, medidas aquí:** `el más estrellad
 estrellas cambian a diario), `la única región …` (**135**) y `el mayor GDS del …` (**6**).
 
 **Instrumento:** `compose/code/p162-superlativos/clasifica_superlativos.sh`.
+
+## Patrón 397 — Para un repositorio RENOMBRADO, `repo:owner/name` es el canal equivocado; `<nombre> in:name` es el correcto
+
+**El síntoma.** `gh api search/repositories -f q='repo:facebook/prophet'` devuelve **HTTP 422**
+*«the listed users and repositories cannot be searched either because the resources do not exist or you do
+not have permission to view them»*. Es tentador leerlo como *«no existe»* o *«no tengo permiso»*. **Es
+ninguna de las dos: el nombre ya no es el suyo.**
+
+**La cadena, en este orden, sin saltarse ningún eslabón:**
+
+```
+1. ls-remote al nombre VIEJO        -> HEAD_viejo   (si falla: AUSENTE, y se acabó)
+2. repo:viejo fork:true             -> si trae items Y el nombre devuelto ES el pedido: CANON
+3. <nombre> in:name fork:true       -> candidatos, ordenados por estrellas
+4. ls-remote a cada candidato       -> MISMO HEAD byte a byte  => RENOMBRE_PROBADO
+```
+
+🔴 **El paso 4 no es opcional.** Sin él esto es parecido de nombre, que es exactamente lo que
+`Patrón 395` prohíbe. `torchrec in:name` devuelve **cinco** repositorios llamados `torchrec`; sólo uno
+comparte HEAD con `pytorch/torchrec`.
+
+**Medido en la pasada 163:** 24 slugs que cuatro pasadas describieron como *«nombre canónico no legible»*
+→ **15 destinos probados**. Entre ellos `All-Hands-AI/OpenHands` → `OpenHands/OpenHands` (96.792★) y
+`facebook/prophet` → `meta/prophet` (20.577★). **El nombre sí era legible; lo ocultaba el canal.**
+
+## Patrón 398 — Antes de declarar agotada una clase, medir la FORMA de lo que el instrumento encontró
+
+Un instrumento que busca por el **nombre viejo** no puede hallar, **por construcción**, un renombre que
+**cambie el nombre**. Y no lo dirá: devolverá «sin candidato», que se lee igual que «no hay sucesor».
+
+**La comprobación cuesta una línea:**
+
+```bash
+awk -F'\t' '$1=="RENOMBRE_PROBADO"{split($2,a,"/"); split($3,b,"/");
+  if(tolower(a[2])==tolower(b[2])) n++; else m++} END{print "conservan nombre:",n," cambian:",m+0}'
+```
+
+**Si sale `m == 0`, el instrumento NO ha demostrado que no existan renombres con cambio de nombre: ha
+demostrado que no los ve.**
+
+**Medido en la 163:** **15 conservan el nombre, 0 lo cambian.** Y el contraejemplo lo tenía la pasada
+anterior: `google/transit` → **`MobilityData/gtfs`** (`MISMO_REPO`, HEAD `68a4380e…`) — **`transit` →
+`gtfs`**. El instrumento de la 163 lo clasificó `VIVO_SIN_CANDIDATO`.
+🔑 **Una clase vacía en una dimensión que el instrumento no mide no es un hallazgo; es el instrumento.**
+
+## Patrón 399 — Comparar el CUERPO del error contra un negativo conocido antes de clasificar por su código
+
+Dos consultas, una sobre un repositorio inventado y otra sobre uno de 20.577★:
+
+| `q=` | HTTP | `Content-Length` |
+|---|---|---|
+| `repo:gmilano/no-existe-este-repo-163 fork:true` | 422 | **316 B** |
+| `repo:facebook/prophet fork:true` | 422 | **316 B** |
+
+**Idénticas.** Un código de error que no cambia entre un negativo conocido y un positivo conocido **no
+discrimina**, y cualquier taxonomía construida sobre él reparte por azar.
+
+**La regla:** antes de usar un código HTTP como señal, **córrase contra un negativo fabricado** y
+compárense **cuerpo y longitud**. Si coinciden, **el código no es la señal** — búsquese otro canal. Aquí el
+que sí discrimina es `git ls-remote` (**0** / **128**).
+
+🔴 **Y el corolario incómodo:** `curl -s -o /dev/null -w '%{http_code}'` sobre `github.com` devuelve **403
+para todo** en este entorno (`161-D1`, 19.ª pasada). **Un canal que devuelve lo mismo para todo es un
+canal que no está midiendo nada, por mucho que imprima un número.**
+
+## Patrón 400 — Una celda con dato verificado y huella falsa se SUSTITUYE, no se retira
+
+Cuando una celda publica **dos cosas** —un hecho verificado y un identificador inventado— la respuesta
+refleja (*«retírese la celda»*) **destruye el hecho para castigar al identificador**.
+
+**Caso medido, `159-G1`, cinco pasadas:** 25 celdas publicaban *«Apache-2.0 (**11.041 B**,
+`6fd8d5f09ee1`)»* de cuatro repositorios. **La licencia era correcta en los cuatro. La huella no era de
+ninguno.** Re-leídos los cuerpos: **11.357 / 11.327 / 11.328 / 11.344 / 10.760 B**, cinco hashes distintos,
+**ninguno 11.041**.
+
+**La acción correcta:** dejar `Apache-2.0`, **poner la huella medida de CADA repositorio**, y **fechar la
+medición** — porque la causa raíz de la discrepancia fue, desde el principio, **una celda sin fecha**.
+
+```
+ANTES  | repo X | Apache-2.0 (11.041 B, `6fd8d5f09ee1`) |
+DESPUÉS| repo X | Apache-2.0 (`LICENSE`@main, 11.344 B, `21a84bedec7f`, leído 2026-12-31) |
+```
+
+## Receta P163-1 — Resolver el nombre canónico de un catálogo entero, con prueba y sin red de análisis
+
+**Para qué:** un catálogo heredado (de un cliente, de un *awesome*, de una KB) donde una parte de los slugs
+«no resuelve» y nadie sabe si están muertos o mudados.
+
+**Piezas, todas de esta KB:**
+
+| Pieza | Qué hace |
+|---|---|
+| `compose/code/p163-nocanon/canoniza163.sh` | la cadena de 4 pasos del `Patrón 397`, con guarda de `ERROR_API` |
+| `compose/code/p162-renombre/prueba_renombre.sh` | veredicto `MISMO_REPO` por identidad de HEAD |
+| `gh api rate_limit` | **el techo de `search` es 30/min** — espaciar **≥ 2,5 s** o el instrumento se mide a sí mismo |
+
+**Cableado:**
+
+```bash
+# 1. los slugs que no resuelven por el canal normal
+grep '^NO_CANON' invisibles.tsv | cut -f2 > nocanon.txt
+# 2. la cadena completa, un slug cada 2,5 s, con control positivo y negativo DELANTE
+printf 'graphhopper/graphhopper\npytorch/torchrec\nORG/no-existe\n' | ./canoniza163.sh   # debe dar CANON / RENOMBRE_PROBADO / AUSENTE
+./canoniza163.sh < nocanon.txt > canon.tsv
+# 3. el control del Patrón 398, SIEMPRE, antes de leer el veredicto
+awk -F'\t' '$1=="RENOMBRE_PROBADO"{split($2,a,"/");split($3,b,"/");
+  tolower(a[2])==tolower(b[2])?n++:m++} END{print n,m+0}' canon.tsv
+```
+
+**Coste medido:** 24 slugs, **~48 consultas de búsqueda + ~90 `ls-remote`**, **3 minutos**, **cero red de
+análisis**. **Rinde 15 destinos probados y una clase abierta nombrada.**
+
+## Receta P163-2 — Qué decirle a un cliente de viaje cuando el repo que le recomendamos cambió de DUEÑO
+
+**El caso:** `amadeus4dev/amadeus-ruby` → **`amadeus4dev-examples/amadeus-ruby`** (`MISMO_REPO`, HEAD
+idéntico). El código es el mismo. **El dueño no.**
+
+**Lo que NO se dice:** *«se renombró, actualiza la URL».* Eso trata un cambio de estatus como un cambio de
+cadena de texto.
+
+**Lo que se dice, en este orden:**
+
+1. **El código es idéntico** — probado por HEAD, no por parecido de nombre. **La migración es de una línea.**
+2. 🔴 **Pero el emisor movió este SDK a una organización llamada `-examples`.** Un emisor que traslada su
+   SDK oficial a un espacio de *ejemplos* está comunicando **nivel de soporte**, y eso **no aparece en
+   ninguna licencia ni en ningún badge**.
+3. **La pregunta para el cliente no es técnica, es de riesgo de proveedor:** ¿este SDK sigue siendo el
+   camino soportado hacia esa API, o el soportado es otro? **Eso se pregunta al emisor, no al repositorio.**
+4. **Mientras no haya respuesta:** se usa, se fija la versión, y **se aísla detrás de una interfaz propia**
+   para que cambiarlo sea un fichero y no una refactorización.
+
+🔑 **Generalizable:** `*-examples`, `*-archive`, `*-labs`, `*-incubator`, o el paso de una organización
+corporativa a una cuenta personal (`eurocontrol/pybada` → `eurocontrol-bada/pybada`,
+`szilrdmate/voyagio` → `0xszilard/voyagio`) **son señales de estatus con forma de renombre.**
+
+## Receta P163-3 — Asistente de destino AUDITABLE para comprador público (encargo LATAM)
+
+**Por qué esta receta y no otra para LATAM:** es la única región donde el canal devolvió **despliegues de AI
+de viaje operados por el Estado** — **Perú** (MINCETUR + PROMPERÚ, asistente en `Peru.travel`) y **Chile**
+(app oficial con asistente). **Un Estado no puede recomendar un hotel por comisión**, y eso cambia la
+arquitectura, no sólo el *copy*.
+
+```
+[Datos del destino, abiertos y atribuibles]
+   MobilityData/gtfs            Apache-2.0  (LICENSE@master, 11.328 B, `9ebd66b7d7dd`)   horarios
+   MobilityData/gtfs-validator  Apache-2.0  (LICENSE@master, 11.327 B, `4ca8bf86d222`)   higiene del feed
+   komoot/photon / valhalla     Apache-2.0 / MIT                                          geocoding + ruteo
+          ↓   ⚖️ el DATO de OpenStreetMap va bajo ODbL: atribuir en el producto
+[Capa de recomendación con CRITERIO PUBLICABLE]
+   el ranking NO es un embedding opaco: es una función con pesos declarados
+   (accesibilidad, distancia al transporte público, capacidad, temporada)
+          ↓
+[Registro de decisión, que es el entregable que distingue al comprador público]
+   por cada recomendación: entradas, pesos, versión del modelo, fecha  -> auditable y publicable
+          ↓
+[Agente conversacional]   OpenHands/OpenHands  MIT  (96.792★, nombre canónico PROBADO esta pasada)
+```
+
+🔴 **Lo que hace que esto sea vendible a un Estado y no a una OTA: el registro de decisión es PÚBLICO.**
+Una OTA no lo quiere —revelaría su monetización—; un ministerio lo necesita, porque **su obligación es
+demostrar que no favoreció a nadie**. **El mismo artefacto es un pasivo para un cliente y el producto para
+el otro.**
+
+⚠️ **Y el límite, dicho delante:** `OpenHands/OpenHands` es **agente de propósito general, no de viaje**.
+Entra aquí como **shell conversacional**, no como lógica de dominio. **Esta KB lleva 6 pasadas sin
+encontrar un agente de viaje nuevo, y rellenar con uno general sigue siendo rellenar.**
+
+## Receta P163-4 — Marcar una fila muerta sin reescribir una historia APPEND-ONLY
+
+**El conflicto, real y recurrente:** «retírense las filas que no resuelven» choca con «este fichero es
+APPEND-ONLY». Una fila muerta dentro de una sección fechada **no se puede marcar sin reescribir la
+historia que la sección existe para conservar.**
+
+**La resolución, en tres pasos:**
+
+1. **Separar los ficheros por convención, no por impulso.** En `travel`: **seis apendizan al final** y se
+   editan en sitio; **dos anteponen** y su historia **no se toca**.
+2. **En los apendizables, marcar EN SITIO con cero líneas netas** — el marcador entra antes del último `|`
+   de la fila:
+
+```python
+j = linea.rstrip().rfind("|")
+linea = linea[:j].rstrip() + MARCA + " " + linea[j:]
+```
+
+   **Control obligatorio:** `git diff --numstat` debe dar `N/N` (**añadidas == borradas**). Medido en la
+   163: `3/3`, `3/3`, `1/1`.
+3. **En los append-only, NOMBRAR la fila con fichero y línea en la sección nueva**, como deuda explícita.
+   Medido: `agents/trending.md:9331`, `repos/trending.md:10080`, `repos/trending.md:5400`.
+
+🔑 **Una deuda declarada con número de línea es accionable por la pasada siguiente. Una edición silenciosa
+en una sección fechada es una pérdida que nadie volverá a detectar.**
