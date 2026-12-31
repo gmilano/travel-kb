@@ -1,0 +1,32 @@
+# poblacion total de ausencia: 262 slugs distintos
+# regla: sorted(slugs_ausencia)[::8][:30]  ->  30 slugs
+1	0chu0/Triply-travel-planner
+2	AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking
+3	CD-debug/aurora-crm
+4	Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025
+5	GZCIM/ibge-mcp-server
+6	JuicyKebab/amiowedcompensation
+7	Lex-van-Os/Beltline
+8	Nicksantos698/api-cadastur-ma
+9	ParameswarKanuparthi/Baggage-Tracking-using-IoT
+10	SebAlbert/osm2railML
+11	UrbanAnalyst/gtfsrouter
+12	aleccaputo/ski-lift
+13	andreshenao14/RNT_Colombia
+14	ashokolarov/GateOptimization
+15	beachlifeindeathwill-byte/ifc-compliance-rag
+16	canicboban-source/Tacho-Command
+17	digomes87/SkyPulse
+18	ernstdevreede/GeoWeb-TacImport
+19	ggearheart/recgov-lottery
+20	iUltimateLP/ArduinoIBIS
+21	jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer
+22	kavgan/OpinRank
+23	locupleto/mcp-youtube-history
+24	megumi-ben/marco-polo.skill
+25	muhammad7hadii/flight-emissions-app
+26	openTdataCH/ojp-nova
+27	polachok/atpco-types
+28	ranieto/archivo-senapred
+29	rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation
+30	shouzhuoshouzhuo/FloatTrip

@@ -1,0 +1,4591 @@
+{
+ "entregables": {
+  "agents/top.md": 10214,
+  "agents/trending.md": 8594,
+  "repos/foundations.md": 10687,
+  "repos/trending.md": 9363,
+  "verticals/solutions.md": 6453,
+  "intel/market.md": 30769,
+  "intel/trends.md": 29585,
+  "compose/patterns.md": 18688
+ },
+ "pares_ausencia": [
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 317,
+   "fila_tabla": true,
+   "slugs": [
+    "Haohao-end/Ctrip-Style-AI-Travel-Assistant"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [Haohao-end/Ctrip-Style-AI-Travel-Assistant](https://github.com/Haohao-end/Ctrip-Style-AI-Travel-Assistant) | Ciclos anteriores de esta KB lo listaron como \"MIT, ~540★\" | **58★ y SIN archivo de licencia.** Sin licencia no hay permiso de uso. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 485,
+   "fila_tabla": true,
+   "slugs": [
+    "SayamAlt/Fake-Reviews-Detection"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Fake-Reviews-Detection | [SayamAlt/Fake-Reviews-Detection](https://github.com/SayamAlt/Fake-Reviews-Detection) | **NINGUNA** — no existe archivo de licencia en la rama default | 109 | 2022-04-14 | El más estrellado de la capa. **Sin licencia = sin derecho de uso.** 4 años sin push. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 623,
+   "fila_tabla": true,
+   "slugs": [
+    "markswendsen-code/mcp-delta"
+   ],
+   "n_slugs": 1,
+   "contenido": "| mcp-delta | [markswendsen-code/mcp-delta](https://github.com/markswendsen-code/mcp-delta) | **NO HAY ARCHIVO** en ninguna ruta estándar | 6 | 2026-03-11 | MCP de Delta Airlines. **Inusable**: sin licencia y automatiza el sitio de una aerolínea nombrada |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 745,
+   "fila_tabla": true,
+   "slugs": [
+    "tule2236/Airbnb-Dynamic-Pricing-Optimization"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [tule2236/Airbnb-Dynamic-Pricing-Optimization](https://github.com/tule2236/Airbnb-Dynamic-Pricing-Optimization) | 243 | **2018-11-14** | **SIN LICENCIA** | Sí es de viajes, y está muerto hace 8 años |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1170,
+   "fila_tabla": true,
+   "slugs": [
+    "CSID-DGU/ASCP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [CSID-DGU/ASCP](https://github.com/CSID-DGU/ASCP) | **NINGUNA** | 5★ | — → 2024-11-11 | Crew pairing académico. Sin licencia |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1321,
+   "fila_tabla": false,
+   "slugs": [
+    "kevle1/smartraveller-api"
+   ],
+   "n_slugs": 1,
+   "contenido": "[`kevle1/smartraveller-api`](https://github.com/kevle1/smartraveller-api) (6★, **sin licencia**,"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1529,
+   "fila_tabla": true,
+   "slugs": [
+    "tg12/phantomtide"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [tg12/phantomtide](https://github.com/tg12/phantomtide) | 130★/18f, se describe como «plataforma global de inteligencia marítima», push 2026-11-22 | **Sin archivo de licencia** en 4 ramas × 7 nombres. Sin concesión, no hay permiso. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1561,
+   "fila_tabla": true,
+   "slugs": [
+    "mikey92/gate-check"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Gate Check | [`mikey92/gate-check`](https://github.com/mikey92/gate-check) | **AUSENTE — probada** (2 ramas × 9 nombres) **y sin concesión en el README** | 0 | 2026-10-23 | **El único que modela exactamente este plano.** 6.260 KB de TypeScript reales: motor de reglas en código (`mAh → Wh`, bandas, conteos, **gana la más estricta**), 30 reglas y 60 páginas capturadas, Cloudflare Worker + MCP. **N"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1566,
+   "fila_tabla": true,
+   "slugs": [
+    "SGO-88/DG-AI-Checker"
+   ],
+   "n_slugs": 1,
+   "contenido": "| DG-AI-Checker | [`SGO-88/DG-AI-Checker`](https://github.com/SGO-88/DG-AI-Checker) | **AUSENTE — probada**, sin concesión en README | 0 | 2025-12-06 | **6 KB en total: es un README, no una implementación.** Describe un flujo de clasificación de litio, aerosoles y corrosivos. Se tabula como *documento*, y decirlo así es el dato. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1705,
+   "fila_tabla": false,
+   "slugs": [
+    "E3V3A/JMRTD"
+   ],
+   "n_slugs": 1,
+   "contenido": "- **[`E3V3A/JMRTD`](https://github.com/E3V3A/JMRTD) (88★, 76 forks): SIN FICHERO DE LICENCIA**,"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1871,
+   "fila_tabla": true,
+   "slugs": [
+    "sLikitha7/airport-slot-allocation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`sLikitha7/airport-slot-allocation`](https://github.com/sLikitha7/airport-slot-allocation) | **sin licencia** | 0★ | 2025-04-18 | Modelado WASG Nivel 3 en diagramas; **sin optimizador** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1872,
+   "fila_tabla": true,
+   "slugs": [
+    "shadowdragon9494/Gates-Optimization"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`shadowdragon9494/Gates-Optimization`](https://github.com/shadowdragon9494/Gates-Optimization) | **sin licencia** | 0★ | 2026-11-03 | Balanceo de puertas con CP-SAT (OR-Tools) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1873,
+   "fila_tabla": true,
+   "slugs": [
+    "baptistemrsl22/airport-ground-operations-optimization"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`baptistemrsl22/airport-ground-operations-optimization`](https://github.com/baptistemrsl22/airport-ground-operations-optimization) | **sin licencia** | 0★ | 2026-10-04 | FCFS / MILP (CBC vía PuLP) / genético; **datos sintéticos** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1874,
+   "fila_tabla": true,
+   "slugs": [
+    "Adrianaalonso/p1_heur-stica"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Adrianaalonso/p1_heur-stica`](https://github.com/Adrianaalonso/p1_heur-stica) | **sin licencia** | 0★ | 2026-12-01 | MILP en AMPL: asignación de franja de aterrizaje y pista |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1875,
+   "fila_tabla": true,
+   "slugs": [
+    "ashokolarov/GateOptimization"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`ashokolarov/GateOptimization`](https://github.com/ashokolarov/GateOptimization) | **sin licencia** | 1★ | 2025-01-09 | MILP de puertas: taxi fuel + distancia de pasajeros |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1876,
+   "fila_tabla": true,
+   "slugs": [
+    "rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation`](https://github.com/rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation) | **sin licencia** | 0★ | 2026-11-22 | Asignación vuelo→puerta con matemática discreta |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 1877,
+   "fila_tabla": true,
+   "slugs": [
+    "Aadya2007/AI-Airport-Gate-Optimization-Simulator"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Aadya2007/AI-Airport-Gate-Optimization-Simulator`](https://github.com/Aadya2007/AI-Airport-Gate-Optimization-Simulator) | **sin licencia visible** | 422 | n/d | Simulador de puertas; **vive** (`ls-remote`), metadatos no |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2023,
+   "fila_tabla": true,
+   "slugs": [
+    "CD-debug/aurora-crm"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [CD-debug/aurora-crm](https://github.com/CD-debug/aurora-crm) | 0 | **NINGUNA** | 2026-11-02 | «Timeshare exit case management», Next.js + Supabase. 138 archivos — **el único del lado salida que es software y no un embudo** | No sin licencia; es la prueba de que el caso de uso existe |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2024,
+   "fila_tabla": true,
+   "slugs": [
+    "ARYA-RAY-0/stayledger"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [ARYA-RAY-0/stayledger](https://github.com/ARYA-RAY-0/stayledger) | 0 | **NINGUNA** | 2026-11-22 | PMS multipropiedad + libro mayor de doble entrada autoconciliable para créditos. 58 archivos | No sin licencia; **es el único intento del lado operador** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2114,
+   "fila_tabla": true,
+   "slugs": [
+    "JuicyKebab/amiowedcompensation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [JuicyKebab/amiowedcompensation](https://github.com/JuicyKebab/amiowedcompensation) | **SIN LICENCIA** (medido: ningún fichero de licencia en raíz) | 0 | 2026-11-30 | UK261/EU261 | `lib/engine.js` determinista + `lib/reasons.js`. El **único** del censo que menciona de verdad los DEG/SDR del Convenio de Montreal |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2115,
+   "fila_tabla": true,
+   "slugs": [
+    "iLanis-agent/delaypay"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [iLanis-agent/delaypay](https://github.com/iLanis-agent/delaypay) | **SIN LICENCIA** | 0 | 2026-09-24 | EU261 | `engine.js`, **105 líneas**, sin dependencias. Taxonomía de 10 causas con bandera `extraordinary` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2117,
+   "fila_tabla": true,
+   "slugs": [
+    "digomes87/SkyPulse"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [digomes87/SkyPulse](https://github.com/digomes87/SkyPulse) | **SIN LICENCIA** | 0 | 2026-10-21 | EU261 | Motor de reglas sin I/O; ingesta posiciones y meteorología y tarifa cada vuelo contra 261/2004 |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2118,
+   "fila_tabla": true,
+   "slugs": [
+    "klaschukk/flightpunctuality.online"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [klaschukk/flightpunctuality.online](https://github.com/klaschukk/flightpunctuality.online) | **SIN LICENCIA** | 0 | 2026-09-21 | EU261 | Estadísticas de puntualidad desde registros públicos + calculadora |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2295,
+   "fila_tabla": true,
+   "slugs": [
+    "shoon94parkk-del/mileway-award-monitor"
+   ],
+   "n_slugs": 1,
+   "contenido": "| mileway-award-monitor | [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | Explorador diario de asientos premio de Korean Air vía GitHub Actions. Pieza clave del plano coreano **y no se puede usar** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2296,
+   "fila_tabla": true,
+   "slugs": [
+    "eduard0vieira/award-tool"
+   ],
+   "n_slugs": 1,
+   "contenido": "| award-tool | [eduard0vieira/award-tool](https://github.com/eduard0vieira/award-tool) | **sin fichero de licencia** | 1★ / 1f | 2026-12-01 | 2026-12-01 | TypeScript + Playwright sobre American, LATAM, Smiles, Iberia. Cobertura LATAM real, licencia ausente |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2297,
+   "fila_tabla": true,
+   "slugs": [
+    "MadeByMars/alaska-awards"
+   ],
+   "n_slugs": 1,
+   "contenido": "| alaska-awards | [MadeByMars/alaska-awards](https://github.com/MadeByMars/alaska-awards) | **sin fichero de licencia** | 1★ / 0f | 2026-09-21 | 2026-09-21 | 7 ficheros; alerta por email bajo umbral de millas |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2298,
+   "fila_tabla": true,
+   "slugs": [
+    "kanderson06/flight-award-tracker"
+   ],
+   "n_slugs": 1,
+   "contenido": "| flight-award-tracker | [kanderson06/flight-award-tracker](https://github.com/kanderson06/flight-award-tracker) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | 8 ficheros sobre la Partner API de seats.aero (requiere clave) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2388,
+   "fila_tabla": true,
+   "slugs": [
+    "auroradsm-dev/mypettravel"
+   ],
+   "n_slugs": 1,
+   "contenido": "| mypettravel | [auroradsm-dev/mypettravel](https://github.com/auroradsm-dev/mypettravel) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | 59 | Motor de reglas Expo/Supabase que convierte requisitos en un cronograma con dependencias. **Sólo 3 rulesets reales**, todos Sudáfrica→UE |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2389,
+   "fila_tabla": true,
+   "slugs": [
+    "andersonor124/AnimalRelocation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| AnimalRelocation (PetPassage) | [andersonor124/AnimalRelocation](https://github.com/andersonor124/AnimalRelocation) | **sin fichero de licencia** | 0★ / 0f | 2026-11-22 | 2026-11-22 | 37 | Checklist fechado + qué aerolíneas aceptan la ruta. **Único que modela embargo por calor y razas braquicéfalas.** 8 países en `data/countries.ts` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2390,
+   "fila_tabla": true,
+   "slugs": [
+    "zxcg770/PetFly"
+   ],
+   "n_slugs": 1,
+   "contenido": "| PetFly | [zxcg770/PetFly](https://github.com/zxcg770/PetFly) | **sin fichero de licencia** | 0★ / 0f | 2026-09-14 | 2026-09-15 | 111 | Mercado donde un viajero acompaña a la mascota de otro. RAG con **índice FAISS binario de 454.701 B commiteado** (ver abajo: ahí está el defecto del plano) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2392,
+   "fila_tabla": true,
+   "slugs": [
+    "ankushsharma838/pawport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| pawport | [ankushsharma838/pawport](https://github.com/ankushsharma838/pawport) | **sin fichero de licencia** | 0★ / 0f | 2026-11-15 | 2026-11-15 | 15 | Plataforma india declarada; 15 ficheros. Menciona `non-commercial movement` y microchip, sin motor |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2393,
+   "fila_tabla": true,
+   "slugs": [
+    "Sangeetha1106/pet-transport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| pet-transport | [Sangeetha1106/pet-transport](https://github.com/Sangeetha1106/pet-transport) | **sin fichero de licencia** | 0★ / 0f | 2026-11-18 | 2026-11-18 | 30 | Sitio de un servicio de traslado. No es software reutilizable |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2394,
+   "fila_tabla": true,
+   "slugs": [
+    "PawsibleTransportation/Furflight-Pet-Transport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Furflight | [PawsibleTransportation/Furflight-Pet-Transport](https://github.com/PawsibleTransportation/Furflight-Pet-Transport) | **sin fichero de licencia** | 0★ / 0f | 2026-10-28 | 2026-10-28 | 3 | **Tres ficheros.** Sitio comercial. Se publica para que nadie lo vuelva a evaluar |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2517,
+   "fila_tabla": true,
+   "slugs": [
+    "AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Machine-Learning-for-Global-Wildlife-Trafficking | https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking | **Sin licencia** (verificado: NO existe fichero de licencia en la raíz; GitHub coincide) | 1 | 2021-12-24 | Modela importaciones de fauna y productos derivados a EE. UU. con datos LEMIS + Panjiva. 9 ficheros. **No reutilizable sin permiso del autor** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2750,
+   "fila_tabla": true,
+   "slugs": [
+    "minutenotary/travel-consent-letter"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`minutenotary/travel-consent-letter`](https://github.com/minutenotary/travel-consent-letter) | **Sin licencia** (8 nombres probados) | 0 | 2026-11-18 | Sitio estático de una notaría de Ottawa con un `llms.txt` dirigido a los modelos. Embudo de leads. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2753,
+   "fila_tabla": true,
+   "slugs": [
+    "sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program`](https://github.com/sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program) | **Sin licencia** | 3 | 2026-05-27 | **El más estrellado de todo el plano, con 3 estrellas**, y es análisis del programa UAC de HHS. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2755,
+   "fila_tabla": true,
+   "slugs": [
+    "MariachiMES/UACTracker3000"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`MariachiMES/UACTracker3000`](https://github.com/MariachiMES/UACTracker3000) | **Sin licencia** | 1 | 2023-11-12 | Gestión de datos de menores no acompañados (migratorio). |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2757,
+   "fila_tabla": true,
+   "slugs": [
+    "rszarf-1/eurostat-asylum-minors-dashboard"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`rszarf-1/eurostat-asylum-minors-dashboard`](https://github.com/rszarf-1/eurostat-asylum-minors-dashboard) | **Sin licencia** | 0 | 2026-02-17 | Tablero Eurostat de solicitantes de asilo menores no acompañados. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2758,
+   "fila_tabla": true,
+   "slugs": [
+    "devsharmacodes/UAC-Care-System"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`devsharmacodes/UAC-Care-System`](https://github.com/devsharmacodes/UAC-Care-System) | **Sin licencia** | 0 | 2026-09-23 | Marco cuantitativo de utilización de capacidad de acogida. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2759,
+   "fila_tabla": true,
+   "slugs": [
+    "iremotenotary1/family-travel-consent-resources"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`iremotenotary1/family-travel-consent-resources`](https://github.com/iremotenotary1/family-travel-consent-resources) | **Sin licencia** | 0 | 2026-09-03 | Recursos «educativos» de una notaría remota. Segundo embudo. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2760,
+   "fila_tabla": true,
+   "slugs": [
+    "Junior2099/Travel-authorization"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Junior2099/Travel-authorization`](https://github.com/Junior2099/Travel-authorization) | **Sin licencia** | 0 | 2025-11-29 | «travel authorization for minors». Sin licencia y sin tracción. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2761,
+   "fila_tabla": true,
+   "slugs": [
+    "ali384744/unaccompanied_minors_backend"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`ali384744/unaccompanied_minors_backend`](https://github.com/ali384744/unaccompanied_minors_backend) | **Sin licencia** | 0 | 2025-07-18 | Backend del anterior, del mismo autor. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2856,
+   "fila_tabla": true,
+   "slugs": [
+    "pefp96-web/fire-safety-tools"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`pefp96-web/fire-safety-tools`](https://github.com/pefp96-web/fire-safety-tools) | **Sin licencia** (11 nombres probados, 0 en todo el árbol) | 0 | 2026-12-03 | **El mejor artefacto abierto del plano en cualquier región.** 73 ficheros. Autor: 김재환, **소방안전관리자 1급** (gestor de seguridad contra incendios grado 1) y **소방설비기사 전기**: un profesional habilitado, no un aficionado. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2858,
+   "fila_tabla": true,
+   "slugs": [
+    "kpaeye/Firesafetrack"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`kpaeye/Firesafetrack`](https://github.com/kpaeye/Firesafetrack) | **Sin licencia** | 0 | 2026-11-24 | PWA en-GB + **Supabase** (143 referencias), 19 ficheros HTML. Equipos, inspecciones, **desviaciones** y acciones correctivas. **Cero referencias normativas**: registra hallazgos y no puede juzgarlos. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2859,
+   "fila_tabla": true,
+   "slugs": [
+    "audreeedale/Fire-Equipment-Inspection"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`audreeedale/Fire-Equipment-Inspection`](https://github.com/audreeedale/Fire-Equipment-Inspection) | **Sin licencia** (silencio: ni archivo, ni badge, ni sección) | 0 | 2026-10-06 | Rails 8.1.3 / Ruby 3.4.10, 199 ficheros. Agenda recurrente **anual / semestral / mensual** por domicilio, hoja digital de equipos (extintores, hidrantes, mangueras, luces de emergencia, puertas cortafuego, detectore"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2860,
+   "fila_tabla": true,
+   "slugs": [
+    "Shravannaik285/SafeguradPro"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Shravannaik285/SafeguradPro`](https://github.com/Shravannaik285/SafeguradPro) | **Sin licencia** | 0 | 2026-10-27 | MERN + Firebase Auth + Cloudinary + **NVIDIA AI API** + **WhatsApp Cloud API**. El propio README lo declara **proyecto académico de fin de carrera**. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2907,
+   "fila_tabla": true,
+   "slugs": [
+    "maicen/bim-guard"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | **Sin licencia** | 2 | 2026-11-09 | FastAPI + Vite/Svelte 5, ISO 19650, IFC/BCF/IDS + LLM, nomenclatura de contenedores (anexo nacional UK). |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2909,
+   "fila_tabla": true,
+   "slugs": [
+    "beachlifeindeathwill-byte/ifc-compliance-rag"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`beachlifeindeathwill-byte/ifc-compliance-rag`](https://github.com/beachlifeindeathwill-byte/ifc-compliance-rag) | **Sin licencia, y el README lo dice:** «Add a license file before publishing if you want others to reuse or modify the project under explicit terms.» | 1 | 2026-09-15 | RAG sobre código de incendios + parseo IFC/IFCXML. Devuelve **id de norma, nº de artículo, página del PDF, extrac"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2915,
+   "fila_tabla": true,
+   "slugs": [
+    "Jayashini/FiremeX"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Jayashini/FiremeX`](https://github.com/Jayashini/FiremeX) | **Sin licencia** | 2 | 2026-11-19 | Detección de incendio sobre plataformas CCTV. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2916,
+   "fila_tabla": true,
+   "slugs": [
+    "EawagPHH/QMRA_Legionella"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`EawagPHH/QMRA_Legionella`](https://github.com/EawagPHH/QMRA_Legionella) | **Sin licencia** | 0 | 2025-11-19 | Código **R** de un paper del Eawag: QMRA de *Legionella pneumophila* en duchas públicas suizas. Genera mapas de riesgo frío/caliente. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2917,
+   "fila_tabla": true,
+   "slugs": [
+    "awilson12/legionella_models"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`awilson12/legionella_models`](https://github.com/awilson12/legionella_models) | **Sin licencia** | 0 | **2022-07-05** | Código R que compara dos modelos de exposición en ducha (Schoen & Ashbolt 2011 y otro) y relaciona monitoreo con riesgo de infección. **4 años y 5 meses sin push.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2954,
+   "fila_tabla": true,
+   "slugs": [
+    "Crunchospitality/tip-out-truth"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [Crunchospitality/tip-out-truth](https://github.com/Crunchospitality/tip-out-truth) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** — GitHub devuelve `spdx = null` | 2026-04-27 (36 archivos) | **El mejor modelo de datos del plano, y es inutilizable.** 51 jurisdicciones tipadas + aritmética con tests + PDF. Ver tabla siguiente |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2957,
+   "fila_tabla": true,
+   "slugs": [
+    "ameetra/tip_pooling"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [ameetra/tip_pooling](https://github.com/ameetra/tip_pooling) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-11-21 (207 archivos) | SaaS multi-tenant de pooling y prorrateo por horas con % configurable de personal de apoyo |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2958,
+   "fila_tabla": true,
+   "slugs": [
+    "LemanSachs29/FAIRTIP-API"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [LemanSachs29/FAIRTIP-API](https://github.com/LemanSachs29/FAIRTIP-API) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-05-25 (73 archivos) | API REST de gestión de reparto |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2959,
+   "fila_tabla": true,
+   "slugs": [
+    "paolaphuerta/Tip-Management-System-"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [paolaphuerta/Tip-Management-System-](https://github.com/paolaphuerta/Tip-Management-System-) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-11-24 (7 archivos) | Reparto colaborativo en tiempo real con ponderación |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2960,
+   "fila_tabla": true,
+   "slugs": [
+    "Isaacsan02/tip-pool-calculator"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [Isaacsan02/tip-pool-calculator](https://github.com/Isaacsan02/tip-pool-calculator) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-09-03 (7 archivos) | Calculadora cliente-side con reglas personalizadas |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2961,
+   "fila_tabla": true,
+   "slugs": [
+    "ivanaguirre171017-prog/tippool"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [ivanaguirre171017-prog/tippool](https://github.com/ivanaguirre171017-prog/tippool) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | 2026-01-30 (1350 archivos) | Sistema completo de automatización del reparto, en castellano |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 2962,
+   "fila_tabla": true,
+   "slugs": [
+    "juanjoseaguilarte/propinas"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [juanjoseaguilarte/propinas](https://github.com/juanjoseaguilarte/propinas) | 0 / 0 | **SIN LICENCIA EN LA RAÍZ** (`spdx = null`) | **2020-08-03** (97 archivos) | Reparto para empleados, en castellano. `pushed_at` dice 2023-02-01: **2 años 6 meses de divergencia** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3092,
+   "fila_tabla": true,
+   "slugs": [
+    "magnusdv/dvir"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/magnusdv/dvir | `spdx = null` → *parece sin licencia* | `DESCRIPTION` → **`License: GPL-3`** | **copyleft viral escondido en el manifiesto R.** Parece libre de licencia y es lo más restrictivo del plano |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3097,
+   "fila_tabla": true,
+   "slugs": [
+    "ICD-API/electronic-death-certificate-format"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/ICD-API/electronic-death-certificate-format | `spdx = null` | **nada** en `LICENSE*`, `COPYING*`, `NOTICE*` ni README | **sin licencia de verdad** = todos los derechos reservados. **No usar** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3098,
+   "fila_tabla": true,
+   "slugs": [
+    "gt-health/SmartHubVRDRExport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/gt-health/SmartHubVRDRExport | `spdx = null` | `pom.xml` sin bloque `<licenses>` | sin licencia. No usar |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3262,
+   "fila_tabla": true,
+   "slugs": [
+    "OpenSnowMap-org/mapnik-opensnowmap.org"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | 10★ / 4f | **sin fichero de licencia** (`spdx = null`) | estilo Mapnik y scripts de opensnowmap.org |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3264,
+   "fila_tabla": true,
+   "slugs": [
+    "blip456/openskimap-planner"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/blip456/openskimap-planner | 0★ | sin licencia | planificador sobre datos OpenSkiMap |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3265,
+   "fila_tabla": true,
+   "slugs": [
+    "AntonyM71/ski-altitude-explorer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/AntonyM71/ski-altitude-explorer | 0★ | sin licencia | dominios ordenados por km de pista sobre la cota de nieve |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3266,
+   "fila_tabla": true,
+   "slugs": [
+    "Baptiste-Sys32/Lift-Co"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/Baptiste-Sys32/Lift-Co | 0★ | sin licencia | simulador 3D (Three.js) de góndolas, telesillas, funitels y teleféricos |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3269,
+   "fila_tabla": true,
+   "slugs": [
+    "aleccaputo/ski-lift"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/aleccaputo/ski-lift | 0★ | sin licencia | ⚠️ **sólo colisión de nombre**: app de *ride-sharing* de 2018, no es un remonte |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3397,
+   "fila_tabla": true,
+   "slugs": [
+    "reachosen/No_Surprises_Act_idr"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`reachosen/No_Surprises_Act_idr`](https://github.com/reachosen/No_Surprises_Act_idr) | **SIN FICHERO DE LICENCIA** (matcher `^(licen[cs]e\\|copying\\|unlicense\\|notice)[^/]*$`, ramas `main` y `master`) | 0 | 2025-03-04 | Soporte al **IDR** (resolución de disputas) de la No Surprises Act. Jupyter, 27 KB. **El único repo del plano que se pone del lado del PROCEDIMIENTO, y es el único sin licencia y"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3575,
+   "fila_tabla": true,
+   "slugs": [
+    "ggearheart/recgov-lottery"
+   ],
+   "n_slugs": 1,
+   "contenido": "| recgov-lottery | [ggearheart/recgov-lottery](https://github.com/ggearheart/recgov-lottery) | ⛔ **SIN FICHERO** | 50 ficheros; **explorador de probabilidades de los SORTEOS de permisos**, derivado de RIDB. Conceptualmente lo más cercano al lado del asignador que existe — y sin licencia | 0 |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3617,
+   "fila_tabla": true,
+   "slugs": [
+    "satou-aaaaa/otoshimono-kimari"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **otoshimono-kimari** | [satou-aaaaa/otoshimono-kimari](https://github.com/satou-aaaaa/otoshimono-kimari) | ⛔ **SIN LICENCIA** (0 de 15 variantes en `main`) | ★★★ **El modelo más completo y correcto del estatuto que existe en open source — y es un juego infantil.** Plazos 24 h / 1 semana; premio 5–20 % **a mitades**; caducidad 1 mes; 3 meses / 6 meses / 2 meses; **excepción documental**; **Códig"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3618,
+   "fila_tabla": true,
+   "slugs": [
+    "Gaku1205/hakata-lost-found-auction"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **hakata-lost-found-auction** | [Gaku1205/hakata-lost-found-auction](https://github.com/Gaku1205/hakata-lost-found-auction) | ⛔ **SIN LICENCIA** (0 de 15 en **`master`**, no existe `main`) | **El lado de la DISPOSICIÓN**, que es el que nadie modela: subasta del objeto no reclamado. React + AWS CDK + Lambda + Cognito + **Bedrock** | 0 | **2026-12-05** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3922,
+   "fila_tabla": true,
+   "slugs": [
+    "Kinglong84/TachoVision-Pro"
+   ],
+   "n_slugs": 1,
+   "contenido": "| ⛔ [`Kinglong84/TachoVision-Pro`](https://github.com/Kinglong84/TachoVision-Pro) | **sin fichero de licencia** | 4 | 2026-10-20 | IT; Python; analizador de tarjeta. Sin concesión ⇒ **no usable** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3939,
+   "fila_tabla": true,
+   "slugs": [
+    "skanderk/driver-breaks"
+   ],
+   "n_slugs": 1,
+   "contenido": "| ⛔ [`skanderk/driver-breaks`](https://github.com/skanderk/driver-breaks) | **sin fichero de licencia** | 2026-02-05 | TS; **sólo el Art. 7** (pausas) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3940,
+   "fila_tabla": true,
+   "slugs": [
+    "Vols40/561_2006_expert"
+   ],
+   "n_slugs": 1,
+   "contenido": "| ⛔ [`Vols40/561_2006_expert`](https://github.com/Vols40/561_2006_expert) | **sin fichero de licencia** | 2026-09-09 | JS; **sin descripción**. Se lista por honestidad del censo, no como hallazgo |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3956,
+   "fila_tabla": false,
+   "slugs": [
+    "hmatthias25/TruckSimDispatcher"
+   ],
+   "n_slugs": 1,
+   "contenido": "[`hmatthias25/TruckSimDispatcher`](https://github.com/hmatthias25/TruckSimDispatcher) (**sin licencia**,"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 3965,
+   "fila_tabla": false,
+   "slugs": [
+    "canicboban-source/Tacho-Command"
+   ],
+   "n_slugs": 1,
+   "contenido": "[`canicboban-source/Tacho-Command`](https://github.com/canicboban-source/Tacho-Command) (**sin licencia**,"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4051,
+   "fila_tabla": true,
+   "slugs": [
+    "ritikarawlani/smart-icvp-tests"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Conformidad | 🟡 **declarada y SIN EMPEZAR** | [`ritikarawlani/smart-icvp-tests`](https://github.com/ritikarawlani/smart-icvp-tests) — «Status: not started», sin licencia |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4121,
+   "fila_tabla": true,
+   "slugs": [
+    "remidb1910-max/aviation-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Calculadoras de reglas de aviación para agentes (MCP) | https://github.com/remidb1910-max/aviation-mcp | **SIN LICENCIA** (globeé 5 nombres) | 0 | EASA FTL, FAA Part 117, EU261/UK261 vía MCP, escrito por un piloto. ⚠️ **Sin licencia no es utilizable ni internamente como base de producto**; además su herramienta EU261 se sirve alojada, no como código. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4208,
+   "fila_tabla": true,
+   "slugs": [
+    "kylechoidev/truestars-vn"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`kylechoidev/truestars-vn`](https://github.com/kylechoidev/truestars-vn) | APAC (VN) | 0 | `master` | 🔴 **SIN LICENCIA** | *Watchdog* y motor de auditoría para **detectar estrellas falsas** en Agoda y Booking.com |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4209,
+   "fila_tabla": true,
+   "slugs": [
+    "NguyenNhat4/Travel-Recommend-System"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`NguyenNhat4/Travel-Recommend-System`](https://github.com/NguyenNhat4/Travel-Recommend-System) | APAC (VN) | 0 | `main` | 🔴 **SIN LICENCIA** | Único con `starRatingSource` en un **contrato OpenAPI** (`src/shared/contracts/schemas/search.yaml`) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4210,
+   "fila_tabla": true,
+   "slugs": [
+    "Experience-Team/dnsw"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Experience-Team/dnsw`](https://github.com/Experience-Team/dnsw) | APAC (AU) | 0 | `main` | 🔴 **SIN LICENCIA EN RAÍZ** | `starRatingSource` en `contract/types/product.ts` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4211,
+   "fila_tabla": true,
+   "slugs": [
+    "anhthuanhp/huyens-hotels-stays"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`anhthuanhp/huyens-hotels-stays`](https://github.com/anhthuanhp/huyens-hotels-stays) | APAC (VN) | 0 | `master` | 🔴 **SIN LICENCIA** | Campo `officialStarRating` instalado por `install-hotel-fields.cjs` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4212,
+   "fila_tabla": true,
+   "slugs": [
+    "skanditravels/SKANDI-TRAVELS"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`skanditravels/SKANDI-TRAVELS`](https://github.com/skanditravels/SKANDI-TRAVELS) | EMEA (nórdico) | 1 | `main` | 🔴 **SIN LICENCIA** | `officialStarRating` + `inventoryFieldVerification.js` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4213,
+   "fila_tabla": true,
+   "slugs": [
+    "GHBhaumika/tourism-accommodation-grading-ml"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`GHBhaumika/tourism-accommodation-grading-ml`](https://github.com/GHBhaumika/tourism-accommodation-grading-ml) | APAC (IN) | 0 | `main` | 🔴 **SIN LICENCIA** | **Predice** la categoría con Extra Trees + SHAP |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4480,
+   "fila_tabla": true,
+   "slugs": [
+    "gs-ysingh/travel-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`gs-ysingh/travel-mcp-server`](https://github.com/gs-ysingh/travel-mcp-server) | ⚠️ **ISC**, declarada en `package.json` (711 B); **sin fichero de licencia** | 16 | 2026-02-20 | Vuelos, alojamiento, divisa, clima, presupuesto. Requiere claves Amadeus/Booking |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4481,
+   "fila_tabla": true,
+   "slugs": [
+    "prakashsanker/flights-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prakashsanker/flights-mcp-server`](https://github.com/prakashsanker/flights-mcp-server) | ⚠️ **MIT**, declarada en `package.json` (1.133 B); **sin fichero de licencia** | 9 | 2025-03-17 | Planificación de viaje; reseñas de hotel aún como plan |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4487,
+   "fila_tabla": true,
+   "slugs": [
+    "alibaba-flyai/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | 🔴 **SIN LICENCIA** — 14 nombres probados; `package.json` 699 B **sin campo `license`** | 16 | 2026-04-01 | Skill de viaje de la familia Fliggy/Alibaba. **Renombrado**: ver `T50-1` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4586,
+   "fila_tabla": true,
+   "slugs": [
+    "Jens-Horstmann/Buhlmann-ZHL-16"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Jens-Horstmann/Buhlmann-ZHL-16`](https://github.com/Jens-Horstmann/Buhlmann-ZHL-16) | 🔴 **SIN LICENCIA** (4 ramas × 13 nombres de fichero, nada) | 19 | 2016-11-13 | Implementación citada a menudo. **Sin concesión: no se puede usar.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 4587,
+   "fila_tabla": true,
+   "slugs": [
+    "oliverjohnstone/npm-buhlmann-ZH-L16"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`oliverjohnstone/npm-buhlmann-ZH-L16`](https://github.com/oliverjohnstone/npm-buhlmann-ZH-L16) | 🔴 **SIN LICENCIA** (4 × 13) | 5 | 2015-03-15 | Módulo node de 2015. Mismo problema, y además abandonado. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5008,
+   "fila_tabla": true,
+   "slugs": [
+    "wiseman/osm-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| osm-mcp (wiseman) | [wiseman/osm-mcp](https://github.com/wiseman/osm-mcp) | **sin fichero de licencia** | 91 | V/S límite | 🔴 **No** — y **sin licencia no se importa** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5111,
+   "fila_tabla": true,
+   "slugs": [
+    "gestion-alojamiento/hospederias"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [gestion-alojamiento/hospederias](https://github.com/gestion-alojamiento/hospederias) | **SIN FICHERO DE LICENCIA** | Gestión del registro de huéspedes de un establecimiento | **nivel 2** — tabla + `letraDNI` | nivel 1 |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5112,
+   "fila_tabla": true,
+   "slugs": [
+    "MarioRubioDev/partesviajeros"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [MarioRubioDev/partesviajeros](https://github.com/MarioRubioDev/partesviajeros) | **SIN FICHERO DE LICENCIA** | Genera partes exportables en XML; **vendoriza dos XSD propios** | nivel 1 | **nivel 2** — `z.string().email()` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5113,
+   "fila_tabla": true,
+   "slugs": [
+    "XPablo-97/ses-hospedajes"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [XPablo-97/ses-hospedajes](https://github.com/XPablo-97/ses-hospedajes) | **SIN FICHERO DE LICENCIA** | API en Go + Postgres: **traducción 1:1 de `personaHospedajeType`** | nivel 1 | nivel 1 |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5340,
+   "fila_tabla": true,
+   "slugs": [
+    "prakashsanker/flights-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prakashsanker/flights-mcp-server`](https://github.com/prakashsanker/flights-mcp-server) | 9 | `NONE` | 🔴 sin fichero de licencia | Servidor MCP de búsqueda de vuelos | 🔴 no, sin permiso expreso |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5341,
+   "fila_tabla": true,
+   "slugs": [
+    "tanayshah11/travel-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`tanayshah11/travel-mcp-server`](https://github.com/tanayshah11/travel-mcp-server) | 5 | `NONE` | 🔴 sin fichero de licencia | Vuelos, hoteles y clima como herramientas MCP, con caché TTL por herramienta sobre MongoDB | 🔴 no (además raspa hoteles con Playwright) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5343,
+   "fila_tabla": true,
+   "slugs": [
+    "ppiova/TravelMCP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`ppiova/TravelMCP`](https://github.com/ppiova/TravelMCP) | 3 | `NONE` | 🔴 sin fichero de licencia | Proyecto .NET de vuelos y hoteles **con datos de muestra y reserva simulada** | 🔴 no — referencia didáctica |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5383,
+   "fila_tabla": true,
+   "slugs": [
+    "datasets/airport-codes"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | 385 | `NONE` | 🔴 **sin fichero de licencia**; el dato se declara `ODC-PDDL-1.0` en `datapackage.json` | Sustituye el fichero entero cada noche; conserva copia cruda en `archive/data.csv` | ⚠️ **dato sí; el repo (103 forks) no tiene licencia de código** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5386,
+   "fila_tabla": true,
+   "slugs": [
+    "wiedehopf/tar1090-db"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`wiedehopf/tar1090-db`](https://github.com/wiedehopf/tar1090-db) | 82 | `NONE` | 🔴 **sin fichero de licencia** | `wget` del fichero entero + `ap.py` | 🔴 no, sin permiso expreso |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5469,
+   "fila_tabla": true,
+   "slugs": [
+    "urbanis/gbfs-paris-scooters-analysis"
+   ],
+   "n_slugs": 1,
+   "contenido": "| scooters-paris ETL | [`urbanis/gbfs-paris-scooters-analysis`](https://github.com/urbanis/gbfs-paris-scooters-analysis) | **2** | 🔴 **ninguna** | vehículos, no estaciones | 🔴 **SIN LICENCIA ⇒ NO IMPORTAR** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5527,
+   "fila_tabla": true,
+   "slugs": [
+    "mariow/aviation-weather-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `aviation-weather-mcp` (briefings para Claude) | [mariow/aviation-weather-mcp](https://github.com/mariow/aviation-weather-mcp) | 🔴 **SIN FICHERO DE LICENCIA** (verificado con `git ls-tree`, no inferido) | 4 | — | ✅ (ausencia verificada) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5528,
+   "fila_tabla": true,
+   "slugs": [
+    "mangobanaani/metarmcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `metarmcp` — METAR desde el AWC de la NOAA | [mangobanaani/metarmcp](https://github.com/mangobanaani/metarmcp) | ⚠️ sin licencia según la API | 2 | — | ❌ (insignia) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5529,
+   "fila_tabla": true,
+   "slugs": [
+    "browoz/weatherradar-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `weatherradar-mcp` — radar y METAR/TAF de Canadá | [browoz/weatherradar-mcp](https://github.com/browoz/weatherradar-mcp) | ⚠️ sin licencia según la API | 1 | — | ❌ (insignia) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5704,
+   "fila_tabla": true,
+   "slugs": [
+    "shuji-bonji/s1000d-stack"
+   ],
+   "n_slugs": 1,
+   "contenido": "| s1000d-stack | [shuji-bonji/s1000d-stack](https://github.com/shuji-bonji/s1000d-stack) | 🔴 **SIN FICHERO DE LICENCIA** (5 nombres, rama `main`) | 2 | **2026-12-14** | Pila MCP + S1000D, empujada hace **3 días**; lo más fresco del plano y legalmente inservible hoy |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5755,
+   "fila_tabla": true,
+   "slugs": [
+    "aisstream/aisstream"
+   ],
+   "n_slugs": 1,
+   "contenido": "| aisstream | [aisstream/aisstream](https://github.com/aisstream/aisstream) | ⛔ **SIN CONCESIÓN EN LOS CUATRO LOCUS** | Cliente del websocket de aisstream.io | 238 | **C2** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5757,
+   "fila_tabla": true,
+   "slugs": [
+    "aisstream/example"
+   ],
+   "n_slugs": 1,
+   "contenido": "| aisstream/example | [aisstream/example](https://github.com/aisstream/example) | ⛔ **SIN CONCESIÓN** | Ejemplos del API en varios lenguajes | 137 | C2 |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5873,
+   "fila_tabla": true,
+   "slugs": [
+    "locupleto/mcp-youtube-history"
+   ],
+   "n_slugs": 1,
+   "contenido": "| MCP de historial de YouTube | [`locupleto/mcp-youtube-history`](https://github.com/locupleto/mcp-youtube-history) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, probada por `README.md`) | 1★ | C3 persona | Google | Servidor MCP sobre la Google Data Portability API. **Agentic y NO adoptable: sin licencia no hay concesión** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5875,
+   "fila_tabla": true,
+   "slugs": [
+    "riolaf05/google-data-portability-api-wrapper"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Envoltorio de Google | [`riolaf05/google-data-portability-api-wrapper`](https://github.com/riolaf05/google-data-portability-api-wrapper) | 🔴 **SIN FICHERO DE LICENCIA** (rama `master` VIVA) | 0★ | C3 persona | Google | — |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5876,
+   "fila_tabla": true,
+   "slugs": [
+    "rbmr/linkedin-tools"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Herramientas de LinkedIn | [`rbmr/linkedin-tools`](https://github.com/rbmr/linkedin-tools) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, probada por `pyproject.toml`) | 0★ | C3 persona | LinkedIn | — |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5879,
+   "fila_tabla": true,
+   "slugs": [
+    "buynov/member-data-portability-api-macos"
+   ],
+   "n_slugs": 1,
+   "contenido": "| macOS, portabilidad de miembro | [`buynov/member-data-portability-api-macos`](https://github.com/buynov/member-data-portability-api-macos) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA) | 0★ | C3 persona | LinkedIn | Creado 2026-11-30, empujado 2026-12-09 |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5939,
+   "fila_tabla": true,
+   "slugs": [
+    "megumi-ben/marco-polo.skill"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Marco Polo Skill | [`megumi-ben/marco-polo.skill`](https://github.com/megumi-ben/marco-polo.skill) | 🔴 **SIN LICENCIA** (insignia `NOASSERTION`) | **147★** | 2026-10-09 | Planificación de viaje con rutas reales y listas de reserva. 🔴 **147★ y no concede nada** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5944,
+   "fila_tabla": true,
+   "slugs": [
+    "mr-cn/fliggy-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Pasarela de Fliggy | [`mr-cn/fliggy-mcp`](https://github.com/mr-cn/fliggy-mcp) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | 0★ | 2026-09-12 | Pasarela para `flyai.open.fliggy.com` |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 5945,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Asistente FlyAI | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | — | — | **`G77-3` RESUELTO AQUÍ** (ver abajo) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6069,
+   "fila_tabla": true,
+   "slugs": [
+    "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer](https://github.com/jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer) | 🔴 **SIN CONCESIÓN** (7 nombres de fichero probados + README: nada) | 0 | 2026-12-17 | Visor y export CSV del registro **alemán**, actualizado a diario | ⚠️ Útil como FUENTE, **no incorporable** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6367,
+   "fila_tabla": true,
+   "slugs": [
+    "eduardowanderleyde/turismo-brasil-lakehouse"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **turismo-brasil-lakehouse** | [`eduardowanderleyde/turismo-brasil-lakehouse`](https://github.com/eduardowanderleyde/turismo-brasil-lakehouse) | 🔴 **SIN CONCESIÓN** (34×404 en 17 grafías × 2 ramas — **ausencia afirmable**) | 0 | 2026-12-11 | Lakehouse medallion que cruza **ANAC + Cadastur + IBGE**. **Técnicamente el más ambicioso del censo y el estudio no puede tocarlo.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6368,
+   "fila_tabla": true,
+   "slugs": [
+    "Nicksantos698/api-cadastur-ma"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **api-cadastur-ma** | [`Nicksantos698/api-cadastur-ma`](https://github.com/Nicksantos698/api-cadastur-ma) | 🔴 **SIN CONCESIÓN** (ídem) | 0 | 2026-03-19 | API en Python del padrón recortada a **Maranhão**. La capa estatal del registro federal. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6369,
+   "fila_tabla": true,
+   "slugs": [
+    "dsantana77/Master_Cadastur-vs-CNPJ"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Master_Cadastur-vs-CNPJ** | [`dsantana77/Master_Cadastur-vs-CNPJ`](https://github.com/dsantana77/Master_Cadastur-vs-CNPJ) | 🔴 **SIN CONCESIÓN** (ídem) | 2 | 2024-02-08 | **Cruza el padrón turístico contra el registro fiscal (CNPJ) por municipio.** Es la pregunta de cumplimiento que un estudio haría primero: *¿quién opera sin estar inscrito?* |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6413,
+   "fila_tabla": true,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **ETL + almacén en estrella del RNT** | [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (34×404 en 17 grafías × 2 ramas — **ausencia AFIRMABLE**, y el repo está **VIVO** por `ls-remote`) | 0 | 2026-10-31 | **Lo más parecido a una arquitectura de datos del padrón: T-SQL + modelo en estrella + Power BI + predictivo.** 🔴 **No tocable.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6414,
+   "fila_tabla": true,
+   "slugs": [
+    "LAX0509/prospeccion-datos-abiertos"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Prospección comercial sobre el padrón** | [`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) | 🔴 **SIN CONCESIÓN** (ídem, **vivo**) | 0 | 2026-11-19 | Cruza RNT × registro mercantil para base de clientes. **El gemelo colombiano de `Master_Cadastur-vs-CNPJ`: el MISMO producto aparece en los DOS padrones con API, y ninguno concede nada.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6415,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **SDK de una API oficial de padrón** | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (ídem, **vivo**) | 0 | 2026-02-04 | **SDK PHP de la API FNRH del Ministério do Turismo de Brasil** (Ficha Nacional de Registro de Hóspedes). **El único CONSUMIDOR TIPADO de una API oficial de padrón obligado de todo el censo.** 🔴 **Y no se puede ceder.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6488,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Trip Optimizer** | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (33×404 en 17 grafías × 2 ramas; **repo VIVO**) | 36 | 2026-04-02 | Optimiza planes de viaje con el patrón *autoresearch*. **No tocable pese a ser de viaje puro.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6489,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **FlyAI** (personal) | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (34×404 en 17×2; **repo VIVO por `git ls-remote` y `raw` 200**) | *(no legible)* | *(no legible)* | Asistente personal de viaje que orquesta agentes de vuelos, hoteles y atracciones. 🔴 **El índice de búsqueda le devuelve un 422 IDÉNTICO al de un repo inventado** — ver §665. **La fuente que lo a"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6586,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (40 sondas) | — | VIVO | 🔴 **un agregador lo publica como «fully open source under the MIT license»; el cuerpo no dice nada** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6632,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **trip-optimizer** | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (24 sondas: 12 grafías × 2 ramas, 404 en las 24) | 36 | 2026-04-02 | optimiza planes de viaje de forma autónoma — **inservible para un encargo** | — |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6679,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [yealexchen/flyai](https://github.com/yealexchen/flyai) | no indexado (**`search` 422, `raw` 200**) | **SIN CONCESIÓN — o es privada** (**40 sondas: 20 grafías × 2 ramas, 404 en las 40**) | n/d | 🔴 Su README se presenta como *«open-source»* y un directorio de terceros lo publica **como MIT**. **El repositorio no concede nada.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6680,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | `null` | **SIN CONCESIÓN — o es privada** (**40 sondas**, 404 en las 40) | 36 | 🔴 36★ y ni un byte de permiso. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6740,
+   "fila_tabla": true,
+   "slugs": [
+    "contextsprite/plugin-transitous"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **plugin-transitous** | [contextsprite/plugin-transitous](https://github.com/contextsprite/plugin-transitous) | 🔴 **SIN CONCESIÓN en 24 sondas** (los 5 canales de la obligación 101) — **clase NINGUNA** | 0 | 2026-12-07 | ⚠️ **No componible.** Un plugin de rutas de 1 commit sin concesión no se envía a un cliente |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 6741,
+   "fila_tabla": true,
+   "slugs": [
+    "dinesh2432/AI_Powered_Tourism_Website"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **AI_Powered_Tourism_Website** | [dinesh2432/AI_Powered_Tourism_Website](https://github.com/dinesh2432/AI_Powered_Tourism_Website) | 🔴 **SIN CONCESIÓN en 17 sondas** (13 grafías + 4 canales) — **clase NINGUNA** | 54 | 2026-09-14 | 🔴 **El único que devolvieron las OCHO consultas obligadas, y es inutilizable.** Se publica para que `93-P8` se pueda puntuar |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7062,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **933** | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **CC-BY-3.0** | **el legalcode de Creative Commons NO contiene la cadena contigua `Creative Commons Attribution 3.0`**: su título son DOS líneas (`Creative Commons Legal Code` + `Attribution 3.0 Unported`). La API dice `NOASSERTION` sobre el mismo fichero ⇒ **los dos canales ciegos a la vez*"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7063,
+   "fila_tabla": true,
+   "slugs": [
+    "mgoberfield/GIFTs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | 17 | `FICHERO SIN CONCESIÓN LEGIBLE` | 🥇 **GPL-3.0-or-later** | `LICENSE.md` (711 B) es el **AVISO** GPL, que **no lleva título** con `Version N` pegado; y el lector **paraba en la primera grafía que respondía**, sin llegar a `COPYING` —**dos posiciones más abajo en la misma lista**— que trae la GPL-3.0 íntegra (`97-D6`) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7336,
+   "fila_tabla": true,
+   "slugs": [
+    "yichunfu5-prog/travel-agent"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`yichunfu5-prog/travel-agent`](https://github.com/yichunfu5-prog/travel-agent) | **113★** | Planificador multi-agente con **MCP de 高德地图 (Amap)**, CLI + web | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** (16 grafías × 2 ramas). **NO EXISTE O ES PRIVADA.** *El más estrellado de los nueve, e inutilizable.* |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7337,
+   "fila_tabla": true,
+   "slugs": [
+    "0chu0/Triply-travel-planner"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`0chu0/Triply-travel-planner`](https://github.com/0chu0/Triply-travel-planner) | 23★ | Asistente multi-agente + **RAG** | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7338,
+   "fila_tabla": true,
+   "slugs": [
+    "Ashwinikumar1/NavigoAI_Voice_Agent_ADk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Ashwinikumar1/NavigoAI_Voice_Agent_ADk`](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) | 21★ | **Agente de voz** sobre Gemini native audio + Google ADK, con Maps MCP | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7439,
+   "fila_tabla": true,
+   "slugs": [
+    "amith-vp/indian-railway-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **indian-railway-mcp** | `github.com/amith-vp/indian-railway-mcp` | ⚠️ **MIT, pero SÓLO en `package.json`** — **no hay fichero de licencia** | — | — | Servidor MCP de ferrocarril indio. **Entró por la nominación 4, no por el barrido CJK:** esta KB lo tenía marcado «sin concesión» y **su manifiesto sí concede** (`Patrón 144`) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7475,
+   "fila_tabla": true,
+   "slugs": [
+    "esakrissa/hotels_mcp_server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **hotels_mcp_server** | `github.com/esakrissa/hotels_mcp_server` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 32 | 2025-03 | Servidor MCP de búsqueda hotelera sobre la **API de Booking.com**. **El repo con más estrellas de los dos servidores MCP y el que NO se puede usar**: sin concesión no hay permiso, y además es el **push más antiguo** de la tabla (2025-03) |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7477,
+   "fila_tabla": true,
+   "slugs": [
+    "Y-66/Traveler"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Y-66/Traveler** | `github.com/Y-66/Traveler` | 🔴 **SIN CONCESIÓN LEGIBLE** en 18 grafías × 2 ramas (`api=None`) | 20 | 2026-03 | Sistema de agente de viaje «de grado empresarial» sobre el framework **Agno**. **Se publica por su arquitectura, NO como base a forkear** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7545,
+   "fila_tabla": true,
+   "slugs": [
+    "arjunprabhulal/adk-python-mcp-client"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **adk-python-mcp-client** | [arjunprabhulal/adk-python-mcp-client](https://github.com/arjunprabhulal/adk-python-mcp-client) | 🔴 **SIN CONCESIÓN LEGIBLE** en **36 sondas** (18 grafías × 2 ramas); `api=None` | **36** | 2025-06-01 | El más estrellado del barrido de artefacto que **sí** es de viaje: ADK de Google como **cliente** MCP para búsqueda de vuelo. **Sin permiso no se embarca** — se publica"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7603,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | trending, **36★**, push 2026‑04‑02 | ⬜ **SIN CONCESIÓN LEGIBLE en 36 sondas** (18 grafías × 2 ramas). Existe y es de dominio; **sin permiso no se embarca** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7604,
+   "fila_tabla": true,
+   "slugs": [
+    "aatudoz/Digital-Travel-Credential-PKI-Simulation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [aatudoz/Digital-Travel-Credential-PKI-Simulation](https://github.com/aatudoz/Digital-Travel-Credential-PKI-Simulation) | aguja de ruido `Digital Travel Credential` | ⬜ 0★, **sin concesión en 36 sondas**, README en finés |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 7904,
+   "fila_tabla": true,
+   "slugs": [
+    "iZiTTMarvin/OpenTravelQA"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **OpenTravelQA** | [iZiTTMarvin/OpenTravelQA](https://github.com/iZiTTMarvin/OpenTravelQA) | 🔴 **SIN CONCESIÓN** en 44 rutas | 5 | 2025-12-01 | Sistema de preguntas y respuestas sobre puntos turísticos con tres métodos (reglas, clasificación de texto, LLM). **Interesante como diseño y NO USABLE sin concesión.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8068,
+   "fila_tabla": true,
+   "slugs": [
+    "pedrordgs/RailML-Utilities"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [pedrordgs/RailML-Utilities](https://github.com/pedrordgs/RailML-Utilities) | `None` | ✅ **MIT** | `master/LICENSE` · 1072 B | **Es el repo MÁS ESTRELLADO del estrato railML (15★) y la API lo deja sin licencia** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8090,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai",
+    "alibaba-flyai/flyai-skill"
+   ],
+   "n_slugs": 2,
+   "contenido": "| 🔴 `flyai` (otro, no el de Fliggy) | [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN concesión en 52 rutas** | — | — | — | Asistente de viaje sobre Fliggy MCP. 🔴 **NO USABLE.** Y además: **`search/repositories` devuelve HTTP 422 «do not exist» mientras `ls-remote` y `raw` lo dan por VIVO** (`117-D5`). **No confundir con [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-fl"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8104,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| 🥇 [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«SIN LICENCIA ⇒ NO IMPORTAR»*, en **4 filas**, una de ellas **de la pasada 116** | ✅ **MIT** en `master/package.json` · 1116 B | **restrictiva: se descartó software usable** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8105,
+   "fila_tabla": true,
+   "slugs": [
+    "Y-66/Traveler"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [Y-66/Traveler](https://github.com/Y-66/Traveler) | sin concesión | ✅ **MIT** en `master/pyproject.toml` · 1505 B (`{ text = \"MIT\" }`) | restrictiva |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8106,
+   "fila_tabla": true,
+   "slugs": [
+    "amith-vp/indian-railway-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) | sin concesión | ✅ **MIT** en `main/package.json` · 888 B | restrictiva |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8107,
+   "fila_tabla": true,
+   "slugs": [
+    "llathrop/Dive_Service_Management"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [llathrop/Dive_Service_Management](https://github.com/llathrop/Dive_Service_Management) | sin concesión | ✅ **MIT** en `master/pyproject.toml` · 1343 B | restrictiva |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8108,
+   "fila_tabla": true,
+   "slugs": [
+    "bgyuds72/haji-umroh"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | sin concesión | ✅ **MIT** en `main/license.txt` · 1114 B (**grafía en minúscula**) | restrictiva |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8109,
+   "fila_tabla": true,
+   "slugs": [
+    "iUltimateLP/ArduinoIBIS"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [iUltimateLP/ArduinoIBIS](https://github.com/iUltimateLP/ArduinoIBIS) | sin concesión | ✅ **MIT** en `main/LICENSE` · 1073 B | restrictiva |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8110,
+   "fila_tabla": true,
+   "slugs": [
+    "mgoberfield/GIFTs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| 🔴 [mgoberfield/GIFTs](https://github.com/mgoberfield/GIFTs) | sin concesión | 🔴 **GPL-3.0** en `master/LICENSE.md` · 711 B **y** `master/COPYING` · 32 473 B | 🔴 **PERMISIVA: se habría embarcado GPL-3.0 creyéndolo sin licencia** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8111,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| 🔴 [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | sin concesión | 🔴 **CC-BY-3.0** en `master/LICENSE` · 19 467 B | **licencia de CONTENIDO sobre una ESPECIFICACIÓN: no es software permisivo** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8932,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | «optimiza planes de viaje» | **404 en las 15 grafías**, `ls-remote` sirve el repo | **Sin concesión = todos los derechos reservados.** No se puede tocar |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 8985,
+   "fila_tabla": true,
+   "slugs": [
+    "danatoku/travelcrm-suite"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite) | **NINGUNA: 404 en las 19 grafías**, `ls-remote` sirve el repo | 🔴 **El *roundup* dice *«distributed under the MIT License»*. No hay fichero.** Sin concesión = todos los derechos reservados. **Segundo caso idéntico a `yealexchen/flyai` (`128-D4`): la prosa no es la concesión** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9016,
+   "fila_tabla": true,
+   "slugs": [
+    "shouzhuoshouzhuo/FloatTrip"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`shouzhuoshouzhuo/FloatTrip`](https://github.com/shouzhuoshouzhuo/FloatTrip) | **85** | 2026-12-16 | **0 de 15 grafías** @`main` | **README servido (200, 10.605 B) y SIN una sola mención de licencia** | `null` | 🔴 **SIN CONCESIÓN. No usable por un estudio.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9017,
+   "fila_tabla": true,
+   "slugs": [
+    "nbellocam/travel-agent"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`nbellocam/travel-agent`](https://github.com/nbellocam/travel-agent) | 11 | 2026-09-23 | **0 de 15 grafías** @`main` | **README servido (200, 8.170 B) y sin mención** | `null` | 🔴 **SIN CONCESIÓN.** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9359,
+   "fila_tabla": true,
+   "slugs": [
+    "n8n-io/n8n"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`n8n-io/n8n`](https://github.com/n8n-io/n8n) | 216.049 | **`Sustainable Use License`** | 🔴 **NO** sin licencia comercial | cabecera |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9832,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | `agents/top.md:1855` **MIT** | `agents/top.md:6488` **SIN CONCESIÓN** | ausencia vs familia |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9833,
+   "fila_tabla": true,
+   "slugs": [
+    "Y-66/Traveler"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Y-66/Traveler`](https://github.com/Y-66/Traveler) | `agents/top.md:7477` **SIN CONCESIÓN** | `agents/top.md:8196` **MIT** | ausencia vs familia |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9834,
+   "fila_tabla": true,
+   "slugs": [
+    "andya901/generic-ota-hotel-api-service"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`andya901/generic-ota-hotel-api-service`](https://github.com/andya901/generic-ota-hotel-api-service) | `agents/top.md:8376` **MIT** | `verticals/solutions.md:4837` **SIN CONCESIÓN** | ausencia vs familia |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9835,
+   "fila_tabla": true,
+   "slugs": [
+    "moizkamran/ExcursioX"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | `agents/top.md:334` **MIT** | `repos/foundations.md:9984` **SIN CONCESIÓN** | ausencia vs familia |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9837,
+   "fila_tabla": true,
+   "slugs": [
+    "Project-OSRM/osrm-backend"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `repos/foundations.md:5003` **BSD-2-Clause + GPL-3.0** | `repos/foundations.md:9467` **SIN CONCESIÓN** | ausencia vs familia |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9838,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | `agents/top.md:6415` **SIN CONCESIÓN** | `repos/foundations.md:7228` **PROPIETARIO** | 🔑 **las DOS dicen «no se puede usar»** |"
+  },
+  {
+   "fichero": "agents/top.md",
+   "linea_SOLO_DIAGNOSTICO": 9874,
+   "fila_tabla": true,
+   "slugs": [
+    "noi-techpark/transmodel-api"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | par con `SIN CONCESIÓN` en 8 celdas | **8 celdas, todas `AGPL-3.0`** | **pasada 142** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 59,
+   "fila_tabla": true,
+   "slugs": [
+    "iamandaleao/roteirize"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`iamandaleao/roteirize`](https://github.com/iamandaleao/roteirize) | 2 | 🔴 **sin concesión** | Plataforma de roteiros, Nuxt 4 + Vue 3 | 🔴 **NO** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 209,
+   "fila_tabla": true,
+   "slugs": [
+    "Badfishdivers/dchq-core"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `verticals/solutions.md:2610` · [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | 🔴 *«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»* | ✅ **MIT** · `MIT-LICENSE@master` · **1.053 B** · `sha256-12 39f4b945f9c7` · © *Beanflow Ltd.* **[144]** | **6 `|` antes y 6 después**, 6.313 líneas antes y después |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 259,
+   "fila_tabla": true,
+   "slugs": [
+    "maicen/bim-guard"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | `agents/top.md:2907` — **«Sin licencia»** | **2026-12-03 (pasada 25)** | `LICENSE@main`, **34.522 B**, `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** — *«GNU AFFERO GENERAL PUBLIC LICENSE»*, 16 verbos de concesión |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 496,
+   "fila_tabla": true,
+   "slugs": [
+    "public-transport/transitous"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 18 | `MIT`+`AGPL`+`CC-BY-SA` vía REUSE ↔ **`SIN CONCESIÓN` (40 sondas)** | ✅ **la concesión EXISTE** — ver `Patrón 296` |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 497,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 17 | `MIT` (sólo en `package.json`) ↔ `SIN CONCESIÓN` (33×404 en 17 grafías) | ⚠️ **las dos son ciertas**: hay declaración en metadatos y no hay fichero de concesión |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 2999,
+   "fila_tabla": true,
+   "slugs": [
+    "arjunprabhulal/adk-python-mcp-client"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [arjunprabhulal/adk-python-mcp-client](https://github.com/arjunprabhulal/adk-python-mcp-client) | 🔴 SIN CONCESIÓN LEGIBLE (36 sondas) | **36** | 2025-06-01 |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3134,
+   "fila_tabla": true,
+   "slugs": [
+    "Sagitaurus3/JOYWASI-PER-TRAVEL"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Sagitaurus3/JOYWASI-PER-TRAVEL`](https://github.com/Sagitaurus3/JOYWASI-PER-TRAVEL) | 1 | agencia de viajes con asesoría de destinos | **Perú** | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3135,
+   "fila_tabla": true,
+   "slugs": [
+    "danpiz/MilhasAlerta"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`danpiz/MilhasAlerta`](https://github.com/danpiz/MilhasAlerta) | 1 | monitor de pasajes aéreos y millas, alerta en Telegram | **Brasil** | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3196,
+   "fila_tabla": true,
+   "slugs": [
+    "yichunfu5-prog/travel-agent"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Travel Agent (Amap) | [`yichunfu5-prog/travel-agent`](https://github.com/yichunfu5-prog/travel-agent) | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** | **113★** | 2026-10-21 | **APAC** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3197,
+   "fila_tabla": true,
+   "slugs": [
+    "0chu0/Triply-travel-planner"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Triply | [`0chu0/Triply-travel-planner`](https://github.com/0chu0/Triply-travel-planner) | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** | 23★ | 2026-12-12 | **APAC** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3198,
+   "fila_tabla": true,
+   "slugs": [
+    "Ashwinikumar1/NavigoAI_Voice_Agent_ADk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| NavigoAI (voz) | [`Ashwinikumar1/NavigoAI_Voice_Agent_ADk`](https://github.com/Ashwinikumar1/NavigoAI_Voice_Agent_ADk) | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** | 21★ | 2026-12-05 | sin atribuir |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3433,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 36★, ya publicado en **7 ficheros**: *«sin licencia ⇒ NO IMPORTAR»* ⇒ 🔧 **FALSO: MIT en `master/package.json` 1116 B** (🔧 corregido pasada 118) |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3631,
+   "fila_tabla": true,
+   "slugs": [
+    "dinesh2432/AI_Powered_Tourism_Website"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [dinesh2432/AI_Powered_Tourism_Website](https://github.com/dinesh2432/AI_Powered_Tourism_Website) | app de itinerarios personalizados (React + Node, 107 ficheros, 38 commits) | 🔴 **SIN CONCESIÓN en 17 sondas** (13 grafías de raíz —`LICENCE` británica y `COPYING` incluidas— más los 4 canales restantes de la obligación 101); `package.json` **no declara** `license`; **el índice también dice `null`*"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3646,
+   "fila_tabla": true,
+   "slugs": [
+    "contextsprite/plugin-transitous"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **plugin-transitous** | [contextsprite/plugin-transitous](https://github.com/contextsprite/plugin-transitous) | 🔴 **SIN CONCESIÓN en 24 sondas** (los 5 canales); **el índice también dice `null`**; 1 solo commit | 0 | 2026-12-07 | ⚠️ **NUEVO y NO COMPONIBLE**: un plugin de rutas sin concesión es un plugin que no se puede enviar a un cliente |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3734,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN o privada** (**40 sondas**) | n/d | ⚠️ **`search` 422 + `raw` 200 = firma de RENOMBRADO**, 5.ª de esta KB |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3735,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN o privada** (**40 sondas**) | 36 | ✅ vivo, sin permiso |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3758,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (24 sondas) | 36 | 2026-04-02 | optimizador autónomo de planes — **inservible** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3790,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (40 sondas) | — | VIVO | 🔴 **un agregador lo da por MIT; el cuerpo calla** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3814,
+   "fila_tabla": true,
+   "slugs": [
+    "SEMICeu/STR-AP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) | 🔴 **SIN CONCESIÓN** (40×404) | 4 | 2026-03-25 | El modelo de datos del sector, **sin permiso** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3815,
+   "fila_tabla": true,
+   "slugs": [
+    "Benjamin-de-Pourquery/glint-host-registry"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Benjamin-de-Pourquery/glint-host-registry`](https://github.com/Benjamin-de-Pourquery/glint-host-registry) | 🔴 **SIN CONCESIÓN** (40×404) | 0 | 2026-10-29 | SaaS de cumplimiento del `2024/1028`. Next.js 16 + Prisma 7 + Stripe. **Producto, no infraestructura** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3817,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (40×404) | — | — | 🔴 **Un agregador lo sirve como «fully open source under the MIT license». Su cuerpo no lo sostiene** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3843,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (33×404) | 36 | ✅ vivo, push 2026-04-02 | Optimización de planes con patrón *autoresearch*. **No tocable.** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3844,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (34×404) | *(no legible)* | ✅ **vivo**, pero **422 en el índice** | Asistente personal de viaje sobre Fliggy MCP. **Anunciado como MIT por su fuente; el cuerpo lo desmiente.** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3860,
+   "fila_tabla": true,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ **vivo**, push 2026-10-31 | ETL T-SQL + estrella + Power BI. **Vivo y no cedible.** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3861,
+   "fila_tabla": true,
+   "slugs": [
+    "LAX0509/prospeccion-datos-abiertos"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ **vivo**, push 2026-11-19 | RNT × registro mercantil. **Gemelo colombiano de `Master_Cadastur-vs-CNPJ`.** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3862,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ **vivo**, push 2026-02-04 | **SDK PHP de la API FNRH del MinTur de Brasil.** El único consumidor tipado de API oficial del censo. |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3863,
+   "fila_tabla": true,
+   "slugs": [
+    "drazen-citrus/tourist-guides-registry"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`drazen-citrus/tourist-guides-registry`](https://github.com/drazen-citrus/tourist-guides-registry) | 🔴 **SIN CONCESIÓN** (34×404) | 0 | ✅ vivo, sin descripción | **El ÚNICO resultado mundial de `tourist guide registry`.** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3981,
+   "fila_tabla": false,
+   "slugs": [
+    "nordeim/wellfond-bms"
+   ],
+   "n_slugs": 1,
+   "contenido": "- 🔴 [`nordeim/wellfond-bms`](https://github.com/nordeim/wellfond-bms) — **SIN LICENCIA**, 2026-05-07."
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4143,
+   "fila_tabla": true,
+   "slugs": [
+    "locupleto/mcp-youtube-history"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`locupleto/mcp-youtube-history`](https://github.com/locupleto/mcp-youtube-history) | 🔴 **SIN LICENCIA** (rama VIVA) | 1★ | Agentic y **no adoptable** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4432,
+   "fila_tabla": true,
+   "slugs": [
+    "J-King-Dottie/australian-public-data-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`J-King-Dottie/australian-public-data-mcp`](https://github.com/J-King-Dottie/australian-public-data-mcp) | 5 | 🔴 **SIN FICHERO DE LICENCIA** (árbol leído) | tercero privado | APAC |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4650,
+   "fila_tabla": true,
+   "slugs": [
+    "datasets/airport-codes"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`datasets/airport-codes`](https://github.com/datasets/airport-codes) | 385 | `NONE` | 🔴 **sin fichero** (`ODC-PDDL-1.0` en `datapackage.json`) | sustituye entero cada noche | ⚠️ dato sí, repo sin licencia |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4683,
+   "fila_tabla": true,
+   "slugs": [
+    "prakashsanker/flights-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prakashsanker/flights-mcp-server`](https://github.com/prakashsanker/flights-mcp-server) | 9 | `NONE` | sin fichero de licencia | 🔴 no, sin permiso expreso |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4684,
+   "fila_tabla": true,
+   "slugs": [
+    "tanayshah11/travel-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`tanayshah11/travel-mcp-server`](https://github.com/tanayshah11/travel-mcp-server) | 5 | `NONE` | sin fichero de licencia | 🔴 no |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4686,
+   "fila_tabla": true,
+   "slugs": [
+    "ppiova/TravelMCP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`ppiova/TravelMCP`](https://github.com/ppiova/TravelMCP) | 3 | `NONE` | sin fichero de licencia | 🔴 no (además, datos de muestra y reserva simulada) |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 5670,
+   "fila_tabla": true,
+   "slugs": [
+    "Jens-Horstmann/Buhlmann-ZHL-16"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Jens-Horstmann/Buhlmann-ZHL-16`](https://github.com/Jens-Horstmann/Buhlmann-ZHL-16) | 🔴 sin licencia | 19 | 2016-11-13 | Muy citado, inusable |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 5756,
+   "fila_tabla": false,
+   "slugs": [
+    "alibaba-flyai/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "de viaje para empotrar reserva en agentes** — y ese skill es [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai), **sin licencia alguna**."
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6095,
+   "fila_tabla": true,
+   "slugs": [
+    "canicboban-source/Tacho-Command"
+   ],
+   "n_slugs": 1,
+   "contenido": "| ⚠️ [`canicboban-source/Tacho-Command`](https://github.com/canicboban-source/Tacho-Command) | **sin licencia** (11 variantes 404, 3 controles 200) | 0 | 2026-11-27 | 353 tests y despliegue real, y **declara en su README que la validación de firma del `.ddd` NO está implementada** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6435,
+   "fila_tabla": true,
+   "slugs": [
+    "satou-aaaaa/otoshimono-kimari"
+   ],
+   "n_slugs": 1,
+   "contenido": "| otoshimono-kimari | [satou-aaaaa/otoshimono-kimari](https://github.com/satou-aaaaa/otoshimono-kimari) | ⛔ **SIN LICENCIA** (0/15 variantes en `main`) | ★★★ **El modelo más completo del estatuto que existe, y es un juego infantil.** Plazos 24 h/1 semana, premio 5–20 % a mitades, 3/6/2 meses, excepción documental, Penal 254 | 0 |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6436,
+   "fila_tabla": true,
+   "slugs": [
+    "Gaku1205/hakata-lost-found-auction"
+   ],
+   "n_slugs": 1,
+   "contenido": "| hakata-lost-found-auction | [Gaku1205/hakata-lost-found-auction](https://github.com/Gaku1205/hakata-lost-found-auction) | ⛔ **SIN LICENCIA** (0/15 en `master`) | **El lado de la DISPOSICIÓN**: subasta del objeto no reclamado. React + AWS CDK + Bedrock. **Rama `master`, no `main`** | 0 |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6964,
+   "fila_tabla": true,
+   "slugs": [
+    "pefp96-web/fire-safety-tools"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`pefp96-web/fire-safety-tools`](https://github.com/pefp96-web/fire-safety-tools) | **Sin licencia** (11 nombres probados; **0 en todo el árbol**) | 0 | **2026-12-03 (hoy)** | El artefacto más completo del plano en cualquier región, y **se movió hoy**. Checker de plano PDF contra NFTC, calculadora de plazo de inspección, calculadora de extintor/detector, PWA de campo de 30 páginas y un **APK com"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6965,
+   "fila_tabla": true,
+   "slugs": [
+    "kpaeye/Firesafetrack"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`kpaeye/Firesafetrack`](https://github.com/kpaeye/Firesafetrack) | **Sin licencia** | 0 | 2026-11-24 | Modelo de datos más cercano al plano (equipo / inspección / desviación / acción correctiva) y **sin una sola referencia normativa**: registra y no juzga. |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6967,
+   "fila_tabla": true,
+   "slugs": [
+    "Jayashini/FiremeX"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Jayashini/FiremeX`](https://github.com/Jayashini/FiremeX) | **Sin licencia** | 2 | 2026-11-19 | Detección de incendio sobre CCTV. |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6969,
+   "fila_tabla": true,
+   "slugs": [
+    "maicen/bim-guard"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | **Sin licencia** | 2 | 2026-11-09 | ISO 19650 + IFC/BCF/IDS + LLM sobre FastAPI/Svelte 5. |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 6999,
+   "fila_tabla": true,
+   "slugs": [
+    "minutenotary/travel-consent-letter"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`minutenotary/travel-consent-letter`](https://github.com/minutenotary/travel-consent-letter) | **Sin licencia** | 0 | 2026-11-18 | Embudo de notaría con `llms.txt` **escrito para que lo lean los modelos**. Novedad real de la semana. |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7002,
+   "fila_tabla": true,
+   "slugs": [
+    "sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program`](https://github.com/sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program) | **Sin licencia** | 3 | 2026-05-27 | El techo de estrellas del plano entero son **3**. |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7141,
+   "fila_tabla": true,
+   "slugs": [
+    "auroradsm-dev/mypettravel"
+   ],
+   "n_slugs": 1,
+   "contenido": "| mypettravel | [auroradsm-dev/mypettravel](https://github.com/auroradsm-dev/mypettravel) | sin licencia | 0★ | 2026-12-02 | Medio migrado: acertó los anexos 2026/705 y dejó `576/2013` como base |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7142,
+   "fila_tabla": true,
+   "slugs": [
+    "andersonor124/AnimalRelocation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| AnimalRelocation | [andersonor124/AnimalRelocation](https://github.com/andersonor124/AnimalRelocation) | sin licencia | 0★ | 2026-11-22 | Único con embargo por calor y razas braquicéfalas; cita la norma derogada en `authorityName` |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7143,
+   "fila_tabla": true,
+   "slugs": [
+    "zxcg770/PetFly"
+   ],
+   "n_slugs": 1,
+   "contenido": "| PetFly | [zxcg770/PetFly](https://github.com/zxcg770/PetFly) | sin licencia | 0★ | 2026-09-15 | Norma derogada **horneada en un índice FAISS binario de 454.701 B commiteado** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7145,
+   "fila_tabla": true,
+   "slugs": [
+    "ankushsharma838/pawport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| pawport | [ankushsharma838/pawport](https://github.com/ankushsharma838/pawport) | sin licencia | 0★ | 2026-11-15 | 15 ficheros; declaración de plataforma, no motor |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7146,
+   "fila_tabla": true,
+   "slugs": [
+    "Sangeetha1106/pet-transport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| pet-transport | [Sangeetha1106/pet-transport](https://github.com/Sangeetha1106/pet-transport) | sin licencia | 0★ | 2026-11-18 | Sitio de servicio comercial |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7147,
+   "fila_tabla": true,
+   "slugs": [
+    "PawsibleTransportation/Furflight-Pet-Transport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Furflight | [PawsibleTransportation/Furflight-Pet-Transport](https://github.com/PawsibleTransportation/Furflight-Pet-Transport) | sin licencia | 0★ | 2026-10-28 | **Tres ficheros.** Se registra para no reevaluarlo |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7175,
+   "fila_tabla": true,
+   "slugs": [
+    "shoon94parkk-del/mileway-award-monitor"
+   ],
+   "n_slugs": 1,
+   "contenido": "| mileway-award-monitor | [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin licencia** | 0★ | 2026-12-02 | 2026-12-02 | Monitor de asientos premio de Korean Air activo en plena integración Korean Air–Asiana |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7176,
+   "fila_tabla": true,
+   "slugs": [
+    "kanderson06/flight-award-tracker"
+   ],
+   "n_slugs": 1,
+   "contenido": "| flight-award-tracker | [kanderson06/flight-award-tracker](https://github.com/kanderson06/flight-award-tracker) | **sin licencia** | 0★ | 2026-12-02 | 2026-12-02 | 8 ficheros, nuevo, sobre seats.aero |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7207,
+   "fila_tabla": false,
+   "slugs": [
+    "GRCDEV/ANCM"
+   ],
+   "n_slugs": 1,
+   "contenido": "y tres son copyleft.** El sin licencia es [`GRCDEV/ANCM`](https://github.com/GRCDEV/ANCM) (4★,"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7737,
+   "fila_tabla": true,
+   "slugs": [
+    "mikey92/gate-check"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`mikey92/gate-check`](https://github.com/mikey92/gate-check) | **AUSENTE (probada) y sin concesión en README** | 0 | 2026-10-23 | **6.260 KB de TypeScript que resuelven exactamente el plano. INTOCABLE.** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7941,
+   "fila_tabla": true,
+   "slugs": [
+    "kevle1/smartraveller-api"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`kevle1/smartraveller-api`](https://github.com/kevle1/smartraveller-api) | 6 | sin licencia | 2026-03-05 | **ARCHIVADO** |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8270,
+   "fila_tabla": true,
+   "slugs": [
+    "markswendsen-code/mcp-delta"
+   ],
+   "n_slugs": 1,
+   "contenido": "| mcp-delta | [markswendsen-code/mcp-delta](https://github.com/markswendsen-code/mcp-delta) | **NO HAY ARCHIVO** en ninguna ruta estándar | 6 | 2026-03-11 | Entra **solo como descarte**: sin licencia y automatiza el sitio de una aerolínea nombrada. Doble bloqueo |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8584,
+   "fila_tabla": true,
+   "slugs": [
+    "PAC0119/staywisee"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [PAC0119/staywisee](https://github.com/PAC0119/staywisee) | ? | 0 | ✅ vivo, sin licencia |"
+  },
+  {
+   "fichero": "agents/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8585,
+   "fila_tabla": true,
+   "slugs": [
+    "atlasforcn/startup-luggage-guardian"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [atlasforcn/startup-luggage-guardian](https://github.com/atlasforcn/startup-luggage-guardian) | ? | 0 | ✅ vivo, sin licencia |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 655,
+   "fila_tabla": true,
+   "slugs": [
+    "branliu0/flight-calculator"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/branliu0/flight-calculator | **SIN archivo de licencia** | 2020-05-25 | Sin licencia = todos los derechos reservados. Muerto hace 6 años. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 656,
+   "fila_tabla": true,
+   "slugs": [
+    "muhammad7hadii/flight-emissions-app"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/muhammad7hadii/flight-emissions-app | **SIN archivo de licencia** | 2026-10-24 | Activo, pero sin licencia y su propio README dice que no es un modelo regulatorio ni operacional. Educativo. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 797,
+   "fila_tabla": true,
+   "slugs": [
+    "AccessMap/accessmap"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [AccessMap/accessmap](https://github.com/AccessMap/accessmap) | El router accesible más citado en la literatura. 🔴 **Sin concesión: 0 de 32 rutas** (16 grafías × `main`/`master`, rama por defecto `main` resuelta por `git ls-remote --symref`, pasada 145). Sin push desde 2023-12. | `TaskarCenterAtUW/AccessMap` (GPL-3.0+, vivo) — el proyecto se mudó, no murió. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 798,
+   "fila_tabla": true,
+   "slugs": [
+    "AccessMap/accessmap-webapp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [AccessMap/accessmap-webapp](https://github.com/AccessMap/accessmap-webapp) | La webapp del par anterior, fila propia desde la 145. 🔴 **Sin concesión: 0 de 32 rutas** (rama por defecto `master`, pasada 145). Sin push desde 2023-04. 27 repos en la org, la mayoría sin licencia. | Igual que su hermano: `TaskarCenterAtUW/AccessMap`. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 880,
+   "fila_tabla": true,
+   "slugs": [
+    "SayamAlt/Fake-Reviews-Detection"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [SayamAlt/Fake-Reviews-Detection](https://github.com/SayamAlt/Fake-Reviews-Detection) | **NINGUNA** | 109 | 2022-04-14 | El más estrellado de la capa. Sin licencia no hay derecho de uso. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 1067,
+   "fila_tabla": true,
+   "slugs": [
+    "Lex-van-Os/Beltline"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [Lex-van-Os/Beltline](https://github.com/Lex-van-Os/Beltline) | **NO HAY ARCHIVO** en `LICENSE`/`.md`/`.txt`/`COPYING`/`LICENCE` | 0 | 2026-10-21 | 2026-11-18 | Simulación de rastreo de equipaje dirigida por eventos en .NET 10, **explícitamente basada en la Resolución 753 de IATA**. **El único repo en todo GitHub que nombra la norma** — y sin licencia es inusable en un entregable |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 1110,
+   "fila_tabla": true,
+   "slugs": [
+    "bchhaglani/Baggage-tracking"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [bchhaglani/Baggage-tracking](https://github.com/bchhaglani/Baggage-tracking) | 6 | Sin licencia. Último push **2019-03-21**. Proyecto académico de RFID/IoT |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 1111,
+   "fila_tabla": true,
+   "slugs": [
+    "ParameswarKanuparthi/Baggage-Tracking-using-IoT"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [ParameswarKanuparthi/Baggage-Tracking-using-IoT](https://github.com/ParameswarKanuparthi/Baggage-Tracking-using-IoT) | 5 | Sin licencia. Último push **2020-05-31** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 1564,
+   "fila_tabla": true,
+   "slugs": [
+    "weiran-aitech/shift_schedule"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [weiran-aitech/shift_schedule](https://github.com/weiran-aitech/shift_schedule) | **NINGUNA** (9 nombres × 2 ramas + clon) | 48★ / 4f | 2026-05-11 | Modela turnos **y nurse rostering**; vivo, bien valorado y **sin licencia**: no se puede usar |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 1750,
+   "fila_tabla": true,
+   "slugs": [
+    "fabianodin23-lab/senapred-monitor",
+    "ranieto/archivo-senapred",
+    "avclqyz/visor-chile-alerta"
+   ],
+   "n_slugs": 3,
+   "contenido": "| `SENAPRED Chile alerta` | 3 | **los tres de 0★**: [`fabianodin23-lab/senapred-monitor`](https://github.com/fabianodin23-lab/senapred-monitor) (MIT, 2026-01-08) es el único con licencia; [`ranieto/archivo-senapred`](https://github.com/ranieto/archivo-senapred) (sin licencia, push **2026-11-30**); [`avclqyz/visor-chile-alerta`](https://github.com/avclqyz/visor-chile-alerta) (sin licencia, 2026-11-"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 1768,
+   "fila_tabla": true,
+   "slugs": [
+    "farrel/RCAP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`farrel/RCAP`](https://github.com/farrel/RCAP) | 26 | sin licencia | 2020-12-27 | Ruby |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2047,
+   "fila_tabla": true,
+   "slugs": [
+    "ODATANO/NIGHTPASS"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`ODATANO/NIGHTPASS`](https://github.com/ODATANO/NIGHTPASS) | **AUSENTE — probada**, sin concesión en README | 10 | 2026-11-26 | App de consumidor del DPP del Reglamento (UE) 2023/1542, con servicio SAP CAP y tres niveles de divulgación. **Inservible como base.** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2050,
+   "fila_tabla": true,
+   "slugs": [
+    "vladvuc/sds-extract"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`vladvuc/sds-extract`](https://github.com/vladvuc/sds-extract) | **AUSENTE — probada**, sin concesión en README | 0 | 2026-11-05 | Parser de SDS con LLM local. **No entregable.** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2113,
+   "fila_tabla": true,
+   "slugs": [
+    "nicocha/CSCA-masterlist"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [nicocha/CSCA-masterlist](https://github.com/nicocha/CSCA-masterlist) | **SIN LICENCIA** (árbol de raíz) | 3 | 2025-05-07 | Inutilizable |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2116,
+   "fila_tabla": true,
+   "slugs": [
+    "theinfinityway/csca"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [theinfinityway/csca](https://github.com/theinfinityway/csca) | **SIN LICENCIA** (árbol de raíz) | 0 | 2025-08-25 | Volcado del BSI, inutilizable |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2510,
+   "fila_tabla": true,
+   "slugs": [
+    "docusealco/docuseal"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [docusealco/docuseal](https://github.com/docusealco/docuseal) | **AGPL-3.0** | 19.214 | 2026-11-30 | Firma de documentos para la carta de reclamo | **No** sin licencia comercial |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2511,
+   "fila_tabla": true,
+   "slugs": [
+    "documenso/documenso"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [documenso/documenso](https://github.com/documenso/documenso) | **AGPL-3.0** | 15.989 | 2026-12-02 | Alternativa de firma | **No** sin licencia comercial |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2512,
+   "fila_tabla": true,
+   "slugs": [
+    "espocrm/espocrm"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [espocrm/espocrm](https://github.com/espocrm/espocrm) | **AGPL-3.0** | 3.694 | 2026-12-02 | Gestión de casos del expediente de reclamo | **No** sin licencia comercial |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2763,
+   "fila_tabla": true,
+   "slugs": [
+    "shoon94parkk-del/mileway-award-monitor"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | Asientos premio diarios de Korean Air, con histórico de aperturas y cierres | **Sin fichero de licencia.** Es la pieza natural para auditar la obligación coreana de asientos premio hasta 2036, y legalmente no es reutilizable |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2764,
+   "fila_tabla": true,
+   "slugs": [
+    "eduard0vieira/award-tool"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [eduard0vieira/award-tool](https://github.com/eduard0vieira/award-tool) | Barrido sobre American, **LATAM**, **Smiles**, Iberia con Playwright | **Sin fichero de licencia.** Única cobertura LATAM medida en el plano |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2765,
+   "fila_tabla": true,
+   "slugs": [
+    "MadeByMars/alaska-awards"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [MadeByMars/alaska-awards](https://github.com/MadeByMars/alaska-awards) | Alertas bajo umbral de millas | **Sin fichero de licencia** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2766,
+   "fila_tabla": true,
+   "slugs": [
+    "kanderson06/flight-award-tracker"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [kanderson06/flight-award-tracker](https://github.com/kanderson06/flight-award-tracker) | Patrón de liberación sobre seats.aero | **Sin fichero de licencia**, y depende de una API con clave |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2788,
+   "fila_tabla": true,
+   "slugs": [
+    "reibuehl/AnimalRFIDTagReader"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [reibuehl/AnimalRFIDTagReader](https://github.com/reibuehl/AnimalRFIDTagReader) | **Sin fichero de licencia** | 15★ / 5f | 2021-02-21 | 2021-02-21 | 7 | Lector ISO 11784/11785 a 134,2 kHz para ESP32 | No. Y 5 años sin commits |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 2993,
+   "fila_tabla": true,
+   "slugs": [
+    "Cyb3rlinx/reclaim"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Cyb3rlinx/reclaim`](https://github.com/Cyb3rlinx/reclaim) | **NINGUNA** — leer el diseño, no importar el código | 0 | 2026-11-26 | **Fundacional por su ARQUITECTURA, no por su licencia.** Es el único repo que modela el reintegro como un **activo con vencimiento** (`departureDeadline` on-chain, bóveda ERC-4626, adelanto del 80 %, comisión del 5 %). Sin licencia no se puede importar; el *patrón*"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3473,
+   "fila_tabla": true,
+   "slugs": [
+    "andredarcie/awesome-gtfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/andredarcie/awesome-gtfs | 104★ / 15f | sin licencia | colección de librerías y recursos GTFS |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3543,
+   "fila_tabla": false,
+   "slugs": [
+    "tdenof/nusuk-packages"
+   ],
+   "n_slugs": 1,
+   "contenido": "[`tdenof/nusuk-packages`](https://github.com/tdenof/nusuk-packages) — **SIN LICENCIA**, por lo que"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3558,
+   "fila_tabla": true,
+   "slugs": [
+    "bgyuds72/haji-umroh"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [bgyuds72/haji-umroh](https://github.com/bgyuds72/haji-umroh) | Badge MIT **falso**: la licencia es la de CodeIgniter/BCIT. Sin concesión del autor (modo 39.º). ✅ **`118-P2` lo CONFIRMA leyendo el fichero: `main/license.txt` 1114 B es MIT y su aviso dice *«Copyright (c) 2014 - 2017, British Columbia Institute of Technology»* — el titular es BCIT (CodeIgniter), NO el dueño, y las fechas son anter"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3646,
+   "fila_tabla": true,
+   "slugs": [
+    "CMSgov/hospital-price-transparency"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`CMSgov/hospital-price-transparency`](https://github.com/CMSgov/hospital-price-transparency) | 🔴 **SIN FICHERO DE LICENCIA en 11 nombres sondeados, y su README de 7.501 B no dice `licen`/`public domain`/`CC0`/`copyright` NI UNA VEZ** (`grep -i`, no inspección visual). **Modo 47.º** | **144** / 21 | 2.945 KB · 2026-11-24 | El **esquema autoritativo** del fichero legible por máquina del mandato f"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3748,
+   "fila_tabla": true,
+   "slugs": [
+    "groundcobra009/hourei-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [groundcobra009/hourei-mcp-server](https://github.com/groundcobra009/hourei-mcp-server) | ⛔ **SIN LICENCIA** (0 de 15 variantes en `main`) | **49** | 2025-10-28 | El más estrellado de los tres MCP, **y el único inutilizable** | ⛔ No adoptable |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3749,
+   "fila_tabla": true,
+   "slugs": [
+    "kissge/elaws-history"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [kissge/elaws-history](https://github.com/kissge/elaws-history) | ⛔ **SIN LICENCIA** (0 de 15 en **`master`**, no `main`) | 16 | **2026-12-05** | **Archiva periódicamente TODOS los datos de leyes de e-Gov.** Resuelve el versionado: permite responder «¿qué decía la norma el día del hallazgo?» | ⛔ No adoptable, pero **imitable**: el patrón es el valor |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3750,
+   "fila_tabla": true,
+   "slugs": [
+    "lwhb/lawhub"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [lwhb/lawhub](https://github.com/lwhb/lawhub) | ⛔ **SIN LICENCIA** (0 de 15 en `master`) | **151** | 2020-11-17 ⛔ | Ley japonesa en texto plano versionada en git. **Abandonado hace 6 años** | ⛔ No |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 3906,
+   "fila_tabla": true,
+   "slugs": [
+    "arcward/edx12"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [arcward/edx12](https://github.com/arcward/edx12) | ⛔ **SIN FICHERO DE LICENCIA** — 8 sondas, 8 fallos | **13★** | 2023-10-08 | Parser, validador y transformador X12 en Go. **El más estrellado del riel y el único legalmente inutilizable.** | **No** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 4538,
+   "fila_tabla": true,
+   "slugs": [
+    "talifire/OpenSky2025_Airport_Slot_Adherence"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/talifire/OpenSky2025_Airport_Slot_Adherence | **sin fichero de licencia** (8 rutas probadas) | 2 | `main` | 2025-11-17 | Datos y scripts R de **adherencia a franjas**: el único trabajo empírico del plano. Citable, no reutilizable. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 4766,
+   "fila_tabla": true,
+   "slugs": [
+    "junzis/aircraft-db"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [junzis/aircraft-db](https://github.com/junzis/aircraft-db) | 🔴 **NINGUNA** | **68** | 2020-03-31 | El más estrellado de la capa de datos y **el más inutilizable**: parado desde 2020 y sin licencia |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5148,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO DE LICENCIA** | no verificado | — | **La búsqueda web lo da como MIT. Los bytes dicen que no hay licencia.** Ver `R61-4` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5226,
+   "fila_tabla": true,
+   "slugs": [
+    "pventon/ICAO-ATS-and-OLDI-Message-Parser"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [pventon/ICAO-ATS-and-OLDI-Message-Parser](https://github.com/pventon/ICAO-ATS-and-OLDI-Message-Parser) | 🔴 **sin fichero de licencia** | 24 | ✅ `main` | Parser de **mensajes ATS e OLDI de ICAO**, campo 15 incluido: el plan como TELEGRAMA, no como fichero |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5227,
+   "fila_tabla": true,
+   "slugs": [
+    "sv18/arinc424"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [sv18/arinc424](https://github.com/sv18/arinc424) | 🔴 **sin licencia y sin manifiesto** | 17 | ✅ `master` | Parser Go. **Ni fichero ni manifiesto ⇒ no hay permiso: es lectura** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5261,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | **CC BY 3.0**, 19.467 B `e6bc9e9c4747` | 933 | La especificación. **Obra creativa, no código: atribuir y derivar, SIN concesión de patente** ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5328,
+   "fila_tabla": true,
+   "slugs": [
+    "OAI/sig-travel"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`OAI/sig-travel`](https://github.com/OAI/sig-travel) | 🔴 **SIN FICHERO DE LICENCIA** | 10 | `main` | El grupo de trabajo de viaje **de la propia OpenAPI Initiative**. **Se lee, NO se importa.** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5329,
+   "fila_tabla": true,
+   "slugs": [
+    "traveltime-dev/traveltime-openapi-specification"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`traveltime-dev/traveltime-openapi-specification`](https://github.com/traveltime-dev/traveltime-openapi-specification) | 🔴 **SIN FICHERO DE LICENCIA** | 0 | `master` | Un **emisor** publicando su propia especificación **sin licencia alguna**. Es justo el artefacto que un estudio querría vendorizar, y es el que no puede. |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5516,
+   "fila_tabla": true,
+   "slugs": [
+    "wiedehopf/tar1090-db"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`wiedehopf/tar1090-db`](https://github.com/wiedehopf/tar1090-db) | 82 | 🔴 sin fichero de licencia | `wget` entero → `ap.py` → `airport-coords.json` | IATA/ICAO |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5685,
+   "fila_tabla": true,
+   "slugs": [
+    "wmo-im/iwxxm"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) | 🔴 **SIN FICHERO DE LICENCIA** (verificado con `git ls-tree`) | 63 | **los esquemas XSD y el Schematron normativos**. Rama por defecto `master` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5686,
+   "fila_tabla": true,
+   "slugs": [
+    "wmo-im/iwxxm-translation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [wmo-im/iwxxm-translation](https://github.com/wmo-im/iwxxm-translation) | 🔴 **SIN FICHERO DE LICENCIA** | 7 | **635 ficheros de pares TAC↔IWXXM equivalentes**; su propio README dice que *no tiene estatus oficial* |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 5693,
+   "fila_tabla": true,
+   "slugs": [
+    "blchoy/iwxxm-java"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [blchoy/iwxxm-java](https://github.com/blchoy/iwxxm-java) | sin licencia *(insignia)* | 2 | implementación Java del esquema |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6070,
+   "fila_tabla": true,
+   "slugs": [
+    "TLeconte/acarsdec"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Decodificar ACARS** | [`TLeconte/acarsdec`](https://github.com/TLeconte/acarsdec) | **LGPL-2.0, sólo en cabeceras de fuente** | **384★, fila 1 del plano.** 🥇 **La insignia dice «sin licencia» y es FALSO: es LGPL-2.0 y SE PUEDE ENLAZAR.** Un estudio que lea la insignia descarta el mejor punto de partida que existe |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6099,
+   "fila_tabla": true,
+   "slugs": [
+    "polachok/atpco-types"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`polachok/atpco-types`](https://github.com/polachok/atpco-types) | **SIN FICHERO DE LICENCIA** en `master` | 1★ | `master` | 2018-02-26 | Tipos Rust de registros ATPCO. 🥇 **El único repo del término `atpco` que es realmente ATPCO**, y no concede nada |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6100,
+   "fila_tabla": true,
+   "slugs": [
+    "iata/standards"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`iata/standards`](https://github.com/iata/standards) | **SIN FICHERO DE LICENCIA** en `main` | 3★ | `main` | — | 🔴 **El organismo publica un repositorio llamado «standards» y NO CONCEDE NADA.** Sexta industria consecutiva en que el normalizador no publica código usable |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6132,
+   "fila_tabla": true,
+   "slugs": [
+    "OpenBankingUK/read-write-api-specs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`OpenBankingUK/read-write-api-specs`](https://github.com/OpenBankingUK/read-write-api-specs) | 🔴 **SIN FICHERO DE LICENCIA** (rama `master` VIVA, probada por `README.md`) | 110★ | `master` | 2026-10-20 | Las especificaciones oficiales Read/Write del estándar británico. 🔴 **El repo más citado del cuerpo de estándares NO CONCEDE NADA** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6172,
+   "fila_tabla": true,
+   "slugs": [
+    "demoiselle/signer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [demoiselle/signer](https://github.com/demoiselle/signer) | 🔴 **SIN FICHERO DE LICENCIA** (rama `master` VIVA, probada por `pom.xml`) | 183 | — | Componentes Java de firma ICP-Brasil |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6174,
+   "fila_tabla": true,
+   "slugs": [
+    "LacunaSoftware/PkiSuiteSamples"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [LacunaSoftware/PkiSuiteSamples](https://github.com/LacunaSoftware/PkiSuiteSamples) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, probada por `README.md`) | 39 | — | Ejemplos PAdES / CAdES / XAdES |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6268,
+   "fila_tabla": true,
+   "slugs": [
+    "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer](https://github.com/jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer) | 🔴 **SIN CONCESIÓN** | 0 | 2026-12-17 | Visor y **export CSV** del registro **alemán**, al día, **no oficial** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6485,
+   "fila_tabla": true,
+   "slugs": [
+    "dsantana77/Master_Cadastur-vs-CNPJ"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Cruce padrón × registro fiscal** | [`dsantana77/Master_Cadastur-vs-CNPJ`](https://github.com/dsantana77/Master_Cadastur-vs-CNPJ) | 🔴 **SIN CONCESIÓN** (34×404 en 17×2) | 2 | 2024-02-08 | Plantea la pregunta de cumplimiento correcta: **quién opera sin inscripción**, por municipio. | **No tocable** — sin concesión |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6486,
+   "fila_tabla": true,
+   "slugs": [
+    "eduardowanderleyde/turismo-brasil-lakehouse"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Lakehouse ANAC + Cadastur + IBGE** | [`eduardowanderleyde/turismo-brasil-lakehouse`](https://github.com/eduardowanderleyde/turismo-brasil-lakehouse) | 🔴 **SIN CONCESIÓN** (ídem) | 0 | 2026-12-11 | Une **padrón + aviación civil + estadística oficial**: el esqueleto de un almacén de datos del vertical. | **No tocable** — y es el más ambicioso del censo |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6513,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **SDK de la API FNRH** (MinTur, Brasil) | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404 en 17 grafías × 2 ramas; **repo VIVO**) | 0 | **El único CONSUMIDOR TIPADO de una API oficial de padrón obligado en todo el censo de esta KB** — Ficha Nacional de Registro de Hóspedes. | **No tocable** — y es el que más falta hace |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6514,
+   "fila_tabla": true,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Almacén analítico del padrón** | [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (ídem; **vivo**) | 0 | **El esqueleto de almacén que un cliente pediría:** ETL en T-SQL, modelo en estrella, Power BI y modelo predictivo. | **No tocable** — y es el más ambicioso |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6619,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404, **vivo**) | 0 | Cliente tipado de la API FNRH del MinTur. **El único consumidor tipado de API oficial de padrón del censo, y sigue sin poder cederse — séptima pasada que se dice.** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6640,
+   "fila_tabla": true,
+   "slugs": [
+    "SEMICeu/STR-AP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) | 🔴 **SIN CONCESIÓN** (40×404, **vivo**) | 4 | **El modelo de datos** del alquiler de corta duración. 🔴 **El permiso del DATO y el del CÓDIGO se conceden por separado, y aquí el del dato no se concede** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6641,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (40×404, **vivo**) | 0 | Cliente tipado de la API FNRH del MinTur. **El único consumidor tipado de API oficial de padrón del censo, y sigue sin poder cederse — OCTAVA pasada que se dice** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6688,
+   "fila_tabla": true,
+   "slugs": [
+    "OpenTravel/opentravel-specifications"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`OpenTravel/opentravel-specifications`](https://github.com/OpenTravel/opentravel-specifications) | esquemas OTA 1.0 y 2.0 | 🔴 **SIN CONCESIÓN** (40 sondas) | 7 | 2026-12-23 |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6701,
+   "fila_tabla": true,
+   "slugs": [
+    "public-transport/transitous"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`public-transport/transitous`](https://github.com/public-transport/transitous) | 🔴 **SIN CONCESIÓN** (40 sondas) | **794** | 2026-12-28 | **ruteo libre y abierto de transporte público… sin un permiso que lo diga** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6708,
+   "fila_tabla": true,
+   "slugs": [
+    "noi-techpark/transmodel-api"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 🔴 **CORREGIDA EN SU SITIO POR LA 142: «SIN CONCESIÓN (40 sondas)» es FALSO, y esta misma KB ya lo sabía — `agents/top.md:9468` (pasada 138) confirma su REUSE.** `main/REUSE.toml` **200** + `LICENSES/AGPL-3.0-or-later.txt` **200** + `LICENSES/CC0-1.0.txt` **200**. **El CÓDIGO es `AGPL-3.0-or-later`** (cabecera SPDX "
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6741,
+   "fila_tabla": true,
+   "slugs": [
+    "etalab/transport-profil-netex-fr"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [etalab/transport-profil-netex-fr](https://github.com/etalab/transport-profil-netex-fr) | 🔴 **SIN CONCESIÓN** (40 sondas) | 27 | 2026-12-24 | el **perfil NeTEx francés**, publicado por el Estado | 🔴 **no se puede usar** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6742,
+   "fila_tabla": true,
+   "slugs": [
+    "etalab/netex-france-formation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [etalab/netex-france-formation](https://github.com/etalab/netex-france-formation) | 🔴 **SIN CONCESIÓN** (40 sondas) | 10 | 2026-05-14 | formación en NeTEx **financiada por la DGITM** | 🔴 **no se puede usar** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6743,
+   "fila_tabla": true,
+   "slugs": [
+    "BISONNL/NeTEx-NL"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [BISONNL/NeTEx-NL](https://github.com/BISONNL/NeTEx-NL) | 🔴 **SIN CONCESIÓN** (40 sondas) | 11 | 2026-12-01 | el **perfil neerlandés** | 🔴 **no se puede usar** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6744,
+   "fila_tabla": true,
+   "slugs": [
+    "TransmodelEcosystem/NeTEx-Profile-EPIP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [TransmodelEcosystem/NeTEx-Profile-EPIP](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 🔴 **SIN CONCESIÓN** (40 sondas) | 12 | 2026-05-03 | XSD del perfil europeo EPIP (NeTEx v1.3.1) | 🔴 **no se puede usar** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6745,
+   "fila_tabla": true,
+   "slugs": [
+    "oeg-upm/transmodel-ontology"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [oeg-upm/transmodel-ontology](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **SIN CONCESIÓN** (40 sondas) | 13 | 2021-02-17 | ontología de Transmodel | 🔴 **no**, y además **5 años sin push** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6746,
+   "fila_tabla": true,
+   "slugs": [
+    "public-transport/european-transport-feeds"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [public-transport/european-transport-feeds](https://github.com/public-transport/european-transport-feeds) | 🔴 **SIN CONCESIÓN** (40 sondas) | 60 | 2023-11-09 | la web «lista de feeds europeos de transporte» | 🔴 **no**, y **3 años sin push** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 6928,
+   "fila_tabla": true,
+   "slugs": [
+    "philbob500/transitous-cli"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`philbob500/transitous-cli`](https://github.com/philbob500/transitous-cli) | 🔴 **SIN CONCESIÓN** (6 grafías × 2 ramas: `LICENSE`, `LICENSE.md`, `LICENCE`, `LICENSE.txt`, `COPYING`, `LICENSE-MIT`) | 0★ | 2026-06-26 | CLI sólo-stdlib contra la API MOTIS de Transitous | 🔴 **NO USABLE: sin concesión no hay permiso, y se dice** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 7165,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [MobilityData/gbfs](https://github.com/MobilityData/gbfs) | 🥇 **`CC-BY-3.0`** — *corregido desde «fichero sin concesión legible»* | **933** | 2026-12-17 | **La especificación GBFS**, base del plano de micromovilidad | **Sí** — incorporable con atribución. 🔴 La API dice `NOASSERTION` ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 7547,
+   "fila_tabla": true,
+   "slugs": [
+    "howl-anderson/ATIS_dataset"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **ATIS** | `github.com/howl-anderson/ATIS_dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **El benchmark canónico de NLU de vuelos** (*Airline Travel Information System*): intención + *slot filling* sobre consultas de vuelo. Es el conjunto contra el que se mide cualquier parser de petición de viaje | Global |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 7551,
+   "fila_tabla": true,
+   "slugs": [
+    "qandos-git/AFRD-arabic-fake-reviews-dataset"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **AFRD** (reseñas falsas árabes) | `github.com/qandos-git/AFRD-arabic-fake-reviews-dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **Primer conjunto patrón-oro de detección de reseña falsa en ÁRABE**, tres dominios. 🔴 **Sin concesión no es usable, y es exactamente el corpus que un engagement de EMEA necesitaría** | **EMEA** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 7835,
+   "fila_tabla": true,
+   "slugs": [
+    "KoDesigns/open-apis"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`KoDesigns/open-apis`](https://github.com/KoDesigns/open-apis) | 🔴 **NINGUNA** (15 grafías × 2 ramas, 30 sondas en 404) | — | 2 | 2026-05-23 | Catálogo de APIs y normas abiertas de movilidad: **DATEX II, YR, Ruter/Entur** | 🔴 **No: sin concesión no hay permiso.** Útil como mapa de dónde mirar |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 7852,
+   "fila_tabla": true,
+   "slugs": [
+    "oeg-upm/transmodel-ontology"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`oeg-upm/transmodel-ontology`](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **NINGUNA** (30 sondas en 404) | — | 13 | ⚠️ 2021-02-17 | **Ontología Transmodel que da soporte al modelo NeTEx**, de la UPM. **El más estrellado de los cuatro sin concesión** | 🔴 No como artefacto. **Sí como modelo conceptual para diseñar el esquema de un grafo de transporte** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 8175,
+   "fila_tabla": true,
+   "slugs": [
+    "MENTZSchweiz/ojp-osdm-calculator"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [MENTZSchweiz/ojp-osdm-calculator](https://github.com/MENTZSchweiz/ojp-osdm-calculator) | 🔴 **SIN CONCESIÓN** en 44 rutas | 2 | 2023-09-27 | Une **OJP** (el estándar de planificación que la pasada 110 inventarió) con **OSDM**: planificar y vender en la misma cadena. **La pieza conceptualmente más interesante del estrato y la que no se puede usar.** | No, sin concesión |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 8187,
+   "fila_tabla": true,
+   "slugs": [
+    "ciaranmccormick/transidate"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [ciaranmccormick/transidate](https://github.com/ciaranmccormick/transidate) | 🔴 **SIN CONCESIÓN** en 44 rutas | 2 | 2023-11-29 | **El único validador que cubre TransXChange y NeTEx a la vez.** Exactamente lo que haría falta y sin concesión. | No, sin concesión |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 8231,
+   "fila_tabla": true,
+   "slugs": [
+    "traines-source/db-hafas-gtfs-stops-mapping"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [traines-source/db-hafas-gtfs-stops-mapping](https://github.com/traines-source/db-hafas-gtfs-stops-mapping) | *(sin concesión en 54 rutas)* | 8 | 2026-12-09 | Mapea los IDs de parada de DB-HAFAS a los del GTFS nacional (DELFI). | 🔴 No sin concesión — **y es justo la pieza que resuelve el choque de padrones** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 8245,
+   "fila_tabla": true,
+   "slugs": [
+    "CatoLynx/pyIBISv2"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [CatoLynx/pyIBISv2](https://github.com/CatoLynx/pyIBISv2) | *(sin concesión)* | 19 | VDV 300 | El mismo bus, en Python |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 8365,
+   "fila_tabla": true,
+   "slugs": [
+    "UICrail/EDIFACT_to_GTFS_with_attributes"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [UICrail/EDIFACT_to_GTFS_with_attributes](https://github.com/UICrail/EDIFACT_to_GTFS_with_attributes) | 🔴 **SIN concesión en 52 rutas** (API: `null`) | 1 | 2026-06-15 | 2026-06-29 | **Conversor BIDIRECCIONAL `EDIFACT SKDUPD` ↔ `GTFS`** (Python), **de la cuenta propia de la UIC**, con preservación de atributos ASD/SER en `trip_od_attributes.txt` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9369,
+   "fila_tabla": true,
+   "slugs": [
+    "planarnetwork/raptor"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`planarnetwork/raptor`](https://github.com/planarnetwork/raptor) | 122 | algoritmo **RAPTOR** de ruteo de transporte público | 30 | 🔴 **SIN CONCESIÓN** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9370,
+   "fila_tabla": true,
+   "slugs": [
+    "planarnetwork/gb-transit"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`planarnetwork/gb-transit`](https://github.com/planarnetwork/gb-transit) | 40 | feeds DTD → GTFS (Gran Bretaña) | 30 | 🔴 **SIN CONCESIÓN** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9468,
+   "fila_tabla": true,
+   "slugs": [
+    "Project-OSRM/osrm-backend"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | 🔴 sin concesión | **extensión en mayúsculas** (`133-D4`, arriba) |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9724,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `agents/top.md:7062` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `SIN CONCESIÓN` | **None** | `LICENSE@master` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9725,
+   "fila_tabla": true,
+   "slugs": [
+    "mgoberfield/GIFTs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `agents/top.md:7063` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `SIN CONCESIÓN` | **GPL-3.0** | `COPYING@master` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9729,
+   "fila_tabla": true,
+   "slugs": [
+    "mgoberfield/GIFTs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `agents/top.md:8110` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `sin concesión` | **GPL-3.0** | `COPYING@master` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9730,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `agents/top.md:8111` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `sin concesión` | **None** | `LICENSE@master` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9767,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `repos/foundations.md:5260` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `SIN concesión` | **None** | `LICENSE@master` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9772,
+   "fila_tabla": true,
+   "slugs": [
+    "MobilityData/gbfs"
+   ],
+   "n_slugs": 1,
+   "contenido": "| `repos/foundations.md:7164` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `sin concesión` | **None** | `LICENSE@master` |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9984,
+   "fila_tabla": true,
+   "slugs": [
+    "etalab/transport-profil-netex-fr"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`etalab/transport-profil-netex-fr`](https://github.com/etalab/transport-profil-netex-fr) | **`v2.4`** | — | ninguna en 18 grafías | 🔴 **sin concesión en su rama** |"
+  },
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 9985,
+   "fila_tabla": true,
+   "slugs": [
+    "moizkamran/ExcursioX"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | **`developMain`** | — | ninguna en 18 grafías | 🔴 **sin concesión en su rama** |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 1173,
+   "fila_tabla": true,
+   "slugs": [
+    "planarnetwork/raptor"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`planarnetwork/raptor`](https://github.com/planarnetwork/raptor) | 122 | implementación del algoritmo RAPTOR de transporte público | 🔴 **SIN CONCESIÓN** en 30 sondas |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 1174,
+   "fila_tabla": true,
+   "slugs": [
+    "planarnetwork/gb-transit"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`planarnetwork/gb-transit`](https://github.com/planarnetwork/gb-transit) | 40 | importación de feeds DTD y conversión a GTFS (GB) | 🔴 **SIN CONCESIÓN** en 30 sondas |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 1873,
+   "fila_tabla": true,
+   "slugs": [
+    "UICrail/EDIFACT_to_GTFS_with_attributes"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [UICrail/EDIFACT_to_GTFS_with_attributes](https://github.com/UICrail/EDIFACT_to_GTFS_with_attributes) | 1 | 2026-06-15 | 2026-06-29 | 🔴 **SIN concesión** (API: `null`) | **`EDIFACT SKDUPD` ↔ `GTFS` BIDIRECCIONAL** (Python), con atributos ASD/SER preservados en `trip_od_attributes.txt` |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 2024,
+   "fila_tabla": true,
+   "slugs": [
+    "iUltimateLP/ArduinoIBIS",
+    "CatoLynx/pyIBISv2"
+   ],
+   "n_slugs": 2,
+   "contenido": "| **VDV 301** (IBIS-IP) | el bus de datos **a bordo** del vehículo | [`iUltimateLP/ArduinoIBIS`](https://github.com/iUltimateLP/ArduinoIBIS) **MIT** · [`CatoLynx/pyIBISv2`](https://github.com/CatoLynx/pyIBISv2) *(sin concesión)* |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3073,
+   "fila_tabla": true,
+   "slugs": [
+    "UrbanAnalyst/gtfsrouter"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [UrbanAnalyst/gtfsrouter](https://github.com/UrbanAnalyst/gtfsrouter) | **GPL-3** | `main:DESCRIPTION` (R) — **sin fichero de licencia** |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3197,
+   "fila_tabla": true,
+   "slugs": [
+    "philbob500/transitous-cli"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`philbob500/transitous-cli`](https://github.com/philbob500/transitous-cli) | 🔴 **SIN CONCESIÓN** (6 grafías × 2 ramas) | 0 | 2026-06-26 | **no usable** |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3424,
+   "fila_tabla": true,
+   "slugs": [
+    "public-transport/european-transport-feeds"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [public-transport/european-transport-feeds](https://github.com/public-transport/european-transport-feeds) | 🔴 **SIN CONCESIÓN** (40 sondas) | 60 | 2023-11-09 |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3426,
+   "fila_tabla": true,
+   "slugs": [
+    "etalab/transport-profil-netex-fr"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [etalab/transport-profil-netex-fr](https://github.com/etalab/transport-profil-netex-fr) | 🔴 **SIN CONCESIÓN** (40 sondas) | 27 | 2026-12-24 |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3432,
+   "fila_tabla": true,
+   "slugs": [
+    "oeg-upm/transmodel-ontology"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [oeg-upm/transmodel-ontology](https://github.com/oeg-upm/transmodel-ontology) | 🔴 **SIN CONCESIÓN** (40 sondas) | 13 | 2021-02-17 |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3433,
+   "fila_tabla": true,
+   "slugs": [
+    "TransmodelEcosystem/NeTEx-Profile-EPIP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [TransmodelEcosystem/NeTEx-Profile-EPIP](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 🔴 **SIN CONCESIÓN** (40 sondas) | 12 | 2026-05-03 |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3434,
+   "fila_tabla": true,
+   "slugs": [
+    "BISONNL/NeTEx-NL"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [BISONNL/NeTEx-NL](https://github.com/BISONNL/NeTEx-NL) | 🔴 **SIN CONCESIÓN** (40 sondas) | 11 | 2026-12-01 |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3436,
+   "fila_tabla": true,
+   "slugs": [
+    "etalab/netex-france-formation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [etalab/netex-france-formation](https://github.com/etalab/netex-france-formation) | 🔴 **SIN CONCESIÓN** (40 sondas) | 10 | 2026-05-14 |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3491,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Nacional con API + PMS** | **el integrador** | 1 cliente tipado | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk), **SIN CONCESIÓN, 8ª pasada** |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3571,
+   "fila_tabla": true,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | **código del padrón** (ETL + estrella + BI) | 🔴 SIN CONCESIÓN |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3572,
+   "fila_tabla": true,
+   "slugs": [
+    "LAX0509/prospeccion-datos-abiertos"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`LAX0509/prospeccion-datos-abiertos`](https://github.com/LAX0509/prospeccion-datos-abiertos) | **código del padrón** (prospección comercial) | 🔴 SIN CONCESIÓN |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3573,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🟡 **código, pero de BRASIL** — SDK de la API FNRH del MinTur | 🔴 SIN CONCESIÓN |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3574,
+   "fila_tabla": true,
+   "slugs": [
+    "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo`](https://github.com/sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo) | 🟡 **trabajo de curso** | 🔴 SIN CONCESIÓN |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3575,
+   "fila_tabla": true,
+   "slugs": [
+    "sebasarcilap-svg/RNT_Final_prediccion"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`sebasarcilap-svg/RNT_Final_prediccion`](https://github.com/sebasarcilap-svg/RNT_Final_prediccion) | 🟡 **trabajo de curso — el MISMO, duplicado** | 🔴 SIN CONCESIÓN |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3576,
+   "fila_tabla": true,
+   "slugs": [
+    "jerramirez1/proyectornt"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`jerramirez1/proyectornt`](https://github.com/jerramirez1/proyectornt) | 🔴 **NO ES DEL PADRÓN** — recomendador turístico del Quindío | 🔴 SIN CONCESIÓN |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 3577,
+   "fila_tabla": true,
+   "slugs": [
+    "andreshenao14/RNT_Colombia"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`andreshenao14/RNT_Colombia`](https://github.com/andreshenao14/RNT_Colombia) | 🔴 **no clasificable** — sin descripción ni README legible | 🔴 SIN CONCESIÓN |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4021,
+   "fila_tabla": true,
+   "slugs": [
+    "Kentaro1043/koudaisai2025-grafana"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Kentaro1043/koudaisai2025-grafana`](https://github.com/Kentaro1043/koudaisai2025-grafana) | **sin licencia** | 0 | monitorización de radio aeronáutica | **APAC** *(japonés, por lengua)* |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4022,
+   "fila_tabla": true,
+   "slugs": [
+    "haxitas/koukuu-quiz"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`haxitas/koukuu-quiz`](https://github.com/haxitas/koukuu-quiz) | **sin licencia** | 0 | examen 航空無線通信士 | **APAC** *(japonés, por lengua)* |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4195,
+   "fila_tabla": true,
+   "slugs": [
+    "openTdataCH/ojp-nova"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`openTdataCH/ojp-nova`](https://github.com/openTdataCH/ojp-nova) | Open Transport Data CH (oficial) | 164 commits, vivo hoy, **sin licencia** |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4302,
+   "fila_tabla": true,
+   "slugs": [
+    "wmo-im/iwxxm"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) | 🔴 **sin fichero de licencia** | 63 | 2026-10-30 | los esquemas normativos que la ley exige usar |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4670,
+   "fila_tabla": true,
+   "slugs": [
+    "OAI/sig-travel"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`OAI/sig-travel`](https://github.com/OAI/sig-travel) | 🔴 **SIN LICENCIA** | 10 | `main` | El grupo de viaje de la propia OAI. Se lee, no se importa. |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 4671,
+   "fila_tabla": true,
+   "slugs": [
+    "traveltime-dev/traveltime-openapi-specification"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`traveltime-dev/traveltime-openapi-specification`](https://github.com/traveltime-dev/traveltime-openapi-specification) | 🔴 **SIN LICENCIA** | 0 | `master` | Un emisor publicando su spec **sin licencia**. |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7401,
+   "fila_tabla": true,
+   "slugs": [
+    "Crunchospitality/tip-out-truth"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [Crunchospitality/tip-out-truth](https://github.com/Crunchospitality/tip-out-truth) | Se describe como «calculadora gratuita de *tip-out* + auditoría legal para meseros y bartenders, FLSA» | ✅ vivo y **es verdad**: `lib/stateRules.ts` son 534 líneas con **51 jurisdicciones** tipadas, `lib/tipMath.ts` con `tipMath.test.ts` y `scenarios.test.ts`, `lib/pdf.ts` para el artefacto y `lib/i18n.ts`. ⛔ Y"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7403,
+   "fila_tabla": true,
+   "slugs": [
+    "ameetra/tip_pooling"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [ameetra/tip_pooling](https://github.com/ameetra/tip_pooling) | Aparece primero en `tip pooling` y se describe como SaaS multi-tenant | ⚠️ vivo, 207 archivos, 2026-11-21 — y **sin licencia en la raíz**. El repo más completo de los sin-licencia junto con `ivanaguirre171017-prog/tippool` (1350 archivos) |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7832,
+   "fila_tabla": true,
+   "slugs": [
+    "AdamLaurie/RFIDIOt"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [AdamLaurie/RFIDIOt](https://github.com/AdamLaurie/RFIDIOt) | **Sin fichero de licencia en todo el árbol**; GPL-2.0-or-later en cabeceras de 51/61 `.py`, **condicionada a uso no comercial** | **1.138★** | 2026-10-25 | El más estrellado del plano y el menos usable. Modo de fallo 17.º |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7836,
+   "fila_tabla": true,
+   "slugs": [
+    "reibuehl/AnimalRFIDTagReader"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [reibuehl/AnimalRFIDTagReader](https://github.com/reibuehl/AnimalRFIDTagReader) | sin licencia | 15★ | 2021-02-21 | Lector ISO 11784/5; 5 años sin commits |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7884,
+   "fila_tabla": true,
+   "slugs": [
+    "eduard0vieira/award-tool"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [eduard0vieira/award-tool](https://github.com/eduard0vieira/award-tool) | **sin licencia** | 1★ | 257 | 2026-12-01 | Cobertura LATAM real (LATAM, Smiles) y legalmente inutilizable |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7885,
+   "fila_tabla": true,
+   "slugs": [
+    "shoon94parkk-del/mileway-award-monitor"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin licencia** | 0★ | 207 | 2026-12-02 | El repo del plano coreano, en el mes de la fusión Korean Air–Asiana |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 7909,
+   "fila_tabla": true,
+   "slugs": [
+    "GRCDEV/ANCM"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [GRCDEV/ANCM](https://github.com/GRCDEV/ANCM) | 4 | **SIN FICHERO DE LICENCIA** | 2023-12-12 | **4.ª ed. — la que la ley alinea** |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8389,
+   "fila_tabla": true,
+   "slugs": [
+    "nicocha/CSCA-masterlist"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [nicocha/CSCA-masterlist](https://github.com/nicocha/CSCA-masterlist) | **SIN FICHERO DE LICENCIA** (árbol de raíz) | 3 | 2025-05-07 | Decodifica el LDIF de ICAO |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8392,
+   "fila_tabla": true,
+   "slugs": [
+    "theinfinityway/csca"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [theinfinityway/csca](https://github.com/theinfinityway/csca) | **SIN FICHERO DE LICENCIA** (árbol de raíz) | 0 | 2025-08-25 | Volcado de la *master list* del BSI |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8408,
+   "fila_tabla": true,
+   "slugs": [
+    "E3V3A/JMRTD"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [E3V3A/JMRTD](https://github.com/E3V3A/JMRTD) | **SIN FICHERO DE LICENCIA** (probado por árbol de raíz) | 88 | 76 | 2021-06-23 | **No** |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8619,
+   "fila_tabla": true,
+   "slugs": [
+    "farrel/RCAP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`farrel/RCAP`](https://github.com/farrel/RCAP) | 26 | sin licencia | 2020-12-27 | Ruby, sin licencia |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 8998,
+   "fila_tabla": true,
+   "slugs": [
+    "Lex-van-Os/Beltline"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [Lex-van-Os/Beltline](https://github.com/Lex-van-Os/Beltline) | **NO HAY ARCHIVO** | 0 | 0 | 2026-11-18 | Entra **solo como descarte documentado**: el **único repo en todo GitHub que nombra la Resolución 753 de IATA**, simulación .NET 10 dirigida por eventos, creado hace un mes — y sin licencia es inusable |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 9027,
+   "fila_tabla": true,
+   "slugs": [
+    "songyouwei/ABSA-PyTorch"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | **NO HAY ARCHIVO** — GitHub declara `MIT` | 2112 | 516 | 2023-06-12 | **ARCHIVADO.** 516 forks de un repo sin licencia verificable: la trampa ya se propagó. Ver abajo. |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 9033,
+   "fila_tabla": true,
+   "slugs": [
+    "kavgan/OpinRank"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [kavgan/OpinRank](https://github.com/kavgan/OpinRank) | **NINGUNA** | 44 | 12 | 2021-05-28 | Entra a la tabla de trampas: único corpus de reseñas **de hotel** del plano, y sin licencia no se redistribuye. |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 9073,
+   "fila_tabla": true,
+   "slugs": [
+    "TaskarCenterAtUW/AccessMap"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [TaskarCenterAtUW/AccessMap](https://github.com/TaskarCenterAtUW/AccessMap) | GPL-3.0-or-later | 2 | 2026-10-14 | AccessMap **se mudó**: la org original (`AccessMap/*`) está dormida desde 2023 y casi sin licencias. |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 9350,
+   "fila_tabla": true,
+   "slugs": [
+    "PAC0119/staywisee"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [PAC0119/staywisee](https://github.com/PAC0119/staywisee) | ? | 0 | ✅ vivo, sin licencia |"
+  },
+  {
+   "fichero": "repos/trending.md",
+   "linea_SOLO_DIAGNOSTICO": 9351,
+   "fila_tabla": true,
+   "slugs": [
+    "atlasforcn/startup-luggage-guardian"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [atlasforcn/startup-luggage-guardian](https://github.com/atlasforcn/startup-luggage-guardian) | ? | 0 | ✅ vivo, sin licencia |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 267,
+   "fila_tabla": true,
+   "slugs": [
+    "TaskarCenterAtUW/workspaces-backend",
+    "TaskarCenterAtUW/workspaces-frontend"
+   ],
+   "n_slugs": 2,
+   "contenido": "| Workspaces del TDEI (UW Taskar Center) | [Backend](https://github.com/TaskarCenterAtUW/workspaces-backend) MIT, **[frontend](https://github.com/TaskarCenterAtUW/workspaces-frontend) sin licencia**. Medio stack no se puede redistribuir. |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 1382,
+   "fila_tabla": true,
+   "slugs": [
+    "Bouyagui-diakite/CargoFlow"
+   ],
+   "n_slugs": 1,
+   "contenido": "| CargoFlow | [Bouyagui-diakite/CargoFlow](https://github.com/Bouyagui-diakite/CargoFlow) | **sin fichero de licencia** | 0★ | 2026-11-01 | 148 | AWB, DGR IATA, NOTOC (20 ficheros), «Live Animals» en 1 fichero. Sin licencia ⇒ no utilizable |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 1383,
+   "fila_tabla": true,
+   "slugs": [
+    "M5Csoftware/ita-web-frontend"
+   ],
+   "n_slugs": 1,
+   "contenido": "| ita-web-frontend | [M5Csoftware/ita-web-frontend](https://github.com/M5Csoftware/ita-web-frontend) | **sin fichero de licencia** | 0★ | 2026-11-17 | 57 | Interfaz de AWB/MAWB alineada a Resolución 600b y e-AWB Cargo-IMP/XML; «Live Animals» en 3 ficheros |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 1384,
+   "fila_tabla": true,
+   "slugs": [
+    "anirudhatalmale6-alt/air-cargo-lms"
+   ],
+   "n_slugs": 1,
+   "contenido": "| air-cargo-lms | [anirudhatalmale6-alt/air-cargo-lms](https://github.com/anirudhatalmale6-alt/air-cargo-lms) | **sin fichero de licencia** | 0★ | 2026-10-05 | 128 | AWB, cargos, tracking de transportista. **Cero referencias al animal vivo** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 1824,
+   "fila_tabla": true,
+   "slugs": [
+    "peculater/cliniccases-compose"
+   ],
+   "n_slugs": 1,
+   "contenido": "| ClinicCases en Docker | https://github.com/peculater/cliniccases-compose | ninguna | 3*, 2020-07-23 | Despliegue reproducible; sin licencia, tratar como referencia |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 1895,
+   "fila_tabla": true,
+   "slugs": [
+    "OpenSnowMap-org/mapnik-opensnowmap.org"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/OpenSnowMap-org/mapnik-opensnowmap.org | **sin fichero de licencia** | estilo Mapnik y scripts; datos OSM diarios | el sitio declara GPL para código y CC-BY-SA para contenido, **el repo no lo materializa** ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 2267,
+   "fila_tabla": true,
+   "slugs": [
+    "tchophel/fds"
+   ],
+   "n_slugs": 1,
+   "contenido": "| ⛔ **`fds`** (operador de autocar) | [`tchophel/fds`](https://github.com/tchophel/fds) | **NINGUNA** — `LICENSE` 404, **README 200 ⇒ ausencia afirmable** | 0 | NestJS, Next.js, PostgreSQL/Prisma | **La plataforma vertical más completa que ha medido esta KB para este plano**: autobuses, conductores, revisores, rutas, paradas, **mapas de asientos**, viajes, **manifiesto**, ticketing, pagos **y form"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 2611,
+   "fila_tabla": true,
+   "slugs": [
+    "ErikRFerreira/dive-shop-management"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`ErikRFerreira/dive-shop-management`](https://github.com/ErikRFerreira/dive-shop-management) | 🔴 **SIN LICENCIA** (4 × 13) | 0 | **2026-12-11** | Reservas y gestión en TypeScript. **Empujado el mismo día de esta pasada**; es un proyecto naciente, no una plataforma. |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 2797,
+   "fila_tabla": true,
+   "slugs": [
+    "public-transport/transitous"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Transitous** | [public-transport/transitous](https://github.com/public-transport/transitous) | 🔴 **NINGUNA** (badge `NONE`) | **783** | **2026-12-14 (hoy)** | Enrutamiento de transporte público libre y comunitario. 🔴 **Sin licencia = sin permiso: vivísimo y NO heredable** | EMEA |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3028,
+   "fila_tabla": true,
+   "slugs": [
+    "pventon/ICAO-ATS-and-OLDI-Message-Parser"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [pventon/ICAO-ATS-and-OLDI-Message-Parser](https://github.com/pventon/ICAO-ATS-and-OLDI-Message-Parser) | 🔴 **sin fichero de licencia** | ✅ `main` | **El otro extremo del plano**: el plan como mensaje ATS/OLDI. Es LECTURA, no dependencia |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3318,
+   "fila_tabla": true,
+   "slugs": [
+    "wmo-im/iwxxm"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Esquemas normativos IWXXM** | [wmo-im/iwxxm](https://github.com/wmo-im/iwxxm) | 🔴 **SIN CONCESIÓN — 0 de 32 rutas, verificado por fichero propio en la 145** (rama por defecto `master`) | artefactos de datos que se vendorizan | 🔴 **Y son los que la norma OBLIGA a usar.** Sin permiso expreso: se leen para entender el modelo, no se redistribuyen en un entregable |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3373,
+   "fila_tabla": true,
+   "slugs": [
+    "DATEX-II-EU/datexiimodel"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`DATEX-II-EU/datexiimodel`](https://github.com/DATEX-II-EU/datexiimodel) | el **modelo UML oficial** del estándar | 🔴 **SIN FICHERO DE LICENCIA — 0 de 32 rutas** (rama por defecto `main`, re-verificado en la 145 con fichero propio) | ⚠️ **no es una plataforma: es un documento sin permiso expreso.** Se lee para entender el modelo; lo que se consume son los XSD que publica cada NAP |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3374,
+   "fila_tabla": true,
+   "slugs": [
+    "DATEX-II-EU/Extensions"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`DATEX-II-EU/Extensions`](https://github.com/DATEX-II-EU/Extensions) | las **extensiones oficiales** del estándar, fila propia desde la 145 | 🔴 **SIN FICHERO DE LICENCIA — 0 de 32 rutas** (rama por defecto `main`) | ⚠️ Mismo veredicto que el modelo, y ahora con sujeto propio: **la ausencia es de LOS DOS, medida por separado** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3483,
+   "fila_tabla": true,
+   "slugs": [
+    "jvde-github/AIS-catcher"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **AIS-catcher** | [jvde-github/AIS-catcher](https://github.com/jvde-github/AIS-catcher) | **GPL-3.0** (35.149 B) | 829 | La captación: SDR → AIVDM → red. **Tiene sistema de plugins propio** (`AIS-Catcher-PLUGINS`, sin licencia) | **C3** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3484,
+   "fila_tabla": true,
+   "slugs": [
+    "aisstream/aisstream"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **aisstream.io** | [aisstream/aisstream](https://github.com/aisstream/aisstream) | ⛔ **SIN CONCESIÓN EN 4 LOCUS** | 238 | Feed global por websocket. ⚠️ **Integrable por API, NO reutilizable como código** | **C2** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3748,
+   "fila_tabla": true,
+   "slugs": [
+    "ivanzlu/logihub-ai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **LogiHub AI** | [ivanzlu/logihub-ai](https://github.com/ivanzlu/logihub-ai) | 🔴 **SIN FICHERO DE CONCESIÓN** (la API tampoco declara ninguna) | 1 | — | «Hub operativo AI-native para transitarios y agentes de aduana». **Se cita como evidencia de que la idea está en el aire, JAMÁS como base de partida: sin concesión no hay permiso.** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3792,
+   "fila_tabla": true,
+   "slugs": [
+    "eduardowanderleyde/turismo-brasil-lakehouse"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **turismo-brasil-lakehouse** | [`eduardowanderleyde/turismo-brasil-lakehouse`](https://github.com/eduardowanderleyde/turismo-brasil-lakehouse) | 🔴 **SIN CONCESIÓN** | 0 | Python, medallion | **Es la forma de producto más cercana del censo —y no se puede partir de ella.** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3809,
+   "fila_tabla": true,
+   "slugs": [
+    "martincito306/rnt-turismo-bi"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Almacén analítico del RNT** | [`martincito306/rnt-turismo-bi`](https://github.com/martincito306/rnt-turismo-bi) | 🔴 **SIN CONCESIÓN** (34×404, repo **vivo**) | 0 | T-SQL, modelo en estrella, Power BI | **La forma de producto más cercana del padrón colombiano — y no se puede partir de ella.** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3811,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **SDK de la API FNRH** | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (ídem, **vivo**) | 0 | PHP | **Cliente tipado de una API OFICIAL de padrón** — el único del censo. **No cedible.** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3875,
+   "fila_tabla": true,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** | Cliente tipado de la **API FNRH** del MinTur brasileño | **Todo: no se puede usar.** Séptima pasada que se dice, y sigue siendo el que más falta hace |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 3920,
+   "fila_tabla": true,
+   "slugs": [
+    "public-transport/transitous"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`public-transport/transitous`](https://github.com/public-transport/transitous) | servicio de ruteo público, federado, operando | 🔴 **SIN CONCESIÓN** | 794 | ⚠️ **no adoptable hasta que concedan** 🔴 **CORREGIDO EN SU SITIO por la 141: «SIN CONCESIÓN» es FALSO.** `transitous` declara por **REUSE**: `REUSE.toml` (200) + `LICENSES/MIT.txt` (200) en `main`; `LICENSE` da 404, que es por lo que un bar"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 4600,
+   "fila_tabla": true,
+   "slugs": [
+    "1012ayush/hospitality-cms"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **hospitality-cms** | [1012ayush/hospitality-cms](https://github.com/1012ayush/hospitality-cms) | 🔴 **SIN CONCESIÓN LEGIBLE** en 36 sondas | 2 | Node.js, PostgreSQL *serverless*, Upstash Redis | Backend de channel manager **dirigido por eventos**. Arquitectura relevante; **sin permiso no se embarca** (obligación 82: no existe **o es privado**) |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 4839,
+   "fila_tabla": true,
+   "slugs": [
+    "andya901/generic-ota-hotel-api-service"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Generic OTA Hotel API Service** | [andya901/generic-ota-hotel-api-service](https://github.com/andya901/generic-ota-hotel-api-service) | 🔴 **SIN CONCESIÓN** en 44 rutas | 3 | servicio de API de hotel | Servicio de API de hotel genérico sobre las especificaciones **OpenTravel 2003B-1.0**. Es la forma canónica del contrato hotelero del vertical. **Y no concede nada.** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 5487,
+   "fila_tabla": true,
+   "slugs": [
+    "TaskarCenterAtUW/workspaces-frontend"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`TaskarCenterAtUW/workspaces-frontend`](https://github.com/TaskarCenterAtUW/workspaces-frontend) | 🔴 **SIN CONCESIÓN.** La 145 lo sondeó en `main`, `master` **y `develop` — que es su rama por defecto real** (`git ls-remote --symref`) — y en las 9 grafías de `develop`: **0 de 41 rutas** | 🔴 **La mitad cliente del stack NO es redistribuible.** Fila propia desde la 145: el par era asimétrico y la "
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 5681,
+   "fila_tabla": true,
+   "slugs": [
+    "tourgeek/tourgeek"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **TourGeek** | [`tourgeek/tourgeek`](https://github.com/tourgeek/tourgeek) | `master` | **`null`** (API) · **0 de 15 grafías servidas** | 4 | **2023-04-01** | 🔴 **DESCARTADO: muerto hace 3 años y 9 meses, y sin concesión** |"
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 6284,
+   "fila_tabla": true,
+   "slugs": [
+    "Badfishdivers/dchq-core"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) · TPV de centro de buceo | `verticals/solutions.md:2610` — 🔴 *«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»* | ✅ **`MIT-LICENSE@master`, 1.052 B, `sha12 0fc34b7d2e58`**, verbo *«Permission is hereby granted»* presente, `Copyright 2016 Beanflow Ltd.` | **La celda estaba mal por GRAFÍA, no por ausencia."
+  },
+  {
+   "fichero": "verticals/solutions.md",
+   "linea_SOLO_DIAGNOSTICO": 6448,
+   "fila_tabla": true,
+   "slugs": [
+    "lob3l/DatiAlloggiatiWeb"
+   ],
+   "n_slugs": 1,
+   "contenido": "| DatiAlloggiatiWeb | [`lob3l/DatiAlloggiatiWeb`](https://github.com/lob3l/DatiAlloggiatiWeb) | `main` | 🔴 **NADA**: 20 grafías, `LICENSES/`, README — nada | 🔴 **NO.** Sin concesión no hay permiso |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 2343,
+   "fila_tabla": true,
+   "slugs": [
+    "AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking | **sin licencia** | 2021-12-24 | Modela importaciones con LEMIS + Panjiva. **No reutilizable sin permiso** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 2741,
+   "fila_tabla": true,
+   "slugs": [
+    "CMSgov/hospital-price-transparency"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`CMSgov/hospital-price-transparency`](https://github.com/CMSgov/hospital-price-transparency) | **144 ★**, 21 forks, 2.945 KB, push 2026-11-24. **El repo más estrellado de todo el plano. 🔴 SIN LICENCIA en 11 nombres sondeados y sin mención en su README de 7.501 B.** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 5518,
+   "fila_tabla": false,
+   "slugs": [
+    "vxwong/spain-visa-monitor"
+   ],
+   "n_slugs": 1,
+   "contenido": "MIT 218★, [`vxwong/spain-visa-monitor`](https://github.com/vxwong/spain-visa-monitor) 140★ **sin concesión**)"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 8847,
+   "fila_tabla": true,
+   "slugs": [
+    "ernstdevreede/GeoWeb-TacImport"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Importación de TAC a IWXXM en GeoWeb | [ernstdevreede/GeoWeb-TacImport](https://github.com/ernstdevreede/GeoWeb-TacImport) | sin licencia *(insignia)* | Países Bajos |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 8848,
+   "fila_tabla": true,
+   "slugs": [
+    "spatineo/iwxxm-sx-modelling"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Modelado IWXXM-SX | [spatineo/iwxxm-sx-modelling](https://github.com/spatineo/iwxxm-sx-modelling) | sin licencia *(insignia)* | Finlandia |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 8913,
+   "fila_tabla": true,
+   "slugs": [
+    "DATEX-II-EU/Extensions"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Organismo de normalización** | [`DATEX-II-EU/*`](https://github.com/DATEX-II-EU/Extensions) | 2023-06-07 → 2026-07-30 | ⚠️ vivo pero **sin fichero de licencia** en el modelo ni en las extensiones |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9511,
+   "fila_tabla": true,
+   "slugs": [
+    "SEMICeu/STR-AP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) | 🔴 **SIN CONCESIÓN** (40×404 en 20 grafías × 2 ramas) | 4 | El **Application Profile** semántico del alquiler de corta duración: el modelo de datos que todo Estado miembro y toda plataforma debe implementar |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9512,
+   "fila_tabla": true,
+   "slugs": [
+    "Benjamin-de-Pourquery/glint-host-registry"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Benjamin-de-Pourquery/glint-host-registry`](https://github.com/Benjamin-de-Pourquery/glint-host-registry) | 🔴 **SIN CONCESIÓN** (40×404) | 0 | SaaS de cumplimiento para anfitriones, *«under Regulation (EU) 2024/1028»*. Next.js 16 + Prisma 7 + Stripe. **Producto, no infraestructura** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9635,
+   "fila_tabla": true,
+   "slugs": [
+    "etalab/transport-profil-netex-fr"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`etalab/transport-profil-netex-fr`](https://github.com/etalab/transport-profil-netex-fr) | 27 | 🔴 **SIN CONCESIÓN** (40 sondas) | **el Estado francés** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9636,
+   "fila_tabla": true,
+   "slugs": [
+    "etalab/netex-france-formation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`etalab/netex-france-formation`](https://github.com/etalab/netex-france-formation) | 10 | 🔴 **SIN CONCESIÓN** (40 sondas) | **el Estado francés (DGITM)** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9637,
+   "fila_tabla": true,
+   "slugs": [
+    "BISONNL/NeTEx-NL"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`BISONNL/NeTEx-NL`](https://github.com/BISONNL/NeTEx-NL) | 11 | 🔴 **SIN CONCESIÓN** (40 sondas) | **el perfil neerlandés** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9638,
+   "fila_tabla": true,
+   "slugs": [
+    "TransmodelEcosystem/NeTEx-Profile-EPIP"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`TransmodelEcosystem/NeTEx-Profile-EPIP`](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 12 | 🔴 **SIN CONCESIÓN** (40 sondas) | el ecosistema de la norma |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9639,
+   "fila_tabla": true,
+   "slugs": [
+    "oeg-upm/transmodel-ontology"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`oeg-upm/transmodel-ontology`](https://github.com/oeg-upm/transmodel-ontology) | 13 | 🔴 **SIN CONCESIÓN** (40 sondas) | universidad |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 9640,
+   "fila_tabla": true,
+   "slugs": [
+    "public-transport/european-transport-feeds"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`public-transport/european-transport-feeds`](https://github.com/public-transport/european-transport-feeds) | 60 | 🔴 **SIN CONCESIÓN** (40 sondas) | comunidad |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 12486,
+   "fila_tabla": true,
+   "slugs": [
+    "wyw14/cry-117"
+   ],
+   "n_slugs": 1,
+   "contenido": "| https://github.com/wyw14/cry-117 | China (README en chino) | ⚠️ **sin licencia en ningún nivel** | **el único servicio de operación y rescate de teleféricos de todo GitHub**: 95 ficheros, 76 Go, 14 paquetes de dominio (`brake`, `grip`, `interlock`, `rescue`, `weather`, `journal`…) |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 13858,
+   "fila_tabla": true,
+   "slugs": [
+    "airservicesaustralia/APAC-IWXXM-Registry"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **Registro APAC del estado de implantación de IWXXM** | [airservicesaustralia/APAC-IWXXM-Registry](https://github.com/airservicesaustralia/APAC-IWXXM-Registry) | 🔴 **sin licencia** | **0** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 13859,
+   "fila_tabla": true,
+   "slugs": [
+    "songhan89/sigmet-wiw2-astra"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Monitor de operaciones SIGMET con tubería IWXXM (2026) | [songhan89/sigmet-wiw2-astra](https://github.com/songhan89/sigmet-wiw2-astra) | sin licencia *(insignia)* | **0** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 13882,
+   "fila_tabla": true,
+   "slugs": [
+    "J-King-Dottie/australian-public-data-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Agente de dato público de la región | [`J-King-Dottie/australian-public-data-mcp`](https://github.com/J-King-Dottie/australian-public-data-mcp), 5★, 🔴 **sin fichero de licencia** (árbol leído) |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 14005,
+   "fila_tabla": false,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "S1000D, **sin fichero de licencia**) y [`yealexchen/flyai`](https://github.com/yealexchen/flyai), asistente"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 14823,
+   "fila_tabla": true,
+   "slugs": [
+    "yichunfu5-prog/travel-agent"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`yichunfu5-prog/travel-agent`](https://github.com/yichunfu5-prog/travel-agent) | **113★** | planificador multi-agente con **MCP de 高德地图 (Amap)**, CLI + web | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** (16 grafías × 2 ramas) |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 14824,
+   "fila_tabla": true,
+   "slugs": [
+    "0chu0/Triply-travel-planner"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`0chu0/Triply-travel-planner`](https://github.com/0chu0/Triply-travel-planner) | 23★ | asistente multi-agente **+ RAG** | ⛔ **SIN CONCESIÓN LEGIBLE EN 16 SONDAS** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 15425,
+   "fila_tabla": true,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | *«SIN LICENCIA ⇒ NO IMPORTAR»* en 4 filas | ✅ **MIT** | `master/package.json` · 1116 B |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 15426,
+   "fila_tabla": true,
+   "slugs": [
+    "amith-vp/indian-railway-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [amith-vp/indian-railway-mcp](https://github.com/amith-vp/indian-railway-mcp) | sin concesión | ✅ **MIT** | `main/package.json` · 888 B |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 16880,
+   "fila_tabla": false,
+   "slugs": [
+    "bi85/Oddata-VO"
+   ],
+   "n_slugs": 1,
+   "contenido": "[bi85/Oddata-VO](https://github.com/bi85/Oddata-VO) (0★, **sin licencia**, último commit 2022-06-26),"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 17500,
+   "fila_tabla": false,
+   "slugs": [
+    "jamintrinidad92-stack/trinidad-litigation"
+   ],
+   "n_slugs": 1,
+   "contenido": "(https://github.com/jamintrinidad92-stack/trinidad-litigation, **sin licencia**, 178 archivos,"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 19038,
+   "fila_tabla": false,
+   "slugs": [
+    "GZCIM/ibge-mcp-server"
+   ],
+   "n_slugs": 1,
+   "contenido": "[`GZCIM/ibge-mcp-server`](https://github.com/GZCIM/ibge-mcp-server) (0★, sin licencia),"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 19160,
+   "fila_tabla": true,
+   "slugs": [
+    "Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Tráfico portuario Colombia | [Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025](https://github.com/Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025) | ⛔ sin licencia | Tablero que consolida toneladas de tráfico portuario colombiano 2018–2025 | 0 |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 19652,
+   "fila_tabla": false,
+   "slugs": [
+    "prhost/fnrh-sdk"
+   ],
+   "n_slugs": 1,
+   "contenido": "- 🔴 [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) — **VIVO y SIN CONCESIÓN por DÉCIMA pasada"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 20128,
+   "fila_tabla": true,
+   "slugs": [
+    "Sagitaurus3/JOYWASI-PER-TRAVEL"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Sagitaurus3/JOYWASI-PER-TRAVEL`](https://github.com/Sagitaurus3/JOYWASI-PER-TRAVEL) | 1 | agencia de viajes, asesoría de destinos | **Perú**, dicho en su descripción | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |"
+  },
+  {
+   "fichero": "intel/market.md",
+   "linea_SOLO_DIAGNOSTICO": 20129,
+   "fila_tabla": true,
+   "slugs": [
+    "danpiz/MilhasAlerta"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`danpiz/MilhasAlerta`](https://github.com/danpiz/MilhasAlerta) | 1 | monitor de ofertas de pasajes aéreas y millas con alerta en Telegram | **Brasil**, dicho en su descripción | ⛔ **SIN CONCESIÓN LEGIBLE EN 32 SONDAS** |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 11561,
+   "fila_tabla": false,
+   "slugs": [
+    "iatacodes/airlabs-co-api-spec"
+   ],
+   "n_slugs": 1,
+   "contenido": "([`iatacodes/airlabs-co-api-spec`](https://github.com/iatacodes/airlabs-co-api-spec), **sin licencia**,"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 13626,
+   "fila_tabla": true,
+   "slugs": [
+    "wmo-im/iwxxm",
+    "wmo-im/iwxxm-translation"
+   ],
+   "n_slugs": 2,
+   "contenido": "| [`wmo-im/iwxxm`](https://github.com/wmo-im/iwxxm) · [`wmo-im/iwxxm-translation`](https://github.com/wmo-im/iwxxm-translation) | 63 · 7 | `NONE` | **NO EXISTE FICHERO DE LICENCIA** (`git ls-tree`) | **ausencia verificada, no inferida** | 🔴🔴 **Los esquemas que el Anexo 3 EXIGE usar se publican sin licencia. `71-P7` confirmada en su forma más fuerte: no es un repo cualquiera del montón, es el emiso"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 13991,
+   "fila_tabla": true,
+   "slugs": [
+    "J-King-Dottie/australian-public-data-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| **APAC** | [`J-King-Dottie/australian-public-data-mcp`](https://github.com/J-King-Dottie/australian-public-data-mcp) | **5** | un particular | 🔴 **sin fichero de licencia** |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 14399,
+   "fila_tabla": true,
+   "slugs": [
+    "openTdataCH/ojp-nova"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`openTdataCH/ojp-nova`](https://github.com/openTdataCH/ojp-nova) | Open Transport Data CH | 164 commits, vivo hoy, **sin licencia** |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 15851,
+   "fila_tabla": true,
+   "slugs": [
+    "megumi-ben/marco-polo.skill"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`megumi-ben/marco-polo.skill`](https://github.com/megumi-ben/marco-polo.skill) | 🔴 **SIN LICENCIA** (insignia `NOASSERTION`) | **147★** | 2026-10-09 | Skill de planificación de viaje con rutas reales y listas de reserva |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 15856,
+   "fila_tabla": true,
+   "slugs": [
+    "mr-cn/fliggy-mcp"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`mr-cn/fliggy-mcp`](https://github.com/mr-cn/fliggy-mcp) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | 0★ | 2026-09-12 | Pasarela para `flyai.open.fliggy.com` |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 15857,
+   "fila_tabla": true,
+   "slugs": [
+    "yealexchen/flyai"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO DE LICENCIA** (rama VIVA, `package.json`) | — | — | **`G77-3` resuelto aquí**: existe (raw 200), la API de búsqueda da **422**, y **no concede nada** |"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 21778,
+   "fila_tabla": false,
+   "slugs": [
+    "danpiz/MilhasAlerta"
+   ],
+   "n_slugs": 1,
+   "contenido": "[`danpiz/MilhasAlerta`](https://github.com/danpiz/MilhasAlerta) (1★, Brasil). ⛔ **Los dos sin concesión legible"
+  },
+  {
+   "fichero": "intel/trends.md",
+   "linea_SOLO_DIAGNOSTICO": 22664,
+   "fila_tabla": false,
+   "slugs": [
+    "michaelpersonal/trip-optimizer"
+   ],
+   "n_slugs": 1,
+   "contenido": "[michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) (36★) **sin concesión en 36"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 4209,
+   "fila_tabla": true,
+   "slugs": [
+    "anthonyrodrigues443/checkout-auditor"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Patrón de tres puntos de control | [`anthonyrodrigues443/checkout-auditor`](https://github.com/anthonyrodrigues443/checkout-auditor) — **SIN LICENCIA** | **Leer el diseño, NO el código:** tres puntos (primer precio, carrito, total final) y **detenerse antes del pago**. Reimplementar; no se puede importar |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 4722,
+   "fila_tabla": true,
+   "slugs": [
+    "EawagPHH/QMRA_Legionella"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`EawagPHH/QMRA_Legionella`](https://github.com/EawagPHH/QMRA_Legionella) | **Sin licencia** | 2025-11-19 | QMRA de *L. pneumophila* en duchas públicas suizas; genera mapas de riesgo para agua fría y caliente |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 4723,
+   "fila_tabla": true,
+   "slugs": [
+    "awilson12/legionella_models"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`awilson12/legionella_models`](https://github.com/awilson12/legionella_models) | **Sin licencia** | **2022-07-05** | Compara dos modelos de exposición en ducha (Schoen & Ashbolt 2011 y otro) y relaciona el monitoreo con riesgo de infección |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 5131,
+   "fila_tabla": true,
+   "slugs": [
+    "ministryofjustice/Tipstaff"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Modelo de ejecución | https://github.com/ministryofjustice/Tipstaff | ⚠️ **sin licencia — pedirla antes de copiar** | Referencia de entidades de ejecución: pasaporte, fuerza policial, alerta portuaria |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 5943,
+   "fila_tabla": true,
+   "slugs": [
+    "kissge/elaws-history"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Versionado de la norma | patrón de [kissge/elaws-history](https://github.com/kissge/elaws-history) | ⛔ sin licencia — **imitar, no copiar** | Responde «¿qué decía la norma el DÍA del hallazgo?», que es la pregunta de una auditoría |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 5945,
+   "fila_tabla": true,
+   "slugs": [
+    "satou-aaaaa/otoshimono-kimari"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Especificación del deber | [satou-aaaaa/otoshimono-kimari](https://github.com/satou-aaaaa/otoshimono-kimari) | ⛔ **SIN LICENCIA — LEER, NO USAR** | Tabla de plazos, porcentajes y excepciones, citada por artículo |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 6566,
+   "fila_tabla": true,
+   "slugs": [
+    "OpenTestBed/itb-plugin-hcert-decoder"
+   ],
+   "n_slugs": 1,
+   "contenido": "| 3 | Decodificador HCERT | [`OpenTestBed/itb-plugin-hcert-decoder`](https://github.com/OpenTestBed/itb-plugin-hcert-decoder) | 🔴 **ninguna** | El puente: lee el contenedor común. ⚠️ **Sin licencia — ver el anti-patrón** |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 7366,
+   "fila_tabla": true,
+   "slugs": [
+    "jeevanpingali/ndc-xsd-162"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`jeevanpingali/ndc-xsd-162`](https://github.com/jeevanpingali/ndc-xsd-162) | 🔴 sin licencia (**sólo lectura local, NO redistribuir**) | Release 16.2, 63 XSD |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 7367,
+   "fila_tabla": true,
+   "slugs": [
+    "Freelane/ndc-17.2"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [`Freelane/ndc-17.2`](https://github.com/Freelane/ndc-17.2) | 🔴 sin licencia (ídem) | Release 17.2, 53 XSD |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 9362,
+   "fila_tabla": true,
+   "slugs": [
+    "wmo-im/iwxxm-translation"
+   ],
+   "n_slugs": 1,
+   "contenido": "| Corpus de equivalencias para las pruebas | [wmo-im/iwxxm-translation](https://github.com/wmo-im/iwxxm-translation) | 🔴 **sin licencia** | 🔴 **sólo como referencia de lectura, no se vendoriza** |"
+  },
+  {
+   "fichero": "compose/patterns.md",
+   "linea_SOLO_DIAGNOSTICO": 14117,
+   "fila_tabla": true,
+   "slugs": [
+    "SebAlbert/osm2railML"
+   ],
+   "n_slugs": 1,
+   "contenido": "| [SebAlbert/osm2railML](https://github.com/SebAlbert/osm2railML) | `NOASSERTION` | 🔴 **GPL-3.0** (`master/LICENSE`, 32 892 B) | **permisiva** | **embarcar GPL-3.0 creyéndolo sin licencia** |"
+  }
+ ],
+ "controles": {
+  "n_entregables_leidos": 8,
+  "slugs_distintos_en_los_ocho": 2049,
+  "lineas_con_frase_y_slug": 428,
+  "de_ellas_fila_de_tabla": 411,
+  "de_ellas_con_1_slug": 423,
+  "de_ellas_con_2_o_mas": 5,
+  "slugs_distintos_en_ausencia": 262,
+  "POSITIVO_trio_senapred_encontrado": true,
+  "POSITIVO_trio_n_slugs": 3,
+  "NEGATIVO_frontmatter_sin_slug": true,
+  "NEGATIVO_frase_inventada_no_aparece": true
+ },
+ "slugs_ausencia": [
+  "0chu0/Triply-travel-planner",
+  "1012ayush/hospitality-cms",
+  "ARYA-RAY-0/stayledger",
+  "Aadya2007/AI-Airport-Gate-Optimization-Simulator",
+  "AccessMap/accessmap",
+  "AccessMap/accessmap-webapp",
+  "AdamLaurie/RFIDIOt",
+  "Adrianaalonso/p1_heur-stica",
+  "AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking",
+  "AntonyM71/ski-altitude-explorer",
+  "Ashwinikumar1/NavigoAI_Voice_Agent_ADk",
+  "BISONNL/NeTEx-NL",
+  "Badfishdivers/dchq-core",
+  "Baptiste-Sys32/Lift-Co",
+  "Benjamin-de-Pourquery/glint-host-registry",
+  "Bouyagui-diakite/CargoFlow",
+  "CD-debug/aurora-crm",
+  "CMSgov/hospital-price-transparency",
+  "CSID-DGU/ASCP",
+  "CatoLynx/pyIBISv2",
+  "Crunchospitality/tip-out-truth",
+  "Cyb3rlinx/reclaim",
+  "DATEX-II-EU/Extensions",
+  "DATEX-II-EU/datexiimodel",
+  "Dani-avr/Trafico-Maritimo-y-portuario-Colombia-2018-2025",
+  "E3V3A/JMRTD",
+  "EawagPHH/QMRA_Legionella",
+  "ErikRFerreira/dive-shop-management",
+  "Experience-Team/dnsw",
+  "Freelane/ndc-17.2",
+  "GHBhaumika/tourism-accommodation-grading-ml",
+  "GRCDEV/ANCM",
+  "GZCIM/ibge-mcp-server",
+  "Gaku1205/hakata-lost-found-auction",
+  "Haohao-end/Ctrip-Style-AI-Travel-Assistant",
+  "ICD-API/electronic-death-certificate-format",
+  "Isaacsan02/tip-pool-calculator",
+  "J-King-Dottie/australian-public-data-mcp",
+  "Jayashini/FiremeX",
+  "Jens-Horstmann/Buhlmann-ZHL-16",
+  "JuicyKebab/amiowedcompensation",
+  "Junior2099/Travel-authorization",
+  "Kentaro1043/koudaisai2025-grafana",
+  "Kinglong84/TachoVision-Pro",
+  "KoDesigns/open-apis",
+  "LAX0509/prospeccion-datos-abiertos",
+  "LacunaSoftware/PkiSuiteSamples",
+  "LemanSachs29/FAIRTIP-API",
+  "Lex-van-Os/Beltline",
+  "M5Csoftware/ita-web-frontend",
+  "MENTZSchweiz/ojp-osdm-calculator",
+  "MadeByMars/alaska-awards",
+  "MariachiMES/UACTracker3000",
+  "MarioRubioDev/partesviajeros",
+  "MobilityData/gbfs",
+  "NguyenNhat4/Travel-Recommend-System",
+  "Nicksantos698/api-cadastur-ma",
+  "OAI/sig-travel",
+  "ODATANO/NIGHTPASS",
+  "OpenBankingUK/read-write-api-specs",
+  "OpenSnowMap-org/mapnik-opensnowmap.org",
+  "OpenTestBed/itb-plugin-hcert-decoder",
+  "OpenTravel/opentravel-specifications",
+  "PAC0119/staywisee",
+  "ParameswarKanuparthi/Baggage-Tracking-using-IoT",
+  "PawsibleTransportation/Furflight-Pet-Transport",
+  "Project-OSRM/osrm-backend",
+  "SEMICeu/STR-AP",
+  "SGO-88/DG-AI-Checker",
+  "Sagitaurus3/JOYWASI-PER-TRAVEL",
+  "Sangeetha1106/pet-transport",
+  "SayamAlt/Fake-Reviews-Detection",
+  "SebAlbert/osm2railML",
+  "Shravannaik285/SafeguradPro",
+  "TLeconte/acarsdec",
+  "TaskarCenterAtUW/AccessMap",
+  "TaskarCenterAtUW/workspaces-backend",
+  "TaskarCenterAtUW/workspaces-frontend",
+  "TransmodelEcosystem/NeTEx-Profile-EPIP",
+  "UICrail/EDIFACT_to_GTFS_with_attributes",
+  "UrbanAnalyst/gtfsrouter",
+  "Vols40/561_2006_expert",
+  "XPablo-97/ses-hospedajes",
+  "Y-66/Traveler",
+  "aatudoz/Digital-Travel-Credential-PKI-Simulation",
+  "airservicesaustralia/APAC-IWXXM-Registry",
+  "aisstream/aisstream",
+  "aisstream/example",
+  "aleccaputo/ski-lift",
+  "ali384744/unaccompanied_minors_backend",
+  "alibaba-flyai/flyai",
+  "alibaba-flyai/flyai-skill",
+  "ameetra/tip_pooling",
+  "amith-vp/indian-railway-mcp",
+  "andersonor124/AnimalRelocation",
+  "andredarcie/awesome-gtfs",
+  "andreshenao14/RNT_Colombia",
+  "andya901/generic-ota-hotel-api-service",
+  "anhthuanhp/huyens-hotels-stays",
+  "anirudhatalmale6-alt/air-cargo-lms",
+  "ankushsharma838/pawport",
+  "anthonyrodrigues443/checkout-auditor",
+  "arcward/edx12",
+  "arjunprabhulal/adk-python-mcp-client",
+  "ashokolarov/GateOptimization",
+  "atlasforcn/startup-luggage-guardian",
+  "audreeedale/Fire-Equipment-Inspection",
+  "auroradsm-dev/mypettravel",
+  "avclqyz/visor-chile-alerta",
+  "awilson12/legionella_models",
+  "baptistemrsl22/airport-ground-operations-optimization",
+  "bchhaglani/Baggage-tracking",
+  "beachlifeindeathwill-byte/ifc-compliance-rag",
+  "bgyuds72/haji-umroh",
+  "bi85/Oddata-VO",
+  "blchoy/iwxxm-java",
+  "blip456/openskimap-planner",
+  "branliu0/flight-calculator",
+  "browoz/weatherradar-mcp",
+  "buynov/member-data-portability-api-macos",
+  "canicboban-source/Tacho-Command",
+  "ciaranmccormick/transidate",
+  "contextsprite/plugin-transitous",
+  "danatoku/travelcrm-suite",
+  "danpiz/MilhasAlerta",
+  "datasets/airport-codes",
+  "demoiselle/signer",
+  "devsharmacodes/UAC-Care-System",
+  "digomes87/SkyPulse",
+  "dinesh2432/AI_Powered_Tourism_Website",
+  "documenso/documenso",
+  "docusealco/docuseal",
+  "drazen-citrus/tourist-guides-registry",
+  "dsantana77/Master_Cadastur-vs-CNPJ",
+  "eduard0vieira/award-tool",
+  "eduardowanderleyde/turismo-brasil-lakehouse",
+  "ernstdevreede/GeoWeb-TacImport",
+  "esakrissa/hotels_mcp_server",
+  "espocrm/espocrm",
+  "etalab/netex-france-formation",
+  "etalab/transport-profil-netex-fr",
+  "fabianodin23-lab/senapred-monitor",
+  "farrel/RCAP",
+  "gestion-alojamiento/hospederias",
+  "ggearheart/recgov-lottery",
+  "groundcobra009/hourei-mcp-server",
+  "gs-ysingh/travel-mcp-server",
+  "gt-health/SmartHubVRDRExport",
+  "haxitas/koukuu-quiz",
+  "hmatthias25/TruckSimDispatcher",
+  "howl-anderson/ATIS_dataset",
+  "iLanis-agent/delaypay",
+  "iUltimateLP/ArduinoIBIS",
+  "iZiTTMarvin/OpenTravelQA",
+  "iamandaleao/roteirize",
+  "iata/standards",
+  "iatacodes/airlabs-co-api-spec",
+  "iremotenotary1/family-travel-consent-resources",
+  "ivanaguirre171017-prog/tippool",
+  "ivanzlu/logihub-ai",
+  "jacoco-jambo/unofficial-eudi-hub-de-transparency-api-viewer",
+  "jamintrinidad92-stack/trinidad-litigation",
+  "jeevanpingali/ndc-xsd-162",
+  "jerramirez1/proyectornt",
+  "juanjoseaguilarte/propinas",
+  "junzis/aircraft-db",
+  "jvde-github/AIS-catcher",
+  "kanderson06/flight-award-tracker",
+  "kavgan/OpinRank",
+  "kevle1/smartraveller-api",
+  "kissge/elaws-history",
+  "klaschukk/flightpunctuality.online",
+  "kpaeye/Firesafetrack",
+  "kylechoidev/truestars-vn",
+  "llathrop/Dive_Service_Management",
+  "lob3l/DatiAlloggiatiWeb",
+  "locupleto/mcp-youtube-history",
+  "lwhb/lawhub",
+  "magnusdv/dvir",
+  "maicen/bim-guard",
+  "mangobanaani/metarmcp",
+  "mariow/aviation-weather-mcp",
+  "markswendsen-code/mcp-delta",
+  "martincito306/rnt-turismo-bi",
+  "megumi-ben/marco-polo.skill",
+  "mgoberfield/GIFTs",
+  "michaelpersonal/trip-optimizer",
+  "mikey92/gate-check",
+  "ministryofjustice/Tipstaff",
+  "minutenotary/travel-consent-letter",
+  "moizkamran/ExcursioX",
+  "mr-cn/fliggy-mcp",
+  "muhammad7hadii/flight-emissions-app",
+  "n8n-io/n8n",
+  "nbellocam/travel-agent",
+  "nicocha/CSCA-masterlist",
+  "noi-techpark/transmodel-api",
+  "nordeim/wellfond-bms",
+  "oeg-upm/transmodel-ontology",
+  "oliverjohnstone/npm-buhlmann-ZH-L16",
+  "openTdataCH/ojp-nova",
+  "paolaphuerta/Tip-Management-System-",
+  "peculater/cliniccases-compose",
+  "pedrordgs/RailML-Utilities",
+  "pefp96-web/fire-safety-tools",
+  "philbob500/transitous-cli",
+  "planarnetwork/gb-transit",
+  "planarnetwork/raptor",
+  "polachok/atpco-types",
+  "ppiova/TravelMCP",
+  "prakashsanker/flights-mcp-server",
+  "prhost/fnrh-sdk",
+  "public-transport/european-transport-feeds",
+  "public-transport/transitous",
+  "pventon/ICAO-ATS-and-OLDI-Message-Parser",
+  "qandos-git/AFRD-arabic-fake-reviews-dataset",
+  "ranieto/archivo-senapred",
+  "rbmr/linkedin-tools",
+  "reachosen/No_Surprises_Act_idr",
+  "reibuehl/AnimalRFIDTagReader",
+  "remidb1910-max/aviation-mcp",
+  "riolaf05/google-data-portability-api-wrapper",
+  "ritikarawlani/smart-icvp-tests",
+  "rszarf-1/eurostat-asylum-minors-dashboard",
+  "rudrapratap17003-coder/Intelligent-Airport-Gate-Allocation",
+  "sLikitha7/airport-slot-allocation",
+  "sahil-gaund03/HHS_Unaccompanied_Alien_Children_Program",
+  "satou-aaaaa/otoshimono-kimari",
+  "sebasarcilap-svg/RNT_Final_prediccion",
+  "sebasarcilap-svg/RNT_Trabajo_Final_Analisis_Predictivo",
+  "shadowdragon9494/Gates-Optimization",
+  "shoon94parkk-del/mileway-award-monitor",
+  "shouzhuoshouzhuo/FloatTrip",
+  "shuji-bonji/s1000d-stack",
+  "skanderk/driver-breaks",
+  "skanditravels/SKANDI-TRAVELS",
+  "songhan89/sigmet-wiw2-astra",
+  "songyouwei/ABSA-PyTorch",
+  "spatineo/iwxxm-sx-modelling",
+  "sv18/arinc424",
+  "talifire/OpenSky2025_Airport_Slot_Adherence",
+  "tanayshah11/travel-mcp-server",
+  "tchophel/fds",
+  "tdenof/nusuk-packages",
+  "tg12/phantomtide",
+  "theinfinityway/csca",
+  "tourgeek/tourgeek",
+  "traines-source/db-hafas-gtfs-stops-mapping",
+  "traveltime-dev/traveltime-openapi-specification",
+  "tule2236/Airbnb-Dynamic-Pricing-Optimization",
+  "urbanis/gbfs-paris-scooters-analysis",
+  "vladvuc/sds-extract",
+  "vxwong/spain-visa-monitor",
+  "weiran-aitech/shift_schedule",
+  "wiedehopf/tar1090-db",
+  "wiseman/osm-mcp",
+  "wmo-im/iwxxm",
+  "wmo-im/iwxxm-translation",
+  "wyw14/cry-117",
+  "yealexchen/flyai",
+  "yichunfu5-prog/travel-agent",
+  "zxcg770/PetFly"
+ ],
+ "trio_senapred": [
+  {
+   "fichero": "repos/foundations.md",
+   "linea_SOLO_DIAGNOSTICO": 1750,
+   "fila_tabla": true,
+   "slugs": [
+    "fabianodin23-lab/senapred-monitor",
+    "ranieto/archivo-senapred",
+    "avclqyz/visor-chile-alerta"
+   ],
+   "n_slugs": 3,
+   "contenido": "| `SENAPRED Chile alerta` | 3 | **los tres de 0★**: [`fabianodin23-lab/senapred-monitor`](https://github.com/fabianodin23-lab/senapred-monitor) (MIT, 2026-01-08) es el único con licencia; [`ranieto/archivo-senapred`](https://github.com/ranieto/archivo-senapred) (sin licencia, push **2026-11-30**); [`avclqyz/visor-chile-alerta`](https://github.com/avclqyz/visor-chile-alerta) (sin licencia, 2026-11-"
+  }
+ ]
+}
