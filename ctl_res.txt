@@ -1,0 +1,5 @@
+odoo/odoo master LICENSE 200 43529
+MobilityData/gbfs master LICENSE 200 19467
+GIScience/openrouteservice main LICENSE 200 35150
+gmilano/no-existe-143-xyz main LICENSE 404 14
+public-transport/transitous main NO-EXISTE-143.txt 404 14

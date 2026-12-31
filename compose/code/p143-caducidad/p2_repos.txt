@@ -1,0 +1,15 @@
+JourniOne-ai/JourniOne-Planning-Skills
+MobilityData/gbfs
+alibaba-flyai/flyai-skill
+documenso/documenso
+docusealco/docuseal
+espocrm/espocrm
+fabianodin23-lab/senapred-monitor
+iUltimateLP/ArduinoIBIS
+jvde-github/AIS-catcher
+maicen/bim-guard
+mgoberfield/GIFTs
+n8n-io/n8n
+pedrordgs/RailML-Utilities
+wmo-im/BUFR4
+y8y-hq/llms-txt-for-hotels

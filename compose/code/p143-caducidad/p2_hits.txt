@@ -1,0 +1,16 @@
+JourniOne-ai/JourniOne-Planning-Skills main LICENSE 200 1066
+MobilityData/gbfs master LICENSE 200 19467
+alibaba-flyai/flyai-skill main LICENSE 200 1070
+documenso/documenso main LICENSE 200 34523
+docusealco/docuseal master LICENSE 200 34520
+espocrm/espocrm master LICENSE.txt 200 34522
+fabianodin23-lab/senapred-monitor main LICENSE 200 1073
+iUltimateLP/ArduinoIBIS main LICENSE 200 1073
+jvde-github/AIS-catcher main LICENSE 200 35149
+maicen/bim-guard main LICENSE 200 34523
+mgoberfield/GIFTs master LICENSE.md 200 711
+mgoberfield/GIFTs master COPYING 200 32473
+n8n-io/n8n master LICENSE.md 200 4445
+pedrordgs/RailML-Utilities master LICENSE 200 1072
+wmo-im/BUFR4 master LICENSE.md 200 1083
+y8y-hq/llms-txt-for-hotels main LICENSE 200 181

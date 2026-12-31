@@ -1,0 +1,59 @@
+{
+ "clase_ancho": {
+  "Badfishdivers/dchq-core": "B_PATRON_294",
+  "JourniOne-ai/JourniOne-Planning-Skills": "C_ARTEFACTO",
+  "MobilityData/gbfs": "B_PATRON_294",
+  "alibaba-flyai/flyai-skill": "B_PATRON_294",
+  "bgyuds72/haji-umroh": "B_PATRON_294",
+  "documenso/documenso": "C_ARTEFACTO",
+  "docusealco/docuseal": "C_ARTEFACTO",
+  "espocrm/espocrm": "C_ARTEFACTO",
+  "fabianodin23-lab/senapred-monitor": "C_ARTEFACTO",
+  "iUltimateLP/ArduinoIBIS": "B_PATRON_294",
+  "jvde-github/AIS-catcher": "B_PATRON_294",
+  "maicen/bim-guard": "A_CADUCIDAD_REAL",
+  "mgoberfield/GIFTs": "B_PATRON_294",
+  "n8n-io/n8n": "C_ARTEFACTO",
+  "pedrordgs/RailML-Utilities": "B_PATRON_294",
+  "wmo-im/BUFR4": "B_PATRON_294",
+  "y8y-hq/llms-txt-for-hotels": "C_ARTEFACTO"
+ },
+ "movidos": [
+  "MobilityData/gbfs"
+ ],
+ "caducidad_real": [
+  "maicen/bim-guard"
+ ],
+ "familias_ignoradas": {
+  "CC-BY-4.0": 55,
+  "UNLICENSE": 18,
+  "GPL-2.0": 48,
+  "WTFPL": 4,
+  "CC0-1.0": 89,
+  "CC BY-NC": 5,
+  "BSL": 1,
+  "UPL-1.0": 16,
+  "EUPL-1.2": 69,
+  "CC0": 33,
+  "CC-BY": 29,
+  "CC-BY-3.0": 12,
+  "CC BY 4.0": 7,
+  "OPENSTREETMAP": 11,
+  "PDDL": 4,
+  "CC BY-NC-ND 4.0": 1,
+  "CC-BY-NC-4.0": 6,
+  "CC BY-NC 4.0": 2,
+  "LGPL-2.1": 7,
+  "CC BY": 11,
+  "CC-BY-NC": 5,
+  "SUSTAINABLE USE LICENSE": 5,
+  "CC BY 3.0": 2,
+  "CC BY-ND 4.0": 1,
+  "CDDL": 1,
+  "CC BY-4.0": 2,
+  "CC BY-3.0": 1,
+  "CC-BY-NC-3.0": 1,
+  "CC-BY-NC-ND-4.0": 2,
+  "CC-BY 3.0": 1
+ }
+}

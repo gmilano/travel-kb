@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,81 @@ updated: 2026-12-30
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-31 — pasada 143: 🥇🥇🥇 **De los 17 repositorios que esta KB publica como «sin concesión» y que HOY sirven un fichero de licencia, exactamente UNO es una celda caducada: los otros 16 ya tenían la respuesta escrita en este mismo repositorio, o nunca afirmaron ausencia**
+
+> **Canal: cero red para el veredicto, 7.227 sondas para la población.** `143-P2` selló *«18 de los
+> 238 slugs del censo devuelven 200 en las 5 grafías canónicas»* y midió **15** — dentro del bar
+> `[8,40]`. **Y el acierto no significa casi nada**, porque el bar contaba **PRESENCIA DE FICHERO**
+> y la nominación preguntaba por **CADUCIDAD DE CELDA**. Son sustantivos distintos ⇒ `Patrón 301`.
+
+Clasificados los 17 (15 de las 5 grafías + 2 que sólo aparecen al ampliar a 16 nombres × 2 ramas):
+
+| clase | n | qué es |
+|---|---|---|
+| **A — caducidad real** | **1** | ninguna celda del slug nombra familia: la KB sólo dice ausencia y el fichero existe hoy |
+| **B — `Patrón 294`** | **9** | otra celda del MISMO slug ya publica la familia leída del fichero; la ausencia se corrigió **por apéndice** y la celda vieja sigue en pie |
+| **C — artefacto** | **7** | ninguna celda afirma ausencia de verdad; lo metió el vocabulario del censo |
+
+### 🔑 La única caducidad real, y va en la dirección CARA
+
+| slug | celda de la KB | fecha de la celda | fichero HOY | familia LEÍDA |
+|---|---|---|---|---|
+| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | `agents/top.md:2907` — **«Sin licencia»** | **2026-12-03 (pasada 25)** | `LICENSE@main`, **34.522 B**, `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** — *«GNU AFFERO GENERAL PUBLIC LICENSE»*, 16 verbos de concesión |
+
+🔴 **Una celda de ausencia que caduca no se vuelve buena noticia.** La nominación 1 la vendió como
+*«el barrido más barato que queda y el único que mueve celdas de verdad»*, y la celda que movió pasa
+de **desconocida** a **AGPL-3.0**: para un entregable de estudio eso es un **no más duro**, no uno
+más blando. **28 días** entre la celda y su caducidad. ⇒ `Patrón 306`.
+
+### Los 9 de clase B — la KB ya sabía la respuesta y la escribió en otro sitio
+
+| slug | celda que afirma ausencia | familia que la KB YA publica | fichero hoy |
+|---|---|---|---|
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `agents/top.md:7063`, `:8110` (+2) | **GPL-3.0** (pasadas 97 y 117) | `COPYING@master` 32.473 B |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `agents/top.md:7062`, `:8111` (+6) | **CC-BY-3.0** (pasadas 97 y 117) | `LICENSE@master` 19.467 B |
+| [`bgyuds72/haji-umroh`](https://github.com/bgyuds72/haji-umroh) | `agents/top.md:8108` | **MIT** (pasada 117, *«grafía en minúscula»*) | `license.txt@main` **y** `@master` 1.114 B |
+| [`iUltimateLP/ArduinoIBIS`](https://github.com/iUltimateLP/ArduinoIBIS) | `agents/top.md:8109` | **MIT** (pasada 117) | `LICENSE@main` 1.073 B |
+| [`jvde-github/AIS-catcher`](https://github.com/jvde-github/AIS-catcher) | `verticals/solutions.md:3481` | **GPL-3.0** (pasada 76) | `LICENSE@main` 35.149 B |
+| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | `verticals/solutions.md:2610` — *«la API lo etiqueta MIT pero no hay fichero»* | **MIT** | `MIT-LICENSE@master` 1.052 B, `sha12 0fc34b7d2e58` |
+| [`pedrordgs/RailML-Utilities`](https://github.com/pedrordgs/RailML-Utilities) | `agents/top.md:8068` | **MIT** | `LICENSE@master` 1.072 B |
+| [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4) | `verticals/solutions.md:3318` | **MIT** | `LICENSE.md@master` 1.083 B |
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | `agents/top.md:8090` | **MIT** | `LICENSE@main` 1.070 B |
+
+🔴 **`alibaba-flyai/flyai-skill` no debería estar en esta lista y eso es un defecto propio
+(`143-D6`): la celda `agents/top.md:8090` afirma la ausencia de `yealexchen/flyai`, OTRO slug que
+vive en la misma línea.** Una línea puede llevar **dos** slugs y el veredicto pertenece sólo a uno.
+
+### Las dos que las 5 grafías de la nominación NO ven (`143-P3` = 2, bar `[2,15]`)
+
+| slug | grafía que lo rescata | por qué las 5 canónicas fallan |
+|---|---|---|
+| [`bgyuds72/haji-umroh`](https://github.com/bgyuds72/haji-umroh) | **`license.txt`** @`main` y @`master` · 1.114 B · *«The MIT License (MIT)»* | **minúscula**: `raw.githubusercontent.com` distingue mayúsculas y las 5 sólo traen `LICENSE.txt` |
+| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | **`MIT-LICENSE`** @`master` · 1.052 B | el nombre lleva la **familia delante**; ninguna de las 5 grafías tiene esa forma |
+
+**Subcuenta medida: 2 de 17 = 11,8 %.** Las dos son de la familia de `89-D9` (`retail`) y de
+`Patrón 270` de esta KB. **Ninguna es un descubrimiento: la 117 ya había publicado la minúscula de
+`haji-umroh`.** El barrido de 16 nombres **no encontró nada que la KB no supiera**; lo que encontró
+es que **las 5 grafías que la propia nominación mandó usar son más estrechas que el instrumento que
+esta KB usa desde la pasada 84.**
+
+### 🔴 El agente que no se escribe, y se dice en vez de omitirlo
+
+Las cuatro consultas globales devolvieron **16 slugs de `github.com` y los 16 ya están en fila**, de
+**4 a 169 celdas** cada uno (`yealexchen/flyai` 169, `alibaba-flyai/flyai-skill` 114, `odoo/odoo` 84,
+`michaelpersonal/trip-optimizer` 73, `Trunks820/Yuntu` 67, `pydevcasts/travelai` 58, `apache/ofbiz`
+36, `virajmishra1/wander-agent` 29, `frappe/erpnext` 13, `All-Hands-AI/OpenHands` 11,
+`browser-use/browser-use` 9, `imcody/ASP.NET-MVC-Customer-Billing-Management` 8,
+`FoundationAgents/MetaGPT` 6, `Shubhamsaboo/awesome-llm-apps` 6, `espocrm/espocrm` 4,
+`aneelv75/github-trending` 4). **`143-P5` ACIERTO en 0.** **Cero filas nuevas, y la razón es
+recirculación, no sequía.**
+🔴 **`OTAIP` vuelve a salir citado como *«plataforma open core de agentes para operaciones de
+travel, Apache-2.0»* y vuelve a no traer slug de `github.com`. Segunda pasada consecutiva. No se
+escribe fila sin slug verificado.**
+🔴 **`TravBuddy`** se cita como *«código ya abierto»* **sin licencia declarada en la fuente**. Sin
+fichero leído, no hay fila.
+
+---
 
 ## 2026-12-30 — pasada 142: 🥇🥇🥇 **`LICENSES/MIT.txt` no dice que el proyecto sea MIT: el código de `transitous` (795★) es `AGPL-3.0-or-later` en la cabecera SPDX de su propio fuente, y la corrección que la 141 escribió ayer cita precisamente el fichero que induce la lectura permisiva**
 

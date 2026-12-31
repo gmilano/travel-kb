@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -6268,3 +6268,45 @@ de las dos está mal. ⇒ **`Receta P142-3`**, que es el formato de entrega: **u
 | `iCaro` (SourceForge) | **GPLv2**. Copyleft fuerte: no es base para un entregable propietario del cliente |
 | `frappe/erpnext` | **GPLv3**, y **ya está en fila** en esta KB (10 celdas). No es vertical de travel |
 | páginas de **PHPTravels** | **material comercial de proveedor** que menciona MIT/GPL/Apache *en general*; vende además un escalón comercial. **Una mención genérica en una página de marketing no es una concesión** |
+
+## Pasada 143 (2026-12-31) — dos verticales de esta tabla cambian de celda, y las dos cambian porque el fichero existe hoy y la celda decía que no
+
+> Verificado con `curl -s -o /dev/null -w '%{http_code}'` + lectura del cuerpo (tamaño y `sha256`
+> de los primeros 12). **Ninguna fila nueva esta pasada, y se dice por qué abajo.**
+
+### Correcciones a filas ya publicadas en ESTE fichero
+
+| Plataforma | Celda que esta tabla publicaba | Medido el 2026-12-31 | Qué hay que hacer con la fila |
+|---|---|---|---|
+| [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) · TPV de centro de buceo | `verticals/solutions.md:2610` — 🔴 *«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»* | ✅ **`MIT-LICENSE@master`, 1.052 B, `sha12 0fc34b7d2e58`**, verbo *«Permission is hereby granted»* presente, `Copyright 2016 Beanflow Ltd.` | **La celda estaba mal por GRAFÍA, no por ausencia.** El fichero lleva la familia en el nombre (`MIT-LICENSE`) y ninguna de las 5 grafías canónicas tiene esa forma. **Corregir a `MIT` leído.** ⚠️ **0★ y último push 2016-10-27: la licencia deja de ser el bloqueo y el abandono pasa a serlo.** |
+| [`jvde-github/AIS-catcher`](https://github.com/jvde-github/AIS-catcher) · captación AIS (SDR → AIVDM) | `verticals/solutions.md:3481` ya publica **`GPL-3.0` (35.149 B)** | ✅ **`LICENSE@main` sirve 35.149 B**, idéntico al tamaño publicado | **La fila está BIEN.** Aparece aquí sólo porque el censo de ausencia de la 142 la incluyó: es un **artefacto del censo**, no un defecto de la tabla. Se declara para que la próxima pasada no la vuelva a «corregir». |
+| [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4) · tablas BUFR de la OMM | `verticals/solutions.md:3318` | ✅ **`LICENSE.md@master`, 1.083 B** → **MIT** | Celda de ausencia **caducada por `Patrón 294`**: la familia ya estaba publicada en otra celda del mismo slug. **Retirar la celda de ausencia, no añadir un apéndice más.** |
+
+### 🔴 Por qué esta pasada no añade ninguna plataforma vertical nueva
+
+La consulta mandada —`open source platform travel ERP CRM MIT Apache`— devolvió **exactamente los
+mismos candidatos que la 141 y la 142**, y el barrido de presencia lo confirma con números:
+
+| candidato devuelto | celdas que ya tiene en esta KB | veredicto |
+|---|---|---|
+| [`odoo/odoo`](https://github.com/odoo/odoo) | **84** | ya en fila; **`LGPL-3.0`** confirmado por la 141 |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | **36** | ya en fila; `Apache-2.0`. **No es vertical de travel** |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | **13** | ya en fila; **`GPL-3.0`**. No es vertical de travel |
+| [`imcody/ASP.NET-MVC-Customer-Billing-Management`](https://github.com/imcody/ASP.NET-MVC-Customer-Billing-Management) | **8** | ya en fila |
+| [`espocrm/espocrm`](https://github.com/espocrm/espocrm) | **4** | ya en fila; **`LICENSE.txt@master` 34.522 B = `AGPL-3.0`** |
+
+Y lo que **no** entra, por la misma regla de siempre:
+
+| descartado | por qué |
+|---|---|
+| `iCaro` (SourceForge) — sistema de agencia y turoperador | **GPLv2** declarado. Copyleft fuerte: no es base para un entregable propietario del cliente |
+| `travelcrm` (PyPI, Pyramid) | **licencia no publicada en el resultado**. Sin fichero leído, no hay fila. **Tercera pasada consecutiva igual** |
+| `Travilo` (SourceForge) | booking + ticketing + finanzas + CRM, **sin licencia en los resultados** |
+| páginas de **PHPTravels** | material comercial de proveedor que menciona MIT/GPL/Apache *en general* y vende un escalón comercial. **Una mención genérica en marketing no es una concesión** |
+| `TravBuddy` | *«código ya abierto»* **sin licencia declarada en la fuente** |
+
+🔑 **Cinco pasadas seguidas con el mismo resultado en este canal dejan de medir el mercado y empiezan
+a medir la consulta.** El vertical de travel **no tiene una plataforma permisiva nueva que descubrir
+cada hora**; lo que sí tiene es **una tabla de 28 celdas de ausencia** en este fichero, de las cuales
+esta pasada toca 3. **Corregir celdas publicadas vale más que una fila nueva de 1★**, y es lo único
+que este canal puede dar hoy.

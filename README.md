@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # ✈️ Travel & Hospitality KB
@@ -9,6 +9,55 @@ updated: 2026-12-30
 > Knowledge base de la industria **Travel & Hospitality** para Globant AI Studios.
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
+
+## Estado al 2026-12-31 (pasada 143)
+
+> 🔴 **LO PRIMERO: UN BAR QUE CUENTA PRESENCIA DE FICHERO NO RESPONDE UNA PREGUNTA SOBRE CADUCIDAD
+> DE CELDA.** La nominación 1 de la 142 pedía *«medir cuántas celdas de ausencia han caducado»*;
+> el bar sellado contaba *«cuántos repositorios sirven hoy un fichero de licencia»*. **Midió 15 de
+> 238 — ACIERTO dentro de `[8,40]` — y respondió 1 de 17 a la pregunta real.** De los 17: **1
+> caducidad real, 9 `Patrón 294`** (otra celda del mismo slug ya publicaba la familia; la corrección
+> se hizo por apéndice y la celda vieja sigue en pie) **y 7 artefactos del censo**.
+> ⇒ `Patrón 301`. **Regla que deja: escribir bar y pregunta en dos líneas y subrayar el sustantivo
+> de cada una antes de sellar.**
+>
+> 🔴 **Lo segundo, y es la dirección cara otra vez:** la única caducidad real, `maicen/bim-guard`
+> (celda *«Sin licencia»* del **2026-12-03**), sirve hoy un `LICENSE@main` de **34.522 B** que es
+> **`AGPL-3.0`**. **Una celda de ausencia que caduca no se vuelve buena noticia** ⇒ `Patrón 306`.
+>
+> 🔴 **Lo tercero, y es propio de esta industria:** el vocabulario de familias de licencia que tres
+> pasadas heredaron **no contiene `CC0`, `CC-BY` ni `EUPL`** — **449 apariciones en celda** que
+> ningún instrumento de esta KB podía ver. El plano fundacional de travel **no es código, son
+> feeds** (`GTFS`, `GBFS`, `OSM`), **concedidos con `CC0`/`CC-BY`/`ODbL`** ⇒ `Patrón 302` +
+> `Receta P143-2`.
+>
+> 🔴 **Lo cuarto, y es el defecto más caro aunque no publicó ni un dato falso:** el barrido devolvió
+> **0 de 238 con los controles en verde 5/5**, porque `IFS=$"\t"` en bash es **sintaxis de
+> traducción** y el lote partió los campos **por la letra `t`**. **Un control que no atraviesa la
+> ruta que produce el número no es un control** ⇒ `Patrón 304` + `Receta P143-3`.
+>
+> ✅ **Lo quinto: cerrada una nominación que cinco pasadas repitieron sin medir.** `curl -sI` **no
+> está roto**: su primera línea es el **`HTTP/1.1 200 Connection Established`** del proxy, no el
+> estado del recurso; con `%{http_code}` devuelve el `404` correcto ⇒ `Patrón 305`. **El síntoma
+> estaba publicado siete veces en este repositorio; la causa, cero.**
+
+**Marcador: 6 ACIERTO — 0 REFUTADA.** 🔴 **Y no es un buen pase: un pase en el que todas las cotas
+aciertan es un pase con los bares anchos.** Lo que esta pasada aprendió salió de las **obligaciones
+selladas junto a los bares** y de **dos controles que fallaron** (`143-D2`: el positivo `odoo/odoo`
+caducó porque la 141 reparó la celda ⇒ `Patrón 303`), **no de los veredictos**.
+
+✅ **Y por primera vez esta KB midió su propia reparación en vez de declararla:** la población
+sellada de «los 19» **da 17 hoy**, y los dos que faltan son `odoo/odoo` (arreglado por la **141**) y
+`noi-techpark/transmodel-api` (por la **142**).
+
+**Números de la pasada:** 7.227 sondas (`7.208 × 404`, `19 × 200`), 6 patrones nuevos (301–306),
+3 recetas (`P143-1..3`), 9 defectos declarados, **0 filas nuevas** — las 4 consultas regionales
+devolvieron **0 slugs de `github.com`** (decimocuarta saturación) y las 4 globales **16 slugs, los 16
+ya en fila** (de 4 a 169 celdas).
+
+🔴 **Bloqueo de rotación, cuarta pasada consecutiva:** `origin/main` de `gmilano/globant-kb` sigue en
+`next: 6` (`travel`), así que **la 141, la 142 y la 143 han procesado la misma industria y la 144
+volverá a hacerlo.** Es permiso de escritura, no un defecto arreglable desde dentro de una pasada.
 
 ## Estado al 2026-12-30 (pasada 142)
 

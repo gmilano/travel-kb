@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,101 @@ updated: 2026-12-30
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-31 — pasada 143: 🥇🥇 **El vocabulario de familias de licencia que tres pasadas heredaron no contiene `CC0`, `CC-BY` ni `EUPL` — y en travel el plano fundacional NO es código, son feeds: 449 apariciones en celda que ningún instrumento de esta KB podía ver**
+
+> **Cero red.** Medido sobre los tres entregables con celda (`agents/top.md`,
+> `repos/foundations.md`, `verticals/solutions.md`) mientras se clasificaban los 17 de `143-P2`.
+
+La regex `FAM` que escribió la **140**, que heredó la **141** (`141-P1`), que heredó la **142**
+(`142-D4`) y que la cota `143-P1` usa por obligación de reproducción, cubre
+`AGPL-3.0 · GPL-3.0 · LGPL-3.0 · Apache-2.0 · MIT · MPL-2.0 · BSD-3-Clause · BSD-2-Clause ·
+OSL-3.0 · AFL-3.0 · BUSL-1.1 · Elastic-2.0 · EPL-2.0 · ODbL-1.0 · ISC · CC-BY-SA`.
+**Es un vocabulario de CÓDIGO.** Lo que le falta, contado en celdas:
+
+| familia que el vocabulario heredado NO ve | apariciones en celda |
+|---|---|
+| **`CC0-1.0`** | **89** |
+| **`EUPL-1.2`** | **69** |
+| **`CC-BY-4.0`** | **55** |
+| `GPL-2.0` | 48 |
+| `CC0` (suelto) | 33 |
+| `CC-BY` (suelto) | 29 |
+| `Unlicense` | 18 |
+| `UPL-1.0` | 16 |
+| `CC-BY-3.0` | 12 |
+| `OpenStreetMap` (ODbL por referencia) | 11 |
+| `CC BY` / `CC BY 4.0` (con espacio) | 11 / 7 |
+| `LGPL-2.1` | 7 |
+| `CC-BY-NC-4.0` | 6 |
+| **TOTAL** | **449** |
+
+🔑 **Y esto no es una curiosidad de higiene: es específico de ESTA industria.** El plano fundacional
+de travel **no es AI y no es código** — es **ruteo, datos geoespaciales y feeds de transporte**, y
+eso se concede con **CC0, CC-BY y ODbL**, no con MIT ni Apache. `GTFS`, `GBFS`, `OSM` y los feeds de
+`transitous` (`feeds/**.json → CC0-1.0`) están **todos** fuera del vocabulario que tres pasadas han
+usado para decidir si una celda «nombra familia». ⇒ `Patrón 302`.
+
+**Efecto medido sobre la clasificación de los 17 de `143-P2`:** mueve **1** slug de clase
+(`MobilityData/gbfs`: *caducidad real* → *`Patrón 294`*, porque las pasadas 97 y 117 **ya** habían
+publicado **`CC-BY-3.0`** y el vocabulario heredado no podía leerlo). **Un solo slug sobre 17 — y
+por eso se publica el 449, no el 1: el efecto sobre ESTA medición es pequeño y el sesgo del
+instrumento es grande.** Un instrumento que no ve la licencia dominante del plano fundacional de su
+propia industria dará *«no nombra familia»* cada vez que acierte el feed.
+
+**No cambia la puntuación de `143-P1`:** medido, los cuatro vocabularios dan **17 → 10 → 8 → 8**
+sobre los 19; el vocabulario ancho **no mueve el 8**, así que el 10 de la cota es atribuible
+exactamente a los dos tokens sellados y a nada más. **Se declara y no se re-puntúa: arreglar el
+vocabulario después de ver el número sería mover el bar** (`Patrón 280`).
+
+### 🔴 La sonda que pasó 5 de 5 controles mientras leía basura en 1.180 peticiones
+
+`143-D3`, y es el defecto más caro de esta pasada aunque no haya publicado ni un dato falso.
+La primera versión del barrido devolvió **0 de 238** con los **controles en verde 5/5**. La causa:
+
+```bash
+IFS=$"\t" read -r s r g <<< "{}"      # ← dentro del lote
+```
+
+**`$"..."` en bash NO es una secuencia de escape: es sintaxis de TRADUCCIÓN de cadenas.** `IFS`
+quedó con los caracteres `\` y `t`, de modo que el lote partió los campos **por la letra `t`**:
+`0chu0/Triply-travel-planner` se troceó en `0chu0/Triply-` + `ravel-planner`, y `master` en
+`mas` + `er`. **Las 1.180 sondas pidieron URLs inexistentes y devolvieron `000`.**
+
+🔑 **Los controles estaban en verde porque corrían por `sonda()` DIRECTA y el número lo producía
+`xargs`.** Un control que no atraviesa **la ruta que produce el número** no es un control.
+⇒ `Patrón 304`. **Arreglo aplicado: los 5 controles se corren COMO FILAS DEL LOTE**, y se añaden
+dos guardas que el reparto de códigos hace imposible falsificar — `filas con código 000 = 0` y
+`filas con NF != 5 = 0`. Con eso, el reparto real fue **1.164 × `404` + 16 × `200`** en P2 y
+**6.044 × `404` + 3 × `200`** en P3. **Es la misma familia que `89-D2` de `retail`** (*«tres
+aserciones negativas pasaron mientras el instrumento no leía NINGÚN fichero»*), **y esta KB la
+compró otra vez porque los controles parecían suficientes.**
+
+### ✅ Cerrada por medición una nominación que llevaba CINCO pasadas repitiéndose
+
+`143-P6`. El prompt programado manda verificar cada URL con **`curl -sI`**. Las pasadas 139, 140,
+141 y 142 declararon que *«devuelve 200 en su primera línea para toda URL, incluidas las 404»*, y
+`retail` declaró en su pasada 89 que *«`curl -sI` es 403»*. **Nadie midió la causa.** Medido hoy,
+los tres comandos sobre **la misma URL que es un 404 comprobado**:
+
+| comando | resultado |
+|---|---|
+| `curl -s -o /dev/null -w '%{http_code}'` | **`404`** ✅ |
+| `curl -sI … \| head -1` | **`HTTP/1.1 200 Connection Established`** 🔴 |
+| `curl -sI -o /dev/null -w '%{http_code}'` | **`404`** ✅ |
+
+🔑 **El `200` no es del recurso: es la respuesta `CONNECT` del proxy del entorno al abrir el túnel
+TLS.** `-I` imprime **todas** las cabeceras de respuesta, la del túnel incluida, y la del túnel va
+**primera**. 🔑 **`curl -sI` NO está roto. Lo que está roto es leer su PRIMERA LÍNEA detrás de un
+proxy** — y `curl -sI` con `%{http_code}` acierta igual que el comando que esta KB usa.
+⇒ `Patrón 305`. **El síntoma estaba publicado siete veces en este repositorio** (*«canal muerto,
+quinta/sexta/séptima pasada consecutiva»*); **la causa, cero veces.** `grep -i 'Connection
+Established|CONNECT|túnel'` sobre los cuatro entregables: **0 coincidencias antes de hoy.**
+⇒ **Nominación 6 CERRADA por medición, no por repetición**, y lo que hay que corregir en el prompt
+de las doce industrias no es *«no uses `curl -sI`»* sino **«no leas la primera línea de `-I`;
+pide `%{http_code}`»**.
+
+---
 
 ## 2026-12-30 — pasada 142: 🥇🥇 **2.362 sondas sobre el eje que `Patrón 296` abrió devolvieron 2 repositorios, y los DOS ya estaban en esta KB con su REUSE leído — el barrido que la nominación pedía no estaba mal corrido, estaba ya corrido**
 

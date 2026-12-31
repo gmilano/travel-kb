@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -9804,3 +9804,81 @@ de travel, Apache-2.0»*— **no trae slug de `github.com` en ningún resultado.
 slug verificado**, y se dice en vez de omitirlo.
 🔴 **`Trunks820/Yuntu` y `mater1996/travel-planning`** los devolvió Trendshift como *trending* y **ya
 están en fila desde pasadas anteriores**: el canal global no trae novedad, trae recirculación.
+
+## Pasada 143 (2026-12-31) — los 19 pares que la 141 llamó «contradicción» con el vocabulario arreglado: 7 de ellos no eran contradicciones, eran el par (ausencia, familia)
+
+> **CERO RED.** Instrumento: `compose/code/p143-caducidad/fam143.py`. La regla del veredicto se
+> copia **literal** de `compose/code/p141-contradiccion/contradice141.py`; lo único que cambia es el
+> **vocabulario**. Bar sellado en `compose/predictions_pasada143.md` antes de correr nada.
+
+`142-D4` midió que la regex `FAM` heredada casa **`sin concesión`**, **`NO USAR`**, **`OTRA`** y
+**`no leído`** como si fueran familias de licencia. **No lo son: son veredictos de ausencia o de
+no-lectura.** Y como la regla de la 141 exige los dos conjuntos **no vacíos**, una celda que sólo
+casaba un token de ausencia entraba en el par por un artefacto del vocabulario.
+
+**`143-P1` selló 13 de 19 y midió 10** (bar `ACIERTO [10,16]`). **Acierto en el borde exacto.**
+
+| vocabulario | contradicciones sobre los 19 |
+|---|---|
+| el de la 141, tal cual (control de reproducción) | **17** 🔴 *(la 141 midió 19 — ver `143-D1`)* |
+| **menos `sin concesión` y `NO USAR`** (la cota) | **10** |
+| menos los cuatro tokens no-familia | **8** |
+| menos los cuatro + familias `CC`/`EUPL`/`UPL` | **8** *(el vocabulario ancho no mueve el 8)* |
+
+### Los 7 que mueren al retirar los dos tokens — y 6 de los 7 son el MISMO par
+
+| slug | celda A | celda B | lo que de verdad pasa |
+|---|---|---|---|
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | `agents/top.md:1855` **MIT** | `agents/top.md:6488` **SIN CONCESIÓN** | ausencia vs familia |
+| [`Y-66/Traveler`](https://github.com/Y-66/Traveler) | `agents/top.md:7477` **SIN CONCESIÓN** | `agents/top.md:8196` **MIT** | ausencia vs familia |
+| [`andya901/generic-ota-hotel-api-service`](https://github.com/andya901/generic-ota-hotel-api-service) | `agents/top.md:8376` **MIT** | `verticals/solutions.md:4837` **SIN CONCESIÓN** | ausencia vs familia |
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | `agents/top.md:334` **MIT** | `repos/foundations.md:9984` **SIN CONCESIÓN** | ausencia vs familia |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | `agents/top.md:315` **MIT** | `agents/top.md:4479` **NO USAR** | ausencia vs familia |
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `repos/foundations.md:5003` **BSD-2-Clause + GPL-3.0** | `repos/foundations.md:9467` **SIN CONCESIÓN** | ausencia vs familia |
+| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | `agents/top.md:6415` **SIN CONCESIÓN** | `repos/foundations.md:7228` **PROPIETARIO** | 🔑 **las DOS dicen «no se puede usar»** |
+
+🔑 **Retirar los tokens no borra 7 problemas: los RECLASIFICA.** Seis de los siete son el par
+**(ausencia, familia)** que `Patrón 299` ya nombró en la 142 — es decir, **no son conflictos de
+licencia, son celdas de ausencia sin fechar contra celdas leídas**, exactamente la clase que
+`143-P2` midió por el otro lado. **Las dos mitades de esta pasada miden el mismo objeto desde dos
+instrumentos distintos y coinciden.** ⇒ **No se numera patrón nuevo: `Patrón 299` ya existe, y la
+regla nueva de la nominación 5 de la 142 obliga a comprobarlo antes de numerar.**
+
+🔴 **El séptimo es de otra clase y es el más instructivo.** `prhost/fnrh-sdk` enfrenta
+**`SIN CONCESIÓN`** contra **`PROPIETARIO`**, y para un estudio **son la misma respuesta**: no se
+toca. Que la regla de la 141 las contara como contradicción significa que **la regla trataba dos
+sinónimos operativos como opuestos**. (En `retail`, su pasada 89 escribió lo contrario —
+*«`UNKNOWN` vs PROPRIETARY son respuestas OPUESTAS para un estudio»*. **Las dos industrias no pueden
+tener razón a la vez y la diferencia no está medida en ninguna de las dos.** Queda nominada.)
+
+### Los 10 que sobreviven: éstos sí reparten derechos distintos sobre el mismo slug
+
+| slug | familias en celda |
+|---|---|
+| [`public-transport/transitous`](https://github.com/public-transport/transitous) | `AGPL-3.0` · `Apache-2.0` · `CC-BY-SA` · `GPL-3.0` · `MIT` |
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `Apache-2.0` · `GPL-3.0` · `LGPL-3.0` |
+| [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | `AGPL-3.0` · `GPL-3.0` · `OTRA` |
+| [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
+| [`wmixvideo/nfe`](https://github.com/wmixvideo/nfe) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | `Apache-2.0` · `LGPL-3.0` |
+| [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) | `Apache-2.0` · `MIT` *(doble licencia, no conflicto)* |
+| [`adamf/jetway`](https://github.com/adamf/jetway) | `MIT` · `OTRA` *(muere al retirar `OTRA`)* |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | `AGPL-3.0` · `NO LEÍDO` *(muere al retirar `no leído`)* |
+
+### 🔴 `143-D1` — el 19 de la 141 no se reproduce hoy: son 17, y los 2 que faltan es porque la KB SE ARREGLÓ
+
+| slug | qué decía | qué dice hoy | quién lo arregló |
+|---|---|---|---|
+| [`odoo/odoo`](https://github.com/odoo/odoo) | par `AGPL-3.0` / `LGPL-3.0` en 27 celdas | **27 celdas, todas `LGPL-3.0`** (una publica `AGPL+LGPL` juntas = asimetría legítima) | **pasada 141** |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | par con `SIN CONCESIÓN` en 8 celdas | **8 celdas, todas `AGPL-3.0`** | **pasada 142** |
+
+✅ **Es la primera vez que esta KB mide su propia reparación en vez de declararla.** Dos celdas
+caras, arregladas por las dos pasadas anteriores, y la prueba es que **la población sellada encoge
+sola**.
+🔴 **Y rompió un control.** `odoo/odoo` estaba sellado como **control POSITIVO** (*«debe
+SOBREVIVIR»*) y **falla**, porque la contradicción sobre la que se ancló **ya no existe**.
+Controles: **3 de 4**. 🔑 **Un control positivo anclado en un DEFECTO caduca en cuanto el defecto se
+arregla; un control debe anclarse en una ESTRUCTURA.** ⇒ `Patrón 303`. **El número se publica con el
+fallo declarado, no a pesar de él** — y el control negativo (`trip-optimizer`, que debía morir)
+**acertó**, que es lo que permite leer el 10 como un 10 y no como un artefacto.

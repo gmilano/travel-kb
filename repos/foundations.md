@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -10378,3 +10378,87 @@ que la nominación 🥇🥇🥇 pedía no estaba mal corrido: estaba ya corrido.
 `dsantana77/Master_Cadastur-vs-CNPJ` y `MarioRubioDev/partesviajeros` (rama `dev`): **10 grafías cada
 uno, 40 sondas, 40 en `404`. Ninguno declara por REUSE.** **Una ausencia declarada es información; el
 silencio parece cobertura.**
+
+## Pasada 143 (2026-12-31) — 7.227 sondas sobre los 238 slugs de ausencia, y el reparto de códigos es la única parte del resultado que no estaba ya escrita en este repositorio
+
+> Instrumentos: `compose/code/p143-caducidad/barrido143.sh` (red),
+> `clase143.py` + `vocab143.py` + `fecha143.py` (cero red).
+> **El código HTTP real se lee con `curl -s -o /dev/null -w '%{http_code}'`.** Ver `Patrón 305`
+> para por qué `curl -sI | head -1` dice `200` sobre un 404 y por qué eso **no** es culpa de `-I`.
+
+### El barrido, con su reparto de códigos declarado
+
+| tanda | población | rutas probadas | sondas | `404` | `200` | repos con ≥1 `200` |
+|---|---|---|---|---|---|---|
+| **`143-P2`** | **236** de los 238 (2 son `NOEXISTE`) | 5 grafías canónicas × rama registrada | **1.180** | 1.164 | **16** | **15** |
+| **`143-P3`** | los **221** que dieron `0 de 5` | 11 grafías restantes × rama registrada **+** 16 × rama alterna | **6.047** | 6.044 | **3** | **2** |
+| | | | **7.227** | **7.208** | **19** | **17** |
+
+**Controles: 5 de 5, corridos COMO FILAS DEL LOTE** (3 positivos `200` + 2 negativos `404`), más dos
+guardas — `filas con código 000 = 0` y `filas con NF != 5 = 0`. **Son obligatorios desde esta pasada
+y la razón está en `143-D3` / `Patrón 304`**: la primera versión de este mismo barrido devolvió
+**0 de 238 con los controles en verde** porque el lote partía los campos por la letra `t`.
+
+### 🔴 Lo que el barrido NO consiguió, dicho en vez de omitirlo
+
+- **0 repositorios fundacionales nuevos.** Las 7.227 sondas no buscaban repos nuevos: fechaban
+  celdas viejas. **Las 4 consultas globales devolvieron 16 slugs y los 16 ya estaban en fila; las 4
+  regionales devolvieron 0 slugs de `github.com`** (decimocuarta saturación consecutiva).
+- **0 de los 17 hallazgos es un repositorio que esta KB no conociera.** Los 17 salen del propio
+  censo de esta KB. **El barrido no amplía la cobertura: corrige la que hay.**
+- **2 slugs del censo no se pudieron sondear**: están registrados como `NOEXISTE` desde la 139.
+  **Se declaran, no se cuentan como `404`.**
+- 🔴 **`y8y-hq/llms-txt-for-hotels` sirve `LICENSE@main` de 180 B que dice `CC0 1.0 Universal` y
+  nada más.** El CC0 íntegro son ~7.000 B. **Es un PUNTERO a una licencia, no la licencia**, y un
+  barrido que sólo mira el código HTTP lo cuenta igual que un cuerpo de 34.522 B. **Un `200` con
+  cuerpo sigue sin ser una concesión completa** — es la misma lección que `Patrón 297` por el lado
+  del tamaño en vez del lado del directorio.
+
+### El mapa de fechas, que es lo que la nominación 1 de verdad pedía
+
+Construido leyendo el encabezado fechado más cercano **por arriba** de cada celda
+(`fecha143.py`; **120 + 141 + 139 = 400 encabezados fechados** en los tres entregables; control:
+`agents/top.md:8932` resuelve a `2026-12-30 (pasada 129)`, y una línea anterior a todo encabezado
+resuelve a `None`). **Las celdas de ausencia de los 17 se reparten así:**
+
+| fecha de la celda | pasada | celdas de ausencia |
+|---|---|---|
+| 2026-11-30 | — | 1 |
+| 2026-12-03 | 25 | 2 |
+| 2026-12-04 | 38 | 1 |
+| 2026-12-11 | 51 | 1 |
+| 2026-12-14 | 64 | 1 |
+| 2026-12-17 | 76 | 1 |
+| **2026-12-29** | **97 y 117** | **12** |
+| 2026-12-30 | 135 | 4 |
+
+🔑 **El pico está en las pasadas 97 y 117, y son precisamente las pasadas que ARREGLARON esas
+celdas.** Las 12 celdas de ausencia fechadas el 2026-12-29 conviven en el mismo fichero con la
+corrección que las dejó obsoletas. **Eso es `Patrón 294` contado: una corrección publicada como
+apéndice no corrige, DUPLICA** — y lo que la nominación 1 llamaba *«celdas caducadas»* es, en 9 de
+17 casos, **una celda que su propia KB ya había respondido 18 pasadas antes.**
+
+### 🔴 `143-D5` y `143-D6` — dos defectos del vocabulario de AUSENCIA, el mío
+
+- **`143-D5`** — la primera versión de mi regex de ausencia casaba **`sin licencia comercial`**
+  dentro de *«**No** sin licencia comercial»*, que **no afirma ausencia: afirma RESTRICCIÓN**, la
+  respuesta contraria. Metió `documenso/documenso`, `docusealco/docuseal` y `espocrm/espocrm` —
+  **los tres `AGPL-3.0` perfectamente leídos** — en la lista de celdas de ausencia. **Es `142-D4` en
+  mi propio instrumento, cometido en la misma pasada que lo audita.** Arreglado con frontera por la
+  derecha (`SIN LICENCIA\b(?!\s+comercial)`) y **cuatro fixtures impresos antes del veredicto**, los
+  cuatro en verde.
+- **`143-D6`** — **una línea puede llevar DOS slugs y el veredicto pertenece sólo a uno.**
+  `agents/top.md:8090` afirma la ausencia de `yealexchen/flyai` y nombra en la misma celda a
+  `alibaba-flyai/flyai-skill`; el extractor por línea se la atribuyó a los dos. **1 de los 17 está
+  mal clasificado por esta causa y se publica marcado en vez de retirado.**
+
+### 🔴 Los 7 de clase C — el censo de la 142 los trajo y ninguna celda suya afirma ausencia
+
+`JourniOne-ai/JourniOne-Planning-Skills` (4 celdas, familia **MIT** ya publicada),
+`documenso/documenso` (**AGPL-3.0**), `docusealco/docuseal` (**AGPL-3.0**), `espocrm/espocrm`
+(**AGPL-3.0**), `fabianodin23-lab/senapred-monitor` (**MIT**), `n8n-io/n8n`
+(**Sustainable Use License**, fuera del vocabulario heredado) y `y8y-hq/llms-txt-for-hotels`
+(**CC0**, fuera del vocabulario heredado). 🔑 **El censo de 300 celdas de la 142 contiene al menos
+7 slugs cuyas celdas no afirman ausencia**, así que **el denominador «238 slugs de ausencia» está
+inflado** y toda tasa calculada sobre él —incluida la de esta pasada— lo está. **Población a
+re-enumerar con una regla de pertenencia explícita antes de volver a dividir por 238.**

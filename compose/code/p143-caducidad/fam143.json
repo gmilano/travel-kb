@@ -1,0 +1,78 @@
+{
+ "poblacion": [
+  "GIScience/openrouteservice",
+  "Kamra-PMS/kamra-pms",
+  "MikkoParkkola/trvl",
+  "OpenTripPlanner/OpenTripPlanner",
+  "Project-OSRM/osrm-backend",
+  "Y-66/Traveler",
+  "adamf/jetway",
+  "andya901/generic-ota-hotel-api-service",
+  "hove-io/navitia",
+  "junzis/pyModeS",
+  "michaelpersonal/trip-optimizer",
+  "moizkamran/ExcursioX",
+  "noi-techpark/transmodel-api",
+  "odoo/odoo",
+  "prhost/fnrh-sdk",
+  "public-transport/transitous",
+  "sebastienrousseau/camt053",
+  "tomtom-international/openlr",
+  "wmixvideo/nfe"
+ ],
+ "bajo_141": [
+  "GIScience/openrouteservice",
+  "Kamra-PMS/kamra-pms",
+  "MikkoParkkola/trvl",
+  "OpenTripPlanner/OpenTripPlanner",
+  "Project-OSRM/osrm-backend",
+  "Y-66/Traveler",
+  "adamf/jetway",
+  "andya901/generic-ota-hotel-api-service",
+  "hove-io/navitia",
+  "junzis/pyModeS",
+  "michaelpersonal/trip-optimizer",
+  "moizkamran/ExcursioX",
+  "prhost/fnrh-sdk",
+  "public-transport/transitous",
+  "sebastienrousseau/camt053",
+  "tomtom-international/openlr",
+  "wmixvideo/nfe"
+ ],
+ "sobreviven_2_retirados": [
+  "GIScience/openrouteservice",
+  "Kamra-PMS/kamra-pms",
+  "OpenTripPlanner/OpenTripPlanner",
+  "adamf/jetway",
+  "hove-io/navitia",
+  "junzis/pyModeS",
+  "public-transport/transitous",
+  "sebastienrousseau/camt053",
+  "tomtom-international/openlr",
+  "wmixvideo/nfe"
+ ],
+ "sobreviven_4_retirados": [
+  "GIScience/openrouteservice",
+  "Kamra-PMS/kamra-pms",
+  "OpenTripPlanner/OpenTripPlanner",
+  "junzis/pyModeS",
+  "public-transport/transitous",
+  "sebastienrousseau/camt053",
+  "tomtom-international/openlr",
+  "wmixvideo/nfe"
+ ],
+ "mueren_2": [
+  "MikkoParkkola/trvl",
+  "Project-OSRM/osrm-backend",
+  "Y-66/Traveler",
+  "andya901/generic-ota-hotel-api-service",
+  "michaelpersonal/trip-optimizer",
+  "moizkamran/ExcursioX",
+  "prhost/fnrh-sdk"
+ ],
+ "mueren_4_adicionales": [
+  "adamf/jetway",
+  "hove-io/navitia"
+ ],
+ "controles": "3/4"
+}

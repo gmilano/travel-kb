@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -17991,3 +17991,217 @@ Ejemplo real, listo para pegar en una propuesta, **con las dos caras del mismo s
 🔑 **El valor comercial está en el paso 4.** Un cliente que pide *«el catálogo de feeds»* y uno que
 pide *«el motor de ruteo»* reciben **respuestas de licencia opuestas sobre el mismo slug**, y una
 tabla de una celda por repositorio **le da la misma respuesta a los dos**.
+
+## Patrón 301 — Un bar que cuenta PRESENCIA DE FICHERO no puede responder una pregunta sobre CADUCIDAD DE CELDA
+
+**Medido en la 143 contra la nominación 1 de la 142.** La nominación pedía *«convertir las 300
+celdas de ausencia en celdas fechadas y medir cuántas han CADUCADO»*, y el bar que se selló fue
+*«cuántos de los 238 slugs tienen HOY un fichero de concesión»*.
+
+```
+pregunta : ¿cuántas CELDAS de esta KB han dejado de ser ciertas?
+bar      : ¿cuántos REPOSITORIOS sirven hoy un fichero de licencia?     ← otro sustantivo
+medido   : 15 de 238  → ACIERTO dentro de [8,40]
+real     : 1 de 17 es una celda caducada.  9 son `Patrón 294`.  7 son artefactos del censo.
+```
+
+**El bar se cumplió y la pregunta quedó sin responder**, porque un repositorio puede servir un
+fichero de licencia por tres razones distintas y **sólo una de ellas hace caducar una celda**:
+
+1. **la celda caducó** — el repo añadió la licencia después de que se escribiera la celda;
+2. **la celda nunca fue cierta** — el fichero estaba ahí y el barrido de entonces usó menos grafías;
+3. **la celda ya se corrigió** — otra celda del mismo slug publica la familia (`Patrón 294`).
+
+🔑 **La corrección no es afinar el bar: es exigir que el bar nombre el MISMO SUSTANTIVO que la
+pregunta.** Un bar sobre repositorios no puede refutarse ni confirmarse con una afirmación sobre
+celdas, gane o pierda.
+🔴 **Pariente de `Patrón 276`** (*un bar que una respuesta ya conocida puede satisfacer se cumple sin
+medir nada*) **y distinto de él**: allí el bar medía lo correcto sobre un caso ya resuelto; aquí el
+bar mide **otra cosa** sobre la población correcta.
+
+**Regla operativa, aplicable a cualquier pasada:** antes de sellar, escribir el bar y la pregunta en
+dos líneas y **subrayar el sustantivo de cada una**. Si no es el mismo, el bar no sirve.
+
+## Patrón 302 — Un vocabulario de familias de licencia escrito para CÓDIGO es ciego a la capa de DATOS, y en travel la capa fundacional ES datos
+
+**Medido en la 143.** La regex `FAM` que escribió la 140 y heredaron la 141, la 142 y `143-P1`
+cubre 16 familias, **todas de software**. Sobre los tres entregables con celda, las familias que
+**no** puede ver suman **449 apariciones**, encabezadas por `CC0-1.0` (89), `EUPL-1.2` (69) y
+`CC-BY-4.0` (55).
+
+```
+vocabulario heredado : AGPL · GPL · LGPL · Apache · MIT · MPL · BSD · OSL · AFL
+                       BUSL · Elastic · EPL · ODbL · ISC · CC-BY-SA
+ausentes y presentes : CC0-1.0 · CC-BY-3.0/4.0 · CC-BY-NC · EUPL-1.2 · UPL-1.0
+                       GPL-2.0 · LGPL-2.1 · Unlicense · «Sustainable Use License»
+```
+
+🔑 **No es higiene genérica: es un sesgo específico de esta industria.** El plano fundacional de
+travel no es AI y no es código — es **ruteo, datos geoespaciales y feeds de transporte**
+(`GTFS`, `GBFS`, `OSM`, los `feeds/**.json` de `transitous`), y **eso se concede con `CC0`, `CC-BY`
+y `ODbL`**. Un clasificador que no las lista devuelve *«no nombra familia»* **justo cuando acierta
+el feed**, y la celda cae en el cajón de la ausencia.
+**Efecto medido sobre la clasificación de los 17 de `143-P2`: mueve 1 slug** (`MobilityData/gbfs`,
+cuya familia `CC-BY-3.0` llevaba publicada desde la pasada 97 sin que ningún instrumento la viera).
+🔴 **Se publica el 449, no el 1**: el efecto sobre esta medición concreta es pequeño y el sesgo del
+instrumento es grande. **Un vocabulario se audita contra el corpus, no contra el resultado.**
+
+## Patrón 303 — Un control POSITIVO anclado en un DEFECTO caduca en cuanto el defecto se arregla
+
+**Medido en la 143.** `143-P1` selló `odoo/odoo` como control positivo —*«su par `AGPL-3.0` /
+`LGPL-3.0` no contiene ningún token de ausencia, debe SOBREVIVIR»*— y **falló**.
+Causa: **la pasada 141 arregló esa celda.** Hoy `odoo/odoo` tiene 27 celdas y **todas dicen
+`LGPL-3.0`**; no hay par que sobrevivir.
+
+```
+control positivo anclado en:  «el par AGPL/LGPL de odoo existe»      ← un DEFECTO
+estado del defecto:           reparado por la pasada 141
+resultado del control:        FALLA, y el instrumento está bien
+```
+
+🔑 **Un control debe anclarse en una ESTRUCTURA que la reparación no pueda borrar**, no en un bug
+concreto. `public-transport/transitous` —el otro positivo— **sí** sobrevivió, porque su multi-
+licencia es una propiedad del repositorio y no un error de la KB.
+🔴 **Y el fallo es información, no ruido:** es la prueba de que la KB se reparó. La población sellada
+de 19 **encoge a 17** por exactamente dos reparaciones (`odoo/odoo` en la 141,
+`noi-techpark/transmodel-api` en la 142). **Un control que falla porque el mundo mejoró se publica
+con su causa; no se sustituye en silencio ni convierte el número en artefacto.**
+
+## Patrón 304 — Un control sólo es un control si atraviesa LA RUTA QUE PRODUCE EL NÚMERO
+
+**Medido en la 143 (`143-D3`), y es `89-D2` de `retail` comprado por segunda vez.**
+El barrido de `143-P2` devolvió **0 de 238 con los controles en verde 5/5**.
+
+```bash
+# los controles:            sonda "$slug" "$rama" "$graf"        ← llamada DIRECTA  → correcta
+# el número lo producía:    xargs ... 'IFS=$"\t" read -r s r g'  ← otra ruta        → rota
+```
+
+**`$"..."` en bash no es una secuencia de escape: es sintaxis de TRADUCCIÓN de cadenas.** `IFS` se
+quedó con los caracteres `\` y `t`, y el lote partió los campos **por la letra `t`**:
+`0chu0/Triply-travel-planner` → `0chu0/Triply-` + `ravel-planner`; `master` → `mas` + `er`.
+**Las 1.180 sondas pidieron URLs inexistentes y devolvieron `000`.**
+
+🔑 **Los controles no mienten: miden otra cosa.** Verificaban la función de red, que estaba bien, y
+el fallo vivía en el **reparto de campos** que sólo el lote ejecutaba.
+**Arreglo, y es el patrón:** los controles se corren **como filas del lote**, más dos guardas que el
+reparto de códigos no puede falsificar — **`filas con código 000 = 0`** y **`filas con NF != 5 = 0`**.
+Con eso el reparto real fue `1.164×404 + 16×200` y `6.044×404 + 3×200`.
+🔴 **Un `000` no es un `404`.** Un barrido que los suma declara ausencia donde hubo fallo de red.
+
+## Patrón 305 — La primera línea de `curl -sI` detrás de un proxy es la respuesta CONNECT del túnel, no el estado del recurso
+
+**Medido en la 143 (`143-P6`), y CIERRA una nominación que cinco pasadas repitieron sin medir.**
+Las pasadas 139, 140, 141 y 142 declararon *«`curl -sI` devuelve 200 en su primera línea para toda
+URL, incluidas las 404»*; `retail` declaró en su 89 *«`curl -sI` es 403»*. Sobre **la misma URL, que
+es un `404` comprobado**:
+
+| comando | resultado |
+|---|---|
+| `curl -s -o /dev/null -w '%{http_code}'` | **`404`** ✅ |
+| `curl -sI … \| head -1` | **`HTTP/1.1 200 Connection Established`** 🔴 |
+| `curl -sI -o /dev/null -w '%{http_code}'` | **`404`** ✅ |
+
+🔑 **El `200` no es del recurso: es la respuesta del proxy al `CONNECT` que abre el túnel TLS.**
+`-I` imprime **todas** las cabeceras de respuesta —la del túnel incluida— y la del túnel va
+**primera**.
+🔑 **`curl -sI` no está roto. Lo que está roto es leer su PRIMERA LÍNEA detrás de un proxy.**
+🔴 **El síntoma estaba publicado siete veces en este repositorio y la causa cero.**
+`grep -iE 'Connection Established|CONNECT|túnel'` sobre los cuatro entregables: **0 coincidencias
+antes de la 143.** **Siete pasadas describieron el mismo comportamiento y ninguna pidió
+`%{http_code}` a `-I` para separar el túnel del recurso.**
+⇒ **Lo que hay que corregir en el prompt de las doce industrias no es «no uses `curl -sI`», sino
+«no leas la primera línea de `-I`: pide `%{http_code}`».**
+
+## Patrón 306 — Una celda de ausencia que caduca puede resolver a una licencia MÁS restrictiva, no menos
+
+**Medido en la 143.** De los 17 repositorios que esta KB publica como sin concesión y que hoy sirven
+un fichero, **exactamente uno es una celda caducada de verdad**, y resuelve así:
+
+| slug | celda | fecha | fichero hoy | familia leída |
+|---|---|---|---|---|
+| `maicen/bim-guard` | `agents/top.md:2907` *«Sin licencia»* | **2026-12-03** (pasada 25) | `LICENSE@main` **34.522 B** `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** |
+
+**28 días entre la celda y su caducidad**, y el movimiento va de **desconocido** a **AGPL-3.0**: para
+un entregable de estudio, **un «no» más duro, no uno más blando**.
+
+🔑 **La nominación que pedía este barrido lo vendió como *«el único que mueve celdas de verdad»*, y
+movió una celda en la dirección cara.** Barrer ausencias no es una operación optimista: **`SIN
+CONCESIÓN` significa «no sabemos», y lo que no se sabe tiene la misma probabilidad de ser copyleft
+fuerte que permisivo.** La 141 midió el primer error restrictivo de esta flota, la 142 midió su
+inverso permisivo, y la 143 mide que **el saldo de una caducidad tampoco tiene signo garantizado**.
+**Una pasada que barre ausencias debe sellar el bar sin suponer la dirección del resultado.**
+
+## Receta P143-1 — Fechar una celda de ausencia antes de creerla (y antes de barrerla)
+
+**El problema que resuelve:** `SIN CONCESIÓN` sin fecha se lee como un hecho permanente, y era
+cierto el día que se escribió.
+
+```
+1. localizar la celda            grep -n 'github.com/<slug>' agents/top.md repos/foundations.md \
+                                      verticals/solutions.md   # sólo líneas que empiezan por `|`
+2. fechar la celda               el encabezado FECHADO más cercano POR ARRIBA en su mismo fichero
+                                 (compose/code/p143-caducidad/fecha143.py — 400 encabezados)
+3. ¿ya está respondida?          ¿otra celda del MISMO slug nombra familia?   → `Patrón 294`,
+                                 no es caducidad: es una corrección por apéndice sin retirar
+4. ¿afirma ausencia de verdad?   vocabulario CON frontera:  SIN LICENCIA\b(?!\s+comercial)
+                                 («No sin licencia comercial» es RESTRICCIÓN, no ausencia · `143-D5`)
+5. ¿la celda es de ESTE slug?    una línea puede llevar DOS slugs  (`143-D6`)
+6. sólo entonces: sondear        curl -s -o /dev/null -w '%{http_code}'   y LEER el cuerpo
+```
+
+**Rendimiento medido sobre los 238 del censo:** de 17 repositorios con fichero hoy, los pasos 3–5
+retiran **16** y dejan **1** caducidad real. **Los pasos de cero red hacen 16 veces más trabajo que
+las 7.227 sondas.** Correr el barrido primero cuesta red y produce una lista que hay que depurar
+igual.
+
+## Receta P143-2 — Un instrumento de licencia para TRAVEL necesita el vocabulario de la capa de datos
+
+**El problema que resuelve:** los entregables de travel reparten **feeds**, y los feeds no son MIT.
+
+```
+familias de CÓDIGO  (las que ya tiene cualquier lector)
+  AGPL · GPL · LGPL · Apache-2.0 · MIT · MPL · BSD-2/3 · EPL · ISC · BUSL · Elastic
+familias de DATOS   (las que un lector de travel DEBE añadir, con su conteo en esta KB)
+  CC0-1.0 (89) · EUPL-1.2 (69) · CC-BY-4.0 (55) · CC-BY-3.0 (12) · CC-BY-NC-4.0 (6)
+  ODbL-1.0 · ODC-BY · PDDL · «OpenStreetMap» por referencia (11)
+variantes ortográficas que hay que casar
+  «CC BY 4.0» con ESPACIO (7) · «CC0» suelto (33) · «CC-BY» suelto (29)
+```
+
+**Dónde se enchufa:** en `familias_in()` / `FAM` de cualquier lector de esta KB
+(`compose/lector_concesion_v10.py`, `compose/code/p141-contradiccion/formas141.py`).
+🔴 **Y la consecuencia de entregable, que es lo que ve el cliente:** `CC-BY` obliga a **atribuir** y
+`ODbL` obliga a **compartir la base derivada**; las dos son obligaciones de **producto**, no de
+código, y **ningún entregable de esta KB las ha nombrado todavía al lado del repo que las trae**.
+**Un ERP permisivo alimentado por un feed `ODbL` tiene una obligación `ODbL` en el producto.**
+
+## Receta P143-3 — Controles que no se pueden falsificar, para cualquier barrido de red
+
+**El problema que resuelve:** `143-D3` — 5 de 5 controles en verde y 1.180 sondas leyendo basura.
+
+```bash
+# 1. los controles van COMO FILAS DEL LOTE, nunca por llamada directa
+cat > ctl.txt <<'CTL'
+odoo/odoo master LICENSE                      # POS  → 200
+MobilityData/gbfs master LICENSE              # POS  → 200
+GIScience/openrouteservice main LICENSE       # POS  → 200
+<repo-real> main NO-EXISTE-<NN>.txt           # NEG  → 404   (repo vivo, ruta falsa)
+gmilano/no-existe-<NN>-xyz main LICENSE       # NEG  → 404   (repo falso)
+CTL
+tr '\n' ' ' < ctl.txt | lote      # LA MISMA función `lote` que produce el número
+
+# 2. dos guardas que el reparto de códigos no puede falsificar
+ceros=$(awk '$4=="000"' ctl_res.txt | wc -l)     # fallo de red disfrazado de ausencia
+campos=$(awk 'NF!=5' ctl_res.txt | wc -l)        # reparto de campos roto
+[ "$ok" -eq 5 ] && [ "$ceros" -eq 0 ] && [ "$campos" -eq 0 ] || exit 1
+
+# 3. publicar SIEMPRE el reparto de códigos junto al número
+awk '{print $4}' barrido.txt | sort | uniq -c | sort -rn
+```
+
+🔑 **La guarda `NF != 5` es la que habría cazado `143-D3` en la primera corrida**: con `IFS` roto,
+las filas llegaban con otro número de campos mucho antes de que el `0 de 238` pareciera un hallazgo.
+🔑 **Un positivo y un negativo no bastan si el negativo también puede pasar con el instrumento
+apagado.** Por eso el `NEG` de repo vivo + ruta falsa: distingue *«la ruta no existe»* de
+*«no pregunté nada»*.

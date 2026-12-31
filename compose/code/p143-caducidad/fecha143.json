@@ -1,0 +1,394 @@
+{
+ "hits": {
+  "JourniOne-ai/JourniOne-Planning-Skills": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "1066"
+   ]
+  ],
+  "MobilityData/gbfs": [
+   [
+    "P2",
+    "master",
+    "LICENSE",
+    "19467"
+   ]
+  ],
+  "alibaba-flyai/flyai-skill": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "1070"
+   ]
+  ],
+  "documenso/documenso": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "34523"
+   ]
+  ],
+  "docusealco/docuseal": [
+   [
+    "P2",
+    "master",
+    "LICENSE",
+    "34520"
+   ]
+  ],
+  "espocrm/espocrm": [
+   [
+    "P2",
+    "master",
+    "LICENSE.txt",
+    "34522"
+   ]
+  ],
+  "fabianodin23-lab/senapred-monitor": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "1073"
+   ]
+  ],
+  "iUltimateLP/ArduinoIBIS": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "1073"
+   ]
+  ],
+  "jvde-github/AIS-catcher": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "35149"
+   ]
+  ],
+  "maicen/bim-guard": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "34523"
+   ]
+  ],
+  "mgoberfield/GIFTs": [
+   [
+    "P2",
+    "master",
+    "LICENSE.md",
+    "711"
+   ],
+   [
+    "P2",
+    "master",
+    "COPYING",
+    "32473"
+   ]
+  ],
+  "n8n-io/n8n": [
+   [
+    "P2",
+    "master",
+    "LICENSE.md",
+    "4445"
+   ]
+  ],
+  "pedrordgs/RailML-Utilities": [
+   [
+    "P2",
+    "master",
+    "LICENSE",
+    "1072"
+   ]
+  ],
+  "wmo-im/BUFR4": [
+   [
+    "P2",
+    "master",
+    "LICENSE.md",
+    "1083"
+   ]
+  ],
+  "y8y-hq/llms-txt-for-hotels": [
+   [
+    "P2",
+    "main",
+    "LICENSE",
+    "181"
+   ]
+  ],
+  "Badfishdivers/dchq-core": [
+   [
+    "P3",
+    "master",
+    "MIT-LICENSE",
+    "1053"
+   ]
+  ],
+  "bgyuds72/haji-umroh": [
+   [
+    "P3",
+    "main",
+    "license.txt",
+    "1114"
+   ],
+   [
+    "P3",
+    "master",
+    "license.txt",
+    "1114"
+   ]
+  ]
+ },
+ "celdas_caducadas": [
+  {
+   "slug": "Badfishdivers/dchq-core",
+   "ref": "verticals/solutions.md:2610",
+   "fecha": "2026-12-11",
+   "pasada": "51",
+   "grafias": [
+    "MIT-LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "agents/top.md:7062",
+   "fecha": "2026-12-29",
+   "pasada": "97",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "agents/top.md:8111",
+   "fecha": "2026-12-29",
+   "pasada": "117",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "repos/foundations.md:5260",
+   "fecha": "2026-12-14",
+   "pasada": "64",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "repos/foundations.md:7164",
+   "fecha": "2026-12-29",
+   "pasada": "97",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "repos/foundations.md:9723",
+   "fecha": "2026-12-30",
+   "pasada": "135",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "repos/foundations.md:9729",
+   "fecha": "2026-12-30",
+   "pasada": "135",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "repos/foundations.md:9766",
+   "fecha": "2026-12-30",
+   "pasada": "135",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "MobilityData/gbfs",
+   "ref": "repos/foundations.md:9771",
+   "fecha": "2026-12-30",
+   "pasada": "135",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "alibaba-flyai/flyai-skill",
+   "ref": "agents/top.md:8090",
+   "fecha": "2026-12-29",
+   "pasada": "117",
+   "grafias": [
+    "LICENSE@main"
+   ]
+  },
+  {
+   "slug": "bgyuds72/haji-umroh",
+   "ref": "agents/top.md:8108",
+   "fecha": "2026-12-29",
+   "pasada": "117",
+   "grafias": [
+    "license.txt@main",
+    "license.txt@master"
+   ]
+  },
+  {
+   "slug": "bgyuds72/haji-umroh",
+   "ref": "repos/foundations.md:3557",
+   "fecha": "2026-12-04",
+   "pasada": "38",
+   "grafias": [
+    "license.txt@main",
+    "license.txt@master"
+   ]
+  },
+  {
+   "slug": "documenso/documenso",
+   "ref": "repos/foundations.md:2510",
+   "fecha": "2026-12-03",
+   "pasada": "25",
+   "grafias": [
+    "LICENSE@main"
+   ]
+  },
+  {
+   "slug": "docusealco/docuseal",
+   "ref": "repos/foundations.md:2509",
+   "fecha": "2026-12-03",
+   "pasada": "25",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "espocrm/espocrm",
+   "ref": "repos/foundations.md:2511",
+   "fecha": "2026-12-03",
+   "pasada": "25",
+   "grafias": [
+    "LICENSE.txt@master"
+   ]
+  },
+  {
+   "slug": "fabianodin23-lab/senapred-monitor",
+   "ref": "repos/foundations.md:1749",
+   "fecha": "2026-11-30",
+   "pasada": "?",
+   "grafias": [
+    "LICENSE@main"
+   ]
+  },
+  {
+   "slug": "iUltimateLP/ArduinoIBIS",
+   "ref": "agents/top.md:8109",
+   "fecha": "2026-12-29",
+   "pasada": "117",
+   "grafias": [
+    "LICENSE@main"
+   ]
+  },
+  {
+   "slug": "jvde-github/AIS-catcher",
+   "ref": "verticals/solutions.md:3481",
+   "fecha": "2026-12-17",
+   "pasada": "76",
+   "grafias": [
+    "LICENSE@main"
+   ]
+  },
+  {
+   "slug": "maicen/bim-guard",
+   "ref": "agents/top.md:2907",
+   "fecha": "2026-12-03",
+   "pasada": "?",
+   "grafias": [
+    "LICENSE@main"
+   ]
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "ref": "agents/top.md:7063",
+   "fecha": "2026-12-29",
+   "pasada": "97",
+   "grafias": [
+    "LICENSE.md@master",
+    "COPYING@master"
+   ]
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "ref": "agents/top.md:8110",
+   "fecha": "2026-12-29",
+   "pasada": "117",
+   "grafias": [
+    "LICENSE.md@master",
+    "COPYING@master"
+   ]
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "ref": "repos/foundations.md:9724",
+   "fecha": "2026-12-30",
+   "pasada": "135",
+   "grafias": [
+    "LICENSE.md@master",
+    "COPYING@master"
+   ]
+  },
+  {
+   "slug": "mgoberfield/GIFTs",
+   "ref": "repos/foundations.md:9728",
+   "fecha": "2026-12-30",
+   "pasada": "135",
+   "grafias": [
+    "LICENSE.md@master",
+    "COPYING@master"
+   ]
+  },
+  {
+   "slug": "n8n-io/n8n",
+   "ref": "agents/top.md:9359",
+   "fecha": "2026-12-30",
+   "pasada": "136",
+   "grafias": [
+    "LICENSE.md@master"
+   ]
+  },
+  {
+   "slug": "pedrordgs/RailML-Utilities",
+   "ref": "agents/top.md:8068",
+   "fecha": "2026-12-29",
+   "pasada": "116",
+   "grafias": [
+    "LICENSE@master"
+   ]
+  },
+  {
+   "slug": "wmo-im/BUFR4",
+   "ref": "verticals/solutions.md:3318",
+   "fecha": "2026-12-14",
+   "pasada": "71",
+   "grafias": [
+    "LICENSE.md@master"
+   ]
+  }
+ ]
+}

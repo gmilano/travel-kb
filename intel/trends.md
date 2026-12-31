@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -28764,3 +28764,246 @@ a procesarla**, porque el avance se escribe en una rama que el siguiente clon no
 cientos de ramas `claude/ecstatic-mccarthy-*`, una por sesión. **No es un defecto de esta pasada ni se
 puede arreglar desde dentro de ella: es permiso de escritura.** ⇒ **Nominación 9, la más barata de
 todas: integrar la rama en `main`, o dar a la tarea programada una rama fija.**
+
+## Añadido 2026-12-31 (pasada 143) — el bar que contaba otro sustantivo, el vocabulario de licencias ciego a la capa de datos de su propia industria, y cinco controles en verde sobre 1.180 sondas que no leyeron nada
+
+> **Seis cotas selladas en `compose/predictions_pasada143.md` (`6b6c45f`) antes de la primera sonda y
+> de la primera búsqueda. 6 ACIERTO — 0 REFUTADA.**
+> 🔴 **Y eso NO es un buen resultado en esta KB: un pase en el que todas las cotas aciertan es un
+> pase con los bares anchos.** La 142 ya había escrito la versión suave de esto (*«de los 3
+> aciertos, dos son saturaciones que esta KB predice desde hace doce pasadas y no enseñan nada»*);
+> la 143 lo mide entero. **Lo que esta pasada aprendió NO salió de los veredictos: salió de las
+> OBLIGACIONES selladas junto a los bares y de DOS CONTROLES QUE FALLARON.** ⇒ `Patrón 276`,
+> que ya existía, **y por eso no se numera uno nuevo** (regla nueva de la nominación 5 de la 142).
+
+### 1. 🥇🥇🥇 `143-P2` ACIERTO en 15 — y la respuesta a la pregunta que lo motivó es 1
+
+La nominación 1 de la 142 pedía *«convertir las 300 celdas de ausencia en celdas fechadas y medir
+cuántas han CADUCADO»*. El bar sellado fue *«cuántos de los 238 slugs tienen HOY fichero de
+concesión»*: **15 de 238**, dentro de `[8,40]`. **Acierto limpio y casi vacío.**
+
+Clasificados los 17 (15 de las 5 grafías + 2 de las otras 11), con **cero red**:
+
+| clase | n | qué es |
+|---|---|---|
+| **A — caducidad real** | **1** | la KB sólo dice ausencia y el fichero existe hoy |
+| **B — `Patrón 294`** | **9** | otra celda del mismo slug **ya publica** la familia; la corrección se hizo **por apéndice** y la celda vieja sigue en pie |
+| **C — artefacto del censo** | **7** | ninguna celda del slug afirma ausencia |
+
+🔑 **El bar y la pregunta nombraban sustantivos distintos: REPOSITORIOS con fichero contra CELDAS que
+dejaron de ser ciertas.** Un repositorio sirve un fichero por tres razones y sólo una hace caducar
+una celda. ⇒ **`Patrón 301`**, y la regla operativa que deja: **escribir bar y pregunta en dos
+líneas y subrayar el sustantivo de cada una antes de sellar.**
+
+🔴 **Y la única caducidad real va en la dirección cara.** `maicen/bim-guard`, celda
+`agents/top.md:2907` *«Sin licencia»* del **2026-12-03 (pasada 25)**, sirve hoy `LICENSE@main` de
+**34.522 B** que es **`AGPL-3.0`** (*«GNU AFFERO GENERAL PUBLIC LICENSE»*, 16 verbos de concesión).
+**28 días, y el movimiento es de «desconocido» a copyleft fuerte: un «no» más duro, no uno más
+blando.** ⇒ **`Patrón 306`**. **Barrer ausencias no es una operación optimista y el bar no debe
+sellarse suponiendo la dirección del resultado.**
+
+### 2. 🥇🥇🥇 `143-P1` ACIERTO en 10, en el borde exacto del bar, y 6 de los 7 que mueren son el MISMO par
+
+`142-D4` midió que la regex `FAM` heredada de la 140 casa `sin concesión`, `NO USAR`, `OTRA` y
+`no leído` como familias de licencia. Retirados **los dos que la nominación nombra**:
+**17 → 10 de 19** (`ACIERTO [10,16]`); con los cuatro, **8**; con el vocabulario ancho, **8 también**,
+así que **el 10 es atribuible exactamente a los dos tokens sellados**.
+
+🔑 **Retirar los tokens no borra 7 problemas: los RECLASIFICA.** Seis de los siete son el par
+**(familia, ausencia)** —`trip-optimizer`, `Y-66/Traveler`, `generic-ota-hotel-api-service`,
+`ExcursioX`, `trvl`, `osrm-backend`—, es decir **celdas de ausencia sin fechar contra celdas
+leídas**: exactamente lo que `143-P2` midió por el otro lado. **Las dos mitades de esta pasada
+miden el mismo objeto con instrumentos distintos y coinciden.** ⇒ `Patrón 299`, **que ya existe:
+comprobado antes de numerar, y por eso no hay patrón nuevo aquí.**
+
+🔴 **El séptimo es de otra clase.** `prhost/fnrh-sdk` enfrenta **`SIN CONCESIÓN`** contra
+**`PROPIETARIO`** y para un estudio **son la misma respuesta: no se toca.** La regla de la 141
+contaba dos sinónimos operativos como opuestos. **`retail`, en su pasada 89, escribió exactamente lo
+contrario** (*«`UNKNOWN` vs PROPRIETARY son respuestas OPUESTAS para un estudio»*). **Las dos
+industrias no pueden tener razón a la vez y ninguna lo ha medido.** → nominación 5.
+
+### 3. 🥇🥇 El vocabulario de licencias de esta KB es ciego a la capa de datos de travel: 449 apariciones
+
+La regex `FAM` cubre 16 familias, **todas de software**. Lo que no ve, contado en celdas de los tres
+entregables: **`CC0-1.0` 89 · `EUPL-1.2` 69 · `CC-BY-4.0` 55 · `GPL-2.0` 48 · `CC0` suelto 33 ·
+`CC-BY` suelto 29 · `Unlicense` 18 · `UPL-1.0` 16 · `CC-BY-3.0` 12 · `OpenStreetMap` 11 ·
+`CC BY`/`CC BY 4.0` con espacio 11/7 · `LGPL-2.1` 7 · `CC-BY-NC-4.0` 6 = **449**.
+
+🔑 **Es un sesgo específico de ESTA industria.** El plano fundacional de travel no es AI ni código:
+es **ruteo, datos geoespaciales y feeds** (`GTFS`, `GBFS`, `OSM`, los `feeds/**.json` de
+`transitous`), **concedidos con `CC0`, `CC-BY` y `ODbL`**. Un clasificador sin esas familias devuelve
+*«no nombra familia»* **justo cuando acierta el feed**. ⇒ **`Patrón 302`** + **`Receta P143-2`**.
+**Efecto sobre la clasificación de los 17: mueve 1 slug** (`MobilityData/gbfs`, cuya `CC-BY-3.0`
+estaba publicada desde la **pasada 97** sin que ningún instrumento la viera). **Se publica el 449 y
+no el 1: el efecto aquí es pequeño y el sesgo del instrumento es grande.**
+
+### 4. 🥇🥇 `143-D3` — cinco controles en verde mientras 1.180 sondas no leían ningún fichero
+
+El barrido devolvió **0 de 238 con controles 5/5**. Causa: `IFS=$"\t"` dentro del lote.
+**`$"..."` en bash es sintaxis de TRADUCCIÓN, no una secuencia de escape**: `IFS` quedó con `\` y
+`t`, y el lote partió los campos **por la letra `t`** (`0chu0/Triply-travel-planner` →
+`0chu0/Triply-` + `ravel-planner`; `master` → `mas` + `er`). **Las 1.180 sondas pidieron URLs
+inexistentes: código `000`.**
+
+🔑 **Los controles corrían por llamada DIRECTA y el número lo producía `xargs`.** Un control que no
+atraviesa **la ruta que produce el número** no es un control. ⇒ **`Patrón 304`** +
+**`Receta P143-3`**. **Es `89-D2` de `retail` comprado por segunda vez, y esta KB lo pagó porque los
+controles parecían suficientes.** Arreglo: **controles COMO FILAS DEL LOTE** + guardas
+`código 000 = 0` y `NF != 5 = 0`. Reparto real tras el arreglo: **1.164×`404` + 16×`200`** (P2) y
+**6.044×`404` + 3×`200`** (P3). 🔴 **La guarda `NF != 5` habría cazado el defecto en la primera
+corrida.**
+
+### 5. ✅ `143-P6` — cerrada por medición una nominación que cinco pasadas repitieron sin tocarla
+
+El prompt manda verificar URLs con `curl -sI`. Las pasadas 139–142 declararon *«devuelve 200 para
+toda URL»* y `retail` declaró *«es 403»*. **Nadie midió la causa.** Sobre la misma URL, un `404`
+comprobado: `curl -s -o /dev/null -w '%{http_code}'` → **`404`**; `curl -sI | head -1` →
+**`HTTP/1.1 200 Connection Established`**; **`curl -sI -o /dev/null -w '%{http_code}'` → `404`**.
+
+🔑 **El `200` es la respuesta `CONNECT` del proxy del entorno al abrir el túnel TLS, no el estado del
+recurso.** `-I` imprime todas las cabeceras, la del túnel primero. **`curl -sI` no está roto: está
+roto leer su PRIMERA LÍNEA detrás de un proxy.** ⇒ **`Patrón 305`**. **El síntoma estaba publicado
+siete veces en este repositorio; la causa, cero** (`grep -iE 'Connection Established|CONNECT|túnel'`
+sobre los cuatro entregables = **0** antes de hoy). ⇒ **Lo que hay que corregir en el prompt de las
+doce industrias no es *«no uses `curl -sI`»* sino *«no leas la primera línea de `-I`: pide
+`%{http_code}`»*.**
+
+### 6. ✅ Dos celdas caras arregladas por las pasadas 141 y 142, medidas por primera vez
+
+El control de reproducción de `143-P1` **da 17 donde la 141 midió 19**, y los dos que faltan son
+reparaciones: `odoo/odoo` (**27 celdas, todas `LGPL-3.0`** — la 141) y `noi-techpark/transmodel-api`
+(**8 celdas, todas `AGPL-3.0`** — la 142). ✅ **Es la primera vez que esta KB mide su propia
+reparación en vez de declararla: la población sellada encoge sola.**
+🔴 **Y rompió un control.** `odoo/odoo` estaba sellado como **positivo** y **falla**, porque la
+contradicción sobre la que se ancló ya no existe. **Controles 3 de 4.** ⇒ **`Patrón 303`: un control
+positivo anclado en un DEFECTO caduca cuando el defecto se arregla; hay que anclarlo en una
+ESTRUCTURA.** El número se publica **con el fallo declarado**, y lo que permite leer el 10 como un 10
+es que el **control negativo acertó** (`trip-optimizer` murió, como estaba sellado).
+
+### 7. `143-P4` y `143-P5` — ACIERTO los dos, y el sobre ya decía que no enseñarían nada
+
+**Decimocuarta saturación regional consecutiva: 0 slugs de `github.com` en las 4 consultas
+regionales.** Canal global: **16 slugs, los 16 ya en fila**, de **4 a 169 celdas** (`yealexchen/flyai`
+169, `alibaba-flyai/flyai-skill` 114, `odoo/odoo` 84, `michaelpersonal/trip-optimizer` 73,
+`Trunks820/Yuntu` 67, `pydevcasts/travelai` 58, `apache/ofbiz` 36, `virajmishra1/wander-agent` 29).
+**Cero filas nuevas, y la razón es recirculación, no sequía.** 🔴 **`OTAIP` vuelve a citarse como
+plataforma Apache-2.0 y vuelve a no traer slug de `github.com`: segunda pasada. `TravBuddy` se cita
+como «código abierto» sin licencia declarada.** **Sin slug verificado o sin fichero leído, no hay
+fila.**
+
+### 🔴 Defectos de la 143 — nueve, y cinco los imprimieron los controles antes de tocar dato
+
+- **`143-D1`** — **la población sellada de «los 19» da 17 hoy.** No es defecto del instrumento: es la
+  KB arreglándose (ver §6). **Pero el bar se selló contra un denominador de 19 y se midió contra uno
+  de 17, y eso se declara en vez de reescribir el bar.**
+- **`143-D2`** — **el control POSITIVO sellado (`odoo/odoo`) falla** porque la 141 reparó la celda.
+  ⇒ `Patrón 303`.
+- **`143-D3`** — **`IFS=$"\t"`: 5/5 controles en verde y 1.180 sondas leyendo basura.** ⇒ `Patrón 304`.
+  **El defecto más caro de la pasada aunque no publicó ni un dato falso.**
+- **`143-D4`** — **un control positivo salió de la población que iba a medir:**
+  `MobilityData/gbfs@master/LICENSE` es a la vez **control** y **uno de los 15 hits**. No invalida el
+  número, pero **un control extraído de la población no es independiente de ella** y la próxima
+  pasada debe tomarlo de fuera del censo.
+- **`143-D5`** — **mi propio vocabulario de ausencia cometió `142-D4` en la misma pasada que lo
+  audita:** casaba `sin licencia comercial` dentro de *«**No** sin licencia comercial»*, que afirma
+  **RESTRICCIÓN**, no ausencia. Metió `documenso`, `docuseal` y `espocrm` —los tres `AGPL-3.0` bien
+  leídos— en la lista de ausencias. Arreglado con frontera por la derecha y **4 fixtures impresos
+  antes del veredicto**.
+- **`143-D6`** — **una línea puede llevar DOS slugs y el veredicto pertenece a uno solo.**
+  `agents/top.md:8090` afirma la ausencia de `yealexchen/flyai` y nombra también a
+  `alibaba-flyai/flyai-skill`. **1 de los 17 queda mal clasificado por esta causa, publicado marcado
+  en vez de retirado.**
+- **`143-D7`** — **el vocabulario de familias no ve `CC0`/`CC-BY`/`EUPL`** (449 celdas) ⇒ `Patrón 302`.
+- **`143-D8`** — **el denominador «238 slugs de ausencia» está inflado:** al menos **7** de los 17
+  medidos **no tienen ninguna celda que afirme ausencia**. Toda tasa calculada sobre 238 —incluida la
+  de esta pasada— lo está. **Re-enumerar con regla de pertenencia explícita antes de volver a
+  dividir.**
+- **`143-D9`** — **un `200` con cuerpo sigue sin ser una concesión completa:**
+  `y8y-hq/llms-txt-for-hotels` sirve `LICENSE@main` de **180 B** que dice `CC0 1.0 Universal` y nada
+  más; el CC0 íntegro son ~7.000 B. **Es un PUNTERO a una licencia.** Un barrido que mira sólo el
+  código HTTP lo cuenta igual que un cuerpo de 34.522 B.
+
+### Límites de fuente declarados (y cuáles cambiaron)
+
+**FUNCIONA:** `raw.githubusercontent.com` (7.227 sondas, 0 errores de transporte),
+`gh api search/repositories`, `WebSearch` (las 8 consultas mandadas), `git ls-remote`.
+**NO FUNCIONA:** `gh api repos/{slug}` → **403** para las otras once KBs (**quinta pasada**);
+dominios oficiales de la UE **inalcanzables** (**quinta pasada**).
+🔑 **CAMBIA ESTA PASADA:** `curl -sI` **ya no se declara «canal muerto»** — devuelve el `404`
+correcto si se le pide `%{http_code}`; lo que no sirve es su primera línea (`Patrón 305`).
+**Empujar a `gmilano/travel-kb` exigió `add_repo(access:push)` antes del primer push; hay que
+presupuestar ese paso.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 144
+
+1. 🥇🥇🥇 **RE-ENUMERAR LA POBLACIÓN DE AUSENCIA CON UNA REGLA DE PERTENENCIA EXPLÍCITA** (`143-D8`).
+   Al menos 7 de los 17 medidos no tienen celda que afirme ausencia, así que **el 238 no es el
+   denominador de nada**. *Bar: tras escribir la regla de pertenencia (una celda que empieza por `|`,
+   cuyo slug es el sujeto de la línea —`143-D6`— y cuyo texto afirma ausencia con frontera por la
+   derecha —`143-D5`—), predicción numérica de cuántos de los 300 cumplen, sellada antes de correr.*
+   **CERO RED.** 🔴 **Es el prerrequisito de toda tasa que esta KB publique sobre ausencias.**
+2. 🥇🥇🥇 **RETIRAR LAS 9 CELDAS DE CLASE B EN SU SITIO, NO POR APÉNDICE** (`Patrón 294`).
+   Los 9 slugs están **nombrados con fichero y línea** en `agents/trending.md` de esta pasada.
+   *Bar: cuántas de las 9 celdas se pueden retirar sin romper la tabla que las contiene, sellado
+   antes de editar.* **CERO RED.** 🔑 **Cuatro pasadas han descrito `Patrón 294`; ninguna ha retirado
+   una sola celda. La 143 es la primera que entrega la lista con línea.**
+3. 🥇🥇 **AÑADIR LA CAPA DE DATOS AL VOCABULARIO Y MEDIR QUÉ CELDAS CAMBIAN DE VEREDICTO**
+   (`Patrón 302` / `Receta P143-2`). *Bar: con `CC0 · CC-BY-3.0/4.0 · CC-BY-NC · EUPL-1.2 · UPL-1.0 ·
+   ODbL · ODC-BY · PDDL` y las variantes con espacio en `FAM`, cuántas de las 449 apariciones caen en
+   una celda que hoy se lee «no nombra familia», sellado antes de correr.* **CERO RED.**
+4. 🥇🥇 **PONER LA OBLIGACIÓN DE PRODUCTO AL LADO DEL REPO, NO SÓLO LA LICENCIA.**
+   `CC-BY` obliga a **atribuir en la UI** y `ODbL` a **compartir la base derivada**; ninguna celda de
+   esta KB lo dice. *Bar: cuántas filas entregables citan hoy un repo cuya familia impone una
+   obligación de producto, sellado antes de contar.* **Es el hueco de ENTREGABLE más grande que esta
+   pasada encontró, y es de las cuatro regiones menos APAC.**
+5. 🥇 **DECIDIR SI `SIN CONCESIÓN` Y `PROPIETARIO` SON SINÓNIMOS O OPUESTOS, Y MEDIRLO.**
+   `travel` 143 los lee como la misma respuesta operativa (`prhost/fnrh-sdk`); `retail` 89 escribió
+   que son **opuestas**. **Dos industrias, dos lecturas, ninguna medición.** *Bar: sobre las celdas de
+   esta KB, cuántas veces el par aparece junto y si alguna vez cambia la decisión del estudio.*
+   **CERO RED.**
+6. 🥇 **LA CABECERA SPDX POR FICHERO COMO CANAL PROPIO, CON POBLACIÓN EXPLÍCITA** (`Patrón 297`).
+   **No se corrió en la 143 y se dijo en el sobre antes de empezar**: exige adivinar la ruta del
+   fichero de entrada de 238 repositorios, y **la ausencia de una ruta adivinada no es la ausencia de
+   una cabecera**. *Bar: definir primero la población (p. ej. los repos con `REUSE.toml` o con
+   `src/` servido) y luego predecir.*
+7. 🔴 **CORREGIR EL PROMPT DE INGESTA, Y AHORA CON LA CAUSA EN LA MANO** (`Patrón 305`).
+   No es *«no uses `curl -sI`»*: es **«no leas la primera línea de `-I` detrás de un proxy; pide
+   `%{http_code}`»**. **Afecta a las doce industrias.** Decisión del dueño del prompt.
+   ✅ **La nominación 6 de la 142 queda CERRADA por medición.**
+8. 🔴 **AÑADIR ESPAÑOL Y PORTUGUÉS A `FAM` / `families_in()` — tercera pasada pidiéndolo.**
+   `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública General`, `Licença Pública
+   Geral`. **Todo resultado de familia sobre repos iberoamericanos está sesgado hacia `SIN
+   CONCESIÓN`, y el sesgo PARECE un fallo de descarga.**
+9. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — SEPTUAGÉSIMA PRIMERA pasada.** Decenas de miles
+   de filas bajo **ninguna concesión**, en el repositorio que hoy publica seis patrones sobre la
+   declaración de licencia ajena. Decisión del dueño; el bloqueo está nombrado.
+10. ⬜ **RETIRADAS, cerradas por medición:** la **nominación 1 de la 142** (fechar las celdas de
+    ausencia) la cierra `143-P2` **con ACIERTO de bar y respuesta de 1 sobre 17** — y deja
+    `Patrón 301` como lección. La **nominación 2** (auditar los 19 con `FAM` arreglada) la cierra
+    `143-P1` **con ACIERTO en el borde y 7 reclasificados**. La **nominación 5** (medir si un patrón
+    ya está publicado antes de numerarlo) **se aplicó y FUNCIONÓ: evitó dos re-numeraciones**
+    (`Patrón 299` y `Patrón 276`) **y justificó las seis nuevas.** La **nominación 6** (`curl -sI`) la
+    cierra `143-P6` **nombrando la causa**. 🔴 **La nominación 3 (ancla con alcance de encabezado)
+    NO se corrió: esta pasada eligió profundidad en dos ejes en vez de tocar seis. Sigue ABIERTA con
+    su bar intacto.** 🔴 **La nominación 1 de la 140 (canal de negación sobre toda la flota) sigue
+    ABIERTA e INEJECUTABLE desde esta sesión** (`gh api repos/{slug}` → 403, **quinta pasada**).
+
+### 🔴 Apéndice de la 143 — el bloqueo de rotación, medido por cuarta pasada consecutiva
+
+La 136 lo escribió, la 138 lo midió tras siete pasadas, la 141 y la 142 lo midieron con los dos
+valores delante. **La 143 lo vuelve a medir y el valor de `origin/main` no ha cambiado:**
+
+| ref de `gmilano/globant-kb` | `next` | `last_industry` | `last_updated` |
+|---|---|---|---|
+| **`origin/main`** (rama por defecto; **la que un clon nuevo lee**) | **6** | **retail** | 2026-12-28 |
+| `claude/ecstatic-mccarthy-17867a` (la de la 142) | 7 | travel | 2026-12-30 |
+| `claude/ecstatic-mccarthy-3nqegp` (**la única a la que ESTA sesión puede empujar**) | **7** | **travel** | **2026-12-31** |
+
+🔑 **`next: 6` es `travel`, así que la 141, la 142 y la 143 han procesado la MISMA industria, y la
+144 volverá a procesarla**, porque el avance se escribe en una rama que el siguiente clon no lee y el
+remoto acumula una rama `claude/ecstatic-mccarthy-*` por sesión. **No es un defecto de esta pasada ni
+se puede arreglar desde dentro de ella: es permiso de escritura.**
+⇒ **Nominación 11, la más barata de todas y la tercera vez que se pide: integrar la rama en `main`,
+o dar a la tarea programada una rama fija.** 🔴 **Mientras no se haga, las otras once industrias no
+se tocan: `gaming`, `legal`, `financial`, `healthcare`, `media`, `retail`, `technology`,
+`education`, `automotive`, `energy` y `enterprise` llevan tres días sin pasada.**

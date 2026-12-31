@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 🗺️ Mapa de mercado — Travel & Hospitality
@@ -30093,3 +30093,167 @@ devuelve «sin determinar» precisamente en los casos que más importan.**
 - **`region` del *frontmatter* se deja en `Global`**: vocabulario cerrado **North America · EMEA ·
   APAC · LATAM · Global**, y este fichero cubre las cuatro sin ser de ninguna en exclusiva.
   **Cuatro `###` regionales, ningún `### Global`.**
+
+## Tamaño de mercado — addendum de la pasada 143 (2026-12-31)
+
+**La contradicción que la 139 abrió y la 140 ensanchó sigue abierta, y esta pasada le añade un
+tercer valor del mismo acto.** El acto es *«reservar con un agente»*:
+
+| cifra | fuente | qué mide exactamente |
+|---|---|---|
+| **2 %** de los viajeros de EE.UU. reserva con AI | Phocuswright 2026 (ya en esta KB, tendencia 1) | reserva **consumada** |
+| **< 1–2 %** del volumen de los mayores actores | Skift, cobertura 2026 | reservas **referidas por AI** sobre volumen total |
+| **15–50 %** de los billetes aéreos en dos años | proyección citada en Phocuswright Conference 2026 | **previsión**, no medición |
+| **91 %** usa AI para planificar | encuesta Klook, 11.000 viajeros | **planificación**, no reserva |
+| **64 %** de viajeros APAC usa AI | Booking.com | planificación y uso en viaje |
+| **~70 %** en LATAM y APAC | Statista, patrocinado por Booking.com | planificación y uso en viaje |
+
+🔑 **El rango de «reservar» va de `<1 %` a `50 %` según la fuente, y el de «planificar» de `52 %` a
+`91 %`.** Lo que separa los dos grupos **no es el mercado: es el verbo.** Toda cifra alta mide
+**planificar** y toda cifra baja mide **reservar**. ⇒ La distancia entre ambos **es** el hueco que
+la tendencia 1 de esta KB lleva nombrando desde la 21 (*«el agente planifica; el humano todavía
+paga»*), y ahora tiene seis fuentes de los dos lados.
+🔴 **[sin verificar]** las cifras de `$158 M` de financiación europea, `60 % de pilotos que no
+llegan a producción` y los tamaños LATAM por país (`Brasil $120,2 M` / `México $107,3 M`,
+CAGR `25,9 %`) **vienen de páginas de informe de pago o de citas secundarias y no se pudieron
+rastrear hasta una fuente primaria desde este entorno.** Se registran marcadas, no como dato.
+
+## Oportunidades por región — pasada 143 (2026-12-31): la obligación de licencia que ningún entregable de esta KB ha puesto todavía al lado del repo que la trae
+
+**Decimocuarta saturación consecutiva del canal regional: las 4 consultas devolvieron 0 slugs de
+`github.com`.** Lo que sí devolvieron separa a las regiones por **qué obligación de producto** hereda
+un entregable, y esta pasada lo cruza con `Patrón 302` / `Receta P143-2`: **el plano fundacional de
+travel se concede con `CC-BY` y `ODbL`, que obligan en el PRODUCTO, no en el código.**
+
+### North America
+
+- **Adopción, medida:** Deloitte sitúa en **casi un cuarto** los viajeros que usan gen AI para
+  planificar, y el uso **se triplicó de 2023 a 2025**, liderado por *millennials*. Skift mantiene que
+  las reservas referidas por AI siguen **por debajo del 1–2 %** del volumen de los mayores actores.
+- **Regulación:** la Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas para un
+  **marco federal único de IA**; el foco de los reguladores está en **discriminación en precios,
+  asignación de asientos y priorización de atención**. Es la región donde **el precio personalizado
+  es el frente real**, no «la ley de IA».
+- **Jugadores en la mesa:** United, Hilton, Airbnb, Priceline, Spotnana y Booking Holdings
+  (Phocuswright 2026). **Google pasó la reserva agentic de hotel a pruebas en vivo en EE.UU. en
+  agosto de 2026.**
+- 🥇 **La oportunidad, y es de licencia:** un entregable de *revenue management* o de precio dinámico
+  que ingiera **GTFS/GBFS** hereda **`CC-BY`** (atribución en el producto) o **`ODbL`** (compartir la
+  base derivada). **En la región donde el regulador mira el precio, la trazabilidad del dato que
+  alimenta el precio es a la vez compliance y obligación de licencia.** Entregar el **árbol SPDX**
+  de `Receta P142-3`, no una tabla.
+- 🔴 **Hueco declarado:** los resultados **no traen nada de Canadá ni de México**. Cuarta pasada
+  consecutiva con el mismo hueco; la región se está midiendo como «EE.UU.», y se dice.
+
+### EMEA
+
+- **Adopción, medida:** encuesta Marriott Bonvoy de **~22.000 adultos en 11 mercados**: **más de la
+  mitad** de los viajeros EMEA ya ha usado AI para planificar, **50 %** abierto a reservar
+  alojamiento con ella, y el tramo **55–64 pasó de 18 % (2024) a 29 %**. Del lado de la industria:
+  **61 %+ experimenta o escala agentic AI** y **sólo 2 % de los ejecutivos dice tenerla en uso
+  generalizado**. ⚠️ El informe Marriott es de **octubre de 2025**: precede al cierre de 2026.
+- **Regulación:** el **EU AI Act entra en aplicación plena**, y Skift plantea la pregunta operativa
+  —*¿puede la regulación europea reconfigurar la visibilidad de la AI hasta hacer de Europa un
+  mercado de distribución estructuralmente distinto?*—. **Es la única región donde la regulación
+  cambia el CANAL, no sólo el producto.**
+- **Barreras, medidas en hotelería:** privacidad y seguridad del dato **46 %**, coste **42 %**,
+  integración con sistemas heredados **40 %**.
+- 🥇 **La oportunidad, y es de licencia:** **`EUPL-1.2` tiene 69 apariciones en celda en esta KB** —
+  es la segunda familia «invisible» más frecuente y es **la licencia del sector público europeo**
+  (`eurocontrol/pybada` la trae, con su `AMENDMENT_TO_EUPL_license.md`). **Un encargo EMEA sobre
+  datos públicos europeos aterriza en EUPL con mucha más probabilidad que en MIT**, y EUPL es
+  **copyleft con cláusula de compatibilidad**: el entregable hay que diseñarlo sabiéndolo.
+- 🔴 **Límite del entorno, quinta pasada:** los dominios oficiales de la UE
+  (`travel-europe.europa.eu`, `home-affairs.ec.europa.eu`) **siguen sin ser alcanzables desde este
+  entorno de ingesta.** Lo de esta pasada sobre el AI Act viene de prensa sectorial, **no de la
+  fuente primaria**, y se marca así.
+
+### APAC
+
+- **Adopción, medida y la más alta de las cuatro:** Expedia (informe APAC 2026) mide **79 % de las
+  empresas de viaje usando AI hoy y 97 % con intención**; Booking.com, **64 % de viajeros**;
+  Agoda, **~63 % probable para el próximo viaje**. **Es la única región donde el dato de adopción
+  EMPRESARIAL supera al de consumidor.**
+- **Jugadores:** las OTA chinas exportan su modelo —contenido, pagos, alianzas y reserva con AI—
+  **a APAC primero**; TripGenie de Trip.com reporta **~400 % interanual** en volumen de pedidos
+  asistidos por AI; **Fliggy lanzó la skill `flyai`** (y esta KB la tiene en fila con
+  **114 celdas**: `alibaba-flyai/flyai-skill`, `LICENSE@main` 1.070 B, **MIT** leído hoy).
+- **Regulación:** 🔴 **es la zona más fina de las cuatro y se dice en vez de rellenarla.** Lo único
+  concreto: la **SAMR china declaró que Trip.com Group infringió la ley antimonopolio**. No hay en
+  estos resultados **ninguna norma de IA específica por mercado APAC**. **No es cobertura: es un
+  hueco, y hace falta una consulta propia por país (China, Japón, India, Singapur, Australia).**
+- 🥇 **La oportunidad:** es la región donde **ya existe una skill de agente de aerolínea con licencia
+  permisiva verificada en fila** (`flyai-skill`, MIT, 1.070 B). **Es el único plano regional de esta
+  KB con un punto de partida permisivo leído del fichero**, y por eso el entregable APAC puede ser
+  *«componer sobre lo que ya hay»* en vez de *«construir»*.
+
+### LATAM
+
+- **Adopción, medida:** Statista (patrocinado por Booking.com) sitúa **~7 de cada 10** en LATAM
+  usando AI al planificar **y la misma proporción durante el viaje** — **empatada con APAC**. Skift
+  describe la planificación LATAM como **más abierta y menos dominada por plataforma**, con fuerte
+  dependencia de la búsqueda, *«lo que crea las condiciones para una adopción rápida del
+  descubrimiento guiado por AI»*. travel2latam: **57 % de las empresas turísticas necesita formación
+  en AI** para adaptarse.
+- **Jugadores:** **LATAM Airlines lanzó un agente de planificación de viaje** para toda la región y
+  en junio de 2026 amplió su trabajo con **Google Cloud, Viasat y Lufthansa Technik**; su plataforma
+  central, **«Cosmos»**, es *middleware* propio sobre **Vertex AI + BigQuery**. Brasil y México se
+  citan como líderes en chatbots, precio dinámico y recomendación.
+- **Regulación:** 🔴 **cero resultados de regulación de IA específica de LATAM en las cuatro
+  consultas.** La única referencia regulatoria que devolvió la consulta LATAM fue **el EU AI Act**,
+  que no es de la región. **Faltan los marcos nacionales (PL 2338 de Brasil, México, Chile,
+  Colombia) y hacen falta consultas por país.** **Quinta pasada declarando este hueco.**
+- 🥇 **La oportunidad, y es la que esta KB puede sostener con fichero leído:** el plano iberoamericano
+  del censo **sigue en cero concesiones** — `eduardowanderleyde/turismo-brasil-lakehouse`,
+  `martincito306/rnt-turismo-bi`, `dsantana77/Master_Cadastur-vs-CNPJ` y `MarioRubioDev/partesviajeros`
+  siguen **sin fichero de concesión**. **Lo que sí hay es un dato público conceded: los feeds GTFS
+  municipales.** Un entregable LATAM de movilidad **parte del feed, no del repo**, y por tanto parte
+  de **`CC-BY`/`ODbL`**, no de MIT.
+- 🔴 **Sesgo medido y NO corregido, segunda pasada:** `families_in()` y `FAM` **siguen sin español ni
+  portugués** (`PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública General`,
+  `Licença Pública Geral`). **Toda medición de familia de licencia sobre repos iberoamericanos en
+  esta KB está sesgada hacia `SIN CONCESIÓN`, y el sesgo PARECE un fallo de descarga.**
+
+## Pasada 143 (2026-12-31) — lectura cruzada entre regiones
+
+**Lo que las cuatro regiones tienen en común esta pasada no es la tecnología: es que la obligación
+de licencia del entregable no vive en el código, vive en el DATO.**
+
+| región | dato que alimenta el entregable | familia que hereda | obligación en el PRODUCTO |
+|---|---|---|---|
+| North America | feeds de tránsito + precio | `CC-BY` / `ODbL` | atribuir · compartir base derivada |
+| EMEA | datos del sector público europeo | **`EUPL-1.2`** (69 celdas) | copyleft con compatibilidad |
+| APAC | catálogo de proveedor (Fliggy) | **`MIT`** leído, 1.070 B | ninguna, y es la excepción |
+| LATAM | GTFS municipal | `CC-BY` / `ODbL` | atribuir · compartir base derivada |
+
+🔑 **Tres de las cuatro regiones heredan una obligación de PRODUCTO, y la única que no es APAC,
+precisamente la que tiene el punto de partida permisivo verificado.** Un estudio que proponga la
+misma arquitectura en las cuatro **está proponiendo cuatro obligaciones legales distintas con la
+misma diapositiva.**
+🔴 **Y ninguna tabla de esta KB pone todavía la obligación al lado del repo que la trae** — las
+tablas traen `licencia`, no `obligación en el producto`. **`CC-BY` con 55+29+12+7 apariciones y
+`ODbL` con sus referencias a OpenStreetMap están en las celdas desde hace decenas de pasadas y
+ninguna celda dice «hay que atribuir en la UI».** Es un hueco de **entregable**, no de dato.
+
+**Regulación, estado comparado y honesto:** North America tiene **un marco federal propuesto** y un
+frente claro (precio); EMEA tiene **la única norma en aplicación plena** y es la que cambia el canal;
+APAC tiene **un caso antimonopolio y ninguna norma de IA localizada en estos resultados**; LATAM
+tiene **cero**. 🔴 **Dos de las cuatro regiones están sin cubrir en regulación y se declara: el
+silencio se parece demasiado a la cobertura.**
+
+### 🔧 Higiene de esta pasada
+
+- **`region` del *frontmatter* se deja en `Global`**: vocabulario cerrado **North America · EMEA ·
+  APAC · LATAM · Global**, y este fichero cubre las cuatro sin ser de ninguna en exclusiva.
+  **Cuatro `###` regionales, ningún `### Global`.** Comprobado.
+- **Cero repositorios nuevos en las 4 consultas regionales** (decimocuarta saturación) y **cero
+  repositorios nuevos en las 4 globales**: 16 slugs devueltos, **los 16 ya en fila**, de 4 a 169
+  celdas. `143-P4` y `143-P5`, **ACIERTO los dos**, y **los dos declarados en el sobre como aciertos
+  que no enseñan nada** antes de medirlos.
+- **Lo que NO se pudo medir desde este entorno, cuarta y quinta pasada:** dominios oficiales de la UE
+  **inalcanzables**; `gh api repos/{slug}` **403** para las KBs de las otras once industrias;
+  **0 normas de IA de APAC y 0 de LATAM** en los resultados; **0 resultados de Canadá y México**.
+- **Cifras marcadas `[sin verificar]`:** financiación europea `$158 M`; `60 %` de pilotos que no
+  llegan a producción; tamaños LATAM por país y CAGR `25,9 %`.
+- 🔴 **Un acierto de bar que no mide lo que la pregunta pedía se declara como tal:** `143-P2` acertó
+  en 15 dentro de `[8,40]` y **respondió 1 de 17** a la pregunta real. Ver `Patrón 301`.

@@ -1,0 +1,235 @@
+{
+ "clase": {
+  "Badfishdivers/dchq-core": "B_PATRON_294",
+  "JourniOne-ai/JourniOne-Planning-Skills": "C_ARTEFACTO",
+  "MobilityData/gbfs": "A_CADUCIDAD_REAL",
+  "alibaba-flyai/flyai-skill": "B_PATRON_294",
+  "bgyuds72/haji-umroh": "B_PATRON_294",
+  "documenso/documenso": "C_ARTEFACTO",
+  "docusealco/docuseal": "C_ARTEFACTO",
+  "espocrm/espocrm": "C_ARTEFACTO",
+  "fabianodin23-lab/senapred-monitor": "C_ARTEFACTO",
+  "iUltimateLP/ArduinoIBIS": "B_PATRON_294",
+  "jvde-github/AIS-catcher": "B_PATRON_294",
+  "maicen/bim-guard": "A_CADUCIDAD_REAL",
+  "mgoberfield/GIFTs": "B_PATRON_294",
+  "n8n-io/n8n": "C_ARTEFACTO",
+  "pedrordgs/RailML-Utilities": "B_PATRON_294",
+  "wmo-im/BUFR4": "B_PATRON_294",
+  "y8y-hq/llms-txt-for-hotels": "C_ARTEFACTO"
+ },
+ "detalle": {
+  "Badfishdivers/dchq-core": {
+   "grafias": [
+    "MIT-LICENSE@master (1053 B)"
+   ],
+   "celdas": 1,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [
+    "MIT"
+   ],
+   "refs_ausencia": [
+    "verticals/solutions.md:2610"
+   ]
+  },
+  "JourniOne-ai/JourniOne-Planning-Skills": {
+   "grafias": [
+    "LICENSE@main (1066 B)"
+   ],
+   "celdas": 4,
+   "celdas_ausencia": 0,
+   "familias_ya_publicadas": [
+    "MIT"
+   ],
+   "refs_ausencia": []
+  },
+  "MobilityData/gbfs": {
+   "grafias": [
+    "LICENSE@master (19467 B)"
+   ],
+   "celdas": 18,
+   "celdas_ausencia": 8,
+   "familias_ya_publicadas": [],
+   "refs_ausencia": [
+    "agents/top.md:7062",
+    "agents/top.md:8111",
+    "repos/foundations.md:5260",
+    "repos/foundations.md:7164",
+    "repos/foundations.md:9723",
+    "repos/foundations.md:9729",
+    "repos/foundations.md:9766",
+    "repos/foundations.md:9771"
+   ]
+  },
+  "alibaba-flyai/flyai-skill": {
+   "grafias": [
+    "LICENSE@main (1070 B)"
+   ],
+   "celdas": 24,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [
+    "MIT",
+    "PROPIETARIO"
+   ],
+   "refs_ausencia": [
+    "agents/top.md:8090"
+   ]
+  },
+  "bgyuds72/haji-umroh": {
+   "grafias": [
+    "license.txt@main (1114 B)",
+    "license.txt@master (1114 B)"
+   ],
+   "celdas": 3,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [
+    "MIT"
+   ],
+   "refs_ausencia": [
+    "agents/top.md:8108"
+   ]
+  },
+  "documenso/documenso": {
+   "grafias": [
+    "LICENSE@main (34523 B)"
+   ],
+   "celdas": 2,
+   "celdas_ausencia": 0,
+   "familias_ya_publicadas": [
+    "AGPL-3.0"
+   ],
+   "refs_ausencia": []
+  },
+  "docusealco/docuseal": {
+   "grafias": [
+    "LICENSE@master (34520 B)"
+   ],
+   "celdas": 2,
+   "celdas_ausencia": 0,
+   "familias_ya_publicadas": [
+    "AGPL-3.0"
+   ],
+   "refs_ausencia": []
+  },
+  "espocrm/espocrm": {
+   "grafias": [
+    "LICENSE.txt@master (34522 B)"
+   ],
+   "celdas": 3,
+   "celdas_ausencia": 0,
+   "familias_ya_publicadas": [
+    "AGPL-3.0"
+   ],
+   "refs_ausencia": []
+  },
+  "fabianodin23-lab/senapred-monitor": {
+   "grafias": [
+    "LICENSE@main (1073 B)"
+   ],
+   "celdas": 1,
+   "celdas_ausencia": 0,
+   "familias_ya_publicadas": [
+    "MIT"
+   ],
+   "refs_ausencia": []
+  },
+  "iUltimateLP/ArduinoIBIS": {
+   "grafias": [
+    "LICENSE@main (1073 B)"
+   ],
+   "celdas": 3,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [
+    "MIT"
+   ],
+   "refs_ausencia": [
+    "agents/top.md:8109"
+   ]
+  },
+  "jvde-github/AIS-catcher": {
+   "grafias": [
+    "LICENSE@main (35149 B)"
+   ],
+   "celdas": 3,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [
+    "GPL-3.0"
+   ],
+   "refs_ausencia": [
+    "verticals/solutions.md:3481"
+   ]
+  },
+  "maicen/bim-guard": {
+   "grafias": [
+    "LICENSE@main (34523 B)"
+   ],
+   "celdas": 1,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [],
+   "refs_ausencia": [
+    "agents/top.md:2907"
+   ]
+  },
+  "mgoberfield/GIFTs": {
+   "grafias": [
+    "LICENSE.md@master (711 B)",
+    "COPYING@master (32473 B)"
+   ],
+   "celdas": 14,
+   "celdas_ausencia": 4,
+   "familias_ya_publicadas": [
+    "GPL-3.0"
+   ],
+   "refs_ausencia": [
+    "agents/top.md:7063",
+    "agents/top.md:8110",
+    "repos/foundations.md:9724",
+    "repos/foundations.md:9728"
+   ]
+  },
+  "n8n-io/n8n": {
+   "grafias": [
+    "LICENSE.md@master (4445 B)"
+   ],
+   "celdas": 5,
+   "celdas_ausencia": 0,
+   "familias_ya_publicadas": [],
+   "refs_ausencia": []
+  },
+  "pedrordgs/RailML-Utilities": {
+   "grafias": [
+    "LICENSE@master (1072 B)"
+   ],
+   "celdas": 2,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [
+    "MIT"
+   ],
+   "refs_ausencia": [
+    "agents/top.md:8068"
+   ]
+  },
+  "wmo-im/BUFR4": {
+   "grafias": [
+    "LICENSE.md@master (1083 B)"
+   ],
+   "celdas": 2,
+   "celdas_ausencia": 1,
+   "familias_ya_publicadas": [
+    "MIT"
+   ],
+   "refs_ausencia": [
+    "verticals/solutions.md:3318"
+   ]
+  },
+  "y8y-hq/llms-txt-for-hotels": {
+   "grafias": [
+    "LICENSE@main (181 B)"
+   ],
+   "celdas": 4,
+   "celdas_ausencia": 0,
+   "familias_ya_publicadas": [],
+   "refs_ausencia": []
+  }
+ }
+}
