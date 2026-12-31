@@ -1,0 +1,19 @@
+slug	clase	¿corresponde fichero de licencia de software?	evidencia
+IATA-Cargo/ONE-Record-Adoption	GOBERNANZA_ORGANISMO	NO	IATA; desc "Track the ONE Record adoption across the industry"; sin lenguaje; 47 KB
+OAI/sig-travel	GOBERNANZA_ORGANISMO	NO	OpenAPI Initiative; desc "repo for managing the travel working group"; topics openapi,travel; sin lenguaje
+OpenTravel/opentravel-specifications	ESPECIFICACION	NO	OpenTravel; 108.868 KB de HTML/XSD; es el corpus de esquemas del organismo
+sdmx-twg/vtl	ESPECIFICACION	NO	SDMX Technical Working Group; desc "maintaining the SDMx-VTL specification"; topics sdmx,ddi,gsim
+trafikverket/railML-implementation-ertms-interlocking	ESPECIFICACION	NO	Trafikverket (agencia sueca); desc "ERTMS Interlocking railML Implementation"; sin lenguaje
+traines-source/db-hafas-gtfs-stops-mapping	DATASET_CORRESPONDENCIA	NO	desc "Mapping stations' DB-HAFAS-IDs to DELFI-GTFS-IDs"; 21 KB; es una tabla de equivalencias
+ciaranmccormick/transidate	SOFTWARE_ABANDONADO	SI	archived=true; validador CLI de TransXChange/NeTEx; 1.665 KB Python
+farrel/RCAP	SOFTWARE_REAL_SIN_CONCESION	SI	libreria Ruby CAP; 26★; LICENSE y LICENSE.md = 404 @master (control + = 200)
+danbillingsley/TransXChange2GTFS	SOFTWARE_REAL_SIN_CONCESION	SI	traductor C# 177 MB; 21★; LICENSE y LICENSE.md = 404 @master
+AccessMap/accessmap	SOFTWARE_REAL_SIN_CONCESION	SI	aplicacion web Python; 19★; LICENSE y LICENSE.md = 404 @main
+0chu0/Triply-travel-planner	SOFTWARE_REAL_SIN_CONCESION	SI	planificador multi-agente+RAG; 23★; LICENSE y LICENSE.md = 404 @master
+antoncuranz/kompass	SOFTWARE_REAL_SIN_CONCESION	SI	app TypeScript local-first de planificacion; LICENSE y LICENSE.md = 404 @main
+UICrail/EDIFACT_to_GTFS_with_attributes	SOFTWARE_REAL_SIN_CONCESION	SI	conversor EDIFACT SKDUPD<->GTFS; LICENSE y LICENSE.md = 404 @main
+nicocha/CSCA-masterlist	SOFTWARE_REAL_SIN_CONCESION	SI	script Python que decodifica el LDIF de ICAO; 11 KB
+OpenTestBed/itb-plugin-hcert-decoder	SOFTWARE_REAL_SIN_CONCESION	SI	plugin del test bed (decodificador HCERT); 22 KB; sin descripcion
+Naresh1401/hotel-revenue-management	SOFTWARE_PERSONAL	SI	0★; elasticidad de precio + LightGBM + panel Streamlit; 58 KB
+shashank0208/airline_revenue_management	SOFTWARE_PERSONAL	SI	0★; sin descripcion; 30 KB Python
+nightingaleproject/ruby-ije	FUERA_DEL_VERTICAL	SI	libreria Ruby de datos IJE = REGISTRO CIVIL/MORTALIDAD. No es viajes.

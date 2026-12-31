@@ -1,0 +1,185 @@
+{
+ "catalogo_solo_esquema": 2036,
+ "catalogo_ambas": 2082,
+ "fundacional_solo_esquema": 1010,
+ "fundacional_ambas": 1029,
+ "invisibles_catalogo": [
+  "Aprillllllw/paper-roadbook",
+  "CVxTz/travel_dataset",
+  "DoubangoTelecom/tesseractMRZ",
+  "Et1enneee/tripscout-skill",
+  "Fankekeke/EVA-2",
+  "HANKSEN/Hks-Travel-Skill",
+  "LIN-ZECHENG/Atour_Collection",
+  "Leon-KTlan/travel-skill",
+  "Maluuba/frames",
+  "RollingGo-AI/rollinggo-hotel-skill-cn",
+  "SWUSTcyt/langchain-travel-agent",
+  "Small-Voyage/turkey-travel-places",
+  "SpaceZephyr/travel-roadbook-skill",
+  "SquirrelSong5/travel-planner-skill",
+  "Suysker/Ctrip-Crawler",
+  "WinWin-travel/MCP-server",
+  "XiaoiYuyao/travel-agent-skill",
+  "adsorgcn/hotel-corporate-codes",
+  "aryamantodkar/oneglanse",
+  "baturin/wikivoyage-listings",
+  "bcye/structured-wikivoyage-exports",
+  "dengmeiluan/ticket-monitoring",
+  "ellisp/Tcomp-r-package",
+  "fybersec/agencia-viajes-sqlserver",
+  "geekjourneyx/travel-guidebook",
+  "greenzorro/hotel-comparer",
+  "harperreed/travel-agent",
+  "howl-anderson/ATIS_dataset",
+  "huanyuzhilv/skills-travel-planner",
+  "jc-datarchitect/trip-u",
+  "kiwix/kiwix-tools",
+  "lunarwhite/tan-division",
+  "mrsunjc/TravelPilot-agent-skills",
+  "niebert/wtf_parse",
+  "opentravel-data/opentraveldata",
+  "pirate/wikipedia-mirror",
+  "qandos-git/AFRD-arabic-fake-reviews-dataset",
+  "ranxi2001/Hotel-information-management-system",
+  "reulison/price_prediction",
+  "robotumbel/IndoHotelABSA",
+  "spec/v1",
+  "tanweiping1012-source/travel-planner",
+  "telivity-otaip/otaip",
+  "titancamp/travely",
+  "tonykipkemboi/trip_planner_agent",
+  "zhanglong-ustc/flight-price-monitor"
+ ],
+ "invisibles_fundacional": [
+  "CVxTz/travel_dataset",
+  "DoubangoTelecom/tesseractMRZ",
+  "Fankekeke/EVA-2",
+  "Maluuba/frames",
+  "Small-Voyage/turkey-travel-places",
+  "adsorgcn/hotel-corporate-codes",
+  "baturin/wikivoyage-listings",
+  "bcye/structured-wikivoyage-exports",
+  "ellisp/Tcomp-r-package",
+  "howl-anderson/ATIS_dataset",
+  "jc-datarchitect/trip-u",
+  "kiwix/kiwix-tools",
+  "lunarwhite/tan-division",
+  "niebert/wtf_parse",
+  "pirate/wikipedia-mirror",
+  "qandos-git/AFRD-arabic-fake-reviews-dataset",
+  "quankiquanki/skytrax-reviews-dataset",
+  "ranxi2001/Hotel-information-management-system",
+  "robotumbel/IndoHotelABSA"
+ ],
+ "los_18": {
+  "CVxTz/travel_dataset": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7557"
+   ]
+  ],
+  "DoubangoTelecom/tesseractMRZ": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7553"
+   ]
+  ],
+  "Fankekeke/EVA-2": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7515"
+   ]
+  ],
+  "Maluuba/frames": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7548"
+   ]
+  ],
+  "Small-Voyage/turkey-travel-places": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7555"
+   ]
+  ],
+  "adsorgcn/hotel-corporate-codes": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7558"
+   ]
+  ],
+  "baturin/wikivoyage-listings": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:4954"
+   ]
+  ],
+  "bcye/structured-wikivoyage-exports": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:4955"
+   ]
+  ],
+  "ellisp/Tcomp-r-package": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7554"
+   ]
+  ],
+  "howl-anderson/ATIS_dataset": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7547"
+   ]
+  ],
+  "jc-datarchitect/trip-u": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7556"
+   ]
+  ],
+  "kiwix/kiwix-tools": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:4952"
+   ]
+  ],
+  "lunarwhite/tan-division": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7516"
+   ]
+  ],
+  "niebert/wtf_parse": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:4956"
+   ]
+  ],
+  "pirate/wikipedia-mirror": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:4953"
+   ]
+  ],
+  "qandos-git/AFRD-arabic-fake-reviews-dataset": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7551"
+   ]
+  ],
+  "ranxi2001/Hotel-information-management-system": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7514"
+   ]
+  ],
+  "robotumbel/IndoHotelABSA": [
+   "PUBLICADO_SIN_ESQUEMA",
+   [
+    "repos/foundations.md:7550"
+   ]
+  ]
+ }
+}

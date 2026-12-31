@@ -10758,3 +10758,50 @@ cambian algo más**).
 | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | — | 🔴 **SIN CONCESIÓN en 5 grafías** | El buscador lo presenta como *«fully open source under the MIT license»*. **No hay fichero de licencia.** El repo **existe** (`git ls-remote` da `main` y HEAD `214bfcc6`) aunque `search/repositories` dé **422** |
 | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 36 | 🔴 **SIN CONCESIÓN en 6 grafías** | Sin concesión no hay entregable. **Un 404 no es un hallazgo, y una ausencia tampoco es una licencia** |
 | [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | 120 | **MIT** (1.072 B, *Copyright (c) 2019*) | **MIT limpia y aun así se rechaza:** es un proyecto de CURSO de 2019, no un agente de viaje. **Tener la licencia buena no lo convierte en un hallazgo del vertical** |
+
+## Pasada 156 (2026-12-31) — 🥇🥇🥇 **Los «18 slugs fantasma» que la 155 publicó como ausentes están los 18 PUBLICADOS en `repos/foundations.md`: el censo exige `https://` y esta KB escribe `` `github.com/dueño/repo` `` sin esquema desde la pasada 58**
+
+> **Ruido #96.** Agentes verificados el **2026-12-31**: existencia y **grafía canónica** por `full_name`
+> de `search/repositories`, **licencia LEÍDA DE LOS BYTES**, `git ls-remote --symref` donde el índice no
+> sirve ficha. **1 fila nueva de 8 candidatos; los 7 rechazos con su motivo escrito.** Sobre sellado en
+> `4d1eb5c`, **antes** de la primera búsqueda y de la primera sonda de red.
+
+### La fila nueva, y por qué es UNA sola
+
+| Agente / plataforma | Repo | Licencia (leída en bytes) | ★ | Rama / push | Qué es y qué cuesta |
+|---|---|---|---|---|---|
+| **Base de estaciones europeas de Trainline** | [`trainline-eu/stations`](https://github.com/trainline-eu/stations) | ⚠️ **ODbL-1.0 ALCANCE ACOTADO** — `LICENCE.txt`, **25.317 B**, `sha256 d9685b90…`; el README concede **sólo sobre `stations.csv`** | **156** | `master` / **2026-12-31** | Correspondencia de ids de estación de Trainline ↔ **códigos UIC**, ATOC/CRS y de cada transportista. **Es la pieza de identidad que falta para montar rail EMEA**: sin ella, un agente de tren no sabe que *Gare de Lyon* y `8768600` son lo mismo. 🔴 **ODbL es copyleft de DATOS: toda modificación del conjunto debe publicarse.** No es MIT y no se puede empotrar como dato cerrado |
+
+**Los 7 rechazos, con su motivo:**
+
+| Candidato | Motivo del rechazo |
+|---|---|
+| `amadeus4dev/amadeus-python`, `amadeus4dev/amadeus-open-api-specification` | **Ya publicados** (`agents/top.md:318`, `repos/foundations.md:45`) y la KB **ya registra `archived: true`**. Re-medido hoy: MIT, 1.085 B. **Nada que corregir** |
+| `carlyrichmond/context-engineering-ai-agent`, `michaelpersonal/trip-optimizer`, `alibaba-flyai/flyai-skill`, `1sdv/TripStar` | **Ya publicados**, los cuatro. El canal de nombre propio los devolvió otra vez: **repetición, no hallazgo** |
+| `pydevcasts/travelai` | **NO RESUELVE.** `git ls-remote` pide credenciales y `search/repositories` da **422**. Un agregador (`awesome.ecosyste.ms`) lo lista; **el repositorio no está.** 🔴 **Una ficha de agregador no es un repositorio** |
+| OpenClaw, Hermes Agent, LangChain, Browser Use, Krayin, Huly | **No son del vertical.** La consulta global obligada devolvió recopilatorios generales de agentes. **Tener la licencia buena no los hace un hallazgo de viajes** (la 155 rechazó `zero-to-mastery/travel-guide` con MIT limpia por lo mismo) |
+
+### 🔴 `OTAIP` tiene TRES grafías de dueño vivas, y dos filas de esta KB se contradicen sobre cuál es la canónica
+
+Medido hoy, los tres sirven `raw` **200** y los tres resuelven con `git ls-remote --symref` (`main`):
+
+| Grafía | `raw` LICENSE | `search/repositories` | `fork` | ★ |
+|---|---|---|---|---|
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | **200** · 11.357 B · `sha256 c71d239d…` | ✅ **indexado** | **`false`** | **50** |
+| `telivity-otaip/otaip` | **200** | 🔴 **HTTP 422** | — | — |
+| `shakguru/otaip` | **200** · 11.357 B · `sha256 c71d239d…` (**idéntico**) | 🔴 **ítem vacío** (ni 422 ni ficha) | — | — |
+
+🔑 **`raw` 200 + `ls-remote` OK NO es prueba de canonicidad: las tres grafías pasan esa prueba.** Lo único
+que separa a la canónica es **estar en el índice con `fork: false`**. 🔴 **Y `shakguru/otaip` es una
+TERCERA grafía que esta KB no registra en ninguna parte** — su README **difiere** del de la canónica
+(`sha256` distinto), así que no es un espejo byte a byte sino una copia divergente.
+
+🔴 **Contradicción interna, sin resolver esta pasada:** `repos/trending.md:885` publica que *«el código
+principal está en `github.com/telivity-otaip/otaip`, con un espejo en `TelivityAI/otaip`»*, mientras
+`agents/top.md:6550` concluye que la canónica es `TelivityAI/otaip` por índice y `fork:false`.
+**Son afirmaciones opuestas sobre el mismo repositorio en el mismo entregable.** Se nomina para la 157.
+
+🔴 **Segunda discrepancia, también sin resolver:** el cuerpo de `TelivityAI/otaip:main/LICENSE` está
+publicado como **11.357 B** en cinco filas y como **11.041 B** en una (`agents/top.md:6530`). **Medido
+hoy: 11.357 B.** O el fichero cambió entre pasadas o una fila está mal; **no se decide sin fecha de
+medición en la celda**, que es `144-G1` otra vez.

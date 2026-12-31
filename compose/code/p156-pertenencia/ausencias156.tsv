@@ -1,0 +1,18 @@
+Naresh1401/hotel-revenue-management	Price elasticity estimation and dynamic pricing for hotel revenue management — log-log OLS, LightGBM, RevPAR optimizer, yield scenarios, Streamlit dashboard		null	0	58	Python	false
+IATA-Cargo/ONE-Record-Adoption	Track the ONE Record adoption across the industry		null	7	47	-	false
+traines-source/db-hafas-gtfs-stops-mapping	Mapping stations' DB-HAFAS-IDs to DELFI-GTFS-IDs		null	8	21	Python	false
+trafikverket/railML-implementation-ertms-interlocking	ERTMS Interlocking railML Implementation		null	1	90	-	false
+OpenTravel/opentravel-specifications	-		null	7	108868	HTML	false
+farrel/RCAP	CAP (Common Alerting Protocol) API for Ruby		null	26	859	Ruby	false
+nightingaleproject/ruby-ije	Library for reading and writing IJE formatted data.		null	1	14	Ruby	false
+UICrail/EDIFACT_to_GTFS_with_attributes	Bidirectional converter between **EDIFACT SKDUPD** (UIC/MERITS railway schedule format) and **GTFS** (General Transit Feed Specification), with preservation of ASD/SER service attributes in a supplementary `trip_od_attributes.txt` file.		null	1	4891	Python	false
+ciaranmccormick/transidate	A command line tool and library for validating TransXChange and NeTEx XML and Zip files		null	2	1665	Python	true
+shashank0208/airline_revenue_management	-		null	0	30	Python	false
+nicocha/CSCA-masterlist	Python 3 script to decode ICAO ldif file and CSCA MasterList		null	3	11	Python	false
+danbillingsley/TransXChange2GTFS	TransXChange to GTFS translator		null	21	177109	C#	false
+antoncuranz/kompass	Local-first Travel Planning app		null	2	12876	TypeScript	false
+0chu0/Triply-travel-planner	Triply·AI智能旅行规划助手（多agent+RAG)		null	23	3312	Python	false
+AccessMap/accessmap	The AccessMap web application		null	19	268	Python	false
+sdmx-twg/vtl	This repository is used for maintaining the SDMx-VTL specification. Here is the link to the documents:	ddi,gsim,sdmx	null	15	11595	Velocity Template Language	false
+OpenTestBed/itb-plugin-hcert-decoder	-		null	0	22	-	false
+OAI/sig-travel	A repo for managing the travel working group within the OpenAPI Initiative (OAI)	openapi,openapi-specification,travel	null	10	13215	-	false

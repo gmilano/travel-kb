@@ -1,0 +1,112 @@
+{
+ "catalogo": 2036,
+ "fundacional": 1010,
+ "clases": {
+  "CVxTz/travel_dataset": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "DoubangoTelecom/tesseractMRZ": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "Fankekeke/EVA-2": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "Maluuba/frames": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "OWNER/REPO": [
+   "PLANTILLA",
+   "la regla la descuenta por definicion"
+  ],
+  "OpenTravel/OpenTravel-Specifications": [
+   "SIGUE_EN_FUNDACIONAL",
+   "fila de tabla en agents/top.md:7866, repos/foundations.md:4411, repos/foundations.md:6688"
+  ],
+  "OpenTripPlanner/OpenTripPlanner": [
+   "SIGUE_EN_FUNDACIONAL",
+   "fila de tabla en agents/top.md:10549, agents/top.md:8707, agents/top.md:9864"
+  ],
+  "Small-Voyage/turkey-travel-places": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "adsorgcn/hotel-corporate-codes": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "baturin/wikivoyage-listings": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "bcye/structured-wikivoyage-exports": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "ellisp/Tcomp-r-package": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "howl-anderson/ATIS_dataset": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "jc-datarchitect/trip-u": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "kiwix/kiwix-tools": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "lunarwhite/tan-division": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "minical/minical": [
+   "VIVE_EN_OTRO_FICHERO",
+   "fila de tabla en repos/trending.md:5184, verticals/solutions.md:3000"
+  ],
+  "niebert/wtf_parse": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "owner/repo": [
+   "PLANTILLA",
+   "la regla la descuenta por definicion"
+  ],
+  "pirate/wikipedia-mirror": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "qandos-git/AFRD-arabic-fake-reviews-dataset": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "quankiquanki/skytrax-reviews-dataset": [
+   "VIVE_EN_OTRO_FICHERO",
+   "fila de tabla en repos/trending.md:1711"
+  ],
+  "ranxi2001/Hotel-information-management-system": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "robotumbel/IndoHotelABSA": [
+   "FANTASMA",
+   "no aparece en NINGUNA linea de los ocho entregables"
+  ],
+  "virajmishra1/wander-agent": [
+   "SIGUE_EN_FUNDACIONAL",
+   "fila de tabla en agents/top.md:5062, agents/top.md:5526, agents/top.md:5701"
+  ]
+ },
+ "recuento": {
+  "FANTASMA": 18,
+  "PLANTILLA": 2,
+  "SIGUE_EN_FUNDACIONAL": 3,
+  "VIVE_EN_OTRO_FICHERO": 2
+ }
+}

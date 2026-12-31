@@ -13,6 +13,29 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 156: 🥇🥇🥇 **Cinco pasadas buscaron fuera 18 repositorios que estaban dentro. `https://github.com/x/y` y `` `github.com/x/y` `` son el mismo repositorio y el censo sólo contaba el primero — 46 slugs del catálogo son invisibles por eso**
+
+> **Ruido #96.** Repos de infraestructura verificados el **2026-12-31**. Censo **enumerado de los
+> ficheros**, `md5` comprobado contra el de la 155 antes de llamarlo re-censado. **Cero red** en
+> `156-P1`. Sobre sellado en `4d1eb5c`.
+
+- 🥇🥇🥇 **18 de 18 «fantasmas» publicados, 0 realmente ausentes.** Tres bloques de líneas, y los tres
+  son estratos de **datos**: la pasada **58** (`4952–4956`) y las **103/104** (`7514–7558`).
+  **El instrumento se escribió después y codificó la convención nueva como la única que existe.**
+- 🥇🥇 **El campo `license` de la API, sexta medición: 3 desacuerdos reales de 30 = 10,0 %** — y el dato
+  que importa es otro: **mi propio clasificador acusó a la API 5 veces y 2 ERAN FALSAS.**
+  `IfcOpenShell` **es** LGPL-3.0 (ship `COPYING` GPL **y** `COPYING.LESSER`: mi sonda paró en el primer
+  200) y `pt2matsim` **es** GPL-2.0 (el texto GPL-2 contiene la palabra *«Lesser»* y mi prueba casó la
+  **MENCIÓN** en vez del **TÍTULO**). 🔑 **Sin corregirme, la tasa era 16,7 % y la cota habría sido
+  ACIERTO: el acierto se habría pagado con mis propios defectos.**
+- 🔴 **`Patrón 367` NO generaliza: 0 disparos en 30 cuerpos nuevos**, con el control positivo vivo
+  (`nvda` → `GPL-2`) y **23 cuerpos GPL verbatim devolviendo `None`**. Cobertura: **1 en 445.**
+- ⬜ **Las 18 ausencias NO son el caso de `retail`.** 12 de 18 son **software real que no concede nada**
+  (`LICENSE` y `LICENSE.md` = 404 con control positivo a 200 en el mismo canal); sólo 6 son objetos a
+  los que no corresponde licencia de software. **La hipótesis de pertenencia importada de `retail`
+  queda REFUTADA en `travel`.**
+
+
 ## 2026-12-31 — pasada 155: 🥇🥇🥇 **El fichero de población que la 154 publicó como «re-censado y reproducible» es el de la 153 con el MISMO `md5`, y contiene 18 slugs que ningún entregable de esta KB publica — más la plantilla `owner/repo` que su propio aviso prohibía**
 
 > **Ruido #95.** Repos de infraestructura verificados el **2026-12-31**. Censo re-enumerado **sobre los

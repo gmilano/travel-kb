@@ -1,0 +1,182 @@
+[
+ {
+  "slug": "AK-Homberger/NMEA2000-AIS-Gateway",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "Distant-Signal/distant-signal",
+  "api": "AGPL-3.0",
+  "bytes": "AGPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "IfcOpenShell/IfcOpenShell",
+  "api": "LGPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "COPYING"
+ },
+ {
+  "slug": "OCA/l10n-mexico",
+  "api": "AGPL-3.0",
+  "bytes": "AGPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "TaskarCenterAtUW/AccessMap",
+  "api": "NOASSERTION",
+  "bytes": "GPL",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "ad-freiburg/pfaedle",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "adorsys/open-banking-gateway",
+  "api": "AGPL-3.0",
+  "bytes": "AGPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "ais-dotnet/Ais.Net",
+  "api": "AGPL-3.0",
+  "bytes": "AGPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "alus-it/AirspaceConverter",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "decrazyo/fdxb",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "eianlei/pydplan",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "frankmorgner/openpace",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "COPYING"
+ },
+ {
+  "slug": "humanfactors/FIPS",
+  "api": "AGPL-3.0",
+  "bytes": "AGPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "jvde-github/AIS-catcher-for-Android",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "liketrek/TREK",
+  "api": "AGPL-3.0",
+  "bytes": "AGPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "matsim-org/pt2matsim",
+  "api": "GPL-2.0",
+  "bytes": "LGPL-2",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "motis-project/motis",
+  "api": "MIT",
+  "bytes": "MIT",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "openimis/openimis-be_py",
+  "api": "NOASSERTION",
+  "bytes": "ILEGIBLE",
+  "fichero": "LICENSE.md"
+ },
+ {
+  "slug": "openmrs/openmrs-core",
+  "api": "NOASSERTION",
+  "bytes": "GPL-2.0",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "resolvists/pfa_gl_minor_travel_authorization_letter",
+  "api": "AGPL-3.0",
+  "bytes": "AGPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "rikgale/VRSOperatorFlags",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "streetcomplete/StreetComplete",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "stufently/aviasales-mcp",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "szpajder/dumpvdl2",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "titancamp/travely",
+  "api": "GPL-3.0",
+  "bytes": "GPL-3",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "trainline-eu/stations",
+  "api": "ODbL-1.0",
+  "bytes": "ODbL",
+  "fichero": "LICENCE.txt"
+ },
+ {
+  "slug": "TelivityAI/otaip",
+  "api": "Apache-2.0",
+  "bytes": "Apache-2.0",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "amadeus4dev/amadeus-python",
+  "api": "MIT",
+  "bytes": "MIT",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "amadeus4dev/amadeus-open-api-specification",
+  "api": "MIT",
+  "bytes": "MIT",
+  "fichero": "LICENSE"
+ },
+ {
+  "slug": "carlyrichmond/context-engineering-ai-agent",
+  "api": "Apache-2.0",
+  "bytes": "Apache-2.0",
+  "fichero": "LICENSE"
+ }
+]

@@ -6764,3 +6764,29 @@ es el repositorio más estrellado de todo el barrido (**2.675★**, agente multi
 con mapa, hotel y clima) y su `LICENSE` es **GPL-2.0 verbatim (18.092 B)**. **Modelo de dominio
 excelente, entregable imposible.** Es, otra vez, la forma del vertical: **lo más adoptado es lo menos
 licenciable.**
+
+## Pasada 156 (2026-12-31) — ⚠️ **La pieza que faltaba para rail EMEA es una BASE DE DATOS, no un agente — y su concesión está acotada a UN FICHERO del repositorio**
+
+> **Ruido #96.** Plataformas verificadas el **2026-12-31**, **licencia leída de los bytes**.
+> **1 plataforma nueva de 8 candidatos.** Sobre sellado en `4d1eb5c`.
+
+| Plataforma | Repo | Licencia (bytes) | Qué resuelve | Cómo se personaliza con IA encima |
+|---|---|---|---|---|
+| **Trainline Stations** | [`trainline-eu/stations`](https://github.com/trainline-eu/stations) | ⚠️ **ODbL-1.0 — acotada a `stations.csv`** (`LICENCE.txt`, 25.317 B) | **Resolución de identidad de estación en Europa**: ids de Trainline ↔ **UIC**, ATOC/CRS y de transportista, con fuentes SNCF/DB/admin.ch | Es la **tabla de verdad** que un agente de viaje necesita antes de reservar tren: sin ella *Gare de Lyon*, `FRLPD` y `8768600` son tres entidades. Se monta como capa de *entity resolution* bajo un agente MCP, y se compone con `OpenRailAssociation/osrd` (LGPL-3.0) y `motis-project/motis` (MIT, re-medida hoy en bytes) |
+
+🔴 **Las dos condiciones de uso, que no son letra pequeña:**
+1. **El README concede sobre `stations.csv`, no sobre el repositorio.** *«The file `stations.csv` is
+   distributed under the Open Database License (ODbL)»*. **El resto del árbol no está cubierto por esa
+   frase.** Para un estudio esto significa: **el dato se puede usar, el código del repositorio hay que
+   preguntarlo.**
+2. **ODbL es copyleft de DATOS.** *«any modification to this data source must be published»*. Un cliente
+   que enriquezca la tabla con sus propias estaciones **tiene que publicar el enriquecimiento**. 🔑 **Es
+   exactamente la conversación que hay que tener ANTES de la propuesta, no en la auditoría legal.**
+
+### Lo que esta pasada NO publica, y por qué
+
+El canal global obligado devolvió **recopilatorios generales de agentes** (OpenClaw, Hermes, LangChain,
+Browser Use) y **ERP/CRM genéricos** (Krayin MIT, Huly Apache-2.0, ERPNext GPL-3.0). **Ninguno es del
+vertical.** Un CRM MIT al que hay que escribirle los módulos de viaje encima **no es una solución
+vertical de viajes**: es un punto de partida genérico que esta KB ya tiene catalogado. **Se rechazan
+los seis con el motivo escrito, y la tabla de arriba tiene una fila porque se encontró una.**

@@ -11355,3 +11355,77 @@ raíz + badge del README + `LICENSES/` de REUSE + 6 ficheros de empaquetado + 24
 **Los 9 artículos están íntegros y el que falta es el instructivo de cómo rellenarlo.** 597 B menos y
 **más ejecutada, no menos**. ⇒ `Patrón 371`: **un cuerpo de licencia más corto que el canónico puede ser
 el canónico ya aplicado; antes de llamarlo modificado hay que mirar QUÉ falta.**
+
+## Pasada 156 (2026-12-31) — 🥇🥇🥇 **El censo fundacional no tenía 18 ausencias: tenía UNA ceguera de formato. `https://github.com/x/y` y `` `github.com/x/y` `` son el mismo repositorio y el instrumento sólo contaba el primero**
+
+> **Ruido #96.** Censo **re-enumerado DE LOS FICHEROS** con la regla de pertenencia escrita en el sobre
+> `4d1eb5c` **antes** de enumerar. **Cero red** en toda la medición de `156-P1`.
+> `md5` de `poblacion156.txt` comprobado contra el de la 155 (`f5c648e9…`) **antes** de escribir la
+> palabra «re-censado»: son distintos.
+
+### La regla de pertenencia, escrita ANTES de contar
+
+> **CATÁLOGO**: slug en **cualquier línea** de los ocho entregables, descontando los `owner` reservados
+> de GitHub, el sufijo `.git` y las **plantillas** (`owner/repo`, `user/repo`, …), **plegado por CAJA
+> con AUTORIDAD** (`caja155.tsv`, nunca adivinando TitleCase).
+> **POBLACIÓN FUNDACIONAL**: además, en una **FILA DE TABLA** (línea que empieza por `|`) de
+> `repos/foundations.md`. **La prosa NO cuenta.**
+
+### El censo, con y sin el arreglo de una línea
+
+| Censo | Sólo `https://` (como lo medían la 154 y la 155) | **Ambas formas** | Invisibles |
+|---|---|---|---|
+| **Catálogo** (8 entregables) | 2.036 | **2.082** | **46 (2,2 %)** |
+| **Fundacional** (filas de tabla) | 1.010 | **1.029** | **19 (1,8 %)** |
+
+El arreglo es `(?:https?://)?\bgithub\.com/` en lugar de `https://github\.com/`. **Una expresión regular.**
+
+### Los 18, uno a uno, con fichero y línea — la cota pedía explicarlos y están explicados
+
+Clase única para los 18: **`PUBLICADO_SIN_ESQUEMA`**. **Realmente ausentes: 0.**
+
+| Slug | Publicado en |
+|---|---|
+| `howl-anderson/ATIS_dataset` | `repos/foundations.md:7547` |
+| `Maluuba/frames` | `repos/foundations.md:7548` |
+| `robotumbel/IndoHotelABSA` | `repos/foundations.md:7550` |
+| `qandos-git/AFRD-arabic-fake-reviews-dataset` | `repos/foundations.md:7551` |
+| `DoubangoTelecom/tesseractMRZ` | `repos/foundations.md:7553` |
+| `ellisp/Tcomp-r-package` | `repos/foundations.md:7554` |
+| `Small-Voyage/turkey-travel-places` | `repos/foundations.md:7555` |
+| `jc-datarchitect/trip-u` | `repos/foundations.md:7556` |
+| `CVxTz/travel_dataset` | `repos/foundations.md:7557` |
+| `adsorgcn/hotel-corporate-codes` | `repos/foundations.md:7558` |
+| `ranxi2001/Hotel-information-management-system` | `repos/foundations.md:7514` |
+| `lunarwhite/tan-division` | `repos/foundations.md:7516` |
+| `Fankekeke/EVA-2` | `repos/foundations.md:7515` |
+| `kiwix/kiwix-tools` | `repos/foundations.md:4952` |
+| `pirate/wikipedia-mirror` | `repos/foundations.md:4953` |
+| `baturin/wikivoyage-listings` | `repos/foundations.md:4954` |
+| `bcye/structured-wikivoyage-exports` | `repos/foundations.md:4955` |
+| `niebert/wtf_parse` | `repos/foundations.md:4956` |
+
+🔑 **Las líneas no están repartidas al azar: son tres bloques.** `4952–4956` es la **pasada 58**
+(«cimientos del contenido de guía») y `7514–7558` son las **pasadas 103 y 104** (los estratos de
+**dataset** y de **datos etiquetados**). **La convención de formato cambió entre pasadas y el
+instrumento, escrito después, codificó la convención nueva como si fuera la única.** Por eso la ceguera
+cae entera sobre los estratos de datos: **no es un error de datos, es un error de ARQUEOLOGÍA.**
+
+🔴 **Y los otros 7 de los 25 que la 155 dejó sin explicar, también clasificados:** `minical/minical` y
+`quankiquanki/skytrax-reviews-dataset` **viven en otro fichero** (`repos/trending.md:5184` y `:1711`);
+`OpenTravel/OpenTravel-Specifications`, `OpenTripPlanner/OpenTripPlanner` y `virajmishra1/wander-agent`
+**siguen en fundacional** bajo su grafía canónica plegada; y las plantillas son **DOS**, no una:
+`owner/repo` **y `OWNER/REPO`**. 🔑 **La 155 avisó de una plantilla y dejó la otra, que difiere sólo en
+la CAJA — en la pasada cuyo titular era precisamente la caja.**
+
+### La fila nueva de esta pasada
+
+| Repo | Licencia (bytes) | ★ | Push | Por qué es cimiento |
+|---|---|---|---|---|
+| [`trainline-eu/stations`](https://github.com/trainline-eu/stations) | ⚠️ **ODbL-1.0, ACOTADA a `stations.csv`** — `LICENCE.txt`, 25.317 B, `sha256 d9685b90…` | 156 | **2026-12-31** | La tabla de equivalencias de ids de estación europea ↔ **UIC** / ATOC-CRS. **Cimiento de identidad para rail EMEA.** Fuentes declaradas: SNCF, DB, admin.ch, todas ODbL o compatibles |
+
+🔴 **Dos avisos sobre esta fila, ninguno opcional:** (1) **la concesión está ACOTADA A UN FICHERO** — el
+README concede sobre `stations.csv`, no sobre el repositorio; publicar «`trainline-eu/stations` =
+ODbL-1.0» a secas sería la familia de error de `nexscope` (*MIT (code only)*) que `retail` midió en su
+pasada 89. (2) **ODbL obliga a publicar toda modificación del conjunto**: es copyleft de datos y **no se
+empotra en un producto cerrado**.

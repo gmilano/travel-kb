@@ -30970,3 +30970,165 @@ propiedad del canal de búsqueda, no del hemisferio.** Es la decimosexta saturac
 8. ✅ **CERRADA: el campo `travel` de `noise_series_by_industry`.** Llevaba en **23** con la cabeza viva
    en **#94** —**71 ids por debajo**— denunciado por la 146 y por la 154 sin corregirse. **Esta pasada lo
    corrige a 95 en el commit de rotación.** **Era una línea de JSON y tardó tres pasadas.**
+
+## Añadido 2026-12-31 (pasada 156) — 🥇🥇🥇 **Una KB puede publicar en el mismo fichero la ausencia de lo que ese fichero contiene, y ninguna de las cinco pasadas que lo arrastraron estaba midiendo mal: estaban midiendo con el formato equivocado**
+
+> **Ruido #96.** Sobre sellado en `4d1eb5c` **antes** de la primera búsqueda y de la primera sonda de
+> red. **6 cotas: 1 ACIERTO · 1 PARTIDA · 4 REFUTADA.** 🔑 **Y el valor de la pasada está en tres de las
+> cuatro refutaciones**, no en el acierto.
+
+### 34. 🥇🥇🥇 La ceguera de formato: `https://github.com/x/y` y `` `github.com/x/y` `` son el mismo repositorio
+
+`155-D2` publicó **«18 slugs que ningún entregable de esta KB publica»**. Los **18 están publicados**, en
+`repos/foundations.md`, con fila completa de licencia, bytes, `sha` y ruta. El censo —el de la 154, el de
+la 155 y el mío en su primera versión— exige el prefijo `https://`, y **los estratos de datos de esta KB
+escriben el slug desnudo entre backticks**. Arreglo: **`(?:https?://)?\b`**. Efecto medido: el catálogo
+pasa de **2.036 a 2.082** (46 invisibles, **2,2 %**) y la población fundacional de **1.010 a 1.029**
+(19 invisibles, **1,8 %**).
+
+🔑 **Lo que lo hace una tendencia y no una anécdota: las 18 líneas no están repartidas al azar.** Caen en
+tres bloques —`4952–4956` (**pasada 58**) y `7514–7558` (**pasadas 103 y 104**)— que son exactamente los
+**estratos de dataset y de datos etiquetados**. La convención de formato cambió entre pasadas; **el
+instrumento se escribió después y codificó la convención nueva como si fuera la única que había existido.
+Es un error de arqueología, no de datos** — y por eso cae entero sobre el estrato más antiguo.
+
+### 35. 🥇🥇🥇 Una nominación marcada `✅ CERRADA` cuyo arreglo vivía en OTRO repositorio, y nunca se hizo
+
+`156-D1`, medido **antes de sellar**, cero red. La nominación 8 de la 155 dice textualmente *«Esta pasada
+lo corrige a 95 en el commit de rotación. **Era una línea de JSON y tardó tres pasadas**»*. **El commit de
+rotación no existe.** En `gmilano/globant-kb`, la última entrada de `git log -- rotation.json` es
+`9e0ee1d rotation: processed retail (pass 89), next is travel`; el campo `travel` sigue en **23**, `next`
+sigue en **6** y `last_industry` sigue en **`retail`**.
+
+🔑 **La auditoría de la 155 sobre sus propios ocho ficheros fue impecable y no podía ver esto: el arreglo
+vivía en un repositorio que la pasada nunca abrió.** 🔴 **Y la consecuencia es visible desde fuera: esta
+pasada es `travel` otra vez porque el índice nunca avanzó.** ⇒ **Un `git commit` local no es una rotación
+publicada, y una nominación sólo se cierra leyendo el fichero que arregla.**
+
+### 36. 🥇🥇 El diagnóstico de `retail` sobre el residuo NO se transfiere a `travel`
+
+`retail` encontró en su pasada 89 que **21 de 38** cuerpos de su residuo **no eran concesiones en
+absoluto** (plantillas de parámetros, `NOTICE`, avisos de copyright) y concluyó: *el residuo es un
+problema de PERTENENCIA AL CORPUS, no de clasificación*. La nominación 2 de la 155 importó esa pregunta.
+**Medida sobre las 18 ausencias de `travel`: 12 son software real que no concede nada y sólo 6 son
+objetos a los que no corresponde un fichero de licencia** (3 especificaciones de organismo —OpenTravel,
+SDMX-VTL, Trafikverket railML—, 2 repositorios de gobernanza —IATA ONE-Record, OAI `sig-travel`— y 1
+tabla de correspondencias). **Control: `LICENSE` y `LICENSE.md` dan 404 en los seis comprobados, con
+control positivo a 200 en el mismo canal** (`atpco-types/Cargo.toml`, `kiwix-tools/COPYING`).
+
+🔑 **La conclusión es la contraria y es más útil: en `travel` las ausencias SON ausencias.** No es que
+leamos mal; es que **`farrel/RCAP`, `danbillingsley/TransXChange2GTFS` (177 MB, 21★),
+`AccessMap/accessmap` (19★), `0chu0/Triply-travel-planner` (23★) y `antoncuranz/kompass` no conceden
+nada.** 🔴 **Para un estudio eso no es un hueco de catálogo: es software que NO SE PUEDE USAR, y la razón
+no es nuestra lectura.** Un hallazgo bien importado de otra industria **puede llegar REFUTADO, y llegar
+refutado es llegar informando.**
+
+### 37. 🥇🥇 Un instrumento que audita a un tercero acusó 5 veces y 2 acusaciones eran FALSAS
+
+`156-P6`, sexta medición del campo `license` de la API. Primera lectura: **5 desacuerdos de 30 = 16,7 %**,
+por encima de la cota del 10 % ⇒ ACIERTO. **Leídos los cinco cuerpos uno a uno, dos acusaciones son mías:**
+
+- **`IfcOpenShell/IfcOpenShell`** — la API dice LGPL-3.0, mi lector dijo GPL-3. **`COPYING.LESSER`
+  existe y da 200** con *«GNU LESSER GENERAL PUBLIC LICENSE Version 3»*. **La API tenía razón.** 🔑 **Un
+  proyecto LGPL envía `COPYING` (el texto GPL) Y `COPYING.LESSER`: una lista de grafías que PARA EN EL
+  PRIMER 200 lee el fichero presente que NO es la concesión operativa.**
+- **`matsim-org/pt2matsim`** — la API dice GPL-2.0, mi lector dijo LGPL-2. **El texto de la GPL-2
+  contiene la palabra *«Lesser»*** y mi prueba de familia buscaba en los 4.000 primeros caracteres en vez
+  de en el **TÍTULO**: casó la **mención**, no el título. Es el defecto de **modo de coincidencia** que
+  la pasada 150 encontró en **cinco** instrumentos a la vez.
+
+Desacuerdos **reales**: 3 de 30 = **10,0 %**, que **no supera** el 10 % ⇒ `156-P6` **REFUTADA**. Los tres
+son `NOASSERTION` tapando una concesión real: **`TaskarCenterAtUW/AccessMap`** (GPL-3.0-or-later en
+bytes), **`openimis/openimis-be_py`** (*«GNU AGPL v3»* en bytes) y **`openmrs/openmrs-core`**
+(**Mozilla Public License 2.0** en bytes).
+
+🔑 **El resultado que vale: sin corregirme, la cota era ACIERTO. El acierto se habría comprado con mis
+propios defectos, y la cifra publicada habría sido 16,7 %.** Es `151-D7` otra vez —*de 3 acusaciones de
+celda mal publicada, 2 eran FALSAS*— y ahora con una regla accionable: **antes de publicar una tasa de
+desacuerdo contra un tercero, LEER los cuerpos de los desacuerdos, porque la mitad pueden ser del
+instrumento.** 🔴 **Y la regla de siempre no cambia: leer el fichero SIEMPRE. La API acertó en 27 de 30 y
+aun así no es una fuente de licencia — acertó donde el dato era fácil.**
+
+### 38. ⬜ `Patrón 367` no generaliza, y la refutación es limpia porque los controles aguantaron
+
+La regla de **cabecera autoritativa** del lector v4.2 (cabecera ≤ 2.000 B + **frase de autoridad en
+palabras** + familia/versión/«or later» en la misma frase) se probó sobre **30 cuerpos NUEVOS**,
+muestreados con **semilla 156** entre los 147 slugs de familia GPL/LGPL/AGPL sin cuerpo descargado.
+**0 disparos.** **Control positivo en la misma corrida: `nvda` sigue dando `GPL-2` por cabecera
+autoritativa. Control negativo: 23 cuerpos GPL verbatim devuelven `None`, 0 regresiones.**
+
+🔑 **Cobertura final: 1 en 445 cuerpos.** La reserva que la 155 escribió al lado del patrón **se confirma
+y deja de ser una cautela para ser una medición**: `Patrón 367` **arregla un caso conocido y no
+generaliza**. 🔴 **Se mantiene publicado porque el caso que arregla es real y porque el guardia de la
+frase de autoridad impide regresiones — pero no se vuelve a nominar su generalización sin un mecanismo
+nuevo, no una muestra mayor.**
+
+### 39. ⬜ Tres grafías de dueño vivas para el mismo repositorio, y `raw` 200 no distingue ninguna
+
+`shakguru/otaip`, `telivity-otaip/otaip` y `TelivityAI/otaip` **sirven las tres `raw` 200 y resuelven las
+tres con `git ls-remote --symref`**. El índice las separa: una **indexada con `fork: false` y 50★**, una
+**422**, una **ítem vacío**. Los `LICENSE` de la primera y la tercera son **byte a byte idénticos**
+(11.357 B, `sha256 c71d239d…`, el texto Apache canónico) — **y eso no prueba espejo**, porque el
+`README` **difiere**. 🔴 **`shakguru/otaip` no está registrada en ninguna parte de esta KB.**
+
+🔑 **`retail` midió en su pasada 89 que «`raw` 200 + `search` 422» es la firma de un RENOMBRADO. Esta
+pasada añade el caso hermano y la distinción que faltaba: con TRES grafías sirviendo bytes, `raw` y
+`ls-remote` no deciden nada, y lo único que decide es la pertenencia al índice con `fork: false`.**
+🔴 **Y esta KB se contradice a sí misma sobre cuál es la canónica:** `repos/trending.md:885` publica que
+la principal es `telivity-otaip/otaip` *«con un espejo en `TelivityAI/otaip`»*, y `agents/top.md:6550`
+concluye lo contrario. **Dos filas opuestas sobre el mismo repositorio.**
+
+### 40. ⬜ El canal de NOMBRE PROPIO mejora el regional, y no lo resuelve
+
+Decimoséptima saturación regional (`156-P5`, **ACIERTO**): las 4 consultas regionales obligadas dieron
+**0 slugs nuevos** y **sí dieron inteligencia** en las cuatro regiones (control). El sustituto nominado
+por la 155 —**4 consultas de nombre propio del vertical por región**— devolvió **1 slug nuevo verificado
+en bytes** (`trainline-eu/stations`), **no los ≥ 3 de la cota** ⇒ `156-P4` **REFUTADA**.
+
+🔑 **Pero el canal no es equivalente a cero: 1 > 0, y el slug que dio es una pieza de infraestructura de
+identidad que cinco pasadas de consultas regionales no encontraron.** Lo que devolvió además fueron
+**repeticiones de filas ya publicadas** (`amadeus4dev` ×2, `carlyrichmond`, `trip-optimizer`,
+`flyai-skill`, `TripStar`) — señal de que **el canal de nombre propio alcanza el catálogo que ya
+tenemos**, que es lo que hay que esperar de una industria bien cubierta. ⬜ **La hipótesis sigue viva con
+la cota rebajada a lo que se midió, no a lo que se deseaba.**
+
+### 🥇 NOMINACIONES PARA LA PASADA 157
+
+1. 🥇🥇🥇 **RE-MEDIR TODA LA KB CON EL CENSO ARREGLADO Y ARREGLAR LAS FILAS QUE DEPENDÍAN DEL ROTO.**
+   46 slugs del catálogo y 19 de la fundacional eran invisibles. *Cota: recorrer las tablas que publican
+   cifras de censo (`repos/foundations.md:11297` entre ellas), corregir cada una a la cifra enumerada, y
+   ACIERTO si tras la corrección NINGUNA fila de los ocho afirma una ausencia que el propio fichero
+   desmiente.* **CERO RED.** 🔴 **Empezar por borrar la fila 11297, que es la que el censo leía como dato.**
+2. 🥇🥇🥇 **DECIDIR CUÁL ES LA GRAFÍA CANÓNICA DE OTAIP Y DEJAR UNA SOLA AFIRMACIÓN.**
+   `repos/trending.md:885` y `agents/top.md:6550` dicen lo contrario sobre el mismo repositorio.
+   *Cota: resolver con `fork`, `created_at` y el árbol, escribir la respuesta en UNA fila y RETIRAR la
+   otra. ACIERTO si tras la pasada `grep -c` de afirmaciones de canonicidad contradictorias = 0.*
+   🔴 **Registrar `shakguru/otaip` como tercera grafía o declarar por qué no se registra.**
+3. 🥇🥇 **LA GRAFÍA BRITÁNICA CON EXTENSIÓN, BARRIDA SOBRE TODO EL CATÁLOGO.**
+   `trainline-eu/stations` concede en **`LICENCE.txt`** y mi sonda de 5 grafías no la vio; `retail`
+   compró esta lección en `89-D9` y `travel` la volvió a pagar. *Cota: re-sondear las ausencias y los
+   «sin concesión» del catálogo con `LICENCE.txt`, `COPYING.LESSER` y `COPYING.LGPL` añadidas. ACIERTO
+   si aparecen ≥ 2 concesiones donde la KB publica ausencia.* 🔴 **`COPYING.LESSER` es obligatoria: sin
+   ella, todo repositorio LGPL se lee como GPL** (`156-D4`).
+4. 🥇🥇 **LA CONCESIÓN ACOTADA A UN FICHERO, COMO CLASE.** `trainline-eu/stations` concede sobre
+   `stations.csv`; `retail` midió `MIT (code only)` y módulos `Enterprise` dentro de un núcleo MIT.
+   *Cota: buscar en los cuerpos ya descargados (445) y en los README la frase que ACOTA el alcance
+   («the file X is distributed under», «code only», «excluding»). ACIERTO si ≥ 3 filas publicadas como
+   licencia plana resultan ACOTADAS.* **Casi cero red.**
+5. 🥇 **LAS 12 AUSENCIAS QUE SÍ SON SOFTWARE: PREGUNTAR, NO SONDEAR.** 49 canales y ~50 sondas más no
+   han movido nada. *Cota: clasificar las 12 por si aceptan contribución externa (issues abiertos,
+   CONTRIBUTING, actividad) y ACIERTO si ≥ 4 son candidatas razonables a una issue pidiendo licencia.*
+   🔴 **Dejar de añadir grafías: la 156 añadió una y ganó una, y el resto fue ruido.**
+6. 🔴 **`144-G1`, DECIMOTERCERA PASADA:** la región vive en el **frontmatter**, no en la **fila**.
+   **Cambio de esquema del compilador.** Esta pasada volvió a publicar celdas sin fecha de medición y por
+   eso no pudo decidir la discrepancia 11.357 B / 11.041 B del `LICENSE` de OTAIP.
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA CUARTA pasada.** Decenas de miles de filas
+   bajo **ninguna concesión**. **Decisión del dueño.**
+8. 🔴 **REABIERTA: el campo `travel` de `noise_series_by_industry`.** La 155 la marcó `✅ CERRADA` y
+   **el commit no existió** (`156-D1`). **Esta pasada lo corrige a 96 y LO VERIFICA LEYENDO EL REMOTO.**
+   *Cota para la 157: `git log -- rotation.json` debe mostrar el commit de la 156, y el campo debe valer
+   96. Si no, la 156 mintió igual que la 155 y hay que decirlo con esas palabras.*
+9. ⬜ **AÑADIR ESPAÑOL Y PORTUGUÉS A LOS DETECTORES DE FAMILIA** (deuda heredada de `retail`):
+   `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública General`, `Licença Pública Geral`.
+   **Toda medición de licencias LATAM de esta KB está sesgada hacia `UNKNOWN` y el sesgo PARECE un fallo
+   de red.**

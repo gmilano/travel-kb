@@ -14,6 +14,30 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 156: 🥇🥇🥇 **La KB publicó «18 slugs que ningún entregable publica» en el MISMO fichero que los publica. El censo exige `https://` y los estratos de dataset escriben `` `github.com/dueño/repo` `` desnudo: 18 de 18 estaban ahí**
+
+> **Ruido #96.** Agentes y skills verificados el **2026-12-31**: grafía canónica por `full_name`,
+> **licencia leída de los bytes**, `git ls-remote --symref` donde el índice calla. **1 fila nueva de 8
+> candidatos; 7 rechazos con su motivo.** Sobre sellado en `4d1eb5c` **antes** de la primera búsqueda.
+
+- 🥇🥇🥇 **El hallazgo no se encontró buscando fuera, sino preguntando por qué el censo no los veía.**
+  `155-D2` dejó 18 slugs clasificados como *«no aparecen en NINGUNO de los 8 entregables»*. Los 18
+  aparecen en `repos/foundations.md`, **con fila completa de licencia, bytes, sha y ruta**:
+  `howl-anderson/ATIS_dataset` en la **7547**, `CVxTz/travel_dataset` en la **7557**,
+  `kiwix/kiwix-tools` en la **4952**. **La diferencia es el prefijo `https://`.**
+- 🥇🥇 **La fila que documentaba el error se publicó EN UNO DE LOS OCHO**, así que el censo la leía como
+  dato: `repos/foundations.md:11297` dice *«No aparecen en NINGUNO de los 8 entregables | 18 | …»* y
+  nombra los slugs **6.000 líneas por debajo de donde están publicados**. Es `152` otra vez —
+  *«un censo que lee como dato la fila que documenta el error»*— y esta pasada la excluye **por su
+  texto**, no por su número de línea.
+- 🥇 **La única fila nueva: [`trainline-eu/stations`](https://github.com/trainline-eu/stations)**,
+  **ODbL-1.0** leída en **`LICENCE.txt`** (25.317 B). 🔴 **Mi propia sonda de 5 grafías NO la vio:**
+  `LICENCE` sin extensión sí estaba en el conjunto, `LICENCE.txt` no. **Es `89-D9` de `retail` dentro de
+  mi instrumento, y la lección ya estaba comprada.**
+- 🔴 **`shakguru/otaip`: una TERCERA grafía viva de OTAIP que esta KB no registra.** `raw` 200 y
+  `ls-remote` OK en las tres grafías; sólo `TelivityAI/otaip` está indexada con `fork: false`.
+
+
 ## 2026-12-31 — pasada 155: 🥇🥇🥇 **Un plegado por CAJA sin autoridad no deduplica: ESCRIBE un slug nuevo y equivocado. 2 de las 5 grafías canónicas del catálogo son MINÚSCULA, y «corregir a TitleCase» habría corrompido las dos**
 
 > **Ruido #95.** Agentes y skills verificados el **2026-12-31**: existencia y **grafía canónica** por el

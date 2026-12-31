@@ -20460,3 +20460,115 @@ CANAL GLOBAL    ->  EL CODIGO. Las 4 consultas globales dieron 9 candidatos; 4 p
 🔴 **El rechazo es parte de la receta:** `1sdv/TripStar` (2.675★) es **GPL-2.0** y `mater1996/travel-planning`
 (354★) es **PolyForm Noncommercial** — *modelo de dominio* los dos, **entregable ninguno**. **Y la API
 decía `NOASSERTION` del segundo: leer el fichero siempre.**
+
+## Patrón 372
+
+**Un instrumento de censo codifica la convención de formato VIGENTE CUANDO SE ESCRIBIÓ, y los registros
+de las convenciones anteriores desaparecen del recuento sin dejar error.** El censo de `travel` exigía
+`https://github\.com/` y los estratos de datos de las pasadas 58, 103 y 104 escriben el slug desnudo,
+`` `github.com/dueño/repo` ``. Resultado: **18 repositorios publicados con fila completa de licencia,
+bytes y `sha` fueron publicados como ausentes**, y el catálogo entero estaba subcontado en **46 (2,2 %)**.
+🔑 **La firma que lo delata es la DISTRIBUCIÓN de las líneas: los 18 caen en tres bloques contiguos que
+coinciden con tres pasadas concretas.** Un error de datos se reparte al azar; **un error de arqueología se
+agrupa por fecha.** 🔴 **Arreglo: `(?:https?://)?\b`. Regla: antes de creer un recuento, `grep` el
+objeto por su forma MÁS CORTA y comparar con el recuento del instrumento.** Ruido #96.
+
+## Patrón 373
+
+**Una nominación sólo se cierra leyendo el fichero que la arregla, y si ese fichero vive en otro
+repositorio, la auditoría de este no puede verla.** La pasada 155 marcó `✅ CERRADA` el campo
+`noise_series_by_industry.travel` con la frase *«era una línea de JSON y tardó tres pasadas»*, y
+**el commit de rotación nunca existió**: el campo seguía en 23 y `next` seguía en 6. **La auditoría de la
+155 sobre sus ocho entregables fue correcta y estructuralmente ciega a esto.** 🔑 **Un `git commit` local
+no es una publicación, y «lo arreglé» no es una medición.** 🔴 **Regla: todo entregable que viva fuera del
+repositorio que se audita se verifica LEYENDO EL REMOTO (`git ls-remote` + releer el fichero empujado),
+y el marcador cita el `sha` remoto, no el local.**
+
+## Patrón 374
+
+**Un hallazgo importado de otra industria puede llegar REFUTADO, y llegar refutado es llegar
+informando.** `retail` midió que **21 de 38** cuerpos de su residuo no eran concesiones (plantillas de
+parámetros, `NOTICE`, avisos de copyright) y concluyó *«es un problema de PERTENENCIA, no de
+clasificación»*. Importada a `travel`, la misma pregunta da **lo contrario: 12 de 18 son software real
+que no concede nada** y sólo 6 son objetos a los que no corresponde una licencia (3 especificaciones de
+organismo, 2 repositorios de gobernanza, 1 tabla de correspondencias). 🔑 **La conclusión contraria es más
+accionable que la confirmada: en `travel` las ausencias SON ausencias, y para un estudio eso significa
+software que no se puede usar por una razón que no es nuestra lectura.** 🔴 **Regla: importar la PREGUNTA
+de otra industria, nunca su RESPUESTA — y escribir en el sobre qué resultado la refutaría.**
+
+## Patrón 375
+
+**Antes de publicar una tasa de desacuerdo contra un tercero, leer los cuerpos de los desacuerdos: la
+mitad pueden ser del instrumento.** La sexta medición del campo `license` de la API dio **5 de 30
+(16,7 %)**, por encima de la cota ⇒ ACIERTO. Leídos los cinco, **dos acusaciones eran propias**:
+`IfcOpenShell` **es** LGPL-3.0 (envía `COPYING` con el texto GPL **y** `COPYING.LESSER` con el LGPL: la
+sonda paró en el primer 200) y `pt2matsim` **es** GPL-2.0 (el texto GPL-2 contiene la palabra *«Lesser»*
+y la prueba de familia casó la **mención** en vez del **título**). Tasa real: **3 de 30 = 10,0 %** ⇒
+**REFUTADA**. 🔑 **El acierto se habría comprado con mis propios defectos.** 🔴 **Dos reglas, las dos
+compradas ya en esta KB: (1) una lista de grafías que PARA EN EL PRIMER 200 es incorrecta para LGPL,
+donde el fichero presente no es la concesión operativa; (2) la familia se decide por el TÍTULO, no por
+una mención en el cuerpo** (`150`, el mismo defecto en cinco instrumentos).
+
+## Receta P156-1 — Resolución de identidad de estación para un agente de rail EMEA
+
+**Problema real:** un agente de viaje que reserva tren en Europa no puede unir *Gare de Lyon*, `FRLPD` y
+el código UIC `8768600`; sin esa unión, la búsqueda multimodal falla antes del motor de reservas.
+
+**Piezas, todas con licencia leída en bytes:**
+1. [`trainline-eu/stations`](https://github.com/trainline-eu/stations) — ⚠️ **ODbL-1.0 acotada a
+   `stations.csv`** (`LICENCE.txt`, 25.317 B). La tabla de equivalencias Trainline ↔ UIC ↔ ATOC/CRS.
+2. [`OpenRailAssociation/osrd`](https://github.com/OpenRailAssociation/osrd) — **LGPL-3.0**. Simulación
+   e infraestructura ferroviaria.
+3. [`motis-project/motis`](https://github.com/motis-project/motis) — **MIT** (re-leída en bytes esta
+   pasada; la API coincide). Enrutado multimodal puerta a puerta.
+4. **OSDM** (UIC) como contrato de distribución y venta.
+
+**Cómo se cablea:** `stations.csv` se carga como **capa de resolución de entidades** delante de `motis`;
+el agente nunca ve un nombre de estación, sólo el id canónico UIC. `osrd` entra sólo si el cliente
+necesita simular capacidad. El agente (p. ej. sobre [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip),
+Apache-2.0) habla OSDM hacia el distribuidor.
+
+🔴 **Las dos condiciones que hay que poner en la propuesta, no en la auditoría legal:** la ODbL cubre
+**el fichero `stations.csv`, no el repositorio**, y **obliga a publicar toda modificación del conjunto**
+— si el cliente enriquece la tabla con sus estaciones, **ese enriquecimiento se publica**. Para un
+producto cerrado, la salida es **no modificar el conjunto**: mantener el enriquecimiento en una tabla
+propia y unir por id en tiempo de consulta.
+
+## Receta P156-2 — Auditar un censo heredado sin tocar la red
+
+**Problema real:** una KB arrastra una cifra de población y nadie sabe de dónde salió; re-contar «a ojo»
+reproduce el error y copiar el fichero anterior lo bendice (`155-D1`: dos censos con el mismo `md5` bajo
+la frase *«reproducible y no heredado»*).
+
+**El procedimiento, en cinco pasos y cero red:**
+1. **Escribir la REGLA DE PERTENENCIA en el sobre, antes de contar.** Qué ficheros, qué líneas (¿prosa?,
+   ¿sólo filas de tabla?), qué se descuenta (owners reservados, `.git`, plantillas) y **con qué autoridad
+   se pliega la caja** (un fichero de grafías verificadas, nunca TitleCase adivinado — `155-D4`).
+2. **Enumerar del fichero y comparar `md5` con el censo anterior ANTES de escribir «re-censado».**
+3. **`grep` el objeto por su forma MÁS CORTA** (aquí `github.com/x/y` sin esquema) y comparar con el
+   recuento del instrumento. **La diferencia es la ceguera de formato** (`Patrón 372`).
+4. **Clasificar la diferencia en clases EXHAUSTIVAS con fichero y línea**, o con el comando que demuestra
+   la ausencia. Clases usadas: `PUBLICADO_SIN_ESQUEMA`, `VIVE_EN_OTRO_FICHERO`, `SIGUE_EN_FUNDACIONAL`,
+   `PLANTILLA`, `FANTASMA`.
+5. **Excluir la fila META por su TEXTO, no por su número de línea.** La fila que documenta el error se
+   publica en uno de los ficheros censados y el censo la lee como dato (`152`).
+
+🔑 **Aplicado aquí: 25 slugs sin explicar → 18 publicados sin esquema, 3 vivos bajo grafía plegada,
+2 en otro fichero, 2 plantillas. Explicados: 25 de 25. Red: ninguna.**
+
+## Receta P156-3 — Qué ofrecer por región cuando el uso declarado va del 24 % al 89 % y la reserva real no pasa del 2 %
+
+**El dato cruzado de esta pasada:** las cuatro regiones comparten la brecha; **el cuello de botella es
+distinto en cada una**, así que el entregable que se factura también.
+
+| Región | Cuello de botella medido | Qué se ofrece | Sobre qué se monta |
+|---|---|---|---|
+| **North America** | Confianza + escrutinio regulatorio de **precios** (reserva referida por IA **< 1–2 %** con **24 %** de uso) | Capa de *handoff* agente→motor de reservas **con trazabilidad de por qué se ofreció cada precio** — la misma evidencia que pide el regulador | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) (Apache-2.0): ciclo completo hasta liquidación BSP/ARC |
+| **EMEA** | **Integración con heredados (40 %)** + fragmentación transfronteriza + EU AI Act en aplicación plena | **Adaptadores**, no modelos; rail transfronterizo con identidad de estación resuelta | `Receta P156-1` completa (`stations` + `osrd` + `motis` + OSDM) |
+| **APAC** | **No es la demanda** (64 % viajeros / 79 % empresas): es el **canal**, que ya es la tienda de skills del fabricante | **Publicar la skill del cliente** en Huawei/Xiaomi/OPPO/Honor, con su MCP propio | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) (MIT) como patrón de empaquetado |
+| **LATAM** | **El comprador es el ESTADO** (Perú integró el asistente dentro de `Peru.travel`; la 151 midió que el canal WhatsApp es **municipal**: 4/4 ciudades, 0/4 estados) | Asistente oficial de turismo **sobre el portal del organismo**, en español y portugués | Pila genérica + 🔴 **deuda abierta: los detectores de familia no leen `PROPIETARIO` ni `Licença Pública Geral`** |
+
+🔴 **Lo que esta receta NO dice:** no hay cifra de tamaño de mercado para North America ni para APAC en
+las fuentes de esta pasada, y **no se encontró regulación de IA específica de viajes a nivel de país ni
+en APAC ni en LATAM**. **Los tres huecos están escritos como huecos en `intel/market.md`.** 🔑 **Un hueco
+declarado se puede cerrar la pasada que viene; un silencio se parece demasiado a cobertura.** Ruido #96.

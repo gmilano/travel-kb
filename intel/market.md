@@ -32085,3 +32085,115 @@ que significa que **la industria tampoco sabe el tamaño del salto que dice esta
   valores, sin variantes. **Los países van en la prosa, la región en el campo.**
 - **Cifras marcadas [sin verificar] en esta pasada: 4** — las dos proyecciones (15–50 %, 25,9 % CAGR), el
   +400 % autorreportado de Trip.com y el 89 % patrocinado. **Se publican como lo que son.**
+
+## Tamaño de mercado — pasada 156 addendum: la cifra regional que SÍ está publicada, y las dos que no existen
+
+> **Ruido #96.** Inteligencia del **2026-12-31**. Las **4 consultas regionales obligadas** se ejecutaron
+> y **dieron inteligencia publicable**; **0 slugs nuevos** (decimoséptima saturación consecutiva del
+> canal de código). Las cifras de abajo son de **terceros** y se publican **con su fuente nombrada**.
+
+- **LATAM, IA en turismo:** de **≈ 93,7 M USD (2024)** a **≈ 372,6 M USD (2029)**, **CAGR 25,9 %**
+  (MarketsandMarkets). **Es la única serie regional con tamaño y horizonte en las fuentes de hoy.**
+- **EMEA, capital:** las *startups* europeas de IA de viajes levantaron **158 M USD en los tres primeros
+  trimestres de 2026**, **más del 20 % de todo el capital riesgo europeo revelado del año** (Skift).
+- 🔴 **North America y APAC: NO hay cifra de tamaño de mercado en las fuentes de esta pasada.** Hay
+  adopción y hay jugadores, no hay dólares. **Se escribe el hueco en vez de estimarlo.**
+
+## Oportunidades por región — pasada 156 (2026-12-31): la brecha entre el uso declarado y la reserva real es la oportunidad, y es distinta en cada región
+
+### North America
+
+- **Adopción:** el uso de IA generativa para planificar viajes **se triplicó entre 2023 y 2025**, con
+  **cerca de una cuarta parte** de los viajeros usándola (Deloitte, *Travel Outlook*). Pero
+  **la reserva referida por IA sigue por debajo del 1–2 %** del volumen en los mayores jugadores (Skift).
+- **Jugadores:** United, Hilton, Airbnb, Priceline, **Spotnana**, Booking Holdings — todos en el
+  escenario de **The Phocuswright Conference 2026**. Google **puso en prueba en vivo la reserva agéntica
+  de hotel en EE. UU. en agosto de 2026**.
+- **Regulación:** la Casa Blanca publicó en **marzo de 2026** recomendaciones legislativas para un
+  **marco federal único de IA**; el foco regulatorio en viajes es **la discriminación en precios**,
+  asignación de asientos y prioridad de atención.
+- 🎯 **Oportunidad Globant:** **la brecha 24 % de uso / 1-2 % de reserva es un problema de CONFIANZA Y
+  DE CONVERSIÓN, no de modelo.** Lo vendible es la capa de *handoff* agente→motor de reservas con
+  trazabilidad de por qué se ofreció cada precio — que es, a la vez, **la evidencia que pide el
+  regulador de precios**. Se monta sobre [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip)
+  (Apache-2.0, ciclo completo de reserva y liquidación BSP/ARC).
+
+### EMEA
+
+- **Adopción:** **más de la mitad** de los viajeros EMEA han usado IA para planificar o investigar un
+  viaje y **el 50 % está abierto a usarla para reservar alojamiento** (Marriott Bonvoy 2026, **22.000+
+  adultos en 11 mercados**). El tramo **55–64 subió de 18 % (2024) a 29 %**.
+- **Regulación:** el **EU AI Act** entra en **aplicación plena**, y es la región donde la IA de viajes
+  tiene que funcionar **a través de fronteras** y bajo mercado fragmentado.
+- **Barreras declaradas por hoteleros:** privacidad y seguridad del dato **46 %**, coste **42 %**,
+  **integración con sistemas heredados 40 %**.
+- **Jugadores:** Finnair (primera aerolínea con *Native Order* sobre **Nevio**), Accor (IDeaS **G3**),
+  Trainline, UIC/**OSDM**. **Riesgo señalado: los hoteles independientes europeos quedan invisibles en
+  las respuestas de IA antes siquiera de competir por la reserva.**
+- 🎯 **Oportunidad Globant:** **rail transfronterizo**, que es donde EMEA es estructuralmente distinta.
+  La fila nueva de esta pasada, [`trainline-eu/stations`](https://github.com/trainline-eu/stations)
+  (**ODbL, acotada a `stations.csv`**), más **OSDM** (UIC) y `OpenRailAssociation/osrd` (LGPL-3.0),
+  dan la **resolución de identidad de estación** que ningún OTA resuelve bien. 🔴 **Y el 40 % de
+  integración con heredados dice qué se factura de verdad: adaptadores, no modelos.**
+
+### APAC
+
+- **Adopción, la más alta medida:** **64 % de los viajeros APAC** usan IA al planificar o durante el
+  viaje (Skift/Booking.com) y **79 % de las empresas de viaje APAC ya usan IA, con un 97 % que planea
+  usarla** (Expedia Group, *Future of APAC Travel 2026*).
+- **Jugadores:** **Trip.com** (volumen de pedidos asistidos por IA **+≈400 % interanual**), **Fliggy**
+  —cuya *skill* [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) (**MIT**)
+  ya está **en las tiendas de skills de Huawei, Xiaomi, OPPO y Honor**—, Booking.com y Expedia.
+- 🔴 **HUECO DECLARADO, no silencio: NO se encontró regulación de IA específica de viajes a nivel de
+  país en APAC** (China, Japón, Singapur, Australia) en las fuentes de esta pasada. Lo único recogido es
+  una nota general sobre *«diversidad regulatoria e infraestructura desigual»*. **Queda nominado.**
+- 🎯 **Oportunidad Globant:** **APAC es el único mercado donde la demanda del consumidor y la del
+  proveedor están ambas por encima del 60 %**, y donde el canal de distribución **ya es la tienda de
+  skills del fabricante del teléfono**. Lo vendible es **publicar la skill del cliente en ese canal**,
+  componiendo sobre `flyai-skill` (MIT) el MCP propio del cliente.
+
+### LATAM
+
+- **Adopción:** LATAM **lidera el mundo en familiaridad declarada con IA: 89 %** (investigación
+  patrocinada por Booking.com). **Y la reserva real sigue en el mismo 1–2 % que el resto.**
+- **Jugadores:** **gobiernos primero** — Perú integró en **abril de 2026** un asistente de viaje con IA
+  **dentro de `Peru.travel`** (MINCETUR + PROMPERÚ), con herramientas análogas en Chile y Argentina;
+  **Rappi** empuja viajes sobre fidelización; **Decolar/Despegar** citada por OpenAI entre sus mayores
+  usuarios globales y **adquirida por Prosus**.
+- 🔴 **HUECO DECLARADO: NO se encontró regulación de IA específica de viajes en LATAM** (Brasil, México,
+  Chile) en las fuentes de esta pasada. **El único ítem regulatorio que devolvieron las cuatro
+  consultas regionales fue el EU AI Act**, que no aplica aquí. **Se escribe el hueco.**
+- 🎯 **Oportunidad Globant:** **el comprador es el ESTADO, no el OTA** — y esta KB ya lo midió en la
+  pasada 151 (*el canal público con WhatsApp es MUNICIPAL: 4 de 4 ciudades, 0 de 4 estados*). Perú
+  confirma el patrón a nivel nacional. **La oferta es el asistente oficial de turismo sobre el portal
+  del organismo**, en español y portugués, y 🔴 **con la deuda de `retail` todavía abierta: los
+  detectores de familia de licencia de esta KB no leen `PROPIETARIO` ni `Licença Pública Geral`, así
+  que toda medición de licencias LATAM está sesgada hacia `UNKNOWN`.**
+
+## Pasada 156 — lectura cruzada entre regiones
+
+**La misma brecha, cuatro causas distintas.** Las cuatro regiones comparten que **el uso declarado va
+entre 24 % y 89 % mientras la reserva referida por IA no pasa del 1–2 %**. Lo que cambia es el cuello
+de botella: **North America** lo tiene en la **confianza y el escrutinio de precios**; **EMEA** en la
+**integración con heredados (40 %) y la fragmentación transfronteriza**; **APAC** no lo tiene en la
+demanda sino en el **canal de distribución, que ya es la tienda del fabricante**; y **LATAM** en que
+**quien compra es el organismo público**. 🔑 **Una sola oferta «agente de viajes con IA» no sirve en las
+cuatro: el entregable que se factura es distinto en cada una, aunque el modelo sea el mismo.**
+
+🔴 **Y la medición que se repite por decimoséptima vez: las 4 consultas regionales dieron INTELIGENCIA
+y CERO repositorios.** La tendencia 33 ya mostró el mecanismo (la consulta regional de APAC **nombró** a
+Fliggy y no dio su repositorio; la global sí). **Esta pasada probó el sustituto nominado —4 consultas de
+NOMBRE PROPIO del vertical por región— y devolvió 1 slug nuevo verificado, no los ≥ 3 de la cota: mejor
+que 0 y lejos de resolver.** `156-P4` queda **REFUTADA** y el canal sigue abierto como problema.
+
+### 🔧 Higiene de esta pasada
+
+- **Sobre sellado:** `4d1eb5c`, **antes** de la primera búsqueda y de la primera sonda de red.
+  No anotado (`git diff 4d1eb5c -- compose/predictions_pasada156.md` = vacío).
+- **Serie de ruido:** `#96`, fijada **por PRESENCIA** (`#95` en 8 de 8, `#96` en 0 de 8), **un solo id en
+  los ocho entregables**. 🔴 **El campo `travel` de `rotation.json` seguía en 23 —72 ids por debajo— y la
+  155 lo declaró `✅ CERRADA` sin corregirlo: ver `156-D1`.**
+- **Sondas de red:** 74 (muestra GPL de `156-P3`) + ~36 (ausencias de `156-P2`) + ~30 (candidatos y
+  grafías de OTAIP) + 6 (controles) ≈ **146**. **Tope sellado: 150.**
+- **Cero red:** `156-P1` entera, sobre los 8 entregables y los 1.084 slugs heredados.
+- **Toda cifra de este bloque se contó con un comando antes de escribirla.**
