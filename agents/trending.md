@@ -14,6 +14,42 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 155: 🥇🥇🥇 **Un plegado por CAJA sin autoridad no deduplica: ESCRIBE un slug nuevo y equivocado. 2 de las 5 grafías canónicas del catálogo son MINÚSCULA, y «corregir a TitleCase» habría corrompido las dos**
+
+> **Ruido #95.** Agentes y skills verificados el **2026-12-31**: existencia y **grafía canónica** por el
+> campo `full_name` de `search/repositories`, **licencia leída de los bytes**. `git ls-remote` para el
+> slug que la API no indexa. **4 filas nuevas de 9 candidatos; los 5 rechazos, con su motivo escrito.**
+
+🥇 **El hallazgo de la pasada.** La 154 encontró 5 parejas de caja (`LetsFG/LetsFG` · `letsfg/LetsFG`…)
+y las dejó nombradas sin tocar. Plegarlas parecía trabajo mecánico. **No lo era:** la grafía canónica
+hay que PREGUNTÁRSELA a `full_name`, y cuando se pregunta, **`opentripplanner/OpenTripPlanner` y
+`OpenTravel/opentravel-specifications` resultan canónicos EN MINÚSCULA**. Un plegado «a la grafía bonita»
+habría dejado **2 de 5 mal (40 %)** — y un slug mal escrito no es un duplicado menos: **es una URL que no
+resuelve, publicada como verificada.** ⇒ `Patrón 366`.
+
+**Resultado del plegado:** catálogo **2.041 → 2.036** (−5, la cota al número), `tolower | uniq -d` ahora
+**0 parejas**, **24 líneas cambiadas y las 24 difieren SÓLO en la caja** (comprobado línea a línea).
+**Las menciones en prosa NO se tocaron**: la tabla de la 154 que documenta las parejas está escrita así,
+y plegarla habría borrado la prueba del hallazgo.
+
+### Agentes nuevos, verificados en bytes
+
+| Agente | Licencia (bytes) | ★ | Nota |
+|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B) | **1.324** | 🥇 la skill de agente de **Fliggy/Alibaba** — canal de reserva de un OTA mayor de APAC |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B) | 54 | ruta **determinista**, POIs verificados, generación anclada |
+| [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0** (11.357 B) | 26 | esqueleto de *context engineering* (AI SDK de Vercel) |
+| [`KhanbalaRashidov/ai-travel-platform`](https://github.com/KhanbalaRashidov/ai-travel-platform) | **MIT** (1.088 B) | 4 | multi-ciudad coste-óptimo, Go + Next.js |
+
+🔴 **Y el rechazo que más cuesta:** [`mater1996/travel-planning`](https://github.com/mater1996/travel-planning)
+(354★) — **la API dice `NOASSERTION`, los bytes dicen `PolyForm Noncommercial 1.0.0`**. *Prohibido el uso
+comercial* es justo lo que hace un encargo. **Quinta pasada seguida en que el campo `license` falla, y la
+quinta dirección distinta: aquí «no se sabe» tapaba «no puedes».**
+
+🔴 Y [`yealexchen/flyai`](https://github.com/yealexchen/flyai), que el buscador presenta como *«fully open
+source under the MIT license»*: **no tiene fichero de licencia en 5 grafías.** El repo **existe**
+(`ls-remote` → `main`, HEAD `214bfcc6`) pese al **422** de la API: **`154-G1` reproducido.**
+
 ## 2026-12-31 — pasada 154: 🥇🥇🥇 **El canal que resuelve una licencia ilegible no es la grafía número 19: es `pyproject.toml`, que da la RUTA — `license = {file = "copying.txt"}` resolvió lo que 27 grafías no pudieron**
 
 > **Ruido #94.** Agentes y skills verificados el **2026-12-31**: existencia por `search/repositories`
@@ -1933,7 +1969,7 @@ cuántas filas publicadas les afecta?»*. **La respuesta es 21.** ⇒ `Patrón 2
 | Agente | Repo | Licencia (LEÍDA) | Stars | Push |
 |---|---|---|---|---|
 | Embabel Agent | [`embabel/embabel-agent`](https://github.com/embabel/embabel-agent) | **Apache-2.0** (11.357 B) | 4.594 | 2026-12-30 |
-| Wander Agent | [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | **MIT** (1.069 B) | 11 | 2026-10-04 |
+| Wander Agent | [`virajmishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B) | 11 | 2026-10-04 |
 | Yuntu | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B) | 54 | 2026-11-23 |
 
 🥇 **`embabel/embabel-agent` cierra un hueco que la propia 127 abrió:** publicó `embabel/tripper`
@@ -3801,7 +3837,7 @@ su licencia leído en pasadas anteriores**:
 | candidato devuelto hoy | estado en esta KB |
 |---|---|
 | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 36★, ya publicado en **7 ficheros**: *«sin licencia ⇒ NO IMPORTAR»* ⇒ 🔧 **FALSO: MIT en `master/package.json` 1116 B** (🔧 corregido pasada 118) |
-| [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | 11★, ya publicado: **MIT**, cuerpo 1.032 B, huella `69539425723b` |
+| [virajmishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | 11★, ya publicado: **MIT**, cuerpo 1.032 B, huella `69539425723b` |
 | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | 7★, ya publicado: **MIT** |
 | [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | ya publicado: **PolyForm-Noncommercial-1.0.0** (reclasificado en la 96) |
 | `pydevcasts/travelai` | 🔴 **NO EXISTE O ES PRIVADO** — y esta KB ya lo midió así **en la pasada 87**. El agregador lo sigue sirviendo como proyecto vivo **diez pasadas después** |
@@ -3858,7 +3894,7 @@ mecanismo aunque la mitad (a) acertara su clase.**
 
 | agente | repo | concesión (leída, no la insignia) | ★ | qué hace |
 |---|---|---|---|---|
-| Wander agent | [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | **MIT**, fichero `main:LICENSE`, 1.069 B | 4 | Servidor MCP de viaje; se anuncia con 66 herramientas y sin claves de API |
+| Wander agent | [virajmishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT**, fichero `main:LICENSE`, 1.069 B | 4 | Servidor MCP de viaje; se anuncia con 66 herramientas y sin claves de API |
 | Context-engineering travel planner | [carlyrichmond/context-engineering-ai-agent](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0**, fichero `main:LICENSE`, 11.357 B | — | Agente planificador de viaje de ejemplo sobre el Vercel AI SDK |
 | ai_travel_agent | [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT**, fichero `main:LICENSE`, 1.070 B | — | Agente de planificación de viaje |
 | travel-planning | [mater1996/travel-planning](https://github.com/mater1996/travel-planning) | 🔴 **PolyForm Noncommercial 1.0.0**, fichero `main:LICENSE`, 4.626 B | — | Planificación de viaje. **NO es open source: prohíbe el uso comercial** |
@@ -4209,7 +4245,7 @@ mayor** da **el mismo cero**. ⇒ **La población no fabrica capa de agentes.**
 | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (huella `69539425723b`) | **1.320** | ✅ vivo, push 2026-11-30 | **Skill de vuelos, hoteles, atracciones y espectáculos sobre Fliggy.** El artefacto de viaje con más estrellas de seis pasadas de consultas globales. |
 | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (ídem) | 281 | ✅ **push de AYER** (2026-12-27) | Agente de viaje en TypeScript, distribuido como plugin. |
 | [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** (ídem) | 120 | ✅ vivo, push 2026-12-24 | Actividades en destino; proyecto de comunidad educativa. |
-| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (ídem) | 11 | ✅ vivo, push 2026-10-04 | Agente MCP con **66 herramientas**: vuelos, hoteles, visados, puntos y millas. |
+| [`virajmishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | ✅ **MIT** (ídem) | 11 | ✅ vivo, push 2026-10-04 | Agente MCP con **66 herramientas**: vuelos, hoteles, visados, puntos y millas. |
 | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (33×404) | 36 | ✅ vivo, push 2026-04-02 | Optimización de planes con patrón *autoresearch*. **No tocable.** |
 | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (34×404) | *(no legible)* | ✅ **vivo**, pero **422 en el índice** | Asistente personal de viaje sobre Fliggy MCP. **Anunciado como MIT por su fuente; el cuerpo lo desmiente.** |
 

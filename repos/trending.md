@@ -13,6 +13,62 @@ updated: 2026-12-31
 
 
 
+## 2026-12-31 — pasada 155: 🥇🥇🥇 **El fichero de población que la 154 publicó como «re-censado y reproducible» es el de la 153 con el MISMO `md5`, y contiene 18 slugs que ningún entregable de esta KB publica — más la plantilla `owner/repo` que su propio aviso prohibía**
+
+> **Ruido #95.** Repos de infraestructura verificados el **2026-12-31**. Censo re-enumerado **sobre los
+> ficheros**, no heredado. **Cero red** en el censo y en el lector v4.2.
+
+🥇 **`155-D1`.** La 154 escribió: *«Población fundacional re-censada esta pasada: 1.084 slugs — la misma
+cifra que la 153, **así que es reproducible y no heredada**»*. Un `md5sum` lo desmonta:
+`3ee3bdddd5c5f3a317719e780429122d` para **los dos** ficheros. **No hubo re-censo: hubo copia.**
+🔑 **Coincidir consigo mismo es la definición de heredado, no una prueba de reproducibilidad** —
+es la herencia disfrazada de verificación. ⇒ `Patrón 368`.
+
+🥇🥇 **`155-D2`.** Re-enumerado `repos/foundations.md` con el regex de siempre: **1.062**, no 1.084.
+De los 21 de diferencia, **18 no aparecen en NINGUNO de los 8 entregables** (`Maluuba/frames`,
+`howl-anderson/ATIS_dataset`, `kiwix/kiwix-tools`, `pirate/wikipedia-mirror`…), 2 viven en otro fichero,
+y **1 es la plantilla `owner/repo`**, cosechada de un bloque de código de `compose/patterns.md:17118`.
+🔴 **`154-D3` escribió el aviso — «`owner/repo` NO es un slug» — y el dato no se limpió.**
+⇒ `Patrón 369`. **Censo honesto de ese fichero hoy, plegado por caja: `1.059`.**
+
+### `155-P2` — **ACIERTO**: el lector v4.2 lee la cabecera autoritativa y **no resucita ni uno de los 50 falsos que la 153 mató**
+
+`Patrón 355` —la ventana que la 153 introdujo para matar 50 falsos `-or-later`— **cegaba al lector ante
+la cabecera donde la versión SÍ está**. En `nvaccess/nvda` (53.407 B) el proyecto declara en el offset
+**71**: *«NVDA is available under the GNU General Public License **version 2 or later**»*, y en el **155**
+añade *«This file contains the **authoritative** licensing information… the terms outlined in this
+document **take precedence**»*. El apéndice *«How to Apply These Terms»* dice *«any later version»* en el
+**48.857**.
+
+**v4.2 exige las TRES condiciones a la vez**: (1) cabecera de **≤ 2.000 B**, (2) **autoridad declarada
+EN PALABRAS**, (3) familia + versión + «or later» **en la misma frase**. **La condición (2) es el
+guardia**: un texto GPL verbatim no contiene esa frase.
+
+| Medida, sobre **415 cuerpos en disco** | Resultado |
+|---|---|
+| Cuerpos de familia GPL/LGPL/AGPL (universo del falsador) | **76** |
+| Cuerpos donde la regla nueva **dispara** | **1** |
+| Cuerpos que **cambian de veredicto** | **1** — `nvaccess/nvda`: `GPL-2.0` → **`GPL-2.0-or-later`** |
+| Ya eran `-or-later` con v4.1 / **pierden el `-or-later`** | 4 / **0 (cero regresiones)** |
+| Cuerpos con frase de AUTORIDAD en los primeros 2.000 B | **1 de 415** |
+| Control POSITIVO (`nvda`) / NEGATIVO (`TLeconte/acarsserv`, GPL-2.0 verbatim) | **dispara** / **NO dispara** |
+
+🔑 **Y la reserva, escrita al lado del acierto: el guardia es tan estrecho que dispara 1 vez en 415.**
+Arregla el caso conocido y **demuestra** que no rompe nada, pero **no hay ni una sola prueba de que
+generalice**. ⇒ `Patrón 367`. **Es un acierto con cobertura 1, y así se publica.**
+
+### `155-P6` — **REFUTADA**, y el control vale más que el veredicto
+
+`154-D5` decía que el árbitro de existencia es sensible a la CAJA. Re-corrido sobre los **9 slugs que
+este catálogo publica como MUERTOS** × 4 cajas de README × 2 ramas: **ninguno revive.** Los 9 están
+muertos de verdad.
+
+🥇 **Pero el control POSITIVO reprodujo `154-D5` exactamente, hoy y con este código:**
+**`nvaccess/nvda` sirve `readme.md` con 200 (2.871 B) y `README.md` con 404, en el mismo commit.**
+`odoo/odoo` da 200 en `README.md`; el negativo inventado da 404 en las 8 sondas.
+🔑 **El mecanismo es REAL y su radio en este catálogo es CERO.** Tener razón sobre la causa y
+equivocarse sobre su alcance son dos resultados distintos, y sólo medirlos los separa.
+
 ## 2026-12-31 — pasada 154: 🥇🥇🥇 **La deduplicación por `sha256` del cuerpo encontró CERO duplicados en 413 cuerpos; un `tolower` de una línea encontró CINCO. El duplicado de este catálogo nunca estuvo en el contenido: estaba en la CAJA DEL DUEÑO**
 
 > **Ruido #94.** Repos de infraestructura verificados el **2026-12-31**. Población fundacional
@@ -1046,7 +1102,7 @@ y esta KB ha estado archivando sus cuerpos bajo los dos nombres que conoce.
 | [`NOAA-EMC/NCEPLIBS-bufr`](https://github.com/NOAA-EMC/NCEPLIBS-bufr) | `master` | **`develop`** | `LICENSE.md`, `README.md` |
 | [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) | `main` | **`develop`** | `LICENSE` |
 | [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) | `main` | **`develop`** | `LICENSE` |
-| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | `master` | **`dev-2.x`** | `LICENSE`, `README.md` |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | `master` | **`dev-2.x`** | `LICENSE`, `README.md` |
 | [`novuhq/novu`](https://github.com/novuhq/novu) | `main` | **`next`** | `LICENSE`, `README.md` |
 | [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | `master` | **`dev`** | `COPYING`, `LICENSE`, `README.md` |
 | [`odoo/odoo`](https://github.com/odoo/odoo) | `master` | **`20.0`** | `README.md` |
@@ -4745,8 +4801,8 @@ defecto en la misma llamada; estrellas y licencia por `search/repositories` con 
 
 | Repo | ★ | Insignia | Blob leído | Rama por defecto |
 | --- | --- | --- | --- | --- |
-| [`Qloapps/QloApps`](https://github.com/qloapps/QloApps) | **14.633** | **OSL-3.0** | no leído | 🔴 `develop` |
-| [`opentripplanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **2.802** | 🔴 `NOASSERTION` | ✅ **LGPL-3.0**, 2.195 B / `c06d1c949652` | 🔴 `dev-2.x` |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **14.633** | **OSL-3.0** | no leído | 🔴 `develop` |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | **2.802** | 🔴 `NOASSERTION` | ✅ **LGPL-3.0**, 2.195 B / `c06d1c949652` | 🔴 `dev-2.x` |
 | [`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs) | **356** | **Apache-2.0** | no leído | `main` |
 | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | — | CC-BY-3.0 | ✅ 19.467 B / `e6bc9e9c4747` | `master` |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | — | — | no leído | 🔴 `dev` |

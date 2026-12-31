@@ -3218,10 +3218,10 @@ es de UN emisor y SEIS consumidores medidos, y se dice así.**
 
 | Plataforma | Repo | ★ | Licencia | Qué cubre en viaje | ¿Base para un encargo? |
 | --- | --- | --- | --- | --- | --- |
-| **QloApps** | [`qloapps/QloApps`](https://github.com/qloapps/QloApps) | **14.633** | **OSL-3.0** (insignia) | PMS + motor de reserva hotelera completo | ⚠️ **OSL-3.0 no es MIT/Apache**: copyleft con cláusula de red. **Léase el blob antes de prometer** |
+| **QloApps** | [`qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **14.633** | **OSL-3.0** (insignia) | PMS + motor de reserva hotelera completo | ⚠️ **OSL-3.0 no es MIT/Apache**: copyleft con cláusula de red. **Léase el blob antes de prometer** |
 | **Odoo** | [`odoo/odoo`](https://github.com/odoo/odoo) | — | LGPL-3.0 (núcleo) | ERP/CRM para la agencia: reservas, pagos, proveedores | ✅ el patrón ERP del vertical; rama por defecto **`20.0`** |
 | **Dolibarr** | [`Dolibarr/dolibarr`](https://github.com/Dolibarr/dolibarr) | — | GPL-3.0 (insignia) | ERP/CRM de PyME: operadores y receptivos pequeños | ⚠️ GPL-3.0; rama **`develop`** |
-| **OpenTripPlanner** | [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **2.802** | 🔴 **LGPL-3.0 leída por bytes** (insignia: `NOASSERTION`) | planificación multimodal puerta a puerta | ⚠️ enlazable sin liberar; **modificar el motor sí obliga** |
+| **OpenTripPlanner** | [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | **2.802** | 🔴 **LGPL-3.0 leída por bytes** (insignia: `NOASSERTION`) | planificación multimodal puerta a puerta | ⚠️ enlazable sin liberar; **modificar el motor sí obliga** |
 | **Navitia** | [`hove-io/navitia`](https://github.com/hove-io/navitia) | — | no leída | API de transporte público e itinerarios | ⚠️ **licencia sin leer, no se afirma nada** |
 | **Mobility Database** | [`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs) | **356** | **Apache-2.0** | catálogo de fuentes GTFS/GBFS por operador | ✅ **el más limpio del lote: Apache-2.0, patente expresa** |
 
@@ -6731,3 +6731,36 @@ De `154-P2`, y las dos son **modelo de dominio, no entregable**:
 🔴 **Y una grafía de esta tabla está publicada dos veces por caja del dueño**: `Qloapps/QloApps`
 (`repos/trending.md:4700`) y `qloapps/QloApps` (`verticals/solutions.md:3221`) **son el mismo
 repositorio**. Ver `Patrón 365` en `repos/foundations.md`.
+
+## Pasada 155 (2026-12-31) — ✅ **Dos plataformas verticales Apache-2.0 del MISMO autor: un PMS hotelero API-first y un orquestador de agentes de viaje — las primeras permisivas del vertical en varias pasadas**
+
+> **Ruido #95.** Licencias **leídas de los bytes** el 2026-12-31, no del badge ni del campo `license`.
+
+El barrido global (**no el regional** — ver `155-P5`) devolvió dos plataformas que sí son candidatas a
+punto de partida, y **las dos son Apache-2.0 verificada en bytes**:
+
+| Plataforma | Repo | Licencia (**bytes**) | ★ | Stack | Para qué sirve |
+|---|---|---|---|---|---|
+| **HAIP** (Hotel AI Platform) | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | **Apache-2.0** (`LICENSE` **10.760 B**) | 73 | TypeScript / Node.js / **NestJS** | **PMS hotelero API-first**: reservas, folio y facturación, cierre de noche. **Es la capa que un concierge agentic necesita debajo** |
+| **OTAIP** (Open Travel AI Platform) | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | **Apache-2.0** (`LICENSE` **11.357 B**, apéndice íntegro) | 50 | — | **Orquestación de agentes específica del dominio de viaje.** Se anuncia con 70 agentes |
+
+🔑 **Por qué importan más que su número de estrellas:** este vertical lleva varias pasadas publicando
+plataformas **AGPL-3.0, OSL-3.0, GPL-2.0 y EPL-2.0** — útiles como modelo de dominio y **no entregables**.
+`QloApps` es **OSL-3.0** con cláusula de red, `OpenTripPlanner` es **LGPL**, Huly resultó **EPL-2.0**.
+**Un PMS Apache-2.0 que ya opera reservas y facturación es la pieza que faltaba en la base de la
+pirámide**, y 73★ en una plataforma de nicho no es poco: `QloApps` tiene 14.750 pero bloquea el producto.
+
+⚠️ **Dos cautelas, declaradas:**
+1. **Los dos repos son del mismo autor (`TelivityAI`)**, que además promociona OTAIP en posts de `dev.to`
+   firmados por él. **El repositorio y la licencia son reales y leídos; la difusión es del propio autor.**
+   **Eso no invalida los bytes, pero sí la «tracción» que un listado pudiera sugerir.**
+2. **`haip` sirve 10.760 B donde el Apache estándar son 11.357.** 🔑 **No está truncada: sustituye el
+   apéndice de PLANTILLA por el aviso RELLENO (*«Copyright 2026 Telivity»*).** Los 9 artículos están
+   íntegros; lo que falta es el instructivo de cómo rellenarlos. ⇒ `Patrón 371`. **Antes de escribir
+   «Apache modificada» hay que mirar QUÉ falta, no cuánto.**
+
+🔴 **Y la plataforma que NO entra, con su motivo:** [`1sdv/TripStar`](https://github.com/1sdv/TripStar)
+es el repositorio más estrellado de todo el barrido (**2.675★**, agente multi-agente de turismo cultural
+con mapa, hotel y clima) y su `LICENSE` es **GPL-2.0 verbatim (18.092 B)**. **Modelo de dominio
+excelente, entregable imposible.** Es, otra vez, la forma del vertical: **lo más adoptado es lo menos
+licenciable.**

@@ -1,0 +1,8 @@
+yealexchen/flyai	{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}gh: Validation Failed (HTTP 422)
+zero-to-mastery/travel-guide	zero-to-mastery/travel-guide	120	master	MIT	2026-12-24T08:24:42Z	"A travel guide to suggest activities  you can do once you arrive to a  certain destination. Or you can just  browse destinations and check  out the different available activities."
+alibaba-flyai/flyai-skill	alibaba-flyai/flyai-skill	1324	main	MIT	2026-11-30T02:23:27Z	fly ai agent skill
+michaelpersonal/trip-optimizer	michaelpersonal/trip-optimizer	36	master	null	2026-04-02T00:51:46Z	Autonomously optimize travel plans using the autoresearch pattern
+mater1996/travel-planning	mater1996/travel-planning	354	main	NOASSERTION	2026-10-08T02:44:17Z	travel planning
+1sdv/TripStar	1sdv/TripStar	2675	main	GPL-2.0	2026-12-25T13:19:00Z	TripStar 是一个创新的 AI 文旅智能体应用，致力于打造多智能体协作文旅规划平台，有别于传统的旅游攻略网站，本项目的创新模式更像是一位经验丰富的人类旅行管家一样，自动搜索小红书旅行信息、查询天气、精选酒店并在地图上规划最优景点路线，快速生成旅游攻略路书。
+Trunks820/Yuntu	Trunks820/Yuntu	54	main	MIT	2026-11-23T09:53:52Z	AI travel planning engine with deterministic route scheduling, verified POIs, and fact-grounded LLM generation.
+carlyrichmond/context-engineering-ai-agent	carlyrichmond/context-engineering-ai-agent	26	main	Apache-2.0	2026-10-13T08:05:26Z	Example Travel Planner AI Agent showcasing Context Engineering best practices, built using AI SDK by Vercel

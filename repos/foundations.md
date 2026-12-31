@@ -771,7 +771,7 @@ obligaciones** (Apache). Ambos errores son sistemáticos. Para cualquier repo co
 Esta pasada empezó dando por hecho que el estándar de distribución del vertical
 no modelaba accesibilidad. **Se clonó y se midió, y el supuesto era falso.**
 
-| Medición en [OpenTravel/OpenTravel-Specifications](https://github.com/OpenTravel/OpenTravel-Specifications) | Resultado |
+| Medición en [OpenTravel/OpenTravel-Specifications](https://github.com/OpenTravel/opentravel-specifications) | Resultado |
 |---|---|
 | Tamaño | 18.817 archivos, 10.848 `.xsd`; último commit 2024-11-26 |
 | Tokens | `wheelchair` ×974, `AccessibilityFeatures` ×763, `AccessibleCode` ×507, `DisabilityFeature_Enum` ×256 |
@@ -4408,7 +4408,7 @@ como norma del repo y un hueco medido, no supuesto.**
 
 | Repo | ★ | `pushed_at` | Licencia | Cómo se midió la ausencia |
 | --- | --- | --- | --- | --- |
-| [`OpenTravel/OpenTravel-Specifications`](https://github.com/OpenTravel/OpenTravel-Specifications) — **el espejo OFICIAL del organismo** | 7 | 2024-11-26 | 🔴 **NINGUNA** | **Árbol completo enumerado**: raíz = `.gitignore`, `CodeLists`, `OTA1.0`, `OTA2.0`. Cero ficheros de licencia en todo el repo |
+| [`OpenTravel/OpenTravel-Specifications`](https://github.com/OpenTravel/opentravel-specifications) — **el espejo OFICIAL del organismo** | 7 | 2024-11-26 | 🔴 **NINGUNA** | **Árbol completo enumerado**: raíz = `.gitignore`, `CodeLists`, `OTA1.0`, `OTA2.0`. Cero ficheros de licencia en todo el repo |
 | [`Freelane/ndc-17.2`](https://github.com/Freelane/ndc-17.2) | 1 | 2018-11-30 | 🔴 **NINGUNA** | 14 nombres 404; **y `grep` de `copyright\|licen[sc]e` sobre 3 XSD completos = 0, 0, 0** |
 | [`jeevanpingali/ndc-xsd-162`](https://github.com/jeevanpingali/ndc-xsd-162) | 2 | 2017-04-06 | 🔴 **NINGUNA** | Árbol completo enumerado: sólo XSD desnudos, cero ficheros de licencia recursivos |
 | [`jmsanchez/ndc-XMLSchemas`](https://github.com/jmsanchez/ndc-XMLSchemas) | 0 | 2016-01-20 | 🔴 **NINGUNA** | 14 nombres 404 + testigo `README.md` **200** |
@@ -5562,7 +5562,7 @@ altas/bajas ya medidos): se cita **sólo como suelo del vertical**, no se vuelve
 
 | Repo | ★ | Insignia | **Blob leído por bytes** | Rama | Veredicto para Globant |
 | --- | --- | --- | --- | --- | --- |
-| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **2.802** | 🔴 `NOASSERTION` | 🔴 **LGPL-3.0**, 2.195 B / `c06d1c949652` | `dev-2.x` | ⚠️ **copyleft débil: enlazable, NO modificable sin liberar** |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | **2.802** | 🔴 `NOASSERTION` | 🔴 **LGPL-3.0**, 2.195 B / `c06d1c949652` | `dev-2.x` | ⚠️ **copyleft débil: enlazable, NO modificable sin liberar** |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | — | no leída | no leído | `dev` | ⚠️ histórico AGPL — **léase el blob antes de prometer nada** |
 
 🥇 **`R69-7`, la lección que vale dinero: la insignia `NOASSERTION` NO tiene una dirección fija.** En este
@@ -6614,7 +6614,7 @@ nacional.**
 | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (1.032 B, `69539425723b`) | **1.320** | Capa de búsqueda/reserva de vuelo, hotel y atracción empaquetada como skill. |
 | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (ídem) | 281 | Agente de viaje TypeScript como plugin; el más vivo del censo (push 2026-12-27). |
 | [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** (ídem) | 120 | Sustrato de destino/actividades. |
-| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (ídem) | 11 | 66 herramientas MCP: vuelo, hotel, visado, puntos. |
+| [`virajmishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | ✅ **MIT** (ídem) | 11 | 66 herramientas MCP: vuelo, hotel, visado, puntos. |
 | [`rsornellas/cadastur-to-csv`](https://github.com/rsornellas/cadastur-to-csv) | ✅ **MIT** (ídem) | — | **Control positivo de la huella**: extractor del padrón brasileño, reproduce `69539425723b`. |
 | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | 🔴 **SIN CONCESIÓN** (34×404, **vivo**) | 0 | Cliente tipado de la API FNRH del MinTur. **El único consumidor tipado de API oficial de padrón del censo, y sigue sin poder cederse — séptima pasada que se dice.** |
 
@@ -9940,7 +9940,7 @@ tienen por defecto algo que no es `main` ni `master`** — y entre ellos hay pie
 
 | repo fundacional | rama bajo la que se archivó | rama por defecto REAL | consecuencia |
 |------------------|-----------------------------|-----------------------|--------------|
-| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | `master` | **`dev-2.x`** | el `LICENSE` leído no es el de la rama que el proyecto declara |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | `master` | **`dev-2.x`** | el `LICENSE` leído no es el de la rama que el proyecto declara |
 | [`medusajs/medusa`](https://github.com/medusajs/medusa) | `master` | **`develop`** | ídem, sobre una pieza que esta KB propone para comercio |
 | [`odoo/odoo`](https://github.com/odoo/odoo) | `master` | **`20.0`** | Odoo versiona por rama: `master` es desarrollo, no la serie publicada |
 | [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | `master` | **`dev`** | 3 cuerpos (`COPYING`, `LICENSE`, `README.md`) |
@@ -9985,7 +9985,7 @@ significado que la alarma era ruido entera.
 | [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | **`developMain`** | — | ninguna en 18 grafías | 🔴 **sin concesión en su rama** |
 | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `develop` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
 | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | `develop` | `OSL-3.0` | `OSL-3.0` | ✅ confirma |
-| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | `dev-2.x` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | `dev-2.x` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
 | [`odoo/odoo`](https://github.com/odoo/odoo) | `20.0` | **`LGPL-3.0`** | **`LGPL-3.0`** (43.529 B, idéntico en `20.0`, `19.0`, `master` y `saas-18.4`) | 🔴 **CORREGIDO EN SU SITIO por la pasada 141** — esta fila decía `AGPL-3.0`/`AGPL-3.0`/«✅ confirma» y las dos columnas eran falsas. El cuerpo dice *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»*; `lector_concesion_v10` (9/9 controles) devuelve `LGPL-3.0` vía CABECERA. **La causa: el articulado de la LGPL NOMBRA la Affero GPL tres veces en su propia sección 13** (`Patrón 295`). |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | `dev` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
 | [`ushahidi/platform`](https://github.com/ushahidi/platform) | `develop` | `AGPL-3.0` | `AGPL-3.0` | ✅ confirma |
@@ -11264,3 +11264,94 @@ positivo corrió **en la misma corrida y con el mismo código**: `odoo/odoo@20.0
 **44 B** — **leídos y guardados en disco**. El negativo, `pydevcasts/travelai`, da **404 en las 18
 grafías y 404 en el README en las dos ramas**. **Sin el positivo al lado, este resultado no vale nada**
 (`89-D2` de `retail`).
+
+## Pasada 155 (2026-12-31) — 🥇🥇🥇 **El «censo re-medido y reproducible» de 1.084 era el fichero de la pasada anterior COPIADO (mismo `md5`), y contiene 18 slugs que NINGÚN entregable de esta KB publica**
+
+> **Ruido #95.** Censo re-enumerado esta pasada **sobre los ficheros, no sobre un fichero heredado**.
+> **Cero red** en `155-P1` y `155-P2`.
+
+### `155-D1` 🥇 — *«re-censada esta pasada… la misma cifra que la 153, así que es reproducible y no heredada»*
+
+La 154 escribió esa frase sobre **1.084 slugs**. La comprobación cuesta un comando:
+
+```
+md5sum p153-grafias/poblacion153.txt p154-dos-canales/poblacion154.txt
+3ee3bdddd5c5f3a317719e780429122d  p153-grafias/poblacion153.txt
+3ee3bdddd5c5f3a317719e780429122d  p154-dos-canales/poblacion154.txt
+```
+
+**Son el MISMO FICHERO, byte a byte.** La 154 no re-censó: **copió**. Y entonces *«la misma cifra, así
+que es reproducible y no heredada»* dice **exactamente lo contrario de lo que pasó** — coincidir consigo
+mismo es la *definición* de heredado. 🔑 **La coincidencia de dos cifras no es reproducción cuando las
+dos salen del mismo fichero. Es la forma que tiene la herencia de disfrazarse de verificación.**
+⇒ `Patrón 368`.
+
+### `155-D2` 🥇🥇 — **18 de los 1.084 no aparecen en NINGÚN entregable, y uno es la plantilla `owner/repo`**
+
+Re-enumerada la población de `repos/foundations.md` con el mismo regex de siempre
+(`https://github\.com/<owner>/<repo>`), salen **1.062**, no 1.084. Los **21 de diferencia** se buscaron
+uno a uno en los 8 entregables:
+
+| Clase | Cuántos | Ejemplos |
+|---|---|---|
+| **No aparecen en NINGUNO de los 8 entregables** | **18** | `Maluuba/frames`, `howl-anderson/ATIS_dataset`, `kiwix/kiwix-tools`, `pirate/wikipedia-mirror`, `quankiquanki/skytrax-reviews-dataset`, `baturin/wikivoyage-listings` |
+| Viven en OTRO fichero, no en `foundations.md` | 2 | `minical/minical` (`repos/trending.md:5128`), `quankiquanki/…` (`:1655`) |
+| 🔴 **Es una PLANTILLA, no un slug** | 1 | **`owner/repo`**, cosechado de un bloque de código en `compose/patterns.md:17118` |
+
+🔴 **`owner/repo` es exactamente la trampa que `154-D3` escribió en su propio aviso** — *«Ojo:
+`OWNER/REPO` y `owner/repo` NO son slugs»— **y estaba dentro de la población que la 154 publicó como
+censo**. El aviso se escribió y el dato no se limpió.
+
+🔑 **Lo que esto significa, y es más grande que 22 slugs:** un censo llamado *«población fundacional»*
+describía un conjunto que **no es el de `repos/foundations.md`**. Mientras la cifra se arrastre de un
+fichero en vez de salir del fichero que dice describir, **cualquier afirmación de escasez o de cobertura
+construida encima mide otra cosa**. ⇒ `Patrón 369`. **El censo honesto de este fichero, hoy y plegado
+por caja: `1.059`.**
+
+### `155-P3` — El canal de EMPAQUETADO: **1 de 19, y es un ACIERTO que hay que leer en pequeño**
+
+Barridos `pyproject.toml`, `setup.py`, `package.json`, `DESCRIPTION`, `Cargo.toml` y `composer.json`
+sobre las **19 ausencias** de `ausencias19.tsv` — **114 sondas, 4 respuestas 200, y una sola concede**:
+
+| Repo | Fichero | Lo que dicen los bytes | ¿Cae la ausencia? |
+|---|---|---|---|
+| [`polachok/atpco-types`](https://github.com/polachok/atpco-types) | `Cargo.toml` (**365 B**), línea 6 | **`license = "MIT"`** | ✅ **SÍ — tipos ATPCO de tarifa aérea, ahora publicables como MIT** |
+| `Naresh1401/hotel-revenue-management` | `pyproject.toml` (623 B) | **sin campo de licencia** (leído entero) | ❌ no |
+| `ciaranmccormick/transidate` | `pyproject.toml` (1.033 B) | `[tool.poetry]` con `authors`, **sin `license`** | ❌ no |
+| `0chu0/Triply-travel-planner` | `pyproject.toml` (1.335 B) | **sin campo de licencia** | ❌ no |
+
+🔑 **La cota pedía «≥ 1» y salió 1. Pero el tamaño importa:** la 154 presentó este canal como *«resolvió
+lo que 27 grafías no pudieron»*, que era cierto **de UN repositorio**. Sobre una POBLACIÓN de 19 resuelve
+**1 (5,3 %)**. ⇒ `Patrón 370`: **el rendimiento de un canal medido sobre un caso no es su rendimiento
+sobre una población, y la diferencia aquí es de 100 % a 5 %.** Los 3 restantes **no son falsos negativos
+del grep: se leyeron los ficheros enteros y no hay campo.**
+
+### `155-P4` — **REFUTADA**: 0 de 456 sondas encuentran concesión en subdirectorio
+
+`data/`, `doc/`, `docs/`, `legal/`, `licenses/`, `res/` × `LICENSE`, `LICENSE.md`, `LICENSE.txt`,
+`COPYING` sobre las 19 ausencias: **456 sondas, 456 × 404.**
+
+🔴 **«456 de 456 ausentes» es exactamente la forma que tendría un instrumento roto**, así que el control
+corrió **en la misma corrida y con el mismo código**:
+
+| Control | Ruta | Resultado |
+|---|---|---|
+| **POSITIVO subdirectorio** | `OpenCPN/OpenCPN@master/data/license.txt` | **200 — 29.486 B leídos y guardados** |
+| POSITIVO raíz | `odoo/odoo@20.0/LICENSE` | 200 — 43.529 B |
+| POSITIVO raíz | `valhalla/valhalla@master/LICENSE.md` | 200 — 44 B |
+| NEGATIVO | `pydevcasts/travelai@main/LICENSE` y `…/data/LICENSE` | 404 y 404 |
+
+**El instrumento VE una concesión en subdirectorio cuando la hay** — ve la de `OpenCPN`, que es de donde
+salió `Patrón 361`. 🔑 **Así que la refutación es sólida y dice algo concreto: el canal que resolvió
+`OpenCPN` NO generaliza a esta población.** Sumado a la 154, las 19 ausencias llevan ya **18 grafías de
+raíz + badge del README + `LICENSES/` de REUSE + 6 ficheros de empaquetado + 24 rutas de subdirectorio**
+≈ **49 canales**, y **18 de las 19 siguen sin conceder nada**.
+
+### 🔧 Una Apache-2.0 de 10.760 B **no está truncada: está EJECUTADA**
+
+`TelivityAI/haip` sirve 10.760 B donde el texto estándar son 11.357. **La tentación es escribir
+«Apache-2.0 modificada».** Leído el diff, la diferencia es que **sustituye el APÉNDICE de plantilla
+(`Copyright [yyyy] [name of copyright owner]`) por el aviso RELLENO**: *«Copyright 2026 Telivity»*.
+**Los 9 artículos están íntegros y el que falta es el instructivo de cómo rellenarlo.** 597 B menos y
+**más ejecutada, no menos**. ⇒ `Patrón 371`: **un cuerpo de licencia más corto que el canónico puede ser
+el canónico ya aplicado; antes de llamarlo modificado hay que mirar QUÉ falta.**

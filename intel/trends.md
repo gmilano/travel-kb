@@ -30865,3 +30865,108 @@ afirmaba no la corrobora nadie y queda **[sin verificar]**. **Un hueco declarado
 10. 🔴 **EL CAMPO `travel` DE `noise_series_by_industry` SIGUE EN 23**, con la cabeza viva en **#94**:
     **71 ids por debajo**. **La 146 ya lo denunció y el campo no se corrigió.** *Bar: corregirlo a 94 en
     el mismo commit de rotación.* **Es una línea de JSON.**
+
+## Añadido 2026-12-31 (pasada 155) — 🥇🥇🥇 **La reproducibilidad que esta KB se atribuyó en la pasada anterior era un fichero copiado con el mismo `md5`, y el censo que sostenía contenía 18 repositorios que ningún entregable publica**
+
+> **Ruido #95.** Tendencias 29–33. `155-P1` y `155-P2` corrieron con **CERO RED**; `155-P3`, `155-P4` y
+> `155-P6` con red acotada y **controles positivos y negativos en la misma corrida**.
+
+### 29. 🥇🥇🥇 Una cifra que coincide consigo misma no es una verificación: es la herencia disfrazada
+
+La 154 publicó *«población fundacional **re-censada esta pasada**: 1.084 slugs — **la misma cifra que la
+153, así que es reproducible y no heredada**»*. Un `md5sum` de los dos ficheros devuelve
+**`3ee3bdddd5c5f3a317719e780429122d` para ambos**: son el mismo fichero, byte a byte. **No hubo
+re-censo.** Y re-enumerado de verdad, el censo de `repos/foundations.md` es **1.062**, con **18 slugs de
+los 1.084 que no aparecen en NINGUNO de los 8 entregables** y **uno que es la plantilla `owner/repo`** —
+la trampa que `154-D3` había escrito en su propio aviso.
+
+🔑 **La lección general, y vale fuera de esta KB:** *«da lo mismo que la vez anterior»* es una prueba de
+reproducibilidad **sólo si las dos medidas se tomaron de la FUENTE, no del resultado anterior**. Cuando
+salen del mismo artefacto, la coincidencia es tautológica — y **suena más convincente que una medición
+de verdad**, porque una medición de verdad casi siempre difiere un poco. ⇒ `Patrón 368`, `Patrón 369`.
+
+### 30. 🥇🥇🥇 Deduplicar por la caja del dueño exige una AUTORIDAD; sin ella no se borra un duplicado, se escribe un slug roto
+
+Los slugs de GitHub resuelven sin distinguir mayúsculas, así que las 5 parejas de caja que la 154
+encontró eran **un repositorio contado dos veces**, cinco veces. Plegarlas parece mecánico. **No lo es:**
+consultado el campo `full_name` de `search/repositories`, **2 de las 5 grafías canónicas son MINÚSCULA**
+(`opentripplanner/OpenTripPlanner` y `OpenTravel/opentravel-specifications`). Un plegado que hubiera
+supuesto que «la grafía bonita es la buena» habría dejado **el 40 % mal**.
+
+🔑 **Y el error no es simétrico con el que arregla:** un duplicado **infla la oferta**; un slug mal
+escrito **publica como verificada una URL que no resuelve**. **El segundo es peor, y una «limpieza» sin
+autoridad lo produce.** ⇒ `Patrón 366`. **Resultado del plegado hecho bien: catálogo 2.041 → 2.036, 24
+líneas tocadas, las 24 difiriendo SÓLO en la caja, y `tolower | uniq -d` en cero.**
+
+### 31. 🥇 El rendimiento de un canal medido sobre UN caso no es su rendimiento sobre una POBLACIÓN
+
+La 154 presentó el canal de empaquetado como *«`pyproject.toml` resolvió lo que 27 grafías no
+pudieron»*. Cierto — **de un repositorio**. Barrido sobre los **19** de `ausencias19.tsv` (114 sondas),
+resuelve **1**: `polachok/atpco-types`, cuyo `Cargo.toml` de 365 B dice `license = "MIT"` en la línea 6.
+**De 100 % a 5,3 % al cambiar de un caso a una población.** Y el canal de subdirectorio, que resolvió
+`OpenCPN`, resuelve **0 de 19** en **456 sondas** — con el control positivo **viendo** la concesión de
+`OpenCPN` en `data/license.txt` (29.486 B) **en la misma corrida y con el mismo código**.
+
+🔑 **Las 19 ausencias llevan ya ≈ 49 canales probados** (18 grafías de raíz + badge + `LICENSES/` + 6 de
+empaquetado + 24 rutas de subdirectorio) **y 18 de 19 siguen sin conceder nada.** ⇒ `Patrón 370`.
+**Esto deja de ser un problema de canal y empieza a parecerse al de `retail`: una pregunta sobre QUÉ
+pertenece al corpus, no sobre cómo leerlo.**
+
+### 32. 🔑 Tener razón sobre el mecanismo y equivocarse sobre su alcance son dos resultados distintos
+
+`154-D5` observó que el árbitro de existencia es sensible a la caja: `README.md` 404 y `readme.md` 200 en
+el mismo commit. **Reproducido hoy, con este código: `nvaccess/nvda` sirve `readme.md` con 200 (2.871 B)
+y `README.md` con 404.** El mecanismo es **real**.
+
+Pero re-corrido sobre los **9 slugs que este catálogo publica como MUERTOS** × 4 cajas × 2 ramas:
+**ninguno revive**. Los 9 están muertos de verdad. 🔑 **El radio del defecto en este catálogo es CERO**,
+y sólo medirlo lo separa de la versión alarmista («el catálogo podría estar lleno de muertos falsos»)
+que era igual de plausible ayer. **Un defecto confirmado no es un defecto extendido.**
+
+### 33. ⬜ APAC sí está en el canal open source: esta KB lo declaró ausente y los bytes la corrigen
+
+La tendencia 18 decía que *«APAC lidera en uso declarado y **no existe** en el canal de código
+abierto»*. Esta pasada la corrige en parte: la skill de agente de viaje de **Fliggy/Alibaba** es
+[`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill), **MIT leída en 1.070 B,
+1.324★**, y [`1sdv/TripStar`](https://github.com/1sdv/TripStar) tiene **2.675★** (GPL-2.0, modelo de
+dominio y no entregable).
+
+🔑 **Y el mecanismo del error importa más que el error:** **la consulta regional de APAC NOMBRÓ a Fliggy
+y no dio su repositorio; la consulta global sí lo dio.** La ausencia que esta KB publicaba **era una
+propiedad del canal de búsqueda, no del hemisferio.** Es la decimosexta saturación regional
+(`155-P5`), y la primera en la que se puede señalar **qué repositorio concreto** se estaba perdiendo.
+
+### 🥇 NOMINACIONES PARA LA PASADA 156
+
+1. 🥇🥇🥇 **DECIDIR QUÉ ES LA POBLACIÓN FUNDACIONAL, ESCRIBIR LA REGLA Y RE-ENUMERAR DESDE LOS FICHEROS.**
+   `155-D2` deja **18 slugs fantasma** y una plantilla dentro de un censo publicado. *Cota: escribir la
+   regla de pertenencia (¿fila de tabla?, ¿de qué ficheros?, ¿prosa incluida?) en el sobre, re-enumerar,
+   y ACIERTO si los 18 quedan explicados uno a uno — clasificados como retirados, como de otro fichero o
+   como error — y el censo publicado y el enumerado COINCIDEN leyendo los ficheros.* **CERO RED.**
+   🔴 **Prohibido copiar `poblacion155.txt` a `p156-*/`: comprobar `md5` contra el de esta pasada ANTES
+   de escribir la palabra «re-censado».**
+2. 🥇🥇🥇 **LA PREGUNTA DE `retail` SOBRE LAS 18 AUSENCIAS: ¿SON SIQUIERA MIEMBROS DEL CORPUS?**
+   ≈ 49 canales probados y 18 de 19 sin conceder. *Cota: clasificar las 18 por lo que SON —
+   especificación de organismo, dataset, repo de curso, repo abandonado, proprietary declarado— y
+   ACIERTO si ≥ 10 resultan objetos a los que **no corresponde** un fichero de licencia de software.*
+   🔴 **No añadir ni una grafía más: las pasadas 150–155 han ido de 5 a 19 y la caja siempre gana.**
+3. 🥇🥇 **PROBAR LA COBERTURA DE `Patrón 367` FUERA DE `nvda`.** La regla de cabecera autoritativa de
+   v4.2 dispara **1 vez en 415 cuerpos**: arregla lo conocido y **no hay prueba de que generalice**.
+   *Cota: buscar cabeceras autoritativas en los ≈ 1.059 slugs fundacionales (no en los cuerpos ya
+   descargados) y ACIERTO si ≥ 3 cuerpos NUEVOS cumplen las tres condiciones.* **RED acotada.**
+4. 🥇🥇 **LAS CONSULTAS GLOBALES SIGUEN SIN AGOTARSE Y LAS REGIONALES LLEVAN 16.** *Cota: sustituir las
+   4 regionales por 4 consultas de **NOMBRE PROPIO del vertical por región** (OTA, PMS y organismo de
+   esquemas de cada región) y ACIERTO si devuelven ≥ 3 slugs nuevos verificados en bytes, contra los 0
+   de las regionales.* **Es la continuación medida de `152` y de la tendencia 33.**
+5. 🥇 **EL CAMPO `license` DE LA API, SEXTA MEDICIÓN.** Van cinco pasadas y **cinco direcciones
+   distintas**; esta vez `NOASSERTION` tapaba una **PolyForm Noncommercial**. *Cota: sobre las 4 filas
+   nuevas de esta pasada más 20 del catálogo, contar en cuántas el campo coincide con los bytes.
+   ACIERTO si la tasa de desacuerdo supera el 10 %.* 🔴 **Mientras tanto la regla no cambia: leer el
+   fichero SIEMPRE.**
+6. 🔴 **`144-G1` SIGUE ABIERTO, DUODÉCIMA PASADA:** la región vive en el **frontmatter** y no en la
+   **fila**. **Cambio de esquema del compilador, no de esta KB.**
+7. 🔴 **LA LICENCIA PROPIA DE `gmilano/travel-kb` — OCTOGÉSIMA TERCERA pasada.** El repositorio publica
+   decenas de miles de filas bajo **ninguna concesión**. **Decisión del dueño.**
+8. ✅ **CERRADA: el campo `travel` de `noise_series_by_industry`.** Llevaba en **23** con la cabeza viva
+   en **#94** —**71 ids por debajo**— denunciado por la 146 y por la 154 sin corregirse. **Esta pasada lo
+   corrige a 95 en el commit de rotación.** **Era una línea de JSON y tardó tres pasadas.**

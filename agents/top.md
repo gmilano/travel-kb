@@ -5698,7 +5698,7 @@ y `minical/minical` (ambas puertas de acuerdo). **1 de 11 dio 422 en la API y re
 | Agente | Repo | Licencia **leída por bytes** | ★ | Último push | Para qué sirve |
 | --- | --- | --- | --- | --- | --- |
 | ai-travel-agent | [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | **MIT** (1.066 B → 1.020 B `fe2a9817987f`) | 813 | 2025-08-21 | Agente de itinerario sobre **LangGraph**; el más estrellado del plano y el más antiguo |
-| wander-agent | [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | **MIT** (1.069 B → 1.020 B `fe2a9817987f`) | 10 | 2026-10-04 | **Servidor MCP** de viaje con 66 herramientas — el que mejor encaja como pieza, no como app |
+| wander-agent | [virajmishra1/wander-agent](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B → 1.020 B `fe2a9817987f`) | 10 | 2026-10-04 | **Servidor MCP** de viaje con 66 herramientas — el que mejor encaja como pieza, no como app |
 | s1000d-mcp | [i2oss/s1000d-mcp](https://github.com/i2oss/s1000d-mcp) | **MIT** (1.069 B → 1.020 B `fe2a9817987f`) | 1 | 2026-10-05 | **MCP para S1000D** — el único agente del censo que habla una NORMA de aviación, no una API de OTA |
 | awesome-llm-apps (`ai_travel_agent`) | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | **Apache-2.0** | 148.289 | 2026-12-11 | Ejemplo de agente de itinerario con salida **ICS**; sirve de plantilla, no de producto |
 | s1000d-stack | [shuji-bonji/s1000d-stack](https://github.com/shuji-bonji/s1000d-stack) | 🔴 **SIN FICHERO DE LICENCIA** (5 nombres, rama `main`) | 2 | **2026-12-14** | Pila MCP + S1000D, empujada hace **3 días**; lo más fresco del plano y legalmente inservible hoy |
@@ -6484,7 +6484,7 @@ casos inversos antes de tocar la red** — y ese autotest cazó un defecto hered
 | **FlyAI Skill** (Fliggy) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | **1.320** | 2026-11-30 | **Skill de búsqueda y reserva de vuelos, hoteles, atracciones y espectáculos** sobre la plataforma **Fliggy**, instalable en agentes compatibles. **El artefacto de viaje con más estrellas hallado por las consultas globales en seis pasadas.** 🔴 **El propietario se llama `alibaba-flyai` pero el TIPO DE PROPIETARIO NO ES LEGIBLE en este entorno** (`G86-4`: `gh api users/{login}` da 403) — **no se afirma que sea Alibaba.** |
 | **GoTry** | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 281 | **2026-12-27** | Agente de viaje «de una salida a la siguiente», en TypeScript, distribuido como plugin. **Push de AYER: es el artefacto de viaje más vivo del censo.** |
 | **Travel Guide** | [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 120 | 2026-12-24 | Sugiere actividades en destino y permite explorar destinos. **Proyecto de comunidad educativa** — útil como sustrato de UI, no como motor. |
-| **Wander Agent** | [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 11 | 2026-10-04 | **Agente MCP con 66 herramientas** — vuelos (incluidas tarifas que las aerolíneas no exponen), hoteles, visados, clima, puntos y millas. **El inventario de herramientas más amplio de la tabla, con el menor respaldo.** |
+| **Wander Agent** | [`virajmishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 11 | 2026-10-04 | **Agente MCP con 66 herramientas** — vuelos (incluidas tarifas que las aerolíneas no exponen), hoteles, visados, clima, puntos y millas. **El inventario de herramientas más amplio de la tabla, con el menor respaldo.** |
 | **Trip Optimizer** | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 🔴 **SIN CONCESIÓN** (33×404 en 17 grafías × 2 ramas; **repo VIVO**) | 36 | 2026-04-02 | Optimiza planes de viaje con el patrón *autoresearch*. **No tocable pese a ser de viaje puro.** |
 | **FlyAI** (personal) | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **SIN CONCESIÓN** (34×404 en 17×2; **repo VIVO por `git ls-remote` y `raw` 200**) | *(no legible)* | *(no legible)* | Asistente personal de viaje que orquesta agentes de vuelos, hoteles y atracciones. 🔴 **El índice de búsqueda le devuelve un 422 IDÉNTICO al de un repo inventado** — ver §665. **La fuente que lo anunció lo daba por MIT; el cuerpo dice que no hay concesión alguna.** |
 
@@ -8419,7 +8419,7 @@ próxima pasada no vuelva a gastar las peticiones.
 | [`Danceiny/gotry`](https://github.com/Danceiny/gotry) | **MIT** (`main/LICENSE`, 1.073 B) | **281** | 2026-08-22 | **2026-12-29** | Agente de viaje «de una salida a la siguiente», plugin `dsh`; **push de ayer** | APAC |
 | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (`main/LICENSE`, 1.066 B) | 54 | 2026-08-18 | 2026-11-23 | Motor de planificación con **ruteo determinista + POIs verificados + generación anclada a hechos** | APAC |
 | [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0** (`main/LICENSE`, 11.357 B) | 26 | 2026-01-14 | 2026-10-13 | Planificador de referencia sobre AI SDK de Vercel: es un **patrón de context engineering**, no un producto | Global |
-| [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | **MIT** (`main/LICENSE`, 1.069 B) | 11 | 2026-01-20 | 2026-10-04 | MCP de 66 herramientas **sin claves de API**: vuelos, hoteles, visados, clima | Global |
+| [`virajmishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | **MIT** (`main/LICENSE`, 1.069 B) | 11 | 2026-01-20 | 2026-10-04 | MCP de 66 herramientas **sin claves de API**: vuelos, hoteles, visados, clima | Global |
 
 🔑 **`flyai-skill` es, con 1.322★, el repositorio travel-específico más estrellado que esta KB ha
 publicado como agente, y es de un operador (Alibaba/Fliggy), no de la comunidad.** Confirma por
@@ -8852,7 +8852,7 @@ repositorio; aquí los dos inventarios ni siquiera viven en el mismo repositorio
 | Agente | Repo | Licencia (LEÍDA) | Stars | Último push | Nota |
 |---|---|---|---|---|---|
 | Embabel Agent | [`embabel/embabel-agent`](https://github.com/embabel/embabel-agent) | **Apache-2.0** (11.357 B, §2 otorga) | 4.594 | 2026-12-30 | 🥇 **El framework JVM que sostiene `embabel/tripper`**, publicado por la 127 sin su base. Empujado HOY |
-| Wander Agent | [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | **MIT** (1.069 B, verbo presente) | 11 | 2026-10-04 | Servidor MCP de viaje, **75 herramientas, sin API keys** |
+| Wander Agent | [`virajmishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | **MIT** (1.069 B, verbo presente) | 11 | 2026-10-04 | Servidor MCP de viaje, **75 herramientas, sin API keys** |
 | Yuntu | [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (1.066 B, verbo presente) | 54 | 2026-11-23 | Motor de planificación con **ruteo determinista y POIs verificados** — separa el cálculo del LLM |
 
 🔴 **`yealexchen/flyai` NO se escribe como fila, y el motivo es el hallazgo `128-D4`.** Fue el
@@ -8944,10 +8944,10 @@ de leer un solo candidato.**
 
 | Agente | Repo | Licencia (LEÍDA del fichero) | Stars | Último push | Qué es, y qué NO |
 |---|---|---|---|---|---|
-| **LetsFG** | [`letsfg/LetsFG`](https://github.com/letsfg/LetsFG) | **MIT** · `LICENSE` **2.173 B** — 🔴 **y 1.095 B de ellos NO son la MIT** | **2.357** | **2026-12-27** | 🥇 **El repo de viaje más grande de la pasada.** Servidor MCP + API de búsqueda **y reserva** de vuelos y hoteles desde Claude o ChatGPT. **Un token OAuth por usuario cubre búsqueda y reserva.** 🔴 **Ver la fila de abajo antes de proponerlo: la MIT es íntegra y hay un apéndice comercial que pide el 1 % de la reserva** |
+| **LetsFG** | [`letsfg/LetsFG`](https://github.com/LetsFG/LetsFG) | **MIT** · `LICENSE` **2.173 B** — 🔴 **y 1.095 B de ellos NO son la MIT** | **2.357** | **2026-12-27** | 🥇 **El repo de viaje más grande de la pasada.** Servidor MCP + API de búsqueda **y reserva** de vuelos y hoteles desde Claude o ChatGPT. **Un token OAuth por usuario cubre búsqueda y reserva.** 🔴 **Ver la fila de abajo antes de proponerlo: la MIT es íntegra y hay un apéndice comercial que pide el 1 % de la reserva** |
 | **OTAIP** (Open Travel AI Platform) | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | **Apache-2.0** · `LICENSE` **11.357 B** (texto canónico, byte a byte) | 50 | **2026-12-29** | Orquestación de agentes de dominio para operaciones de viaje: **70 agentes en 10 etapas del ciclo de la transacción**. Es **open core**: la plataforma concede Apache-2.0; lo que haya detrás del core no lo dice este fichero. Mismo autor que `TelivityAI/haip` (el PMS de `verticals/`) |
 | **mcp-server-airbnb** | [`openbnb-org/mcp-server-airbnb`](https://github.com/openbnb-org/mcp-server-airbnb) | **MIT** · `LICENSE` **1.065 B** | **588** | **2026-12-29** | El MCP de alojamiento más usado del ecosistema. **Busca listados; NO reserva.** Corre local; la versión hospedada es del autor, no del fichero |
-| **Wander Agent** | [`virajmishra1/wander-agent`](https://github.com/virajmishra1/wander-agent) | **MIT** · `LICENSE` **1.069 B** | 11 | 2026-10-04 | **75 tools sin API keys**: tarifas de vuelo, visado, clima. 🔴 **«Sin API keys» significa que raspa fuentes públicas: eso es una dependencia de disponibilidad, no una integración** |
+| **Wander Agent** | [`virajmishra1/wander-agent`](https://github.com/VirajMishra1/wander-agent) | **MIT** · `LICENSE` **1.069 B** | 11 | 2026-10-04 | **75 tools sin API keys**: tarifas de vuelo, visado, clima. 🔴 **«Sin API keys» significa que raspa fuentes públicas: eso es una dependencia de disponibilidad, no una integración** |
 | **travel-mcp-server** (Amadeus) | [`Spoofkapoof/travel-mcp-server`](https://github.com/Spoofkapoof/travel-mcp-server) | **MIT** · `LICENSE` **1.080 B** | 4 | 2026-06-26 | Agregación sobre **Amadeus Self-Service** + AviationStack: vuelos, hoteles, seguimiento en tiempo real, mejores fechas. **La única fila de la tabla sobre un GDS real.** 🔴 **6 meses sin empujar** |
 | **Context-Engineering Travel Planner** | [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0** · `LICENSE` **11.357 B** | 26 | 2026-10-13 | Planificador de viaje de **referencia didáctica** sobre el AI SDK de Vercel. Se cita como **patrón de context engineering**, no como base de producto |
 | **ai_travel_agent** | [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** · `LICENSE` **1.070 B** | 7 | 2026-09-01 | Agente de planificación en Python. Fila de inventario: **existe y concede**, y eso es todo lo que esta KB afirma de él |
@@ -9861,7 +9861,7 @@ tener razón a la vez y la diferencia no está medida en ninguna de las dos.** Q
 | [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
 | [`wmixvideo/nfe`](https://github.com/wmixvideo/nfe) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
 | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
-| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | `Apache-2.0` · `LGPL-3.0` |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | `Apache-2.0` · `LGPL-3.0` |
 | [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) | `Apache-2.0` · `MIT` *(doble licencia, no conflicto)* |
 | [`adamf/jetway`](https://github.com/adamf/jetway) | `MIT` · `OTRA` *(muere al retirar `OTRA`)* |
 | [`hove-io/navitia`](https://github.com/hove-io/navitia) | `AGPL-3.0` · `NO LEÍDO` *(muere al retirar `no leído`)* |
@@ -10546,7 +10546,7 @@ El mismo instrumento, ampliado, separa las dos — que es lo que un control debe
 | [`jpatokal/openflights`](https://github.com/jpatokal/openflights) | **AGPL-3.0** | `master/LICENSE`, 34.523 B | **2026-12-31** | `AGPL-3.0` / `ODbL` — **el `ODbL` es del DATO, no del código** |
 | [`open-ndc/ndc-validator`](https://github.com/open-ndc/ndc-validator) | **GPL-2.0** | `master/LICENSE`, 18.047 B | **2026-12-31** | `GPL-2.0` / `GPL-3.0` |
 | [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | **AGPL-3.0** | `LICENSE.md`, 34.523 B | **2026-12-31** | `AGPL-3.0` / `Unlicense` |
-| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **LGPL-3.0-or-later**, y el fichero **INCORPORA obra Apache-2.0** | `LICENSE`, 2.195 B — **byte-idéntico en `master` y en su rama por defecto `dev-2.x`** | **2026-12-31** | `Apache-2.0` · `LGPL` · `LGPL-3.0` — **las tres celdas se explican por ÁMBITO, no por contradicción** |
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | **LGPL-3.0-or-later**, y el fichero **INCORPORA obra Apache-2.0** | `LICENSE`, 2.195 B — **byte-idéntico en `master` y en su rama por defecto `dev-2.x`** | **2026-12-31** | `Apache-2.0` · `LGPL` · `LGPL-3.0` — **las tres celdas se explican por ÁMBITO, no por contradicción** |
 
 🔴 **El décimo NO se adjudica y se dice por qué:** [`public-transport/transitous`](https://github.com/public-transport/transitous)
 da **0 de 30** porque su concesión no vive en la raíz, sino en el directorio `LICENSES/` y en cabeceras
@@ -10702,3 +10702,59 @@ mató **50 falsos `-or-later`** y a cambio ciega al lector ante la cabecera dond
 contenido: `For license information see [here](COPYING)` + salto de línea). **La lectura de familia no
 cambia** —`COPYING` sigue siendo MIT literal— **pero la cifra que la celda ofrece COMO EVIDENCIA está
 equivocada en 1**, y una cifra de bytes sólo sirve si se puede reproducir.
+
+## Pasada 155 (2026-12-31) — 🥇🥇🥇 **Plegar el catálogo por la CAJA del dueño exigía una AUTORIDAD, y adivinarla habría corrompido 2 de 5: `opentripplanner` y `opentravel/opentravel-specifications` son canónicos EN MINÚSCULA**
+
+> **Ruido #95.** Agentes verificados el **2026-12-31**: existencia y **grafía canónica** por el campo
+> `full_name` de `search/repositories`, **licencia LEÍDA DE LOS BYTES** del fichero de concesión, nunca
+> del badge ni del campo `license` de la API. **Cero filas de ejemplo.**
+
+### `155-P1` — Las 5 parejas de caja, plegadas: **−5 en el catálogo, exacto; y la cifra fundacional de la 154 no era de ese fichero**
+
+La 154 nombró las 5 parejas con fichero y línea y no reescribió ninguna fila. Esta pasada las pliega.
+**El catálogo de los 8 entregables baja de 2.041 a 2.036 — exactamente 5, la cota cumplida al número** —
+y `tolower | uniq -d` devuelve ahora **0 parejas**, ni siquiera marcadores de posición.
+
+🔑 **Pero la mitad fundacional de la cota salió REFUTADA, y ahí está el hallazgo.** La cota decía
+*«baja de 1.084 a 1.080»*. El censo real de `repos/foundations.md` es **1.062 → 1.059**: bajan **3**, no 4,
+porque **sólo 3 de las 5 parejas viven en ese fichero** (`LetsFG` y `QloApps` no). Y **1.084 nunca fue el
+censo de ese fichero** — ver `155-D1` y `155-D2` en `repos/foundations.md`.
+
+### 🥇 La grafía canónica no se adivina: se lee de `full_name`
+
+| Repositorio | Las dos grafías publicadas | **Canónica (`full_name`)** | ¿La habría acertado una corrección «a TitleCase»? |
+|---|---|---|---|
+| LetsFG | `LetsFG/LetsFG` · `letsfg/LetsFG` | **`LetsFG/LetsFG`** | ✅ sí |
+| QloApps | `Qloapps/QloApps` · `qloapps/QloApps` | **`Qloapps/QloApps`** | ✅ sí |
+| OpenTripPlanner | `OpenTripPlanner/OpenTripPlanner` · `opentripplanner/OpenTripPlanner` | **`opentripplanner/OpenTripPlanner`** | 🔴 **NO — el dueño canónico es minúscula** |
+| wander-agent | `VirajMishra1/wander-agent` · `virajmishra1/wander-agent` | **`VirajMishra1/wander-agent`** | ✅ sí |
+| OpenTravel Specifications | `OpenTravel/OpenTravel-Specifications` · `OpenTravel/opentravel-specifications` | **`OpenTravel/opentravel-specifications`** | 🔴 **NO — el repo canónico es minúscula** |
+
+🔴 **2 de 5 (40 %) habrían quedado MAL si el plegado hubiera supuesto que la grafía «bonita» es la
+buena.** Un plegado sin autoridad no deduplica: **escribe un slug nuevo y equivocado.** ⇒ `Patrón 366`.
+
+**Cómo se plegó, y qué NO se tocó:** `plegar155.sh` sustituye **sólo la forma URL**
+`https://github.com/…`, que es la que el censo cuenta. **Las menciones en prosa y en backticks se
+dejaron intactas a propósito**: la tabla de la 154 que DOCUMENTA las 5 parejas está escrita así, y
+plegarla habría borrado la prueba del propio hallazgo. **24 líneas cambiadas, y las 24 difieren
+ÚNICAMENTE en la caja** (verificado comparando `a.lower() == b.lower()` línea a línea: **0 líneas
+cambian algo más**).
+
+### Agentes nuevos verificados esta pasada — **4 publicados de 9 candidatos, los 5 rechazos con su motivo**
+
+| Agente | Licencia (**leída en bytes**) | Stars | Rama | Último push | Qué es |
+|---|---|---|---|---|---|
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (`LICENSE` **1.070 B**) | **1.324** | `main` | 2026-11-30 | 🥇 **La skill de agente de viaje de Fliggy/Alibaba.** El canal de reserva de un OTA mayor de APAC expuesto como skill de agente |
+| [`Trunks820/Yuntu`](https://github.com/Trunks820/Yuntu) | **MIT** (`LICENSE` **1.066 B**) | 54 | `main` | 2026-11-23 | Motor de planificación con **ruta determinista, POIs verificados y generación anclada en hechos** — el patrón opuesto al itinerario alucinado |
+| [`carlyrichmond/context-engineering-ai-agent`](https://github.com/carlyrichmond/context-engineering-ai-agent) | **Apache-2.0** (`LICENSE` **11.357 B**, apéndice íntegro) | 26 | `main` | 2026-10-13 | Planner de referencia de **context engineering** sobre el AI SDK de Vercel. Vale como ESQUELETO, no como producto |
+| [`KhanbalaRashidov/ai-travel-platform`](https://github.com/KhanbalaRashidov/ai-travel-platform) | **MIT** (`LICENSE` **1.088 B**) | 4 | `main` | — | Planner multi-ciudad **coste-óptimo** con precios de fuente real; Go + Next.js, un solo `docker compose` |
+
+### 🔴 Los 5 rechazos, declarados con su motivo — **un rechazo explicado es información; el relleno no**
+
+| Candidato | Stars | Lo que dicen los bytes | Por qué NO se publica como entregable |
+|---|---|---|---|
+| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) | **2.675** | **GPL-2.0** verbatim (18.092 B) | El más estrellado del barrido **y copyleft fuerte**. Sirve de **modelo de dominio** (multi-agente de turismo cultural con mapa y hotel), **no de entregable** |
+| [`mater1996/travel-planning`](https://github.com/mater1996/travel-planning) | 354 | 🔴 **PolyForm Noncommercial 1.0.0** (4.626 B) | **La API dice `NOASSERTION`.** Los bytes dicen **prohibido el uso comercial**: es exactamente lo que un encargo de estudio hace. **Quinta pasada seguida en que el campo `license` falla, y ésta en la dirección CARA** |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | — | 🔴 **SIN CONCESIÓN en 5 grafías** | El buscador lo presenta como *«fully open source under the MIT license»*. **No hay fichero de licencia.** El repo **existe** (`git ls-remote` da `main` y HEAD `214bfcc6`) aunque `search/repositories` dé **422** |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | 36 | 🔴 **SIN CONCESIÓN en 6 grafías** | Sin concesión no hay entregable. **Un 404 no es un hallazgo, y una ausencia tampoco es una licencia** |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | 120 | **MIT** (1.072 B, *Copyright (c) 2019*) | **MIT limpia y aun así se rechaza:** es un proyecto de CURSO de 2019, no un agente de viaje. **Tener la licencia buena no lo convierte en un hallazgo del vertical** |

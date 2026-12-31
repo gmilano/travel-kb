@@ -1,0 +1,17 @@
+cuerpos en disco: 415
+cuerpos de familia GPL/LGPL/AGPL (el universo del falsador): 76
+cuerpos donde la REGLA NUEVA dispara: 1
+cuerpos que CAMBIAN de veredicto: 1
+
+  nvaccess_nvda__master__copying.txt                   GPL-2.0              -> GPL-2.0-or-later       [CABECERA_AUTORITATIVA]
+
+FALSADOR
+  ya eran `-or-later` con v4.1            : 4
+  pasan a `-or-later` SOLO con v4.2       : 1
+      + nvaccess_nvda__master__copying.txt
+  PIERDEN el `-or-later` (regresion dura) : 0
+
+CONTROLES (misma corrida, mismo codigo)
+  POSITIVO nvda  -> GPL-2.0-or-later  [CABECERA_AUTORITATIVA]
+  NEGATIVO TLeconte_acarsserv           -> GPL-2.0  [v4.1]
+  cuerpos con frase de AUTORIDAD en los primeros 2.000 B: 1

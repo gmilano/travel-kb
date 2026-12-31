@@ -1,0 +1,38 @@
+{
+ "dup_fund": {
+  "opentripplanner/opentripplanner": [
+   "OpenTripPlanner/OpenTripPlanner",
+   "opentripplanner/OpenTripPlanner"
+  ],
+  "opentravel/opentravel-specifications": [
+   "OpenTravel/OpenTravel-Specifications",
+   "OpenTravel/opentravel-specifications"
+  ],
+  "virajmishra1/wander-agent": [
+   "VirajMishra1/wander-agent",
+   "virajmishra1/wander-agent"
+  ]
+ },
+ "dup_cat": {
+  "opentravel/opentravel-specifications": [
+   "OpenTravel/OpenTravel-Specifications",
+   "OpenTravel/opentravel-specifications"
+  ],
+  "letsfg/letsfg": [
+   "LetsFG/LetsFG",
+   "letsfg/LetsFG"
+  ],
+  "opentripplanner/opentripplanner": [
+   "OpenTripPlanner/OpenTripPlanner",
+   "opentripplanner/OpenTripPlanner"
+  ],
+  "virajmishra1/wander-agent": [
+   "VirajMishra1/wander-agent",
+   "virajmishra1/wander-agent"
+  ],
+  "qloapps/qloapps": [
+   "Qloapps/QloApps",
+   "qloapps/QloApps"
+  ]
+ }
+}

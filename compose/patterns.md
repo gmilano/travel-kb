@@ -19009,7 +19009,7 @@ una:
    primer supuesto que se rompe**, y estas dos ya lo asumen.
 5. **La capa de datos la pone esta KB, no esa población**:
    [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) (ruteo),
-   [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) o
+   [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) o
    [`valhalla/valhalla`](https://github.com/valhalla/valhalla) (multimodal), y **GTFS/GBFS/OSM**
    (`CC0`/`CC-BY`/`ODbL`, ver `Patrón 302`).
 
@@ -20328,3 +20328,135 @@ LATAM -> el instrumento NO es una ley de AI: es la de DATOS PERSONALES
 
 🔑 **El entregable de CUMPLIMIENTO no se reutiliza entre regiones; el TRABAJO DE DATO sí.** Es la única
 pieza de las cuatro que se cobra dos veces.
+
+## Patrón 366
+
+**Plegar un catálogo por la CAJA del slug exige una AUTORIDAD externa; sin ella no se borra un duplicado,
+se escribe una URL rota.** GitHub resuelve los slugs sin distinguir mayúsculas, así que dos grafías son
+un repositorio contado dos veces. **Pero cuál de las dos es la buena no se deduce.** Medido sobre las 5
+parejas de `travel` (**Ruido #95**): el campo **`full_name`** de `gh api search/repositories -f
+q="repo:<slug>"` devuelve la grafía canónica, y **2 de 5 son MINÚSCULA**
+(`opentripplanner/OpenTripPlanner`, `OpenTravel/opentravel-specifications`). Una «corrección a
+TitleCase» habría acertado 3 y **roto 2**. 🔴 **Los dos errores no son simétricos: el duplicado infla la
+oferta, el slug mal escrito publica como verificada una dirección que no existe.** Procedimiento:
+(1) `tolower | uniq -d` para hallar las parejas, (2) **`full_name` para elegir**, (3) sustituir **sólo la
+forma URL**, (4) verificar que cada línea tocada cumple `a.lower() == b.lower()`.
+
+## Patrón 367
+
+**Una CABECERA que se declara autoritativa manda sobre el APÉNDICE del texto verbatim — y la condición
+que lo hace seguro es que la autoridad esté escrita EN PALABRAS.** `Patrón 355` (la ventana de versión)
+mata 50 falsos `-or-later` de 54 y, al hacerlo, ciega al lector ante la cabecera donde la versión sí
+está. El lector **v4.2** exige **las tres a la vez**: cabecera de **≤ 2.000 B**, **frase de autoridad**
+(*«contains the authoritative licensing information»*, *«take precedence»*) y **familia + versión + «or
+later» en la misma frase**. 🔑 **La frase de autoridad es el guardia**: un texto GPL verbatim no la
+contiene, y por eso la regla dispara **1 vez en 415 cuerpos** sin **ninguna** regresión. 🔴 **Reserva
+obligatoria al publicarlo: cobertura 1. Arregla el caso conocido y no hay prueba de que generalice.**
+
+## Patrón 368
+
+**«Da la misma cifra que la vez anterior» prueba reproducibilidad sólo si las dos medidas salieron de la
+FUENTE.** Si la segunda salió del resultado de la primera, la coincidencia es tautológica — y **suena
+más convincente que una medición real**, porque una medición real casi siempre difiere un poco.
+Comprobación, una línea: `md5sum <poblacion_pasada_N>.txt <poblacion_pasada_N-1>.txt`. En `travel` los
+dos ficheros dieron **`3ee3bddd…` idéntico** bajo la frase *«re-censada esta pasada… reproducible y no
+heredada»*. 🔴 **Regla: antes de escribir «re-censado», comparar el `md5` con el de la pasada anterior.
+Si coincide, la palabra correcta es «heredado».**
+
+## Patrón 369
+
+**Un censo debe enumerarse desde el fichero que dice describir, y hay que comprobar que sus miembros
+están ahí.** La «población fundacional» de `travel` traía **21 slugs ausentes de `repos/foundations.md`**:
+**18 que no aparecen en NINGUNO de los 8 entregables**, 2 que viven en otro fichero y **1 que es la
+plantilla `owner/repo`** cosechada de un bloque de código. Prueba de pertenencia, barata: para cada
+miembro del censo, `grep` del slug en los entregables; **lo que no aparece en ninguno no es población, es
+residuo**. 🔴 **Y un slug con FORMA de slug no es un slug** (`154-D3`, `89-D7` de `retail`): `owner/repo`
+y `search/repositories` tienen la forma exacta y no son repositorios.
+
+## Patrón 370
+
+**El rendimiento de un canal medido sobre UN caso no es su rendimiento sobre una POBLACIÓN, y la
+diferencia puede ser de dos órdenes.** El canal de EMPAQUETADO resolvió `nvda` (donde 27 grafías
+fallaron) — **100 % de 1**. Barrido sobre 19 ausencias con 6 ficheros (114 sondas): **1 de 19 (5,3 %)**.
+El canal de SUBDIRECTORIO resolvió `OpenCPN` — y sobre las mismas 19, con 24 rutas (456 sondas):
+**0 de 19**, con el control positivo **viendo** la concesión de `OpenCPN` en la misma corrida. 🔑 **Un
+canal nuevo se presenta con su denominador o no se presenta.**
+
+## Patrón 371
+
+**Un cuerpo de licencia MÁS CORTO que el canónico puede ser el canónico ya EJECUTADO.** `TelivityAI/haip`
+sirve **10.760 B** donde el Apache-2.0 estándar son **11.357**. La tentación es escribir *«Apache
+modificada»*. Leído el diff: **sustituye el APÉNDICE de plantilla (`Copyright [yyyy] [name of copyright
+owner]`) por el aviso RELLENO (*«Copyright 2026 Telivity»*)**. Los 9 artículos, íntegros; lo que falta es
+el instructivo de cómo rellenarlo. 🔑 **Antes de llamar modificado a un cuerpo corto, mirar QUÉ falta, no
+cuánto falta** — y el apéndice es justo la parte que un proyecto bien llevado **quita**.
+
+## Receta P155-1 — Deduplicar un catálogo de repositorios por la caja, sin romper nada
+
+**Problema:** el catálogo cuenta un repositorio dos veces porque dos filas lo escriben con distinta caja.
+
+```
+[1] HALLAR      tolower | uniq -d  sobre los slugs enumerados de los entregables
+                   -> parejas candidatas (en travel: 5)
+                   !! excluir PLANTILLAS: owner/repo, user/repo (Patron 369)
+[2] DECIDIR     gh api search/repositories -f q="repo:<slug>" --jq '.items[0].full_name'
+                   -> LA AUTORIDAD. No deducir, no "corregir a TitleCase" (Patron 366)
+                   si da 422: git ls-remote --symref https://github.com/<slug> HEAD
+                   confirma EXISTENCIA y RAMA, pero NO la caja: entonces NO se pliega
+[3] SUSTITUIR   sed -i "s#github\.com/<no-canonica>#github.com/<canonica>#g"  SOLO la forma URL
+                   !! NO tocar prosa ni backticks: ahi vive la tabla que DOCUMENTA el hallazgo
+[4] VERIFICAR   git diff -U0 | cada par (-,+) debe cumplir a.lower() == b.lower()
+                   -> 0 lineas que cambien algo mas que la caja
+[5] RE-CENSAR   el censo del catalogo debe bajar EXACTAMENTE en el numero de parejas plegadas
+                   y tolower|uniq -d debe devolver 0
+```
+
+**Instrumentos de esta pasada:** `compose/code/p155-caja-y-cabecera/censo155.py` (pasos 1 y 5),
+`caja155.tsv` (paso 2), `plegar155.sh` (paso 3). **Medido: 2.041 → 2.036, 24 líneas, 0 desvíos.**
+
+## Receta P155-2 — Añadir una regla a un lector de licencias sin resucitar los falsos que otra regla mató
+
+**Problema:** una regla que arregla un caso conocido puede reabrir una clase entera de falsos positivos
+que una pasada anterior cerró. **La forma de saberlo es correr el falsador EN LA MISMA CORRIDA.**
+
+```
+[1] ENVOLVER    lector_v4_2_155.py importa v4.1 con importlib y SOLO añade la regla nueva
+                   -> el delta es auditable sin diffear 15 KB
+[2] GUARDIA     la regla exige las TRES condiciones (tamaño + AUTORIDAD EN PALABRAS + version)
+                   -> la de AUTORIDAD es la que impide disparar sobre texto verbatim
+[3] FALSADOR    regresion155.py corre v4.1 y v4.2 sobre los 415 cuerpos y cuenta:
+                   - cuerpos que CAMBIAN de veredicto            (esperado: 1)
+                   - cuerpos que PIERDEN el -or-later            (regresion dura: 0)
+                   - cuerpos con la frase de AUTORIDAD           (cobertura real: 1/415)
+[4] CONTROLES   POSITIVO (nvda) dispara  Y  NEGATIVO (otro GPL-2.0 verbatim) NO dispara
+                   mismo codigo, misma corrida  (89-D2 de retail)
+[5] RESERVA     publicar la COBERTURA junto al acierto: "1 de 415" es un acierto honesto,
+                   "la regla funciona" seria una extrapolacion
+```
+
+## Receta P155-3 — Qué ofrecer por región cuando el canal regional está saturado y el global no
+
+**Medido 16 veces:** las consultas regionales devuelven **0 slugs** e inteligencia de mercado **sí**; las
+globales devuelven el código. **Así que se usan para cosas distintas, y mezclarlas pierde las dos.**
+
+```
+CANAL REGIONAL  ->  QUE INSTRUMENTO LLEGA ANTES  ->  el ORDEN de la entrega
+   North America : no-discriminacion en precio/asiento -> vender TRAZA de la decision
+                   piezas: Trunks820/Yuntu (MIT, ruta determinista, POIs verificados)
+                           carlyrichmond/context-engineering-ai-agent (Apache-2.0, esqueleto)
+   EMEA          : AI Act horizontal + 46% privacidad   -> vender AUTOALOJADO
+                   pieza: TelivityAI/haip (Apache-2.0, PMS API-first, el dato se queda en el hotel)
+                   + el problema propio de EMEA es VISIBILIDAD: dato estructurado, no agente
+   APAC          : nada especifico salvo Singapur agentic -> vender INTEGRACION
+                   pieza: alibaba-flyai/flyai-skill (MIT, 1.324*) = canal de reserva de un OTA mayor
+   LATAM         : ley de DATO PERSONAL, no de AI       -> vender PAGO y TRAZA antes que planificador
+                   comprador: autoridad nacional de turismo (Peru.travel, Chile Travel App)
+
+CANAL GLOBAL    ->  EL CODIGO. Las 4 consultas globales dieron 9 candidatos; 4 publicables
+                    tras LEER SUS BYTES. El mejor de los 4 es de APAC, y la consulta
+                    regional de APAC nombro a Fliggy SIN dar su repositorio.
+```
+
+🔴 **El rechazo es parte de la receta:** `1sdv/TripStar` (2.675★) es **GPL-2.0** y `mater1996/travel-planning`
+(354★) es **PolyForm Noncommercial** — *modelo de dominio* los dos, **entregable ninguno**. **Y la API
+decía `NOASSERTION` del segundo: leer el fichero siempre.**
