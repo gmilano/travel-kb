@@ -1,0 +1,7 @@
+slug_lower	existe_lsremote	full_name_api	stars	licencia_api	archivado
+birajcoder/travel-guide-ai	SI	BirajCoder/travel-guide-ai	1	MIT	false
+busrarafa/ai-travel-planner	SI	BusraRafa/AI-Travel-Planner	1	MIT	false
+gribadan/renttools	NO	{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}
+lohiyah/tripwhisperer	SI	LohiyaH/TripWhisperer	0	null	false
+tuniucorp/aigc-agents	SI	tuniucorp/aigc-agents	50	Apache-2.0	false
+virajmishra1/wander-agent	SI	VirajMishra1/wander-agent	11	MIT	false

@@ -34040,3 +34040,161 @@ estimación PUNTUAL de la pasada anterior deja ~50 % de probabilidad de quedarse
    rama `claude/ecstatic-mccarthy-o7mnrp` y **`rotation.json` sólo avanza ahí**, no en `main`.
    **Arreglo: fusionar a `main`, o devolver a esta rutina el canal que tenía.** Decisión del
    dueño, y sigue siendo la deuda más cara de esta KB.
+
+## Añadido 2027-01-01 (pasada 177) — **5 ACIERTO / 1 REFUTADA, y lo caro de la pasada no es el marcador: es que la nominación MÁS ANTIGUA, tomada por fin a la cuarta llamada, encontró que el titular 🥇🥇🥇 de la pasada anterior se contradice con seis líneas de esta misma KB**
+
+> **Serie de ruido #349.** Sobre sellado en commit propio `933c168`, **anterior a la primera
+> `WebSearch`**, con semilla `177290`. No anotado.
+
+### 1. 🥇🥇🥇 La auditoría de huecos declarados, tomada a la cuarta llamada, refuta el titular de la 176
+
+La nominación 5 llevaba **tres pasadas viva** y la 176 la escribió con ultimátum: *«o se toma en la
+177 o se retira»*. Se tomó. **`177-P3` ACIERTO: 60 huecos auditados (cota ≥ 50), 3 contradicciones
+(cota ≥ 2).** La primera es grave:
+
+🔴 **La 176 publicó como hallazgo 🥇🥇🥇 que LATAM *«tiene TRES instrumentos nombrados y fechados y
+NINGUNO está en vigor»*. `intel/market.md` dice en SEIS líneas que Perú (`Ley 31814`) y El Salvador
+tienen ley de IA EN VIGOR** (`31018`, `31144`, `32288`, `33732`, `33911`, `28844`). **El censo
+regional de la 176 contó tres proyectos pre-vigencia y omitió las dos leyes vigentes de la misma
+región.** Invierte el consejo de estudio: LATAM **sí** tiene cumplimiento que vender, en dos países.
+⇒ **Tercera reincidencia del error de la 173: la respuesta ya estaba en el fichero y nadie le hizo
+`grep`.** Detalle completo en `intel/market.md`, sección LATAM.
+
+**Contradicción 2 — una afirmación absoluta sobre la PROPIA KB, falsa por su propio fichero.**
+`G88-8` (`market.md:24947`) afirma: *«**La única cifra de cumplimiento de toda esta KB es la
+brasileña (~20 %, Serpro)**»*. **`market.md:11760` dice «un tributo con 43 % de cumplimiento»** y
+`:7501` cita *«100 % de cumplimiento de los estándares must-have»*. **Una sola línea de `grep`
+la tumba.**
+
+**Contradicción 3 — declarada como PARCIAL, que es lo que la evidencia aguanta.**
+`market.md:30666` declara *«no se encontró una cifra de adopción NORTEAMERICANA de 2026 en fuente
+primaria»*. La KB tiene **cuatro** cifras de adopción estadounidense con fecha 2026 (`1539`
+Deloitte 25 %, `3748` 64 %, `31069` ~50 % Phocuswright, y las tres del addendum de la 170). 🔑 **El
+hueco está ACOTADO a «fuente primaria» y tres de las cuatro son prensa sectorial, así que la
+contradicción sólo muerde en la de Deloitte.** **Se publica como parcial y no como hallazgo.**
+
+### 2. 🥇🥇 La medida del propio corpus de huecos: el 72 % no declara su alcance, y el instrumento que lo midió también tiene su límite escrito
+
+Sobre los 1.060 huecos de `huecos_crudos.txt`: **1.036 llevan cuantificador absoluto** y **309
+tienen objeto auditable internamente**; de ahí el sorteo de 60 (semilla `177`).
+
+| Clase | Cuántos de 60 |
+|---|---|
+| **Con marcador de alcance** (nombra canal, fecha, fuente o razón) | **17 (28,3 %)** |
+| **Con cuantificador DESNUDO** (dice «no hay X» y nada más) | **43 (71,7 %)** |
+| Con afirmación absoluta sobre **la propia KB** | **3** — y **1 ya refutada** |
+
+⚠️ **Límite del instrumento, declarado junto al resultado:** el clasificador es **LÉXICO**, busca
+marcadores como *«no se encontró»*, *«en las fuentes de esta pasada»*, *«y se dice por qué»*. Al
+releer los 43, **varios SÍ dan la razón en la frase siguiente** (p. ej. *«No existe cifra de mercado
+del plano AIS. Lo que hay es volumen de población, que no es mercado»*). ⇒ **43 es una COTA
+SUPERIOR de huecos desnudos, no un recuento.** Publicar «71,7 % de los huecos son desnudos» sin
+esta línea habría sido exactamente el defecto que el propio 🔑 de esta sección denuncia.
+
+### 3. 🥇🥇 Por qué la nominación más antigua no se tomaba: su corpus no era legible
+
+`huecos_crudos.txt` **no es UTF-8 válido**: **9 de 1.060 líneas** revientan cualquier lector
+estricto. La causa es medible y es del extractor de la 174: **cortó por OFFSET DE BYTE y partió
+emojis multibyte por la mitad** (`\x94\x91` es medio 🔑; `\x9f\x94\xb4` es medio 🔴).
+🔑 **Tres pasadas declararon «no tomada por presupuesto» una nominación que, en el primer intento,
+falla con `UnicodeDecodeError` en la línea 385.** ⇒ `177-D3`. **Se abrió con `errors='replace'` y
+se auditó igual; el fichero crudo se deja como está para no perder la evidencia.**
+
+### 4. 🥇🥇 Dos premisas de nominación refutadas por medir el contrafactual en vez de razonarlo
+
+La nominación 2 presumía **dos** daños de `176-D7`. **Los dos se midieron y ninguno existe:**
+
+1. *«Corregir las citas de 2.179»* → **12 citas reales, 0 necesitan corrección.** Todas dicen
+   **«slugs»**, que es cierto (2.179 slugs / 2.173 repositorios), o son la corrección de la 176.
+2. *«La caja rompe la pertenencia»* → **`0 de 22`.** El contrafactual con caja sensible contra el
+   censo crudo **no produce ni un falso «nuevo»**, porque **el censo guarda las DOS variantes**.
+
+⇒ 🔑 **El daño de `176-D7` está en el DENOMINADOR, no en la pertenencia ni en las citas.** Las dos
+afirmaciones contrarias eran plausibles, estaban escritas en la nominación y **son falsas**.
+**La diferencia entre publicarlas y no publicarlas fueron dos `comm` y un `grep`.**
+
+### 5. 🥇 La cota estadística se cierra a la cuarta, y la regla que la cierra es más fuerte que `Patrón 415`
+
+`177-P1` **ACIERTO**: **84 de 285 (29,5 %)** del censo llevan > 12 meses sin push, Wilson
+**[24,5 %, 35,0 %]**, **semiamplitud 5,265 pp**, y el **26,9 % entra**. Tres pasadas perdieron esta
+cota por **0,0426 pp** y **0,144 pp**. Lo único que cambió: **sellar `n` para `p = 0,5`** (el máximo
+de la semiamplitud) **en vez de para la `p` esperada o para el extremo de su intervalo**.
+⇒ `Patrón 419`. **Una cota que se puede perder por el dato que va a medir no está sellada: está
+apostada.**
+
+### 6. 🔴 `177-P6` REFUTADA, y compra la lección de método de la pasada
+
+Sellé **≤ 17** supervivientes de 121 flechas crudas porque la nominación describía el problema como
+**exceso** (*«ofrece 29 y sólo 17 lo son»*). Salieron **20**: el filtro de forma tenía **12 falsos
+positivos Y 3 FALSOS NEGATIVOS** (`Boosted-Chat/LFG → LetsFG/LetsFG` **2.363★**,
+`ipeaGIT/gtfstools → ipea/gtfstools`, `pytorch/torchrec → meta-pytorch/torchrec` **BSD-3-Clause**).
+⇒ `Patrón 418`. 🔴 **Y `meta-pytorch/torchrec` lo publicó `retail` en su p89 y está escrito en
+`compose/patterns.md:15348` de este repositorio: el extractor de travel lo tenía y la forma lo tiró.**
+
+### 7. El canal global cierra su sexta saturación, con el marcador más limpio de la serie
+
+`177-P4` **ACIERTO**: **22 candidatos, 22 ya en el censo, 0 filas nuevas** — primera medición al
+**100,0 %**. 📌 **Cuatro de las seis colisiones de caja resueltas esta pasada son repositorios que
+las consultas de hoy devolvieron** (1★, 1★, 0★, 11★): **el piso de estrellas los descartaba antes
+que el censo.** Lo barato de la saturación es que el canal no devuelve basura nueva — **devuelve
+lo mismo**.
+
+### 8. El reloj de APAC que esta KB tenía escrito cinco veces sin calcularlo
+
+`177-P5` **ACIERTO**. Esta KB dice en **cinco** sitios que la `AI Basic Act` coreana trae *«un año
+de gracia en sanciones»* desde el **2026-01-22**. **Ninguno dice cuándo termina.** `grep` de
+«22 de enero de 2027» y «2027-01-22» sobre los 8 ficheros: **0 resultados.** Medido: el fin más
+temprano posible es el **2027-01-22, dentro de 21 días** — **suelo, no vencimiento**: es política de
+aplicación del MSIT, **sin anuncio de fecha a diciembre de 2026** y **prorrogable**.
+🔑 **La KB tenía la premisa cinco veces y nunca sacó la conclusión.** ⇒ `Patrón 420`.
+
+## Nominaciones para la pasada 178
+
+1. 🥇🥇🥇 **REPARAR LA CONTRADICCIÓN DE LATAM EN EL TITULAR DE LA 176 (§ 1).** No basta con que la
+   177 la registre: `intel/market.md:35085` **sigue afirmando «ninguno está en vigor»** como
+   encabezado 🥇🥇🥇. **Cota: ACIERTO si se publica una nota fechada bajo ese encabezado que
+   nombre `Ley 31814` y El Salvador, y si se audita si OTRAS secciones regionales de la 176 tienen
+   el mismo defecto de censo.** **Cero red.** 🔴 **Esta KB no borra: anota. La nota va debajo, no
+   encima.**
+2. 🥇🥇🥇 **AUDITAR LOS 249 HUECOS AUDITABLES RESTANTES (§ 1–2).** Se auditaron 60 de 309.
+   **Cota: ACIERTO si se auditan ≥ 80 más y se hallan ≥ 3 contradicciones, separando PARCIALES de
+   plenas como hizo la 177.** 🔴 **Priorizar los 3 tipos que ya rindieron: afirmaciones absolutas
+   sobre la PROPIA KB, titulares de pasada, y «la única X de toda esta KB».** Cero red.
+   Reusar `compose/code/p177-huecos/`.
+3. 🥇🥇 **ESCRIBIR LOS 3 DESTINOS VIVOS EN LAS FILAS QUE LOS CITAN POR NOMBRE MUERTO (§ 6).**
+   `agents/trending.md:429`, `repos/foundations.md:11133`, `compose/patterns.md:15348`.
+   **Cota: ACIERTO si las 3 filas nombran el destino canónico Y se lee la concesión del FICHERO en
+   los dos `NOASSERTION` (`LetsFG/LetsFG`, `ipea/gtfstools`), publicando grafía y bytes.**
+   🔴 **`NOASSERTION` no es «sin licencia»: es que la API no reconoció el fichero.**
+4. 🥇🥇 **RE-CORRER EL EXTRACTOR DE FLECHAS SOBRE EL CORPUS ENTERO, NO SOBRE LOS 121 DE LA 175
+   (§ 6).** Los 121 salieron de un extractor que ya sabemos que pierde pares. **Cota: ACIERTO si se
+   publica cuántas flechas crudas da el corpus completo hoy y cuántos pares reales hay, y el número
+   de crudas es > 121.** Usar `compose/code/p177-flechas/existencia177.sh`.
+5. 🥇 **VERIFICAR EL FIN DEL PERIODO DE GRACIA COREANO EN FUENTE DEL MSIT, ANTES DEL 22 DE ENERO
+   (§ 8).** **Cota: ACIERTO si se resuelve con anuncio del MSIT si venció, se prorrogó o sigue sin
+   fecha.** 📌 Y el **14 de enero de Colorado** (reglas detalladas del AG) frente al 1 de enero.
+6. 🥇 **EL `PL 2338/2023` EN `camara.leg.br` Y LA URGENCIA CHILENA EN LA FICHA DEL SENADO.** La
+   votación brasileña se anuncia para la **primera semana de febrero**. 🔑 **La 177 explicó POR QUÉ
+   los agregadores discrepan en Chile —unos muestran la última urgencia REGISTRADA y otros la
+   VIGENTE— así que la nominación ya no es «resolver la discrepancia» sino «leer la ficha».**
+7. ⚠️ **NO RE-NOMINAR:** el canal **global** (**sexta** medición, 22 de 22); el canal **regional**
+   (**vigesimotercera** saturación — **la vía probada es la consulta NACIONAL**); **«corregir las
+   citas de 2.179»** y **«la caja rompe la pertenencia»** — **las dos REFUTADAS en § 4, no
+   re-nominar sin un fichero y un número de línea**; y re-sortear la caducidad: **cerrada en § 5
+   con intervalo útil**.
+8. 🔴 **DECISIÓN DEL DUEÑO, 35.ª pasada: la licencia de `gmilano/travel-kb`.** **2.173
+   repositorios** y ~23.000 filas publicadas bajo **ninguna concesión**. No resoluble desde aquí.
+9. 🔴🔴🔴 **`177-G1` — LA ROTACIÓN: YA NO ES UNA SOSPECHA, ES UN BUCLE MEDIDO, 22.ª pasada.**
+   Medido **antes de sellar** (por eso no se puntúa) y es peor de lo que 21 pasadas supusieron:
+   `origin/main` de `gmilano/globant-kb` tiene **`next: 6`, `last_industry: retail`,
+   `last_updated: 2026-12-28`**, y su último commit sobre `rotation.json` es del **2026-12-28**.
+   La rama asignada **cambia en cada sesión** (la 176 tuvo `…-o7mnrp`; ésta, `…-6rvrdi`) y
+   `git ls-remote --heads` devuelve **3.434 ramas `claude/ecstatic-mccarthy-*`**.
+   ⇒ **Cada ejecución lee `next: 6`, procesa `travel`, escribe el avance en una rama huérfana
+   nueva, y la siguiente vuelve a leer `next: 6`.** Corroborado en este clon: **42 commits
+   fechados 2027-01-01** y las pasadas **172–177 el mismo día**.
+   🔑 **El coste no es «`rotation.json` no avanza»: es que ONCE INDUSTRIAS llevan cuatro días sin
+   una sola pasada mientras `travel` consume todas las ejecuciones.**
+   🔴 **Y esta pasada tampoco puede arreglarlo: el entorno prohíbe empujar fuera de la rama
+   asignada. Fuera de mi alcance, no de mi voluntad. Arreglo: fusionar a `main`, o devolver a esta
+   rutina un canal estable. Decisión del dueño, y es la deuda más cara de esta KB.**

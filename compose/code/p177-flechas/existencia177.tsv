@@ -1,0 +1,122 @@
+origen	izq	der	izq_existe	der_existe	lectura
+compose/patterns.md:18082	0chu0/Triply-travel-planner	0chu0/Triply-	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:6437	1073/2009	5	NO	NO	NINGUNO_EXISTE
+repos/trending.md:6945	2018/2019	borrar	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:6437	2024/1258	6	NO	NO	NINGUNO_EXISTE
+agents/trending.md:6810	2024/825	20	NO	NO	NINGUNO_EXISTE
+intel/trends.md:9613	33/44	12/44	NO	NO	NINGUNO_EXISTE
+intel/market.md:25252	5/865	10/1.381	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:3906	576/2013	2026/131	NO	NO	NINGUNO_EXISTE
+agents/trending.md:6826	8/8	1.036	NO	NO	NINGUNO_EXISTE
+intel/trends.md:9935	9/14	4/14	NO	NO	NINGUNO_EXISTE
+agents/top.md:11223	All-Hands-AI/OpenHands	OpenHands/OpenHands	SI	SI	PAR_REAL_repo-repo
+agents/trending.md:429	Boosted-Chat/LFG	LetsFG/LetsFG	SI	SI	PAR_REAL_repo-repo
+compose/patterns.md:14072	EDIFACT/PADIS	NDC	NO	NO	NINGUNO_EXISTE
+intel/market.md:27051	EDIFACT/PADIS	NDC	NO	NO	NINGUNO_EXISTE
+repos/trending.md:3656	EDIFACT/PNRGOV	JSON	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:22830	GTFS/GTFS-RT	NeTEx/SIRI	NO	NO	NINGUNO_EXISTE
+intel/trends.md:5851	HL7/davinci-pas	CC0	SI	NO	NO_ES_PAR(derecha no existe)
+repos/trending.md:7583	HL7/davinci-pas	CC0.	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:4971	HL7/vrdr	SD_FuneralHome	SI	NO	NO_ES_PAR(derecha no existe)
+repos/foundations.md:3313	HL7/vrdr	input/fsh	SI	NO	NO_ES_PAR(derecha no existe)
+repos/foundations.md:3278	HL7/vrdr	input/images	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:457	IBM/cap	IBM-Labs/cap	SI	SI	PAR_REAL_repo-repo
+repos/trending.md:6248	Informasjonsforvaltning/nlod	develop	SI	NO	NO_ES_PAR(derecha no existe)
+repos/foundations.md:7026	Java/Maven	pom.xml	NO	NO	NINGUNO_EXISTE
+agents/top.md:2683	KGS/EUR	Asia	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:15394	Kamra-PMS/kamra-pms	license.txt	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:17858	LICENSES/MIT.txt -> 200	LICENSES/MIT.txt -> 200	NO	NO	NINGUNO_EXISTE
+verticals/solutions.md:6215	LICENSES/MIT.txt	200	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:11297	Maluuba/frames	repos/foundations.md	SI	NO	NO_ES_PAR(derecha no existe)
+repos/trending.md:6200	MarioRubioDev/partesviajeros	dev	SI	NO	NO_ES_PAR(derecha no existe)
+repos/trending.md:6770	NEGCTL51/does-not-exist-xyzzy	rc	NO	NO	NINGUNO_EXISTE
+intel/trends.md:30766	OpenCPN/OpenCPN	data/license.txt	SI	NO	NO_ES_PAR(derecha no existe)
+repos/trending.md:3260	TRIAS/OJP	GTFS	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:15395	TaskarCenterAtUW/workspaces-backend	LICENSE.template	SI	NO	NO_ES_PAR(derecha no existe)
+verticals/solutions.md:4949	UICrail/CDM-MOTIONAL	main/LICENSE	SI	NO	NO_ES_PAR(derecha no existe)
+verticals/solutions.md:4948	UICrail/SemanticRSM	main/LICENSE	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:8581	XFWB3/XFZB3	ONE	NO	NO	NINGUNO_EXISTE
+agents/top.md:3936	agents/top.md	Pasada	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:1109	agents/top.md	la	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:21809	aleccaputo/ski-lift	alanec0/ski-lift	SI	SI	PAR_REAL_repo-repo
+agents/trending.md:517	amadeus4dev/amadeus-ruby	amadeus4dev-examples/amadeus-ruby	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:31913	android/README.md	200	NO	NO	NINGUNO_EXISTE
+agents/top.md:11451	anthonyrodrigues443/checkout-auditor	manasshete/checkout-auditor	SI	SI	PAR_REAL_repo-repo
+compose/patterns.md:21015	apache/ofbiz	239	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:23082	apache/ofbiz	apache/ofbiz-framework	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:5854	arielff3/br-health-kit	MIT	SI	NO	NO_ES_PAR(derecha no existe)
+repos/trending.md:7585	arielff3/br-health-kit	MIT.	SI	NO	NO_ES_PAR(derecha no existe)
+repos/trending.md:1114	beans69584/around-nippon	NO_ESTA	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:17739	compose/lector_concesion_v10.py -> familia_NOMBRADA	compose/lector_concesion_v10.py -> familia_NOMBRADA	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:16983	compose/pasada136_base.py	pasada136_base.json	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:16985	compose/pasada136_medida.py	pasada136_medida.json	NO	NO	NINGUNO_EXISTE
+agents/top.md:5222	compose/patterns.md	Patr	NO	NO	NINGUNO_EXISTE
+intel/market.md:11010	compose/patterns.md	Receta	NO	NO	NINGUNO_EXISTE
+agents/top.md:566	compose/patterns.md	Recetas	NO	NO	NINGUNO_EXISTE
+agents/trending.md:458	craveup-oss/opensource-loyalty	craveup-oss/openregulars	SI	SI	PAR_REAL_repo-repo
+agents/trending.md:456	danatoku/travelcrm-suite	djay93/travelcrm-suite	SI	SI	PAR_REAL_repo-repo
+repos/trending.md:6098	der-On/flight-plan-converter	ISC	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:455	eurocontrol/pybada	eurocontrol-bada/pybada	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:31260	examples/ticketing	404.	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:1276	facebook/prophet	0	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:21526	facebook/prophet	meta/prophet	SI	SI	PAR_REAL_repo-repo
+agents/trending.md:452	google/transit	MobilityData/gtfs	SI	SI	PAR_REAL_repo-repo
+compose/patterns.md:3504	iLanis-agent/delaypay	engine.js	SI	NO	NO_ES_PAR(derecha no existe)
+agents/top.md:635	intel/market.md	APAC	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:478	intel/market.md	LATAM.	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:21972	intel/market.md	North	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:436	intel/market.md	Players	NO	NO	NINGUNO_EXISTE
+agents/top.md:105	intel/trends.md	1	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:444	intel/trends.md	18	NO	NO	NINGUNO_EXISTE
+agents/trending.md:9746	intel/trends.md	18.	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:561	intel/trends.md	20	NO	NO	NINGUNO_EXISTE
+agents/top.md:117	intel/trends.md	7	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:167	intel/trends.md	8	NO	NO	NINGUNO_EXISTE
+intel/market.md:15934	intel/trends.md	9	NO	NO	NINGUNO_EXISTE
+agents/top.md:10283	inventado/no-existe-9999	404	NO	NO	NINGUNO_EXISTE
+repos/trending.md:1113	ipeaGIT/flightsbr	MOVIDO	SI	NO	NO_ES_PAR(derecha no existe)
+repos/foundations.md:11133	ipeaGIT/gtfstools	ipea/gtfstools	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:28348	iron26/eu-str-registration	NO	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:23083	jpsingleton/Huxley	Huxley2	SI	NO	NO_ES_PAR(derecha no existe)
+intel/trends.md:33566	jpsingleton/Huxley	jpsingleton/Huxley2	SI	SI	PAR_REAL_repo-repo
+repos/trending.md:6098	kognise/flight-plan-converter	MIT	SI	NO	NO_ES_PAR(derecha no existe)
+intel/trends.md:8361	locations/associations.csv	CC	NO	NO	NINGUNO_EXISTE
+agents/top.md:9783	main/LICENSE	200	NO	NO	NINGUNO_EXISTE
+verticals/solutions.md:5486	main/LICENSE.template	MIT	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:11133	majidkabir/Carbonara	Sootcase	SI	NO	NO_ES_PAR(derecha no existe)
+intel/trends.md:32332	manasshete/checkout-auditor	anthonyrodrigues443/unticked	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:30761	nvaccess/nvda	copying.txt	SI	NO	NO_ES_PAR(derecha no existe)
+intel/market.md:24151	o/n	default_branch	NO	NO	NINGUNO_EXISTE
+repos/trending.md:1697	odoo/odoo	20.0	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:19678	openimis/openimis-fe_js	AGPL-3.0	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:17095	origin/main	next	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:18422	p145-denominador/vocabulario145.json	B_sin_A	NO	NO	NINGUNO_EXISTE
+agents/top.md:2129	prathammukewar/delay-pay	js/rules.js	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:20444	precio/asiento -> vender	precio/asiento -> vender	NO	NO	NINGUNO_EXISTE
+repos/trending.md:1113	pydevcasts/travelai	NO_ESTA	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:15348	pytorch/torchrec	meta-pytorch/torchrec	SI	SI	PAR_REAL_repo-repo
+agents/trending.md:691	qqzzyx/no-existe-160	0/8	NO	NO	NINGUNO_EXISTE
+agents/top.md:77	repos/foundations.md	brechas	NO	NO	NINGUNO_EXISTE
+repos/trending.md:6099	rgeber/tilor-xp	MIT	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:4562	riege/cargoxml-jaxb	main/LICENSE	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:4561	riege/one-record-converter	main/LICENSE.md	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:3079	rok/ssim	test/data	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:6882	samwarb/delay-repay	claude/skip-permissions-check-srnws	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:20281	search/repositories -> si	search/repositories -> si	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:21831	search/repositories	archived	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:7836	search/repositories	default_branch	NO	NO	NINGUNO_EXISTE
+agents/trending.md:1608	search/repositories	license.spdx_id	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:9220	spdx/license-list-data	text/CC0-1.0.txt	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:1634	src/fetch.py	AGPL-3.0-or-later	NO	NO	NINGUNO_EXISTE
+repos/foundations.md:10354	src/main.go	AGPL-3.0-or-later	NO	NO	NINGUNO_EXISTE
+compose/patterns.md:21636	szilrdmate/voyagio	0xszilard/voyagio	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:31203	trainline-eu/stations	LICENCE.txt	SI	NO	NO_ES_PAR(derecha no existe)
+intel/trends.md:33283	travelswitch/farelens	travelswitch/amadeus-fare-rules-...	SI	NO	NO_ES_PAR(derecha no existe)
+intel/trends.md:27694	ushahidi/platform	develop	SI	NO	NO_ES_PAR(derecha no existe)
+compose/patterns.md:9692	wcampbell0x2a/asterix-rs	Cargo.toml	SI	NO	NO_ES_PAR(derecha no existe)
+agents/trending.md:453	webkul/hotelcommerce	Qloapps/QloApps	SI	SI	PAR_REAL_repo-repo
+repos/trending.md:6200	webkul/hotelcommerce	develop	SI	NO	NO_ES_PAR(derecha no existe)
+intel/trends.md:7345	whabbot/delay-repay-me	claude/ecstatic-heisenberg-c1auf3	SI	NO	NO_ES_PAR(derecha no existe)
+agents/top.md:11211	yealexchen/flyai	alibaba-flyai/flyai	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:24981	yealexchen/flyai	alibaba-flyai/flyai-skill	SI	SI	PAR_REAL_repo-repo
+intel/trends.md:29864	zzz-no-existe-jamas-9999/xyz	0	NO	NO	NINGUNO_EXISTE

@@ -12072,3 +12072,63 @@ contienen concesión alguna— y amplía el catálogo de canales de declaración
 ⇒ `Patrón 417`. **Ninguna fila nueva en este fichero.** Rellenar con una licencia inferida de
 la palabra «MIT» en una frase que pide al lector que elija licencia sería exactamente el defecto
 que esta tabla existe para no tener.
+
+## 2027-01-01 — pasada 177: el canal global cierra su **sexta** saturación consecutiva con el marcador más limpio de la serie — **22 candidatos, 22 ya en el censo, 0 filas nuevas**
+
+> **Serie de ruido #343.** `177-P4` **ACIERTO**. Las cuatro consultas globales obligadas
+> (`top open source AI agents travel 2027 github MIT`, `github trending travel AI 2027`,
+> `open source platform travel ERP CRM MIT Apache`, `AI travel industry trends 2027`)
+> devolvieron **22 candidatos con slug resoluble**. **Los 22 ya estaban en el censo de 2.173
+> repositorios.** Es la **sexta medición consecutiva** del canal y la primera que da **100,0 %**
+> de solape: 0 de 21 (p176), 1 de 17 (p175), 1 de 16 (p174), 19 de 20 ya censados (p171).
+
+**Ninguna fila nueva en este fichero, y el motivo se publica con el recuento.** Los 22:
+`yealexchen/flyai`, `nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`,
+`Azure-Samples/azure-ai-travel-agents`, `tonykipkemboi/trip_planner_agent`,
+`virajmishra1/wander-agent`, `RajveerSingh-24/ai_travel_agent`, `michaelpersonal/trip-optimizer`,
+`JourniOne-ai/JourniOne-Planning-Skills`, `philipposk/Travel`, `zero-to-mastery/travel-guide`,
+`lohiyah/tripwhisperer`, `ezahpizza/travel-agent-backend`, `luillyfe/travel-agent`,
+`bjornmelin/openai-agents-travel-graph`, `pydevcasts/travelai`, `birajcoder/travel-guide-ai`,
+`busrarafa/ai-travel-planner`, `angelfire/traveling`,
+`imcody/ASP.NET-MVC-Customer-Billing-Management`, `krayin/laravel-crm`, `hcengineering/platform`.
+
+### 🔴 Una afirmación que esta pasada estuvo a punto de publicar y que la MEDIDA refuta
+
+Con las 6 colisiones de caja de `176-D7` recién resueltas, la lectura natural era:
+*«comparar con caja sensible habría hecho parecer NUEVOS a varios de los 22»*. **Se midió el
+contrafactual en vez de afirmarlo: `comm -23` con caja sensible contra el censo CRUDO devuelve
+`0 de 22`.** El censo guarda **las dos variantes** de cada colisión, así que la prueba de
+pertenencia **nunca** produjo un falso «nuevo». ⇒ **El daño de `176-D7` está en el DENOMINADOR
+(2.179 vs 2.173), no en la pertenencia.** Tres pasadas podrían haber heredado lo contrario.
+
+### Las 6 colisiones de caja, con nombre canónico resuelto — `177-P2`, 6 de 6
+
+🔴 **Defecto de la nominación, registrado antes que su resultado (`177-D1`):** la nominación 2 pedía
+*«el nombre canónico que devuelve `ls-remote`»*. **`ls-remote` no devuelve un nombre: devuelve
+REFS.** Prueba **existencia**, no caja. El nombre canónico lo da `full_name` de
+`search/repositories`. **Se usaron los dos canales y se dice cuál contesta qué pregunta.**
+
+| Variantes en el censo | `ls-remote` | **Nombre canónico (`full_name`)** | ★ | Licencia API |
+|---|---|---|---|---|
+| `BirajCoder/travel-guide-ai` · `birajcoder/travel-guide-ai` | EXISTE | **`BirajCoder/travel-guide-ai`** | 1 | MIT |
+| `BusraRafa/AI-Travel-Planner` · `busrarafa/ai-travel-planner` | EXISTE | **`BusraRafa/AI-Travel-Planner`** | 1 | MIT |
+| `Gribadan/RentTools` · `gribadan/renttools` | **NO** | **`Gribadan/RentTools.io`** | — | — |
+| `LohiyaH/TripWhisperer` · `lohiyah/tripwhisperer` | EXISTE | **`LohiyaH/TripWhisperer`** | 0 | *(ninguna)* |
+| `TuniuCorp/AIGC-Agents` · `tuniucorp/aigc-agents` | EXISTE | **`tuniucorp/aigc-agents`** | 50 | Apache-2.0 |
+| `VirajMishra1/wander-agent` · `virajmishra1/wander-agent` | EXISTE | **`VirajMishra1/wander-agent`** | 11 | MIT |
+
+🔑 **Dos lecturas que no se pueden leer de la tabla sin decirlas.**
+**(1) La caja canónica NO es predecible.** Cinco de seis canónicos llevan mayúsculas; **`tuniucorp/aigc-agents`
+es canónicamente minúsculas**. Normalizar a minúsculas sirve como **CLAVE de deduplicación** y
+**nunca** como nombre a escribir de vuelta.
+**(2) El sexto no es una colisión de caja: es una ausencia.** `gribadan/renttools` **no existe en
+ninguno de los dos canales**; el único vivo es `Gribadan/RentTools.io`. Esta KB escribía
+`Gribadan/RentTools` como *«nombre viejo»* de `RentTools.io`, **pero el nombre viejo no resuelve
+hoy ni por `ls-remote` ni por el índice** — y un renombre de GitHub normalmente **sí** redirige.
+⇒ **«Renombre» no está establecido aquí; lo establecido es que el nombre viejo está muerto.**
+
+📌 **Cuatro de las seis colisiones (`travel-guide-ai`, `ai-travel-planner`, `tripwhisperer`,
+`wander-agent`) son exactamente repositorios que las consultas de HOY devolvieron como candidatos.**
+Con 1★, 1★, 0★ y 11★ **ninguno era fila publicable de todos modos** — el piso de estrellas los
+descarta antes que el censo. **Eso es lo que hace barata la saturación: el canal global no está
+devolviendo repositorios malos de catalogar, está devolviendo los MISMOS.**

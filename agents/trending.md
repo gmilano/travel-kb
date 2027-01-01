@@ -14,6 +14,53 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 177: 🥇🥇🥇 **El filtro de forma no sólo sobraba pares: PERDÍA pares reales. Tres renombres vivos —uno de ellos con 2.363★— estaban descartados, y `meta-pytorch/torchrec` lo había publicado ya otra industria de la flota**
+
+> **Serie de ruido #344.** `177-P6` **REFUTADA**: la cota sellada pedía **≤ 17** supervivientes de
+> los 121 candidatos crudos y salieron **20**. **La refutación es el valor de la pasada.**
+
+**Qué se selló y por qué falla.** La nominación 3 describía el problema en una sola dirección:
+*«`pares_auditables.tsv` ofrece 29 pares y sólo 17 lo son»* — es decir, **exceso**. Sellé `≤ 17`
+dando por hecho que reconstruir el filtro sólo podía **quitar** pares. **Es falso, y es la lección:**
+
+> 🔑 **Un filtro reconstruido sobre OTRO criterio no es un subconjunto del anterior.** Forma y
+> existencia no están ordenadas: cambiar de criterio mueve la frontera **en los dos sentidos**.
+> ⇒ `Patrón 418`.
+
+**El barrido, sobre los 121 crudos, con `git ls-remote` en los DOS extremos** (canal independiente
+del índice de búsqueda y de su límite de tasa):
+
+| Lectura | Cuántos |
+|---|---|
+| `NINGUNO_EXISTE` | **61** |
+| `NO_ES_PAR` (la derecha no existe) | **40** |
+| **`PAR_REAL_repo-repo`** (los dos extremos existen) | **20** |
+
+**20 de 121 sobreviven (16,5 %).** Frente al filtro de forma: **12 falsos positivos** (confirmados
+por la 176 como `0 de 12` pares reales) **y 3 FALSOS NEGATIVOS**, que son el hallazgo:
+
+| Par perdido por la forma | Izq. `ls-remote` | Izq. índice | Der. canónica | ★ der. | Licencia der. |
+|---|---|---|---|---|---|
+| `Boosted-Chat/LFG` → **`LetsFG/LetsFG`** | EXISTE | **422** | `LetsFG/LetsFG` | **2.363** | `NOASSERTION` |
+| `ipeaGIT/gtfstools` → **`ipea/gtfstools`** | EXISTE | **422** | `ipea/gtfstools` | 58 | `NOASSERTION` |
+| `pytorch/torchrec` → **`meta-pytorch/torchrec`** | EXISTE | **422** | `meta-pytorch/torchrec` | **2.639** | **BSD-3-Clause** |
+
+🔑 **Los tres dan la MISMA firma de renombre que esta KB ya tenía probada** —`ls-remote` vivo a la
+izquierda + `Validation Failed` en el índice, destino indexado y vivo a la derecha— la misma que
+`retail` p89 escribió como *«`raw` 200 + `search` 422»* y que la 176 registró en
+`repos/foundations.md`. **No hacía falta un canal nuevo: hacía falta no filtrar por forma antes
+de preguntar.**
+
+🔴 **Y el tercero es el que debería doler.** `pytorch/torchrec → meta-pytorch/torchrec` **lo
+publicó `retail` en su pasada 89** y está escrito en `compose/patterns.md:15348` **de este mismo
+repositorio**. El extractor de travel lo tenía entre los 121 crudos **y la forma lo tiró**. Es
+`173` en otra forma: *la respuesta ya estaba en la KB*.
+
+📌 **Lo que NO se establece:** que los tres sean renombres **por el canal del hash**. La 175 midió
+que el hash del cuerpo **niega** un renombre pero no lo **confirma**. Aquí se establece
+**existencia de los dos extremos** y **la firma de índice**; la clase «renombre» queda apoyada en
+la firma, no en bytes. Se dice para que no se lea como más de lo que es.
+
 ## 2027-01-01 — pasada 176: 🥇🥇🥇 **«Suggested LICENSE: MIT (change as desired)» — el único candidato nuevo de 21 lleva la palabra MIT en el README y no concede nada; y 5 de los 20 ya censados habrían parecido nuevos por la CAJA de sus letras**
 
 > **Serie de ruido #336.** `176-P6` **ACIERTO** (0 publicables de 21, **quinta** saturación

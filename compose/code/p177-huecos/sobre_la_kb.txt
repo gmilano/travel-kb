@@ -1,0 +1,3 @@
+intel/market.md:29595:   no existe, en ningún repositorio de esta KB, el control de admisión, la cuota y la atribución que
+intel/market.md:24947:  no hay cifra pública de cumplimiento en EMEA. **La única cifra de cumplimiento de toda esta KB es l
+intel/trends.md:10145:  fichero.** La API de GitHub dice `none`, **no hay ningún fichero `LICENSE` en el árbol**, y el `.csproj`

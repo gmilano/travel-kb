@@ -23449,3 +23449,172 @@ grep -oE '^### [0-9]+\.' f.md | grep -oE '[0-9]+' | sort -u > clave_candidata_h3
 Medido en `intel/trends.md`: **73 de 73 citas resuelven contra `## N.`; 53 de 73 contra
 `### N.`** ⇒ `### N.` es un **ordinal por bloque**, no una clave, y renumerarlo habría reescrito
 **503 encabezados sin arreglar una sola cita**. La clave real estaba rota en **7 líneas**.
+
+## Patrón 418 — Un filtro reconstruido sobre otro criterio NO es un subconjunto del anterior
+
+> **Serie de ruido #350.** Coste de aprenderlo: `177-P6` **REFUTADA** (sellé ≤ 17, salieron 20).
+
+**Síntoma.** Se sustituye un filtro (forma) por otro mejor (existencia) y se sella una cota del tipo
+*«sobrevivirán como mucho los N que el filtro viejo ya ofrecía»*.
+
+**Por qué está mal.** Forma y existencia **no están ordenadas por inclusión**. Cambiar de criterio
+mueve la frontera **en los dos sentidos**: el filtro viejo tenía falsos positivos *y* falsos
+negativos. En travel p177, sobre 121 candidatos crudos: **12 falsos positivos** y **3 falsos
+negativos** ⇒ 17 − 12 + … = **20**, no ≤ 17.
+
+**Receta.**
+1. Antes de sellar, pregunta: *¿mi criterio nuevo puede ADMITIR algo que el viejo rechazaba?* Si sí,
+   **la cota no puede ser un techo heredado del filtro viejo**.
+2. Corre el criterio nuevo sobre la **población CRUDA**, nunca sobre la salida del filtro viejo.
+3. Publica **las dos direcciones del error**: `comm -23 nuevo viejo` (falsos negativos del viejo) y
+   `comm -13 nuevo viejo` (falsos positivos). **El lado que nadie mide es el primero.**
+
+---
+
+## Patrón 419 — Sellar el `n` para `p = 0,5`, no para la `p` esperada ni para el extremo de su intervalo
+
+**Síntoma.** Una cota de semiamplitud se pierde **por centésimas**, pasada tras pasada.
+Travel la perdió **tres veces**: `175-P2` por **0,0426 pp**, `176-P4` por **0,144 pp**.
+
+**Causa.** `Patrón 415` ya decía «sella para el extremo, no para el centro», y aun así se sigue
+sellando **un `n` que depende del resultado**. Si la `p` real se desvía, el veredicto se cae.
+
+**Receta — tres líneas y cierra la clase entera:**
+```python
+from math import sqrt
+z = 1.959963985                      # 95 %
+def wilson_half(p, n):
+    d = 1 + z*z/n
+    return (z/d)*sqrt(p*(1-p)/n + z*z/(4*n*n))
+# n minimo que cumple la cota SEA CUAL SEA la p: evaluar en p = 0,5 (maximo de la semiamplitud)
+n_util = next(n for n in range(2, 5000) if wilson_half(0.5, n) < 0.06)   # -> 263 para 6 pp
+n_sorteado = -(-n_util * 1000 // 966)                                    # tasa de resolucion medida
+```
+**Resultado en travel p177:** `n_util = 263`, sorteados **290**, resueltos **285 (98,3 %)**,
+semiamplitud final **5,265 pp**. 🔑 **Con 285 útiles la cota se cumple para cualquier `p` entre 0 y 1.**
+⇒ **Una cota que se puede perder por el dato que va a medir no está sellada: está apostada.**
+
+---
+
+## Patrón 420 — Si la KB escribe «un año de gracia», la KB debe escribir la FECHA en que termina
+
+**Síntoma.** Una obligación se registra con su plazo en forma **relativa** (*«un año de gracia»*,
+*«periodo transitorio de ≥ 12 meses»*, *«tras el arranque»*) y **nunca** se convierte en fecha.
+
+**Caso medido.** La `AI Basic Act` de Corea del Sur aparece **cinco veces** en esta KB, siempre con
+la coletilla *«con un año de gracia en sanciones»* desde el **2026-01-22**. `grep` de
+«22 de enero de 2027» y «2027-01-22» sobre los ocho ficheros de contenido: **0 resultados.**
+**La premisa estaba cinco veces y la conclusión ninguna** — a **21 días** de vencer.
+
+**Receta.**
+1. Todo plazo relativo se escribe **con la fecha calculada al lado**, en la misma frase.
+2. Se marca si la fecha es **VENCIMIENTO** (el instrumento la fija) o **SUELO** (el regulador puede
+   moverla). La coreana es **suelo**: política de aplicación del MSIT, sin anuncio, prorrogable.
+3. `grep` de control, barato y repetible:
+   `grep -nE 'un año de gracia|periodo (transitorio|de gracia)|tras el arranque' intel/*.md`
+   y para cada hit, comprobar que **la fecha resultante aparece en la misma línea o la siguiente**.
+
+---
+
+## Receta P177-1 — Resolver el nombre canónico de un slug: qué canal contesta qué pregunta
+
+🔴 **`git ls-remote` NO devuelve un nombre. Devuelve REFS.** Prueba **existencia**, no caja
+(`177-D1`: la nominación pedía «el nombre canónico que devuelve `ls-remote`»).
+
+| Pregunta | Canal | Qué devuelve |
+|---|---|---|
+| ¿Existe? | `git ls-remote https://github.com/$slug HEAD` | Éxito/fallo. **Inmune al índice y a su límite de tasa** |
+| ¿Cuál es la caja canónica? | `gh api -X GET search/repositories -f q="repo:$slug" --jq '.items[0].full_name'` | **`full_name`** con la caja del registro |
+| ¿Cuál es la concesión? | **Leer el fichero** (`raw.githubusercontent.com`) | Los bytes. **`license.spdx_id` es aserción de tercero** |
+
+```bash
+for lc in $(tr 'A-Z' 'a-z' < poblacion.txt | sort | uniq -d); do
+  git ls-remote "https://github.com/$lc" HEAD >/dev/null 2>&1 && ex=SI || ex=NO
+  fn=$(gh api -X GET search/repositories -f q="repo:$lc" --jq '.items[0].full_name' 2>/dev/null)
+  printf '%s\t%s\t%s\n' "$lc" "$ex" "${fn:-422}"; sleep 2
+done
+```
+📌 **La caja canónica NO es predecible:** de las 6 colisiones de travel, **5 llevan mayúsculas y
+`tuniucorp/aigc-agents` es canónicamente minúsculas**. ⇒ **Minúsculas sirve como CLAVE de
+deduplicación y nunca como nombre a escribir de vuelta.**
+⚠️ **Y `ls-remote: NO` + `índice: 422` en los dos extremos no es una colisión: es una ausencia**
+(`gribadan/renttools`; el vivo es `Gribadan/RentTools.io`).
+
+---
+
+## Receta P177-2 — Auditar los huecos declarados de una KB contra la KB misma (cero red)
+
+**Para qué.** Un hueco declarado (*«no hay cifra de X»*) es información **sólo si nadie en la KB
+tiene X**. En travel p177 esto refutó el titular 🥇🥇🥇 de la pasada anterior.
+
+```bash
+# 1. Extraer los huecos SIN cortar por offset de byte (177-D3: la 174 partio emojis a la mitad)
+grep -rnE 'no (hay|existe|existen|tiene)|ning[uú]n|nunca|no se encontr' intel/ agents/ repos/ \
+  > huecos.txt                      # linea entera, nunca `cut -c`
+
+# 2. Quedarse con los que la KB puede refutarse a si misma
+grep -iE 'cifra|dato|fuente|instrumento|norma|ley|licencia|repositorio|campo|tasa' huecos.txt \
+  > auditables.txt
+
+# 3. Sortear con semilla y AUDITAR A MANO cada uno con un grep dirigido al objeto negado
+python3 -I -c "import random,io;L=[l for l in io.open('auditables.txt',encoding='utf-8',errors='replace')];\
+print(''.join(random.Random(177).sample(L,60)),end='')" > muestra.txt
+```
+**Los tres tipos que rindieron, en orden de rendimiento:**
+1. **Afirmaciones absolutas sobre la propia KB** — *«la única X de toda esta KB»*. **1 de 3
+   refutada al primer `grep`.** Es la clase más barata y la más falsable.
+2. **Titulares de pasada** (`## … 🥇🥇🥇 **…**`). El de la 176 se cayó.
+3. **Censos regionales**: comprobar que el censo **incluye los casos ya en vigor**, no sólo los
+   proyectos en trámite. **El de LATAM de la 176 omitió dos leyes vigentes de su propia región.**
+
+🔴 **Separar PLENA de PARCIAL.** Si el hueco dice *«no se encontró en fuente primaria»* y el
+contraejemplo es prensa sectorial, **la contradicción es parcial** y se publica como tal.
+⚠️ **Y declarar que el clasificador de alcance es LÉXICO**: cuenta marcadores, no razones — da una
+**cota superior** de huecos desnudos, no un recuento.
+
+---
+
+## Receta P177-3 — Vender contra la tanda regulatoria del 1 de enero de 2027 (North America)
+
+**El hecho:** hoy entran en vigor **Colorado SB 26-189** (ADMT, reparto por rol), **NY RAISE Act**
+(incidentes graves en **72 h**), el **cumplimiento ADMT de California** y **leyes de *companion
+chatbot* en WA/CO/CT**. Los rastreadores cuentan **48 leyes con efecto en 2027 (40 hoy)** o **21
+cambios en 7 estados**: **criterio de inclusión distinto, no dato distinto.**
+
+**El error que hay que no cometer:** construir *«un cumplidor de Colorado»*. Con 40 leyes el mismo
+día y **una fuente que atribuye al AG de Colorado el 14 de enero** para las reglas detalladas, el
+entregable específico **nace obsoleto**.
+
+**Lo que se compone, con lo que ya hay en esta KB:**
+1. **Traza de decisión automatizada** como subproducto del motor de reserva — no un módulo aparte.
+2. **Perfil por jurisdicción en configuración, no en código**: el mismo artefacto sirve Colorado,
+   California, NY y los dos chatbot states.
+3. **Etiquetado de uso de AI de cara al viajero** — y esto **no es sólo North America**: es
+   exactamente el supuesto de multa de la ley coreana (`Receta P177-4`). **Una entrega, dos regiones.**
+4. **Reserva sobre NDC existente reteniendo a la aerolínea como *merchant***, que es el camino que
+   Mastercard/Travelport/Booked AI/Basis Theory ya probaron en vivo — evita la capa de pago agentic
+   que esta KB lleva pasadas registrando como **vacía de código abierto**.
+
+---
+
+## Receta P177-4 — El reloj de APAC a 21 días, y cómo se vende sin inventar una fecha
+
+**El hecho, con su naturaleza declarada:** la `AI Basic Act` coreana está **en vigor desde el
+2026-01-22** con **alcance extraterritorial** sobre actos que afecten al mercado coreano. Su
+**periodo de gracia en sanciones** puede terminar **lo antes el 2027-01-22 — dentro de 21 días** —
+pero es **política de aplicación del MSIT**, **sin anuncio de fecha a diciembre de 2026** y
+**prorrogable**. Multa directa ~**30 M KRW** p. ej. **por no avisar del uso de AI**.
+
+**Cómo se dice a un cliente, exactamente:**
+> *«Hay un suelo el 22 de enero, no un vencimiento. El regulador no ha confirmado fecha y puede
+> prorrogar. Lo que no depende de esa fecha es la obligación, que ya está en vigor desde enero de
+> 2026: el etiquetado se construye igual.»*
+
+**Qué se compone:**
+- **Etiquetado de salida generativa** en el punto de contacto con el viajero (el supuesto de la multa).
+- **Localización + descubribilidad**, que es la barrera que mide Expedia (**34 %**), vendidas **con**
+  el etiquetado y no después.
+- 🔑 **Y el argumento de producto se corrige con dentsu:** en APAC los viajeros usan AI para
+  **VALIDAR** opciones que ya conocían, **no para descubrir**. **Un agente de inspiración vendido
+  como descubrimiento contradice la medición de su propio mercado.** Vender **confirmación,
+  comparación y confianza**, que es además lo que el 89 % de techo de confianza pide.

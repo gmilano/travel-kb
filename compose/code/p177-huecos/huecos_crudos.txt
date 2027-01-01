@@ -1,0 +1,1060 @@
+intel/market.md:49:> hallazgo real resultó más fuerte y es el opuesto: no hay puerta, y la capa está vacía de todos
+intel/market.md:138:No hay una «cifra de mercado del precio»: el precio no es un segmento, es la función que decide el
+intel/market.md:160:No hay una «cifra de mercado del comprobante»: la factura no es un segmento, es la condición para
+intel/market.md:183:comprador, pasada en el momento de la reserva. Y ese campo no existe en ningún agente de reserva
+intel/market.md:209:**Lo que no se encontró:** un **ratio de siniestralidad global**. Lo único disponible es por país y
+intel/market.md:327:⚠️ **No hay cifra de tamaño de mercado de *travel risk management* en esta sección a propósito.** Las
+intel/market.md:426:puerta. Acá **no hay puerta** —el formato es gratuito, la lectura del ancla es explícitamente sin
+intel/market.md:460:terminales** que esperaba (consulta explícita por tres fabricantes: cero resultados que los
+intel/market.md:472:Y es la primera vez en esta KB que **la cifra que ordena el plano no existe**. Buscada
+intel/market.md:547:volar pacientes** — aeronaves, tripulaciones, horas de vuelo. **No existe dimensionamiento del
+intel/market.md:596:(2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expe
+intel/market.md:603:rifas y si usan datos personales** para precios individualizados. **45 días para responder.** No hay acusación de ilícito 
+intel/market.md:606:ría con mucha fuerza»* si una aerolínea usara IA para tarificar asiento por asiento. 🔴 **No hay texto de norma ni expediente localizable** 
+intel/market.md:674:3. ⬜ **Hueco que QUEDA ABIERTO y se declara:** no se encontró **fuente primaria de regulador**
+intel/market.md:801:🥇 **`121-P3` ACIERTO.** Se selló que **no existe precio público** de acceso a **SiteConnect /
+intel/market.md:834:  asignación de asiento y prioridad de atención**. **No hay norma específica de AI en travel.**
+intel/market.md:861:repositorios** — y por `Patrón 214` eso se publica como **«cero resultados de prensa con repositorio
+intel/market.md:1061:esta KB ya publica recuperados). **Quien entre a NDC por `search/repositories` concluirá que no hay
+intel/market.md:1287:**Regulación.** No hay estatuto federal de AI; la obligación vinculante viene de las
+intel/market.md:1357:   falta para construirlo es la capa de mandato, que no existe en abierto (`AP2 mandate
+intel/market.md:1379:⚠️ **Lo que no hay que prometer en NA:** que publicar `llms.txt` mueve la aguja. La evidencia
+intel/market.md:1395:- Ferrocarril interurbano: no hay API oficial de Amtrak. Lo que existe son cuatro proyectos de
+intel/market.md:1398:  amtrak API"*. **No hay base contractual limpia para un entregable de cliente.**
+intel/market.md:1404:construible aquí no es un cliente ferroviario —no hay con qué— sino **un servidor MCP sobre
+intel/market.md:1409:⚠️ **Lo que no hay que prometer en NA:** reserva o emisión de tren o bus. No existe open source
+intel/market.md:1488:caso cubierto, por representar a alguien que no existe. *[fuentes secundarias coincidentes]*
+intel/market.md:1625:el trabajo es *cumplir un mandato*. En North America no hay mandato, así que el argumento no puede
+intel/market.md:1722:en las fuentes consultadas. No hay regulación federal de AI aplicable a este plano: **la obligación
+intel/market.md:1750:**Lo que no hay que vender aquí:** regulación de IA para rostering. **No existe ninguna norma de la
+intel/market.md:1867:pasajeros, cupos de puerto, límites de volumen en Alaska y el Caribe— y **no se encontró
+intel/market.md:1879:negoció a la baja el derecho mexicano (ver LATAM). En el lado tecnológico del plano **no hay un
+intel/market.md:2127:429 (2026)»** cambios en ejecución hipotecaria y reventa de tiempo compartido. **No existe.** La CS/HB
+intel/market.md:2143:**Estados Unidos — la distinción que los resúmenes borran.** No hay compensación en efectivo por
+intel/market.md:2150: **Nada.** No existe obligación federal 
+intel/market.md:2181:**no hay plazo** para la publicación final. **No vender nada de esto como derecho vigente.**
+intel/market.md:2243: **La pieza que hoy no existe en abierto**: una valuación publicable 
+intel/market.md:2249:⚠️ **No es ley y no hay constancia de avance en comisión.** Durbin declaró además que el proyecto no
+intel/market.md:2257:Buttigieg (2024)** y **no se encontró ninguna actuación de 2026 ni ningún proceso reglamentario
+intel/market.md:2271:de once repos medidos** calculan valor o *breakage*. La venta de hoy no es cumplimiento —no hay norma—
+intel/market.md:2412:026-12-03 (pasada 31) — plano de la devolución al viajero: la única región donde el deber NO EXISTE y además RETROCEDIÓ
+intel/market.md:2415:que **no existe un deber federal de devolución a la exportación** y no hay nada que automatizar del
+intel/market.md:2442:3 (pasada 32) — el menor que cruza la frontera: documento recomendado, no exigido, y por eso no hay esquema
+intel/market.md:2444:**El hecho estructural de la región: no hay obligación federal.** En EE. UU. **ninguna ley federal
+intel/market.md:2448:día**. Sin deber no hay artefacto obligatorio, sin artefacto no hay nada que presentar, y sin
+intel/market.md:2449:presentación no hay nada que automatizar: **la capa abierta que aparece es un embudo de notarías**
+intel/market.md:2467:el 2 de mayo de 2026** y que su servicio ya no existe: **fuente única, verificar antes de citar.**
+intel/market.md:2542:**Capa estatal, y es la que de verdad decide el cálculo.** No hay marco federal de IA y se cuentan
+intel/market.md:2562:OR CANADA»*, y el literal contiguo queda **en blanco**. **No existe, por tanto, serie oficial de
+intel/market.md:2578:único dataset existente del corredor**. No hay competencia: `repatriation of remains` → **0 repos en
+intel/market.md:2652:⚠️ **Sobre la capa de IA en esta región: no se encontró despliegue norteamericano.** La operación de
+intel/market.md:2664:directamente vía Nusuk). **Lo que ambas comparten, y es lo que importa: no hay un ministerio
+intel/market.md:2681:hay artefacto regulatorio que automatizar** — no hay portón de acreditación, no hay declaración que
+intel/market.md:2722:**Lo que NO hay que vender aquí:** un producto de **aptitud para volar**. El deber estadounidense es
+intel/market.md:2731:**El hecho que ordena la región:** Norteamérica **no regula el turismo médico** —no hay régimen federal
+intel/market.md:2770:provincia). No hay en esta pasada ninguna medición canadiense. **Dicho para que el silencio no se lea
+intel/market.md:2790:- **No hay una norma federal única de entrada con hora: la decisión es parque por parque**, y en 2026 l
+intel/market.md:2806:no hay nada que perder frente a un competidor; la parcela sí.**
+intel/market.md:2812:2. **El motor de asignación**, que **no existe** (`recreation-gov/allocation-engine`, control negativo,
+intel/market.md:2838:**Oferta abierta de la región: CERO.** No hay un solo repo norteamericano del lado del deber en este
+intel/market.md:2875:agente puede consumir. Eso no hay que construirlo.**
+intel/market.md:2989:estándar de la OMS», porque no hay obligación de cumplirlo.** EE. UU. y Canadá siguen vinculados por el
+intel/market.md:3000: en papel**: la guía del CDC exige documentar la vacunación de fiebre amarilla en el ICVP, y no hay
+intel/market.md:3034:**No hay calculadora que vender aquí; hay un motor de obligaciones del operador.**
+intel/market.md:3049:**El régimen: no hay régimen.** Ni EEUU ni Canadá tienen clasificación hotelera **estatal**. Lo
+intel/market.md:3082:⇒ 🔴 **Un PDI de Viena 1968 no confiere nada en Norteamérica.** No hay regla federal única en EEUU: la
+intel/market.md:3084:origen o no existe. La edad mínima de alquiler es **21** en las dos, con excepciones donde la ley
+intel/market.md:3118:**La región no tiene obligación y tiene la mayor presión comercial del mundo.** No existe ley federal
+intel/market.md:3158:OBLIGACIÓN no existe ahí.** Las cifras de 12 h / 18 h que todo el mundo usa son del taller de **DAN
+intel/market.md:3160:«ideal»— es también estadounidense. Pero **no hay norma federal de turismo que obligue a un operador
+intel/market.md:3177:inmersión convierte una exención frágil en un expediente. (3) ⚠️ **Lo que NO hay que vender aquí es
+intel/market.md:3178:«cumplimiento normativo»**: no hay norma que cumplir, y decirlo al revés quema la credibilidad en la
+intel/market.md:3185:equivalente al Reglamento 95/93**: no hay una norma federal única de asignación de franjas con
+intel/market.md:3207:⚠️ **Lo que NO hay que vender aquí: «cumplimiento de la WASG».** La WASG no es ley en esta región y
+intel/market.md:3216:#### Pasada 53 — derechos del pasajero ferroviario: 🔴 NO HAY DEBER, HAY UNA PROMESA DISCRECIONAL — Y DOS PROYECTOS DE LEY QUE NO SON LEY
+intel/market.md:3218:**Estados Unidos no tiene régimen legal de indemnización por retraso ferroviario.** No existe un
+intel/market.md:3219:equivalente del Reglamento (UE) 2021/782: no hay umbral, ni porcentaje, ni plazo exigible. Lo que
+intel/market.md:3225:entregable es un **motor de cumplimiento**; aquí **no hay nada que cumplir**, así que el entregable
+intel/market.md:3236:(`G53-1`). ⇒ **Vender preparación aquí es legítimo sólo si se dice que el deber no existe todavía.**
+intel/market.md:3238:#### Pasada 54 — alegación ambiental: 🔴 NO HAY LEY FEDERAL; LA FUERZA ES EL LITIGIO PRIVADO, Y YA GANÓ UNA RONDA CONTRA UNA AEROLÍNEA
+intel/market.md:3244:esto significa que **no existe un deber con fecha** que vender: la guía orienta, no obliga.
+intel/market.md:3316:licencia por producto, aquí no hay licencia que auditar, y eso **invierte la oportunidad**: el
+intel/market.md:3420:2026** recomendaciones legislativas para un marco nacional de IA. 🔴 **No hay en esta región ningún deber
+intel/market.md:3485:`guest registration police api` devuelve **0 repositorios**; listado crudo: ninguno. **No existe un deber
+intel/market.md:3510: **Posicionamiento Globant:** en North America el encargo **no** es el conector de registro —no hay
+intel/market.md:3535:  🔴 **Y para ESTE plano no hay regulador en absoluto: la puerta la fija IATA y el castigo es comercial.**
+intel/market.md:3562:  plano no hay regulador del fichero en absoluto: la puerta la fija el cargador del FMS y el castigo es que
+intel/market.md:3757:del viento es **desregulatoria** respecto de EMEA. ⚠️ **No hay regla de IA específica de viaje en EE. UU.**; el
+intel/market.md:3763:36★— NO TIENE LICENCIA y por tanto no es importable.** 🔴 **Hay demanda, hay dato y no hay pieza abierta
+intel/market.md:3765:regional que no existe.**
+intel/market.md:3797:  Skift advierte de que no hay porcentaje fiable que sostener. **[parcialmente sin verificar]**
+intel/market.md:3812:  CJK no alcanza NA, igual que el inglés no alcanzaba LATAM.** **No hay todavía un canal de API que haya
+intel/market.md:3824:🔴 **El estado regulatorio, y es lo que distingue a esta región: NO HAY LEY HORIZONTAL DE IA.** Lo que existe
+intel/market.md:3856:*supervisión tecnológica* entre sus puntos de vigilancia de 2026. 🔴 **No hay norma de IA aplicable a viaje en
+intel/market.md:3898:SDMX. A diferencia de Australia, aquí no hay un formato de norma al que agarrarse: cada agencia define su
+intel/market.md:3918:(7.048 B / `a2010f343487`). **No hay ningún tercero anterior a él en la población de 39 repositorios del token
+intel/market.md:4005:se promulgue. Se declara que no existe todavía.** 🔴 **Una fuente secundaria atribuye a la FTC una guía de
+intel/market.md:4072:un marco federal podría empujar hacia un estándar único. ⚠️ **No consta como ley y no se escribe como tal.**
+intel/market.md:4079:**En `travel` no hay obligación de portabilidad en absoluto:** Estados Unidos no tiene régimen de guardianes de
+intel/market.md:4080:acceso, así que el artefacto que EMEA le impuso a Booking.com aquí no existe ni como deber.
+intel/market.md:4126:**No hay puerta de certificado en el viaje norteamericano.** `esta usa travel authorization` = **1** ·
+intel/market.md:4147:#### Pasada 81 (2026-12-23) — aquí **no hay registro de parte usuaria**, y el cero que importa es el del VIAJE, no el de la región
+intel/market.md:4149:**El plano nominado no existe en esta región, y eso no es una laguna: es la diferencia estructural.** No hay
+intel/market.md:4166:cumplimiento con fecha. Aquí **la misma pieza técnica es producto**: no hay obligación que fuerce al hotel o
+intel/market.md:4176:#### Pasada 82 (2026-12-23) — no hay figura de intermediario porque **no hay puerta**: aquí el intermediario es un PRODUCTO que ya opera, y se llama Google
+intel/market.md:4178:**No existe en NA un régimen de parte usuaria ni, por tanto, la figura jurídica del intermediario.** Lo
+intel/market.md:4309:La pasada 85 leyó la fragmentación de North America como la causa de que no haya ni clase nacional ni
+intel/market.md:4319:l padrón fragmentado **no tiene endpoint de ninguno de los dos granos**, y por tercera pasada no hay cifra nacional
+intel/market.md:4323:(**TICO** en Ontario, *seller of travel* en California, Florida, Washington e Iowa), **no hay padrón
+intel/market.md:4324:nacional, no hay cifra nacional de obligados y no hay canal legible por máquina.**
+intel/market.md:4328:**no sirve nada**, porque **no hay un emisor único que pudiera servirlo.** ⇒ **Para un encargo
+intel/market.md:4338:⚠️ **Hueco `G87-1` (tercera pasada consecutiva): NO HAY CIFRA NACIONAL DE OBLIGADOS en North America.**
+intel/market.md:4341:) — North America: la región **no tiene interfaz publicada que medir**, y por CUARTA pasada no hay cifra nacional
+intel/market.md:4344:especificación técnica publicada?* **Respuesta: no hay a quién preguntárselo.** La obligación sigue
+intel/market.md:4345:**fragmentada por provincia y estado** y **no existe emisor nacional** que pudiera publicar ni una cifra ni
+intel/market.md:4351:nacional no hay componente armonizado, y sin componente armonizado cada jurisdicción paga su propio
+intel/market.md:4362:mira: **no hay norma sectorial de IA de viaje** (`G88-5`).
+intel/market.md:4368:pasadas sin cifra nacional de obligados** (`G89-1`, de `G88-1`/`G87-1`) **porque no hay emisor nacional que
+intel/market.md:4385:1–2 % del volumen en los mayores actores** (*Skift, que además advierte de que no hay porcentaje fiable de
+intel/market.md:4392:atención**. 🔴 **No hay norma de IA específica de viaje** (`G89-5`).
+intel/market.md:4434:2026** (*fuente única, AltexSoft*). 🔴 **No hay norma de IA específica de viaje** (`G90-5`, de `G89-5`).
+intel/market.md:4502:IA en marzo de 2026**, que empujan hacia un estándar único. ⚠️ **No se encontró ninguna norma estadounidense
+intel/market.md:4549: `NO_LICENCIA_DECLARADA` (el identificador dice literalmente que no hay licencia) 
+intel/market.md:4549: 🔴 **no hay nada que leer: no es permisiva ni restrictiva, es AUSENCIA DEL OBJETO** 
+intel/market.md:4554:es una entrada de un registro de licencias cuyo identificador **declara que no hay licencia**; la segunda
+intel/market.md:4762:  no significa que no haya inventario:** ver `### APAC` y `repos/foundations.md` §Pasada 101. **Se declara, no
+intel/market.md:4773: **< 1–2 %**, y Skift dice que **no existe un porcentaje único fiable** 
+intel/market.md:4916:contra una plataforma de viaje?»* — **no existe.** La ejecución del AI Act arrancó el **2 ago 2026**;
+intel/market.md:4917:no consta multa publicada por la Oficina de IA ni por una autoridad nacional de vigilancia de
+intel/market.md:4957:vendiera «tiene usted hasta diciembre de 2027» estaría vendiendo un plazo que no existe para este
+intel/market.md:4986:3. ⬜ **Hueco que QUEDA ABIERTO:** **no hay una sola medición de SANCIÓN efectiva** bajo el AI Act
+intel/market.md:5050:  (`125-P4`), y **no se encontró ni una acción de ENFORCEMENT concreta** de un regulador europeo
+intel/market.md:5069:  KB arrastra: no se encontró una FECHA CONCRETA de aplicación para casos de uso de viaje.** La
+intel/market.md:5104:- 🔴 **Gap declarado:** no se encontró **fecha de aplicación concreta del EU AI Act para casos de
+intel/market.md:5256:de FUENTE SECUNDARIA, y «no hay regulación hallada» significa «no la he podido leer».**
+intel/market.md:5736:- **ETIAS: a fines de noviembre de 2026 NO hay fecha oficial anunciada.** Las fuentes más
+intel/market.md:5754:   del planeta y su capa agentic no existe. Con `motis` (MIT) y OTP (LGPL) las piezas están.
+intel/market.md:5824:   mandato aprobado; esa disputa puede no calificar como fraude, y entonces no hay a quién
+intel/market.md:5908:que no existe*. El estándar es Apache-2.0 y vendorizable; la consulta `osdm client
+intel/market.md:5915:⚠️ **Lo que no hay que prometer en EMEA:** una integración OSDM "lista". No hay código del cual
+intel/market.md:6021:de seguridad. **No hay sanción: hay un método de auditoría publicado y replicable**, que es
+intel/market.md:6062:  final el **7-jul-2026** y el Consejo el **13-jul-2026**. **No se encontró publicación en el
+intel/market.md:6355:  los traía; según ECTAA (comunicado del 30-03-2026) no sobrevivieron. **No hay tope europeo de
+intel/market.md:6410:  alto y reservado a las fallas más serias — y, dato decisivo para una propuesta, **no hay guía
+intel/market.md:6421:- **⚠️ Tres afirmaciones de este plano que NO resisten verificación y no hay que citar:** que la
+intel/market.md:6442:#### Liquidación interlineal — EMEA tiene la cámara y el volumen, y no se encontró regulación propia del plano (2026-11-30)
+intel/market.md:6464:  liquidación interlineal en 2026 y **no se encontró ninguna**. Lo único europeo que apareció fue el
+intel/market.md:6528:**no hay tasa general de acceso vigente** fuera de esa temporada.
+intel/market.md:6601:estándar vinculante no hay «DTC-ready» con fecha**: es la misma trampa que esta KB ya registró
+intel/market.md:6783:publicado en `legislation.gov.uk`); **no se encontró cambio en 2026** — y eso es una búsqueda sin
+intel/market.md:6784:resultado, no una confirmación de que no haya nada.
+intel/market.md:6817:⚠️ **CONTRADICCIÓN ENTRE FUENTES SECUNDARIAS QUE NO PUDE RESOLVER Y QUE NO HAY QUE VENDER:** un
+intel/market.md:6909:**Hueco informado, declarado explícitamente:** no se encontró **ninguna norma de la UE específica
+intel/market.md:6940:**Oportunidad.** Dado que no hay régimen de puntos, la venta en EMEA **no es de cumplimiento de
+intel/market.md:6944:régimen de consumo: **no hay nada fechado que vender hoy.**
+intel/market.md:7089:antes de 2028**. Tres precisiones para no sobrevender: (a) **no hay prohibición general del precio
+intel/market.md:7105:**El hallazgo de la región, y está buscado expresamente:** **no existe instrumento europeo** que
+intel/market.md:7145:**El hecho que ordena la región: no hay regla europea.** Según *Your Europe*, **no existen normas de
+intel/market.md:7194:**Reino Unido, agua:** no hay intervalo legal. El deber nace de la HSWA y COSHH, con **ACOP L8** y
+intel/market.md:7296: **no hay procedimiento uniforme**: se propuso y **no se adoptó**; «Your Europe» indica que **cada pa
+intel/market.md:7343:trasladados a Rusia**. No es un caso de Convenio —no hay Autoridad Central cooperante— y conviene
+intel/market.md:7372:**★★★ ÉSA ES LA CAUSA MEDIDA DE QUE NO HAYA CÓDIGO: el artefacto es obligatorio y confidencial por el
+intel/market.md:7373:propio instrumento.** No hay registro público de informes de seguridad, de modo que **no hay corpus
+intel/market.md:7411:⚠️ **HUECO DECLARADO: no se encontró sentencia de 2026 en fuentes en inglés.** La cobertura localizada
+intel/market.md:7439:  aprobados. La reserva **no existe hasta el pago**, y el registro es por **orden de llegada
+intel/market.md:7473:grandes del mundo, pero **no se encontró material de 2026 en esta pasada: HUECO, no ausencia**.
+intel/market.md:7486:EHIC**. ★ **Consecuencia: no hay parte pública obligada, luego no hay artefacto obligatorio, luego no
+intel/market.md:7529:derecho: compra.** No hay puerta cerrada; **no hay puerta** (§255, Patrón 54).
+intel/market.md:7550:**El artefacto se entrega a una PERSONA, y donde el destinatario es humano no hay dos parsers que
+intel/market.md:7707:**⚠️ EL DATO QUE CAMBIA LA CONVERSACIÓN COMERCIAL, Y ES UNA FECHA QUE AÚN NO EXISTE:** el **ESSPASS**
+intel/market.md:7932:ÉNEA, EL REINO UNIDO ES UNA FAMILIA DE UNO, Y LA NORMA NUEVA DELEGA EL PARÁMETRO A ACTOS QUE NO EXISTEN AÚN
+intel/market.md:7962:identifican mediante **actos de ejecución de la Comisión**. 🔴 **Esos actos NO EXISTEN TODAVÍA** — el
+intel/market.md:7985:   la Unión sobre licencias europeas es acotado, verificable y no existe.
+intel/market.md:8137:**EMEA es la región del plano y la razón por la que el plano existe.** La **Directiva (UE) 2024/825**
+intel/market.md:8180:inscritos. **Aquí no hay retirada de datos: hay precio y hay licencia.**
+intel/market.md:8352:que los funda incumplirá el que no haya entendido.** El Reino Unido mantiene un enfoque más ligero ⇒
+intel/market.md:9052:lo sitúan *«próximo a plena aplicación»* sin fecha concreta, **y así se cita**. ⚠️ **No se encontró ni una
+intel/market.md:9130:🥇 **Un BANCO DE CONFORMIDAD ABIERTO para la portabilidad de datos de viaje. No existe en el mundo.** La
+intel/market.md:9224:🔴 **`81-P4` CONFIRMADA — EL PRECIO NO EXISTE, Y ÉSA ES LA ASIMETRÍA PUBLICABLE.** No hay precio de lista del
+intel/market.md:9317:es que el software abierto no se haya enterado: es que NUNCA citó la norma anterior tampoco. No hay
+intel/market.md:9360:ías), luego **el cero del trámite de habilitación no es de capacidad ni de interés: es que no hay
+intel/market.md:9472:   con ISTAT—. **No hay integración porque no hay nada con qué integrarse: se pueden pintar recuentos, no
+intel/market.md:9544:por qué no hay código español del plano y sí lo hay europeo.** *(Un recurso de la Abogacía de la
+intel/market.md:9596:🔴 **No hay norma de IA específica de viaje** (`G89-5`).
+intel/market.md:9647:AGPL-3.0 o EUPL-1.2: copyleft entero.** ⇒ **En el plano OBLIGADO no hay ni una concesión permisiva.**
+intel/market.md:9735:**`G91-2` SIGUE ABIERTO: no se encontró fuente primaria sobre cómo aplica ese Reglamento a la reserva de
+intel/market.md:9805:**6 de 17 publican una columna `feed_license`** — y **`feed_license` NO EXISTE EN LA NORMA GTFS**: aparece
+intel/market.md:9873:  artefacto: no hay elección segura y no se incorpora sin preguntar al autor.**
+intel/market.md:10179:exista: se declara que no se encontró, y queda nominado.**
+intel/market.md:10196:erio anunció al menos UN AÑO de gracia** y una fuente que leyó el articulado sostiene que **no hay multa directa por no etiquetar**: las demás lo contradicen 
+intel/market.md:10373:- 🔴 **Hueco declarado, segundo año:** **no se encontró una panorámica de regulación de AI
+intel/market.md:10409:- 🔴 **Gap declarado, y es grande:** **no existe en estas fuentes una panorámica de regulación de
+intel/market.md:10438:  al **AI Act europeo**, que no es de la región. **No hay en esta pasada evidencia sobre Singapur,
+intel/market.md:10962:**Regulación — no hay un modelo, hay un mosaico.**
+intel/market.md:11020:   **Brecha medida, no silenciada:** no se encontró ningún repositorio de datos de vuelo
+intel/market.md:11030:región —el tipo de riel donde realmente se paga un viaje en China o India— y **no se encontró
+intel/market.md:11042:⚠️ **Esto es una brecha de búsqueda, no un hecho probado.** Significa "no se encontró
+intel/market.md:11043:documentación", no "no existe". La verificación pendiente de mayor valor para APAC en el
+intel/market.md:11078:- **India:** `irctc api stars:>=20` devuelve **0**. No hay API pública oficial de IRCTC; lo que
+intel/market.md:11100:Database (Apache-2.0, 354★). En India la oportunidad es **anterior al software**: no hay dato
+intel/market.md:11104:⚠️ **Lo que no hay que prometer en APAC:** nada construido sobre `indian-railway-mcp` (sin
+intel/market.md:11156:con empleados (Libro Blanco de la Oficina del Gabinete). **No se encontró guía
+intel/market.md:11159:**Brecha escrita.** No se encontró, para este plano, regulación de
+intel/market.md:11186:- **Japón:** **no se encontró norma vinculante sobre reseñas falsas**; las guías de AI siguen
+intel/market.md:11209:**Hay mandato y no hay código.** Un operador chino obligado a rastrear por RFID no tiene ninguna
+intel/market.md:11231:sobre rastreo de equipaje y **no existe en las fuentes consultadas**. Lo que devuelve la búsqueda
+intel/market.md:11489:de documento, y eso es trabajo cotizable que en Europa no existe.
+intel/market.md:11517:**La consecuencia de producto para un cliente australiano:** como no hay fondo, el único
+intel/market.md:11532:búsquedas. No hay base para afirmar nada sobre esas jurisdicciones.
+intel/market.md:11588:  arreglo relacionado, y **no se encontró nada del plano**. Lo que devuelven las búsquedas son las
+intel/market.md:11602:#### Crucero y pasajero marítimo — la región que crece con dinero público y donde no se encontró regulación propia del plano (2026-12-01, decimoctava pasada)
+intel/market.md:11615:regulación de crucero propia de APAC y **no se encontró una sola fuente autoritativa**. Las
+intel/market.md:11620:no una norma. **No se encontró nada sobre reglas chinas de crucero vigentes.**
+intel/market.md:11704:**Conclusión honesta: el sistema existe y la capa abierta no. No hay nada que forkear.**
+intel/market.md:11756:fuentes coinciden en que **no hay multa ni detención por impago**, y que la provincia declaró que
+intel/market.md:11771:hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele salvo ese repo**.
+intel/market.md:11782:Nivel 3 (coordinado)**. Reglas específicas que no existen en ningún otro régimen de esta pasada:
+intel/market.md:11824:(CAAC)** y **India (DGCA)** para 2026: **no se encontró ninguno**. Lo que devolvió la búsqueda es de
+intel/market.md:11871:**Dos cosas que NO hay que vender como si fueran de este plano:** (a) la **reforma de MIS del Treasury**
+intel/market.md:11906:Estado.** No hay importe legal de compensación por demora. Ni las *Provisions on the Administration
+intel/market.md:11952:(disparador, umbral, importe, excepciones) es un activo que **hoy no existe en ninguna licencia** y
+intel/market.md:11971:**Lo que no existe: CERO repositorios.** No encontré ninguna implementación abierta de un método de
+intel/market.md:11977:no hay expediente de enfoque equilibrado que vender: **no hay procedimiento, hay una hora**. Lo
+intel/market.md:12050:quinta: **EL INTERMEDIARIO DESIGNADO OBLIGATORIO**. No certifica software, no hay lista de
+intel/market.md:12051:dispositivos, no hay honorario contingente: **el usuario final está legalmente excluido del recinto**
+intel/market.md:12118:didor. **Nadie lo implementa.** Ver Receta 92. APAC es donde el caso está documentado y donde no hay competencia abierta alguna.
+intel/market.md:12183:- **No se encontró ninguna acción de 2026 contra un hotel o aerolínea coreanos o chinos** por cargos
+intel/market.md:12265:trámite **de entrada a Australia** para el menor extranjero; no se encontró página oficial
+intel/market.md:12357:regulatoria fechada y especificación disponible. **No existe en ninguna otra región esa combinación.**
+intel/market.md:12424: la embajada australiana en Tokio afirma que **no hay leyes japonesas, nacionales ni locales, que regulen la EXPORTACIÓN de restos**; las transport
+intel/market.md:12432:(documentado en los casos de 2026). **Un expediente que una las tres cosas no existe en software
+intel/market.md:12513:**Japón.** **No se encontró ninguna norma de 2026**, y **las reglas de 索道 del MLIT no se
+intel/market.md:12523:del **93 %** y apertura prevista en **agosto de 2026** según fuentes rusas. ⚠️ **No se encontró
+intel/market.md:12569:censo dice que **ese código no existe en abierto**: `siskohat` devuelve **4 repos** en todo GitHub,
+intel/market.md:12575:auditoría de licencias de `repos/trending.md` de esta pasada). **No hay un solo repo de plataforma
+intel/market.md:12796:caducidad, hay chokepoint, hay certificadores privados que son un mercado, y no hay una línea de
+intel/market.md:12848:**El resto de APAC no tiene riel propio de este plano**, y conviene decirlo: no se encontró instrumento
+intel/market.md:12894:PAPEL CON PÁGINAS NUMERADAS QUE EMITE EL REGULADOR.** No hay fichero que parsear. En la UE el código abierto
+intel/market.md:12895:tiene 160 repos porque hay un binario firmado; en Australia no hay 160 porque **no hay binario**. **ANTES DE
+intel/market.md:12952:que un ministerio del piloto necesita y no existe abierto; (3) **enrutador de modelo dual con Filipinas como
+intel/market.md:12956:#### Añadido 2026-12-09 (pasada 47) — APAC · derechos del pasajero aéreo: NO HAY TARIFA, HAY DEBER DE CUIDADO, Y ESO CAMBIA EL PRODUCTO DE UNA CALCULADORA A UNA LOGÍSTICA
+intel/market.md:12963:específica**; se señala expresamente que en China **no existe una norma análoga a EC261**.
+intel/market.md:12965:⇒ **Donde no hay tarifa no hay importe que calcular. El producto de APAC no es una calculadora: es
+intel/market.md:13193:nivel es el entregable, y hoy no existe fuera de ese Excel.**
+intel/market.md:13201:**En APAC el plano existe pero no es un régimen transfronterizo: es un reglamento de operador.** No
+intel/market.md:13207:Deposit Receipt*)** en línea; **si el pasajero sube al tren, no hay reembolso aunque vaya
+intel/market.md:13244:ya se exige y todavía no hay precedente que fije el listón.**
+intel/market.md:13519:  china a Trip.com Group, julio de 2026). **Y para este plano no hay regulador en ninguna región.**
+intel/market.md:13796:racción de la ley antimonopolio por parte de Trip.com Group, con sanción de 763 M$.** 🔴 **No hay
+intel/market.md:13800:  (`旅游` → 8.863 items). **Si no se hubiera medido antes, un 0 se habría leído como "no hay inventario" en
+intel/market.md:13801:  lugar de "no hay índice".**
+intel/market.md:13885:la norma: no hay escotilla de salida a un TSV plano ni a un JSON a medida.** Y es, de las cinco agencias medida
+intel/market.md:13933:probada (hay cuatro adaptadores de voluntario con tracción real) y **no existe un adaptador con soporte
+intel/market.md:14049:argumento de venta: en APAC no hay que convencer de la IA, hay que diferenciarse dentro de ella.**
+intel/market.md:14054:**Regulación.** 🔴 **No se encontró ninguna regla de IA específica de viaje en la región.** El único
+intel/market.md:14081:⚠️ **Hueco `G78-4`: no se encontró NINGUNA normativa de IA específica de viajes en APAC**, y el control
+intel/market.md:14084:volvieron nada sobre el plano contractual, y eso se registra como «no encontrado», NO como «no existe».**
+intel/market.md:14121:encontrado», NO como «no existe».**
+intel/market.md:14171:#### Pasada 81 (2026-12-23) — no hay registro de parte usuaria, pero **el titular lo pone un OTA incumbente publicando Apache-2.0**
+intel/market.md:14173:**El plano no existe aquí tampoco, y los análogos son identidades nacionales sin régimen de parte usuaria:**
+intel/market.md:14181:era COVID. ⇒ **Hay identidad nacional con ecosistema y hay viaje, y entre los dos no hay nada de este plano.**
+intel/market.md:14202:una regla de IA, y se escribe así para que nadie lo cite como si lo fuera. **No se encontró ninguna regla
+intel/market.md:14342:vertical, de modo que **no hay déficit de capacidad que declarar aquí.** **Lo que falta en APAC es lo
+intel/market.md:14401:emisor.** Hay presencia de obligación en varias jurisdicciones; **no hay número del emisor.** **Se declara
+intel/market.md:14430:**`G88-4` repite `G85-3`/`G86-3`/`G87-4`: hay presencia de obligación y NO hay número atribuible a quien
+intel/market.md:14476:norma armonizada**, luego **no hay un componente único reutilizable: cada mercado paga su propio
+intel/market.md:14516:antimonopolio**. **No se encontró marco de IA específico de viaje en la región** (`G90-6`).
+intel/market.md:14598:es el extremo de una rampa.** 📌 **Y eso cambia el encargo: no hay UN proceso que copiar, hay un trabajo
+intel/market.md:14702:  [yealexchen/flyai](https://github.com/yealexchen/flyai), **medido hoy, decimoctava vez: no se encontró
+intel/market.md:14704:- 🔴 **Hueco declarado, y es el mismo de cuatro pasadas:** no hay reglas de AI **específicas de APAC** en las
+intel/market.md:14734:- 🔴 **Hueco declarado, quinta pasada:** no hay reglas de AI **específicas de APAC** en las fuentes alcanzables
+intel/market.md:14836:  concesión.** **Para un estudio eso no es «no hay nada»: es «hay producto y falta el permiso», que es una
+intel/market.md:14876:concesión. **Para un estudio eso no es «no hay nada»: es «hay producto y falta el permiso», que se resuelve con
+intel/market.md:14991:iniciativas compiten por un espacio que todavía no existe. **Lo que sí rige en México hoy es
+intel/market.md:15023:nombre del instrumento y obtuvo una respuesta concreta — que es, precisamente, que no hay norma.**
+intel/market.md:15043:🔴 **Y el hueco que NO se cierra, declarado en vez de disimulado:** **no se encontró ninguna fuente
+intel/market.md:15231:  europeo**. **No hay en esta pasada nada sobre las leyes de AI de Brasil ni de México**, ni sobre
+intel/market.md:15249:cumplimiento regulatorio de AI: esta pasada midió que no hay fuente.**
+intel/market.md:15331:(re-comprobado una vez esta pasada). 🔑 **«No hay regulación hallada» en LATAM significa, con causa
+intel/market.md:15368:`connect_rejected, HTTP 403` del proxy. 🔑 **«No hay regulación hallada» en LATAM sigue significando
+intel/market.md:15572:**Regulación:** 🔴 **buscada por QUINTA pasada consecutiva y NO HALLADA.** No hay regulación de AI
+intel/market.md:15613:**Regulación:** 🔴 **buscada por CUARTA pasada consecutiva y NO HALLADA**: no hay regulación de AI específica
+intel/market.md:15654:**Regulación:** 🔴 **buscada por TERCERA pasada consecutiva y NO HALLADA**: no hay regulación de AI específica
+intel/market.md:15662:oco el del pago concede código**— y por el **fraude en el pago**. 🔴 **Para el rail `pix` no hay base
+intel/market.md:15858:- **Frontera: no se encontró tarjeta de llegada digital en Brasil.** Las fuentes consultadas
+intel/market.md:15873:`search/repositories` devuelve **1 repo con 0 estrellas**. No hay cluster open source de travel
+intel/market.md:15898:   (b) **la ventana tiene fecha de cierre** — el argumento "no hay competencia en español"
+intel/market.md:15928:Igual que en APAC, **no se encontró ninguna fuente que trate cómo aterriza el pago agentic en
+intel/market.md:15947:- **Regulación: no hay regla de AI específica de la región, y se dice explícitamente.** En
+intel/market.md:15951:  **Lo que sí rige hoy es la LGPD.** Sobre **México no se encontró fuente** de regulación de AI
+intel/market.md:15973:⚠️ **Brecha declarada:** no se encontró ninguna herramienta de visibilidad AI en español o
+intel/market.md:16010:en ningún idioma. A diferencia de EMEA, acá no hay estándar que implementar: hay que **definir
+intel/market.md:16014:⚠️ **Brecha declarada sin maquillaje:** no se encontró **ningún** repositorio de transporte
+intel/market.md:16150:explícitamente y **no se encontró norma específica** — la única referencia regulatoria que
+intel/market.md:16184:por AI ya está corriendo en aerolíneas de la región, y la norma que lo gobernaría no existe
+intel/market.md:16199:**La norma, que todavía no existe.** No localicé **ninguna ley sancionada** sobre precificación
+intel/market.md:16230:porque no hay de qué cumplir todavía— y se convierte en cumplimiento el día que la ley salga. Es el
+intel/market.md:16331:registro de operaciones; no existe **un cliente OPIN-nativo de seguro de viaje**. Y el problema de
+intel/market.md:16376:**Brasil — no hay registro nacional, y el obstáculo real es el condominio.** La **Lei do Inquilinato
+intel/market.md:16402:atestación propia, un campo que no existe en VRP ni en OpenSTR y que **Globant puede proponer como
+intel/market.md:16403:extensión**; (3) **Brasil**, donde todavía **no hay a qué integrarse** a nivel nacional y lo
+intel/market.md:16441:Brasil obliga desde 2008). **Aquí Brasil obliga y la capa no existe.**
+intel/market.md:16462: **No existe** 
+intel/market.md:16473:**La oportunidad de la región, y es honestamente modesta:** no hay esquema al que cumplir, así que
+intel/market.md:16474:no hay motor de cumplimiento que vender. Lo vendible es lo contrario: **custodia voluntaria como
+intel/market.md:16484:**México, Chile, Colombia, Perú: NO BUSCADO en esta pasada.** No hay base para afirmar nada. Se
+intel/market.md:16500:  la NR-1 el **25-jun-2026**, inicialmente por 90 días. **No hay segunda fuente**, la propia página
+intel/market.md:16542:- **Hueco declarado:** no se encontró **nada específico de liquidación interlineal de pasajeros vía
+intel/market.md:16560:  porque Brasil obliga desde 2008. En liquidación interlineal **no hay equivalente**: la obligación
+intel/market.md:16654:**Lo que NO se encontró, enumerado para que la próxima pasada no lo re-descubra:** ninguna
+intel/market.md:16666:**Oportunidad, y es la más grande de las cuatro regiones precisamente porque está vacía.** No hay
+intel/market.md:16670:lists* publicadas, fecharlas y servirlas— que hoy no existe para nadie y que en EMEA ya tiene
+intel/market.md:16726:Colombia: buscados explícitamente, cero resultados relevantes** — ni obligación fechada ni
+intel/market.md:16756:aparece la herramienta. Acá **el dato está mandatado por norma y la herramienta no existe**: la
+intel/market.md:16811:**Brasil: hueco de cobertura declarado, no inactividad.** No se encontró regla de manifiesto
+intel/market.md:16876:**Argentina, Chile, Colombia: brecha de cobertura declarada, no baja actividad.** No se encontró
+intel/market.md:16905: **No hay importe automático** en la Resolução 400 por el solo atraso; lo fija la Justicia 
+intel/market.md:17028:la empresa—: por tanto **no hay autoridad aeronáutica que certifique nada aquí**, el régimen es de
+intel/market.md:17029:consumo. No se encontró nada específico de **Senacon** en esta búsqueda: **hueco declarado.**
+intel/market.md:17048:confirmación oficial**: no citarla. **No se encontró ninguna norma vigente de IA para turismo o
+intel/market.md:17109:(Apache-2.0 + CC-BY-4.0 para los datos) y **no existe hoy**.
+intel/market.md:17359:**México — no hay NOM federal de incendios para hoteles; el artefacto es estatal y municipal.** Lo
+intel/market.md:17418:⚠️ **no hay ninguna «ley de propinas» publicada en el DOF** (verificado como situación a octubre de
+intel/market.md:17426:**Argentina — no hay norma.** Ni nacional ni local obliga al cliente a dejar un porcentaje, y la
+intel/market.md:17432:castellano existen y son reales —`juanjoseaguilarte/propinas`, `ivanaguirre171017-prog/tippool` (1350
+intel/market.md:17450: invierte el supuesto por defecto del producto: **no hay acto consular que esperar** 
+intel/market.md:17491: Si el traslado fue **a otra provincia**, no aplica el Convenio: no hay Autoridad Central ni restitución internacional 
+intel/market.md:17525: ⚠️ **NO ESTÁ ABIERTO**: meta **finales de diciembre de 2026 / enero de 2027**, y **no se encontró confirmación de certificación** 
+intel/market.md:17546:  México, ni Brasil, ni Chile. **No hay un solo dato regulatorio latinoamericano en esta pasada** y
+intel/market.md:17552:  localizó un feed», no «no existe». **Comprobarlo antes de proponerlo a cliente.**
+intel/market.md:17561:⚠️ **Informe de vendor y encuesta patrocinada: tratar como orden de magnitud.** **No se encontró
+intel/market.md:17570:- **No existe esquema nacional de Hajj en ningún país latinoamericano** localizado en esta pasada.
+intel/market.md:17571:  No se encontró cupo asignado a Brasil, Argentina, México ni ningún otro país de la región, ni
+intel/market.md:17587:reparto: no hay nada que racionar.** Ésta es la explicación honesta, y es más útil para una propuesta
+intel/market.md:17591:en LATAM **no hay cupo que optimizar ni lista de espera que ordenar**. Lo que hay es **peregrino
+intel/market.md:17607:  existe».** Es la advertencia metodológica que esta KB ya se impuso: todo «no existe» de este
+intel/market.md:17629:**Oferta abierta regional: CERO, y no se encontró ni un repo latinoamericano del plano.**
+intel/market.md:17668:★ **No hay UN SOLO repositorio de interoperabilidad clínica en español o portugués con licencia y con
+intel/market.md:17682:**ANVISA** (Brasil). **No hay régimen de facilitador equivalente al coreano en ninguno de los cinco, y
+intel/market.md:17692:[`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)); **lo que no existe es el
+intel/market.md:17881:**Resto de LATAM: hueco declarado, no silencio.** No se encontró un instrumento equivalente al TISS en
+intel/market.md:17930:MEDIR en este plano** — no hay instrumento identificado para ninguno, y eso es **una medición no realizada,
+intel/market.md:17969:⇒ **su rechazo es PROVISIONAL y por tanto es CONFIGURACIÓN, no constante.** ⇒ ***!!! **Y LA PARADOJA ES
+intel/market.md:18071:   1968**, con cita registral. **Eso es un activo propio, defendible y que hoy no existe en ningún
+intel/market.md:18089:   regional propia** —el análogo del acuerdo ASEAN que `TripGuard` sí modela—. **No se encontró ningún
+intel/market.md:18135:4. 🥇 **Cerrar el cero del censo.** No hay un solo artefacto de viaje agéntico de autoría
+intel/market.md:18183:coordinador quien lo guarda, en Norteamérica no hay norma general que lo exija y en APAC el único
+intel/market.md:18218:#### Pasada 53 — derechos del pasajero ferroviario: 🔴🔴 NO HAY DEBER PORQUE NO HAY FERROCARRIL — Y ES LA ÚNICA REGIÓN DONDE SE PUEDE CONSTRUIR LA CAPA ANTES DE LA LEY
+intel/market.md:18220:**Resultado medido y negativo: no existe en LATAM un régimen de derechos del pasajero ferroviario.**
+intel/market.md:18325:el hueco es nítido: **no existe ni un lector con licencia del RAB**; el que hay no la tiene.
+intel/market.md:18358:tres explicaciones perezosas —«falta capacidad», «el idioma», «no hay cultura de dato abierto»— con
+intel/market.md:18361:**Oportunidad para Globant, placed:** 🥇 **la ventaja aquí es que no hay deuda de licencia que desmontar.**
+intel/market.md:18382:expone un servicio consultable, hay cliente; donde la publicación es un PDF, no hay *parser* — y eso es
+intel/market.md:18479:norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.
+intel/market.md:18516:`registro huespedes policia hotel`, devuelve **0 repositorios**. Listado crudo: **no hay ninguno que
+intel/market.md:18527:**«LATAM no tiene capacidad», «es el idioma» y «no hay cultura open source» quedan descartadas con
+intel/market.md:18555:  embarque en castellano. Lo que no existe es el CÓDEC.** Es el mismo patrón exacto que la pasada 61 midió
+intel/market.md:18610:  no hay es una pieza permisiva que emita el fichero.** Es el encargo más barato de los cuatro y el ú
+intel/market.md:18784:ESTRUCTURA, no de atención.** Es una frase muy distinta delante de un cliente que *«en LATAM no hay
+intel/market.md:18785:nada»*, y mata de paso *«falta capacidad»* y *«no hay cultura de dato abierto»*: hay ambas, lo que no hay es
+intel/market.md:18894:  ⇒ **NO ALCANZABLE DESDE ESTE ENTORNO** (obligación 82: nunca «no existe»). **Idioma del canal medido:
+intel/market.md:18933:- 🔴 **Regulación de IA aplicada a viajes en LATAM: NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO. QUINTA
+intel/market.md:18941:26-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe
+intel/market.md:18950:**Todas estas cifras son declaraciones de la propia empresa, en entrevistas y notas de prensa. No hay
+intel/market.md:18957:turismo en la región y **no existe norma horizontal en vigor**. Lo que hay es el **PL 2338/2023** brasileño: su
+intel/market.md:18965:región donde ya se ejecutó una venta agéntica de punta a punta Y no hay ley horizontal que la gobierne.** Eso
+intel/market.md:18984:**Regulación: no se encontró ninguna norma de IA aplicable a viaje en vigor en la región** — el PL 2338
+intel/market.md:19010:ompetidor abierto hoy.** 🔴 **Lo que NO se puede prometer aquí es cumplimiento del Anexo 3: no hay oferta
+intel/market.md:19043:agencia brasileña cuyo adaptador no existe oficialmente tiene **2.356 ficheros de código** consumiendo su API.
+intel/market.md:19052:esconde**. Un comprador hispanohablante que busque en su propio idioma concluye que no hay nada.
+intel/market.md:19085:🥇 **La oportunidad, por tanto, se invierte respecto de EMEA:** aquí no hay norma de formato que cumplir, así
+intel/market.md:19182:Estado peruano ya publicó producto, y lo que no existe en toda la región es el dato marítimo abierto que un
+intel/market.md:19247:Google) ni «el remedio la excluye» (Booking.com), sino «no hay remedio y se raspa».** ⇒ **El código abierto
+intel/market.md:19263:LATAM**. **Se registra como «no encontrado», NO como «no existe».**
+intel/market.md:19316:**No hay régimen de parte usuaria en la región.** Lo que hay es el sustrato que la pasada 80 ya ident
+intel/market.md:19346:**No hay régimen de parte usuaria ni figura de intermediario en la región.** El sustrato se **re-mide
+intel/market.md:19658:  integración, **registro de las IP de la entidad en el cortafuegos**—; y **NO HAY CONCESIÓN de código
+intel/market.md:19659:  alguna**, porque **no hay código**. ⇒ **Publicada ✅ · Recuperable ❌ · Concedida ❌.**
+intel/market.md:19763:**`HUECO (0 fuentes: sin denominador no hay proporcion)`** — **y HUECO no es 0 %: es la ausencia del
+intel/market.md:19800:⇒ **El resultado es `HUECO (0 fichas: sin denominador no hay proporcion)`, no `0,00 %`.** **La función se
+intel/market.md:19801:niega a dividir por cero y a publicar un porcentaje donde no hay denominador, y eso es un estado DISTINTO.**
+intel/market.md:19858:America y **771** de EMEA. **Se muestreó al 100,0 % —no hay nada más que mirar— y aun así `E5 =
+intel/market.md:19948:  la diferencia es «pedir permiso» contra «no hay a quién pedírselo».
+intel/market.md:20052: **NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO** 
+intel/market.md:20098: **NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO** 
+intel/market.md:20165:�� **Las cinco pasadas anteriores escribieron *«regulación de IA aplicada a viajes en LATAM: no existe o no es
+intel/market.md:20197:  escribirla sin adornos: hay volumen y no hay base reutilizable.**
+intel/market.md:20223:VENTAJA de integración y así se escribe: en LATAM no hay puente que construir porque no hay norma
+intel/market.md:20244:5. **Donde no hay open source, hay producto.** Cero resultados medidos en revenue management,
+intel/market.md:20266:Añadido pasada 74 (2026-12-16) — LATAM: la región donde la IA de viaje YA VENDE y la regla NO EXISTE, y el control intra-región SÍ dispara
+intel/market.md:20285:clínico, y en viaje no se encontró nada.** 📌 **Esa asimetría es el dato: en LATAM el riesgo regulatorio de un
+intel/market.md:20302:**la regla no aprieta** y **el adaptador a la agencia nacional no existe con licencia usable**. Las tres cosas
+intel/market.md:20304:que hoy no existe en 51 + 19 repositorios y que es barato de construir.
+intel/market.md:20312:incumbente: es uno donde **no hay capa**.
+intel/market.md:20336:informe de mercado**: no existe ninguna estimación específica de este segmento, y los informes
+intel/market.md:20354:**Lo que no se debe vender, y es la mitad del valor de esta sección.** No hay capa agentic en este
+intel/market.md:20355:plano —**cero agentes medidos**— así que no se ofrece «un agente que liquida». No hay cobertura
+intel/market.md:20357:de cumplimiento y sin sanción**, no hay obligación que vender: es un problema de cobro del Estado,
+intel/market.md:20372:2. El **cómputo del umbral sobre la serie** — **no existe en ninguna licencia**. Es aritmética de
+intel/market.md:20390: El 80 % está **waived hasta octubre de 2027**: no hay comprador para un calculador de cumplimiento 
+intel/market.md:20401:**Lo que NO hay que vender, y conviene decirlo adentro antes de que lo diga el cliente.**
+intel/market.md:20408:- **No se cita cifra de mercado de software de franjas, porque no la hay.** Busqué y **no existe
+intel/market.md:20432:**ya es propiedad estable de esta KB.** No se encontró cifra de **gasto en digitalización** de
+intel/market.md:20458:licencia** y **un único repo permisivo, atribuido y vivo** (`vicks1981/DVC-App`, 1★). No hay un agente AI
+intel/market.md:20482:**Lo que NO hay que prometer, y es la lección que esta pasada le devuelve a la flota:** no se le gana al
+intel/market.md:20520:   consecutiva**. Es el único lugar donde la implementación correcta no existe y la norma es nueva.
+intel/market.md:20536:25–50 % de lo recuperado y no cobran si no recuperan. No hay barrera legal ni certificación: hay un
+intel/market.md:20561: el expediente — **no hay procedimiento que documentar** 
+intel/market.md:20612:**Lo que no hay que prometer, dicho con precisión:**
+intel/market.md:20614:- **No hay norma de puntos vigente en Norteamérica ni en EMEA.** S. 4244 está en comisión y la
+intel/market.md:20616:- **No hay autoridad sectorial en Brasil**: la ANAC dice expresamente que no regula estos programas.
+intel/market.md:20628:cliente. No se gana con catálogo de repos —no hay— sino con acceso al histórico de canjes por cohorte,
+intel/market.md:20677:**Lo que NO hay que prometer.** (a) El **número de animales transportados por año no es público**:
+intel/market.md:20679:de ~US$ 1,6 Md a ~US$ 5,8 Md según el alcance que elija la consultora. (b) **No hay lectura primaria
+intel/market.md:20697:1. **El lado transportista, donde no hay competencia abierta ni plataforma.** Comprador identificado y preparado: **Avianca**, que ya r
+intel/market.md:20705:norma no vence dentro del repo — `338/97` y `2026/1383` aparecen en **0 de 12 repos** porque no hay nada que copiar. Lo que vence es el **esquema**: `rcites` 1.4.0 (2026-10-15) existe porque Spe
+intel/market.md:20718:- **No hay incumbente a batir.** Los trece verificadores del plano están a **0 estrellas** y **once
+intel/market.md:20719:  no tienen licencia** (`agents/top.md`, pasada 30). No hay herramienta bendecida por el regulador
+intel/market.md:20721:- **No hay puerta de entrada.** De los cuatro tipos de puerta que la flota tiene catalogados
+intel/market.md:20750:**El activo técnico que Globant puede dejar y que hoy no existe en ninguna parte:** `is_unavoidable`
+intel/market.md:20761:  2011. Vender «obligación» ahí es vender algo que no existe. Lo que sí existe en EE.UU. es
+intel/market.md:20803:   CZ 04-01, IT 07-01, ES ya electrónico) y **no existe código abierto para ninguno**. Es venta de
+intel/market.md:20806:   responden con el régimen viejo** — el propio repo MIT del plano existe para corregir eso. Un
+intel/market.md:20817:**Lo que NO hay que vender:** integración con Global Blue o Planet como si fuera un conector
+intel/market.md:20833: **NO EXISTE CIFRA** 
+intel/market.md:20852:2. **Documento recomendado sin esquema** (EE. UU., Canadá, UE): no hay nada obligatorio que
+intel/market.md:20853:   presentar. **No hay nada que automatizar.**
+intel/market.md:20876:obligado es el hotelero, y **no hay nada que adoptar** — 21 repos verificados, **4 893 de 4 912
+intel/market.md:20908:acepta heredar LGPL. Toda la lógica normativa se escribe de cero: **no hay nada que heredar sin
+intel/market.md:20912:**Las tres cosas que no hay que prometer** (Patrón 40): validar el certificado contra el emisor,
+intel/market.md:20913:generarlo, o interoperar entre jurisdicciones por formato. No hay API, no hay registro consultable,
+intel/market.md:20914:no hay formato.
+intel/market.md:20965:**Lo que NO se debe prometer, y conviene decirlo antes de que lo pregunten:** no hay base abierta
+intel/market.md:20976:⚠️ **No existe cifra de mercado para «repatriación de restos».** Se buscó explícitamente y **no se
+intel/market.md:20999:**7.ª — EL FORMATO PUBLICADO SIN INGESTOR OBLIGADO.** No hay barrera legal, ni certificación, ni
+intel/market.md:21002:siete que no protege a nadie: no hay titular que defender su posición. **Es, por tanto, la más
+intel/market.md:21035:**No hay incumbente abierto al que desplazar: hay un plano vacío con norma gratuita.**
+intel/market.md:21044:**Mercado, con el alcance nombrado y el rango publicado (regla estándar de este KB).** No existe
+intel/market.md:21057:⚠️ **Ninguna es auditada y ninguna segmenta derecho de familia** — ese corte **no existe** en las
+intel/market.md:21100:- **No se vende mantenimiento predictivo de teleféricos como práctica establecida.** No existe un solo
+intel/market.md:21132:toda afirmación de «no existe herramienta abierta» de este KB es, en rigor, **«no existe herramienta
+intel/market.md:21162:3. **La trazabilidad del peregrino en grupo (NA y LATAM).** Donde no hay Estado asignador no hay
+intel/market.md:21186:**La posición defendible, y se sigue de una medición, no de una ambición:** en este plano **no hay
+intel/market.md:21188:([`OHIF/Viewers`](https://github.com/OHIF/Viewers)), no un sistema de gestión— y **no hay competidor
+intel/market.md:21203:   están disponibles; **el perfil regional no existe.** Es el único de los tres donde Globant podría
+intel/market.md:21238:  en 2026 parque por parque. Entregables: auditoría de abuso de cola, motor de asignación (no existe),
+intel/market.md:21251:del lado del asignador, y el repo que debería existir (`recreation-gov/allocation-engine`) no existe —lo
+intel/market.md:21299:⚠️ **Lo que NO debemos prometer, y está medido:** no existe regla publicada que fije el plazo de
+intel/market.md:21357:   lo que no existe en ningún sitio: **la traducción entre el esquema del pagador de origen y el del
+intel/market.md:21405:   incompatibles sobre el valor probatorio del tacógrafo. ⇒ ***!!! **NO HAY UN PRODUCTO GLOBAL EN ESTE PLANO,
+intel/market.md:21445:cumplimiento: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano** — ni
+intel/market.md:21471:regla de retail 8/10/23: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano.**
+intel/market.md:21532:⚠️ **NO HAY SIZING, Y ES LA 11.ª CONFIRMACIÓN CONSECUTIVA DE LA LEY DE retail 8/10/23.** Busqué y **no
+intel/market.md:21637:- **El mercado del riel doméstico de EE. UU. no hay que estimarlo: está fechado.** CMS-0057-F obliga a
+intel/market.md:21650:  fuente de que **requieren interpretación cuidadosa**. **No hay cifra pública de siniestros cursados por
+intel/market.md:21717:**No existe cifra de mercado para «verificación del certificado internacional de vacunación».** Lo que
+intel/market.md:21759: 🔴 **NO EXISTE / virgen** 
+intel/market.md:21767:⛔ **NO HAY CIFRA CREÍBLE PARA ESTE PLANO, Y ESTA VEZ NO ES POR DISPERSIÓN: ES PORQUE LA CATEGORÍA NO
+intel/market.md:21797:importe en mercado; y el coste actual de cumplimiento por aerolínea. **Sin esas tres cifras no hay
+intel/market.md:21837:⚠️ **No hay NOM de estrellas**: busqué Norma Oficial Mexicana y no existe; el marco es un Acuerdo
+intel/market.md:21853:legal**. ⇒ 📌 **Para un encargo LATAM el deber de etiquetado de IA NO existe aún; el deber de
+intel/market.md:21923:`Familia` importa más que cualquier número, porque **entre familias no hay conversión**: un PDI es un
+intel/market.md:22016: 🔴 **La lista de partes no existe en GitHub como dato utilizable.** Consulta precisa `"road traffic convention" 1968 parties lis
+intel/market.md:22022: 🔴 **El acuerdo del Mercosur NO se encontró descrito como regla de reconocimiento de permisos.** Las fuentes solo citan reciprocidad para
+intel/market.md:22104:🔴🔴 **NO HAY CIFRA DE MERCADO CITABLE PARA ESTE PLANO, Y LA DISPERSIÓN ES DE MÁS DE VEINTE VECES.**
+intel/market.md:22122:🔴 **Y un denominador que buscué expresamente y NO existe en abierto: certificaciones por año**
+intel/market.md:22124:Vendría de PADI o SSI, que no lo publican. **Sin ese número no hay TAM defendible por buceador.**
+intel/market.md:22174:🔴 **NO EXISTE UNA CIFRA DE MERCADO UTILIZABLE PARA ESTE PLANO, y la declaro en vez de inventarla.**
+intel/market.md:22189: `slotfile IATA` en GitHub: **no hay coordinador de franjas abierto** 
+intel/market.md:22243:`G52-8`: **cualquier cifra de mercado de este plano, que no existe**; y `G52-9`: **África
+intel/market.md:22250:🔴 **No existe cifra de mercado para este plano, y es un hueco declarado, no una omisión
+intel/market.md:22251:(`G53-9`).** No hay estimación pública del gasto en software de indemnización al pasajero
+intel/market.md:22317:**no existe cifra de mercado** del plano · `G53-10` **África subsahariana y Oriente Medio no
+intel/market.md:22326:🔴 **No existe cifra de mercado para este plano, y es un hueco declarado, no una omisión
+intel/market.md:22327:(`G54-8`).** No hay estimación pública del gasto en software de verificación de alegaciones
+intel/market.md:22430:🔴 **NO EXISTE CIFRA DE MERCADO DE ESTE PLANO, y lo digo antes que nada para que nadie la invente.**
+intel/market.md:22627:eronáutica para aviación general. **Ninguna fuente primaria resolvió desde este entorno** y no hay
+intel/market.md:22976:  por el alcance de repositorios de la sesión.** No hay metadato por repositorio. **Sustitutos que sí
+intel/market.md:23069:🔴 **No hay cifra de mercado para este plano, y decirlo es el dato.** Un códec de BCBP no es una línea d
+intel/market.md:23133:🔴 **No hay cifra de mercado para este plano, y decirlo es el dato.** Un lector de plan de vuelo no es una
+intel/market.md:23257:  décima pasada consecutiva sin regulador primario); **(2)** **no hay regulación de IA específica de viajes
+intel/market.md:23321:  Expedia) ha sido leído**; **(2)** **no hay regulación de IA específica de viaje identificada en APAC ni en
+intel/market.md:23331:🔴 **No hay cifra de mercado para este plano, y es honesto decir por qué: el plano tiene UN emisor.** Med
+intel/market.md:23400:  se infla**; **(4)** **no hay regulación de IA específica de viaje identificada en APAC ni en LATAM**,
+intel/market.md:23474:4. 🔴 **No hay regulación de IA específica de viaje identificada en APAC ni en LATAM** — **tercera** y
+intel/market.md:23483:**No hay cifra de mercado para «compuerta de identidad de dato de referencia», y decirlo es parte del
+intel/market.md:23564:diferencia entre EMEA y LATAM: **no hay evidencia aquí de cuánta micromovilidad hay en Brasil, sólo de cuánta
+intel/market.md:23666: no hay ley horizontal de IA, sólo la recomendación de marzo de 2026; el cuello de botella medido po
+intel/market.md:23700:4. ⚠️ **Regulación de IA específica de turismo en APAC**: no existe o no se encontró; lo que hay es horizontal.
+intel/market.md:23826:de agencia (ningún host primario resuelve, `G73-1`), así que **no hay cifra de mercado primaria**. Lo que sí hay
+intel/market.md:23843:escriben DATEX II**, así que la demanda existe — lo que no existe es un punto de anclaje licenciado.
+intel/market.md:24060:## Market size — addendum de la pasada 76 (AIS marítimo: no hay cifra de mercado, y se dice en vez de inventarla)
+intel/market.md:24062:🔴 **No existe cifra de mercado del plano AIS.** Lo que hay es **volumen de población**, que **no es mercado
+intel/market.md:24165:## Market size — addendum de la pasada 77 (no hay cifra del plano, y se dice)
+intel/market.md:24167:🔴 **No existe cifra de mercado de la monitorización de señal aeronáutica o TETRA.** Lo que hay es **volum
+intel/market.md:24232:  se registra como «no encontrado», NO como «no existe»**. **Las búsquedas en japonés, hindi, tailandés y
+intel/market.md:24243:🔴 **No existe cifra de mercado de la portabilidad de datos obligada en viaje, porque el plano no tiene merca
+intel/market.md:24262: **no hay puerta criptográfica**: lo que en EMEA es cumplimiento, aquí es producto 
+intel/market.md:24285:- **`G80-3`** El precio del **certificado de registro** (distinto del WRPAC) **no se encontró publicado** en
+intel/market.md:24294:## Market size — addendum de la pasada 80 (no hay cifra del plano, y se dice)
+intel/market.md:24296:🔴 **No existe cifra de mercado de la puerta criptográfica aplicada al viaje.** Lo único citable es
+intel/market.md:24313: **no hay registro de parte usuaria**: aquí la misma pieza es PRODUCTO, y el comprador no tiene fecha l
+intel/market.md:24355:## Market size — addendum de la pasada 81 (no hay cifra del plano, y la que más se le parece es una ESTIMACIÓN)
+intel/market.md:24357:🔴 **No existe cifra de mercado del régimen de parte usuaria aplicado al viaje.** Lo más cercano es el
+intel/market.md:24381: no hay figura porque no hay puerta: **el intermediario ya es PRODUCTO y se llama Google** 
+intel/market.md:24427:🔴 **No existe cifra de mercado del intermediario de parte usuaria.** Y esta pasada añade la razón
+intel/market.md:24429:cartera mostrar el nombre comercial del intermediario al usuario— ⇒ **no hay marca, no hay categoría de
+intel/market.md:24430:consumo y por tanto no hay analista midiéndola.** 📌 **Un mercado que la norma obliga a ocultar no
+intel/market.md:24507:## Market size — addendum de la pasada 83 (no hay cifra del plano, y por tercera vez consecutiva se sabe por qué)
+intel/market.md:24509:🔴 **No existe cifra de mercado del despacho animal en frontera, y no se inventa ninguna.** La razón
+intel/market.md:24511:(`G83-2`) ⇒ **no hay categoría que un analista pueda dimensionar.** 📌 **Es el mismo resultado que la
+intel/market.md:24589:**Las tres pasadas anteriores cerraron con «no hay cifra del plano, y se dice por qué». Ésta tiene una**,
+intel/market.md:24630:gación **está fragmentada por provincia y estado** (TICO ~2.400 · *seller of travel*) ⇒ **no hay clase nacional**, y el entregable es un **CONSOLIDADOR de padrones** 
+intel/market.md:24738:  el tipo de cuenta de cada propietario.** ⚠️ **Un `422` de `org:` significa «no existe O no es visible»,
+intel/market.md:24791: **no tiene endpoint de NINGUNO de los dos granos** —ni nominativo ni agregado— porque no hay emisor único que pudiera servirlo ⇒ se cotiza como **N conectores**, no como uno 
+intel/market.md:24814:- **`G87-1` — NO HAY CIFRA NACIONAL DE OBLIGADOS EN NORTH AMERICA** *(tercera pasada consecutiva)*. La
+intel/market.md:24815:  obligación está fragmentada por provincia y estado; no existe un emisor nacional que publique un total.
+intel/market.md:24835:  presencia de obligación; no hay número atribuible a quien la impone. **La región no entra en la serie de
+intel/market.md:24871:encontrado, al llegar, que no hay nada a lo que conectarse.**
+intel/market.md:24881:verificar en fuente primaria*). 🔴 **No hay cifra de mercado del PLANO de esta pasada —el padrón de
+intel/market.md:24893: **no hay a quién preguntarle por una interfaz**: sin emisor nacional no hay componente armonizado, y sin él cada jurisdicción paga su propio conector ⇒ **N conectores
+intel/market.md:24916:- **`G88-1` — NO HAY CIFRA NACIONAL DE OBLIGADOS EN NORTH AMERICA** *(CUARTA pasada consecutiva, de
+intel/market.md:24921:- **`G88-2` — NO HAY LISTA PÚBLICA DEL ESTADO DE IMPLANTACIÓN POR ESTADO MIEMBRO.** El Reglamento obliga a
+intel/market.md:24947:  no hay cifra pública de cumplimiento en EMEA. **La única cifra de cumplimiento de toda esta KB es l
+intel/market.md:24954:## Market size — addendum de la pasada 88 (no hay cifra del PLANO, y por primera vez eso NO es lo que importa)
+intel/market.md:24956:**No hay cifra de mercado del deber de transmisión del `2024/1028`** —ni del Punto de Entrada Digita
+intel/market.md:24982:## Market size — addendum de la pasada 89 (**no hay cifra del plano, y por segunda pasada eso NO es lo que importa**)
+intel/market.md:24984:**No existe cifra de mercado para «especificaciones abiertas de movilidad»**, y buscarla sería un error
+intel/market.md:25009:- **`G89-1` — NO HAY CIFRA NACIONAL DE OBLIGADOS EN NORTH AMERICA** *(QUINTA pasada, de `G88-1`/`G87-1`)*.
+intel/market.md:25071:🔴 **No hay cifra de mercado del plano de los Puntos de Acceso Nacionales**, y van **tres pasadas** en que
+intel/market.md:25087:⚠️ **Lo que NO se escribe porque no se midió:** no hay cifra de **gasto** de los PAN, ni de **mercado de
+intel/market.md:25094:  y la causa medida es que **no hay emisor nacional de padrón turístico**. ✅ **Pero el hueco se acota: lo
+intel/market.md:25105:- **`G90-5`** (de `G89-5`): **no hay norma de IA específica de viaje en North America.**
+intel/market.md:25108:- **`G90-7`** 🔴 **NUEVO: no hay cifra de gasto ni de mercado de servicios de los PAN** (ver addendum).
+intel/market.md:25173: No hay fuente primaria sobre **cómo aplica el Reglamento de IA europeo a la reserva de viaje** 
+intel/market.md:25397: **Una entrada huérfana cuyo original ya no existe: el registro conserva permiso de algo que nadie usa, y nadie lo ha podado** 
+intel/market.md:25403:ón (25 de 78) referencia algo que NO es una concesión**: 16 bajo un identificador que dice «no hay licencia» y 9 bajo una LEY. ⇒ **La diligencia de la región cambia de forma: no son 77 acue
+intel/market.md:25403:rdos que leer, son 25 que no existen** 
+intel/market.md:25783:🔴 **`### Global` NO existe en este bloque y la puerta lo comprueba: no es un cajón de sastre.**
+intel/market.md:26060:🔑 **De 1.348 a 10 no hay un arreglo: hay dos.** El lector explica **83** celdas; **el resto lo explica la
+intel/market.md:26067:1. 🔴 **Regulación de AI aplicada a viajes en LATAM: NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO.** Cuarta
+intel/market.md:26140:1. 🔴 **Regulación de AI aplicada a viajes en LATAM: NO EXISTE O NO ES ALCANZABLE DESDE ESTE ENTORNO.**
+intel/market.md:26187:  no existe en el bloque** (comprobado por aserción dentro del insertador). **Ninguna sección LATAM-only
+intel/market.md:26231:eran cuatro cadenas de texto.** 🔴 **Un informe de diligencia que dijera «no hay inventario abierto nuevo de
+intel/market.md:26263:8. 🆕 🔴 **El estrato de DATOS entra en esta KB con el 71,8 % sin concesión legible, y no hay instrumento para
+intel/market.md:26341:  viaje»* no es lo mismo que *«no hay nada que decir»*, y el silencio se parece demasiado a la cobertura.
+intel/market.md:26480:🔑 **79 % de despliegue contra < 2 % de cierre. La brecha no está en que el sector no haya construido: está
+intel/market.md:26766:- ✅ **Las cuatro cabeceras regionales siguen siendo exactamente cuatro y no existe `### Global`** (aserción
+intel/market.md:26844:  🔑 **Quien evalúe el ecosistema NDC por búsqueda directa concluirá que no existe. Existe, y esta
+intel/market.md:26872:- ✅ **Las cuatro cabeceras regionales siguen siendo exactamente cuatro y no existe `### Global`**
+intel/market.md:26929:«conoce» al 1–2 % que «reserva» no hay una contradicción, hay seis preguntas distintas.**
+intel/market.md:27032:cuatro `###`. No hay `### Global` y no hay sección sólo-LATAM.)*
+intel/market.md:27242:   (decimoquinta pasada) y `camara.leg.br` / `senado.leg.br` (tercera). **Mientras sigan, «no hay
+intel/market.md:27361: 🔴 **con CALENDARIO**, no con dinero: no hay precio público, hay solicitud de socio y **6–9 semanas** 
+intel/market.md:27425:y para **APAC y LATAM esta pasada midió que NO HAY FUENTE** de regulación de AI aplicada a viajes —
+intel/market.md:27902:🔴 **Y lo que esta pasada NO pudo colocar, escrito en lugar de omitido:** no se encontró marco
+intel/market.md:27919:**no existen `NN-Gn`, `NN-Fn` ni `NN-Rn`.** **`travel` no tiene `Makefile`.** Sobre sellado en
+intel/market.md:27995:  - **Australia — NO hay ley de IA**: aplica la normativa existente de privacidad y consumo; el
+intel/market.md:28019:  - **México: NO hay ley general de IA en vigor**; hay iniciativas en el Congreso y una reforma sobre
+intel/market.md:28022:  alinearse con un marco escrito aunque sea voluntario; en LATAM NO HAY con qué alinearse todavía, y
+intel/market.md:28046:`130-Mn`** — **no existen `NN-Gn`, `NN-Fn` ni `NN-Rn`.** **`travel` no tiene `Makefile`.** Sobre
+intel/market.md:28074:cambia el entregable: **no hay que explicar el modelo, hay que poder DEVOLVER LA DECISIÓN A UN
+intel/market.md:28145:    🔴 **No existe decisión de la ANPD sobre agentes conversacionales: lo buscado y NO hallado se
+intel/market.md:28377:**no hay anuncio**. **De esas tres cosas se sigue que ETIAS no arranca dentro de su ventana
+intel/market.md:28385:muestre «ETIAS tramitado» está vendiendo algo que no existe.**
+intel/market.md:28500:`latio-travel-sync` con último push en **mayo de 2025**). **No hay hallazgo LATAM este ciclo y se
+intel/market.md:28552:🔑 **El mismo hecho preguntado por dos canales da «no hay regulación de IA en APAC» y «hay dos
+intel/market.md:28656:- 🔴 **GAP DECLARADO, y es el mismo de la 133:** **no se encontró ninguna regulación de IA
+intel/market.md:28728:**Regulación: no hay marco federal.** Lo que hay es un mosaico estatal y una presión específica
+intel/market.md:28811:🥇🥇🥇 **Esta KB venía publicando, dos pasadas seguidas, que «en LATAM no hay texto». ES FALSO, y
+intel/market.md:28960:**🥇 La pregunta que la 135 dejó nominada queda CONTESTADA, y la respuesta es que no hay decisión
+intel/market.md:28972:decisión pendiente que pueda adelantar el Anexo III — ya no hay tal decisión.** Otras fechas del
+intel/market.md:29009:como su primera fricción. **No hay «una solución APAC».**
+intel/market.md:29143:  🔴 **Hueco declarado: no se encontró NINGUNA norma federal o estatal de IA específica de viaje.**
+intel/market.md:29238:   **no se encontró norma de IA específica de viaje en NINGUNA de las cuatro regiones.** No se
+intel/market.md:29240:   consultarlo con dominios oficiales restringidos. No se encontró regulación APAC por país más allá
+intel/market.md:29417:   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro
+intel/market.md:29418:   regiones** — novena pasada consecutiva. **No se encontró nada sobre México** (ni iniciativas del
+intel/market.md:29420:   restringidos: **es el mismo hueco que la 137 declaró y sigue abierto.** **No se encontró norma
+intel/market.md:29429:   repositorio devuelto por un agregador que no existe, y otro al que el agregador llama «AI travel
+intel/market.md:29485:  todavía no existe en ningún PMS ni channel manager abierto de esta KB.**
+intel/market.md:29518:  hotelero— y **no hay en esta KB ni un repositorio que la ataque**.
+intel/market.md:29541:- **Hueco declarado:** **no se encontró regulación de IA específica de viaje en ningún mercado APAC.**
+intel/market.md:29565:- 🔴 **Hueco declarado, y es el más grande de la pasada: NO se encontró ninguna regulación de IA
+intel/market.md:29586:   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro
+intel/market.md:29595:   no existe, en ningún repositorio de esta KB, el control de admisión, la cuota y la atribución que
+intel/market.md:29700:antimonopolio**, con **763 M USD** de sanción (julio de 2026). 🔴 **No se encontró ningún marco
+intel/market.md:29729:🔴 **Hueco informado, dicho con estas palabras: NO se encontró regulación de AI en viajes específica
+intel/market.md:29751: 🔴 **no se encontró ninguno específico de AI** — sólo datos personales 
+intel/market.md:29865:  del viajero. **No se encontró ningún marco regulatorio de AI específico de viajes en APAC**, y esa
+intel/market.md:30182:  concreto: la **SAMR china declaró que Trip.com Group infringió la ley antimonopolio**. No hay en
+intel/market.md:30202:- **Regulación:** 🔴 **cero resultados de regulación de IA específica de LATAM en las cuatro
+intel/market.md:30307:barata de cumplir aquí que en ningún otro sitio —no hay requisito de idioma ni de formato— **y es
+intel/market.md:30359:es la atribución: es que no hay nada abierto que atribuir.** Los agentes de travel de APAC que esta KB
+intel/market.md:30375:resultados LATAM es el EU AI Act, que no aplica.** **Se escribe que no se encontró, no se rellena.**
+intel/market.md:30379:geolocalización e información personalizada. 🔴 **Ninguno de los dos publica repositorio: no hay fila
+intel/market.md:30657: (2026-12-31): la regulación es la variable que separa las cuatro regiones, y en una de ellas no se encontró NINGUNA
+intel/market.md:30666:  declarado: no se encontró una cifra de adopción NORTEAMERICANA de 2026 en fuente primaria.** Lo más
+intel/market.md:30719:- 🔴 **Hueco declarado, y es el hallazgo regional de la pasada: NO se encontró NINGUNA regulación de AI
+intel/market.md:30722:  región**. **No se encontró cobertura de las leyes nacionales de AI de Brasil, México o Colombia
+intel/market.md:30843:- 🔴 **Hueco informado (`147-G3`):** en esta ronda **no se encontró normativa de IA a nivel de país**
+intel/market.md:30849:- 🔴 **Hueco informado y CONFIRMADO por segunda pasada (`147-G1`, antes `146-G2`): NO se encontró NINGUNA
+intel/market.md:30851:  globales. **Se publica como hueco, no como silencio**, y se distingue de «no existe»: lo medido es que
+intel/market.md:30942:**La forma del encargo:** **no hay marco federal**, así que el entregable es **multiestado**: la
+intel/market.md:30958:«conformidad AI Act» con el calendario viejo está vendiendo urgencia que ya no existe — y una que dé el
+intel/market.md:30972:**Qué compra:** **cumplimiento país por país**, porque aquí no hay un AI Act: hay **seis calendarios**.
+intel/market.md:31000: ❌ **no se encontró fuente primaria.** El canal de Sernatur (*Turismo Atiende*) es **atención humana** (videolla
+intel/market.md:31016:**Lo que NO hay que prometerle a esa plaza:** **IA específica de viaje con sustento legal propio.** Sólo
+intel/market.md:31041:es exactamente donde esta KB lleva 17 pasadas midiendo que **no hay motor de prorrateo abierto**.
+intel/market.md:31087:**Regulación: estado por estado y con litigio vivo.** No hay marco federal; **38 estados** con **100+**
+intel/market.md:31139:frente a estafas con AI a turistas). **Un informe de la propia región afirma que no existe dato de
+intel/market.md:31167:barata que esta KB ha medido en LATAM: **no hay que vender el canal, sólo lo que lo atiende** — y el
+intel/market.md:31185:4. 🔴 **Las cuatro regiones se escribieron las cuatro. LATAM dio el hueco más grande** —cero resultados
+intel/market.md:31299:con reserva.** **No hay dato fiable de adopción del sector viajes para la región. Se escribe.**
+intel/market.md:31322: ❌ **no se encontró canal FEDERAL** (leído el 2026-12-31) 
+intel/market.md:31323: ❌ **no hay WhatsApp nacional**: la página oficial ofrece web, correo y **línea gratuita 0800-555-0016**
+intel/market.md:31324: ❌ **no se encontró** (leído el 2026-12-31) 
+intel/market.md:31326: ❌ **no se encontró WhatsApp**: central **(809) 221-4660**, `info@mitur.gob.do`, **L-V 8:00-16:00** 
+intel/market.md:31377:  llega» como «no hay fuente». La lección es la misma que la de `150-P8`, y las dos salieron el mismo
+intel/market.md:31465:declarado, y es el mismo de la 150: no se encontró NINGUNA norma de AI específica de travel en
+intel/market.md:31632:- 🔴 **Regulación — hueco honesto:** **no se encontró regulación específica de AI en viajes para APAC.**
+intel/market.md:31658:- 🔴 **Regulación — hueco honesto:** **no se encontró regulación de AI en viajes específica de LATAM.**
+intel/market.md:31745:  registro propia. **No hay repo abierto de auditoría de pricing en el vertical** — hueco declarado.
+intel/market.md:31780:- **Regulación: no se encontró regulación de AI específica de viajes**, tercera pasada consecutiva.
+intel/market.md:31822:parecen formar no existe**:
+intel/market.md:31909:- 🔴 **Hueco declarado, no tapado.** **No se encontró ni una sola norma de AI específica de turismo en
+intel/market.md:31930:1. 🥇 **La regulación de AI en viajes no existe en ninguna de las cuatro regiones; lo que existe es
+intel/market.md:31939:   fuera de APAC**, porque no hay nada equivalente en las otras tres.
+intel/market.md:31953:- **Dos huecos declarados en vez de rellenados:** no hay norma de AI de turismo en LATAM, y no hay
+intel/market.md:31984:  (Skift), que **explícitamente advierte de que no existe un porcentaje único fiable**.
+intel/market.md:32026:  que *«APAC lidera en uso declarado y NO EXISTE en el canal de código abierto»*. **Esta pasada la
+intel/market.md:32089:o de mercado — pasada 156 addendum: la cifra regional que SÍ está publicada, y las dos que no existen
+intel/market.md:32099:- 🔴 **North America y APAC: NO hay cifra de tamaño de mercado en las fuentes de esta pasada.** Hay
+intel/market.md:32100:  adopción y hay jugadores, no hay dólares. **Se escribe el hueco en vez de estimarlo.**
+intel/market.md:32147:- 🔴 **HUECO DECLARADO, no silencio: NO se encontró regulación de IA específica de viajes a nivel de
+intel/market.md:32163:- 🔴 **HUECO DECLARADO: NO se encontró regulación de IA específica de viajes en LATAM** (Brasil, México,
+intel/market.md:32229:**Regulación — y aquí está la oportunidad.** No hay marco federal; **38 estados** han aprobado **más de
+intel/market.md:32297:latinoamericanos. 🔴 **No se encontró ni un dato de adopción a nivel de empresa para ningún país de la
+intel/market.md:32415:🔴 **Hueco declarado: no se encontró ninguna norma APAC específica de AI en viaje.** Lo que hay es
+intel/market.md:32478:que **no existe un porcentaje único fiable** — mientras las encuestas de adopción declaran 50 %, 64 % y
+intel/market.md:32536:**Regulación:** 🔴 **no se encontró ninguna norma de IA específica de viaje en la región.** Lo único
+intel/market.md:32688:  ⚠️ **Lo que NO dice:** no hay **ni una obligación específica** para hotel, agencia o plataforma de
+intel/market.md:32855:  nombrado. Donde no hay marco, **está escrito que no lo hay**: México sin ley general, Australia con los
+intel/market.md:32988:informado: no hay evidencia de que no exista marco; hay evidencia de que este canal no lo alcanza.**
+intel/market.md:33097:órgano**. **No hay una sola norma de jurisdicción APAC nombrable con fuente.**
+intel/market.md:33280:   habría sido el modo natural de resolver un renombre— **no existe aquí**; `gh api repos/{slug}` sigue
+intel/market.md:33287:(2029)**, de *MarketsandMarkets*. **Es de proveedor, no hay segunda fuente, y no concuerda con
+intel/market.md:33323:  único** de AI. 🔴 **No se encontró impacto específico en travel; una afirmación de prensa sobre
+intel/market.md:33361:  caso de uso no existe — **exactamente lo que la pasada 127 dejó escrito que no se hiciera.**
+intel/market.md:33416:  el canal regional de CÓDIGO no existe»*, y **eso sería leer de más**: la región que acertó lo
+intel/market.md:33422:  esta es la segunda pasada que lo intenta. **No es que el diccionario falle: es que no hay
+intel/market.md:33442:01): **EMEA tenía su fecha mal escrita en esta misma página, y el error vendía un plazo que no existe**
+intel/market.md:33453:  **no se encontró ninguna acción de aplicación contra travel.** 🔴 **La afirmación de prensa sobre
+intel/market.md:33572:  🔑 **Redacción honesta del hueco LATAM, que ya NO es «inmedible»: hay corpus en es/pt y no hay
+intel/market.md:33593:  esta KB sostenía desde la 158** (*«no hay corpus de travel en es/pt»*) **y nombra la causa: la 165
+intel/market.md:33595:  segundo: **existe corpus y no existe tracción (0 de 54 sobre 50★)**, que es una frase que sí se le
+intel/market.md:33641:**confundirlos es la forma más fácil de prometerle a un cliente un mercado que no existe todavía.**
+intel/market.md:33647:**Regulación — y hay una fecha que es HOY.** No hay ley federal integral; lo vinculante es
+intel/market.md:33712:**no existe concesión** — el activo reutilizable es la arquitectura, no el código.
+intel/market.md:33748:nivel de empresa para cualquier país de América Latina**. Es decir: **para LATAM no hay
+intel/market.md:33895:**No hay armonización regional: el cumplimiento es mercado a mercado.**
+intel/market.md:33930:1. **No existe dato de adopción a nivel de empresa para NINGÚN país de Latinoamérica** — lo dice una
+intel/market.md:33937:🔑 **Oportunidad concreta, y es distinta a la de las otras tres:** en LATAM **no hay un plazo
+intel/market.md:33941:de gobernanza reutilizable) antes que en **cumplimiento de una ley que aún no existe**.
+intel/market.md:33965:  para la región.** Se repite porque no hay otra, no porque se haya confirmado.
+intel/market.md:33990:🔑 **Oportunidad concreta y distinta de las otras tres:** aquí **no hay un plazo que vender**, hay un
+intel/market.md:34062:🔴 **Y el hueco de seis pasadas SIGUE ABIERTO: no existe dato de adopción a nivel de EMPRESA para
+intel/market.md:34076:LATAM no es cumplimiento —no hay ley que cumplir fuera de Perú y El Salvador— sino
+intel/market.md:34117:🔑 **No hay contradicción: hay tres preguntas distintas con la misma etiqueta.** La 169 ya avisó de que
+intel/market.md:34140:AI Act europea, que no aplica aquí.** **Hueco informado, no silencio: se buscó y no hay.**
+intel/market.md:34328:`Contravel-2024/Civitatis-Frontend` 0★, y tres más a 0★). **No hay repositorio oficial que publicar.**
+intel/market.md:34334:- **El dato sigue siendo que NO hay instrumento de IA aplicado a viajes, y van tres pasadas
+intel/market.md:34416:  **afirmativamente y por tercera vez** (no hay instrumento de IA aplicado a viajes), que es distinto
+intel/market.md:34484:  obligación legal es mínima** ⇒ el diferenciador no puede ser el cumplimiento, porque no hay nada
+intel/market.md:34502: **No hay ley de IA.** *Regulating for Growth Bill* anunciado en el **Discurso del Rey del 13-05-2026**,
+intel/market.md:34586:  control: allí **la consulta nacional tampoco existe porque no hay instrumento que encontrar**, y
+intel/market.md:34646:IA** que aparenten venir de alguien que no existe, y **aplica a reseñas de hoteles y sitios de
+intel/market.md:34652:plazos a finales de 2026**. **No existe en ninguna fuente primaria localizable.** Tiene la forma
+intel/market.md:34658:midió que **no existe repositorio que la implemente** (`algorithmic pricing disclosure` ⇒ 1 repo
+intel/market.md:34745:  para sistemas de alto riesgo y transparencia. **No hay legislación específica de IA para el
+intel/trends.md:114:## 10. Lo que no existe, medido
+intel/trends.md:116:Siete consultas con cero resultados útiles el 2026-11-21: revenue management hotelero,
+intel/trends.md:146:crece. Donde la especificación es contractual (NDC, Timatic, PNR), no hay nada. **Esa es la
+intel/trends.md:154:de admisión por par pasaporte×destino con su fecha de vigencia— que no existe en abierto.
+intel/trends.md:205:**La consecuencia operativa para un engagement:** no existe una respuesta de licencia "para
+intel/trends.md:245:hay un dato que no existe en abierto (tendencia 12). La pasada de la tarde encontró que **el
+intel/trends.md:352:construirla y es riesgo". Acá la respuesta es **"la máquina ya está; lo que no existe es el
+intel/trends.md:395:a hoy el anuncio tiene un año y tres meses **y no hay código que lo acompañe.**
+intel/trends.md:447:distribución aérea el argumento era sólido: *no hay NDC open source porque el esquema está
+intel/trends.md:450:patente, respaldada por el regulador y con un calendario de implementación 2027–2028.** No hay
+intel/trends.md:451:barrera legal alguna, y aun así no hay código.
+intel/trends.md:487:> implementación**, porque no hay ninguna razón para que coincidan.
+intel/trends.md:648:Lo que no hay es **razón para publicarla**. Quien tiene un detector bueno lo tiene
+intel/trends.md:717:## El equipaje — la tendencia que mejora mientras su software no existe (2026-11-23)
+intel/trends.md:749:global eso significa lo contrario de lo que significaba en los planos anteriores: no hay un solo
+intel/trends.md:772:En los nueve planos anteriores, «lo que no existe» siempre fue una pieza concreta dentro de una
+intel/trends.md:819:la obligación local**, que es la mitad que no existe.
+intel/trends.md:859: Ausencia de la conducta, demostrable; no hay texto obligatorio 
+intel/trends.md:880:motor*: no hay calculadora de emisiones usable comercialmente, no hay detector de reseña falsa, no
+intel/trends.md:881:hay biblioteca de revenue management más allá de 2 estrellas, no hay cliente del estándar abierto.
+intel/trends.md:991:no existe (precio), un vocabulario sin licencia (accesibilidad). El seguro invierte el eje: **el
+intel/trends.md:1021:- `HelloSafe`: un solo tool, `get_quote`. **No existe tool de compra.**
+intel/trends.md:1042:al problema está copyleft o dormido.** La decisión de licencia en este plano hay que tomarla
+intel/trends.md:1102:planos anteriores el patrón era *la obligación existe y no hay ni modelo ni código*. Acá el modelo
+intel/trends.md:1214:condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara su `jurisdiction`
+intel/trends.md:1216:**está diseñado para recibir esa extensión y no hay que pedir permiso para proponerla**.
+intel/trends.md:1328:- **Del lado del operador del esquema:** **no existe organización de GitHub** para la CAA
+intel/trends.md:1420:segurança»**. No hay fondo garantidor. Tras el colapso de ViagensPromo (abril 2025) —que **estaba**
+intel/trends.md:1442:de *guía*, no de requisitos: **no existe un esquema de certificación**, y quien se anuncia
+intel/trends.md:1443:«ISO 31030 certified» está diciendo algo que no existe. *[fuente única, discutida]* una consultora
+intel/trends.md:1467:  más serias. **No hay guía oficial sobre cómo se aplica a muertes de viajeros de negocio**, y no
+intel/trends.md:1475:  por 90 días; no hay segunda fuente y **el estado al 30-nov-2026 queda sin confirmar**. **Verificar
+intel/trends.md:1477:- **North America — sin estatuto específico.** No hay ley federal de deber de cuidado en viaje: la
+intel/trends.md:1544:ingresos entre transportadores. Y **no hay una sola línea de open source que calcule ese valor.**
+intel/trends.md:1609:- **Huecos regionales declarados:** no se encontró regulación específica de EMEA del plano; no se
+intel/trends.md:1618:arrastrando —*la capa agentic falta donde no hay comprador*— mostrando un obligado privado con
+intel/trends.md:1628:duplicó a 10 USD el 2026-08-01**. No hay que convencer a un comité de compras de que el dolor
+intel/trends.md:1655:rellenó.** La concesión es válida en su forma y **no identifica al licenciante**: no hay a quién
+intel/trends.md:1663:### 62. El substrato se mantiene al día y no cumple ninguna obligación; la capa obligada no existe. Se midió en la misma hora
+intel/trends.md:1963:y no hay código abierto que lo represente. Fuentes: guías fiscales, **no** boletines oficiales
+intel/trends.md:1975:esta KB ha encontrado en cualquier plano: no hay caja que conciliar, sólo emisión correcta — y por
+intel/trends.md:1981:## 76. No existe una cifra de mercado del tributo de alojamiento, y conviene decirlo en lugar de inventar una
+intel/trends.md:1983:Buscado explícitamente. **No hay ninguna estimación de mercado específica del cumplimiento de
+intel/trends.md:2071:SCR**: `src/` contiene sólo `src/sds/`, **no existe `src/scr/`**, y su README lo marca *planned*.
+intel/trends.md:2143:aparece la herramienta.** Acá el dato está **mandatado y la herramienta no existe**: cero
+intel/trends.md:2212:⇒ **Antes de escribir «no existe esta capa», preguntar en qué forja vive.** La conclusión correcta de
+intel/trends.md:2213:un censo de GitHub no es «no hay servidor», es «no hay servidor **en GitHub**».
+intel/trends.md:2311:   el sector escribe es el embudo de leads. Retail acertó en que no hay barrera legal ni certificación;
+intel/trends.md:2364:## 104. ⚠️ Corrección de una fuente secundaria: no existe una ley de tiempo compartido de Florida «HB 429» de 2026
+intel/trends.md:2435:**No existe un «motor único de compensación».** Las siete herramientas medidas implementan sólo la
+intel/trends.md:2495:europea **no fue leído en forma primaria**. Para cerrar el plano hay que habilitar
+intel/trends.md:2543:discutir (UE), no hay nada que optimizar con software y por lo tanto no habrá herramienta del lado
+intel/trends.md:2570:obligatoria**: no hay lista de aprobados, hay **un** binario; no está bendecido, está **exigido**;
+intel/trends.md:2591:(pass 8: lo comercialmente sensible no se publica, así que no hay nada que envolver). **Aquí el dato
+intel/trends.md:2657:mitad y, aun así, no hay código:
+intel/trends.md:2693:**El portón del insumo privado.** No hay barrera legal, no hay certificación, no hay lista, no hay
+intel/trends.md:2726:temporal gratuita. Pero el registro completo es `{"cabinsAvailable":["M","W","C"]}`: **no hay ninguna
+intel/trends.md:2795:3. no lleva fecha de construcción, así que **no hay forma de auditar qué derecho contiene**.
+intel/trends.md:2836:- **no certifica software** y no hay lista de dispositivos;
+intel/trends.md:2837:- **no hay honorario contingente** que batir;
+intel/trends.md:2844:**Antes de cotizar un plano hay que preguntar cuál de las cinco aplica, porque cambian el comprador,
+intel/trends.md:2857:no hay que escribir el reemplazo, hay que **aislar el proceso**. Decisión de arquitectura obligada:
+intel/trends.md:2947:**El denominador no existe.** El número anual de animales transportados por vía aérea no está
+intel/trends.md:3047:En las cuatro regiones de este KB **no hay otro deber que haya ido hacia atrás en 2026**. La lectura
+intel/trends.md:3095:máquina hace aparecer el código aunque no haya suma recuperable; sin suma recuperable el código se
+intel/trends.md:3171:plano aporta una quinta puerta: **no hay certificación que obtener, ni incumbente que abaratar, ni
+intel/trends.md:3213:Buscado expresamente y no existe: **no hay instrumento europeo** que digitalice la devolución al
+intel/trends.md:3236: fíe del nombre del fichero contará «tiene licencia». **Umbral nuevo: por debajo de ~700 B no hay
+intel/trends.md:3372:plataforma de moda**. Cero valor. El hallazgo central del plano se encontró con
+intel/trends.md:3379:cuatro conocidas. No hay acreditación (DSA art. 40), ni nacionalidad/incorporación (CAC), ni
+intel/trends.md:3443:con fechas y fuentes) **no se pudo aplicar: no existe ese repo en este plano.**
+intel/trends.md:3487:Y en las cuatro regiones medidas **no existe un esquema abierto y legible por máquina** de ese
+intel/trends.md:3497:Aquí **no hay nada que calcular hasta que exista el formato**. Diferencia entre un plano con hueco de
+intel/trends.md:3661:leer bytes de licencia y README sin clonar. No constaba como disponible: media pasada 71 registró 403
+intel/trends.md:3742:2026-04-13, efecto 2026-06-12— y NO HAY CÓDIGO ABIERTO QUE LO RELLENE.** Un documento obligatorio,
+intel/trends.md:3779:genera artefacto —no hay nada que presentar, luego nada que automatizar— y el obligado tiene
+intel/trends.md:3791:> **BARRERA 6 — EL SISTEMA DE REGISTRO.** No hay barrera legal, ni certificación, ni lista, ni
+intel/trends.md:3903:  (¿fue voluntario?) se vuelven **indecidibles sin datos del adquirente**, y donde `braileanuolimpiu-max/TipPool`
+intel/trends.md:3985:descarta, no se desconoce.** Consecuencia directa y comercialmente relevante: **no existe serie
+intel/trends.md:3986:estadística oficial de cuerpos salidos de EE. UU. por país de destino**, y por tanto no hay dataset
+intel/trends.md:3999:lo etiqueta, y el ida y vuelta a IJE no puede preservarlo** porque del lado del ancho fijo no existe
+intel/trends.md:4086:junto a Japón, Singapur y Australia: **cero resultados sobre traslado de restos**);
+intel/trends.md:4111:dice que **cada país aplica sus propias reglas**. **No hay armonización en curso: el troceado es el
+intel/trends.md:4159:PUBLICADO SIN INGESTOR OBLIGADO (§208)** — no hay barrera legal ni técnica alguna, el formato está
+intel/trends.md:4218:licencia, no una construcción.** Y es el más fácil de confundir con «no hay nada», porque un
+intel/trends.md:4304:**7 bytes: `CC0 1.0`** (`sha256 5ff11ab00565`). No hay texto de cesión, no hay renuncia, no hay
+intel/trends.md:4307:en un gemspec) pero **peor**: allí el texto canónico existía en otra parte; aquí **no existe texto
+intel/trends.md:4390:solicitante o a la Autoridad Central a **pedir las razones del retraso** si no hay decisión. El
+intel/trends.md:4419:`Hague Conference private international law` **0**. **No hay dataset abierto de ratificaciones ni
+intel/trends.md:4461:evaluación del organismo notificado **sólo se divulga con el acuerdo del fabricante**. No existe
+intel/trends.md:4561:**⚠️ Y el mantenimiento predictivo de teleféricos NO está demostrado.** No se encontró ni un caso de
+intel/trends.md:4655:- **Mottarone: no se encontró sentencia de 2026 en fuentes en inglés.** La cobertura localizada
+intel/trends.md:4661:- **Japón: las reglas de 索道 del MLIT no se localizaron.** No se encontró ninguna norma de 2026.
+intel/trends.md:4695:comercial posible —el problema está validado por miles de implementaciones y no hay nada que
+intel/trends.md:4696:reutilizar, así que no hay incumbente abierto que desplazar. **Es mejor punto de partida que un plano
+intel/trends.md:4707:que debe presentarlo». **Este plano es el caso que delimita esa regla, porque aquí NO HAY parte
+intel/trends.md:4720:> LLEGADA, no se escribe código para cumplir un deber —no hay deber— sino para LLEGAR ANTES.** El
+intel/trends.md:4726:es justamente lo que no existe todavía.** Tres mecanismos de asignación, tres respuestas distintas de
+intel/trends.md:4742:> **PORTÓN: EL BIEN RACIONADO POR UN SOBERANO EXTRANJERO.** No hay barrera de acreditación, ni de
+intel/trends.md:4991:derecho: compra un servicio.** No hay una puerta cerrada; **no hay puerta.**
+intel/trends.md:5009:**No existe en GitHub un solo repositorio de turismo médico con 10 estrellas.** El techo es **7** y el
+intel/trends.md:5037:deber se satisface entregando un formulario a una persona, no hay dos parsers que deban coincidir, y
+intel/trends.md:5038:por tanto no hay implementación compartida que merezca escribirse.**
+intel/trends.md:5101:**REFUSADO, y es la quinta vez consecutiva en la flota: NO HAY CIFRA, global ni regional, del gasto en
+intel/trends.md:5151:`turismo médico` — 593 repos y techo de 7 estrellas; no hay nada más que extraer del nombre.**
+intel/trends.md:5298:leer «0» como «no hay oferta en el mundo» cuando quiere decir «no aparece en este KB».**
+intel/trends.md:5361:**No hay NINGÚN registro cribable por API de objetos perdidos en el mundo.** La búsqueda de la polic�
+intel/trends.md:5374:AUNQUE NO HAYA NINGÚN REGISTRO QUE CRIBAR.** No hace falta una lista cribable si **la NORMA es cribable**.
+intel/trends.md:5411:que llevar a la primera reunión: no se vende «no existe». Se vende «no existía hace seis semanas, existe
+intel/trends.md:5453:El deber tiene TRES EJES INDEPENDIENTES — el RELOJ, el SUMIDERO y el AVISO — y no hay dos jurisdicciones
+intel/trends.md:5505:⇒ **No existe «la forma ASCII es mayor». Existen DOS CONSULTAS y hay que correr LAS DOS.** Enmienda a la
+intel/trends.md:5556:  fuerte.** Esta pasada midió que el plano **no tiene formato alguno**: no hay un `GTFS` ni un `EPCIS`
+intel/trends.md:5701:reproduce desde su propio control») no era un error de medición: es que NO HAY NADA QUE REPRODUCIR.
+intel/trends.md:6034:## 310. ⛔ Un cero de código con causa física: donde el registro es un cuaderno de papel, no hay nada que parsear
+intel/trends.md:6086:CENSES UN ACRÓNIMO» SE AMPLÍA A **«NUNCA CENSES UN TOKEN CUYO ESPACIO DE COLISIÓN NO HAYAS MIRADO — NI
+intel/trends.md:6246:`fatal: could not read Username` = NO EXISTEN**. ⇒ 📌 **`exit 0 + 0 refs` = vacío; `exit ≠ 0` = inexistente
+intel/trends.md:6271:sustantivo genérico: los acrónimos cortos ya están TODOS tomados, y no hay sinónimo al que huir — hay que
+intel/trends.md:6279:esta vez: el emisor es un CENTRO DE VACUNACIÓN AUTORIZADO POR UN MINISTERIO. No hay un actor con incentivo
+intel/trends.md:6311:**No existe cifra de mercado para «verificación de certificado internacional de vacunación».** Los
+intel/trends.md:6489:⇒ **Donde no hay tarifa no hay calculadora que vender: el producto es la LOGÍSTICA del deber de
+intel/trends.md:6507:  conjunto de evaluación que no hay que inventar. **No conté los casos ni los atribuí** (`G47-2`).
+intel/trends.md:6684:1949 y cuáles de Viena 1968. **No existen en GitHub en forma utilizable**: la consulta precisa
+intel/trends.md:7013:## 366. EN ESTE PLANO NO HAY VERTICAL QUE HEREDAR, Y ES UNA DECISIÓN DE ARQUITECTURA, NO UNA CARENCIA — 2026-12-11, pasa
+intel/trends.md:7021:⇒ **No hay un Odoo del buceo, y por tanto el *gate* no debe ser un módulo de plataforma sino un
+intel/trends.md:7034:citar.** Y el denominador por buceador **no existe en abierto**: ninguna fuente publica
+intel/trends.md:7061: **Certificaciones por año**: no existe cifra abierta 
+intel/trends.md:7061: sin ella no hay TAM por buceador 
+intel/trends.md:7102:publica como **`wasg-annex-12.7.xlsx`**. No hay API, no hay esquema, no hay versionado semántico, no
+intel/trends.md:7273: **No hay ningún repo BSD-3 en este plano**: declarado, no simulado 
+intel/trends.md:7362:2. **No hay `LICENSE` en la raíz:** 17 nombres y rutas probados en `dev`, **todos 404**.
+intel/trends.md:7529:regional**. **`G53-9`** — **no existe cifra de mercado** para indemnización ferroviaria; el dato
+intel/trends.md:7584:REESCRITA: una FECHA PRÓXIMA mueve código aunque NO HAYA NINGUNA ESPECIFICACIÓN. Lo que la
+intel/trends.md:7603:asunto **publicará una ausencia que no existe**, que es el modo de fallo que `retail` nombró como
+intel/trends.md:7687:BÚSQUEDA DE GITHUB ES **INSENSIBLE A MAYÚSCULAS**: EL DISCRIMINADOR ESTRELLA DE LA PASADA 53 NO EXISTE AHÍ — 2026-12-13, pasada 54
+intel/trends.md:7695:GitHub: ahí no existe.** Los dos discriminadores que **sí** funcionan en GitHub son **la frase
+intel/trends.md:7822:**`G54-8`** **no existe cifra de mercado** del plano; la de IA en turismo LATAM (93,7 M → 372,6 M
+intel/trends.md:7852:e que la BÚSQUEDA DE GITHUB ES INSENSIBLE A MAYÚSCULAS**: el discriminador de la pasada 53 **no existe** en esa herramienta (tendencia 399) 
+intel/trends.md:8213: 🟢 **Limpísimo y vacío**: el nombre real del fichero del padrón **no existe en GitHub** 
+intel/trends.md:8529:   **Cuatro tokens que, leídos sin bandera, informan un plano cubierto que no existe.**
+intel/trends.md:8538:� **DESCONFIAR DEL RESUMEN DE BÚSQUEDA WEB CUANDO AFIRMA UNA AUSENCIA.** Esta pasada leyó *«no existe
+intel/trends.md:8656:**CC BY-NC** o copyright estatal, **no hay un solo espejo entre los 23 repos** y los cimientos son **nueve
+intel/trends.md:8921:**CC BY-SA** y es **uno solo en toda edición lingüística y todo país** — no hay pata abierta ni pata
+intel/trends.md:9056: **Once** longitudes MIT (varias nuevas) **y** CC BY-SA no constante; **la bandera de <900 B no se disparó** porque aquí las licencias de contenido vienen **�
+intel/trends.md:9159:  HOTEL.** **No es ruido: es un mapa de dónde no hay nada que reutilizar.**
+intel/trends.md:9225:ponerlo.** 🥇 **`R59-1` reformulado para una revisión de arquitectura: si en el diseño no existe un módulo
+intel/trends.md:9317:anfitrión no existe»*—; `curl` por el proxy dice **`connect_rejected, HTTP 403 (this session's network
+intel/trends.md:9342: Predije `ODbL` **hashable**; **no hay ni una instancia que medir** (1 de 50, sin pareja) ⇒ **no se puede testar**. Lo que sí: **`
+intel/trends.md:9694:  ciencia del clima y concluye que el plano no existe.**
+intel/trends.md:9728:ión** — que es exactamente el confusor que la nominación de la 60 mandaba separar, y aquí no hay que
+intel/trends.md:9814:es que **no hay interfaz de máquina publicada**. ⇒ **11 contra 0 dentro del mismo país.**
+intel/trends.md:9901:  **no hay nada.**
+intel/trends.md:9963:su mitad positiva y lo que gobierna es el suelo de la puerta y nada más — es decir, no hay techo que
+intel/trends.md:10019:  aterriza en un aula peruana y concluye que el plano no existe — y a la vez ese mismo ruido es el CONTROL
+intel/trends.md:10036:ublica como oferta, se indexa como oferta, aparece en la búsqueda del deber como oferta — y no hay nada
+intel/trends.md:10103:  lo acepta, porque en todo el camino no hay nada que compruebe la longitud.*
+intel/trends.md:10145:  fichero.** La API de GitHub dice `none`, **no hay ningún fichero `LICENSE` en el árbol**, y el `.csproj`
+intel/trends.md:10324:NO HAY CUARENTENA POSIBLE —cuando todo lo que el artefacto produce va directo a un consumidor de
+intel/trends.md:10426:🥇 **`R63-1`: la «puerta constante por construcción» que un formato parece regalar NO EXISTE en cuanto el
+intel/trends.md:10510:sólo **en conjunción** con evidencia de renderizado; cuando no hay ni lo uno ni lo otro, el esquema se queda
+intel/trends.md:10705:raba: al no estar atado al ejemplo elegí un plano cuyo fracaso ENSEÑA —la puerta constante no existe—
+intel/trends.md:11192:ción, no un diff de versión. **La ventana de migración, que era el producto que H2 vendía, no existe
+intel/trends.md:11196:migración —no hay migración— ni formación —el emisor conforma casi perfecto en ambos peldaños—: es
+intel/trends.md:11250:también coinciden **20/20** —no hay un solo CRLF en el corpus— y sin embargo hay dos cuerpos distintos.
+intel/trends.md:11299:no existe es el contrato. **Convierte a un cliente de la región de raspador en emisor, que es la única
+intel/trends.md:11311: `AirlineCodeLookUp_v1`, 2 capturas en `2.0` + 1 en `3.0.1`. 🔴 **La rama (b) SE DISPARÓ** (no hay ≥2 a cada lado) ⇒ **se publican intervalos y NO se canta dirección** 
+intel/trends.md:11360:    la **(b)** —no hay ≥2 capturas a cada lado del salto— y por eso **no se canta dirección**, sólo
+intel/trends.md:11552:na `H3 ERRÁTICA`**, que era la rama que el sobre fijó entre 1 y 19 pares sin firma común. **No hay «el bug
+intel/trends.md:11636:falla al revés: NO HAY FICHERO DE LICENCIA, y sin embargo hay licencia real, declarada en otro sitio.**
+intel/trends.md:11640: 🔴 no existe 
+intel/trends.md:11641: 🔴 no existe 
+intel/trends.md:11642: 🔴 no existe 
+intel/trends.md:11643: 🔴 no existe 
+intel/trends.md:11804:  **no hay nada que vender y se dice así.**
+intel/trends.md:11872:  es que no hay cuerpo. Un comprador que mida este plano por su token más natural concluiría que el vertical
+intel/trends.md:11878:  significa «no indexado o no visible», nunca «no existe».**
+intel/trends.md:11993:copia de 2024 TODAVÍA SIRVE ya no existen en el emisor.** Un refresco no es sólo *«me llegan 363 filas
+intel/trends.md:12240:- **(H1) altas y bajas se propagan a la misma velocidad** ⇒ no hay asimetría, el retraso es un solo número por
+intel/trends.md:12422:- **no hay alta** — la clave ya estaba;
+intel/trends.md:12423:- **no hay baja** — la clave sigue;
+intel/trends.md:12594:🔧 **Toda sonda que hashea debe fallar RUIDOSAMENTE cuando la entrada no existe.**
+intel/trends.md:12684:10. 🔧🔧 **TODA SONDA QUE HASHEA FALLA RUIDOSAMENTE SI LA ENTRADA NO EXISTE.** Nueva, del defecto 5.
+intel/trends.md:12729:clave sustituta»** — entonces no hay elección que medir, y se dice; **(e)** si TODOS los consumidores de la
+intel/trends.md:12803:  en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae
+intel/trends.md:12964:estación: **no hay ninguno con ≥50★**; el mayor consumidor real del plano tiene **41★**).
+intel/trends.md:13087:sobrevivió al cambio de tipo»**, y entonces no hay gradiente que medir y se dice; **(e)** si todos los
+intel/trends.md:13159:🥇🥇 **Es el control más barato y más fuerte que este KB ha publicado: no hay que comparar dos países, dos
+intel/trends.md:13183:tierra**. No hay excepción, no hay log, no hay alerta. 🥇 **Mecanismo vendible en una frase: un cambio de tipo
+intel/trends.md:13185:por errores es ciega a ella por construcción, porque no hay error que observar.**
+intel/trends.md:13322: no hay versión de ESQUEMA que gobierne el tipo 
+intel/trends.md:13394:- **(H3)** gana el **primero publicado** y los demás quedan de nicho ⇒ es inercia pura y no hay nada que
+intel/trends.md:13398:excluye**; **(b)** si un formato no tiene consumidores públicos, **no hay comparación** y se publica el censo
+intel/trends.md:13612:decisión CONTRARIA y los dos la documentaron. No hay un error que arreglar; hay un contrato que nadie
+intel/trends.md:13622: 🔴 **Licencia INSATISFACIBLE: exige *«retain the above copyright notice»* y no hay ninguna arriba; además nadie figura como licenciante. No se embebe sin escribir al autor** 
+intel/trends.md:13626: **NO EXISTE FICHERO DE LICENCIA** (`git ls-tree`) 
+intel/trends.md:13798:publicador conocido resulta ser también el único consumidor relevante, **no hay mercado que medir** y se dice.
+intel/trends.md:13975:público **exclusivamente formatos de la norma** —no hay escotilla a un TSV plano ni a un JSON a medida— y es **la
+intel/trends.md:14006:esconde**: un comprador hispanohablante que busque en su propio idioma concluye que no hay nada que comprar.
+intel/trends.md:14353:- **(H2) COMPLEMENTO es FALSO en su forma literal**: no hay terceros vivos a los que complementar.
+intel/trends.md:14505:3. 🔴 **`gh api users/{login}` NO EXISTE EN ESTE ENTORNO** (HTTP 403, *«sessions are bound to their configured
+intel/trends.md:14510:   no hay lectura de licencia ni de commits por API** ⇒ **el canal `git` es el ÚNICO canal primario d
+intel/trends.md:14627:- **(H3) NO HAY SEÑAL *EX ANTE*** — ambas correlacionan con la actividad porque **son la actividad**, y
+intel/trends.md:14679:al nacer · **(H2)** dependencia entrante del propio dueño · **(H3)** no hay señal.
+intel/trends.md:14691:el formulario web de GitHub al marcar *«Initialize this repository»*. **No hay varianza que leer.** La tasa de
+intel/trends.md:14697:respuesta legible en el repositorio el día 1**, porque el día 1 no hay repositorio: hay un formulario enviado.
+intel/trends.md:14739:módulos: es un estante de publicaciones.** Para un encargo eso significa que **no existe «adoptar el stack de
+intel/trends.md:14780:## 564. `R74-6`: «422» NO significa «no existe», y ahora hay CONTROL POSITIVO — 2026-12-16, pasada 74
+intel/trends.md:14788:redacta **«no observable por los canales abiertos»**, no «no existe». La rama indecidible estaba pre-declarada
+intel/trends.md:14847:   escribir «no existe».**
+intel/trends.md:15038:   cobrada**: 2 de 11 candidatos no existen y **1 dio 422 estando vivo**). **Permanente.**
+intel/trends.md:15077:⚠️ **Ramas indecidibles pre-declaradas:** **(a)** si no hay ≥2 planos con **las tres clases presentes a la
+intel/trends.md:15505:, y es un módulo Terraform de Kafka. 🔴 **`org:atpco` devolvió 422 ⇒ `NO RESUELTO`, NO «no existe» (obligación 8)** 
+intel/trends.md:15559:🥇 **Y la celda de control no hay que construirla, ya existe y está en otra industria: `open banking` / `PSD2`
+intel/trends.md:15658: **no existe** 
+intel/trends.md:15915:   publicar que «no hay código abierto para X obligado por ley», **leer quién puede registrarse**. **Permanente.**
+intel/trends.md:16106: cuatro patas regionales, ninguna vacía, LATAM **no** despachada con «no hay deber» 
+intel/trends.md:16250:licencia?» no hay atajo: léanse los §§1–9.** **Las dos lecturas no compiten: responden preguntas distintas.
+intel/trends.md:16299:— **no hay concesión y el fichero que la llevaría no existe.**
+intel/trends.md:16418: el defecto prohibido es **una cabecera SIN datos**; reescrito a eso, **0 en los 8 ficheros** 
+intel/trends.md:16428:tabla plantada sin datos, `C7c` tabla con datos que NO debe marcarse, `C12` mutación de un byte):
+intel/trends.md:16677:propósito tras el segundo fallo: **`G6b`** planta una cabecera huérfana **sin datos** y exige que se
+intel/trends.md:16799:ocurrió hace ocho meses y el software abierto nunca citó ni la norma anterior — no hay regresión, hay
+intel/trends.md:16879:   (nueva, 55; patrón 96). **Clase ≥10⁵ → el patrón 92 aplica; clase ≤10² → no hay nada y no habrá cifra de
+intel/trends.md:16962:(con 47 obligados en Changi no hay código ni con especificación gratis, y el patrón 96 acierta ahí) y
+intel/trends.md:16968:seis pasadas que **no hay incumbente abierto en el canal aéreo**. Medido hoy:
+intel/trends.md:17210:🔑 ***!!! **UNA AFIRMACIÓN DE MIT EN UN README NO ES UNA CONCESIÓN DE MIT: NO HAY TITULAR, NO HAY AÑO Y NO
+intel/trends.md:17251:stiene (gratis y cero), **pero el mecanismo sellado —«por debajo de un umbral de población no hay ecosistema»— es FALSO**: la variable que separa es **el padrón legible**, no el tamaño �
+intel/trends.md:17272:  NO EXISTE y uno que existe SIN CONCEDER NADA son la misma salida**, y el instrumento no los separa.
+intel/trends.md:17279:a `license` = **93.537**) lo explicó. 🔴 **Sin ese control, esta pasada habría publicado «no existe
+intel/trends.md:17308:   `85-D1`). Sepárese **«no existe»** de **«existe y no concede»** *en el propio instrumento*.
+intel/trends.md:17485:**`git ls-remote` dice que no existe.** **Sin la guarda que esta pasada metió DENTRO del lector, se habría
+intel/trends.md:17495:🔴 **Y un `422` de una consulta `org:` significa «no existe O no es visible»: acota, no prueba.**
+intel/trends.md:17551:or — y pagó en su primera ejecución cazando `desarrollador011/…`, que el índice sirve y no existe**
+intel/trends.md:17617:�� **UN LECTOR DEBE DISTINGUIR «NO ENCONTRADO» DE «NO PERMITIDO» — Y AHORA TAMBIÉN DE «NO EXISTE»**
+intel/trends.md:17683:es el que la pregunta heredada esperaba: **no hay que elegir entre los dos, porque uno de los dos no era
+intel/trends.md:17758:existen, o no tienes permiso». Un canal que no distingue «no existe» de «no te dejo verlo» no puede
+intel/trends.md:17760:⇒ **La obligación 11 —un lector debe distinguir NO ENCONTRADO de NO PERMITIDO y de NO EXISTE— no se puede
+intel/trends.md:17851:🔴 **Y por tercera región consecutiva se declara el hueco `G87-5`: no hay norma de AI específica de viaje
+intel/trends.md:17917:  USA COMO CABECERA?»** —sin separador y sin datos debajo—, **que es la que se compila como una entidad
+intel/trends.md:17926:  se habría escrito como «no existe».**
+intel/trends.md:18046:e *«a 7 meses esos puntos no tienen especificación pública que un tercero pueda leer, luego no hay
+intel/trends.md:18047:contra qué programar, luego no hay código»*. **La especificación SÍ está publicada —y por eso hay código.**
+intel/trends.md:18106:privados.** ⇒ **Toda afirmación de «no existe» publicada por esta KB es en rigor «no existe O es privado», y
+intel/trends.md:18122:`zzz-noexiste/control-inventado-88`, que no existe.** ⇒ **Firma de RENOMBRADO de `retail` `89-P3` (`raw`
+intel/trends.md:18177: 🔴 **no hay emisor que pudiera publicarla** (`G88-1`, 4ª vez) 
+intel/trends.md:18216:  —que salía `NO EXISTE` desde la 85— **pasó a salir `FALLO DE CANAL`**. **Lo imprimió el control en su
+intel/trends.md:18239:  que NO existe»*, cuando el repositorio existe y está vacío, **que es exactamente lo que esta pasada publi
+intel/trends.md:18262:3. 🔧🔧🔧 **TODA AFIRMACIÓN DE «NO EXISTE» SE ESCRIBE «NO EXISTE O ES PRIVADO»** (nueva, 82; `88-D1`), **y
+intel/trends.md:18331:  no hay censo público de cuántos de los 27 Estados miembros tienen su punto de entrada en producció
+intel/trends.md:18399:� **Recuperabilidad:** la organización **no cobra por la especificación**. Su FAQ dice que **no hay coste
+intel/trends.md:18401:  en un repositorio público de GitHub**, empujado hace cinco días (**2026-12-23**). **No hay fricción de
+intel/trends.md:18403:- 🔑 **LO QUE SÍ SE MIDIÓ, Y NO ESTABA EN EL SOBRE: NO HAY CONCESIÓN.** `OpenTravel/opentravel-specifications`
+intel/trends.md:18421:*permitido de implementar*. 🔑 **Y por obligación 82 se escribe como lo que es: NO HAY GRANT EN EL
+intel/trends.md:18636:propiedad del dominio y no hay nada que diseñar.**
+intel/trends.md:18978:## 696. 🥇🥇🥇 LA TERCERA CONCESIÓN NO EXISTE COMO CONCESIÓN: 0 DE 3.795 — 2026-12-28, pasada 91
+intel/trends.md:18994:��� **`91-P1(a)` acertó con una cota sellada de «> 50 %» y el mundo devolvió 100,00 %.** **No hay un solo
+intel/trends.md:19149:  la rama negativa incluida.** 🔑 **Sin el autotest, el defecto habría devuelto «no hay familia» sobre filas
+intel/trends.md:19233:**La respuesta es que no hay nada que distinguir, y se puede fechar:**
+intel/trends.md:19418:da) ✅, pero las globales devuelven **CERO repositorios NUEVOS**: 3 ya estaban en la KB y 1 **NO EXISTE O ES PRIVADO**. **La reapertura global de la 90 se acaba aquí** 
+intel/trends.md:19563: que la 92 puso sobre la mesa —«convencer a 327 proveedores, uno a uno, años o nunca»—: no hay
+intel/trends.md:19595:  `sys.exit(1)`** si el identificador no existe.
+intel/trends.md:19620:recorre todo el rango.** ⇒ **No hay UN proceso que copiar; hay curación gradual país por país.** 📌 **Y la
+intel/trends.md:19648:canal de la PRUEBA porque el de la identidad no existe.**
+intel/trends.md:19713:  Lo medido: **son SECUENCIALES, no alternativos** (sin campo no hay relleno posible) **y hay un tercer eje
+intel/trends.md:19719:pción») devolvieron **1** repositorio nuevo y **SIN CONCESIÓN**. **La sonda de RUIDO —que no existe para
+intel/trends.md:19787:   `lee_licencia()` y `lee_fichero()` devuelven diccionarios nombrados y **no hay una sola rebanada
+intel/trends.md:19904:declara que no hay licencia**— y `MTA Open Data Law (A1442-B/S4625-A)` y
+intel/trends.md:20226:- **`95-D4`** 🔴 **`000` NO DISTINGUE «NO EXISTE» DE «RECHAZADO».** El control negativo inventado
+intel/trends.md:20291:  🔴 **Con un matiz: el slug que daba la búsqueda para OTAIP (`OpenTravelAI/otaip`) NO EXISTE; el real salió de
+intel/trends.md:20450:escalar **está mal tipado** para él: no se equivoca de valor, es que no hay un valor. Lo
+intel/trends.md:20524:  `compose/patterns.md:9702`, paso **3**: *«Si no hay fichero, NO escribir «sin licencia»: mirar
+intel/trends.md:20602:habría devuelto «no existe o es privado» en los dos**— · `WebSearch` (las 8 consultas
+intel/trends.md:20615:aleatorio: el campo se alimenta del FICHERO, así que donde no hay fichero está ciego por
+intel/trends.md:20816:  caro de detectar, porque «no se encontró» no se parece a un error.**
+intel/trends.md:20851:**«NO EXISTE O ES PRIVADO»**.
+intel/trends.md:20938:decir que no hay permiso, y una tiene a quién pedírselo.**
+intel/trends.md:21085:   como `SIN-RUTA-DE-DATOS`, que **no es lo mismo que "no hay mapa"**. 🔑 **Para un vertical hecho de espejos,
+intel/trends.md:21154:leí».** Para un estudio **«no hay permiso» y «no lo comprobé» son respuestas OPUESTAS**: una cierra, la otra es
+intel/trends.md:21421:  **sólo metadatos** y los bytes vivían en un `/tmp` que ya no existe. 🔑 **Una nominación puede heredar mal no
+intel/trends.md:21428:  la frontera de palabra se abre donde no hay palabra.** **La frontera de palabra —que fue justamente el
+intel/trends.md:21626:  🔑 **Un rótulo de error que mezcla dos causas opuestas —"hay demasiadas" y "no hay ninguna"— convierte el
+intel/trends.md:21696:   falsable: ningún bar se sella sobre un denominador que no haya pasado una fixtura con control positivo y
+intel/trends.md:21914:   concede donde no hay fichero.** *Pregunta: de los repositorios de este corpus marcados «sin concesión», ¿a
+intel/trends.md:21929:os — y la nominación mejor puntuada de la 102 pedía medir contra un conjunto de prueba que no existe** — y las nominaciones para la pasada 104 — 2026-12-29, pasada 103
+intel/trends.md:21935: ⬜ **IMPUNTUABLE** *(el conjunto no existe)* 
+intel/trends.md:21996:- **`103-D5`** 🥇🥇🔴 **Sellé contra un conjunto de prueba que no existe, y la disciplina del sello es lo que me
+intel/trends.md:22192:granted…»* no hay permiso de ningún tipo. **Todos los instrumentos de esta KB lo leen `MIT`, porque `FAMILIAS`
+intel/trends.md:22283:  TRANSPUESTA** —si no hay separador debajo, no es cabecera—; (b) marcaba
+intel/trends.md:22343:ser alcanzable desde este entorno, en cuyo caso es un LÍMITE DE CANAL y se escribe así, no «no existe».**
+intel/trends.md:22373:y lo único que pasó es que esos ids aún no existen.** La impresión del contexto se conserva por eso. **Un
+intel/trends.md:22838:  SEPARABLE: el clasificador no dispara porque no hay nada sobre lo que disparar.** **La 106 descubrió que una
+intel/trends.md:22968:- **`108-D1`** 🥇 — **la frontera de palabra NO EXISTE dentro de CamelCase.** `mem48/TransXchangeExamples`
+intel/trends.md:23878:(`113-P3b` queda **vacía**: sin disyunciones no hay dirección que comparar. Estaba sellada NO
+intel/trends.md:24058:  europeo no hay QloApps y no hace falta: el operador ya expone API normalizada y lo que falta es la
+intel/trends.md:24073:  licencia. No hay nada que clasificar: es RDF.
+intel/trends.md:24172:o mismo que «di siempre que no», y el puente de norma existe donde la norma global es GTFS y no existe donde es NDC
+intel/trends.md:24200:incómoda y se escribe entera: en este corpus no hay atajo barato para decidir si una sigla merece una
+intel/trends.md:24230:### 4. 🥇🥇 **El cubo `DESCONOCIDA` de esta KB no es «fichero que no resuelve»: es «no hay fichero», y es NUEVE VECES más grande** — 2026-12-29, pasada 115
+intel/trends.md:24573:botella está AGUAS ARRIBA de ambos: no hay integración que arregle no ser citable.**
+intel/trends.md:24636:**y de uno que de verdad no existe** (`pydevcasts/travelai`, que una búsqueda web devolvió como
+intel/trends.md:24642:`UNLICENSED`/`Unlicense`, `MIT` en prosa dentro de una fila, `422` como «no existe».
+intel/trends.md:24731:`118-P6` selló *«no hay gramática de `ASM` en el árbol de `felixsastre/typeb-reader`»* ⇒ ✅ **ACIERTO**:
+intel/trends.md:24879:   RESPUESTAS DE ASISTENTE o REFERRALS, y no adherencia a una lista?* **Si no existe, el hueco es el
+intel/trends.md:24886:   `senado.leg.br` y `www.phocuswright.com`. **Mientras sigan, «no hay regulación hallada» en EMEA y
+intel/trends.md:25003:**No existe publicación abierta y autoritativa del subconjunto `ASM`.** Los dos repositorios que lo
+intel/trends.md:25041:«agentes de viaje» con **cero entradas**; la de plataformas confirmó que **no hay ERP/CRM de travel
+intel/trends.md:25064:   asistente con el log de referrers de un sitio?* **Si no existe —y esta pasada apuesta a que no—, se
+intel/trends.md:25136:que la mitad poblada no podía refutarla.** ⇒ `Patrón 222`. **El entregable se encoge: ya no hay que
+intel/trends.md:25240:**`121-P3` ACIERTO.** No existe precio público de **SiteConnect / pmsXchange**; el portón es
+intel/trends.md:25298:🥇🥇 `Patrón 232`: estuve a un paso de acusar a esta KB de cuatro errores de licencia que no existen — y la causa fue leer una tabla sin ROL
+intel/trends.md:25487:hoy esta KB sólo podía **adivinar nombres de fichero** contra `raw` y leer un 404 como «no existe».
+intel/trends.md:25728:- **`124-D5`** `column -t` **no existe en este entorno** y el primer volcado de la tabla falló con
+intel/trends.md:26302:Ids de esta KB: **`127-Pn` / `127-Dn` / `127-Mn`** — **no existen `NN-Gn`, `NN-Fn` ni `NN-Rn`.**
+intel/trends.md:26393:### 🥇 4. No hay primera multa del AI Act contra una plataforma de viaje, y las que se citan son de COMPETENCIA
+intel/trends.md:26443:Ids de esta KB: **`128-Pn` / `128-Dn` / `128-Mn`** — **no existen `NN-Gn`, `NN-Fn` ni `NN-Rn`.**
+intel/trends.md:27003:   regla de flota pide **una**. **El vocabulario cerrado está al 100 % y `### Global` no existe: lo
+intel/trends.md:27131:   `### Global` no existe: **lo duplicado es el contenedor.** 🔴 **Consolidar exige BORRAR y esta
+intel/trends.md:27276:   que no hay canal correcto con el que leerlo.** **Bloqueo nombrado, decisión del dueño.**
+intel/trends.md:27335:`master` no existe en **41 de 41** repositorios implicados, y hay **0** casos de dos ramas reales.
+intel/trends.md:27369:🔴 **Y el corolario:** esta KB publicó **dos pasadas seguidas** que «en LATAM no hay texto», con el
+intel/trends.md:27393:   `concede()` **y** las familias que hoy no existen en `familia()`: `PolyForm-Noncommercial`,
+intel/trends.md:27691: **única copia MAL NOMBRADA** (no existe hermano) 
+intel/trends.md:27827:🔴 **Y la consecuencia, medida: NO EXISTE NI UN SOLO COMMIT `rotation:` DE `travel` EN TODA LA
+intel/trends.md:27939:valen más que la cosecha:** `pydevcasts/travelai`, devuelto por un agregador, **no existe**
+intel/trends.md:28130:repositorio existe (`README.md` y `package.json` dan **200**), **no hay redirección**, y
+intel/trends.md:28226:🔑 **El sesgo que `retail` nominó y que dos pasadas de `travel` arrastraron NO EXISTE como sesgo de
+intel/trends.md:28227:vocabulario, porque no hay nada sobre lo que el vocabulario pueda disparar. Una concesión es un
+intel/trends.md:28348:  repositorio **no es público** (`iron26/eu-str-registration` → NO EXISTE en `ls-remote`). ⇒ El hueco
+intel/trends.md:28458:`package.json` y **no hay** fichero de concesión en 33 sondas sobre 17 grafías. **«MIT» y «sin
+intel/trends.md:28697:  habría devuelto 3 y habría parecido que no hay población.** La población real: **238 slugs / 300
+intel/trends.md:28724:   ya contada (238/300): no hay que volver a contarla.** **Es el barrido más barato que queda y el
+intel/trends.md:28818:comprobado antes de numerar, y por eso no hay patrón nuevo aquí.**
+intel/trends.md:28879:contradicción sobre la que se ancló ya no existe. **Controles 3 de 4.** ⇒ **`Patrón 303`: un control
+intel/trends.md:28892:como «código abierto» sin licencia declarada.** **Sin slug verificado o sin fichero leído, no hay
+intel/trends.md:29012:## Añadido 2026-12-31 (pasada 144) — un tercio del denominador de ausencias no existe, la nominación estrella pedía retirar el acta en vez de la afirmación, y 3 ACIERTO – 4 RE
+intel/trends.md:29157:   predígase. **Sin población no hay bar, y por eso las tres peticiones anteriores no se corrieron.**
+intel/trends.md:29230:`no hay fichero de licencia` **6** · `sin licencia` **4** · `no tiene licencia` **2** ·
+intel/trends.md:29231:`no hay archivo de licencia` **2** · `sin concesión` **1** · `no tiene fichero de licencia` **1**.
+intel/trends.md:29234:denominador no existe»*— no mide un denominador inflado: mide una regex que no sabe leer cómo escribe
+intel/trends.md:29760:**No hay una pieza grande que forkear; hay piezas chicas que se componen** ⇒ `Receta P148-2`, con las
+intel/trends.md:29797:  **No hay arquitectura que convierta un encargo pago en no comercial.**
+intel/trends.md:30078:como **«NO HAY ARCHIVO»** en dos entregables. Sirve **MIT** en `master/`**`LICENCE`** (grafía británica),
+intel/trends.md:30283:reserva sólo gana si no hay concesión»*) **hizo exactamente su trabajo** — y `150-D2` demuestra que **una
+intel/trends.md:30311:en la segunda aguja el techo es 2★ en LOS DOS lotes y 8 de 30 slugs coinciden — no hay gradiente de
+intel/trends.md:30479:   🔴 **Y LO QUE NO HAY QUE TOCAR, escrito aquí para que nadie lo «arregle»:**
+intel/trends.md:30569:### 18. APAC lidera en uso declarado y no existe en el canal de código abierto
+intel/trends.md:30581:**APAC y LATAM: no se encontró regulación específica de AI en viajes.** Lo único regulatorio concreto en
+intel/trends.md:30659:��� **La consecuencia es comercial, no académica:** en los dos casos el fichero de concesión no existe,
+intel/trends.md:30788: datos del plano fundacional son `CC0` y esta KB les atribuía una obligación de ATRIBUIR que no existe
+intel/trends.md:30804:Medido esta pasada en las cuatro: **no existe regulación de AI específica de viajes en ninguna.** Lo que
+intel/trends.md:30929:La tendencia 18 decía que *«APAC lidera en uso declarado y **no existe** en el canal de código
+intel/trends.md:30955:   v4.2 dispara **1 vez en 415 cuerpos**: arregla lo conocido y **no hay prueba de que generalice**.
+intel/trends.md:31000:rotación no existe.** En `gmilano/globant-kb`, la última entrada de `git log -- rotation.json` es
+intel/trends.md:31575:> huecos), medido antes de sellar, así que **`65` es el primer id libre** y no hay colisión de eras.
+intel/trends.md:31763:individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**
+intel/trends.md:31824:   nombra sustituto vivo con licencia leída, o **se retira de las dos filas** y se dice que no hay.
+intel/trends.md:31967:- **`162-D5` — `column` no existe en este entorno** y se llevó por delante una tabla de salida. Trivial,
+intel/trends.md:32166:bajo un nombre que ya no existe. **Es un fallo que sólo aparece si se compara el HEAD contra el
+intel/trends.md:32413: `pydevcasts/travelai` **citado 5 veces** y no existe 
+intel/trends.md:32413: Las 5 citas **son la KB registrando que no existe**, desde la pasada 87 
+intel/trends.md:32426:### 17. El canal de *roundups* de AI afirma licencias que no existen — 3 de 14 medidos
+intel/trends.md:32432:**`1216-dev/TravelAI`**. **Sin concesión no hay permiso**, y las tres aparecen en listas que un
+intel/trends.md:32440:### 18. 🥇 Sí hay corpus de travel en español y portugués. Lo que no hay es tracción
+intel/trends.md:32451:landings de agencia. **Existe población; no existe tracción.**
+intel/trends.md:32459:🔑 **Reescritura del hueco LATAM, que ya no es «inmedible»: hay corpus en es/pt y no hay tracción.**
+intel/trends.md:32468:   **un owner inexistente devuelve HTTP 422 para toda la consulta**, de modo que *«no existe»* y
+intel/trends.md:32493:   corpus (54 repos de dominio) y no hay tracción (0 sobre 50★)**. Lo que SÍ queda abierto es otra
+intel/trends.md:32587:🔑 **«Existe corpus y no existe tracción» era la frase de la 166 para es/pt. Para APAC la frase es
+intel/trends.md:32588:otra y es peor: existe corpus, existe tracción y no existe CONCESIÓN.**
+intel/trends.md:32602:   en este entorno y **no sirve**. Para escribir «no existe» hacen falta dos canales y hoy sólo hay
+intel/trends.md:32836:   mientras `search/repositories` devuelve cero **bien formado**. **Para escribir «no existe» hacen
+intel/trends.md:32843:1. 🥇🥇🥇 **RE-AUDITAR TODA AFIRMACIÓN DE «NO EXISTE» ESCRITA CON UN SOLO CANAL (`169-P5`).**
+intel/trends.md:32846:   (`NO_EXISTE`, «no existe con ese slug», `ESTADO_422` usado como ausencia) y re-clasificarlos con los
+intel/trends.md:32847:   DOS canales; ACIERTO si ≥ 1 pasa de «no existe» a «no indexado».** **El coste es bajo y el error es
+intel/trends.md:32848:   caro: «no existe» retira una fila, «no indexado» no.** Zero red para el barrido; `raw` para el fallo.
+intel/trends.md:32972:   seguidas que **no hay** y eso puede ser el dato, no el hueco.
+intel/trends.md:33026:por eso «no aparece» no significa «no hay».** El corolario es incómodo y se registra: **la KB
+intel/trends.md:33274:🔑 **Un instrumento que leyera «sin `.items`» como «no existe» habría retirado 74 repositorios VIVOS
+intel/trends.md:33275:en una pasada, y habría publicado «el 37 % del corpus no existe»** — cifra lo bastante grande para
+intel/trends.md:33388:aplicando a los hallazgos pero **no a las ausencias**. ⇒ **Antes de escribir «no hay X», `grep`
+intel/trends.md:33396:criterio de calidad. **No existe en ninguna fuente primaria localizable**; aparece sólo en
+intel/trends.md:33467:   INTENCIÓN (tendencia 49).** **Cota: ACIERTO si se audita cada «no existe / no hay / cero

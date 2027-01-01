@@ -12658,3 +12658,62 @@ Reintento + `ls-remote` como tercer canal las separa:
 
 ⇒ `Patrón 416`. **Contar las 7 como «no resueltas» mezcla estrangulamiento, renombre y
 ausencia — y sólo una de las tres es ausencia.**
+
+## 2027-01-01 — pasada 177: la cota de caducidad se cierra a la cuarta, y se cierra porque el `n` se selló para el PEOR CASO en vez de para la `p` esperada
+
+> **Serie de ruido #345.** `177-P1` **ACIERTO**: semiamplitud de Wilson **5,265 pp** (< 6 pp) y el
+> **26,9 % SÍ entra** en el intervalo. Es la **cuarta** pasada que intenta esta cota y la primera
+> que la cumple. Las tres anteriores la perdieron **por centésimas**: la 175 por **0,0426 pp**, la
+> 176 por **0,144 pp**.
+
+**Qué cambió, y es sólo una cosa.** `Patrón 415` decía *«sellar el `n` para el EXTREMO de la `p`,
+no para su centro»* y la 176 lo escribió después de perder por 0,144 pp. Esta pasada lo aplicó
+**un paso más allá**: no al extremo superior del intervalo de la `p` medida (34,1 %), sino al
+**peor caso absoluto `p = 0,5`**, donde la semiamplitud es máxima **sea cual sea el resultado**.
+
+| | Valor |
+|---|---|
+| Mínimo útil para `p = 0,5` y 6 pp | **263** |
+| Sorteados sellados | **290** (semilla `177290`) |
+| Tasa de resolución medida | **98,3 %** (285 de 290) |
+| Útiles obtenidos | **285** — **22 por encima del mínimo** |
+
+🔑 **La cota ya no dependía del resultado.** Con 285 útiles, **cualquier `p` entre 0 y 1** deja la
+semiamplitud por debajo de 6 pp. Las tres pasadas anteriores sellaron un `n` que sólo funcionaba
+**si acertaban la `p`**, y por eso una desviación de dos puntos en la `p` costaba el veredicto.
+⇒ **Una cota estadística bien sellada no se puede perder por el dato que va a medir.**
+
+### El resultado
+
+**84 de 285 repositorios del censo llevan más de 12 meses sin push = 29,5 %.**
+**Intervalo de Wilson al 95 %: [24,5 %, 35,0 %].** El **26,9 %** heredado **entra**, igual que el
+**27,5 %** de la 176: **las tres medidas son compatibles y ninguna se puede distinguir de las otras.**
+⇒ **La tasa de caducidad del censo de travel es ≈ 29,5 %, y esa cifra ya tiene precisión suficiente
+para usarse en un compromiso de estudio.** Es la **primera** cifra de este plano que se publica con
+intervalo útil en vez de con advertencia.
+
+**Los cinco más rancios del sorteo** — todos con fila o cita en esta KB:
+
+| Repositorio | Último push | Meses parado |
+|---|---|---|
+| [`morrissimo/nws-cap-parser`](https://github.com/morrissimo/nws-cap-parser) | 2012-11-05 | **169,9** |
+| [`ddjokic/pycatenary-noelast`](https://github.com/ddjokic/pycatenary-noelast) | 2013-04-01 | **165,0** |
+| [`mihira/opentravel-xml-api`](https://github.com/mihira/opentravel-xml-api) | 2014-01-20 | **155,4** |
+| [`artens/datex2xml`](https://github.com/artens/datex2xml) | 2017-01-19 | 119,4 |
+| [`sebalbert/osm2railml`](https://github.com/sebalbert/osm2railml) | 2017-03-24 | 117,2 |
+
+### Las 5 filas de `FORMA_MALA`, separadas en causas (`176-D6`: un fallo de fetch no es un diagnóstico)
+
+| Slug | Cuerpo del índice | `ls-remote` | Causa |
+|---|---|---|---|
+| `atlasforcn/startup-luggage-guardian` | `Validation Failed` | **NO** | **Ausencia real** |
+| `rok/ssim` | **`null null`** (item servido, campos vacíos) | EXISTE | **Cuarto estado**: ni 422 ni ISO — el índice devolvió el objeto sin fecha |
+| `aleccaputo/ski-lift` | `Validation Failed` | EXISTE | No indexado / firma de renombre |
+| `all-hands-ai/openhands` | `Validation Failed` | EXISTE | No indexado / firma de renombre |
+| `anthonyrodrigues443/checkout-auditor` | `Validation Failed` | EXISTE | No indexado / firma de renombre |
+
+🔑 **1 de 5 es ausencia; 4 de 5 existen.** Contarlas como «no resueltas» habría subido la
+caducidad aparente sobre una base falsa. **Y `rok/ssim` añade un estado que el control de forma
+sellado no preveía:** el índice puede servir un **item con campos nulos**, que no es `422` ni es
+fecha. El control de forma lo rechazó bien —sólo acepta ISO-8601 Z— **pero lo archivó junto a los
+422, que son otra cosa.**

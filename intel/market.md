@@ -35177,3 +35177,189 @@ producto.
 - **Las oportunidades de esta pasada van en las cuatro regiones**, no sólo en LATAM, aunque el
   hallazgo fuerte sea de LATAM: una región sin hallazgo lleva su **hueco declarado** (North
   America), no silencio.
+
+## Tamaño de mercado — pasada 177 addendum: **el embudo no se movió en una pasada, y eso también es el dato: la cifra de PREPARACIÓN sigue siendo 9 % y es la única que importa para vender**
+
+> **Serie de ruido #348.**
+
+| Magnitud | Cifra | Fuente | Calidad declarada |
+|---|---|---|---|
+| Prioridad tecnológica nº 1 del sector en 2027 | **AI agentic** | PhocusWire | prensa sectorial |
+| **Empresas que se declaran «plenamente preparadas»** | **9 %** | PhocusWire | **misma cifra que la 175: no se movió** |
+| Reservas referidas por AI, mayores actores | **< 1–2 %** del volumen | Skift | **sin porcentaje único fiable, dicho por la propia fuente** |
+| Uso de AI generativa, viajeros de EE. UU. | **33 %** | TravelPulse | encuesta de consumo |
+| Organizaciones de travel que ya usan AI generativa | **84 %** · agentic **56 %** | TransPerfect | **encuesta a líderes, no a viajeros: otra pregunta** |
+| Mercado «AI en travel» 2027 | **47,0 B USD** | agregador único | 🔴 **fuente única, no se usa para dimensionar** |
+| **AI en turismo, LATAM** | **93,7 M USD (2024) → 372,6 M USD (2029)**, CAGR **25,9 %** | MarketsandMarkets | estimación de consultora |
+
+🔑 **La lectura comercial de este addendum no es una cifra, es una distancia.** **84 % dice usar AI
+generativa** y **9 % se declara preparado**: *usar* y *estar preparado* son preguntas distintas y
+la brecha entre ambas **es el mercado de servicios**. 🔴 **Y no se promedian con el 33 % ni con el
+56 %**: miden sujetos distintos (viajeros vs. líderes) — es la regla que la 170 fijó para las tres
+cifras de adopción de EE. UU. y que sigue viva.
+
+---
+
+## Oportunidades por región — pasada 177 (2027-01-01): **hoy entra en vigor la mayor tanda de normas de AI de la historia de North America, y el reloj más cercano de toda esta tabla está en APAC: 21 días**
+
+> `177-P5` **ACIERTO en las dos cláusulas.** Las **4 consultas regionales obligadas**
+> (`AI travel {región} 2027 adoption regulation players`) devolvieron **0 instrumentos legales
+> nuevos nombrados y fechados** — **vigesimotercera saturación consecutiva del canal regional**,
+> con las tres fuentes diciéndolo casi con las mismas palabras: *«this is the weakest area … I
+> found no specific North American rules»*, *«the results gave little on 2027 rules»* (APAC),
+> *«I found nothing specific to Latin American AI law or regulators»*. **Las consultas NACIONALES
+> sí devolvieron norma, y una de ellas es nueva para esta KB.**
+
+### North America
+
+- **Reloj regulatorio — HOY, y es una TANDA, no una ley.** Entran en vigor el **1 de enero de 2027**:
+  **Colorado SB 26-189** (régimen ADMT, reparto por rol), **Nueva York RAISE Act** (modelos
+  frontera, notificación de incidentes graves en **72 h**), el **cumplimiento de las reglas ADMT de
+  California** para quien ya usa tecnología de decisión automatizada, y **leyes de *companion
+  chatbot* en Washington, Colorado y Connecticut**. Los rastreadores **no coinciden en el total**:
+  uno cuenta **48 leyes estatales con efecto en 2027, 40 de ellas hoy**; otro, **21 cambios** en
+  siete estados. **La discrepancia es de criterio de inclusión, y se declara en vez de elegir una.**
+- 🆕 **Dato nuevo, y desplaza una fecha que esta KB daba por firme:** una fuente atribuye al
+  **fiscal general de Colorado** que **las reglas detalladas entran el 14 de enero**, no el 1.
+  ⚠️ Fuente de rastreador, no la oficina del AG. **Para un cliente con exposición en Colorado, dos
+  semanas de diferencia son la diferencia entre llegar y no llegar: verificar en la ficha oficial.**
+- **Adopción:** **33 %** de viajeros estadounidenses usan AI generativa (TravelPulse); **84 %** de
+  las organizaciones declaran usarla y **56 %** declara agentic (TransPerfect). Reservas referidas
+  por AI **< 1–2 %**.
+- **Players:** **Hyatt** reconstruyó la búsqueda del sitio para intención conversacional y lanzó
+  **app de marca en ChatGPT**; **IHG** negocia con **Meta** distribución agentic **sin conclusión**.
+  **Mastercard/Travelport/Booked AI/Basis Theory** cerraron una reserva real **sobre NDC existente
+  reteniendo a la aerolínea como *merchant***.
+- **Oportunidad de estudio:** la tanda de hoy es **multiestado y heterogénea**, así que el
+  entregable que escala **no es un cumplidor de Colorado: es trazabilidad de decisión automatizada
+  parametrizable por estado**. La 175 ya lo dijo como *«auditable, no específico de Colorado»*;
+  hoy la tanda de 40 leyes **lo convierte en el único entregable sensato**.
+
+### EMEA
+
+- **Reloj regulatorio:** **EU AI Act — 2 de agosto de 2027**, cuando entran las obligaciones plenas
+  de gobernanza para alto riesgo, **incluidos los gemelos digitales de destino inteligente**. Multas
+  hasta **35 M EUR o el 7 %** de la facturación global. Una guía sectorial señala que el turismo
+  **toca los cuatro niveles de riesgo del Reglamento**, no uno.
+- **Divergencia declarada:** el **Reino Unido** apuesta por **mano ligera** (*Regulating for Growth
+  Bill*, anunciado en el Discurso del Rey del **13-05-2026**) y **no tiene ley de IA**. ⇒ **EMEA es
+  la única región de esta tabla donde dos regímenes vecinos divergen a propósito**, y eso es
+  arquitectura, no cumplimiento: un operador paneuropeo necesita **el mismo producto con dos
+  perfiles de gobernanza**.
+- **Adopción:** **50 %** de viajeros han usado AI para planificar (Marriott Bonvoy), **desde 41 %**
+  el año anterior. Barreras declaradas en hotelería: **privacidad 46 %, coste 42 %, integración con
+  sistemas heredados 40 %**. **Amadeus** contrapone una adopción *«desigual y titubeante»* y sitúa
+  **2032** como año de transformación.
+- **Players:** **Finnair**, primera aerolínea del mundo en crear un *Native Order* con **Nevio**.
+  **Riesgo nombrado por la fuente:** los **hoteles independientes europeos** quedan **invisibles**
+  en las respuestas de AI.
+- **Oportunidad de estudio:** la fecha dura del 2 de agosto **está a siete meses** y la barrera nº 1
+  es *legacy* (40 %). El encargo natural **no es un clasificador de riesgos**: es **integración con
+  sistema heredado que emita la evidencia de gobernanza como subproducto**. El segundo encargo, y
+  es de producto: **visibilidad del hotel independiente en respuesta generativa**.
+
+### APAC
+
+- 🥇🥇🥇 **Reloj regulatorio — EL MÁS CERCANO DE TODA ESTA TABLA, Y ESTA KB NO LO HABÍA CALCULADO
+  NUNCA.** La **AI Basic Act** de Corea del Sur está en vigor desde el **22 de enero de 2026**, y
+  esta KB lo tiene escrito en **cinco sitios**, siempre con la coletilla *«con un año de gracia en
+  sanciones»*. **Ninguno de los cinco dice cuándo TERMINA ese año.** Medido esta pasada:
+  **el 22 de enero de 2027 — dentro de 21 días.**
+  | Hecho | Estado |
+  |---|---|
+  | Fin más temprano posible del periodo de gracia | **2027-01-22** |
+  | ¿Fecha confirmada por el MSIT? | 🔴 **NO.** A diciembre de 2026 **no hay anuncio del MSIT** |
+  | Naturaleza | **Política de aplicación del MSIT**, no precepto de la Ley ni del Decreto |
+  | ¿Puede prorrogarse? | **Sí**, y hay análisis que se lo preguntan explícitamente |
+  | Multa directa | ~**30 M KRW** (~21.000 USD) p. ej. por no avisar del uso de AI |
+  🔑 **Es un SUELO, no un vencimiento**, y escribirlo como vencimiento sería inventar una fecha que
+  el regulador no ha dado. **Pero un suelo a 21 días con alcance extraterritorial sobre actos que
+  afecten al mercado coreano es accionable hoy**, y lo accionable es concreto: **etiquetado de uso
+  de AI generativa de cara al viajero**, que es justo el supuesto de la multa citada.
+- **Otros instrumentos ya registrados:** **Vietnam** (AI Law, en vigor **2026-03-01**, primer
+  regulador integral del Sudeste Asiático), **Taiwán** (AI Basic Act, **fecha en disputa entre dos
+  fuentes**), **Singapur** (*Model AI Governance Framework for Agentic AI* de la IMDA, **no
+  estatutario**).
+- **Adopción — la más alta de las cuatro regiones:** **64 %** de viajeros APAC usan AI al planificar
+  o durante el viaje (Booking.com/Skift); **79 %** de los profesionales ya la usan y **97 %** prevé
+  usarla (Expedia). 🔑 **Pero dentsu (Australia, China, India, Malasia, Vietnam) mide PARA QUÉ: los
+  viajeros la usan para VALIDAR opciones que ya conocían, no para descubrir.** **Eso contradice el
+  argumento de venta de casi todo agente de inspiración del censo.**
+- **Players:** **Trip.com** entre las plataformas más agresivas del mundo en experimentación;
+  **Fliggy** publicó una *travel skill* de agente para embeber reserva sin integración compleja
+  (es el backend de `yealexchen/flyai`, ya en el censo); **superapps** entrando al vertical;
+  **HBX Group** como concentrador regional.
+- **Oportunidad de estudio:** **adopción alta + norma en vigor + suelo de sanción a 21 días** es una
+  combinación que no se repite en ninguna otra región. La barrera declarada por Expedia es
+  **falta de contenido localizado** y **descubribilidad (34 %)**. ⇒ **Etiquetado y localización, en
+  ese orden, y vendidos como una sola entrega.**
+
+### LATAM
+
+🔴🔴🔴 **CONTRADICCIÓN INTERNA GRAVE, HALLADA AUDITANDO ESTA KB Y NO EL MUNDO — y está en el
+titular de la pasada 176.** La 176 publicó como hallazgo 🥇🥇🥇: *«LATAM … tiene TRES instrumentos
+nombrados y fechados, **y ninguno está en vigor**»*, nombrando Brasil, México y Chile. **La propia
+`intel/market.md` dice en SEIS sitios lo contrario**, y lo dice desde pasadas anteriores:
+
+| Línea de esta KB | Qué afirma |
+|---|---|
+| `31018` | *«**Perú** y **El Salvador** tienen ley de IA (la peruana es basada en riesgo, al estilo del AI Act)»* |
+| `31144` | *«**Perú (`Ley 31814`)** y **El Salvador** fueron los primeros, con enfoques opuestos»* |
+| `32288` | *«Perú y El Salvador son los dos únicos países de la región **con ley específica de AI en vigor**»* |
+| `33732` | tabla: **El Salvador — Ley de AI orientada a innovación — `en vigor`** |
+| `33911` | *«Perú y El Salvador fueron los primeros países de la región en **aprobar e implementar** legislación»* |
+| `28844` | *«**El Salvador** tiene ley de IA orientada a fomento»* |
+
+🔑 **El censo regional de la 176 contó tres proyectos PRE-VIGENCIA y omitió las dos leyes de la
+misma región que SÍ están en vigor.** No es un matiz: invierte el consejo. **LATAM no es una región
+«sin norma que cumplir»** — tiene **dos regímenes vigentes** (uno basado en riesgo, uno de fomento)
+**y tres proyectos en trámite**. ⇒ La frase de `34076` —*«no hay ley que cumplir fuera de Perú y El
+Salvador»*— era **la correcta**, y la 176 la pisó sin hacer `grep` a su propio fichero. **Tercera
+vez que esta KB comete el error de la 173.**
+
+- **Reloj regulatorio, re-verificado esta pasada:**
+  | País | Instrumento | Estado al 2027-01-01 | ¿En vigor? |
+  |---|---|---|---|
+  | **Perú** | **`Ley 31814`** (enfoque de riesgo) | promulgada | ✅ **SÍ** |
+  | **El Salvador** | Ley de IA (fomento) | promulgada | ✅ **SÍ** |
+  | **Brasil** | **`PL 2338/2023`** | Senado **2024-12-10**; en Câmara desde **2025-03-17**; **aplazado el 2026-12-21 a la primera semana de febrero de 2027**. ⚠️ **Las fuentes se contradicen**: una da febrero de 2027; otras, que el 21-12-2026 no entró en el Orden del Día y sigue esperando Plenario. **Cinco fechas fijadas y falladas desde noviembre de 2025.** 📌 **Si la Câmara cambia el texto del Senado, VUELVE al Senado** | **NO** |
+  | **Chile** | **Boletín 16821-19** (refundido con `15869-19`) | Cámara lo aprobó **en particular el 2025-10-13**; **segundo trámite en el Senado**, primer informe de la Comisión de Desafíos del Futuro (**2026-11-10**) | **NO** |
+  | **México** | Ley General para Regular y Fomentar el Uso de la IA | **en comisiones desde 2026-12-10**; requiere **habilitación constitucional expresa**, reconocido por la propia iniciativa | **NO** |
+- 🔴 **FECHA VIVA MÁS CERCANA DE LA REGIÓN: el plazo de indicaciones del Senado de Chile vence el
+  8 de enero de 2027 — dentro de SIETE DÍAS.** La 168 la anotó a una semana vista y **sigue sin
+  vencer**; esta pasada la confirma por tercera vez, no la descubre.
+- ⚠️ **La discrepancia de urgencia del boletín chileno NO se resuelve, y esta pasada explica POR QUÉ
+  no se puede resolver desde un agregador** (nominación 6, mitad chilena): Monitor Congreso da
+  **urgencia simple desde el 2026-09-01**; Votovisible registra **«Sin urgencia»** en un punto y
+  simple en otro; una tercera fuente dice que **el Ejecutivo la renueva CADA MES** y que la última
+  fue **el 2026-09-01**. 🔑 **Si se renueva mensualmente y la última registrada es de septiembre,
+  a 1 de enero esa urgencia estaría CADUCADA salvo renovación no publicada.** Los agregadores no
+  discrepan sobre un hecho: **unos muestran la última urgencia REGISTRADA y otros la VIGENTE, y no
+  dicen cuál.** ⇒ **Sólo la ficha del Senado lo resuelve, y no se consultó desde este entorno.**
+- **Adopción y players:** **Perú** puso en marcha el que su gobierno describe como **primer
+  asistente de viaje conversacional oficial de Sudamérica** integrado en plataforma nacional;
+  **Rappi** empuja viajes apoyado en lealtad, personalización y AI; **paridad online-offline
+  alcanzada en 2025** (Phocuswright). **Mercado AI-en-turismo: 93,7 M USD (2024) → 372,6 M (2029)**.
+- **Oportunidad de estudio, corregida por la contradicción de arriba:** con **dos leyes en vigor**
+  (Perú, El Salvador) **y tres proyectos con fecha móvil**, el encargo LATAM **sí tiene componente
+  de cumplimiento** —en dos países concretos, hoy— **además** de la capacidad entregada. Y el
+  diseño sigue siendo el que la 176 acertó aun con el censo incompleto: **clasificación de sistemas
+  DESACOPLADA del producto**, porque tres de los cinco regímenes aún pueden cambiar de forma.
+  El riesgo propio de la región sigue siendo **fraude en pago online**, que pesa sobre toda reserva
+  agentic.
+
+### 🔧 Higiene de esta pasada
+
+- **Las oportunidades van en las cuatro regiones.** Ninguna región quedó en silencio: **North
+  America** y **EMEA** llevan hallazgo propio, **APAC** el reloj a 21 días y **LATAM** la
+  contradicción. **El canal regional no devolvió norma en 3 de 4 regiones, y eso está escrito
+  arriba como medida, no omitido.**
+- **El censo son 2.173 repositorios distintos** (2.179 slugs). Las **12 citas reales de «2.179» en
+  los 8 ficheros dicen «slugs» y son correctas**: **0 requieren corrección** (ver `repos/trending.md`).
+- **`177-P5` se cumple por el canal NACIONAL, no por el regional** — vigesimotercera saturación
+  regional consecutiva. **La vía está probada y es la que debe usar la 178.**
+- ⚠️ **Calidad de fuente, declarada:** el estado de `PL 2338/2023`, del boletín chileno y de la
+  iniciativa mexicana procede de **agregadores legislativos, prensa y consultoras**, no de
+  `camara.leg.br`, el Senado de Chile ni la Gaceta del Senado. El **fin del periodo de gracia
+  coreano** procede de **rastreadores y despachos**, con **ausencia confirmada de anuncio del
+  MSIT**. **Ninguna ficha oficial se consultó desde este entorno.**

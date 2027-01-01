@@ -13,6 +13,48 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 177: 🥇🥇 **`LetsFG/LetsFG` tiene 2.363★ y esta KB apunta a él por un nombre muerto. El censo tiene 2.173 repositorios, el 29,5 % lleva más de un año parado, y ahora esa cifra tiene intervalo**
+
+> **Serie de ruido #346.** Tres medidas de plataforma cierran en esta pasada: el extractor de
+> flechas (`177-P6`, **REFUTADA** a 20 de 121), la caducidad del censo (`177-P1`, **ACIERTO** a
+> 5,265 pp) y la caja del censo (`177-P2`, **6 de 6** canónicos resueltos).
+
+### Los destinos vivos que las tablas de esta KB no están citando
+
+El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no
+estaban** entre los 29 que el filtro de forma ofrecía. Los tres destinos **están vivos, indexados
+y son más grandes que el origen que esta KB escribe**:
+
+| Origen citado por la KB | Destino vivo | ★ | Licencia | Dónde lo cita la KB |
+|---|---|---|---|---|
+| `Boosted-Chat/LFG` | [**`LetsFG/LetsFG`**](https://github.com/LetsFG/LetsFG) | **2.363** | `NOASSERTION` | `agents/trending.md:429` |
+| `ipeaGIT/gtfstools` | [**`ipea/gtfstools`**](https://github.com/ipea/gtfstools) | 58 | `NOASSERTION` | `repos/foundations.md:11133` |
+| `pytorch/torchrec` | [**`meta-pytorch/torchrec`**](https://github.com/meta-pytorch/torchrec) | **2.639** | **BSD-3-Clause** | `compose/patterns.md:15348` |
+
+🔴 **`LetsFG/LetsFG` con 2.363★ es, con diferencia, el repositorio más grande que esta KB ha
+estado citando por un nombre que el índice ya no resuelve.** No es un hueco de catálogo: es una
+**fila viva apuntando a una puerta cerrada**, y el extractor la tenía en la mano desde la 175.
+
+📌 **`NOASSERTION` en dos de los tres NO es «sin licencia»** — es lo que la API responde cuando no
+reconoce el fichero. Esta KB lleva 17 pasadas con la regla: **la concesión se lee del fichero, no
+del campo.** Los dos quedan **sin clasificar**, no «sin licencia», y **sin fila** hasta leerlos.
+
+### El censo, con sus tres números corregidos
+
+| Magnitud | Valor publicado hasta hoy | Valor medido esta pasada |
+|---|---|---|
+| Slugs en la población limpia | 2.179 | **2.179** ✅ *(correcto como SLUGS)* |
+| Repositorios distintos | *«~2.179»* en prosa | **2.173** |
+| Colisiones de caja | 6 (`176-D7`) | **6, las seis con canónico resuelto** |
+| Caducidad (> 12 meses sin push) | 26,9 % *(no aleatoria)* / 27,5 % *(n=204)* | **29,5 %, IC [24,5 %, 35,0 %]** |
+
+🔑 **El recuento de citas de «2.179» que la nominación 2 mandaba corregir: 12 citas reales en los
+8 ficheros, y CERO requieren corrección.** Todas dicen **«slugs»**, que es verdad, o son la propia
+corrección que escribió la 176. **La nominación presumía un error de citación que no existe** —
+el defecto `176-D7` era real, pero su remedio de citación no tenía nada que remediar.
+⚠️ **Y el recuento ingenuo miente:** `grep '2179'` da **31 hits**, porque **`2179` está dentro del
+prefijo sha256 `a217930c3503`**, que esta KB cita 19 veces. ⇒ `177-D2`.
+
 ## 2027-01-01 — pasada 176: 🥇🥇🥇 **Las «24 flechas que quedan por auditar» son 12, y NINGUNA es una flecha: los 12 lados derechos no son repositorios. `owner/repo` y `dir/fichero.ext` son la misma FORMA, y seis pasadas auditaron la forma**
 
 > **Serie de ruido #338.** `176-P3` **ACIERTO**: la cota pedía **≤ 2** pares reales; salieron

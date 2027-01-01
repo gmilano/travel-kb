@@ -1,0 +1,43 @@
+intel/market.md:18218:#### Pasada 53 — derechos del pasajero ferroviario: 🔴🔴 NO HAY DEBER PORQUE NO HAY FERROCARRIL — Y ES LA ÚNICA REGIÓN DONDE SE PUEDE CONSTRUIR LA CAPA ANTES DE LA LEY
+intel/trends.md:26393:### 🥇 4. No hay primera multa del AI Act contra una plataforma de viaje, y las que se citan son de COMPETENCIA
+intel/market.md:16402:atestación propia, un campo que no existe en VRP ni en OpenSTR y que **Globant puede proponer como
+intel/market.md:29595:   no existe, en ningún repositorio de esta KB, el control de admisión, la cuota y la atribución que
+intel/market.md:3084:origen o no existe. La edad mínima de alquiler es **21** en las dos, con excepciones donde la ley
+intel/market.md:32089:o de mercado — pasada 156 addendum: la cifra regional que SÍ está publicada, y las dos que no existen
+intel/market.md:22243:`G52-8`: **cualquier cifra de mercado de este plano, que no existe**; y `G52-9`: **África
+intel/market.md:21035:**No hay incumbente abierto al que desplazar: hay un plano vacío con norma gratuita.**
+intel/market.md:4368:pasadas sin cifra nacional de obligados** (`G89-1`, de `G88-1`/`G87-1`) **porque no hay emisor nacional que
+intel/market.md:7373:propio instrumento.** No hay registro público de informes de seguridad, de modo que **no hay corpus
+intel/market.md:4773: **< 1–2 %**, y Skift dice que **no existe un porcentaje único fiable**
+intel/trends.md:16799:ocurrió hace ocho meses y el software abierto nunca citó ni la norma anterior — no hay regresión, hay
+intel/market.md:24947:  no hay cifra pública de cumplimiento en EMEA. **La única cifra de cumplimiento de toda esta KB es l
+intel/market.md:25071:🔴 **No hay cifra de mercado del plano de los Puntos de Acceso Nacionales**, y van **tres pasadas** en que
+intel/trends.md:15915:   publicar que «no hay código abierto para X obligado por ley», **leer quién puede registrarse**. **Permanente.**
+intel/market.md:34076:LATAM no es cumplimiento —no hay ley que cumplir fuera de Perú y El Salvador— sino
+intel/market.md:3898:SDMX. A diferencia de Australia, aquí no hay un formato de norma al que agarrarse: cada agencia define su
+intel/trends.md:19713:  Lo medido: **son SECUENCIALES, no alternativos** (sin campo no hay relleno posible) **y hay un tercer eje
+intel/market.md:18957:turismo en la región y **no existe norma horizontal en vigor**. Lo que hay es el **PL 2338/2023** brasileño: su
+intel/market.md:22104:🔴🔴 **NO HAY CIFRA DE MERCADO CITABLE PARA ESTE PLANO, Y LA DISPERSIÓN ES DE MÁS DE VEINTE VECES.**
+intel/market.md:16756:aparece la herramienta. Acá **el dato está mandatado por norma y la herramienta no existe**: la
+intel/market.md:9317:es que el software abierto no se haya enterado: es que NUNCA citó la norma anterior tampoco. No hay
+intel/market.md:24956:**No hay cifra de mercado del deber de transmisión del `2024/1028`** —ni del Punto de Entrada Digita
+intel/market.md:31139:frente a estafas con AI a turistas). **Un informe de la propia región afirma que no existe dato de
+intel/market.md:24430:consumo y por tanto no hay analista midiéndola.** 📌 **Un mercado que la norma obliga a ocultar no
+intel/market.md:24355:## Market size — addendum de la pasada 81 (no hay cifra del plano, y la que más se le parece es una ESTIMACIÓN)
+intel/market.md:160:No hay una «cifra de mercado del comprobante»: la factura no es un segmento, es la condición para
+intel/market.md:34502: **No hay ley de IA.** *Regulating for Growth Bill* anunciado en el **Discurso del Rey del 13-05-2026**,
+intel/market.md:18325:el hueco es nítido: **no existe ni un lector con licencia del RAB**; el que hay no la tiene.
+intel/trends.md:28892:como «código abierto» sin licencia declarada.** **Sin slug verificado o sin fichero leído, no hay
+intel/market.md:24167:🔴 **No existe cifra de mercado de la monitorización de señal aeronáutica o TETRA.** Lo que hay es **volum
+intel/trends.md:20615:aleatorio: el campo se alimenta del FICHERO, así que donde no hay fichero está ciego por
+intel/market.md:3185:equivalente al Reglamento 95/93**: no hay una norma federal única de asignación de franjas con
+intel/market.md:11100:Database (Apache-2.0, 354★). En India la oportunidad es **anterior al software**: no hay dato
+intel/trends.md:24172:o mismo que «di siempre que no», y el puente de norma existe donde la norma global es GTFS y no existe donde es NDC
+intel/market.md:24357:🔴 **No existe cifra de mercado del régimen de parte usuaria aplicado al viaje.** Lo más cercano es el
+intel/market.md:4554:es una entrada de un registro de licencias cuyo identificador **declara que no hay licencia**; la segunda
+intel/market.md:23133:🔴 **No hay cifra de mercado para este plano, y decirlo es el dato.** Un lector de plan de vuelo no es una
+intel/market.md:33280:   habría sido el modo natural de resolver un renombre— **no existe aquí**; `gh api repos/{slug}` sigue
+intel/market.md:21650:  fuente de que **requieren interpretación cuidadosa**. **No hay cifra pública de siniestros cursados por
+intel/market.md:24062:🔴 **No existe cifra de mercado del plano AIS.** Lo que hay es **volumen de población**, que **no es mercado
+intel/market.md:834:  asignación de asiento y prioridad de atención**. **No hay norma específica de AI en travel.**
+intel/trends.md:10145:  fichero.** La API de GitHub dice `none`, **no hay ningún fichero `LICENSE` en el árbol**, y el `.csproj`

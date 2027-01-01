@@ -7687,3 +7687,48 @@ módulos** — la extensión propietaria va en un módulo) sigue siendo el punto
 📌 **Nota de higiene sobre este fichero:** `Gribadan/RentTools`, citado aquí y en
 `repos/foundations.md`, es el **nombre viejo** de `Gribadan/RentTools.io`, y esta KB lo escribe
 con dos cajas distintas (`Gribadan/RentTools` y `gribadan/renttools`). Ver `176-D7`.
+
+## 2027-01-01 — pasada 177: la recomendación del vertical no cambia, y por primera vez se dice qué la haría cambiar
+
+> **Serie de ruido #347.** La consulta obligada `open source platform travel ERP CRM MIT Apache`
+> volvió a **no devolver ninguna plataforma vertical de travel bajo MIT o Apache-2.0**. Es una
+> **ausencia estructural, no un fallo de canal**, y conviene escribirla como tal.
+
+**Lo que devolvió la consulta, clasificado por lo que es:**
+
+| Resultado | Qué es realmente | ¿Sirve de partida vertical? |
+|---|---|---|
+| **Apache OFBiz** (Apache-2.0) | Framework de aplicaciones de negocio **archivado hace 6,7 años** (`165`) | **Suelo permisivo, sí — pero archivado** |
+| **Huly Platform** (Apache-2.0), **Krayin CRM** (MIT) | CRM/ERP **genéricos**, sin dominio de viaje | **No** — son base horizontal |
+| **ERPNext** (GPL-3.0), **Odoo** | ERP generalistas, copyleft o licencia dual | Sólo si el cliente acepta copyleft |
+| **ICARO** (GPLv2) | Gestión de viaje real, **copyleft fuerte** | Sí, con la conversación de licencia |
+| **`travelcrm`** (PyPI, Pyramid) | CRM de agencia de viaje — **licencia no declarada en la ficha** | **Sin verificar ⇒ sin fila** |
+| **PHPTravels** | **Producto comercial** que usa «open source» como reclamo | **No** |
+
+⇒ **La recomendación se mantiene, sin novedad y sin maquillaje:** **QloApps** (núcleo **OSL-3.0**,
+**módulos AFL-3.0** — la extensión propietaria va en un módulo) como punto de partida maduro, y
+**OFBiz (Apache-2.0)** como suelo permisivo cuando el cliente no acepta copyleft de ninguna clase,
+**con su archivado declarado por delante, no como letra pequeña**.
+
+### 📌 Dato nuevo y verificado sobre QloApps: el límite está en el MÓDULO, y ahora tiene precio
+
+El `README` de `Qloapps/QloApps` dice literal que *«los módulos de autoría de Webkul llevan su
+licencia aplicable»* — es decir, **el núcleo OSL-3.0 no cubre el catálogo de módulos**. Esta
+pasada le pone **cifra** a lo que eso significa en un proyecto:
+
+- El conector **QloApps ↔ Odoo** es un **módulo de pago de Webkul: 300 USD/año por propiedad**.
+- El **channel manager** del que depende: **30 USD/mes por propiedad**.
+- En el lado Odoo el patrón se repite: el módulo hotelero de **Bizople es `OPL-1` (propietario)**;
+  el de la **OCA (`vertical-hotel`) es LGPL-3.0**.
+
+🔑 **Para un compromiso de estudio esto convierte una pregunta de arquitectura en una de coste
+recurrente por unidad.** Un piloto de 1 hotel y uno de 200 hoteles **no tienen la misma licencia
+efectiva aunque partan del mismo núcleo OSL-3.0**: el segundo paga 300 USD × 200/año sólo por el
+conector. ⇒ **La pregunta correcta en la reunión de arranque no es «¿es open source?» sino
+«¿cuántas propiedades, y qué módulos?»** — y es exactamente lo que `Patrón 417` anticipaba al
+separar el núcleo de sus módulos, ahora con números en vez de con advertencia.
+
+⚠️ **Lo que NO se pudo verificar y por eso no se publica como dato:** no hay fuente de una
+**release de QloApps u Odoo fechada en 2026 o 2027**; las páginas de módulo consultadas son
+**`apps.odoo.com` y fichas de revendedor**, no notas de versión. **El precio procede de la ficha
+del módulo, no de un contrato.** Antes de comprometer coste con un cliente, pedir la ficha vigente.
