@@ -22136,3 +22136,127 @@ releyendo la respuesta CRUDA, no el resumen.**
 **límite secundario de la API** (14 respuestas en el log de la 166, causa que la 166 no nombró) ·
 **renombre** (12 de 27) · **índice sin fila con `git` resolviendo**.
 **Instrumentos:** `compose/code/p167-sinfila/`, `compose/code/p167-destinos/`.
+
+## Receta P168-1 — Entregar el pago al canal en el que el viajero confía (y no al propio agente)
+
+> **Serie de ruido #278.** Receta de arquitectura, nacida de **una cifra** y no de un repositorio:
+> **35 %** confía en pagar dentro de un agente, **57 %** en una OTA, **64 %** en el portal de viajes
+> de su banco o tarjeta (Phocuswright vía TravelDailyNews, 🟡 proveedor).
+
+**El error que evita.** Cinco pasadas de esta KB han tratado el *merchant of record* como una
+decisión de **margen**. Con esas tres cifras al lado es, antes que eso, una decisión de **conversión**:
+cobrar dentro del agente es el canal en el que **menos** gente confía, por un factor de ~1,8.
+
+```
+[Plan]        FirebaseExtended/compass-ai-travel-planning-sample-flutter   (Apache-2.0, 85★)
+              └─ separa el flujo de tool-calling de la capa de datos: se reimplementa el
+                 primero y se conserva el segundo
+                    ↓
+[Búsqueda]    punitarani/fli          (vuelos)        ·  amadeus4dev/amadeus-python  (GDS)
+              thaolst/tara-bot        (MIT, 64★ — el único del censo que modela el afiliado)
+                    ↓
+[CORTE]       ───────────── el agente NO cobra ─────────────
+                    ↓
+[Pago]        x402-foundation/x402   ·  google-agentic-commerce/AP2
+              Universal-Commerce-Protocol/ucp
+              └─ el agente emite una INTENCIÓN de pago firmada y la entrega al canal elegido
+                 por el viajero (OTA o portal de tarjeta), que sigue siendo merchant of record
+```
+
+**Dónde se enchufa exactamente.** En `compass-*-flutter`, el punto es el *tool* de confirmación:
+devuelve un **mandato de pago** (AP2) en vez de una reserva. `tara-bot` muestra el patrón inverso y
+por eso vale como referencia: **inyecta su enlace de afiliado en el momento del cierre**, es decir,
+entrega el cierre a un tercero y cobra por el reenvío. **Ésa es, medida, la posición de confianza
+alta.**
+
+**Qué NO usar aquí.** `Jonty/airline-route-data` resolvería el grafo de rutas y **no tiene concesión
+en 32 sondas** (`168-G3`). Sin grant no entra en una pila de cliente, por útil que sea.
+
+## Receta P168-2 — Lector de concesiones que resuelve la familia NOMBRADA antes de buscar subcadenas
+
+**El error que repara.** `168-D1`: esta KB publicó **AGPL** donde el fichero dice **EUPL-1.2**,
+porque el texto de la EUPL **enumera GPL/AGPL/LGPL/MPL/EPL en su apéndice de compatibilidad** y el
+clasificador tenía rama `*"gnu affero"*` y **ninguna rama EUPL**. La causa estaba escrita en
+`intel/trends.md:21233` desde hacía decenas de pasadas.
+
+```
+paso 1  CABECERA PRIMERO: leer los primeros ~200 B y resolver la familia NOMBRADA allí
+        "EUROPEAN UNION PUBLIC LICENCE v. 1.2"   -> EUPL-1.2   (y PARAR)
+        "PolyForm Noncommercial License 1.0.0"   -> PolyForm-NC (y PARAR)
+        "Open Software License"                  -> OSL-3.0     (y PARAR)
+paso 2  sólo si el paso 1 no nombra familia, buscar subcadenas en el cuerpo
+paso 3  normalizar SIEMPRE con `tr '\n' ' '` antes de buscar cualquier frase      (168-D4)
+paso 4  para MIT, comprobar la AUSENCIA que define MIT-0:                          (167-D1)
+        "above copyright notice and this permission notice shall be included"
+paso 5  16 grafías x 2 ramas, LICENCE britanico y COPYING incluidos          (167-D3 / 89-D9)
+paso 6  si nada casa -> SIN_FAMILIA_RECONOCIDA, nunca una familia inventada        (167-D5)
+```
+
+**Por qué el orden importa y no es un detalle de estilo.** Un texto de licencia que **cita otras
+licencias** rompe cualquier clasificador por subcadena, **en cualquier orden de ramas**. La EUPL no
+es el único caso: **MPL-2.0 y EPL-2.0 también nombran familias ajenas** en sus cláusulas de
+compatibilidad. **La cabecera es el único lugar del fichero donde la licencia habla de sí misma.**
+
+Instrumento de partida: `compose/code/p167-canal/lee_concesion167.sh` (grafías y ramas ya correctas;
+**el orden de resolución es lo que hay que cambiar**).
+
+## Receta P168-3 — Desenvenenar un término de barrido añadiéndole una segunda palabra
+
+**El hallazgo que la hace posible.** `voyage` a secas devuelve `voyager` en **65 de 100**
+repositorios; **`agence de voyage` lo devuelve en 0 de 100.** `turismo` devuelve `gran`
+(Gran Turismo) en **52 de 100**. **El problema no era el idioma: era la ambigüedad de un término de
+UNA palabra** — y las consultas regionales obligatorias son todas de una palabra por región.
+
+```
+paso 1  bajar 100 resultados del termino y listar co-terminos POR NUMERO DE REPOSITORIOS
+        (contar ocurrencias de token infla: `agencia(159)` sobre 100 resultados no es una tasa)
+paso 2  LEER esa lista y DECLARAR el homonimo: `gran` -> Gran Turismo, `voyager` -> Voyager
+        (la contaminacion NO es medible sin nombrar el otro dominio — 168-D2)
+paso 3  contaminacion = cuota de REPOS que contienen el homonimo declarado
+paso 4  si >= 20 %, anadir una segunda palabra del dominio y repetir desde el paso 1
+paso 5  NO meter el termino consultado en el vocabulario de dominio (v1 era circular)
+        NI retirarselo a los resultados (v2 era sobreestricta: `hotelaria` = 93 %)
+```
+
+**Términos ya medidos a 0,0 % y listos para usar** (`compose/code/p168-terminos/limpieza168.tsv`):
+**es** `agencia de viajes`, `reserva de hotel`, `pasajes aereos` · **pt** `hotelaria`,
+`passagens aereas`, `roteiro de viagem` · **fr** `compagnie aerienne`, `agence de voyage`,
+`billet avion`, `reservation hotel`.
+
+⚠️ **Y la advertencia que la acompaña, medida en la misma pasada: limpiar los términos NO produjo
+repositorios nuevos.** Los dos únicos resultados con piso de salud ya estaban en el censo. **El
+canal regional estaba envenenado Y saturado.** Esta receta sirve para **dejar de engañarse sobre
+por qué** el canal está vacío, no para llenarlo.
+
+## Receta P168-4 — Piso de salud de TRES canales: metadatos, prosa del README y **sujeto**
+
+**Qué añade sobre la `P167-2`.** La 167 propuso dos canales (metadatos + prosa). Medido sobre las
+**primeras 50 filas** de `repos/foundations.md`: **1 verdadero positivo y 1 falso positivo** —
+**50 % de precisión**, que no es desplegable.
+
+```
+canal 1  METADATOS        archived, pushed_at, stargazers_count     (89-P3 de retail, 29x)
+         -> no ve la INTENCION: findtrip pasa el piso y su autor lo declara muerto   (167-D2)
+canal 2  PROSA del README primeros 400 B, 16 grafias x 2 ramas, vocabulario multilingue
+         `不在维护` `no longer maintained` `unmaintained` `deprecated` `archived`
+         `sin mantenimiento` `não é mais mantido` `EOL` `abandoned` `discontinued`
+         -> terminos CORTOS con \b obligatorio: `eol` como subcadena casa
+            Seoul, Napoleon, neolithic                                              (168-D5)
+canal 3  SUJETO           ¿de QUE habla la frase?                                   (168-D3)
+         "Cocoapods is no longer supported"  -> el sujeto es el gestor de dependencias
+         "this repo ... is now archived"     -> el sujeto es el REPOSITORIO
+         -> sin este canal, AndyQ/NFCPassportReader (871★, push 2026-12-11, VIVO)
+            sale marcado como abandonado
+```
+
+**Lista de sujetos que NO son el proyecto** (construida con los dos casos medidos, para que el canal
+3 sea una regla y no un juicio): gestores de dependencias (`Cocoapods`, `Carthage`, `bower`),
+versiones de lenguaje o SO, APIs internas (`OSLog`), ramas (`legacy`), y **cualquier sujeto seguido
+de `see ... below`**, que marca una nota de *changelog* y no un aviso de fin de vida.
+
+**El caso que sí dispara los tres canales**, y conviene guardarlo como fixture:
+[`ilyankou/passport-index-dataset`](https://github.com/ilyankou/passport-index-dataset) — **311★**,
+`archived: **false**`, push **2026-02-18** (canal 1 dice **VIVO**), README *«this repo was last
+updated on 12 January 2025 and is **now archived**»* (canal 2 dispara), sujeto = **el repositorio**
+(canal 3 confirma), y remite a `imorte/passport-index-dataset`. 🔴 **`repos/foundations.md` lista
+las dos, adyacentes (`168-G4`).**

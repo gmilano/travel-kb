@@ -7281,3 +7281,52 @@ un encargo APAC se construye, no se adopta.
 [`phpvms/phpvms`](https://github.com/phpvms/phpvms) — **BSD** (`main/LICENSE`, 1.508 B), **204★**,
 push **2027-01-01**. Gestión de aerolínea virtual; ya censado. Se refresca y **no se presenta como
 hallazgo**.
+
+## Añadido 2027-01-01 (pasada 168) — **el buscador sigue recomendando un ERP archivado hace 6,7 años, y de los tres «CRM de viajes MIT» que ofrece, uno no tiene concesión y otro es NO COMERCIAL**
+
+> **Serie de ruido #275.** Cuatro plataformas verificadas, **cero altas**. Los cuatro motivos están
+> escritos: uno archivado, uno sin concesión, uno no comercial y uno de 1★.
+
+### 🔴 Tercera corroboración independiente: `apache/ofbiz` sigue siendo lo que el buscador ofrece
+
+La pasada 165 lo llamó **ESCISIÓN** (no un renombre: el slug recomendado está muerto y el vivo es
+otro). Medido hoy, sin cambios y **peor de lo que la 165 escribió**:
+
+| | Medido 2027-01-01 |
+|---|---|
+| `archived` | **`true`** |
+| Último push | **2020-04-27** (**6 años y 8 meses**) |
+| Stars | 805 |
+
+Y la consulta obligatoria *«open source platform travel ERP CRM MIT Apache»* lo devuelve hoy
+descrito como *«la principal opción con licencia Apache»* para ERP/CRM de viajes. 🔑 **Tres
+pasadas distintas, tres canales distintos, el mismo resultado: los listados no miran `archived`.
+Esta KB ya no necesita volver a medirlo — necesita que la recomendación lleve el aviso.**
+
+### Las tres plataformas «MIT para agencias de viaje» que devolvió la consulta, leídas una a una
+
+| Plataforma | Repo | Lo que el listado AFIRMA | Lo que dice el FICHERO | Stars · último push | Veredicto |
+|---|---|---|---|---|---|
+| OpenTravel CRM | [`IamWarlock/opentravel-crm`](https://github.com/IamWarlock/opentravel-crm) | «MIT» | 🟢 **MIT** confirmada (`main/LICENSE`, 1.067 B) | **1★** · 2026-12-08 | ❌ **No pasa el piso de salud** (≥ 50★). La concesión es correcta; el proyecto es un esqueleto |
+| ExcursioX | [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | «licensed under the MIT License» | 🔴 **NINGUNA en 32 sondas** (16 grafías × 2 ramas) | 22★ · **2024-03-11** | ❌ **El listado MIENTE la licencia**, y además lleva 33 meses parado |
+| ERP agencia de viajes | [`cgarza880615/erp-agencia-viajes`](https://github.com/cgarza880615/erp-agencia-viajes) | «no es MIT/Apache; PolyForm Noncommercial» | 🟡 **PolyForm Noncommercial License 1.0.0** (`main/LICENSE.md`, 5.419 B) — **confirmado leyendo la cabecera** | 2★ · 2026-09-27 | ❌ **NO COMERCIAL: bloqueante absoluto para un encargo de estudio**, con independencia de su calidad |
+
+🔑 **El patrón, y es el mismo de `168-D1` en el otro fichero: la afirmación de licencia de un
+tercero es la menos fiable de todas las señales.** Aquí un listado asegura MIT de un repositorio
+**sin ningún fichero de concesión**, y acierta en cambio con el que no es permisivo. **No hay
+correlación entre lo seguro que suena un listado y lo que hay en el repositorio.**
+
+🟢 **Y un positivo del lector, continuación de `167-D5`:** ante la **PolyForm Noncommercial** el
+clasificador devolvió **`SIN_FAMILIA_RECONOCIDA`** en lugar de inventar una familia, igual que hizo
+con la **OSL-3.0** de QloApps en la 167. **Dos clases residuales honestas seguidas.** La API, en
+cambio, devolvió `NOASSERTION` — que es el mismo valor que da para «hay un MIT perfectamente legible
+que no sé casar», así que **`NOASSERTION` no distingue «licencia rara» de «fallo del clasificador
+ajeno»**.
+
+### Estado de la plataforma nº 1 de este fichero
+
+[`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) — **14.751★**, push **2026-12-15**,
+`archived: false`, **OSL-3.0** (establecido en la 167, no re-medido por lectura esta pasada).
+Sigue siendo el PMS hotelero más grande del open source **y sigue sin ser permisivo**: la
+recomendación de customizarlo con una capa agentic encima se mantiene, con la **recíproca de la
+OSL-3.0** como condición de encargo, no como nota al pie.

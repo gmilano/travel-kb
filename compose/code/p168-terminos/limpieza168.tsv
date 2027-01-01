@@ -1,0 +1,13 @@
+termino	idioma	n	homonimo_declarado	repos_con_homonimo	contaminacion
+turismo	es (control 167)	100	gran	52	52.0%
+voyage	fr (control 167)	100	voyager	65	65.0%
+hotelaria	pt	100	NINGUNO_HALLADO	0	0.0%
+passagens aereas	pt	100	NINGUNO_HALLADO	0	0.0%
+roteiro de viagem	pt	100	NINGUNO_HALLADO	0	0.0%
+agencia de viajes	es	100	NINGUNO_HALLADO	0	0.0%
+pasajes aereos	es	38	NINGUNO_HALLADO	0	0.0%
+reserva de hotel	es	100	NINGUNO_HALLADO	0	0.0%
+compagnie aerienne	fr	100	NINGUNO_HALLADO	0	0.0%
+agence de voyage	fr	100	voyager	0	0.0%
+billet avion	fr	100	NINGUNO_HALLADO	0	0.0%
+reservation hotel	fr	100	NINGUNO_HALLADO	0	0.0%

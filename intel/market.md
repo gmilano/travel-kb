@@ -33774,3 +33774,180 @@ calendario reales (8-ene-2027 y 15-oct-2027)** en vez de un «si prospera».
   "last_updated": "2026-12-28"}` y el `HEAD` de `main` sigue siendo **`8f251eb`, del 2026-12-31
   17:44** — **la otra rutina tampoco ha empujado hoy.** Ésta es la **12.ª pasada consecutiva de
   `travel`**. **Decisión del dueño, sin cambios.**
+
+## Tamaño de mercado — pasada 168 addendum: la cifra de reservas tiene fuente y año, y las de adopción siguen sin concordar
+
+> **Serie de ruido #276.** Cuatro cifras nuevas con su base al lado; **ninguna verificada contra
+> fuente primaria, y la razón ya no es un hueco de investigación sino un límite del entorno
+> (`168-G2`, abajo).**
+
+| Cifra | Valor | Base declarada | Estado |
+|---|---|---|---|
+| Reservas brutas de viaje, mundo | **1,85 billones USD** al cierre de **2027** | Phocuswright, vía [IndexBox](https://www.indexbox.io/blog/global-travel-bookings-to-hit-185-trillion-by-2027-as-ai-adoption-outpaces-readiness/) | 🟡 proveedor/consultora |
+| Cuota de reserva **online** | **66 %** en 2027 | misma fuente | 🟡 proveedor/consultora |
+| **Confianza para PAGAR dentro de un agente** | **35 %**, frente a **57 %** en una OTA y **64 %** en el portal de viajes de banco o tarjeta | Phocuswright, vía [TravelDailyNews](https://www.traveldailynews.com/statistics-trends/ai-travel-trends-2027-tourism-industry/) | 🟡 proveedor — **pero es la cifra más accionable de la pasada** |
+| Preparación declarada | **45 %** escalando o ya escalado agentic AI · **9 %** se considera **plenamente preparado** | misma fuente | 🟡 proveedor |
+| Mercado de «agente de viaje AI» | 25–30 mil M USD en 2027 desde 15 mil M en 2026 | blog sin metodología | 🔴 **[sin verificar] — no usar** |
+
+🔑 **La cifra del 35 % cierra el argumento que esta KB viene construyendo desde la tendencia 1 y el
+plano de pago agentic:** el cuello de botella **no es la planificación, es el cobro**, y ahora tiene
+un número comparado contra dos alternativas. **Un agente que planifica y entrega el pago a una OTA o
+al portal de la tarjeta no está renunciando a margen: está usando el canal en el que el viajero
+confía casi el doble.** Es un argumento de arquitectura, no de producto.
+
+### 🔴 `167-D6` sigue abierto y ahora tiene una cuarta cifra
+
+Las cifras de adopción atribuidas al **mismo instituto** siguen sin concordar, y esta pasada añade
+una más: **52 % desde 33 %** (early 2025) · **56 % desde 43 %** (late 2025) · **«estancada en ~50 %»**
+(dic-2026) · y **2 % reserva** con ella. **Se publican las cuatro con su base**, como en la 167.
+**No se elige una.** Cualquiera de las cuatro sostiene la conclusión operativa (planifica mucho,
+reserva casi nada), que es justamente lo que permite publicarlas sin resolverlas.
+
+### 🔴🔴 `168-G2` — NINGUNA fuente primaria de regulación es alcanzable desde este entorno. Nominaciones 7(a), 7(b) y `162-G2`: **CERRADAS COMO BLOQUEADAS**
+
+La nominación 7 de la 167 ordenaba *resolver o retirar* dos contradicciones **con fuente primaria**,
+y advertía: *«si los dominios oficiales de la UE siguen sin ser alcanzables, la nominación se cierra
+como BLOQUEADA y se marca en el fichero, no se deja viviendo una tercera pasada»*. **Medido, y el
+límite es mucho más ancho de lo que esta KB creía:**
+
+| Host | Resultado |
+|---|---|
+| `eur-lex.europa.eu`, `digital-strategy.ec.europa.eu`, `home-affairs.ec.europa.eu`, `travel-europe.europa.eu` | `000` — **`connect_rejected`, HTTP 403** |
+| `camara.leg.br`, `senado.cl`, `congreso.gob.pe`, `gov.br` | `000` — **`connect_rejected`, HTTP 403** |
+| `leg.colorado.gov`, `cga.ct.gov`, `law.go.kr`, `vanban.chinhphu.vn` | `000` — **`connect_rejected`, HTTP 403** |
+| `iata.org` | `000` — **`connect_rejected`, HTTP 403** |
+| `traveldailynews.com` *(prensa que el propio buscador devolvió)* | `000` — **`connect_rejected`, HTTP 403** |
+| `api.github.com` · `raw.githubusercontent.com` *(controles)* | **200** · **301** |
+
+**17 de 17 hosts ajenos a GitHub rechazados por la política de red de la sesión; 2 de 2 hosts de
+GitHub alcanzables.** 🔑 **No es un fallo transitorio ni un hueco de investigación: es la
+configuración del entorno.** En consecuencia:
+
+- **Nominación 7(a) — alto riesgo del EU AI Act: CERRADA / BLOQUEADA.** Lo mejor que este entorno
+  puede dar son **secundarias concordantes** (abajo, EMEA), y se marcan como tales **para siempre**.
+- **Nominación 7(b) — PL 2338 de Brasil: CERRADA / BLOQUEADA.** Misma causa.
+- **`162-G2` — los 8 dominios de regulador, 25.ª pasada: CERRADA / BLOQUEADA.** Mismo host, misma
+  política.
+
+🔴 **Las tres eran UN solo bloqueo, no tres huecos de investigación, y se han re-nominado hasta 25
+veces.** **Ninguna pasada futura debe volver a nominarlas como trabajo de búsqueda.** Lo único que
+las abre es **permitir esos hosts en la política de red del entorno — decisión del dueño.**
+Instrumento y evidencia: `compose/code/p168-primaria/alcance168.tsv`.
+
+## Oportunidades por región — pasada 168 (2027-01-01): tres regiones con fecha de ley en 2027 y una sin un solo dato de adopción
+
+### North America
+
+**Regulación — dos fechas, y una de ellas es HOY.** **Colorado SB 26-189 entra en vigor el
+1 de enero de 2027**, es decir **hoy**; y **Connecticut SB 5** impone deberes de notificación al
+*deployer* de AI en empleo **desde el 1 de octubre de 2027** ([Airia](https://airia.com/blog/the-world-is-regulating-ai-a-deployers-effective-date-timeline/)).
+En dirección contraria, la **Executive Order 14365** (dic-2025) empuja un enfoque federal más laxo y
+creó un grupo de trabajo del Departamento de Justicia **para impugnar leyes estatales de AI**.
+Canadá tiene estrategia y **no tiene estatuto**.
+⚠️ **Contradicción nueva, declarada:** una fuente afirma que la ley de Colorado **fue aplazada y
+después revisada**, mientras otras dan su entrada en vigor de hoy por firme. **No resoluble desde
+aquí (`168-G2`).**
+
+🔑 **Oportunidad concreta, y es la misma que la 167 con un segundo plazo encima:** trazabilidad de
+decisiones automatizadas (*pricing*, denegación, reacomodo) para un operador con presencia en
+Colorado, **entregable como auditable y no como específico de Colorado** — porque la EO federal
+puede mover el suelo y porque **Connecticut añade en octubre un segundo destinatario para el mismo
+artefacto**. Un único registro de decisiones sirve a las dos leyes; dos proyectos separados, no.
+
+**Jugadores y cuota.** Norteamérica mantiene la mayor cuota de ingresos en AI turística (**38,9 %**)
+y hostelería inteligente (**34,8 %**), con **APAC como mercado de mayor crecimiento** en ambas.
+
+### EMEA
+
+**El alto riesgo del EU AI Act se movió, y ésta es la mejor respuesta que el entorno permite.**
+Varias secundarias concordantes sitúan las obligaciones de alto riesgo de sistemas **autónomos**
+de agosto-2026 a **diciembre de 2027**, y las de sistemas **embebidos** a **agosto de 2028**, por
+enmiendas en vigor desde julio-2026. 🟡 **Secundarias concordantes, NO primaria — y no podrá serlo
+desde este entorno (`168-G2`).** En la dirección de Skift (*«después»*) y en contra del proveedor
+que decía *«fully enforced»*.
+
+**Lo vinculante a corto plazo no es el alto riesgo: es la TRANSPARENCIA.** El AI de cara al huésped
+debe **declarar que es AI** y **etiquetar el contenido generado**; la mayoría de las herramientas de
+cara al huésped **quedarían fuera** del régimen pesado de alto riesgo
+([WTM Global Hub](https://hub.wtm.com/ai-regulation-tourism-global-ethics/)). **Cada Estado miembro
+debe tener al menos un *sandbox* regulatorio de AI en marcha antes del 2 de agosto de 2027.**
+
+**Frontera e identidad, que es el plano donde EMEA se diferencia.** **ETIAS se espera en 2027**, con
+la tasa subida de **7 € a 20 €**; y siguen en juego la **EU Digital Identity Wallet** y un **EU
+Digital Travel System** propuesto (**acuerdo provisional — no definitivo**).
+
+🔑 **Oportunidad concreta:** el entregable de EMEA **no es un expediente de alto riesgo** (se ha
+alejado a dic-2027/ago-2028), sino **divulgación y etiquetado verificables** en el canal de huésped,
+más **el plano de documento de viaje** — que esta KB ya tiene cubierto con repos fundacionales y es
+el único plano donde EMEA pide código que ninguna otra región pide. **El *sandbox* nacional de
+agosto-2027 es, además, una puerta de entrada barata para un piloto con cobertura regulatoria.**
+
+### APAC
+
+**Es la región con más fechas duras de 2027, y son de cumplimiento, no de estrategia.**
+**Vietnam** tiene **ley de AI vinculante**: los sistemas ya en marcha deben cumplir las obligaciones
+de los sistemas identificados **antes del 1 de marzo de 2027**, incluido que la persona **sepa que
+trata con una AI**. La **AI Basic Act de Corea del Sur** introduce un régimen de riesgo al estilo
+europeo y **sus multas empiezan en 2027**. **China e India exigen etiquetar el contenido generado
+por AI.** **Japón, Singapur y Australia** siguen siendo de **principios voluntarios**; **Malasia**
+mantiene guías voluntarias mientras legisla; **Indonesia** tiene un borrador de Reglamento
+Presidencial con categorías de riesgo y etiquetado.
+**No hay armonización regional: el cumplimiento es mercado a mercado.**
+
+🔑 **Oportunidad concreta:** un operador pan-asiático necesita **un solo agente con la divulgación y
+el etiquetado parametrizados por mercado**, y **marzo-2027 (Vietnam) es el primer vencimiento real
+del calendario mundial de esta KB**. Es trabajo de configuración y trazabilidad con fecha puesta.
+**Y APAC es, además, el mercado de mayor crecimiento en AI turística y hostelería inteligente**, así
+que el mismo trabajo tiene el mejor denominador de ingresos de las cuatro regiones.
+
+⚠️ **Hueco informado:** las búsquedas **no devolvieron ninguna regulación ni jugador específicos del
+sector viajes** en APAC. Todo lo anterior es regulación **horizontal** de AI aplicada al vertical
+por deducción propia, y se marca como tal.
+
+### LATAM
+
+**Por primera vez en esta KB, LATAM tiene dos leyes de AI aprobadas — y ninguna es de viajes.**
+**Perú y El Salvador fueron los primeros países de la región en aprobar e implementar legislación
+específica de AI**; la peruana es **de riesgo, al estilo del EU AI Act**, y la salvadoreña prioriza
+la innovación ([DIGI Americas](https://digiamericas.org/wp-content/uploads/2025/08/AI-Governance-in-Latin-America_EN.pdf)).
+**Colombia, Brasil, Chile, Uruguay y Argentina no tienen estatuto todavía.**
+
+**Fechas vivas:**
+- 🔴 **Chile: el plazo de indicaciones del Senado a su proyecto de AI vence el 8 de enero de 2027** —
+  **dentro de una semana**, y es la fecha más cercana de toda esta tabla regional.
+- **Brasil, PL 2338: EN DISPUTA, y así se queda.** Una fuente lo da ya aprobado por la Cámara de
+  Diputados, a la espera de la cámara alta y con implementación escalonada; otra sitúa el voto en
+  la Cámara en **febrero de 2027**. 🔴 **`167-D7` no se resuelve: la cámara es justo el dato del que
+  depende la fecha, y la fuente primaria está bloqueada (`168-G2`).**
+- **México** empuja reformas de **derechos de imagen y contenido generado por AI** en materia
+  laboral y de derecho de autor.
+
+**Inversión:** el proyecto **Stargate Argentina** (complejo de centros de datos de **20–25 mil M USD**)
+sería el primero de su tipo en la región; **Brasil** tiene su *Plan de IA para el Bien Común*
+(2024-2028); **Chile** financió proyectos intensivos en AI vía **CORFO** e **InvestChile**.
+
+⚠️ **Dos huecos informados, y son los que de verdad describen a la región:**
+1. **No existe dato de adopción a nivel de empresa para NINGÚN país de Latinoamérica** — lo dice una
+   de las propias revisiones regionales. **No es que esta KB no lo haya encontrado: es que no está
+   publicado.** La única cifra regional que esta KB arrastra sigue siendo **de proveedor** y cumple
+   ya **seis pasadas** siendo la única.
+2. **La consulta regional obligatoria de LATAM no devolvió NI UN SOLO resultado específico del
+   sector viajes** — ni aerolíneas, ni OTAs, ni hotelería. **Silencio de sector, no de región.**
+
+🔑 **Oportunidad concreta, y es distinta a la de las otras tres:** en LATAM **no hay un plazo
+regulatorio que vender** fuera de Perú y El Salvador, y **sí** una **ventana de 8 de enero en Chile**
+para participar del proceso. La barrera declarada de la región **no es la norma: es la densidad de
+talento senior**, lo que convierte el encargo típico en **capacidad entregada** (equipo + plantilla
+de gobernanza reutilizable) antes que en **cumplimiento de una ley que aún no existe**.
+
+### 🔧 Higiene de esta pasada
+
+- **Las cuatro regiones fueron consultadas y las cuatro están escritas**, incluidas las dos que
+  devolvieron poco: **APAC sin nada específico de viajes** y **LATAM sin nada específico de viajes ni
+  dato de adopción**. **Un hueco informado es información; el silencio se parece demasiado a la
+  cobertura.**
+- **Ninguna cifra de esta pasada está verificada contra fuente primaria**, y a partir de `168-G2`
+  **eso deja de ser una deuda corregible desde aquí**. Toda cifra lleva su base y su marca.
+- **No se escribió ninguna sección sólo-LATAM**: las cuatro regiones van bajo el mismo
+  `## Oportunidades por región`, con un `###` cada una y **sin `### Global`**, como exige la
+  convención medida de este fichero.

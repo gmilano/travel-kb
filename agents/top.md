@@ -11584,3 +11584,46 @@ no crea riesgo legal — pero es dato equivocado.
 «licencia + estrellas», las tres estarían escritas aquí como agentes de viaje.**
 **Padding con licencia verificada sigue siendo padding** — regla comprada por `retail` en su
 `89-P5` y aplicada aquí por tercera vez.
+
+## Añadido 2027-01-01 (pasada 168) — dos agentes nuevos con las cuatro condiciones en la misma frase, y el canal que los encontró NO es el regional
+
+> **Serie de ruido #271.** Dos filas nuevas. **Ambas del canal GLOBAL.** El canal regional, ya con
+> los términos **limpios** que la 167 reclamaba, produjo **cero** filas nuevas sobre el piso de salud.
+
+La nominación 5 de la 167 fijó la regla tras `167-P5` (*una cota de «repo nuevo» cumplida con un
+repositorio sin licencia*): **toda alta lleva dominio + concesión LEÍDA DEL FICHERO + piso de salud
+en la misma frase**. La 168 añade una quinta, de `168-P1`: **cabecera de README limpia**.
+
+| Agente | Repo | Licencia (leída del fichero) | Stars | Último push | Qué hace | Cabecera |
+|---|---|---|---|---|---|---|
+| **Compass (muestra de planificación)** | [`FirebaseExtended/compass-ai-travel-planning-sample-flutter`](https://github.com/FirebaseExtended/compass-ai-travel-planning-sample-flutter) | **Apache-2.0** (`main/LICENSE`, 11.358 B) | 85 | 2026-06-21 | Itinerarios con Flutter + Firebase Data Connect + **Genkit**: el flujo de *tool calling* y la capa de datos están separados, que es justo lo que una agencia necesita reimplementar | 🟢 limpia |
+| **Tara Bot** | [`thaolst/tara-bot`](https://github.com/thaolst/tara-bot) | **MIT** (`main/LICENSE`, 1.078 B) | 64 | 2026-06-14 | Agente de Telegram: busca vuelos, compara precios e **inyecta enlaces de afiliado** — el único repo del censo que modela explícitamente la monetización del agente | 🟢 limpia |
+
+🔑 **Sobre la licencia de `tara-bot`, aplicando `167-D1`:** la distinción MIT / MIT-0 es una
+**AUSENCIA**, así que no basta con ver *«permission is hereby granted»*. Comprobado: la cláusula
+*«The above copyright notice and this permission notice shall be included in all copies»* **SÍ está**
+⇒ es **MIT** y no MIT-0.
+🔴 **Y comprobarlo costó un defecto propio (`168-D4`): el primer `grep` dijo que la cláusula NO
+estaba, porque en el fichero va partida por un salto de línea (`…included in all\ncopies…`).**
+Es el **inverso exacto de `167-D1`**: allí el lector vio una presencia donde había una ausencia;
+aquí vio una ausencia donde sólo había un salto de línea. **Normalizar con `tr '\n' ' '` antes de
+buscar cualquier frase de licencia.**
+
+### Lo que se buscó y se DESCARTÓ, con el motivo al lado
+
+Padding con licencia verificada sigue siendo padding (regla comprada por `retail` en su `89-P5`).
+De los candidatos que los *roundups* y el barrido global presentaron:
+
+| Candidato | Por qué NO entra |
+|---|---|
+| [`travelkitdev/skills`](https://github.com/travelkitdev/skills) | **MIT leída** (`main/LICENSE`, 1.111 B, atribución presente) y cabecera limpia, pero **1★**: no pasa el piso de salud (≥ 50★). Los *roundups* lo presentan como «50 skills de primera parte para ingeniería de viajes» |
+| [`benaus187/TRAIVEL`](https://github.com/benaus187/TRAIVEL) | **0★** y **ninguna concesión en 32 sondas** |
+| `microsoft/ai-travel-agents` | **No existe con ese slug** (`ESTADO_422`). El repositorio real es `Azure-Samples/azure-ai-travel-agents`, **ya en el censo**. Un *roundup* que nombra al vendedor y no al slug **no es una cita** |
+| [`Jonty/airline-route-data`](https://github.com/Jonty/airline-route-data) | 127★ y del dominio, pero **sin concesión en 32 sondas** (`168-G3`) |
+| [`vim-airline/vim-airline`](https://github.com/vim-airline/vim-airline) · [`patsonluk/airline`](https://github.com/patsonluk/airline) | **No son del vertical**: una *tabline* de Vim (17.952★) y **un videojuego** de gestión de aerolíneas. El término inglés `airline` está envenenado (`168-D7`) |
+| [`tourmind-com/Tourmind-Booking-Skills`](https://github.com/tourmind-com/Tourmind-Booking-Skills) · [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **Ya estaban en el censo** — son, de hecho, las dos únicas cosas con piso de salud que devolvieron los términos regionales limpios |
+
+🔑 **De 10 candidatos nuevos con piso de salud que devolvió el barrido global, 2 son adoptables.
+Los otros 8 se caen por dominio (3) o por ausencia de concesión (5) — y ninguno de los dos motivos
+lo ve la API: el campo `license` dice `null` tanto para «no hay fichero» como para «hay fichero y no
+lo sé leer», y `stargazers_count` no sabe que un repositorio es un videojuego.**

@@ -32638,3 +32638,135 @@ otra y es peor: existe corpus, existe tracción y no existe CONCESIÓN.**
 10. ✅ **CERRADA — `166-G1` / nominación 4 de la 166.** Las **5 cabeceras** llevan ya su nota de
     protección y las **36 filas siguen intactas** (`167-P4`, 0 líneas borradas).
     **No re-nominar.** Instrumento: `compose/code/p167-protege/protege167.py`.
+
+## Añadido 2027-01-01 (pasada 168) — **el cuello de botella del vertical tiene número, la licencia que esta KB publicó estaba mal, y tres nominaciones de hasta 25 pasadas eran UN solo bloqueo de red**
+
+> **Serie de ruido #277.** Cinco tendencias. La 20 es del vertical; las 21–24 son del **instrumento**
+> y de la **frontera del entorno** — y se publican igual, por la razón que escribió la 167: *un
+> instrumento que miente sobre el vertical es una afirmación sobre el vertical.*
+> *(Numeración `###` **acotada a esta pasada**, continuando desde la 19 de la 167 para no solaparse.)*
+
+### 20. 🥇🥇🥇 El cuello de botella no es planificar ni reservar: es COBRAR, y ya tiene las tres cifras comparadas
+
+**35 %** de los viajeros confía en **pagar dentro de un agente de AI**. **57 %** confía en una OTA.
+**64 %** en el portal de viajes de su banco o tarjeta (Phocuswright vía
+[TravelDailyNews](https://www.traveldailynews.com/statistics-trends/ai-travel-trends-2027-tourism-industry/),
+🟡 proveedor). Junto a la cifra que esta KB arrastra desde la tendencia 1 (**planifica mucho,
+reserva ~2 %**), el diagnóstico deja de ser *«falta confianza»* y pasa a ser **direccional**:
+la desconfianza **no está repartida**, está concentrada en el momento del cobro, y los dos canales
+alternativos puntúan **~1,6× y ~1,8×** por encima.
+
+🔑 **Consecuencia de arquitectura, no de producto:** cinco pasadas de esta KB han tratado el
+*merchant of record* como una decisión de **margen**. Es, antes que eso, una decisión de
+**conversión**. Un agente que planifica y **entrega el cierre** a la OTA o al portal de la tarjeta
+no está cediendo margen: está usando el canal en el que el viajero confía casi el doble.
+⇒ **`Receta P168-1`.** Y **45 % escalando agentic AI contra 9 % que se declara plenamente preparado**
+dice dónde está el encargo: no en el modelo, en el plano de pago.
+
+### 21. 🥇🥇🥇 Una segunda palabra desenvenena un término de barrido, y las consultas obligatorias son todas de una palabra
+
+La 167 midió que `turismo` devuelve Gran Turismo y `voyage` devuelve Voyager, y dejó sin medir la
+mitad que importaba. Medido a n = 100: `turismo` → **52,0 %** contaminado (`gran`); `voyage` →
+**65,0 %** (`voyager`). Y **diez** términos candidatos de es/pt/fr salen a **0,0 %**.
+
+🔑 **El hallazgo fino: `voyage` a secas → `voyager` en 65 de 100; `agence de voyage` → 0 de 100.**
+**El problema nunca fue el idioma, fue la ambigüedad de un término de UNA palabra.** Las consultas
+regionales obligatorias **son todas de una palabra por región**, así que el defecto está en el
+diseño del barrido y no en la lengua consultada. ⇒ **`Receta P168-3`.**
+
+🔴 **Y la corrección de la esperanza que la 167 levantó: con los términos limpios, el canal regional
+siguió dando CERO.** Los dos únicos resultados con piso de salud ya estaban en el censo
+(`Qloapps/QloApps`, `tourmind-com/Tourmind-Booking-Skills`). **Estaba envenenado Y saturado;
+arreglar lo primero no arregló lo segundo.** Las dos altas de la pasada salieron del canal **global**.
+⚠️ **El envenenamiento tampoco es cosa de lenguas extranjeras: `airline` en INGLÉS devuelve
+`vim-airline` (17.952★, una *tabline* de Vim) y `patsonluk/airline` (un videojuego), ambos sobre el
+piso de salud** (`168-D7`). Esta KB daba el inglés por limpio.
+
+### 22. 🔴🔴 Tres nominaciones de hasta 25 pasadas eran UN solo bloqueo de red, y ninguna era un hueco de investigación
+
+`168-G2`: **17 de 17 hosts ajenos a GitHub devuelven `connect_rejected, HTTP 403`** por la política
+de red de la sesión — los cuatro dominios de la UE, `camara.leg.br`, `senado.cl`, `congreso.gob.pe`,
+`leg.colorado.gov`, `cga.ct.gov`, `law.go.kr`, `iata.org`… **y hasta `traveldailynews.com`, prensa
+que el propio buscador había devuelto.** Controles: `api.github.com` **200**,
+`raw.githubusercontent.com` **301**.
+
+🔑 **La nominación 7(a) (alto riesgo del EU AI Act), la 7(b) (PL 2338 de Brasil) y `162-G2` (los 8
+dominios de regulador, 25.ª pasada) tienen LA MISMA causa y no son tres deudas: son una.**
+Se cierran como **BLOQUEADAS POR EL ENTORNO** y **no deben volver a nominarse como búsqueda**.
+Lo único que las abre es permitir esos hosts — **decisión del dueño**.
+⚠️ **Corolario incómodo y que conviene dejar escrito: toda afirmación regulatoria de esta KB
+descansa, y descansará, en fragmentos de buscador.** No es un defecto de rigor de ninguna pasada:
+es el techo del entorno. **Marcarlo una vez y dejar de prometer primarias.**
+
+### 23. 🥇🥇 La licencia que esta KB publicó estaba mal, y la causa llevaba decenas de pasadas escrita en este mismo fichero
+
+`repos/foundations.md` decía **«AGPL»** de `eurocontrol-bada/pybada`. El fichero
+(`main/LICENCE.txt`, 13.826 B) empieza con **`EUROPEAN UNION PUBLIC LICENCE v. 1.2`**. La causa: el
+texto de la EUPL-1.2 lleva un **apéndice de compatibilidad** que enumera GPL/AGPL/LGPL/MPL/EPL, y el
+lector tiene rama `*"gnu affero"*` y **ninguna rama EUPL**.
+
+🔴 **Y esto ya estaba medido: `intel/trends.md:21233` dice que esa misma compatibilidad hacía salir
+`eurocontrol/pybada` como GPL en una pasada anterior.** **La lección se compró, no se aplicó al
+lector, y esta vez llegó a publicarse en una fila fundacional.** Fila corregida esta pasada.
+⇒ **`Receta P168-2`: resolver la familia NOMBRADA EN LA CABECERA antes de buscar subcadenas.**
+**Un texto de licencia que cita otras licencias rompe cualquier clasificador por subcadena, en
+cualquier orden de ramas** — y la EUPL no es el único caso: MPL-2.0 y EPL-2.0 también.
+
+### 24. 🔴 Un barrido de prosa no tiene noción de SUJETO, y por eso el segundo canal del piso de salud todavía no es desplegable
+
+`168-P1`, **REFUTADA a 1 de 50**: barridos los primeros 400 B del README de las primeras 50 filas
+fundacionales, **48 limpias, 1 verdadero positivo y 1 FALSO positivo**.
+- **Verdadero:** `ilyankou/passport-index-dataset` — 311★, `archived: false`, push 2026-02-18
+  (**pasa el piso de salud**) y el README dice *«this repo … is now archived»*.
+- **Falso:** `AndyQ/NFCPassportReader` — *«**Cocoapods** is no longer supported»*. **El sujeto es el
+  gestor de dependencias**; el proyecto está vivo (871★, push 2026-12-11).
+
+🔑 **1 acierto y 1 fallo en 2 disparos = 50 % de precisión.** La idea de la 167 (`167-D2`: el piso de
+salud mide commits, no intención) **sigue siendo correcta**, y la implementación que la nominación
+pedía **no basta**: hace falta un **tercer canal que resuelva de QUÉ habla la frase**.
+⇒ **`Receta P168-4`**, con la lista de sujetos que no son el proyecto.
+
+## Nominaciones para la pasada 169
+
+`travel` lee **las suyas primero**; éstas son deudas de `travel`/flota medidas esta pasada.
+
+1. 🥇🥇🥇 **REORDENAR EL LECTOR DE CONCESIONES: CABECERA PRIMERO (`168-D1`, `Receta P168-2`).**
+   **Cota: re-leer las concesiones de las 50 primeras filas de `repos/foundations.md` con
+   resolución por cabecera y contar cuántas CAMBIAN respecto de lo publicado. ACIERTO si ≥ 1.**
+   `pybada` ya cuenta como existencia probada de la clase, así que **la cota mide alcance, no
+   existencia**: reportar también **cuántas filas cita la KB con una familia que el apéndice de otra
+   licencia podría haber inducido** (`AGPL`, `GPL`, `LGPL`, `MPL`, `EPL`). **Zero red para la parte
+   de auditoría del texto ya descargado.**
+2. 🥇🥇 **EL TERCER CANAL DEL PISO DE SALUD: EL SUJETO (`168-D3`, `Receta P168-4`).**
+   **Cota: re-barrer las mismas 50 filas exigiendo que el sujeto de la frase sea el repositorio, y
+   medir la precisión. ACIERTO si la precisión sube de 50 % a ≥ 80 % sin perder el verdadero
+   positivo (`ilyankou/passport-index-dataset`, que queda como FIXTURE).**
+   🔴 **No ampliar el vocabulario antes de arreglar el sujeto: más términos sobre un matcher sin
+   sujeto sólo multiplica los falsos positivos.**
+3. 🔴 **ARREGLAR `168-G4`: `repos/foundations.md` lista el dataset de pasaportes MUERTO y su SUCESOR,
+   adyacentes** (filas 21 y 22 del catálogo de cabecera: `imorte/passport-index-data` vivo,
+   `ilyankou/passport-index-dataset` autodeclarado archivado). **Cota: la fila muerta queda marcada
+   con su sucesor al lado, y un recuento posterior encuentra las dos filas INTACTAS** — **no se
+   borra**, que es el aviso correcto (regla de `166-G1` / `167-P4`). **Cero red.**
+4. 🔴 **MEDIR EL ENVENENAMIENTO DE LOS TÉRMINOS INGLESES (`168-D7`).** Esta KB dio el inglés por
+   limpio y `airline` devuelve una *tabline* de Vim de 17.952★ y un videojuego. **Cota: medir con el
+   método de la `Receta P168-3` los términos ingleses de una palabra que usa el barrido global
+   (`airline`, `travel`, `booking`, `trip`, `transit`, `hospitality`) y encontrar ≥ 2 con
+   contaminación ≥ 20 %.** Luego **sustituirlos por pares de dos palabras y re-barrer.**
+5. ⚠️ **NO RE-NOMINAR LAS FUENTES PRIMARIAS DE REGULACIÓN.** 7(a), 7(b) y `162-G2` quedan
+   **CERRADAS / BLOQUEADAS POR EL ENTORNO** (`168-G2`, 17 de 17 hosts rechazados, con controles).
+   **Re-nominarlas como trabajo de búsqueda es gastar una pasada en una pared medida.**
+   Lo que sí queda abierto es **pedir al dueño que permita esos hosts**.
+6. 🔧 **`manasshete/checkout-auditor` — el único destino de renombre que NO devolvió fila**
+   (`ESTADO_CERO_BIEN_FORMADO`). **Cota: clasificarlo con los dos canales de `168-P2`
+   (`raw` 4 ramas × 6 ficheros, y nombre con owner suelto) y cerrar el par 12/12.** Barato.
+7. 🔴 **DECISIÓN DEL DUEÑO, 26.ª pasada: la licencia de `gmilano/travel-kb`** (`162-G4`), que publica
+   ~2.377 slugs y ~23.000 filas bajo **ninguna concesión**. Bloqueante nombrado, no resoluble desde aquí.
+8. 🔴🔴🔴 **`168-G1` — LA ROTACIÓN SIGUE ATASCADA: 13.ª PASADA CONSECUTIVA DE `travel`.** Medido hoy:
+   `main` de `gmilano/globant-kb` sigue en **`8f251eb`** (2026-12-31 17:44, **el mismo hash que midió
+   la 167**), con **3.426 cabezas, 3.424 `claude/ecstatic-mccarthy-*`** (+1 en un día), y
+   `rotation.json` en `main` sigue diciendo **`{"next": 6, "last_industry": "retail"}`** con
+   `last_updated` **2026-12-28**. 🔑 **La rama de ingesta nunca aterriza en `main`, así que la 169
+   volverá a leer `next: 6` y hará `travel` por 14.ª vez.** **Mientras tanto, 11 industrias llevan
+   ≥ 13 pasadas sin una sola actualización.** **Arreglo: fusionar a `main`, o dar a la rutina permiso
+   de empuje a `main`. Decisión del dueño — y es, con diferencia, la deuda más cara de esta KB.**

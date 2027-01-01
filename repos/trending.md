@@ -13,6 +13,74 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 168: 🥇🥇🥇 **Pre-traducir con el mapa de renombres resucita 11 de 12 ausencias, y los 4 «irresolubles» por fin tienen veredicto con DOS canales**
+
+> **Serie de ruido #274.** Tres clases de slug cerradas esta pasada: las **ausencias por renombre**
+> (11 de 12 recuperadas), los **4 `NO_RESUELVE`** (los 4 clasificados) y los **tres estados** de
+> `search/repositories` (guardia con control real de cada uno).
+
+**`168-P3` — ACIERTO a 11 de 12** (cota ≥ 10). La 164 dejó `pares27.tsv` en disco; la 167 probó que
+**12 de los 27 nombres viejos estaban entre los «sin fila»** y que *un 422 tumba un lote de 10*.
+Preguntando por el **DESTINO** en vez de por el nombre viejo, **11 de las 12 ausencias desaparecen**:
+
+| Nombre viejo (→ 422 / sin fila) | Destino consultado | Stars | Último push | Estado |
+|---|---|---|---|---|
+| `all-hands-ai/openhands` | [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | **96.804** | 2027-01-01 | 🟢 MIT |
+| `facebook/prophet` | [`meta/prophet`](https://github.com/meta/prophet) | **20.577** | 2026-12-07 | 🟢 MIT |
+| `google/transit` | [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | 1.120 | 2026-12-22 | 🟢 Apache-2.0 |
+| `aperturelabsltd/rfidler` | [`AdamLaurie/RFIDler`](https://github.com/AdamLaurie/RFIDler) | 492 | 2024-09-22 | 🟡 28 meses parado |
+| `eurocontrol/pybada` | [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | 68 | 2026-12-31 | 🟢 **EUPL-1.2** (ver `168-D1`) |
+| `ibm/cap` | [`IBM-Labs/cap`](https://github.com/IBM-Labs/cap) | 21 | 2019-04-29 | ⛔ **ARCHIVADO** |
+| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | 16 | 2022-12-21 | ⛔ **ARCHIVADO** |
+| `craveup-oss/opensource-loyalty` | [`craveup-oss/openregulars`](https://github.com/craveup-oss/openregulars) | 7 | 2026-12-29 | 🟢 Apache-2.0 |
+| `danatoku/travelcrm-suite` | [`djay93/travelcrm-suite`](https://github.com/djay93/travelcrm-suite) | 1 | 2024-06-24 | 🟡 sin concesión |
+| `caiofelipe04/roteiro-de-viagem` | [`caiofreitas-lab/Roteiro-de-Viagem`](https://github.com/caiofreitas-lab/Roteiro-de-Viagem) | 0 | 2026-12-31 | 🟢 MIT |
+| `aleccaputo/ski-lift` | [`alanec0/ski-lift`](https://github.com/alanec0/ski-lift) | 0 | **2018-09-29** | 🔴 8 años parado |
+| `anthonyrodrigues443/checkout-auditor` | `manasshete/checkout-auditor` | — | — | **`ESTADO_CERO_BIEN_FORMADO`** |
+
+🔑 **Pero leer la columna de fechas importa más que la cota.** De los 11 recuperados, **2 están
+ARCHIVADOS** y **3 llevan más de dos años parados** (uno, **8 años**). **Un renombre se resuelve y
+aun así no se repara nada** — que es, literal, el hallazgo que la 165 escribió y que esta pasada
+vuelve a medir con otra muestra. **Pre-traducir es correcto para no fabricar muertos; no es una
+recomendación de adopción.**
+
+**`168-P2` — ACIERTO a 4 de 4.** La 167 (`167-D4`) descubrió que la instrucción de registrar el
+código HTTP era **inerte**: `github.com/{slug}` devuelve **403 constante** y, usado solo, habría
+dictaminado «185 de 185 muertos». Los 4 `NO_RESUELVE` quedan clasificados con **dos canales que no
+son `ls-remote` ni el HTML de github.com**: `raw` sobre **4 ramas × 6 ficheros** (24 sondas por
+slug) y `search/repositories` **por nombre con el owner suelto**.
+
+| Slug | Canal A (`raw`, 24 sondas) | Canal B (nombre, owner suelto) | Veredicto |
+|---|---|---|---|
+| `aiconec/garp-hotel` | no encontrado | sin coincidencia de nombre | **NO_EXISTE** |
+| `beans69584/around-nippon` | no encontrado | sin coincidencia de nombre | **NO_EXISTE** |
+| `blip456/openskimap-planner` | no encontrado | sin coincidencia de nombre | **NO_EXISTE** |
+| `gribadan/renttools` | no encontrado | **9 owners distintos** con un repo `renttools`, **ninguno `gribadan`** | **NO_EXISTE** |
+
+⚠️ **Matiz que el canal B obliga a escribir:** que un **nombre** exista bajo otros nueve dueños
+**no es evidencia de que el slug exista**. El canal de nombre sólo puede **falsar** un renombre
+hacia un destino homónimo; **no puede probar ausencia por sí solo**. Por eso el veredicto necesita
+los dos.
+
+**`168-P5` — ACIERTO.** Guardia de tres estados en `compose/code/p168-guardia/consulta168.sh`, con
+**un control positivo REAL de cada estado** en vez de una aserción:
+
+| Estado | Control real | Qué significa |
+|---|---|---|
+| `ESTADO_FILA` | `graphhopper/graphhopper` (6.878★, Apache-2.0) | hay datos |
+| `ESTADO_422` | `facebook/prophet`, `aleccaputo/ski-lift`, `all-hands-ai/openhands` | no indexado / renombrado — **y tumba el lote** |
+| `ESTADO_CERO_BIEN_FORMADO` | `aadya2007/ai-airport-gate-optimization-simulator`, `aivisual-cyber/sentinel-app` | `git` resuelve, **el índice no tiene fila** |
+
+🔑 **El tercer estado existía y ningún instrumento de esta KB lo había exhibido nunca con un
+ejemplo.** `89-D8` de `retail` estuvo a un paso de publicarlo como ausencia; la 167 lo guardó como
+`null`. Ahora tiene nombre, control y una rama propia en el código.
+
+🔧 **Y un quinto mecanismo de «sin fila», encontrado de paso: la CAJA.**
+`adamfisher/iata.barcodedboardingpass` aparecía sin fila; consultado uno a uno devuelve
+`ESTADO_FILA` con `full_name` = **`adamfisher/IATA.BarCodedBoardingPass`**. El índice **sí** es
+insensible a mayúsculas en la consulta, así que la ausencia venía del **lote**, no de la caja —
+pero la fila que se escriba debe llevar la caja **canónica del `full_name`**, no la del censo.
+
 ## 2027-01-01 — pasada 167: 🥇🥇🥇 **181 de los 185 slugs «sin fila» están VIVOS (97,8 %): la regla que la 166 escribió sin medir, ahora medida**
 
 > **Serie de ruido #264.** Repos de infraestructura: **cero filas nuevas de descubrimiento** y

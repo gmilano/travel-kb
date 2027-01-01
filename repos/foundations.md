@@ -12081,7 +12081,7 @@ como exige la regla de la 166. **Instrumento:** `compose/code/p167-destinos/`.
 | [`oneglanse/oneglanse`](https://github.com/oneglanse/oneglanse) | 288 | 2026-11-13 | 🟢 Vivo — **MIT** (1.071 B) |
 | [`phpvms/phpvms`](https://github.com/phpvms/phpvms) | 204 | 2027-01-01 | 🟢 Vivo — **BSD** (`main/LICENSE`, 1.508 B) |
 | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | 73 | 2026-12-24 | 🟢 Vivo |
-| [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | 68 | 2026-12-31 | 🟢 Vivo — **AGPL** vía `LICENCE.txt` |
+| [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | 68 | 2026-12-31 | 🟢 Vivo — **EUPL-1.2** (`main/LICENCE.txt`, 13.826 B) — **corregido en la pasada 168, decía AGPL (`168-D1`)** |
 | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | 50 | 2026-12-29 | 🟢 Vivo |
 | ~~[`IBM-Labs/cap`](https://github.com/IBM-Labs/cap)~~ | 21 | 2019-04-29 | ⛔ **ARCHIVADO** |
 | ~~[`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby)~~ | 16 | 2022-12-21 | ⛔ **ARCHIVADO** |
@@ -12115,3 +12115,79 @@ searched…»*. **Son respuestas DISTINTAS para cosas distintas:**
 decir, **estuvo a un paso de contar un estado desconocido como «sin fila»** — que es
 literalmente el `89-D8` de `retail` (*«un test de canal contó sus propios errores como
 aciertos»*). Se detectó **releyendo la respuesta cruda**, no el resumen.
+
+## Añadido 2027-01-01 (pasada 168) — **la concesión que esta KB publicó mal es EUPL-1.2, y la causa estaba escrita en este mismo repositorio desde hace decenas de pasadas**
+
+> **Serie de ruido #273.** Una fila corregida, dos altas verificadas de punta a punta y **una
+> exclusión que vale más que las dos altas**. Cero filas de ejemplo.
+
+### 🔴 `168-D1` — `eurocontrol-bada/pybada` es **EUPL-1.2**, no AGPL
+
+La fila de arriba decía **«AGPL vía `LICENCE.txt`»**. Leído el fichero (`main/LICENCE.txt`,
+**13.826 B**), la primera línea es:
+
+```
+                      EUROPEAN UNION PUBLIC LICENCE v. 1.2
+                      EUPL © the European Union 2007, 2016
+```
+
+**La causa.** El texto de la EUPL-1.2 incluye un **apéndice de compatibilidad** que enumera
+GPL/AGPL/LGPL/MPL/EPL. `compose/code/p167-canal/lee_concesion167.sh` tiene una rama
+`*"gnu affero"*` y **ninguna rama para EUPL**, así que casó el apéndice y devolvió `AGPL`.
+
+🔑 **Y esta KB ya lo sabía.** `intel/trends.md:21233` dice literalmente que *«la compatibilidad de
+la EUPL-1.2 lista GPL/AGPL/LGPL/MPL/EPL, así que `eurocontrol/pybada` salía GPL»*. **La lección se
+compró en una pasada anterior, no se aplicó al lector, y esta vez llegó a PUBLICARSE en una fila
+fundacional.** La diferencia importa para un estudio: la EUPL-1.2 es una licencia **recíproca con
+cláusula de compatibilidad**, no una AGPL.
+
+⚠️ **Regla para el lector de concesiones:** resolver **primero la familia NOMBRADA EN LA CABECERA**
+y sólo después buscar subcadenas. Un texto de licencia que **enumera otras licencias** rompe
+cualquier clasificador por subcadena, y la EUPL no es el único: MPL-2.0 y EPL-2.0 también citan
+familias ajenas en sus cláusulas de compatibilidad.
+
+### Altas de esta pasada — las cuatro condiciones en la misma frase
+
+La nominación 5 de la 167 exige dominio + concesión **leída** + piso de salud **en la misma frase**
+(`167-P5` se cumplió con un repo sin licencia). Estas dos las cumplen:
+
+| Repo | Dominio | Concesión (leída del fichero) | Stars | Último push | Cabecera README |
+|---|---|---|---|---|---|
+| [`FirebaseExtended/compass-ai-travel-planning-sample-flutter`](https://github.com/FirebaseExtended/compass-ai-travel-planning-sample-flutter) | Planificación de itinerario (Flutter + Firebase Data Connect + Genkit) | **Apache-2.0** (`main/LICENSE`, 11.358 B) | 85 | 2026-06-21 | 🟢 limpia |
+| [`thaolst/tara-bot`](https://github.com/thaolst/tara-bot) | Agente de búsqueda y comparación de vuelos sobre Telegram | **MIT** (`main/LICENSE`, 1.078 B, **cláusula de atribución PRESENTE** ⇒ no es MIT-0) | 64 | 2026-06-14 | 🟢 limpia |
+
+### 🔴 `168-G3` — la exclusión: un dataset útil, vivo y **SIN CONCESIÓN**
+
+[`Jonty/airline-route-data`](https://github.com/Jonty/airline-route-data) — **127★**, push
+**2026-09-25**, cabecera de README limpia, y describe *«a single JSON file that describes every
+passenger airport and their outbound airline routes, automatically updated»*. **Es exactamente el
+dato que tres recetas de esta KB piden.** **No tiene concesión en 32 sondas** (16 grafías × 2 ramas).
+**No se publica como fila adoptable.** Padding con utilidad obvia sigue siendo padding si no hay grant.
+
+### 🔴 `168-D7` — el término inglés `airline` también está envenenado
+
+La 167 midió el envenenamiento en **es** y **fr** y esta KB dio por limpio el inglés. Medido:
+del barrido global por `airline`, **pasan el piso de salud** y **no son del vertical**
+[`vim-airline/vim-airline`](https://github.com/vim-airline/vim-airline) (**17.952★**, MIT, *«lean &
+mean status/tabline for vim»*) y [`patsonluk/airline`](https://github.com/patsonluk/airline)
+(**145★**, Apache-2.0, **un juego de gestión de aerolíneas**). 🔑 **Un repo puede pasar estrellas,
+fecha, `archived` y lectura de licencia y seguir sin ser del vertical. La única prueba de dominio
+es leer la descripción.**
+
+### `168-P1` — el piso de salud con el README como segundo canal: **REFUTADA a 1 de 50**
+
+Barridos los **primeros 400 B** del README de las **primeras 50 filas** de este fichero
+(`compose/code/p168-cabecera/`), 16 grafías × 2 ramas, vocabulario multilingüe:
+
+- **48 de 50 limpias.**
+- **1 verdadero positivo:** [`ilyankou/passport-index-dataset`](https://github.com/ilyankou/passport-index-dataset)
+  — **311★**, `archived: **false**`, push **2026-02-18** (⇒ **pasa el piso de salud**) y su README dice
+  *«This repo was last updated on 12 January 2025 and is now archived»*, remitiendo a
+  `imorte/passport-index-dataset`. 🔴 **Y este fichero lista LAS DOS, adyacentes (`168-G4`).**
+- **1 FALSO positivo:** `AndyQ/NFCPassportReader` — la prosa es *«**Cocoapods** is no longer
+  supported»*. **El sujeto es el gestor de dependencias, no el proyecto**, que está vivo (871★,
+  push 2026-12-11). Ver `168-D3`.
+
+🔑 **La cota pedía ≥ 2 y salió 1: REFUTADA. Y el falso positivo enseña más que el verdadero** —
+un barrido de prosa **no tiene noción de SUJETO**, y con 1 acierto y 1 fallo en 2 disparos
+(**50 % de precisión**) el método **todavía no es desplegable** tal y como lo pedía la nominación.

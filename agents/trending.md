@@ -14,6 +14,46 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 168: 🥇🥇🥇 **Los términos limpios funcionan y el canal regional sigue vacío: 0,0 % de contaminación en 10 términos es/pt/fr y CERO agentes nuevos sobre el piso de salud**
+
+> **Serie de ruido #272.** La 167 descubrió que las consultas regionales estaban **envenenadas** y
+> dejó abierta la mitad que importaba: **¿hay términos limpios, y qué devuelven?** Medido.
+
+**Los términos limpios existen, y son fáciles de encontrar.** Contra los dos controles de la 167
+—reproducidos y **peores** a n = 100— diez términos candidatos salen a **0,0 %**:
+
+| Término | Idioma | n | Homónimo declarado | Contaminación |
+|---|---|---|---|---|
+| `turismo` | es *(control 167)* | 100 | `gran` → **Gran Turismo** | 🔴 **52,0 %** |
+| `voyage` | fr *(control 167)* | 100 | `voyager` | 🔴 **65,0 %** |
+| `hotelaria`, `passagens aereas`, `roteiro de viagem` | pt | 100 c/u | ninguno hallado | 🟢 **0,0 %** |
+| `agencia de viajes`, `reserva de hotel` | es | 100 c/u | ninguno hallado | 🟢 **0,0 %** |
+| `pasajes aereos` | es | 38 | ninguno hallado | 🟢 **0,0 %** |
+| `compagnie aerienne`, `agence de voyage`, `billet avion`, `reservation hotel` | fr | 100 c/u | ninguno hallado | 🟢 **0,0 %** |
+
+**Cota `168-P4` cumplida** (≥ 2 términos por idioma con < 20 %): **3 es · 3 pt · 4 fr**.
+
+🔑 **Y el hallazgo fino: una segunda palabra desenvenena la primera.** `voyage` a secas devuelve
+`voyager` en **65 de 100** repositorios; **`agence de voyage` lo devuelve en 0 de 100.** El problema
+nunca fue el idioma: era la **ambigüedad de un término de una sola palabra**. Las consultas
+regionales obligatorias son todas de una palabra por región, y ése es el defecto de diseño.
+
+🔴 **PERO — y esto corrige la esperanza que levantó la 167 — re-barrer con los términos limpios
+produjo CERO agentes nuevos.** Los únicos dos resultados con piso de salud
+(`Qloapps/QloApps` 14.751★ y `tourmind-com/Tourmind-Booking-Skills` 2.461★) **ya estaban en el
+censo**. El canal regional estaba **envenenado Y saturado**; arreglar lo primero no arregló lo
+segundo. **Las dos altas de esta pasada salieron del canal GLOBAL.**
+
+🔴 **`168-D2` — mi propio instrumento estuvo mal DOS VECES, en direcciones opuestas, y los
+controles de la 167 son lo único que lo detectó.** v1 metía el término consultado dentro del
+vocabulario de dominio ⇒ «Gran Turismo» casaba `turismo` y se contaba **en dominio por
+construcción**: `turismo` salió **0,0 %**. v2 retiraba el término del vocabulario ⇒ un repositorio
+llamado *«Sistema de reservas de hotel»* se quedaba sin una sola palabra de evidencia:
+`hotelaria` salió **93,0 % «contaminado»**. 🔑 **La contaminación de un término NO es medible sin
+NOMBRAR el otro dominio.** La versión que publica esta pasada declara el homónimo (`gran`,
+`voyager`) tras leer los co-términos **por número de repositorios**, no por ocurrencias de token
+—contar ocurrencias daba `agencia(159)` sobre 100 resultados, que no es una tasa.
+
 ## 2027-01-01 — pasada 167: 🥇🥇🥇 **Los términos de las consultas regionales obligatorias están ENVENENADOS: `turismo` devuelve Gran Turismo (19 de 27) y `voyage` devuelve Voyager (23 de 30)**
 
 > **Serie de ruido #262.** Agentes y skills: **CERO filas nuevas aquí** (la única de la pasada va
