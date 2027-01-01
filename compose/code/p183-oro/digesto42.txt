@@ -1,0 +1,168 @@
+### Bahmni/openmrs-module-bahmniapps  [18071B]
+  CABECERA: Mozilla Public License, version 2.0 | 1. Definitions | 1.1. "Contributor"
+  SENALES : GPL,AGPL,MPL,MULTIHINT
+
+### Boosted-Chat/LFG  [2171B]
+  CABECERA: MIT License | Copyright (c) 2026 LetsFG (MENTAL BALANCE sp. z o.o.) | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### BrasilNFe/brasilnfe-mcp  [1405B]
+  CABECERA: MIT License | Copyright (c) 2026 Brasil NFe LTDA | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### CUTR-at-USF/GTFS-OSM-Sync  [624B]
+  CABECERA: Copyright (C) 2014 University of South Florida and individual contributors. | All rights reserved. | Licensed under the Apache License, Version 2.0 (the "License");
+  SENALES : APACHE,EULA,MULTIHINT
+
+### CUTR-at-USF/gtfs-realtime-validator  [620B]
+  CABECERA: Copyright (C) 2015-2019 Nipuna Gunathilake, University of South Florida | All rights reserved. | Licensed under the Apache License, Version 2.0 (the "License");
+  SENALES : APACHE,EULA,MULTIHINT
+
+### ClickHouse/adsb.exposed  [16696B]
+  CABECERA: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International | Public License | By exercising the Licensed Rights (defined below), You accept and agree
+  SENALES : NC,CCBY,MULTIHINT
+
+### HL7/fhir-ig-publisher  [11357B]
+  CABECERA: Apache License | Version 2.0, January 2004 | http://www.apache.org/licenses/
+  SENALES : APACHE,MULTIHINT
+
+### LetsFG/LetsFG  [2171B]
+  CABECERA: MIT License | Copyright (c) 2026 LetsFG (MENTAL BALANCE sp. z o.o.) | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### MobilityData/gbfs  [19467B]
+  CABECERA: Creative Commons Legal Code | Attribution 3.0 Unported | CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+  SENALES : MULTIHINT
+
+### MobilityData/gtfs-realtime-validator  [620B]
+  CABECERA: Copyright (C) 2015-2019 Nipuna Gunathilake, University of South Florida | All rights reserved. | Licensed under the Apache License, Version 2.0 (the "License");
+  SENALES : APACHE,EULA,MULTIHINT
+
+### MobilityData/gtfs-validator  [11327B]
+  CABECERA: Apache License | Version 2.0, January 2004 | http://www.apache.org/licenses/
+  SENALES : APACHE,MULTIHINT
+
+### OneBusAway/onebusaway-gtfs-modules  [547B]
+  CABECERA: COPYRIGHT_SECTION | Licensed under the Apache License, Version 2.0 (the "License"); | you may not use this file except in compliance with the License.
+  SENALES : APACHE,MULTIHINT
+
+### OneBusAway/onebusaway-gtfs-realtime-from-siri-cli  [547B]
+  CABECERA: COPYRIGHT_SECTION | Licensed under the Apache License, Version 2.0 (the "License"); | you may not use this file except in compliance with the License.
+  SENALES : APACHE,MULTIHINT
+
+### RCushmaniii/expat-driver-license-prep  [767B]
+  CABECERA: Copyright (c) 2026 Robert Cushman. All Rights Reserved. | PROPRIETARY AND CONFIDENTIAL | This software, ExpatDrive, and all associated documentation files (the "Software")
+  SENALES : 
+
+### SuperQuentin/UnitSportSwitzerland  [1248B]
+  CABECERA: MIT License | Copyright (c) 2025-2026 UnitSportSwitzerland contributors | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### TadaSoftware/PyNFe  [7818B]
+  CABECERA: GNU LESSER GENERAL PUBLIC LICENSE | Version 3, 29 June 2007 | Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>
+  SENALES : GPL,LGPL,MULTIHINT
+
+### YONHKAN11/child-abduction-family-law-research  [7B]
+  CABECERA: CC0 1.0
+  SENALES : CC0
+
+### aixm/browser  [1700B]
+  CABECERA: BSD 3-Clause License | Copyright (c) 2023, EUROCONTROL | Contributions:
+  SENALES : BSDBODY
+
+### aixm/symbols  [1641B]
+  CABECERA: BSD 3-Clause License | Copyright (c) 2024, aixm | Contributions:
+  SENALES : BSDBODY
+
+### apljacob/travel-agent  [1607B]
+  CABECERA: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) | Copyright (c) 2026 Jacob Cassar | This work is licensed under the Creative Commons Attribution-NonCommercial 4.0
+  SENALES : NC,CCBY,MULTIHINT
+
+### contentauth/c2pa-rs  [1082B]
+  CABECERA: MIT License | © Copyright 2020 Adobe. All rights reserved. | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,EULA,MULTIHINT
+
+### eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework  [248B]
+  CABECERA: # Licence | The European Digital Identity Wallet Architecture and Reference Framework © 2026 | by European Commission is licenced under Attribution 4.0 International. To view
+  SENALES : 
+
+### gadec-uk/departures-board  [225B]
+  CABECERA: This work is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. | Copyright (c) 2025 Gadec Software | To view a copy of this license, visit https://creativecommons
+  SENALES : NC,CCBY
+
+### ghosthack/turismo  [588B]
+  CABECERA: Copyright 2010 Adrian Fernandez | Licensed under the Apache License, Version 2.0 (the "License"); | you may not use this file except in compliance with the License.
+  SENALES : APACHE,MULTIHINT
+
+### gotify/server  [1216B]
+  CABECERA: MIT License | Copyright (c) 2018 jmattheis | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : CCBY,MIT,MULTIHINT
+
+### ibelinp/libaisdemod  [1072B]
+  CABECERA: MIT License | Copyright (c) 2026 Pieter Ibelings | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### kelvinn/capparselib  [25755B]
+  CABECERA: MOZILLA PUBLIC LICENSE | Version 1.1 | ---------------
+  SENALES : MPL,MULTIHINT
+
+### ledger/ledger  [1492B]
+  CABECERA: Copyright (c) 2003-2025, John Wiegley.  All rights reserved. | Redistribution and use in source and binary forms, with or without | modification, are permitted provided that the following conditions a
+  SENALES : BSDBODY,EULA
+
+### ledgersmb/LedgerSMB  [12339B]
+  CABECERA: GNU GENERAL PUBLIC LICENSE | Version 2, June 1991 | Copyright (C) 1989, 1991 Free Software Foundation, Inc.
+  SENALES : GPL,MULTIHINT
+
+### medusajs/medusa  [1075B]
+  CABECERA: The MIT License (MIT) | Copyright (c) 2021 Medusajs | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### moryakovdv/iwxxmConverter  [9158B]
+  CABECERA: Apache License | Version 2.0, January 2004 | http://www.apache.org/licenses/
+  SENALES : APACHE,MULTIHINT
+
+### novuhq/novu  [1070B]
+  CABECERA: MIT License | Copyright (c) 2019 Dima Grossman | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### openmobilityfoundation/mobility-data-specification  [14527B]
+  CABECERA: Creative Commons Attribution 4.0 International Public License | By exercising the Licensed Rights (defined below), You accept and agree | to be bound by the terms and conditions of this Creative Commo
+  SENALES : CCBY,MULTIHINT
+
+### openstr-protocol/protocol  [9761B]
+  CABECERA: Apache License | Version 2.0, January 2004 | http://www.apache.org/licenses/
+  SENALES : APACHE,MULTIHINT
+
+### oriongroh-groh/oriongroh-groh.github.io  [17065B]
+  CABECERA: Creative Commons Attribution 3.0 Unported | http://creativecommons.org/licenses/by/3.0/ | License
+  SENALES : CCBY,MULTIHINT
+
+### phax/phive-rules  [12021B]
+  CABECERA: ==== | Copyright (C) 2014-2022 Philip Helger (www.helger.com) | philip[at]helger[dot]com
+  SENALES : APACHE,MULTIHINT
+
+### realtimetrains/nr-reference-data  [14526B]
+  CABECERA: Creative Commons Attribution 4.0 International Public License | By exercising the Licensed Rights (defined below), You accept and agree | to be bound by the terms and conditions of this Creative Commo
+  SENALES : CCBY,MULTIHINT
+
+### rmickel81/SES-Hospedajes-API  [19117B]
+  CABECERA: La documentación y la especificación de este repositorio se publican bajo | Creative Commons Attribution 4.0 International (CC BY 4.0). | Resumen legible: https://creativecommons.org/licenses/by/4.0/d
+  SENALES : CC0,CCBY,MULTIHINT
+
+### sansastra/Anomaly-Detection  [1076B]
+  CABECERA: MIT License | Copyright (c) 2020 Sandeep Kumar Singh | Permission is hereby granted, free of charge, to any person obtaining a copy
+  SENALES : MIT,MULTIHINT
+
+### schwehr/libais  [9732B]
+  CABECERA: Copyright 2010 Kurt Schwehr. | Licensed under the Apache License, Version 2.0 (the "License"); | you may not use this file except in compliance with the License.
+  SENALES : APACHE,MULTIHINT
+
+### tbsalling/aismessages  [20272B]
+  CABECERA: Attribution-NonCommercial-ShareAlike 4.0 International | ======================================================================= | Creative Commons Corporation ("Creative Commons") is not a law firm a
+  SENALES : NC,CC0,CCBY,MULTIHINT
+
+### tejoesperanto/pasportaservo  [34589B]
+  CABECERA: For usage outside this license you should get permission from TEJO. | GNU AFFERO GENERAL PUBLIC LICENSE | Version 3, 19 November 2007
+  SENALES : GPL,AGPL,MULTIHINT
+

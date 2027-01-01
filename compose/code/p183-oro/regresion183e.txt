@@ -1,0 +1,38 @@
+brazo C: 58/88 = 65.9%
+brazo D: 68/88 = 77.3%
+brazo E: 71/88 = 80.7%
+
+cambios D->E: 13
+  [MEJORA   ] ClickHouse/adsb.exposed
+              oro=CC-BY-NC-SA-4.0  D=CC-BY-NC  E=CC-BY-NC-SA-4.0
+  [NEUTRO   ] HL7/davinci-pas
+              oro=HL7-FHIR  D=AVISO-COPYRIGHT  E=CC0-1.0
+  [NEUTRO   ] HL7/fhir-ips
+              oro=HL7-FHIR  D=AVISO-COPYRIGHT  E=CC0-1.0
+  [MEJORA   ] MobilityData/gbfs
+              oro=CC-BY-3.0  D=UNKNOWN  E=CC-BY-3.0
+  [REGRESION] apljacob/travel-agent
+              oro=CC-BY-NC  D=CC-BY-NC  E=CC-BY-NC-4.0
+  [MEJORA   ] eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework
+              oro=CC-BY-4.0  D=UNKNOWN  E=CC-BY-4.0
+  [MEJORA   ] gadec-uk/departures-board
+              oro=CC-BY-NC-SA-4.0  D=CC-BY-NC  E=CC-BY-NC-SA-4.0
+  [MEJORA   ] kelvinn/capparselib
+              oro=MPL-1.1  D=MPL-2.0  E=MPL-1.1
+  [REGRESION] openmobilityfoundation/mobility-data-specification
+              oro=CC-BY  D=CC-BY  E=CC-BY-4.0
+  [REGRESION] oriongroh-groh/oriongroh-groh.github.io
+              oro=CC-BY  D=CC-BY  E=CC-BY-3.0
+  [REGRESION] realtimetrains/nr-reference-data
+              oro=CC-BY  D=CC-BY  E=CC-BY-4.0
+  [MEJORA   ] rmickel81/SES-Hospedajes-API
+              oro=MULTI  D=CC-BY  E=MULTI
+  [MEJORA   ] tbsalling/aismessages
+              oro=CC-BY-NC-SA-4.0  D=CC-BY-NC  E=CC-BY-NC-SA-4.0
+
+recuento: {'MEJORA': 7, 'REGRESION': 4, 'NEUTRO': 2}
+
+--- metrica 2: un REFINAMIENTO de la etiqueta de oro cuenta como acierto ---
+brazo C: 58/88 = 65.9%
+brazo D: 68/88 = 77.3%
+brazo E: 75/88 = 85.2%

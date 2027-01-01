@@ -1,0 +1,43 @@
+slug	oro_183	A	B	C	mecanismo_del_fallo	nota
+ClickHouse/adsb.exposed	CC-BY-NC-SA-4.0	CC-BY-NC	CC-BY-NC	CC-BY-NC	COMPOSICION-elemento	cuerpo: "Attribution-NonCommercial-ShareAlike 4.0"; los tres sueltan el elemento SA
+MobilityData/gbfs	CC-BY-3.0	UNKNOWN	UNKNOWN	UNKNOWN	COMPOSICION-cadena	"Creative Commons Legal Code / Attribution 3.0 Unported": NO contiene la cadena "Creative Commons Attribution"
+eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework	CC-BY-4.0	UNKNOWN	UNKNOWN	UNKNOWN	COMPOSICION-cadena	248 B en prosa: "licenced under Attribution 4.0 International"; ademas fichero LICENCE (grafia britanica)
+gadec-uk/departures-board	CC-BY-NC-SA-4.0	CC-BY-NC	CC-BY-NC	CC-BY-NC	COMPOSICION-elemento	225 B en prosa; elemento SA soltado
+kelvinn/capparselib	MPL-1.1	MPL-2.0	MPL-2.0	MPL-2.0	COMPOSICION-version	cuerpo dice "Version 1.1" x2 y CERO apariciones de 2.0; los tres fijan la version por el nombre de familia
+rmickel81/SES-Hospedajes-API	MULTI	CC-BY	CC-BY	CC-BY	CARDINALIDAD	doc+spec CC-BY-4.0; ejemplos/ MIT por fichero aparte (linea 6-7, en espanol)
+tbsalling/aismessages	CC-BY-NC-SA-4.0	CC-BY-NC	CC-BY-NC	CC-BY-NC	COMPOSICION-elemento	elemento SA soltado
+Bahmni/openmrs-module-bahmniapps	MPL-2.0	MPL-2.0	MPL-2.0	MPL-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+Boosted-Chat/LFG	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+BrasilNFe/brasilnfe-mcp	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+CUTR-at-USF/GTFS-OSM-Sync	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+CUTR-at-USF/gtfs-realtime-validator	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+HL7/fhir-ig-publisher	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+LetsFG/LetsFG	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+MobilityData/gtfs-realtime-validator	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+OneBusAway/onebusaway-gtfs-modules	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+OneBusAway/onebusaway-gtfs-realtime-from-siri-cli	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+RCushmaniii/expat-driver-license-prep	PROPIETARIA	PROPIETARIA	PROPIETARIA	PROPIETARIA	OK	los tres coinciden y la adjudicacion a mano los confirma
+SuperQuentin/UnitSportSwitzerland	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+TadaSoftware/PyNFe	LGPL	LGPL	LGPL	LGPL	OK	los tres coinciden y la adjudicacion a mano los confirma
+YONHKAN11/child-abduction-family-law-research	CC0-1.0	CC0-1.0	CC0-1.0	CC0-1.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+aixm/browser	BSD	BSD	BSD	BSD	OK	los tres coinciden y la adjudicacion a mano los confirma
+aixm/symbols	BSD	BSD	BSD	BSD	OK	los tres coinciden y la adjudicacion a mano los confirma
+apljacob/travel-agent	CC-BY-NC	CC-BY-NC	CC-BY-NC	CC-BY-NC	OK	los tres coinciden y la adjudicacion a mano los confirma
+contentauth/c2pa-rs	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+ghosthack/turismo	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+gotify/server	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+ibelinp/libaisdemod	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+ledger/ledger	BSD	BSD	BSD	BSD	OK	los tres coinciden y la adjudicacion a mano los confirma
+ledgersmb/LedgerSMB	GPL-2.0	GPL-2.0	GPL-2.0	GPL-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+medusajs/medusa	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+moryakovdv/iwxxmConverter	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+novuhq/novu	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+openmobilityfoundation/mobility-data-specification	CC-BY	CC-BY	CC-BY	CC-BY	OK	los tres coinciden y la adjudicacion a mano los confirma
+openstr-protocol/protocol	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+oriongroh-groh/oriongroh-groh.github.io	CC-BY	CC-BY	CC-BY	CC-BY	OK	los tres coinciden y la adjudicacion a mano los confirma
+phax/phive-rules	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+realtimetrains/nr-reference-data	CC-BY	CC-BY	CC-BY	CC-BY	OK	los tres coinciden y la adjudicacion a mano los confirma
+sansastra/Anomaly-Detection	MIT	MIT	MIT	MIT	OK	los tres coinciden y la adjudicacion a mano los confirma
+schwehr/libais	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	OK	los tres coinciden y la adjudicacion a mano los confirma
+tejoesperanto/pasportaservo	AGPL-3.0	AGPL-3.0	AGPL-3.0	AGPL-3.0	OK	los tres coinciden y la adjudicacion a mano los confirma

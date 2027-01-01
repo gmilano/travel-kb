@@ -1,0 +1,27 @@
+corpus puntuado: 88 filas
+brazo C: 58/88 = 65.9%
+brazo D: 68/88 = 77.3%
+
+cambios C->D: 10
+  [MEJORA   ] CIA-Oceanix/GeoTrackNet
+              oro=MULTI  C=SPDX-expr  D=MULTI
+  [MEJORA   ] CarregaErvilhas/nap-dashboard
+              oro=PolyForm-NC  C=SPDX-expr  D=PolyForm-NC
+  [MEJORA   ] EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer
+              oro=GPL-3.0  C=SPDX-expr  D=GPL-3.0
+  [MEJORA   ] gpgoodman/ridb-normalizer
+              oro=SIN-CONCESION  C=AVISO-COPYRIGHT  D=SIN-CONCESION
+  [MEJORA   ] kish210/airload
+              oro=PROPIETARIA  C=AVISO-COPYRIGHT  D=PROPIETARIA
+  [MEJORA   ] meleknurb/agentic-trip-planner
+              oro=PROPIETARIA  C=AVISO-COPYRIGHT  D=PROPIETARIA
+  [MEJORA   ] openmrs/openmrs-core
+              oro=MPL-2.0  C=SPDX-expr  D=MPL-2.0
+  [MEJORA   ] tsegers/opendeco
+              oro=MIT-0  C=SPDX-expr  D=MIT-0
+  [MEJORA   ] w3c/baggage
+              oro=MULTI  C=BSD  D=MULTI
+  [MEJORA   ] wiedehopf/readsb
+              oro=GPL-3.0  C=BSD  D=GPL-3.0
+
+recuento por tipo: {'MEJORA': 10, 'REGRESION': 0, 'NEUTRO': 0}
