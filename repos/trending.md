@@ -13,6 +13,69 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 170: 🥇🥇 **Un «NO EXISTE» de esta KB era un RENOMBRE, y se prueba con dos READMEs byte a byte idénticos — pero los otros seis veredictos de inexistencia estaban BIEN**
+
+> **Serie de ruido #290.** `169-P5` midió que `ESTADO_CERO_BIEN_FORMADO` no es prueba de ausencia y
+> dejó nominado re-auditar **toda** afirmación de inexistencia escrita con un solo canal. Esta pasada
+> acotó la población, corrió **los dos canales** sobre ella y abrió cada resultado.
+
+### La población: 74 tokens con forma de slug que se deshicieron en 7 sujetos
+
+Un primer barrido de los ocho ficheros por veredictos de inexistencia devolvió **74 tokens con forma
+`owner/repo`**. **Abrirlos antes de contarlos** —la lección de `169-D2`, aplicada esta vez **antes** del
+sello y no después— dejó **7 sujetos reales**. Lo descartado merece quedar escrito, porque es lo que un
+recuento ciego habría publicado como hallazgo:
+
+- **`odoo/odoo`, `apache/ofbiz`, `facebook/prophet`, `synthetichealth/synthea`** y una docena más:
+  estaban en la **misma línea** que un `total_count: 0`, no eran su sujeto.
+- **Los cuatro controles negativos deliberados de la propia KB** (`qqzzyx/no-existe-161`,
+  `szabadkaiadam/zzz-no-such-repo-8812`, `thisrepo/doesnotexist-control-xyz`,
+  `zzz-noexiste/control-inventado-88`). **Por construcción no existen: contarlos como hallazgo es
+  contar el propio termómetro.**
+- 🔴 **Dos tokens con FORMA de slug que no son repositorios** — familia `89-D7` / `169-D7`, y van tres:
+  `medusajs/medusa@develop/NO_EXISTE_P141_XYZ.md` (un **control negativo de FICHERO**) y
+  **`schemas/gtfs_realtime_source_schema.json`**, cuyo `NO_EXISTE_EL_CAMPO` habla de **un campo de un
+  esquema**, no de un repositorio. **`owner/repo` y `dir/fichero.json` son la misma forma.**
+
+### Los dos canales sobre los 7 sujetos
+
+`raw` sobre **2 ramas × 8 grafías = 16 sondas** y `search/repositories` **por nombre con el owner
+suelto**. 🔴 **Prohibidos como canal de existencia `git ls-remote` y el código HTTP de
+`github.com/{slug}`** (`167-D4`: es **403 constante** y, usado solo, dictaminaría «todos muertos»).
+
+| Slug con veredicto de inexistencia | Canal 1 — `raw` (16 sondas) | Canal 2 — nombre, owner suelto | Veredicto 2027-01-01 |
+|---|---|---|---|
+| [`anthonyrodrigues443/checkout-auditor`](https://github.com/anthonyrodrigues443/checkout-auditor) | 🟢 **4 de 16 responden 200** | `total_count` **8**, ninguno es este slug | ✅ **EXISTE — RENOMBRE.** El veredicto pasa de «no existe» a **«no indexado»** |
+| `microsoft/ai-travel-agents` | 0 de 16 | **87** resultados de nombre, **ninguno** `microsoft/…` | ❌ Ausente — **los dos canales de acuerdo**. El real es `Azure-Samples/azure-ai-travel-agents` |
+| `imorte/passport-index-dataset` | 0 de 16 | 3 resultados, ninguno este slug | ❌ Ausente — **confirmado**. Era la `set` de más de la 168 (`169-D7`) |
+| `gribadan/renttools` | 0 de 16 | **15** owners con un `renttools`, **ninguno** `gribadan` | ❌ Ausente — confirmado |
+| `aiconec/garp-hotel` | 0 de 16 | 4, ninguno | ❌ Ausente — confirmado |
+| `beans69584/around-nippon` | 0 de 16 | **`total_count: 0`** | ❌ Ausente — confirmado |
+| `blip456/openskimap-planner` | 0 de 16 | **`total_count: 0`** | ❌ Ausente — confirmado |
+| **FIXTURE** [`manasshete/checkout-auditor`](https://github.com/manasshete/checkout-auditor) | 🟢 **4 de 16** | `total_count` 8, no está | ✅ Dispara — **el instrumento es el mismo que midió la 169** |
+
+### La prueba del renombre: los dos READMEs son el MISMO fichero
+
+Las **mismas cuatro rutas** responden 200 en los dos slugs (`main/README.md`, `main/.gitignore`,
+`master/README.md`, `master/.gitignore`) y el contenido es **byte a byte idéntico**:
+
+```
+sha256(anthonyrodrigues443/checkout-auditor@main/README.md) = 5da99047c0f9a616…
+sha256(manasshete/checkout-auditor@main/README.md)          = 5da99047c0f9a616…
+```
+
+🔑 **`raw` sigue el renombre; el índice de búsqueda no** — exactamente la firma que `retail` documentó
+en su pasada 89 y que esta KB cerró en la 169 para el destino. **Esta pasada cierra el ORIGEN**: la fila
+de `repos/trending.md:68` tenía las dos columnas de canal en **`—`**, es decir, **un veredicto de
+inexistencia sin un solo canal corrido**. Es el único de los 7 en esa situación, y es el único que se
+mueve.
+
+🟢 **Y el resultado honesto, que no es el titular que la nominación esperaba: 6 de los 7 veredictos de
+inexistencia de esta KB eran CORRECTOS**, y cuatro de ellos ya se habían escrito con los dos canales de
+acuerdo. **La nominación 1 valía la pasada por el coste («no existe» retira una fila, «no indexado» no»),
+no porque la KB estuviera equivocada a menudo.** ⇒ `Receta P170-2`.
+
+
 ## 2027-01-01 — pasada 169: 🥇🥇🥇 **El par de renombres cierra 12/12, y lo hace porque los DOS canales DISCREPAN: `raw` encuentra el repositorio que la API dice no tener**
 
 > **Serie de ruido #282.** `168-G6` dejó `manasshete/checkout-auditor` como el único destino de renombre

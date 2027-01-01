@@ -1,0 +1,12 @@
+CPLX/flighty-mcp-server	main	4	read-only;	FALSO_POSITIVO
+google/schema-dts	main	3	deprecated;	FALSO_POSITIVO
+OvertureMaps/schema	main	6	deprecated;	FALSO_POSITIVO
+MobilityData/gbfs	master	7	deprecated;discontinued;read-only;	FALSO_POSITIVO
+MobilityData/awesome-transit	master	6	deprecated;no longer maintained;	FALSO_POSITIVO
+MobilityData/mobility-database-catalogs	main	10	deprecated;no longer maintained;	FALSO_POSITIVO
+OpenSidewalks/OpenSidewalks-Schema	main	3	abandoned;	FALSO_POSITIVO
+google/or-tools	main	3	deprecated;	FALSO_POSITIVO
+phax/phive-rules	master	142	deprecated;discontinued;	FALSO_POSITIVO
+HemmaBo-se/hemmabo-mcp-server	main	3	read-only;	FALSO_POSITIVO
+arrobalytics/django-ledger	master	4	deprecated;	FALSO_POSITIVO
+ilyankou/passport-index-dataset	master	1	archived;	VERDADERO_POSITIVO

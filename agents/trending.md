@@ -14,6 +14,71 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 170: 🥇🥇🥇 **La regla de «≥ 3 coincidencias» que pedía la nominación 5 está EXACTAMENTE AL REVÉS: el único verdadero positivo del corpus tiene UNA, y los once falsos tienen de 3 a 142**
+
+> **Serie de ruido #288.** `169-G3` dejó dicho que una precisión *«1 de 1»* no es una estimación y
+> nominó ampliar el denominador a 200 filas exigiendo **≥ 3 coincidencias de vocabulario**. Esta
+> pasada lo corrió tal como estaba sellado. **El denominador llegó — y destruyó el canal.**
+
+**Medido:** 200 filas de cabecera, **181 con README legible** en `main` o `master` (19 sin README en
+ninguna de las dos). Vocabulario de salud de 17 términos con `\b` obligatorio y normalización
+`tr '\n' ' '` antes de buscar nada. **11 repositorios disparan con ≥ 3 coincidencias.**
+
+**Precisión: 0 de 11.** Los once tienen el término, y en los once **el sujeto no es el proyecto**:
+
+| Repositorio | n | De qué habla realmente el término |
+|---|---|---|
+| [`phax/phive-rules`](https://github.com/phax/phive-rules) | **142** | **versiones de reglas** de facturación que se van deprecando; el README es su changelog |
+| [`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs) | 10 | el **CSV heredado**, y `deprecated` como **valor de estado de un feed** |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | 7 | datos **read-only** por diseño, y **versiones pasadas** de la especificación |
+| [`OvertureMaps/schema`](https://github.com/OvertureMaps/schema) | 6 | el **directorio `schema/`** y el esquema YAML viejo (push **2027-01-01**, vivísimo) |
+| [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) | 6 | **proyectos de terceros listados**, no el listado |
+| [`CPLX/flighty-mcp-server`](https://github.com/CPLX/flighty-mcp-server) | 4 | **`## Read-Only Mode`**, una característica del servidor |
+| [`arrobalytics/django-ledger`](https://github.com/arrobalytics/django-ledger) | 4 | un **flag de settings** para comportamiento heredado |
+| [`google/schema-dts`](https://github.com/google/schema-dts) | 3 | la **bandera de CLI** `--deprecated`/`--nodeprecated` |
+| [`google/or-tools`](https://github.com/google/or-tools) | 3 | el **build con Make**, deprecado a favor de CMake |
+| [`HemmaBo-se/hemmabo-mcp-server`](https://github.com/HemmaBo-se/hemmabo-mcp-server) | 3 | una **columna de tabla** que marca qué herramientas son de sólo lectura |
+| [`OpenSidewalks/OpenSidewalks-Schema`](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | 3 | 🥇 **EDIFICIOS ABANDONADOS** — un **valor de enumeración** del esquema (*«buildings that are abandoned and used nowadays for a different purpose»*) |
+
+🔑 **`OpenSidewalks-Schema` es la familia de `169-P4` mudada de canal.** Allí el envenenamiento era de
+**subcadena** (`transition` contiene `transit`); aquí es **semántico y perfectamente gramatical**: el
+README dice *abandoned* de un edificio. **Cinco pasadas de ensanchar el vocabulario no podían ver esto,
+porque el término está bien escrito y bien usado.**
+
+### 🥇🥇🥇 El hallazgo que invierte la nominación: **la discriminante es la POSICIÓN, no el RECUENTO**
+
+El *fixture* obligatorio, [`ilyankou/passport-index-dataset`](https://github.com/ilyankou/passport-index-dataset),
+dispara con **n = 1**. La cota sellada exigía **≥ 3** ⇒ **la regla de la nominación FILTRA AL ÚNICO
+VERDADERO POSITIVO QUE EL CORPUS TIENE.** Medido el desplazamiento del primer término sobre el README
+normalizado:
+
+| Clase | n | Offset del 1.er término | % del README |
+|---|---|---|---|
+| ✅ **VERDADERO** `ilyankou/passport-index-dataset` | **1** | **byte 150** | **3,9 %** |
+| 🔴 Falso más cercano (`OvertureMaps/schema`) | 6 | byte **915** | 12,5 % |
+| 🔴 Falso más lejano (`OpenSidewalks-Schema`) | 3 | byte 57.153 | 82,0 % |
+
+**Los once falsos positivos tienen su primer término en el byte 915 o más allá; el verdadero, en el
+150.** Un umbral absoluto de **«el primer término de salud dentro de los primeros ~400 B»** separa
+**1 de 1 de 11 de 11, sin un solo error, en este corpus.**
+
+🔑 **Y el mecanismo explica por qué el recuento va al revés:** un proyecto realmente archivado lo dice
+**una vez, arriba, en la cabecera**. Un README que **documenta** deprecación —un changelog, una
+enumeración, una lista de flags— lo dice **muchas veces, abajo**. ⇒ **El recuento está
+ANTI-correlacionado con la verdad, y exigir más coincidencias selecciona activamente falsos positivos.**
+⇒ `Receta P170-1`. **Es el mismo principio de cabecera-primero que `169-P1` estableció para las
+CONCESIONES, trasladado a la SALUD — y esta vez sí es suficiente, no sólo necesario.**
+
+### Lo que sostiene el canal no es el vocabulario: es la REGLA DE SUJETO
+
+Sumando los tres instrumentos de esta pasada, la regla de sujeto de la `Receta P168-4` recibió
+**18 disparos y rechazó los 18 correctamente**: **11** aquí, **6** en el barrido de `archived` contra
+README (`170-P4`) y **1** en la cabecera de `opentripplanner/otp-ui` (*«otp-ui use in otp-rr is a
+WIP / TBD»* — el sujeto es **la integración**, no el proyecto). 🟢 **`169-G3` queda CERRADO: el
+denominador existe y es 18.** 🔴 **Pero la lectura es incómoda: el canal de vocabulario aporta 0 de 18
+y la regla de sujeto aporta 18 de 18. El «canal» es la regla; el vocabulario sólo genera candidatos.**
+
+
 ## 2027-01-01 — pasada 169: 🥇🥇🥇 **El inglés está MÁS envenenado que el español: `transit` devuelve transiciones de UI en 73 de 100, peor que `voyage` (65 %) y `turismo` (52 %)**
 
 > **Serie de ruido #280.** La 167 midió el envenenamiento de es/fr, la 168 lo corrigió con términos de

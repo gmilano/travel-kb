@@ -11657,3 +11657,56 @@ lo sé leer», y `stargazers_count` no sabe que un repositorio es un videojuego.
 🔑 **De 26 candidatos con piso de salud que devolvió el barrido con términos limpios, 7 son del dominio
 y adoptables y 3 son de otro plano por completo. La diferencia entre «26 resultados» y «7 filas» no la
 ve ningún campo de la API: hay que LEER la descripción** (`168-D7`, confirmado por tercera vez).
+
+## Añadido 2027-01-01 (pasada 170) — De los seis agentes que los *roundups* de 2027 nombran por su slug, CINCO están muertos o no indexados y UNO tiene push de ayer
+
+> **Serie de ruido #287.** La 169 midió que *«los tres agentes MIT que los roundups recomiendan llevan
+> 16, 23 y 30 meses sin push»*. Esta pasada vuelve a correr la consulta global obligatoria
+> (`top open source AI agents travel 2027 github MIT`), toma **los seis slugs que el resultado nombra**
+> y los mide uno por uno contra `search/repositories`. **La conclusión de la 169 se sostiene y se
+> agudiza: el problema no es la licencia —las seis declaran MIT— es la FECHA, y en dos casos es la
+> EXISTENCIA.**
+
+| Agente nombrado por el *roundup* | ★ (API, hoy) | Último push | Meses parado | Veredicto para un encargo |
+|---|---|---|---|---|
+| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **487** | **2026-12-31** | **0** | 🟢 **VIVO** — push de ayer, MIT, `archived:false`. **El único de los seis.** Ya estaba en el censo |
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | 814 | 2025-08-21 | **16** | 🔴 El más estrellado y lleva año y cuatro meses quieto |
+| [`bytewiz3/TravelGPT`](https://github.com/bytewiz3/TravelGPT) | 706 | 2025-01-16 | **23** | 🔴 Casi dos años. Además exige **CLA** para contribuir |
+| [`tonykipkemboi/trip_planner_agent`](https://github.com/tonykipkemboi/trip_planner_agent) | 142 | 2024-06-19 | **30** | 🔴 Dos años y medio |
+| [`ezahpizza/travel-agent-backend`](https://github.com/ezahpizza/travel-agent-backend) | **0** | 2025-06-29 | **18** | 🔴 **CERO estrellas.** Lo nombra un agregador (`awesome.ecosyste.ms`), no una comunidad |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | — | — | — | 🔴 **SIN FILA en el índice** (la 169 ya midió: **sin concesión legible en 24 grafías** pese a que el artículo lo declara MIT) |
+| `OpenTravelAI/otaip` (el «OTAIP, 70 agentes, Apache-2.0» del artículo) | — | — | — | 🔴 **SIN FILA en el índice.** La 164 ya lo tenía como destino de renombre no resuelto |
+
+🔑 **Y una cifra del propio buscador que conviene no copiar:** el resultado describe
+`azure-ai-travel-agents` como *«about 311 stars»*; la API dice **487**. **El recuento de estrellas de
+un agregador es tan viejo como su último barrido.** Esta KB ya tenía la fila de `azure-ai-travel-agents`
+en el censo, así que **no se da de alta nada**: lo que se publica aquí es la **re-medición**.
+
+### Lo que el canal de descubrimiento devolvió cuando se le quitaron los términos envenenados
+
+La 169 midió que `transit` contamina al **73,0 %**, `airline` al **39,0 %** y `travel` al **21,0 %** por
+**subcadena**. Esta pasada el barrido usó **ocho términos limpios de ≥ 2 palabras**
+(`travel itinerary`, `trip planner`, `hotel booking`, `flight booking`, `hospitality`,
+`travel agent AI`, `itinerary planner`, `hotel management system`) con el **piso de salud metido en la
+consulta** (`stars:>=50 pushed:>=2026-01-01 archived:false`). Resultado: **94 filas brutas → 71 únicas →
+28 ausentes del censo de 2.157 slugs**.
+
+🔴 **Y el hallazgo honesto es que ninguna de las 28 es un AGENTE.** Son **plataformas de reserva,
+backends de PMS y librerías de UI**. Las altas de esta pasada van, por eso, a
+`repos/foundations.md` y `verticals/solutions.md`, **no aquí**. **Una fila de agente que no es un
+agente es padding con licencia verificada, y esta KB ya decidió dos veces que eso sigue siendo padding.**
+
+⚠️ **`hospitality` deja de ser el término limpio que la 169 midió.** Era el único término de una palabra
+al que esta KB no le encontraba otro dominio que declarar; el barrido de esta pasada le encuentra **dos**:
+**POS de restauración** ([`ViewTouch/viewtouch`](https://github.com/ViewTouch/viewtouch) GPL-3.0 225★,
+[`URBoRTEX/fartuk-resto`](https://github.com/URBoRTEX/fartuk-resto) 303★ — alternativa rusa a iiko y
+r_keeper) y **redes de alojamiento gratuito** ([`hackercouch/hackercouch`](https://github.com/hackercouch/hackercouch)
+213★). **Ninguno es travel en el sentido de esta KB, y los tres entran por la descripción, no por el slug.**
+⇒ el término no está *envenenado* como `transit`; está **ensanchado**, que se parece pero se arregla al revés:
+a `transit` hay que añadirle una palabra, a `hospitality` hay que **leerle la descripción**.
+
+🔴 **Y un envenenamiento de los de `169-D4`, ahora por el CUERPO del nombre:**
+[`Continuum-AI-Corp/OrcaReplay`](https://github.com/Continuum-AI-Corp/OrcaReplay) — **1.253★,
+Apache-2.0, push 2026-10-01** — entra por `travel` porque su descripción dice ***«Time travel for AI
+agents»***. **Es un depurador de agentes, no una pieza de viajes.** Licencia verificable, salud
+impecable, dominio equivocado: **la fila más tentadora de la pasada y la que no se escribe.**

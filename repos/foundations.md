@@ -12272,3 +12272,58 @@ concesión en `license.txt` TODO EN MINÚSCULAS.** La sonda de 13 grafías la di
 pese a tener MIT legible; la de 24 grafías la encontró. **Esta KB ha barrido 12, 15, 26, 41 y 45
 grafías en pasadas anteriores y esta pasada volvió a empezar por 13.** La lección se vuelve a comprar
 cada vez que alguien escribe una sonda nueva porque **13 grafías es rápido**.
+
+## Añadido 2027-01-01 (pasada 170) — Cuatro bases permisivas nuevas con la concesión leída del fichero, y el campo `license` de la API falló en las TRES que dijo `NOASSERTION`
+
+> **Serie de ruido #289.** Altas del canal **global** con términos limpios (el regional sigue medido
+> como envenenado Y saturado desde la 168, y por eso **no se re-nomina**). Las cuatro condiciones de
+> `170-P6` en la misma frase: **dominio probado leyendo `full_name` + `description`** (`169-D4`),
+> **ausencia del censo de 2.157 slugs**, **concesión LEÍDA DEL FICHERO** y **piso de salud metido en la
+> consulta** (`stars:>=50 pushed:>=2026-01-01 archived:false`) con la cabecera del README verificada.
+
+### Permisivas — entran
+
+| Repo | Concesión (leída del fichero) | ★ | Último push | Por qué importa | ¿Base para AI? |
+|------|-------------------------------|---|-------------|-----------------|----------------|
+| [opentripplanner/otp-ui](https://github.com/opentripplanner/otp-ui) | **MIT** · `master/LICENSE` **1.079 B** · *«Copyright (c) 2019 OpenTripPlanner Project»* · cláusula de atribución **presente** ⇒ MIT, **no MIT-0** | 75 | 2026-12-23 | **Librería de componentes React para construir webapps de planificador de viaje.** El censo ya traía `OpenTripPlanner` (el motor) y `otp-react-redux` (la app de referencia); **faltaba la capa de componentes**, que es justo la que se reutiliza sin heredar la app entera | **Sí** — es la cara del planificador. El agente propone el itinerario, `otp-ui` lo dibuja |
+| [krasch/trans-europe-planner](https://github.com/krasch/trans-europe-planner) | **MIT** · `main/LICENSE` **1.062 B** · *«Copyright (c) 2024 krasch»* | 82 | 2026-05-25 | Planificación de **tren transfronterizo en Europa**, el caso que `OpenTripPlanner` resuelve mal porque los feeds nacionales no se hablan. **Pieza de encargo EMEA**, donde el reloj lo pone la regulación | **Sí** — el grafo de conexiones es exactamente el *tool* que le falta a un agente de rail europeo |
+| [evangelosvlachos96-dotcom/booking-microservices](https://github.com/evangelosvlachos96-dotcom/booking-microservices) | **MIT** · `main/LICENSE` **1.081 B** | **482** | 2026-09-13 | Sistema de **reserva de vuelo** como microservicios .NET 10: *Vertical Slice*, DDD, CQRS, **Event Sourcing**, gRPC, RabbitMQ, PostgreSQL. **El más estrellado de las 28 altas candidatas** | **Indirecta pero alta** — el *event sourcing* da la **traza auditable** que exige cualquier agente que toque un pago |
+| [oracle/hospitality-api-docs](https://github.com/oracle/hospitality-api-docs) | **UPL-1.0** (*Universal Permissive License, Version 1.0*) · `main/LICENSE.txt` **1.844 B** · *«Copyright (c) 2021, 2026 Oracle and/or its affiliates»* | 245 | 2026-12-16 | 🥇 **Las especificaciones REST + colecciones Postman de las APIs de Oracle Hospitality** — es decir, **la superficie de integración de OPERA**, el PMS dominante del hotel grande. **No es el producto: es su contrato**, y está bajo una licencia permisiva | **Sí, y es la pieza que más recetas desbloquea**: permite escribir el cliente del PMS **sin NDA y sin adivinar el esquema** |
+
+### Copyleft y no-comercial — se registran, no entran como base permisiva
+
+| Repo | Concesión REAL (leída del fichero) | Lo que decía el campo `license` de la API | ★ / push |
+|---|---|---|---|
+| [Trustroots/trustroots](https://github.com/Trustroots/trustroots) | **AGPL-3.0** · `main/LICENSE.md` 34.272 B | `AGPL-3.0` ✅ | 418 / 2026-12-31 |
+| [tejoesperanto/pasportaservo](https://github.com/tejoesperanto/pasportaservo) | **AGPL-3.0** · `master/LICENSE` 34.588 B — 🔑 y **ANTES del texto hay un puntero**: *«For usage outside this license you should get permission from TEJO»* | 🔴 **`NOASSERTION`** | 73 / 2026-12-18 |
+| [Abrechen2/TravStats](https://github.com/Abrechen2/TravStats) | **AGPL-3.0** · `main/LICENSE` 35.322 B, con preámbulo propio (*«TravStats … Copyright (C) 2025 Dennis Wittke»*) | 🔴 **`NOASSERTION`** | 55 / 2026-12-31 |
+| [ianTPE/tetra-unfold](https://github.com/ianTPE/tetra-unfold) | 🔴🔴 **PolyForm Noncommercial License 1.0.0** — *«Commercial use is not covered by this license»*, con contacto para licencia comercial · `main/LICENSE` 4.748 B | 🔴 **`NOASSERTION`** | 83 / 2026-12-23 |
+
+🔴 **El campo `license` de la API dijo `NOASSERTION` tres veces y las tres veces había una concesión
+perfectamente legible en el fichero — incluida una NO COMERCIAL.** `tetra-unfold` es la trampa cara:
+**83★, planificador de vuelos multiparada, push reciente, dominio correcto — y Globant no puede
+construir sobre él.** `NOASSERTION` no significa *«sin licencia»*: significa *«GitHub no supo
+clasificarla»*, y **el caso que peor clasifica es justamente el que más importa distinguir.**
+
+### 🔴 Corrección a una fila de este fichero: una advertencia de caducidad que caducó (`170-P3`)
+
+`agents/top.md:2908` afirma de [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit)
+**«último push 2025-04-02»**, y la prosa lo cuenta como **20 meses parado**. **Medido hoy: push
+`2026-12-28`, hace tres días.** La fila lleva **21 meses de retraso**. **Se marca, no se borra**
+(`166-G1` / `167-P4`), y la marca lleva **fecha de re-medición: 2027-01-01**.
+
+🔑 **Y el patrón que se ve al abrir las cinco afirmaciones que el instrumento marcó:** la única que
+caducó de verdad es **la que lleva una FECHA ABSOLUTA**; las otras cuatro llevaban sólo una cantidad
+relativa (*«5 años sin push»*) y **seguían siendo ciertas dentro de su redondeo**. ⇒ **Una cantidad
+relativa envejece despacio; una fecha absoluta es una medición con caducidad y necesita su propia
+fecha al lado.** Ese es el arreglo real que pedía la nominación 3, y es más estrecho de lo que la
+nominación suponía.
+
+### Huecos de concesión abiertos por esta pasada
+
+- 🔴 [`Adarsh-Chaubey03/TravelGrid`](https://github.com/Adarsh-Chaubey03/TravelGrid) — **97★**, push
+  2026-12-27, y su propia descripción se presenta como ***«Open-source travel platform»***.
+  **Ninguna concesión en 28 grafías × 2 ramas (56 sondas).** **Llamarse open source no es concederlo.**
+- 🔴 [`Kyle-liu888/langgraph-trip-planner`](https://github.com/Kyle-liu888/langgraph-trip-planner) —
+  **95★**, push 2026-09-08, planificador LangGraph/FastAPI/Vue. **Ninguna concesión en las mismas 56
+  sondas.** Sin concesión no hay entregable.

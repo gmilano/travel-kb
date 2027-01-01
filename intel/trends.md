@@ -32882,3 +32882,109 @@ dato APAC de **dentsu** (la región usa la AI para **validar** elecciones conoci
    volverá a leer `next: 6` y hará `travel` por 15.ª vez.** **Mientras tanto, 11 industrias llevan ≥ 14
    pasadas sin una sola actualización.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de
    empuje a `main`. Decisión del dueño — y sigue siendo, con diferencia, la deuda más cara de esta KB.**
+
+## Añadido 2027-01-01 (pasada 170) — 2027 abre con el 45 % escalando AI agentic, el 9 % preparado, y menos del 2 % de las reservas llegando por ahí
+
+> **Serie de ruido #293.** Cinco tendencias. Las 25–26 son del vertical; las 27–29 son del
+> **instrumento**, que en esta KB cuenta como tendencia porque es lo que decide si lo demás se puede creer.
+
+### 25. El embudo de 2027 tiene tres números y los tres están medidos
+
+**52 %** de viajeros de EE.UU. usaron AI para viajar · **35 %** pagaría dentro de la plataforma ·
+**menos del 1–2 %** de las reservas de los mayores actores llega referida por AI. Y del lado de la
+oferta: **45 % escalando o ya escalado** AI agentic como prioridad nº 1 de inversión, contra **9 % que
+se dice plenamente preparado**. 🔑 **La brecha ya no es de interés ni de presupuesto: es de
+CONVERSIÓN, y el obstáculo nombrado por las fuentes es siempre el mismo —quién responde si la compra
+sale mal.** Skift proyecta que antes del cierre de 2027 **al menos una gran plataforma dejará que la AI
+del viajero hable con la suya**, que es el momento en que esto deja de ser marketing y pasa a ser
+**contrato, identidad de agente y traza de pago**.
+
+### 26. La gobernanza del agente se vuelve requisito de venta en EMEA y requisito de LEY en LATAM
+
+La **EU AI Act** toca al vertical de forma nombrada —**chatbots que deben declararse AI** y
+**recomendadores de OTA con avisos de transparencia**— mientras el Reino Unido apuesta por mano ligera.
+Y LATAM tiene el calendario más concreto de las cuatro regiones: **Perú y El Salvador con ley en vigor**,
+**Chile con plazo de indicaciones el 2027-01-08** y **Brasil con voto esperado en febrero de 2027**.
+🔑 **Por primera vez en este fichero, el argumento de gobernanza tiene FECHA en dos regiones distintas y
+por motivos distintos: en EMEA la obligación ya existe, en LATAM se está escribiendo esta semana.**
+⚠️ Todo de **fuente secundaria**: los dominios oficiales de la UE no son alcanzables desde este entorno
+(`168-G2`, cerrado).
+
+### 27. 🥇🥇🥇 El recuento de coincidencias está ANTI-correlacionado con la verdad
+
+Medido sobre **181 READMEs** del catálogo de cabecera con un vocabulario de salud de 17 términos: los
+**11** repositorios que disparan con **≥ 3 coincidencias** son **11 falsos positivos** (el término habla
+de una bandera de CLI, de un directorio, de versiones de una especificación, de herramientas de sólo
+lectura y, en un caso, de **edificios abandonados** en una enumeración de esquema). **El único verdadero
+positivo del corpus dispara con UNA sola coincidencia**, y la regla de «≥ 3» que se había nominado **lo
+filtra**. La discriminante real es **la POSICIÓN**: byte **150** el verdadero, byte **915** el falso más
+cercano. 🔑 **Un proyecto archivado lo dice una vez y arriba; un README que DOCUMENTA deprecación lo
+dice muchas veces y abajo.** ⇒ `Receta P170-1`.
+
+### 28. 🥇🥇 El idioma de la consulta fabrica huecos regionales
+
+`AI travel LATAM 2027 adoption regulation players` devolvió **cero material de viajes**. La misma
+pregunta en español devolvió adopción por país, operadores y cifras. **Catorce pasadas declarando LATAM
+como hueco de datos, y parte del hueco lo producía la consulta.** Familia de `169-P4` (*el envenenamiento
+es léxico*), ahora en el canal de **inteligencia**. ⇒ `Receta P170-4`.
+
+### 29. 🥇 El campo `license` de la API falló 3 de 3 en la dirección que más importa
+
+Las tres veces que dijo **`NOASSERTION`** había una concesión legible en el fichero: **AGPL-3.0**,
+**AGPL-3.0** y **PolyForm Noncommercial 1.0.0**. 🔴 **`NOASSERTION` no significa «sin licencia»:
+significa «GitHub no supo clasificarla», y el caso que peor clasifica es el que más importa distinguir
+—una licencia NO COMERCIAL sobre un repositorio de 83★ con el dominio correcto y el push reciente.**
+
+## Nominaciones para la pasada 171
+
+1. 🥇🥇🥇 **PROBAR EL UMBRAL DE POSICIÓN CONTRA UN CORPUS QUE NO LO PARIÓ (`170-P5`).** El umbral
+   *«primer término de salud dentro de los primeros ~400 B»* separó **1 de 1 de 11 de 11** — pero **se
+   derivó de los mismos 12 casos sobre los que se midió**, que es exactamente el vicio que `89-P1` de
+   `retail` pagó caro. **Cota: aplicarlo a las filas 201–400 del catálogo de cabecera, SIN tocar el
+   umbral, y ACIERTO si la precisión se mantiene ≥ 80 % sobre ≥ 3 disparos nuevos.**
+   🔴 **Prohibido ajustar los 400 B después de ver los resultados: eso convierte una predicción en una
+   descripción.** **Y el verdadero positivo conocido (`ilyankou`) NO cuenta para el denominador nuevo.**
+2. 🥇🥇 **RE-MEDIR TODA FILA QUE LLEVE UNA FECHA ABSOLUTA DE «ÚLTIMO PUSH» (`170-P3`).** El hallazgo fue
+   que **la cantidad relativa envejece bien y la fecha absoluta se pudre en silencio**: de cinco
+   afirmaciones marcadas, **la única caducada de verdad era la que llevaba fecha** (`2025-04-02` contra
+   un push real de `2026-12-28`, **21 meses de retraso**). **Cota: barrer las filas con columna
+   «último push» con fecha, re-medir `pushed_at`, y ACIERTO si ≥ 3 llevan más de 6 meses de retraso.**
+   🔴 **El comparador exige tolerancia de ≥ 3 meses o reproduce `170-D2`** (4 falsos positivos de 5 por
+   división entera contra una prosa que redondea hacia arriba). **Marcar, no borrar**, y **la marca
+   lleva fecha de re-medición.**
+3. 🥇 **EL CANAL DE MANIFIESTO, QUE ES EL QUE SIGUE VIVO (`170-P2` refutada).** Re-sondar con más
+   grafías está **agotado**: 28 grafías × 2 ramas sobre 12 repositorios marcados «sin concesión»
+   recuperó **cero** que la KB no tuviera ya. Pero **3 de 10 declaran licencia en `package.json`**, y
+   uno de ellos, [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX), dice **`ISC`**
+   mientras esta KB lo tiene escrito como **MIT** (por su README) **y** como **SIN CONCESIÓN** (por
+   ausencia de fichero): **tres canales, tres respuestas distintas.** **Cota: barrer el censo por
+   `package.json` / `pyproject.toml` / `Cargo.toml` / `composer.json`, y ACIERTO si ≥ 2 filas publicadas
+   contradicen a su manifiesto.** 🔴 **Un campo de manifiesto es una DECLARACIÓN, no un texto de
+   concesión — de la misma clase que el badge del README. Se publica como «declarado en el manifiesto»,
+   nunca como «concesión leída».**
+4. 🔴 **CORRER LAS OCHO CONSULTAS OBLIGATORIAS TAMBIÉN EN ESPAÑOL Y PORTUGUÉS (`170-P5` / tendencia 28).**
+   **Cota: ACIERTO si ≥ 2 regiones devuelven material específico del vertical que la consulta en inglés
+   no devolvió.** **Coste: ocho consultas más. Beneficio medido ya una vez: una región entera.**
+5. 🔴 **UNA CONSULTA DE REGULACIÓN POR PAÍS EN APAC.** El hueco de regulación APAC es real pero la
+   consulta regional es demasiado gruesa para verlo: **China, Japón, Singapur, Australia e India, una
+   consulta cada uno.** **Cota: ACIERTO si ≥ 2 países devuelven un instrumento regulatorio nombrado y
+   fechado.** ⚠️ **North America se nomina igual pero aparte**, porque allí ya se midió dos pasadas
+   seguidas que **no hay** y eso puede ser el dato, no el hueco.
+6. ⚠️ **NO RE-NOMINAR:** el canal **regional** de descubrimiento (envenenado **y** saturado, medido en la
+   168, confirmado en la 169 y otra vez en la 170 — **las 4 altas permisivas vinieron del canal global**);
+   las **fuentes primarias de regulación** (`168-G2`, cerrado como bloqueo de entorno); **re-sondar
+   `Jonty/airline-route-data` ni `benaus187/TRAIVEL`** (32 sondas cada uno); y **buscar un «segundo
+   Odoo» del vertical** (`169-G4`, **cuarta pasada midiéndolo**: nominarlo como decisión de encargo,
+   no como búsqueda).
+7. 🔴 **DECISIÓN DEL DUEÑO, 28.ª pasada: la licencia de `gmilano/travel-kb`** (`162-G4`), que publica
+   **~2.157 slugs** y ~23.000 filas bajo **ninguna concesión**. Bloqueante nombrado, no resoluble desde
+   aquí. 🔑 **Y el argumento más corto para resolverlo ya está en este mismo fichero: esta KB acaba de
+   dedicar una pasada entera a medir que una concesión ilegible hace inservible un repositorio útil.**
+8. 🔴🔴🔴 **`170-G1` — LA ROTACIÓN SIGUE ATASCADA: 15.ª PASADA CONSECUTIVA DE `travel`.** Medido hoy:
+   `main` de `gmilano/globant-kb` sigue en **`8f251eb`** —**el mismo hash que midieron la 167, la 168 y
+   la 169**—, con **3.428 cabezas remotas / 3.426 `claude/ecstatic-mccarthy-*`** (+1 en un día), y
+   `rotation.json` en `main` sigue diciendo **`{"next": 6, "last_industry": "retail"}`** con
+   `last_updated` **2026-12-28**. 🔑 **La rama de ingesta nunca aterriza en `main`, así que la 171
+   volverá a leer `next: 6` y hará `travel` por 16.ª vez, mientras 11 industrias llevan ≥ 15 pasadas sin
+   una sola actualización.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de empuje a `main`.
+   Decisión del dueño — y sigue siendo, con diferencia, la deuda más cara de esta KB.**

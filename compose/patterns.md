@@ -22390,3 +22390,142 @@ Para PMS/booking real sigue sin haber alternativa permisiva de clase plataforma 
 [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) es **OSL-3.0** el core con **AFL-3.0** los
 módulos—, así que la extensión propietaria va **en un módulo, no en el core**, y eso es una condición
 de encargo, no una nota al pie. **Tres pasadas buscando una segunda opción han devuelto cero.**
+
+## Receta P170-1 — Detectar un proyecto muerto por la POSICIÓN del aviso, no por cuántas veces lo diga
+
+> **Serie de ruido #294.** Nace de `170-P5`, que se refutó: **11 disparos, 0 aciertos**, y el único
+> verdadero positivo del corpus **filtrado por el propio umbral de la cota**.
+
+**El problema.** Barrer un README buscando *archived*, *deprecated*, *unmaintained*, *read-only* devuelve
+casi siempre el término y casi nunca el hecho. Medido sobre **181 READMEs**: **11 repositorios** disparan
+con **≥ 3 coincidencias** y **los 11 son falsos positivos**.
+
+**Por qué el recuento va al revés.** Un proyecto realmente archivado lo dice **una vez, en la cabecera**.
+Un README que **documenta** deprecación —un changelog de reglas, una enumeración de esquema, una lista de
+flags de CLI, una tabla de qué herramientas son de sólo lectura— lo dice **muchas veces, en el cuerpo**.
+⇒ **más coincidencias = más probabilidad de ser documentación, no de estar muerto.**
+
+**La regla, en tres pasos y sin red más allá del README:**
+
+```bash
+# 1. NORMALIZAR ANTES DE BUSCAR NADA (168-D4: un grep ciego al salto de linea se equivoca)
+B=$(curl -s "https://raw.githubusercontent.com/$SLUG/$RAMA/README.md" | tr '\n' ' ')
+
+# 2. OFFSET del PRIMER termino, no el recuento.  \b obligatorio en terminos cortos (168-D5)
+VOC='\bis now archived\b|\bno longer maintained\b|\bunmaintained\b|\bnot maintained\b|\barchived\b'
+OFF=$(printf '%s' "$B" | grep -obiE "$VOC" | head -1 | cut -d: -f1)
+
+# 3. UMBRAL ABSOLUTO, no porcentual: <= 400 B  =>  candidato;  > 400 B  =>  documentacion
+[ -n "$OFF" ] && [ "$OFF" -le 400 ] && echo "CANDIDATO(offset=$OFF)" || echo "probablemente documentacion"
+```
+
+**Medición que la sostiene (y su límite):**
+
+| Caso | n coincidencias | offset del 1.er término |
+|---|---|---|
+| ✅ `ilyankou/passport-index-dataset` (archivado de verdad) | **1** | **150 B** |
+| 🔴 Falso más cercano (`OvertureMaps/schema`) | 6 | **915 B** |
+| 🔴 `phax/phive-rules` | **142** | 12.999 B |
+
+🔴 **El umbral es ABSOLUTO a propósito.** En porcentaje, `OvertureMaps/schema` da 12,5 % y
+`google/schema-dts` 93,8 %: **el porcentaje depende del largo del README y no separa nada.**
+🔴 **Y el límite honesto: los 400 B se derivaron de estos mismos 12 casos.** Hasta que la nominación 1
+de la 171 lo pruebe contra las filas 201–400 **sin retocarlo**, esto es **una descripción que parece una
+predicción**. Úsese para **ordenar candidatos a revisión humana**, no para retirar una fila.
+
+🔑 **Y el paso que hace el trabajo de verdad, en los tres casos: LEER EL SUJETO.** El offset sólo
+prioriza; quien decide es la regla de sujeto de la `Receta P168-4`, que esta pasada rechazó **18 de 18**.
+
+---
+
+## Receta P170-2 — Para retirar una fila por «no existe» hacen falta dos canales, y `raw` es el que sigue renombres
+
+**El problema.** Un `total_count: 0` bien formado y un 404 de `raw` **no son la misma evidencia**, y
+ninguno de los dos solo basta. `169-P5` lo probó para el destino de un renombre; `170-P1` lo prueba para
+el **origen**.
+
+**El procedimiento:**
+
+```bash
+# CANAL 1 — raw sobre >= 2 ramas x >= 8 grafias.  Sigue los renombres de GitHub.
+for R in main master; do for A in README.md readme.md LICENSE LICENSE.md package.json .gitignore index.js requirements.txt; do
+  curl -s -o /dev/null -w '%{http_code} ' "https://raw.githubusercontent.com/$SLUG/$R/$A"   # 403 si se usa -sI (18 pasadas)
+done; done
+
+# CANAL 2 — indice por NOMBRE con el owner suelto.  NO sigue renombres.
+gh api -X GET search/repositories -f q="${SLUG#*/} in:name" -f per_page=100 \
+  | jq -r '[.items[].full_name] | index("'"$SLUG"'")'
+```
+
+**La tabla de decisión, que es el entregable:**
+
+| Canal 1 (`raw`) | Canal 2 (índice) | Qué se escribe |
+|---|---|---|
+| 200 en ≥ 1 ruta | no aparece | 🟢 **EXISTE — renombrado o no indexado.** **La fila NO se retira** |
+| 404 en todas | `total_count: 0` | ❌ **Ausente**, los dos canales de acuerdo |
+| 404 en todas | aparece bajo otro owner | ⚠️ **«No indexado bajo este slug»** — el nombre existe, el slug no está probado |
+
+**La prueba de que es un renombre y no una coincidencia: comparar el contenido.**
+`anthonyrodrigues443/checkout-auditor` y `manasshete/checkout-auditor` responden **las mismas 4 rutas**
+y su `README.md` tiene **el mismo sha256 (`5da99047c0f9a616…`)**. **Mismos bytes ⇒ mismo repositorio.**
+
+🔴 **Prohibido como canal de existencia:** `git ls-remote` y el código HTTP de `github.com/{slug}`
+(`167-D4`: **403 constante**; usado solo dictaminaría *«185 de 185 muertos»*).
+🔑 **Y el coste asimétrico que justifica todo esto: «no existe» retira una fila; «no indexado» no.**
+🟢 **Dicho con el resultado real: 6 de los 7 veredictos de inexistencia de esta KB eran correctos.**
+
+---
+
+## Receta P170-3 — Leer una concesión cuando el campo `license` de la API dice `NOASSERTION`
+
+**El problema.** `NOASSERTION` se lee como *«sin licencia»* y significa *«GitHub no supo clasificarla»*.
+Esta pasada lo devolvió **3 veces** y **las 3 veces había una concesión legible en el fichero**:
+
+| Repo | API | Fichero leído | Consecuencia para un encargo |
+|---|---|---|---|
+| [`tejoesperanto/pasportaservo`](https://github.com/tejoesperanto/pasportaservo) | `NOASSERTION` | **AGPL-3.0**, con **puntero antes del texto** (*«get permission from TEJO»*) | copyleft de red |
+| [`Abrechen2/TravStats`](https://github.com/Abrechen2/TravStats) | `NOASSERTION` | **AGPL-3.0** tras preámbulo propio | copyleft de red |
+| [`ianTPE/tetra-unfold`](https://github.com/ianTPE/tetra-unfold) | `NOASSERTION` | 🔴 **PolyForm Noncommercial 1.0.0** | 🔴 **NO UTILIZABLE comercialmente** |
+
+**El orden de lectura (completa `Receta P169-1` con lo medido aquí):**
+
+1. **PUNTERO primero** — una línea *antes* del texto puede cambiarlo todo (`pasportaservo`).
+2. **CABECERA** (~400 B) — resuelve la familia nombrada. **Necesaria, no suficiente**: `169-P1` midió
+   **8 de 48 (16,7 %)** que no se resuelven así.
+3. **CLÁUSULA** cuando no hay título — un MIT sin la frase *«MIT License»* existe, y **MIT ≠ MIT-0**:
+   lo que distingue a MIT-0 es la **AUSENCIA** de la cláusula de atribución (`167-D1`).
+4. **NORMALIZAR** con `tr '\n' ' '` antes de buscar cualquier frase (`168-D4`).
+5. **28 GRAFÍAS × 2 RAMAS.** Esta pasada recuperó `Hazrat-Ali9/Hotel-Management-Backend` en
+   **`LICENCE`** (grafía **británica**) y la 169 recuperó `itskovacs/trip` en **`license.txt`
+   minúsculo**. **19 de 49 concesiones de esta KB viven en `master`: sondar sólo `main` pierde el 38,8 %.**
+6. 🔴 **Y si tras las 56 sondas no hay fichero, mirar el MANIFIESTO** — pero escribirlo como
+   **«declarado en `package.json`»**, nunca como **«concesión leída»**. `moizkamran/ExcursioX` tiene
+   **tres respuestas en tres canales**: README **MIT**, fichero **ausente**, manifiesto **`ISC`**.
+
+---
+
+## Receta P170-4 — Preguntar en el idioma de la región antes de declararla un hueco
+
+**El problema.** `AI travel LATAM 2027 adoption regulation players` devuelve gobernanza de AI, servicios
+financieros y política tecnológica — **nada del vertical**. Catorce pasadas de esta KB han registrado
+LATAM como hueco de datos sobre exactamente esa evidencia.
+
+**La medición.** La misma pregunta en español
+(`aerolíneas turismo inteligencia artificial Brasil México 2027 adopción`) devolvió: **80 %** de empresas
+turísticas mexicanas usando AI, **49 %** de pasajeros según **IATA**, **Volaris** y **Posadas** con
+Salesforce, **> 1.000** compañías de AI entre Brasil y México, y el debate regulatorio brasileño aplicado
+a hoteles y aeropuertos. **Cero de eso aparece en la consulta en inglés.**
+
+**La regla:** por cada región con idioma dominante distinto del inglés, **correr la consulta obligatoria
+también en ese idioma** antes de escribir *«la región no devolvió material»*:
+
+| Región | Idiomas de consulta | Términos que funcionaron |
+|---|---|---|
+| **LATAM** | español + portugués | `aerolíneas`, `turismo`, `inteligencia artificial`, `adopción`, `hospedagem` |
+| **EMEA** | inglés + fr/de/es | `tourisme`, `Reisebranche`, `agentic` |
+| **APAC** | inglés + ja/zh/ko | (sin medir — **nominado para la 171**) |
+
+🔑 **Y la lección general, que es la misma que `169-P4` midió en el canal de repositorios y `retail`
+nominó para sus `families_in()`: el sesgo entra por el LÉXICO, y un sesgo léxico se parece exactamente a
+una ausencia de datos.** 🔴 **Un hueco declarado tras una sola consulta en inglés no es un hueco
+informado: es un hueco fabricado.**

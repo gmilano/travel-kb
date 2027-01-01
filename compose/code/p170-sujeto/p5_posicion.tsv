@@ -1,0 +1,13 @@
+slug	n	offset_primera	longitud	pct	clase
+CPLX/flighty-mcp-server	4	2967	16623	17.8	FALSO_POSITIVO
+google/schema-dts	3	10447	11133	93.8	FALSO_POSITIVO
+OvertureMaps/schema	6	915	7336	12.5	FALSO_POSITIVO
+MobilityData/gbfs	7	2226	18914	11.8	FALSO_POSITIVO
+MobilityData/awesome-transit	6	20840	111118	18.8	FALSO_POSITIVO
+MobilityData/mobility-database-catalogs	10	2301	20002	11.5	FALSO_POSITIVO
+OpenSidewalks/OpenSidewalks-Schema	3	57153	69737	82.0	FALSO_POSITIVO
+google/or-tools	3	4449	6546	68.0	FALSO_POSITIVO
+phax/phive-rules	142	12999	117797	11.0	FALSO_POSITIVO
+HemmaBo-se/hemmabo-mcp-server	3	7500	14932	50.2	FALSO_POSITIVO
+arrobalytics/django-ledger	4	3210	9941	32.3	FALSO_POSITIVO
+ilyankou/passport-index-dataset	1	150	3846	3.9	VERDADERO_POSITIVO

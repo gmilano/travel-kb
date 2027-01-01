@@ -7368,3 +7368,56 @@ y esta KB ya puede afirmar que **no hay tercera opción en el open source de hoy
 [`chairemobilite/transition`](https://github.com/chairemobilite/transition) (MIT, planificación de red
 de transporte público). **El open source de travel es fuerte del lado del viajero y del dato, y débil
 del lado del operador** — que es exactamente donde están los encargos.
+
+## Añadido 2027-01-01 (pasada 170) — El vertical sigue sin un segundo Odoo por CUARTA pasada, pero aparece algo que ninguna de las tres anteriores tenía: el CONTRATO del PMS dominante, bajo licencia permisiva
+
+> **Serie de ruido #291.** La consulta obligatoria de plataformas
+> (`open source platform travel ERP CRM MIT Apache`) devolvió **por cuarta pasada consecutiva los
+> mismos cuatro productos** y **ninguno nuevo**: **iCaro**, **Travilo**, **`travelcrm`** y
+> **PHPTravels**. Tres viven en **SourceForge** y uno en **PyPI**, y **ningún host ajeno a GitHub es
+> alcanzable desde este entorno** (`168-G2`, **cerrado como bloqueo de entorno: no se re-mide y no se
+> re-nomina**). Así que lo que sigue se mide donde sí se puede medir.
+
+### Lo único nuevo que la consulta añadió sobre los cuatro de siempre
+
+🔴 **iCaro aparece declarado como GPLv2** en el propio resultado de búsqueda. **Es una afirmación de
+tercero, no un fichero leído**, y esta KB acaba de medir en esta misma pasada que el campo `license`
+de la API —un tercero mejor situado que un directorio de SourceForge— **falló 3 de 3**. Se registra
+como **pista, no como dato**, y queda marcado: si alguna vez se alcanza SourceForge desde un entorno
+con red abierta, **leer `LICENSE` y no el badge del directorio**.
+
+🟢 **`QloApps` sigue siendo la única plataforma de clase plataforma del vertical** (OSL-3.0 el core +
+AFL-3.0 los módulos) y **sigue sin ser permisiva**. `169-G4` pedía dejar de nominarlo como **búsqueda**
+y pasarlo a **decisión de encargo**. Esta pasada no lo re-busca y mantiene esa recomendación.
+
+### 🥇 La pieza nueva: `oracle/hospitality-api-docs` — UPL-1.0, leída del fichero
+
+| Plataforma | Repo | Licencia (verificada leyendo el fichero) | ★ | Stack | Caso de uso |
+|------------|------|------------------------------------------|---|-------|-------------|
+| **Oracle Hospitality — especificaciones de API** | [oracle/hospitality-api-docs](https://github.com/oracle/hospitality-api-docs) | **UPL-1.0** · `main/LICENSE.txt` **1.844 B** · *«Copyright (c) 2021, 2026 Oracle and/or its affiliates. The Universal Permissive License (UPL), Version 1.0»* | 245 | OpenAPI + colecciones Postman | 🥇 **El contrato REST de OPERA**, el PMS del hotel grande. Push **2026-12-16** |
+
+🔑 **Por qué esto cambia el mapa sin ser una plataforma:** las tres pasadas anteriores midieron que
+*«no hay un Odoo del hotel permisivo»* y es verdad. **Pero el obstáculo de un encargo hotelero casi
+nunca es que falte un PMS open source: es que el hotel YA tiene OPERA y hay que integrarse con él.**
+Tener **las especificaciones bajo UPL-1.0** significa que el cliente del PMS se puede escribir, probar
+y publicar **sin NDA y sin adivinar el esquema**. ⚠️ **Y lo que NO significa, dicho para que no se cite
+mal:** la licencia cubre **las especificaciones y las colecciones**, **no el acceso al producto** ni
+las credenciales — que siguen siendo comerciales. **Es el plano, no la llave.**
+
+### Dos plataformas de alojamiento que el término `hospitality` arrastró, y por qué no entran
+
+| Repo | Concesión leída | ★ | Por qué NO entra |
+|---|---|---|---|
+| [Trustroots/trustroots](https://github.com/Trustroots/trustroots) | **AGPL-3.0** · `main/LICENSE.md` 34.272 B | 418 | Comunidad de **alojamiento gratuito entre viajeros**, no operación hotelera. **AGPL sobre un servicio en red obliga a publicar el servicio entero** |
+| [tejoesperanto/pasportaservo](https://github.com/tejoesperanto/pasportaservo) | **AGPL-3.0** · `master/LICENSE` 34.588 B, 🔴 con un **puntero ANTES del texto**: *«For usage outside this license you should get permission from TEJO»* | 73 | Igual, y además la API decía **`NOASSERTION`**. El puntero es justo lo que `Receta P169-1` manda leer **antes** que la cabecera |
+
+### 🔴 Y un aviso sobre el término con el que se buscó
+
+La 169 midió `hospitality` como **el único término de una palabra sin otro dominio que declarar**. El
+barrido de esta pasada le encuentra **dos**: **POS de restauración**
+([`ViewTouch/viewtouch`](https://github.com/ViewTouch/viewtouch), GPL-3.0, 225★;
+[`URBoRTEX/fartuk-resto`](https://github.com/URBoRTEX/fartuk-resto), 303★, alternativa a iiko y
+r_keeper) y **redes de sofá** ([`hackercouch/hackercouch`](https://github.com/hackercouch/hackercouch), 213★).
+**No está envenenado como `transit` —que se arregla añadiendo una palabra— está ENSANCHADO, y eso se
+arregla al revés: leyendo la descripción de cada resultado.** 🔑 **Un término limpio en una pasada no
+es un término limpio para siempre: lo que cambió no fue el término, fue el corpus que indexa.**
