@@ -15,7 +15,7 @@ updated: 2027-01-01
 
 | Plataforma | Repo | Licencia (verificada) | Stars | Stack | Caso de uso |
 |------------|------|----------------------|-------|-------|-------------|
-| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0 el core + AFL-3.0 los módulos** | 14500 | PHP (fork de PrestaShop), MySQL | PMS + booking engine + sitio del hotel + channel manager. El "Odoo del hotel": lo más maduro y probado del vertical. **La asimetría de licencia es la clave: los módulos son AFL-3.0 (permisiva), así que la extensión propietaria va en un módulo, no en el core.** |
+| **QloApps** | [Qloapps/QloApps](https://github.com/Qloapps/QloApps) ≡ **`webkul/hotelcommerce`** (mismo HEAD `3e218eb0…`, verificado; 27 citas de esta KB usan el nombre viejo) | **OSL-3.0 el core + AFL-3.0 los módulos** | 14750 | PHP (fork de PrestaShop), MySQL | PMS + booking engine + sitio del hotel + channel manager. El "Odoo del hotel": lo más maduro y probado del vertical. **La asimetría de licencia es la clave: los módulos son AFL-3.0 (permisiva), así que la extensión propietaria va en un módulo, no en el core.** |
 | **TREK** | [liketrek/TREK](https://github.com/liketrek/TREK) | **AGPL-3.0** (34524B leídos) | 15842 | TypeScript, MCP server incluido | Planificador de viaje completo: colaboración en tiempo real, bookings, presupuestos, packing. Trae su propio MCP server. **AGPL-3.0 = copyleft de red: si se ofrece como servicio, el fuente modificado se debe publicar.** Excelente para PoC y producto interno; revisar con legales antes de un SaaS a cliente. |
 | **Odoo** | [odoo/odoo](https://github.com/odoo/odoo) | **LGPL-3.0** (leído del `LICENSE`; GitHub reporta `NOASSERTION`) | 55999 | Python, PostgreSQL | Back-office de agencia de viajes y tour operador: CRM, facturación, contabilidad, compras, RRHH. **LGPL-3.0 significa que los módulos propietarios SÍ están permitidos** — el dato más útil y más mal reportado del espacio. Cubre el hueco de "no existe ERP de travel open source" con un ERP genérico más módulos. |
 | **Kamra PMS** | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (`license.txt`, minúscula, 11358B — **leído el 2026-11-23**) | 113 | TypeScript | PMS de hotel y alquiler de corto plazo que se declara "agentic-AI-ready". Push diario. **Relicenciado de AGPL-3.0 a Apache-2.0 el 2026-11-21** (commit `ce8dec8`). Es ahora **el PMS permisivo más grande del vertical** y el único diseñado desde el inicio para que un agente lo opere. **Recomendación por defecto para un piloto de PMS agentic.** |
@@ -1346,7 +1346,7 @@ aeroportuario hay que ir a la capa Doc 29.
 |---|---|---|---|
 | [QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** en el núcleo, **AFL-3.0** en módulos de terceros | PMS + motor de reservas + sitio del hotel, autoalojado y sin comisión | Todo lo de fidelización. **Y revisar licencia módulo por módulo** |
 | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | Programa de puntos completo con libro mayor inmutable y expiración | La **valuación**: precio de venta independiente, tasa de *breakage*, cronograma de ingreso diferido |
-| [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0, 10.786 B `bdc57b11386c` | Clasifica el pasivo (`promotional` / `stored_value`) y reporta saldo pendiente | El cálculo contable y el mapeo a IFRS 15. El repo es de **restaurantes**, no de viajes |
+| [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) 🔄 **hoy [`craveup-oss/openregulars`](https://github.com/craveup-oss/openregulars)** (viva, 7★) | Apache-2.0, 10.786 B `bdc57b11386c` | Clasifica el pasivo (`promotional` / `stored_value`) y reporta saldo pendiente | El cálculo contable y el mapeo a IFRS 15. El repo es de **restaurantes**, no de viajes |
 | [Apache OFBiz](https://github.com/apache/ofbiz-framework) | Apache-2.0 | ERP abierto con contabilidad general donde asentar el ingreso diferido | El módulo de fidelización: OFBiz no modela millas 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | [Odoo Community](https://github.com/odoo/odoo) | **LGPL-3.0** (no MIT) | `loyalty` nativo para retail y e-commerce | Aviación/hotelería y la valuación. La LGPL condiciona el empaquetado |
 
@@ -7123,3 +7123,39 @@ ese repositorio, no en el viejo.
 AUSENTES a la vez.** Un repositorio contado como uno vivo y uno muerto. **`TelivityAI/otaip` es la
 plataforma vertical permisiva que esta pasada puede recomendar**, y estaba ya en el catálogo bajo su
 nombre bueno sin que ninguna fila lo dijera.
+
+## Añadido 2027-01-01 (pasada 165) — **el ERP permisivo del vertical existe, pero no en el slug que recomienda el buscador**, y la plataforma nº 1 de esta tabla tenía dos nombres
+
+> **Serie de ruido #109.** Dos correcciones sobre la tabla de arriba y **una plataforma nueva**,
+> que es la primera de esta KB publicada por **un OTA en operación**.
+
+### La fila nueva
+
+| Plataforma | Repo | Concesión (LEÍDA) | ★ | Stack | Caso de uso y cuidado |
+|---|---|---|---|---|---|
+| **Apache OFBiz** (framework) | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) + [`apache/ofbiz-plugins`](https://github.com/apache/ofbiz-plugins) | **Apache-2.0** — `LICENSE`, **11.906 B**, leído hoy | **1194** + 199 | Java, Groovy, entity engine propio | ERP/CRM genérico **permisivo de verdad**: pedidos, catálogo, contabilidad, CRM, almacén. **Cubre el mismo hueco que Odoo en esta tabla pero sin el copyleft**: donde Odoo es LGPL-3.0, OFBiz es Apache-2.0, así que **el módulo propietario no necesita argumentación legal**. Para back-office de agencia o tour operador. 🔴 **Usar ESTE slug, no `apache/ofbiz`** (ver abajo) |
+| **AIGC Agents** (Tuniu) | [`TuniuCorp/AIGC-Agents`](https://github.com/TuniuCorp/AIGC-Agents) | **Apache-2.0** — `LICENSE`, **11.357 B**, leído hoy | 50 | — | Marco de asistentes de viaje liberado por **Tuniu (途牛, OTA china cotizada, NASDAQ: TOUR)**. **Valor real: ver cómo un OTA en operación estructura su capa de agentes.** 🔴 **Parado desde 2025-04-19 (20 meses): referencia de arquitectura, no base de producto** |
+
+### 🔴 Corrección 1 — el slug de OFBiz que todo el mundo cita está ARCHIVADO
+
+[`apache/ofbiz`](https://github.com/apache/ofbiz): **805★, archivado, último push 2020-04-27 —
+6,7 años.** Responde 200, `git ls-remote` le da exit 0, y la API dice `Apache-2.0`. **Los tres
+canales de verificación de esta KB lo aprueban.** Es un **espejo archivado**, no un alias: el repo
+vivo tiene **HEAD e historia distintos**, así que **no hay renombre que resolver** y el canal de la
+164 no puede verlo. Ver `Patrón 408`.
+
+### 🔄 Corrección 2 — la fila 1 de esta tabla tenía dos nombres y ahora lo dice
+
+**`webkul/hotelcommerce` ≡ `Qloapps/QloApps`** — **mismo HEAD `3e218eb0…`**, verificado en la 164.
+Escrito ya en la fila 1, con los dos nombres en una sola fila (nominación 2 de la 165, cerrada).
+**27 citas de esta KB usaban el nombre viejo.** Estrellas actualizadas **14.500 → 14.750** (medido
+hoy por `search/repositories`).
+
+### Nota de encargo: el ERP de travel permisivo sigue sin existir *como tal*
+
+Las 13 consultas de esta pasada **no devolvieron ni un solo ERP/CRM específico de travel bajo
+MIT / Apache-2.0 / BSD**. Lo que hay, y es lo que se debe ofrecer: **ERP genérico permisivo
+(OFBiz, Apache-2.0) o LGPL (Odoo) + módulos de dominio propios**, o **PMS vertical permisivo
+(Kamra PMS Apache-2.0, 113★; HAIP Apache-2.0)**. Los verticales de travel que aparecen —ICARO
+(GPLv2), ERPNext (GPLv3), PHPTravels (doble licencia comercial), Travilo y TravelCRM (sin
+concesión declarada en los resultados)— **no son permisivos o no declaran concesión.**

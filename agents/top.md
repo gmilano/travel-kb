@@ -2289,7 +2289,7 @@ previo a toda búsqueda web, sobre este KB: `frequent flyer` 0, `mileage` 0, `po
 | travel-hacking-toolkit | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT, 1.075 B `155914d15e16` | 1082★ / 137f | 2026-11-30 | 2026-11-30 | Skills y MCP para Claude/Codex/OpenCode sobre búsqueda con millas. **No** valúa el pasivo |
 | Award Travel Finder MCP | [AwardTravelFinder/mcp](https://github.com/AwardTravelFinder/mcp) | MIT, 1.076 B `22458576d982` | 18★ / 0f | 2026-11-30 | 2026-12-01 | Servidor MCP: disponibilidad en 27 aerolíneas y tabla de premios de 23 programas. Lado **reclamante** |
 | LoyaltyOS | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT, 1.079 B `ae22f65a1f6c` | 7★ / 7f | 2026-12-03 | 2026-12-02 | Motor de puntos con libro mayor inmutable (`expire` 126 ficheros, `ledger` 30, `reverse` 60). `estimatedLiability` existe **sólo para gift cards** |
-| Loyalty Interchange Protocol | [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0, 10.786 B `bdc57b11386c` | sin estrellas publicables (422) | 2026-11-28 | 2026-11-28 | Único repo con **clasificación tipada de pasivo**: `liability_classification: "promotional" \| "stored_value"`. Es un *enum de configuración*, no un cálculo |
+| Loyalty Interchange Protocol | [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) 🔄 **hoy [`craveup-oss/openregulars`](https://github.com/craveup-oss/openregulars)** (viva, 7★, Apache-2.0, push 2026-12-29) | Apache-2.0, 10.786 B `bdc57b11386c` | sin estrellas publicables (422) | 2026-11-28 | 2026-11-28 | Único repo con **clasificación tipada de pasivo**: `liability_classification: "promotional" \| "stored_value"`. Es un *enum de configuración*, no un cálculo |
 | rewardflights | [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0**, 25.289 B `77d2692c3d64` | 3★ / 0f | 2026-12-01 | 2026-12-01 | Único **dataset** abierto de disponibilidad de premios. 64.004 ficheros, de los que **63.999 son British Airways** y Aer Lingus tiene **uno** ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | AwardFlightSearch | [jeremyyma/AwardFlightSearch](https://github.com/jeremyyma/AwardFlightSearch) | MIT, 1.066 B `66dfd0f23e1f` | 0★ / 0f | 2026-10-05 | 2026-10-05 | 6 ficheros. Reproduce el GraphQL interno de Delta con la cookie de sesión del navegador |
 | mileway-award-monitor | [shoon94parkk-del/mileway-award-monitor](https://github.com/shoon94parkk-del/mileway-award-monitor) | **sin fichero de licencia** | 0★ / 0f | 2026-12-02 | 2026-12-02 | Explorador diario de asientos premio de Korean Air vía GitHub Actions. Pieza clave del plano coreano **y no se puede usar** |
@@ -3266,7 +3266,7 @@ Ningún repositorio de esta tabla sirve al operador obligado. Todos sirven al es
 | https://github.com/Baptiste-Sys32/Lift-Co | 0★ | sin licencia | simulador 3D (Three.js) de góndolas, telesillas, funitels y teleféricos |
 | https://github.com/FATMAP/liftie | — | — (archivado) | fork de liftie; **el endpoint de búsqueda devuelve `null` y `ls-remote` dice ALIVE** |
 | https://github.com/SuperQuentin/UnitSportSwitzerland | 1★ | NOASSERTION | issue #912 **propone** líneas de teleférico desde swissTLM3D: propuesta, no release |
-| https://github.com/aleccaputo/ski-lift | 0★ | sin licencia | ⚠️ **sólo colisión de nombre**: app de *ride-sharing* de 2018, no es un remonte |
+| https://github.com/aleccaputo/ski-lift 🔄 **hoy `alanec0/ski-lift` — 🔴 TAMBIÉN MUERTO (0★, sin push desde 2018-09-29, sin fichero de concesión)** | 0★ | sin licencia | ⚠️ **sólo colisión de nombre**: app de *ride-sharing* de 2018, no es un remonte |
 
 ⚠️ **`ls-remote` es autoritativo para la existencia, el endpoint de búsqueda para las estrellas, y
 nunca al revés.** `FATMAP/liftie` lo vuelve a demostrar: el endpoint devuelve `null` en estrellas,
@@ -5463,7 +5463,7 @@ Esto es lo que un agente de viaje hereda sin querer cuando integra uno de estos 
 | bikeAlertr | [`bikeAlertr/bikeAlertr`](https://github.com/bikeAlertr/bikeAlertr) | **4** | **MIT** | ✅ `station_id` (controladores y BD) | ✅ `station_id` |
 | bicidata | [`bicidata/bicidata`](https://github.com/bicidata/bicidata) | **3** | **MIT** | ✅ `station_id` (archivador) | ✅ `station_id` |
 | citibike (Ruby) | [`ejlangev/citibike`](https://github.com/ejlangev/citibike) | **3** | **MIT** | ✅ `station_id` | ✅ `station_id` |
-| gbfs-client | [`jakehadar/gbfs-client`](https://github.com/jakehadar/gbfs-client) | — | **MIT** (1.068 B / `80355e628199`) | ⚠️ **ninguna** — sirve el feed crudo | n/d — **rama (a), excluido del contraste** |
+| gbfs-client | [`jakehadar/gbfs-client`](https://github.com/jakehadar/gbfs-client) 🔄 **hoy [`jakehadar/bikeshare-client-python`](https://github.com/jakehadar/bikeshare-client-python)** (viva, 10★, MIT, push 2027-01-01) | — | **MIT** (1.068 B / `80355e628199`) | ⚠️ **ninguna** — sirve el feed crudo | n/d — **rama (a), excluido del contraste** |
 | pycitibike | [`codingjester/pycitibike`](https://github.com/codingjester/pycitibike) | **4** | **MIT** | ⚠️ **ninguna** | n/d — **rama (a)** |
 | citibike.php | [`cascadiacollections/citibike.php`](https://github.com/cascadiacollections/citibike.php) | **2** | ✅ **MIT íntegra** 1.093 B / `7fe9bfc4de53` (insignia dice `NOASSERTION`) | ⚠️ **ninguna** | n/d — **rama (a)** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | scooters-paris ETL | [`urbanis/gbfs-paris-scooters-analysis`](https://github.com/urbanis/gbfs-paris-scooters-analysis) | **2** | 🔴 **ninguna** | vehículos, no estaciones | 🔴 **SIN LICENCIA ⇒ NO IMPORTAR** |
@@ -10244,7 +10244,7 @@ por repo** sobre la **rama resuelta**:
 
 | agente / repo | concesión | grafía y bytes | ★ | qué es |
 |---|---|---|---|---|
-| [`caiofelipe04/Roteiro-de-Viagem`](https://github.com/caiofelipe04/Roteiro-de-Viagem) | **MIT** (frase canónica) | `LICENSE`, **1.082 B** | 0 | Planificador de viajes por Brasil: itinerario día a día, foto de ciudad y seguimiento de progreso |
+| [`caiofelipe04/Roteiro-de-Viagem`](https://github.com/caiofelipe04/Roteiro-de-Viagem) 🔄 **hoy [`caiofreitas-lab/Roteiro-de-Viagem`](https://github.com/caiofreitas-lab/Roteiro-de-Viagem)** (viva, 0★, MIT) | **MIT** (frase canónica) | `LICENSE`, **1.082 B** | 0 | Planificador de viajes por Brasil: itinerario día a día, foto de ciudad y seguimiento de progreso |
 | [`C12V/roteiro-viagem`](https://github.com/C12V/roteiro-viagem) | **MIT** (frase canónica) | `LICENSE`, **1.063 B** | 0 | Planificador **offline** PT-BR: itinerario diario, checklist de maleta por clima, presupuesto y guía |
 | [`davigaborim/claude-skills-ptbr`](https://github.com/davigaborim/claude-skills-ptbr) | **MIT** (frase canónica) | `LICENSE`, **1.069 B** | 0 | **Skills de Claude Code en portugués**; una de las tres es `roteiro de viagem` |
 
@@ -11406,3 +11406,69 @@ de ausencia — es una FIRMA DE RENOMBRE.** Medido con dos instancias positivas:
 resuelve a `alibaba-flyai/flyai` y `HiBorn4/Travel-Agent`. **Mi propio control negativo sellado —un repo
 inventado da `422`— confundía «ausente» con «renombrado»: los dos dan `422`.** El canal que sí
 discrimina ausencia es `git ls-remote` (exit 128), y así se midieron las 25 ausencias reales.
+
+## Añadido 2027-01-01 (pasada 165) — **un renombre no es una reparación: 8 de los 27 destinos canónicos están archivados o muertos, y uno de ellos es el destino que la pasada 164 mandaba escribir**
+
+> **Serie de ruido #105.** Agentes y skills: **UNA fila nueva**, y se dice por qué es una.
+> De 22 candidatos sacados de las 8 consultas obligadas + 5 variantes de canal de código,
+> **21 existen** (`git ls-remote`, con control positivo y negativo) y **sólo uno es un agente de
+> travel ausente de esta KB con concesión leída del fichero**. Los demás ya estaban en el censo
+> —medido excluyendo mi propia salida, que es el error `164-D3`— o son herramientas de
+> cumplimiento que no son de travel. **Rellenar con ellas sería relleno con concesión verificada.**
+
+### La fila nueva (1)
+
+| Agente | Repo | Concesión (LEÍDA del fichero) | ★ | `pushed_at` | Región | Qué es y qué cuidado lleva |
+|---|---|---|---|---|---|---|
+| **AIGC Agents** | [`TuniuCorp/AIGC-Agents`](https://github.com/TuniuCorp/AIGC-Agents) | **Apache-2.0** — `LICENSE`, **11.357 B**, leído hoy en `main` y `master` | 50 | **2025-04-19** | **APAC** | Marco modular para asistentes de viaje conversacionales, **publicado por Tuniu (途牛, OTA china, NASDAQ: TOUR)**. Es el único caso que esta KB tiene de **un OTA en operación liberando su capa de agentes**. 🔴 **Parado 20 meses**: sirve como referencia de arquitectura de un OTA real, **no como base viva**. Apareció sólo en la consulta en **chino/japonés**, nunca en 8 pasadas de consulta regional en inglés |
+
+### 🔄 Corrección de nombres en filas que RECOMIENDAN (nominación 1 de la 165, cero red)
+
+La 164 dejó el mapa en `repos/foundations.md:11875-11880`; lo que faltaba era el nombre canónico
+**en la fila que recomienda**. Reparadas **8 filas** en `agents/top.md`, `repos/foundations.md` y
+`verticals/solutions.md`. **Cada una lleva además el veredicto de salud del destino**, porque
+medirlo cambió la recomendación en dos casos:
+
+| Nombre publicado | Canónico hoy | Veredicto del DESTINO | Qué se escribió |
+|---|---|---|---|
+| `craveup-oss/opensource-loyalty` | `craveup-oss/openregulars` | ✅ viva, 7★, Apache-2.0, push 2026-12-29 | nombre canónico en 3 filas |
+| `jakehadar/gbfs-client` | `jakehadar/bikeshare-client-python` | ✅ viva, 10★, MIT, push 2027-01-01 | nombre canónico |
+| `caiofelipe04/Roteiro-de-Viagem` | `caiofreitas-lab/Roteiro-de-Viagem` | ✅ viva, 0★, MIT | nombre canónico |
+| `travelswitch/farelens` | `travelswitch/amadeus-fare-rules-amenities-ai-switch` | ✅ viva, 1★, MIT | nombre canónico |
+| `IBM/cap` | `IBM-Labs/cap` | 🔴 **ARCHIVADO 2019-04-29 (7,7 años)** | **marca de archivado, NO nombre a secas** |
+| `aleccaputo/ski-lift` | `alanec0/ski-lift` | 🔴 **0★, sin push desde 2018-09-29, sin concesión** | **marca de muerto, NO nombre a secas** |
+
+🔑 **Los dos últimos son la lección del pase.** La nominación 1 pedía «escribir el nombre
+canónico». Hacerlo a secas habría **sustituido un nombre muerto por otro nombre muerto con
+aspecto más fresco** y el verificador de URL no habría protestado, porque los dos responden.
+⇒ `Patrón 407` en `compose/patterns.md`.
+
+### 🔗 Una CADENA de renombre, no un par — y la 164 recomendaba su eslabón intermedio
+
+`anthonyrodrigues443/checkout-auditor` → `manasshete/checkout-auditor` → **`anthonyrodrigues443/unticked`**.
+**Los tres nombres sirven el MISMO HEAD `b823abae32db`** (`git ls-remote`, los tres). El destino
+que la 164 registró como canónico (`manasshete/checkout-auditor`) **es él mismo un nombre muerto**,
+y el canónico final vuelve al dueño original con otro nombre. Salud del final: **0★, push
+2026-09-23, y SIN FICHERO DE CONCESIÓN en 16 grafías × 2 ramas** ⇒ **no importable**.
+🔴 **El mapa de 27 pares de la 164 contiene al menos un destino que ya no es el canónico: el mapa
+necesita re-resolución, no sólo aplicación.**
+
+### 🔗 Par de renombre **#28**, y lo caro es de dónde salió
+
+`Boosted-Chat/LFG` → **`LetsFG/LetsFG`** (HEAD `a566952bcd5c`, canal `hash:`, `total_count=1`).
+Esta KB **ya tiene el nombre canónico** (165 citas) y **cero** del viejo, así que no hay nada que
+reparar. 🔑 **Lo que importa es el origen: el nombre muerto me lo sirvió HOY el buscador**, en la
+consulta de canal de código de North America. **El canal de descubrimiento emite nombres muertos,
+así que la resolución de renombre pertenece a la INGESTA, no sólo a la auditoría.**
+
+### 📋 Re-lectura de `LetsFG/LetsFG` (2.362★), porque esta KB se contradice sobre su concesión
+
+Leído hoy del fichero: **`LICENSE`, 2.173 B, MIT + `COMMERCIAL USE ADDENDUM`** (el addendum pide
+—*«we ask that you contact us»*— 1 % del valor de la reserva, mínimo 1 USD, si se integra la
+reserva en un producto a terceros; **la concesión MIT de arriba no está condicionada y el propio
+addendum dice que MIT otorga derechos comerciales plenos**). 🔴 **La API de GitHub asierta
+`NOASSERTION`** — tercera vez que el campo `license` se equivoca en esta flota, aquí en dirección
+**restrictiva**. 🔴 **Y esta KB tiene dos celdas contradictorias: `agents/top.md:316` dice «MIT
+puro» y `agents/top.md:38` dice «MIT + addendum comercial».** La correcta es la segunda: **el
+addendum existe**, aunque no sea operativo sobre la concesión. `agents/top.md:8947` ya lo tenía
+bien («1.095 B de ellos NO son la MIT»).

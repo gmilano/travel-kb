@@ -21797,3 +21797,117 @@ y quién es *merchant of record*.**
 Receta: agente de itinerario sobre la capa de ruteo + **interrupción humana obligatoria en el pago**
 + registro de quién autorizó cada cargo. **Es, además, lo que Phocuswright predice para la región: el
 valor temprano de la AI en LATAM está en la CAPA HUMANA, no en sustituirla.**
+
+## Patrón 407 — Un renombre no es una reparación: el destino también se mide
+
+**Serie de ruido #112.** Escribir el nombre canónico de un repositorio renombrado **parece** una
+reparación y puede no serlo. Medido en la 165: **8 de 27 destinos canónicos están archivados o
+parados > 24 meses**, y los 8 responden 200 a cualquier verificador.
+
+**Regla:** toda sustitución de nombre va acompañada de `archived` y `pushed_at` **del destino**, y
+si el destino está muerto se escribe **la marca de muerto, no el nombre**. Casos de la 165:
+`IBM/cap` → `IBM-Labs/cap` **archivado desde 2019**; `aleccaputo/ski-lift` → `alanec0/ski-lift`
+**sin push desde 2018 y sin concesión**. En los dos, el «arreglo» habría recomendado un cadáver
+con nombre más fresco.
+
+**Corolario (cadena):** el destino puede tener su propio renombre.
+`anthonyrodrigues443/checkout-auditor` → `manasshete/checkout-auditor` → `anthonyrodrigues443/unticked`,
+los tres con HEAD `b823abae32db`. **Un mapa de renombres es una instantánea fechada, no una tabla.**
+
+## Patrón 408 — La ESCISIÓN: dos repositorios vivos, uno archivado, y ningún canal de verificación lo ve
+
+Cuando un proyecto se parte (monorepo archivado → framework + plugins), el slug viejo **sigue
+sirviendo** con HEAD e historia propios. **No es un renombre y no hay redirección que seguir**, así
+que resolver por HEAD idéntico (`Patrón 401`) **no puede detectarlo por construcción**.
+
+Caso probado: `apache/ofbiz` (805★, **archivado 2020-04-27**) vs `apache/ofbiz-framework` (1.194★,
+push 2026-12-31) + `apache/ofbiz-plugins` (199★).
+
+| Canal | Veredicto sobre `apache/ofbiz` |
+|---|---|
+| `curl -s -o /dev/null -w '%{http_code}'` | 🔴 `200` — «bien» |
+| `git ls-remote <url> HEAD` | 🔴 exit 0 — «bien» |
+| API `license.spdx_id` | 🔴 `Apache-2.0` — «bien» |
+| **`search/repositories` → `archived`, `pushed_at`** | ✅ **`true`, 2020-04-27** |
+
+**Regla:** `archived` y `pushed_at` se piden en la MISMA consulta que las estrellas. No cuestan
+nada extra y son el único canal que distingue un espejo archivado de un repositorio vivo.
+
+## Receta P165-1 — Auditar el catálogo open source de un cliente contra renombres Y escisiones (2-3 h, sin analizar código)
+
+1. **Existencia:** `git ls-remote https://github.com/<slug> HEAD` — **sin tubería** (`163-D0`),
+   exit 0 / 128. Nunca `curl -sI`: devuelve el `200` del CONNECT del proxy (`164-D0`).
+2. **Salud y escisión, una consulta por slug:**
+   `gh api -X GET search/repositories -f q="repo:<slug>" | jq '.items[0]|{archived,pushed_at,stargazers_count,license:.license.spdx_id}'`.
+   **Marcar todo `archived:true` y todo `pushed_at` > 12 meses.** Aquí caen las escisiones.
+3. **Renombre:** si el paso 2 devuelve `total_count: 0` con un `422`, **no es ausencia**
+   (`Patrón 402`). Tomar el HEAD del paso 1 y preguntar
+   `gh api -X GET search/commits -f q="hash:<HEAD>"` → nombre canónico (`Patrón 401`).
+4. **Repetir el paso 3 SOBRE EL DESTINO** hasta que el nombre no cambie (`Patrón 407`, corolario).
+5. **Concesión:** leer el fichero, nunca el badge. Barrer **≥ 16 grafías × 2 ramas** por
+   `raw.githubusercontent.com` con `-w '%{http_code}'`, incluyendo `LICENCE` (británica) y
+   `COPYING`. La API se equivocó en `LetsFG/LetsFG` (dice `NOASSERTION`, el fichero dice MIT).
+6. **Entregable:** una fila por slug con `nombre_publicado | canónico | archived | pushed_at | ★ | concesión_leída | veredicto`.
+
+**Instrumentos listos en este repositorio:** `compose/code/p165-canal/lee_concesion165.sh` (paso 5,
+con control positivo y negativo), `compose/code/p164-renombre/hash164.sh` (paso 3).
+
+## Receta P165-2 — Qué ofrecer a un cliente de North America después de la Regla 5.H de United
+
+**El problema del cliente:** desde el 11-nov-2026 United restringe agentes de terceros no
+autorizados para **completar transacciones** y puede **cancelar sin aviso** (Regla 5.H). Un piloto
+que reserve de punta a punta es cancelable por contrato.
+
+**Arquitectura que sí se puede entregar — el corte va en el pago:**
+
+1. **Investigación y armado del itinerario: agente.** `LetsFG/LetsFG` (**MIT leída, 2.173 B**,
+   2.362★, push 2026-12-31) como servidor MCP de búsqueda — *«search is free, no fees for flight
+   search, regardless of volume»* según su propio addendum. Tarifas en vivo de 200+ aerolíneas.
+2. **Ruteo terrestre y tiempos:** `valhalla/valhalla` (**MIT**, 6.640★) para isócronas y matrices;
+   `graphhopper/graphhopper` (Apache-2.0, 6.878★) si se prefiere JVM. ⚖️ **El deber de atribución
+   ODbL viaja con el DATO de OpenStreetMap, no con estas licencias.**
+3. **El cierre lo hace el humano**, en el canal del emisor. El agente entrega un *deep link* y un
+   resumen; **no firma reconocimientos** (es lo que United alega que chocaría con FAA/DOT).
+4. **Registro de autorización por emisor:** una tabla `aerolínea | ¿autoriza agentes? | fecha |
+   cláusula` mantenida como dato del producto. **Es el entregable que el cliente no tiene.**
+5. **Degradación:** si un emisor pasa a «no autoriza», el itinerario sigue armándose y sólo cae el
+   paso de compra. **Sin eso, un cambio de condiciones de transporte rompe el producto entero.**
+
+🔑 **El addendum comercial de `LetsFG` pide 1 % del valor de la reserva (mín. 1 USD) si se integra
+la reserva en un producto a terceros. No condiciona la concesión MIT, pero es una conversación
+comercial que hay que tener antes de la propuesta, no después.**
+
+## Receta P165-3 — Back-office de agencia o tour operador, permisivo de verdad
+
+**Para cuando el cliente no acepta copyleft en el núcleo.**
+
+1. **Base:** `apache/ofbiz-framework` (**Apache-2.0**, `LICENSE` 11.906 B leído, 1.194★, push
+   2026-12-31) + `apache/ofbiz-plugins` (199★). Pedidos, catálogo, contabilidad, CRM, almacén.
+   🔴 **Usar ESTE slug. `apache/ofbiz` (805★) está ARCHIVADO desde 2020-04-27** y es lo que
+   devuelven los buscadores (`Patrón 408`).
+2. **Alternativa si pesa más la madurez funcional que la licencia:** `odoo/odoo` (**LGPL-3.0**,
+   55.999★) — **LGPL permite módulos propietarios**, que es el dato peor reportado del espacio.
+3. **Capa agentic encima:** agente sobre la API de OFBiz para cotización, re-cotización y
+   conciliación; **no sobre la base de datos.**
+4. **Si el encargo es hotelero y no de agencia**, no usar ERP: `Kamra-PMS/kamra-pms`
+   (**Apache-2.0**, 113★) o `TelivityAI/haip` (**Apache-2.0**, 73★, push 2026-12-24).
+5. **Y si es motor de reserva + sitio del hotel:** `Qloapps/QloApps` ≡ **`webkul/hotelcommerce`**
+   (mismo HEAD `3e218eb0…`, 14.750★) — **OSL-3.0 el core, AFL-3.0 los módulos**: la extensión
+   propietaria va **en un módulo**, nunca en el core.
+
+## Receta P165-4 — Encargo APAC: arquitectura de OTA sin partir de un framework vacío
+
+1. **Referencia de arquitectura:** `TuniuCorp/AIGC-Agents` (**Apache-2.0**, `LICENSE` 11.357 B
+   leído, 50★) — marco de asistentes liberado por **Tuniu (途牛, OTA cotizada, NASDAQ: TOUR)**.
+   🔴 **Parado desde 2025-04-19: se lee, no se depende de él.** Es el único caso que esta KB tiene
+   de un OTA en operación publicando su capa de agentes.
+2. **Inventario y skill embebible:** `alibaba-flyai/flyai` (Fliggy/飞猪) — 🔴 **sin concesión
+   declarada (`license: null`), así que no se importa código**; se integra como skill de terceros.
+   Anunciada integración en tiendas de skills de Huawei, Xiaomi, OPPO y Honor.
+3. **Cierre y búsqueda multi-aerolínea:** `LetsFG/LetsFG` (**MIT**, 2.362★), ver `P165-2`.
+4. **Postura de producto, medida:** Dentsu mide que APAC **usa AI para validar opciones ya
+   conocidas, no para descubrir** ⇒ **no vender «inspiración»: vender confianza, comparación y
+   cierre.** Adopción declarada: **67 %** viajeros (Booking.com), **79 %** profesionales (Expedia).
+5. 🔴 **Hueco declarado:** no hay fuente de regulación de AI en travel para APAC (4.ª pasada).
+   **Antes de firmar, consultar por órgano nacional** (China CAC, Singapur IMDA, Japón, India
+   MeitY, Australia). **No asumir que el AI Act europeo cubre la región.**

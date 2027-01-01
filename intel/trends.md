@@ -32254,3 +32254,115 @@ ordenar en un ranking regional y esta KB lo hizo durante nueve pasadas.**
    TODAS contra `travel` —siete de ellas el mismo día— y esta es la novena.** Las otras **once
    industrias llevan cuatro días sin tocarse.** **Arreglo: fusionar la rama de rotación a `main`, o dar
    a la rutina permiso de empuje a `main`. Es decisión del dueño del repositorio.**
+
+## Añadido 2027-01-01 (pasada 165) — **la regla vinculante de North America la ha escrito una AEROLÍNEA, no un regulador**, y en esta KB un renombre resultó no ser una reparación: 8 de 27 destinos canónicos están muertos
+
+> **Serie de ruido #111.** Cinco tendencias, dos de ellas correcciones a lo que esta KB venía
+> publicando. **Dos cotas selladas salieron REFUTADAS y son lo mejor del pase.**
+
+### 18. El control de acceso agentic se está escribiendo en las CONDICIONES DE TRANSPORTE, no en la ley
+
+**United Airlines, 11-nov-2026**, restringe los agentes AI personales de terceros no autorizados
+para **completar transacciones**, directamente y **vía agencias y agregadores**, con la **Regla 5.H**
+permitiéndole **cancelar sin aviso** la reserva hecha por un agente. Investigar sí; reservar no.
+Motivos alegados: privacidad, autorización, responsabilidad, y posible choque con **FAA y DOT** si
+una AI firma ciertos reconocimientos. **Sin fecha de entrada en vigor.**
+
+🔑 **Esta KB ha escrito durante ocho pasadas que «sólo EMEA tiene una fecha». Es verdad de los
+reguladores y ya no es lo que importa.** El AI Act fija **cómo hay que comportarse**; la condición
+de transporte fija **si te dejan entrar**. Para un encargo, la segunda es la que bloquea el envío.
+⇒ **La pregunta del estudio deja de ser «¿cumplimos el AI Act?» y pasa a ser «¿tenemos autorización
+escrita de cada emisor de inventario que toca el agente?».** Y va en la dirección contraria a la
+predicción de Skift de que *en 2027 alguna gran plataforma dejará que la AI del viajero hable con
+la suya*: **el primer movimiento grande ha sido cerrar la puerta, no abrirla.**
+
+### 19. Un renombre no es una reparación — y casi se publica como si lo fuera
+
+La nominación 1 de la 165 (heredada de la 164) pedía escribir el **nombre canónico** en las filas
+que citan nombres muertos. Antes de aplicarla se midió la **salud de los 27 destinos**:
+**8 de 27 están archivados o parados más de 24 meses** —5 archivados (`IBM-Labs/cap` 2019,
+`amadeus4dev-examples/amadeus-ruby` 2022, `ropensci-archive/citesdb` 2023, `0xszilard/voyagio`,
+`SL-Mar/windmar-demo`) y 3 parados (`AdamLaurie/RFIDler`, `alanec0/ski-lift`, `djay93/travelcrm-suite`)—.
+
+🔑 **Aplicar la nominación a secas habría cambiado un nombre muerto por otro nombre muerto de
+aspecto más fresco, y ningún verificador habría protestado porque los 8 responden 200.** Las 8
+filas reparadas llevan **nombre canónico + veredicto de salud**, y dos de ellas llevan **marca de
+muerto en vez de nombre**. ⇒ `Patrón 407`.
+
+**Y hay una CADENA:** `anthonyrodrigues443/checkout-auditor` → `manasshete/checkout-auditor` →
+**`anthonyrodrigues443/unticked`**, los tres sirviendo el HEAD `b823abae32db`. **El destino que la
+164 registró como canónico es él mismo un nombre muerto**, y el final no tiene concesión en 16
+grafías × 2 ramas. **El mapa de 27 pares necesita re-resolución, no sólo aplicación.**
+
+### 20. La ESCISIÓN: una clase que ningún canal de esta KB puede ver
+
+`apache/ofbiz` (805★) lleva **archivado desde 2020-04-27**; el vivo es `apache/ofbiz-framework`
+(1.194★, push 2026-12-31). **Los dos sirven. HEAD distinto, historias divergentes, sin redirección
+⇒ no es un renombre**, y `Patrón 401` (resolver por HEAD idéntico) **no puede detectarlo por
+construcción**. `curl` da 200, `ls-remote` da exit 0 y la API dice `Apache-2.0`: **los tres canales
+aprueban un repositorio congelado hace 6,7 años.** El único campo que lo delata es **`archived` +
+`pushed_at`**, que esta KB tiene a mano desde la 161 y usaba sólo para renombres. ⇒ `Patrón 408`.
+
+🔴 **Y el buscador sigue recomendando el slug muerto**: la consulta obligada de plataformas devolvió
+hoy «Apache OFBiz» como la opción Apache-2.0 más clara para ERP de travel.
+
+### 21. Corrección: el catálogo de CABECERA de esta KB está sano, y las últimas pasadas sugerían lo contrario
+
+**`165-P3` REFUTADA a 0 de 20.** Ninguna de las 20 recomendaciones de cabecera de `agents/top.md` y
+`repos/foundations.md` falla el piso de salud: **todas ≥ 96★ y todas con push en los últimos cuatro
+meses** (de `punitarani/fli` 3.732★ a `opentripplanner/otp-react-redux` 96★).
+
+🔑 **`Patrón 405` NO se aplica hacia atrás a las tablas de cabecera.** El relato acumulado de las
+pasadas 160-164 —demos de 0★, superlativos caducados, nombres muertos— **describe la cola
+histórica y los ficheros de instrumento, no lo que esta KB recomienda primero.** Decirlo importa:
+un estudio que abra este repositorio por arriba encuentra material sano.
+
+### 22. El agotamiento del canal global era un artefacto de no tener piso de salud
+
+**`165-P2` REFUTADA a 0** (cota ≥ 2 repos ausentes del censo con ≥ 50★ **y** push dentro de 12
+meses). `164-P6` había dado **6** con la misma pregunta **sin piso**, y sus 6 tenían 0–26★.
+🔑 **Las dos mediciones son compatibles y sólo una es útil: el canal global produce repositorios,
+pero no produce repositorios recomendables.** Tercera vez que esta flota paga la misma lección
+(`retail` p89, travel 164, travel 165) ⇒ **ninguna cota sobre descubrimiento se sella ya sin piso.**
+
+## Nominaciones para la pasada 166
+
+1. 🥇🥇🥇 **RE-RESOLVER EL MAPA DE 27 PARES, PORQUE AL MENOS UN DESTINO YA NO ES CANÓNICO.**
+   Medido: `manasshete/checkout-auditor` → `anthonyrodrigues443/unticked`. **Cota: pasar los 27
+   destinos por el canal `hash:` y contar cuántos resuelven a un tercer nombre. Si ≥ 2, el mapa
+   es una instantánea y no una tabla, y hay que fecharlo como tal.** Canal probado, 1 consulta por
+   slug. 🔴 **No volver a escribir un nombre canónico sin pasar `archived` + `pushed_at` al lado.**
+2. 🥇🥇 **BARRER `archived` SOBRE TODO EL CENSO — LA CLASE «ESCISIÓN» ESTÁ SIN MEDIR.**
+   `apache/ofbiz` es el primer caso probado y se encontró por casualidad. **Cota: de los ~2.098
+   slugs del censo, ≥ 10 están archivados y siguen citados como recomendación viva.** Un
+   `search/repositories` por slug; **el campo ya se pide en todas las consultas de esta pasada.**
+   🔴 **Este barrido NO puede hacerse con `curl`, `ls-remote` ni el campo `license`: los tres
+   aprueban `apache/ofbiz`.**
+3. 🥇 **SEPARAR FORMALMENTE LA CONSULTA REGIONAL EN DOS.** Ocho saturaciones seguidas miden la
+   redacción, no el mundo — pero la redacción de prensa **sí** produjo el hallazgo de United.
+   **Cota: mantener las 4 consultas regionales como canal de REGULACIÓN Y JUGADORES, y añadir 4
+   consultas de CÓDIGO EN IDIOMA LOCAL** (zh/ja para APAC, es/pt para LATAM, de/fr para EMEA).
+   **APAC acertó a la primera así y ocho pasadas en inglés no lo habían logrado.**
+4. 🔴 **LA CONTRADICCIÓN DE `LetsFG/LetsFG` SIGUE EN EL FICHERO.** `agents/top.md:316` dice «MIT
+   puro»; `agents/top.md:38` dice «MIT + addendum comercial»; lo leído hoy (2.173 B) dice que la
+   segunda es la buena. **Cota: una sola afirmación de concesión por repositorio en `agents/top.md`,
+   empezando por este. Cero red.** 🔑 **Es el mismo fallo que las 617 citas, en otra columna: la KB
+   admite dos valores distintos para el mismo hecho y ninguna pasada los reconcilia.**
+5. **EJECUTAR LA NOMINACIÓN 3 DE LA 165 (superlativos sin conjunto nombrado), NO EJECUTADA AQUÍ.**
+   `164-P3` la desbloqueó (178 de 230 en ficheros editables). **Cota: ≥ 60 reescritos o borrados**,
+   empezando por `agents/top.md` (60) y `repos/foundations.md` (36). Cero red. 🔴 **Acento literal
+   `más`, nunca `m[aá]s` (`164-D2`: la clase devuelve 0 donde la verdad es 230).**
+6. ⚠️ **EL DICCIONARIO ES/PT NO TIENE POBLACIÓN, SEGUNDA PASADA QUE SE MIDE.** `165-P6` REFUTADA:
+   0 repos con README en es/pt, 0 concesiones en es/pt. **No re-nominar como trabajo de
+   diccionario. Re-nominar como: ¿existe corpus de travel en es/pt en GitHub, sí o no?** Si la
+   respuesta es no, **todo sesgo LATAM de esta KB es inmedible y hay que escribirlo así.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 22.ª pasada:** los **8 dominios de regulador** (`162-G2`) y la
+   **licencia de `gmilano/travel-kb`** (`162-G4`), que publica ~2.098 slugs bajo ninguna concesión.
+8. 🔴🔴🔴 **`165-G0` — LA ROTACIÓN DE LA FLOTA SIGUE ATASCADA. RE-VERIFICADO HOY CON `git`, Y ES
+   PEOR QUE EN LA 164.** `rotation.json` en `main` de `gmilano/globant-kb` sigue leyendo
+   `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}`, y `origin` tiene ahora
+   **3.421 ramas `claude/ecstatic-mccarthy-*` sobre 3.423 cabezas totales**. **Esta es la DÉCIMA
+   pasada consecutiva de `travel`; las otras once industrias llevan cinco días sin tocarse.**
+   **Ninguna pasada de ingesta puede arreglarlo: cada una empuja su `rotation.json` a su propia
+   rama y nadie fusiona.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de empuje a
+   `main`. Es decisión del dueño del repositorio, y es la nominación más cara de esta lista.**

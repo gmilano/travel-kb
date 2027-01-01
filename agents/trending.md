@@ -14,6 +14,39 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 165: 🥇🥇🥇 **Un renombre no es una reparación — 8 de los 27 destinos canónicos están archivados o muertos, y uno es el destino que la 164 mandaba escribir**
+
+> **Serie de ruido #106.** Agentes y skills: **una fila nueva** (`TuniuCorp/AIGC-Agents`,
+> Apache-2.0 leída, 50★, **parada 20 meses**, APAC) y **ninguna recomendable a un cliente sin
+> advertencia**. El pase no lo paga la fila: lo pagan **dos cotas REFUTADAS**.
+>
+> **Lo medido, con control positivo y negativo antes de leer ningún veredicto:**
+>
+> - **`165-P5` ACIERTO a 8 de 27** (cota ≥ 3): **5 destinos ARCHIVADOS** (`IBM-Labs/cap` 2019,
+>   `amadeus4dev-examples/amadeus-ruby` 2022, `ropensci-archive/citesdb` 2023,
+>   `0xszilard/voyagio`, `SL-Mar/windmar-demo`) **+ 3 parados > 24 meses** (`AdamLaurie/RFIDler`
+>   2024-09, `alanec0/ski-lift` 2018-09, `djay93/travelcrm-suite` 2024-06).
+>   🔑 **Aplicar la nominación 1 a secas habría apuntado 8 filas a un cadáver con nombre más
+>   fresco**, y ningún verificador de URL habría protestado: los 8 responden.
+> - **UNA CADENA, no un par:** `anthonyrodrigues443/checkout-auditor` → `manasshete/checkout-auditor`
+>   → **`anthonyrodrigues443/unticked`**, los tres sirviendo el HEAD `b823abae32db`. **El destino
+>   que la 164 registró como canónico es él mismo un nombre muerto.** El final: 0★, **sin concesión
+>   en 16 grafías × 2 ramas** ⇒ no importable.
+> - **`165-P3` REFUTADA a 0 de 20** (cota ≥ 6 fallos): **ninguna** de las 20 recomendaciones de
+>   cabecera de `agents/top.md` y `repos/foundations.md` falla el piso de salud — **todas ≥ 96★ y
+>   todas con push en los últimos 4 meses**. 🔑 **Es la mejor noticia del pase y corrige el relato
+>   de las últimas pasadas: el catálogo de CABECERA está sano; lo podrido es la cola histórica y
+>   los nombres muertos. `Patrón 405` NO se aplica hacia atrás a las tablas de cabecera.**
+> - **`165-P2` REFUTADA a 0** (cota ≥ 2): **ningún** repo de travel ausente del censo llega a
+>   **≥ 50★ Y push dentro de 12 meses**. Los 6 de `164-P6` eran **artefacto de no tener piso**.
+>   **El canal global también está agotado *para lo recomendable*.**
+> - **Par #28: `Boosted-Chat/LFG` → `LetsFG/LetsFG`**, y lo caro es que **el nombre muerto me lo
+>   sirvió HOY el buscador** ⇒ la resolución de renombre pertenece a la **INGESTA**.
+> - **`LetsFG/LetsFG`** (2.362★): MIT + addendum comercial del 1 %, **2.173 B leídos**; la API
+>   asierta `NOASSERTION`. **Esta KB se contradice: `top.md:316` «MIT puro» vs `top.md:38` «MIT +
+>   addendum». Gana la segunda.**
+
+
 ## 2027-01-01 — pasada 164: 🥇🥇🥇 **617 citas de esta KB apuntan a un nombre que ya no es el canónico, y 21 de 27 repositorios están recomendados DOS VECES bajo sus dos nombres**
 
 > **Serie de ruido #104.** Agentes y skills: **8 filas nuevas con concesión leída del fichero**, y se

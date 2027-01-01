@@ -13,6 +13,36 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 165: 🥇🥇 **`apache/ofbiz` lleva 6,7 años archivado y sigue siendo lo que el buscador recomienda — una clase nueva que el canal de renombre no puede ver: la ESCISIÓN**
+
+> **Serie de ruido #108.** Repos de infraestructura: **cero filas nuevas de descubrimiento**
+> (`165-P2` REFUTADA a 0 con piso de salud) y **una corrección de infraestructura que importa más**.
+>
+> **`apache/ofbiz` (805★, archivado 2020-04-27) vs `apache/ofbiz-framework` (1.194★, push
+> 2026-12-31, Apache-2.0 leída hoy, 11.906 B) + `apache/ofbiz-plugins` (199★).** Los dos primeros
+> **están vivos como URL**, con **HEAD distinto e historias divergentes**: no hay redirección, no
+> hay alias, **no es un renombre**. 🔑 **Por construcción, `Patrón 401` (resolver por HEAD idéntico)
+> no puede verlo, y los tres canales de verificación de esta KB dicen «bien»**: `curl` 200,
+> `git ls-remote` exit 0, y la API `license: Apache-2.0`. **Sólo `archived` y `pushed_at` delatan
+> un repositorio congelado en 2020.** ⇒ `Patrón 408`.
+>
+> **Lo que esto le cuesta a la KB:** `apache/ofbiz` aparece **421** veces contra **153** de
+> `ofbiz-framework` (cuenta por `grep -o`, que **incluye las de `ofbiz-framework` por superstring**
+> — declarado; la proporción es el hallazgo, no la cifra).
+>
+> **Y el canal que sí funciona para esto, medido con control:**
+>
+> | Canal | ¿Ve el espejo archivado? | Coste |
+> |---|---|---|
+> | `curl -s -o /dev/null -w '%{http_code}'` | 🔴 **No** (200) | 1 petición |
+> | `git ls-remote <url> HEAD` | 🔴 **No** (exit 0) | 1 petición |
+> | API `license.spdx_id` | 🔴 **No** (`Apache-2.0`) | — |
+> | **`search/repositories` → `archived` + `pushed_at`** | ✅ **Sí** | **1 consulta por slug** |
+>
+> 🔑 **`archived` es un campo que esta KB tiene a mano desde la pasada 161 y que sólo usaba para el
+> mapa de renombres. Es el único canal que distingue un espejo archivado de un repositorio vivo.**
+
+
 ## 2027-01-01 — pasada 164: 🥇🥇🥇 **La clase de los 52 slugs «ausentes» queda CERRADA: 27 renombres probados + 25 ausencias reales, y el canal que lo hace es UNA consulta por slug**
 
 > **Serie de ruido #104.** Repos de infraestructura: **cero filas nuevas de infraestructura** — las 8

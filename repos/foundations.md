@@ -1767,7 +1767,7 @@ formato natural de normalización de este plano. El estado de las implementacion
 | [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) | 30 | **NO VERIFICADA** (`NOASSERTION`) | **2026-11-28** | el único mantenido |
 | [`farrel/RCAP`](https://github.com/farrel/RCAP) | 26 | sin licencia | 2020-12-27 | Ruby |
 | [`AT-backbone/Cap-PHP-library`](https://github.com/AT-backbone/Cap-PHP-library) | 22 | GPL-2.0 | 2021-03-30 | GPL |
-| [`IBM/cap`](https://github.com/IBM/cap) | 21 | Apache-2.0 | 2019-04-29 | **ARCHIVADO** |
+| [`IBM/cap`](https://github.com/IBM/cap) 🔄 **hoy `IBM-Labs/cap` — 🔴 TAMBIÉN ARCHIVADO (2019-04-29, 21★)** | 21 | Apache-2.0 | 2019-04-29 | **ARCHIVADO** |
 | [`infoBMKG/data-cap`](https://github.com/infoBMKG/data-cap) | 15 | MIT | 2025-10-13 | datos CAP de Indonesia (APAC), no librería |
 
 **Recomendación defendible:** para CAP en producción, **parsear el esquema XML contra la
@@ -2719,7 +2719,7 @@ por qué. El orden es por utilidad real para un encargo, no por estrellas.
 | Repo | Licencia (fichero leído, bytes + sha256) | ★ / forks | Ficheros | Último commit | Capa que aporta |
 |---|---|---|---|---|---|
 | [jvillatox/loyaltyos](https://github.com/jvillatox/loyaltyos) | MIT — 1.079 B `ae22f65a1f6c` | 7★ / 7f | 645 | 2026-12-02 | **Libro mayor de puntos**: acumular, canjear, expirar, ajustar, revertir. `expire` en 126 ficheros. Multi-tenant e i18n `en-US` + `es-MX` |
-| [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) | Apache-2.0 — 10.786 B `bdc57b11386c` (sin APPENDIX) | sin estrellas publicables (422) | 487 | 2026-11-28 | **Clasificación de pasivo tipada** y motor determinista de reglas + checkout, con PostgreSQL |
+| [craveup-oss/opensource-loyalty](https://github.com/craveup-oss/opensource-loyalty) 🔄 **hoy [`craveup-oss/openregulars`](https://github.com/craveup-oss/openregulars)** (viva, 7★) | Apache-2.0 — 10.786 B `bdc57b11386c` (sin APPENDIX) | sin estrellas publicables (422) | 487 | 2026-11-28 | **Clasificación de pasivo tipada** y motor determinista de reglas + checkout, con PostgreSQL |
 | [AwardTravelFinder/mcp](https://github.com/AwardTravelFinder/mcp) | MIT — 1.076 B `22458576d982` | 18★ / 0f | 38 | 2026-12-01 | **Tabla de premios**: precios en millas de 23 programas y disponibilidad en 27 aerolíneas, por MCP |
 | [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT — 1.075 B `155914d15e16` | 1082★ / 137f | 139 | 2026-11-30 | El activo abierto más grande del plano. Skills drop-in para agentes |
 | [intUnderflow/rewardflights](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0** — 25.289 B `77d2692c3d64` | 3★ / 0f | 64.004 | 2026-12-01 | **Serie temporal gratis**: la disponibilidad versionada en git. Ver la advertencia de licencia ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
@@ -4456,7 +4456,7 @@ como hueco `G50-4` (el flag se confirmó, la fecha no).
 | [`agentic-commerce-protocol/agentic-commerce-protocol`](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) | **Apache-2.0** (badge) | **1.615** | 2026-07-18 | ACP (OpenAI/Stripe): checkout iniciado por agente, rail paralelo a AP2 |
 | [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ **MIT** · 1.062 B · 859 ch · off 3,6% · `eaf9b7a559ea` | 61 | 2026-12-04 | **La única vía de contenido aéreo MIT y VIVA** del censo |
 | [`galuszkak/ndc-clearance`](https://github.com/galuszkak/ndc-clearance) | 🟠 **AGPL-3.0** · 34.523 B · 28.156 ch · off 0,0% · `a3693c3e84ec` | 21 | 2026-10-18 | Navegador, **validador** y diff de NDC **21.3.5 → 26.3**, con servidor MCP propio |
-| [`travelswitch/farelens`](https://github.com/travelswitch/farelens) | ✅ **MIT** · 1.069 B · 859 ch · off 4,2% · `eaf9b7a559ea` | n/d (422, **vivo**) | n/d | Reglas de tarifa de Amadeus/Sabre/Travelport a resumen multilingüe con tu propio LLM |
+| [`travelswitch/farelens`](https://github.com/travelswitch/farelens) 🔄 **hoy [`travelswitch/amadeus-fare-rules-amenities-ai-switch`](https://github.com/travelswitch/amadeus-fare-rules-amenities-ai-switch)** (viva, 1★, MIT) | ✅ **MIT** · 1.069 B · 859 ch · off 4,2% · `eaf9b7a559ea` | n/d (422, **vivo**) | n/d | Reglas de tarifa de Amadeus/Sabre/Travelport a resumen multilingüe con tu propio LLM |
 | [`damadov/iata-ndc-solidity-library`](https://github.com/damadov/iata-ndc-solidity-library) | ⚠️ **MIT sólo de badge — 14 nombres probados, NINGÚN fichero** | 2 | 2022-08-24 | NDC 21.3.3 a contratos Solidity. Curiosidad, no cimiento |
 
 🥇 **`ndc-clearance` es la pieza más valiosa del plano y la más incómoda: es lo único que valida NDC
@@ -11903,3 +11903,57 @@ nominó y `travel` nunca ejecutó: `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS
 (`compose/code/p164-candidatos/verifica164.sh`). **Sobre los 12 candidatos de esta pasada disparó 0
 veces.** Se deja escrito: **cero no es «no hay sesgo», es «este corpus de 12 no lo contenía».** El
 diccionario queda en el instrumento para la primera pasada que barra cuerpos LATAM en volumen.
+
+## Añadido 2027-01-01 (pasada 165) — **el ERP que todo buscador recomienda para travel lleva 6,7 años archivado, y el vivo tiene otro slug: no es un renombre, es una ESCISIÓN**
+
+> **Serie de ruido #107.** Cero filas fundacionales nuevas de descubrimiento —`165-P2` salió
+> **REFUTADA**, ver abajo— y una corrección que vale más que una fila nueva.
+
+### 🔴 `apache/ofbiz` ≠ `apache/ofbiz-framework`, y los DOS están vivos como URL
+
+La consulta obligada *«open source platform travel ERP CRM MIT Apache»* devolvió hoy **Apache
+OFBiz** como *«la opción Apache-2.0 más clara»* para ERP de travel. El slug obvio es el muerto:
+
+| Slug | ★ | `pushed_at` | Archivado | Concesión (leída) | Veredicto |
+|---|---|---|---|---|---|
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | 805 | **2020-04-27** | 🔴 **SÍ** | Apache-2.0 | 🔴 **NO USAR** — espejo archivado hace **6,7 años** |
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **1194** | **2026-12-31** | No | **Apache-2.0** — `LICENSE`, **11.906 B**, leído hoy en `master` | ✅ **ESTE es el vivo.** Push de ayer |
+| [`apache/ofbiz-plugins`](https://github.com/apache/ofbiz-plugins) | 199 | 2026-12-29 | No | **Apache-2.0**, leído | ✅ Los plugins, repo aparte desde la escisión |
+
+🔑 **Esto NO lo detecta el canal de renombre de la 164 y hay que decir por qué.** `Patrón 401`
+resuelve renombres por **HEAD idéntico**; aquí los dos repositorios están vivos, con **HEAD
+distinto e historias divergentes**. No hay redirección que seguir: `apache/ofbiz` **no es un
+alias**, es un repositorio archivado que sigue sirviendo su contenido de 2020. **Un verificador de
+URL da 200, `git ls-remote` da exit 0, y el `license` de la API dice `Apache-2.0`: los tres canales
+de esta KB dicen «bien» sobre un repositorio archivado en 2020.** Sólo `archived` y `pushed_at` lo
+delatan. ⇒ **clase nueva: ESCISIÓN**, `Patrón 408`.
+
+🔴 **Y esta KB lo tiene en la proporción equivocada: `apache/ofbiz` aparece 421 veces y
+`apache/ofbiz-framework` 153.** (Cuenta por `grep -o`, excluyendo `.git` y mi propia salida;
+**incluye las 153 de `ofbiz-framework` por ser superstring de `ofbiz`** — declarado para que nadie
+lo lea como 421 independientes. La proporción es el hallazgo, no la cifra exacta.)
+
+### `165-P2` REFUTADA — el canal global también está agotado *para lo recomendable*
+
+**Cota sellada:** ≥ 2 repos de travel ausentes del censo con **≥ 50★ Y push dentro de 12 meses** y
+concesión leída. **Medido: 0.** De 22 candidatos de 13 consultas, 21 existen y sólo **3 están
+realmente ausentes** del censo (medido **excluyendo `compose/code/p165-canal/`, mi propia salida —
+el error `164-D3`, que al primer intento me dio cuentas infladas por mis propios ficheros**):
+
+| Ausente del censo | ★ | `pushed_at` | Concesión leída | ¿Pasa el piso? |
+|---|---|---|---|---|
+| `TuniuCorp/AIGC-Agents` | 50 | 2025-04-19 | **Apache-2.0**, 11.357 B | ❌ **parado 20 meses** |
+| `lexbeam-software/eu-ai-act-mcp` | 4 | 2026-12-29 | **MIT**, 1.072 B | ❌ 4★, **y no es de travel** |
+| `Boosted-Chat/LFG` | — | — | — | ❌ es el **nombre muerto** de `LetsFG/LetsFG`, ya en el censo |
+
+🔑 **`164-P6` se cumplió a seis veces su cota con repos de 0–26★. Con piso de salud, la misma
+pregunta da CERO.** La cota de la 164 no medía el mundo: medía la ausencia de su propio piso.
+**Se publica el cero.**
+
+### Salud de los 27 destinos canónicos (`165-P5`, ACIERTO a 8 de 27)
+
+Además de los 8 muertos o parados, dos datos para un estudio:
+**`eurocontrol-bada/pybada` es `EUPL-1.2`** (68★, push 2026-12-31) — copyleft de la Unión Europea,
+**no permisiva**, y es el destino de `eurocontrol/pybada`, citado 19 veces aquí.
+**`phpvms/phpvms` es `BSD-3-Clause`** (204★, push 2027-01-01) y **`MobilityData/gtfs` Apache-2.0**
+(1.120★): los dos destinos sanos y permisivos del mapa.

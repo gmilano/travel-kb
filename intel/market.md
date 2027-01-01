@@ -33279,3 +33279,139 @@ publicado en secciones contiguas sin decirlo.** Se escribe la distinción aquí.
    devuelve 403 para TODO** (incluido el control positivo), así que el canal de redirección HTTP —que
    habría sido el modo natural de resolver un renombre— **no existe aquí**; `gh api repos/{slug}` sigue
    en **403**. **Los tres se probaron con control positivo antes de declararlos inservibles.**
+
+## Tamaño de mercado — pasada 165 addendum: la única cifra regional sigue siendo de LATAM y sigue siendo de proveedor
+
+La **cuarta** pasada seguida en que la consulta de tamaño de mercado devuelve **una sola cifra
+regional**, y es la misma: **AI en turismo en Latinoamérica ≈ 93,7 M USD (2024) → 372,6 M USD
+(2029)**, de *MarketsandMarkets*. **Es de proveedor, no hay segunda fuente, y no concuerda con
+ninguna cifra global publicada aquí.** Para North America, EMEA y APAC **no apareció ninguna cifra
+de tamaño**: lo que hay son **tasas de adopción declarada**, que no son tamaño de mercado y que
+**esta KB apiló en un ranking durante nueve pasadas** (corregido en la 164).
+
+## Oportunidades por región — pasada 165 (2027-01-01): **North America consigue por fin una fecha y una regla duras — y son de una AEROLÍNEA, no de un regulador**
+
+> **Serie de ruido #110.** Cada cifra lleva pegada **la pregunta y la población**, como exige la
+> corrección de la 164. **Las cuatro consultas regionales obligadas devolvieron prensa y CERO
+> repositorios: 8.ª saturación seguida.** La variante de canal de código (`165-P1`) se midió aparte
+> y salió **REFUTADA a 1 de 4 regiones** — ver `### 🔧 Higiene`.
+
+### North America
+
+🥇 **El hecho nuevo del trimestre, y es el primer anclaje regulatorio DURO que esta KB ha tenido
+para NA.** **United Airlines, 11-nov-2026:** restringe los **agentes AI personales de terceros no
+autorizados** para **completar transacciones** —directamente en sus plataformas e **indirectamente
+vía agencias y agregadores**—. La **Regla 5.H** le permite **cancelar sin aviso** reservas hechas o
+gestionadas por un agente. **Investigar sigue permitido; reservar no.** United dice que **no
+trabaja aún con ningún agente de terceros** y que quiere privacidad, autorización y
+responsabilidad antes de admitirlos, y alega que dejar que una AI firme ciertos reconocimientos
+**podría chocar con normas de la FAA y el DOT**. **No ha dicho cuándo entra en vigor** y no
+cancelará reservas anteriores al 11-nov sólo por haberlas hecho un agente.
+
+🔑 **Durante ocho pasadas esta KB escribió que «sólo EMEA tiene una fecha de regulación». Sigue
+siendo cierto de los REGULADORES — y es ahora irrelevante: en NA la regla vinculante la está
+escribiendo el PROVEEDOR DE INVENTARIO en sus condiciones de transporte, no el regulador.** Para
+un estudio eso cambia el entregable: la pregunta del cliente no es *«¿cumplo el AI Act?»* sino
+*«¿tengo autorización escrita de cada aerolínea cuyo inventario toca mi agente?»*.
+
+- **Adopción (pregunta: uso de plataformas de AI generativa; población: viajeros estadounidenses):
+  33 %** (TravelPulse). **No es comparable** con las cifras de EMEA o APAC de abajo.
+- **Jugadores:** Hyatt (app de marca en ChatGPT, búsqueda reconstruida para intención
+  conversacional), IHG (conversaciones con Meta sobre distribución agentic, **sin conclusión**),
+  Hilton. **Travelport** demostró reserva agentic con control de la aerolínea.
+- **Regulación federal:** la política de la administración Trump empuja hacia **un estándar federal
+  único** de AI. 🔴 **No se encontró impacto específico en travel; una afirmación de prensa sobre
+  una guía de la FTC que exigiría consentimiento explícito para compartir datos con anunciantes
+  NO pudo confirmarse contra fuente primaria y NO se da por buena.**
+- **Oportunidad:** **auditoría de autorización de agente por aerolínea**, y capa de *graceful
+  degradation* — el agente investiga y arma el itinerario, **el humano cierra la compra**. Es
+  exactamente la tendencia 1 de esta KB, ahora con una regla citable detrás.
+
+### EMEA
+
+- **Regulación, y es la fecha que manda:** **EU AI Act, 2-ago-2027**, gobernanza completa de
+  sistemas de alto riesgo. Chatbots y **recomendadores de OTA** caen en **riesgo limitado** ⇒
+  **aviso de transparencia** («soy una AI»). Multas hasta **35 M € o el 7 % de la facturación
+  global** — techo superior al del GDPR. Las empresas de travel serán casi siempre **«deployers»**,
+  no desarrolladores, y el Reglamento tiene **alcance extraterritorial**. **El Reino Unido diverge
+  hacia un régimen más ligero.**
+  🔑 **Consejo operativo que sí se puede dar: pedir al proveedor clasificación de riesgo POR
+  FUNCIÓN, no una declaración única de plataforma** — un agente que *reserva de nuevo* y un chatbot
+  **no están en el mismo nivel**.
+- **Adopción (pregunta: ¿has usado AI para planificar o investigar un viaje?; población: viajeros,
+  Marriott Bonvoy): 50 %**, desde 41 % y 26 % los dos años anteriores. **Agentic en uso extendido,
+  según ejecutivos de travel: 2 %.** **El hueco entre las dos cifras es el mercado.**
+- **Frenos declarados por hoteleros:** privacidad y seguridad del dato **46 %**, coste **42 %**,
+  integración con sistemas heredados **40 %**.
+- **Jugadores:** Accor (revenue management con AI en toda la cartera), Finnair (pedidos con Nevio),
+  Sabre (*«en 2027 el servicio es donde el viajero notará la AI»*), Amadeus (adopción **«desigual y
+  titubeante»**). **Google AI Overviews intercepta las consultas que alimentaban a las OTA.**
+- **Oportunidad:** **visibilidad del hotel independiente en respuestas de AI** —el riesgo
+  declarado es quedar invisible antes siquiera de competir por la reserva— y **paquete de
+  cumplimiento del AI Act por función** con fecha 2-ago-2027 encima.
+- **Canal de código:** `lexbeam-software/eu-ai-act-mcp` (**MIT**, 1.072 B leídos, 4★, push
+  2026-12-29): servidor MCP con herramientas deterministas sobre el Reglamento 2024/1689.
+  ⚠️ **No es de travel y tiene 4★: se cita como utilidad de cumplimiento, NO como fila de agente.**
+
+### APAC
+
+🥇 **La única región donde el canal de CÓDIGO devolvió algo, y sólo al preguntar en el idioma
+local.** `TuniuCorp/AIGC-Agents` (**Apache-2.0** leída, 50★, parado 20 meses) apareció **únicamente**
+en la consulta en **chino/japonés**. **Ocho pasadas de consulta regional en inglés no lo
+encontraron nunca.**
+
+- **Adopción — tres preguntas distintas, las tres etiquetadas:**
+  **67 %** (pregunta: ¿has usado AI en algún aspecto del viaje?; población: viajeros APAC,
+  Booking.com) · **79 %** (pregunta: ¿usa ya AI?; población: **profesionales** del sector,
+  Expedia; **97 %** planea usarla) · **84 % generativa y 56 % agentic** (población: **líderes** de
+  travel, TransPerfect). **No se pueden ordenar entre sí ni contra el 33 % de NA.**
+- **Matiz de Dentsu (Australia, China, India, Malasia, Vietnam):** la región lidera el uso mundial
+  de AI para planificar, pero **la usa para validar opciones ya conocidas, no para descubrir**.
+  🔑 **Eso degrada el argumento de «inspiración» y favorece el de confianza y cierre.**
+- **Jugadores:** Trip.com (**TripGenie** sobre Gemini, usuarios ×3), Fliggy/飞猪 (skill **flyai**,
+  embebible en agentes, con integración anunciada en tiendas de skills de Huawei, Xiaomi, OPPO y
+  Honor), Booking.com, Expedia, **Tuniu** (ver arriba), HBX Group, y superapps entrando en travel.
+- **Regulación:** 🔴 **NADA otra vez.** Cuarta pasada seguida sin fuente regulatoria de APAC: lo
+  único que aparece es el AI Act europeo visto desde Asia y una mención genérica a *«diversidad
+  regulatoria»* de HBX. **Esto es un HUECO DECLARADO, no cobertura.** Haría falta consultar por
+  órgano nacional (China CAC, Singapur IMDA, Japón, India MeitY, Australia).
+- **Oportunidad:** **capa de cierre y confianza sobre inventario chino/japonés**, con `AIGC-Agents`
+  como **referencia de arquitectura de un OTA real** (no como base viva).
+
+### LATAM
+
+- **Adopción (pregunta: familiaridad/uso declarado de herramientas AI en búsqueda, comparación,
+  pago y elección de experiencias; población: viajeros de la región, temporada alta 2025):**
+  adopción descrita como **avanzada**, sin porcentaje único fiable. **La región está entre las de
+  mayor preocupación por fraude en el pago online** — y eso, no la inspiración, es la palanca.
+- **Jugadores:** aerolíneas, hoteles, rentadoras e intermediarios en fase de **consolidación**
+  (Phocuswright). **Rappi** con una jugada de travel que combina lealtad, personalización y AI.
+  **Gobiernos:** **Perú** opera el **primer asistente conversacional oficial de viaje de
+  Sudamérica** en su plataforma nacional de turismo; **Chile** tiene app de viaje con asistencia AI.
+- **Por qué LATAM encaja con AI (Skift):** el trayecto de planificación es **más abierto y menos
+  dominado por plataformas**, con fuerte dependencia de la búsqueda ⇒ terreno para descubrimiento
+  guiado por AI.
+- **Regulación:** 🔴 **NINGUNA fuente regional, quinta pasada seguida.** No apareció nada de Brasil
+  (PL 2338), México ni Chile aplicado a travel. **HUECO DECLARADO.**
+- **Canal de código:** 🔴 **CERO.** Las consultas en **español y en portugués** (`165-P6`)
+  devolvieron **directorios comerciales, cursos de pago y artículos de marketing**, ni un solo
+  repositorio de travel en es/pt con concesión. **`165-P6` REFUTADA.**
+- **Oportunidad:** **asistente de viaje con el corte en el pago** —antifraude y *merchant of
+  record*— y **encargo de comprador público auditable**, siguiendo el precedente de Perú.
+
+### 🔧 Higiene de esta pasada
+
+- **`165-P1` REFUTADA a 1 de 4 regiones** (cota: ≥ 2 regiones con ≥ 1 repo de travel ausente del
+  censo, ≥ 10★ y concesión leída). **Sólo APAC.** Pero el falsador decía *«entonces se declara que
+  el canal regional de CÓDIGO no existe»*, y **eso sería leer de más**: la región que acertó lo
+  hizo **con la consulta en idioma local**, no con `site:github.com` en inglés.
+  ⇒ **Veredicto honesto: el canal regional en INGLÉS está muerto (8 saturaciones); el canal en
+  IDIOMA LOCAL está sin medir salvo en APAC, donde acertó a la primera.** Nominación para la 166.
+- **`165-P6` REFUTADA** (≥ 5 repos con README en es/pt, ≥ 1 con concesión en es/pt; medido **0 y 0**).
+  **El diccionario español/portugués de `verifica164.sh` sigue sin corpus con el que medirse** y
+  esta es la segunda pasada que lo intenta. **No es que el diccionario falle: es que no hay
+  población.** 🔴 **Y eso significa que todo sesgo LATAM de esta KB sigue sin poder medirse.**
+- **Las 4 consultas regionales obligadas consumieron su 8.ª pasada devolviendo prensa.** Siguen
+  siendo útiles **para regulación y jugadores** —de ahí salió United— **e inútiles para código**.
+  **Se propone separarlas formalmente en la 166 en vez de seguir juzgándolas por un rendimiento
+  que no les toca.**
