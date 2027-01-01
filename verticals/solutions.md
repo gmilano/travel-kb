@@ -7732,3 +7732,41 @@ separar el núcleo de sus módulos, ahora con números en vez de con advertencia
 **release de QloApps u Odoo fechada en 2026 o 2027**; las páginas de módulo consultadas son
 **`apps.odoo.com` y fichas de revendedor**, no notas de versión. **El precio procede de la ficha
 del módulo, no de un contrato.** Antes de comprometer coste con un cliente, pedir la ficha vigente.
+
+---
+
+## 2027-01-01 — pasada 178: **séptima pasada sin plataforma nueva, y esta vez el motivo no es el mercado: es que el candidato ya tenía fila en otro fichero**
+
+> **Serie de ruido #355.** Cero plataformas nuevas. **La recomendación del vertical NO cambia:**
+> **Kamra PMS** (Apache-2.0) para un piloto de PMS agentic; **QloApps** si pesa la madurez;
+> **Odoo** (LGPL-3.0) para el back-office de agencia.
+
+**El candidato de esta pasada y por qué no entra.** `TelivityAI/otaip` (OTAIP, *Open Travel AI
+Platform*) es, sobre el papel, exactamente lo que este fichero busca: **Apache-2.0 verificado del
+fichero** (`LICENSE`, **11.357 B**, `main` y `master`), el ciclo completo de reserva aérea y hotelera
+—*search, pricing, booking, ticketing, exchange, refund* y liquidación **BSP/ARC**— modelado como
+agentes tipados, **con MCP server propio**. **No entra porque ya está publicado en esta KB**, con
+fila en **`agents/top.md:55`**, **`:6147`** y **`:6533`**, y **ya está citado en este mismo fichero**
+(`:45`) como uno de los que *«ya traen el suyo»*.
+
+🔴 **Y la cautela que esta KB ya había comprado, re-confirmada:** `agents/top.md:344` mide la
+inflación de estrellas del proveedor — *«OTAIP ~400★ → ~460★ → ~550★»* en su material frente a
+**47★ reales**, **~12× inflado**. El artículo que lo surfaceó esta pasada es **del propio proveedor**
+y dice **70 agentes** donde su README dice **77**. **Se cita el README; el material de proveedor se
+marca como tal.** ⇒ **No es una plataforma nueva: es la misma plataforma contada otra vez.**
+
+### Qué haría cambiar la recomendación (cuarta pasada que se escribe, y sigue sin cumplirse)
+
+1. **Que Kamra PMS pierda el push diario** o vuelva a relicenciarse. *(Se vigila; sin cambio.)*
+2. **Que aparezca un ERP de travel permisivo de verdad.** **No apareció**, y la consulta obligada
+   `open source platform travel ERP CRM MIT Apache` devolvió, por séptima vez, **o marketing de
+   proveedor o copyleft fuerte**: **ICARO** (GPL-2.0), **ERPNext** (GPL-3.0), **TravelCRM** (licencia
+   no declarada en la fuente), y las páginas de PHPTRAVELS, que **listan un nivel comercial junto al
+   abierto**. 🔑 **El hueco «no hay ERP de travel permisivo» se confirma por séptima pasada
+   consecutiva; se escribe en lugar de dejarlo en blanco.**
+3. 🆕 **Que la lectura de licencia de una plataforma se haga por el canal de SU ecosistema.** Lo que
+   esta pasada aprendió con `ipea/gtfstools` aplica aquí: **un paquete de R declara en `DESCRIPTION`,
+   no en `LICENSE`**. Para este fichero eso significa que **cualquier plataforma en R, Python
+   (`pyproject.toml`), Node (`package.json`) o PHP (`composer.json`) tiene un canal de declaración
+   que esta KB no está leyendo**, y que `NOASSERTION` sobre ellas **no significa nada**.
+   ⇒ `Patrón 421`, y **nominación 3 de la 179**.

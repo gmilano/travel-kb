@@ -35083,6 +35083,22 @@ público, y por eso el patrón «el agente planifica, el humano paga» no es una
 que se vaya a superar sola.
 
 ## Oportunidades por región — pasada 176 (2027-01-01): **LATAM deja de ser el hueco regulatorio de esta KB — tiene TRES instrumentos nombrados y fechados, y ninguno está en vigor; el riesgo de la región no es la norma, es su FECHA MÓVIL**
+> 🔴 **NOTA DE LA PASADA 178 (2027-01-01) — ESTE ENCABEZADO ES FALSO Y SE DEJA EN PIE ANOTADO.**
+> Dice *«tres instrumentos nombrados y fechados, y **ninguno está en vigor**»*. **LATAM SÍ tiene
+> norma de IA en vigor, y esta KB la publica ella misma:** **`Ley N.º 31814` del Perú**, cuyo
+> **`Decreto Supremo N.° 115-2025-PCM`** (publicado el **2025-09-09**, 6 títulos / 36 artículos)
+> está **vigente desde ~enero de 2026** — escrito en este mismo fichero, en
+> **`intel/market.md:28815`**. Y **El Salvador** figura junto a Perú como *«los primeros, con
+> enfoques opuestos»* en **`intel/market.md:31144`**.
+> 🔑 **El defecto no es la prosa: es el CENSO.** La tabla de la 176 censó **tres países**
+> (Brasil, México, Chile), los tres pre-vigencia, y de ahí dedujo un cuantificador **«ninguno»**
+> sobre **toda la región**. **Un censo parcial no sostiene un cuantificador universal**, y el
+> contraejemplo llevaba publicado en esta KB desde la pasada 115.
+> ⚠️ **Y no es el único encabezado que cae por esta misma celda omitida:** la sección **APAC** de
+> la 176 (`intel/market.md:35150`) afirma ser *«la única región donde adopción alta y norma en
+> vigor coexisten hoy»* — **también falso por Perú**, que además tiene la familiaridad con AI más
+> alta medida del mundo (**89 %**, Booking.com). ⇒ `178-P1`, y ver el recuento de las cuatro
+> regiones en la pasada 178 al final de este fichero.
 
 ### North America
 
@@ -35363,3 +35379,134 @@ vez que esta KB comete el error de la 173.**
   `camara.leg.br`, el Senado de Chile ni la Gaceta del Senado. El **fin del periodo de gracia
   coreano** procede de **rastreadores y despachos**, con **ausencia confirmada de anuncio del
   MSIT**. **Ninguna ficha oficial se consultó desde este entorno.**
+
+---
+
+## Tamaño de mercado — pasada 178 addendum: **el reloj de North America no es el 1 ni el 14 de enero: es el 14 de ABRIL, y lo dice una carta del fiscal general que esta KB no tenía**
+
+> **Serie de ruido #356.**
+
+| Magnitud | Cifra | Fuente | Calidad declarada |
+|---|---|---|---|
+| Reglas ADMT de Colorado — **adopción** | **2026-11-19** | Depto. de Derecho de Colorado, vía NatLawReview | prensa jurídica |
+| Reglas ADMT — **publicación en el Colorado Register** | **2026-12-25** | expediente de la Secretaría de Estado, **tracking 2026-00360** | prensa jurídica citando expediente |
+| Reglas ADMT — **entrada en vigor** | **2027-01-14** | ídem | **confirma lo que la 177 tenía de rastreador** |
+| 🥇 **Abstención de aplicación del AG** | **carta del 2026-12-11**: sin acción ejecutiva bajo la ADMT Act durante **los tres primeros meses** ⇒ **hasta el 2027-04-14** | Fiscal General **Philip Weiser** | 🔴 **NUEVO en esta KB** |
+| Alcance de las reglas | ADMT Act **y** Chatbot Safety Act (**HB 26-1263**) | ídem | prensa jurídica |
+
+🔑 **La lectura comercial cambia de fecha.** Esta KB venía vendiendo contra el **1 de enero** (la 175)
+y luego contra el **14 de enero** (la 177, con fuente de rastreador y marcada como tal). **Ninguna de
+las dos es la fecha que le importa a un cliente expuesto en Colorado:** entre el **14 de enero** y el
+**14 de abril** las reglas están *en vigor* pero el AG **ha declarado por escrito que no ejercerá
+acción**, y después entra el **proceso de subsanación del § 6-1-1706**. ⇒ **El entregable no es
+«cumplir el 14 de enero»: es llegar al 14 de abril con trazabilidad y con el camino de subsanación
+practicado.** 🔴 **Y hay litigio de xAI pendiente que una fuente señala como capaz de alterar el
+resultado: la fecha es firme, el régimen no.**
+
+⚠️ **Calidad de fuente, declarada:** todo lo anterior es **prensa jurídica y agregadores**, no el
+Colorado Register ni la carta original del AG, que **no se leyeron desde este entorno**. El número
+de expediente (**2026-00360**) se publica precisamente para que la próxima pasada pueda ir a la
+fuente. **Antes de comprometer el 14 de abril con un cliente, léase la carta.**
+
+## Oportunidades por región — pasada 178 (2027-01-01): **tres de las cuatro secciones regionales de la 176 afirman de más, y las tres caen por UNA SOLA celda que esta KB publicó hace 63 pasadas**
+
+> **`178-P1` ACIERTO.** La nota fechada queda insertada **debajo** del encabezado de la 176
+> (`intel/market.md:35086`), y las cuatro secciones quedan con veredicto. **Cero red** para este bloque.
+
+**El recuento que pedía la cota: 3 de 4 secciones regionales de la 176 llevan el defecto de censo.**
+
+| Sección de la 176 | ¿Lleva el defecto de censo? | Cuantificador que falla | Celda de ESTA KB que lo contradice |
+|---|---|---|---|
+| **LATAM** (`:35085`) | 🔴 **SÍ — plena** | *«tres instrumentos… **ninguno está en vigor**»* | **`:28815`** Perú `Ley 31814` + `DS 115-2025-PCM`, **vigente desde ~enero de 2026**; y **`:31144`** El Salvador |
+| **APAC** (`:35150`) | 🔴 **SÍ — plena** | *«**la única región** donde adopción alta y norma en vigor coexisten hoy»* | **la misma `:28815`** + la familiaridad LATAM más alta medida (**89 %**, Booking.com) |
+| **EMEA** (`:35104`) | ⚠️ **SÍ — parcial** | censo **sólo UE** (AI Act, ETC, hotel europeo) bajo rótulo **EMEA** | **`:5241`** — **Arabia Saudí 76 %** y **Emiratos 64 %**, *«ambos dentro de EMEA»* y **por encima del 50 % europeo** |
+| **North America** (`:35087`) | ✅ **NO** | su hueco está **correctamente acotado** (*«las consultas **de esta pasada** no devolvieron…»*) | — pero lleva **otro** defecto: **se niega a NOMBRAR el instrumento** *«para no duplicar la cita»*, y la fecha a la que apunta resultó **incompleta** (ver addendum arriba) |
+
+🥇🥇🥇 **EL HALLAZGO, Y NO ES LA PROSA: UNA CELDA OMITIDA FALSIFICA DOS ENCABEZADOS EN DOS REGIONES
+DISTINTAS.** Perú con su reglamento en vigor rompe a la vez el *«ninguno»* de LATAM y el *«la única
+región»* de APAC. **No son dos errores: es el mismo error leído desde dos sitios**, y ninguno de los
+dos encabezados cita `:28815`, que lleva publicado en este fichero desde la **pasada 115**.
+
+🔴🔴 **`178-G2` — Y AHORA LA MEDIDA QUE DUELE: el constructo que acaba de fallar lo usa esta KB
+77 VECES.** `grep -oic 'la única región donde'`: **69 en `intel/market.md`**, 3 en `intel/trends.md`,
+5 en `compose/patterns.md`. **Es el recurso retórico dominante del fichero de mercado** — un
+cuantificador absoluto **entre regiones**, que por construcción exige censar las cuatro. Esta pasada
+**verificó una** y la tumbó. 🔑 **Las otras 76 no están verificadas, y el coste de cada una es el de
+la de APAC: un titular 🥇 que un cliente puede leer y repetir.** ⇒ **nominación 1 de la 179.**
+
+### North America
+
+- 🥇 **Reloj regulatorio, RESUELTO y corregido (ver addendum):** reglas ADMT **en vigor el
+  2027-01-14**, pero **abstención escrita del AG hasta el 2027-04-14**. **La fecha vendible es
+  abril, no enero.** Esto **cierra el hueco informado que la 176 dejó abierto** en esta región.
+- **Oportunidad de estudio, afinada por la fecha:** la ventana 14-ene → 14-abr es exactamente un
+  **periodo de ensayo sin sanción**. Lo vendible no es un cumplidor: es **instrumentar la decisión
+  automatizada y ENSAYAR el proceso de subsanación del `§ 6-1-1706`** mientras no hay multa. Un
+  cliente que llegue al 14 de abril sin haber ensayado la subsanación llega tarde aunque cumpla.
+- ⚠️ **Hueco informado, sin cambios:** sigue **sin aparecer** norma de IA **específica de viajes**
+  para EE. UU. o Canadá. Lo que hay es de **aplicación general** (ADMT, chatbots) y alcanza al
+  sector por ser automatizado, no por ser viaje.
+
+### EMEA
+
+- **Reloj regulatorio:** **EU AI Act**, fecha dura del **2027-08-02**, sin novedad esta pasada.
+- 🔴 **Defecto de censo propio, corregido aquí:** esta KB viene escribiendo **«EMEA»** y censando
+  **la UE**. Las dos cifras de adopción más altas de la región son del **Golfo** (**Arabia Saudí
+  76 %**, **Emiratos 64 %**, `:5241`), **por encima del 50 % europeo**, y el **Reino Unido** aparece
+  en el material de esta pasada como apuesta por **mano ligera** — es decir, **otro régimen dentro
+  del mismo rótulo**.
+- **Oportunidad de estudio:** la **visibilidad del hotel independiente** sigue siendo el encargo más
+  nítido de la región. **Añádase el Golfo como mercado propio**: adopción alta **sin** AI Act encima,
+  lo que invierte el consejo europeo — aquí se vende **capacidad**, no **cumplimiento**.
+
+### APAC
+
+- 🥇 **Reloj regulatorio, el más cercano de toda la tabla:** el **periodo de gracia coreano** de la
+  **AI Basic Act** (ley y decreto en vigor desde el **2026-01-22**) tiene un suelo de **un año**
+  ⇒ **~2027-01-22, a 21 días**. **`178-P5` parcial aquí:** las fuentes secundarias coinciden en que
+  **a diciembre de 2026 el MSIT NO había anunciado el fin**, y una apunta a posible prórroga.
+  ⇒ **veredicto: SIGUE SIN FECHA CONFIRMADA**, y el 22 de enero es **suelo, no vencimiento**.
+  🔴 **No se alcanzó `msit.go.kr` desde este entorno: es fuente secundaria.**
+- **Vietnam:** ley de IA **en vigor desde 2026-03-01**, sin novedad.
+- ⚠️ **Contradicción interna localizada esta pasada (`178-P2`, parcial):** `intel/market.md:32536`
+  afirma *«no se encontró **ninguna** norma de IA específica de viaje en la región»* mientras la
+  propia 176 publica la ley vietnamita en vigor. **Sobrevive el sustantivo estrecho** (*específica
+  de viaje*) y cae la impresión que deja. ⇒ `Patrón 301` otra vez: **subráyese el sustantivo.**
+- **Oportunidad de estudio:** Corea es un **encargo con reloj** — 21 días hasta un suelo, sin techo
+  conocido. Se vende **preparación fechada**, no cumplimiento: *«estar listo el 22 de enero por si
+  el MSIT no prorroga»* es un alcance acotado y verificable.
+
+### LATAM
+
+- 🥇🥇 **Chile, RESUELTO y es un cambio de régimen, no un trámite.** `178-P5`: el Senado aprobó
+  **la idea de legislar el 2026-12-22** (**34 a favor, 0 en contra, 4 abstenciones**), y la
+  **indicación sustitutiva del Ejecutivo del 2026-12-04 REEMPLAZA EL TEXTO ENTERO**: según los
+  reportes **elimina las categorías de riesgo, la lista de usos prohibidos y el sistema general de
+  multas**. **Plazo de indicaciones: 2027-01-08 — a 7 días.**
+  🔑 **Para un estudio esto invierte el diseño: el proyecto chileno deja de ser un AI-Act-like.**
+  ⚠️ La **discrepancia de urgencia persiste** (*discusión inmediata* en unas fuentes, *simple* en
+  otras) — **exactamente lo que la 177 explicó**: unas muestran la última urgencia REGISTRADA y
+  otras la VIGENTE. **No se leyó la ficha del Senado desde este entorno.**
+- 🥇 **Brasil, RESUELTO.** `PL 2338/2023`: **urgencia aprobada en la Câmara el 2026-12-16**,
+  nuevo sustitutivo del relator **Aguinaldo Ribeiro**, **mérito NO votado** (sesión cerrada sin
+  apreciar la materia) y **votación aplazada a la primera semana de febrero de 2027**, ya en la
+  **próxima legislatura**. **Si la Câmara cambia el texto del Senado, vuelve al Senado.**
+- 🔴 **Y la corrección que ordena la región:** **LATAM TIENE norma de IA en vigor** — Perú,
+  `Ley 31814` + `DS 115-2025-PCM`. **Dejar de escribir que no la tiene.** Ver la nota insertada en
+  `:35086` y el recuento de arriba.
+- **Oportunidad de estudio:** la región tiene ahora **dos relojes y un régimen en vigor**. Lo
+  vendible es **arquitectura que absorba un régimen de riesgos cuando llegue** — pero con Perú ya
+  **exigiendo supervisión humana en alto riesgo por reglamento**, el piloto se hace **en Perú**,
+  donde la norma ya muerde, y se **exporta** a Brasil y Chile cuando cierren. **Eso es lo contrario
+  del consejo que esta KB venía dando.**
+
+### 🔧 Higiene de esta pasada
+
+- **Las cuatro regiones llevan hallazgo esta pasada**, y los tres relojes resueltos (Colorado, Chile,
+  Brasil) vienen del **canal NACIONAL**, no del regional. **Las 4 consultas regionales obligadas se
+  corrieron y devolvieron 0 instrumentos legales nuevos: vigesimocuarta saturación.** Se escribe.
+- **Corea se declara NO resuelta** en vez de darse por cerrada con el suelo del 22 de enero. **Un
+  suelo no es un vencimiento.**
+- 🔴 **Ninguna cifra nueva de mercado se publica esta pasada**: las consultas globales devolvieron
+  las mismas de la 177 (9 % preparación, < 1–2 % reservas, 33 % EE. UU.). **No se re-citan como si
+  fueran nuevas.**

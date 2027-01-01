@@ -1,0 +1,47 @@
+izq	der	izq_existe	der_existe	lectura
+0chu0/Triply-travel-planner	0chu0/Triply-	SI	NO	NO_ES_PAR(derecha no existe)
+33/44	12/44	NO	NO	NINGUNO_EXISTE
+5/865	10/1.381	NO	NO	NINGUNO_EXISTE
+576/2013	2026/131	NO	NO	NINGUNO_EXISTE
+9/14	4/14	NO	NO	NINGUNO_EXISTE
+All-Hands-AI/OpenHands	OpenHands/OpenHands	SI	SI	PAR_REAL_repo-repo
+Boosted-Chat/LFG	LetsFG/LetsFG	SI	SI	PAR_REAL_repo-repo
+GTFS/GTFS-RT	NeTEx/SIRI	NO	NO	NINGUNO_EXISTE
+HL7/vrdr	input/fsh	SI	NO	NO_ES_PAR(derecha no existe)
+HL7/vrdr	input/images	SI	NO	NO_ES_PAR(derecha no existe)
+IBM/cap	IBM-Labs/cap	SI	SI	PAR_REAL_repo-repo
+Maluuba/frames	repos/foundations.md	SI	NO	NO_ES_PAR(derecha no existe)
+OpenCPN/OpenCPN	data/license.txt	SI	NO	NO_ES_PAR(derecha no existe)
+UICrail/CDM-MOTIONAL	main/LICENSE	SI	NO	NO_ES_PAR(derecha no existe)
+UICrail/SemanticRSM	main/LICENSE	SI	NO	NO_ES_PAR(derecha no existe)
+aleccaputo/ski-lift	alanec0/ski-lift	SI	SI	PAR_REAL_repo-repo
+amadeus4dev/amadeus-ruby	amadeus4dev-examples/amadeus-ruby	SI	SI	PAR_REAL_repo-repo
+amadeus4dev/amadeus-ruby	amadeus4dev-examples/amadeus-ruby.	SI	NO	NO_ES_PAR(derecha no existe)
+anthonyrodrigues443/checkout-auditor	manasshete/checkout-auditor	SI	SI	PAR_REAL_repo-repo
+apache/ofbiz	apache/ofbiz-framework	SI	SI	PAR_REAL_repo-repo
+apache/ofbiz	apache/ofbiz-framework.	SI	NO	NO_ES_PAR(derecha no existe)
+craveup-oss/opensource-loyalty	craveup-oss/openregulars	SI	SI	PAR_REAL_repo-repo
+danatoku/travelcrm-suite	djay93/travelcrm-suite	SI	SI	PAR_REAL_repo-repo
+eurocontrol/pybada	eurocontrol-bada/pybada	SI	SI	PAR_REAL_repo-repo
+facebook/prophet	meta/prophet	SI	SI	PAR_REAL_repo-repo
+gmilano/repo-que-no-existe-80	HTTP/1.1	NO	NO	NINGUNO_EXISTE
+google/transit	MobilityData/gtfs	SI	SI	PAR_REAL_repo-repo
+google/transit	MobilityData/gtfs.	SI	NO	NO_ES_PAR(derecha no existe)
+google/transitfeed	MobilityData/gtfs-validator	SI	SI	PAR_REAL_repo-repo
+ipeaGIT/gtfstools	ipea/gtfstools	SI	SI	PAR_REAL_repo-repo
+jpsingleton/Huxley	jpsingleton/Huxley2	SI	SI	PAR_REAL_repo-repo
+manasshete/checkout-auditor	anthonyrodrigues443/unticked.	SI	NO	NO_ES_PAR(derecha no existe)
+prathammukewar/delay-pay	js/rules.js	SI	NO	NO_ES_PAR(derecha no existe)
+pytorch/torchrec	meta-pytorch/torchrec	SI	SI	PAR_REAL_repo-repo
+qqzzyx/no-existe-160	0/8	NO	NO	NINGUNO_EXISTE
+riege/cargoxml-jaxb	main/LICENSE	SI	NO	NO_ES_PAR(derecha no existe)
+riege/one-record-converter	main/LICENSE.md	SI	NO	NO_ES_PAR(derecha no existe)
+rok/ssim	test/data	SI	NO	NO_ES_PAR(derecha no existe)
+samwarb/delay-repay	claude/skip-permissions-check-srnws	SI	NO	NO_ES_PAR(derecha no existe)
+spdx/license-list-data	text/CC0-1.0.txt	SI	NO	NO_ES_PAR(derecha no existe)
+szilrdmate/voyagio	0xszilard/voyagio	SI	SI	PAR_REAL_repo-repo
+travelswitch/farelens	travelswitch/amadeus-fare-rules-...	SI	NO	NO_ES_PAR(derecha no existe)
+webkul/hotelcommerce	Qloapps/QloApps	SI	SI	PAR_REAL_repo-repo
+whabbot/delay-repay-me	claude/ecstatic-heisenberg-c1auf3.	SI	NO	NO_ES_PAR(derecha no existe)
+yealexchen/flyai	alibaba-flyai/flyai	SI	SI	PAR_REAL_repo-repo
+yealexchen/flyai	alibaba-flyai/flyai-skill	SI	SI	PAR_REAL_repo-repo

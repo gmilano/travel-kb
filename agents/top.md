@@ -12132,3 +12132,66 @@ hoy ni por `ls-remote` ni por el índice** — y un renombre de GitHub normalmen
 Con 1★, 1★, 0★ y 11★ **ninguno era fila publicable de todos modos** — el piso de estrellas los
 descarta antes que el censo. **Eso es lo que hace barata la saturación: el canal global no está
 devolviendo repositorios malos de catalogar, está devolviendo los MISMOS.**
+
+---
+
+## 2027-01-01 — pasada 178: **séptima saturación consecutiva del canal global, y la fila que parecía el premio de la pasada YA ESTABA AQUÍ — dos veces**
+
+> **Serie de ruido #351.** **Cero filas nuevas**, y por primera vez el descarte se publica con los
+> dos motivos separados: **saturación** (no hay candidato nuevo) y **duplicación** (el candidato
+> "nuevo" ya tenía fila).
+
+### El marcador del canal global, 7.ª medición
+
+| Magnitud | Valor |
+|---|---|
+| Consultas globales obligadas corridas | **4 de 4** |
+| Candidatos extraídos | **25** |
+| **Ya en el censo** (cotejo en minúsculas, regla `176-D7`) | **24** |
+| Nuevos | **1** — `pakagronglb/ai-travel-agent` |
+| **Con concesión legible** | **0** — el único nuevo **no sirve fichero de licencia en 6 grafías × 2 ramas** |
+| **Filas publicables** | **0** |
+
+🔑 **`TelivityAI/otaip` (OTAIP, *Open Travel AI Platform*) parecía el hallazgo del canal** — Apache-2.0
+**verificado del fichero** (`LICENSE`, **11.357 B**, en `main` **y** `master`), el ciclo completo de
+reserva aérea y hotelera modelado como agentes tipados. **Y está en el censo desde antes**
+(`poblacion_limpio.txt:537`). **No es una fila nueva: es una fila que ya existe.**
+⚠️ **Discrepancia de fuente, anotada:** el artículo que lo surfaceó (dev.to, **del propio proveedor**)
+dice **70 agentes**; el README del repositorio dice **77**. **Se cita el README, que es el artefacto.**
+
+### 🔴 `LetsFG/LetsFG`: la nominación 3 pedía una fila que esta KB ya tiene, y tiene de sobra
+
+La nominación 3 de la 178 daba por hecho que los dos `NOASSERTION` estaban **«sin fila hasta
+leerlos»**. **Medido: falso para `LetsFG/LetsFG`.** El repositorio tiene fila en **`agents/top.md:38`**,
+**`:5235`**, **`:6023`** y **`:9303`**, y su concesión **ya se había leído del fichero** (`LICENSE`,
+**2.173 B**, `529dd5bf343f`). Esta pasada la **re-confirma en las dos ramas** (`main` y `master`,
+2.173 B, *«MIT License / Copyright (c) 2026 LetsFG (MENTAL BALANCE sp. z o.o.)»*) — **tercera
+confirmación independiente** — y **no escribe fila**, porque escribirla sería la **quinta**.
+🔑 **Esta KB ya se había señalado a sí misma el problema** (`agents/top.md:10695`: *«ya en el catálogo,
+y dos veces»*, `Patrón 365`). **Una nominación que no consulta el catálogo pide trabajo ya hecho.**
+⚠️ **Y la concesión de `LetsFG` está descrita de CINCO maneras distintas en este fichero** — *«MIT +
+addendum comercial»* (`:38`), *«MIT puro»* (`:317`), *«MIT + addendum NO operativo»* (`:6023`),
+*«MIT · y 1.095 B de ellos NO son la MIT»* (`:8950`), *«MIT (los 3 canales de acuerdo)»* (`:9303`).
+**La KB ya lo sabe** (`:11467`: *«porque esta KB se contradice sobre su concesión»*). **Sigue abierto.**
+
+### Lo que sí cambió de clasificación: `ipea/gtfstools`, y no por una grafía nueva
+
+🥇🥇 **`178-P3`: el segundo `NOASSERTION` se resuelve, y la razón es un CANAL que esta KB no leía.**
+`ipea/gtfstools` sirve **`LICENSE` de 34 B** en `main` y `master`, y su contenido íntegro es:
+
+```
+YEAR: 2023
+COPYRIGHT HOLDER: Ipea
+```
+
+**Eso no es una concesión: es el fichero de PARÁMETROS de la plantilla.** La concesión está en
+**`DESCRIPTION`** (2.016 B): **`License: MIT + file LICENSE`**. ⇒ **`ipea/gtfstools` es MIT**, y la
+fila va a `repos/foundations.md` (es infraestructura GTFS, no agente). **Ver `Patrón 421`.**
+
+🔑 **Por qué importa más allá de este repositorio:** `retail` midió en su pase 89 que **14 cuerpos de
+su residuo `UNKNOWN` eran ficheros de parámetros** (`YEAR:` / `COPYRIGHT HOLDER:`) y concluyó que **no
+son concesiones** — cierto — y que por tanto el residuo era un problema de **pertenencia al corpus**.
+**Medido aquí: para un paquete de R eso es media verdad.** El fichero de parámetros es **la mitad de
+una concesión en dos piezas** que **CRAN exige** para `MIT + file LICENSE`; la otra mitad está en
+`DESCRIPTION`. ⇒ **`UNKNOWN` era recuperable y el canal existía.** **Es un CUARTO canal de
+declaración** para esta KB, tras el fichero de concesión, el campo de la API y la insignia del README.

@@ -1,0 +1,3590 @@
+[
+ {
+  "hueco": "intel/trends.md:24230:### 4. 🥇🥇 **El cubo `DESCONOCIDA` de esta KB no es «fichero que no resuelve»: es «no hay fichero», y es NUEVE VECES más grande** — 2026-12-29, pasada 115",
+  "fichero": "intel/trends.md",
+  "linea": 24230,
+  "texto": "### 4. 🥇🥇 **El cubo `DESCONOCIDA` de esta KB no es «fichero que no resuelve»: es «no hay fichero», y es NUEVE VECES más grande** — 2026-12-29, pasada 115",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "agents/top.md:8934",
+    "linea": "| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | «agente capaz» (roundup) | **`PolyForm Noncommercial License 1.0.0`**, `LICENSE` **4.623 B** — *«Noncommercial Purposes»* | 🔴 **NO es "
+   },
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "agents/trending.md:1336",
+    "linea": "| [`raabesmps/mes-certo`](https://github.com/raabesmps/mes-certo) | **«Todos os direitos reservados… Não é concedida permissão para copiar, modificar, distribuir»** (988 B, **bilingüe PT/EN**) | **NO_"
+   },
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "repos/foundations.md:5676",
+    "linea": "| [hsdn/metar-taf](https://github.com/hsdn/metar-taf) | 🔴 **GPL-3.0-or-later** (aviso corto, **731 B / `1d16945d2826`**) — insignia `NOASSERTION` | 18 | PHP | **NO embeber**: la insignia dice «descono"
+   },
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "repos/trending.md:3797",
+    "linea": "- 🔴 **`Spillgebees/Transmodel`: mi lector v4 devolvió `DESCONOCIDA` para 13.792 B de EUPL-1.2 limpia**, porque"
+   },
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "verticals/solutions.md:6563",
+    "linea": "| [`hcengineering/platform`](https://github.com/hcengineering/platform) — plataforma de gestión tipo ERP/CRM (Huly), candidata real de personalización | `main/LICENSE`, **14.197 B**, **Eclipse Public "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:472:Y es la primera vez en esta KB que **la cifra que ordena el plano no existe**. Buscada",
+  "fichero": "intel/market.md",
+  "linea": 472,
+  "texto": "Y es la primera vez en esta KB que **la cifra que ordena el plano no existe**. Buscada",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Buscada",
+    "donde": "repos/foundations.md:9226",
+    "linea": "✅ **Confirmación cruzada no buscada: el `LICENSES/CC0-1.0.txt` de `transitous` (`129-P3`) mide"
+   },
+   {
+    "clave": "primera",
+    "donde": "agents/top.md:181",
+    "linea": "| `travel llms.txt` | 6 — las tres primeras con **0★** |"
+   },
+   {
+    "clave": "primera",
+    "donde": "agents/trending.md:744",
+    "linea": "> explica por qué. Sobre sellado en `9476d7b` antes de la primera `WebSearch`."
+   },
+   {
+    "clave": "primera",
+    "donde": "repos/foundations.md:1060",
+    "linea": "| [szpajder/libacars](https://github.com/szpajder/libacars) | **MIT** (`LICENSE.md`, 1076B) | 156 | 33 | 2026-11-22 | Decodifica payloads ACARS. Entra por primera vez: complementa el plano de vuelo en"
+   },
+   {
+    "clave": "primera",
+    "donde": "repos/trending.md:806",
+    "linea": "> **Serie de ruido #101.** Infraestructura y plataforma. Sobre sellado en `9476d7b` antes de la primera"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:29518:  hotelero— y **no hay en esta KB ni un repositorio que la ataque**.",
+  "fichero": "intel/market.md",
+  "linea": 29518,
+  "texto": "  hotelero— y **no hay en esta KB ni un repositorio que la ataque**.",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "hotelero",
+    "donde": "agents/top.md:6028",
+    "linea": "| hotelrate-crawl | [seanbabalala/hotelrate-crawl](https://github.com/seanbabalala/hotelrate-crawl) | **MIT** (1.083 B / 165 pal.) | 14 | Comparador de precio hotelero en tiempo real |"
+   },
+   {
+    "clave": "hotelero",
+    "donde": "repos/foundations.md:779",
+    "linea": "| OTA 1.0 hotelero | `DisabledInd`, `AccessibilityRequirement`, `AccessibilityCode`, `DisabilityServices` en los esquemas comunes; un *Hotel Disability Project Brief* publicado desde OTA2011B |"
+   },
+   {
+    "clave": "hotelero",
+    "donde": "repos/trending.md:2986",
+    "linea": "## 2026-12-30 — pasada 123: 🥇🥇🥇 **Una misma `license.txt` da AGPL-3.0 en `main` y Apache-2.0 en `develop` del MISMO repositorio — y un 200 sobre la rama equivocada no se anuncia como lo hace un 404. M"
+   },
+   {
+    "clave": "hotelero",
+    "donde": "verticals/solutions.md:22",
+    "linea": "| **HAIP** | [TelivityAI/haip](https://github.com/TelivityAI/haip) | **Apache-2.0** (texto completo) | 60 | TypeScript, NestJS, PostgreSQL, Drizzle | PMS hotelero API-first con motor de reserva direct"
+   },
+   {
+    "clave": "hotelero",
+    "donde": "intel/market.md:4856",
+    "linea": "propietarios hoteleros: **privacidad y seguridad del dato 46 %**, **coste 42 %** e **integración con"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:22192:granted…»* no hay permiso de ningún tipo. **Todos los instrumentos de esta KB lo leen `MIT`, porque `FAMILIAS`",
+  "fichero": "intel/trends.md",
+  "linea": 22192,
+  "texto": "granted…»* no hay permiso de ningún tipo. **Todos los instrumentos de esta KB lo leen `MIT`, porque `FAMILIAS`",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "MIT",
+    "donde": "agents/top.md:67",
+    "linea": "| NFCPassportReader | [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (`LICENSE`, 1065B) | 867 | 2026-11-16 | Lectura NFC de pasaporte electrónico ICAO 9303 en iOS: BAC, se"
+   },
+   {
+    "clave": "MIT",
+    "donde": "agents/trending.md:64",
+    "linea": "## 2027-01-01 — pasada 176: 🥇🥇🥇 **«Suggested LICENSE: MIT (change as desired)» — el único candidato nuevo de 21 lleva la palabra MIT en el README y no concede nada; y 5 de los 20 ya censados habrían p"
+   },
+   {
+    "clave": "MIT",
+    "donde": "repos/foundations.md:19",
+    "linea": "| [valhalla/valhalla](https://github.com/valhalla/valhalla) | **MIT** | 6475 | 2026-11-20 | Motor de ruteo OSM con matriz de tiempos, isócronas y map-matching. GitHub reporta `NOASSERTION` porque `LIC"
+   },
+   {
+    "clave": "MIT",
+    "donde": "repos/trending.md:635",
+    "linea": "> | `jakehadar/gbfs-client` | `jakehadar/bikeshare-client-python` | viva, 10★, MIT |"
+   },
+   {
+    "clave": "MIT",
+    "donde": "verticals/solutions.md:21",
+    "linea": "| **Kamra PMS** | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (`license.txt`, minúscula, 11358B — **leído el 2026-11-23**) | 113 | TypeScript | PMS de hotel y alquil"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:801:🥇 **`121-P3` ACIERTO.** Se selló que **no existe precio público** de acceso a **SiteConnect /",
+  "fichero": "intel/market.md",
+  "linea": 801,
+  "texto": "🥇 **`121-P3` ACIERTO.** Se selló que **no existe precio público** de acceso a **SiteConnect /",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:3216:#### Pasada 53 — derechos del pasajero ferroviario: 🔴 NO HAY DEBER, HAY UNA PROMESA DISCRECIONAL — Y DOS PROYECTOS DE LEY QUE NO SON LEY",
+  "fichero": "intel/market.md",
+  "linea": 3216,
+  "texto": "#### Pasada 53 — derechos del pasajero ferroviario: 🔴 NO HAY DEBER, HAY UNA PROMESA DISCRECIONAL — Y DOS PROYECTOS DE LEY QUE NO SON LEY",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Pasada",
+    "donde": "agents/top.md:189",
+    "linea": "Medido el 2026-11-23 (quinta pasada). Licencias **leídas del archivo**, existencia por"
+   },
+   {
+    "clave": "Pasada",
+    "donde": "agents/trending.md:17",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇🥇 **El filtro de forma no sólo sobraba pares: PERDÍA pares reales. Tres renombres vivos —uno de ellos con 2.363★— estaban descartados, y `meta-pytorch/torchrec` lo había "
+   },
+   {
+    "clave": "Pasada",
+    "donde": "repos/foundations.md:654",
+    "linea": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2"
+   },
+   {
+    "clave": "Pasada",
+    "donde": "repos/trending.md:16",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇 **`LetsFG/LetsFG` tiene 2.363★ y esta KB apunta a él por un nombre muerto. El censo tiene 2.173 repositorios, el 29,5 % lleva más de un año parado, y ahora esa cifra tie"
+   },
+   {
+    "clave": "Pasada",
+    "donde": "verticals/solutions.md:24",
+    "linea": "| **OpenFlights** | [jpatokal/openflights](https://github.com/jpatokal/openflights) | **AGPL-3.0** (34523B leídos el 2026-11-23) | 1686 | Perl/PHP, MySQL | Plataforma de registro y visualización de vu"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:1981:## 76. No existe una cifra de mercado del tributo de alojamiento, y conviene decirlo en lugar de inventar una",
+  "fichero": "intel/trends.md",
+  "linea": 1981,
+  "texto": "## 76. No existe una cifra de mercado del tributo de alojamiento, y conviene decirlo en lugar de inventar una",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24982:## Market size — addendum de la pasada 89 (**no hay cifra del plano, y por segunda pasada eso NO es lo que importa**)",
+  "fichero": "intel/market.md",
+  "linea": 24982,
+  "texto": "## Market size — addendum de la pasada 89 (**no hay cifra del plano, y por segunda pasada eso NO es lo que importa**)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "agents/top.md:115",
+    "linea": "| paypal/agent-toolkit | [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) | Apache-2.0 (`LICENSE`, 10753B) | 199 | 2026-09-01 | Toolkit de agente de PayPal. **Es el único repo de este p"
+   },
+   {
+    "clave": "Market",
+    "donde": "agents/trending.md:173",
+    "linea": "| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación a"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/foundations.md:478",
+    "linea": "| `turismo viajes IA agente` (español) | **1 repo, 0★** | El ecosistema open source de travel **no habla español**. Ver `intel/market.md` → LATAM. |"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/trending.md:6555",
+    "linea": "| [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** | 2024-11-18 | 🥇 **Lo publ"
+   },
+   {
+    "clave": "Market",
+    "donde": "verticals/solutions.md:350",
+    "linea": "| **Lectura RFID** | `rfid asset tracking stars:>=50` → **0** | Aun con el mandato de la CAAC vigente (ver APAC en `intel/market.md`), la capa física se compra |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:3238:#### Pasada 54 — alegación ambiental: 🔴 NO HAY LEY FEDERAL; LA FUERZA ES EL LITIGIO PRIVADO, Y YA GANÓ UNA RONDA CONTRA UNA AEROLÍNEA",
+  "fichero": "intel/market.md",
+  "linea": 3238,
+  "texto": "#### Pasada 54 — alegación ambiental: 🔴 NO HAY LEY FEDERAL; LA FUERZA ES EL LITIGIO PRIVADO, Y YA GANÓ UNA RONDA CONTRA UNA AEROLÍNEA",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Pasada",
+    "donde": "agents/top.md:189",
+    "linea": "Medido el 2026-11-23 (quinta pasada). Licencias **leídas del archivo**, existencia por"
+   },
+   {
+    "clave": "Pasada",
+    "donde": "agents/trending.md:17",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇🥇 **El filtro de forma no sólo sobraba pares: PERDÍA pares reales. Tres renombres vivos —uno de ellos con 2.363★— estaban descartados, y `meta-pytorch/torchrec` lo había "
+   },
+   {
+    "clave": "Pasada",
+    "donde": "repos/foundations.md:654",
+    "linea": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2"
+   },
+   {
+    "clave": "Pasada",
+    "donde": "repos/trending.md:16",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇 **`LetsFG/LetsFG` tiene 2.363★ y esta KB apunta a él por un nombre muerto. El censo tiene 2.173 repositorios, el 29,5 % lleva más de un año parado, y ahora esa cifra tie"
+   },
+   {
+    "clave": "Pasada",
+    "donde": "verticals/solutions.md:24",
+    "linea": "| **OpenFlights** | [jpatokal/openflights](https://github.com/jpatokal/openflights) | **AGPL-3.0** (34523B leídos el 2026-11-23) | 1686 | Perl/PHP, MySQL | Plataforma de registro y visualización de vu"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:19085:🥇 **La oportunidad, por tanto, se invierte respecto de EMEA:** aquí no hay norma de formato que cumplir, así",
+  "fichero": "intel/market.md",
+  "linea": 19085,
+  "texto": "🥇 **La oportunidad, por tanto, se invierte respecto de EMEA:** aquí no hay norma de formato que cumplir, así",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "oportunidad",
+    "donde": "verticals/solutions.md:135",
+    "linea": "**Por qué esto es una oportunidad de customización y no una queja.** El 41,1% es un bug"
+   },
+   {
+    "clave": "oportunidad",
+    "donde": "intel/market.md:319",
+    "linea": "vacío es, en sí, la oportunidad** — y es la primera vez en esta KB que esa asimetría aparece tan"
+   },
+   {
+    "clave": "oportunidad",
+    "donde": "intel/trends.md:1278",
+    "linea": "no oportunidad**. Aquí, por primera vez, las tres responden sí:"
+   },
+   {
+    "clave": "invierte",
+    "donde": "agents/top.md:4277",
+    "linea": "### 🥇 El censo a nivel de REPOSITORIO dice que el plano está muerto. A nivel de CÓDIGO se invierte"
+   },
+   {
+    "clave": "invierte",
+    "donde": "agents/trending.md:332",
+    "linea": "### 🥇🥇🥇 El hallazgo que invierte la nominación: **la discriminante es la POSICIÓN, no el RECUENTO**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:18361:**Oportunidad para Globant, placed:** 🥇 **la ventaja aquí es que no hay deuda de licencia que desmontar.**",
+  "fichero": "intel/market.md",
+  "linea": 18361,
+  "texto": "**Oportunidad para Globant, placed:** 🥇 **la ventaja aquí es que no hay deuda de licencia que desmontar.**",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Oportunidad",
+    "donde": "verticals/solutions.md:135",
+    "linea": "**Por qué esto es una oportunidad de customización y no una queja.** El 41,1% es un bug"
+   },
+   {
+    "clave": "Oportunidad",
+    "donde": "intel/market.md:319",
+    "linea": "vacío es, en sí, la oportunidad** — y es la primera vez en esta KB que esa asimetría aparece tan"
+   },
+   {
+    "clave": "Oportunidad",
+    "donde": "intel/trends.md:1278",
+    "linea": "no oportunidad**. Aquí, por primera vez, las tres responden sí:"
+   },
+   {
+    "clave": "Globant",
+    "donde": "agents/top.md:316",
+    "linea": "| [MikkoParkkola/trvl](https://github.com/MikkoParkkola/trvl) | \"Travel MCP server + CLI\" con 95★, aparece junto a los MIT en toda búsqueda | **PolyForm Noncommercial 1.0.0** (4624B, leído). GitHub lo"
+   },
+   {
+    "clave": "Globant",
+    "donde": "repos/foundations.md:1668",
+    "linea": "| [`firefly-iii/firefly-iii`](https://github.com/firefly-iii/firefly-iii) | **AGPL-3.0** (34522 B, «GNU AFFERO») | 25.368 | 2026-11-29 | El más estrellado del plano y el **menos usable** para Globant:"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24060:## Market size — addendum de la pasada 76 (AIS marítimo: no hay cifra de mercado, y se dice en vez de inventarla)",
+  "fichero": "intel/market.md",
+  "linea": 24060,
+  "texto": "## Market size — addendum de la pasada 76 (AIS marítimo: no hay cifra de mercado, y se dice en vez de inventarla)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "agents/top.md:115",
+    "linea": "| paypal/agent-toolkit | [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) | Apache-2.0 (`LICENSE`, 10753B) | 199 | 2026-09-01 | Toolkit de agente de PayPal. **Es el único repo de este p"
+   },
+   {
+    "clave": "Market",
+    "donde": "agents/trending.md:173",
+    "linea": "| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación a"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/foundations.md:478",
+    "linea": "| `turismo viajes IA agente` (español) | **1 repo, 0★** | El ecosistema open source de travel **no habla español**. Ver `intel/market.md` → LATAM. |"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/trending.md:6555",
+    "linea": "| [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** | 2024-11-18 | 🥇 **Lo publ"
+   },
+   {
+    "clave": "Market",
+    "donde": "verticals/solutions.md:350",
+    "linea": "| **Lectura RFID** | `rfid asset tracking stars:>=50` → **0** | Aun con el mandato de la CAAC vigente (ver APAC en `intel/market.md`), la capa física se compra |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:596:(2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expe",
+  "fichero": "intel/market.md",
+  "linea": 596,
+  "texto": "(2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expe",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "North",
+    "donde": "agents/top.md:61",
+    "linea": "North America** y que **las reglas de entrada disuaden al 43% de los viajeros** (IATA 2026),"
+   },
+   {
+    "clave": "North",
+    "donde": "agents/trending.md:5429",
+    "linea": "**36★, 2026-12-19**, **MIT** (163 operativas). El **único** artefacto travel×identidad de North America en"
+   },
+   {
+    "clave": "North",
+    "donde": "repos/foundations.md:1584",
+    "linea": "| **FAA** (North America) | **Sí** — XML del eCFR/GovInfo, con API de desarrollador | 14 CFR Part 117, edición anual **1-ene-2026**, **44.437 B**; Tablas A–C en la página 8 |"
+   },
+   {
+    "clave": "North",
+    "donde": "intel/market.md:576",
+    "linea": "🔑 **Con 33 % de uso y 55 % de error percibido, el cuello de botella de North America NO es la"
+   },
+   {
+    "clave": "North",
+    "donde": "intel/trends.md:839",
+    "linea": "| North America | **Sí** (NY § 349-a, 2025-11-10) — y una prohibición pendiente de firma | Sí (Delta/Fetcherr, negado como personalizado) |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:32843:1. 🥇🥇🥇 **RE-AUDITAR TODA AFIRMACIÓN DE «NO EXISTE» ESCRITA CON UN SOLO CANAL (`169-P5`).**",
+  "fichero": "intel/trends.md",
+  "linea": 32843,
+  "texto": "1. 🥇🥇🥇 **RE-AUDITAR TODA AFIRMACIÓN DE «NO EXISTE» ESCRITA CON UN SOLO CANAL (`169-P5`).**",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:15559:🥇 **Y la celda de control no hay que construirla, ya existe y está en otra industria: `open banking` / `PSD2`",
+  "fichero": "intel/trends.md",
+  "linea": 15559,
+  "texto": "🥇 **Y la celda de control no hay que construirla, ya existe y está en otra industria: `open banking` / `PSD2`",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "open banking",
+    "donde": "intel/trends.md:15654",
+    "linea": "| Open Banking Limited (OBIE), Reino Unido | `org:OpenBankingUK` | **16** | `read-write-api-specs` 110★, `conformance-suite` **MIT**, empuje 2026-12-16 |"
+   },
+   {
+    "clave": "PSD2",
+    "donde": "repos/foundations.md:6130",
+    "linea": "| [`OpenBankProject/OBP-API`](https://github.com/OpenBankProject/OBP-API) | **AGPL-3.0** (34.520 B, `57c8ff33c9c0`, 5.523 pal.) | **1.746★** | `develop` | 2026-12-15 | Plataforma REST para bancos: cue"
+   },
+   {
+    "clave": "PSD2",
+    "donde": "repos/trending.md:5379",
+    "linea": "`psd2live` (1.387★), `quick_psd2ugui` (647★), `PSD2UGUI_X` (270★), `psd2fgui` (222★). **Especie nueva: el dígito"
+   },
+   {
+    "clave": "PSD2",
+    "donde": "verticals/solutions.md:3563",
+    "linea": "| Open Bank Project | [`OpenBankProject/OBP-API`](https://github.com/OpenBankProject/OBP-API) | **AGPL-3.0** (34.520 B) | 1.746★ | Sí: API REST completa de cuentas, transacciones y pagos, con sandbox "
+   },
+   {
+    "clave": "PSD2",
+    "donde": "intel/market.md:5835",
+    "linea": "prensa de pagos concordantes entre sí**, no de EUR-Lex: no se leyeron PSD2, sus RTS de SCA ni"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24507:## Market size — addendum de la pasada 83 (no hay cifra del plano, y por tercera vez consecutiva se sabe por qué)",
+  "fichero": "intel/market.md",
+  "linea": 24507,
+  "texto": "## Market size — addendum de la pasada 83 (no hay cifra del plano, y por tercera vez consecutiva se sabe por qué)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "agents/top.md:115",
+    "linea": "| paypal/agent-toolkit | [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) | Apache-2.0 (`LICENSE`, 10753B) | 199 | 2026-09-01 | Toolkit de agente de PayPal. **Es el único repo de este p"
+   },
+   {
+    "clave": "Market",
+    "donde": "agents/trending.md:173",
+    "linea": "| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación a"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/foundations.md:478",
+    "linea": "| `turismo viajes IA agente` (español) | **1 repo, 0★** | El ecosistema open source de travel **no habla español**. Ver `intel/market.md` → LATAM. |"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/trending.md:6555",
+    "linea": "| [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** | 2024-11-18 | 🥇 **Lo publ"
+   },
+   {
+    "clave": "Market",
+    "donde": "verticals/solutions.md:350",
+    "linea": "| **Lectura RFID** | `rfid asset tracking stars:>=50` → **0** | Aun con el mandato de la CAAC vigente (ver APAC en `intel/market.md`), la capa física se compra |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24954:## Market size — addendum de la pasada 88 (no hay cifra del PLANO, y por primera vez eso NO es lo que importa)",
+  "fichero": "intel/market.md",
+  "linea": 24954,
+  "texto": "## Market size — addendum de la pasada 88 (no hay cifra del PLANO, y por primera vez eso NO es lo que importa)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "agents/top.md:115",
+    "linea": "| paypal/agent-toolkit | [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) | Apache-2.0 (`LICENSE`, 10753B) | 199 | 2026-09-01 | Toolkit de agente de PayPal. **Es el único repo de este p"
+   },
+   {
+    "clave": "Market",
+    "donde": "agents/trending.md:173",
+    "linea": "| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación a"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/foundations.md:478",
+    "linea": "| `turismo viajes IA agente` (español) | **1 repo, 0★** | El ecosistema open source de travel **no habla español**. Ver `intel/market.md` → LATAM. |"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/trending.md:6555",
+    "linea": "| [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** | 2024-11-18 | 🥇 **Lo publ"
+   },
+   {
+    "clave": "Market",
+    "donde": "verticals/solutions.md:350",
+    "linea": "| **Lectura RFID** | `rfid asset tracking stars:>=50` → **0** | Aun con el mandato de la CAAC vigente (ver APAC en `intel/market.md`), la capa física se compra |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:22968:- **`108-D1`** 🥇 — **la frontera de palabra NO EXISTE dentro de CamelCase.** `mem48/TransXchangeExamples`",
+  "fichero": "intel/trends.md",
+  "linea": 22968,
+  "texto": "- **`108-D1`** 🥇 — **la frontera de palabra NO EXISTE dentro de CamelCase.** `mem48/TransXchangeExamples`",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "frontera",
+    "donde": "agents/top.md:1500",
+    "linea": "> restaurante y de la interfaz de frontera; está obligada por el ETS europeo **al 100% desde"
+   },
+   {
+    "clave": "frontera",
+    "donde": "agents/trending.md:27",
+    "linea": "> existencia no están ordenadas: cambiar de criterio mueve la frontera **en los dos sentidos**."
+   },
+   {
+    "clave": "frontera",
+    "donde": "repos/foundations.md:3110",
+    "linea": "| [`apostille-me/apme-api`](https://github.com/apostille-me/apme-api) | MIT (1 069 B, `2fe55bdfa333`) | 0 | 2026-09-30 | **[medido 2026-11-23] La única base permisiva viva y con fuentes del plano adya"
+   },
+   {
+    "clave": "frontera",
+    "donde": "repos/trending.md:5862",
+    "linea": "🥇 **`R69-5` — condición de frontera sobre una obligación PERMANENTE de la flota.** La obligación 3 dice *«la"
+   },
+   {
+    "clave": "frontera",
+    "donde": "verticals/solutions.md:1746",
+    "linea": "| **Sunrise CMS** | https://github.com/cityssm/sunrise-cms | **MIT**, `LICENSE.md` 1 106 B `db5b54219eed` | 21★/9f, `pushed_at` **2026-12-03** | registros de cementerio, parcelas, inhumaciones, contra"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:21996:- **`103-D5`** 🥇🥇🔴 **Sellé contra un conjunto de prueba que no existe, y la disciplina del sello es lo que me",
+  "fichero": "intel/trends.md",
+  "linea": 21996,
+  "texto": "- **`103-D5`** 🥇🥇🔴 **Sellé contra un conjunto de prueba que no existe, y la disciplina del sello es lo que me",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Sellé",
+    "donde": "agents/trending.md:3801",
+    "linea": "- **`115-D2`** 🔴 **sellé que `ACRIS` NO tiene organización con cuenta, y `ACIWorld` existe (3"
+   },
+   {
+    "clave": "Sellé",
+    "donde": "repos/trending.md:5522",
+    "linea": "MASAS Y AUN ASÍ SU CABEZA ES MAYORITARIAMENTE EN PLANO.** Sellé en `75-P1` que ≥80 % estaría fuera, por"
+   },
+   {
+    "clave": "Sellé",
+    "donde": "intel/trends.md:8025",
+    "linea": "plano»*. **Sellé lo contrario y perdí:** predije **45–75%** sobre este plano por tratarse de"
+   },
+   {
+    "clave": "contra",
+    "donde": "agents/top.md:115",
+    "linea": "| paypal/agent-toolkit | [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) | Apache-2.0 (`LICENSE`, 10753B) | 199 | 2026-09-01 | Toolkit de agente de PayPal. **Es el único repo de este p"
+   },
+   {
+    "clave": "contra",
+    "donde": "agents/trending.md:403",
+    "linea": "**Los términos limpios existen, y son fáciles de encontrar.** Contra los dos controles de la 167"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:2364:## 104. ⚠️ Corrección de una fuente secundaria: no existe una ley de tiempo compartido de Florida «HB 429» de 2026",
+  "fichero": "intel/trends.md",
+  "linea": 2364,
+  "texto": "## 104. ⚠️ Corrección de una fuente secundaria: no existe una ley de tiempo compartido de Florida «HB 429» de 2026",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Corrección",
+    "donde": "agents/top.md:292",
+    "linea": "de agosto (ver *Corrección del historial* al final). Las cifras de arriba son las vigentes."
+   },
+   {
+    "clave": "Corrección",
+    "donde": "agents/trending.md:628",
+    "linea": "corrección, y **después midió que el destino está ARCHIVADO: 16★, último push 2022-12-21.**"
+   },
+   {
+    "clave": "Corrección",
+    "donde": "repos/foundations.md:1562",
+    "linea": "| [betaiotazeta/AutoShiftPlanner](https://github.com/betaiotazeta/AutoShiftPlanner) | **AGPL-3.0** (35.147 B) | 72★ / 23f | 2018-12-28 | ⚠️ **CORRECCIÓN DE LICENCIA, ver abajo.** Copyleft de red, muer"
+   },
+   {
+    "clave": "Corrección",
+    "donde": "repos/trending.md:2218",
+    "linea": "### 1. 🥇🥇 La corrección a `135-D1`, medida sobre un repositorio que la contradice"
+   },
+   {
+    "clave": "Corrección",
+    "donde": "verticals/solutions.md:1008",
+    "linea": "| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **OSL-3.0** | **14.538★** | Tiene tributo turístico como cargo configurable. **El resumen de búsqueda describe un PR #1901, «Apply tourism t"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:10426:🥇 **`R63-1`: la «puerta constante por construcción» que un formato parece regalar NO EXISTE en cuanto el",
+  "fichero": "intel/trends.md",
+  "linea": 10426,
+  "texto": "🥇 **`R63-1`: la «puerta constante por construcción» que un formato parece regalar NO EXISTE en cuanto el",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "R63-1",
+    "donde": "agents/trending.md:6266",
+    "linea": "🥇 **`R63-1`: una especificación con CAMPO DE VERSIÓN no es una puerta, es tantas puertas como versiones"
+   },
+   {
+    "clave": "R63-1",
+    "donde": "intel/trends.md:10814",
+    "linea": "fotografía. 🥇 **Y encaja con `R63-1` corrigiéndole el sujeto: un contenedor con campo de versión sí son"
+   },
+   {
+    "clave": "puerta",
+    "donde": "agents/top.md:2723",
+    "linea": "de validación de exportación (esquema, o la regla de generación del QR). Si existe, la puerta 5 no"
+   },
+   {
+    "clave": "puerta",
+    "donde": "agents/trending.md:4068",
+    "linea": "«28 ids por debajo» y son **27**; `111-D6` 🥇 **la puerta cerró mi commit y acertó: cité `bacen/pix-api` sin"
+   },
+   {
+    "clave": "puerta",
+    "donde": "repos/foundations.md:2006",
+    "linea": "| [OpenCPN/OpenCPN](https://github.com/OpenCPN/OpenCPN) | GPL-2.0 — **y el archivo no está en la raíz**: está en `data/license.txt` (29486 B leídos) | 1520★/656f | 2026-11-30 | C | El chartplotter de "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24294:## Market size — addendum de la pasada 80 (no hay cifra del plano, y se dice)",
+  "fichero": "intel/market.md",
+  "linea": 24294,
+  "texto": "## Market size — addendum de la pasada 80 (no hay cifra del plano, y se dice)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "agents/top.md:115",
+    "linea": "| paypal/agent-toolkit | [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) | Apache-2.0 (`LICENSE`, 10753B) | 199 | 2026-09-01 | Toolkit de agente de PayPal. **Es el único repo de este p"
+   },
+   {
+    "clave": "Market",
+    "donde": "agents/trending.md:173",
+    "linea": "| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación a"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/foundations.md:478",
+    "linea": "| `turismo viajes IA agente` (español) | **1 repo, 0★** | El ecosistema open source de travel **no habla español**. Ver `intel/market.md` → LATAM. |"
+   },
+   {
+    "clave": "Market",
+    "donde": "repos/trending.md:6555",
+    "linea": "| [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** | 2024-11-18 | 🥇 **Lo publ"
+   },
+   {
+    "clave": "Market",
+    "donde": "verticals/solutions.md:350",
+    "linea": "| **Lectura RFID** | `rfid asset tracking stars:>=50` → **0** | Aun con el mandato de la CAAC vigente (ver APAC en `intel/market.md`), la capa física se compra |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:14780:## 564. `R74-6`: «422» NO significa «no existe», y ahora hay CONTROL POSITIVO — 2026-12-16, pasada 74",
+  "fichero": "intel/trends.md",
+  "linea": 14780,
+  "texto": "## 564. `R74-6`: «422» NO significa «no existe», y ahora hay CONTROL POSITIVO — 2026-12-16, pasada 74",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "R74-6",
+    "donde": "intel/trends.md:14816",
+    "linea": "| `74-P3` | FIXM: 0 repositorios oficiales contra 21 de AIXM | ✅ **ACIERTA**, redactada como **«no observable»** por `R74-6` |"
+   },
+   {
+    "clave": "significa",
+    "donde": "agents/top.md:10097",
+    "linea": "### 🥇🥇 Y la asimetría no es simétrica en SIGNIFICADO: `no leído` no es una ausencia"
+   },
+   {
+    "clave": "significa",
+    "donde": "agents/trending.md:965",
+    "linea": "significa algo porque el control negativo pasó**: `rama-que-no-existe-157` da 404, y"
+   },
+   {
+    "clave": "significa",
+    "donde": "repos/trending.md:2438",
+    "linea": "publica de Odoo es *«LGPL-3.0 significa que los módulos propietarios SÍ están permitidos»*, y"
+   },
+   {
+    "clave": "significa",
+    "donde": "verticals/solutions.md:2999",
+    "linea": "| [KDE/itinerary](https://github.com/KDE/itinerary) | badge `NOASSERTION`, **no leída por bytes** | ✅ resuelve | 🥇 **El consumidor vertical del plano**: gestiona itinerario *y* pases de embarque. Es e"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:25298:🥇🥇 `Patrón 232`: estuve a un paso de acusar a esta KB de cuatro errores de licencia que no existen — y la causa fue leer una tabla sin ROL",
+  "fichero": "intel/trends.md",
+  "linea": 25298,
+  "texto": "🥇🥇 `Patrón 232`: estuve a un paso de acusar a esta KB de cuatro errores de licencia que no existen — y la causa fue leer una tabla sin ROL",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Patrón",
+    "donde": "agents/top.md:328",
+    "linea": "| [JeanExtreme002/FlightRadarAPI](https://github.com/JeanExtreme002/FlightRadarAPI) | MIT real (1089B leídos), 442★, mantenido | La licencia cubre **el SDK**, no el dato. Es un cliente **no oficial** "
+   },
+   {
+    "clave": "Patrón",
+    "donde": "agents/trending.md:1003",
+    "linea": "resuelve, publicada como verificada.** ⇒ `Patrón 366`."
+   },
+   {
+    "clave": "Patrón",
+    "donde": "repos/foundations.md:2946",
+    "linea": "| [`yamanalab/ec-darkpattern`](https://github.com/yamanalab/ec-darkpattern) | **Apache-2.0**, 11.357 B, sha `c71d239df917` | 43 | 16 | 2025-03-16 | Corpus de texto etiquetado (IEEE BigData 2022): 1.81"
+   },
+   {
+    "clave": "Patrón",
+    "donde": "repos/trending.md:701",
+    "linea": "~370 forks; **hay 10.** ⇒ `Patrón 394` **es correcto como mecanismo** (un fork archivado existe y era"
+   },
+   {
+    "clave": "Patrón",
+    "donde": "verticals/solutions.md:115",
+    "linea": "84★), que es el patrón correcto —el comercio expone su inventario como *skill* para agentes—"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:9225:ponerlo.** 🥇 **`R59-1` reformulado para una revisión de arquitectura: si en el diseño no existe un módulo",
+  "fichero": "intel/trends.md",
+  "linea": 9225,
+  "texto": "ponerlo.** 🥇 **`R59-1` reformulado para una revisión de arquitectura: si en el diseño no existe un módulo",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "R59-1",
+    "donde": "agents/top.md:5028",
+    "linea": "🥇🥇 **`R59-1`, y lo sostienen DOS deberes independientes medidos sobre el mismo corpus:** la atribución de"
+   },
+   {
+    "clave": "R59-1",
+    "donde": "agents/trending.md:6542",
+    "linea": "🥇🥇 **`R59-1`: la propagación no la gobierna quién redistribuye, sino quién ESCRIBIÓ LA PETICIÓN.** Dos"
+   },
+   {
+    "clave": "R59-1",
+    "donde": "intel/market.md:18472",
+    "linea": "en su código.** 🥇 **Y el patrón es el mismo que `R59-1` predice, con una vuelta de tuerca regional: son"
+   },
+   {
+    "clave": "R59-1",
+    "donde": "intel/trends.md:9187",
+    "linea": "🥇🥇 **`R59-1`: la propagación no la gobierna quién redistribuye, sino QUIÉN ESCRIBIÓ LA PETICIÓN.** Y lo"
+   },
+   {
+    "clave": "ponerlo",
+    "donde": "agents/top.md:4981",
+    "linea": "**Lo que el repositorio además declara de sí mismo, y conviene leer antes de proponerlo:** *«The"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24296:🔴 **No existe cifra de mercado de la puerta criptográfica aplicada al viaje.** Lo único citable es",
+  "fichero": "intel/market.md",
+  "linea": 24296,
+  "texto": "🔴 **No existe cifra de mercado de la puerta criptográfica aplicada al viaje.** Lo único citable es",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:14510:   no hay lectura de licencia ni de commits por API** ⇒ **el canal `git` es el ÚNICO canal primario d",
+  "fichero": "intel/trends.md",
+  "linea": 14510,
+  "texto": "   no hay lectura de licencia ni de commits por API** ⇒ **el canal `git` es el ÚNICO canal primario d",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "git",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "git",
+    "donde": "agents/trending.md:45",
+    "linea": "| `ipeaGIT/gtfstools` → **`ipea/gtfstools`** | EXISTE | **422** | `ipea/gtfstools` | 58 | `NOASSERTION` |"
+   },
+   {
+    "clave": "git",
+    "donde": "repos/foundations.md:19",
+    "linea": "| [valhalla/valhalla](https://github.com/valhalla/valhalla) | **MIT** | 6475 | 2026-11-20 | Motor de ruteo OSM con matriz de tiempos, isócronas y map-matching. GitHub reporta `NOASSERTION` porque `LIC"
+   },
+   {
+    "clave": "git",
+    "donde": "repos/trending.md:126",
+    "linea": "> | [`apache/ofbiz`](https://github.com/apache/ofbiz) `→` [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **los DOS indexados** | **20.508 B** vs **35.373 B** (rama `trunk`) | "
+   },
+   {
+    "clave": "git",
+    "donde": "verticals/solutions.md:19",
+    "linea": "| **TREK** | [liketrek/TREK](https://github.com/liketrek/TREK) | **AGPL-3.0** (34524B leídos) | 15842 | TypeScript, MCP server incluido | Planificador de viaje completo: colaboración en tiempo real, b"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:18183:coordinador quien lo guarda, en Norteamérica no hay norma general que lo exija y en APAC el único",
+  "fichero": "intel/market.md",
+  "linea": 18183,
+  "texto": "coordinador quien lo guarda, en Norteamérica no hay norma general que lo exija y en APAC el único",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/top.md:3990",
+    "linea": "## Pasada 46 — el plano del CERTIFICADO INTERNACIONAL DE VACUNACIÓN como condición de entrada: el riel existe, está heredado de la UE, y el instrumento que lo funda lo RECHAZÓ TODA NORTEAMÉRICA"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/trending.md:6809",
+    "linea": "| **Norteamérica — FAA, 14 CFR 47** | Volcado libre y masivo, **pero retira PII del propietario privado a petición desde el 2025-03-28** (§803) | 🥇 **~15 repos, 11 con licencia, MCP de hace 4 días** |"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "intel/market.md:2278",
+    "linea": "pone a Norteamérica como la región de mayor uso de biometría (**63 %**) y reporta **83 %** en"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "intel/trends.md:2117",
+    "linea": "## 86. La obligación que se automatiza es la que está vigente, y en Norteamérica está suspendida"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "compose/patterns.md:14780",
+    "linea": "`< 1–2 %` del volumen en los mayores actores, igual en Norteamérica y en LATAM.** **Un 1–2 % no se"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20520:   consecutiva**. Es el único lugar donde la implementación correcta no existe y la norma es nueva.",
+  "fichero": "intel/market.md",
+  "linea": 20520,
+  "texto": "   consecutiva**. Es el único lugar donde la implementación correcta no existe y la norma es nueva.",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "consecutiva",
+    "donde": "agents/top.md:12082",
+    "linea": "> repositorios.** Es la **sexta medición consecutiva** del canal y la primera que da **100,0 %**"
+   },
+   {
+    "clave": "consecutiva",
+    "donde": "agents/trending.md:801",
+    "linea": "(mínimo 2/8, máximo 8/8; control negativo `qqzzyx/no-existe-160` → 0/8). **Tercera pasada consecutiva con"
+   },
+   {
+    "clave": "consecutiva",
+    "donde": "repos/foundations.md:7395",
+    "linea": "| `101-P3a` las 4 consultas REGIONALES devuelven 0 repos nuevos | 0 | **0** | ✅ **ACIERTO** (18.ª consecutiva) |"
+   },
+   {
+    "clave": "consecutiva",
+    "donde": "repos/trending.md:1225",
+    "linea": "**Cuerpos que viven SÓLO en la rama por defecto: 0.** Dos nominaciones 🥇🥇🥇 consecutivas se cierran"
+   },
+   {
+    "clave": "consecutiva",
+    "donde": "verticals/solutions.md:3672",
+    "linea": "🥇 **Tercera pasada consecutiva preguntando por la plataforma vertical del plano, y esta vez la celda"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:32536:**Regulación:** 🔴 **no se encontró ninguna norma de IA específica de viaje en la región.** Lo único",
+  "fichero": "intel/market.md",
+  "linea": 32536,
+  "texto": "**Regulación:** 🔴 **no se encontró ninguna norma de IA específica de viaje en la región.** Lo único",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Regulación",
+    "donde": "agents/top.md:1523",
+    "linea": "| maritime-optimizer | [alejandrovinuesa/maritime-optimizer](https://github.com/alejandrovinuesa/maritime-optimizer) | MIT (`LICENSE`, 1079 B) | 0★/0f | 2026-11-13 | Optimización de ruta, velocidad y "
+   },
+   {
+    "clave": "Regulación",
+    "donde": "repos/foundations.md:12289",
+    "linea": "| [krasch/trans-europe-planner](https://github.com/krasch/trans-europe-planner) | **MIT** · `main/LICENSE` **1.062 B** · *«Copyright (c) 2024 krasch»* | 82 | 2026-05-25 | Planificación de **tren trans"
+   },
+   {
+    "clave": "Regulación",
+    "donde": "intel/market.md:1049",
+    "linea": "**Regulación — y aquí sí hay movimiento respecto de la 112:** además del marco federal único"
+   },
+   {
+    "clave": "Regulación",
+    "donde": "intel/trends.md:586",
+    "linea": "| Regulación | EAA vigente (EMEA), ACAA web (NA), LBI art. 63 (Brasil) | Wheelchair Rule (NA), LBI art. 45 10% (Brasil), ajuste razonable (Japón) |"
+   },
+   {
+    "clave": "encontró",
+    "donde": "agents/top.md:1431",
+    "linea": "tiene 7★**. No es la capa madura que esta KB encontró en libro contable (pase 15, TigerBeetle"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:2838:**Oferta abierta de la región: CERO.** No hay un solo repo norteamericano del lado del deber en este",
+  "fichero": "intel/market.md",
+  "linea": 2838,
+  "texto": "**Oferta abierta de la región: CERO.** No hay un solo repo norteamericano del lado del deber en este",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Oferta",
+    "donde": "agents/top.md:1031",
+    "linea": "| **Vacation Rental Protocol (VRP)** | [`vacationrentalprotocol/vrp-spec`](https://github.com/vacationrentalprotocol/vrp-spec) | **CC0-1.0** la spec (`LICENSE`, 7.048 B) + **Apache-2.0** el código (`L"
+   },
+   {
+    "clave": "Oferta",
+    "donde": "agents/trending.md:7306",
+    "linea": "procedencia recién dictada es de EMEA, que aporta UN repo de 1★. LA OFERTA ESTÁ DONDE LA"
+   },
+   {
+    "clave": "Oferta",
+    "donde": "repos/foundations.md:326",
+    "linea": "| [UnionInternationalCheminsdeFer/OSDM](https://github.com/UnionInternationalCheminsdeFer/OSDM) | **Apache-2.0** (`LICENSE`, 11374B) | 95 | 2026-11-20 | Open Sales and Distribution Model (UIC IRS 9091"
+   },
+   {
+    "clave": "Oferta",
+    "donde": "intel/market.md:1422",
+    "linea": "la cohorte boomer **duplicada al 27%**. Del lado de la oferta, Google pasó la"
+   },
+   {
+    "clave": "Oferta",
+    "donde": "intel/trends.md:1766",
+    "linea": "**La severidad de la norma no predice la oferta abierta; la forma del artefacto publicado sí.**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:21837:⚠️ **No hay NOM de estrellas**: busqué Norma Oficial Mexicana y no existe; el marco es un Acuerdo",
+  "fichero": "intel/market.md",
+  "linea": 21837,
+  "texto": "⚠️ **No hay NOM de estrellas**: busqué Norma Oficial Mexicana y no existe; el marco es un Acuerdo",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Norma",
+    "donde": "agents/top.md:940",
+    "linea": "| `xuyue9129-ctrl/medical-insurance-product-research` | MIT | 0★ / 2026-10-28 | Pipeline **recomprobable**: ~200 productos en catálogo, 54 campos normalizados, y por cada documento archivado guarda **"
+   },
+   {
+    "clave": "Norma",
+    "donde": "agents/trending.md:173",
+    "linea": "| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación a"
+   },
+   {
+    "clave": "Norma",
+    "donde": "repos/foundations.md:2001",
+    "linea": "| [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | Apache-2.0 (`LICENSE`, 10172 B) | 452★/231f | **2026-12-01** | TypeScript | El hub de datos del buque. Normaliza NMEA/AIS/sensor"
+   },
+   {
+    "clave": "Norma",
+    "donde": "repos/trending.md:3307",
+    "linea": "## 2026-12-29 — pasada 116: 🥇🥇 **el puente `EDIFACT → norma global` que la 115 declaró INEXISTENTE existe, lo publica la propia UIC, y no se puede usar por tres bloqueos independientes — el hueco era "
+   },
+   {
+    "clave": "Norma",
+    "donde": "verticals/solutions.md:541",
+    "linea": "responder esto, y acá está quién sí*), aunque hay un regulador que lo exige por norma y nombra el"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:25003:**No existe publicación abierta y autoritativa del subconjunto `ASM`.** Los dos repositorios que lo",
+  "fichero": "intel/trends.md",
+  "linea": 25003,
+  "texto": "**No existe publicación abierta y autoritativa del subconjunto `ASM`.** Los dos repositorios que lo",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "ASM",
+    "donde": "agents/top.md:5768",
+    "linea": "| ais_decoder (Dart) | [LucasMnzb/ais_decoder](https://github.com/LucasMnzb/ais_decoder) | **BSD-3-Clause** (1.523 B) | Decodificador en Dart. Vivo (2026-07-10) | 2 | C3 |"
+   },
+   {
+    "clave": "ASM",
+    "donde": "agents/trending.md:3996",
+    "linea": "`tomasmcguinness/dotnet-passbook-validator` (MIT, 109★) y `georgesmith46/bcbp` (MIT, 65★)."
+   },
+   {
+    "clave": "ASM",
+    "donde": "repos/foundations.md:1915",
+    "linea": "| [`mrestivill/pain008-wasm`](https://github.com/mrestivill/pain008-wasm) | Apache-2.0 (`LICENSE`@main, 11.356 B) | 0 | 2026-10-06 | 2026-10-30 | Generador de `pain.008.001.08` (débito directo) a WASM"
+   },
+   {
+    "clave": "ASM",
+    "donde": "repos/trending.md:1081",
+    "linea": "- 🥇🥇🥇 **18 de 18 «fantasmas» publicados, 0 realmente ausentes.** Tres bloques de líneas, y los tres"
+   },
+   {
+    "clave": "ASM",
+    "donde": "intel/market.md:15551",
+    "linea": "entusiasmo:** **57 % de las empresas turísticas declara necesitar formación en AI para adaptarse al"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:205:**La consecuencia operativa para un engagement:** no existe una respuesta de licencia \"para",
+  "fichero": "intel/trends.md",
+  "linea": 205,
+  "texto": "**La consecuencia operativa para un engagement:** no existe una respuesta de licencia \"para",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "consecuencia",
+    "donde": "agents/top.md:825",
+    "linea": "| Repo | Lo que dice de sí mismo | Lo que dice su archivo LICENSE | Consecuencia |"
+   },
+   {
+    "clave": "consecuencia",
+    "donde": "agents/trending.md:213",
+    "linea": "> 🔴 **Consecuencia: `172-P6` se leyó primero como REFUTADA (16/22 = 72,7 %) cuando el valor real es"
+   },
+   {
+    "clave": "consecuencia",
+    "donde": "repos/foundations.md:5645",
+    "linea": "rompe el detector, y el consumidor de 2.555★ es FUENTE DISPONIBLE.** 🔧 **Consecuencia operativa, literal: este"
+   },
+   {
+    "clave": "consecuencia",
+    "donde": "repos/trending.md:5578",
+    "linea": "ERROR.** ⇒ **El repositorio EXISTE y la API de búsqueda no lo indexa.** 🔴 **Consecuencia directa sobre el"
+   },
+   {
+    "clave": "consecuencia",
+    "donde": "intel/market.md:2338",
+    "linea": "**La oferta, y es la región mejor servida del plano.** NA es la única región con un dataset de declaraciones publicado (**LEMIS**) y, en consecuencia, la única con tres repos:"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24738:  el tipo de cuenta de cada propietario.** ⚠️ **Un `422` de `org:` significa «no existe O no es visible»,",
+  "fichero": "intel/market.md",
+  "linea": 24738,
+  "texto": "  el tipo de cuenta de cada propietario.** ⚠️ **Un `422` de `org:` significa «no existe O no es visible»,",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "422",
+    "donde": "agents/top.md:1819",
+    "linea": "| [`rok/ssim`](https://github.com/rok/ssim) | **GPL-3.0** (35.134 B, **misma sha**) | no obtenible (422) | 23 | 2023-03-08 | **Sí**, y es el fork vivo |"
+   },
+   {
+    "clave": "422",
+    "donde": "agents/trending.md:44",
+    "linea": "| `Boosted-Chat/LFG` → **`LetsFG/LetsFG`** | EXISTE | **422** | `LetsFG/LetsFG` | **2.363** | `NOASSERTION` |"
+   },
+   {
+    "clave": "422",
+    "donde": "repos/foundations.md:654",
+    "linea": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2"
+   },
+   {
+    "clave": "422",
+    "donde": "repos/trending.md:127",
+    "linea": "> | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) `→` [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | izq `422`, der indexado | **4.814 B** vs **18.882 B** | "
+   },
+   {
+    "clave": "422",
+    "donde": "verticals/solutions.md:3708",
+    "linea": "| **HotelDruid** | [`digital-druid/hoteldruid`](https://github.com/digital-druid/hoteldruid) | **20** | **AGPL-3.0**, `COPYING` **34.520 B**, `sha12 57c8ff33c9c0` | `4838487fc422` | 2026-12-01 | PMS h"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:3918:(7.048 B / `a2010f343487`). **No hay ningún tercero anterior a él en la población de 39 repositorios del token",
+  "fichero": "intel/market.md",
+  "linea": 3918,
+  "texto": "(7.048 B / `a2010f343487`). **No hay ningún tercero anterior a él en la población de 39 repositorios del token",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "a2010f343487",
+    "donde": "agents/top.md:1952",
+    "linea": "| awesome-one-record | [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** (7.048 B, sha256 `a2010f343487`) | 12 | — (`pushed_at` 2025-03-11) | Índice de re"
+   },
+   {
+    "clave": "a2010f343487",
+    "donde": "agents/trending.md:2890",
+    "linea": "*«**CC-BY (Creative Commons), 7.048 B**, `sha12 a2010f343487`»* para `mak4lab/aphis-pet-travel-data`"
+   },
+   {
+    "clave": "a2010f343487",
+    "donde": "repos/foundations.md:2364",
+    "linea": "| [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | **CC0-1.0** 7.048 B `a2010f343487` | 12 | 2 | 2025-03-11 | Índice |"
+   },
+   {
+    "clave": "a2010f343487",
+    "donde": "repos/trending.md:2747",
+    "linea": "`public-transport/transitous` mide **7.048 B** y su huella es **`a2010f343487`**. **Dos cotas"
+   },
+   {
+    "clave": "a2010f343487",
+    "donde": "intel/market.md:3925",
+    "linea": "| [`WSDOT/wzdx.models`](https://github.com/WSDOT/wzdx.models) | **Washington State DOT** | CC0-1.0, 7.048 B / `a2010f343487` (byte-idéntica a la federal) | 2022-05-19 → **2026-10-29**, 102 commits |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20355:plano —**cero agentes medidos**— así que no se ofrece «un agente que liquida». No hay cobertura",
+  "fichero": "intel/market.md",
+  "linea": 20355,
+  "texto": "plano —**cero agentes medidos**— así que no se ofrece «un agente que liquida». No hay cobertura",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "agentes",
+    "donde": "agents/top.md:117",
+    "linea": "| ucp-cli | [Shopify/ucp-cli](https://github.com/Shopify/ucp-cli) | MIT (`LICENSE`, 1061B) | 84 | 2026-11-09 | Skill de compra para agentes sobre UCP, de Shopify. El ejemplo más limpio de **\"el invent"
+   },
+   {
+    "clave": "agentes",
+    "donde": "agents/trending.md:795",
+    "linea": "## 2026-12-31 — pasada 160: 🥇🥇 **El primer marco regulatorio del mundo escrito para AGENTES, y es de APAC — la región que catorce pasadas dieron por muda**"
+   },
+   {
+    "clave": "agentes",
+    "donde": "repos/foundations.md:2724",
+    "linea": "| [borski/travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit) | MIT — 1.075 B `155914d15e16` | 1082★ / 137f | 139 | 2026-11-30 | El activo abierto más grande del plano. Skills dr"
+   },
+   {
+    "clave": "agentes",
+    "donde": "repos/trending.md:3263",
+    "linea": "| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** *(con concesión de patente)* | `main/LICENSE` · **11 357 B** | **50** | 2026-03-30 | **2026-12-29** | TypeScript | *«búsque"
+   },
+   {
+    "clave": "agentes",
+    "donde": "verticals/solutions.md:115",
+    "linea": "84★), que es el patrón correcto —el comercio expone su inventario como *skill* para agentes—"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:29417:   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro",
+  "fichero": "intel/market.md",
+  "linea": 29417,
+  "texto": "   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "encontró",
+    "donde": "agents/top.md:1431",
+    "linea": "tiene 7★**. No es la capa madura que esta KB encontró en libro contable (pase 15, TigerBeetle"
+   },
+   {
+    "clave": "encontró",
+    "donde": "agents/trending.md:998",
+    "linea": "🥇 **El hallazgo de la pasada.** La 154 encontró 5 parejas de caja (`LetsFG/LetsFG` · `letsfg/LetsFG`…)"
+   },
+   {
+    "clave": "encontró",
+    "donde": "repos/foundations.md:5031",
+    "linea": "🥇 **Esto REFINA `R58-2` y le quita la generalización.** La 58 midió espejos de Wikivoyage y encontró que"
+   },
+   {
+    "clave": "encontró",
+    "donde": "repos/trending.md:2209",
+    "linea": "leído como doble conteo): aquí el doble conteo **sí** es real, y se encontró comparando"
+   },
+   {
+    "clave": "encontró",
+    "donde": "verticals/solutions.md:2843",
+    "linea": "🥇🥇 **Y es el MISMO hueco que `retail` 54 encontró en el catálogo de producto y que la pasada 56 encontró"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:7529:regional**. **`G53-9`** — **no existe cifra de mercado** para indemnización ferroviaria; el dato",
+  "fichero": "intel/trends.md",
+  "linea": 7529,
+  "texto": "regional**. **`G53-9`** — **no existe cifra de mercado** para indemnización ferroviaria; el dato",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "regional",
+    "donde": "agents/top.md:3819",
+    "linea": "| **TISS (Brasil)** | [Voa-Health/tiss](https://github.com/Voa-Health/tiss) | **Apache-2.0** (11.357 B, `c71d239df917`) | 2★ / 2f | **2026-12-05 (ayer)** | Librería Python para **validar, generar, aud"
+   },
+   {
+    "clave": "regional",
+    "donde": "agents/trending.md:438",
+    "linea": "## 2027-01-01 — pasada 167: 🥇🥇🥇 **Los términos de las consultas regionales obligatorias están ENVENENADOS: `turismo` devuelve Gran Turismo (19 de 27) y `voyage` devuelve Voyager (23 de 30)**"
+   },
+   {
+    "clave": "regional",
+    "donde": "repos/foundations.md:391",
+    "linea": "| [public-transport/hafas-client](https://github.com/public-transport/hafas-client) | **ISC** (`license.md` minúscula, 727B) | 372 | 2026-08-23 | Cliente JS de las APIs HAFAS: el motor detrás de decen"
+   },
+   {
+    "clave": "regional",
+    "donde": "repos/trending.md:1914",
+    "linea": "## 2026-12-30 — pasada 140: 🥇🥇 **Los DOS canales de búsqueda del prompt están saturados a la vez por primera vez en esta KB: las 4 consultas regionales devuelven 0 repositorios y las 4 globales devuel"
+   },
+   {
+    "clave": "regional",
+    "donde": "verticals/solutions.md:4517",
+    "linea": "buscar una base regional que el canal, ahora sí en su idioma, demuestra que no está publicada.**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:1214:condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara su `jurisdiction`",
+  "fichero": "intel/trends.md",
+  "linea": 1214,
+  "texto": "condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara su `jurisdiction`",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:27995:  - **Australia — NO hay ley de IA**: aplica la normativa existente de privacidad y consumo; el",
+  "fichero": "intel/market.md",
+  "linea": 27995,
+  "texto": "  - **Australia — NO hay ley de IA**: aplica la normativa existente de privacidad y consumo; el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Australia",
+    "donde": "agents/top.md:2733",
+    "linea": "publicada en BRASIL o AUSTRALIA, no en Japón ni en la UE**, donde un operador intermedia. Señal de"
+   },
+   {
+    "clave": "Australia",
+    "donde": "repos/trending.md:9869",
+    "linea": "| [australian-passport-office/vds-nc-reader-library-android](https://github.com/australian-passport-office/vds-nc-reader-library-android) | Apache-2.0 (`LICENSE.txt`, 11.355 B, `3a4fc044197d`) | 1 | *"
+   },
+   {
+    "clave": "Australia",
+    "donde": "verticals/solutions.md:963",
+    "linea": "| **Australian Passport Office** | [australian-passport-office/vds-nc-reader-library-android](https://github.com/australian-passport-office/vds-nc-reader-library-android) | Apache-2.0 (`LICENSE.txt`, "
+   },
+   {
+    "clave": "Australia",
+    "donde": "intel/market.md:10751",
+    "linea": "India ni Australia. **Buscado y no hallado ≠ inexistente.**"
+   },
+   {
+    "clave": "Australia",
+    "donde": "intel/trends.md:6588",
+    "linea": "Australia), **1 EMEA** (nórdico, 1★) y **0 LATAM**, **0 Norteamérica**. Y la obligación de"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:30849:- 🔴 **Hueco informado y CONFIRMADO por segunda pasada (`147-G1`, antes `146-G2`): NO se encontró NINGUNA",
+  "fichero": "intel/market.md",
+  "linea": 30849,
+  "texto": "- 🔴 **Hueco informado y CONFIRMADO por segunda pasada (`147-G1`, antes `146-G2`): NO se encontró NINGUNA",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Hueco",
+    "donde": "agents/top.md:3017",
+    "linea": "huecos que este KB ya se había declarado a sí mismo** — `repos/foundations.md:1449`"
+   },
+   {
+    "clave": "Hueco",
+    "donde": "agents/trending.md:195",
+    "linea": "verificarlo. **La disciplina existe para los instrumentos; faltaba para los huecos.**"
+   },
+   {
+    "clave": "Hueco",
+    "donde": "repos/foundations.md:1453",
+    "linea": "| El segundo estado del tool (derivar a quien sí puede) | 0 de 6 repos verticales lo implementan; **un solo regulador en el mundo lo nombra** (FCA/MoneyHelper) | Es el hueco de producto del plano (Rec"
+   },
+   {
+    "clave": "Hueco",
+    "donde": "repos/trending.md:3307",
+    "linea": "## 2026-12-29 — pasada 116: 🥇🥇 **el puente `EDIFACT → norma global` que la 115 declaró INEXISTENTE existe, lo publica la propia UIC, y no se puede usar por tres bloqueos independientes — el hueco era "
+   },
+   {
+    "clave": "Hueco",
+    "donde": "verticals/solutions.md:832",
+    "linea": "open source aporta un motor de neteo de 1★ y un lector de extractos bancarios.** Ese hueco es"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:20524:  `compose/patterns.md:9702`, paso **3**: *«Si no hay fichero, NO escribir «sin licencia»: mirar",
+  "fichero": "intel/trends.md",
+  "linea": 20524,
+  "texto": "  `compose/patterns.md:9702`, paso **3**: *«Si no hay fichero, NO escribir «sin licencia»: mirar",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "compose",
+    "donde": "agents/top.md:9032",
+    "linea": "> con `compose/pasada132_concesiones.py`: existencia por `git ls-remote`, estrellas y fechas por"
+   },
+   {
+    "clave": "compose",
+    "donde": "agents/trending.md:2653",
+    "linea": "seguro».** Publicado en `compose/lector_concesion_v5.py`; **autotest: PASAN.**"
+   },
+   {
+    "clave": "compose",
+    "donde": "repos/foundations.md:6075",
+    "linea": "| **Un cuadro de mando ya hecho** | [`sdr-enthusiasts/docker-acarshub`](https://github.com/sdr-enthusiasts/docker-acarshub) | **GPL-3.0** (35.129 B) | 122★, *docker-compose* listo. 🔴 **GPL-3.0: si lo "
+   },
+   {
+    "clave": "compose",
+    "donde": "repos/trending.md:871",
+    "linea": "`compose/code/p161-censo/invisibles161.tsv`: `All-Hands-AI/OpenHands` ✅→`OpenHands/OpenHands`,"
+   },
+   {
+    "clave": "compose",
+    "donde": "verticals/solutions.md:3850",
+    "linea": "| **Alloggiati Web** (Polizia di Stato, Italia) — transmisión de datos de huésped | **recurrente**: cada huésped, cada día | ✅ **Sí: 28 repositorios.** Un solo autor publica **seis** (`darkrei08/cron-"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:17851:🔴 **Y por tercera región consecutiva se declara el hueco `G87-5`: no hay norma de AI específica de viaje",
+  "fichero": "intel/trends.md",
+  "linea": 17851,
+  "texto": "🔴 **Y por tercera región consecutiva se declara el hueco `G87-5`: no hay norma de AI específica de viaje",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "tercera",
+    "donde": "agents/top.md:1795",
+    "linea": "que resolvió el problema de fondo. La segunda y tercera masa (6★ y 4★) son **GPL-3.0**, y el"
+   },
+   {
+    "clave": "tercera",
+    "donde": "agents/trending.md:801",
+    "linea": "(mínimo 2/8, máximo 8/8; control negativo `qqzzyx/no-existe-160` → 0/8). **Tercera pasada consecutiva con"
+   },
+   {
+    "clave": "tercera",
+    "donde": "repos/foundations.md:1678",
+    "linea": "| [`ledger/ledger`](https://github.com/ledger/ledger) | **BSD-3-Clause** (1491 B; tercera cláusula de no-endoso presente) — la API decía `NOASSERTION` | 6.079 | 2026-11-29 | **La excepción permisiva d"
+   },
+   {
+    "clave": "tercera",
+    "donde": "repos/trending.md:915",
+    "linea": "`elastic/elasticsearch` trae una **tercera talla, 11.355 B**. ⇒ **El tamaño en bytes NO identifica"
+   },
+   {
+    "clave": "tercera",
+    "donde": "verticals/solutions.md:3672",
+    "linea": "🥇 **Tercera pasada consecutiva preguntando por la plataforma vertical del plano, y esta vez la celda"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:26766:- ✅ **Las cuatro cabeceras regionales siguen siendo exactamente cuatro y no existe `### Global`** (aserción",
+  "fichero": "intel/market.md",
+  "linea": 26766,
+  "texto": "- ✅ **Las cuatro cabeceras regionales siguen siendo exactamente cuatro y no existe `### Global`** (aserción",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "### Global",
+    "donde": "intel/market.md:26029",
+    "linea": "- ✅ **`### Global` comprobado inexistente** en el bloque regional; **vocabulario de región cerrado a cinco"
+   },
+   {
+    "clave": "Global",
+    "donde": "agents/top.md:3481",
+    "linea": "| [`wso2/fhir-mcp-server`](https://github.com/wso2/fhir-mcp-server) | **Apache-2.0** — 11.357 B, sha `c71d239df917` (huella canónica) | 139 | 2026-11-06 | Expone cualquier servidor FHIR como servidor "
+   },
+   {
+    "clave": "Global",
+    "donde": "agents/trending.md:800",
+    "linea": "**Las 4 consultas globales mandadas devolvieron 12 slugs de agente y los 12 ya estaban publicados**"
+   },
+   {
+    "clave": "Global",
+    "donde": "repos/foundations.md:3601",
+    "linea": "| [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | **MPL-2.0** (fichero 18.198 B, sha `ccebd603da87`) — la API dice `NOASSERTION`. **Modo 45.º** | 2.010 | **2026-12-04 (hoy)** | HCE"
+   },
+   {
+    "clave": "Global",
+    "donde": "repos/trending.md:278",
+    "linea": "## 2027-01-01 — pasada 171: 🥇🥇 **El canal GLOBAL también se saturó: 19 de 20 candidatos ya estaban en el censo, y el único nuevo lleva 20 meses parado**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20372:2. El **cómputo del umbral sobre la serie** — **no existe en ninguna licencia**. Es aritmética de",
+  "fichero": "intel/market.md",
+  "linea": 20372,
+  "texto": "2. El **cómputo del umbral sobre la serie** — **no existe en ninguna licencia**. Es aritmética de",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "cómputo",
+    "donde": "agents/top.md:1156",
+    "linea": "| [aliaksei135/FlightDutyTracker](https://github.com/aliaksei135/FlightDutyTracker) | **Apache-2.0** (`master/LICENSE`, 11.357 B) | 2★ / 0f | 2016-12-26 → 2017-04-01 | App Android para que el tripulan"
+   },
+   {
+    "clave": "umbral",
+    "donde": "agents/top.md:1520",
+    "linea": "| ghg-compliance-navigator | [rizwanalimondal/ghg-compliance-navigator](https://github.com/rizwanalimondal/ghg-compliance-navigator) | MIT (`LICENSE`, 1097 B) | 2★/0f | 2026-06-10 | Puntúa consumo de "
+   },
+   {
+    "clave": "umbral",
+    "donde": "agents/trending.md:346",
+    "linea": "150.** Un umbral absoluto de **«el primer término de salud dentro de los primeros ~400 B»** separa"
+   },
+   {
+    "clave": "umbral",
+    "donde": "repos/foundations.md:515",
+    "linea": "| `IROPS irregular operations airline stars:>=1` | **0** | Ni siquiera con umbral de 1★. El término que la industria usa para su problema más caro no aparece en GitHub. |"
+   },
+   {
+    "clave": "umbral",
+    "donde": "repos/trending.md:9913",
+    "linea": "## 2026-12-01 — decimonovena pasada (plano de la batería en cabina: la mitad del plano con formato publicado tiene ecosistema; la mitad con umbrales es un desierto)"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:9317:anfitrión no existe»*—; `curl` por el proxy dice **`connect_rejected, HTTP 403 (this session's network",
+  "fichero": "intel/trends.md",
+  "linea": 9317,
+  "texto": "anfitrión no existe»*—; `curl` por el proxy dice **`connect_rejected, HTTP 403 (this session's network",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "curl",
+    "donde": "agents/top.md:4760",
+    "linea": "| [Mcurly17/greenclaim-bond](https://github.com/Mcurly17/greenclaim-bond) | **MIT** (1.092 B → 1.020 B `fe2a9817987f`) | 0 | 2026-11-12 | Promesas anti-greenwashing **con fianza**, liquidadas sobre in"
+   },
+   {
+    "clave": "curl",
+    "donde": "agents/trending.md:6032",
+    "linea": "| [`theqkash/esp32flight`](https://github.com/theqkash/esp32flight) | 235 | `MIT` | **MIT** (1.081 B) | `curl` entero + **filtra** | ✅ sí |"
+   },
+   {
+    "clave": "curl",
+    "donde": "repos/foundations.md:5515",
+    "linea": "| [`theqkash/esp32flight`](https://github.com/theqkash/esp32flight) | 235 | **MIT**, 1.081 B | `curl` entero → `airports.tsv`; **filtra por `iata_code` y `type`** | 🔴 `icao_code or ident` (mutable, co"
+   },
+   {
+    "clave": "curl",
+    "donde": "repos/trending.md:1764",
+    "linea": "| `curl -s -o /dev/null -w '%{http_code}'` | **`404`** ✅ |"
+   },
+   {
+    "clave": "curl",
+    "donde": "intel/market.md:29092",
+    "linea": "🔴 **y `curl` a `https://github.com/{slug}` también es 403**: la verificación de existencia se"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:27335:`master` no existe en **41 de 41** repositorios implicados, y hay **0** casos de dos ramas reales.",
+  "fichero": "intel/trends.md",
+  "linea": 27335,
+  "texto": "`master` no existe en **41 de 41** repositorios implicados, y hay **0** casos de dos ramas reales.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "master",
+    "donde": "agents/top.md:1156",
+    "linea": "| [aliaksei135/FlightDutyTracker](https://github.com/aliaksei135/FlightDutyTracker) | **Apache-2.0** (`master/LICENSE`, 11.357 B) | 2★ / 0f | 2016-12-26 → 2017-04-01 | App Android para que el tripulan"
+   },
+   {
+    "clave": "master",
+    "donde": "agents/trending.md:498",
+    "linea": "en `master`, 120★). [`1sdv/TripStar`](https://github.com/1sdv/TripStar) pasa el piso (2.675★) pero"
+   },
+   {
+    "clave": "master",
+    "donde": "repos/foundations.md:93",
+    "linea": "| [xoolive/traffic](https://github.com/xoolive/traffic) | **MIT** (`license.md` minúscula, 1069B) | 525 | 2026-11-11 | La caja de herramientas de referencia para procesar y analizar tráfico aéreo: tra"
+   },
+   {
+    "clave": "master",
+    "donde": "repos/trending.md:211",
+    "linea": "de `LICENSE`@`master`, 11.357 B.** OTAIP es el hermano de aerolínea de **HAIP**"
+   },
+   {
+    "clave": "master",
+    "donde": "verticals/solutions.md:589",
+    "linea": "| **RentTools.io** | [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io) | **MIT** (1.065 B) | 34★ | **`master`** / **2026-11-28** | Gestor para anfitriones de STR: sincroniza calendar"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:31377:  llega» como «no hay fuente». La lección es la misma que la de `150-P8`, y las dos salieron el mismo",
+  "fichero": "intel/market.md",
+  "linea": 31377,
+  "texto": "  llega» como «no hay fuente». La lección es la misma que la de `150-P8`, y las dos salieron el mismo",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "fuente",
+    "donde": "agents/top.md:1151",
+    "linea": "| [crewlm/crew-rules](https://github.com/crewlm/crew-rules) | **Apache-2.0** (`main/LICENSE`, 11.357 B) | 1★ / 0f | 2026-09-06 → 2026-10-10 | **La pieza central del plano.** Ontología abierta y neutra"
+   },
+   {
+    "clave": "fuente",
+    "donde": "agents/trending.md:924",
+    "linea": "## 2026-12-31 — pasada 157: 🥇🥇🥇 **La contradicción que dos pasadas cargaron como nominación 🥇🥇🥇 no existía: el número de línea citado no contiene la frase, y la frase es la KB CITANDO a una fuente par"
+   },
+   {
+    "clave": "fuente",
+    "donde": "repos/foundations.md:252",
+    "linea": "Ranking, sobre 300.000 dominios, mide **10,13%**. *[fuentes secundarias, metodologías"
+   },
+   {
+    "clave": "fuente",
+    "donde": "repos/trending.md:4728",
+    "linea": "| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | **capa de anulación manual del detector de licencias de Träwelling**: `licenses.json` mapea fuentes GTFS a su "
+   },
+   {
+    "clave": "fuente",
+    "donde": "verticals/solutions.md:19",
+    "linea": "| **TREK** | [liketrek/TREK](https://github.com/liketrek/TREK) | **AGPL-3.0** (34524B leídos) | 15842 | TypeScript, MCP server incluido | Planificador de viaje completo: colaboración en tiempo real, b"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:30379:geolocalización e información personalizada. 🔴 **Ninguno de los dos publica repositorio: no hay fila",
+  "fichero": "intel/market.md",
+  "linea": 30379,
+  "texto": "geolocalización e información personalizada. 🔴 **Ninguno de los dos publica repositorio: no hay fila",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "geolocalización",
+    "donde": "agents/trending.md:9912",
+    "linea": "una guía de leveling de WoW (351★), un fix de rendimiento de Oblivion (507★), geolocalización"
+   },
+   {
+    "clave": "información",
+    "donde": "agents/top.md:4567",
+    "linea": "| `NEGCTL51zzz-nonexistent-topic-xyzzy` | **0** | ✅ control | El instrumento tenía información |"
+   },
+   {
+    "clave": "información",
+    "donde": "repos/foundations.md:426",
+    "linea": "| [OneBusAway/onebusaway-application-modules](https://github.com/OneBusAway/onebusaway-application-modules) | Apache-2.0 **por referencia** (`LICENSE.txt`, 547B) | 243 | 2026-11-18 | Suite completa de"
+   },
+   {
+    "clave": "información",
+    "donde": "repos/trending.md:3712",
+    "linea": "| [jasperro/dris_rs](https://github.com/jasperro/dris_rs) | **MIT** (`LICENSE`@main, 1.072 B) | 0 | 2026-03-26 | DRIS (panel de información al viajero) desde NeTEx y SIRI |"
+   },
+   {
+    "clave": "información",
+    "donde": "verticals/solutions.md:172",
+    "linea": "| **OneBusAway** | [OneBusAway/onebusaway-application-modules](https://github.com/OneBusAway/onebusaway-application-modules) | **Apache-2.0 por referencia** (`LICENSE.txt`, 547B) | 243 | Suite complet"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:1379:⚠️ **Lo que no hay que prometer en NA:** que publicar `llms.txt` mueve la aguja. La evidencia",
+  "fichero": "intel/market.md",
+  "linea": 1379,
+  "texto": "⚠️ **Lo que no hay que prometer en NA:** que publicar `llms.txt` mueve la aguja. La evidencia",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "llms.txt",
+    "donde": "agents/top.md:181",
+    "linea": "| `travel llms.txt` | 6 — las tres primeras con **0★** |"
+   },
+   {
+    "clave": "llms.txt",
+    "donde": "agents/trending.md:3415",
+    "linea": "| **DirectHost Finder** | [ckd6020-eng/directhost-finder](https://github.com/ckd6020-eng/directhost-finder) | **MIT** · `main/LICENSE` · 1076 B · *«2026 boodle (DirectHost)»* | 0 | 2026-12-11 | Global"
+   },
+   {
+    "clave": "llms.txt",
+    "donde": "repos/foundations.md:251",
+    "linea": "dominios con `llms.txt` o `llms-full.txt` confirmado, y **8,3%** en los top-10.000. SE"
+   },
+   {
+    "clave": "llms.txt",
+    "donde": "repos/trending.md:3196",
+    "linea": "| [ckd6020-eng/directhost-finder](https://github.com/ckd6020-eng/directhost-finder) | **MIT** · `main/LICENSE` · 1076 B · *«2026 boodle (DirectHost)»* | 0 | 2026-12-11 | Resuelve **anuncio de OTA → op"
+   },
+   {
+    "clave": "llms.txt",
+    "donde": "verticals/solutions.md:5023",
+    "linea": "| **Plantilla `llms.txt` de hotel** | [y8y-hq/llms-txt-for-hotels](https://github.com/y8y-hq/llms-txt-for-hotels) | 🥇 **CC0-1.0** · `main/LICENSE` **181 B** | 0 | Markdown | Punto de partida **de domi"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:11311: `AirlineCodeLookUp_v1`, 2 capturas en `2.0` + 1 en `3.0.1`. 🔴 **La rama (b) SE DISPARÓ** (no hay ≥2 a cada lado) ⇒ **se publican intervalos y NO se canta dirección** ",
+  "fichero": "intel/trends.md",
+  "linea": 11311,
+  "texto": " `AirlineCodeLookUp_v1`, 2 capturas en `2.0` + 1 en `3.0.1`. 🔴 **La rama (b) SE DISPARÓ** (no hay ≥2 a cada lado) ⇒ **se publican intervalos y NO se canta dirección** ",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "2.0",
+    "donde": "agents/top.md:69",
+    "linea": "| fastmrz | [sivakumar-mahalingam/fastmrz](https://github.com/sivakumar-mahalingam/fastmrz) | Apache-2.0 (`LICENSE`, 11356B) | 174 | 2026-11-23 | MRZ desde imagen de documento, orientado a velocidad. "
+   },
+   {
+    "clave": "2.0",
+    "donde": "agents/trending.md:499",
+    "linea": "es **GPL-2.0** — 18.092 B leídos **y la API coincide**."
+   },
+   {
+    "clave": "2.0",
+    "donde": "repos/foundations.md:29",
+    "linea": "| [komoot/photon](https://github.com/komoot/photon) | Apache-2.0 | 3203 | 2026-11-20 | Geocoder OSM con búsqueda tolerante a tipeo y autocompletado. **La opción permisiva frente a Nominatim.** | Sí — "
+   },
+   {
+    "clave": "2.0",
+    "donde": "repos/trending.md:186",
+    "linea": "| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | 200 | `total_count: 1` · 50★ · push 2026-12-29 · Apache-2.0 | `a96705427819c356` | 17.231 | **Canónico, vivo** |"
+   },
+   {
+    "clave": "2.0",
+    "donde": "verticals/solutions.md:21",
+    "linea": "| **Kamra PMS** | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (`license.txt`, minúscula, 11358B — **leído el 2026-11-23**) | 113 | TypeScript | PMS de hotel y alquil"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:3160:«ideal»— es también estadounidense. Pero **no hay norma federal de turismo que obligue a un operador",
+  "fichero": "intel/market.md",
+  "linea": 3160,
+  "texto": "«ideal»— es también estadounidense. Pero **no hay norma federal de turismo que obligue a un operador",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Pero",
+    "donde": "agents/top.md:319",
+    "linea": "| [amadeus4dev/amadeus-python](https://github.com/amadeus4dev/amadeus-python) | SDK oficial MIT, 262★ | **ARCHIVADO** (`archived: true`), último push 2025-03-11. Sigue siendo la mejor referencia de es"
+   },
+   {
+    "clave": "Pero",
+    "donde": "agents/trending.md:295",
+    "linea": "ambos). 🔑 **Pero `citesdb` también da `422` y NO es un renombre: mismo slug, existe, `raw` 200,"
+   },
+   {
+    "clave": "Pero",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "Pero",
+    "donde": "repos/trending.md:103",
+    "linea": "## 2027-01-01 — pasada 175: 🥇🥇🥇 **El hash del cuerpo NIEGA un renombre pero no lo CONFIRMA — el canal positivo es el índice de búsqueda, y con él aparece una CADENA de tres nombres para un solo reposi"
+   },
+   {
+    "clave": "Pero",
+    "donde": "verticals/solutions.md:22",
+    "linea": "| **HAIP** | [TelivityAI/haip](https://github.com/TelivityAI/haip) | **Apache-2.0** (texto completo) | 60 | TypeScript, NestJS, PostgreSQL, Drizzle | PMS hotelero API-first con motor de reserva direct"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:12803:  en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae",
+  "fichero": "intel/trends.md",
+  "linea": 12803,
+  "texto": "  en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "search/code",
+    "donde": "repos/trending.md:5625",
+    "linea": "| **por código** | `search/code` `\"datex2.eu/schema\"` | 🥇 **37.792 ficheros** |"
+   },
+   {
+    "clave": "search/code",
+    "donde": "intel/trends.md:11896",
+    "linea": "🔴 **`67-P1` queda REFUTADA en su cláusula de canal: `search/code` SÍ responde en todo GitHub desde esta"
+   },
+   {
+    "clave": "silencio",
+    "donde": "agents/top.md:5825",
+    "linea": "| Wrapper TS de Hotelbeds | [`iMrDJAi/hotelbeds.ts`](https://github.com/iMrDJAi/hotelbeds.ts) | **MIT** (1.066 B / 165 / `65c8a2a2006f`) | 4★ | `master` | 2022-09-29 | C2 | Envoltorio TypeScript de la"
+   },
+   {
+    "clave": "silencio",
+    "donde": "repos/foundations.md:4938",
+    "linea": "permiso como motivo de silencio: un espejo no tiene código que licenciar y una herramienta sí.**"
+   },
+   {
+    "clave": "silencio",
+    "donde": "verticals/solutions.md:4780",
+    "linea": "> Esta sección existe para registrar un **hueco informado**, que es información; el silencio habría parecido"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20719:  no tienen licencia** (`agents/top.md`, pasada 30). No hay herramienta bendecida por el regulador",
+  "fichero": "intel/market.md",
+  "linea": 20719,
+  "texto": "  no tienen licencia** (`agents/top.md`, pasada 30). No hay herramienta bendecida por el regulador",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "agents/top.md",
+    "donde": "agents/top.md:3936",
+    "linea": "| ⚠️ [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) | **AGPL-3.0** (34.523 · `0d96a4ff68ad`) | 2026-10-19 | Planificador: inserta pausas y descansos en una ruta y devuelve una"
+   },
+   {
+    "clave": "agents/top.md",
+    "donde": "agents/trending.md:227",
+    "linea": "| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (`LICENSE.md`, 1.140 B, *Copyright (c) Microsoft Corporation*) | **487** | 485 | **2026-12"
+   },
+   {
+    "clave": "agents/top.md",
+    "donde": "repos/foundations.md:178",
+    "linea": "| [google-agentic-commerce/AP2](https://github.com/google-agentic-commerce/AP2) | Apache-2.0 (11359B) | 3283 | **2026-06-17** | Agent Payments Protocol: capa de **autorización** — probar que el usuari"
+   },
+   {
+    "clave": "agents/top.md",
+    "donde": "repos/trending.md:1015",
+    "linea": "| `ryersondmp/sa11y` | +3.152 B | GPL-2.0 + apéndice | ❌ ya en `agents/top.md` |"
+   },
+   {
+    "clave": "agents/top.md",
+    "donde": "verticals/solutions.md:1303",
+    "linea": "| **Modelo normativo (UE)** | **Método ECAC Doc 29** (documento), alineado en el Anexo II de la 2002/49/CE | El método es público; las implementaciones comerciales no | **Implementación propia es lega"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20408:- **No se cita cifra de mercado de software de franjas, porque no la hay.** Busqué y **no existe",
+  "fichero": "intel/market.md",
+  "linea": 20408,
+  "texto": "- **No se cita cifra de mercado de software de franjas, porque no la hay.** Busqué y **no existe",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Busqué",
+    "donde": "repos/trending.md:4196",
+    "linea": "🥇 **`100-D1`, defecto mío:** busqué CC BY por `Creative Commons Attribution` y **las tres celdas salieron «sin"
+   },
+   {
+    "clave": "Busqué",
+    "donde": "intel/market.md:11767",
+    "linea": "cubrir por mí**, no declarados inexistentes. Tampoco busqué si algún portal municipal japonés"
+   },
+   {
+    "clave": "Busqué",
+    "donde": "intel/trends.md:9788",
+    "linea": "🥇🥇 **Corroboración desde DENTRO de la población, y no la busqué:** `danielbuitragoh` escribió en la"
+   },
+   {
+    "clave": "mercado",
+    "donde": "agents/top.md:4893",
+    "linea": "| rdm-darwin-kafka-client | [raildatamarketplace/rdm-darwin-kafka-client](https://github.com/raildatamarketplace/rdm-darwin-kafka-client) | **MIT** (`LICENSE.md` **1.076 B** / `775a5ae11e34`) | **4** "
+   },
+   {
+    "clave": "mercado",
+    "donde": "agents/trending.md:5416",
+    "linea": "**20★, 2026-12-16**, **Apache-2.0**, mercado de *plugins* del **GDS incumbente**. Su única desviación de la"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:16230:porque no hay de qué cumplir todavía— y se convierte en cumplimiento el día que la ley salga. Es el",
+  "fichero": "intel/market.md",
+  "linea": 16230,
+  "texto": "porque no hay de qué cumplir todavía— y se convierte en cumplimiento el día que la ley salga. Es el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "porque",
+    "donde": "agents/top.md:467",
+    "linea": "agente que responde \"sí, es accesible\" porque el campo estaba vacío deja a una"
+   },
+   {
+    "clave": "porque",
+    "donde": "agents/trending.md:143",
+    "linea": "🔑 **El descarte se escribe porque el descarte es el dato.** Un repositorio de 1★, parado 21,7 meses y"
+   },
+   {
+    "clave": "porque",
+    "donde": "repos/foundations.md:19",
+    "linea": "| [valhalla/valhalla](https://github.com/valhalla/valhalla) | **MIT** | 6475 | 2026-11-20 | Motor de ruteo OSM con matriz de tiempos, isócronas y map-matching. GitHub reporta `NOASSERTION` porque `LIC"
+   },
+   {
+    "clave": "porque",
+    "donde": "repos/trending.md:385",
+    "linea": "## 2027-01-01 — pasada 169: 🥇🥇🥇 **El par de renombres cierra 12/12, y lo hace porque los DOS canales DISCREPAN: `raw` encuentra el repositorio que la API dice no tener**"
+   },
+   {
+    "clave": "porque",
+    "donde": "verticals/solutions.md:3005",
+    "linea": "hexadecimal de tamaño condicional cuadrado. 🥇 **Porque lo que mide esta pasada es que el fallo caro no está"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:11620:no una norma. **No se encontró nada sobre reglas chinas de crucero vigentes.**",
+  "fichero": "intel/market.md",
+  "linea": 11620,
+  "texto": "no una norma. **No se encontró nada sobre reglas chinas de crucero vigentes.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "encontró",
+    "donde": "agents/top.md:1431",
+    "linea": "tiene 7★**. No es la capa madura que esta KB encontró en libro contable (pase 15, TigerBeetle"
+   },
+   {
+    "clave": "encontró",
+    "donde": "agents/trending.md:998",
+    "linea": "🥇 **El hallazgo de la pasada.** La 154 encontró 5 parejas de caja (`LetsFG/LetsFG` · `letsfg/LetsFG`…)"
+   },
+   {
+    "clave": "encontró",
+    "donde": "repos/foundations.md:5031",
+    "linea": "🥇 **Esto REFINA `R58-2` y le quita la generalización.** La 58 midió espejos de Wikivoyage y encontró que"
+   },
+   {
+    "clave": "encontró",
+    "donde": "repos/trending.md:2209",
+    "linea": "leído como doble conteo): aquí el doble conteo **sí** es real, y se encontró comparando"
+   },
+   {
+    "clave": "encontró",
+    "donde": "verticals/solutions.md:2843",
+    "linea": "🥇🥇 **Y es el MISMO hueco que `retail` 54 encontró en el catálogo de producto y que la pasada 56 encontró"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:4319:l padrón fragmentado **no tiene endpoint de ninguno de los dos granos**, y por tercera pasada no hay cifra nacional",
+  "fichero": "intel/market.md",
+  "linea": 4319,
+  "texto": "l padrón fragmentado **no tiene endpoint de ninguno de los dos granos**, y por tercera pasada no hay cifra nacional",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "padrón",
+    "donde": "agents/top.md:3819",
+    "linea": "| **TISS (Brasil)** | [Voa-Health/tiss](https://github.com/Voa-Health/tiss) | **Apache-2.0** (11.357 B, `c71d239df917`) | 2★ / 2f | **2026-12-05 (ayer)** | Librería Python para **validar, generar, aud"
+   },
+   {
+    "clave": "padrón",
+    "donde": "agents/trending.md:5238",
+    "linea": "| [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **MIT** (cuerpo 1.032 B, huella `69539425723b`) | 0 | ✅ vivo, push 2026-11-21 | **El único artefacto permisivo d"
+   },
+   {
+    "clave": "padrón",
+    "donde": "repos/foundations.md:3893",
+    "linea": "| [dudanogueira/tiss](https://github.com/dudanogueira/tiss) | **MIT** (1.095 B, `8b68ad7b5d46`) | **18★** / 4f | ⚠️ **2017-03-23** | El repo más estrellado del padrón TISS brasileño: análisis y valida"
+   },
+   {
+    "clave": "padrón",
+    "donde": "repos/trending.md:6560",
+    "linea": "| [department-for-transport-public/Open_NaPTAN](https://github.com/department-for-transport-public/Open_NaPTAN) | **MIT** (badge) | **29** | 2023-08-11 | 🥇 **El control dentro del regulador: un minist"
+   },
+   {
+    "clave": "padrón",
+    "donde": "verticals/solutions.md:2744",
+    "linea": "midió el caso límite: **el padrón de aeronaves del Reino Unido está publicado ÍNTEGRO —con nombre y"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:7603:asunto **publicará una ausencia que no existe**, que es el modo de fallo que `retail` nombró como",
+  "fichero": "intel/trends.md",
+  "linea": 7603,
+  "texto": "asunto **publicará una ausencia que no existe**, que es el modo de fallo que `retail` nombró como",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "retail",
+    "donde": "agents/top.md:116",
+    "linea": "| Retail-Agentic-Commerce | [NVIDIA-AI-Blueprints/Retail-Agentic-Commerce](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce) | Apache-2.0 (`LICENSE`, 11348B) | 89 | 2026-11-23 | Impleme"
+   },
+   {
+    "clave": "retail",
+    "donde": "agents/trending.md:114",
+    "linea": "> | Declaración en el `README` (4.º canal, el que `retail` 89 descubrió) | **nada**: `grep -inE 'licen[cs]\\|MIT\\|Apache\\|GPL\\|BSD\\|propriet'` sobre 2.830 B devuelve **0 líneas** |"
+   },
+   {
+    "clave": "retail",
+    "donde": "repos/foundations.md:1085",
+    "linea": "El ciclo 9 de **retail** midió que los únicos rastreadores de paquetes con ≥100★ son"
+   },
+   {
+    "clave": "retail",
+    "donde": "repos/trending.md:1234",
+    "linea": "## 2026-12-31 — pasada 152: 🥇🥇 **`raw` sigue UNOS renombrados y otros no — medidos los dos el mismo día, con lo que la «firma de dos canales» heredada de `retail` no distingue *movido* de *desaparecid"
+   },
+   {
+    "clave": "retail",
+    "donde": "verticals/solutions.md:1474",
+    "linea": "Es la **sexta puerta**, tras: acreditación (DSA art. 40), incorporación/nacionalidad (CAC), certificación o lista de dispositivos aprobados (DPP/AMWA), el incumbente a honorarios contingentes (recuper"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:11636:falla al revés: NO HAY FICHERO DE LICENCIA, y sin embargo hay licencia real, declarada en otro sitio.**",
+  "fichero": "intel/trends.md",
+  "linea": 11636,
+  "texto": "falla al revés: NO HAY FICHERO DE LICENCIA, y sin embargo hay licencia real, declarada en otro sitio.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "licencia",
+    "donde": "agents/top.md:67",
+    "linea": "| NFCPassportReader | [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (`LICENSE`, 1065B) | 867 | 2026-11-16 | Lectura NFC de pasaporte electrónico ICAO 9303 en iOS: BAC, se"
+   },
+   {
+    "clave": "licencia",
+    "donde": "agents/trending.md:829",
+    "linea": "**licencia `null` en la API** y push **2026-04-02**. 🔴 **`nirbar1985/ai-travel-agent`, con 814★ el mayor"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/foundations.md:21",
+    "linea": "| [motis-project/motis](https://github.com/motis-project/motis) | MIT | 628 | 2026-11-20 | Ruteo multimodal + geocoding + map tiles en un solo binario. La alternativa MIT a OTP. | Sí — el stack comple"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/trending.md:1013",
+    "linea": "| `interline-io/transitland-lib` | +911 B | 🔑 **preámbulo de DOBLE LICENCIA**: *«open-source for use by all under the GPLv3 / also available under a flexible commercial license from Interline»* | ❌ ya"
+   },
+   {
+    "clave": "licencia",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:29429:   repositorio devuelto por un agregador que no existe, y otro al que el agregador llama «AI travel",
+  "fichero": "intel/market.md",
+  "linea": 29429,
+  "texto": "   repositorio devuelto por un agregador que no existe, y otro al que el agregador llama «AI travel",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "repositorio",
+    "donde": "agents/top.md:91",
+    "linea": "| Travel Impact Model | [google/travel-impact-model](https://github.com/google/travel-impact-model) | CC-BY-4.0 (18658B) | 195 | 2026-11-04 | El modelo de emisiones de vuelo que usa Google Flights. Re"
+   },
+   {
+    "clave": "repositorio",
+    "donde": "agents/trending.md:143",
+    "linea": "🔑 **El descarte se escribe porque el descarte es el dato.** Un repositorio de 1★, parado 21,7 meses y"
+   },
+   {
+    "clave": "repositorio",
+    "donde": "repos/foundations.md:98",
+    "linea": "| [google/travel-impact-model](https://github.com/google/travel-impact-model) | **CC-BY-4.0** (18658B) | 195 | 2026-11-04 | El modelo de estimación de emisiones de vuelo que Google usa en Flights. Es "
+   },
+   {
+    "clave": "repositorio",
+    "donde": "repos/trending.md:16",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇 **`LetsFG/LetsFG` tiene 2.363★ y esta KB apunta a él por un nombre muerto. El censo tiene 2.173 repositorios, el 29,5 % lleva más de un año parado, y ahora esa cifra tie"
+   },
+   {
+    "clave": "repositorio",
+    "donde": "verticals/solutions.md:2352",
+    "linea": "| [`WorldHealthOrganization/smart-ips-pilgrimage`](https://github.com/WorldHealthOrganization/smart-ips-pilgrimage) | **CC-BY-3.0-IGO** (`LICENSE.md`, 1.434 B → **1.421 B norm**, md5 `c7798f415bac`), "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:3661:leer bytes de licencia y README sin clonar. No constaba como disponible: media pasada 71 registró 403",
+  "fichero": "intel/trends.md",
+  "linea": 3661,
+  "texto": "leer bytes de licencia y README sin clonar. No constaba como disponible: media pasada 71 registró 403",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "licencia",
+    "donde": "agents/top.md:67",
+    "linea": "| NFCPassportReader | [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (`LICENSE`, 1065B) | 867 | 2026-11-16 | Lectura NFC de pasaporte electrónico ICAO 9303 en iOS: BAC, se"
+   },
+   {
+    "clave": "licencia",
+    "donde": "agents/trending.md:829",
+    "linea": "**licencia `null` en la API** y push **2026-04-02**. 🔴 **`nirbar1985/ai-travel-agent`, con 814★ el mayor"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/foundations.md:21",
+    "linea": "| [motis-project/motis](https://github.com/motis-project/motis) | MIT | 628 | 2026-11-20 | Ruteo multimodal + geocoding + map tiles en un solo binario. La alternativa MIT a OTP. | Sí — el stack comple"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/trending.md:1013",
+    "linea": "| `interline-io/transitland-lib` | +911 B | 🔑 **preámbulo de DOBLE LICENCIA**: *«open-source for use by all under the GPLv3 / also available under a flexible commercial license from Interline»* | ❌ ya"
+   },
+   {
+    "clave": "licencia",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:7362:2. **No hay `LICENSE` en la raíz:** 17 nombres y rutas probados en `dev`, **todos 404**.",
+  "fichero": "intel/trends.md",
+  "linea": 7362,
+  "texto": "2. **No hay `LICENSE` en la raíz:** 17 nombres y rutas probados en `dev`, **todos 404**.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "LICENSE",
+    "donde": "agents/top.md:67",
+    "linea": "| NFCPassportReader | [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (`LICENSE`, 1065B) | 867 | 2026-11-16 | Lectura NFC de pasaporte electrónico ICAO 9303 en iOS: BAC, se"
+   },
+   {
+    "clave": "LICENSE",
+    "donde": "agents/trending.md:64",
+    "linea": "## 2027-01-01 — pasada 176: 🥇🥇🥇 **«Suggested LICENSE: MIT (change as desired)» — el único candidato nuevo de 21 lleva la palabra MIT en el README y no concede nada; y 5 de los 20 ya censados habrían p"
+   },
+   {
+    "clave": "LICENSE",
+    "donde": "repos/foundations.md:19",
+    "linea": "| [valhalla/valhalla](https://github.com/valhalla/valhalla) | **MIT** | 6475 | 2026-11-20 | Motor de ruteo OSM con matriz de tiempos, isócronas y map-matching. GitHub reporta `NOASSERTION` porque `LIC"
+   },
+   {
+    "clave": "LICENSE",
+    "donde": "repos/trending.md:80",
+    "linea": "| `OpenCPN/OpenCPN` | `data/license.txt` | SÍ | **NO** | ruta de fichero |"
+   },
+   {
+    "clave": "LICENSE",
+    "donde": "verticals/solutions.md:21",
+    "linea": "| **Kamra PMS** | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (`license.txt`, minúscula, 11358B — **leído el 2026-11-23**) | 113 | TypeScript | PMS de hotel y alquil"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:31000:rotación no existe.** En `gmilano/globant-kb`, la última entrada de `git log -- rotation.json` es",
+  "fichero": "intel/trends.md",
+  "linea": 31000,
+  "texto": "rotación no existe.** En `gmilano/globant-kb`, la última entrada de `git log -- rotation.json` es",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "rotación",
+    "donde": "repos/foundations.md:6468",
+    "linea": "| [jcyn2004/airline-turnaround](https://github.com/jcyn2004/airline-turnaround) | **Apache-2.0** (10.174 B, `95cef6332b35`) | 2 | 2026-08-04 | Modelo de rotación de aeronave. Adyacente al oficio de ti"
+   },
+   {
+    "clave": "rotación",
+    "donde": "intel/trends.md:27805",
+    "linea": "### 1. 🥇🥇🥇 `138-P6` ACIERTO — el bloqueo de la rotación no era un permiso, y bastaba una llamada para saberlo"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:21085:   como `SIN-RUTA-DE-DATOS`, que **no es lo mismo que \"no hay mapa\"**. 🔑 **Para un vertical hecho de espejos,",
+  "fichero": "intel/trends.md",
+  "linea": 21085,
+  "texto": "   como `SIN-RUTA-DE-DATOS`, que **no es lo mismo que \"no hay mapa\"**. 🔑 **Para un vertical hecho de espejos,",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Para",
+    "donde": "agents/top.md:23",
+    "linea": "> no tenía ni una mención en la KB. Todo lo agentic que existe audita páginas; para el"
+   },
+   {
+    "clave": "Para",
+    "donde": "agents/trending.md:138",
+    "linea": "| …★ / `pushed_at` (`search/repositories`) | **1★** / **2025-03-11** ⇒ **≈ 21,7 meses parado** |"
+   },
+   {
+    "clave": "Para",
+    "donde": "repos/foundations.md:22",
+    "linea": "| [opentripplanner/otp-react-redux](https://github.com/opentripplanner/otp-react-redux) | MIT | 95 | 2026-11-20 | Front-end de referencia para cualquier backend compatible con OTP. | Sí — UI base dond"
+   },
+   {
+    "clave": "Para",
+    "donde": "repos/trending.md:16",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇 **`LetsFG/LetsFG` tiene 2.363★ y esta KB apunta a él por un nombre muerto. El censo tiene 2.173 repositorios, el 29,5 % lleva más de un año parado, y ahora esa cifra tie"
+   },
+   {
+    "clave": "Para",
+    "donde": "verticals/solutions.md:19",
+    "linea": "| **TREK** | [liketrek/TREK](https://github.com/liketrek/TREK) | **AGPL-3.0** (34524B leídos) | 15842 | TypeScript, MCP server incluido | Planificador de viaje completo: colaboración en tiempo real, b"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:32836:   mientras `search/repositories` devuelve cero **bien formado**. **Para escribir «no existe» hacen",
+  "fichero": "intel/trends.md",
+  "linea": 32836,
+  "texto": "   mientras `search/repositories` devuelve cero **bien formado**. **Para escribir «no existe» hacen",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "search/repositories",
+    "donde": "agents/top.md:480",
+    "linea": "para existencia, `search/repositories` para métricas, **licencia leída del archivo**), y las"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "agents/trending.md:138",
+    "linea": "| …★ / `pushed_at` (`search/repositories`) | **1★** / **2025-03-11** ⇒ **≈ 21,7 meses parado** |"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "repos/foundations.md:654",
+    "linea": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "repos/trending.md:601",
+    "linea": "> | **`search/repositories` → `archived` + `pushed_at`** | ✅ **Sí** | **1 consulta por slug** |"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "verticals/solutions.md:4380",
+    "linea": "título **`MIT License`** leído del fichero · `search/repositories` confirma **85★**, `license.spdx_id` **MIT**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:14505:3. 🔴 **`gh api users/{login}` NO EXISTE EN ESTE ENTORNO** (HTTP 403, *«sessions are bound to their configured",
+  "fichero": "intel/trends.md",
+  "linea": 14505,
+  "texto": "3. 🔴 **`gh api users/{login}` NO EXISTE EN ESTE ENTORNO** (HTTP 403, *«sessions are bound to their configured",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "gh api users/{login}",
+    "donde": "agents/top.md:6487",
+    "linea": "| **FlyAI Skill** (Fliggy) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | **1.320** | 2026-11-30 | **Skill de búsqu"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:8180:inscritos. **Aquí no hay retirada de datos: hay precio y hay licencia.**",
+  "fichero": "intel/market.md",
+  "linea": 8180,
+  "texto": "inscritos. **Aquí no hay retirada de datos: hay precio y hay licencia.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Aquí",
+    "donde": "agents/top.md:1924",
+    "linea": "porque un documento obligatorio se automatiza.* Aquí el artefacto obligatorio existe, está fechado y"
+   },
+   {
+    "clave": "Aquí",
+    "donde": "agents/trending.md:394",
+    "linea": "nuevos— **aquí el re-barrido SÍ produjo altas: 7 repositorios del dominio, fuera del censo, con"
+   },
+   {
+    "clave": "Aquí",
+    "donde": "repos/foundations.md:527",
+    "linea": "que mejora el caso: aquí la regla **está publicada y es citable** — un reglamento del DOT, un"
+   },
+   {
+    "clave": "Aquí",
+    "donde": "repos/trending.md:2209",
+    "linea": "leído como doble conteo): aquí el doble conteo **sí** es real, y se encontró comparando"
+   },
+   {
+    "clave": "Aquí",
+    "donde": "verticals/solutions.md:1454",
+    "linea": "A diferencia de casi todos los planos que ha abierto este KB, aquí **sí hay una plataforma vertical madura** para el obligado principal (la Autoridad Administrativa CITES de cada país). No es abierta,"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:3236: fíe del nombre del fichero contará «tiene licencia». **Umbral nuevo: por debajo de ~700 B no hay",
+  "fichero": "intel/trends.md",
+  "linea": 3236,
+  "texto": " fíe del nombre del fichero contará «tiene licencia». **Umbral nuevo: por debajo de ~700 B no hay",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Umbral",
+    "donde": "agents/top.md:1520",
+    "linea": "| ghg-compliance-navigator | [rizwanalimondal/ghg-compliance-navigator](https://github.com/rizwanalimondal/ghg-compliance-navigator) | MIT (`LICENSE`, 1097 B) | 2★/0f | 2026-06-10 | Puntúa consumo de "
+   },
+   {
+    "clave": "Umbral",
+    "donde": "agents/trending.md:346",
+    "linea": "150.** Un umbral absoluto de **«el primer término de salud dentro de los primeros ~400 B»** separa"
+   },
+   {
+    "clave": "Umbral",
+    "donde": "repos/foundations.md:515",
+    "linea": "| `IROPS irregular operations airline stars:>=1` | **0** | Ni siquiera con umbral de 1★. El término que la industria usa para su problema más caro no aparece en GitHub. |"
+   },
+   {
+    "clave": "Umbral",
+    "donde": "repos/trending.md:9913",
+    "linea": "## 2026-12-01 — decimonovena pasada (plano de la batería en cabina: la mitad del plano con formato publicado tiene ecosistema; la mitad con umbrales es un desierto)"
+   },
+   {
+    "clave": "Umbral",
+    "donde": "verticals/solutions.md:6140",
+    "linea": "| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) | licencia propia, *«All rights reserved»* | **umbral 100 anuncios / 1 M USD ARR** + 🔴 **insignia «P"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:19763:**`HUECO (0 fuentes: sin denominador no hay proporcion)`** — **y HUECO no es 0 %: es la ausencia del",
+  "fichero": "intel/market.md",
+  "linea": 19763,
+  "texto": "**`HUECO (0 fuentes: sin denominador no hay proporcion)`** — **y HUECO no es 0 %: es la ausencia del",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "fuentes",
+    "donde": "agents/top.md:4763",
+    "linea": "| [megan-maidoantothao/climate-factchecker-nlp](https://github.com/megan-maidoantothao/climate-factchecker-nlp) | **Apache-2.0** (11.357 B → 10.041 B `7fda3602fdf5`) | 1 | 2026-06-29 | Verifica alegac"
+   },
+   {
+    "clave": "fuentes",
+    "donde": "agents/trending.md:944",
+    "linea": "- 🥇🥇 **El cuarto vertical se midió en el árbol porque las fuentes secundarias se contradecían:**"
+   },
+   {
+    "clave": "fuentes",
+    "donde": "repos/foundations.md:252",
+    "linea": "Ranking, sobre 300.000 dominios, mide **10,13%**. *[fuentes secundarias, metodologías"
+   },
+   {
+    "clave": "fuentes",
+    "donde": "repos/trending.md:4728",
+    "linea": "| [Traewelling/transitous-licenses](https://github.com/Traewelling/transitous-licenses) | **capa de anulación manual del detector de licencias de Träwelling**: `licenses.json` mapea fuentes GTFS a su "
+   },
+   {
+    "clave": "fuentes",
+    "donde": "verticals/solutions.md:1358",
+    "linea": "licencia recíproca, y las fuentes consultadas **no coinciden** en si cuenta como OSI-aprobada —una la"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:11771:hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele salvo ese repo**.",
+  "fichero": "intel/market.md",
+  "linea": 11771,
+  "texto": "hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele salvo ese repo**.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "cuatro",
+    "donde": "agents/top.md:843",
+    "linea": "licencia inexistente. Acá descartar por `NOASSERTION` habría tirado cinco repos usables, cuatro de"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "agents/trending.md:1428",
+    "linea": "a **4★** a la vez. **La precisión y el techo se mueven en direcciones opuestas**, y por eso cuatro"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "repos/foundations.md:987",
+    "linea": "656 líneas en cuatro archivos. **Es la capa de equipaje que esta KB iba a declarar inexistente.**"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "repos/trending.md:337",
+    "linea": "- **Los cuatro controles negativos deliberados de la propia KB** (`qqzzyx/no-existe-161`,"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "verticals/solutions.md:2766",
+    "linea": "| **ANAC (Brasil)** — RAB en datos abiertos | **CC-BY** | ✅ Sí, citando la fuente. **La más limpia de las cuatro** |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:861:repositorios** — y por `Patrón 214` eso se publica como **«cero resultados de prensa con repositorio",
+  "fichero": "intel/market.md",
+  "linea": 861,
+  "texto": "repositorios** — y por `Patrón 214` eso se publica como **«cero resultados de prensa con repositorio",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Patrón",
+    "donde": "agents/top.md:328",
+    "linea": "| [JeanExtreme002/FlightRadarAPI](https://github.com/JeanExtreme002/FlightRadarAPI) | MIT real (1089B leídos), 442★, mantenido | La licencia cubre **el SDK**, no el dato. Es un cliente **no oficial** "
+   },
+   {
+    "clave": "Patrón",
+    "donde": "agents/trending.md:1003",
+    "linea": "resuelve, publicada como verificada.** ⇒ `Patrón 366`."
+   },
+   {
+    "clave": "Patrón",
+    "donde": "repos/foundations.md:2946",
+    "linea": "| [`yamanalab/ec-darkpattern`](https://github.com/yamanalab/ec-darkpattern) | **Apache-2.0**, 11.357 B, sha `c71d239df917` | 43 | 16 | 2025-03-16 | Corpus de texto etiquetado (IEEE BigData 2022): 1.81"
+   },
+   {
+    "clave": "Patrón",
+    "donde": "repos/trending.md:701",
+    "linea": "~370 forks; **hay 10.** ⇒ `Patrón 394` **es correcto como mecanismo** (un fork archivado existe y era"
+   },
+   {
+    "clave": "Patrón",
+    "donde": "verticals/solutions.md:115",
+    "linea": "84★), que es el patrón correcto —el comercio expone su inventario como *skill* para agentes—"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:17692:[`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)); **lo que no existe es el",
+  "fichero": "intel/market.md",
+  "linea": 17692,
+  "texto": "[`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)); **lo que no existe es el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "synthetichealth/synthea",
+    "donde": "repos/trending.md:8278",
+    "linea": "- `synthetichealth/synthea` → **11.357 B**, sha `b40930bbcf80`"
+   },
+   {
+    "clave": "synthetichealth/synthea",
+    "donde": "intel/trends.md:5076",
+    "linea": "`synthetichealth/synthea` tienen **exactamente 11.357 B los dos** y shas distintos; el `diff` son"
+   },
+   {
+    "clave": "synthetichealth",
+    "donde": "repos/trending.md:8278",
+    "linea": "- `synthetichealth/synthea` → **11.357 B**, sha `b40930bbcf80`"
+   },
+   {
+    "clave": "synthetichealth",
+    "donde": "intel/trends.md:5076",
+    "linea": "`synthetichealth/synthea` tienen **exactamente 11.357 B los dos** y shas distintos; el `diff` son"
+   },
+   {
+    "clave": "synthea",
+    "donde": "repos/trending.md:8278",
+    "linea": "- `synthetichealth/synthea` → **11.357 B**, sha `b40930bbcf80`"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24243:🔴 **No existe cifra de mercado de la portabilidad de datos obligada en viaje, porque el plano no tiene merca",
+  "fichero": "intel/market.md",
+  "linea": 24243,
+  "texto": "🔴 **No existe cifra de mercado de la portabilidad de datos obligada en viaje, porque el plano no tiene merca",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:18479:norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.",
+  "fichero": "intel/market.md",
+  "linea": 18479,
+  "texto": "norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/top.md:3990",
+    "linea": "## Pasada 46 — el plano del CERTIFICADO INTERNACIONAL DE VACUNACIÓN como condición de entrada: el riel existe, está heredado de la UE, y el instrumento que lo funda lo RECHAZÓ TODA NORTEAMÉRICA"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/trending.md:6809",
+    "linea": "| **Norteamérica — FAA, 14 CFR 47** | Volcado libre y masivo, **pero retira PII del propietario privado a petición desde el 2025-03-28** (§803) | 🥇 **~15 repos, 11 con licencia, MCP de hace 4 días** |"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "intel/market.md:2278",
+    "linea": "pone a Norteamérica como la región de mayor uso de biometría (**63 %**) y reporta **83 %** en"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "intel/trends.md:2117",
+    "linea": "## 86. La obligación que se automatiza es la que está vigente, y en Norteamérica está suspendida"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "compose/patterns.md:14780",
+    "linea": "`< 1–2 %` del volumen en los mayores actores, igual en Norteamérica y en LATAM.** **Un 1–2 % no se"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:18262:3. 🔧🔧🔧 **TODA AFIRMACIÓN DE «NO EXISTE» SE ESCRIBE «NO EXISTE O ES PRIVADO»** (nueva, 82; `88-D1`), **y",
+  "fichero": "intel/trends.md",
+  "linea": 18262,
+  "texto": "3. 🔧🔧🔧 **TODA AFIRMACIÓN DE «NO EXISTE» SE ESCRIBE «NO EXISTE O ES PRIVADO»** (nueva, 82; `88-D1`), **y",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "88-D1",
+    "donde": "intel/trends.md:18208",
+    "linea": "- **`88-D1` 🔑 EL DE FLOTA: `git ls-remote --exit-code` COLAPSA «VACÍO» CON «INEXISTENTE», Y ADEMÁS NO PUEDE"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:16677:propósito tras el segundo fallo: **`G6b`** planta una cabecera huérfana **sin datos** y exige que se",
+  "fichero": "intel/trends.md",
+  "linea": 16677,
+  "texto": "propósito tras el segundo fallo: **`G6b`** planta una cabecera huérfana **sin datos** y exige que se",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "propósito",
+    "donde": "agents/top.md:1670",
+    "linea": "cinco últimas tienen 1★ o menos y **se incluyen a propósito**: son la evidencia de que el"
+   },
+   {
+    "clave": "propósito",
+    "donde": "agents/trending.md:1112",
+    "linea": "- 🥇🥇🥇 **`152-P5` ACIERTO EN LA LETRA Y VACÍA EN EL FONDO** — y se publica así a propósito. La cota"
+   },
+   {
+    "clave": "propósito",
+    "donde": "intel/market.md:29771",
+    "linea": "**publicadas contradiciéndose a propósito**), `triplicado 2023–2025` (Deloitte), `91 %` (Klook/OAG),"
+   },
+   {
+    "clave": "propósito",
+    "donde": "intel/trends.md:27611",
+    "linea": "2. 🥇🥇 **EL ALCANCE, BARRIDO A PROPÓSITO.** Tres formas medidas en una pasada (por ruta, por tipo"
+   },
+   {
+    "clave": "propósito",
+    "donde": "compose/patterns.md:19017",
+    "linea": "`mater1996/travel-planning` (354★, **PolyForm Noncommercial** — el propósito comercial no está"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:21445:cumplimiento: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano** — ni",
+  "fichero": "intel/market.md",
+  "linea": 21445,
+  "texto": "cumplimiento: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano** — ni",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "cumplimiento",
+    "donde": "agents/top.md:1518",
+    "linea": "| shadow-fleet-tracker-light | [FormerLab/shadow-fleet-tracker-light](https://github.com/FormerLab/shadow-fleet-tracker-light) | MIT (`LICENSE`, 1082 B) | 44★/1f | 2026-04-29 | Rastreo de flota en la "
+   },
+   {
+    "clave": "cumplimiento",
+    "donde": "agents/trending.md:6496",
+    "linea": "`Rory-Sullivan/metno-locationforecast` (24★, MIT) **no trae el cumplimiento por defecto: se NIEGA a"
+   },
+   {
+    "clave": "cumplimiento",
+    "donde": "repos/foundations.md:1081",
+    "linea": "| [AxelUser/carry-fit](https://github.com/AxelUser/carry-fit) | **MIT** (1072B) | 58 | 5 | 2026-05-29 | Verificador de cumplimiento de medidas de equipaje de mano por aerolínea |"
+   },
+   {
+    "clave": "cumplimiento",
+    "donde": "verticals/solutions.md:589",
+    "linea": "| **RentTools.io** | [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io) | **MIT** (1.065 B) | 34★ | **`master`** / **2026-11-28** | Gestor para anfitriones de STR: sincroniza calendar"
+   },
+   {
+    "clave": "cumplimiento",
+    "donde": "intel/market.md:1754",
+    "linea": "proveedor. Se vende el límite de fatiga vigente y la trazabilidad, **no** un cumplimiento de IA"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:21717:**No existe cifra de mercado para «verificación del certificado internacional de vacunación».** Lo que",
+  "fichero": "intel/market.md",
+  "linea": 21717,
+  "texto": "**No existe cifra de mercado para «verificación del certificado internacional de vacunación».** Lo que",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:3316:licencia por producto, aquí no hay licencia que auditar, y eso **invierte la oportunidad**: el",
+  "fichero": "intel/market.md",
+  "linea": 3316,
+  "texto": "licencia por producto, aquí no hay licencia que auditar, y eso **invierte la oportunidad**: el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "licencia",
+    "donde": "agents/top.md:67",
+    "linea": "| NFCPassportReader | [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (`LICENSE`, 1065B) | 867 | 2026-11-16 | Lectura NFC de pasaporte electrónico ICAO 9303 en iOS: BAC, se"
+   },
+   {
+    "clave": "licencia",
+    "donde": "agents/trending.md:829",
+    "linea": "**licencia `null` en la API** y push **2026-04-02**. 🔴 **`nirbar1985/ai-travel-agent`, con 814★ el mayor"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/foundations.md:21",
+    "linea": "| [motis-project/motis](https://github.com/motis-project/motis) | MIT | 628 | 2026-11-20 | Ruteo multimodal + geocoding + map tiles en un solo binario. La alternativa MIT a OTP. | Sí — el stack comple"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/trending.md:1013",
+    "linea": "| `interline-io/transitland-lib` | +911 B | 🔑 **preámbulo de DOBLE LICENCIA**: *«open-source for use by all under the GPLv3 / also available under a flexible commercial license from Interline»* | ❌ ya"
+   },
+   {
+    "clave": "licencia",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:32855:  nombrado. Donde no hay marco, **está escrito que no lo hay**: México sin ley general, Australia con los",
+  "fichero": "intel/market.md",
+  "linea": 32855,
+  "texto": "  nombrado. Donde no hay marco, **está escrito que no lo hay**: México sin ley general, Australia con los",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Donde",
+    "donde": "agents/top.md:929",
+    "linea": "| `mahesh7199/fnol-ai-agent` | MIT | 1★ / 2026-08-04 | FNOL (*first notice of loss*): la toma del siniestro, que es el único tramo del plano donde el agente **no** aconseja |"
+   },
+   {
+    "clave": "Donde",
+    "donde": "agents/trending.md:206",
+    "linea": "## 2027-01-01 — pasada 172: 🥇🥇🥇 **Un `comm` sensible a mayúsculas sobre un censo en minúsculas invirtió un veredicto: `72,7 %` publicado donde la cifra es `95,5 %`**"
+   },
+   {
+    "clave": "Donde",
+    "donde": "repos/foundations.md:22",
+    "linea": "| [opentripplanner/otp-react-redux](https://github.com/opentripplanner/otp-react-redux) | MIT | 95 | 2026-11-20 | Front-end de referencia para cualquier backend compatible con OTP. | Sí — UI base dond"
+   },
+   {
+    "clave": "Donde",
+    "donde": "repos/trending.md:1119",
+    "linea": "la cabecera donde la versión SÍ está**. En `nvaccess/nvda` (53.407 B) el proyecto declara en el offset"
+   },
+   {
+    "clave": "Donde",
+    "donde": "verticals/solutions.md:441",
+    "linea": "| [QloApps](https://github.com/Qloapps/QloApps) | **OSL-3.0** (ya catalogada en este KB) | PMS + motor de reserva donde el folio ya existe | El campo de identidad fiscal del comprador **en el momento "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:25240:**`121-P3` ACIERTO.** No existe precio público de **SiteConnect / pmsXchange**; el portón es",
+  "fichero": "intel/trends.md",
+  "linea": 25240,
+  "texto": "**`121-P3` ACIERTO.** No existe precio público de **SiteConnect / pmsXchange**; el portón es",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:18089:   regional propia** —el análogo del acuerdo ASEAN que `TripGuard` sí modela—. **No se encontró ningún",
+  "fichero": "intel/market.md",
+  "linea": 18089,
+  "texto": "   regional propia** —el análogo del acuerdo ASEAN que `TripGuard` sí modela—. **No se encontró ningún",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "TripGuard",
+    "donde": "repos/trending.md:7098",
+    "linea": "| `huy-hoangnguyen/TripGuard` | 5×404; `package.json` 74 B **sin `license`** | `docs/api-contract.ts` **200** | 🔴 Ausencia **CONFIRMADA** |"
+   },
+   {
+    "clave": "regional",
+    "donde": "agents/top.md:3819",
+    "linea": "| **TISS (Brasil)** | [Voa-Health/tiss](https://github.com/Voa-Health/tiss) | **Apache-2.0** (11.357 B, `c71d239df917`) | 2★ / 2f | **2026-12-05 (ayer)** | Librería Python para **validar, generar, aud"
+   },
+   {
+    "clave": "regional",
+    "donde": "agents/trending.md:438",
+    "linea": "## 2027-01-01 — pasada 167: 🥇🥇🥇 **Los términos de las consultas regionales obligatorias están ENVENENADOS: `turismo` devuelve Gran Turismo (19 de 27) y `voyage` devuelve Voyager (23 de 30)**"
+   },
+   {
+    "clave": "regional",
+    "donde": "repos/foundations.md:391",
+    "linea": "| [public-transport/hafas-client](https://github.com/public-transport/hafas-client) | **ISC** (`license.md` minúscula, 727B) | 372 | 2026-08-23 | Cliente JS de las APIs HAFAS: el motor detrás de decen"
+   },
+   {
+    "clave": "regional",
+    "donde": "repos/trending.md:1914",
+    "linea": "## 2026-12-30 — pasada 140: 🥇🥇 **Los DOS canales de búsqueda del prompt están saturados a la vez por primera vez en esta KB: las 4 consultas regionales devuelven 0 repositorios y las 4 globales devuel"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:17495:🔴 **Y un `422` de una consulta `org:` significa «no existe O no es visible»: acota, no prueba.**",
+  "fichero": "intel/trends.md",
+  "linea": 17495,
+  "texto": "🔴 **Y un `422` de una consulta `org:` significa «no existe O no es visible»: acota, no prueba.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "422",
+    "donde": "agents/top.md:1819",
+    "linea": "| [`rok/ssim`](https://github.com/rok/ssim) | **GPL-3.0** (35.134 B, **misma sha**) | no obtenible (422) | 23 | 2023-03-08 | **Sí**, y es el fork vivo |"
+   },
+   {
+    "clave": "422",
+    "donde": "agents/trending.md:44",
+    "linea": "| `Boosted-Chat/LFG` → **`LetsFG/LetsFG`** | EXISTE | **422** | `LetsFG/LetsFG` | **2.363** | `NOASSERTION` |"
+   },
+   {
+    "clave": "422",
+    "donde": "repos/foundations.md:654",
+    "linea": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2"
+   },
+   {
+    "clave": "422",
+    "donde": "repos/trending.md:127",
+    "linea": "> | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) `→` [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | izq `422`, der indexado | **4.814 B** vs **18.882 B** | "
+   },
+   {
+    "clave": "422",
+    "donde": "verticals/solutions.md:3708",
+    "linea": "| **HotelDruid** | [`digital-druid/hoteldruid`](https://github.com/digital-druid/hoteldruid) | **20** | **AGPL-3.0**, `COPYING` **34.520 B**, `sha12 57c8ff33c9c0` | `4838487fc422` | 2026-12-01 | PMS h"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:2790:- **No hay una norma federal única de entrada con hora: la decisión es parque por parque**, y en 2026 l",
+  "fichero": "intel/market.md",
+  "linea": 2790,
+  "texto": "- **No hay una norma federal única de entrada con hora: la decisión es parque por parque**, y en 2026 l",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "federal",
+    "donde": "agents/top.md:3074",
+    "linea": "| Reference NCHS API | https://github.com/nightingaleproject/Reference-NCHS-API | **Apache-2.0** `LICENSE` 11 357 B `c71d239df917` | 10★/3f | 2026-03-12 | la API de referencia del **ingestor federal**"
+   },
+   {
+    "clave": "federal",
+    "donde": "agents/trending.md:7949",
+    "linea": "| **CMS** (regulador federal de EE.UU.) | [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) + `hpt-validator-cli` + `hpt-tool` | **dominio público EE.UU. + renuncia CC0**, 1.369 B, sha"
+   },
+   {
+    "clave": "federal",
+    "donde": "repos/foundations.md:3338",
+    "linea": "| https://github.com/nightingaleproject/Reference-NCHS-API | **Apache-2.0** 11 357 B | 10★ | el contrato del ingestor federal |"
+   },
+   {
+    "clave": "federal",
+    "donde": "verticals/solutions.md:2765",
+    "linea": "| **FAA (EE. UU.)** — volcado libre | Dominio público federal, **pero el propietario privado puede pedir que se retire su PII desde el 2025-03-28** | ✅ Sí — **con la advertencia de que la cobertura de"
+   },
+   {
+    "clave": "federal",
+    "donde": "intel/market.md:839",
+    "linea": "#### Añadido pasada 120 (2026-12-30) — la cifra que cierra la pinza: el asistente planifica para una mayoría y refiere menos del 2 % de las reservas, y el marco federal se mueve en dirección DESREGULA"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:28879:contradicción sobre la que se ancló ya no existe. **Controles 3 de 4.** ⇒ **`Patrón 303`: un control",
+  "fichero": "intel/trends.md",
+  "linea": 28879,
+  "texto": "contradicción sobre la que se ancló ya no existe. **Controles 3 de 4.** ⇒ **`Patrón 303`: un control",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "Controles",
+    "donde": "agents/top.md:2264",
+    "linea": "### ⚠️ 5 slugs muertos, el 10.º al 14.º de esta KB — controles negativos, publicados como código"
+   },
+   {
+    "clave": "Controles",
+    "donde": "agents/trending.md:403",
+    "linea": "**Los términos limpios existen, y son fáciles de encontrar.** Contra los dos controles de la 167"
+   },
+   {
+    "clave": "Controles",
+    "donde": "repos/foundations.md:3955",
+    "linea": "| [`jugglingcats/tachograph-reader`](https://github.com/jugglingcats/tachograph-reader) | **MIT en el README**; `LICENSE` ausente (11 variantes, 2 controles 200) | 95 (64 forks) | 2020-12-07 | **El an"
+   },
+   {
+    "clave": "Controles",
+    "donde": "repos/trending.md:337",
+    "linea": "- **Los cuatro controles negativos deliberados de la propia KB** (`qqzzyx/no-existe-161`,"
+   },
+   {
+    "clave": "Controles",
+    "donde": "verticals/solutions.md:7574",
+    "linea": "**Los dos existen, los dos son Apache-2.0 y los dos son de la ASF**, así que los controles de"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:18239:  que NO existe»*, cuando el repositorio existe y está vacío, **que es exactamente lo que esta pasada publi",
+  "fichero": "intel/trends.md",
+  "linea": 18239,
+  "texto": "  que NO existe»*, cuando el repositorio existe y está vacío, **que es exactamente lo que esta pasada publi",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "existe",
+    "donde": "agents/top.md:10",
+    "linea": "> **Toda fila fue verificada**: existencia por `git ls-remote`, estrellas y `pushed_at` por"
+   },
+   {
+    "clave": "existe",
+    "donde": "agents/trending.md:10",
+    "linea": "> historia debajo. Reescribir el archivo destruye la tendencia que el archivo existe"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/foundations.md:83",
+    "linea": "dijera de dónde sale el retraso**. Existe, es grande y está vivo — pero su reparto de"
+   },
+   {
+    "clave": "existe",
+    "donde": "repos/trending.md:24",
+    "linea": "El filtro de existencia sobre los **121** candidatos crudos devolvió **20 pares reales**, y **3 no"
+   },
+   {
+    "clave": "existe",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:31763:individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**",
+  "fichero": "intel/trends.md",
+  "linea": 31763,
+  "texto": "individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "total_count: 0",
+    "donde": "agents/top.md:11903",
+    "linea": "| [shakguru/otaip](https://github.com/shakguru/otaip) | 200 | `total_count: 0` | `04ffc39b12ff82b0` (11.018 B) — **distinto** | **Fork no indexado, NO un renombre** |"
+   },
+   {
+    "clave": "total_count: 0",
+    "donde": "intel/trends.md:32835",
+    "linea": "3. **`total_count: 0` no es prueba de ausencia.** `manasshete/checkout-auditor` existe y `raw` lo ve"
+   },
+   {
+    "clave": "total_count: 0",
+    "donde": "compose/patterns.md:22130",
+    "linea": "🔴 **El paso 4 existe porque mi propio bucle de esta pasada guardó un `total_count: 0` como `null`"
+   },
+   {
+    "clave": "individual",
+    "donde": "agents/top.md:11730",
+    "linea": "esta KB **publicado por una OTA en producción**, no por un autor individual ni por un *sample* de"
+   },
+   {
+    "clave": "individual",
+    "donde": "repos/foundations.md:3666",
+    "linea": "| [`oijauregui/ehdsimaging-r4`](https://github.com/oijauregui/ehdsimaging-r4) · [`-r5`](https://github.com/oijauregui/ehdsimaging-r5) | **CC0-1.0** — 7.048 B, sha `a2010f343487` (idéntico en los dos) "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:18177: 🔴 **no hay emisor que pudiera publicarla** (`G88-1`, 4ª vez) ",
+  "fichero": "intel/trends.md",
+  "linea": 18177,
+  "texto": " 🔴 **no hay emisor que pudiera publicarla** (`G88-1`, 4ª vez) ",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "emisor",
+    "donde": "agents/top.md:1068",
+    "linea": "exige registro, *el emisor debe verificar que el número declarado está vigente y es válido antes de"
+   },
+   {
+    "clave": "emisor",
+    "donde": "agents/trending.md:5161",
+    "linea": "## 2026-12-28 — pasada 89: **la especificación VOLUNTARIA gana por 1.000 a 1 y aun así no trae agentes** — y el emisor del Estado SÍ publica cuando la interfaz mira hacia afuera"
+   },
+   {
+    "clave": "emisor",
+    "donde": "repos/foundations.md:2141",
+    "linea": "3. **Un emisor puede tener 26 certificados vigentes a la vez** (CN=26): el modelo mental de «un"
+   },
+   {
+    "clave": "emisor",
+    "donde": "repos/trending.md:5860",
+    "linea": "| Desfase frente al `HEAD` del emisor | **11 días**, 267 B, 2 filas |"
+   },
+   {
+    "clave": "emisor",
+    "donde": "verticals/solutions.md:3026",
+    "linea": "| [albar965/littlenavmap](https://github.com/albar965/littlenavmap) | **GPL-3.0**, 35.148 B `0ae0485a5bd3` (leída por bytes) | ✅ `master` | **El planificador de referencia del sector.** Emite `.fms` d"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:24073:  licencia. No hay nada que clasificar: es RDF.",
+  "fichero": "intel/trends.md",
+  "linea": 24073,
+  "texto": "  licencia. No hay nada que clasificar: es RDF.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "licencia",
+    "donde": "agents/top.md:67",
+    "linea": "| NFCPassportReader | [AndyQ/NFCPassportReader](https://github.com/AndyQ/NFCPassportReader) | MIT (`LICENSE`, 1065B) | 867 | 2026-11-16 | Lectura NFC de pasaporte electrónico ICAO 9303 en iOS: BAC, se"
+   },
+   {
+    "clave": "licencia",
+    "donde": "agents/trending.md:829",
+    "linea": "**licencia `null` en la API** y push **2026-04-02**. 🔴 **`nirbar1985/ai-travel-agent`, con 814★ el mayor"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/foundations.md:21",
+    "linea": "| [motis-project/motis](https://github.com/motis-project/motis) | MIT | 628 | 2026-11-20 | Ruteo multimodal + geocoding + map tiles en un solo binario. La alternativa MIT a OTP. | Sí — el stack comple"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/trending.md:1013",
+    "linea": "| `interline-io/transitland-lib` | +911 B | 🔑 **preámbulo de DOBLE LICENCIA**: *«open-source for use by all under the GPLv3 / also available under a flexible commercial license from Interline»* | ❌ ya"
+   },
+   {
+    "clave": "licencia",
+    "donde": "verticals/solutions.md:12",
+    "linea": "> esas 48 horas (Kamra PMS). Existencia, estrellas y **licencia leída del archivo**."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:22174:🔴 **NO EXISTE UNA CIFRA DE MERCADO UTILIZABLE PARA ESTE PLANO, y la declaro en vez de inventarla.**",
+  "fichero": "intel/market.md",
+  "linea": 22174,
+  "texto": "🔴 **NO EXISTE UNA CIFRA DE MERCADO UTILIZABLE PARA ESTE PLANO, y la declaro en vez de inventarla.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "declaro",
+    "donde": "intel/trends.md:6491",
+    "linea": "⚠️ **Y lo declaro como débil: las fuentes secundarias se contradicen entre sí sobre los importes"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:1061:esta KB ya publica recuperados). **Quien entre a NDC por `search/repositories` concluirá que no hay",
+  "fichero": "intel/market.md",
+  "linea": 1061,
+  "texto": "esta KB ya publica recuperados). **Quien entre a NDC por `search/repositories` concluirá que no hay",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "search/repositories",
+    "donde": "agents/top.md:480",
+    "linea": "para existencia, `search/repositories` para métricas, **licencia leída del archivo**), y las"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "agents/trending.md:138",
+    "linea": "| …★ / `pushed_at` (`search/repositories`) | **1★** / **2025-03-11** ⇒ **≈ 21,7 meses parado** |"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "repos/foundations.md:654",
+    "linea": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "repos/trending.md:601",
+    "linea": "> | **`search/repositories` → `archived` + `pushed_at`** | ✅ **Sí** | **1 consulta por slug** |"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "verticals/solutions.md:4380",
+    "linea": "título **`MIT License`** leído del fichero · `search/repositories` confirma **85★**, `license.spdx_id` **MIT**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:28226:🔑 **El sesgo que `retail` nominó y que dos pasadas de `travel` arrastraron NO EXISTE como sesgo de",
+  "fichero": "intel/trends.md",
+  "linea": 28226,
+  "texto": "🔑 **El sesgo que `retail` nominó y que dos pasadas de `travel` arrastraron NO EXISTE como sesgo de",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "retail",
+    "donde": "agents/top.md:116",
+    "linea": "| Retail-Agentic-Commerce | [NVIDIA-AI-Blueprints/Retail-Agentic-Commerce](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce) | Apache-2.0 (`LICENSE`, 11348B) | 89 | 2026-11-23 | Impleme"
+   },
+   {
+    "clave": "retail",
+    "donde": "agents/trending.md:114",
+    "linea": "> | Declaración en el `README` (4.º canal, el que `retail` 89 descubrió) | **nada**: `grep -inE 'licen[cs]\\|MIT\\|Apache\\|GPL\\|BSD\\|propriet'` sobre 2.830 B devuelve **0 líneas** |"
+   },
+   {
+    "clave": "retail",
+    "donde": "repos/foundations.md:1085",
+    "linea": "El ciclo 9 de **retail** midió que los únicos rastreadores de paquetes con ≥100★ son"
+   },
+   {
+    "clave": "retail",
+    "donde": "repos/trending.md:1234",
+    "linea": "## 2026-12-31 — pasada 152: 🥇🥇 **`raw` sigue UNOS renombrados y otros no — medidos los dos el mismo día, con lo que la «firma de dos canales» heredada de `retail` no distingue *movido* de *desaparecid"
+   },
+   {
+    "clave": "retail",
+    "donde": "verticals/solutions.md:1474",
+    "linea": "Es la **sexta puerta**, tras: acreditación (DSA art. 40), incorporación/nacionalidad (CAC), certificación o lista de dispositivos aprobados (DPP/AMWA), el incumbente a honorarios contingentes (recuper"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:13800:  (`旅游` → 8.863 items). **Si no se hubiera medido antes, un 0 se habría leído como \"no hay inventario\" en",
+  "fichero": "intel/market.md",
+  "linea": 13800,
+  "texto": "  (`旅游` → 8.863 items). **Si no se hubiera medido antes, un 0 se habría leído como \"no hay inventario\" en",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "hubiera",
+    "donde": "agents/top.md:10736",
+    "linea": "🔴 **2 de 5 (40 %) habrían quedado MAL si el plegado hubiera supuesto que la grafía «bonita» es la"
+   },
+   {
+    "clave": "hubiera",
+    "donde": "agents/trending.md:6213",
+    "linea": "hubiera publicado, habría reportado la rama (a) sobre un artefacto de MI TRANSPORTE y no del plano.** El"
+   },
+   {
+    "clave": "hubiera",
+    "donde": "repos/foundations.md:963",
+    "linea": "> existen**. Si esta KB hubiera salido con esa tanda, habría afirmado licencias inexistentes en"
+   },
+   {
+    "clave": "hubiera",
+    "donde": "repos/trending.md:3181",
+    "linea": "**canónico**. **Si se hubiera copiado la URL del buscador, esta KB habría publicado un dueño que ya"
+   },
+   {
+    "clave": "hubiera",
+    "donde": "intel/trends.md:9068",
+    "linea": "la pasada; **un informe que sólo hubiera publicado «60 % vs 16 %» se las habría perdido enteras.**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:21767:⛔ **NO HAY CIFRA CREÍBLE PARA ESTE PLANO, Y ESTA VEZ NO ES POR DISPERSIÓN: ES PORQUE LA CATEGORÍA NO",
+  "fichero": "intel/market.md",
+  "linea": 21767,
+  "texto": "⛔ **NO HAY CIFRA CREÍBLE PARA ESTE PLANO, Y ESTA VEZ NO ES POR DISPERSIÓN: ES PORQUE LA CATEGORÍA NO",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:3485:`guest registration police api` devuelve **0 repositorios**; listado crudo: ninguno. **No existe un deber",
+  "fichero": "intel/market.md",
+  "linea": 3485,
+  "texto": "`guest registration police api` devuelve **0 repositorios**; listado crudo: ninguno. **No existe un deber",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "registration",
+    "donde": "agents/top.md:3087",
+    "linea": "| Registro vital | https://github.com/vee309bajracharya/Online-Vital-Registration-System | **MIT** `LICENSE` 1 075 B `d93a5a3cd558` | 5★/0f | 2025-11-22 | registro civil de nacimiento/defunción/migrac"
+   },
+   {
+    "clave": "registration",
+    "donde": "repos/foundations.md:1491",
+    "linea": "| [`vacationrentalprotocol/vrp-spec`](https://github.com/vacationrentalprotocol/vrp-spec) | **CC0-1.0** spec (7.048 B) + **Apache-2.0** código (11.358 B) | 5★ | `main` / **2026-11-27** | La base. Ofer"
+   },
+   {
+    "clave": "registration",
+    "donde": "intel/trends.md:28347",
+    "linea": "existe un ayudante **desplegado** (`eu-str-registration-helper.vercel.app`, IT/FR/ES/NL/PT) y su"
+   },
+   {
+    "clave": "devuelve",
+    "donde": "agents/top.md:1524",
+    "linea": "| laytime | [oktaybobus/laytime](https://github.com/oktaybobus/laytime) | MIT (`LICENSE`) | 0★/0f | 2026-10-12 | Calculadora GENCON de *laytime*, *demurrage* y *despatch*. Es carga, no pasajeros, pero"
+   },
+   {
+    "clave": "devuelve",
+    "donde": "agents/trending.md:114",
+    "linea": "> | Declaración en el `README` (4.º canal, el que `retail` 89 descubrió) | **nada**: `grep -inE 'licen[cs]\\|MIT\\|Apache\\|GPL\\|BSD\\|propriet'` sobre 2.830 B devuelve **0 líneas** |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:33275:en una pasada, y habría publicado «el 37 % del corpus no existe»** — cifra lo bastante grande para",
+  "fichero": "intel/trends.md",
+  "linea": 33275,
+  "texto": "en una pasada, y habría publicado «el 37 % del corpus no existe»** — cifra lo bastante grande para",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "pasada",
+    "donde": "agents/top.md:189",
+    "linea": "Medido el 2026-11-23 (quinta pasada). Licencias **leídas del archivo**, existencia por"
+   },
+   {
+    "clave": "pasada",
+    "donde": "agents/trending.md:17",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇🥇 **El filtro de forma no sólo sobraba pares: PERDÍA pares reales. Tres renombres vivos —uno de ellos con 2.363★— estaban descartados, y `meta-pytorch/torchrec` lo había "
+   },
+   {
+    "clave": "pasada",
+    "donde": "repos/foundations.md:654",
+    "linea": "| https://github.com/majidkabir/Carbonara | **PolyForm Noncommercial 1.0.0** | 2026-12-18 | 🔴 **CORREGIDO EN LA PASADA 153: NO es otro repositorio — es `majidkabir/Sootcase` RENOMBRADO en octubre de 2"
+   },
+   {
+    "clave": "pasada",
+    "donde": "repos/trending.md:16",
+    "linea": "## 2027-01-01 — pasada 177: 🥇🥇 **`LetsFG/LetsFG` tiene 2.363★ y esta KB apunta a él por un nombre muerto. El censo tiene 2.173 repositorios, el 29,5 % lleva más de un año parado, y ahora esa cifra tie"
+   },
+   {
+    "clave": "pasada",
+    "donde": "verticals/solutions.md:24",
+    "linea": "| **OpenFlights** | [jpatokal/openflights](https://github.com/jpatokal/openflights) | **AGPL-3.0** (34523B leídos el 2026-11-23) | 1686 | Perl/PHP, MySQL | Plataforma de registro y visualización de vu"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:4345:**fragmentada por provincia y estado** y **no existe emisor nacional** que pudiera publicar ni una cifra ni",
+  "fichero": "intel/market.md",
+  "linea": 4345,
+  "texto": "**fragmentada por provincia y estado** y **no existe emisor nacional** que pudiera publicar ni una cifra ni",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "fragmentada",
+    "donde": "intel/market.md:4272",
+    "linea": "### Añadido pasada 85 (2026-12-28) — North America: la obligación existe y está **FRAGMENTADA POR PROVINCIA Y ESTADO**, y por eso la clase de población no se puede asignar a nivel nacional"
+   },
+   {
+    "clave": "provincia",
+    "donde": "agents/top.md:7440",
+    "linea": "| **Atour_Collection** | `github.com/LIN-ZECHENG/Atour_Collection` | ✅ **MIT** · 1.086 B · `aea26ec721cc` · `main/LICENSE` | 37 | **2026-12-28** | Filtro en tiempo real de la cadena **Atour (亚朵)**: 31"
+   },
+   {
+    "clave": "provincia",
+    "donde": "intel/market.md:4272",
+    "linea": "### Añadido pasada 85 (2026-12-28) — North America: la obligación existe y está **FRAGMENTADA POR PROVINCIA Y ESTADO**, y por eso la clase de población no se puede asignar a nivel nacional"
+   },
+   {
+    "clave": "estado",
+    "donde": "agents/top.md:622",
+    "linea": "| flightradar-mcp-server | [Cyreslab-AI/flightradar-mcp-server](https://github.com/Cyreslab-AI/flightradar-mcp-server) | MIT (1056B) | 7 | 2026-09-20 | MCP sobre AviationStack: estado de vuelo y horar"
+   },
+   {
+    "clave": "estado",
+    "donde": "agents/trending.md:173",
+    "linea": "| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación a"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:18941:26-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe",
+  "fichero": "intel/market.md",
+  "linea": 18941,
+  "texto": "26-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "candidatos": [
+   {
+    "clave": "primera",
+    "donde": "agents/top.md:181",
+    "linea": "| `travel llms.txt` | 6 — las tres primeras con **0★** |"
+   },
+   {
+    "clave": "primera",
+    "donde": "agents/trending.md:744",
+    "linea": "> explica por qué. Sobre sellado en `9476d7b` antes de la primera `WebSearch`."
+   },
+   {
+    "clave": "primera",
+    "donde": "repos/foundations.md:1060",
+    "linea": "| [szpajder/libacars](https://github.com/szpajder/libacars) | **MIT** (`LICENSE.md`, 1076B) | 156 | 33 | 2026-11-22 | Decodifica payloads ACARS. Entra por primera vez: complementa el plano de vuelo en"
+   },
+   {
+    "clave": "primera",
+    "donde": "repos/trending.md:806",
+    "linea": "> **Serie de ruido #101.** Infraestructura y plataforma. Sobre sellado en `9476d7b` antes de la primera"
+   },
+   {
+    "clave": "primera",
+    "donde": "verticals/solutions.md:1381",
+    "linea": "| **SkyCargo OSS** | [muneeb-io/skycargo-oss](https://github.com/muneeb-io/skycargo-oss) | **MIT**, 1.338 B `6412bc24728d` (GitHub dice NOASSERTION — ver modo 19) | 4★ | **2026-12-03** | 539 | **El ún"
+   }
+  ]
+ }
+]

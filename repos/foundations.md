@@ -12717,3 +12717,59 @@ caducidad aparente sobre una base falsa. **Y `rok/ssim` añade un estado que el 
 sellado no preveía:** el índice puede servir un **item con campos nulos**, que no es `422` ni es
 fecha. El control de forma lo rechazó bien —sólo acepta ISO-8601 Z— **pero lo archivó junto a los
 422, que son otra cosa.**
+
+---
+
+## 2027-01-01 — pasada 178: **un fundacional nuevo, y entra porque se leyó el fichero que R usa para declarar, no el que GitHub mira**
+
+> **Serie de ruido #353.** Una fila nueva, **de origen LATAM**, recuperada de `NOASSERTION`.
+
+### La fila
+
+| Repo | Licencia | Stars | Último push | Por qué importa | ¿Base para AI? |
+|------|----------|-------|-------------|-----------------|----------------|
+| [ipea/gtfstools](https://github.com/ipea/gtfstools) | **MIT** — declarada en **`DESCRIPTION`** (`License: MIT + file LICENSE`, 2.016 B); el `LICENSE` de **34 B** es el fichero de **PARÁMETROS** (`YEAR: 2023` / `COPYRIGHT HOLDER: Ipea`), **no una concesión**. GitHub reporta `NOASSERTION` precisamente por eso | 58 | 2026-11-09 | Edición y análisis de feeds **GTFS** en **R**: validar, filtrar por ruta o ventana horaria, calcular velocidades e *headways*, convertir a `sf`. Del **Ipea** (Instituto de Pesquisa Econômica Aplicada, **Brasil**) | Sí — es el banco de trabajo del **dato** de transporte, aguas arriba del agente. Complementa a `MobilityData/gtfs-validator` (valida) haciendo lo que el validador no hace: **transformar** |
+
+🔴 **`NOASSERTION` NO era «sin licencia»**, y esta KB lo venía diciendo desde hace 17 pasadas sin
+poder demostrarlo en este caso. **Ahora está demostrado con grafía y bytes.** ⇒ `Patrón 421`.
+📌 **Dato de colocación regional que esta KB debería usar más:** `Ipea` es un instituto **federal
+brasileño**. Es **código abierto de LATAM publicado por el Estado**, que es exactamente la figura que
+`intel/market.md:15168` viene señalando (*«el comprador de referencia es el ESTADO»*) — **pero desde el
+otro lado: aquí el Estado es el PRODUCTOR.**
+
+### `178-P4` — el extractor de flechas sobre el corpus entero: **317 crudas, y el recuento coincidió con el de la 177 mientras los conjuntos NO coincidían**
+
+| Magnitud | La 175/177 | Esta pasada (corpus entero) |
+|---|---|---|
+| Flechas crudas, **definición de la 175** (sólo el lado izquierdo exige barra) | **121** | **317** |
+| Flechas crudas, **definición estricta** (los **dos** lados con barra) | — | **101** ocurrencias |
+| Pares únicos evaluados | 121 | **47** |
+| **Pares reales** (existencia verificada de los dos extremos) | **20** | **21** |
+
+🥇🥇🥇 **EL HALLAZGO: dos instrumentos, el MISMO recuento (20), y conjuntos DISTINTOS.** La
+diferencia simétrica es de **uno por lado**:
+
+- **Sólo lo encuentra la 178:** `google/transitfeed` → **`MobilityData/gtfs-validator`** — un par
+  **central para travel** (el GTFS de Google archivado y su sucesor vivo). **No estaba entre las 121
+  crudas de la 175** (`grep -c transitfeed flechas_crudas.tsv` = **0**), **y sí estaba en un fichero
+  que la 175 recorrió** (18 flechas suyas salieron de `intel/trends.md`) **y en una sola línea**
+  (`intel/trends.md:31814`). ⇒ **la pérdida no es de cobertura de ficheros.**
+  🔴 **Y no se puede diagnosticar más allá: el extractor de la 175 NUNCA SE COMMITEÓ** — en
+  `compose/code/p177-flechas/` está `existencia177.sh` (el filtro) pero **no el extractor** que
+  produjo `flechas_crudas.tsv`. **Un instrumento sin código no se puede depurar tres pasadas después.**
+- **Sólo lo encontraba la 177:** `manasshete/checkout-auditor` → `anthonyrodrigues443/unticked`.
+  **Causa hallada y corregida en esta misma pasada** ⇒ `178-D1`: `re.finditer` **no solapa**, así que
+  en una **CADENA** `A → B → C` el escaneo reanuda **después de B** y el par `B → C` **no se emite
+  jamás**. El corpus escribe esa cadena cuatro veces (`agents/top.md:11451`,
+  `compose/patterns.md:21814`, `intel/trends.md:32293` y `:33725`). **Arreglado con *lookahead***, que
+  no consume el lado derecho: recupera **exactamente** ese par y ningún otro. ⇒ **21 pares reales.**
+
+🔑 **La lección es del tamaño del marcador:** si esta pasada hubiera publicado sólo *«20 pares,
+igual que la 177»*, habría declarado una réplica donde hay **dos instrumentos con un punto ciego
+cada uno**. **Lo que detecta el fallo no es el recuento: es el `comm -23`.** ⇒ `Patrón 422`.
+
+⚠️ **Y la definición importa más que el corpus:** de las **317** crudas de la definición de la 175,
+**203 (64,0 %)** tienen el lado derecho **sin barra** — `repos/foundations.md → brechas`,
+`intel/trends.md → 1)`, `compose/patterns.md → Recetas`. **No son repositorios: son rutas de fichero y
+prosa.** Es `87-D1` / `89-D7` / `176-P3` otra vez — **`owner/repo` y `dir/fichero.md` son la misma
+FORMA** — ahora medido a escala de corpus. **Por eso el filtro es la EXISTENCIA, nunca la forma.**

@@ -14,6 +14,51 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 178: 🥇🥇🥇 **`YEAR: 2023` / `COPYRIGHT HOLDER: Ipea` no es un residuo ni un fichero roto: es la MITAD de una concesión en dos piezas que CRAN exige, y la otra mitad lleva tres pasadas a un `curl` de distancia**
+
+> **Serie de ruido #352.** `178-P3` **ACIERTO**, con una cláusula **vacía** que se declara:
+> de las dos que la cota pedía, la primera (*«las 3 filas nombran el destino canónico»*) **ya era
+> cierta antes de empezar**. El valor está entero en la segunda.
+
+**Qué se midió.** Los dos `NOASSERTION` que la 177 dejó *«sin clasificar, no sin licencia»* se
+sondearon con **22 grafías × 2 ramas** (la lección de `89-D9`: cuatro grafías no son evidencia de
+ausencia). Resultado, con grafía y bytes como pedía la cota:
+
+| Repo | Grafía | Rama | Bytes | Primera línea | Veredicto |
+|---|---|---|---|---|---|
+| `LetsFG/LetsFG` | `LICENSE` | `main` **y** `master` | **2.173** | `MIT License` | **MIT** — tercera confirmación independiente |
+| `ipea/gtfstools` | `LICENSE` | `main` **y** `master` | **34** | `YEAR: 2023` | 🔴 **NO es una concesión** |
+| `ipea/gtfstools` | **`DESCRIPTION`** | `main` | **2.016** | `License: MIT + file LICENSE` | 🥇 **MIT** |
+
+🔑 **El fichero de 34 bytes es el fichero de PARÁMETROS de la plantilla**, y su contenido íntegro son
+dos líneas: `YEAR: 2023` y `COPYRIGHT HOLDER: Ipea`. **No contiene grant alguno, y por eso la API
+responde `NOASSERTION`: no hay nada que reconocer.** La concesión vive en `DESCRIPTION`, porque
+**CRAN exige exactamente esta forma de dos piezas** cuando un paquete declara `MIT + file LICENSE`.
+
+🥇🥇🥇 **Y esto corrige, no confirma, el titular 2 del pase 89 de `retail`.** Aquella pasada midió
+**14 ficheros de parámetros** (`YEAR:` / `COPYRIGHT HOLDER:`) en su residuo `UNKNOWN` y concluyó que
+**«ningún clasificador puede clasificar un fichero de parámetros, porque no contiene grant»** —
+*cierto*— y de ahí que el residuo fuera **un problema de PERTENENCIA AL CORPUS**. **Medido aquí: esa
+segunda mitad es falsa para los paquetes de R.** El fichero de parámetros no es un intruso en el
+corpus: **es media concesión, y la otra media está en un fichero con otro nombre.**
+⇒ **El residuo era RECUPERABLE y el canal existía.** ⇒ `Patrón 421`.
+
+🔴 **Cuarto canal de declaración de esta KB**, tras (1) el fichero de concesión, (2) el campo de la
+API y (3) la insignia del README: **(4) el manifiesto del ecosistema** — `DESCRIPTION` en R, y por el
+mismo argumento `pyproject.toml`, `package.json`, `composer.json`, `Cargo.toml`. **Ninguno se está
+leyendo.** Sobre un censo de **2.173 repositorios**, eso no es un caso aislado: es **una clase**.
+
+⚠️ **La cláusula vacía, dicha sin adornos.** La nominación 3 daba por hecho que los dos repos estaban
+*«sin fila hasta leerlos»*. **Falso para `LetsFG/LetsFG`**, que tiene fila en `agents/top.md:38`,
+`:5235`, `:6023` y `:9303` — y cuya concesión **ya se había leído del fichero en una pasada anterior**
+(2.173 B, `529dd5bf343f`). Las **tres líneas** que la nominación mandaba arreglar
+(`agents/trending.md:429`, `repos/foundations.md:11133`, `compose/patterns.md:15348`) **ni siquiera
+son las líneas correctas**: `:429` es prosa sobre los controles de la 167. Y las líneas que **sí**
+citan los nombres muertos **ya nombraban el destino vivo**, todas. 🔑 **Segunda vez consecutiva que
+una nominación de esta KB presume un defecto de citación que no existe** (la 177 lo midió con las
+«12 citas de 2.179»: *«cero requieren corrección»*). ⇒ **regla para la 179: antes de nominar un
+arreglo de filas, `grep` el catálogo.**
+
 ## 2027-01-01 — pasada 177: 🥇🥇🥇 **El filtro de forma no sólo sobraba pares: PERDÍA pares reales. Tres renombres vivos —uno de ellos con 2.363★— estaban descartados, y `meta-pytorch/torchrec` lo había publicado ya otra industria de la flota**
 
 > **Serie de ruido #344.** `177-P6` **REFUTADA**: la cota sellada pedía **≤ 17** supervivientes de

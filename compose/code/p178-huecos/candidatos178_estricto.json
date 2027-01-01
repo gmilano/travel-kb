@@ -1,0 +1,1875 @@
+[
+ {
+  "hueco": "intel/trends.md:24230:### 4. 🥇🥇 **El cubo `DESCONOCIDA` de esta KB no es «fichero que no resuelve»: es «no hay fichero», y es NUEVE VECES más grande** — 2026-12-29, pasada 115",
+  "fichero": "intel/trends.md",
+  "linea": 24230,
+  "texto": "### 4. 🥇🥇 **El cubo `DESCONOCIDA` de esta KB no es «fichero que no resuelve»: es «no hay fichero», y es NUEVE VECES más grande** — 2026-12-29, pasada 115",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "DESCONOCIDA"
+  ],
+  "candidatos": [
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "agents/trending.md:5030",
+    "linea": "byte de la 90 NO TIENE 0BSD**, y devolvió `DESCONOCIDA` sobre una concesión **válida, vigente y más"
+   },
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "verticals/solutions.md:3515",
+    "linea": "| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | 🔴 **OSL-3.0** — *«Open Software License (\"OSL\") v. 3.0»*, `LICENSE.md` 10.365 B / `6cec3dc6871d`, **título leído** | **14.650** | "
+   },
+   {
+    "clave": "DESCONOCIDA",
+    "donde": "intel/market.md:14925",
+    "linea": "absoluta sigue sin publicarse — segunda pasada señalándolo.** Un 400 % sobre base desconocida no es"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:472:Y es la primera vez en esta KB que **la cifra que ordena el plano no existe**. Buscada",
+  "fichero": "intel/market.md",
+  "linea": 472,
+  "texto": "Y es la primera vez en esta KB que **la cifra que ordena el plano no existe**. Buscada",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Buscada"
+  ],
+  "candidatos": [
+   {
+    "clave": "Buscada",
+    "donde": "repos/foundations.md:9226",
+    "linea": "✅ **Confirmación cruzada no buscada: el `LICENSES/CC0-1.0.txt` de `transitous` (`129-P3`) mide"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:29518:  hotelero— y **no hay en esta KB ni un repositorio que la ataque**.",
+  "fichero": "intel/market.md",
+  "linea": 29518,
+  "texto": "  hotelero— y **no hay en esta KB ni un repositorio que la ataque**.",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:22192:granted…»* no hay permiso de ningún tipo. **Todos los instrumentos de esta KB lo leen `MIT`, porque `FAMILIAS`",
+  "fichero": "intel/trends.md",
+  "linea": 22192,
+  "texto": "granted…»* no hay permiso de ningún tipo. **Todos los instrumentos de esta KB lo leen `MIT`, porque `FAMILIAS`",
+  "tipo": "T1_SOBRE_LA_KB",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "MIT",
+   "FAMILIAS"
+  ],
+  "candidatos": [
+   {
+    "clave": "MIT",
+    "donde": "agents/top.md:90",
+    "linea": "| flighty-mcp-server | [CPLX/flighty-mcp-server](https://github.com/CPLX/flighty-mcp-server) | MIT (1079B) | 35 | 2026-08-31 | MCP server de seguimiento de vuelos, 12 tools. **El único MCP d"
+   },
+   {
+    "clave": "MIT",
+    "donde": "agents/trending.md:73",
+    "linea": "busque la palabra `MIT` en el README lo habría publicado como MIT."
+   },
+   {
+    "clave": "MIT",
+    "donde": "repos/foundations.md:71",
+    "linea": "(MIT, 310★), **archivado explícitamente desde enero de 2025**, que apunta a él como sucesor."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:801:🥇 **`121-P3` ACIERTO.** Se selló que **no existe precio público** de acceso a **SiteConnect /",
+  "fichero": "intel/market.md",
+  "linea": 801,
+  "texto": "🥇 **`121-P3` ACIERTO.** Se selló que **no existe precio público** de acceso a **SiteConnect /",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "121-P3"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:3216:#### Pasada 53 — derechos del pasajero ferroviario: 🔴 NO HAY DEBER, HAY UNA PROMESA DISCRECIONAL — Y DOS PROYECTOS DE LEY QUE NO SON LEY",
+  "fichero": "intel/market.md",
+  "linea": 3216,
+  "texto": "#### Pasada 53 — derechos del pasajero ferroviario: 🔴 NO HAY DEBER, HAY UNA PROMESA DISCRECIONAL — Y DOS PROYECTOS DE LEY QUE NO SON LEY",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:1981:## 76. No existe una cifra de mercado del tributo de alojamiento, y conviene decirlo en lugar de inventar una",
+  "fichero": "intel/trends.md",
+  "linea": 1981,
+  "texto": "## 76. No existe una cifra de mercado del tributo de alojamiento, y conviene decirlo en lugar de inventar una",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:24982:## Market size — addendum de la pasada 89 (**no hay cifra del plano, y por segunda pasada eso NO es lo que importa**)",
+  "fichero": "intel/market.md",
+  "linea": 24982,
+  "texto": "## Market size — addendum de la pasada 89 (**no hay cifra del plano, y por segunda pasada eso NO es lo que importa**)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Market"
+  ],
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "intel/market.md:203",
+    "linea": "| Expert Market Research | — | USD 261 mm a 2035 (CAGR 24,5%) — **atípico, descartar** |"
+   },
+   {
+    "clave": "Market",
+    "donde": "intel/trends.md:34065",
+    "linea": "brasileña (~20 %, Serpro)**»*. **`market.md:11760` dice «un tributo con 43 % de cumplimiento»** y"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:3238:#### Pasada 54 — alegación ambiental: 🔴 NO HAY LEY FEDERAL; LA FUERZA ES EL LITIGIO PRIVADO, Y YA GANÓ UNA RONDA CONTRA UNA AEROLÍNEA",
+  "fichero": "intel/market.md",
+  "linea": 3238,
+  "texto": "#### Pasada 54 — alegación ambiental: 🔴 NO HAY LEY FEDERAL; LA FUERZA ES EL LITIGIO PRIVADO, Y YA GANÓ UNA RONDA CONTRA UNA AEROLÍNEA",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:19085:🥇 **La oportunidad, por tanto, se invierte respecto de EMEA:** aquí no hay norma de formato que cumplir, así",
+  "fichero": "intel/market.md",
+  "linea": 19085,
+  "texto": "🥇 **La oportunidad, por tanto, se invierte respecto de EMEA:** aquí no hay norma de formato que cumplir, así",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:18361:**Oportunidad para Globant, placed:** 🥇 **la ventaja aquí es que no hay deuda de licencia que desmontar.**",
+  "fichero": "intel/market.md",
+  "linea": 18361,
+  "texto": "**Oportunidad para Globant, placed:** 🥇 **la ventaja aquí es que no hay deuda de licencia que desmontar.**",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Oportunidad",
+   "Globant"
+  ],
+  "candidatos": [
+   {
+    "clave": "Oportunidad",
+    "donde": "verticals/solutions.md:135",
+    "linea": "**Por qué esto es una oportunidad de customización y no una queja.** El 41,1% es un bug"
+   },
+   {
+    "clave": "Oportunidad",
+    "donde": "intel/market.md:346",
+    "linea": "1% del tráfico aéreo mundial, así que la oportunidad **no está en el volumen**. Está en que cada"
+   },
+   {
+    "clave": "Globant",
+    "donde": "agents/top.md:316",
+    "linea": "| [MikkoParkkola/trvl](https://github.com/MikkoParkkola/trvl) | \"Travel MCP server + CLI\" con 95★, aparece junto a los MIT en toda búsqueda | **PolyForm Noncommercial 1.0.0** (4624B, leído)."
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24060:## Market size — addendum de la pasada 76 (AIS marítimo: no hay cifra de mercado, y se dice en vez de inventarla)",
+  "fichero": "intel/market.md",
+  "linea": 24060,
+  "texto": "## Market size — addendum de la pasada 76 (AIS marítimo: no hay cifra de mercado, y se dice en vez de inventarla)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Market"
+  ],
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "intel/market.md:203",
+    "linea": "| Expert Market Research | — | USD 261 mm a 2035 (CAGR 24,5%) — **atípico, descartar** |"
+   },
+   {
+    "clave": "Market",
+    "donde": "intel/trends.md:34065",
+    "linea": "brasileña (~20 %, Serpro)**»*. **`market.md:11760` dice «un tributo con 43 % de cumplimiento»** y"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:596:(2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expe",
+  "fichero": "intel/market.md",
+  "linea": 596,
+  "texto": "(2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expe",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "North America"
+  ],
+  "candidatos": [
+   {
+    "clave": "North America",
+    "donde": "agents/top.md:61",
+    "linea": "North America** y que **las reglas de entrada disuaden al 43% de los viajeros** (IATA 2026),"
+   },
+   {
+    "clave": "North America",
+    "donde": "agents/trending.md:5429",
+    "linea": "**36★, 2026-12-19**, **MIT** (163 operativas). El **único** artefacto travel×identidad de North America en"
+   },
+   {
+    "clave": "North America",
+    "donde": "repos/foundations.md:5804",
+    "linea": "| [`usdot-jpo-ode/wzdx`](https://github.com/usdot-jpo-ode/wzdx) | 🥇 **USDOT / Joint Program Office** | **CC0-1.0**, 7.048 B / `a2010f343487` | 2018-12-03 → 2024-11-12, **1.605 commits**, **1"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:32843:1. 🥇🥇🥇 **RE-AUDITAR TODA AFIRMACIÓN DE «NO EXISTE» ESCRITA CON UN SOLO CANAL (`169-P5`).**",
+  "fichero": "intel/trends.md",
+  "linea": 32843,
+  "texto": "1. 🥇🥇🥇 **RE-AUDITAR TODA AFIRMACIÓN DE «NO EXISTE» ESCRITA CON UN SOLO CANAL (`169-P5`).**",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "169-P5"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:15559:🥇 **Y la celda de control no hay que construirla, ya existe y está en otra industria: `open banking` / `PSD2`",
+  "fichero": "intel/trends.md",
+  "linea": 15559,
+  "texto": "🥇 **Y la celda de control no hay que construirla, ya existe y está en otra industria: `open banking` / `PSD2`",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "PSD2"
+  ],
+  "candidatos": [
+   {
+    "clave": "PSD2",
+    "donde": "repos/foundations.md:6130",
+    "linea": "| [`OpenBankProject/OBP-API`](https://github.com/OpenBankProject/OBP-API) | **AGPL-3.0** (34.520 B, `57c8ff33c9c0`, 5.523 pal.) | **1.746★** | `develop` | 2026-12-15 | Plataforma REST para b"
+   },
+   {
+    "clave": "PSD2",
+    "donde": "verticals/solutions.md:3563",
+    "linea": "| Open Bank Project | [`OpenBankProject/OBP-API`](https://github.com/OpenBankProject/OBP-API) | **AGPL-3.0** (34.520 B) | 1.746★ | Sí: API REST completa de cuentas, transacciones y pagos, co"
+   },
+   {
+    "clave": "PSD2",
+    "donde": "intel/trends.md:15740",
+    "linea": "## 586. 🆕 Serie de ruido #20 — `psd2` es `PSD` + `2` leído como «to», y el 40 % de su cabeza es Photoshop — 2026-12-19, pasada 79"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24507:## Market size — addendum de la pasada 83 (no hay cifra del plano, y por tercera vez consecutiva se sabe por qué)",
+  "fichero": "intel/market.md",
+  "linea": 24507,
+  "texto": "## Market size — addendum de la pasada 83 (no hay cifra del plano, y por tercera vez consecutiva se sabe por qué)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Market"
+  ],
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "intel/market.md:203",
+    "linea": "| Expert Market Research | — | USD 261 mm a 2035 (CAGR 24,5%) — **atípico, descartar** |"
+   },
+   {
+    "clave": "Market",
+    "donde": "intel/trends.md:34065",
+    "linea": "brasileña (~20 %, Serpro)**»*. **`market.md:11760` dice «un tributo con 43 % de cumplimiento»** y"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24954:## Market size — addendum de la pasada 88 (no hay cifra del PLANO, y por primera vez eso NO es lo que importa)",
+  "fichero": "intel/market.md",
+  "linea": 24954,
+  "texto": "## Market size — addendum de la pasada 88 (no hay cifra del PLANO, y por primera vez eso NO es lo que importa)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Market"
+  ],
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "intel/market.md:203",
+    "linea": "| Expert Market Research | — | USD 261 mm a 2035 (CAGR 24,5%) — **atípico, descartar** |"
+   },
+   {
+    "clave": "Market",
+    "donde": "intel/trends.md:34065",
+    "linea": "brasileña (~20 %, Serpro)**»*. **`market.md:11760` dice «un tributo con 43 % de cumplimiento»** y"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:22968:- **`108-D1`** 🥇 — **la frontera de palabra NO EXISTE dentro de CamelCase.** `mem48/TransXchangeExamples`",
+  "fichero": "intel/trends.md",
+  "linea": 22968,
+  "texto": "- **`108-D1`** 🥇 — **la frontera de palabra NO EXISTE dentro de CamelCase.** `mem48/TransXchangeExamples`",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "108-D1",
+   "mem48/TransXchangeExamples"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:21996:- **`103-D5`** 🥇🥇🔴 **Sellé contra un conjunto de prueba que no existe, y la disciplina del sello es lo que me",
+  "fichero": "intel/trends.md",
+  "linea": 21996,
+  "texto": "- **`103-D5`** 🥇🥇🔴 **Sellé contra un conjunto de prueba que no existe, y la disciplina del sello es lo que me",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "103-D5",
+   "Sellé"
+  ],
+  "candidatos": [
+   {
+    "clave": "Sellé",
+    "donde": "agents/trending.md:3801",
+    "linea": "- **`115-D2`** 🔴 **sellé que `ACRIS` NO tiene organización con cuenta, y `ACIWorld` existe (3"
+   },
+   {
+    "clave": "Sellé",
+    "donde": "repos/trending.md:5522",
+    "linea": "MASAS Y AUN ASÍ SU CABEZA ES MAYORITARIAMENTE EN PLANO.** Sellé en `75-P1` que ≥80 % estaría fuera, por"
+   },
+   {
+    "clave": "Sellé",
+    "donde": "intel/trends.md:8025",
+    "linea": "plano»*. **Sellé lo contrario y perdí:** predije **45–75%** sobre este plano por tratarse de"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:2364:## 104. ⚠️ Corrección de una fuente secundaria: no existe una ley de tiempo compartido de Florida «HB 429» de 2026",
+  "fichero": "intel/trends.md",
+  "linea": 2364,
+  "texto": "## 104. ⚠️ Corrección de una fuente secundaria: no existe una ley de tiempo compartido de Florida «HB 429» de 2026",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Corrección",
+   "Florida"
+  ],
+  "candidatos": [
+   {
+    "clave": "Corrección",
+    "donde": "agents/top.md:292",
+    "linea": "de agosto (ver *Corrección del historial* al final). Las cifras de arriba son las vigentes."
+   },
+   {
+    "clave": "Corrección",
+    "donde": "agents/trending.md:628",
+    "linea": "corrección, y **después midió que el destino está ARCHIVADO: 16★, último push 2022-12-21.**"
+   },
+   {
+    "clave": "Corrección",
+    "donde": "repos/foundations.md:1562",
+    "linea": "| [betaiotazeta/AutoShiftPlanner](https://github.com/betaiotazeta/AutoShiftPlanner) | **AGPL-3.0** (35.147 B) | 72★ / 23f | 2018-12-28 | ⚠️ **CORRECCIÓN DE LICENCIA, ver abajo.** Copyleft de"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:10426:🥇 **`R63-1`: la «puerta constante por construcción» que un formato parece regalar NO EXISTE en cuanto el",
+  "fichero": "intel/trends.md",
+  "linea": 10426,
+  "texto": "🥇 **`R63-1`: la «puerta constante por construcción» que un formato parece regalar NO EXISTE en cuanto el",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "R63-1"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:24294:## Market size — addendum de la pasada 80 (no hay cifra del plano, y se dice)",
+  "fichero": "intel/market.md",
+  "linea": 24294,
+  "texto": "## Market size — addendum de la pasada 80 (no hay cifra del plano, y se dice)",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Market"
+  ],
+  "candidatos": [
+   {
+    "clave": "Market",
+    "donde": "intel/market.md:203",
+    "linea": "| Expert Market Research | — | USD 261 mm a 2035 (CAGR 24,5%) — **atípico, descartar** |"
+   },
+   {
+    "clave": "Market",
+    "donde": "intel/trends.md:34065",
+    "linea": "brasileña (~20 %, Serpro)**»*. **`market.md:11760` dice «un tributo con 43 % de cumplimiento»** y"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:14780:## 564. `R74-6`: «422» NO significa «no existe», y ahora hay CONTROL POSITIVO — 2026-12-16, pasada 74",
+  "fichero": "intel/trends.md",
+  "linea": 14780,
+  "texto": "## 564. `R74-6`: «422» NO significa «no existe», y ahora hay CONTROL POSITIVO — 2026-12-16, pasada 74",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "R74-6"
+  ],
+  "candidatos": [
+   {
+    "clave": "R74-6",
+    "donde": "intel/trends.md:14816",
+    "linea": "| `74-P3` | FIXM: 0 repositorios oficiales contra 21 de AIXM | ✅ **ACIERTA**, redactada como **«no observable»** por `R74-6` |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:25298:🥇🥇 `Patrón 232`: estuve a un paso de acusar a esta KB de cuatro errores de licencia que no existen — y la causa fue leer una tabla sin ROL",
+  "fichero": "intel/trends.md",
+  "linea": 25298,
+  "texto": "🥇🥇 `Patrón 232`: estuve a un paso de acusar a esta KB de cuatro errores de licencia que no existen — y la causa fue leer una tabla sin ROL",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Patrón 232",
+   "Patrón"
+  ],
+  "candidatos": [
+   {
+    "clave": "Patrón",
+    "donde": "agents/top.md:328",
+    "linea": "| [JeanExtreme002/FlightRadarAPI](https://github.com/JeanExtreme002/FlightRadarAPI) | MIT real (1089B leídos), 442★, mantenido | La licencia cubre **el SDK**, no el dato. Es un cliente **no "
+   },
+   {
+    "clave": "Patrón",
+    "donde": "agents/trending.md:231",
+    "linea": "⚠️ **`bytewiz3/TravelGPT` merece una nota: 706★ y sin push desde 2025-01-16.** Es el patrón que la"
+   },
+   {
+    "clave": "Patrón",
+    "donde": "repos/foundations.md:6136",
+    "linea": "| [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) | **MIT** (1.066 B, `5ce3ec5ea925`, **165 pal.**) | 350★ | `main` | 2026-12-02 | 🥇 **La capa agentic de la celda de control: s"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:9225:ponerlo.** 🥇 **`R59-1` reformulado para una revisión de arquitectura: si en el diseño no existe un módulo",
+  "fichero": "intel/trends.md",
+  "linea": 9225,
+  "texto": "ponerlo.** 🥇 **`R59-1` reformulado para una revisión de arquitectura: si en el diseño no existe un módulo",
+  "tipo": "T2_TITULAR",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "R59-1"
+  ],
+  "candidatos": [
+   {
+    "clave": "R59-1",
+    "donde": "intel/trends.md:9337",
+    "linea": "| `59-P1` | 🔴🔴 **REFUTADO en la dirección** | Predije caída; **sube** (31 %→52 %; controlado por añada 42 %→58 %). **El mecanismo sellado —*cuando el modelo redacta, el autor deja de percibi"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:24296:🔴 **No existe cifra de mercado de la puerta criptográfica aplicada al viaje.** Lo único citable es",
+  "fichero": "intel/market.md",
+  "linea": 24296,
+  "texto": "🔴 **No existe cifra de mercado de la puerta criptográfica aplicada al viaje.** Lo único citable es",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:14510:   no hay lectura de licencia ni de commits por API** ⇒ **el canal `git` es el ÚNICO canal primario d",
+  "fichero": "intel/trends.md",
+  "linea": 14510,
+  "texto": "   no hay lectura de licencia ni de commits por API** ⇒ **el canal `git` es el ÚNICO canal primario d",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:18183:coordinador quien lo guarda, en Norteamérica no hay norma general que lo exija y en APAC el único",
+  "fichero": "intel/market.md",
+  "linea": 18183,
+  "texto": "coordinador quien lo guarda, en Norteamérica no hay norma general que lo exija y en APAC el único",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Norteamérica"
+  ],
+  "candidatos": [
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/top.md:3990",
+    "linea": "## Pasada 46 — el plano del CERTIFICADO INTERNACIONAL DE VACUNACIÓN como condición de entrada: el riel existe, está heredado de la UE, y el instrumento que lo funda lo RECHAZÓ TODA NORTEAMÉR"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/trending.md:7221",
+    "linea": "🔴 **Norteamérica es la región menos cubierta del único corpus MIT revisado por humanos que existe"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "intel/market.md:2278",
+    "linea": "pone a Norteamérica como la región de mayor uso de biometría (**63 %**) y reporta **83 %** en"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20520:   consecutiva**. Es el único lugar donde la implementación correcta no existe y la norma es nueva.",
+  "fichero": "intel/market.md",
+  "linea": 20520,
+  "texto": "   consecutiva**. Es el único lugar donde la implementación correcta no existe y la norma es nueva.",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:32536:**Regulación:** 🔴 **no se encontró ninguna norma de IA específica de viaje en la región.** Lo único",
+  "fichero": "intel/market.md",
+  "linea": 32536,
+  "texto": "**Regulación:** 🔴 **no se encontró ninguna norma de IA específica de viaje en la región.** Lo único",
+  "tipo": "T3_LA_UNICA_X",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Regulación"
+  ],
+  "candidatos": [
+   {
+    "clave": "Regulación",
+    "donde": "agents/top.md:1523",
+    "linea": "| maritime-optimizer | [alejandrovinuesa/maritime-optimizer](https://github.com/alejandrovinuesa/maritime-optimizer) | MIT (`LICENSE`, 1079 B) | 0★/0f | 2026-11-13 | Optimización de ruta, ve"
+   },
+   {
+    "clave": "Regulación",
+    "donde": "intel/market.md:3776",
+    "linea": "- **Regulación, estado real:** lo publicado sigue siendo **recomendaciones legislativas de la Casa Blanca para"
+   },
+   {
+    "clave": "Regulación",
+    "donde": "intel/trends.md:586",
+    "linea": "| Regulación | EAA vigente (EMEA), ACAA web (NA), LBI art. 63 (Brasil) | Wheelchair Rule (NA), LBI art. 45 10% (Brasil), ajuste razonable (Japón) |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:2838:**Oferta abierta de la región: CERO.** No hay un solo repo norteamericano del lado del deber en este",
+  "fichero": "intel/market.md",
+  "linea": 2838,
+  "texto": "**Oferta abierta de la región: CERO.** No hay un solo repo norteamericano del lado del deber en este",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Oferta"
+  ],
+  "candidatos": [
+   {
+    "clave": "Oferta",
+    "donde": "agents/top.md:1031",
+    "linea": "| **Vacation Rental Protocol (VRP)** | [`vacationrentalprotocol/vrp-spec`](https://github.com/vacationrentalprotocol/vrp-spec) | **CC0-1.0** la spec (`LICENSE`, 7.048 B) + **Apache-2.0** el "
+   },
+   {
+    "clave": "Oferta",
+    "donde": "agents/trending.md:7306",
+    "linea": "procedencia recién dictada es de EMEA, que aporta UN repo de 1★. LA OFERTA ESTÁ DONDE LA"
+   },
+   {
+    "clave": "Oferta",
+    "donde": "repos/foundations.md:1491",
+    "linea": "| [`vacationrentalprotocol/vrp-spec`](https://github.com/vacationrentalprotocol/vrp-spec) | **CC0-1.0** spec (7.048 B) + **Apache-2.0** código (11.358 B) | 5★ | `main` / **2026-11-27** | La "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:21837:⚠️ **No hay NOM de estrellas**: busqué Norma Oficial Mexicana y no existe; el marco es un Acuerdo",
+  "fichero": "intel/market.md",
+  "linea": 21837,
+  "texto": "⚠️ **No hay NOM de estrellas**: busqué Norma Oficial Mexicana y no existe; el marco es un Acuerdo",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Norma Oficial",
+   "Mexicana",
+   "Acuerdo"
+  ],
+  "candidatos": [
+   {
+    "clave": "Mexicana",
+    "donde": "intel/market.md:27236",
+    "linea": "heredados, **40 %** de los hoteleros de EMEA (y la prensa mexicana lo describe con otras palabras"
+   },
+   {
+    "clave": "Acuerdo",
+    "donde": "agents/top.md:4356",
+    "linea": "Ginebra. Y el acuerdo ASEAN de reconocimiento de permisos domésticos **existe**."
+   },
+   {
+    "clave": "Acuerdo",
+    "donde": "repos/foundations.md:9854",
+    "linea": "| acuerdo con la medición de dos sondas de la 135 | **37 de 37 (100 %)** |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:25003:**No existe publicación abierta y autoritativa del subconjunto `ASM`.** Los dos repositorios que lo",
+  "fichero": "intel/trends.md",
+  "linea": 25003,
+  "texto": "**No existe publicación abierta y autoritativa del subconjunto `ASM`.** Los dos repositorios que lo",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "ASM"
+  ],
+  "candidatos": [
+   {
+    "clave": "ASM",
+    "donde": "agents/top.md:8289",
+    "linea": "| [skhrvg/iata-ssim](https://github.com/skhrvg/iata-ssim) | MIT (1.063 B), **2★**, *«sólo cap. 7»* | **MIT** confirmado en `master/LICENSE`; **3★**; `pushed_at` **2026-05-14**. **Su módulo `"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:205:**La consecuencia operativa para un engagement:** no existe una respuesta de licencia \"para",
+  "fichero": "intel/trends.md",
+  "linea": 205,
+  "texto": "**La consecuencia operativa para un engagement:** no existe una respuesta de licencia \"para",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:24738:  el tipo de cuenta de cada propietario.** ⚠️ **Un `422` de `org:` significa «no existe O no es visible»,",
+  "fichero": "intel/market.md",
+  "linea": 24738,
+  "texto": "  el tipo de cuenta de cada propietario.** ⚠️ **Un `422` de `org:` significa «no existe O no es visible»,",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:3918:(7.048 B / `a2010f343487`). **No hay ningún tercero anterior a él en la población de 39 repositorios del token",
+  "fichero": "intel/market.md",
+  "linea": 3918,
+  "texto": "(7.048 B / `a2010f343487`). **No hay ningún tercero anterior a él en la población de 39 repositorios del token",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:20355:plano —**cero agentes medidos**— así que no se ofrece «un agente que liquida». No hay cobertura",
+  "fichero": "intel/market.md",
+  "linea": 20355,
+  "texto": "plano —**cero agentes medidos**— así que no se ofrece «un agente que liquida». No hay cobertura",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:29417:   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro",
+  "fichero": "intel/market.md",
+  "linea": 29417,
+  "texto": "   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:7529:regional**. **`G53-9`** — **no existe cifra de mercado** para indemnización ferroviaria; el dato",
+  "fichero": "intel/trends.md",
+  "linea": 7529,
+  "texto": "regional**. **`G53-9`** — **no existe cifra de mercado** para indemnización ferroviaria; el dato",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "G53-9"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:1214:condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara su `jurisdiction`",
+  "fichero": "intel/trends.md",
+  "linea": 1214,
+  "texto": "condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara su `jurisdiction`",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:27995:  - **Australia — NO hay ley de IA**: aplica la normativa existente de privacidad y consumo; el",
+  "fichero": "intel/market.md",
+  "linea": 27995,
+  "texto": "  - **Australia — NO hay ley de IA**: aplica la normativa existente de privacidad y consumo; el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Australia"
+  ],
+  "candidatos": [
+   {
+    "clave": "Australia",
+    "donde": "agents/top.md:2733",
+    "linea": "publicada en BRASIL o AUSTRALIA, no en Japón ni en la UE**, donde un operador intermedia. Señal de"
+   },
+   {
+    "clave": "Australia",
+    "donde": "repos/foundations.md:2787",
+    "linea": "| [Minorplanets76/Open-Tag-Reader](https://github.com/Minorplanets76/Open-Tag-Reader) | **GPL-3.0**, 35.149 B `3972dc9744f6` — **byte-idéntica a fdxb** | 4★ / 1f | 2025-11-27 | 2025-11-28 | "
+   },
+   {
+    "clave": "Australia",
+    "donde": "intel/market.md:10751",
+    "linea": "India ni Australia. **Buscado y no hallado ≠ inexistente.**"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:30849:- 🔴 **Hueco informado y CONFIRMADO por segunda pasada (`147-G1`, antes `146-G2`): NO se encontró NINGUNA",
+  "fichero": "intel/market.md",
+  "linea": 30849,
+  "texto": "- 🔴 **Hueco informado y CONFIRMADO por segunda pasada (`147-G1`, antes `146-G2`): NO se encontró NINGUNA",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "147-G1",
+   "146-G2",
+   "Hueco"
+  ],
+  "candidatos": [
+   {
+    "clave": "Hueco",
+    "donde": "agents/trending.md:3214",
+    "linea": "## 2026-12-30 — pasada 121: 🥇🥇 **El hueco del probe de citación se cerró y lo cerró un MCP de 8★: `AutomateLab-tech/citation-intelligence` (MIT, leído del fichero) mide qué URLs citan seis a"
+   },
+   {
+    "clave": "Hueco",
+    "donde": "repos/foundations.md:4063",
+    "linea": "hueco que el script de esta pasada demuestra que existe y que nadie llena."
+   },
+   {
+    "clave": "Hueco",
+    "donde": "repos/trending.md:3307",
+    "linea": "## 2026-12-29 — pasada 116: 🥇🥇 **el puente `EDIFACT → norma global` que la 115 declaró INEXISTENTE existe, lo publica la propia UIC, y no se puede usar por tres bloqueos independientes — el "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:20524:  `compose/patterns.md:9702`, paso **3**: *«Si no hay fichero, NO escribir «sin licencia»: mirar",
+  "fichero": "intel/trends.md",
+  "linea": 20524,
+  "texto": "  `compose/patterns.md:9702`, paso **3**: *«Si no hay fichero, NO escribir «sin licencia»: mirar",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "compose/patterns.md:9702"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:17851:🔴 **Y por tercera región consecutiva se declara el hueco `G87-5`: no hay norma de AI específica de viaje",
+  "fichero": "intel/trends.md",
+  "linea": 17851,
+  "texto": "🔴 **Y por tercera región consecutiva se declara el hueco `G87-5`: no hay norma de AI específica de viaje",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "G87-5"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:26766:- ✅ **Las cuatro cabeceras regionales siguen siendo exactamente cuatro y no existe `### Global`** (aserción",
+  "fichero": "intel/market.md",
+  "linea": 26766,
+  "texto": "- ✅ **Las cuatro cabeceras regionales siguen siendo exactamente cuatro y no existe `### Global`** (aserción",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Global"
+  ],
+  "candidatos": [
+   {
+    "clave": "Global",
+    "donde": "agents/top.md:5283",
+    "linea": "| **Tourmind Booking Skills** | [`tourmind-com/Tourmind-Booking-Skills`](https://github.com/tourmind-com/Tourmind-Booking-Skills) | ✅ **MIT** · 1.065 B · `f7b70afaf3b7` | 2.447 | Global | Sk"
+   },
+   {
+    "clave": "Global",
+    "donde": "agents/trending.md:1409",
+    "linea": "| **global** (4 consultas) | **0** | Los cinco candidatos con nombre —`virajmishra1/wander-agent`, `zero-to-mastery/travel-guide`, `michaelpersonal/trip-optimizer`, `TelivityAI/otaip`, `alib"
+   },
+   {
+    "clave": "Global",
+    "donde": "repos/foundations.md:7548",
+    "linea": "| **Frames** | `github.com/Maluuba/frames` | ✅ **MIT** · 1.131 B · `331e739440e7` · `master/LICENSE.txt` | 🥇 **Diálogo orientado a objetivo para RESERVA de viaje**, con estado de diálogo ano"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20372:2. El **cómputo del umbral sobre la serie** — **no existe en ninguna licencia**. Es aritmética de",
+  "fichero": "intel/market.md",
+  "linea": 20372,
+  "texto": "2. El **cómputo del umbral sobre la serie** — **no existe en ninguna licencia**. Es aritmética de",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:9317:anfitrión no existe»*—; `curl` por el proxy dice **`connect_rejected, HTTP 403 (this session's network",
+  "fichero": "intel/trends.md",
+  "linea": 9317,
+  "texto": "anfitrión no existe»*—; `curl` por el proxy dice **`connect_rejected, HTTP 403 (this session's network",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:27335:`master` no existe en **41 de 41** repositorios implicados, y hay **0** casos de dos ramas reales.",
+  "fichero": "intel/trends.md",
+  "linea": 27335,
+  "texto": "`master` no existe en **41 de 41** repositorios implicados, y hay **0** casos de dos ramas reales.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:31377:  llega» como «no hay fuente». La lección es la misma que la de `150-P8`, y las dos salieron el mismo",
+  "fichero": "intel/market.md",
+  "linea": 31377,
+  "texto": "  llega» como «no hay fuente». La lección es la misma que la de `150-P8`, y las dos salieron el mismo",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "150-P8"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:30379:geolocalización e información personalizada. 🔴 **Ninguno de los dos publica repositorio: no hay fila",
+  "fichero": "intel/market.md",
+  "linea": 30379,
+  "texto": "geolocalización e información personalizada. 🔴 **Ninguno de los dos publica repositorio: no hay fila",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Ninguno"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:1379:⚠️ **Lo que no hay que prometer en NA:** que publicar `llms.txt` mueve la aguja. La evidencia",
+  "fichero": "intel/market.md",
+  "linea": 1379,
+  "texto": "⚠️ **Lo que no hay que prometer en NA:** que publicar `llms.txt` mueve la aguja. La evidencia",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "llms.txt"
+  ],
+  "candidatos": [
+   {
+    "clave": "llms.txt",
+    "donde": "agents/top.md:181",
+    "linea": "| `travel llms.txt` | 6 — las tres primeras con **0★** |"
+   },
+   {
+    "clave": "llms.txt",
+    "donde": "repos/foundations.md:251",
+    "linea": "dominios con `llms.txt` o `llms-full.txt` confirmado, y **8,3%** en los top-10.000. SE"
+   },
+   {
+    "clave": "llms.txt",
+    "donde": "repos/trending.md:10608",
+    "linea": "importa— **97% de los ~38.000 dominios con un `llms.txt` válido no recibieron ni una petición"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:11311: `AirlineCodeLookUp_v1`, 2 capturas en `2.0` + 1 en `3.0.1`. 🔴 **La rama (b) SE DISPARÓ** (no hay ≥2 a cada lado) ⇒ **se publican intervalos y NO se canta dirección** ",
+  "fichero": "intel/trends.md",
+  "linea": 11311,
+  "texto": " `AirlineCodeLookUp_v1`, 2 capturas en `2.0` + 1 en `3.0.1`. 🔴 **La rama (b) SE DISPARÓ** (no hay ≥2 a cada lado) ⇒ **se publican intervalos y NO se canta dirección** ",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "AirlineCodeLookUp_v1",
+   "2.0",
+   "3.0.1"
+  ],
+  "candidatos": [
+   {
+    "clave": "2.0",
+    "donde": "agents/top.md:327",
+    "linea": "| [Jxck-S/plane-notify](https://github.com/Jxck-S/plane-notify) | **2554★**, el segundo repo más estrellado del tema `adsb`; aparece en toda búsqueda de seguimiento de aeronaves y GitHub lo "
+   },
+   {
+    "clave": "2.0",
+    "donde": "agents/trending.md:2286",
+    "linea": "| **`136-D2`** | `familia()` nombraba a `Jxck-S/plane-notify` como **`Elastic`** (y el primer `v8` como `Elastic-2.0`) por su **frase de procedencia**: *«Portions of its text are adapted fro"
+   },
+   {
+    "clave": "2.0",
+    "donde": "repos/foundations.md:778",
+    "linea": "| Definición vigente | `DisabilityFeature_Enum` en OTA 2.0 **2020A** (`CodeList_4_0_0_Trim.xsd`): enumeración **abierta** de **~163 etiquetas** — *Accessible entrance*, *Bathtub grab bars*, "
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:3160:«ideal»— es también estadounidense. Pero **no hay norma federal de turismo que obligue a un operador",
+  "fichero": "intel/market.md",
+  "linea": 3160,
+  "texto": "«ideal»— es también estadounidense. Pero **no hay norma federal de turismo que obligue a un operador",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:12803:  en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae",
+  "fichero": "intel/trends.md",
+  "linea": 12803,
+  "texto": "  en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "search/code"
+  ],
+  "candidatos": [
+   {
+    "clave": "search/code",
+    "donde": "intel/trends.md:12158",
+    "linea": "| `67-P1` | `search/code` no responderá fuera del alcance de la sesión; ≤ 12 vendorizadores; se publica como SUELO | 🟡 **MEDIO** | 🔴 **Cláusula de canal REFUTADA: `search/code` responde en t"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20719:  no tienen licencia** (`agents/top.md`, pasada 30). No hay herramienta bendecida por el regulador",
+  "fichero": "intel/market.md",
+  "linea": 20719,
+  "texto": "  no tienen licencia** (`agents/top.md`, pasada 30). No hay herramienta bendecida por el regulador",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "agents/top.md"
+  ],
+  "candidatos": [
+   {
+    "clave": "agents/top.md",
+    "donde": "agents/top.md:7521",
+    "linea": "la peor posible**: `agents/top.md:7476` publicaba `apljacob/travel-agent` (18★) como **`CC-BY`**, con huella"
+   },
+   {
+    "clave": "agents/top.md",
+    "donde": "agents/trending.md:532",
+    "linea": ">   cabecera de `agents/top.md` y `repos/foundations.md` falla el piso de salud — **todas ≥ 96★ y"
+   },
+   {
+    "clave": "agents/top.md",
+    "donde": "repos/foundations.md:201",
+    "linea": "| `travel agentic payment stars:>=5` | 3, **0 utilizables** | `Prism-Shadow/travel-agent` (Apache-2.0, 52★) ya está en `agents/top.md` y **su gracia es justamente detenerse antes de pagar**;"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:20408:- **No se cita cifra de mercado de software de franjas, porque no la hay.** Busqué y **no existe",
+  "fichero": "intel/market.md",
+  "linea": 20408,
+  "texto": "- **No se cita cifra de mercado de software de franjas, porque no la hay.** Busqué y **no existe",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Busqué"
+  ],
+  "candidatos": [
+   {
+    "clave": "Busqué",
+    "donde": "intel/market.md:11767",
+    "linea": "cubrir por mí**, no declarados inexistentes. Tampoco busqué si algún portal municipal japonés"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:16230:porque no hay de qué cumplir todavía— y se convierte en cumplimiento el día que la ley salga. Es el",
+  "fichero": "intel/market.md",
+  "linea": 16230,
+  "texto": "porque no hay de qué cumplir todavía— y se convierte en cumplimiento el día que la ley salga. Es el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:11620:no una norma. **No se encontró nada sobre reglas chinas de crucero vigentes.**",
+  "fichero": "intel/market.md",
+  "linea": 11620,
+  "texto": "no una norma. **No se encontró nada sobre reglas chinas de crucero vigentes.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:4319:l padrón fragmentado **no tiene endpoint de ninguno de los dos granos**, y por tercera pasada no hay cifra nacional",
+  "fichero": "intel/market.md",
+  "linea": 4319,
+  "texto": "l padrón fragmentado **no tiene endpoint de ninguno de los dos granos**, y por tercera pasada no hay cifra nacional",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:7603:asunto **publicará una ausencia que no existe**, que es el modo de fallo que `retail` nombró como",
+  "fichero": "intel/trends.md",
+  "linea": 7603,
+  "texto": "asunto **publicará una ausencia que no existe**, que es el modo de fallo que `retail` nombró como",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:11636:falla al revés: NO HAY FICHERO DE LICENCIA, y sin embargo hay licencia real, declarada en otro sitio.**",
+  "fichero": "intel/trends.md",
+  "linea": 11636,
+  "texto": "falla al revés: NO HAY FICHERO DE LICENCIA, y sin embargo hay licencia real, declarada en otro sitio.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:29429:   repositorio devuelto por un agregador que no existe, y otro al que el agregador llama «AI travel",
+  "fichero": "intel/market.md",
+  "linea": 29429,
+  "texto": "   repositorio devuelto por un agregador que no existe, y otro al que el agregador llama «AI travel",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:3661:leer bytes de licencia y README sin clonar. No constaba como disponible: media pasada 71 registró 403",
+  "fichero": "intel/trends.md",
+  "linea": 3661,
+  "texto": "leer bytes de licencia y README sin clonar. No constaba como disponible: media pasada 71 registró 403",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:7362:2. **No hay `LICENSE` en la raíz:** 17 nombres y rutas probados en `dev`, **todos 404**.",
+  "fichero": "intel/trends.md",
+  "linea": 7362,
+  "texto": "2. **No hay `LICENSE` en la raíz:** 17 nombres y rutas probados en `dev`, **todos 404**.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "LICENSE"
+  ],
+  "candidatos": [
+   {
+    "clave": "LICENSE",
+    "donde": "agents/top.md:324",
+    "linea": "| [Arg0s1080/mrz](https://github.com/Arg0s1080/mrz) | Generador y validador de MRZ, 395★, aparece primero en toda búsqueda de MRZ | **GPL-3.0** (`LICENSE`, 35147B leídos). Funciona perfecto "
+   },
+   {
+    "clave": "LICENSE",
+    "donde": "agents/trending.md:856",
+    "linea": "| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | 21 | `main` | `LICENSE` **200** | ✅ **MIT real**, 1.070 B, `f55627ee87d8` |"
+   },
+   {
+    "clave": "LICENSE",
+    "donde": "repos/foundations.md:1550",
+    "linea": "| [apache/incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner) | **Apache-2.0** (16.989 B) | 3.512★ / 972f | 2026-07-14 | ⚠️ **Es un repo MOVIDO**: su propia descr"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:31000:rotación no existe.** En `gmilano/globant-kb`, la última entrada de `git log -- rotation.json` es",
+  "fichero": "intel/trends.md",
+  "linea": 31000,
+  "texto": "rotación no existe.** En `gmilano/globant-kb`, la última entrada de `git log -- rotation.json` es",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "gmilano/globant-kb",
+   "git log -- rotation.json"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:21085:   como `SIN-RUTA-DE-DATOS`, que **no es lo mismo que \"no hay mapa\"**. 🔑 **Para un vertical hecho de espejos,",
+  "fichero": "intel/trends.md",
+  "linea": 21085,
+  "texto": "   como `SIN-RUTA-DE-DATOS`, que **no es lo mismo que \"no hay mapa\"**. 🔑 **Para un vertical hecho de espejos,",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "SIN-RUTA-DE-DATOS"
+  ],
+  "candidatos": [
+   {
+    "clave": "SIN-RUTA-DE-DATOS",
+    "donde": "repos/trending.md:4323",
+    "linea": "y de `SIN-RUTA-DE-DATOS` **sin poder usar `openflights` ni `transitous`** (ya leídos y publicados por la 97), y"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:32836:   mientras `search/repositories` devuelve cero **bien formado**. **Para escribir «no existe» hacen",
+  "fichero": "intel/trends.md",
+  "linea": 32836,
+  "texto": "   mientras `search/repositories` devuelve cero **bien formado**. **Para escribir «no existe» hacen",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "search/repositories"
+  ],
+  "candidatos": [
+   {
+    "clave": "search/repositories",
+    "donde": "agents/top.md:480",
+    "linea": "para existencia, `search/repositories` para métricas, **licencia leída del archivo**), y las"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "agents/trending.md:138",
+    "linea": "| …★ / `pushed_at` (`search/repositories`) | **1★** / **2025-03-11** ⇒ **≈ 21,7 meses parado** |"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "repos/foundations.md:955",
+    "linea": "Existencia por `git ls-remote` (21/21 vivos). Métricas por `search/repositories` con"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:14505:3. 🔴 **`gh api users/{login}` NO EXISTE EN ESTE ENTORNO** (HTTP 403, *«sessions are bound to their configured",
+  "fichero": "intel/trends.md",
+  "linea": 14505,
+  "texto": "3. 🔴 **`gh api users/{login}` NO EXISTE EN ESTE ENTORNO** (HTTP 403, *«sessions are bound to their configured",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "gh api users/{login}"
+  ],
+  "candidatos": [
+   {
+    "clave": "gh api users/{login}",
+    "donde": "agents/top.md:6487",
+    "linea": "| **FlyAI Skill** (Fliggy) | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo 1.032 B, huella `69539425723b`) | **1.320** | 2026-11-30 | **Skil"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:8180:inscritos. **Aquí no hay retirada de datos: hay precio y hay licencia.**",
+  "fichero": "intel/market.md",
+  "linea": 8180,
+  "texto": "inscritos. **Aquí no hay retirada de datos: hay precio y hay licencia.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:3236: fíe del nombre del fichero contará «tiene licencia». **Umbral nuevo: por debajo de ~700 B no hay",
+  "fichero": "intel/trends.md",
+  "linea": 3236,
+  "texto": " fíe del nombre del fichero contará «tiene licencia». **Umbral nuevo: por debajo de ~700 B no hay",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Umbral"
+  ],
+  "candidatos": [
+   {
+    "clave": "Umbral",
+    "donde": "agents/top.md:1520",
+    "linea": "| ghg-compliance-navigator | [rizwanalimondal/ghg-compliance-navigator](https://github.com/rizwanalimondal/ghg-compliance-navigator) | MIT (`LICENSE`, 1097 B) | 2★/0f | 2026-06-10 | Puntúa c"
+   },
+   {
+    "clave": "Umbral",
+    "donde": "repos/foundations.md:515",
+    "linea": "| `IROPS irregular operations airline stars:>=1` | **0** | Ni siquiera con umbral de 1★. El término que la industria usa para su problema más caro no aparece en GitHub. |"
+   },
+   {
+    "clave": "Umbral",
+    "donde": "verticals/solutions.md:6140",
+    "linea": "| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) | licencia propia, *«All rights reserved»* | **umbral 100 anuncios / 1 M USD ARR** + 🔴 **i"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:19763:**`HUECO (0 fuentes: sin denominador no hay proporcion)`** — **y HUECO no es 0 %: es la ausencia del",
+  "fichero": "intel/market.md",
+  "linea": 19763,
+  "texto": "**`HUECO (0 fuentes: sin denominador no hay proporcion)`** — **y HUECO no es 0 %: es la ausencia del",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:11771:hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele salvo ese repo**.",
+  "fichero": "intel/market.md",
+  "linea": 11771,
+  "texto": "hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele salvo ese repo**.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:861:repositorios** — y por `Patrón 214` eso se publica como **«cero resultados de prensa con repositorio",
+  "fichero": "intel/market.md",
+  "linea": 861,
+  "texto": "repositorios** — y por `Patrón 214` eso se publica como **«cero resultados de prensa con repositorio",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Patrón 214",
+   "Patrón"
+  ],
+  "candidatos": [
+   {
+    "clave": "Patrón",
+    "donde": "agents/top.md:328",
+    "linea": "| [JeanExtreme002/FlightRadarAPI](https://github.com/JeanExtreme002/FlightRadarAPI) | MIT real (1089B leídos), 442★, mantenido | La licencia cubre **el SDK**, no el dato. Es un cliente **no "
+   },
+   {
+    "clave": "Patrón",
+    "donde": "agents/trending.md:231",
+    "linea": "⚠️ **`bytewiz3/TravelGPT` merece una nota: 706★ y sin push desde 2025-01-16.** Es el patrón que la"
+   },
+   {
+    "clave": "Patrón",
+    "donde": "repos/foundations.md:6136",
+    "linea": "| [`noskillish/bankmcp`](https://github.com/noskillish/bankmcp) | **MIT** (1.066 B, `5ce3ec5ea925`, **165 pal.**) | 350★ | `main` | 2026-12-02 | 🥇 **La capa agentic de la celda de control: s"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/market.md:17692:[`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)); **lo que no existe es el",
+  "fichero": "intel/market.md",
+  "linea": 17692,
+  "texto": "[`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)); **lo que no existe es el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "synthetichealth/synthea"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:24243:🔴 **No existe cifra de mercado de la portabilidad de datos obligada en viaje, porque el plano no tiene merca",
+  "fichero": "intel/market.md",
+  "linea": 24243,
+  "texto": "🔴 **No existe cifra de mercado de la portabilidad de datos obligada en viaje, porque el plano no tiene merca",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:18479:norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.",
+  "fichero": "intel/market.md",
+  "linea": 18479,
+  "texto": "norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Norteamérica"
+  ],
+  "candidatos": [
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/top.md:3990",
+    "linea": "## Pasada 46 — el plano del CERTIFICADO INTERNACIONAL DE VACUNACIÓN como condición de entrada: el riel existe, está heredado de la UE, y el instrumento que lo funda lo RECHAZÓ TODA NORTEAMÉR"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "agents/trending.md:7221",
+    "linea": "🔴 **Norteamérica es la región menos cubierta del único corpus MIT revisado por humanos que existe"
+   },
+   {
+    "clave": "Norteamérica",
+    "donde": "intel/market.md:2278",
+    "linea": "pone a Norteamérica como la región de mayor uso de biometría (**63 %**) y reporta **83 %** en"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:18262:3. 🔧🔧🔧 **TODA AFIRMACIÓN DE «NO EXISTE» SE ESCRIBE «NO EXISTE O ES PRIVADO»** (nueva, 82; `88-D1`), **y",
+  "fichero": "intel/trends.md",
+  "linea": 18262,
+  "texto": "3. 🔧🔧🔧 **TODA AFIRMACIÓN DE «NO EXISTE» SE ESCRIBE «NO EXISTE O ES PRIVADO»** (nueva, 82; `88-D1`), **y",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "88-D1"
+  ],
+  "candidatos": [
+   {
+    "clave": "88-D1",
+    "donde": "intel/trends.md:18208",
+    "linea": "- **`88-D1` 🔑 EL DE FLOTA: `git ls-remote --exit-code` COLAPSA «VACÍO» CON «INEXISTENTE», Y ADEMÁS NO PUEDE"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:16677:propósito tras el segundo fallo: **`G6b`** planta una cabecera huérfana **sin datos** y exige que se",
+  "fichero": "intel/trends.md",
+  "linea": 16677,
+  "texto": "propósito tras el segundo fallo: **`G6b`** planta una cabecera huérfana **sin datos** y exige que se",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "G6b"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:21445:cumplimiento: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano** — ni",
+  "fichero": "intel/market.md",
+  "linea": 21445,
+  "texto": "cumplimiento: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano** — ni",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:21717:**No existe cifra de mercado para «verificación del certificado internacional de vacunación».** Lo que",
+  "fichero": "intel/market.md",
+  "linea": 21717,
+  "texto": "**No existe cifra de mercado para «verificación del certificado internacional de vacunación».** Lo que",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:3316:licencia por producto, aquí no hay licencia que auditar, y eso **invierte la oportunidad**: el",
+  "fichero": "intel/market.md",
+  "linea": 3316,
+  "texto": "licencia por producto, aquí no hay licencia que auditar, y eso **invierte la oportunidad**: el",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:32855:  nombrado. Donde no hay marco, **está escrito que no lo hay**: México sin ley general, Australia con los",
+  "fichero": "intel/market.md",
+  "linea": 32855,
+  "texto": "  nombrado. Donde no hay marco, **está escrito que no lo hay**: México sin ley general, Australia con los",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Donde",
+   "México",
+   "Australia"
+  ],
+  "candidatos": [
+   {
+    "clave": "Donde",
+    "donde": "agents/top.md:62",
+    "linea": "sin una sola fila de código. Existe: es el único segmento de travel donde el piso open source"
+   },
+   {
+    "clave": "Donde",
+    "donde": "agents/trending.md:206",
+    "linea": "## 2027-01-01 — pasada 172: 🥇🥇🥇 **Un `comm` sensible a mayúsculas sobre un censo en minúsculas invirtió un veredicto: `72,7 %` publicado donde la cifra es `95,5 %`**"
+   },
+   {
+    "clave": "Donde",
+    "donde": "repos/foundations.md:267",
+    "linea": "primero arreglemos el schema, que es donde está el 100% de la evidencia de uso.*"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:25240:**`121-P3` ACIERTO.** No existe precio público de **SiteConnect / pmsXchange**; el portón es",
+  "fichero": "intel/trends.md",
+  "linea": 25240,
+  "texto": "**`121-P3` ACIERTO.** No existe precio público de **SiteConnect / pmsXchange**; el portón es",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "121-P3"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:18089:   regional propia** —el análogo del acuerdo ASEAN que `TripGuard` sí modela—. **No se encontró ningún",
+  "fichero": "intel/market.md",
+  "linea": 18089,
+  "texto": "   regional propia** —el análogo del acuerdo ASEAN que `TripGuard` sí modela—. **No se encontró ningún",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "TripGuard"
+  ],
+  "candidatos": [
+   {
+    "clave": "TripGuard",
+    "donde": "repos/trending.md:7127",
+    "linea": "correctos** (`Destified` MIT ✅, `deadends.dev` MIT ✅, `bookcars` MIT ✅, `TripGuard` NULL ✅,"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:17495:🔴 **Y un `422` de una consulta `org:` significa «no existe O no es visible»: acota, no prueba.**",
+  "fichero": "intel/trends.md",
+  "linea": 17495,
+  "texto": "🔴 **Y un `422` de una consulta `org:` significa «no existe O no es visible»: acota, no prueba.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:2790:- **No hay una norma federal única de entrada con hora: la decisión es parque por parque**, y en 2026 l",
+  "fichero": "intel/market.md",
+  "linea": 2790,
+  "texto": "- **No hay una norma federal única de entrada con hora: la decisión es parque por parque**, y en 2026 l",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:28879:contradicción sobre la que se ancló ya no existe. **Controles 3 de 4.** ⇒ **`Patrón 303`: un control",
+  "fichero": "intel/trends.md",
+  "linea": 28879,
+  "texto": "contradicción sobre la que se ancló ya no existe. **Controles 3 de 4.** ⇒ **`Patrón 303`: un control",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "Patrón 303",
+   "Controles",
+   "Patrón"
+  ],
+  "candidatos": [
+   {
+    "clave": "Controles",
+    "donde": "agents/top.md:2264",
+    "linea": "### ⚠️ 5 slugs muertos, el 10.º al 14.º de esta KB — controles negativos, publicados como código"
+   },
+   {
+    "clave": "Controles",
+    "donde": "agents/trending.md:403",
+    "linea": "**Los términos limpios existen, y son fáciles de encontrar.** Contra los dos controles de la 167"
+   },
+   {
+    "clave": "Controles",
+    "donde": "repos/foundations.md:4860",
+    "linea": "2/2 controles inventados MUERTOS** (`openraildata-NOEXISTE/control-muerto`,"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:18239:  que NO existe»*, cuando el repositorio existe y está vacío, **que es exactamente lo que esta pasada publi",
+  "fichero": "intel/trends.md",
+  "linea": 18239,
+  "texto": "  que NO existe»*, cuando el repositorio existe y está vacío, **que es exactamente lo que esta pasada publi",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:31763:individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**",
+  "fichero": "intel/trends.md",
+  "linea": 31763,
+  "texto": "individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "total_count: 0"
+  ],
+  "candidatos": [
+   {
+    "clave": "total_count: 0",
+    "donde": "intel/trends.md:32835",
+    "linea": "3. **`total_count: 0` no es prueba de ausencia.** `manasshete/checkout-auditor` existe y `raw` lo ve"
+   },
+   {
+    "clave": "total_count: 0",
+    "donde": "compose/patterns.md:21250",
+    "linea": "| `total_count: 0` | **vive** | nombre válido, **sin indexar** (nuevo o sin señal) | citar con `ls-remote` como prueba de existencia |"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:18177: 🔴 **no hay emisor que pudiera publicarla** (`G88-1`, 4ª vez) ",
+  "fichero": "intel/trends.md",
+  "linea": 18177,
+  "texto": " 🔴 **no hay emisor que pudiera publicarla** (`G88-1`, 4ª vez) ",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "G88-1"
+  ],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:24073:  licencia. No hay nada que clasificar: es RDF.",
+  "fichero": "intel/trends.md",
+  "linea": 24073,
+  "texto": "  licencia. No hay nada que clasificar: es RDF.",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:22174:🔴 **NO EXISTE UNA CIFRA DE MERCADO UTILIZABLE PARA ESTE PLANO, y la declaro en vez de inventarla.**",
+  "fichero": "intel/market.md",
+  "linea": 22174,
+  "texto": "🔴 **NO EXISTE UNA CIFRA DE MERCADO UTILIZABLE PARA ESTE PLANO, y la declaro en vez de inventarla.**",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:1061:esta KB ya publica recuperados). **Quien entre a NDC por `search/repositories` concluirá que no hay",
+  "fichero": "intel/market.md",
+  "linea": 1061,
+  "texto": "esta KB ya publica recuperados). **Quien entre a NDC por `search/repositories` concluirá que no hay",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [
+   "search/repositories",
+   "Quien"
+  ],
+  "candidatos": [
+   {
+    "clave": "search/repositories",
+    "donde": "agents/top.md:480",
+    "linea": "para existencia, `search/repositories` para métricas, **licencia leída del archivo**), y las"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "agents/trending.md:138",
+    "linea": "| …★ / `pushed_at` (`search/repositories`) | **1★** / **2025-03-11** ⇒ **≈ 21,7 meses parado** |"
+   },
+   {
+    "clave": "search/repositories",
+    "donde": "repos/foundations.md:955",
+    "linea": "Existencia por `git ls-remote` (21/21 vivos). Métricas por `search/repositories` con"
+   }
+  ]
+ },
+ {
+  "hueco": "intel/trends.md:28226:🔑 **El sesgo que `retail` nominó y que dos pasadas de `travel` arrastraron NO EXISTE como sesgo de",
+  "fichero": "intel/trends.md",
+  "linea": 28226,
+  "texto": "🔑 **El sesgo que `retail` nominó y que dos pasadas de `travel` arrastraron NO EXISTE como sesgo de",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:13800:  (`旅游` → 8.863 items). **Si no se hubiera medido antes, un 0 se habría leído como \"no hay inventario\" en",
+  "fichero": "intel/market.md",
+  "linea": 13800,
+  "texto": "  (`旅游` → 8.863 items). **Si no se hubiera medido antes, un 0 se habría leído como \"no hay inventario\" en",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:21767:⛔ **NO HAY CIFRA CREÍBLE PARA ESTE PLANO, Y ESTA VEZ NO ES POR DISPERSIÓN: ES PORQUE LA CATEGORÍA NO",
+  "fichero": "intel/market.md",
+  "linea": 21767,
+  "texto": "⛔ **NO HAY CIFRA CREÍBLE PARA ESTE PLANO, Y ESTA VEZ NO ES POR DISPERSIÓN: ES PORQUE LA CATEGORÍA NO",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:3485:`guest registration police api` devuelve **0 repositorios**; listado crudo: ninguno. **No existe un deber",
+  "fichero": "intel/market.md",
+  "linea": 3485,
+  "texto": "`guest registration police api` devuelve **0 repositorios**; listado crudo: ninguno. **No existe un deber",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/trends.md:33275:en una pasada, y habría publicado «el 37 % del corpus no existe»** — cifra lo bastante grande para",
+  "fichero": "intel/trends.md",
+  "linea": 33275,
+  "texto": "en una pasada, y habría publicado «el 37 % del corpus no existe»** — cifra lo bastante grande para",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:4345:**fragmentada por provincia y estado** y **no existe emisor nacional** que pudiera publicar ni una cifra ni",
+  "fichero": "intel/market.md",
+  "linea": 4345,
+  "texto": "**fragmentada por provincia y estado** y **no existe emisor nacional** que pudiera publicar ni una cifra ni",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "hueco": "intel/market.md:18941:26-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe",
+  "fichero": "intel/market.md",
+  "linea": 18941,
+  "texto": "26-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe",
+  "tipo": "T4_OTRO",
+  "absoluto": true,
+  "objeto": true,
+  "ya_177": false,
+  "claves": [],
+  "candidatos": []
+ }
+]

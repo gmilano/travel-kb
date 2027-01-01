@@ -13,6 +13,60 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 178: 🥇🥇🥇 **Dos extractores, el MISMO recuento de 20 pares y conjuntos DISTINTOS — y el constructo retórico que esta pasada acaba de falsificar lo usa esta KB 77 VECES**
+
+> **Serie de ruido #354.** `178-P4` **ACIERTO** (317 crudas > 121, y **21** pares reales
+> publicados). `178-P1` **ACIERTO**. `178-P2` **ACIERTO**. `178-P6` **NO PUNTUABLE**, y se explica
+> por qué abajo en vez de leerlo como acierto.
+
+### El recuento que coincidió mientras los conjuntos no coincidían
+
+El corpus entero, con **la definición de la 175** (sólo el lado izquierdo exige barra), da **317
+flechas crudas** frente a las **121** que aquella pasada publicó. Con la definición estricta (los dos
+lados con barra) da **101 ocurrencias** y **47 pares únicos**, de los que **21 son pares reales** por
+existencia verificada de **ambos** extremos vía `git ls-remote`.
+
+**Y el número se parece peligrosamente al de la 177: 20 contra 21.** El `comm -23` dice que **no son
+el mismo conjunto**, con **una diferencia por lado**:
+
+| | Par | Por qué el otro instrumento lo pierde |
+|---|---|---|
+| **Sólo la 178** | `google/transitfeed` → **`MobilityData/gtfs-validator`** | **No determinable.** No estaba en las 121 (`grep -c` = **0**), está **en una sola línea** (`intel/trends.md:31814`) de **un fichero que la 175 sí recorrió** (18 flechas suyas). 🔴 **El extractor de la 175 nunca se commiteó** |
+| **Sólo la 177** | `manasshete/checkout-auditor` → `anthonyrodrigues443/unticked` | ⇒ **`178-D1`**, hallado y **arreglado aquí**: `re.finditer` **no solapa**; en la cadena `A → B → C` el par `B → C` **no se emite nunca** |
+
+🔑 **Si esta pasada hubiera publicado sólo «20 pares, igual que la 177», habría declarado una
+réplica donde hay dos instrumentos con un punto ciego cada uno.** Lo que destapa el fallo **no es el
+recuento: es el `comm -23`**. ⇒ `Patrón 422`. 🔴 **Y el par que la 177 perdía es el más relevante de
+travel de los 21** — el GTFS de Google archivado y su sucesor vivo.
+
+⚠️ **64,0 % de la definición laxa es basura:** de las 317, **203** tienen el lado derecho **sin
+barra** (`repos/foundations.md → brechas`, `compose/patterns.md → Recetas`, `intel/trends.md → 1)`).
+**`owner/repo` y `dir/fichero.md` son la misma FORMA** — `87-D1` / `89-D7` / `176-P3`, ahora medido a
+escala de corpus. **El filtro es la EXISTENCIA, nunca la forma.**
+
+### 🔴🔴 `178-G2` — la medida más cara de la pasada, y no estaba sellada
+
+`178-P1` falsificó **un** titular de forma *«la única región donde X»* (el de APAC de la 176:
+*«la única región donde adopción alta y norma en vigor coexisten hoy»*, roto por Perú).
+**Entonces se contó el constructo:** `grep -oic 'la única región donde'` da **77 apariciones** —
+**69 en `intel/market.md`**, 3 en `intel/trends.md`, 5 en `compose/patterns.md`.
+
+🔑 **Es el recurso retórico dominante del fichero de mercado, y es un cuantificador absoluto ENTRE
+REGIONES: por construcción exige haber censado las cuatro.** Esta pasada verificó **una de 77** y
+**cayó**. Las **76** restantes **no están verificadas**, y cada una tiene el mismo coste que la de
+APAC: **un titular 🥇 que un cliente puede leer y repetir en una reunión.** ⇒ **nominación 1 de la 179.**
+
+### Por qué `178-P6` no se puntúa
+
+La cota comparaba la **tasa de contradicción** entre tipos de hueco. El instrumento construido
+**propone candidatos**, no los **juzga**: su versión laxa marcó **98 de 100** (cualquier palabra común
+junto a un marcador afirmativo) y la estricta **42 de 100**, con **falsos positivos a la vista**
+(`Regulación`, `Norteamérica`, `Buscada` como «objetos nombrados»). **42/100 es una tasa de
+CANDIDATOS, no de contradicciones.** Puntuar `T1 75 % > T2 61,9 %` con eso sería **puntuar un
+instrumento más estrecho que la cota** — que es exactamente `89-D5`. **Y el denominador lo remata:
+`T1` tiene `n = 4`.** ⇒ **Se declara NO PUNTUABLE.** 🔑 **Es la segunda pasada seguida en que una
+cota se cae por no haber subrayado el sustantivo: «tasa de contradicción» ≠ «tasa de candidato».**
+
 ## 2027-01-01 — pasada 177: 🥇🥇 **`LetsFG/LetsFG` tiene 2.363★ y esta KB apunta a él por un nombre muerto. El censo tiene 2.173 repositorios, el 29,5 % lleva más de un año parado, y ahora esa cifra tiene intervalo**
 
 > **Serie de ruido #346.** Tres medidas de plataforma cierran en esta pasada: el extractor de

@@ -23618,3 +23618,152 @@ pero es **política de aplicación del MSIT**, **sin anuncio de fecha a diciembr
   **VALIDAR** opciones que ya conocían, **no para descubrir**. **Un agente de inspiración vendido
   como descubrimiento contradice la medición de su propio mercado.** Vender **confirmación,
   comparación y confianza**, que es además lo que el 89 % de techo de confianza pide.
+
+---
+
+> **Serie de ruido #358.** Pasada 178: cuatro patrones (`421`–`424`) y tres recetas (`P178-1`–`P178-3`).
+
+## Patrón 421 — La concesión de un paquete se lee por el MANIFIESTO DE SU ECOSISTEMA, no por el nombre del fichero
+
+**Cuándo.** Un repositorio devuelve `NOASSERTION` y su `LICENSE` es **minúsculo** (decenas de bytes)
+o no parece un texto de licencia.
+
+**Qué hacer.** **Antes** de archivarlo como `DESCONOCIDA`, leer el manifiesto del ecosistema:
+
+| Ecosistema | Manifiesto | Campo |
+|---|---|---|
+| **R / CRAN** | `DESCRIPTION` | `License:` |
+| Python | `pyproject.toml` · `setup.cfg` | `license` · `classifiers` |
+| Node | `package.json` | `"license"` |
+| PHP | `composer.json` | `"license"` |
+| Rust | `Cargo.toml` | `license` · `license-file` |
+
+**Instancia medida (`travel` 178).** `ipea/gtfstools` sirve `LICENSE` de **34 B** cuyo contenido
+íntegro es `YEAR: 2023` / `COPYRIGHT HOLDER: Ipea`. **Eso es el fichero de PARÁMETROS de la
+plantilla, no una concesión** — y por eso `NOASSERTION`: no hay nada que reconocer. La concesión
+está en `DESCRIPTION` (2.016 B): **`License: MIT + file LICENSE`**, que es **la forma que CRAN
+EXIGE**. ⇒ el repositorio es **MIT**.
+
+🔑 **Y corrige media lección comprada por otra industria.** El pase 89 de `retail` midió 14 ficheros
+de parámetros en su residuo y concluyó que el residuo era **un problema de pertenencia al corpus**.
+**La primera mitad es cierta** (un fichero de parámetros no es un grant); **la segunda no lo es para
+R**: el fichero de parámetros **es media concesión bien formada**. ⇒ **Antes de declarar que un
+cuerpo no pertenece al corpus, comprobar si es UNA PIEZA de una concesión en DOS.**
+
+## Patrón 422 — Si dos instrumentos dan el mismo recuento, comparar los CONJUNTOS antes de cantar réplica
+
+**Cuándo.** Una pasada re-mide algo y el número coincide (o casi) con el de una pasada anterior.
+
+**Qué hacer.** `comm -23` / `comm -13` sobre los conjuntos ordenados. **Nunca leer la coincidencia
+del recuento como coincidencia del resultado.**
+
+**Instancia medida (`travel` 178).** Extractor de flechas: la 177 publicó **20** pares reales de 121
+candidatos; la 178, **21** de 47 sobre el corpus entero. `comm` revela **una diferencia por lado**:
+la 178 recupera `google/transitfeed → MobilityData/gtfs-validator` (que la 175 no tenía, por causa
+**no determinable: su extractor nunca se commiteó**) y perdía
+`manasshete/checkout-auditor → anthonyrodrigues443/unticked` (⇒ `Patrón 424`).
+**Publicar «20, igual que la 177» habría declarado una réplica inexistente.**
+
+## Patrón 423 — Un cuantificador universal exige un censo completo, y en esta KB casi nunca lo tiene
+
+**Cuándo.** Se va a escribir *«la única región donde…»*, *«ninguno…»*, *«no existe…»*, *«el primero…»*
+sobre un eje (regiones, licencias, repositorios) cuyo censo **no se acaba de recorrer entero**.
+
+**Qué hacer.** Dos líneas antes de sellar: **escribir el cuantificador y el censo, y subrayar el
+sustantivo de cada uno** (`Patrón 301`). Si el censo es parcial, **degradar el cuantificador**:
+*«la única de las tres que medí»*, no *«la única región»*.
+
+**Instancia medida (`travel` 178).** La sección **LATAM** de la 176 censó **3 países** y dedujo
+*«**ninguno** está en vigor»* **sobre toda la región**; la sección **APAC** de la misma pasada
+escribió *«**la única región** donde adopción alta y norma en vigor coexisten»*. **Las dos caen por
+la MISMA celda omitida**: `intel/market.md:28815`, Perú `Ley 31814` + `DS 115-2025-PCM`, **vigente
+desde ~enero de 2026 y publicada en esta KB desde la pasada 115**.
+🔴 **Y el constructo tiene 77 apariciones en esta KB** (69 en `intel/market.md`). **Una verificada,
+una caída.** El coste de cada una es un titular 🥇 repetible ante un cliente.
+
+## Patrón 424 — Un escaneo no solapado pierde el segundo eslabón de TODA cadena
+
+**Cuándo.** Se extraen pares `X → Y` con `re.finditer` (o `grep -o`) y el corpus escribe **cadenas**
+`A → B → C`.
+
+**Qué hacer.** *Lookahead* que **no consuma** el lado derecho:
+`re.compile(r'(TOK)\s*→\s*(?=(TOK))')`. El escaneo reanuda **sobre** `B`, así que `B → C` sí se emite.
+
+**Instancia medida (`travel` 178).** El par `manasshete/checkout-auditor → anthonyrodrigues443/unticked`
+faltaba de los 47 pares únicos porque el corpus escribe la cadena de tres
+(`anthonyrodrigues443/checkout-auditor → manasshete/checkout-auditor → anthonyrodrigues443/unticked`)
+en **cuatro sitios**. El arreglo recupera **exactamente ese par y ninguno más**: 46 → 47.
+
+## Receta P178-1 — Recuperar un `NOASSERTION` por el manifiesto del ecosistema (cero API, cero índice)
+
+**Piezas.** `curl` sobre `raw.githubusercontent.com` (la API de GitHub es **403** en este entorno;
+`curl -sI` también, **17.ª pasada** — úsese `curl -s -o /dev/null -w '%{http_code}'`).
+
+```bash
+# 1) ¿sirve un fichero de concesión? 22 grafias x 2 ramas  (89-D9: cuatro NO bastan)
+./compose/code/p178-concesion/sonda178.sh        # imprime grafia, rama, bytes, primera linea
+
+# 2) si los bytes son < ~200, NO es una concesion: es el fichero de PARAMETROS.
+#    leer el manifiesto del ecosistema  (Patron 421)
+for M in DESCRIPTION pyproject.toml package.json composer.json Cargo.toml; do
+  curl -s -o /tmp/m -w "$M %{http_code}\n" "https://raw.githubusercontent.com/$SLUG/main/$M"
+  grep -iE '^(License|license|"license")' /tmp/m
+done
+```
+
+**Salida esperada.** Para `ipea/gtfstools`: `LICENSE` 34 B (parámetros) + `DESCRIPTION`
+`License: MIT + file LICENSE` ⇒ **MIT**. **Publíquese la grafía Y los bytes**, siempre.
+
+## Receta P178-2 — Vender la ventana de abstención de Colorado (North America, y la fecha NO es enero)
+
+**El hecho.** Reglas ADMT adoptadas **2026-11-19**, publicadas en el *Colorado Register* **2026-12-25**
+(expediente **2026-00360**), **en vigor 2027-01-14**. **Carta del fiscal general Philip Weiser del
+2026-12-11: sin acción ejecutiva bajo la ADMT Act durante los tres primeros meses ⇒ hasta el
+2027-04-14**, y después el proceso de subsanación del **`§ 6-1-1706`**.
+
+**El encargo, y es de alcance cerrado.** Entre el **14 de enero** y el **14 de abril** hay un
+**periodo de ensayo sin sanción**. El entregable **no es un cumplidor de Colorado**:
+
+```
+[traza de decisión automatizada]   ← instrumentar ANTES del 14 de enero
+          ↓
+[ensayo del camino de subsanación §6-1-1706]   ← entre enero y abril, sin multa
+          ↓
+[parametrizable por estado]   ← Nueva York RAISE, chatbots WA/CO/CT
+```
+
+🔑 **El argumento de venta es la fecha que el cliente no tiene:** casi todo el mercado está mirando
+el **1** o el **14 de enero**. **La fecha que muerde es el 14 de abril.**
+⚠️ **Fuente: prensa jurídica, no el Register ni la carta original.** **Léase la carta antes de
+comprometer abril**, y ténganse en cuenta el litigio de **xAI** pendiente.
+
+## Receta P178-3 — El piloto regulatorio de LATAM se hace en PERÚ, y eso invierte el consejo de esta KB
+
+**Por qué cambia.** Esta KB venía diciendo que en LATAM *«se diseña contra una fecha que se mueve»*
+porque los tres instrumentos estaban **pre-vigencia**. **Falso: Perú ya exige**, por reglamento de la
+`Ley 31814` (`DS 115-2025-PCM`, vigente desde ~enero de 2026), **supervisión humana en alto riesgo,
+transparencia algorítmica y clasificación por nivel de riesgo.**
+
+**El montaje, con lo que esta KB ya tiene verificado.**
+
+```
+[dato de transporte]   ipea/gtfstools (MIT, via DESCRIPTION, Ipea/Brasil)
+                       + MobilityData/gtfs-validator (Apache-2.0, LICENSE 11.327 B)
+          ↓
+[plataforma que ya opera]   Kamra PMS (Apache-2.0)  o  Odoo (LGPL-3.0, modulo propietario PERMITIDO)
+          ↓
+[capa MCP tipada]   propia del engagement
+          ↓
+[clasificador de riesgo DESACOPLADO del producto]   ← la pieza que exige el DS 115-2025-PCM
+          ↓
+[human-in-the-loop en el PAGO]   ← estado del arte, no concesion (tendencia 1)
+```
+
+**Secuencia comercial.** **Pilotar en Perú**, donde la norma ya muerde y el **Estado es comprador de
+referencia** (`intel/market.md:15168`) **y también productor** (`ipea/gtfstools`). **Exportar a Brasil
+y Chile cuando cierren** — Brasil vota **la primera semana de febrero de 2027**; Chile cierra
+indicaciones el **2027-01-08** y su sustitutiva **elimina categorías de riesgo, usos prohibidos y
+multas generales**, así que **el entregable chileno NO es un AI-Act-like**.
+🔴 **El clasificador de riesgo va desacoplado precisamente por esto:** sirve para Perú hoy, y se
+**apaga** para Chile si el texto sustitutivo prospera. **Acoplarlo al producto es la forma de perder
+los dos mercados.**

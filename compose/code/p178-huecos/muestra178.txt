@@ -1,0 +1,100 @@
+T1_SOBRE_LA_KB	intel/trends.md:24230:### 4. 🥇🥇 **El cubo `DESCONOCIDA` de esta KB no es «fichero que no resuelve»: es «no hay fichero», y es NUEVE VECES más grande** — 2026-12-29, pasada 115
+T1_SOBRE_LA_KB	intel/market.md:472:Y es la primera vez en esta KB que **la cifra que ordena el plano no existe**. Buscada
+T1_SOBRE_LA_KB	intel/market.md:29518:  hotelero— y **no hay en esta KB ni un repositorio que la ataque**.
+T1_SOBRE_LA_KB	intel/trends.md:22192:granted…»* no hay permiso de ningún tipo. **Todos los instrumentos de esta KB lo leen `MIT`, porque `FAMILIAS`
+T2_TITULAR	intel/market.md:801:🥇 **`121-P3` ACIERTO.** Se selló que **no existe precio público** de acceso a **SiteConnect /
+T2_TITULAR	intel/market.md:3216:#### Pasada 53 — derechos del pasajero ferroviario: 🔴 NO HAY DEBER, HAY UNA PROMESA DISCRECIONAL — Y DOS PROYECTOS DE LEY QUE NO SON LEY
+T2_TITULAR	intel/trends.md:1981:## 76. No existe una cifra de mercado del tributo de alojamiento, y conviene decirlo en lugar de inventar una
+T2_TITULAR	intel/market.md:24982:## Market size — addendum de la pasada 89 (**no hay cifra del plano, y por segunda pasada eso NO es lo que importa**)
+T2_TITULAR	intel/market.md:3238:#### Pasada 54 — alegación ambiental: 🔴 NO HAY LEY FEDERAL; LA FUERZA ES EL LITIGIO PRIVADO, Y YA GANÓ UNA RONDA CONTRA UNA AEROLÍNEA
+T2_TITULAR	intel/market.md:19085:🥇 **La oportunidad, por tanto, se invierte respecto de EMEA:** aquí no hay norma de formato que cumplir, así
+T2_TITULAR	intel/market.md:18361:**Oportunidad para Globant, placed:** 🥇 **la ventaja aquí es que no hay deuda de licencia que desmontar.**
+T2_TITULAR	intel/market.md:24060:## Market size — addendum de la pasada 76 (AIS marítimo: no hay cifra de mercado, y se dice en vez de inventarla)
+T2_TITULAR	intel/market.md:596:(2026-12-30) — North America: 🥇 **el hueco (a) de la 127 se CIERRA, y la respuesta es que NO hay norma: hay una investigación 6(b) con nombres y plazo, y un anuncio del DOT que no tiene expe
+T2_TITULAR	intel/trends.md:32843:1. 🥇🥇🥇 **RE-AUDITAR TODA AFIRMACIÓN DE «NO EXISTE» ESCRITA CON UN SOLO CANAL (`169-P5`).**
+T2_TITULAR	intel/trends.md:15559:🥇 **Y la celda de control no hay que construirla, ya existe y está en otra industria: `open banking` / `PSD2`
+T2_TITULAR	intel/market.md:24507:## Market size — addendum de la pasada 83 (no hay cifra del plano, y por tercera vez consecutiva se sabe por qué)
+T2_TITULAR	intel/market.md:24954:## Market size — addendum de la pasada 88 (no hay cifra del PLANO, y por primera vez eso NO es lo que importa)
+T2_TITULAR	intel/trends.md:22968:- **`108-D1`** 🥇 — **la frontera de palabra NO EXISTE dentro de CamelCase.** `mem48/TransXchangeExamples`
+T2_TITULAR	intel/trends.md:21996:- **`103-D5`** 🥇🥇🔴 **Sellé contra un conjunto de prueba que no existe, y la disciplina del sello es lo que me
+T2_TITULAR	intel/trends.md:2364:## 104. ⚠️ Corrección de una fuente secundaria: no existe una ley de tiempo compartido de Florida «HB 429» de 2026
+T2_TITULAR	intel/trends.md:10426:🥇 **`R63-1`: la «puerta constante por construcción» que un formato parece regalar NO EXISTE en cuanto el
+T2_TITULAR	intel/market.md:24294:## Market size — addendum de la pasada 80 (no hay cifra del plano, y se dice)
+T2_TITULAR	intel/trends.md:14780:## 564. `R74-6`: «422» NO significa «no existe», y ahora hay CONTROL POSITIVO — 2026-12-16, pasada 74
+T2_TITULAR	intel/trends.md:25298:🥇🥇 `Patrón 232`: estuve a un paso de acusar a esta KB de cuatro errores de licencia que no existen — y la causa fue leer una tabla sin ROL
+T2_TITULAR	intel/trends.md:9225:ponerlo.** 🥇 **`R59-1` reformulado para una revisión de arquitectura: si en el diseño no existe un módulo
+T3_LA_UNICA_X	intel/market.md:24296:🔴 **No existe cifra de mercado de la puerta criptográfica aplicada al viaje.** Lo único citable es
+T3_LA_UNICA_X	intel/trends.md:14510:   no hay lectura de licencia ni de commits por API** ⇒ **el canal `git` es el ÚNICO canal primario d
+T3_LA_UNICA_X	intel/market.md:18183:coordinador quien lo guarda, en Norteamérica no hay norma general que lo exija y en APAC el único
+T3_LA_UNICA_X	intel/market.md:20520:   consecutiva**. Es el único lugar donde la implementación correcta no existe y la norma es nueva.
+T3_LA_UNICA_X	intel/market.md:32536:**Regulación:** 🔴 **no se encontró ninguna norma de IA específica de viaje en la región.** Lo único
+T4_OTRO	intel/market.md:2838:**Oferta abierta de la región: CERO.** No hay un solo repo norteamericano del lado del deber en este
+T4_OTRO	intel/market.md:21837:⚠️ **No hay NOM de estrellas**: busqué Norma Oficial Mexicana y no existe; el marco es un Acuerdo
+T4_OTRO	intel/trends.md:25003:**No existe publicación abierta y autoritativa del subconjunto `ASM`.** Los dos repositorios que lo
+T4_OTRO	intel/trends.md:205:**La consecuencia operativa para un engagement:** no existe una respuesta de licencia "para
+T4_OTRO	intel/market.md:24738:  el tipo de cuenta de cada propietario.** ⚠️ **Un `422` de `org:` significa «no existe O no es visible»,
+T4_OTRO	intel/market.md:3918:(7.048 B / `a2010f343487`). **No hay ningún tercero anterior a él en la población de 39 repositorios del token
+T4_OTRO	intel/market.md:20355:plano —**cero agentes medidos**— así que no se ofrece «un agente que liquida». No hay cobertura
+T4_OTRO	intel/market.md:29417:   **no se encontró norma de IA específica de viaje, vinculante, en NINGUNA de las cuatro
+T4_OTRO	intel/trends.md:7529:regional**. **`G53-9`** — **no existe cifra de mercado** para indemnización ferroviaria; el dato
+T4_OTRO	intel/trends.md:1214:condominio**, que no existe en VRP ni en OpenSTR. VRP es **CC0-1.0** y declara su `jurisdiction`
+T4_OTRO	intel/market.md:27995:  - **Australia — NO hay ley de IA**: aplica la normativa existente de privacidad y consumo; el
+T4_OTRO	intel/market.md:30849:- 🔴 **Hueco informado y CONFIRMADO por segunda pasada (`147-G1`, antes `146-G2`): NO se encontró NINGUNA
+T4_OTRO	intel/trends.md:20524:  `compose/patterns.md:9702`, paso **3**: *«Si no hay fichero, NO escribir «sin licencia»: mirar
+T4_OTRO	intel/trends.md:17851:🔴 **Y por tercera región consecutiva se declara el hueco `G87-5`: no hay norma de AI específica de viaje
+T4_OTRO	intel/market.md:26766:- ✅ **Las cuatro cabeceras regionales siguen siendo exactamente cuatro y no existe `### Global`** (aserción
+T4_OTRO	intel/market.md:20372:2. El **cómputo del umbral sobre la serie** — **no existe en ninguna licencia**. Es aritmética de
+T4_OTRO	intel/trends.md:9317:anfitrión no existe»*—; `curl` por el proxy dice **`connect_rejected, HTTP 403 (this session's network
+T4_OTRO	intel/trends.md:27335:`master` no existe en **41 de 41** repositorios implicados, y hay **0** casos de dos ramas reales.
+T4_OTRO	intel/market.md:31377:  llega» como «no hay fuente». La lección es la misma que la de `150-P8`, y las dos salieron el mismo
+T4_OTRO	intel/market.md:30379:geolocalización e información personalizada. 🔴 **Ninguno de los dos publica repositorio: no hay fila
+T4_OTRO	intel/market.md:1379:⚠️ **Lo que no hay que prometer en NA:** que publicar `llms.txt` mueve la aguja. La evidencia
+T4_OTRO	intel/trends.md:11311: `AirlineCodeLookUp_v1`, 2 capturas en `2.0` + 1 en `3.0.1`. 🔴 **La rama (b) SE DISPARÓ** (no hay ≥2 a cada lado) ⇒ **se publican intervalos y NO se canta dirección** 
+T4_OTRO	intel/market.md:3160:«ideal»— es también estadounidense. Pero **no hay norma federal de turismo que obligue a un operador
+T4_OTRO	intel/trends.md:12803:  en silencio produce «no hay nada ahí» en vez de «no puedo mirar».** Y `search/code` **no trae
+T4_OTRO	intel/market.md:20719:  no tienen licencia** (`agents/top.md`, pasada 30). No hay herramienta bendecida por el regulador
+T4_OTRO	intel/market.md:20408:- **No se cita cifra de mercado de software de franjas, porque no la hay.** Busqué y **no existe
+T4_OTRO	intel/market.md:16230:porque no hay de qué cumplir todavía— y se convierte en cumplimiento el día que la ley salga. Es el
+T4_OTRO	intel/market.md:11620:no una norma. **No se encontró nada sobre reglas chinas de crucero vigentes.**
+T4_OTRO	intel/market.md:4319:l padrón fragmentado **no tiene endpoint de ninguno de los dos granos**, y por tercera pasada no hay cifra nacional
+T4_OTRO	intel/trends.md:7603:asunto **publicará una ausencia que no existe**, que es el modo de fallo que `retail` nombró como
+T4_OTRO	intel/trends.md:11636:falla al revés: NO HAY FICHERO DE LICENCIA, y sin embargo hay licencia real, declarada en otro sitio.**
+T4_OTRO	intel/market.md:29429:   repositorio devuelto por un agregador que no existe, y otro al que el agregador llama «AI travel
+T4_OTRO	intel/trends.md:3661:leer bytes de licencia y README sin clonar. No constaba como disponible: media pasada 71 registró 403
+T4_OTRO	intel/trends.md:7362:2. **No hay `LICENSE` en la raíz:** 17 nombres y rutas probados en `dev`, **todos 404**.
+T4_OTRO	intel/trends.md:31000:rotación no existe.** En `gmilano/globant-kb`, la última entrada de `git log -- rotation.json` es
+T4_OTRO	intel/trends.md:21085:   como `SIN-RUTA-DE-DATOS`, que **no es lo mismo que "no hay mapa"**. 🔑 **Para un vertical hecho de espejos,
+T4_OTRO	intel/trends.md:32836:   mientras `search/repositories` devuelve cero **bien formado**. **Para escribir «no existe» hacen
+T4_OTRO	intel/trends.md:14505:3. 🔴 **`gh api users/{login}` NO EXISTE EN ESTE ENTORNO** (HTTP 403, *«sessions are bound to their configured
+T4_OTRO	intel/market.md:8180:inscritos. **Aquí no hay retirada de datos: hay precio y hay licencia.**
+T4_OTRO	intel/trends.md:3236: fíe del nombre del fichero contará «tiene licencia». **Umbral nuevo: por debajo de ~700 B no hay
+T4_OTRO	intel/market.md:19763:**`HUECO (0 fuentes: sin denominador no hay proporcion)`** — **y HUECO no es 0 %: es la ausencia del
+T4_OTRO	intel/market.md:11771:hoy cuatro regímenes nuevos de 2026 y **no hay nada permisivo que los modele salvo ese repo**.
+T4_OTRO	intel/market.md:861:repositorios** — y por `Patrón 214` eso se publica como **«cero resultados de prensa con repositorio
+T4_OTRO	intel/market.md:17692:[`synthetichealth/synthea`](https://github.com/synthetichealth/synthea)); **lo que no existe es el
+T4_OTRO	intel/market.md:24243:🔴 **No existe cifra de mercado de la portabilidad de datos obligada en viaje, porque el plano no tiene merca
+T4_OTRO	intel/market.md:18479:norma** — al revés que Norteamérica, donde hay volumen y no hay pregunta.
+T4_OTRO	intel/trends.md:18262:3. 🔧🔧🔧 **TODA AFIRMACIÓN DE «NO EXISTE» SE ESCRIBE «NO EXISTE O ES PRIVADO»** (nueva, 82; `88-D1`), **y
+T4_OTRO	intel/trends.md:16677:propósito tras el segundo fallo: **`G6b`** planta una cabecera huérfana **sin datos** y exige que se
+T4_OTRO	intel/market.md:21445:cumplimiento: NO EXISTE cifra, global ni regional, del gasto en HERRAMIENTA de este plano** — ni
+T4_OTRO	intel/market.md:21717:**No existe cifra de mercado para «verificación del certificado internacional de vacunación».** Lo que
+T4_OTRO	intel/market.md:3316:licencia por producto, aquí no hay licencia que auditar, y eso **invierte la oportunidad**: el
+T4_OTRO	intel/market.md:32855:  nombrado. Donde no hay marco, **está escrito que no lo hay**: México sin ley general, Australia con los
+T4_OTRO	intel/trends.md:25240:**`121-P3` ACIERTO.** No existe precio público de **SiteConnect / pmsXchange**; el portón es
+T4_OTRO	intel/market.md:18089:   regional propia** —el análogo del acuerdo ASEAN que `TripGuard` sí modela—. **No se encontró ningún
+T4_OTRO	intel/trends.md:17495:🔴 **Y un `422` de una consulta `org:` significa «no existe O no es visible»: acota, no prueba.**
+T4_OTRO	intel/market.md:2790:- **No hay una norma federal única de entrada con hora: la decisión es parque por parque**, y en 2026 l
+T4_OTRO	intel/trends.md:28879:contradicción sobre la que se ancló ya no existe. **Controles 3 de 4.** ⇒ **`Patrón 303`: un control
+T4_OTRO	intel/trends.md:18239:  que NO existe»*, cuando el repositorio existe y está vacío, **que es exactamente lo que esta pasada publi
+T4_OTRO	intel/trends.md:31763:individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**
+T4_OTRO	intel/trends.md:18177: 🔴 **no hay emisor que pudiera publicarla** (`G88-1`, 4ª vez) 
+T4_OTRO	intel/trends.md:24073:  licencia. No hay nada que clasificar: es RDF.
+T4_OTRO	intel/market.md:22174:🔴 **NO EXISTE UNA CIFRA DE MERCADO UTILIZABLE PARA ESTE PLANO, y la declaro en vez de inventarla.**
+T4_OTRO	intel/market.md:1061:esta KB ya publica recuperados). **Quien entre a NDC por `search/repositories` concluirá que no hay
+T4_OTRO	intel/trends.md:28226:🔑 **El sesgo que `retail` nominó y que dos pasadas de `travel` arrastraron NO EXISTE como sesgo de
+T4_OTRO	intel/market.md:13800:  (`旅游` → 8.863 items). **Si no se hubiera medido antes, un 0 se habría leído como "no hay inventario" en
+T4_OTRO	intel/market.md:21767:⛔ **NO HAY CIFRA CREÍBLE PARA ESTE PLANO, Y ESTA VEZ NO ES POR DISPERSIÓN: ES PORQUE LA CATEGORÍA NO
+T4_OTRO	intel/market.md:3485:`guest registration police api` devuelve **0 repositorios**; listado crudo: ninguno. **No existe un deber
+T4_OTRO	intel/trends.md:33275:en una pasada, y habría publicado «el 37 % del corpus no existe»** — cifra lo bastante grande para
+T4_OTRO	intel/market.md:4345:**fragmentada por provincia y estado** y **no existe emisor nacional** que pudiera publicar ni una cifra ni
+T4_OTRO	intel/market.md:18941:26-12-14) — LATAM: la primera venta agéntica de la región ya ocurrió, y la ley de IA aún no existe
