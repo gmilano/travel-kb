@@ -7659,3 +7659,31 @@ sigue en pie — de los **61 módulos** de QloApps, los **24** que contienen la 
 Pvt. Ltd.** que **prohíbe obras derivadas**. **Un renombre verificado no mueve ni un byte de esa
 restricción**, y la recomendación permisiva del vertical sigue siendo
 [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) (Apache-2.0 leída del fichero).
+
+## Añadido 2027-01-01 (pasada 176) — **Sexta pasada sin un segundo Odoo, y esta vez la consulta devolvió el motivo: lo que el mercado llama «travel ERP open source» es marketing de proveedor o copyleft fuerte**
+
+> **Serie de ruido #339.** La consulta obligada de plataformas verticales
+> (`open source platform travel ERP CRM MIT Apache`) se corrió igual. **Cero plataformas nuevas
+> publicables** — y el reparto de por qué, que las cinco pasadas anteriores no habían escrito.
+
+| Candidato devuelto | Qué es | Licencia | Por qué no entra |
+|---|---|---|---|
+| **Apache OFBiz** | Framework de aplicaciones de negocio | **Apache-2.0** ✅ | **Ya está en esta KB.** No es travel: hay que construir los flujos del vertical encima |
+| **ERPNext** | ERP generalista | **GPL-3.0** | Copyleft fuerte: contamina el producto derivado |
+| **ICARO** | Gestión para agencias y turoperadores (reservas, pagos, documentación, proveedores) | **GPL-2.0** | Copyleft, y vive en SourceForge, no en GitHub |
+| **TravelCRM** | CRM en Python/Pyramid para agencias | **no declarada en la fuente** | Sin concesión verificable desde la ficha de PyPI |
+| **PHPTravels** | Producto comercial de travel CRM/booking | **«MIT, GPL, Apache-2.0 y similares»** según su propio sitio | 🔴 **Marketing de proveedor.** Una página que enumera cuatro licencias a la vez no declara ninguna |
+
+🔑 **El hallazgo no es «no hay nada»: es que la categoría «travel ERP open source» está ocupada
+por dos cosas distintas que se presentan igual** — copyleft real y verificable (ICARO, ERPNext) y
+producto comercial que usa la palabra «open source» como reclamo (PHPTravels). **Para un
+compromiso de estudio, el primero es una decisión de arquitectura y el segundo es una
+negociación comercial.**
+
+⇒ **La recomendación del vertical no cambia**: **QloApps** (OSL-3.0 el core, **AFL-3.0 los
+módulos** — la extensión propietaria va en un módulo) sigue siendo el punto de partida maduro, y
+**OFBiz (Apache-2.0)** el suelo permisivo cuando el cliente no acepta copyleft de ninguna clase.
+
+📌 **Nota de higiene sobre este fichero:** `Gribadan/RentTools`, citado aquí y en
+`repos/foundations.md`, es el **nombre viejo** de `Gribadan/RentTools.io`, y esta KB lo escribe
+con dos cajas distintas (`Gribadan/RentTools` y `gribadan/renttools`). Ver `176-D7`.

@@ -12587,3 +12587,74 @@ de cuerpo idéntico) quedan verificados, entre otros:
 [`IBM/cap`](https://github.com/IBM-Labs/cap) → **`IBM-Labs/cap`**.
 ⚠️ **«Confirmado» aquí significa *mismo repositorio*, no *misma licencia*:** ninguna de estas catorce
 celdas de concesión se ha vuelto a leer esta pasada.
+
+## Añadido 2027-01-01 (pasada 176) — **`175-P2` se cierra y la cota se pierde POR SEGUNDA VEZ por centésimas: 6,144 pp contra 6. La causa no es la suerte — es que el `n` mínimo se calculó sobre una `p` que los datos no tienen**
+
+> **Serie de ruido #337.** `176-P4` **REFUTADA** por **0,144 pp** (la 175 la perdió por
+> **0,0426 pp**). **El 26,9 % SÍ entra en el intervalo.**
+
+### La medida, con su control de forma
+
+Muestra de **n = 204** slugs sorteados con semilla **sellada** `random.seed(176204)` sobre la
+población ordenada y limpia (2.179 slugs). `pushed_at` vía `gh api search/repositories`, con el
+**control de forma obligatorio**: sólo un ISO-8601 `Z` cuenta como éxito.
+
+| | |
+|---|---|
+| Sondeados | **204** |
+| Forma válida a la primera | **197 (96,6 %)** — la 175 midió 96 % |
+| Recuperados en reintento | **+3** ⇒ **n = 200** |
+| **> 12 meses sin push** | **k = 55** |
+| **p medida** | **27,50 %** (esperada sellada: **24,5 %**; desvío **3,0 pp**) |
+| **Wilson 95 %** | **[21,78 %, 34,07 %]** |
+| **Semiamplitud** | **6,144 pp** — cota «< 6 pp» **REFUTADA** |
+| ¿Contiene el 26,9 %? | **SÍ** |
+| Mediana de antigüedad del push | **3,5 meses** |
+| Empujados en los últimos 30 días | **62 de 200 (31 %)** |
+| Archivados | **12** |
+
+### 🔑 Por qué se perdió, y es aritmética, no azar
+
+La 175 calculó *«mínimo 195 útiles»* **a partir de su `p` esperada de 24,5 %**. Recalculado:
+
+| `p` usada para planificar | `n` mínimo para semiamplitud < 6 pp |
+|---|---|
+| 24,5 % (la sellada) | **196** |
+| 27,5 % (la medida) | **209** |
+| 27,9 % (sin el reintento) | **212** |
+
+**A su propia `p` el mínimo ya era 196, y la 175 escribió 195 — corta por uno antes de empezar.**
+Y como la `p` real es 27,5 %, hacían falta **209**. 🔑 **La semiamplitud de Wilson crece con `p`
+hasta el 50 %, así que planificar con la ESTIMACIÓN PUNTUAL de la pasada anterior da ~50 % de
+probabilidad de quedarse corto.** `Patrón 413` de esta KB dice *«la viabilidad de una cota
+estadística se calcula con la `p` esperada, no con la `n` deseada»*; esta pasada lo cumplió **y
+aun así falló**, porque usó la `p` esperada como si fuera exacta. ⇒ `Patrón 415`: **sellar el
+`n` para el EXTREMO SUPERIOR del intervalo de la `p`, no para su centro.** Para la 177:
+**≥ 212 útiles ⇒ sortear 220** a la tasa de resolución medida (96,6 %).
+
+### Los 8 fundacionales más rancios de la muestra
+
+| Repo | Meses sin push |
+|------|----------------|
+| [mheadd/node-ridb](https://github.com/mheadd/node-ridb) | **141,1** |
+| [ialec39/hrt-prototype](https://github.com/ialec39/hrt-prototype) | 120,6 |
+| [dudanogueira/tiss](https://github.com/dudanogueira/tiss) | 117,3 |
+| [SebAlbert/osm2railML](https://github.com/SebAlbert/osm2railML) | 117,3 |
+| [akaniklaus/channelmanager](https://github.com/akaniklaus/channelmanager) | 116,1 |
+| [polachok/atpco-types](https://github.com/polachok/atpco-types) | 106,1 |
+| [mlfunston/node-red-contrib-iata-bcbp](https://github.com/mlfunston/node-red-contrib-iata-bcbp) | 96,8 |
+| [TLeconte/acarsserv](https://github.com/TLeconte/acarsserv) | 96,4 |
+
+### 🥇🥇 `FORMA_MALA` escondía TRES causas bajo una sola etiqueta
+
+El control de forma hizo bien en rechazar las 7, pero «forma mala» no es un diagnóstico.
+Reintento + `ls-remote` como tercer canal las separa:
+
+| Causa | Cuántas | Cuáles | Qué significa |
+|---|---|---|---|
+| **Estrangulamiento** (cuerpo `documentation_url`) | **3** | `OpenCPN/OpenCPN`, `raldisk/iso20022-settlement-engine`, `blnkfinance/blnk` | **Resueltos en el reintento.** Vivos, con `pushed_at` real |
+| **Existe pero NO está en el índice de búsqueda** (`Validation Failed`) | **3** | `All-Hands-AI/OpenHands`, `jakehadar/gbfs-client`, `eurocontrol/pybada` | `ls-remote` dice **EXISTE**. 🔑 **Dos de los tres son renombres que la 175 ya había resuelto** (`→ OpenHands/OpenHands`, `→ eurocontrol-bada/pybada`): **`ls-remote` vivo + búsqueda `Validation Failed` es la FIRMA DE RENOMBRE**, el mismo patrón que `retail` halló como «`raw` 200 + `search` 422» |
+| **No existe** | **1** | `SilasUTK/siam-on-cloud` | Ausencia real |
+
+⇒ `Patrón 416`. **Contar las 7 como «no resueltas» mezcla estrangulamiento, renombre y
+ausencia — y sólo una de las tres es ausencia.**

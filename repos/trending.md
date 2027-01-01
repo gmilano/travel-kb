@@ -13,6 +13,51 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 176: 🥇🥇🥇 **Las «24 flechas que quedan por auditar» son 12, y NINGUNA es una flecha: los 12 lados derechos no son repositorios. `owner/repo` y `dir/fichero.ext` son la misma FORMA, y seis pasadas auditaron la forma**
+
+> **Serie de ruido #338.** `176-P3` **ACIERTO**: la cota pedía **≤ 2** pares reales; salieron
+> **0 de 12**. Canal: `git ls-remote` en los dos extremos — independiente del índice de
+> búsqueda y de su límite de tasa.
+
+### Primero el recuento, porque la nominación lo tenía mal
+
+La nominación 3 de la 175 pedía *«auditar los 24 restantes»*. Medido:
+`pares_auditables.tsv` tiene **29** filas y `canal4.tsv` auditó **17** ⇒ **quedan 12**, no 24.
+
+### Y después la pregunta, que era otra
+
+Cinco pasadas preguntaron *«¿este par es un renombre o un fork?»*. La pregunta correcta era
+**«¿el lado derecho es siquiera un repositorio?»**:
+
+| Izquierda | Derecha | ¿izq. existe? | ¿der. existe? | Lectura |
+|---|---|---|---|---|
+| `0chu0/Triply-travel-planner` | `0chu0/Triply-` | SÍ | **NO** | slug truncado |
+| `HL7/vrdr` | `input/fsh` | SÍ | **NO** | ruta de fichero |
+| `HL7/vrdr` | `input/images` | SÍ | **NO** | ruta de fichero |
+| `Maluuba/frames` | `repos/foundations.md` | SÍ | **NO** | **un fichero de ESTA KB** |
+| `OpenCPN/OpenCPN` | `data/license.txt` | SÍ | **NO** | ruta de fichero |
+| `prathammukewar/delay-pay` | `js/rules.js` | SÍ | **NO** | ruta de fichero |
+| `riege/cargoxml-jaxb` | `main/LICENSE` | SÍ | **NO** | **rama + fichero** |
+| `riege/one-record-converter` | `main/LICENSE.md` | SÍ | **NO** | rama + fichero |
+| `rok/ssim` | `test/data` | SÍ | **NO** | ruta de fichero |
+| `samwarb/delay-repay` | `claude/skip-permissions-check-srnws` | SÍ | **NO** | **nombre de RAMA** |
+| `travelswitch/farelens` | `travelswitch/amadeus-fare-rules-...` | SÍ | **NO** | truncado con elipsis |
+| `whabbot/delay-repay-me` | `claude/ecstatic-heisenberg-c1auf3` | SÍ | **NO** | **nombre de RAMA** |
+
+**12 de 12 lados izquierdos existen; 0 de 12 lados derechos existen.** El control positivo y el
+negativo viven en la misma corrida y en la misma fila: si el canal estuviera roto, los 12
+izquierdos habrían fallado también.
+
+🔑 **El residuo no es un problema de auditoría: es un problema de PERTENENCIA.** `owner/repo`,
+`dir/fichero.ext`, `rama/fichero` y `owner/rama` tienen **la misma forma**, y la forma no decide.
+Es la familia `87-D1` / `89-D7` de esta flota, y aquí se cierra con un canal de una línea:
+**preguntarle al registro.** ⇒ `Receta P176-1`.
+
+📌 **Consecuencia para `compose/code/p175-flechas/`: `pares_auditables.tsv` no contiene 29 pares
+auditables — contiene 17 pares y 12 cadenas con forma de par.** El extractor de flechas debe
+filtrar por EXISTENCIA antes de ofrecer nada como par.
+
+
 ## 2027-01-01 — pasada 175: 🥇🥇🥇 **El hash del cuerpo NIEGA un renombre pero no lo CONFIRMA — el canal positivo es el índice de búsqueda, y con él aparece una CADENA de tres nombres para un solo repositorio**
 
 > **Serie de ruido #330.** `175-P5` **REFUTADA** (2 flechas mal etiquetadas, la cota pedía ≥ 3), y

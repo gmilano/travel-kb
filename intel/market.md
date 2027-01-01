@@ -35054,3 +35054,126 @@ repetirlo.**
 - ⚠️ **Sesgo de buscador declarado:** el token **`LATAM` mezcla la aerolínea con la región**
   (tendencia 64) y **`APAC` arrastra informes de proveedor**. Las consultas nacionales de `175-P4`
   existen precisamente para esquivarlo, y **funcionaron en APAC y no en LATAM**.
+
+## Tamaño de mercado — pasada 176 addendum: **el techo de confianza ya tiene cifra propia y es 89 %, y por primera vez una encuesta regional mide el MISMO indicador dos años seguidos**
+
+> **Serie de ruido #340.** Convención de evidencia de este fichero: cada cifra lleva su fuente, y
+> lo que sólo aparece en material de proveedor va marcado **[sin verificar]**.
+
+Las pasadas 173–175 dejaron el embudo de 2027 medido en las cuatro regiones (planificar es
+masivo, reservar es casi cero). Lo que esta pasada añade es **el otro extremo del embudo: cuánta
+gente NO quiere delegar la compra**, que hasta ahora se inferÍa de la brecha.
+
+| Indicador | Cifra | Fuente | Calidad |
+|---|---|---|---|
+| Viajeros asiáticos que planifican con AI | **53 %** (desde **33 %** el año anterior) | Agoda, *2027 Asia Travel Pulse* | Encuesta de proveedor, **serie de dos años** |
+| 🔑 Asiáticos que **quieren la última palabra** en la reserva de hotel | **89 %** | Agoda, *2027 Asia Travel Pulse* | Encuesta de proveedor |
+| Viajeros EMEA que han usado AI para investigar o planificar | **50 %** (**+9 pp** interanual) | Marriott Bonvoy, >22.000 encuestados EMEA | Encuesta de proveedor |
+| Viajeros estadounidenses que usan AI generativa | **33 %** | TravelPulse | Prensa sectorial |
+| Reservas referidas por AI sobre el volumen total | **< 1–2 %** en los mayores actores | Skift | Prensa sectorial |
+| Empresas de viaje que se declaran **totalmente preparadas** para AI agentic | **9 %** | Phocuswire | Prensa sectorial |
+| AI en turismo, LATAM | **93,7 M USD (2024) → 372,6 M USD (2029)**, CAGR 25,9 % | MarketsandMarkets | **[sin verificar]** — un solo proveedor |
+
+🔑 **El 89 % es la cifra que cierra el argumento de tres pasadas.** Esta KB venía escribiendo que
+el cuello de botella «no es de modelo, es de confianza y de quién responde si la compra sale
+mal». **Ahora está cuantificado desde el lado del viajero y en la misma encuesta que mide el
+53 % de planificación: la misma población que adopta masivamente para planificar se reserva
+explícitamente la decisión de pago.** No son dos públicos distintos en tensión — es el mismo
+público, y por eso el patrón «el agente planifica, el humano paga» no es una fase transitoria
+que se vaya a superar sola.
+
+## Oportunidades por región — pasada 176 (2027-01-01): **LATAM deja de ser el hueco regulatorio de esta KB — tiene TRES instrumentos nombrados y fechados, y ninguno está en vigor; el riesgo de la región no es la norma, es su FECHA MÓVIL**
+
+### North America
+
+- **Adopción:** **33 %** de los viajeros estadounidenses usan AI generativa (TravelPulse);
+  reservas referidas por AI **< 1–2 %** del volumen (Skift).
+- **Actores nombrados:** **Hyatt** con app de marca sobre ChatGPT; **IHG** en conversaciones con
+  **Meta** sobre distribución agentic; **Hilton** con la herramienta de reserva agentic de
+  **Google**.
+- **Reloj regulatorio:** el instrumento de aplicación general que **entra en vigor hoy**
+  (2027-01-01) ya quedó nombrado y fechado en la pasada 175 de este fichero; esta pasada no lo
+  re-verifica y no lo re-nombra para no duplicar la cita.
+- **Oportunidad de estudio:** la brecha entre **33 % que usa** y **< 2 % que reserva** es, en
+  esta región, un problema de *liability* y de *merchant of record*, no de capacidad del modelo.
+  Lo vendible aquí es **la capa de aprobación humana auditable**, no el agente de reservas.
+- ⚠️ **Hueco informado:** las consultas de esta pasada **no devolvieron** una norma de AI
+  específica de viajes para EE. UU. ni Canadá. El material sectorial cita el **EU AI Act** al
+  hablar de regulación, **que no es norteamericano**.
+
+### EMEA
+
+- **Adopción:** **50 %** de los viajeros EMEA ha usado AI para investigar o planificar, **+9 pp**
+  interanual (Marriott Bonvoy, >22.000 encuestados) — **la serie interanual más sólida de las
+  cuatro regiones**.
+- **Reloj regulatorio:** **EU AI Act**, con la fecha dura del **2 de agosto de 2027** ya fijada
+  en la pasada 174 de este fichero. Obligaciones de transparencia sobre los **sistemas de
+  recomendación de las OTA**.
+- **Actores y tensiones:** **Amadeus**; **Accor** con **IDeaS** (G3 Revenue Management desplegado
+  en ~5.800 propiedades); **Finnair**, primera aerolínea en crear un *Native Order* sobre
+  **Nevio**; **Lagardère Travel Retail**; la **European Travel Commission**, que encuestó a las
+  organizaciones nacionales de turismo sobre gobernanza de AI.
+- 🔑 **Oportunidad de estudio, y es específica de EMEA:** Skift documenta que **los hoteles
+  independientes europeos corren el riesgo de ser invisibles en las respuestas de AI antes
+  siquiera de competir por una reserva.** Eso es un encargo concreto y acotado —
+  **visibilidad en respuestas generadas** para cadenas pequeñas e independientes— y no existe
+  como categoría en las otras tres regiones con esta nitidez.
+- ⚠️ **Límite declarado, sin cambios:** los dominios oficiales de la UE no son alcanzables desde
+  este entorno de ingesta; todo lo de EES/ETIAS sigue siendo **fuente secundaria**.
+
+### APAC
+
+- **Adopción, la más alta medida:** **53 %** planifica con AI, **desde 33 %** el año anterior
+  (Agoda, *2027 Asia Travel Pulse*). Por país: **Vietnam 30 % → 63 %**; **Taiwán 35 % → 63 %**.
+  Una encuesta anterior de Booking.com daba **67 %** para Asia-Pacífico.
+- **El techo, también medido:** **89 %** quiere **la última palabra** en la reserva de hotel.
+- **Reloj regulatorio:** 🥇 **la ley de AI de Vietnam, en vigor desde el 1 de marzo de 2026**,
+  descrita por la fuente como **el primer regulador integral de AI del Sudeste Asiático**. La
+  **OCDE** publicó un trabajo sobre AI y turismo en las economías **APEC** que identifica **seis
+  áreas prioritarias**, con atención explícita a que el sector es **intensivo en PYMES**.
+- **Oportunidad de estudio:** es la única región donde **adopción alta y norma en vigor coexisten
+  hoy**. El encargo natural es **cumplimiento + escala simultáneos**, y la estructura PYME que
+  señala la OCDE dice la forma del producto: **plantilla replicable barata**, no integración a
+  medida por cliente.
+
+### LATAM
+
+🥇🥇🥇 **`176-P5` ACIERTO.** Las consultas **regionales** (`AI travel LATAM 2027 …`) volvieron a
+no devolver norma alguna — **vigesimosegunda saturación del canal regional**. Las consultas
+**nacionales** la devuelven entera. **Esa es la diferencia, y es reproducible: el canal regional
+no sabe de leyes nacionales.**
+
+| País | Instrumento | Fecha y estado (al 2027-01-01) | ¿En vigor? |
+|---|---|---|---|
+| **Brasil** | **PL 2338/2023** (marco legal de IA) | Aprobado en el **Senado el 2024-12-10**; en la **Câmara desde 2025-03-17**; votación **aplazada el 2026-12-21 a la primera semana de febrero de 2027**, ya en la legislatura siguiente. Puntos trabados: lista de alto riesgo, derechos de autor, reconocimiento facial | **NO** |
+| **México** | **Ley General para Regular y Fomentar el Uso de la IA** (iniciativa del Senado) | **En comisiones desde el 2026-12-10**, presentada por **seis senadores de cinco grupos**. Modelo **por riesgos**, **autoridad nacional**. La propia iniciativa reconoce que necesita **habilitación constitucional expresa**. El Ejecutivo anunció el **2026-12-03** **foros durante 2027**, sin fecha de aprobación | **NO** |
+| **Chile** | **Boletín 16821-19** (refundido con el **15869-19**) | Ingresó por **mensaje presidencial el 2024-05-07**; **segundo trámite constitucional**; primer informe de la **Comisión de Desafíos del Futuro el 2026-11-10**; última actualización **2026-12-21** | **NO** |
+
+🔑 **El hallazgo de la región no es que falte norma — es que las tres están PRE-VIGENCIA y una de
+ellas acaba de cambiar de legislatura.** Para un compromiso de estudio eso invierte el consejo
+habitual: **en EMEA se diseña contra una fecha (2 de agosto de 2027); en LATAM se diseña contra
+una fecha que se mueve.** Lo que se vende aquí no es cumplimiento — es **arquitectura que pueda
+absorber un régimen de riesgos cuando llegue**, con la clasificación de sistemas desacoplada del
+producto.
+
+- **Actores y movimientos de gobierno:** **Perú** puso en marcha lo que la fuente describe como
+  **el primer asistente de viaje conversacional oficial de Sudamérica integrado en una plataforma
+  nacional de turismo**; **Chile** incorporó asistencia AI en una app para viajeros; **Rappi**
+  empuja una jugada de viajes apoyada en lealtad, personalización y AI.
+- **Riesgo propio de la región:** LATAM está **entre las regiones con mayor preocupación por el
+  fraude en pagos en línea**, lo que pesa directamente sobre cualquier reserva agentic.
+- ⚠️ **Calidad de fuente, declarada:** el estado de `PL 2338/2023`, de la iniciativa mexicana y
+  del boletín chileno procede de **consultoras, agregadores legislativos y prensa**, no de las
+  fichas oficiales (`camara.leg.br`, Gaceta del Senado, Senado de Chile), que **no se
+  consultaron desde este entorno**. Hay además una **discrepancia entre agregadores** sobre si el
+  boletín chileno tiene **urgencia simple desde el 2026-09-01** o **ninguna urgencia**. 🔴 **Antes
+  de comprometer una fecha con un cliente, verificar en la ficha oficial.**
+
+### 🔧 Higiene de esta pasada
+
+- **El censo de esta KB cuenta 6 repositorios dos veces** por la caja de sus letras (2.179 slugs
+  ⇒ **2.173 repositorios distintos**). Toda cifra de este fichero que diga «~2.179 slugs» debe
+  leerse como 2.173. Ver `176-D7`.
+- **Las oportunidades de esta pasada van en las cuatro regiones**, no sólo en LATAM, aunque el
+  hallazgo fuerte sea de LATAM: una región sin hallazgo lleva su **hueco declarado** (North
+  America), no silencio.

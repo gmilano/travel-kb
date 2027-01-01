@@ -1,0 +1,7 @@
+All-Hands-AI/OpenHands
+jakehadar/gbfs-client
+eurocontrol/pybada
+SilasUTK/siam-on-cloud
+OpenCPN/OpenCPN
+raldisk/iso20022-settlement-engine
+blnkfinance/blnk

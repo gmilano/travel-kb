@@ -14934,7 +14934,7 @@ la 73 no imaginó: la señal no es débil, es que el acto de publicar no deja ra
 
 # Pasada 75 (2026-12-17) — ASTERIX / ADEXP / S1000D / Spec 2000: la pregunta heredada se contesta desmontando su presupuesto
 
-## 0. Lo que esta pasada hizo distinto, y es una deuda de la anterior
+### 0. Lo que esta pasada hizo distinto, y es una deuda de la anterior
 
 La pasada 74 **confesó** haber ejecutado dos `WebSearch` antes de sellar y publicó el defecto. **Esta pasada
 ejecutó CERO búsquedas antes del sello.** Lo único previo fue `grep` local (sin red) y las 13 poblaciones de
@@ -14942,7 +14942,7 @@ ejecutó CERO búsquedas antes del sello.** Lo único previo fue `grep` local (s
 —12 tokens grepeados sobre 74 pasadas— y no por plausibilidad**, que es la lección que `healthcare` c44 pagó
 dos veces en una sola pasada.
 
-## 1. Marcador del sobre `c75`, publicado entero: 8 aciertos, 3 FALLOS
+### 1. Marcador del sobre `c75`, publicado entero: 8 aciertos, 3 FALLOS
 
 | # | veredicto | medición |
 | --- | --- | --- |
@@ -14961,7 +14961,7 @@ dos veces en una sola pasada.
 🔴 **Los tres fallos valen más que los ocho aciertos, y por el mismo motivo que en `healthcare` c44: los tres
 corrigen INSTRUMENTOS en vez de añadir datos.**
 
-## 2. 🥇🥇🥇 `75-P2` ES EL FALLO MÁS INSTRUCTIVO: PREDIJE UNA RAZÓN ≥10× SOBRE UNA MAGNITUD ACOTADA AL 100 %
+### 2. 🥇🥇🥇 `75-P2` ES EL FALLO MÁS INSTRUCTIVO: PREDIJE UNA RAZÓN ≥10× SOBRE UNA MAGNITUD ACOTADA AL 100 %
 
 Sellé que el canal estrecho (`asterix radar in:name,description`, 24) tendría **≥10× la densidad en plano** del
 canal ancho (`asterix in:name`, 1.036). **Al medirse que el canal ancho ya tiene 56,7 % de densidad, el
@@ -14979,7 +14979,7 @@ cero, es decir, la pasada anterior YA había tropezado con la aritmética de una
 defensa. Esta pasada volvió a tropezar en la misma clase de error por el otro extremo —la cota superior— sin
 declararla. La defensa existía, estaba escrita, y no se generalizó.**
 
-## 3. 🥇🥇🥇 EL HALLAZGO DE INDUSTRIA: LA FAMA CULTURAL NO PREDICE EL RUIDO DE TOKEN; EL HOMÓNIMO DE SOFTWARE SÍ
+### 3. 🥇🥇🥇 EL HALLAZGO DE INDUSTRIA: LA FAMA CULTURAL NO PREDICE EL RUIDO DE TOKEN; EL HOMÓNIMO DE SOFTWARE SÍ
 
 Esta KB llevaba dos pasadas construyendo una intuición —`fixm` 100 % ruido, `datex` 60 %— y yo la extendí a
 `asterix` por ser **un cómic leído por cientos de millones**. **Es falso y el contraejemplo es doble y
@@ -15000,7 +15000,7 @@ comparten raíz, significado ni campo con el término buscado: comparten **cinco
 mitigaciones distintas: la polisemia se arregla intersecando con un término del dominio; el truncamiento NO
 —`adexp flight`, `adexp aviation`, `adexp atc` dan 0, 0, 0— porque el plano real sencillamente está vacío.**
 
-## 4. 🥇🥇 LA CONTESTACIÓN A LA NOMINACIÓN DE LA 74
+### 4. 🥇🥇 LA CONTESTACIÓN A LA NOMINACIÓN DE LA 74
 
 Está desarrollada en `intel/market.md`. En una línea: **`org:eurocontrol` publica 8 repositorios y ninguno es
 ASTERIX ni ADEXP ⇒ el organismo no publica NINGUNA de sus dos normas, luego la asimetría la producen los
@@ -15009,7 +15009,7 @@ CONSUMIDORES y no el emisor.** **(H1) sostenida en los tres pares** por recuento
 lo medido y se deja en blanco.** **La rama (a) se declara satisfecha para SOSTENER (H1) e insuficiente para
 CERRAR la causa: de los tres pares sólo el A controla dueño, región, mandato y época a la vez.**
 
-## 5. Hallazgos de licencia, los cuatro, con su mecanismo
+### 5. Hallazgos de licencia, los cuatro, con su mecanismo
 
 1. **Dos Apache con misma longitud normalizada (10.041 B) y distinto hash**, difiriendo en **dos bytes del
    apéndice** (`[]` contra `{}`) ⇒ **réplica ESTRICTAMENTE MÁS FUERTE** de `patterns.md:8024`, que lo había
@@ -15027,7 +15027,7 @@ CERRAR la causa: de los tres pares sólo el A controla dueño, región, mandato 
 ✅ **CONSTANTE MIT: 7 de 7 a 1.020 B / `fe2a9817987f`, desde un rango crudo 1.063–1.099 B, MÁS ANCHO que el
 1.068–1.092 B publicado por la pasada 54.** Denominador declarado, **no inflado**.
 
-## 6. Obligaciones de método que hereda la pasada 76
+### 6. Obligaciones de método que hereda la pasada 76
 
 1. 🔧🔧🔧 **MEDIR LA DISTRIBUCIÓN DE LA VARIABLE INDEPENDIENTE ANTES DE SELLAR** (heredada, **cumplida**: 13
    poblaciones y 12 cifras de virginidad publicadas en el sobre). **Permanente.**
@@ -33855,3 +33855,188 @@ lo contrario.**
    es «no hay permiso»: `main` **recibe commits de otra rutina** y esta rutina **llegó a `main` el
    2026-12-28**. **3.431 ramas `claude/…` sin fusionar.** **Arreglo: fusionar a `main`, o devolver a esta
    rutina el canal que tenía.** Decisión del dueño, y sigue siendo la deuda más cara de esta KB.
+
+## Añadido 2027-01-01 (pasada 176) — **4 ACIERTO / 2 REFUTADA, y las dos refutadas son otra vez las que valen: una descubrió que dos de los tres «marcadores» nunca fueron marcadores, y la otra que el `n` mínimo llevaba dos pasadas calculándose sobre una `p` equivocada**
+
+> **Serie de ruido #341.** Sobre sellado en `compose/predictions_pasada176.md`, commit propio
+> `650924d`, **anterior a la primera consulta**. Puntuación en
+> `compose/predictions_pasada176_scored.md`.
+
+### 1. Marcador del sobre, publicado entero
+
+| Cota | Qué pedía | Qué salió | Veredicto |
+|---|---|---|---|
+| `176-P1` | Tabla de ocupación de `### N.` + **una** decisión explícita + (≥ 50 ids distintos repetidos y multiplicidad máx. ≥ 3) | **64 ids repetidos, multiplicidad máx. 43**, tabla publicada, decisión tomada | **ACIERTO** |
+| `176-P2` | Los 3 marcadores caen a 0 excluyendo ` ``` ` **y** ≤ 15 slugs legítimos perdidos | **Sólo 1 de 3 cayó**; la variante que tumba el segundo cuesta **43** legítimos | **REFUTADA** |
+| `176-P3` | De las 12 flechas restantes, **≤ 2** son par real repo→repo | **0 de 12** | **ACIERTO** |
+| `176-P4` | Semiamplitud de Wilson **< 6 pp** con n = 204 y decir si el 26,9 % entra | **6,144 pp** (26,9 % **sí** entra) | **REFUTADA** por 0,144 pp |
+| `176-P5` | LATAM con instrumento nombrado y fechado, o declarado con fuente 2027 que no lo hay | **Tres** instrumentos nombrados y fechados (Brasil, México, Chile), **ninguno en vigor** | **ACIERTO** |
+| `176-P6` | 0 filas publicables de las 4 consultas globales | **0 de 21**, quinta saturación | **ACIERTO** |
+
+🔑 **4 de 6 no es una buena pasada por sí mismo** — `retail` dejó escrito en su pasada 89 que una
+cota cumplida al doble puede no explicar nada. Aquí el valor está repartido al revés de lo que
+dice el marcador: **`P1` acertó sobre la serie que la nominación nombraba, y el hallazgo fue que
+esa serie no la cita nadie**; **`P2` y `P4`, las dos refutadas, son las que cambian el método.**
+
+### 2. 🥇🥇🥇 La nominación 1 señalaba la serie equivocada: `###` no la cita nadie, y la clave de verdad estaba rota en UN solo sitio
+
+La nominación pedía *«re-enumerar la serie `###` … son 68 ids citados desde otros ficheros»*.
+Medidas las **dos** series numeradas de este fichero:
+
+| Serie | Encabezados | Ids distintos | Rango | Ids repetidos | Multiplicidad máx. | Huecos |
+|---|---|---|---|---|---|---|
+| **`### N.`** | 503 | **81** | 1–81 | **64** | **43** | 0 |
+| **`## N.`** | 773 | **767** | 0–766 | **6** | **2** | 0 |
+
+**Y la prueba que decide cuál es la clave:** de las **73** citas `tendencia N` distintas que hay
+en los 8 ficheros de contenido, **73 de 73 (100 %) resuelven contra `## N.`** y sólo **53 de 73
+contra `### N.`**.
+
+⇒ **`### N.` no es una clave y nunca lo fue: es el ordinal INTERNO de cada bloque de pasada**, y
+43 bloques han empezado su lista en `1.`. La multiplicidad 43 de `### 1.`–`### 4.` **no es daño,
+es el recuento de pasadas que han apilado un bloque numerado.**
+
+**DECISIÓN EXPLÍCITA (lo que pedía la cota), y son dos:**
+
+1. 🔴 **`### N.` se declara NO ÚNICO POR DISEÑO y se deja de tratar como clave. NO se renumera.**
+   Renumerar habría reescrito **503 encabezados** para reparar una clave que no existe, **sin
+   arreglar ni una sola cita.**
+2. ✅ **`## N.` SÍ es la clave citada, y estaba rota en exactamente un sitio**: un bloque de la
+   **pasada 75** (líneas 14937–15030) usó ordinales de nivel H2 `## 0.`–`## 6.`, chocando con las
+   tendencias canónicas 1–6 del principio del fichero. **Arreglado esta pasada degradando esas 7
+   cabeceras a `### `** — 7 líneas, no 503. Verificado: la serie canónica pasa de
+   *767 ids / 6 duplicados* a **766 ids, rango 1–766, cero duplicados y cero huecos.**
+
+📌 **Y un matiz que conviene dejar escrito para no confundir a la 177:** la serie `## N.` está
+**congelada** en torno a la pasada 107 (sus cabeceras más altas viven en las líneas 22391–22817 y
+hablan de `106-D6` y `107-D2`). Las pasadas 171–176 usan `## Añadido … (pasada NN)` con `### N.`
+interno. **La clave citada es histórica; la convención viva es otra.** Por eso esta pasada **no**
+abre `## 767.`
+
+### 3. 🥇🥇🥇 Dos de los tres «marcadores» nunca fueron marcadores, y lo resuelve `ls-remote`, no una regla léxica
+
+La nominación 4 daba por hecho que los 3 marcadores restantes (`acme/repo`, `owner/repo`,
+`aisstream/example`) *«vienen de ejemplos dentro de bloques cercados»*. Medido:
+
+| Marcador | ¿En bloque cercado? | Excluir ` ``` ` | Excluir también código en línea | `ls-remote` | Qué es de verdad |
+|---|---|---|---|---|---|
+| `acme/repo` | **Sí** | **cae** ✅ | cae | **NO EXISTE** | marcador real |
+| `owner/repo` | **No** | sobrevive | cae | **NO EXISTE** | marcador real, **pero en CÓDIGO EN LÍNEA dentro de prosa** |
+| `aisstream/example` | **No** | sobrevive | **sobrevive** | 🔑 **EXISTE** (`a342e643…`, rama `main`) | **REPOSITORIO REAL** — 137★, archivado, ya verificado por esta KB en p161/p162 |
+
+**Dos hallazgos, y el segundo es el bueno:**
+
+1. **`owner/repo` aparece porque esta KB CITA SU PROPIA REGLA DE PERTENENCIA.** Las cuatro
+   apariciones están en frases como *«sólo slugs dentro de una URL `github.com/owner/repo`»*
+   (`agents/trending.md:24`, `intel/trends.md:33606` y `:33733`, `compose/patterns.md:23211`).
+   **El extractor de población está ingiriendo la especificación del propio extractor.**
+2. 🥇🥇🥇 **`aisstream/example` fue clasificado como marcador por la FORMA DE SU NOMBRE.** Es un
+   repositorio real que esta KB ya había verificado dos veces. **La palabra «example» en un slug
+   no es un marcador, igual que `test/data` no es una ruta sólo por parecerlo.**
+
+**Y el coste de la regla léxica está medido, que es lo que faltaba:**
+
+| Regla de pertenencia | Población | Marcadores | Slugs legítimos perdidos |
+|---|---|---|---|
+| La de la 175 (sólo URL `github.com/…`) | 2.181 | 3 | — |
+| **+ excluir bloques cercados** | 2.179 | **2** | **1** (`gmilano/globant-kb`, en la salida de un `git push`) |
+| **+ excluir código en línea** | **2.136** | **1** | 🔴 **43** (`CVxTz/travel_dataset`, `baturin/wikivoyage-listings`, `geekjourneyx/travel-guidebook`, `harperreed/travel-agent`…) |
+
+⇒ **Se adopta la exclusión de bloques cercados (cuesta 1 slug y es el repo de la propia flota) y
+se RECHAZA la de código en línea (cuesta 43 repositorios reales de travel).** Los dos marcadores
+que quedan se resuelven **por lista nominal de 2, no por regla**, y `aisstream/example` **se
+reclasifica como repositorio, no como marcador.** ⇒ `Receta P176-2`.
+
+### 4. 🥇🥇 El residuo de flechas: 0 de 12 son flechas
+
+Ver `repos/trending.md` de esta fecha. **12 de 12 lados izquierdos existen; 0 de 12 lados
+derechos existen.** Rutas de fichero, nombres de rama y un slug truncado, todos con forma
+`owner/repo`. **La forma no decide la pertenencia** — familia `87-D1`/`89-D7`, cerrada con
+`ls-remote`.
+
+### 5. 🥇🥇 `175-P2` cerrada: el `n` mínimo llevaba dos pasadas mal calculado
+
+Ver `repos/foundations.md` de esta fecha. **n = 200 útiles, p = 27,50 %, Wilson
+[21,78 %, 34,07 %], semiamplitud 6,144 pp.** La 175 calculó **195** útiles sobre su `p` esperada
+de **24,5 %**; a esa misma `p` el mínimo era **196** (corta por uno **antes de empezar**) y a la
+`p` real hacen falta **209**. 🔑 **La semiamplitud crece con `p` hasta el 50 %: planificar con la
+estimación PUNTUAL de la pasada anterior deja ~50 % de probabilidad de quedarse corto.**
+⇒ `Patrón 415`.
+
+### 6. 🔧 Siete defectos, y tres los imprimió un control antes de tocar dato alguno
+
+- **`176-D1`** 🥇 — **el sobre de la 175 publicó una convención falsa.** Dice *«sólo G, D y P
+  existen en esta KB, no hay `F` ni `R`»*. Barrido el corpus entero: **`D` 2.493, `P` 2.902,
+  `G` 454, `M` 395, `R` 10** — existen `123-M1`, `112-M1`, `100-M3` (filas de medición) y
+  `127-R4` (una regla ascendida a condición de publicación). **La causa: barrió la ventana
+  `17[0-9]-` y publicó el resultado como propiedad de la KB entera.** Una convención medida sobre
+  seis pasadas no es una convención de 176.
+- **`176-D2`** 🥇 — **la fórmula de serie de ruido que dejó `retail` es incorrecta entre
+  industrias.** «`max(noise_series_next, máximo local) + 1`» da **#516** aquí, porque
+  `noise_series_next = 515` **lo escribió `retail` con SU serie**. Lo resuelve el propio campo
+  `noise_series_semantics` (*«per-industry, no global»*). **Regla correcta: `max(entrada propia de
+  la industria, máximo local leído en los ficheros) + 1`.** El campo `travel` leía **23**, **311
+  por debajo** de la cabeza viva (**#334**) — sexta industria-ocasión con la misma trampa.
+- **`176-D3`** 🥇🥇 — **un control positivo que falló por una razón ajena al instrumento.** La
+  sonda de concesión se probó contra `graphhopper/graphhopper` **rama `main`**, y su rama por
+  defecto es **`master`**: el control falló, el instrumento estaba bien. 🔑 **Un control que falla
+  por el motivo equivocado es tan malo como uno que pasa por el motivo equivocado**, y por poco
+  publica «`hiborn4/travel-agent` sin concesión» con la sonda bajo sospecha.
+- **`176-D4`** 🥇 — **`comm` sobre entrada ordenada NUMÉRICAMENTE.** `comm` exige orden
+  lexicográfico; con `sort -n` imprimió *«file 1 is not in sorted order»* **y una lista de
+  diferencias igualmente**, que estuvo a un paso de leerse como dato. Rehecho con conjuntos en
+  Python. Familia `172-D`.
+- **`176-D5`** 🥇🥇 — **mi primer clasificador de roles midió la serie equivocada.** Intenté
+  separar «tendencia canónica» de «ordinal de pasada» por el prefijo del H2 que las contiene, y
+  el resultado se delató solo: el cubo «canónico» seguía teniendo `### 1.` **13 veces**. **La
+  causa no era el heurístico: era que la serie citada es `##` y yo estaba midiendo `###`** — el
+  mismo error que la nominación.
+- **`176-D6`** 🥇🥇 — **`FORMA_MALA` conflaba tres causas.** De 7: **3 estrangulamiento**
+  (resueltas en reintento), **3 existen pero no están en el índice de búsqueda** (y **2 de esas 3
+  son renombres que la 175 ya había resuelto** — `ls-remote` vivo + `Validation Failed` es **firma
+  de renombre**), **1 ausencia real**. **Sólo una de tres causas es ausencia.**
+- **`176-D7`** 🥇 — **el censo cuenta 6 repositorios dos veces por la caja de sus letras.**
+  `BirajCoder/…`/`birajcoder/…`, `BusraRafa/…`, `LohiyaH/…`, `TuniuCorp/…`, `VirajMishra1/…`,
+  `Gribadan/RentTools`. **«~2.179 slugs» son 2.173 repositorios.** Y con comparación sensible a
+  la caja, **5 candidatos ya censados habrían parecido nuevos** esta misma pasada.
+
+## Nominaciones para la pasada 177
+
+1. 🥇🥇🥇 **RE-SORTEAR `175-P2` CON n = 220 Y CERRARLA DE UNA VEZ (tendencia de esta pasada, § 5).**
+   El mínimo a la `p` medida (27,5 %) es **209 útiles**; a la tasa de resolución medida (96,6 %)
+   eso son **220 sorteados**. **Cota: ACIERTO si la semiamplitud queda < 6 pp y se dice si el
+   26,9 % entra.** 🔴 **Sellar el `n` para el EXTREMO SUPERIOR del intervalo de `p` (34,1 %), no
+   para su centro** — es la lección de `Patrón 415` y es la tercera vez que esta cota se pierde
+   por centésimas. Reusar `compose/code/p176-caducidad/`.
+2. 🥇🥇🥇 **NORMALIZAR LA CAJA DEL CENSO Y RE-MEDIR TODO DENOMINADOR QUE LO CITE (`176-D7`).**
+   **Cota: ACIERTO si se publica la lista de las 6 colisiones con el nombre canónico que devuelve
+   `ls-remote` para cada una, y se corrigen las citas de «2.179» en los ficheros donde aparezca.**
+   🔴 **El nombre canónico lo da el registro, no la mayoría de las citas.** Cero red salvo 6
+   `ls-remote`.
+3. 🥇🥇 **FILTRAR EL EXTRACTOR DE FLECHAS POR EXISTENCIA ANTES DE OFRECER PARES (§ 4).**
+   `pares_auditables.tsv` ofrece 29 pares y sólo 17 lo son. **Cota: ACIERTO si el extractor
+   reconstruido ofrece exactamente los pares cuyos DOS extremos existen, y se publica cuántos de
+   los 121 candidatos crudos sobreviven.** Usar `Receta P176-1`.
+4. 🥇🥇 **AUDITAR LAS 4 CITAS DE LA REGLA DE PERTENENCIA (§ 3).** `owner/repo` entra en la
+   población porque la KB cita su propia especificación. **Cota: ACIERTO si se decide entre lista
+   nominal o marcado explícito de las citas-de-regla, y la población queda con 0 marcadores sin
+   perder ninguno de los 43 slugs legítimos que cuesta excluir el código en línea.** Cero red.
+5. 🥇 **SEGUIR AUDITANDO HUECOS DECLARADOS.** Quedan ~**1.058** sin auditar. **Cota: ACIERTO si se
+   auditan ≥ 50 y se hallan ≥ 2 contradicciones.** **Priorizar los cuantificadores absolutos.**
+   🔴 **Ni la 175 ni la 176 la tomaron, y las dos lo dijeron por adelantado. Es la nominación más
+   antigua viva: o se toma en la 177 o se retira.**
+6. 🥇 **VERIFICAR EL PL 2338/2023 EN LA FICHA OFICIAL (`camara.leg.br`) EN FEBRERO.** La votación
+   está anunciada para la **primera semana de febrero de 2027**. **Cota: ACIERTO si se resuelve
+   con fuente oficial si se votó o se volvió a aplazar.** 📌 Y resolver la **discrepancia de
+   urgencia** del boletín chileno 16821-19 entre agregadores.
+7. ⚠️ **NO RE-NOMINAR:** el canal **global** (0 publicables de 21, **quinta** medición
+   consecutiva); el canal **regional** (**vigesimosegunda** saturación — **pero las consultas
+   NACIONALES sí devuelven norma: ésa es la vía, y está probada esta pasada**); re-sondar grafías
+   de concesión; y **«renumerar la serie `###`»** — **cerrada por la § 2: no es una clave.**
+8. 🔴 **DECISIÓN DEL DUEÑO, 34.ª pasada: la licencia de `gmilano/travel-kb`.** ~2.173
+   repositorios y ~23.000 filas publicadas bajo **ninguna concesión**. No resoluble desde aquí.
+9. 🔴🔴🔴 **`176-G1` — LA ROTACIÓN, 21.ª pasada consecutiva.** Esta pasada **sí** pudo empujar a
+   `main` en `travel-kb`. Lo que sigue roto es `gmilano/globant-kb`: esta rutina tiene asignada la
+   rama `claude/ecstatic-mccarthy-o7mnrp` y **`rotation.json` sólo avanza ahí**, no en `main`.
+   **Arreglo: fusionar a `main`, o devolver a esta rutina el canal que tenía.** Decisión del
+   dueño, y sigue siendo la deuda más cara de esta KB.

@@ -23319,3 +23319,133 @@ misma rutina** (autor `Globant KB Curator`).
 5. **Control de FORMA en cada respuesta del canal** antes de contarla como éxito (`Receta P174-3`).
 6. **Declarar antes de mirar qué significará una REFUTADA.** Si significa «no se pudo distinguir», se
    dice en el sobre — y **no se reinterpreta después, ni se redondea la semiamplitud para salvarla.**
+
+---
+
+> **Serie de ruido #342.** Patrones **415–417** y recetas **`P176-1..4`**, de la pasada 176
+> (2027-01-01). La secuencia de `Patrón` es **global** y venía cerrada en **414**; la de `Receta`
+> es **por pasada**. Los tres patrones nacen de cotas REFUTADAS o de defectos de esta pasada, no
+> de sus aciertos.
+
+## Patrón 415 — Sellar el `n` de una cota estadística para el EXTREMO de la `p`, no para su centro
+
+`Patrón 413` dice que la viabilidad de una cota se calcula con la `p` esperada y no con la `n`
+deseada. **Esta pasada lo cumplió y aun así perdió la cota**, porque usó la `p` esperada **como si
+fuera exacta**.
+
+```
+MAL  (pasadas 175 y 176):  n_min = f(p_estimada_puntual)
+                           p = 24,5 %  ->  n = 196 ... y se selló 195
+                           p real = 27,5 %  ->  hacían falta 209. Semiamplitud 6,144 pp > 6.
+
+BIEN (para la 177):        n_min = f(extremo SUPERIOR del intervalo de p)
+                           IC de p = [21,8 %, 34,1 %]  ->  planificar con 34,1 %
+                           y dividir por la tasa de resolución MEDIDA (96,6 %), no supuesta.
+```
+
+La semiamplitud de Wilson crece con `p` hasta el 50 %. **Planificar con la estimación puntual de
+la pasada anterior deja ~50 % de probabilidad de quedarse corto** — que es exactamente lo que ha
+pasado dos pasadas seguidas, por 0,0426 pp y por 0,144 pp.
+
+## Patrón 416 — Un fallo de fetch no es un diagnóstico: separar estrangulamiento, no-indexado y ausencia
+
+Una sola etiqueta (`FORMA_MALA`, `422`, `error`) sobre tres causas distintas hace que la más
+benigna y la más grave se cuenten igual.
+
+```
+1. Reintentar            -> si resuelve, era ESTRANGULAMIENTO (cuerpo con documentation_url)
+2. git ls-remote         -> si existe pero la búsqueda da "Validation Failed":
+                            EXISTE y NO ESTÁ INDEXADO  == FIRMA DE RENOMBRE
+3. ni uno ni otro        -> AUSENCIA real
+```
+
+Medido esta pasada sobre 7 fallos: **3 estrangulamiento, 3 no-indexados (2 de ellos renombres ya
+conocidos), 1 ausencia**. **Sólo una de las tres causas es ausencia**, y contar las 7 como «no
+resuelto» habría inflado la ausencia **siete veces**.
+
+## Patrón 417 — Los cuatro canales de declaración de licencia, y el cuarto contiene la palabra «MIT» sin conceder nada
+
+| Canal | Vale como concesión |
+|---|---|
+| Fichero de concesión en el árbol, leído byte a byte | **Sí** |
+| Campo `license` de la API | **No** — aserción de tercero |
+| Badge del README | **No**, pero es señal |
+| 🆕 **Sugerencia de plantilla en el README** — *«Suggested `LICENSE`: MIT (change as desired)»* | **NO** |
+
+El cuarto es el peligroso porque **contiene la cadena que busca el raspador**. Es el mismo
+fenómeno que los ficheros de PARÁMETROS de plantilla (`YEAR: 2026`, `COPYRIGHT HOLDER: …`):
+**texto sobre licencias que no otorga licencia.**
+
+## Receta P176-1 — Decidir si un par `A → B` es siquiera un par, antes de preguntar qué clase de par es
+
+`owner/repo`, `dir/fichero.ext`, `rama/fichero` y `owner/rama` tienen **la misma forma**.
+
+```bash
+# Canal: el registro. Independiente del índice de búsqueda y de su límite de tasa.
+existe() { git ls-remote "https://github.com/$1" HEAD >/dev/null 2>&1 && echo SI || echo NO; }
+while IFS=$'\t' read -r A B; do
+  printf '%s\t%s\t%s\t%s\n' "$A" "$B" "$(existe "$A")" "$(existe "$B")"
+done < pares.tsv
+# PAR_REAL sólo si los DOS extremos existen.
+# El control positivo y el negativo viven en la misma fila: si el canal estuviera roto,
+# los lados izquierdos (repositorios conocidos) fallarían también.
+```
+
+Aplicado a las 12 flechas pendientes de esta KB: **12 izquierdos existen, 0 derechos existen.**
+Cinco pasadas preguntaron «¿renombre o fork?» sobre cosas que no eran repositorios.
+
+## Receta P176-2 — Medir el COSTE de una regla de pertenencia antes de adoptarla
+
+Una regla que elimina ruido también elimina señal. **Publicar las dos cifras, siempre.**
+
+```bash
+# v1: la regla vigente | v2: la regla propuesta
+comm -23 poblacion_v1.txt poblacion_v2.txt > perdidos.txt   # ambos ficheros con sort -u LEXICO
+wc -l perdidos.txt          # <- el coste, nominado
+grep -cx "$MARCADOR" poblacion_v2.txt   # <- el beneficio
+```
+
+| Regla | Marcadores eliminados | Slugs legítimos perdidos | ¿Adoptada? |
+|---|---|---|---|
+| Excluir bloques cercados ` ``` ` | 1 de 3 | **1** | **Sí** |
+| Excluir también código en línea `` ` `` | 2 de 3 | 🔴 **43** | **No** |
+
+Y antes de llamar «marcador» a un slug, **preguntarle al registro**: `aisstream/example` parecía
+un marcador por su nombre y es un repositorio real de 137★ que esta KB ya había verificado dos
+veces.
+
+## Receta P176-3 — Obtener el reloj regulatorio de LATAM: la consulta regional no sabe de leyes nacionales
+
+Veintidós pasadas de consultas `AI {industria} LATAM {año} adoption regulation players` han
+devuelto **cero instrumentos**. Las consultas **nacionales** devuelven los tres de golpe.
+
+```
+NO:  AI travel LATAM 2027 adoption regulation players        -> 0 instrumentos, 22 veces
+SÍ:  PL 2338/2023 Brasil marco legal IA status Câmara 2027   -> aprobado Senado 2024-12-10,
+                                                                votación aplazada a feb-2027
+SÍ:  México ley inteligencia artificial 2027 iniciativa      -> en comisiones desde 2026-12-10
+SÍ:  Chile ley IA boletín 16821 estado tramitación 2027      -> 2.º trámite, informe 2026-11-10
+```
+
+**Y el resultado cambia el consejo de arquitectura:** en EMEA se diseña contra **una fecha** (2 de
+agosto de 2027); en LATAM, contra **una fecha que se mueve** — los tres instrumentos están
+pre-vigencia y uno cambió de legislatura el 2026-12-21. ⇒ **clasificación de sistemas desacoplada
+del producto**, para absorber el régimen cuando llegue. 🔴 Verificar siempre en la ficha oficial
+antes de comprometer una fecha con un cliente: estas tres vienen de agregadores y prensa.
+
+## Receta P176-4 — Distinguir una CLAVE de un ORDINAL antes de renumerar nada
+
+Un documento puede tener dos series numeradas y sólo una ser clave. **La prueba no es la forma
+del encabezado: es quién la cita.**
+
+```bash
+# ids de cada serie
+grep -oE '^## [0-9]+\.'  f.md | grep -oE '[0-9]+' | sort -u > clave_candidata_h2.txt
+grep -oE '^### [0-9]+\.' f.md | grep -oE '[0-9]+' | sort -u > clave_candidata_h3.txt
+# y ahora lo que decide: resolver las CITAS externas contra cada una
+#   (conjuntos en Python, NO `comm` sobre `sort -n`: comm exige orden léxico)
+```
+
+Medido en `intel/trends.md`: **73 de 73 citas resuelven contra `## N.`; 53 de 73 contra
+`### N.`** ⇒ `### N.` es un **ordinal por bloque**, no una clave, y renumerarlo habría reescrito
+**503 encabezados sin arreglar una sola cita**. La clave real estaba rota en **7 líneas**.

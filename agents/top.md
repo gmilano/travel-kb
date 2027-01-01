@@ -12018,3 +12018,57 @@ con cuatro canales esta pasada (`175-P5`):
 **Esta pasada no ha vuelto a sondear las grafías** (la nominación 6 de la 174 lo prohíbe) y por tanto
 **no cambia esa celda**: se deja dicho que el renombre traslada el slug, **no la concesión**.
 **Un renombre verificado no es una licencia verificada.**
+
+## Añadido 2027-01-01 (pasada 176) — **Cero filas nuevas por quinta pasada, y el candidato único dice `MIT` en el README sin conceder nada: «Suggested LICENSE: MIT (change as desired)» es una INSTRUCCIÓN DE PLANTILLA, no una concesión**
+
+> **Serie de ruido #335.** `176-P6` **ACIERTO**: 0 filas publicables de 21 candidatos.
+> **Quinta saturación consecutiva del canal global.**
+
+### El recuento, con denominador
+
+Las **4 consultas globales obligadas** (`top open source AI agents travel 2027 github MIT`,
+`github trending travel AI 2027`, `open source platform travel ERP CRM MIT Apache`,
+`AI travel industry trends 2027`) devolvieron **21 candidatos únicos** con forma
+`github.com/owner/repo`.
+
+| | |
+|---|---|
+| Candidatos únicos de las 4 consultas | **21** |
+| **Ya en el censo** de esta KB | **20 (95,2 %)** |
+| No en el censo | **1** (`hiborn4/travel-agent`) |
+| **Publicables tras verificar concesión** | **0** |
+
+🔑 **La comparación se hizo en MINÚSCULAS a propósito.** Con comparación sensible a la caja,
+**5 de los 20 habrían parecido NUEVOS** (`BirajCoder/…`, `BusraRafa/…`, `LohiyaH/…`,
+`TuniuCorp/…`, `VirajMishra1/…`): esta KB escribe esos cinco slugs con DOS cajas distintas. Es
+la familia `172-D` —  un `comm` sensible a la caja sobre un censo en minúsculas— y esta vez el
+control evitó publicar **cinco filas duplicadas**.
+
+### El candidato único, y por qué no es una fila
+
+`hiborn4/travel-agent` **existe** (`ls-remote` → `8071ad0b…`, rama `main`) y **no tiene
+concesión en 15 grafías × 2 ramas** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`,
+`LICENCE.md`, `LICENSE-MIT`, `LICENSE-APACHE`, `COPYING`, `COPYING.md`, `COPYRIGHT`, `NOTICE`,
+`license`, `license.md`, `License`, `LICENSE.rst`; ramas `main` y `master`). Sonda con
+**control positivo y negativo en la misma corrida**.
+
+🥇🥇🥇 **Y el cuarto canal —el README— dice esto:**
+
+> `* Suggested `LICENSE`: MIT (change as desired).`
+
+**Eso no es una concesión: es una instrucción de plantilla dirigida a quien clone el
+repositorio.** Un raspador de badges que busque `MIT` en el README lo habría publicado como
+**MIT**. Es el primo hermano del hallazgo de `retail` en su pasada 89 —los **ficheros de
+PARÁMETROS de plantilla de licencia** (`YEAR: 2026`, `COPYRIGHT HOLDER: …`), que tampoco
+contienen concesión alguna— y amplía el catálogo de canales de declaración de esta KB:
+
+| Canal | Qué es | Vale como concesión |
+|-------|--------|---------------------|
+| Fichero de concesión en el árbol | `LICENSE`, `COPYING`, `LICENCE`… leído byte a byte | **Sí** |
+| Campo `license` de la API | Aserción de un tercero sobre el árbol | **No** (erró en 2 de 11 filas en `retail` p89, las dos hacia lo permisivo) |
+| Badge del README | Afirmación del autor | **No**, pero es señal (`License: Proprietary` en `retail` p89) |
+| 🆕 **Sugerencia de plantilla en el README** | *«Suggested LICENSE: MIT (change as desired)»* | **NO — y contiene la palabra `MIT`** |
+
+⇒ `Patrón 417`. **Ninguna fila nueva en este fichero.** Rellenar con una licencia inferida de
+la palabra «MIT» en una frase que pide al lector que elija licencia sería exactamente el defecto
+que esta tabla existe para no tener.

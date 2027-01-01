@@ -14,6 +14,37 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 176: 🥇🥇🥇 **«Suggested LICENSE: MIT (change as desired)» — el único candidato nuevo de 21 lleva la palabra MIT en el README y no concede nada; y 5 de los 20 ya censados habrían parecido nuevos por la CAJA de sus letras**
+
+> **Serie de ruido #336.** `176-P6` **ACIERTO** (0 publicables de 21, **quinta** saturación
+> consecutiva del canal global).
+
+**Las 4 consultas globales obligadas dieron 21 candidatos únicos; 20 ya estaban en el censo.**
+El 21.º, `hiborn4/travel-agent`, existe (`ls-remote` → `8071ad0b…`) y **no tiene concesión en
+15 grafías × 2 ramas**. Su README dice *«Suggested `LICENSE`: MIT (change as desired)»* —
+**una instrucción de plantilla para quien clone, no una concesión**. Cualquier raspador que
+busque la palabra `MIT` en el README lo habría publicado como MIT.
+
+🔑 **El hallazgo de método de esta pasada está en el DENOMINADOR, no en el candidato.** La
+comparación contra el censo se hizo en minúsculas a propósito. Sensible a la caja, **5 de los
+20 habrían parecido nuevos**:
+
+| Escrito así en esta KB | …y también así | Mismo repositorio |
+|---|---|---|
+| `BirajCoder/travel-guide-ai` | `birajcoder/travel-guide-ai` | sí |
+| `BusraRafa/AI-Travel-Planner` | `busrarafa/ai-travel-planner` | sí |
+| `LohiyaH/TripWhisperer` | `lohiyah/tripwhisperer` | sí |
+| `TuniuCorp/AIGC-Agents` | `tuniucorp/aigc-agents` | sí |
+| `VirajMishra1/wander-agent` | `virajmishra1/wander-agent` | sí |
+| `Gribadan/RentTools` | `gribadan/renttools` | sí (y además es NOMBRE VIEJO de `RentTools.io`) |
+
+**GitHub resuelve los slugs sin distinguir caja: son 6 repositorios contados dos veces.** El
+censo que esta KB cita como **«~2.179 slugs»** son **2.173 repositorios distintos**. ⇒ `176-D7`.
+
+📌 **Agentes y skills de esta pasada: cero filas nuevas**, y el descarte va publicado con su
+medida, no omitido.
+
+
 ## 2027-01-01 — pasada 175: 🥇🥇🥇 **Cuarta saturación consecutiva del canal global: 17 candidatos de las 8 consultas obligadas, 16 ya en el censo, y el único nuevo no declara licencia en NINGUNO de los tres canales**
 
 > **Serie de ruido #328.** Las cuatro consultas globales y las cuatro regionales que manda la rutina
