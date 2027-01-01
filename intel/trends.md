@@ -33132,3 +33132,65 @@ sólo envejecen.
    diferencia la deuda más cara de esta KB.** ⚠️ **Y la lección de medición, que es nueva: el hecho
    era correcto y la evidencia citada no lo era. Cuatro pasadas de confianza en una cifra que nadie
    volvió a comprobar porque ya estaba escrita.**
+
+## 🔴🔴🔴 CORRECCIÓN EN CALIENTE — pasada 171, escrita DESPUÉS del empuje y antes de cerrar
+
+**La nominación 8 de esta misma pasada (arriba) está EQUIVOCADA en su parte correctiva, y la
+corrección que pretendía hacer era el error.** Se deja la afirmación original arriba, sin borrar, y
+se corrige aquí.
+
+### 38. 🥇🥇🥇 Una referencia de seguimiento local es una CACHÉ, no el remoto — y esta pasada acusó a cuatro pasadas correctas
+
+**Lo que esta pasada publicó:** *«`origin/main` es `3c12ca5`; `8f251eb` es la cabeza de la rama de
+ingesta, tres commits por delante. Cuatro pasadas leyeron `git rev-parse HEAD` y lo publicaron como
+el hash de `main`.»*
+
+**Lo que es cierto, medido con el canal que sí pregunta al remoto:**
+
+```
+$ git ls-remote origin refs/heads/main
+8f251eb63b9c80e0357a0069e03d2e7188ce2c0b   refs/heads/main     ← main REAL
+
+$ git rev-parse origin/main          # ANTES de cualquier fetch
+3c12ca54161d6eab89cd3ea6b03ffba3c8d79862   ← CACHÉ RANCIA del clon
+
+$ git fetch origin main
+   3c12ca5..8f251eb  main -> origin/main          ← la caché se mueve 3 commits
+```
+
+⇒ **`main` ES `8f251eb`. Las pasadas 167, 168, 169 y 170 tenían razón. La equivocada es la 171.**
+
+**Causa exacta:** se leyó **`git rev-parse origin/main`**, que no consulta nada: devuelve la
+referencia de seguimiento que el clon tenga guardada. El clon de esta sesión nunca había hecho
+`fetch` de `main` desde que aterrizaron tres commits de la rutina de investigación, así que la caché
+estaba **tres commits por detrás** — y `3c12ca5` **es** ancestro de `8f251eb`, lo que hacía que la
+historia encajara y la conclusión pareciese sólida.
+
+🔑 **Es exactamente la clase de `171-D1`, cometida por la pasada que la documentó:** tomar la salida
+de un canal sin comprobar si el canal llegó a responder. Allí un `422` se leyó como `false`; aquí una
+caché local se leyó como el estado del remoto. **Y en los dos casos el resultado no fue un fallo
+ruidoso sino un número plausible.**
+
+🔴 **Y el agravante: esta KB ya había comprado la lección y la tenía escrita.**
+`compose/predictions_pasada147_scored.md:7` verifica los empujes con
+**`git ls-remote origin refs/heads/main == git rev-parse HEAD`** — el canal correcto, nombrado, 24
+pasadas antes. **Se usó el canal equivocado teniendo el correcto documentado en el propio repositorio.**
+
+### Lo que de la nominación 8 SIGUE EN PIE, verificado por otra vía
+
+La rotación **sí está atascada**, y no depende del hash:
+
+| Evidencia | Valor, medido hoy |
+|---|---|
+| `rotation.json` en `main` | `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}` |
+| Pasadas consecutivas de `travel` | **16** (156–171) |
+| Cabezas remotas `claude/ecstatic-mccarthy-*` | **3.427** de **3.429** |
+| Industrias sin una sola actualización | **11**, desde hace ≥ 16 pasadas |
+
+🔑 **El diagnóstico era correcto y una de sus dos pruebas no lo era. La 171 intentó arreglar la
+prueba y rompió el diagnóstico.** ⇒ **`171-D7`, y es el defecto más caro de la pasada:** acusar de
+error a cuatro pasadas que acertaron cuesta más que el error que pretendía corregir.
+
+**Regla, para la 172 y para cualquier industria:** 🔴 **para afirmar algo sobre una rama remota,
+`git ls-remote`. `git rev-parse origin/<rama>` responde sin preguntar, y un clon de sesión nace con
+la caché tan rancia como el clon.**

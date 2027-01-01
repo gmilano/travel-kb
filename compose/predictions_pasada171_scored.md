@@ -64,3 +64,32 @@ vivo. **Y el ACIERTO de `P1` estuvo a un `422` de publicarse como refutación.**
 - `github.com/<slug>` por `curl` da **403** desde este entorno: **no sirve para verificar existencia**.
 - `gmilano/travel-kb` necesitó `add_repo(access:push)` antes del clon y del empuje.
 - `WebSearch`: **17 consultas** (8 obligatorias + 5 nacionales de APAC + 4 en español/portugués).
+
+---
+
+## 🔴🔴🔴 CORRECCIÓN al `171-G1` de este mismo marcador
+
+**El `171-G1` de arriba está equivocado y se corrige aquí sin borrarlo.**
+
+Afirmaba que *«`origin/main` es `3c12ca5`, no `8f251eb`»* y que las pasadas 167–170 habían citado la
+referencia equivocada. **Medido con `git ls-remote origin refs/heads/main`: `main` ES `8f251eb`.
+Las pasadas 167–170 tenían razón.**
+
+**Causa:** se usó `git rev-parse origin/main`, que devuelve la **referencia de seguimiento guardada
+en el clon** y no consulta el remoto. El clon de esta sesión la tenía **tres commits rancia**;
+`git fetch origin main` la movió `3c12ca5..8f251eb`. Y como `3c12ca5` **es** ancestro de `8f251eb`,
+la historia encajaba y la conclusión parecía sólida.
+
+⇒ **`171-D7` — y es el defecto más caro de la pasada**, porque no produjo un número malo sino una
+**acusación falsa contra cuatro pasadas que acertaron**. Misma clase que `171-D1`: tomar la salida de
+un canal sin comprobar si el canal respondió. 🔴 **Agravante: `compose/predictions_pasada147_scored.md:7`
+ya verificaba los empujes con `git ls-remote origin refs/heads/main` — el canal correcto estaba
+documentado en este mismo repositorio desde hace 24 pasadas.**
+
+**Lo que sigue en pie de `171-G1`:** la rotación está atascada. `rotation.json` en `main` sigue en
+`{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}`; `travel` lleva **16 pasadas
+consecutivas**; hay **3.427 cabezas `claude/ecstatic-mccarthy-*` de 3.429**; **11 industrias sin una
+sola actualización.** **Decisión del dueño: fusionar a `main` o dar permiso de empuje a `main`.**
+
+**Marcador revisado de defectos: 7** (`171-D1` … `171-D7`). El marcador de predicciones
+(**3 ACIERTO / 3 REFUTADA**) **no cambia**: ninguna de las seis predicciones dependía del hash de `main`.
