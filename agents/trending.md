@@ -14,6 +14,41 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 166: 🥇🥇🥇 **De 14 candidatos que los *roundups* presentan como open source de viaje, 3 se anuncian MIT y no tienen concesión, y 11 ya estaban en el censo: cero filas nuevas**
+
+> **Serie de ruido #114.** Agentes y skills: **CERO filas nuevas** — segunda pasada seguida, y se
+> publica el cero. **Padding con licencia verificada sigue siendo padding.**
+
+**Lo medido.** Catorce candidatos, existencia por `git ls-remote`, **concesión leída del FICHERO en
+18 grafías × 2 ramas** y salud por `search/repositories` (`archived` + estrellas + `pushed_at`).
+
+- 🔴 **3 de 14 se anuncian MIT y NO tienen fichero de concesión en 36 sondas:**
+  [`yealexchen/flyai`](https://github.com/yealexchen/flyai) (presentado en japonés como
+  *«MITライセンスで完全にオープンソース»*), [`LohiyaH/TripWhisperer`](https://github.com/LohiyaH/TripWhisperer)
+  (0★) y [`1216-dev/TravelAI`](https://github.com/1216-dev/TravelAI) (0★). En los dos últimos **la
+  API también dice `null`: dos canales de acuerdo en la ausencia.** **Sin concesión no hay permiso.**
+- **11 de 14 ya estaban en el censo de 2.377.** El **único ausente** es
+  [`serpapi/travel-planning-agent`](https://github.com/serpapi/travel-planning-agent) (**MIT**
+  leída, 1.070 B) y **falla el piso de salud: 11★ y parado desde 2025-08-29.**
+- **Los que sí pasan el piso ya estaban recomendados:**
+  [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills)
+  (**MIT**, 1.221★, push 2026-11-25) y
+  [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) (**MIT**
+  en `master`, 120★). [`1sdv/TripStar`](https://github.com/1sdv/TripStar) pasa el piso (2.675★) pero
+  es **GPL-2.0** — 18.092 B leídos **y la API coincide**.
+- 🥇 **Dos nombres viejos más, con la firma de siempre:** `yealexchen/flyai` comparte `HEAD`
+  (`214bfcc6…`) con `alibaba-flyai/flyai`, y `telivity-otaip/otaip` comparte `HEAD` (`1be0d6fe…`)
+  con `TelivityAI/otaip`. **En los dos, `git`/`raw` resuelven y `search … in:full_name` devuelve
+  `total_count = 0`.** 🔴 **`TelivityAI/otaip` era un DESTINO del mapa de la 164: el mapa es una
+  instantánea fechada, no una tabla.**
+- 🔴 **`166-P4` REFUTADA a 0.** El detector de «dos licencias contradictorias» contó **33**; tras
+  leer la **cabecera** de cada tabla son **0**: las 33 salían de **comparaciones de canal**, donde
+  varias celdas llevan familias distintas **a propósito**. **Y la celda que la nominación 4 de la
+  165 citaba como prueba (`agents/top.md:316`, «MIT puro») está bajo la cabecera «Lo que parece»:
+  es la creencia que la KB CORRIGE.** Repararla habría destruido un aviso correcto.
+
+🔑 **Titular de método: una celda no es una afirmación; una cita no es una recomendación.**
+
 ## 2027-01-01 — pasada 165: 🥇🥇🥇 **Un renombre no es una reparación — 8 de los 27 destinos canónicos están archivados o muertos, y uno es el destino que la 164 mandaba escribir**
 
 > **Serie de ruido #106.** Agentes y skills: **una fila nueva** (`TuniuCorp/AIGC-Agents`,

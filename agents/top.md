@@ -11154,7 +11154,7 @@ declaró terminado:
 | [riege/one-record-ontologymodel](https://github.com/riege/one-record-ontologymodel) | 5 | 2026-11-25 | |
 | [sebastianknopf/vdv736gtfsrt](https://github.com/sebastianknopf/vdv736gtfsrt) | 3 | 2026-07-18 | |
 | [vegvesen/datex-client](https://github.com/vegvesen/datex-client) | 2 | 2021-08-19 | |
-| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | 2 | 2025-12-23 | En **tres** entregables |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | 2 | 2025-12-23 | En **tres** entregables — 🔴 **ARCHIVADO (`archived: true`, medido en la 166): no es base viva** |
 | [cascadiacollections/citibike.php](https://github.com/cascadiacollections/citibike.php) | 2 | 2014-03-26 | **153 meses sin push** |
 | [jsontype/for-child-abduction](https://github.com/jsontype/for-child-abduction) | 1 | 2023-07-25 | |
 | [iaac-maai/structure_compliance_check](https://github.com/iaac-maai/structure_compliance_check) | 1 | 2026-02-19 | |
@@ -11472,3 +11472,74 @@ addendum dice que MIT otorga derechos comerciales plenos**). 🔴 **La API de Gi
 puro» y `agents/top.md:38` dice «MIT + addendum comercial».** La correcta es la segunda: **el
 addendum existe**, aunque no sea operativo sobre la concesión. `agents/top.md:8947` ya lo tenía
 bien («1.095 B de ellos NO son la MIT»).
+
+## Añadido 2027-01-01 (pasada 166) — **cero filas nuevas, y la razón está medida: de 14 candidatos, 3 mienten la licencia y 11 ya estaban en el censo**
+
+> **Serie de ruido #113.** **No se añade ninguna fila de agente.** Es la segunda pasada seguida sin
+> fila recomendable y **se publica el cero**: padding con licencia verificada sigue siendo padding.
+
+### Los 14 candidatos que los buscadores y *roundups* ofrecieron, medidos uno a uno
+
+Canales: existencia por `git ls-remote` (sigue renombres), **concesión leída del FICHERO en 18
+grafías × 2 ramas** (incluida `LICENCE` británica y `license.txt` minúscula), y `archived` +
+estrellas + `pushed_at` por `search/repositories`. **Piso de salud: `archived == false` Y ≥ 50★ Y
+push ≤ 12 meses.**
+
+| Repo | Concesión LEÍDA del fichero | API dice | Stars | Último push | ¿En el censo? | Veredicto |
+|---|---|---|---|---|---|---|
+| [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **MIT** (1.066 B) | MIT | **1.221** | 2026-11-25 | **sí** (12 citas, ya en `:320`) | ✅ pasa el piso — **ya recomendado** |
+| [`1sdv/TripStar`](https://github.com/1sdv/TripStar) | **GPL-2.0** (18.092 B) | GPL-2.0 | **2.675** | 2026-12-25 | **sí** (11 citas) | ⚠️ pasa el piso pero **copyleft** |
+| [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | **MIT** (1.078 B) | MIT | **24.473** | 2026-12-31 | **sí** (22 citas) | ✅ **ya en `verticals/`** |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | **MIT** (1.072 B, `master`) | MIT | 120 | 2026-12-24 | **sí** (23 citas) | ✅ pasa el piso — **ya censado** |
+| [`telivity-otaip/otaip`](https://github.com/telivity-otaip/otaip) | **Apache-2.0** (11.357 B) | — | — | — | **sí** (2 citas) | 🔴 **nombre VIEJO** — ver abajo |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | 🔴 **NINGUNA en 36 sondas** | — | — | — | **sí** (44 citas) | 🔴 **nombre VIEJO y sin concesión** |
+| [`LohiyaH/TripWhisperer`](https://github.com/LohiyaH/TripWhisperer) | 🔴 **NINGUNA en 36 sondas** | `null` | **0** | 2025-08-03 | sí (1 cita) | ⛔ **anunciada MIT y no la tiene** |
+| [`1216-dev/TravelAI`](https://github.com/1216-dev/TravelAI) | 🔴 **NINGUNA en 36 sondas** | `null` | **0** | 2025-12-01 | sí (1 cita) | ⛔ **anunciada MIT y no la tiene** |
+| [`Fieldy76/Agentic-Travel-Planner`](https://github.com/Fieldy76/Agentic-Travel-Planner) | **MIT** (1.056 B) | MIT | 11 | 2026-05-17 | sí (6 citas) | ❌ bajo el piso (11★) |
+| [`serpapi/travel-planning-agent`](https://github.com/serpapi/travel-planning-agent) | **MIT** (1.070 B) | MIT | 11 | **2025-08-29** | 🟢 **NO — único ausente** | ❌ bajo el piso (11★, 16 m) |
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **MIT** (1.070 B) | MIT | 7 | 2026-09-01 | sí (20 citas) | ❌ bajo el piso |
+| [`sugeerth/agentic_data`](https://github.com/sugeerth/agentic_data) | **MIT** (1.065 B) | MIT | 1 | 2026-07-29 | sí (1 cita) | ❌ bajo el piso |
+| [`BusraRafa/AI-Travel-Planner`](https://github.com/BusraRafa/AI-Travel-Planner) | **MIT** (1.073 B) | MIT | 1 | 2026-05-16 | sí (1 cita) | ❌ bajo el piso |
+| [`BirajCoder/travel-guide-ai`](https://github.com/BirajCoder/travel-guide-ai) | **MIT** (1.065 B) | MIT | 1 | **2024-05-08** | sí (1 cita) | ❌ bajo el piso |
+
+**Catorce filas, catorce repositorios reales, concesión leída en los catorce. Cero inventados y
+cero de ejemplo.** Y **`pydevcasts/travelai`, que un agregador volvió a servir, sigue sin existir**
+— lo que esta KB ya tenía escrito desde la pasada 87.
+
+### 🔴 El canal de *roundups* afirma licencias que no existen: **3 de 14**
+
+`yealexchen/flyai` (presentado en japonés como *«MITライセンスで完全にオープンソース»*),
+`LohiyaH/TripWhisperer` y `1216-dev/TravelAI` **se anuncian como MIT y no tienen fichero de
+concesión en 36 sondas**. En los dos últimos **la API también dice `null`: dos canales de acuerdo
+en la AUSENCIA.** **Sin concesión no hay permiso**, y los tres aparecen en listas que un equipo de
+estudio leería como catálogo.
+
+### 🥇 Dos nombres viejos más, y el canal que los delata es el mismo de siempre
+
+| Nombre citado | Nombre con el mismo `HEAD` | `HEAD` | `git ls-remote` | `search` (`in:full_name`) |
+|---|---|---|---|---|
+| `yealexchen/flyai` | [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | `214bfcc6…` | ✅ resuelve | 🔴 **`total_count = 0`** |
+| `telivity-otaip/otaip` | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | `1be0d6fe…` | ✅ resuelve | 🔴 **`total_count = 0`** |
+
+🔑 **La firma es estable y ya la tenía medida `retail`: `git`/`raw` siguen un renombre, el índice de
+búsqueda no.** Lo nuevo y lo que importa: **`TelivityAI/otaip` era un DESTINO del mapa de la 164.**
+Si un destino canónico ya tiene otro nombre, **el mapa de 27 pares es una instantánea fechada, no
+una tabla** — que es justo lo que `166-P1` iba a medir y **quedó sin medir por presupuesto de API,
+no por falta de canal** (los 27 `HEAD` están ya tomados en `compose/code/p166-candidatos/`).
+🔴 **Regla: ningún nombre canónico se vuelve a escribir sin `archived` y `pushed_at` al lado.**
+
+### `166-P4` REFUTADA a 0 — y la nominación que la pidió leía una celda sin su cabecera
+
+El primer detector contó **33 repositorios con «dos licencias contradictorias»** en este fichero.
+**Tras leer la CABECERA de cada tabla, son 0.** Las 33 salían de **tablas de comparación de canal**
+—`| Repo | insignia | fichero | API |`— donde **varias celdas llevan familias distintas a
+propósito**: leer una como «la afirmación de la KB» **fabrica** una contradicción a partir de un
+desacuerdo correctamente publicado. *(Misma familia que `89-D4` de `retail`: una multiplicidad
+MEDIDA leída como un error.)*
+
+🔴 **Y el caso que la nominación 4 de la 165 citaba como prueba —`agents/top.md:316`, «MIT puro»—
+no es una afirmación de esta KB.** La cabecera de esa columna, tres líneas más arriba, es
+**«Lo que parece»**: la celda es **la creencia que la KB está corrigiendo**. **Repararla habría
+destruido un aviso correcto.** ⇒ **`166-G1`: hay 5 tablas y 36 filas así en toda la KB, con
+cabeceras «Lo que parece» / «Lo que se creía» / «Lo que el correo del committer dice». Son FALSAS
+POR DISEÑO y no se tocan.** Enumeradas por `compose/code/p166-concesion/parece166.py`.

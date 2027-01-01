@@ -21911,3 +21911,115 @@ comercial que hay que tener antes de la propuesta, no después.**
 5. 🔴 **Hueco declarado:** no hay fuente de regulación de AI en travel para APAC (4.ª pasada).
    **Antes de firmar, consultar por órgano nacional** (China CAC, Singapur IMDA, Japón, India
    MeitY, Australia). **No asumir que el AI Act europeo cubre la región.**
+
+## Receta P166-1 — Antes de «reconciliar» una tabla de esta KB, leer su cabecera
+
+> **Serie de ruido #120.** Receta de método, nacida de que **cuatro hallazgos de la pasada 166 se
+> deshicieron al abrir el fichero** y de que la nominación 4 de la 165 mandaba reparar una fila
+> **correcta**.
+
+**Problema.** Esta KB publica tablas de varias formas y **la cabecera cambia lo que la celda
+significa**. Tres formas conviven en `agents/top.md`:
+
+1. **Catálogo** — `| Repo | Licencia | Stars | … |`. La celda **sí** es la afirmación de la KB.
+2. **Comparación de canal** — `| Repo | insignia | fichero | API |`. **Varias celdas llevan
+   familias distintas A PROPÓSITO**; ninguna es «la» afirmación. **370 tablas en `agents/top.md`,
+   2 de ellas de esta clase.**
+3. **Trampa pedagógica** — `| Repo | Lo que parece | Lo que es realmente |`. **La columna izquierda
+   es FALSA POR DISEÑO.** **5 tablas, 36 filas** en toda la KB (`166-G1`).
+
+**Cableado, tres pasos y cero red:**
+
+```bash
+# 1. ¿la tabla tiene UNA columna de licencia, varias, o ninguna?
+python3 -I compose/code/p166-concesion/contradice166b.py agents/top.md
+#    -> excluye sola las de clase 2 y reporta sólo contradicciones de la clase 1
+
+# 2. ¿la celda que voy a tocar está en una columna falsa por diseño?
+python3 -I compose/code/p166-concesion/parece166.py agents/top.md repos/foundations.md \
+        verticals/solutions.md compose/patterns.md intel/trends.md intel/market.md \
+        agents/trending.md repos/trending.md
+#    -> 5 cabeceras y 36 filas que NO se tocan nunca
+
+# 3. antes de sellar una cota que viene de una nominación, releer lo que la nominación cita
+sed -n '313p;316p' agents/top.md        # <- esto solo habría ahorrado la cota 166-P4 entera
+```
+
+🔑 **Regla: una celda no es una afirmación; una celda MÁS SU CABECERA es una afirmación.** Y su
+gemela, que costó tres falsos positivos más: **una cita no es una recomendación** — las 5 citas de
+`pydevcasts/travelai` son la KB registrando que **no existe**.
+
+## Receta P166-2 — Entregable de transparencia que sirve en EMEA **y** en Brasil
+
+**Para quién.** Cliente con operación en la UE y en Brasil que quiere una sola capa de
+cumplimiento, no dos.
+
+**La observación que la hace posible.** Lo vinculante en la UE para un asistente de viaje **no es
+una fecha de 2027**: es el **Art. 50 del AI Act, en vigor desde el 2-ago-2026** (el Anexo III, que
+se movió a 2-dic-2027, **no cubre** un planificador ni un asistente de reserva). Y el **PL 2338/2023
+brasileño** —aún en la Cámara, **[sin verificar]** en su estado— trae **el derecho a saber de
+antemano que se interactúa con una AI**, que es **el equivalente funcional del Art. 50**.
+⇒ **Un mismo artefacto cubre las dos jurisdicciones.**
+
+| Pieza | Repo | Licencia (leída del fichero) | Dónde enchufa |
+|---|---|---|---|
+| Reglas deterministas del AI Act | [`lexbeam-software/eu-ai-act-mcp`](https://github.com/lexbeam-software/eu-ai-act-mcp) | **MIT** (1.072 B) | Servidor MCP que el agente consulta para clasificar **por función**, no por plataforma |
+| Planificador sobre el que se declara | [`Fieldy76/Agentic-Travel-Planner`](https://github.com/Fieldy76/Agentic-Travel-Planner) | **MIT** (1.056 B) | Flujo de agentes sobre MCP, sin atarse a un framework |
+| Itinerario con fuentes citadas | [`serpapi/travel-planning-agent`](https://github.com/serpapi/travel-planning-agent) | **MIT** (1.070 B) | Sintetiza itinerario **citando** de dónde sale cada dato — la cita es la mitad del aviso. ⚠️ **11★ y parado desde 2025-08-29: FALLA el piso de salud de esta KB. Se cita como PATRÓN de referencia, no como dependencia** |
+
+**Cableado.** El aviso del Art. 50 se emite **por función y al principio del turno**, no como una
+línea en los términos: `planificar` → aviso informativo; `reservar` → aviso **más** punto de corte
+humano (Regla 5.H de United, ver `intel/market.md` → North America). **El clasificador por función
+sale del MCP; el corte humano es de diseño.**
+
+🔴 **Límite declarado:** los dominios oficiales de la UE no son alcanzables desde este entorno.
+**Confirmar el calendario contra `eur-lex.europa.eu/eli/reg/2026/1744` antes de firmar.**
+
+## Receta P166-3 — Verificar un catálogo de repos **antes** de ponerlo en una propuesta
+
+**Por qué.** Esta pasada midió que **3 de 14** repos que los *roundups* de AI presentan como MIT
+**no tienen fichero de concesión en 36 sondas**, y que **un repositorio con 3.509★ del catálogo
+está archivado desde 2020**. Ninguno de los dos se detecta leyendo la insignia.
+
+```bash
+# 1. ¿existe? (git sigue los renombres; la API de búsqueda no)
+git ls-remote https://github.com/<slug> HEAD
+
+# 2. ¿concede? 18 grafías x 2 ramas, leyendo el FICHERO
+echo "<slug>" | compose/code/p166-candidatos/lee_concesion166.sh
+#    incluye LICENCE (británica), COPYING y license.txt en minúscula.
+#    89-D9: cuatro grafías NO son evidencia de ausencia.
+
+# 3. ¿está vivo? archived + pushed_at + stars, con `user:` OR-eado (10 owners por consulta)
+compose/code/p166-archivado/barre_archivado166.sh <slugs.txt> salida.tsv
+#    🔴 un owner inexistente devuelve 422 para TODA la consulta (166-D4):
+#       la ausencia de fila NO prueba que el repo esté muerto.
+
+# 4. ¿lo que encontré ya estaba? (165-D1: no preguntar al corpus que es la SALIDA del proceso)
+grep -ric "github.com/<slug>" --include='*.md' agents repos verticals intel
+```
+
+**Orden importa:** 2 antes que 3. **`curl -sI` es 403 en este entorno (17.ª pasada): usar
+`curl -s -o /dev/null -w '%{http_code}'`.** Y **`gh api repos/{slug}` también es 403** — sólo
+`search/repositories` devuelve `archived`.
+
+## Receta P166-4 — Optimizador de itinerario y flota: el repo que recomienda el buscador está archivado
+
+**El caso.** `apache/incubator-kie-optaplanner` (**3.509★**, Apache-2.0) es lo que aparece primero
+para *constraint solving* de rutas, turnos y flota — y está **`archived: true` con último push el
+2026-07-14**. Esta KB **ya lo tenía marcado**, con su descendiente vivo al lado; la receta existe
+para que no se pierda en la cola.
+
+| Capa | Repo | Licencia | Estado |
+|---|---|---|---|
+| Solver de restricciones | [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (`LICENSE.txt`, 11.358 B) | 🟢 **Vivo** — 1.915★, es el descendiente |
+| ~~Solver~~ | ~~`apache/incubator-kie-optaplanner`~~ | Apache-2.0 | ⛔ **ARCHIVADO** — no partir de aquí |
+| Ruteo y matrices | [`valhalla/valhalla`](https://github.com/valhalla/valhalla) | **MIT** (`COPYING`) | 🟢 Isócronas y matriz de tiempos |
+| Back-office de agencia | [`odoo/odoo`](https://github.com/odoo/odoo) | **LGPL-3.0** | 🟢 Módulos propietarios **permitidos** |
+| CRM permisivo de verdad | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | **MIT** (1.078 B, `master/LICENSE`) | 🟢 Alternativa MIT al CRM de agencia |
+
+**Cableado.** `valhalla` entrega la matriz de tiempos → `timefold-solver` resuelve la secuencia con
+las restricciones del cliente (ventanas horarias, jornada de conductor, capacidad) → `odoo` o
+`krayin` llevan la parte comercial. **El agente LLM no optimiza: formula las restricciones en
+lenguaje natural y lee el resultado.** 🔑 **Meter la optimización dentro del prompt es el error
+recurrente de este plano: existe un solver Apache-2.0 y es determinista.**

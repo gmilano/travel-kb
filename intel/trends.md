@@ -32366,3 +32366,111 @@ pero no produce repositorios recomendables.** Tercera vez que esta flota paga la
    **Ninguna pasada de ingesta puede arreglarlo: cada una empuja su `rotation.json` a su propia
    rama y nadie fusiona.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de empuje a
    `main`. Es decisión del dueño del repositorio, y es la nominación más cara de esta lista.**
+
+## Añadido 2027-01-01 (pasada 166) — **cuatro «hallazgos» de esta pasada se deshicieron al abrir el fichero, y la causa es siempre la misma: una celda no es una afirmación**
+
+> **Serie de ruido #119.** Estado del vertical al 2027-01-01. Las tendencias 1–13 siguen en pie;
+> lo que cambia aquí es **una fecha de regulación mal escrita en esta KB** y **un método**.
+
+### 14. El sector entra en 2027 con la adopción declarada alta y la reserva todavía por debajo del 2 %
+
+Nada de lo medido esta pasada mueve la **tendencia 1** («el agente planifica; el humano todavía
+paga»): **las reservas referidas por AI siguen bajo el 1–2 % del volumen en los mayores actores**
+(Skift), mientras la adopción *declarada* va del **33 %** (viajeros de EE. UU.) al **64–95 %**
+(viajeros APAC) según qué se pregunte y a quién. **Lo nuevo es el encuadre del propio sector:**
+Phocuswire sitúa la AI agentic como **prioridad tecnológica nº 1** de las empresas de viaje con
+**sólo un 9 % que se declara plenamente preparado**, y Skift abre el año con *«confianza»* como
+palabra del año y con la prensa preguntándose por un **backlash**.
+
+🔑 **Consecuencia de diseño, no de marketing: el corte humano en el pago deja de ser una carencia
+del producto y pasa a ser una característica vendible.** Es la misma arquitectura que esta KB
+recomienda desde la tendencia 1, ahora con el argumento comercial a favor en vez de en contra.
+
+### 15. 🔴 La fecha del AI Act que esta KB publicaba para EMEA era falsa, y la corrección ya estaba escrita 38 pasadas antes
+
+La sección EMEA de la 165 decía **«EU AI Act, 2-ago-2027, gobernanza completa de alto riesgo»**.
+**El 2-ago-2027 es la fecha de los *sandboxes* nacionales.** El **Reglamento (UE) 2026/1744** movió
+el **Anexo III a 2-dic-2027** y el **Anexo I a 2-ago-2028**, y **el Art. 50 (transparencia) no se
+aplazó: rige desde el 2-ago-2026**. La pasada **127** ya lo tenía tabulado correctamente en
+`intel/market.md`, incluida la frase que más importa: **un planificador o asistente de reserva no
+está en el Anexo III y nunca lo estuvo.** Corregido en `intel/market.md` (`166-D5`).
+
+🔑 **La lección no es la fecha: es que una corrección publicada no protege a las pasadas
+siguientes.** El dato correcto llevaba 38 pasadas en el fichero y aun así se volvió a publicar el
+malo, porque la sección regional se redactó **desde la prensa del trimestre** y no **desde la
+propia KB**. ⇒ **Antes de escribir una fecha de regulación, buscarla primero en este repositorio.**
+
+### 16. «Una celda no es una afirmación; una cita no es una recomendación»
+
+La medida más útil de la pasada es un recuento de **errores propios**: **cuatro** líneas de
+investigación se deshicieron al leer el contexto de lo que ya se había contado.
+
+| # | Lo que el instrumento contó | Lo que el fichero dice de verdad |
+|---|---|---|
+| 1 | **33** repos con «dos licencias contradictorias» en `agents/top.md` | Tablas de **comparación de canal** (insignia vs fichero vs API), donde varias celdas llevan familias distintas **a propósito**. Tras leer la cabecera: **0** (`166-P4` REFUTADA) |
+| 2 | **435** superlativos «sin conjunto nombrado» | La propia expresión **se comía el marcador** que luego iba a buscar, y el salto de línea duro escondía el resto (`166-D2`, `166-D3`). Tres instrumentos dieron **435 / 93 / 127** |
+| 3 | `pydevcasts/travelai` **citado 5 veces** y no existe | Las 5 citas **son la KB registrando que no existe**, desde la pasada 87 |
+| 4 | `apache/incubator-kie-optaplanner` **archivado** y recomendado | La KB **ya lo marca** como archivado **y ya nombra su descendiente vivo**, `TimefoldAI/timefold-solver` |
+
+🔑 **Causa única de los cuatro: se midió una OCURRENCIA —una celda, un token, una cita, una
+cadena de fecha— en vez de la AFIRMACIÓN a la que pertenece.** Y la nominación 4 de la 165 cometió
+el mismo error al nacer: citaba `agents/top.md:316` como prueba de que la KB afirma «MIT puro» de
+`LetsFG`, **cuando la cabecera de esa columna es «Lo que parece»** — la celda es la creencia que la
+KB está corrigiendo, no su afirmación. **Un `sed -n '313p'` antes de sellar habría evitado la cota
+entera.**
+
+⇒ **Regla operativa, y es barata: antes de sellar una cota derivada de una nominación, releer las
+líneas que la nominación cita.** ⇒ `Receta P166-1`.
+
+### 17. El canal de *roundups* de AI afirma licencias que no existen — 3 de 14 medidos
+
+De los 14 candidatos que los buscadores y *roundups* presentaron esta pasada como open source de
+viaje, **tres se anuncian como MIT y no tienen fichero de concesión en 36 sondas** (18 grafías × 2
+ramas, incluida `LICENCE` británica y `license.txt` en minúscula): **`yealexchen/flyai`**
+(presentado en japonés como *«MITライセンスで完全にオープンソース»*), **`lohiyah/tripwhisperer`** y
+**`1216-dev/TravelAI`**. **Sin concesión no hay permiso**, y las tres aparecen en listas que un
+equipo de estudio leería como catálogo.
+
+🔑 **Y un dato que coincide con lo que esta KB ya sabía:** `yealexchen/flyai` comparte `HEAD`
+(`214bfcc6…`) con `alibaba-flyai/flyai`, **que esta KB ya tenía fichado como SIN LICENCIA**. Es el
+mismo repositorio bajo dos nombres, y el canal de *roundups* lo recomienda por el nombre que la KB
+no había conectado.
+
+## Nominaciones para la pasada 167
+
+1. 🥇🥇🥇 **TERMINAR EL BARRIDO DE `archived` Y SEPARAR EL 422 DEL SILENCIO.** La 166 barrió sólo
+   una parte de los 1.856 slugs de catálogo (cobertura exacta en el marcador) y descubrió que
+   **un owner inexistente devuelve HTTP 422 para toda la consulta**, de modo que *«no existe»* y
+   *«la consulta falló»* producen **la misma ausencia de fila** (`166-D4`). **Cota: completar el
+   barrido registrando el CÓDIGO HTTP por slug, y que ≥ 95 % de los 1.856 queden con un veredicto
+   explícito (vivo / archivado / 422-no-existe).** 🔴 **Un slug sin fila NO es un slug muerto.**
+2. 🥇🥇 **MEDIR «ARCHIVADO Y PRESENTADO COMO VIVO», QUE ES LO QUE LA COTA DE LA 166 NO PREGUNTÓ.**
+   `166-P2` se selló como *«≥ 10 son `archived:true`»* y **se cumplió con el barrido a medias sin
+   medir nada**: la KB ya marca `apache/ofbiz`, los SDK de Amadeus y `optaplanner`. **Cota: de los
+   archivados hallados, cuántos no llevan marca de muerte en NINGUNA de sus citas.** El instrumento
+   ya existe: `compose/code/p166-archivado/vivo_o_marcado166.py`. **Cero red.**
+3. 🥇 **EL MAPA DE RENOMBRES TIENE AL MENOS UN TERCER NOMBRE MÁS, Y SE ENCONTRÓ SIN BUSCARLO.**
+   `TelivityAI/otaip` y `telivity-otaip/otaip` comparten `HEAD` (`1be0d6fe…`) y **las dos están
+   citadas**; `TelivityAI/otaip` era un DESTINO de la 164. **Cota: pasar los 27 destinos por
+   `search/commits q=hash:<HEAD>` —los `HEAD` ya están medidos en
+   `compose/code/p166-candidatos/`— y contar cuántos resuelven a un tercer nombre.** 🔴 **`166-P1`
+   quedó NO MEDIDA en la 166 por presupuesto de API, no por falta de canal: el canal está probado.**
+4. 🔴 **PROTEGER LAS 36 FILAS «FALSAS POR DISEÑO» (`166-G1`).** Cinco tablas de esta KB tienen una
+   columna cuya cabecera es *«Lo que parece»* / *«Lo que se creía»*: **36 filas que son falsas a
+   propósito.** Una pasada que las «reconcilie» destruye un aviso correcto — **y la nominación 4 de
+   la 165 estuvo a punto de mandar exactamente eso.** **Cota: una nota junto a cada una de las 5
+   cabeceras. Cero red.** Listado en `compose/code/p166-concesion/parece166.py`.
+5. ⚠️ **«SUPERLATIVO SIN CONJUNTO NOMBRADO» NO ES UNA CLASE DECIDIBLE POR EXPRESIÓN REGULAR, Y YA
+   SON TRES PASADAS INTENTÁNDOLO.** 164-P3 dio 230; esta pasada, tres instrumentos sucesivos dieron
+   **435, 93 y 127**, y al leerlos **la mayoría nombraba su conjunto**. **No re-nominar como
+   barrido. Re-nominar acotado: sólo las tablas de cabecera vivas, a mano, con tope de 15.**
+6. 🔴 **DECISIÓN DEL DUEÑO, 24.ª pasada:** los **8 dominios de regulador** (`162-G2`) y la
+   **licencia de `gmilano/travel-kb`** (`162-G4`), que publica ~2.377 slugs bajo ninguna concesión.
+7. 🔴🔴🔴 **`166-G0` — LA ROTACIÓN DE LA FLOTA SIGUE ATASCADA, Y EL DIAGNÓSTICO DE LA 165 ERA
+   INCOMPLETO.** `rotation.json` en `main` de `gmilano/globant-kb` sigue leyendo
+   `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}` y `origin` tiene ahora
+   **3.422 ramas `claude/ecstatic-mccarthy-*` sobre 3.424 cabezas** (la 165 midió 3.421/3.423).
+   **Ésta es la 11.ª pasada consecutiva de `travel`.** 🔑 **Pero `main` NO está congelado:** su
+   `HEAD` es del **2026-12-31 17:44**, de otra rutina (*«research: rss/reddit/news/github feeds»*).
+   **No es que nadie escriba en `main`: es que la rama de ingesta nunca aterriza en él.** **Arreglo:
+   fusionar a `main`, o dar a la rutina permiso de empuje a `main`. Decisión del dueño.**

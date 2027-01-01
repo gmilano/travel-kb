@@ -7159,3 +7159,74 @@ MIT / Apache-2.0 / BSD**. Lo que hay, y es lo que se debe ofrecer: **ERP genéri
 (Kamra PMS Apache-2.0, 113★; HAIP Apache-2.0)**. Los verticales de travel que aparecen —ICARO
 (GPLv2), ERPNext (GPLv3), PHPTravels (doble licencia comercial), Travilo y TravelCRM (sin
 concesión declarada en los resultados)— **no son permisivos o no declaran concesión.**
+
+## Añadido 2027-01-01 (pasada 166) — **el catálogo de verticales está sano: 0 de 15 archivados**, y el único que «faltaba» estaba vivo en cuatro canales
+
+> **Serie de ruido #117.** Primera vez que este fichero se mide con **`archived` dentro del piso de
+> salud**. Hasta la 165 el piso era estrellas + `pushed_at`; **`apache/ofbiz` demostró que eso deja
+> pasar un repositorio muerto desde 2020 con licencia impecable.**
+
+### Las 16 plataformas de cabecera, contra el piso con `archived`
+
+Piso de esta pasada: **`archived == false` Y `stars ≥ 50` Y `pushed_at` dentro de 12 meses.**
+
+| Plataforma | `archived` | Stars | Último push | Veredicto contra el piso |
+|---|---|---|---|---|
+| [`odoo/odoo`](https://github.com/odoo/odoo) | false | **56.796** | 2027-01-01 | ✅ |
+| [`liketrek/TREK`](https://github.com/liketrek/TREK) | false | 16.704 | 2026-12-29 | ✅ |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | false | 14.750 | 2026-12-15 | ✅ |
+| [`headwaymaps/headway`](https://github.com/headwaymaps/headway) | false | 3.028 | 2026-12-29 | ✅ |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | false | 2.818 | 2026-12-31 | ✅ |
+| [`jpatokal/openflights`](https://github.com/jpatokal/openflights) | false | 1.693 | 2026-12-31 | ✅ |
+| [`hove-io/navitia`](https://github.com/hove-io/navitia) | false | 457 | 2026-12-14 | ✅ |
+| [`OneBusAway/onebusaway-application-modules`](https://github.com/OneBusAway/onebusaway-application-modules) | false | 246 | 2026-12-25 | ✅ |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | false | 192 | 2027-01-01 | ✅ |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | false | 73 | 2026-12-24 | ✅ |
+| [`antonkarasbiz/qloapps-hotel-booking`](https://github.com/antonkarasbiz/qloapps-hotel-booking) | false | 60 | 2026-09-13 | ✅ |
+| [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | false | — | — | ⚠️ **vivo, ver abajo** |
+| [`Felix-au/SyncZen-Cloud`](https://github.com/Felix-au/SyncZen-Cloud) | false | 48 | 2026-07-29 | ⚠️ 48★ — **2 estrellas bajo el piso** |
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | false | 22 | **2024-03-11** | ❌ **34 meses parado y 22★** |
+| [`enroute-mobi/ara`](https://github.com/enroute-mobi/ara) | false | 21 | 2026-11-14 | ⚠️ 21★ pero **push reciente** |
+| [`digital-druid/hoteldruid`](https://github.com/digital-druid/hoteldruid) | false | 20 | 2026-12-01 | ⚠️ 20★ pero **push reciente** |
+
+🥇 **Resultado: `archived == false` en las 15 medidas. CERO archivados.** Esto confirma y extiende
+`165-P3` (*0 de 20 recomendaciones de cabecera fallaban el piso*): **el catálogo que este fichero
+recomienda primero está vivo; lo que está podrido es la cola histórica.** 🔑 **El único que falla de
+verdad es `moizkamran/ExcursioX`** (34 meses, 22★): **se marca, no se borra** — sigue siendo
+referencia de arquitectura de *tour operator*, pero **no es base viva** y así debe ofrecerse.
+
+### 🔴 `166-D4` — el que «faltaba» estaba vivo, y descubrirlo exigió no creerse la ausencia
+
+`peeraseepat-cell/open-hotel-pms` **no apareció** en la consulta por lotes. La tentación era
+archivarlo como muerto: **9 citas en este fichero habrían pasado a «repositorio desaparecido»**.
+Comprobado en **cuatro canales**, está **vivo**:
+
+| Canal | Respuesta |
+|---|---|
+| `search/repositories q=…in:full_name` | `total_count = 1` |
+| `search/repositories q=user:peeraseepat-cell` | `total_count = 4` |
+| `git ls-remote … HEAD` | `3f6956a54aa9…` |
+| `raw.githubusercontent.com/…/main/README.md` | **200** |
+
+**Causa real, y son DOS, indistinguibles desde fuera porque las dos devuelven lo mismo — nada:**
+
+1. **HTTP 422.** Si **un solo owner del lote no existe**, la API rechaza **la consulta entera**
+   (*«The listed users and repositories cannot be searched…»*). Los otros nueve owners del lote
+   desaparecen sin error visible. Medido con `user:adamfisher` y `user:aleccaputo` — **y
+   `aleccaputo` es precisamente un nombre viejo que el mapa de renombres de la 164 ya había
+   sustituido por `alanec0`**.
+2. **Amontonamiento de página.** Un owner prolífico (`odoo`) **llena los 100 ítems de la página 1** y
+   **borra en silencio a sus compañeros de lote**. Fue exactamente esto: la consulta ad-hoc de esta
+   tabla no paginaba.
+
+🔑 **La regla que queda, y es la misma que esta KB lleva comprando desde el `[^\n]` de `retail`:
+la ausencia de una fila NO es evidencia de ausencia del repositorio.** Antes de escribir «no
+existe» hacen falta **dos canales que lo digan**, y uno de ellos **no puede ser la misma consulta
+por lotes que lo omitió**.
+
+### Nota sobre el CRM de agencia: no hay fila nueva, hay refresco
+
+[`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) — **MIT** (`master/LICENSE`, 1.078 B
+releídos esta pasada), **24.473★** (desde 24.467), push **2026-12-31**, `archived: false`. **Ya
+estaba en este fichero desde la 152.** Se refresca la cifra y **no se presenta como hallazgo**:
+era el séptimo «descubrimiento» de esta pasada que ya estaba escrito en el fichero.

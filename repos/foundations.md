@@ -6831,7 +6831,7 @@ CERO con el control positivo `pasada` a 4.719.**
 |---|---|---:|---:|---|
 | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **Apache-2.0** (11.357 B, `175792518e4a`) — **clase SOFTWARE** (el contenedor; sus filas son otra cosa) | 358 | **3.795** (2.650 `schedule` + 1.145 `realtime`) | **57 puntos mensuales, 2022-02→2026-12. CERO identificadores SPDX en los 57.** El campo con algún valor sube de **298/1.298 = 22,96 %** a **1.034/2.650 = 39,02 %**; lo RESOLUBLE sólo de **34/1.298 = 2,62 %** a **147/2.650 = 5,55 %** |
 | [public-transport/transitous](https://github.com/public-transport/transitous) | **CC0-1.0** (7.048 B) **/ MIT** (1.078 B) **/ AGPL-3.0-or-later** (34.020 B), vía **`REUSE.toml`** (canal 2, obligación 101) — **clase MIXTA: los `feeds/**.json` bajo CC0-1.0, licencia de BASE DE DATOS; el código bajo SOFTWARE** | 794 | **4.315** fuentes en **170** ficheros | **35 puntos mensuales. REUSE desde `.reuse/dep5` el 2024-02-10 — SEIS DÍAS tras el commit inicial.** Cobertura de **8/184 = 4,35 %** a **1.514/4.315 = 35,09 %** |
-| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | **EUPL-1.2** (`LICENSE.txt` 13.793 B, `cuerpo_b` **13.768 B**, huella de la 90 `09ac4fdb5ce9`) — **clase SOFTWARE** | 2 | — | 🔴 **Cierra `G91-7`, y de paso CORRIGE §699: ver §705** |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | **EUPL-1.2** (`LICENSE.txt` 13.793 B, `cuerpo_b` **13.768 B**, huella de la 90 `09ac4fdb5ce9`) — **clase SOFTWARE** | 2 | — | 🔴 **ARCHIVADO (`archived: true`, medido en la 166)** · Cierra `G91-7`, y de paso CORRIGE §699: ver §705 |
 
 ### 🔴 El cimiento estructural de la pasada: **el suelo norteamericano es una línea plana, no una fotografía**
 
@@ -11957,3 +11957,73 @@ Además de los 8 muertos o parados, dos datos para un estudio:
 **no permisiva**, y es el destino de `eurocontrol/pybada`, citado 19 veces aquí.
 **`phpvms/phpvms` es `BSD-3-Clause`** (204★, push 2027-01-01) y **`MobilityData/gtfs` Apache-2.0**
 (1.120★): los dos destinos sanos y permisivos del mapa.
+
+## Añadido 2027-01-01 (pasada 166) — **26 repositorios archivados en el catálogo, y 25 ya estaban marcados: el que faltaba es uno y está en tres entregables**
+
+> **Serie de ruido #115.** Primer barrido de **`archived`** de esta KB sobre la población de
+> catálogo. El campo no se pedía hasta la 165, y es el que `apache/ofbiz` —6,7 años archivado,
+> Apache-2.0 impecable, 805★— burlaba a `curl`, a `ls-remote` y al campo `license` a la vez.
+
+### Qué se barrió, exactamente
+
+| Magnitud | Valor |
+|---|---|
+| Slugs distintos citados en los ocho ficheros (censo) | **2.377** |
+| Slugs citados en una **fila de tabla** de los tres ficheros de catálogo (población sellada) | **1.856** |
+| Owners distintos en esa población | **1.579** |
+| Owners efectivamente barridos | **700** (44,3 %) |
+| Slugs de catálogo cuyo owner se barrió | **845** |
+| De ésos, con fila devuelta (**resueltos**) | **660 — 78,1 %** |
+| Sin fila (veredicto **indeterminado**, no «muerto») | **185** |
+| **Archivados entre los resueltos** | **26** |
+
+🔴 **El barrido quedó a medias por presupuesto de API (30 consultas/minuto), no por falta de
+canal.** Se publica la cobertura exacta en vez de redondear: **660 resueltos de 1.856 es el 35,6 %
+de la población sellada**, y las conclusiones de abajo valen **para ese 35,6 %**.
+
+### Los 26 archivados, y cuántos la KB ya marcaba
+
+**25 de 26 ya llevan marca de muerte en alguna de sus citas.** Los más caros del lote:
+
+| Repo | Stars | Último push | Licencia | ¿Lo marcaba ya la KB? |
+|---|---|---|---|---|
+| [`apache/incubator-kie-optaplanner`](https://github.com/apache/incubator-kie-optaplanner) | **3.509** | 2026-07-14 | Apache-2.0 | ✅ **sí, y con su descendiente vivo al lado** ([`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver), Apache-2.0, 1.915★, push 2026-12-28) |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | 805 | **2020-04-27** | Apache-2.0 | ✅ sí — 45 citas, hallado en la 165 |
+| [`google/transitfeed`](https://github.com/google/transitfeed) | 684 | 2022-09-28 | Apache-2.0 | ✅ sí |
+| [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | 261 | 2025-03-11 | MIT | ✅ sí — **toda la línea de SDK de Amadeus está archivada** (`-node` 225★, `-java` 111★, `-open-api-specification` 43★, `amadeus-ruby` 16★), tal como midió la 163 |
+| [`DoubangoTelecom/tesseractMRZ`](https://github.com/DoubangoTelecom/tesseractMRZ) | 103 | 2020-01-05 | BSD-3-Clause | ✅ sí |
+| [`GongRzhe/TRAVEL-PLANNER-MCP-Server`](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | 97 | 2025-03-12 | MIT | ✅ sí |
+| [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | 51 | 2025-09-18 | Apache-2.0 | ✅ sí |
+| 🔴 [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | 2 | 2025-12-23 | EUPL-1.2 (leída) | ❌ **NO — y se cita «en tres entregables»** |
+
+🥇 **Resultado honesto: de 26 archivados, exactamente UNO se presentaba como vivo en todas sus
+citas.** Es `entur/osm-to-netex`, y **se ha marcado en esta misma pasada** (`agents/top.md:11157` y
+`repos/foundations.md:6834`). **Esto confirma y extiende `165-P3`: el catálogo de cabecera de esta
+KB está sano; lo que la narrativa pesimista de las pasadas 160-164 describía es la cola y los
+ficheros de instrumento.**
+
+### 🔴 `166-D4` — el detector dijo 4 y la verdad es 1, porque su vocabulario de «muerte» era corto
+
+El instrumento marcó **4** archivados «presentados como vivos». **Al LEER las cuatro líneas, tres
+eran falsos positivos míos:**
+
+| Caso | Por qué el detector se equivocó |
+|---|---|
+| [`duffelhq/duffel-api-ruby`](https://github.com/duffelhq/duffel-api-ruby) | La fila **sí** lo marca: su última celda es literalmente `🔴 **true**`. **El vocabulario de marcas no incluía un `true` desnudo.** |
+| [`hpi-epic/pricewars`](https://github.com/hpi-epic/pricewars) | La fila dice **«Dormida ~8 años»**. **`dormida` no estaba en el vocabulario.** |
+| [`0xszilard/voyagio`](https://github.com/0xszilard/voyagio) | Su única cita es una **fila del mapa de renombres** (`szilrdmate/voyagio` → `0xszilard/voyagio`, `MISMO_REPO`). **No es una recomendación, así que no puede «presentarlo como vivo».** |
+
+🔑 **Es la quinta vez en esta misma pasada que un recuento automático se deshace al leer lo que
+había contado.** Y las dos causas de fondo del barrido son peores, porque **devuelven exactamente
+lo mismo —nada— y significan cosas opuestas**:
+
+1. **HTTP 422:** basta **un owner inexistente** en un lote `user:a user:b …` para que la API
+   rechace **la consulta entera**. Medido con `user:adamfisher` y `user:aleccaputo` — y
+   `aleccaputo` es un **nombre viejo que el mapa de la 164 ya había sustituido** por `alanec0`.
+2. **Amontonamiento de página:** un owner prolífico llena los 100 ítems de la página 1 y **borra en
+   silencio a sus compañeros de lote**. Probado con `peeraseepat-cell/open-hotel-pms`, que
+   **desapareció de la consulta y está vivo en cuatro canales**.
+
+⇒ **Regla: un slug sin fila NO es un slug muerto.** Para escribir «no existe» hacen falta **dos
+canales**, y uno **no puede ser la consulta por lotes que lo omitió**. Nominación 1 de la 167:
+rehacer el barrido **por slug, registrando el código HTTP**.

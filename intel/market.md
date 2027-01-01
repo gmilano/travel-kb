@@ -33329,8 +33329,15 @@ un estudio eso cambia el entregable: la pregunta del cliente no es *«¿cumplo e
 
 ### EMEA
 
-- **Regulación, y es la fecha que manda:** **EU AI Act, 2-ago-2027**, gobernanza completa de
-  sistemas de alto riesgo. Chatbots y **recomendadores de OTA** caen en **riesgo limitado** ⇒
+- **Regulación, y es la fecha que manda:** ~~**EU AI Act, 2-ago-2027**, gobernanza completa de
+  sistemas de alto riesgo~~ → 🔴 **CORREGIDO EN LA PASADA 166 (`166-D5`): esa fecha es FALSA y la
+  pasada 127 ya la había corregido 38 pasadas antes.** El **2-ago-2027** es la fecha de los
+  ***sandboxes* regulatorios nacionales**, no la de la gobernanza de alto riesgo: el Reglamento
+  (UE) 2026/1744 movió el **Anexo III a 2-dic-2027** y el **Anexo I a 2-ago-2028** (ver la tabla de
+  la pasada 127 en este mismo fichero, `## Opportunities by region` → *Añadido pasada 127*).
+  **Y para este caso de uso ninguna de las dos aplica:** un planificador o un asistente de reserva
+  **no está en el Anexo III**. Lo vinculante es el **Art. 50 (transparencia), en vigor desde el
+  2-ago-2026**. Chatbots y **recomendadores de OTA** caen en **riesgo limitado** ⇒
   **aviso de transparencia** («soy una AI»). Multas hasta **35 M € o el 7 % de la facturación
   global** — techo superior al del GDPR. Las empresas de travel serán casi siempre **«deployers»**,
   no desarrolladores, y el Reglamento tiene **alcance extraterritorial**. **El Reino Unido diverge
@@ -33348,7 +33355,10 @@ un estudio eso cambia el entregable: la pregunta del cliente no es *«¿cumplo e
   titubeante»**). **Google AI Overviews intercepta las consultas que alimentaban a las OTA.**
 - **Oportunidad:** **visibilidad del hotel independiente en respuestas de AI** —el riesgo
   declarado es quedar invisible antes siquiera de competir por la reserva— y **paquete de
-  cumplimiento del AI Act por función** con fecha 2-ago-2027 encima.
+  cumplimiento del AI Act por función**, ~~con fecha 2-ago-2027 encima~~ → 🔴 **CORREGIDO EN LA 166
+  (`166-D5`): el entregable NO lleva una fecha de 2027 encima. Lleva el Art. 50, que YA ESTÁ EN
+  VIGOR desde agosto de 2026.** Vender «tiene usted hasta 2027» es vender un plazo que para este
+  caso de uso no existe — **exactamente lo que la pasada 127 dejó escrito que no se hiciera.**
 - **Canal de código:** `lexbeam-software/eu-ai-act-mcp` (**MIT**, 1.072 B leídos, 4★, push
   2026-12-29): servidor MCP con herramientas deterministas sobre el Reglamento 2024/1689.
   ⚠️ **No es de travel y tiene 4★: se cita como utilidad de cumplimiento, NO como fila de agente.**
@@ -33415,3 +33425,153 @@ encontraron nunca.**
   siendo útiles **para regulación y jugadores** —de ahí salió United— **e inútiles para código**.
   **Se propone separarlas formalmente en la 166 en vez de seguir juzgándolas por un rendimiento
   que no les toca.**
+
+## Tamaño de mercado — pasada 166 addendum: la cifra de LATAM cumple **cinco** pasadas siendo la única regional, y sigue siendo de proveedor
+
+**Quinta** pasada seguida en que la consulta de tamaño devuelve **una sola cifra regional**, la
+misma: **AI en turismo en Latinoamérica ≈ 93,7 M USD (2024) → 372,6 M USD (2029), CAGR 25,9 %**
+(*MarketsandMarkets*). **[sin verificar]: de proveedor, sin segunda fuente, y no concuerda con
+ninguna cifra global publicada aquí.** Para North America, EMEA y APAC **no apareció ninguna cifra
+de tamaño** — lo que hay son **tasas de adopción declarada**, que no son tamaño de mercado.
+
+🔑 **Dato nuevo que sí es comparable y que conviene tener a mano frente a cualquiera de esas
+tasas: las reservas referidas por AI siguen por debajo del 1–2 % del volumen en los mayores
+actores** (Skift). **Todas las cifras de adopción de abajo describen USO DECLARADO de
+planificación; ninguna describe reserva.** Es la tendencia 1 de esta KB y sigue sosteniéndose.
+
+## Oportunidades por región — pasada 166 (2027-01-01): **EMEA tenía su fecha mal escrita en esta misma página, y el error vendía un plazo que no existe**
+
+> **Serie de ruido #118.** Cada cifra lleva pegada **la pregunta y la población**, como exige la
+> corrección de la 164. **Las cuatro consultas regionales obligadas devolvieron prensa y CERO
+> repositorios: 9.ª saturación seguida** — y esta vez se midieron aparte del canal de código, como
+> mandaba la nominación 3 de la 165 (ver `### 🔧 Higiene`).
+
+### North America
+
+- **Sin novedad regulatoria dura desde la Regla 5.H de United (11-nov-2026), que sigue siendo el
+  anclaje de la región.** La política federal sigue empujando hacia **un estándar federal único**;
+  **no se encontró ninguna acción de aplicación contra travel.** 🔴 **La afirmación de prensa sobre
+  una guía de la FTC de consentimiento explícito sigue SIN poder confirmarse contra fuente
+  primaria, segunda pasada: NO se da por buena.**
+- **Adopción (pregunta: uso de plataformas de AI generativa; población: viajeros estadounidenses):
+  33 %** (TravelPulse). **(pregunta: ¿usa su empresa AI generativa / agentic?; población: líderes
+  de travel, encuesta TransPerfect): 84 % generativa, 56 % agentic.** **No son comparables entre
+  sí: una es de viajeros y la otra de ejecutivos.**
+- **Jugadores:** Hyatt (app de marca en ChatGPT), IHG (conversaciones con Meta sobre distribución
+  agentic, **sin conclusión**), Hilton (su responsable de tecnología dice que los agentes ponen a
+  las OTA *«bajo amenaza real»*), Google (reserva hotelera agentic en AI Mode). **Skift prevé que
+  antes de que acabe 2027 al menos una gran plataforma dejará que la AI del viajero hable con la
+  suya**; es previsión, no hecho.
+- **Contracorriente declarada:** la prensa del sector abre 2027 preguntándose por un **backlash**
+  de la AI en viaje, y Skift da *«confianza»* como palabra del año. **Para un pliego esto es
+  argumento de diseño, no ruido:** el punto de corte humano en el pago deja de ser una limitación
+  técnica y pasa a ser una característica vendible.
+- **Oportunidad:** **auditoría de autorización de agente por aerolínea** (Regla 5.H) + **capa de
+  degradación elegante** — el agente investiga y arma, **el humano cierra**.
+
+### EMEA
+
+🥇 **El hallazgo de la región es un error de esta propia KB, y es el más caro que se ha encontrado
+aquí porque es el que se le dice a un cliente.** La sección EMEA de la pasada 165 publicaba
+*«EU AI Act, **2-ago-2027**, gobernanza completa de sistemas de alto riesgo»* y remataba con
+*«paquete de cumplimiento con fecha 2-ago-2027 encima»*. **Las dos frases son falsas y la pasada
+127 ya las había corregido 38 pasadas antes, en este mismo fichero.** Calendario vigente, del
+**Reglamento (UE) 2026/1744** (*Digital Omnibus*, DO 24-jul-2026, en vigor 27-jul-2026):
+
+| Obligación | Fecha que publicaba la 165 | Fecha VIGENTE |
+|---|---|---|
+| **Art. 50 — transparencia** («soy una AI») | *(no la mencionaba)* | ✅ **2-ago-2026 — YA EN VIGOR** |
+| **Anexo III — alto riesgo autónomo** | «2-ago-2027, gobernanza completa» | **2-dic-2027** |
+| **Anexo I — AI embebida en producto regulado** | — | **2-ago-2028** |
+| ***Sandboxes* regulatorios nacionales** | — | **2-ago-2027** ← *la fecha que la 165 etiquetó mal* |
+
+🔑 **Y lo que más importa para el entregable: un planificador o un asistente de reserva NO ESTÁ EN
+EL ANEXO III.** Ni el aplazamiento a diciembre de 2027 ni el de agosto de 2028 le afectan; **nunca
+le afectaron.** Lo vinculante es el **Art. 50, en vigor desde agosto de 2026**. **Un estudio que
+venda «tiene usted hasta 2027» vende un plazo inexistente** — literalmente lo que la 127 dejó
+escrito que no se hiciera. ⚠️ **Sigue siendo convergencia de despachos y prensa especializada, no
+lectura del primario: los dominios oficiales de la UE no son alcanzables desde este entorno
+(límite declarado desde la 2026-11-23).** **Antes de comprometer la fecha con un cliente, leer
+`eur-lex.europa.eu/eli/reg/2026/1744`.**
+
+- **Adopción (pregunta: ¿has usado AI para planificar o investigar un viaje?; población: > 22.000
+  adultos en 11 mercados, Marriott Bonvoy): > 50 %**, desde **41 %** el año anterior.
+- **Frenos declarados por hoteleros:** privacidad y seguridad **46 %**, coste **42 %**, integración
+  con sistemas heredados **40 %**.
+- **Jugadores:** Accor (revenue management con IDeaS), Finnair (Nevio), Sabre, Amadeus (adopción
+  **«desigual y titubeante»**), dnata, IATA. **Google AI Overviews intercepta la consulta que
+  alimentaba a las OTA.** **El Reino Unido diverge hacia un régimen más ligero.**
+- **Oportunidad:** **visibilidad del hotel independiente en la respuesta del agente** y **paquete
+  Art. 50 por función**, entregable **hoy** y no en 2027.
+
+### APAC
+
+- **Adopción — cuatro preguntas distintas, las cuatro etiquetadas, y NO se pueden ordenar entre
+  sí:** **64 %** (pregunta: ¿usa AI al planificar o durante el viaje?; población: viajeros APAC,
+  Skift) · **79 %** (pregunta: ¿usa ya AI?; población: **profesionales** del sector, Expedia; **97 %**
+  planea usarla) · **95 %** (pregunta: familiaridad/entusiasmo; población: viajeros, Booking.com,
+  2.º del mundo) · **84/56 %** (generativa/agentic; población: **líderes**, TransPerfect).
+- **Matiz de Dentsu, que degrada el argumento de inspiración:** la región lidera el uso mundial de
+  AI para planificar pero **la usa para CONFIRMAR opciones ya conocidas, no para descubrir**.
+- **Jugadores:** Trip.com (de los más agresivos experimentando), **Fliggy** (*skill* de viaje
+  embebible en agentes de terceros — el patrón «el inventario se distribuye como skill»), HBX Group
+  (hub de actores regionales), Ctrip/Tongcheng, superapps. 🔴 **Ninguno de estos es open source.**
+- **Regulación:** 🔴 **NADA, quinta pasada seguida.** Lo único que aparece es el AI Act europeo
+  visto desde Asia y una mención genérica de HBX a la *«diversidad regulatoria»*. **HUECO
+  DECLARADO, no cobertura.** Haría falta consultar **por órgano nacional** (China CAC, Singapur
+  IMDA, Japón, India MeitY, Australia) en vez de por región.
+- **Canal de código:** **la única región que volvió a producir algo** — `1sdv/TripStar`
+  (**GPL-2.0**: 18.092 B leídos del fichero **y la API coincide**; 2.675★, push 2026-12-25), cuatro
+  agentes sobre el framework *HelloAgents*, apareció **sólo** en la consulta en chino. 🔴 **Pero es
+  copyleft y ya estaba en el censo (11 citas): NO cuenta para `166-P3`, que pedía un repo AUSENTE
+  del censo.** ⚠️ **Nota de medición propia: esta pasada estuvo a punto de publicarlo como
+  «GPL-3.0» porque el lector de concesión sólo imprime la FAMILIA (`gnu general`), no la versión.
+  18.092 B es la GPL-2.0; la GPL-3.0 son 35.149 B, cifra que esta misma KB ya tenía medida.**
+- **Oportunidad:** **capa de cierre y confianza sobre inventario chino/japonés**, con el patrón
+  *skill* de Fliggy como referencia de distribución.
+
+### LATAM
+
+- **Adopción (pregunta: uso declarado de AI para buscar, comparar y pagar; población: viajeros de
+  la región): descrita como avanzada, sin porcentaje único fiable**, y con una **brecha declarada
+  entre la importancia que se le atribuye y lo que realmente se entiende de ella** (Travel2LATAM /
+  WTM Latin America). **La región sigue entre las de mayor preocupación por fraude en el pago.**
+- 🥇 **Regulación: por primera vez en seis pasadas, LATAM tiene un hilo regulatorio con fecha.**
+  **Brasil, PL 2338/2023:** aprobado por el **Senado el 10-dic-2024**, sigue **en la Cámara de
+  Diputados**; una fuente reporta que la Cámara le dio **urgencia el 16-dic-2026 por 298-154** con
+  texto sustitutivo del relator. 🔴 **Una sola fuente y el resto lo describe como estancado en
+  comisión: se marca [sin verificar] y NO se le pone fecha de entrada en vigor.** Estructura de
+  riesgo, derecho a explicación y revisión humana, y —lo que toca a este vertical— **derecho a
+  saber de antemano que se está interactuando con una AI**, es decir **el equivalente funcional del
+  Art. 50 europeo**. **Si el texto sobrevive, el entregable de transparencia es el MISMO en EMEA y
+  en Brasil, y eso es reutilización real entre regiones.** **México y Chile: nada encontrado.**
+- **Jugadores:** **Perú** opera el **primer asistente conversacional oficial de viaje de
+  Sudamérica** en su plataforma nacional de turismo; **Chile** tiene app de viaje con asistencia AI;
+  **Rappi** con una jugada de travel sobre lealtad, personalización y AI. Sector en
+  **consolidación** (Phocuswright), que además alcanzó **paridad online-offline en 2025**.
+- **Por qué LATAM encaja (Skift):** la búsqueda de viaje está **menos dominada por plataformas**,
+  lo que deja sitio al descubrimiento guiado por AI.
+- **Canal de código:** 🔴 **CERO por segunda pasada.** Las consultas en **español** y **portugués**
+  devolvieron directorios comerciales, cursos y artículos de marketing — **ni un repositorio de
+  travel en es/pt**. Ver `166-P6` en `### 🔧 Higiene`: **esto ya no es un problema de diccionario,
+  es una pregunta de existencia de corpus, y la respuesta de momento es que no lo hay.**
+- **Oportunidad:** **asistente con el corte en el pago** (antifraude + *merchant of record*) y
+  **encargo de comprador público auditable** siguiendo el precedente de Perú — ahora con el
+  **argumento de transparencia del PL 2338** si prospera.
+
+### 🔧 Higiene de esta pasada
+
+- **La nominación 3 de la 165 se EJECUTÓ: las consultas regionales van ya en dos canales
+  separados.** Canal (a) regulación y jugadores, en inglés: **produjo** —United sigue en pie, el
+  AI Act quedó corregido, Brasil apareció—. Canal (b) código en idioma local (zh, ja, es, pt, de,
+  fr): **0 de 3 regiones no anglófonas cumplen la cota sellada.** APAC volvió a ser la única que
+  produjo algo (`1sdv/TripStar`), pero **ya estaba censado y es copyleft**, y el único repo
+  realmente **ausente** del censo en toda la pasada —`serpapi/travel-planning-agent`, MIT leída—
+  **falla el piso de salud: 11★ y 16 meses parado.** ⇒ **`166-P3` REFUTADA a 0 de 3** (cota: ≥ 2
+  regiones con repo ausente del censo **y** piso de salud). 🔑 **Separarlas fue correcto y hay que mantenerlo: juzgarlas juntas calificaba de
+  «saturado» un canal que sí rinde en lo suyo.**
+- 🔴 **`166-D5`: la contradicción de fecha descrita arriba vivía en ESTE fichero desde la 165 y
+  ninguna pasada la reconcilió.** La nominación 4 de la 165 tenía razón en el diagnóstico general
+  —*«la KB admite dos valores distintos para el mismo hecho»*— **y se equivocó de columna**: la
+  buscó en las licencias de `agents/top.md`, donde no está (`166-P4` REFUTADA a 0), mientras estaba
+  **en una fecha de regulación, que es lo que de verdad se le promete a un cliente.**

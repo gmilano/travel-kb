@@ -13,6 +13,38 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 166: 🥇🥇🥇 **26 archivados en el catálogo y 25 ya marcados — el catálogo de cabecera está sano y la podredumbre está en la cola**
+
+> **Serie de ruido #116.** Repos de infraestructura: **cero filas nuevas de descubrimiento** y
+> **un barrido que contesta la pregunta de la 165**.
+
+**Primer barrido de `archived`** sobre la población sellada (**1.856** slugs de fila de tabla de los
+tres ficheros de catálogo). **Cobertura real, publicada sin redondear: 700 de 1.579 owners, 660 de
+845 slugs resueltos (78,1 %), = 35,6 % de la población sellada.** Los **185** slugs sin fila quedan
+**indeterminados, no muertos**.
+
+- **26 archivados hallados. 25 ya llevaban marca de muerte en la KB.** Incluye
+  [`apache/incubator-kie-optaplanner`](https://github.com/apache/incubator-kie-optaplanner)
+  (**3.509★**, push 2026-07-14) **con su descendiente vivo ya nombrado**
+  ([`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver), Apache-2.0,
+  1.915★), `apache/ofbiz` (45 citas), `google/transitfeed` (684★) y **la línea de SDK de Amadeus al
+  completo**.
+- 🥇 **Exactamente UNO se presentaba como vivo en todas sus citas:**
+  [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) (EUPL-1.2 leída, archivado,
+  **«en tres entregables»**). **Marcado en esta pasada.**
+- 🔴 **`166-D4`, y es doble.** El detector dijo **4** y la verdad es **1**: `duffel-api-ruby` ya se
+  marcaba con un `🔴 **true**` desnudo, `hpi-epic/pricewars` con **«Dormida ~8 años»**, y la única
+  cita de `0xszilard/voyagio` es **una fila del mapa de renombres, que no es una recomendación**.
+  Y el barrido tiene **dos causas de ausencia indistinguibles**: **HTTP 422** (basta un owner
+  inexistente para tumbar el lote entero — medido con `user:aleccaputo`, **un nombre viejo del mapa
+  de la 164**) y **amontonamiento de página** (un owner prolífico llena los 100 ítems y borra a sus
+  compañeros — probado con `peeraseepat-cell/open-hotel-pms`, **vivo en cuatro canales**).
+- ⚠️ **`166-P2` se cumple a 26 contra una cota de ≥ 10 y aun así mide poco**, porque la cota sellada
+  preguntaba *«¿hay archivados?»* y no *«¿hay archivados presentados como vivos?»*, que es la del
+  título. **Es el fallo que `retail` p89 compró: una cota cumplida al doble que no discrimina.**
+
+🔴 **Regla que queda: un slug sin fila NO es un slug muerto.**
+
 ## 2027-01-01 — pasada 165: 🥇🥇 **`apache/ofbiz` lleva 6,7 años archivado y sigue siendo lo que el buscador recomienda — una clase nueva que el canal de renombre no puede ver: la ESCISIÓN**
 
 > **Serie de ruido #108.** Repos de infraestructura: **cero filas nuevas de descubrimiento**
