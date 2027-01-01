@@ -1,0 +1,37 @@
+slug	registrada	manifiesto	fichero_manifiesto	veredicto
+Matdata-eu/slides-telematics-xsd-source-issues	MIT	MIT AND CC-BY-4.0	package.json	COINCIDE_SUBCADENA
+KristjanESPERANTO/MMM-PublicTransportHub	MIT	MIT	package.json	COINCIDE
+HasData/airbnb-mcp	MIT	MIT	package.json	COINCIDE
+NadiaM22/ai-referral-tracker	MIT	MIT	package.json	COINCIDE
+CDOT-CV/Work_Zone	MIT	MIT	pyproject.toml	COINCIDE
+OrtaMarco/mx-fiscal-mcp-server	MIT	MIT	package.json	COINCIDE
+Inoue-AI/Inoue-AI-TikTok-SDK	MIT	MIT	pyproject.toml	COINCIDE
+TracksideTransport/gtfs-mcp	MIT	MIT	Cargo.toml	COINCIDE
+alexwoolford/faa-registry-mirror	MIT	MIT	Cargo.toml	COINCIDE
+byigitt/visa-checker	MIT	MIT	package.json	COINCIDE
+ashenclock/airline-revenue-management-lab	MIT	MIT	pyproject.toml	COINCIDE
+chokonaira/eudi-trust	Apache-2.0	Apache-2.0	package.json	COINCIDE
+avwx-rest/avwx-engine	MIT	MIT	pyproject.toml	COINCIDE
+bis-med-it/pysdmx	Apache-2.0	Apache-2.0	pyproject.toml	COINCIDE
+cyanheads/oecd-mcp-server	Apache-2.0	Apache-2.0	package.json	COINCIDE
+Y-66/Traveler	MIT	MIT	pyproject.toml	COINCIDE
+cmendezs/mcp-facturacion-electronica-es	Apache-2.0	Apache-2.0	pyproject.toml	COINCIDE
+dungnotnull/pet-farm-biosafety-monitor-agent-skill	MIT	LICENSE	pyproject.toml	NO_PARSEABLE
+gs-ysingh/travel-mcp-server	ISC	ISC	package.json	COINCIDE
+i2oss/s1000d-mcp	MIT	MIT	pyproject.toml	COINCIDE
+exxamalte/python-aio-geojson-client	Apache-2.0	Apache-2.0	pyproject.toml	COINCIDE
+imetn/calends	MIT	MIT	package.json	COINCIDE
+flespi-software/TachoBox	MIT	MIT	package.json	COINCIDE
+kontratek/depos	Apache-2.0	Apache-2.0	package.json	COINCIDE
+malikjozane/petclearance-api	MIT	MIT	package.json	COINCIDE
+maxaeo/ai-referral-rules	MIT	MIT	package.json	COINCIDE
+nethradas03-eng/dark-pattern	MIT	MIT	package.json	COINCIDE
+jembi/openhim-core-js	MPL-2.0	MPL-2.0	package.json	COINCIDE
+oktaybobus/laytime	MIT	MIT	pyproject.toml	COINCIDE
+phpvms/phpvms	BSD-3-Clause	BSD-3-Clause	composer.json	COINCIDE
+sky-access/skyaccess-mcp	MIT	MIT	package.json	COINCIDE
+rustledger/rustledger	GPL-3.0	GPL-3.0-only	Cargo.toml	COINCIDE_SUBCADENA
+wang-bool/travel-story-dsh	MIT	MIT	package.json	COINCIDE
+sensepraxis/fangmanle-ai-native-pms	Apache-2.0	Apache-2.0 AND LicenseRef-BUSL-1.1	pyproject.toml	COINCIDE_SUBCADENA
+yenbuilds/flightfabric-desktop	AGPL-3.0	AGPL-3.0-only	package.json	COINCIDE_SUBCADENA
+uwolfer/mrz-scanner	GPL-3.0	GPL-3.0	package.json	COINCIDE

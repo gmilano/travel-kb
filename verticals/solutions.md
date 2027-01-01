@@ -7421,3 +7421,62 @@ r_keeper) y **redes de sofá** ([`hackercouch/hackercouch`](https://github.com/h
 **No está envenenado como `transit` —que se arregla añadiendo una palabra— está ENSANCHADO, y eso se
 arregla al revés: leyendo la descripción de cada resultado.** 🔑 **Un término limpio en una pasada no
 es un término limpio para siempre: lo que cambió no fue el término, fue el corpus que indexa.**
+
+## Añadido 2027-01-01 (pasada 171) — **El canal de MANIFIESTO no contradijo ni una fila, y el hallazgo está en las cuatro que el comparador llamó «coincide»**
+
+> **Serie de ruido #299.** Instrumentos en `compose/code/p171-manifiesto/`.
+
+### `171-P3` — **REFUTADA a 0** (cota: ≥ 2 filas publicadas que contradigan su manifiesto)
+
+Barrido de `package.json` / `composer.json` / `pyproject.toml` / `Cargo.toml`, 2 ramas, sobre 82
+slugs con licencia registrada (de 1.217 distintos; 1.632 pares `slug → licencia` en las tablas):
+
+| Veredicto | n |
+|---|---|
+| Manifiesto recuperado | **36 de 82** |
+| **COINCIDE** con lo publicado | **31** |
+| Coincide como **subcadena** | **4** |
+| No parseable | **1** |
+| 🔴 **CONTRADICE** | **0** |
+
+**0 < 2 ⇒ REFUTADA.** El manifiesto **confirma** lo que esta KB publica, en 31 de 35 casos comparables.
+
+### 🥇🥇 Pero las cuatro «subcadenas» son el hallazgo, y el comparador las aprobó
+
+| Slug | Esta KB publica | El manifiesto declara | Qué cambia |
+|---|---|---|---|
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | `Apache-2.0` | **`Apache-2.0 AND LicenseRef-BUSL-1.1`** | 🔴 **Añade una Business Source License.** Envía `LICENSE` **y `LICENSE-BUSL`**, y sus `classifiers` dicen `OSI Approved :: Apache` **y** `Other/Proprietary License` |
+| [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | `MIT` | **`MIT AND CC-BY-4.0`** | Compuesta: el **dato** va por CC-BY, no por MIT |
+| [`rustledger/rustledger`](https://github.com/rustledger/rustledger) | `GPL-3.0` | **`GPL-3.0-only`** | `GPL-3.0` a secas es ambiguo entre `-only` y `-or-later`; **`-only` es la lectura ESTRECHA** |
+| [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | `AGPL-3.0` | **`AGPL-3.0-only`** | Igual |
+
+🔑 **La regla medida: en una expresión SPDX, `AND` ESTRECHA la concesión, y un comparador de
+subcadena lee ese estrechamiento como un acuerdo.** `Apache-2.0` está contenido literalmente en
+`Apache-2.0 AND LicenseRef-BUSL-1.1` y significa algo materialmente distinto — **y la diferencia cae
+justo en la dirección que le importa a un estudio: una se puede construir, la otra lleva cláusula
+comercial.** Mismo patrón que `open-mercato` en `retail` y que el `MIT License (code only)` de la 89.
+⇒ `Receta P171-1`.
+
+🔴 **Y una quinta forma que el parser no sabe leer:**
+[`dungnotnull/pet-farm-biosafety-monitor-agent-skill`](https://github.com/dungnotnull/pet-farm-biosafety-monitor-agent-skill)
+declara `license = { file = "LICENSE" }` — **el manifiesto APUNTA a un fichero en vez de declarar un
+id**, y el parser devolvió la palabra literal `LICENSE` como si fuera una licencia llamada así
+(`171-D3`, familia de las filas-cabecera que esta KB arrastra desde hace pasadas).
+
+### 🔴 `171-D4` — 20 «contradicciones internas» que no lo son, y por qué el recuento está mal planteado
+
+El mismo barrido encontró **20 slugs con dos o más licencias registradas dentro de esta KB**. Abiertos
+los dos más llamativos, **ninguno es una contradicción**:
+
+- [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) — `AGPL-3.0` **y** `Apache-2.0`. Pero
+  `agents/top.md:1102` **documenta la corrección**: *«el README de esta propia KB afirmaba AGPL-3.0;
+  `license.txt` (11.358 B) es Apache-2.0 íntegro»*. **Los dos valores son un ANTES y un DESPUÉS.**
+- [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) — `Apache-2.0`,
+  `GPL-3.0` **y** `LGPL-3.0`. Pero la raíz envía **`LICENSE` (GPL-3.0) + `LICENSE.LESSER` (LGPL-3.0)
+  + `NOTICE.md`**, y la KB ya resolvió *«`LGPL-3.0` CONFIRMADA»*. **Los tres valores son una
+  cardinalidad real de ficheros, ya resuelta.**
+
+🔑 **En un corpus APPEND-ONLY, que la KB «diga dos cosas» es el estado NORMAL, no el estado de error:
+un valor corregido y su corrección conviven por diseño. Sólo el ÚLTIMO valor en orden de fichero es
+la afirmación de la KB.** Contar valores distintos como contradicciones mide **historia**, no
+conflicto. Familia de `89-D4` de `retail` (un recuento de contenido duplicado leído como doble conteo).

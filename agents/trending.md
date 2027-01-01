@@ -14,6 +14,72 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 171: 🥇🥇🥇 **Un `422` contado como «no archivado» convirtió un ACIERTO en una REFUTACIÓN: la matriz imprimió `precisión 66,7 %` sobre una predicción que vale `100 %`**
+
+> **Serie de ruido #296.** El umbral de posición de la 170 se aplicó **sin tocar** (md5
+> `83d2ec67dbbc8b9d26aade1658207fba`, idéntico al de `p170-sujeto/posicion170.sh`) sobre las
+> **filas 201–400** del catálogo — una rebanada con **0 de solapamiento** con las 200 que lo
+> parieron. Instrumentos en `compose/code/p171-posicion/`.
+
+### El veredicto de `171-P1`: **ACIERTO, 3 de 3**
+
+| Slug | `offset` del 1.er término | Largo del README | ¿Archivado de verdad? | Canal que lo resolvió |
+|---|---|---|---|---|
+| [`auth0-lab/mdl`](https://github.com/auth0-lab/mdl) | **9 B** | 4.831 B | ✅ **sí** (`archived: true`, 91★) | API |
+| [`exxamalte/python-georss-tfs-incidents-client`](https://github.com/exxamalte/python-georss-tfs-incidents-client) | **34 B** | 4.025 B | ✅ **sí** (`archived: true`) | API |
+| [`ropensci/citesdb`](https://github.com/ropensci/citesdb) | **289 B** | **356 B** | ✅ **sí** — *«This package has been archived»* + badge `repostatus: Unsupported` | **CUERPO** (la API da `422`) |
+
+**Precisión 100 % (3/3) sobre exactamente 3 disparos. Cota: ≥ 80 % sobre ≥ 3. ACIERTO.**
+
+### 🔴🔴 Pero el defecto de la pasada está en cómo casi se puntúa: `171-D1`
+
+La matriz de confusión automática preguntó a la API `archived` y **leyó el `422` de `citesdb` como
+`archived=false`**. Con eso imprimió:
+
+```
+VP=2  FP=1  FN=1  VN=18
+precision=66.7%  recall=66.7%
+```
+
+**66,7 % está por debajo de la cota del 80 %: la predicción habría quedado REFUTADA.** Con el `422`
+resuelto leyendo el cuerpo —*«This package has been archived»*, 356 B, inequívoco— la matriz real es:
+
+```
+VP=3  FP=0  FN=1  VN=17
+precision=100.0%  recall=75.0%
+```
+
+🔑 **Un error de la fuente no es una respuesta de la fuente.** Es el inverso exacto de `89-D8` de
+`retail` (que contó sus errores de API como **éxitos**); aquí se contaron como **negativos**, y el
+daño es peor, porque **un negativo falso no se parece a un fallo: se parece a un dato.** ⇒ `Receta P171-3`.
+
+### 🔴 Dos límites del umbral, medidos y no escondidos
+
+1. **Es VACUO por debajo de 400 B.** El README de `ropensci/citesdb` mide **356 B en total**: una
+   ventana de 400 B **cubre el documento entero**. El término está al **81,2 %** del texto y aun así
+   «dispara por posición». **Acertó, y no por la razón que el umbral afirma.** ⇒ el umbral debe ser
+   `min(400 B, k % del documento)`, o los documentos más cortos que la ventana deben reportarse aparte.
+2. **Se le escapa un archivado real.** [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass)
+   — `archived: true`, 51★, **6 términos de salud**, `offset` **809 B**. Recall 75 %.
+
+### 🥇 Y un renombre probado más fuerte que en la 170: HEAD idéntico
+
+La 170 probó un renombre con *«dos READMEs byte a byte idénticos»*. **Dos READMEs idénticos no
+distinguen un renombre de un fork ni de una plantilla.** Esta pasada encontró el par y lo cerró con
+una prueba mejor:
+
+| Slug | `ls-remote HEAD` | md5 del README | API `search` |
+|---|---|---|---|
+| [`craveup-oss/openregulars`](https://github.com/craveup-oss/openregulars) | `b0ef366f3666f9be…` | `fece3a461d9ff7a5…` | **200**, 7★ |
+| [`craveup-oss/opensource-loyalty`](https://github.com/craveup-oss/opensource-loyalty) | **`b0ef366f3666f9be…`** | **`fece3a461d9ff7a5…`** | **`422`** |
+
+**HEAD idéntico ⇒ es el MISMO repositorio bajo dos nombres** (el README se titula «OpenRegulars» en
+ambos). 🔑 **Pero `citesdb` también da `422` y NO es un renombre: mismo slug, existe, `raw` 200,
+`ls-remote` responde.** ⇒ **el `422` tiene al menos DOS causas, y la regla de la 170 («`422` =
+renombre») es medio cierta.** ⇒ `171-G3`.
+
+---
+
 ## 2027-01-01 — pasada 170: 🥇🥇🥇 **La regla de «≥ 3 coincidencias» que pedía la nominación 5 está EXACTAMENTE AL REVÉS: el único verdadero positivo del corpus tiene UNA, y los once falsos tienen de 3 a 142**
 
 > **Serie de ruido #288.** `169-G3` dejó dicho que una precisión *«1 de 1»* no es una estimación y

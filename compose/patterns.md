@@ -22529,3 +22529,178 @@ también en ese idioma** antes de escribir *«la región no devolvió material»
 nominó para sus `families_in()`: el sesgo entra por el LÉXICO, y un sesgo léxico se parece exactamente a
 una ausencia de datos.** 🔴 **Un hueco declarado tras una sola consulta en inglés no es un hueco
 informado: es un hueco fabricado.**
+
+## Receta P171-1 — Leer una concesión COMPUESTA: parsear la expresión, no compararla como cadena
+
+> **Serie de ruido #302.** Nace de `171-P3`, que se **refutó a cero contradicciones** — y el
+> hallazgo está en las cuatro filas que el comparador de subcadena aprobó, porque
+> **`AND` estrecha la concesión y una subcadena no puede verlo.**
+
+**Problema que resuelve.** `171-P3` buscó manifiestos que contradijeran lo publicado y encontró cero
+de 35. El comparador de subcadena aprobó cuatro casos en los que **la concesión publicada es MÁS
+ANCHA que la declarada** — y ese es el error que más caro sale, porque da permiso de más.
+
+**El caso trabajado.** [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms):
+
+| Canal | Qué dice |
+|---|---|
+| `repos/foundations.md:4220` de esta KB | **`✅ Apache-2.0 (LICENSE)`** |
+| `pyproject.toml` → `license` | **`Apache-2.0 AND LicenseRef-BUSL-1.1`** |
+| `pyproject.toml` → `classifiers` | `OSI Approved :: Apache Software License` **y** `Other/Proprietary License` |
+| Árbol en `main` | `LICENSE` (Apache-2.0 íntegro) **+ `LICENSE-BUSL` + `NOTICE`** |
+| `agents/top.md:9562` de esta KB | **`RESTRICTIVO / open-core — Quita`** |
+
+**Cómo se cablea.**
+
+```bash
+# 1) Recuperar la DECLARACIÓN del manifiesto (4 formatos, 2 ramas)
+#    compose/code/p171-manifiesto/manifiesto171.sh
+# 2) Parsear la expresión en lugar de compararla:
+norm() { tr 'A-Z' 'a-z' | sed 's/licenseref-/LICENSEREF:/g'; }
+expr_ancha_que() {   # $1 = publicada   $2 = declarada
+  # separar por AND / WITH: cada operando RESTRINGE
+  n=$(printf '%s' "$2" | grep -oiE ' and | with ' | wc -l)
+  [ "$n" -gt 0 ] && { echo "MAS_ANCHA: la declarada es compuesta"; return 0; }
+  # sufijo de versión: '-only' es más estrecho que la forma desnuda
+  case "$2" in *-only) case "$1" in *-only) ;; *) echo "MAS_ANCHA: falta -only"; return 0;; esac;; esac
+  return 1
+}
+```
+
+**Reglas, medidas.**
+1. **`AND` y `WITH` ESTRECHAN.** Si la declarada los lleva y la publicada no, la fila está mal.
+2. **`LicenseRef-` es siempre bandera**, nunca ruido: marca una concesión no estándar en el árbol.
+3. **`GPL-3.0` desnudo es ambiguo** entre `-only` y `-or-later`; `-only` es la lectura estrecha
+   (`rustledger/rustledger`, `yenbuilds/flightfabric-desktop`).
+4. **El campo del manifiesto es una DECLARACIÓN, no un texto de concesión** — misma clase que el badge
+   del README. Se publica como *«declarado en el manifiesto»*, **nunca** como *«concesión leída»*.
+5. 🔴 **Un `license = { file = "LICENSE" }` no declara nada**: apunta. Hay que seguir el puntero
+   (`dungnotnull/pet-farm-biosafety-monitor-agent-skill`).
+
+---
+
+## Receta P171-2 — Aterrizar una corrección EN LA CELDA, y verificarlo con `grep`
+
+**Problema que resuelve.** La pasada 170 midió correctamente que una fila llevaba 21 meses de retraso,
+escribió *«se marca, no se borra, y la marca lleva fecha de re-medición»* — y lo escribió **en prosa,
+al final de otro fichero**. Hoy las celdas siguen sin marca, y hay **dos**, no una.
+
+**El procedimiento, que es corto a propósito.**
+
+```bash
+SLUG='IfcOpenShell/voxelization_toolkit'; VIEJO='2025-04-02'; NUEVO='2026-12-28'
+# 1) ENUMERAR todas las celdas, no la que salió en la búsqueda
+grep -rn "$SLUG" --include='*.md' . | grep -F "$VIEJO"      # -> 2 ficheros, no 1
+# 2) MARCAR en la celda, sin borrar el valor viejo
+sed -i "s#| \*\*$VIEJO\*\* |#| ~~$VIEJO~~ → **$NUEVO** (re-medido 2027-01-01) |#g" \
+  agents/top.md repos/foundations.md
+# 3) VERIFICAR que no queda ninguna sin marcar — este paso es el que falta siempre
+test "$(grep -rn "$SLUG" --include='*.md' . | grep -cF "$VIEJO" )" = \
+     "$(grep -rn "$SLUG" --include='*.md' . | grep -F "$VIEJO" | grep -c 're-medido')" \
+  && echo OK || echo 'QUEDAN CELDAS SIN MARCAR'
+```
+
+🔑 **La regla: una corrección se declara cerrada cuando un `grep` no encuentra ninguna celda sin
+marcar, no cuando está bien explicada.** Y el paso 1 es obligatorio: **el valor malo casi nunca está
+en un solo sitio en un corpus append-only que copia filas entre ficheros.**
+
+---
+
+## Receta P171-3 — Resolver un estado cuando la API devuelve un error, sin dejar que el error vote
+
+**Problema que resuelve.** `171-D1`: un `422` comparado contra `"true"` se contó como `false`, y la
+matriz imprimió `precision=66.7%` sobre una predicción que vale `100%`.
+
+```bash
+estado_archivado() {   # $1 = owner/repo  -> true | false | INDETERMINADO
+  j=$(gh api -X GET search/repositories -f q="repo:$1" \
+        --jq '.items[0].archived' 2>/dev/null | tr -d '\n')
+  case "$j" in
+    true|false) echo "$j"; return ;;                 # respuesta
+    *) : ;;                                          # error, vacío, 422: NO es respuesta
+  esac
+  # segundo canal: el CUERPO. Existe, y dice lo suyo.
+  for r in main master; do
+    b=$(curl -s -m 20 "https://raw.githubusercontent.com/$1/$r/README.md")
+    [ -z "$b" ] && continue
+    printf '%s' "$b" | grep -qiE 'has been archived|repostatus.*unsupported|no longer maintained' \
+      && { echo true; return; }
+    echo INDETERMINADO; return
+  done
+  echo INDETERMINADO
+}
+```
+
+**Reglas.**
+1. **Sólo `true` y `false` son respuestas.** Todo lo demás es `INDETERMINADO`, y un `INDETERMINADO`
+   **se excluye del denominador**; no se cuenta como negativo ni como positivo.
+2. **Nunca comparar un resultado de `jq` contra una cadena sin comprobar la forma antes.**
+3. **El cuerpo es el canal de desempate**, y en `ropensci/citesdb` bastó: *«This package has been
+   archived»* en un README de 356 B.
+4. 🔴 **Si el informe final trae una cifra de precisión, hay que poder decir cuántos
+   `INDETERMINADO` se excluyeron.** Una matriz que no los reporta está escondiendo su propio margen.
+
+---
+
+## Receta P171-4 — Preguntar por PAÍS antes de declarar un hueco regional
+
+**Problema que resuelve.** Dos pasadas declararon *«hueco de regulación de IA en APAC»*. Una consulta
+por país lo cerró al primer intento: **5 de 5**.
+
+| Región | Granularidad que falla | Granularidad que funciona |
+|---|---|---|
+| **APAC** | `AI travel APAC {año} adoption regulation players` → *«poco sobre regulación específica de la región»* | una consulta por **China, Japón, Singapur, Australia, India** → **5 instrumentos nombrados y fechados** |
+| **LATAM** | inglés, regional → *«la regulación está fragmentada»*, sin nombrar nada | **portugués + `PL 2338`** → autógrafo del Senado `2025-03-17`, crea el **SIA** |
+| **EMEA** | — | **nominado para la 172** (Reino Unido, Alemania, Francia, España, Emiratos) |
+
+**Regla, ahora con dos mediciones detrás.**
+1. **Una región no es una jurisdicción.** «APAC» agrega cinco regímenes incompatibles; la media de
+   cinco regímenes es *«diverso y desigual»*, que es lo que devuelve la consulta regional.
+2. **Antes de escribir «la región no devolvió material», hay que poder decir a cuántos PAÍSES se
+   preguntó y en qué IDIOMA.** Un hueco declarado tras una consulta regional en inglés **no es un
+   hueco informado: es un hueco fabricado**, y esta KB fabricó éste durante dos pasadas.
+3. **El idioma es del MERCADO, no de la región** (`171-P4`): la consulta en español que se lanzó para
+   LATAM devolvió el mejor hallazgo de **EMEA** (Civitatis exponiendo catálogo a agentes por MCP).
+
+---
+
+## Receta P171-5 — Postventa agentic sobre WhatsApp para LATAM, con piezas que esta KB ya verificó
+
+**Por qué esta y no un planificador.** Medido en `intel/market.md` de esta fecha: en LATAM el agente
+de viajes **ya vive en WhatsApp** (Avianca y LATAM Airlines operan ahí cambios de vuelo y reclamos).
+Un planificador web es un producto de otra región. Y el reloj de **`PL 2338/2023`** convierte la
+gobernanza del agente en **requisito de ley**, no en buena práctica: es argumento de venta.
+
+```
+[Canal]            WhatsApp Business API            (del operador, no open source)
+                              ↓
+[Orquestador]      el agente que decide             ← aquí entra el estudio
+                              ↓
+   ┌──────────────┬───────────────────┬──────────────────────┐
+[Referencia]   [Ruteo]           [Plataforma que ya opera]  [Gobernanza]
+tuniucorp/      graphhopper /      QloApps                    marco agentic
+aigc-agents     valhalla           (PMS + booking)            de IMDA (Singapur)
+Apache-2.0      Apache-2.0/MIT     OSL-3.0 + AFL-3.0          no estatutario
+50★, push                          (módulos)                  ⇒ adoptable como
+2025-04-19                                                    referencia sin
+(≈20 meses)                                                   obligación legal
+```
+
+**Dónde se enchufa cada pieza.**
+1. **`tuniucorp/aigc-agents` (Apache-2.0, `LICENSE` 11.357 B leída) NO es la base de ejecución** —
+   lleva ~20 meses sin push. **Es la referencia de arquitectura**: es el único agente de viajes de
+   esta KB publicado por **una OTA en producción** (Tuniu), y modela el problema por dominios sobre
+   Spring AI. Se lee, no se despliega.
+2. **Ruteo y geocoding** salen de la capa fundacional ya verificada por esta KB
+   (`graphhopper/graphhopper` Apache-2.0, `valhalla/valhalla`), **con la obligación sobre el DATO de
+   OpenStreetMap (ODbL) ya registrada en `repos/foundations.md`, que no es la licencia del motor.**
+3. **La plataforma que ya opera un hotel o una agencia** es `QloApps` — **y su asimetría de licencia
+   está medida en `verticals/solutions.md`: OSL-3.0 el core, AFL-3.0 los módulos.** Se extiende por
+   módulo, que es el lado permisivo.
+4. **La gobernanza se toma prestada de Singapur**, cuyo *Model AI Governance Framework for Agentic AI*
+   (2026-01-22) es **explícitamente no estatutario**: sirve de plantilla de controles sin asumir
+   obligación legal en LATAM, y deja el expediente listo para cuando `PL 2338` entre en vigor.
+
+🔴 **Lo que esta receta NO afirma.** No hay repositorio oficial de Civitatis que enchufar: la búsqueda
+por API devuelve sólo clones y trabajos de estudiantes (`Kaz9487/ordo-civitatis` MIT 3★ y cuatro más a
+0★). **El MCP de Civitatis es inteligencia de mercado, no una dependencia disponible.**

@@ -13,6 +13,50 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 171: 🥇🥇 **El canal GLOBAL también se saturó: 19 de 20 candidatos ya estaban en el censo, y el único nuevo lleva 20 meses parado**
+
+> **Serie de ruido #298.** Censo de contraste: `compose/code/p171-descubre/censo_total.txt`, **2.157
+> slugs**. Las 4 consultas globales obligatorias corrieron y devolvieron material.
+
+### `171-P6` — **REFUTADA a 1** (cota: ≥ 2 repos nuevos con concesión permisiva leída del fichero)
+
+| Resultado | n |
+|---|---|
+| Candidatos extraídos de las 4 consultas globales | **20** |
+| **Ya presentes en el censo** (no cuentan) | **19** |
+| Nuevos | **1** |
+| Nuevos con concesión permisiva **leída del fichero** | **1** — [`tuniucorp/aigc-agents`](https://github.com/tuniucorp/aigc-agents), Apache-2.0 (11.357 B), 50★ |
+
+🔑 **La 170 midió el canal global como «NO agotado» frente al regional, que lleva tres pasadas
+saturado. Esta pasada lo mide al 95 % de repetición.** No está envenenado: está **exhausto para esta
+forma de consulta**. ⇒ Las cuatro consultas globales obligatorias siguen siendo obligatorias, pero
+**dejan de ser un canal de descubrimiento y pasan a ser un canal de confirmación**; el hallazgo nuevo
+de esta pasada vino del **idioma** (ver `intel/market.md`), no del canal global en inglés.
+
+🔴 **Y lo que NO se escribió, habiéndolo encontrado:** las consultas devolvieron
+`zero-to-mastery/travel-guide`, `michaelpersonal/trip-optimizer`, `RajveerSingh-24/ai_travel_agent`,
+`busrarafa/ai-travel-planner` y una docena más de planificadores personales de 0–3★ — **todos ya en el
+censo y ninguno con base para una fila nueva.** También `apache/ofbiz` (Apache-2.0, real, pero **no es
+travel**: es un framework ERP genérico, ya registrado como tal). **Padding con licencia verificada
+sigue siendo padding** (`retail` `89-P5`, `OrcaReplay` en la 170).
+
+### 🔴 `171-D6` — una grafía equivocada y un `ls-remote` que PIDE CONTRASEÑA en vez de fallar
+
+La búsqueda en español nombró el proyecto de Tuniu como **`TuniuCorp/AIGCAgents`**. Medido:
+
+| Grafía | Respuesta de `git ls-remote` |
+|---|---|
+| `TuniuCorp/AIGCAgents` | `fatal: could not read Username for 'https://github.com'` |
+| `tuniuCorp/AIGCAgents` | `fatal: could not read Username for 'https://github.com'` |
+| **`TuniuCorp/aigc-agents`** | **`5f1359897463a5ea58b680115c8a9ebac520a3af  HEAD`** ✅ |
+
+🔑 **Un repositorio inexistente (o privado) no devuelve `404` por este canal: pide usuario.** Un
+script que interprete «pidió credenciales» como «problema de autenticación» y reintente, o que lo
+cuente como fallo de red, **convierte un nombre mal escrito en un corte de entorno**. El slug
+canónico que devuelve la API es `tuniucorp/aigc-agents` (propietario en minúsculas).
+
+---
+
 ## 2027-01-01 — pasada 170: 🥇🥇 **Un «NO EXISTE» de esta KB era un RENOMBRE, y se prueba con dos READMEs byte a byte idénticos — pero los otros seis veredictos de inexistencia estaban BIEN**
 
 > **Serie de ruido #290.** `169-P5` midió que `ESTADO_CERO_BIEN_FORMADO` no es prueba de ausencia y

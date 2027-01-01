@@ -11710,3 +11710,57 @@ a `transit` hay que añadirle una palabra, a `hospitality` hay que **leerle la d
 Apache-2.0, push 2026-10-01** — entra por `travel` porque su descripción dice ***«Time travel for AI
 agents»***. **Es un depurador de agentes, no una pieza de viajes.** Licencia verificable, salud
 impecable, dominio equivocado: **la fila más tentadora de la pasada y la que no se escribe.**
+
+## Añadido 2027-01-01 (pasada 171) — Un agente de viajes de una OTA real, Apache-2.0 leída del fichero, y **una fila de esta KB que dice «✅ Apache-2.0» sobre un repositorio que envía `LICENSE-BUSL`**
+
+> **Serie de ruido #295.** Cabeza de serie medida **insensible a mayúsculas** (`#294`); en minúscula
+> sale `#28` y habría reiniciado la serie 266 ids por debajo. El campo
+> `noise_series_by_industry.travel` sigue en **`23`**: **271 por debajo**, octava caída.
+
+### La única alta de la pasada: `tuniucorp/aigc-agents`
+
+El canal **global** de descubrimiento devolvió **20 candidatos** y **19 ya estaban en el censo**
+(`compose/code/p171-descubre/censo_total.txt`, 2.157 slugs). El único nuevo es real y es travel:
+
+| Agente | Repo | Licencia (LEÍDA DEL FICHERO) | Stars | Último push | Qué es | Región |
+|--------|------|------------------------------|-------|-------------|--------|--------|
+| **Niu Travel Agent** | [`tuniucorp/aigc-agents`](https://github.com/tuniucorp/aigc-agents) | **Apache-2.0** — `LICENSE` **11.357 B**, cabecera *«Apache License / Version 2.0, January 2004»*, presente en `main` **y** `master` | 50 | **2025-04-19** (re-medido 2027-01-01: **≈ 20 meses parado**) | Agente de viajes sobre LLM de **Tuniu (途牛)**, OTA china cotizada. Spring Boot + Spring AI. El README se titula *«Niu Travel Agent»* y se describe como *«OTA … intelligent agent project based on LLM»* | **APAC** (China) |
+
+🔑 **Por qué esta fila importa más que su número de estrellas:** es el primer agente de viajes de
+esta KB **publicado por una OTA en producción**, no por un autor individual ni por un *sample* de
+proveedor cloud. 🔴 **Y se publica con su defecto al lado: 20 meses sin push.** No se recomienda
+como base viva; se recomienda como **referencia de arquitectura** de cómo una OTA real modeló el
+problema (Spring AI, agentes por dominio).
+
+🔴 **La grafía importa:** `TuniuCorp/AIGCAgents` —el nombre tal como lo devolvió la búsqueda en
+español— **no existe**. El slug real es `tuniucorp/aigc-agents`. Ver `171-D6`.
+
+### 🔴 Corrección a dos filas de esta KB: `sensepraxis/fangmanle-ai-native-pms`
+
+`repos/foundations.md:4220` publica **«✅ Apache-2.0 (`LICENSE`)»**, con marca de verificado y sin
+matiz. Medido hoy por el canal de **manifiesto**:
+
+- `pyproject.toml` declara `license = { text = "`**`Apache-2.0 AND LicenseRef-BUSL-1.1`**`" }`
+- sus `classifiers` incluyen **a la vez** `License :: OSI Approved :: Apache Software License`
+  **y** `License :: Other/Proprietary License`
+- el árbol envía **`LICENSE`** (Apache-2.0 íntegro) **y `LICENSE-BUSL`** y `NOTICE`
+
+⇒ La concesión **no es** Apache-2.0 a secas: es Apache-2.0 **más** una Business Source License sobre
+parte del árbol. 🔑 **`agents/top.md:9562` ya lo tenía clasificado como `RESTRICTIVO / open-core —
+Quita`, y `repos/foundations.md:4220` sigue diciendo `✅ Apache-2.0`. La KB ya sabía la respuesta
+correcta en un fichero mientras publicaba la incorrecta en otro.** Se marca aquí, con fecha de
+re-medición **2027-01-01**, y **no se borra** ninguna de las dos.
+
+### 🔴 Y la fila que la pasada 170 dijo que iba a marcar, y no marcó
+
+La 170 escribió, en `repos/foundations.md`, *«`agents/top.md:2908` … La fila lleva **21 meses de
+retraso**. **Se marca, no se borra** … y la marca lleva **fecha de re-medición: 2027-01-01**»*.
+**Medido hoy: `agents/top.md:2908` sigue diciendo `| **2025-04-02** |` y no lleva marca alguna.**
+Y hay **una segunda copia que la 170 no nombró**: `repos/foundations.md:3150`, con el mismo valor.
+
+| Slug | Valor publicado en la celda | `pushed_at` real (2027-01-01) | Retraso | Dónde |
+|---|---|---|---|---|
+| [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | `2025-04-02` | **2026-12-28** | **20,9 meses** | `agents/top.md:2908` **y** `repos/foundations.md:3150` |
+
+🔑 **La lección, que es de proceso y no de dato: una corrección escrita en PROSA AL FINAL DE OTRO
+FICHERO no es una corrección.** El compilador lee la celda, y la celda no cambió. ⇒ `Receta P171-2`.

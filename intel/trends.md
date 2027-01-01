@@ -32988,3 +32988,147 @@ significa «GitHub no supo clasificarla», y el caso que peor clasifica es el qu
    volverá a leer `next: 6` y hará `travel` por 16.ª vez, mientras 11 industrias llevan ≥ 15 pasadas sin
    una sola actualización.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de empuje a `main`.
    Decisión del dueño — y sigue siendo, con diferencia, la deuda más cara de esta KB.**
+
+## Añadido 2027-01-01 (pasada 171) — **Tres aciertos y tres refutaciones, y lo que se aprendió está casi todo en las refutaciones y en un `422`**
+
+> **Serie de ruido #301.**
+
+### 30. 🥇🥇🥇 Un error de la fuente leído como respuesta de la fuente invierte un veredicto
+
+La matriz de confusión de `171-P1` preguntó a la API de GitHub si tres repositorios estaban
+archivados. Para uno (`ropensci/citesdb`) la API devolvió **`422 Validation Failed`**. El instrumento
+lo comparó contra la cadena `"true"`, no coincidió, y **lo contó como `archived=false`**: un
+verdadero positivo pasó a falso positivo y la matriz imprimió **`precision=66.7%`** — por debajo de
+la cota del 80 % — sobre una predicción cuyo valor real es **100 %**. Resuelto leyendo el cuerpo
+(*«This package has been archived»*), la matriz es `VP=3 FP=0`.
+🔑 **Un `422` no es un `false`. Y el daño de confundirlos no es un fallo ruidoso: es un número
+plausible en el informe final.** Inverso exacto de `89-D8` de `retail`, que contó sus errores de API
+como **éxitos**; esta variante es peor, porque **un negativo falso se parece a un dato**.
+
+### 31. 🥇🥇 En una expresión SPDX, `AND` estrecha la concesión, y un comparador de subcadena lo aprueba
+
+`171-P3` buscó filas cuyo manifiesto **contradijera** lo publicado y encontró **cero de 35**. El
+hallazgo está en las cuatro que el comparador llamó «coincide por subcadena»:
+`Apache-2.0` contra **`Apache-2.0 AND LicenseRef-BUSL-1.1`** (`sensepraxis/fangmanle-ai-native-pms`,
+que además envía `LICENSE-BUSL` y se clasifica a la vez como OSI-Apache y `Other/Proprietary`);
+`MIT` contra **`MIT AND CC-BY-4.0`**; y dos `GPL`/`AGPL` a secas contra sus **`-only`**.
+🔑 **La concesión publicada está contenida LITERALMENTE en la declarada y es MÁS ANCHA que ella.**
+La diferencia cae exactamente donde le importa a un estudio: una se puede construir, la otra lleva
+cláusula comercial sobre parte del árbol. **Un comparador de igualdad o de subcadena no puede ver un
+estrechamiento; hay que parsear la expresión.**
+
+### 32. 🥇🥇 Un hueco regional puede ser una propiedad de la consulta, no del territorio
+
+Dos pasadas declararon *«hueco de regulación de IA en APAC»* tras **una** consulta regional.
+**Cinco consultas nacionales devuelven cinco instrumentos nombrados y fechados** (China, Japón,
+Singapur, Australia, India — tabla completa en `intel/market.md`). El hueco **no existía**.
+🔑 **Una consulta regional sobre APAC agrega cinco regímenes incompatibles y devuelve generalidades;
+por eso «no aparece» no significa «no hay».** El corolario es incómodo y se registra: **la KB
+declaró un hueco informado, cumplió la regla de declararlo en vez de callarlo, y el hueco era un
+artefacto.** Declarar un hueco es necesario y **no** es suficiente: hay que declarar también **con
+qué granularidad se preguntó**.
+
+### 33. 🥇 El idioma de la consulta no determina la región del hallazgo
+
+La tendencia 28 de la 170 estableció que el idioma de la consulta fabrica huecos regionales, y
+nominó consultar en el idioma de la región. Se hizo, y **acertó** (`171-P4`): LATAM devolvió
+WhatsApp como canal del agente y `PL 2338/2023` con fecha, nada de lo cual dio el inglés. **Pero el
+hallazgo más accionable de la pasada —Civitatis abriendo catálogo a agentes por MCP— es EMEA y lo
+devolvió una consulta en español.**
+🔑 **La regla correcta no es «el idioma de la región» sino «el idioma del MERCADO», y un idioma
+sirve a varias regiones.** El español cubre España y toda Hispanoamérica; atarlo a LATAM deja EMEA
+sin cubrir en el mismo idioma que la habría cubierto.
+
+### 34. 🥇 En un corpus append-only, «la KB dice dos cosas» es el estado normal
+
+Veinte slugs llevan dos o más licencias registradas en estos ficheros. Abiertos los dos mayores,
+**ninguno es un conflicto**: en `Kamra-PMS/kamra-pms` los dos valores son **un antes y un después de
+una corrección que la propia KB documenta**; en `GIScience/openrouteservice` los tres son una
+**cardinalidad real de ficheros de concesión** (`LICENSE` GPL-3.0 + `LICENSE.LESSER` LGPL-3.0), ya
+resuelta.
+🔑 **Sólo el último valor en orden de fichero es la afirmación de la KB. Contar valores distintos
+como contradicciones mide historia, no error** — y en un fichero que por diseño nunca borra, esa
+métrica siempre devolverá un número grande y siempre será falsa.
+
+### 35. Una columna que se creía podrida está sana, y la podredumbre real era de proceso
+
+`171-P2` re-midió **135** filas con fecha absoluta de último push contra `pushed_at`. Caducadas por
+más de 6 meses (con 3 de tolerancia): **1**, que es **la que la 170 ya había encontrado**. Tasa de
+podredumbre **0,7 %** sobre 1.496 filas con fecha.
+🔴 **Lo que sí estaba roto:** la 170 escribió *«se marca, no se borra, y la marca lleva fecha de
+re-medición 2027-01-01»* — **en prosa, al final de otro fichero.** Las celdas siguen diciendo
+`2025-04-02`, sin marca, **en dos filas**, y la 170 sólo nombró una.
+🔑 **Una corrección que no aterriza en la celda no es una corrección, por muy bien redactada que
+esté.** Es el mismo fallo de aterrizaje que `171-G1` mide en la rotación, a otra escala.
+
+### 36. El canal global de descubrimiento alcanzó al regional
+
+**19 de 20** candidatos devueltos por las cuatro consultas globales obligatorias **ya estaban en el
+censo** de 2.157 slugs. La 170 midió el canal global como «no agotado» frente al regional, saturado
+desde la 168. **Hoy repite al 95 %.**
+🔑 **Las cuatro consultas globales dejan de ser descubrimiento y pasan a ser confirmación.** El único
+hallazgo nuevo de la pasada (`tuniucorp/aigc-agents`, Apache-2.0, **una OTA real**) entró por el
+**idioma**, no por el canal global en inglés. **El descubrimiento se mudó de canal y el presupuesto
+de consultas debería mudarse con él.**
+
+### 37. 🔴 Una reversión regulatoria que una KB acumulativa publicaría invertida
+
+La propuesta australiana de **diez *mandatory guardrails*** para IA de alto riesgo (2024-09) **fue
+retirada**: el gobierno declaró que no procederá, y cambió a **estándares nacionales** con legislación
+esperada a principios de **2027**; aparte, requisitos obligatorios para **IA frontera** desde
+**2026-11-10**.
+🔑 **Una KB que sólo añade acaba publicando lo contrario de lo vigente.** No basta con anexar: las
+afirmaciones regulatorias necesitan **fecha de medición y revisión**, porque **se invierten**, no
+sólo envejecen.
+
+## Nominaciones para la pasada 172
+
+1. 🥇🥇🥇 **PARSEAR LA EXPRESIÓN SPDX, NO COMPARARLA COMO CADENA (`171-P3` / tendencia 31).** Separar
+   por `AND` / `OR` / `WITH` y por el sufijo `-only` / `-or-later`, y **marcar toda fila cuya
+   concesión publicada sea MÁS ANCHA que la declarada.** **Cota: ACIERTO si ≥ 3 filas publicadas
+   resultan más anchas que su declaración.** Empezar por las cuatro ya nombradas
+   (`sensepraxis/fangmanle-ai-native-pms`, `Matdata-eu/slides-telematics-xsd-source-issues`,
+   `rustledger/rustledger`, `yenbuilds/flightfabric-desktop`). 🔴 **`LicenseRef-` es el marcador de
+   que hay una concesión NO estándar en el árbol: trátese siempre como bandera, nunca como ruido.**
+2. 🥇🥇 **ARREGLAR LAS CELDAS, NO ESCRIBIR OTRA NOTA (`171-D2`).** Dos filas siguen diciendo
+   `2025-04-02` con 20,9 meses de retraso (`agents/top.md:2908`, `repos/foundations.md:3150`), y
+   `repos/foundations.md:4220` sigue diciendo `✅ Apache-2.0` de un repositorio que envía
+   `LICENSE-BUSL`. **Cota: ACIERTO si las tres celdas quedan marcadas EN LA CELDA, con fecha de
+   re-medición, y un `grep` lo verifica.** 🔴 **Prohibido resolver esta nominación escribiendo otra
+   sección de prosa: es exactamente el fallo que denuncia.**
+3. 🥇 **EL UMBRAL DE POSICIÓN NECESITA UN SUELO RELATIVO (`171-G2`).** Es vacuo para READMEs de menos
+   de 400 B (`ropensci/citesdb`: 356 B, disparo al 81,2 % del documento). **Cota: re-aplicar
+   `min(400 B, 15 % del documento)` a las filas 401–600 del catálogo y ACIERTO si la precisión se
+   mantiene ≥ 80 % sobre ≥ 3 disparos Y ningún disparo proviene de un documento más corto que la
+   ventana.** 🔴 **Sellar el nuevo umbral ANTES de mirar, como se hizo con los 400 B.**
+4. 🔴 **CONSULTAR POR PAÍS TAMBIÉN EN EMEA Y LATAM (`171-P5` generalizada).** Funcionó 5 de 5 en
+   APAC. **Cota: ACIERTO si ≥ 3 países de EMEA y ≥ 2 de LATAM devuelven instrumento nombrado y
+   fechado que la consulta regional no dio.** Empezar por Reino Unido, Alemania, Francia, España,
+   Emiratos; y por Brasil, México, Chile, Colombia.
+5. 🔴 **CLASIFICAR LAS CAUSAS DEL `422` (`171-G3`).** Probado: renombre (HEAD idéntico en
+   `craveup-oss/openregulars` ≡ `opensource-loyalty`) **y otra cosa** (`ropensci/citesdb`: mismo slug,
+   existe, `raw` 200, `ls-remote` responde). **Cota: ACIERTO si se nombran ≥ 2 causas distintas con
+   ≥ 2 repositorios cada una.** 🔴 **Y `ls-remote` sobre un slug inexistente PIDE USUARIO en vez de
+   dar 404 (`171-D6`): no confundir eso con un fallo de entorno.**
+6. ⚠️ **NO RE-NOMINAR:** re-sondar grafías de concesión (agotado en la 170, 28 grafías × 2 ramas,
+   recuperación cero); el canal **regional** de descubrimiento (saturado desde la 168) **ni el canal
+   GLOBAL** (saturado esta pasada al 95 % — mantenerlos como confirmación obligatoria, no como
+   descubrimiento); y **re-medir la columna de fechas absolutas** (`171-P2`: sana al 99,3 %, no
+   volver sin una hipótesis nueva).
+7. 🔴 **DECISIÓN DEL DUEÑO, 29.ª pasada: la licencia de `gmilano/travel-kb`** (`162-G4` / `171-G4`).
+   ~2.157 slugs y ~23.000 filas publicadas bajo **ninguna concesión**. No resoluble desde aquí.
+8. 🔴🔴🔴 **`171-G1` — LA ROTACIÓN SIGUE ATASCADA: 16.ª PASADA CONSECUTIVA DE `travel`, Y EL
+   DIAGNÓSTICO DE LAS PASADAS 167–170 ESTABA CONTRA LA REFERENCIA EQUIVOCADA.** Las nominaciones 8
+   de la 167, 168, 169 y 170 afirman que *«`main` de `gmilano/globant-kb` sigue en `8f251eb`»*.
+   **Medido hoy: `origin/main` es `3c12ca5`; `8f251eb` es la cabeza de la RAMA de ingesta
+   `claude/ecstatic-mccarthy-rnuyc1`, TRES COMMITS POR DELANTE de `main`.** Cuatro pasadas leyeron
+   `git rev-parse HEAD` —que en este entorno devuelve la rama de sesión— y lo publicaron como el
+   hash de `main`. **El hecho de fondo es cierto y se confirma por otra vía:** `rotation.json` en
+   `main` sigue diciendo `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}`, y
+   hay **3.427 cabezas `claude/ecstatic-mccarthy-*` de 3.429**. 🔑 **Cada pasada empuja a una rama
+   nueva que nadie fusiona, así que la 172 volverá a leer `next: 6` y hará `travel` por 17.ª vez
+   mientras 11 industrias llevan ≥ 16 pasadas sin una sola actualización.** **Arreglo: fusionar a
+   `main`, o dar a la rutina permiso de empuje a `main`. Decisión del dueño, y sigue siendo con
+   diferencia la deuda más cara de esta KB.** ⚠️ **Y la lección de medición, que es nueva: el hecho
+   era correcto y la evidencia citada no lo era. Cuatro pasadas de confianza en una cifra que nadie
+   volvió a comprobar porque ya estaba escrita.**

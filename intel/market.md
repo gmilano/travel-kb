@@ -34272,3 +34272,155 @@ el hueco que lleva catorce pasadas devolviendo.**
   distintas. Escrito arriba con su pregunta al lado.
 - **`region` de la cabecera YAML sigue siendo `Global`** y las cuatro regiones siguen siendo las cuatro
   `###` del vocabulario cerrado, **sin `### Global`**, como en las 43 pasadas anteriores de este fichero.
+
+## Tamaño de mercado — pasada 171 addendum: **el hueco de regulación de APAC no existía; era la granularidad de la consulta**
+
+> **Serie de ruido #300.** Las 8 consultas obligatorias corrieron (4 globales + 4 regionales), **más
+> 5 consultas de regulación país por país en APAC** (`171-P5`) y **4 en español y portugués**
+> (`171-P4`). Convención de evidencia de este fichero: cada cifra lleva su fuente, y lo que sólo
+> aparece en blogs de proveedor va marcado **[sin verificar]**.
+
+### 🥇🥇🥇 `171-P5` — **ACIERTO, 5 de 5** (cota: ≥ 2 países con un instrumento NOMBRADO y FECHADO)
+
+Dos pasadas de esta KB declararon *«hueco de regulación en APAC»* tras preguntar **una vez, por
+región**. Preguntando **una vez por país**, los cinco devuelven instrumento con nombre y fecha:
+
+| País | Instrumento NOMBRADO | Fecha | Naturaleza |
+|---|---|---|---|
+| **China** | *Interim Measures* sobre servicios de interacción IA de tipo humano (CAC + NDRC + MIIT + M. Seguridad Pública + SAMR) | emitidas **2026-04-10**, en vigor **2026-07-15** | Vinculante. **No menciona turismo** |
+| **China** (turismo) | Opinión de implementación conjunta de **11 organismos** sobre servicios digitales para visitantes extranjeros, 14 medidas | **2026-02**, con metas a **2027 y 2030** | Sectorial, turismo explícito |
+| **Japón** | **AI Promotion Act** (ley de promoción de la IA) | plenamente en vigor **2025-09-01**; proyecto de **enmienda** previsto para la Dieta ordinaria de **2027** | Basada en principios, **sin obligaciones ni sanciones específicas** |
+| **Japón** (dato) | Reforma de la ley de protección de datos personales | sanciones penales más estrictas desde **2027-01-17** | Vinculante, y es la que más toca el dato de viaje |
+| **Singapur** | **Model AI Governance Framework for Agentic AI** (IMDA), 4 dimensiones | **2026-01-22** | **No estatutaria.** Singapur sigue sin ley general de IA |
+| **Singapur** | *Discussion Paper on Legal Responsibility for AI Agents* (IMDA) | **2026-05** | Consulta |
+| **Australia** | Requisitos obligatorios de seguridad para **IA frontera** | anunciados **2026-11-10** | Vinculante, acotado a modelos frontera |
+| **India** | **India AI Governance Guidelines** (MeitY) | **noviembre** | **No vinculantes** |
+| **India** | **DPDP Act** + **DPDP Rules 2025** | en aplicación | Vinculante, **con alcance EXTRATERRITORIAL** sobre quien ofrezca servicios a personas en India |
+
+🔑 **La lección es metodológica y cara: «la región no devolvió regulación» era una afirmación sobre
+la CONSULTA, no sobre la región.** Una consulta regional agrega cinco regímenes incompatibles y
+devuelve generalidades; cinco consultas nacionales devuelven cinco instrumentos. ⇒ `Receta P171-4`.
+
+🔴 **Y una REVERSIÓN que una KB desactualizada publicaría al revés:** la propuesta australiana de
+**10 *mandatory guardrails* en entornos de alto riesgo (2024-09)** **ya no sigue adelante** — el
+gobierno declaró que **no procederá** con ella, y cambió a un modelo de **estándares nacionales**, con
+legislación esperada a **principios de 2027**. **Quien tenga escrito «Australia introduce 10
+guardarraíles obligatorios» tiene hoy un dato invertido.** Las fuentes discrepan sobre el alcance
+final: un análisis académico (QUT) lo describe como abandono en favor de un toque más ligero.
+
+### ⚠️ `171-P4` — **ACIERTO**, con un matiz que corrige la tendencia 28
+
+Cota: ≥ 2 regiones con material específico del vertical que la consulta en inglés no devolvió.
+
+| Región | Hallazgo que SÓLO apareció en español/portugués |
+|---|---|
+| **LATAM** | **WhatsApp como el canal del agente**: Avianca y LATAM Airlines operan asistentes conversacionales en WhatsApp para cambios de vuelo y reclamos — *«un canal especialmente relevante en LATAM donde WhatsApp es la plataforma de comunicación»*. La consulta en inglés devolvió el planificador de LATAM y la plataforma de Perú, **y ni una palabra del canal** |
+| **LATAM / Brasil** | **`PL 2338/2023` nombrado y fechado**: autógrafo del Senado de **2025-03-17**, crea el **SIA** (Sistema Nacional de Regulação e Governança de IA) con potestad para definir nuevas hipótesis de alto riesgo. La consulta en inglés dijo *«la regulación está fragmentada»* y **no nombró ni un instrumento** |
+| **EMEA** | **Civitatis abre su catálogo a agentes de IA vía MCP** — una plataforma española de actividades exponiendo inventario a agentes por protocolo. No apareció en ninguna consulta en inglés |
+
+🔑 **El matiz que corrige la tendencia 28: el idioma de la consulta NO determina la región del
+hallazgo.** El hallazgo más accionable de esta pasada (Civitatis/MCP) es **EMEA** y lo devolvió una
+consulta en **español**, que esta pasada lanzó esperando servir a **LATAM**. ⇒ **«consultar en el
+idioma de la región» es demasiado estrecho; la regla correcta es «consultar en el idioma del
+MERCADO», y un idioma sirve a varias regiones.**
+🔴 **Civitatis se registra como inteligencia de mercado, NO como fila de repositorio:** la búsqueda
+por API de `civitatis` devuelve sólo clones y trabajos de estudiantes (`Kaz9487/ordo-civitatis` MIT 3★,
+`Contravel-2024/Civitatis-Frontend` 0★, y tres más a 0★). **No hay repositorio oficial que publicar.**
+
+## Oportunidades por región — pasada 171 (2027-01-01): **cada región tiene ya un reloj regulatorio con fecha, y por primera vez los cuatro están nombrados**
+
+### North America
+
+- **El dato sigue siendo que NO hay instrumento de IA aplicado a viajes, y van tres pasadas
+  midiéndolo.** 🔑 **Tres mediciones consecutivas convierten el hueco en un dato:** no es que no se
+  encuentre, es que **el vertical no está regulado por IA en esta región**, y la presión viene del
+  lado del **precio** y del **consentimiento**, no de la IA como tal. AltexSoft reporta un empuje
+  federal que acerca la regulación a **un estándar federal único** [sin verificar: nota breve, no se
+  abrió el artículo completo].
+- **Adopción, con las tres cifras que esta KB ya advirtió que NO se promedian:** 33 % de viajeros
+  estadounidenses usando IA generativa (TravelPulse); **84 % de líderes de viajes** declarando uso de
+  IA generativa y **56 %** de IA agentic (encuesta TransPerfect vía Skift). **Miden preguntas
+  distintas: consumidor vs. directivo.**
+- **Oportunidad para el estudio:** la apuesta de Skift es que **antes de final de 2027 al menos una
+  gran compañía o plataforma de viajes dejará que la IA del viajero negocie con la suya**, con el
+  humano aprobando la venta. **El encargo no es el agente: es el LADO VENDEDOR** — la puerta que
+  decide *qué agente entra*, y Skift ya reporta aerolíneas y grupos hoteleros decidiéndolo (Hyatt
+  reconstruyó su buscador para intención conversacional y publicó app de marca en ChatGPT; IHG
+  **en conversaciones** con Meta, **sin conclusión**).
+
+### EMEA
+
+- **El reloj tiene fecha exacta y es la más dura del mundo: `2027-08-02`**, cuando aplica el régimen
+  completo de gobernanza de alto riesgo del **EU AI Act**. Multas de hasta **35 M€ o el 7 % del
+  volumen global**. Los chatbots y los recomendadores de OTA caen en el escalón de **riesgo limitado**
+  con deberes de transparencia. **El Reino Unido apuesta por un toque más ligero**, lo que abre un
+  arbitraje de jurisdicción dentro de la misma región.
+- **Adopción:** **50 % de viajeros** declaran haber usado IA para planificar, **desde 41 % el año
+  anterior** (investigación Marriott Bonvoy). Para propietarios hoteleros, las barreras son
+  **privacidad y seguridad del dato (46 %)** y **coste (42 %)**.
+- **Jugadores nombrados:** Finnair (*primera aerolínea del mundo en crear una Native Order sobre
+  Nevio*), Accor (revenue management con IA sobre **5.800 propiedades**), y **Civitatis abriendo
+  catálogo a agentes por MCP**. Sabre (Niklas Andréen): *«En 2027, el servicio postventa será donde
+  los viajeros sientan de verdad el impacto de la IA»*.
+- 🔴 **El riesgo estructural que Skift nombra y que es una oportunidad de encargo:** los **hoteles
+  independientes europeos corren el riesgo de volverse invisibles en las respuestas de IA**, porque
+  Google AI Overviews sintetiza la respuesta e intercepta la consulta que antes llevaba tráfico a la
+  OTA. **Visibilidad en respuesta generada es un producto, y en EMEA tiene comprador y fecha.**
+
+### APAC
+
+- **La región con más volumen y —medido esta pasada— con MÁS instrumentos nombrados, no menos.** Ver
+  la tabla de `171-P5`: cinco países, cinco instrumentos fechados. **El régimen más exigente para un
+  operador extranjero no es el de IA sino el de DATO**: el **DPDP Act** indio alcanza
+  **extraterritorialmente** a quien ofrezca servicios a personas en India, y las sanciones penales
+  japonesas endurecen desde **2027-01-17**.
+- **Adopción, la más alta del mundo:** **64 % de los viajeros de APAC** usan IA al planificar o
+  durante el viaje (Booking.com vía Skift); **79 % de los profesionales** ya la usan y **97 %**
+  planea usarla (Expedia Group, informe *Future of APAC Travel 2026*). Dentsu matiza que se usa
+  sobre todo para **validar** elecciones ya conocidas, no para descubrir.
+- **Jugadores:** **Trip.com** descrito como de los más adelantados del mundo en experimentación;
+  **Fliggy** (Alibaba) publicó la skill `flyai` para embeber reserva en agentes de terceros;
+  **Tuniu** publica su agente bajo **Apache-2.0** (ver `agents/top.md` de esta fecha). **Las
+  superapps entran por frecuencia de uso, no por catálogo.**
+- **Oportunidad:** es la única región donde **el inventario se está exponiendo a agentes ajenos por
+  diseño** (Fliggy) y donde hay **código de OTA real bajo licencia permisiva** para partir. **Singapur
+  es el mejor sitio para aterrizar gobernanza**, porque su marco agentic es **explícito y no
+  estatutario**: se puede adoptar como referencia sin asumir obligación legal.
+
+### LATAM
+
+- **Cuatro hallazgos que sólo devolvió el idioma local**, y el regulatorio es el más accionable:
+  **`PL 2338/2023`** en Brasil, con autógrafo del Senado de **2025-03-17** y creación del **SIA**.
+  Fuera de Brasil la regulación sigue **fragmentada**: *ningún país latinoamericano tiene hoy un
+  régimen de IA plenamente maduro y armonizado entre sectores* (Baker McKenzie), con avance desigual.
+- **Adopción, la más entusiasta del mundo y con el `[sin verificar]` puesto donde toca:** **89 %**
+  declara familiaridad con la IA (investigación **patrocinada por Booking.com** — fuente interesada
+  declarada). La tasa general de adopción de IA de la región se cita en **40 %**. Un informe de
+  mercado proyecta la IA en turismo de LATAM creciendo a **25,9 % CAGR**, de **93,7 M USD (2024)** a
+  **372,6 M USD (2029)** — **[sin verificar: estimación de proveedor]**.
+- **Jugadores:** **LATAM Airlines** (agente de planificación de viaje), **Avianca** y **LATAM** con
+  asistentes en **WhatsApp**, **Perú** con plataforma nacional de turismo con asistente conversacional,
+  **Rappi** empujando hacia viajes. Multilaterales: **BID** (índice ILIA) e **ITU** (mapeo de marcos
+  legales de LAC) como referencias país por país.
+- 🥇 **La oportunidad específica de la región, y es de canal, no de modelo:** **el agente de viajes
+  en LATAM vive en WhatsApp.** Un planificador web es un producto de otra región. **Quien entregue
+  postventa agentic sobre WhatsApp —cambio de vuelo, reclamo, reembolso— entrega en el canal donde
+  la región ya está.** Y llega con el reloj de `PL 2338` encima, que es una ventaja: **la gobernanza
+  del agente se puede vender como requisito de ley, no como buena práctica.**
+
+### 🔧 Higiene de esta pasada
+
+- **Las 8 consultas obligatorias corrieron y las 8 devolvieron material**, más **5 nacionales de APAC**
+  y **4 en español/portugués**: **17 consultas** en total.
+- **Ningún hueco regional declarado por silencio.** El hueco de **North America** se declara
+  **afirmativamente y por tercera vez** (no hay instrumento de IA aplicado a viajes), que es distinto
+  de no haber buscado. **El hueco de APAC que arrastraban dos pasadas queda CERRADO y era falso.**
+- **Cifras marcadas `[sin verificar]`: 2** (mercado LATAM 93,7 → 372,6 M USD; estándar federal único
+  en EE.UU.). **Fuentes interesadas declaradas: 2** (Booking.com patrocinando el dato de LATAM;
+  Expedia Group el de APAC).
+- 🔴 **Una REVERSIÓN registrada explícitamente** (guardarraíles obligatorios de Australia, retirados),
+  porque una KB que acumula sin retirar publica lo contrario de lo vigente.
+- 🔴 **Tres cifras de adopción de EE.UU. que siguen sin promediarse** (33 % consumidor / 84 % y 56 %
+  directivos): miden preguntas distintas y van con su pregunta al lado.
+- **`region` de la cabecera YAML sigue siendo `Global`** y las regiones siguen siendo las **cuatro**
+  `###` del vocabulario cerrado, **sin `### Global`**, como en las 44 pasadas anteriores de este fichero.

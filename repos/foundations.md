@@ -12327,3 +12327,55 @@ nominación suponía.
 - 🔴 [`Kyle-liu888/langgraph-trip-planner`](https://github.com/Kyle-liu888/langgraph-trip-planner) —
   **95★**, push 2026-09-08, planificador LangGraph/FastAPI/Vue. **Ninguna concesión en las mismas 56
   sondas.** Sin concesión no hay entregable.
+
+## Añadido 2027-01-01 (pasada 171) — **La columna «último push» de esta KB está SANA: 1 de 135 filas re-medidas se pudrió, y es la que la 170 ya había encontrado**
+
+> **Serie de ruido #297.** Instrumentos en `compose/code/p171-caducidad/`.
+
+### `171-P2` — **REFUTADA**, y la refutación es el hallazgo
+
+La nominación 2 de la 170 afirmaba que *«la fecha absoluta se pudre en silencio»* y pedía marcar
+**≥ 3** filas con más de 6 meses de retraso. Medido:
+
+| Medida | Valor |
+|---|---|
+| Filas de tabla que llevan `slug` + **fecha absoluta en su propia celda** | **1.496** (685 `agents/top.md`, 719 `repos/foundations.md`, 92 `verticals/solutions.md`) |
+| Filas re-medidas esta pasada contra `pushed_at` | **135** (41 + 94, muestreo determinista, sin escoger a mano) |
+| Retraso **> 6 meses + 3 de tolerancia** (> 274 d) | **1** |
+| Retraso nominal > 183 d | **2** |
+| En la **zona de tolerancia** (183–274 d) | **1** — [`byigitt/visa-checker`](https://github.com/byigitt/visa-checker), reg. `2026-06-06`, real `2026-12-30`, **+6,8 meses** |
+| Sin resolver (`422`) | **0 de 135** |
+
+**1 < 3 ⇒ REFUTADA.** Y la única caducada es **`IfcOpenShell/voxelization_toolkit`**, que es
+**exactamente la que la 170 encontró**. 🔑 **La 170 generalizó de `n = 1` a una afirmación sobre una
+columna de 1.496 filas. 135 re-mediciones dicen que la columna está sana: tasa de podredumbre
+0,7 %.** El caso era real; la generalización no.
+
+🔑 **Y la tolerancia de ≥ 3 meses que la nominación exigía hizo su trabajo sin cambiar el veredicto:**
+`visa-checker` cae en la zona y queda fuera del recuento estricto. Sin tolerancia el conteo sería 2,
+**que sigue siendo < 3** — así que esta vez la tolerancia no salvó el veredicto, sólo la honestidad
+del número. **Se registra porque un control que no cambia el resultado sigue siendo un control.**
+
+### 🔴 `171-D5` — el muestreo que casi publica una refutación limpia por la razón equivocada
+
+La **primera** muestra (41 filas, ordenando por fecha registrada y tomando 1 de cada 37) devolvió
+**0 de 41** caducadas, con `min = 0`, `mediana = 0`, `max = 77 días`. Parecía una refutación rotunda.
+**Lo era por un artefacto del muestreo:** ordenar por fecha registrada concentra la masa en
+(a) filas de **2012–2016** cuyos repos están genuinamente muertos y cuya fecha es **exacta**
+(retraso 0) y (b) filas registradas hace semanas (retraso pequeño). **El estrato informativo —
+registrado entre 2024-07 y 2026-06, donde un repo pudo haberse movido— tiene 282 filas y la primera
+muestra no tocó ninguna.** El **control positivo conocido estaba en el corpus y no en la muestra**
+(`grep` lo confirma: 2 apariciones en `afirmaciones171.tsv`).
+🔑 **Una muestra que no contiene el control positivo no puede refutar nada, y su `0 de 41` se lee
+igual que una medición.** Se re-muestreó el estrato (94 de 282) y ahí apareció el caso.
+
+### Huecos de concesión de esta pasada
+
+- 🔴 **`171-G2` — el umbral de 400 B es vacuo para documentos de menos de 400 B.** Ver
+  `agents/trending.md` de esta fecha: `ropensci/citesdb` tiene un README de **356 B** entero.
+- 🔴 **`171-G3` — `422` no es sinónimo de renombre.** Probado con HEAD idéntico en
+  `craveup-oss/openregulars` ≡ `craveup-oss/opensource-loyalty`, y **refutado** por `ropensci/citesdb`,
+  que da `422` sin haber sido renombrado.
+- 🔴 **`171-G4` — la licencia de `gmilano/travel-kb`, 29.ª pasada.** Este fichero publica hoy **719**
+  afirmaciones con fecha y el repositorio entero sigue **sin concesión de ningún tipo**. Bloqueante
+  nombrado, decisión del dueño, no resoluble desde aquí.

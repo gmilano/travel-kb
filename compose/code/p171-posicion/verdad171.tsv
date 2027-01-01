@@ -1,0 +1,10 @@
+slug	archived	stars	pushed_at	spdx
+auth0-lab/mdl	true	91	2026-05-21T07:24:08Z	Apache-2.0
+exxamalte/python-georss-tfs-incidents-client	true	0	2025-11-01T12:25:04Z	Apache-2.0
+ropensci/citesdb	{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}
+eclipse-tractusx/digital-product-pass	true	51	2025-09-18T16:15:42Z	Apache-2.0
+gotify/server	false	16662	2026-12-26T01:54:04Z	NOASSERTION
+liketrek/TREK	false	16704	2026-12-29T13:31:19Z	AGPL-3.0
+Kamra-PMS/kamra-pms	false	192	2027-01-01T02:06:55Z	Apache-2.0
+riege/one-record-converter	false	13	2026-12-15T00:00:10Z	UPL-1.0
+FATHOM5CORP/ais	false	21	2019-01-02T00:18:12Z	MIT
