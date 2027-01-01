@@ -35510,3 +35510,142 @@ la de APAC: un titular 🥇 que un cliente puede leer y repetir.** ⇒ **nominac
 - 🔴 **Ninguna cifra nueva de mercado se publica esta pasada**: las consultas globales devolvieron
   las mismas de la 177 (9 % preparación, < 1–2 % reservas, 33 % EE. UU.). **No se re-citan como si
   fueran nuevas.**
+
+## Tamaño de mercado — pasada 179 addendum: **no hay cifra nueva, y por primera vez se dice cuánto de ESTE fichero no se podía ni contar**
+
+> **Serie de ruido #364.** Sobre sellado en `ad16f64` antes de la primera consulta.
+
+**Las 4 consultas globales devolvieron las cifras que esta KB ya tenía**, y se comprobó slug a slug
+y cifra a cifra: `93,7 M USD`/`372,6 M USD`/`25,9 %` (LATAM, MarketsandMarkets) → **169, 168 y 127
+citas previas**; `MarketsandMarkets` **108**; `Oliver Wyman` **10**. 🔴 **Cero cifras nuevas de
+mercado. No se re-citan como si lo fueran.** Lo único sin precedente es una **predicción**, no una
+medición: Skift sitúa en *«final de 2027»* el primer caso de una plataforma grande dejando que el
+**AI del viajero negocie con el AI de la empresa** — **se archiva como pronóstico de medio sectorial
+y no entra en ninguna tabla de cifras.**
+
+🔴🔴 **Lo que sí es nuevo, y es sobre este fichero: `intel/market.md` concentra 177 de las 204
+apariciones del constructo «la única región X» — y un `grep -i` en el locale de este entorno sólo ve
+148 de esas 177.** **29 celdas de este fichero (16,4 %) han sido literalmente incontables para todos
+los instrumentos de esta KB**, porque están escritas en MAYÚSCULAS con acento. Ver `Patrón 427`.
+
+## Oportunidades por región — pasada 179 (2027-01-01): **cuatro afirmaciones absolutas de este fichero son FALSAS, tres caen por la misma celda de Perú, y DOS se escribieron 38 y 28 pasadas DESPUÉS de que esa celda ya estuviera aquí**
+
+`179-P1` **ACIERTO**: **30** apariciones adjudicadas a mano (cota ≥ 25) ⇒ **4 PLENAS + 4 PARCIALES**
+(cota ≥ 3 falsas, separando plenas de parciales) y **21 EN PIE** + 1 no aplica.
+Instrumento y adjudicación fila a fila en `compose/code/p179-unica/`.
+
+### North America
+
+- 🔴 **`intel/market.md:23666` — PARCIAL.** La fila dice *«no hay ley horizontal de IA, sólo la
+  recomendación de marzo de 2026»*. **Cierto a nivel FEDERAL, escrito en absoluto:** esta misma KB
+  documenta el **Colorado AI Act**, que es **horizontal y estatal**. **Le falta la palabra
+  «federal»**, y es la palabra que decide si un cliente de Denver está o no en alcance.
+- ⚠️ **`intel/market.md:33177` — PARCIAL.** *«la única región donde se documenta adopción creciente
+  y confianza decreciente a la vez»* es una afirmación sobre **la cobertura de fuentes de esta KB**,
+  escrita como afirmación sobre el mundo. **La fuente es UN informe (TravelPulse, dic-2026) sobre
+  viajeros estadounidenses.**
+- ✅ **EN PIE:** `:836` (liquidación propia ICH/ACH + ARC Connex Orders, 2026-01-27) y `:2413`
+  (*«no hay IVA federal que devolver»*, que **el propio cuerpo acota** a «las cuatro regiones»).
+- 🔴 **El reloj de Colorado NO queda resuelto en fuente primaria.** `coag.gov` y `sos.state.co.us`
+  son **inalcanzables desde este entorno** (ver higiene). Lo que la 178 dejó en fuente secundaria
+  —reglas **2027-01-14**, abstención del fiscal general hasta **2027-04-14**— **sigue sin
+  confirmación de dominio oficial y así se mantiene, marcado.**
+- **Pieza nueva, permisiva, utilizable:** [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator)
+  y [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli), **`CC0-1.0`** leído de
+  `package.json` (**1.745 B** y **1.387 B**), **5★**, push **2026-12-03**. Validador oficial del
+  fichero de transparencia de precios hospitalarios de CMS. **`CC0` es dominio público: cero
+  fricción de pliego**, y conecta con el plano de **turismo médico** que esta KB ya sigue.
+
+### EMEA
+
+- 🔴🔴 **`intel/market.md:33060` — PLENA, y se refuta SOLA.** Dice *«Regulación — la única región con
+  fuente de verdad»* y **cuatro líneas más abajo**: *«los dominios oficiales de la UE no se alcanzan
+  desde este entorno. Todo lo anterior es de **fuente secundaria**»*. **Una celda no puede ser la
+  única fuente de verdad y declarar secundaria su propia fuente.** Además la contradice
+  `intel/market.md:28815` (Perú, `Ley 31814` + `DS 115-2025-PCM`, **vigente**).
+  🔴 **Escrita en la pasada 163 (2026-12-31), 28 pasadas DESPUÉS de que la celda de Perú entrara en
+  este mismo fichero.**
+- ✅ **EN PIE, y son la mayoría:** `:8106` (Reglamento (UE) 2021/782 art. 19), `:8136`
+  (Directiva (UE) 2024/825 *EmpCo*), `:8038` (EN ISO 24803:2017), `:6675`, `:6221`, `:7183`, `:9032`,
+  `:8377`, `:8423`, `:8786`, `:35262`, `:9086`. **Doce de doce acotadas por su plano o su tabla** —
+  **EMEA es, con diferencia, la región que mejor escribe sus absolutos en este fichero.**
+- **Piezas nuevas, con concesión leída del manifiesto:**
+  [`DoubleH10/zatca-mcp`](https://github.com/DoubleH10/zatca-mcp) — **Apache-2.0**
+  (`pyproject.toml` **1.918 B**, forma `{"text": …}`), **5★**. MCP de **facturación electrónica
+  ZATCA (Arabia Saudí)**: es el Golfo, y el Golfo es EMEA en el vocabulario de esta tabla.
+  [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) —
+  **`MIT AND CC-BY-4.0`** (`package.json` **634 B**): **expresión SPDX compuesta**, que obliga a
+  atribuir la parte documental aunque el código sea MIT.
+- 📌 **Y el repo de viaje más grande del censo es de EMEA y hoy queda canónico:**
+  `LetsFG/LetsFG` (**2.296–2.362★**) es **MIT sin calificar**, titular **MENTAL BALANCE sp. z o.o.**
+  (Polonia). Celda canónica con grafía, bytes y `sha256` en `agents/top.md`.
+
+### APAC
+
+- ✅ **EN PIE las tres afirmaciones de adopción** (`:30752`, `:27498`, `:14049`): *«la única región
+  donde la adopción EMPRESARIAL supera a la de consumidor»* (**79 % vs 64 %**). **Coherentes entre
+  sí y ninguna celda del corpus atribuye esa inversión a otra región.** Las consultas de hoy la
+  re-confirman (Expedia Group: **79 %** de empresas APAC usan IA, **97 %** prevé seguir).
+- ⚠️ **`intel/market.md:11503` — PARCIAL.** *«La única región del mundo que BORRÓ su protección»*
+  (custodia del dinero anticipado) convive con `:2352`, *«la única región del mundo donde el deber
+  RETROCEDIÓ»* (North America, precio total). **Sólo las acota su cabecera; el texto dice «del
+  mundo» en los dos casos.**
+- 🔴 **El reloj coreano NO queda resuelto en fuente primaria.** `msit.go.kr` es **inalcanzable desde
+  este entorno** por los **dos** canales probados (`curl` y `WebFetch`). El suelo de
+  **~2027-01-22** que dejó la 178 **sigue siendo un suelo, no un vencimiento**, y se mantiene así.
+- ⚠️ **`Hsuant/LifeLens` (44★) queda recuperado como `CC BY-NC 4.0`** — **no comercial** — pero
+  **su región NO se establece con la evidencia de esta pasada** y por eso **no se le asigna**. Se
+  declara en vez de colocarse a ojo.
+
+### LATAM
+
+- 🔴🔴🔴 **TRES PLENAS, y las tres caen por `intel/market.md:28815`** — **Perú, `Ley 31814` +
+  `DS 115-2025-PCM`, vigente desde ~enero de 2026**, publicada aquí **desde la pasada 135
+  (2026-12-30)**:
+  1. **`intel/market.md:34731`** *(pasada **173**, 2027-01-01)* — *«**La única región cuyo
+     instrumento principal NO está en vigor**»*. 🔴 **Escrita 38 pasadas DESPUÉS de que la celda de
+     Perú estuviera en este mismo fichero.** La sección lista `PL 2338/2023` de Brasil como el
+     instrumento de la región **y no menciona Perú.**
+  2. **`intel/market.md:18965`** *(pasada 70, 2026-12-14)* — *«LATAM es la única región donde ya se
+     ejecutó una venta agéntica de punta a punta **Y no hay ley horizontal que la gobierne**»*.
+     `Ley 31814` **es** horizontal y **está** en vigor. ⚠️ **Ésta CADUCÓ**: al escribirse, la celda
+     de Perú aún no existía. **La 178 ya adjudicó el ENCABEZADO de esta misma sección (`:18941`);
+     hoy cae también el CUERPO.** 🔑 **El defecto no es una celda: es la sección.**
+  3. **`compose/patterns.md:1415`** *(pasada 10, 2026-11-23)* — *«Es la única región donde hoy no hay
+     nada que cumplir»*, escrito además como `retain: True` en una rama de código. **También
+     caducada**, y es la más vieja de las cuatro.
+- ✅ **EN PIE:** `:29875` (*«la única región donde el COMPRADOR de 2026 fue un gobierno»*, cuatro
+  casos nombrados y fechados: Perú 2026-04-07, Argentina 2026-05-11, Chile, más MINCETUR/PROMPERÚ en
+  `Peru.travel`) y `:20223` (*«no hay puente que construir»*, acotado a **norma de transporte**).
+  ✅ **Y `:33941` está BIEN ESCRITA:** dice *«fuera de **Perú y El Salvador**»* ⇒ **la corrección de
+  la 178 SÍ se incorporó en la sección más reciente.** **Es la prueba de que esto se arregla.**
+- **Fila nueva y es la única de la pasada:** [`MagcDEV/indec-mcp`](https://github.com/MagcDEV/indec-mcp)
+  — **MIT**, confirmado en **dos canales** (`LICENSE` **1.316 B** + `pyproject.toml` **2.043 B**),
+  **3★**, push **2026-12-29**. MCP sobre los datos del **INDEC** argentino.
+- 🔴 **Advertencia de pliego pegada a ella:** [`abenassi/argentina-data-mcp`](https://github.com/abenassi/argentina-data-mcp)
+  (**9★**) cubre el mismo hueco y es **`PolyForm-Noncommercial-1.0.0`** (`LICENSE` **4.905 B**).
+  **El censo tenía las dos como `NOASSERTION`; una se puede facturar y la otra no.**
+- 🔴 **Chile y Brasil NO quedan resueltos en fuente primaria:** `senado.cl` y `camara.leg.br` son
+  **inalcanzables desde este entorno**. Lo de la 178 (indicaciones hasta el **2027-01-08** en Chile;
+  **1.ª semana de febrero de 2027** en Brasil) **sigue siendo secundario y así se marca.**
+
+### 🔧 Higiene de esta pasada
+
+- **`179-P5` REFUTADA, y se pierde por el CANAL, no por la medida** — tal como el sobre lo declaró
+  como riesgo **antes** de empezar. **0 de 4** relojes resueltos contra dominio oficial.
+  🔑 **Y esto CIERRA en nombres propios una queja que esta KB arrastraba vaga desde hace 19 pasadas:**
+  no es que «los dominios oficiales no se alcancen»; es que **la política de red de esta sesión los
+  RECHAZA en el proxy**, con `connect_rejected, HTTP 403`, y `WebFetch` falla con
+  `getaddrinfo ENOTFOUND`. **Medido hoy, uno por uno:** `msit.go.kr`, `coag.gov`,
+  `sos.state.co.us`, `senado.cl`, `camara.leg.br`, `congreso.gob.pe` — **6 de 6 rechazados**.
+  ⇒ **Arreglo concreto y barato: permitir esos seis dominios en los ajustes de red del entorno.**
+  **Decisión del dueño, pero por primera vez con la lista exacta que hay que pegar.**
+- **`curl -sI` sigue sin usarse** (`Patrón 305`): todo con `-o /dev/null -w '%{http_code}'`.
+- 🔴 **`https://github.com/{slug}` (HTML) devuelve 403** para todos los slugs probados. La existencia
+  se verificó con **`git ls-remote`** y **`raw.githubusercontent.com`**, que sí responden.
+- **`gh api repos/{slug}` sigue en 403**; `gh api search/repositories` funciona y es de donde salen
+  `★`, `pushed_at` y `license.spdx_id`.
+- ⚠️ **Sesgo declarado de `179-P1`:** la muestra de 30 es **aleatoria sobre la familia de 204**
+  (semilla 179), **no estratificada por región**. Que salieran 70 EMEA / 70 APAC / 30 LATAM /
+  29 North America en el censo **no** significa que las falsas se repartan así. **Los 174 restantes
+  siguen sin auditar.**

@@ -34372,3 +34372,163 @@ rutina un canal estable. Decisión del dueño.**
 10. 🔑 **REGLA DE SELLADO PARA LA 179, de § 1:** **al menos 3 de 6 cotas deben poder PERDERSE sin que
     la pasada haya hecho nada mal.** Una cota que se cumple *escribiendo lo que el encargo ya pide*
     es una lista de control, no una predicción. **La 178 cerró 5–0 y ése es su peor dato.**
+
+## Añadido 2027-01-01 (pasada 179) — **5 ACIERTO / 1 REFUTADA, y lo que paga la pasada no es el marcador: es que un CONTROL contradijo a otro control y destapó que el término central de ausencia de licencia de esta KB lleva 259 apariciones sin poder contarse**
+
+> **Serie de ruido #365.** Sobre sellado en `ad16f64`, **commit propio anterior al de contenido**,
+> con **6 cotas de las que 5 podían perderse**. Puntuación en `compose/predictions_pasada179_scored.md`.
+
+### 1. 🥇🥇🥇 `grep -i` no pliega vocales acentuadas en MAYÚSCULA, y el sesgo crece con el énfasis
+
+**No estaba sellado.** Salió de que dos instrumentos dieran **76** y **204** sobre la misma familia.
+**Causa: `LANG` está VACÍA en este entorno ⇒ `grep` corre en locale `C` ⇒ `-i` no pliega multibyte.**
+
+| término | `LC_ALL=C` | `C.UTF-8` / Python | oculto |
+|---|---|---|---|
+| **`sin concesión`** | **338** | **597** | 🔴 **259 (43,4 %)** |
+| `única` | 1.071 | 1.176 | 105 |
+| `región` | 2.803 | 2.934 | 131 |
+| `licencia pública` | 15 | 15 | **0** (no lleva acento) |
+
+🔑 **Las 259 ocultas son exactamente las de la forma `SIN CONCESIÓN`**, y esta KB escribe el énfasis
+en mayúsculas ⇒ **el sesgo se come preferentemente lo subrayado, que es lo que más importa.**
+⇒ `Patrón 427` + `Receta P179-1`.
+
+### 2. 🥇🥇🥇 `179-P1` ACIERTO — 4 plenas y 4 parciales de 30, y dos se escribieron DESPUÉS de que su refutación ya estuviera en el fichero
+
+**30 adjudicadas a mano** (cota ≥ 25): **4 PLENAS · 4 PARCIALES · 21 EN PIE · 1 no aplica.**
+**Tres de las cuatro plenas caen por UNA celda:** `intel/market.md:28815` (Perú, `Ley 31814` +
+`DS 115-2025-PCM`). **Y la cuarta se refuta dentro de su propia frase.**
+
+| Celda | Pasada en que se escribió | Por qué cae |
+|---|---|---|
+| `intel/market.md:34731` | **173** (2027-01-01) | 🔴 **38 pasadas DESPUÉS** de la celda de Perú, en el MISMO fichero |
+| `intel/market.md:33060` | **163** (2026-12-31) | 🔴 **28 pasadas después**; y declara **secundaria su propia fuente** dos líneas más abajo |
+| `intel/market.md:18965` | 70 (2026-12-14) | ⚠️ **CADUCÓ** (Perú llegó 16 días después) |
+| `compose/patterns.md:1415` | 10 (2026-11-23) | ⚠️ **CADUCÓ**, la más vieja |
+| `intel/trends.md:3224` | 2026-12-03 | 🔴 *«Luisiana… la única región donde el derecho retrocedió»* **y en la MISMA oración** *«Corea dejó vencer el 2025-12-31»* |
+
+🔑 **La distinción que compra la pasada: CADUCAR y NACER FALSA no son el mismo defecto.** Dos
+caducaron —nadie las revisitó— y **dos nacieron falsas con la refutación ya publicada al lado**.
+**La segunda clase no se arregla revisitando: se arregla comprobando antes de escribir.**
+✅ **Y hay prueba de que se arregla:** `intel/market.md:33941`, de la sección **más reciente**, dice
+*«fuera de **Perú y El Salvador**»* ⇒ la corrección de la 178 **sí** se incorporó.
+
+### 3. 🥇🥇🥇 `179-P2` ACIERTO — toda la contradicción de `T4` está en la subfamilia REGULATORIA
+
+**80 huecos `T4` adjudicados a mano** (cota ≥ 80) de los **197** disponibles: **2 contradicciones
+(1 plena + 1 parcial) = 2,5 %**, **≥ 1 caso** y **estrictamente por debajo del 10,0 %** de los tres
+tipos «que rindieron» ⇒ **las dos cláusulas de la cota, cumplidas.**
+
+| Subfamilia (asignada ANTES de adjudicar) | n | contradicciones | tasa |
+|---|---|---|---|
+| **NORMA/LEY** | **25** | **2** | **8,0 %** |
+| REPO/CÓDIGO | 20 | 0 | 0,0 % |
+| OTRO | 16 | 0 | 0,0 % |
+| CIFRA/MERCADO | 13 | 0 | 0,0 % |
+| INSTRUMENTO/ENTORNO | 6 | 0 | 0,0 % |
+
+🔑 **Los huecos de CIFRA y de INSTRUMENTO no se contradicen NUNCA, y hay una razón estructural: no
+son afirmaciones sobre el mundo, son actas de lo que esta KB midió.** *«No existe cifra de mercado
+de X»* y *«`column` no existe en este entorno»* **no tienen con qué chocar.**
+⇒ **La 180 audita `T4`/NORMA-LEY y deja los otros tres en paz.** ⇒ `Patrón 430`.
+
+### 4. 🥇🥇 `179-P3` ACIERTO — el cuarto canal tiene tres formas y una está vacía; y 2 de 9 concesiones PROHÍBEN facturar
+
+**45 slugs `NOASSERTION` sondeados** (cota ≥ 30), **9 concesiones recuperadas** (cota ≥ 5), con
+grafía y bytes. **Los 9 dan `NOASSERTION` en la API** ⇒ el canal recupera lo que la API no sabe.
+**Formas:** cadena SPDX **6/9** · objeto `{"text": …}` **2/9** · 🔴 **puntero `{"file": "LICENSE"}`
+1/9, que NO DECLARA NADA** y reenvía al canal que ya había fallado. ⇒ `Patrón 425`.
+🔴🔴 **Y 2 de las 9 son NO COMERCIALES** (`PolyForm-Noncommercial-1.0.0` en
+`abenassi/argentina-data-mcp`, **ya citado 6 veces en esta KB sin que constara**; `CC BY-NC 4.0` en
+`Hsuant/LifeLens`, 44★) ⇒ **22,2 %**. **`NOASSERTION` se lee «se desconoce»; aquí significa «no se
+puede facturar», que es la respuesta OPUESTA.** ⇒ `Patrón 426`.
+
+### 5. 🥇🥇 `179-P6` ACIERTO — el índice de búsqueda no distingue renombre de fork; el grafo de objetos sí
+
+`TelivityAI/otaip` **canónico** (único en el índice). `telivity-otaip/otaip` **RENOMBRE** (mismo
+`HEAD` `1be0d6fe…`, mismo juego de ramas, mismos bytes). `shakguru/otaip` **FORK** (`HEAD`
+`c5a71a07…`, sólo `main`, **README 11.018 B divergente**, `LICENSE` idéntico).
+🔴 **Corrige una lección heredada del pase 89 de `retail`:** *«`raw` 200 + `search` 422 = firma de
+renombre»* — **la dan los tres casos por igual**, incluida una **copia re-subida**
+(`luckycat0440/OTAIP-Travel`, **README byte a byte idéntico** al canónico) **que la API marca
+`fork: false`**. ⇒ `Patrón 429` + `Receta P179-2`.
+
+### 6. 🔴 `179-P5` REFUTADA — y por fin con la lista exacta de dominios que hay que permitir
+
+**0 de 4** relojes resueltos contra dominio oficial. **El sobre declaró este riesgo antes de
+empezar.** Medido uno por uno: `msit.go.kr`, `coag.gov`, `sos.state.co.us`, `senado.cl`,
+`camara.leg.br`, `congreso.gob.pe` ⇒ **6 de 6 con `connect_rejected, HTTP 403` en el proxy**, y
+`WebFetch` con `getaddrinfo ENOTFOUND`. 🔑 **19 pasadas diciendo «no se alcanzan los dominios
+oficiales» y cero diciendo CUÁLES y POR QUÉ. Hoy quedan nombrados y la causa es la política de red
+de la sesión, no los sitios.**
+
+### 7. Defectos de esta pasada — seis, y cinco son de sus propios instrumentos
+
+- **`179-D1`** 🔴 **Reproducido el `89-D1` de `retail` en la primera hora:** `$(grep -c … || echo 0)`
+  da **`"00"`**, y el bucle murió con `syntax error … (error token is "0")`. **Estaba escrito en el
+  `last_status` que esta sesión leyó antes de empezar.** Una lección leída no es una lección
+  aplicada.
+- **`179-D2`** El primer censo del constructo usó `[a-zñáéíóú]` **sin `-i`** y dio **76**; con `-i`,
+  **83**; con locale correcto, **204**. **Tres cifras del mismo instrumento en diez minutos.**
+- **`179-D3`** El extractor de licencia de `barre179.sh` parseaba TOML/JSON **con `sed`** y publicó
+  `Apache-2.0"}`, `MIT" }` y **`LICENSE"}`**. El tercero es el grave: **convirtió un PUNTERO A
+  FICHERO en una concesión llamada «LICENSE»**. Corregido releyendo con `tomllib`/`json`.
+  🔑 **Sin el re-parseo, esta pasada habría publicado una licencia inexistente llamada `LICENSE`.**
+- **`179-D4`** La extracción de slugs desde líneas con `NOASSERTION` devolvió **7 rutas con forma de
+  slug** (`main/LICENSE`, `master/package.json`, `dev-2.x/LICENSE`…). **Es el `89-D7`/`87-D1` de
+  `retail` otra vez**; la guarda de forma lo atrapó **antes** de sondear, y se deja escrita.
+- **`179-D5`** La cifra *«1.095 B no son la MIT»* de `agents/top.md:8950` **no se pudo reproducir**:
+  el resto real es **1.081 B**. Pero el error caro no es el número: es que **641 B de addendum no
+  operativo + 436 B de descripción fáctica** se presentaran como «no es la MIT».
+- **`179-D6`** `grep -c '^### Global'` devuelve **`0` y sale con código 1**, así que la comprobación
+  de higiene **hizo fallar su propio bloque de verificación**. El resultado era el correcto y el
+  control parecía roto. **Mismo mecanismo que `179-D1`, leído al revés.**
+
+### 8. 🔴🔴🔴 `179-G1` — LA ROTACIÓN, 25.ª pasada consecutiva sobre `travel`
+
+- `origin/main` de `gmilano/globant-kb`: **`next: 6`**, `last_industry: retail`,
+  `last_updated: **2026-12-28**`. **Sin cambio desde la 177 ni la 178.**
+- Último commit sobre `rotation.json` en `main`: **`9e0ee1d`**, del **2026-12-28** ⇒ **seis días.**
+- `git ls-remote --heads origin 'refs/heads/claude/ecstatic-mccarthy-*'` ⇒ **3.436** cabezas,
+  **+1 exacto** sobre las 3.435 de la 178. **Cuentavueltas confirmado por cuarta vez.**
+- Ramas: 176 `…-o7mnrp`, 177 `…-6rvrdi`, 178 `…-q79bji`, **179 `…-kp0vr2`.**
+- 🔑 **El coste sigue siendo el de las otras: ONCE INDUSTRIAS llevan SEIS DÍAS sin una sola pasada.**
+  **Decisión del dueño. Arreglo: fusionar a `main`, o dar a esta rutina una rama estable.**
+
+## Nominaciones para la pasada 180
+
+1. 🥇🥇🥇 **RE-MEDIR CON `LC_ALL=C.UTF-8` TODO RECUENTO PUBLICADO QUE LLEVE ACENTO (`Patrón 427`).**
+   Empezar por **`sin concesión`: 338 publicado → 597 real**, y por los **169 recuentos de celdas de
+   ausencia** que dependen de él. **Cota: ACIERTO si se re-miden ≥ 10 cifras publicadas Y se dice
+   cuántas cambian Y se corrige por apéndice cada una que cambie.** **Cero red.**
+   🔴 **Esta KB no borra: anota.**
+2. 🥇🥇🥇 **LAS 174 APARICIONES RESTANTES DE «LA ÚNICA REGIÓN X»** (204 − 30 auditadas). **Y el censo
+   ya está hecho**: `compose/code/p179-unica/censo179.json`, con región sujeto y candidatos.
+   **Cota: ACIERTO si se auditan ≥ 40 a mano Y se publica la tasa POR REGIÓN SUJETO**, que esta
+   pasada declaró como sesgo y no midió. **Cero red.**
+3. 🥇🥇 **LOS `T4` DE NORMA/LEY, Y SÓLO ÉSOS (`Patrón 430`).** Quedan **~195** `T4` sin auditar y la
+   contradicción vive al **8,0 %** en esa subfamilia y al **0,0 %** en las otras. **Cota: ACIERTO si
+   se auditan ≥ 60 huecos `T4` de NORMA/LEY a mano Y la tasa sale ≥ 4 %** (si sale menor, la
+   estratificación de la 179 era ruido y hay que decirlo). Reusar `compose/code/p179-huecos/`.
+4. 🥇🥇 **SEGUIR EL PUNTERO EN TODO EL CENSO (`Patrón 425`).** Quedan **101** slugs `NOASSERTION` sin
+   sondear de los 146 limpios. **Cota: ACIERTO si se sondean ≥ 60 Y se publica cuántos declaran por
+   PUNTERO Y cuántas concesiones NO COMERCIALES aparecen** — la 179 midió **22,2 %** sobre 9, que es
+   una `n` demasiado chica para fiarse.
+5. 🥇 **PEDIR LOS SEIS DOMINIOS.** `msit.go.kr`, `coag.gov`, `sos.state.co.us`, `senado.cl`,
+   `camara.leg.br`, `congreso.gob.pe`. **No es una cota: es una petición al dueño**, y ahora va con
+   la lista exacta y el código de error. **Mientras siga, NO SELLAR ninguna cota de fuente
+   primaria** — la 179 perdió `179-P5` exactamente así.
+6. ⚠️ **NO RE-NOMINAR:** el canal **global** (**8.ª** saturación, y esta vez **0 repos nuevos**, no
+   1); el canal **regional** (**25.ª** saturación, **0 slugs**); **«resolver la familia `otaip`»**
+   (cerrada, `Patrón 429`); y **«reconciliar `LetsFG/LetsFG`»** (cerrada, celda canónica con
+   `sha256` en `agents/top.md`).
+7. 🔴 **DECISIÓN DEL DUEÑO, 37.ª pasada: la licencia de `gmilano/travel-kb`.** **2.173 repositorios**
+   y ~23.000 filas bajo **ninguna concesión**. No resoluble desde aquí.
+8. 🔴🔴🔴 **`179-G1` — LA ROTACIÓN, 25.ª pasada (§ 8).** **3.436 ramas huérfanas, +1 por ejecución,
+   `main` parado desde el 2026-12-28, ONCE INDUSTRIAS SEIS DÍAS SIN PASADA.** **Sigue siendo la
+   deuda más cara de esta KB, y no la paga `travel`: la pagan las otras once.**
+9. 🔑 **REGLA DE SELLADO PARA LA 180:** la 179 cerró **5–1** con **5 cotas perdibles de 6**, y la que
+   se perdió se perdió **por un canal declarado de antemano**. **Mantener el mínimo de 3 perdibles y
+   añadir uno nuevo: al menos UNA cota debe ser COMPARATIVA** (como `179-P2`), porque son las únicas
+   que no se satisfacen haciendo el encargo.

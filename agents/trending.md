@@ -14,6 +14,56 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 179: 🥇🥇🥇 **`grep -i` no sabe bajar una vocal acentuada MAYÚSCULA, y por eso `SIN CONCESIÓN` —259 apariciones— ha sido INVISIBLE para todos los recuentos de esta KB**
+
+> **Serie de ruido #360.** Sobre sellado en `ad16f64` **antes** de la primera `WebSearch`.
+> **Hallazgo no sellado, salido de un control que contradijo a otro control.**
+
+**La causa, medida y reproducible.** En este entorno **`LANG` está VACÍA**, así que `grep` corre en
+**locale `C`**, donde `-i` **no puede plegar caracteres multibyte**. Consecuencia exacta:
+
+```
+LC_ALL=C        grep -rohi 'sin concesión'  →  338
+LC_ALL=C.UTF-8  grep -rohi 'sin concesión'  →  597
+Python  re.findall(..., re.I)               →  597
+```
+
+**Las formas que realmente hay en los ocho ficheros:** `sin concesión` **294** · **`SIN CONCESIÓN`
+259** · `Sin concesión` 27 · `SIN concesión` 17 · `SIN CONCESION` 2 · `sin concesion` 1.
+🔴 **Las 259 de `SIN CONCESIÓN` son exactamente las que `-i` no ve**, porque plegar `Ó`→`ó` es
+justo lo que el locale `C` no hace. **El término central de ausencia de licencia de esta KB se ha
+medido un 43,4 % por debajo.**
+
+🔑 **Y el sesgo tiene la forma de un acierto:** esta KB escribe el énfasis **en MAYÚSCULAS**, así que
+el sesgo **crece con la importancia de la celda**. No es ruido uniforme: **se come preferentemente lo
+subrayado.**
+
+**Alcance medido sobre otros términos:** `única` **1.071 → 1.176** (+105) · `región` **2.803 →
+2.934** (+131) · `licencia pública` 15 → 15 (**+0**, porque no lleva acento). ⇒ **sólo sufren los
+términos con vocal acentuada**, y sólo en sus formas en caja alta.
+
+⇒ `Patrón 427` + `Receta P179-1`. **Regla: en este repositorio, ningún recuento en español se
+publica con `grep -i` sin `LC_ALL=C.UTF-8` delante, y un recuento ya publicado no se cita sin
+re-medirlo.**
+
+### Lo primero que corrige, y es del propio encargo de hoy
+
+La nominación 1 pedía auditar *«las **76** apariciones restantes de «la única región donde»»*, cifra
+que la 178 publicó como **77**. Re-medido:
+
+| Instrumento | `intel/market.md` | 8 ficheros |
+|---|---|---|
+| `grep -oic` de la 178, locale `C` (lo que se publicó) | 68 | **76** |
+| mismo `grep`, `LC_ALL=C.UTF-8` | 70 | **83** |
+| **familia completa `la única región <prep>`**, Python | **177** | **204** |
+
+🔴 **Tres errores encadenados, y el tercero es el caro:** (1) la 178 publicó **77/69** donde su propio
+instrumento da **76/68**; (2) el locale escondía **7** más; (3) **`donde` es sólo el 44 % del
+constructo** — la familia real añade `con` (56), `del` (22), `que` (18), `de` (8), `cuyo/cuya/cuyas`
+(7) y **2 que cruzan un salto de línea y que NINGÚN `grep` por líneas puede ver**.
+**La población a auditar no era 76: es 204.** ⇒ `Patrón 428`.
+
+
 ## 2027-01-01 — pasada 178: 🥇🥇🥇 **`YEAR: 2023` / `COPYRIGHT HOLDER: Ipea` no es un residuo ni un fichero roto: es la MITAD de una concesión en dos piezas que CRAN exige, y la otra mitad lleva tres pasadas a un `curl` de distancia**
 
 > **Serie de ruido #352.** `178-P3` **ACIERTO**, con una cláusula **vacía** que se declara:

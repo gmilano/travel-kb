@@ -23767,3 +23767,153 @@ multas generales**, así que **el entregable chileno NO es un AI-Act-like**.
 🔴 **El clasificador de riesgo va desacoplado precisamente por esto:** sirve para Perú hoy, y se
 **apaga** para Chile si el texto sustitutivo prospera. **Acoplarlo al producto es la forma de perder
 los dos mercados.**
+
+
+## Patrón 425 — Un manifiesto que APUNTA no es un manifiesto que DECLARA
+
+> **Serie de ruido #366.** Patrones **425–430** y recetas **`P179-1`–`P179-3`** de la pasada 179.
+> Sobre sellado en `ad16f64` antes de la primera consulta.
+
+**Medido en la 179** (`179-P3`, 45 slugs `NOASSERTION` sondeados, 9 concesiones recuperadas).
+El **cuarto canal de declaración** (`Patrón 421`, el manifiesto del ecosistema) tiene **tres formas**:
+
+| Forma | Ejemplo medido | ¿Declara? |
+|---|---|---|
+| **cadena SPDX** | `"license": "CC0-1.0"` (`CMSgov/hpt-validator`, 1.745 B) | ✅ sí, 6 de 9 |
+| **objeto de texto** | `license = {text = "Apache-2.0"}` (`DoubleH10/zatca-mcp`, 1.918 B) | ✅ sí, 2 de 9 |
+| 🔴 **PUNTERO A FICHERO** | `license = {file = "LICENSE"}` (`Hsuant/LifeLens`, 873 B) | ❌ **NO. 1 de 9** |
+
+**La tercera no concede nada: reenvía al canal del fichero, que es justo donde el censo ya había
+fallado.** Seguido el puntero a mano, `Hsuant/LifeLens` resulta **`CC BY-NC 4.0`** (`LICENSE`
+**1.817 B**) — **no comercial**.
+🔑 **Regla: contar un puntero como recuperación infla el rendimiento del canal.** Son **8 de 9**
+reales, no 9 de 9. **Y un parser ingenuo lo publica como una licencia llamada «LICENSE»** —
+ocurrió en esta misma pasada (`179-D3`) y sólo lo atrapó releer con `tomllib`.
+✅ **Emparenta con el hallazgo de `retail` pase 89** (ficheros de parámetros `YEAR:`/`COPYRIGHT
+HOLDER:`): **hay piezas del canal de licencias que tienen la FORMA de una concesión y el CONTENIDO
+de un reenvío.**
+
+## Patrón 426 — `NOASSERTION` y «prohibido facturar» no pueden compartir cajón
+
+De **9** concesiones recuperadas del manifiesto en la 179, **2 (22,2 %) PROHÍBEN el uso comercial**:
+`abenassi/argentina-data-mcp` → **`PolyForm-Noncommercial-1.0.0`** (`LICENSE` 4.905 B, **9★**, y
+**ya citado 6 veces en esta KB sin que la prohibición constara**) y `Hsuant/LifeLens` →
+**`CC BY-NC 4.0`** (1.817 B, **44★**).
+
+🔑 **`NOASSERTION` se lee como «se desconoce» y se trata como «pendiente de mirar». Para estas dos
+significa «NO», que es la respuesta OPUESTA para un estudio que factura.**
+**Consecuencia de producto:** dos piezas que cubren **el mismo hueco** (datos públicos argentinos)
+tienen respuestas opuestas de pliego —`MagcDEV/indec-mcp` es **MIT**, `abenassi/argentina-data-mcp`
+es **no comercial**— y **el censo las tenía idénticas**.
+⇒ **Un `NOASSERTION` sin resolver no es un dato incompleto: es un riesgo de propuesta.**
+
+## Patrón 427 — En locale `C`, `grep -i` no pliega vocales acentuadas, y el sesgo CRECE con el énfasis
+
+**`LANG` está vacía en este entorno**, así que `grep` corre en **locale `C`**, donde `-i` no pliega
+caracteres multibyte. `Ó` **no** se pliega a `ó`.
+
+```
+LC_ALL=C        grep -rohi 'sin concesión'  →  338
+LC_ALL=C.UTF-8  grep -rohi 'sin concesión'  →  597      ← 259 ocultas (43,4 %)
+```
+
+**Formas realmente presentes:** `sin concesión` 294 · **`SIN CONCESIÓN` 259** · `Sin concesión` 27 ·
+`SIN concesión` 17 · `SIN CONCESION` 2 · `sin concesion` 1.
+🔑 **Y aquí está lo que lo hace peligroso: esta KB escribe el énfasis en MAYÚSCULAS. El sesgo no es
+ruido uniforme — se come preferentemente las celdas subrayadas, que son las que más pesan.**
+**Sólo afecta a términos con vocal acentuada:** `licencia pública` da **15 = 15**.
+
+**Regla operativa:** ningún recuento en español se publica sin **`LC_ALL=C.UTF-8`** delante, y
+**ningún recuento ya publicado se cita sin re-medirlo**. Para contar *ocurrencias* (no líneas), nunca
+`grep -oc` —`-c` anula `-o`— sino `grep -o … | wc -l`, y mejor aún Python, que además ve **las 2
+apariciones que cruzan un salto de línea** y que **ningún `grep` por líneas puede ver**.
+
+## Patrón 428 — Una familia de constructo no se define por su preposición
+
+La nominación pedía auditar *«las 76 apariciones de «la única región **donde**»»*. Medida la familia
+completa `la única región <prep>`: **204**, de las cuales `donde` son **90 (44 %)**; el resto es
+`con` 56, `del` 22, `que` 18, `de` 8, `cuyo/cuya/cuyas` 7.
+🔑 **Fijar la población por una preposición dejó fuera al 56 % del constructo**, y la parte excluida
+**no es distinta en naturaleza**: `intel/market.md:33060` (*«la única región **con** fuente de
+verdad»*) es una de las 4 plenas de la pasada y **no estaba en la población nominada.**
+⇒ **Antes de sellar una cota sobre «las N apariciones de X», medir la familia de X.**
+
+## Patrón 429 — Renombre, fork y copia re-subida dan la MISMA firma en el índice; el grafo de objetos los separa
+
+El pase 89 de `retail` dejó escrito que **`raw` 200 + `search` 422** es *«firma de renombre»*.
+**Medido sobre la familia `otaip` (3 slugs) más una copia:** la firma la dan **los tres casos**.
+
+| Caso | `HEAD` | Juego de ramas | Bytes del cuerpo | `fork` de la API | Veredicto |
+|---|---|---|---|---|---|
+| `telivity-otaip/otaip` | **idéntico** | **idéntico** | **idénticos** | — | **RENOMBRE** |
+| `shakguru/otaip` | **distinto** | sólo `main` | **README divergente** (11.018 vs 17.231 B) | — | **FORK** |
+| `luckycat0440/OTAIP-Travel` | — | — | **README byte a byte IDÉNTICO** (`a96705427819c356`) | 🔴 **`false`** | **COPIA RE-SUBIDA** |
+
+🔑 **El discriminador es el GRAFO DE OBJETOS, no el índice:** `git ls-remote` (¿mismo `HEAD`? ¿mismo
+juego de ramas?) + **hash del cuerpo**. La ausencia del índice sólo dice *«no es el canónico»*.
+🔴 **Y el campo `fork` de la API no detecta una copia re-subida** — sólo un fork hecho con el botón.
+**Quinta aserción de tercero que falla en esta flota**, tras el campo `license`, el `422` como «no
+existe», la insignia de README y el `pushed_at`.
+⚠️ **A `0★` los tres son indistinguibles por estrellas**: se conservan en un renombre y arrancan de
+cero en un fork y en una re-subida.
+
+## Patrón 430 — Un hueco sobre LO QUE MEDIMOS no puede contradecirse; uno sobre EL MUNDO sí
+
+**Medido en la 179** (`179-P2`, 80 huecos `T4` adjudicados a mano): la contradicción está **toda** en
+una subfamilia.
+
+| Subfamilia | n | contradicciones | tasa |
+|---|---|---|---|
+| **NORMA/LEY** | 25 | **2** | **8,0 %** |
+| REPO/CÓDIGO | 20 | 0 | 0,0 % |
+| OTRO | 16 | 0 | 0,0 % |
+| CIFRA/MERCADO | 13 | 0 | 0,0 % |
+| INSTRUMENTO/ENTORNO | 6 | 0 | 0,0 % |
+
+🔑 **Razón estructural, no estadística:** *«no existe cifra de mercado de X»* y *«`column` no existe
+en este entorno»* son **actas de lo que esta KB midió**, no afirmaciones sobre el mundo. **No tienen
+con qué chocar.** Sólo los huecos **normativos** afirman algo que otra celda puede desmentir.
+⇒ **Auditar huecos de cifra o de instrumento buscando contradicciones es gastar la pasada.**
+
+## Receta P179-1 — Re-medir un recuento en español antes de citarlo
+
+1. `export LC_ALL=C.UTF-8` al principio de **todo** instrumento de conteo, o prefijarlo por llamada.
+2. Contar **ocurrencias** con `grep -o … | wc -l`; **nunca** `grep -oc` (`-c` anula `-o`).
+3. Para cualquier cifra que se vaya a citar de una pasada anterior: **re-medirla**, y si cambia,
+   **anotar por apéndice** la celda vieja (esta KB no borra).
+4. Comprobar que el patrón no cruza saltos de línea: si puede, **usar Python**, no `grep`.
+5. Control obligatorio: contar `licencia pública` (sin acento) junto al término acentuado. **Si los
+   dos cambian al cambiar el locale, el problema no es el locale: es el patrón.**
+
+## Receta P179-2 — Decidir canónico / renombre / fork / copia, sin el índice
+
+```bash
+for s in A/x B/x C/x; do
+  git ls-remote "https://github.com/$s" HEAD          # ¿mismo HEAD?
+  git ls-remote --heads "https://github.com/$s"       # ¿mismo juego de ramas?
+  for f in README.md LICENSE; do
+    curl -s "https://raw.githubusercontent.com/$s/main/$f" | sha256sum   # ¿mismos bytes?
+  done
+done
+gh api -X GET search/repositories -f q='x in:name'     # el canónico es el que el INDICE sirve
+```
+
+**Lectura:** mismo `HEAD` + mismas ramas ⇒ **renombre**. `HEAD` distinto + cuerpo divergente ⇒
+**fork**. Cuerpo **byte a byte idéntico** pero fuera del índice y `fork: false` ⇒ **copia
+re-subida**. 🔴 **No usar `curl -sI`** (`Patrón 305`) ni la página HTML del repositorio (**403** en
+este entorno): sólo `ls-remote`, `raw` y `search/repositories`.
+
+## Receta P179-3 — Resolver un `NOASSERTION` antes de meter la pieza en una propuesta
+
+1. **Fichero**, barriendo grafías: `LICENSE`, `LICENCE`, `LICENSE.md`, `LICENSE.txt`,
+   **`license.txt` en minúsculas** (así lo sirve `frappe/erpnext`), `COPYING`, en **`main` y
+   `master`**. Un `404` de **una** grafía **no es una ausencia**.
+2. **Manifiesto del ecosistema**: `DESCRIPTION`, `pyproject.toml`, `package.json`,
+   `composer.json`, `Cargo.toml`, `setup.cfg`. **Parsear con `json`/`tomllib`, nunca con `sed`**
+   (`179-D3`).
+3. **Si el campo es `{"file": …}`, NO es una concesión** (`Patrón 425`): seguir el puntero al paso 1.
+4. **Insignia del README** como cuarto recurso, y marcarla como declaración débil.
+5. 🔴 **Antes de escribir la fila, preguntar si la concesión PERMITE FACTURAR.**
+   `PolyForm-Noncommercial`, `CC BY-NC` y `*-NonCommercial` **son un NO**, no un «pendiente».
+6. Publicar **grafía, bytes y rama**; si los canales discrepan, publicar **los dos** y decir cuál
+   manda (manda **el fichero**, salvo que el ecosistema exija otra cosa — R/CRAN exige `DESCRIPTION`).

@@ -12195,3 +12195,68 @@ son concesiones** — cierto — y que por tanto el residuo era un problema de *
 una concesión en dos piezas** que **CRAN exige** para `MIT + file LICENSE`; la otra mitad está en
 `DESCRIPTION`. ⇒ **`UNKNOWN` era recuperable y el canal existía.** **Es un CUARTO canal de
 declaración** para esta KB, tras el fichero de concesión, el campo de la API y la insignia del README.
+
+
+## 2027-01-01 — pasada 179: **el residuo `NOASSERTION` no es mayoritariamente «se desconoce»: 2 de cada 9 concesiones recuperadas PROHÍBEN facturar, y una de ellas se declara en un campo que no declara nada**
+
+> **Serie de ruido #359.** Sobre sellado en `ad16f64` **antes** de la primera `WebSearch`.
+> `179-P3` **ACIERTO**: **45** slugs `NOASSERTION` sondeados (cota ≥ 30), **9** concesiones
+> recuperadas del **manifiesto del ecosistema** (cota ≥ 5), con **grafía y bytes**.
+> 🔑 **Los 9 dan `NOASSERTION` en `gh api search/repositories`**, así que el canal recupera
+> exactamente lo que la API no sabe decir.
+
+### Las nueve, leídas del manifiesto
+
+| Repo | Manifiesto | Bytes | Forma del campo | Concesión | ★ | push |
+|---|---|---|---|---|---|---|
+| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | `package.json` | 1.745 B | cadena SPDX | **CC0-1.0** | 5 | 2026-12-03 |
+| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | `package.json` | 1.387 B | cadena SPDX | **CC0-1.0** | — | — |
+| [`MagcDEV/indec-mcp`](https://github.com/MagcDEV/indec-mcp) | `pyproject.toml` | 2.043 B | cadena SPDX | **MIT** (confirmada en `LICENSE` **1.316 B**, *«MIT License»*) | 3 | 2026-12-29 |
+| [`Quittio/quittio`](https://github.com/Quittio/quittio) | `composer.json` | 6.913 B | cadena SPDX | **MIT** | 53 | 2026-12-24 |
+| [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | `package.json` | 634 B | cadena SPDX **compuesta** | **`MIT AND CC-BY-4.0`** | — | — |
+| [`DoubleH10/zatca-mcp`](https://github.com/DoubleH10/zatca-mcp) | `pyproject.toml` | 1.918 B | **objeto** `{"text": …}` | **Apache-2.0** | 5 | 2026-03-03 |
+| [`ZhenyuanPAN822/medbill-remedy-workbench`](https://github.com/ZhenyuanPAN822/medbill-remedy-workbench) | `pyproject.toml` | 1.168 B | **objeto** `{"text": …}` | **MIT** | 1 | 2026-05-02 |
+| [`abenassi/argentina-data-mcp`](https://github.com/abenassi/argentina-data-mcp) | `package.json` | 1.531 B | cadena SPDX | 🔴 **`PolyForm-Noncommercial-1.0.0`** (confirmada en `LICENSE` **4.905 B**) | 9 | 2026-12-25 |
+| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `pyproject.toml` | 873 B | 🔴 **PUNTERO** `{"file": "LICENSE"}` | **NO DECLARA NADA**; seguido el puntero: **`CC BY-NC 4.0`** (`LICENSE` **1.817 B**) | 44 | 2026-10-25 |
+
+### 🥇🥇 Lo que se compra con esto, y es una corrección de encuadre
+
+🔑 **El cuarto canal (`Patrón 421`) tiene TRES FORMAS, y una de ellas está VACÍA.** Cadena SPDX (6
+de 9), objeto `{"text": …}` (2 de 9) y **puntero `{"file": …}` (1 de 9)**. **Un manifiesto que
+APUNTA no es un manifiesto que DECLARA:** `Hsuant/LifeLens` reenvía al fichero, que es justo el
+canal donde el censo ya había fallado. ⇒ `Patrón 425`.
+
+🔴🔴 **Y el dato que cambia una recomendación, no una métrica: 2 de las 9 concesiones recuperadas
+PROHÍBEN el uso comercial** (`PolyForm-Noncommercial-1.0.0` y `CC BY-NC 4.0`) — **22,2 %**.
+**`NOASSERTION` se lee como «se desconoce»; para estas dos la respuesta es «NO se puede facturar»,
+que es la respuesta OPUESTA para un estudio.** Las dos son **LATAM/APAC y suman 53★**, y una de
+ellas (`abenassi/argentina-data-mcp`, datos del **INDEC** argentino) estaba citada **6 veces** en
+esta KB sin que su prohibición constara. ⇒ `Patrón 426` y **fila corregida**.
+✅ **Confirma en `travel`, con repos nombrados, lo que el pase 89 de `retail` dejó escrito para su
+propio residuo:** `UNKNOWN` y *«prohibido facturar»* **no pueden compartir cajón**.
+
+### 📋 Celda canónica de `LetsFG/LetsFG` — `179-P4` **ACIERTO**, y cierra la nominación 4
+
+**La concesión, leída del fichero y fechada hoy:** `LICENSE`, **`main` y `master`**, **2.173 B**,
+**335 palabras**, `sha256 529dd5bf343f873b6baa4edf39cb76eb1be1ec84e78039a643bfdebeef33c924`.
+**Reparto interno medido:** **1.092 B** de texto **MIT verbatim e íntegro**; **641 B** de
+`COMMERCIAL USE ADDENDUM`; **436 B** de `HOW THE SOFTWARE WORKS` (descripción fáctica de los
+conectores, **no es una cláusula**).
+
+> ⚖️ **VEREDICTO CANÓNICO: `MIT`, sin calificar.** El addendum **no es operativo** y lo dice él
+> mismo: *«The MIT License above grants full rights for personal and commercial use»*, *«we **ask**
+> that you contact us»*, y sus términos van rotulados **`(optional, for booking integration)`**.
+> **No impone ninguna condición sobre la concesión.** Titular: **MENTAL BALANCE sp. z o.o.** (PL).
+
+**Las otras cuatro quedan anotadas y apuntan aquí. De las cinco, 2 son MATERIALMENTE INCOMPATIBLES:**
+
+| Celda | Lo que dice | Veredicto contra la canónica |
+|---|---|---|
+| `agents/top.md:38` | *«MIT + addendum comercial»* | 🔴 **INCOMPATIBLE**: se lee como concesión compuesta o condicionada. No lo es |
+| `agents/top.md:317` | *«MIT puro … el addendum dice explícitamente que MIT otorga derechos comerciales plenos»* | ✅ **CORRECTA Y COMPLETA** — es la buena |
+| `agents/top.md:6023` | *«MIT + addendum NO operativo (2.173 B / 328 pal.)»* | ⚠️ **correcta en derecho**, **328 palabras es falso: son 335** |
+| `agents/top.md:8950` | *«`LICENSE` 2.173 B — y 1.095 B de ellos NO son la MIT»* | 🔴 **INCOMPATIBLE**: el resto real es **1.081 B**, y de ellos **641 B son addendum no operativo + 436 B descripción**. **Ninguno es otra licencia** |
+| `agents/top.md:9303` | *«MIT (los 3 canales de acuerdo)»* | ⚠️ veredicto correcto, pero **la propia celda dice que la API devuelve `NOASSERTION`** ⇒ los 3 canales NO están de acuerdo |
+
+🔑 **Regla que deja: «X B del fichero no son la licencia» es una afirmación sobre BYTES que se lee
+como una afirmación sobre DERECHOS.** Antes de escribirla, decir **qué son** esos bytes.

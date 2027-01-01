@@ -1,0 +1,31 @@
+#	fichero:linea	sujeto	veredicto	celda_que_contradice	nota
+1	intel/market.md:33524	APAC	PARCIAL	-	«la única región que volvió a producir algo»: alcance = EL CANAL DE CÓDIGO DE UNA PASADA; la propia celda dice que el repo YA ESTABA en el censo
+2	intel/market.md:9086	EMEA	EN PIE	-	acotado a «los dos planos» nombrados en la cabecera
+3	intel/market.md:30752	APAC	EN PIE	-	coherente con :14049 y :27498; ninguna celda atribuye adopción empresarial>consumidor a otra región
+4	intel/market.md:12292	APAC	EN PIE	-	acotado al plano del certificado
+5	intel/market.md:10445	APAC	EN PIE	-	acotado a crew-rules/rostering
+6	intel/market.md:34731	LATAM	PLENA	intel/market.md:28815	«La única región cuyo instrumento principal NO está en vigor»: Perú Ley 31814 + DS 115-2025-PCM VIGENTE desde ~enero 2026. Escrita en la pasada 173 (2027-01-01), 38 pasadas DESPUÉS de que la celda de Perú entrara EN EL MISMO FICHERO
+7	intel/market.md:27498	APAC	EN PIE	-	ver #3
+8	intel/market.md:33060	EMEA	PLENA	intel/market.md:28815 + la propia celda	«la única región con fuente de verdad» y CUATRO LÍNEAS DESPUÉS: «los dominios oficiales de la UE no se alcanzan desde este entorno. Todo lo anterior es de fuente secundaria». Escrita en la pasada 163, 28 pasadas después de la celda de Perú
+9	intel/trends.md:3224	EMEA	PLENA	la propia frase	«Luisiana … es hoy la única región donde el derecho retrocedió» y en la MISMA oración: «Corea dejó vencer el 2025-12-31, sin renovarla, la devolución de IVA». Se refuta a sí misma dentro de la celda
+10	intel/market.md:8106	EMEA	EN PIE	-	Reglamento (UE) 2021/782 art. 19, aplicable desde 2023-06-07
+11	repos/trending.md:49	-	NO APLICA	-	no es una afirmación sobre el mundo: es la CITA que la 178 hace del constructo
+12	intel/market.md:33177	North America	PARCIAL	-	«se documenta adopción creciente y confianza decreciente a la vez» es una afirmación sobre LA COBERTURA DE FUENTES DE ESTA KB, escrita como afirmación sobre el mundo
+13	intel/market.md:8423	EMEA	EN PIE	-	posicionamiento comercial acotado a los tres componentes nombrados
+14	intel/market.md:14049	APAC	EN PIE	-	ver #3
+15	intel/market.md:7183	EMEA	EN PIE	-	acotado al plano del certificado
+16	intel/market.md:11503	APAC	PARCIAL	intel/market.md:2352	dos celdas dicen «la única región DEL MUNDO» sobre protección retirada (APAC la borró / en NA el deber retrocedió). Sólo las acota su cabecera; el texto es absoluto
+17	intel/market.md:8377	EMEA	EN PIE	-	acotado al entregable de las dos etiquetas
+18	intel/market.md:8786	EMEA	EN PIE	-	acotado a tres barridos de API nombrados
+19	intel/market.md:2413	North America	EN PIE	-	el cuerpo acota: «Es la única de las cuatro regiones en esa situación»
+20	intel/market.md:8038	EMEA	EN PIE	-	EN ISO 24803:2017; acotado al gate de superficie
+21	intel/market.md:9032	EMEA	EN PIE	-	acotado al plano AIS y declarado indirecto en la propia celda
+22	intel/market.md:6221	EMEA	EN PIE	-	acotado al módulo de derivación
+23	intel/market.md:35262	EMEA	EN PIE	-	acotado por «de esta tabla»
+24	intel/trends.md:17182	LATAM	PARCIAL	-	titular absoluto («la ÚNICA región del plano con código»), cuerpo acotado a «el plano nominado»
+25	intel/market.md:836	North America	EN PIE	-	ICH/ACH/ARC Connex Orders, 2026-01-27
+26	intel/market.md:11857	APAC	EN PIE	-	acotado al tiempo compartido; Corporations Act 2001
+27	intel/market.md:8136	EMEA	EN PIE	-	Directiva (UE) 2024/825 (EmpCo)
+28	intel/market.md:6675	EMEA	EN PIE	-	acotado al plano de la franja
+29	compose/patterns.md:1415	LATAM	PLENA	intel/market.md:28815	«Es la única región donde hoy no hay nada que cumplir»: Perú Ley 31814 está EN VIGOR. Celda del 2026-11-23 (pasada 10): no se contradecía al escribirse, CADUCÓ y nadie la revisitó
+30	intel/market.md:29875	LATAM	EN PIE	-	cuatro casos nombrados y fechados

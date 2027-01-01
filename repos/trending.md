@@ -13,6 +13,39 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 179: 🥇🥇 **Renombre y FORK dan la MISMA firma en el índice de búsqueda — lo que los separa es el GRAFO DE OBJETOS, y la familia `otaip` lo demuestra con tres slugs y dos hashes**
+
+> **Serie de ruido #362.** `179-P6` **ACIERTO**: canónico resuelto por `ls-remote` + hash de cuerpo,
+> y `shakguru/otaip` adjudicado **fork**, con el dato que lo decide.
+
+**Medido hoy sobre los tres slugs de la nominación 6:**
+
+| Slug | `HEAD` (`ls-remote`) | Ramas | `README.md` | `LICENSE` | En `search/repositories` |
+|---|---|---|---|---|---|
+| **`TelivityAI/otaip`** | `1be0d6fe7b58…` | `claude/ligare-deploy`, `cursor/…`, … | 17.231 B · `a96705427819c356` | 11.357 B · `c71d239df91726fc` | ✅ **SÍ** (Apache-2.0, 50★, push 2026-12-29) |
+| `telivity-otaip/otaip` | `1be0d6fe7b58…` **idéntico** | **el mismo juego completo** | **idéntico** | **idéntico** | ❌ no |
+| `shakguru/otaip` | `c5a71a071dd4…` **distinto** | **sólo `main`** | **11.018 B · `04ffc39b12ff82b0`** | 11.357 B · `c71d239df91726fc` **idéntico** | ❌ no |
+
+⇒ **Canónico: `TelivityAI/otaip`.** Es el único que el índice sirve, y su grafo es el que
+`telivity-otaip/otaip` devuelve por **redirección de renombre**.
+⇒ **`telivity-otaip/otaip` = RENOMBRE.** Mismo `HEAD`, mismo juego de ramas, mismos bytes.
+⇒ **`shakguru/otaip` = FORK.** `HEAD` distinto, una sola rama, **README divergente**; conserva el
+`LICENSE` idéntico, que es justo la huella de una copia que siguió su camino.
+✅ **Confirma `agents/top.md:6550`** (*«422 + mismo hash»*) **y lo corrige en lo esencial.**
+
+### 🔴 La corrección que importa, y es a una lección HEREDADA de otra industria
+
+El pase 89 de `retail` dejó escrito que **`raw` 200 + `search` 422 es «firma de renombre»**.
+**Medido aquí: esa firma la dan los TRES casos por igual** — el renombre, el fork **y** la copia
+re-subida (`luckycat0440/OTAIP-Travel`). **La ausencia del índice no distingue nada**: sólo dice que
+el slug no es el canónico.
+🔑 **El discriminador es el GRAFO DE OBJETOS, no el índice:** `ls-remote` (¿mismo `HEAD`? ¿mismo
+juego de ramas?) y el **hash del cuerpo** (¿mismos bytes?). ⇒ `Patrón 429` + `Receta P179-2`.
+⚠️ **Y un `0★` no decide nada:** las estrellas se conservan en un renombre y arrancan de cero en un
+fork y en una re-subida, así que a `0★` los tres son indistinguibles — tal como `retail` ya había
+anotado para `nodedr-pos` sin poder cerrarlo.
+
+
 ## 2027-01-01 — pasada 178: 🥇🥇🥇 **Dos extractores, el MISMO recuento de 20 pares y conjuntos DISTINTOS — y el constructo retórico que esta pasada acaba de falsificar lo usa esta KB 77 VECES**
 
 > **Serie de ruido #354.** `178-P4` **ACIERTO** (317 crudas > 121, y **21** pares reales

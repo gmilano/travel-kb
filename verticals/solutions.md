@@ -7770,3 +7770,45 @@ marca como tal.** ⇒ **No es una plataforma nueva: es la misma plataforma conta
    (`pyproject.toml`), Node (`package.json`) o PHP (`composer.json`) tiene un canal de declaración
    que esta KB no está leyendo**, y que `NOASSERTION` sobre ellas **no significa nada**.
    ⇒ `Patrón 421`, y **nominación 3 de la 179**.
+
+
+## 2027-01-01 — pasada 179: **octava pasada sin plataforma nueva, y la consulta del vertical devolvió páginas de marketing; lo que sí se compra es el reparto de concesiones del banquillo, leído de fichero**
+
+> **Serie de ruido #363.** Sobre sellado en `ad16f64` antes de la primera consulta.
+
+**La consulta obligada del vertical** (`open source platform travel ERP CRM MIT Apache`) devolvió,
+**medido**: páginas comerciales de `phptravels.com` que *enumeran* «MIT, GPL, Apache-2.0» como
+reclamo, directorios de SourceForge y un PyPI (`travelcrm`) **sin licencia declarada en el
+resultado**. 🔴 **Ni un solo candidato con concesión verificable que no estuviera ya en fila.**
+**Es un hueco informado, no cobertura: la consulta se corrió y esto es lo que hay.**
+
+### Lo que sí deja: el banquillo del vertical, con la concesión LEÍDA DEL FICHERO hoy
+
+| Plataforma | Fichero de concesión | Bytes | Familia | ¿Puede Globant construir encima y facturar? |
+|---|---|---|---|---|
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | `LICENSE`@`master` | 11.906 B | **Apache-2.0** | ✅ **Sí, sin condiciones de publicación.** No es de viaje: es el framework ERP genérico a medida |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | `LICENSE`@`master` | 43.529 B | **LGPL-3.0** (*«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE»*) | ⚠️ **Sí, con disciplina de enlace**: el módulo propio puede quedarse cerrado, la modificación del núcleo no |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | 🔴 **`license.txt`**@`master` (**minúsculas**) | 34.916 B | **GPL-3.0** | ⚠️ Copyleft fuerte |
+| [`EspoCRM/espocrm`](https://github.com/EspoCRM/espocrm) | `LICENSE.txt`@`master` | 34.522 B | **AGPL-3.0** | 🔴 **SaaS obliga a publicar el fuente.** Es el CRM que más se propone y el de peor encaje |
+| [`ledgersmb/LedgerSMB`](https://github.com/ledgersmb/LedgerSMB) | `LICENSE`@`master` | 12.339 B | **GPL** | ⚠️ Copyleft fuerte |
+
+🔴 **Y la grafía vuelve a morder, novena vez en esta flota:** `frappe/erpnext` sirve **`license.txt`
+en minúsculas** y `EspoCRM/espocrm` sirve **`LICENSE.txt`**. **Una sonda a `LICENSE` devuelve `404`
+en los dos y los dejaría publicados como «sin concesión».** `apache/ofbiz-framework`, `odoo/odoo` y
+`ledgersmb/LedgerSMB` sí responden a `LICENSE`. ⇒ **Sondear la grafía SIEMPRE; un `404` de una sola
+grafía no es una ausencia.**
+
+🔑 **Lectura para una propuesta, y no ha cambiado en ocho pasadas: el vertical de viaje NO tiene
+plataforma permisiva propia.** Lo permisivo es **horizontal** (`apache/ofbiz-framework`) y hay que
+vestirlo de viaje; lo que ya es de viaje es **copyleft** o **no tiene concesión**.
+⚠️ **Nuevo esta pasada, y es un riesgo de pliego:** el peligro ya no es sólo el copyleft, es el
+**NO COMERCIAL** escondido en un `NOASSERTION` — dos de las nueve concesiones recuperadas hoy
+(`PolyForm-Noncommercial-1.0.0`, `CC BY-NC 4.0`) **prohíben facturar**, y el censo las tenía como
+«se desconoce». **Antes de meter una pieza en una propuesta, resolver su `NOASSERTION`, no
+heredarlo.** ⇒ `Receta P179-3`.
+
+### 🔴 Límite de canal declarado, y hoy queda NOMBRADO
+
+`https://github.com/{slug}` (HTML) devuelve **HTTP 403** en este entorno para **los cinco** slugs de
+la tabla. **Lo que sí responde es `raw.githubusercontent.com` (200) y `git ls-remote`.**
+**Toda la tabla de arriba se verificó por esos dos canales**, no por la página del repositorio.

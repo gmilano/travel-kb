@@ -12773,3 +12773,51 @@ cada uno**. **Lo que detecta el fallo no es el recuento: es el `comm -23`.** ⇒
 `intel/trends.md → 1)`, `compose/patterns.md → Recetas`. **No son repositorios: son rutas de fichero y
 prosa.** Es `87-D1` / `89-D7` / `176-P3` otra vez — **`owner/repo` y `dir/fichero.md` son la misma
 FORMA** — ahora medido a escala de corpus. **Por eso el filtro es la EXISTENCIA, nunca la forma.**
+
+
+## 2027-01-01 — pasada 179: **un fundacional nuevo de LATAM, y entra por el manifiesto; el resto del canal global es, por octava vez, el censo devolviéndose a sí mismo**
+
+> **Serie de ruido #361.** Sobre sellado en `ad16f64` antes de la primera consulta.
+
+### Fila nueva
+
+| Repo | Concesión (leída del fichero) | ★ | push | Región | Qué es |
+|---|---|---|---|---|---|
+| [`MagcDEV/indec-mcp`](https://github.com/MagcDEV/indec-mcp) | **MIT** — `LICENSE` **1.316 B**, 1.ª línea *«MIT License»*; `pyproject.toml` **2.043 B** declara `MIT` (**los dos canales de acuerdo**) | 3 | 2026-12-29 | **LATAM** | Servidor **MCP sobre los datos del INDEC** (instituto de estadística argentino). Es la pieza que faltaba para que un agente consulte series oficiales argentinas sin raspar |
+
+🔴 **Advertencia de vertical, y va pegada a la fila de al lado:**
+[`abenassi/argentina-data-mcp`](https://github.com/abenassi/argentina-data-mcp) (**9★**, push
+**2026-12-25**) cubre el **mismo hueco** y es **`PolyForm-Noncommercial-1.0.0`** (`LICENSE`
+**4.905 B**). **Para un encargo facturable, `indec-mcp` es la única de las dos que sirve**, y la
+diferencia **no era visible en el censo**, que las tenía a las dos como `NOASSERTION`.
+
+### Canal global — octava saturación consecutiva, y esta vez es COMPLETA
+
+Las 4 consultas globales obligadas devolvieron candidatos; **contrastados contra el censo por slug**:
+`michaelpersonal/trip-optimizer` (**100** citas ya), `RajveerSingh-24/ai_travel_agent` (**41**),
+`JourniOne-ai/JourniOne-Planning-Skills` (**25**), `yealexchen/flyai`, `TelivityAI/otaip`,
+`azure-ai-travel-agents`, `nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT` — **todos ya en fila**.
+
+**Un solo slug con 0 citas:** [`luckycat0440/OTAIP-Travel`](https://github.com/luckycat0440/OTAIP-Travel)
+(Apache-2.0 según la API, **0★**, push **2026-12-30**). 🔴 **Y NO se publica como fila, porque no es
+un repositorio nuevo: es `TelivityAI/otaip` RE-SUBIDO byte a byte.** Medido:
+
+```
+luckycat0440/OTAIP-Travel  README.md  17.231 B  sha256 a96705427819c356…
+TelivityAI/otaip           README.md  17.231 B  sha256 a96705427819c356…   ← idéntico
+  (y LICENSE 11.357 B, sha256 c71d239df91726fc… en los dos)
+```
+
+🔴🔴 **Y `gh api search/repositories` dice `fork: false` de él.** **El campo `fork` de la API no
+detecta una copia RE-SUBIDA, sólo un fork hecho con el botón de GitHub.** ⇒ `Patrón 429`.
+**Quinta vez que una aserción de tercero se toma por evidencia en esta flota y falla** (tras el campo
+`license`, el `422` como «no existe», la insignia de README y el `pushed_at`).
+🔑 **Así que la octava saturación del canal global no es «1 repo nuevo de 0★»: es CERO.**
+
+### Canal regional — vigesimoquinta saturación
+
+Las 4 consultas regionales obligadas (`AI travel {North America|EMEA|APAC|LATAM} 2027 adoption
+regulation players`) devolvieron **0 slugs de `github.com`**: prensa sectorial, informes de
+proveedor y páginas de investigación de mercado. **Se corre porque la rutina lo exige y se reporta
+porque el silencio se parece demasiado a la cobertura.** La nominación 7 lo marcaba
+**⚠️ NO RE-NOMINAR** y por eso **no se selló cota** sobre él.
