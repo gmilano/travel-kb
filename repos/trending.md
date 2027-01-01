@@ -13,6 +13,30 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 183: 🥇🥇 **Los 88 cuerpos que la 182 dio por descargados NO estaban en el repositorio, y la nominación que prometía «cero red» era incumplible por construcción**
+
+> **Serie de ruido #394.** Fichero **APPEND-ONLY**: sección fechada nueva arriba, historia debajo.
+
+**Medido ANTES de sellar, así que no puntúa — pero reformuló una cota entera.**
+
+La nominación 2 de la 182 decía literal: **«Red: cero (los 88 cuerpos ya están descargados)»**.
+`compose/code/p182-entrada/` contiene:
+
+- `descarga182.log` — **88 líneas** de `slug, rama, fichero, código, bytes`. ✅ está.
+- **Los cuerpos — NO están.** Las únicas coincidencias de *«Redistribution and use in source»* bajo
+  ese directorio salen de `brazos182.py` y `clasifica182.py` (**son regex del clasificador**) y de la
+  columna `evidencia_C` de `brazos182.tsv` (**un fragmento, no el cuerpo**).
+
+🔑 **El contenedor de cada pasada es efímero.** Pasadas anteriores **sí** versionaron cuerpos
+(`compose/code/p1??-*/cuerpos*`, `compose/pasada1??_cuerpos`); **la 182 no.** ⇒ `Patrón 454`.
+
+**Arreglado esta pasada, no sólo denunciado:** 88 de 88 re-descargados a `200`, **cero deriva de
+bytes** contra el log de la 182, y **guardados en `compose/code/p183-oro/cuerpos/`** (908 KB).
+
+### Y el canal regional de repos cumple **29 pasadas devolviendo cero slugs**
+
+Las cuatro consultas regionales devuelven **norma y adopción, nunca código**. Se escribe el cero.
+
 ## 2027-01-01 — pasada 182: 🥇🥇 **La «guarda de forma» que esta KB declara contra `89-D7` es una LISTA NEGRA de nombres de fichero de licencia — y por eso el censo contiene tres ficheros de esta misma KB y dos rutas cosechadas del INTERIOR de un `LICENCE`**
 
 > **Serie de ruido #386.** Sobre sellado en `2b3e112`. **Cero red salvo 6 `git ls-remote` de verificación.**

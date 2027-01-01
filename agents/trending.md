@@ -14,6 +14,59 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 183: 🥇🥇🥇 **El acuerdo de tres clasificadores NO es evidencia de acierto: coinciden en 42 filas y la adjudicación a mano sólo confirma 35, con 6 de los 7 fallos en UN mecanismo compartido — la COMPOSICIÓN**
+
+> **Serie de ruido #392.** Fichero **APPEND-ONLY**: sección fechada nueva arriba, historia debajo.
+
+**`183-P3` era la comparativa de la pasada y quedó REFUTADA**, que es para lo que servía.
+
+- **H-FÁCIL** (los tres brazos coinciden porque esos ficheros son inequívocos) pedía **≥ 38 de 42**.
+- **Medido: 35 de 42 (83,3 %)** ⇒ gana **H-MODO-COMÚN**: *coinciden porque comparten ascendencia, y
+  por tanto comparten defecto*.
+- **El mecanismo, nombrado como exigía la cota:** **6 de los 7 fallos son de COMPOSICIÓN.** Los tres
+  brazos resuelven la licencia casando **UN SOLO token de familia** y no leen **los ELEMENTOS ni la
+  VERSIÓN** que vienen detrás.
+
+| Repo | Oro (leído a mano) | Los tres brazos dijeron | Mecanismo |
+|---|---|---|---|
+| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | **CC-BY-NC-SA-4.0** | `CC-BY-NC` | elemento **SA** soltado |
+| [`gadec-uk/departures-board`](https://github.com/gadec-uk/departures-board) | **CC-BY-NC-SA-4.0** | `CC-BY-NC` | elemento **SA** soltado |
+| [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | **CC-BY-NC-SA-4.0** | `CC-BY-NC` | elemento **SA** soltado |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | **CC-BY-3.0** | `UNKNOWN` | el cuerpo dice *«Creative Commons Legal Code / Attribution 3.0 Unported»* y **no contiene la cadena «Creative Commons Attribution»** |
+| [`eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework`](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework) | **CC-BY-4.0** | `UNKNOWN` | 248 B en prosa: *«licenced under Attribution 4.0 International»*, y el fichero es **`LICENCE`** (grafía británica) |
+| [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) | **MPL-1.1** | `MPL-2.0` | **versión fijada por el nombre de familia**; el cuerpo dice *«Version 1.1»* ×2 y **cero** apariciones de 2.0 |
+| [`rmickel81/SES-Hospedajes-API`](https://github.com/rmickel81/SES-Hospedajes-API) | **MULTI** | `CC-BY` | **cardinalidad** (ya cubierta por `Patrón 449`), no composición |
+
+🔑 **Esto NO es `Patrón 449`.** Aquél es **cardinalidad**: varias licencias en un fichero. Éste es el
+eje **perpendicular**: **UNA licencia hecha de VARIOS elementos** (`BY` + `NC` + `SA` + `ND`, versión,
+port). **Un token único no puede representar un identificador compuesto.** ⇒ `Patrón 452`.
+
+🔴 **Y `CC-BY-NC` vs `CC-BY-NC-SA` no es un matiz de catálogo:** el `SA` es **copyleft sobre la obra
+derivada**. Las tres filas que lo soltaron describen como *«no comercial»* algo que además
+**obliga a publicar el derivado bajo la misma licencia**. Para una propuesta de estudio son
+respuestas distintas.
+
+### Lo que el arreglo de composición dio, y lo que costó
+
+Se construyó el **brazo E** = brazo D + composición. Medido sobre las 88:
+
+| Brazo | Aciertos / 88 | Si un REFINAMIENTO cuenta |
+|---|---:|---:|
+| **C** (el de la 182) | 58 — **65,9 %** | 65,9 % |
+| **D** (= C + las correcciones de `183-P4`) | 67 — **77,3 %** | 77,3 % |
+| **E** (= D + composición) | **71 — 80,7 %** | **75 — 85,2 %** |
+
+🔴 **El primer intento de brazo E fue PEOR que D (66 de 88), y por un defecto mío:** el test de
+presencia de Creative Commons se escribió sobre **el nombre de un elemento** (`Attribution`), que es
+**un sustantivo inglés corriente en texto de licencia** — Apache-2.0 tiene una sección de atribución
+y `MIT-0` se llama literalmente *«MIT No Attribution»*. **El resolvedor de composición secuestró 9
+ficheros que no son CC.** ⇒ `183-D3` + `Patrón 455`.
+
+🔑 **Y las 4 «regresiones» que le quedan a E no son errores: son REFINAMIENTOS.** `CC-BY` → `CC-BY-4.0`,
+`CC-BY` → `CC-BY-3.0`, `CC-BY-NC` → `CC-BY-NC-4.0`. **E es más preciso que el oro, y la métrica de
+igualdad exacta castiga la precisión que no sabe codificar.** Por eso se publican **las dos
+métricas** y no una. ⇒ `Patrón 456`.
+
 ## 2027-01-01 — pasada 182: 🥇🥇🥇 **Los 7 «que no declaran en NINGÚN canal» declaran 3 — y ninguno de los 3 por un canal que esta KB hubiera sondeado: una grafía nº 11, una propiedad de `pom.xml` y un badge**
 
 > **Serie de ruido #384.** Sobre sellado en `2b3e112`. Instrumentos en `compose/code/p182-entrada/`.

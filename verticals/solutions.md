@@ -7929,3 +7929,31 @@ media; produce noticias correctas.**
 (10,2 %) PROHÍBEN el uso comercial** — 5 × PolyForm-NC, más Elastic 2.0, n8n SUL,
 «Source-Available License 1.0» y un carve-out comercial explícito. **Ninguno de los nueve lo dice en
 el campo que un pipeline mira.**
+
+## Pasada 183 (2027-01-01) — las plataformas verticales no cambian, y la que cambia es la FORMA de la celda
+
+> **Serie de ruido #395.** Fichero que **APILA AL FINAL**.
+
+**Sin filas nuevas.** La consulta mandada de plataformas verticales
+(`open source platform travel ERP CRM MIT Apache hospitality PMS`) devolvió **cuatro candidatas y las
+cuatro ya están en censo**: **QloApps** (680 apariciones en esta KB), **HAIP** (214), **Minical** (97),
+**Hoteldruid** (60). **12.ª saturación del canal.** Y el propio resultado trae el aviso que esta KB
+lleva pasadas publicando: una página de proveedor (*PHPTravels*) **se anuncia como open source y a
+renglón seguido admite que su licencia no es pública** ⇒ `Patrón 277` sigue vigente.
+
+### Lo que sí cambia: `verticals/solutions.md` admite `{familia, ámbito}`
+
+`183-P5` añade el segundo campo también aquí, porque **una plataforma vertical es justo donde el
+ámbito muerde**: el núcleo y los módulos rara vez llevan la misma concesión.
+
+| Plataforma | `familia` | **`ámbito`** | Consecuencia para el estudio |
+|---|---|---|---|
+| **QloApps** | núcleo **OSL-3.0**, módulos **AFL-3.0** | **núcleo vs módulo** | ya catalogado en esta KB (*«QloApps se extiende con un módulo (AFL-3.0)»*). **Dos familias, dos ámbitos, y el channel manager no es ninguna de las dos: es un SERVICIO** |
+| **HAIP** | **Apache-2.0** *(declarada en el directorio de origen, no leída del fichero por esta pasada)* | **repositorio completo** | ámbito único aparente; **celda marcada como no verificada por mí** |
+| **HotelDruid** (`digital-druid/hoteldruid`) | **AGPL-3.0** | **repositorio completo** | 🔴 Copyleft de red sobre un PMS **servido por red**. ⚠️ **Esta KB tiene una discrepancia secundaria declarada `AGPL-3.0` frente a `GPL`, marcada NO MEDIDA, y sigue sin medirse**: no se cierra aquí |
+| **Minical** | — | — | 🔴 **celda ABIERTA**: esta KB no publica licencia de Minical y esta pasada no la leyó. **No se rellena** |
+
+🔑 **La regla que deja la pasada para este fichero:** una celda de licencia de plataforma vertical
+**sin ámbito** es una afirmación sobre el núcleo presentada como afirmación sobre el producto. Es el
+mismo defecto que `Patrón 449` encontró en las filas de agentes, **y aquí sale más caro**, porque lo
+que un cliente despliega es el producto con sus módulos, no el núcleo pelado.

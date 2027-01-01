@@ -24392,3 +24392,280 @@ a leer, el segundo autoriza a facturar.**
    entregable, no en el repositorio interno.
 4. 🔴 **`n8n` sale del plano facturable** y se sustituye o se licencia. Estaba en `UNKNOWN`, **que es
    la casilla que un comercial lee como «probablemente sí»**.
+
+> **Serie de ruido #398.** Patrones y recetas de la **pasada 183**. Fichero que **APILA AL FINAL**.
+> `## Patrón NNN` es **secuencia GLOBAL** (cerrada en 449 por la 182 ⇒ éstos arrancan en **450**);
+> `## Receta P183-n` es **por pasada**.
+
+## Patrón 450 — Un patrón puede RE-PUBLICAR la regla de otro sin citarlo, y la duplicación vive en el corpus, no en los sobres
+
+**Medido:** `183-P1` censó los **8 items marcados con 🔴** de los sobres 178–182 contra los `## Patrón`
+publicados, esperando **≥ 2 re-descubrimientos**. **Salió 1** ⇒ cota **REFUTADA**. Desglose: **5 son la
+rotación**, que **se autodeclara** (*«23.ª / 25.ª / 26.ª / 27.ª / 28.ª pasada»*, y *«medido antes de
+sellar ⇒ no se puntúa»*); **1 cita el patrón por su número**; **1 es parcial**; **1 es
+re-descubrimiento real** (`182-D1`, confesado: el § 4 del sobre 182 presentó con 🔴🔴🔴 lo que la 181
+ya publicó como `Patrón 441`).
+
+🔑 **Pero buscando en el sitio equivocado apareció el caso real, en el corpus:**
+
+| | `Patrón 436` (pasada **180**) | `Patrón 443` (pasada **181**) |
+|---|---|---|
+| título | *La `n` de una cota se mide contra la población ANTES de sellarla* | *Medir la población de una nominación ANTES de sellarla, porque una cota con `n` inalcanzable **no es ciega: es inválida*** |
+| regla | *«Antes de sellar una cota con umbral de `n`, **contar la población y escribir el recuento en el sobre**»* | *«Antes de sellar: **contar la población con el mismo predicado que usa la cota**, y escribir el número en el sobre»* |
+| cuerpo | *«Una cota cuya `n` no existe **no es ciega: es inválida**»* | — (la cláusula subió **al título**) |
+
+**Misma regla, una pasada después, con la cláusula casi literal, y `443` no remite a `436`.**
+`443` **sí aporta evidencia nueva** (la tabla de nominaciones de la 181), así que no es ruido.
+
+**Regla.** Un corpus de patrones que sólo crece **necesita un barrido de duplicación sobre sí mismo**,
+porque la duplicación no entra por los sobres —que se autodeclaran repetitivos— **sino por el propio
+corpus, donde nada obliga a citar al anterior**. Antes de publicar un `## Patrón`, **cruzar su regla
+contra las ya publicadas**; si la regla existe, **ampliar el patrón viejo con la evidencia nueva en
+vez de abrir uno nuevo**.
+
+## Patrón 451 — Un `awk` con marcador de inicio y SIN terminador de bloque atribuye a un bloque el contenido de otro muy posterior
+
+**Medido (`183-D5`):** para comparar la regla de dos patrones usé
+
+```awk
+awk -v p="$pn" '$0 ~ "^## Patrón "p" —"{f=1} f&&/^\*\*Regla/{print; getline; print; exit} f&&c++<6{print}'
+```
+
+**`f` se pone a 1 y no se apaga nunca**: no hay `{f=0}` en el siguiente `^## Patrón`. El primer
+`**Regla**` que encuentra puede estar **cientos de líneas después, en otro patrón**. Imprimió **el
+mismo párrafo** para `Patrón 166` y `Patrón 204` y tenía escrita la conclusión *«comparten su Regla
+palabra por palabra, 8 pasadas aparte»*.
+
+**Medido de verdad, extrayendo el bloque con terminador** (`re.split(r'^## Patrón (\d+)', …, re.M)`):
+**ni `166` ni `204` tienen párrafo `**Regla**`**, y la similitud de sus bloques es **0,082**.
+
+🔑 **Lo detectó volver a extraer con delimitador correcto, NO releer la prosa**: la prosa se leía
+perfectamente consistente, porque *era* el mismo texto — sólo que de otro patrón.
+
+**Regla.** Un extractor por bloques se escribe **con sus DOS bordes** (inicio y fin), nunca sólo con el
+de inicio; y un resultado *«los dos bloques dicen lo mismo»* **se confirma midiendo la similitud de los
+bloques completos**, no inspeccionando la línea que el extractor eligió imprimir.
+
+## Patrón 452 — La COMPOSICIÓN es un eje perpendicular a la CARDINALIDAD: una licencia hecha de varios ELEMENTOS no cabe en un token de familia
+
+**`Patrón 449` (pasada 182)** dijo que `MULTI` es la clase verdadera más grande: **varias licencias en
+un fichero** = **cardinalidad**. Esta pasada mide el **otro eje**: **UNA licencia hecha de VARIOS
+ELEMENTOS**.
+
+- **Creative Commons** es un identificador **compuesto**: `BY` + `NC` + `SA` + `ND`, **versión**, y
+  **port** (`Unported`/`International`/`Generic`).
+- **La MPL está versionada** con términos **no equivalentes**: la 2.0 trae la cláusula de *Secondary
+  Licenses*; la 1.1 no.
+
+**Medido sobre las 42 filas donde los tres brazos coinciden: 6 de los 7 fallos son composición.**
+
+| Fallo | Oro | Los tres brazos | Elemento perdido |
+|---|---|---|---|
+| `ClickHouse/adsb.exposed`, `gadec-uk/departures-board`, `tbsalling/aismessages` | `CC-BY-NC-SA-4.0` | `CC-BY-NC` | **`SA`** (copyleft sobre el derivado) |
+| `MobilityData/gbfs` | `CC-BY-3.0` | `UNKNOWN` | el cuerpo dice *«Attribution 3.0 Unported»* y **no contiene «Creative Commons Attribution»** |
+| `eu-digital-identity-wallet/eudi-doc-…` | `CC-BY-4.0` | `UNKNOWN` | 248 B en prosa: *«licenced under Attribution 4.0 International»* |
+| `kelvinn/capparselib` | `MPL-1.1` | `MPL-2.0` | **versión tomada del NOMBRE DE FAMILIA**; el cuerpo dice *«Version 1.1»* ×2 y **cero** veces 2.0 |
+
+**Y el ÁMBITO tampoco es lo que la pregunta suponía.** La nominación pedía *«qué parte de
+`OpenTripPlanner` es Apache-2.0 y cuál LGPL»*, dando por hecho un reparto **por componente**. Leído el
+fichero: **la concesión propia de OTP es LGPL sobre el programa entero**, y el **Apache-2.0 cubre
+OBRA INCORPORADA de terceros**, nombrada una a una (**OneBusAway/Brian Ferris, Google, Codemass,
+Laurent Grégoire, JH Labs**). 🔴 **No se puede tomar «el trozo Apache»: no es un trozo de OTP. Quien
+enlaza OTP enlaza LGPL.**
+
+**Regla.** Una etiqueta de licencia necesita **tres campos, no uno**: `familia`, **`elementos+versión`**
+y **`ámbito`** — y el ámbito tiene **al menos dos formas distintas**: *«componente A vs componente B»*
+(`w3c/baggage`: Reports vs tests) y *«obra propia vs obra incorporada»* (OTP, `wiedehopf/readsb`).
+**Confundirlas invierte la recomendación.**
+
+## Patrón 453 — El acuerdo entre clasificadores NO es evidencia de acierto cuando comparten ascendencia
+
+**Medido (`183-P3`, la comparativa sellada):** en **42 de las 88** filas los tres brazos **coinciden**.
+Dos hipótesis rivales sobre qué significa eso:
+
+- **H-FÁCIL:** coinciden porque el fichero es inequívoco ⇒ la adjudicación a mano confirma **≥ 38 de 42**.
+- **H-MODO-COMÚN:** coinciden porque **comparten ascendencia**, luego comparten defecto ⇒ **< 38**, y
+  los fallos estarán **concentrados en un mecanismo nombrable**.
+
+**Resultado: 35 de 42 (83,3 %) ⇒ REFUTADA, gana H-MODO-COMÚN**, y el mecanismo se nombró
+(`Patrón 452`): **6 de 7 fallos son composición**, porque **los tres brazos heredan la misma tabla de
+regex de familia**.
+
+🔑 **El acuerdo era circular:** el brazo B y el C son **arreglos del A**, y ninguno de los tres arreglos
+tocó la tabla de familias. **Tres instrumentos con un ancestro común son UNA medición, no tres.**
+
+**Regla.** *«Los N clasificadores coinciden»* **no es una verificación**. Para que el acuerdo valga,
+los instrumentos tienen que ser **independientes en el punto que se mide** — y si uno deriva de otro,
+**el acuerdo sólo prueba que el defecto se heredó**. La verificación de un clasificador es **leer el
+objeto**, no consultar a sus primos.
+
+## Patrón 454 — Una nominación que promete «cero red» apoyada en artefactos NO VERSIONADOS es incumplible por construcción
+
+**Medido antes de sellar (`183`, § 4 del sobre):** la **nominación 2 de la 182** decía literal
+**«Red: cero (los 88 cuerpos ya están descargados)»**. En el repositorio:
+
+- ✅ `compose/code/p182-entrada/descarga182.log` — **88 líneas** de `slug, rama, fichero, código, bytes`.
+- 🔴 **Los 88 cuerpos: NO están.** Las coincidencias de *«Redistribution and use in source»* bajo ese
+  directorio salen de `brazos182.py` y `clasifica182.py` (**regex del clasificador**) y de la columna
+  `evidencia_C` de `brazos182.tsv` (**un fragmento**).
+
+**El contenedor de cada pasada es efímero.** Pasadas anteriores **sí** versionaron cuerpos
+(`compose/code/p1??-*/cuerpos*`); **la 182 no**. La 183 los **re-descargó (88/88 a `200`, cero deriva
+de bytes contra el log) y los versionó** en `compose/code/p183-oro/cuerpos/` (908 KB).
+
+**Regla.** Antes de escribir *«cero red»* en una nominación, **comprobar que el artefacto está
+COMMITEADO**, no que *«se descargó»*. Y al revés: una pasada que quiera **ahorrarle la red a la
+siguiente** tiene que **commitear los cuerpos, no el log** — un log de descarga prueba que la descarga
+ocurrió, **no deja el dato disponible**. Corolario de `Patrón 432` (*una cifra medida sobre un árbol
+sin commitear no es auditable*), aplicado a la **entrada** en vez de a la salida.
+
+## Patrón 455 — Un test de presencia construido sobre el NOMBRE DE UN ELEMENTO casa con toda licencia que use esa palabra
+
+**Medido (`183-D3`):** el resolvedor de composición se disparaba con
+
+```python
+CC_PRESENTE = re.compile(r'Creative Commons|Attribution[- ]\w|Attribution\s+\d\.\d|\bCC[ -]?BY\b', re.I)
+```
+
+**`Attribution` a secas es un sustantivo inglés corriente en texto de licencia:** Apache-2.0 tiene una
+sección de atribución y **`MIT-0` se llama literalmente *«MIT No Attribution»***. El resolvedor
+**secuestró 9 ficheros que no son CC** y el brazo E puntuó **66 de 88 — PEOR que el brazo D (68)**.
+Ejemplos del secuestro: `gotify/server` (MIT) → `CC-BY-4.0`; `moryakovdv/iwxxmConverter` (Apache-2.0) →
+`CC-BY-2.0`; `tsegers/opendeco` (MIT-0) → `CC-BY`; `SebAlbert/osm2railML` (GPL-3.0) → `CC-BY-NC-ND-3.0`.
+
+**Corregido exigiendo contexto de identificador** (`Creative Commons`, `CC BY`,
+`Attribution-(NonCommercial|ShareAlike|NoDeriv)`, `Attribution N.N (International|Unported|Generic)`)
+**y una guarda que impide secuestrar una familia ya titulada en cabecera** ⇒ **71 de 88 (80,7 %)**.
+
+**Regla.** El nombre de un **elemento** (`Attribution`, `ShareAlike`, `Commercial`) **no es un
+detector de la familia que lo usa**: es una palabra que esa familia comparte con el idioma. Un
+detector de identificador compuesto **se ancla en la forma del identificador** (nombre canónico,
+sigla, o elemento **seguido de versión y port**), y **lleva una lista blanca de familias que lo
+desactivan**.
+
+## Patrón 456 — Una métrica de igualdad exacta PENALIZA la precisión que no sabe codificar
+
+**Medido:** la métrica de `183-P2` es **igualdad exacta de cadena**, elegida a propósito **para
+reproducir la de la 182** (y la reproduce al decimal: 26,1 / 32,6 / 50,0 / 13,0). Pero al brazo E le
+deja **4 «regresiones» que no son errores**:
+
+| Repo | Oro | Brazo E | ¿Error? |
+|---|---|---|---|
+| `openmobilityfoundation/mobility-data-specification` | `CC-BY` | `CC-BY-4.0` | 🔴 **no: es MÁS preciso** |
+| `realtimetrains/nr-reference-data` | `CC-BY` | `CC-BY-4.0` | 🔴 **no** |
+| `oriongroh-groh/oriongroh-groh.github.io` | `CC-BY` | `CC-BY-3.0` | 🔴 **no** |
+| `apljacob/travel-agent` | `CC-BY-NC` | `CC-BY-NC-4.0` | 🔴 **no** |
+
+Con una segunda métrica que cuenta el **refinamiento** como acierto, E pasa de **80,7 % a 85,2 %**.
+
+🔑 **El oro heredó su granularidad de quien lo escribió**, así que **un brazo más fino que el oro
+puntúa como si fallara** — y la lectura ingenua del marcador diría *«la composición introduce
+regresiones»*, que es **lo contrario de lo medido**.
+
+**Regla.** Cuando el espacio de etiquetas tiene **jerarquía de especificidad** (`CC-BY` ⊂ `CC-BY-4.0`),
+la métrica tiene que **modelarla**, o como mínimo **publicarse por duplicado** y decir cuál es cuál.
+Extensión de `182-D2`: no basta con puntuar contra un patrón de oro en vez de contra el estado
+anterior — **el patrón de oro también tiene una granularidad, y puntuar contra ella premia parecerse
+al oro, no acertar.**
+
+## Patrón 457 — Un marcador de «0 regresiones» no dice si el arreglo llegó a DISPARARSE
+
+**Medido (`183-D1`):** `183-P4` selló tres correcciones, una de ellas *«W3C y el aviso GNU **antes que
+la frase de cuerpo de BSD**»*. La implementé **en la etapa de cuerpo**. El fallo ocurre **en la etapa
+de cabecera**: el título `BSD` casa dentro de la cabecera (`\bBSD\b.{0,24}License` contra
+*«BSD-style license, reproduced below»*, línea 16 de `wiedehopf/readsb`) y **el flujo nunca llega al
+cuerpo**.
+
+**El primer informe de regresión decía «6 MEJORA, 0 REGRESIÓN»** — un marcador impecable. Pero
+`w3c/baggage` y `wiedehopf/readsb`, **los dos repositorios que esa corrección existía para arreglar,
+no aparecían en la lista de cambios.**
+
+🔑 **Lo detectó cruzar la lista de CAMBIOS contra la lista de INTENCIONES**, no el marcador: un arreglo
+que no dispara **no produce ninguna regresión, y por eso puntúa perfecto.**
+
+**Arreglado** con una **guarda de mención secundaria en la cabecera**: una familia precedida dentro de
+~140 caracteres por *«incorporates work / reproduced below / released under a / portions of /
+third-party / vendored»* **es obra ajena, no la concesión del fichero** ⇒ `w3c/baggage` pasó a `MULTI`
+y `readsb` a `GPL-3.0`; marcador final **10 MEJORA, 0 REGRESIÓN, 0 NEUTRO**.
+
+**Regla.** Tras aplicar N correcciones, **enumerar las N filas que cada una debía mover y comprobar que
+se movieron**. *«Cero regresiones»* es compatible con *«cero efecto»*, y las dos se leen igual en un
+recuento agregado. Extensión, en el eje del cuerpo, de `Patrón 445` (*la compatibilidad mete la familia
+ajena en el cuerpo*): **también la mete en la CABECERA, cuando el proyecto incorpora obra de terceros.**
+
+## Receta P183-1 — Auditar la licencia de un repositorio travel antes de prometerlo, con los tres campos
+
+**Cuándo:** antes de escribir un repositorio en una propuesta. **Coste: una petición `raw` y una
+lectura.** **Qué evita:** los dos errores que esta pasada midió — **soltar un elemento** y **confundir
+el ámbito**.
+
+1. **Traer el cuerpo, no el badge ni la API.** `curl -s -o cuerpo -w '%{http_code}'`
+   `https://raw.githubusercontent.com/<slug>/<rama>/<grafía>` — **y `curl -sI` no está roto**: su
+   primera línea es el `HTTP/1.1 200 Connection Established` **del proxy** (cerrado en la 143).
+   🔴 **El campo `license` de la API es una afirmación de tercero** y falla **en las dos direcciones**
+   (`Patrón 204`).
+2. **Grafías:** `LICENSE`, `LICENSE.md`, **`LICENCE`** (británica — es la del marco EUDI, **248 B**),
+   `LICENSE.txt`, `COPYING`, `LICENSE.<FAMILIA>`. **Ocho grafías × dos ramas** antes de escribir
+   *«no declara»*.
+3. **Rellenar TRES campos, no uno:**
+   - **`familia`** — por el **título canónico en CABECERA**, nunca por presencia en el cuerpo
+     (`Patrón 440`).
+   - **`elementos + versión`** — para CC, **leer `BY`/`NC`/`SA`/`ND` + versión + port**; para MPL/GPL,
+     **leer la LÍNEA de versión**, no el nombre (`Patrón 452`).
+   - **`ámbito`** — buscar `## Licenses`, *«due licenze»*, *«se publican por separado»*,
+     *«All X … are licensed»*, y **lenguaje de incorporación** (*«incorporates work»*,
+     *«reproduced below»*). **Distinguir «componente vs componente» de «obra propia vs obra
+     incorporada»** (`Patrón 457`).
+4. **Antes de escribir `UNKNOWN`, probar el README y el manifiesto.** Una concesión puede vivir en un
+   **badge**, en `pom.xml`, o **sólo en la prosa del README** — y ese último caso **no es una concesión**
+   (`yealexchen/flyai`: *«fully open source under the MIT license»* en el README y **cero ficheros de
+   concesión en 16 sondeos**).
+5. 🔴 **`SIN-CONCESION` ≠ `PROPIETARIA` ≠ `UNKNOWN`.** *«Demonstration and educational purposes only»*
+   **no concede nada**; *«End User Licence»* **concede bajo EULA**; `UNKNOWN` es **ignorancia del
+   instrumento**. **Son tres respuestas distintas para un estudio** (`183-D2`, y `89-D3` de `retail`).
+
+## Receta P183-2 — Montar el plano de FEEDS de un entregable travel con lo corregido en esta pasada
+
+**El plano fundacional de travel no es código, son feeds** (`Patrón 302`). Corregido el licenciado:
+
+```
+[Identidad del viajero]   eu-digital-identity-wallet/eudi-doc-…   CC-BY-4.0   ← era UNKNOWN
+          ↓                  (marco de referencia; fichero LICENCE, 248 B)
+[Micromovilidad]          MobilityData/gbfs                        CC-BY-3.0   ← era UNKNOWN
+[Especificación MDS]      openmobilityfoundation/mobility-data-…   CC-BY-4.0
+[Referencia ferroviaria]  realtimetrains/nr-reference-data         CC-BY-4.0
+[Validación GTFS]         MobilityData/gtfs-validator              Apache-2.0
+[Ruteo multimodal]        OpenTripPlanner/OpenTripPlanner          LGPL (propia)
+                                                                   + Apache-2.0 (obra INCORPORADA)
+```
+
+**Cómo se enchufa, y dónde está el corte:**
+
+- **Las cuatro de arriba son `CC-BY`:** se pueden usar **citando**, y **no contaminan el código**.
+  🔴 **Pero `CC-BY` es para DATOS y especificación, no una licencia de software**: no concede patentes
+  y no dice nada sobre el binario. **Úsense como esquema y como datos, no como dependencia.**
+- 🔴 **El corte duro está en `OpenTripPlanner`: es LGPL y el Apache-2.0 NO es un trozo suyo.**
+  Si el entregable **enlaza** OTP, hereda LGPL (enlace dinámico + posibilidad de sustituir la
+  biblioteca). **Si el cliente no acepta LGPL, OTP se consume COMO SERVICIO por HTTP, no como
+  biblioteca** — y ésa es la decisión de arquitectura, no un detalle de cumplimiento.
+- 🔴 **El plano de datos AIS/ADS-B lleva `SA`, no sólo `NC`:** `ClickHouse/adsb.exposed`,
+  `tbsalling/aismessages` y `gadec-uk/departures-board` son **`CC-BY-NC-SA-4.0`**. **`NC` ya excluye el
+  uso comercial**; el `SA` además **obliga a publicar el derivado igual**. **Para un entregable
+  facturable, los tres están fuera**, y esta KB los describía sólo como *«no comercial»*.
+
+## Receta P183-3 — Comparar dos instrumentos sin que el acuerdo te engañe
+
+**Cuándo:** siempre que se vaya a decir *«los dos métodos coinciden, luego el dato es bueno»*.
+
+1. **Preguntarse si son independientes EN EL PUNTO QUE SE MIDE.** Si B es un arreglo de A y el arreglo
+   **no tocó** el componente que produce el veredicto, **B y A son una medición, no dos**
+   (`Patrón 453`).
+2. **Puntuar contra un PATRÓN DE ORO adjudicado a mano**, nunca contra el estado publicado: un recuento
+   de **cambios** mete mejora y regresión en el mismo saco (`182-D2`).
+3. **Separar el subconjunto EN DISPUTA del de ACUERDO y puntuar los dos.** El de disputa **está sesgado
+   por construcción** (es donde discrepan); el de acuerdo **es donde vive el modo común**. En esta
+   pasada: disputa **23/46 (50,0 %)** contra acuerdo **35/42 (83,3 %)** para el mismo brazo — **dos
+   cifras que juntas dan 58/88 y por separado cuentan historias distintas.**
+4. **Modelar la jerarquía de la etiqueta o publicar dos métricas** (`Patrón 456`).
+5. **Cruzar cambios contra intenciones.** *«0 regresiones»* es compatible con *«el arreglo no disparó»*
+   (`Patrón 457`).

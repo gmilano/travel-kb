@@ -12458,3 +12458,82 @@ descubrimiento):
 
 **Ninguna fila de este fichero se reescribe en esta pasada.** Las correcciones de licencia afectan a
 slugs que viven en `repos/foundations.md` y `verticals/solutions.md`, y se publican allí.
+
+## Pasada 183 (2027-01-01) — `{familia, ámbito}` para las 8 filas `MULTI`, y el ámbito NO es «módulo A vs módulo B»
+
+> **Serie de ruido #391.** Sobre sellado en `5646f3b`, **commit propio anterior al de contenido y
+> anterior a la primera `WebSearch`**; no se anotó.
+> Fichero que **APILA AL FINAL**: esta sección se añade al final y no se reescribe nada de arriba.
+
+`Patrón 449` (pasada 182) dejó dicho que `MULTI` **no es un residuo de clasificación: es la clase
+verdadera más grande** (8 de 46) y que una etiqueta única **es falsa en ella por construcción**.
+`183-P5` le da a esas 8 filas un esquema de **dos campos**: `familia` y **`ámbito`**.
+
+### Las 8 filas `MULTI`, con su ámbito nombrado
+
+| Repo | `familia` | **`ámbito`** | Evidencia leída (fichero, no badge) |
+|---|---|---|---|
+| [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **LGPL** (propia) + **Apache-2.0** (ajena) | **obra propia vs OBRA INCORPORADA** | `LICENSE` 2.195 B: líneas 1–12 conceden LGPL *«this program»*; la línea 15 abre *«This program **incorporates work** covered by the following copyright and permission notice»* y lo que sigue es Apache-2.0 |
+| [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | — | — | 🔴 **NO ES UN SEGUNDO REPOSITORIO: es el MISMO.** Ver abajo |
+| [`w3c/baggage`](https://github.com/w3c/baggage) | **W3C Software and Document** + **W3C 3-clause BSD** | **Reports vs tests** | *«All **Reports** in this Repository are licensed … W3C Software and Document License»* / *«All **tests** in this Repository are licensed … W3C 3-clause BSD License»* |
+| [`rmickel81/SES-Hospedajes-API`](https://github.com/rmickel81/SES-Hospedajes-API) | **CC-BY-4.0** + **MIT** | **documentación/especificación vs `ejemplos/`** | líneas 1–2 *«La documentación y la especificación … CC BY 4.0»*; líneas 6–7 *«Los ejemplos de código del directorio `ejemplos/` se publican **por separado** bajo licencia MIT: ver `ejemplos/LICENSE`»* |
+| [`hyperknot/openfreemap`](https://github.com/hyperknot/openfreemap) | **MIT** + otras | **proyecto vs DATOS** | `## Licenses`: MIT el proyecto, otras los datos |
+| [`backmarket-oss/dac7`](https://github.com/backmarket-oss/dac7) | dos familias | **tooling vs resto** | `## Licenses` |
+| [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | **MIT** + otra | **`scripts/` vs resto** | *«usa **due licenze**»* (italiano) |
+| [`CIA-Oceanix/GeoTrackNet`](https://github.com/CIA-Oceanix/GeoTrackNet) | **MIT OR CECILL-C** | **expresión SPDX compuesta** | `SPDX-License-Identifier: (MIT OR CECILL-C)` — una DISYUNCIÓN, no un reparto por ámbito |
+
+### 🥇🥇🥇 La cláusula dura de `183-P5`, respondida — y la respuesta NO es la que la nominación esperaba
+
+La nominación 4 pedía *«qué parte de `OpenTripPlanner` es Apache-2.0 y cuál LGPL»*, **dando por
+supuesto un reparto por COMPONENTE** (módulo, directorio, artefacto). **Leído el fichero, no hay tal
+reparto:**
+
+- **La concesión PROPIA de OTP es LGPL**, sobre *«this program»* entero. No hay un módulo LGPL y otro
+  Apache.
+- **El Apache-2.0 cubre OBRA INCORPORADA DE TERCEROS**, y el fichero la nombra uno a uno:
+  **Brian Ferris (OneBusAway)**, **Google, Inc.**, **Codemass, Inc.**, **Laurent Grégoire** y
+  **Jerry Huxtable (JH Labs)**.
+- Más abajo (líneas 40–47) hay **una segunda obra incorporada, ésta LGPL**.
+
+🔑 **El eje del ámbito en OTP no es «módulo A vs módulo B»: es «obra propia vs obra incorporada».**
+Para un estudio esto cambia la consecuencia entera: **no se puede elegir el trozo Apache y dejar el
+LGPL**, porque el Apache no es un trozo de OTP — es de sus dependencias vendorizadas. **Quien enlaza
+OTP enlaza LGPL.**
+
+⇒ `Patrón 452`, y es **el mismo mecanismo** que arregló `wiedehopf/readsb` en `183-P4`: *lenguaje de
+incorporación marca una mención SECUNDARIA*. Aquí, además, **marca el ámbito**.
+
+### 🔴 `OpenTripPlanner/OpenTripPlanner` y `opentripplanner/OpenTripPlanner` SON EL MISMO REPOSITORIO
+
+La nominación 6 pedía *«resolver el duplicado por caja»*. **Resuelto con `ls-remote` a los dos:**
+
+```
+OpenTripPlanner/OpenTripPlanner   62e7d1f9db69c7a14de45f2654048035309f462a  refs/heads/0.10.x
+opentripplanner/OpenTripPlanner   62e7d1f9db69c7a14de45f2654048035309f462a  refs/heads/0.10.x
+```
+
+**HEAD idéntico, rama idéntica.** El nombre de propietario en GitHub **no distingue mayúsculas**.
+⇒ **El corpus cuenta 2 donde hay 1**, y los dos cuerpos descargados son **byte a byte el mismo
+fichero** (2.195 B los dos). **El denominador de las 88 es en realidad 87 repositorios distintos.**
+Se deja la fila duplicada **marcada**, no borrada, porque borrarla cambiaría las cifras que las
+pasadas 182 y 183 ya publicaron sobre «88».
+
+### Canal global de agentes: **12.ª saturación consecutiva, 8 de 8 candidatos YA en censo**
+
+Las dos consultas mandadas (`top open source AI agents travel 2027 github MIT` y
+`github trending travel AI 2027`) devolvieron **8 candidatos, y los 8 ya estaban en esta KB**
+(apariciones medidas con `grep -o`): `yealexchen/flyai` **323**, `TelivityAI/otaip` **195**,
+`michaelpersonal/trip-optimizer` **149**, `Azure-Samples/azure-ai-travel-agents` **77**,
+`nirbar1985/ai-travel-agent` **54**, `JourniOne-ai/JourniOne-Planning-Skills` **43**,
+`bytewiz3/TravelGPT` **18**, `tonykipkemboi/trip_planner_agent` **15**.
+**Cero filas nuevas. No se rellena con nada.**
+
+🔴 **Y el canal devolvió algo PEOR que vacío** (`Patrón 437`): el resumen afirmó otra vez, literal,
+que `yealexchen/flyai` *«is fully open source under the MIT license»*. **Esta KB ya resolvió eso**
+—`agents/top.md:11792`, *«el `422` era un TRASLADO, el repositorio está vivo, y el `MIT` no existe»*—
+**y esta pasada sólo lo RE-CONFIRMA, no lo descubre**: sondeadas **8 grafías × 2 ramas = 16
+peticiones**, `yealexchen/flyai` **no sirve fichero de concesión en ninguna**, y el *«MIT»* vive
+**únicamente en la prosa del `README.md`** (*«FlyAI is fully open source under the MIT license»*, 4.815 B,
+idéntico en `main` y `master`).
+🔑 **Se escribe como CITA de lo ya publicado y no como hallazgo**, que es exactamente lo que
+`182-D1` no hizo y lo que `183-P1` acaba de medir. **La celda sigue abierta y sigue siendo correcta.**

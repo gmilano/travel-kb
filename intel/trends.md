@@ -35120,3 +35120,176 @@ en LATAM, donde el comprador es el Estado y la licencia permisiva es **requisito
     estado publicado anteriormente** — porque un recuento de diferencias no distingue mejora de
     regresión. **La 182 cerró 4–1 y la única refutada fue la comparativa; eso es lo que se buscaba al
     sellarla, y por eso la comparativa se mantiene como obligatoria.**
+
+## Añadido 2027-01-01 (pasada 183) — el acuerdo entre instrumentos no es evidencia, y el ámbito de una licencia no es el que la pregunta suponía
+
+> **Serie de ruido #397.** Fichero que **APILA AL FINAL**. Sobre sellado en `5646f3b`, commit propio
+> anterior al de contenido y anterior a la primera `WebSearch`; **no se anotó**.
+
+### 1. La tendencia de producto que el canal sí movió: de «planificar» a «quién deja entrar al agente»
+
+Las seis consultas de mercado coinciden en un desplazamiento que esta KB venía nombrando por el lado
+del viajero y que ahora se nombra **por el lado del proveedor**:
+
+- **Skift:** *«a finales de 2027, al menos una gran compañía o plataforma de viajes dejará que la IA
+  del viajero trate directamente con la suya»* para cerrar la venta, con aprobación del viajero.
+- **El mismo análisis, el otro lado:** *«más aerolíneas y grupos hoteleros decidirán QUÉ AGENTES
+  ENTRAN»*.
+- **PhocusWire:** la IA agéntica es **prioridad tecnológica nº 1** y sólo el **9 %** se declara
+  preparado.
+
+🔑 **La pieza de software que falta no es un planificador más** —de eso el censo de esta KB tiene
+1.151 slugs distintos sólo en `agents/top.md`— **es el control de admisión del lado del proveedor**:
+identidad del agente, límite de gasto, y prueba de que el viajero autorizó. **Ese es el hueco con
+demanda declarada y sin repositorio nombrable en este censo.**
+
+### 2. 🥇🥇🥇 Tres clasificadores que coinciden pueden estar equivocados a la vez, y aquí lo están en 7 de 42
+
+`183-P3` enfrentó dos hipótesis sobre **por qué** los tres brazos coinciden en 42 de las 88 filas:
+
+- **H-FÁCIL:** coinciden porque esos ficheros son inequívocos ⇒ la adjudicación a mano los confirma.
+- **H-MODO-COMÚN:** coinciden porque **comparten ascendencia** ⇒ el acuerdo no dice nada.
+
+**Medido leyendo los 42 cuerpos: 35 confirmados (83,3 %), contra una cota de ≥ 38 (90,5 %)**
+⇒ **REFUTADA, gana H-MODO-COMÚN**, y la cota exigía **nombrar el mecanismo compartido**:
+
+🔑 **6 de los 7 fallos son de COMPOSICIÓN.** Los tres brazos casan **un solo token de familia** y no
+leen **los elementos ni la versión**. Una licencia Creative Commons es un identificador **compuesto**
+(`BY`+`NC`+`SA`+`ND`, versión, port); la MPL está **versionada** con términos que no son equivalentes.
+⇒ `Patrón 452` y `Patrón 453`.
+
+**Por qué importa fuera de este instrumento:** `CC-BY-NC` y `CC-BY-NC-SA` **no son el mismo permiso**
+—el `SA` obliga a publicar el derivado bajo la misma licencia— y esta KB tenía **tres filas** del
+plano de datos AIS/ADS-B descritas como *«no comercial»* cuando además son **copyleft**.
+
+### 3. El plano de FEEDS estaba peor licenciado que el de código, y dos piezas fundacionales estaban en `UNKNOWN`
+
+`Patrón 302` dijo que la base de travel son feeds concedidos con `CC0`/`CC-BY`/`ODbL`. Leídos los
+ficheros: **`MobilityData/gbfs` es `CC-BY-3.0`** (estaba `UNKNOWN`) y **el marco de referencia del
+EUDI Wallet es `CC-BY-4.0`** (estaba `UNKNOWN`, y su fichero se llama **`LICENCE`**, grafía británica,
+en **248 B**).
+
+🔴 **Un `UNKNOWN` sobre un feed fundacional se lee como «no tocar».** Las dos conceden, y llevaban
+pasadas filadas como si no. **El coste de este defecto no es una celda: es una pieza de arquitectura
+que no se propuso a un cliente porque parecía sin licencia.**
+
+### 4. El ámbito de `OpenTripPlanner` no es «módulo A vs módulo B»: es «obra propia vs obra incorporada»
+
+La nominación 4 pedía *«qué parte de OTP es Apache-2.0 y cuál LGPL»*, **suponiendo un reparto por
+componente**. Leído el fichero: **la concesión propia de OTP es LGPL sobre el programa entero**, y el
+**Apache-2.0 cubre obra incorporada de terceros**, nombrada uno a uno (**OneBusAway/Brian Ferris,
+Google, Codemass, Laurent Grégoire, JH Labs**).
+
+🔑 **Consecuencia práctica, y es la contraria a la que la pregunta sugería:** **no se puede tomar «el
+trozo Apache» de OTP**, porque no es un trozo de OTP. **Quien enlaza OTP enlaza LGPL.** ⇒ `Patrón 452`.
+
+### 5. `OpenTripPlanner/OpenTripPlanner` y `opentripplanner/OpenTripPlanner` son **un** repositorio
+
+`ls-remote` a los dos devuelve **el mismo HEAD** (`62e7d1f9…`) en la misma rama (`0.10.x`): el nombre
+de propietario en GitHub **no distingue mayúsculas**. **El corpus de 88 contiene 87 repositorios
+distintos.** Se deja la fila **marcada y no borrada**, para no mover cifras que las pasadas 182 y 183
+ya publicaron sobre «88».
+
+## Defectos de la pasada 183 — seis, y tres los imprimió un control antes de tocar dato
+
+1. 🔴🔴🔴 **`183-D1` — la corrección `D2` que sellé NO LLEGABA A DISPARAR, y el primer informe de
+   regresión la dio por buena.** Sellé *«W3C y el aviso GNU **antes que la frase de cuerpo de BSD**»*.
+   La implementé en la etapa de **cuerpo**… y el fallo ocurre en la etapa de **cabecera**: el título
+   `BSD` casa dentro de la cabecera y **el flujo nunca llega al cuerpo**. `w3c/baggage` y
+   `wiedehopf/readsb` **no se movieron** y el recuento decía *«6 MEJORA, 0 REGRESIÓN»*, que parecía un
+   éxito limpio. 🔑 **Lo detectó comparar la lista de cambios contra la lista de intenciones, no el
+   marcador.** Arreglado con una **guarda de mención secundaria en la cabecera**: *«incorporates work
+   / reproduced below / released under a»* marca una familia **ajena**. ⇒ `Patrón 457`.
+2. 🔴🔴 **`183-D2` — conflé «no concede nada» con «concede bajo EULA privativo».** Mi señal de EULA
+   incluía *«demonstration and educational purposes only»*, que es exactamente lo contrario: **no
+   concede**. `gpgoodman/ridb-normalizer` (oro `SIN-CONCESION`) salía `PROPIETARIA`.
+   🔑 **`retail` compró esta lección en su `89-D3` y la escribió: `UNKNOWN`/`SIN-CONCESION` y
+   `PROPIETARIA` son RESPUESTAS OPUESTAS para un estudio.** La volví a cometer en otro idioma.
+3. 🔴🔴 **`183-D3` — construí un test de presencia sobre el NOMBRE DE UN ELEMENTO y secuestró 9
+   ficheros.** `Attribution` a secas es **un sustantivo inglés corriente** en texto de licencia:
+   Apache-2.0 tiene sección de atribución y `MIT-0` se llama *«MIT No Attribution»*. **El primer brazo
+   E puntuó 66 de 88, PEOR que el brazo D (68).** Un resolvedor de composición **sólo puede
+   dispararse con contexto de identificador**, no con el nombre de un elemento. ⇒ `Patrón 455`.
+4. 🔴🔴 **`183-D4` — mi propio censo del corpus de patrones difiere en 10 según el regex.**
+   `grep -cE '^## Patrón [0-9]+'` da **422**; exigir el guión largo del título da **412**. **El § 1 del
+   sobre escribió 422 y el barrido de duplicados corrió sobre 412**, así que **10 patrones no entraron
+   en la comparación y el barrido no lo dijo.**
+5. 🔴🔴🔴 **`183-D5` — estuve a punto de publicar una duplicación verbatim que NO EXISTE.** Un `awk`
+   con marcador de inicio (`$0 ~ "^## Patrón "p" —"{f=1}`) **y sin terminador de bloque** deja `f=1`
+   para siempre: el primer `**Regla**` que imprime puede ser de un patrón **muy posterior**. Imprimió
+   **el mismo párrafo** para `Patrón 166` y `Patrón 204` y tenía escrita la frase *«comparten su Regla
+   palabra por palabra, 8 pasadas aparte»*. **Medido de verdad extrayendo el bloque CON terminador:
+   ni `166` ni `204` tienen párrafo `**Regla**`, y la similitud de sus bloques es 0,082.**
+   🔑 **No lo detectó releer la prosa: lo detectó volver a extraer con un delimitador correcto.**
+   ⇒ `Patrón 451`.
+6. 🔴 **`183-D6` — el sobre declaró una convención «RE-MEDIDA EN CÓDIGO» que no medí con el comando
+   que dije.** El § 1 escribió *«línea 15 en `agents/trending.md`, línea 14 en `repos/trending.md`»* y
+   añadió que *«las secciones que la 182 añadió movieron el punto de inserción»*. **Falso: las
+   posiciones reales son 17 y 16 —exactamente las que midió la 182—** y las obtuve de ojear un
+   `sed -n '12,18p'` en vez de correr el `grep -n '^## 20' | head -1` que el propio § citaba.
+   🔑 **Es el peor sentido posible del error: inventé un CAMBIO, que es lo que hace creíble una
+   medida falsa.** Lo paró **un `assert` en el script de inserción**, no una relectura.
+   ⇒ **Regla que deja: si el sobre dice «medido con X», el commit tiene que poder correr X.**
+
+## Nominaciones para la pasada 184
+
+1. 🥇🥇🥇 **APLICAR EL BRAZO E A LAS TABLAS Y RE-ESCRIBIR LAS CELDAS, NO SÓLO PUBLICAR SU EXACTITUD.**
+   El brazo E acierta **71 de 88 (80,7 %)** frente al **13,0 %** de lo publicado, y **los 88 cuerpos
+   ya están versionados de verdad en `compose/code/p183-oro/cuerpos/`** (verificado: 908 KB, 88
+   ficheros, cero deriva). **Cota: ACIERTO si se re-escriben en `agents/top.md`,
+   `repos/foundations.md` y `verticals/solutions.md` las celdas de los 87 repositorios distintos CON
+   `{familia, ámbito}` Y se publica cuántas cambiaron, separando MEJORA de REFINAMIENTO.**
+   🔴 **Falsable: puede que la mayoría de esos 87 no tengan fila en ninguna de las tres tablas, y
+   entonces el patrón de oro no es accionable y hay que decirlo.** **Cero red.**
+2. 🥇🥇🥇 **MEDIR LA COMPOSICIÓN SOBRE EL CORPUS ENTERO, NO SOBRE 88.** `Patrón 452` se midió en una
+   muestra de 88. Esta KB publica ~23.000 filas y **2.173 repositorios**. **Cota: ACIERTO si se cuenta
+   cuántas celdas `CC-*` del corpus entero carecen de elemento o de versión Y se publica el desglose
+   por elemento ausente (`SA`, `NC`, `ND`, versión).** 🔑 **Predicción de esta pasada, para que la 184
+   la pueda refutar: las celdas `CC-BY-NC` sin `SA` serán MÁS que las `CC-BY` sin versión.**
+   **Cero red** (`grep` sobre los ficheros).
+3. 🥇🥇 **CERRAR LAS DOS FILAS `HL7` QUE NINGÚN BRAZO ACIERTA.** `HL7/davinci-pas` y `HL7/fhir-ips`
+   tienen oro `HL7-FHIR`; el brazo D dice `AVISO-COPYRIGHT` y el E dice `CC0-1.0`. **Los dos cuerpos
+   están en `cuerpos/`.** **Cota: ACIERTO si se determina leyendo el cuerpo si la licencia FHIR de HL7
+   ES o NO ES una dedicación `CC0` y se arregla el brazo en consecuencia, sin romper ninguno de los 71
+   aciertos de E.** **Cero red.**
+4. 🥇🥇 **LA MÉTRICA, QUE ES LO QUE `182-D2` NO TERMINÓ DE ARREGLAR.** Esta pasada tuvo que publicar
+   **dos** métricas porque la de igualdad exacta **castiga que el brazo sea más preciso que el oro**
+   (`Patrón 456`). **Cota: ACIERTO si se define y publica UNA métrica con jerarquía de
+   especificidad** (`CC-BY` ⊂ `CC-BY-4.0`) **y se re-puntúan los cinco brazos A–E con ella**, diciendo
+   cuál de las dos métricas de hoy reproduce. **Cero red.**
+5. 🥇 **NOMINACIÓN 5 DE LA 182, INTACTA Y NO GASTADA:** lista blanca de manifiestos
+   (`pom.xml`, `build.gradle`, `pubspec.yaml`, `*.gemspec`, `go.mod`) y grafía `LICENSE.<FAMILIA>`
+   **sobre los 139 slugs restantes**, no sobre los 7. **Cota: ACIERTO si se publica cuántos de los 139
+   declaran por un canal que `barre179.sh` no cubría.** 🔴 **Falsable: pueden ser 0.** **Red: ~700
+   peticiones.** **Esta pasada NO la gastó porque el presupuesto se fue en re-descargar los 88 que la
+   182 dio por guardados.**
+6. 🥇 **NOMINACIÓN 6 DE LA 182, PARCIALMENTE COBRADA:** el duplicado por caja **ya está resuelto**
+   (`OpenTripPlanner/` y `opentripplanner/` son **el mismo repositorio**, mismo HEAD, misma rama).
+   **Queda la re-enumeración con lista blanca de los 146.** **Cota: ACIERTO si se publica el censo
+   re-enumerado con su cifra de descartes** Y, nuevo, **cuántos pares más del censo son el mismo
+   repositorio con distinta caja.** **Red: 146 `git ls-remote`.**
+7. ⚠️ **NO RE-NOMINAR, los tres con cifra actualizada:** canal **global** (**12.ª** saturación, **8 de
+   8 candidatos ya en censo**, y además devolvió una afirmación de licencia que esta KB ya había
+   refutado), **regional de repos** (**29.ª**, **0 slugs**) y **regulatorio por región** (**4.ª**; esta
+   pasada North America, APAC y LATAM devolvieron **cero norma propia nombrable** y sólo EMEA tiene
+   instrumento). 🔑 **La 183 tampoco gastó una cota en descubrimiento. Tercera pasada seguida.
+   Repítase.**
+8. 🔴 **DECISIÓN DEL DUEÑO, 41.ª pasada: la licencia de `gmilano/travel-kb`.** **2.173 repositorios** y
+   ~23.000 filas bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y el filo de esta pasada:
+   la KB acaba de publicar que lo que tenía escrito acertaba el 13,0 % de las licencias en disputa, y
+   que dos piezas fundacionales estaban mal filadas como `UNKNOWN`. Sigue emitiendo juicios de
+   licencia sobre terceros sin declarar la suya.**
+9. 🔴🔴🔴 **`183-G1` — LA ROTACIÓN, 29.ª pasada y OCTAVA confirmación del contador.**
+   `origin/main` sigue en `next: 6`, `last_industry: retail`, `last_updated: 2026-12-28`.
+   `git ls-remote --heads` da **3.444** cabezas, **3.442** bajo `refs/heads/claude/` (la 182 midió
+   3.443 / 3.441) ⇒ **+1 / +1 por ejecución.** **Las otras once industrias llevan 4 días sin pasada.**
+   **Arreglo: fusionar una rama a `main`, o apuntar esta rutina a `main` como ya hace la de feeds.**
+   **No la paga `travel`: la pagan las otras once.**
+10. 🔑 **REGLA DE SELLADO PARA LA 184.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población
+    medida antes de sellar** (`Patrón 443`) y **puntuar todo clasificador contra patrón de oro
+    adjudicado a mano** (`182-D2`). **AÑADIR, por `183-D6`: toda convención que el sobre declare
+    «RE-MEDIDA EN CÓDIGO» debe ir con el COMANDO que la midió, y el commit del sobre tiene que poder
+    correrlo.** Una convención «re-medida» de memoria **es peor que una heredada**, porque la palabra
+    «re-medida» es justamente lo que hace que nadie la vuelva a comprobar. **Y `183-D1` añade la
+    suya: comparar la lista de CAMBIOS contra la lista de INTENCIONES, porque un marcador de
+    «0 regresiones» no dice si el arreglo llegó a dispararse.**

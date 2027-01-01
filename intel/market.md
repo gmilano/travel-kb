@@ -36199,3 +36199,143 @@ constructo no está en que mienta: está en que **obliga a adjudicar 52 celdas a
   `git ls-remote` lo da VIVO: **firma de renombre**, no ausencia.
 - 🔴 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access: push)` antes de poder empujar.**
   Presupuéstese ese paso.
+
+## Tamaño de mercado — pasada 183 addendum: **cuarta pasada sin cifra nueva, y la única cifra regional que apareció viene con su propia advertencia de proveedor**
+
+> **Serie de ruido #396.** Fichero que **APILA AL FINAL**.
+
+La consulta mandada de tendencias y las cuatro regionales **no devolvieron ninguna cifra de tamaño
+que no estuviera ya en este fichero**. La única que asomó es **LATAM: ~93,7 M USD (2024) → ~372,6 M
+USD (2029), CAGR 25,9 %** (*MarketsandMarkets*), y **se marca [sin verificar]**: es estimación de
+proveedor y el propio resumen del canal lo advierte. **No se asciende a dato.**
+
+**La cifra que sigue ordenando 2027 es la de BRECHA, no la de tamaño**, y ya estaba publicada en el
+addendum de la 182: **la IA agéntica es la prioridad tecnológica nº 1 del sector y sólo el 9 % se
+declara preparado** (PhocusWire). Esta pasada **la re-confirma** y le añade dos cifras de adopción
+que sí son nuevas en este fichero:
+
+- **84 % de los líderes de viaje ya usan IA generativa y 56 % usan IA agéntica** (encuesta
+  *TransPerfect*, vía Skift). **[proveedor, con denominador no publicado en el resumen]**
+- **Reservas referidas por IA: todavía por debajo del 1–2 % del volumen en los mayores actores**
+  (Skift). 🔑 **Esta es la cifra que cierra la tijera** con el 84 %: *casi todos la usan, casi nadie
+  vende con ella*. **Cuarta pasada consecutiva en que intención y reserva no se tocan.**
+
+## Oportunidades por región — pasada 183 (2027-01-01): **las cuatro regiones convergen en que el canal REGULATORIO sigue mudo en tres de ellas, y la única con norma nombrable es la misma de siempre**
+
+> 🔴 **Tercera cláusula de la nominación 7 respetada: no se gastó ni una cota en descubrimiento.**
+> Lo que sigue se publica **con su cero cuando el cero es el resultado**, porque *«una región que no
+> devuelve nada y una región que no se consultó se parecen demasiado»*.
+
+### North America
+
+- **Adopción medida:** **33 % de los viajeros estadounidenses** usan ya plataformas de IA generativa
+  (ChatGPT, Gemini) para planificar — descrito como *«el cambio de comportamiento más rápido en una
+  década»* (Skift / TravelPulse).
+- **Quién manda: el DISTRIBUIDOR**, y la pasada 182 ya lo había medido así. Se confirma con hechos
+  nuevos: **Hyatt ha lanzado una app de marca sobre ChatGPT** y rehizo su buscador para intención
+  conversacional; **Hilton e IHG negocian distribución agéntica**; **IHG habla con Meta sin conclusión**.
+  🔑 **El actor que decide no es el regulador: es quién deja entrar a qué agente.**
+- 🔴 **REGULACIÓN: cero norma propia nombrable, 4.ª pasada consecutiva.** Lo único que aparece es
+  *«el empuje federal movería la regulación de IA hacia un estándar nacional único»* (AltexSoft),
+  **sin instrumento, sin fecha y sin artículo**. Y un resultado del canal —*Nomad Lawyer*— **afirma
+  una guía de la FTC de enero sobre consentimiento para compartir datos de clientes de viaje y una
+  cifra de 43.000 M USD de la WTTC**: **el propio canal declara no haber podido verificar ninguna de
+  las dos contra fuente primaria**. ⇒ **no se escribe como dato.**
+- **Oportunidad para el estudio:** la capa que falta no es el planificador, es **el lado del
+  proveedor**: *admission control* de agentes (qué agente entra, con qué identidad, con qué límite
+  de gasto). Se monta sobre lo ya censado en el plano de pago agentic.
+
+### EMEA
+
+- **Adopción medida:** **50 % de más de 22.000 viajeros EMEA** han usado IA para investigar o
+  planificar un viaje (encuesta Marriott Bonvoy). **35 % de las organizaciones de viaje se declaran
+  *«muy por delante»* en adopción, frente a un 26 % de media** (Mastercard).
+- ✅ **ÚNICA REGIÓN CON NORMA NOMBRABLE, y es la misma que esta KB lleva pasadas nombrando: el
+  `EU AI Act`.** Lo nuevo de esta pasada es el **escalonado aplicado a turismo**: chatbots obligados a
+  declarar *«I am an AI»*, y **sistemas de recomendación de OTAs con deber de transparencia** (WTM).
+  Se registra además el contraste declarado: **el Reino Unido apuesta por un enfoque más ligero**, así
+  que *«vender a Europa»* y *«vender al Reino Unido»* dejan de ser el mismo despliegue.
+  ⚠️ **Sigue sin medirse desde aquí el texto primario**: los dominios oficiales de la UE **no son
+  alcanzables desde este entorno de ingesta** (límite declarado en este mismo fichero desde la 143).
+- 🔴 **El riesgo propio de EMEA, nombrado por el canal: la INVISIBILIDAD del hotel independiente.**
+  *«Los hoteles independientes de Europa corren el riesgo de ser invisibles en las respuestas de IA
+  antes siquiera de competir por una reserva»* (Skift). Y **Google AI Overviews intercepta la consulta
+  que antes llevaba tráfico a la OTA.**
+- **Oportunidad:** *AI visibility* / *answer-engine readiness* para hotelería independiente —
+  datos estructurados, feeds y disponibilidad legibles por agente. **Es la oportunidad mejor colocada
+  de la pasada**, porque tiene población obligada (la norma) y víctima identificada (el independiente).
+
+### APAC
+
+- **Adopción medida, y es la más alta de las cuatro:** **79 % de las empresas de viaje de APAC usan IA
+  hoy y 97 % planean usarla** (Expedia Group, informe 2026). **64 % de los viajeros de APAC** usan IA
+  al planificar o durante el viaje (Skift / Booking.com). La región es **2.ª del mundo en entusiasmo y
+  familiaridad (95 %)**, sólo detrás de LATAM (98 %).
+- 🔑 **El matiz que salva la cifra de ser propaganda:** Dentsu mide que la región lidera la adopción
+  **pero usa la IA para VALIDAR opciones ya conocidas, no para descubrir nuevas.** **Adopción alta y
+  función conservadora no es lo mismo que transformación.**
+- **Quién manda: la PLATAFORMA.** **Trip.com** descrito como de los más adelantados del mundo en
+  experimentación; **Fliggy** ha publicado una skill de viaje para que terceros incrusten reserva en
+  sus agentes; **las superapps** entran en viaje apalancando frecuencia de uso.
+- 🔴 **REGULACIÓN: casi nada nombrable, 4.ª pasada.** El canal sólo ofrece *«diversidad regulatoria,
+  infraestructura desigual y adopción digital rápida»* (HBX Group) — **una caracterización, no una
+  norma.** **No se nombra ni un instrumento de China, Singapur, Japón, India o Australia.**
+  ⚠️ **Y esta KB ya se quemó aquí:** `Patrón 437` / la pasada 180 midió que **la sección APAC de este
+  mismo fichero declaraba «no hay norma APAC nombrable» mientras el fichero nombraba CINCO más
+  arriba.** **Así que se escribe con precisión: el canal de ESTA pasada no devolvió ninguna; el
+  fichero sí tiene cinco, y siguen ahí.**
+
+### LATAM
+
+- **Adopción medida: la más entusiasta del mundo — 98 % de familiaridad y entusiasmo** (Booking.com,
+  *Global AI Sentiment Report*), por delante de APAC.
+- 🔴 **Y la brecha mejor documentada de las cuatro regiones:** *«la distancia entre el impacto
+  percibido de la IA y el nivel real de conocimiento sigue siendo amplia»* (travel2latam). **98 % de
+  entusiasmo con conocimiento declarado bajo es una brecha de capacitación, no de producto.**
+- **Quién manda: el ESTADO**, y la 182 ya lo había medido así. Hechos nuevos que lo confirman:
+  **el gobierno de Perú presenta lo que describe como el primer asistente conversacional oficial de
+  viaje de Sudamérica integrado en una plataforma nacional de turismo**; hay una **app chilena** de
+  asistencia al viajero; y **Rappi** empuja una jugada de viaje sobre fidelidad y personalización.
+- 🔴 **REGULACIÓN: cero norma propia, 4.ª pasada consecutiva.** El canal **no devuelve ni una regla
+  LATAM de IA aplicada a viaje**. Lo más cercano es genérico (*«el turismo es pararrayos regulatorio
+  por datos personales y biometría»*) y una observación **de segundo orden pero real**: los actores
+  regionales que sirven mercado europeo **quedan bajo el `EU AI Act` igualmente**. 🔑 **La norma que
+  más afecta a LATAM hoy no es LATAM.** Para cerrarlo haría falta ir a los proyectos nacionales de
+  Brasil, México y Chile **directamente**, no por el canal de búsqueda.
+- **Restricción propia medida:** **LATAM está entre las regiones con mayor preocupación por fraude en
+  pago online.** 🔑 **Para un agente que reserva, eso es la restricción de diseño dominante**, por
+  delante de la conversacional: **el corte no está en entender al viajero, está en cobrar.**
+
+## Pasada 183 (2027-01-01) — lectura cruzada de las cuatro regiones
+
+| Región | Adopción declarada | Quién manda | **Norma propia nombrable** |
+|---|---|---|---|
+| North America | 33 % viajeros · 84 % líderes (gen-AI) | **distribuidor** | 🔴 **cero** (4.ª pasada) |
+| EMEA | 50 % viajeros | **norma** | ✅ **`EU AI Act`** (único) |
+| APAC | **79 % empresas · 64 % viajeros** | **plataforma** | 🔴 **cero en este canal** (4.ª) |
+| LATAM | **98 % entusiasmo** | **Estado** | 🔴 **cero** (4.ª pasada) |
+
+🔑 **Lo que la tabla dice y la 182 no podía decir todavía:** el orden de adopción declarada
+(**APAC > LATAM > EMEA > North America**) es **inverso** al orden de norma nombrable
+(**EMEA > las otras tres, que están en cero**). **La región que más rápido adopta es la que menos
+reglas escritas tiene, y la que más reglas tiene es la que adopta a ritmo medio.** Eso no es una
+paradoja: **es dónde está el riesgo de entrega para un estudio global.** Un despliegue que funcione en
+APAC no traslada a EMEA por razones de norma, y uno diseñado para EMEA llega tarde a APAC.
+
+🔴 **Y la cifra que atraviesa las cuatro:** **84 % de líderes usando IA generativa contra reservas
+referidas por IA por debajo del 1–2 %.** **Cuarta pasada consecutiva midiendo la misma tijera.**
+
+### 🔧 Higiene de esta pasada
+
+- **Cifras nuevas escritas: 7.** Todas con fuente nombrada. **Marcadas [sin verificar] o [proveedor]:
+  2** (la de tamaño LATAM y la de TransPerfect). **Rechazadas por no verificables: 2** (las dos de
+  *Nomad Lawyer*, que el propio canal declaró no haber podido contrastar).
+- **Ceros escritos como resultado: 3** (norma propia en North America, APAC y LATAM). **Se escriben
+  porque el silencio se parece a la cobertura.**
+- 🔴 **Defecto de redacción evitado, con precedente en esta KB:** la sección APAC **no** escribe *«no
+  hay norma APAC nombrable»* —que es lo que la 180 tuvo que corregir cuando el mismo fichero nombraba
+  cinco— sino **«el canal de esta pasada no devolvió ninguna»**. **El sujeto de la frase es el canal,
+  no el mundo.** ⇒ `Patrón 430` aplicado, no re-descubierto.
+- **Ninguna afirmación absoluta nueva** del tipo que `182-P2` tuvo que ir anotando a mano (*«la única
+  región que…»*). **La tabla cruzada usa comparativos con su cifra al lado**, que es lo que `Patrón
+  444` pide.

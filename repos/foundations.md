@@ -13042,3 +13042,49 @@ licencia privativa durante toda la vida de esa celda. **Son BSD-3-Clause y son u
 El canal global devolvió **6 de 6 ya en censo** y el canal regional de repos **0 slugs** (**28.ª
 saturación**). **No se promueve ninguna fila.** El criterio sigue siendo el de la 172: **concesión
 permisiva LEÍDA DEL FICHERO + push en los últimos 12 meses + que no sea un proyecto personal.**
+
+## Pasada 183 (2027-01-01) — el plano de FEEDS estaba mal licenciado en la KB, y son 5 correcciones leídas del fichero
+
+> **Serie de ruido #393.** Fichero que **APILA AL FINAL**.
+
+`Patrón 302` (pasada 143) dejó escrito que **el plano fundacional de travel no es código, son feeds**
+(`GTFS`, `GBFS`, `OSM`), **concedidos con `CC0`/`CC-BY`/`ODbL`**. Esta pasada **lee los ficheros** de
+los feeds que ya estaban en censo y corrige cinco celdas. **Ninguna fila es nueva: las cinco son
+correcciones de filas publicadas.**
+
+| Repo | Lo que la KB publicaba | **Leído del fichero** | Qué cambia para un entregable |
+|---|---|---|---|
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `UNKNOWN` | **`CC-BY-3.0`** | 🔴 **De «no se puede usar» a «se puede usar citando».** La especificación **GBFS** es la base del plano de micromovilidad; estaba filada como sin licencia conocida |
+| [`openmobilityfoundation/mobility-data-specification`](https://github.com/openmobilityfoundation/mobility-data-specification) | `CC-BY` | **`CC-BY-4.0`** | versión fijada (era familia sin versión) |
+| [`realtimetrains/nr-reference-data`](https://github.com/realtimetrains/nr-reference-data) | `CC-BY` | **`CC-BY-4.0`** | versión fijada |
+| [`eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework`](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework) | `UNKNOWN` | **`CC-BY-4.0`** | 🔴 El **marco de referencia del EUDI Wallet** —la pieza de identidad del viajero en EMEA— estaba sin licencia conocida. **El fichero se llama `LICENCE`** (grafía británica, la nº 11 de las sondeadas) y cabe en **248 B** |
+| [`rmickel81/SES-Hospedajes-API`](https://github.com/rmickel81/SES-Hospedajes-API) | `CC-BY` | **`MULTI`: `CC-BY-4.0` (doc/spec) + `MIT` (`ejemplos/`)** | el código de ejemplo **sí** es MIT y se puede copiar; la especificación no |
+
+🔑 **Las cinco salen del MISMO mecanismo** (`Patrón 452`): la KB casaba **un token de familia** y no
+leía **los elementos ni la versión**. **Dos de las cinco estaban en `UNKNOWN`, que es el peor sitio
+para un feed fundacional**: un `UNKNOWN` se lee como *«no tocar»*, y las dos conceden.
+
+### 🥇🥇 Los 88 cuerpos de licencia, AHORA VERSIONADOS
+
+La **nominación 2 de la 182** prometía *«Red: cero (los 88 cuerpos ya están descargados)»*.
+🔴 **No lo estaban.** `compose/code/p182-entrada/` guarda `descarga182.log` (slug, rama, fichero,
+código, bytes) **y ningún cuerpo**: la 182 los bajó a un directorio temporal y **el contenedor de
+cada pasada es efímero**. Medido antes de sellar ⇒ el sobre **le devolvió a `183-P2` el presupuesto
+de red que su propia nominación le negaba**.
+
+- **Re-descargados: 88 de 88 a `200`.** Cero errores de canal.
+- **Deriva de bytes contra `descarga182.log`: 0 de 88** (medido con `join`) ⇒ la reconstrucción es
+  **fiel**, y las cifras de la 182 son auditables contra estos cuerpos.
+- **Guardados en `compose/code/p183-oro/cuerpos/` (908 KB).** **La 184 no paga esta red otra vez.**
+
+⇒ `Patrón 454`: **una nominación que promete «cero red» apoyada en artefactos NO VERSIONADOS es
+incumplible por construcción.** La regla que deja: *si una pasada quiere que la siguiente no pague
+la red, commitea los cuerpos, no el log.*
+
+### Canal regional de repos: **29.ª saturación, CERO slugs**
+
+Las cuatro consultas regionales mandadas (`AI travel {North America|EMEA|APAC|LATAM} 2027 adoption
+regulation players`) devolvieron **inteligencia de mercado y de norma, y CERO repositorios**.
+**Es la 29.ª pasada consecutiva.** Se escribe el cero porque **el silencio se parece demasiado a la
+cobertura**: no es que no se buscara, es que **este canal no devuelve código y lleva 29 pasadas sin
+devolverlo.**
