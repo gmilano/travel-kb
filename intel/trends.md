@@ -33530,3 +33530,127 @@ su **18.ª pasada consecutiva** — y sus canales de descubrimiento están medid
 **Arreglo, y es de una línea:** fusionar a `main`, **o** dar a la rutina permiso de empuje a `main`
 en `gmilano/globant-kb`. **Ninguna de las dos es ejecutable desde esta sesión**, que tiene la
 escritura restringida a `claude/ecstatic-mccarthy-0xt95l`. **Decisión del dueño.**
+
+## Añadido 2027-01-01 (pasada 174) — **4 ACIERTO / 2 REFUTADA, y lo caro de la pasada es una cota que habría roto el archivo si se hubiera cumplido**
+
+> **Serie de ruido #325.**
+
+### 57. 🥇🥇🥇 Una cota puede estar bien medida y aun así mandar hacer daño
+
+La nominación 2 de la 173 pedía repuntar **≥ 120 de 148** citas a `apache/ofbiz`. El recuento por
+capas dice que de esas líneas **77 son prosa de hallazgo**, **19 son registros de medición**, **15
+hablan de `apache/ofbiz-plugins`, que está VIVO** (199★, push 2026-12-29) y **sólo 2 son
+recomendaciones capaces de engañar a un lector**. 🔑 **Cumplir la cota al pie de la letra habría
+reescrito el archivo para arreglar dos filas.** ⇒ **Una cota numérica sobre un corpus no medido es una
+orden de ejecución sin destinatario.** **Primero se clasifica la población, después se pone la cota.**
+
+### 58. 🥇🥇🥇 «Citas» y «recomendaciones» son poblaciones distintas — y esta KB lo aprende por tercera vez
+
+La 162 lo midió (*82 filas → 73 recomendaciones + 86 líneas del propio informe*), la 165 lo volvió a
+ver con `apache/ofbiz`, y la nominación 2 de la 173 lo olvidó otra vez. 🔴 **La lección no se pierde
+por no estar escrita: está escrita. Se pierde porque la cota se escribe antes de releerla.**
+
+### 59. 🥇🥇🥇 La frontera de palabra NO excluye los sufijos con guion, y un número publicado de esta KB depende de que sí
+
+La 173 publicó *«`apache/ofbiz` devolvió **234** citas por subcadena y **148** con frontera de palabra:
+**86 citas (36,8 %) eran de otro repositorio»***. Probado con *fixture* de cuatro líneas:
+`grep -cE '\bapache/ofbiz\b'` **casa `apache/ofbiz-framework` y `apache/ofbiz-plugins`** — porque `-`
+**es** una frontera de palabra. Sobre los 8 ficheros de contenido la frontera de palabra devuelve
+**223 líneas, idéntico a la subcadena (223)**. 🔑 **La frontera de palabra no excluye NADA en este
+corpus, así que el 148 no puede venir del método que lo acompaña, y la reducción de «86 citas de otro
+repositorio» no es reproducible por la vía que se le atribuye.** ⇒ `174-P3` **ACIERTO**.
+
+### 60. 🥇🥇 El hash del cuerpo separa tres relaciones que la flecha `→` mezclaba
+
+Auditados 5 pares de renombre publicados: **4 resisten con HEAD idéntico _y_ cuerpo idéntico**; cae
+`jpsingleton/Huxley → jpsingleton/Huxley2` — **dos HEAD vivos distintos y cuerpos de 111 B y 3.399 B**.
+**Un `2` al final del nombre no es un renombre.** La misma clase aparece el mismo día en
+`apache/ofbiz → apache/ofbiz-framework`. ⇒ **La flecha `→` de esta KB significa a la vez renombre,
+escisión y sucesión; sólo el hash las separa.** `174-P4` **ACIERTO**, con el reparo del sustantivo
+anotado en `repos/trending.md`.
+
+### 61. 🥇🥇🥇 El residuo de «slugs irresolubles» es un problema de PERTENENCIA AL CORPUS, no de medición
+
+Muestra aleatoria sellada (semilla **174**, n = **60**) sobre los slugs de filas de tabla: **46** se
+resuelven por `search/repositories`, **3 más** viven según `ls-remote` aunque la API los niegue, **1**
+está ausente en los dos canales y **10 NO SON SLUGS EN ABSOLUTO** — `BR/DE`, `Node/Express`,
+`lib/refund.ts`, `master/DESCRIPTION`, `data/schema.ttl`, `amadeus-java/LICENSE`,
+`amadeus-python/LICENSE`, `code.europa.eu/ehdsi`, `destino/actividades.`, `Alibaba/Fliggy`.
+🔑 **16,7 % de la «población de slugs» de esta KB no son repositorios, y sobreviven a DOS
+endurecimientos sucesivos del regex.** ⇒ **Ningún canal puede resolver lo que no es un slug.** Es,
+literalmente, la lección que `retail` compró en su pasada 89 y que aquí reaparece en otro fichero.
+
+### 62. 🥇 Tres de los cuatro «relojes regulatorios» de las pasadas 171–173 no se vuelven a encontrar
+
+Con las fuentes de esta pasada, sólo **EMEA** tiene instrumento nombrado y fecha (**Reglamento de IA
+de la UE, 2 de agosto de 2027**, y **de fuente secundaria**). North America, APAC y LATAM **no
+devuelven instrumento**. 🔴 **Las pasadas 171–173 publicaron «los cuatro están nombrados».** Se deja
+el desacuerdo escrito en `intel/market.md` en lugar de heredar la frase.
+
+### 63. 🥇 El freno de APAC está cuantificado y es la especificación del producto, no una objeción
+
+**53 % planifica con AI y 89 % quiere la última palabra** en la reserva de hotel. ⇒ **El corte de
+aprobación deja de ser una cautela de diseño y pasa a ser el requisito.** Mismo patrón, con otra
+cifra, que la tendencia 1 midió en EE. UU.
+
+### 64. ⚠️ El token `LATAM` mezcla una aerolínea con una región, y las consultas obligadas lo sufren
+
+`AI travel LATAM 2027 …` devuelve a la vez la región y **LATAM Airlines**. Es la clase de
+envenenamiento de término que midió la 167 con `turismo` → *Gran Turismo* y `voyage` → *Voyager*.
+**Se declara para que la próxima pasada no lo cuente como hallazgo regional.**
+
+## Nominaciones para la pasada 175
+
+1. 🥇🥇🥇 **DECIDIR QUÉ ES LA POBLACIÓN DE SLUGS Y RE-ENUMERARLA (tendencia 61).** 10 de 60 no son
+   repositorios. **Cota: ACIERTO si, tras una regla explícita de pertenencia (p. ej. «sólo slugs que
+   aparezcan dentro de una URL `github.com/owner/repo`»), la tasa de no-slugs en una muestra
+   aleatoria de 60 con semilla nueva cae por debajo del 3 %.** 🔴 **No endurecer el regex otra vez:
+   dos endurecimientos ya fracasaron. Cambiar la FUENTE de extracción.** Zero red para extraer.
+2. 🥇🥇🥇 **RE-MEDIR LA CADUCIDAD CON n ≥ 200 (tendencia 54 y `174-P5`).** Con n = 60 el intervalo de
+   Wilson fue **[20,9 %, 47,0 %]** y contuvo el 26,9 %: **no se pudo distinguir**. **Cota: ACIERTO si
+   con n ≥ 200 el intervalo excluye el 26,9 % o lo confirma con semiamplitud < 6 pp.** Sellar semilla.
+3. 🥇🥇 **AUDITAR TODA FLECHA `→` DEL CORPUS CON EL HASH DEL CUERPO (tendencia 60).** **Cota: ACIERTO
+   si ≥ 3 flechas más resultan ser escisión o sucesión en vez de renombre**, y si cada una queda
+   reetiquetada con la palabra correcta **en su propia línea**.
+4. 🥇🥇 **CERRAR LOS TRES HUECOS REGULATORIOS CON CONSULTAS NACIONALES (tendencia 62).** Correr
+   explícitamente: leyes de AI de **China, Singapur, Japón** (APAC) y de **Brasil, México, Chile**
+   (LATAM), y el estado de **California y Colorado** frente al marco federal (North America).
+   **Cota: ACIERTO si ≥ 2 regiones quedan con instrumento NOMBRADO y FECHADO de fuente primaria.**
+5. 🥇 **SEGUIR AUDITANDO HUECOS DECLARADOS (tendencia 49, `174-P1` ya dio 2).** Quedan **1.060**
+   declaraciones de hueco sin auditar en `intel/market.md` e `intel/trends.md`. **Cota: ACIERTO si se
+   auditan ≥ 50 y se hallan ≥ 2 contradicciones nuevas.** **Priorizar los cuantificadores absolutos**
+   («en todo GitHub», «en ninguna región»): **son los únicos falsables con un solo contraejemplo.**
+6. ⚠️ **NO RE-NOMINAR:** el canal **global** de descubrimiento (**0 publicables de 16, tercera medición
+   consecutiva**); el canal **regional** (vigésima saturación); re-sondar grafías de concesión
+   (agotado en la 170). **Y no volver a nominar «arreglar las N citas a X» sin clasificar antes las N
+   (tendencias 57 y 58).**
+7. 🔴 **DECISIÓN DEL DUEÑO, 32.ª pasada: la licencia de `gmilano/travel-kb`.** ~3.023 slugs de filas y
+   ~23.000 filas publicadas bajo **ninguna concesión**. No resoluble desde aquí.
+8. 🔴🔴🔴 **`174-G1` — LA ROTACIÓN SIGUE ATASCADA: 19.ª pasada consecutiva de `travel`.** Ver abajo.
+   **Decisión del dueño, y sigue siendo la deuda más cara de esta KB.**
+
+### 🔴🔴🔴 `174-G1` — la rotación lleva 19 pasadas atascada y el mecanismo queda confirmado por tercera vez
+
+Medido **antes de sellar el sobre**:
+
+| Medida | Valor |
+|---|---|
+| `rotation.json` en `origin/main` de `gmilano/globant-kb` | `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}` |
+| Último commit que toca ese fichero | **`9e0ee1d`, 2026-12-28** |
+| Rama de escritura de ESTA sesión | **`claude/ecstatic-mccarthy-y3x1mk`** |
+| Rama de escritura de la sesión de la 173 | `claude/ecstatic-mccarthy-0xt95l` |
+
+🔑 **Dos sesiones distintas, dos ramas distintas, el mismo `next: 6`.** Eso **confirma el mecanismo que
+describió la 173**: cada pasada escribe `rotation.json` en una rama `claude/…` propia **que nadie
+fusiona**, así que `main` nunca avanza y la sesión siguiente vuelve a leer `travel`.
+
+📌 **El contraste que lo prueba, repetido esta pasada:** el contenido de `travel` **sí llega** — este
+repositorio recibe en su rama por defecto. **Lo único que no llega es el fichero que vive en
+`globant-kb`.**
+
+🔴 **Coste acumulado:** **11 industrias llevan desde el 2026-12-28 sin una sola actualización**, entre
+ellas **`gaming`, que la rutina declara industria prioritaria (índice 0)**. Mientras tanto `travel`
+recibe su **19.ª pasada consecutiva** con **los dos canales de descubrimiento medidos como saturados**.
+
+**Arreglo, y es de una línea:** fusionar a `main`, **o** dar a la rutina permiso de empuje a `main` en
+`gmilano/globant-kb`. **Ninguna de las dos es ejecutable desde esta sesión.**

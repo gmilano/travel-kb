@@ -23016,3 +23016,124 @@ es vender humo, y quedaría por escrito en la propuesta.
    trae MCP server propio y es excelente para PoC, pero su **AGPL-3.0 es copyleft de red** y obliga
    a publicar el fuente modificado si se ofrece como servicio. Para PoC sí; para el portal
    nacional, revisar con legales primero.
+
+## Receta P174-1 — Clasificar la población ANTES de aceptar una cota de «arreglar N citas»
+
+> **Serie de ruido #326.**
+
+**Problema:** una nominación dice «arregla las N citas a `X`». `N` se midió con `grep` y nadie
+clasificó las N líneas.
+
+**Receta, en este orden y sin saltarse pasos:**
+
+```bash
+C="agents/top.md agents/trending.md repos/foundations.md repos/trending.md \
+   verticals/solutions.md intel/market.md intel/trends.md compose/patterns.md"
+
+# 1. NUNCA uses frontera de palabra para excluir un sufijo con guion: '-' ES frontera.
+#    Pruébalo con un fixture ANTES de confiar en el número.
+printf 'a/x-framework\na/x-plugins\na/x\n' | grep -cE '\ba/x\b'     # => 3, no 1
+
+# 2. Excluye por PREFIJO explícito, sufijo a sufijo, y mira qué sale.
+grep -hE 'a/x([^-]|-[^fp]|$)' $C | wc -l
+
+# 3. ¿Alguno de los sufijos excluidos es un repositorio VIVO? Compruébalo, no lo supongas.
+gh api -X GET search/repositories -f q="repo:a/x-plugins" \
+  --jq '.items[0]|[.full_name,.pushed_at,(.archived|tostring)]|@tsv'
+
+# 4. Parte en FILA DE TABLA vs PROSA. Son poblaciones distintas.
+grep -nE 'a/x' $f | grep -E  '^[0-9]+:\|'   # recomendaciones y mediciones
+grep -nE 'a/x' $f | grep -vE '^[0-9]+:\|'   # hallazgo e historia: NO SE REESCRIBE
+```
+
+🔑 **Regla dura:** la prosa de un `trending.md` *append-only* y de `intel/trends.md` **es el hallazgo**.
+Si el slug muerto está ahí, **está ahí a propósito**. Reescribirlo destruye la medición que lo
+descubrió. **Sólo se anota lo que un lector podría seguir como recomendación.**
+
+📌 Medido en la 174: de **223** líneas, **2** eran recomendaciones. **El resto era el archivo.**
+
+## Receta P174-2 — Separar RENOMBRE de ESCISIÓN de SUCESIÓN con tres canales
+
+**Por qué importa:** la anotación cambia según la clase. *«Trasladado a Y»* sobre una escisión es
+**una afirmación falsa publicada en una fila**.
+
+| Clase | Origen resuelve | HEAD igual | Cuerpo (sha256) igual | Anotación correcta |
+|---|---|---|---|---|
+| **Renombre** | redirige / 404 | **sí** | **sí** | `renombrado a Y` |
+| **Escisión** | 🔴 **sí, sigue vivo** | no | **no** | `ARCHIVADO <fecha> → sucesor activo Y` |
+| **Sucesión** | **sí, vivo** | no | **no** | `Y es la versión nueva; X sigue publicado` |
+| **Fork** | sí | no | **no** (diverge) | `fork de X` |
+
+```bash
+cuerpo() {  # imprime sha256:bytes del primer README que exista
+  for b in main master trunk; do for f in README.md README.rst README; do
+    c=$(curl -s -o /tmp/h -w '%{http_code}' "https://raw.githubusercontent.com/$1/$b/$f")
+    [ "$c" = 200 ] && { echo "$(sha256sum /tmp/h|cut -c1-12):$(wc -c </tmp/h)"; return; }
+  done; done; echo "sin-cuerpo:0"; }
+
+git ls-remote "https://github.com/$ORIGEN" HEAD | head -1   # ¿vive el origen?
+git ls-remote "https://github.com/$DESTINO" HEAD | head -1
+cuerpo "$ORIGEN"; cuerpo "$DESTINO"                          # el canal que decide
+```
+
+⚠️ **`curl -sI` devuelve 403 en este entorno (17.ª pasada).** Usa
+`curl -s -o /dev/null -w '%{http_code}'`.
+
+📌 **Casos reales medidos en la 174:** `apache/ofbiz → apache/ofbiz-framework` = **escisión** (origen
+vivo, README 20.509 B vs 35.374 B). `jpsingleton/Huxley → Huxley2` = **sucesión** (dos HEAD vivos,
+111 B vs 3.399 B). `All-Hands-AI/OpenHands → OpenHands/OpenHands`, `eurocontrol/pybada →
+eurocontrol-bada/pybada`, `aleccaputo/ski-lift → alanec0/ski-lift`,
+`anthonyrodrigues443/checkout-auditor → manasshete/checkout-auditor` = **renombres de verdad**.
+
+## Receta P174-3 — Un control de FORMA en todo sondeo de API, o el sondeo cuenta sus errores como aciertos
+
+**El defecto, que esta KB ha cometido ya dos veces** (`89-D8` en `retail`, `174-D4` aquí):
+
+```bash
+j=$(gh api -X GET search/repositories -f q="repo:$s" --jq '.items[0]|[...]|@tsv')
+if [ -n "$j" ]; then ...        # 🔴 MAL: un cuerpo de error 422 NO está vacío
+```
+
+Un **HTTP 422** (`"The listed users and repositories cannot be searched…"`) llega como JSON. `-n`
+es verdadero. **El sondeo reportó `60 de 60` encontrados donde la verdad era `46`.**
+
+```bash
+pa=$(printf '%s' "$j" | cut -f2)
+if printf '%s' "$pa" | grep -qE '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$'; then
+   ...   # ✅ sólo ahora es un resultado
+else
+   ...   # no resuelto: ni 'encontrado' ni 'error', una TERCERA casilla
+fi
+```
+
+🔑 **No compruebes que hay salida: comprueba que la salida tiene la FORMA del dato que pediste.**
+Y cuando la API niegue un slug, **pregunta al segundo canal antes de declararlo muerto**: en la 174,
+`ls-remote` encontró **3 de 14** que `search/repositories` negaba.
+
+## Receta P174-4 — Montar la capa de VENTA ferroviaria permisiva (y decir su tamaño real)
+
+Para un encargo europeo de rail retailing, con todas las licencias **leídas del fichero**:
+
+```
+[Itinerario previsto]   opentripplanner/OpenTripPlanner   LGPL-3.0-or-later  2.801*
+        ↓
+[Llegada real]          MobilityData/gtfs-realtime-bindings   Apache-2.0      446*
+        ↓
+[Dato del operador]     public-transport/hafas-client          ISC            374*
+        ↓
+[VENTA y lugares]       mainmatter/reStations                  Apache-2.0       8*   <- OSDM (UIC)
+        ↓
+[Expediente]            zammad/zammad                          AGPL-3.0     6.199*
+        ↓
+[Facturación]           frappe/erpnext                         GPL-3.0     42.102*
+```
+
+🔴 **El corte de licencia decide la arquitectura:** `reStations` y `gtfs-realtime-bindings` son
+**Apache-2.0** y pueden ir dentro del producto. **`zammad` (AGPL-3.0) y `erpnext` (GPL-3.0) van
+DETRÁS de un proceso separado**, nunca enlazados al código propietario. `OpenTripPlanner` es
+**LGPL-3.0-or-later**: enlace dinámico sí, incrustación no.
+
+🔑 **Cómo se vende, y es lo que corrigió la 174:** **no** «no existe open source de venta ferroviaria»
+—esta KB lo desmintió a sí misma— sino **«existe UNA implementación de OSDM y tiene 8 estrellas»**.
+**La cifra de madurez ES el argumento comercial**, y además es verdad, que es más de lo que se puede
+decir de un «no existe» que el cliente refuta con una búsqueda.

@@ -11937,3 +11937,53 @@ medida sobre 78 filas nombradas. Una muestra aleatoria es trabajo de la 174.
 📌 **Además: 31 de 78 (39,7 %) devuelven `NOASSERTION` o nada en el campo `license` de la API** —
 es decir, para ~4 de cada 10 filas **la columna de licencia no puede salir del API** y hay que
 leer el fichero. Es la misma lección que esta KB compró en las pasadas 170 y 172.
+
+## Añadido 2027-01-01 (pasada 174) — **Cero filas nuevas, y la razón está medida: 15 de 16 candidatos ya estaban, y el decimosexto no tiene concesión en 5 grafías × 2 ramas**
+
+> **Serie de ruido #319.**
+
+Las **ocho consultas** que manda la rutina se corrieron enteras (4 globales + 1 por región). Cosecha:
+**16 candidatos**. Contraste contra el censo con `grep -rilF` sobre **todos** los `*.md` del repositorio:
+
+| Candidato | ¿En el censo? | Ficheros que ya lo citan |
+|---|---|---|
+| `yealexchen/flyai` | ✅ sí | 52 |
+| `pydevcasts/travelai` | ✅ sí | 34 |
+| `michaelpersonal/trip-optimizer` | ✅ sí | 26 |
+| `zero-to-mastery/travel-guide` | ✅ sí | 17 |
+| `Azure-Samples/azure-ai-travel-agents` | ✅ sí | 11 |
+| `nirbar1985/ai-travel-agent` | ✅ sí | 6 |
+| `sugeerth/agentic_data` | ✅ sí | 5 |
+| `bytewiz3/TravelGPT` | ✅ sí | 4 |
+| `tonykipkemboi/trip_planner_agent` · `busrarafa/ai-travel-planner` · `philipposk/Travel` | ✅ sí | 3 cada uno |
+| `jongalloway/travel-booking-agents` | ✅ sí | 2 |
+| `ezahpizza/travel-agent-backend` · `birajcoder/travel-guide-ai` · `angelfire/traveling` | ✅ sí | 1 cada uno |
+| **`pakagronglb/ai-travel-agent`** | 🆕 **NO** | **0** |
+
+### El decimosexto, verificado fila por fila — y descartado
+
+| Comprobación | Canal | Resultado |
+|---|---|---|
+| Existencia | `git ls-remote` | ✅ `b68e89bb868a` |
+| Estrellas | `search/repositories` | **1★** |
+| `pushed_at` | `search/repositories` | **2025-03-11** ⇒ **≈ 21,7 meses** |
+| Campo `license` de la API | `search/repositories` | **`null`** |
+| **Fichero de concesión** | `raw.githubusercontent` | 🔴 **ninguno de `LICENSE`, `LICENSE.md`, `LICENCE`, `LICENSE.txt`, `COPYING` × `main`, `master` devuelve 200** |
+
+⇒ **No se publica fila.** 🔑 **La regla que esta KB ya compró y aquí se vuelve a aplicar: «sin
+concesión legible» es un DESCARTE DOCUMENTADO, no una fila con la celda de licencia en blanco.**
+Una fila viaja a una propuesta de cliente; la concesión que nunca estuvo, no.
+
+### 🔴 Y una fila que esta KB **sí** tiene, contra una cifra que esta KB publica como `0`
+
+`intel/market.md:218` publicaba, **en cita destacada y como «la cifra que ordena el plano»**:
+*«**0 repositorios** de asistencia en viaje open source en todo GitHub»*.
+
+**Esta misma KB publica `phil-cc/voyara-travel-insurance` (MIT, leída de `main/LICENSE`, 0★,
+2026-11-08) en CINCO filas** — `agents/top.md:911`, `agents/trending.md:9359`,
+`repos/foundations.md:1420`, `verticals/solutions.md:511`, `compose/patterns.md:1570` — y
+`agents/trending.md:9370` lo llama **«el único repo del vertical»**.
+
+🔑 **`0` y «el único» son la misma afirmación con dos números distintos, en el mismo repositorio.**
+Corregido en `intel/market.md:218` esta pasada (`174-P1`), **marcando y no borrando**. La cifra
+correcta es **1, MIT, leído**.

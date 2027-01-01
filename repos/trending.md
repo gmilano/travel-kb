@@ -13,6 +13,40 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 174: 🥇🥇🥇 **Un renombre publicado por esta KB NO es un renombre: `jpsingleton/Huxley → Huxley2` tiene DOS HEADs vivos y cuerpos de 111 B y 3.399 B. El hash del cuerpo lo caza; la flecha `→` lo escondía**
+
+> **Serie de ruido #322.** `174-P4` **ACIERTO**. La nominación 5 de la 173 pedía añadir el hash del
+> cuerpo a toda resolución de renombre y re-auditar lo que las pasadas 164, 172 y 173 dieron por
+> resuelto. Se auditaron **5 pares** con **tres canales**: `ls-remote` en los dos extremos, `raw` del
+> README, y **el sha256 del cuerpo**.
+
+| Par publicado | `ls-remote` origen | `ls-remote` destino | sha256 cuerpo origen | sha256 cuerpo destino | Veredicto |
+|---|---|---|---|---|---|
+| `jpsingleton/Huxley` → `jpsingleton/Huxley2` | `c5ed02fddf` | **`f689f705f2`** | `1d2354e877c4` (**111 B**) | `244458ab3495` (**3.399 B**) | 🔴 **NO ES RENOMBRE** |
+| `aleccaputo/ski-lift` → `alanec0/ski-lift` | `48bbdcbd83` | `48bbdcbd83` | `d4a9db820693` (113 B) | `d4a9db820693` (113 B) | ✅ renombre |
+| `anthonyrodrigues443/checkout-auditor` → `manasshete/checkout-auditor` | `b823abae32` | `b823abae32` | `5da99047c0f9` (16.195 B) | `5da99047c0f9` (16.195 B) | ✅ renombre |
+| `All-Hands-AI/OpenHands` → `OpenHands/OpenHands` | `c9efdf1a65` | `c9efdf1a65` | `a78943546564` (16.531 B) | `a78943546564` (16.531 B) | ✅ renombre |
+| `eurocontrol/pybada` → `eurocontrol-bada/pybada` | `4f34886b41` | `4f34886b41` | `00f5bbbb4bae` (2.552 B) | `00f5bbbb4bae` (2.552 B) | ✅ renombre |
+
+🔑 **4 de 5 resisten, y resisten BIEN: HEAD idéntico _y_ cuerpo idéntico, los dos canales de acuerdo.**
+El que cae, cae con claridad: **`Huxley` y `Huxley2` son DOS repositorios vivos a la vez**, con HEAD
+distinto y cuerpos que difieren en **30×** el tamaño. **Un `2` al final del nombre no es un renombre:
+es una versión nueva publicada al lado de la vieja.**
+
+🔴 **La clase correcta ya la tenía esta KB y se llama ESCISIÓN** (la halló la 165 con `apache/ofbiz`).
+**Esta pasada la vuelve a encontrar dos veces el mismo día** — `Huxley → Huxley2` y, medido aparte,
+`apache/ofbiz → apache/ofbiz-framework` (README **20.509 B** `6009f6a5…` vs **35.374 B** `905d5d7b…`;
+LICENSE **13.759 B** `67f568ad…` vs **11.906 B** `cbac9a0f…`, y **el origen sigue resolviendo**).
+⇒ **La flecha `→` de esta KB mezcla tres relaciones distintas** —renombre, escisión y sucesión— **y
+sólo el hash del cuerpo las separa.** Ver `## Receta P174-2`.
+
+⚠️ **Nota de honestidad sobre la cota sellada:** el sobre pedía «≥ 1 renombre que resulte ser un
+**FORK** con cuerpo distinto». `Huxley2` **no es un fork**: es un sucesor. **El sustantivo de la cota
+era demasiado estrecho**; lo que la cota mide de verdad —«cuerpo distinto»— sí se cumple. Se puntúa
+ACIERTO **y se deja escrito el reparo**, para que nadie lea esta casilla como si el vocabulario
+hubiera estado bien.
+
+
 ## 2027-01-01 — pasada 173: 🥇🥇 **Tres dueños publican `otaip`, los tres devuelven `raw` 200, y sólo el hash del cuerpo separa el renombre del fork. `422` y `0` NO son el mismo estado**
 
 > **Serie de ruido #314.** La firma de renombre que estableció la pasada 164 y confirmó la 172

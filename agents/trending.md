@@ -14,6 +14,36 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 174: 🥇🥇🥇 **Tercera saturación consecutiva del canal global, y el único candidato nuevo de 16 no tiene concesión en 5 grafías × 2 ramas: «sin licencia» no es una fila, es un descarte**
+
+> **Serie de ruido #320.** Las cuatro consultas globales y las cuatro regionales que manda la rutina
+> se corrieron enteras. **16 candidatos cosechados, 15 ya en el censo, 1 nuevo — y el nuevo es
+> inusable.** `174-P6` **ACIERTO**.
+
+| Medida | Valor |
+|---|---|
+| Candidatos cosechados de las 8 consultas | **16** |
+| Ya en el censo (`grep -ril` sobre todos los `*.md`) | **15 de 16 (93,8 %)** |
+| Nuevos de verdad | **1** — `pakagronglb/ai-travel-agent` |
+| …★ / `pushed_at` (`search/repositories`) | **1★** / **2025-03-11** ⇒ **≈ 21,7 meses parado** |
+| …campo `license` de la API | **`null`** |
+| …fichero de concesión, **5 grafías × 2 ramas** (`LICENSE`, `LICENSE.md`, `LICENCE`, `LICENSE.txt`, `COPYING` × `main`, `master`) | **ninguno devuelve 200** |
+| Filas nuevas publicadas | **0** |
+
+🔑 **El descarte se escribe porque el descarte es el dato.** Un repositorio de 1★, parado 21,7 meses y
+**sin una sola concesión legible**, no entra en `agents/top.md` por mucho que una consulta obligada lo
+devuelva. **Rellenar con una fila sin licencia verificada es peor que no tener fila**: la fila se
+copia a una propuesta y la concesión nunca estuvo.
+
+🔴 **Y el canal regional ni siquiera produjo candidatos de código:** las cuatro consultas regionales
+devolvieron **prensa, consultoría y encuesta de proveedor, cero repositorios** — coherente con la
+saturación declarada desde la 168. **Eso se publica como hueco informado, no como silencio.**
+
+📌 **Lo que esta pasada NO hizo, y se dice:** no re-sondeó grafías de concesión sobre el censo viejo
+(agotado en la 170) ni re-nominó el canal regional. La nominación 6 de la 173 lo prohibía y se
+respetó.
+
+
 ## 2027-01-01 — pasada 173: 🥇🥇🥇 **El «hueco regulatorio de North America» nunca fue del territorio ni de la granularidad de la consulta: la respuesta ya estaba en `intel/market.md`, y tres pasadas declararon el hueco sin hacer `grep` a su propio fichero**
 
 > **Serie de ruido #312.** `173-P1` sellaba la nominación 5: *ACIERTO si consultas nacionales por

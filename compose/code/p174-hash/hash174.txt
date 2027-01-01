@@ -1,0 +1,20 @@
+jpsingleton/Huxley  [ls-remote c5ed02fddf]  cuerpo 1d2354e877c4:111:master/README.md
+  -> jpsingleton/Huxley2  [ls-remote f689f705f2]  cuerpo 244458ab3495:3399:master/README.md
+  VEREDICTO: 🔴 NO ES RENOMBRE (cuerpo DISTINTO)
+
+aleccaputo/ski-lift  [ls-remote 48bbdcbd83]  cuerpo d4a9db820693:113:master/README.md
+  -> alanec0/ski-lift  [ls-remote 48bbdcbd83]  cuerpo d4a9db820693:113:master/README.md
+  VEREDICTO: RENOMBRE (cuerpo IDENTICO)
+
+anthonyrodrigues443/checkout-auditor  [ls-remote b823abae32]  cuerpo 5da99047c0f9:16195:main/README.md
+  -> manasshete/checkout-auditor  [ls-remote b823abae32]  cuerpo 5da99047c0f9:16195:main/README.md
+  VEREDICTO: RENOMBRE (cuerpo IDENTICO)
+
+All-Hands-AI/OpenHands  [ls-remote c9efdf1a65]  cuerpo a78943546564:16531:main/README.md
+  -> OpenHands/OpenHands  [ls-remote c9efdf1a65]  cuerpo a78943546564:16531:main/README.md
+  VEREDICTO: RENOMBRE (cuerpo IDENTICO)
+
+eurocontrol/pybada  [ls-remote 4f34886b41]  cuerpo 00f5bbbb4bae:2552:main/README.md
+  -> eurocontrol-bada/pybada  [ls-remote 4f34886b41]  cuerpo 00f5bbbb4bae:2552:main/README.md
+  VEREDICTO: RENOMBRE (cuerpo IDENTICO)
+

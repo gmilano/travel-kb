@@ -216,6 +216,7 @@ de un solo proveedor: India, siniestralidad incurrida de viaje al exterior **66,
 > **38 estados** de EE. UU. con el NAIC Travel Insurance Model Act #632 promulgado (NAIC, abril de
 > 2026) · **4 reguladores** con norma viva aplicable a un agente en las cuatro regiones ·
 > **0 repositorios** de asistencia en viaje open source en todo GitHub.
+> 🔴 **CORREGIDO EN LA PASADA 174 (`174-P1`, tendencia 49): la cifra `0` la contradice esta misma KB.** `phil-cc/voyara-travel-insurance` (**MIT**, leída de `main/LICENSE`, 0★, 2026-11-08) está publicado en **cinco filas**: `agents/top.md:911`, `agents/trending.md:9359`, `repos/foundations.md:1420`, `verticals/solutions.md:511` y `compose/patterns.md:1570` — y `agents/trending.md:9370` lo llama literalmente **«el único repo del vertical»**. **`0` y «el único» son la misma afirmación con dos números distintos.** La cifra correcta es **1 repositorio, MIT, leído**. Se marca, no se borra.
 
 Es el primer plano de los doce donde **el presupuesto del cliente lo mueve la licencia y no el
 ahorro**: el riesgo no es pagar de más, es **perder la habilitación para distribuir**.
@@ -1407,7 +1408,7 @@ y no toca un endpoint no autorizado. **Es el único camino del plano terrestre q
 permisivo, vivo y contractualmente limpio**, y hoy no lo ocupa nadie en esta región.
 
 ⚠️ **Lo que no hay que prometer en NA:** reserva o emisión de tren o bus. No existe open source
-que lo haga en ninguna región del mundo, y aquí ni siquiera hay API oficial de la que colgarse.
+que lo haga en ninguna región del mundo, y aquí ni siquiera hay API oficial de la que colgarse.  🔴 **CORREGIDO EN LA PASADA 174 (`174-P1`, tendencia 49): el cuantificador absoluto «en ninguna región del mundo» lo contradice esta misma KB.** `verticals/solutions.md:2670` publica, en fila de tabla y en la capa **«Venta y lugares»**, [`mainmatter/reStations`](https://github.com/mainmatter/reStations) (**Apache-2.0**, 8★), descrito allí como **«la única implementación OSDM que existe»** — y OSDM es, literalmente, el *Open Sales and Distribution Model* ferroviario de la UIC (**Apache-2.0**, nombrado en `compose/patterns.md:14066`). **Lo correcto es: existe UNA implementación permisiva de venta ferroviaria, con 8★, y ése es justamente el tamaño del hueco.** Se marca, no se borra.
 
 
 
@@ -34791,3 +34792,117 @@ vigor. Vender cumplimiento aquí sería prematuro; **vender despliegue y prepara
 6. ⚠️ **Fuente primaria de regulación sigue inalcanzable desde este entorno** (`168-G2`, cerrada
    como BLOQUEADA): todo lo anterior viene de prensa sectorial y firmas de abogados coincidentes,
    **no del DOUE, del Gazette de India ni del Diário Oficial**. Se mantiene el bloqueo declarado.
+
+## Tamaño de mercado — pasada 174 addendum: **el embudo de 2027 se mide ya en las cuatro regiones con encuesta propia, y las cuatro dan el mismo patrón: planificar es masivo, reservar es casi cero**
+
+> **Serie de ruido #324.** Las cuatro consultas regionales obligadas se corrieron enteras. Devolvieron
+> **prensa, consultoría y encuesta de proveedor; cero repositorios** — coherente con la saturación del
+> canal regional declarada desde la 168, y **se publica como hueco informado**.
+
+| Región | Planifica con AI | Reserva con AI | Fuente | Calidad |
+|---|---|---|---|---|
+| North America | **33 %** usa plataformas de AI generativa | **< 1–2 %** de las reservas en los mayores actores | eMarketer / Skift | prensa sectorial |
+| EMEA | **50 %** ha usado AI para planificar (41 % el año anterior, 26 % el previo) | *no publicado* | **Marriott Bonvoy** | 🔶 **encuesta de proveedor [sin verificar]** |
+| APAC | **53 %** (desde 33 % un año antes); Booking.com da **67 %** | **89 % quiere la última palabra** en la reserva de hotel | **Agoda**, 3.300+ viajeros, 11 mercados | 🔶 **encuesta de proveedor [sin verificar]** |
+| LATAM | **89 %** dice saber cómo funciona la AI (la mayor familiaridad del mundo) | *no publicado* | **Booking.com patrocinado** | 🔴 **patrocinado [sin verificar]** |
+
+🔑 **Las cuatro cifras de planificación vienen de quien vende el inventario.** Tres de las cuatro son
+encuestas de proveedor y una está explícitamente patrocinada. **La cifra de reserva, en cambio, la da
+prensa independiente y es la única que importa para un entregable: menos del 1–2 %.** ⇒ **El embudo
+no se cierra en el modelo, se cierra en la confianza y en quién responde si la compra sale mal.**
+
+📌 **Dato de preparación, y es el que abre conversación:** las empresas sitúan la AI agentic como
+**prioridad tecnológica nº 1** y sólo el **9 %** se declara **plenamente preparada** (PhocusWire). En
+EMEA, **61 %+ experimenta o escala** mientras sólo el **2 %** declara uso generalizado.
+
+## Oportunidades por región — pasada 174 (2027-01-01): **EMEA es la única región con una fecha de cumplimiento dura en el calendario de 2027, y es el 2 de agosto**
+
+### North America
+
+- **Adopción:** 33 % usa AI generativa para planificar; **reservas referidas por AI por debajo del
+  1–2 %** en los mayores actores.
+- **Quién mueve el plano:** **Hyatt** ha lanzado app de marca sobre ChatGPT; **IHG** negocia
+  distribución agentic con **Meta**; directivos de **Hilton** declaran que los agentes AI amenazan a
+  las OTA. **Google**, **Agoda** y **Meta** aparecen del lado del intermediario.
+- 🔴 **Regulación — HUECO INFORMADO, y se dice en vez de callarse:** las consultas de esta pasada
+  **no devolvieron ninguna norma de AI específica de travel en North America para 2027**. Deloitte
+  lista supervisión tecnológica y clima en su *watchlist*; Amadeus reporta que la adopción va por
+  delante de la política en viaje corporativo. **Ni expediente ni texto normativo localizable.**
+  ⚠️ **Sigue sin mirarse** el estado de las normas estatales (California, Colorado) frente al marco
+  federal propuesto — **cuarta pasada que lo declara pendiente**.
+- 💡 **Entregable:** el **evaluador bi-régimen** sigue siendo el encargo correcto aquí — un cliente
+  norteamericano que vende a Europa cae bajo el reloj de EMEA aunque en su país no haya mandato.
+  **Se vende el cumplimiento ajeno, no el propio.**
+
+### EMEA
+
+- 🔑 **La única fecha dura de 2027 en todo este mapa: el 2 de agosto de 2027.** En esa fecha los
+  **gemelos digitales de destino inteligente a escala de ciudad** entran en el régimen formal de
+  **alto riesgo** del **Reglamento de IA de la UE**. Sanciones de hasta **35 M €** o el **7 % de la
+  facturación global** — techo **superior al del RGPD**.
+  ⚠️ **Fuente SECUNDARIA:** los dominios oficiales de la UE **siguen sin resolver desde este entorno**
+  (límite declarado desde la 2026-11-23). **Antes de comprometer esa fecha con un cliente hay que
+  releerla en el Diario Oficial.**
+- **Obligaciones ya vivas:** los *chatbots* deben declarar **«soy una AI»**; los recomendadores de OTA
+  necesitan **avisos de transparencia**.
+- **Adopción:** 50 % de viajeros EMEA ha planificado con AI (41 % → 50 % en un año). **Barreras de los
+  hoteleros:** privacidad y seguridad del dato **46 %**, coste **42 %**, integración con sistemas
+  heredados **40 %**.
+- **Quién mueve el plano:** **Sabre** (*«en 2027 el servicing es donde el viajero sentirá la AI»*,
+  Niklas Andréen), **Finnair** con sistema de órdenes sobre Nevio, **Accor** con IDeaS en *revenue
+  management*. **Google AI Overviews** intercepta la consulta que antes llevaba tráfico a las OTA.
+- 💡 **Entregable:** **el hotel independiente europeo que no aparece en la respuesta AI**. Es la única
+  oportunidad del mapa que junta obligación legal con fecha **y** pérdida comercial medible.
+
+### APAC
+
+- **Adopción, la más alta medida:** **53 %** planifica con AI (desde **33 %** un año antes); Booking.com
+  da **67 %**. **Vietnam y Taiwán** son los mayores saltos. **Trip.com** es la plataforma más adelantada
+  en producto; **Booking.com** y **Expedia Group** invierten fuerte. Las *superapps* con brazo de viaje
+  compiten por frecuencia de uso.
+- 🔑 **El freno está cuantificado y es de confianza, no de modelo: 89 % quiere la última palabra** en la
+  reserva de hotel. **La región que más planifica con AI es también la que menos delega la compra.**
+- 🔴 **Regulación — HUECO INFORMADO:** las consultas **no devolvieron ningún regulador nombrado ni
+  calendario normativo de APAC**. Lo más cercano es una lectura de Sudeste Asiático según la cual la
+  gobernanza sigue **fragmentada, inconsistente y por detrás de la curva de adopción**. **No se nombra
+  aquí ningún instrumento porque esta pasada no leyó ninguno.**
+  📌 **Consulta que cerraría el hueco y no se corrió:** normas nacionales de AI de **China, Singapur y
+  Japón** aplicadas a la reserva. **Nominado para la 175.**
+- 💡 **Entregable:** **el corte de aprobación** — agente que prepara la compra entera y **se detiene**
+  ante un humano. El 89 % no es una objeción: **es la especificación del producto.**
+
+### LATAM
+
+- **Mercado, única cifra con CAGR de las cuatro regiones:** **25,9 % CAGR**, de **93,7 M USD (2024)** a
+  **372,6 M USD (2029)** en AI aplicada a turismo (MarketsandMarkets). **Brasil y México** concentran la
+  mayoría del gasto y de la inversión. 🔶 **Informe comercial [sin verificar].**
+- **Quién mueve el plano:** **Decolar** reconocida por OpenAI entre sus mayores usuarios de la región;
+  **Rappi** empuja viaje con fidelización y personalización; **LATAM Airlines** ha lanzado agente AI de
+  planificación. ⚠️ **Ojo con el token `LATAM`: la aerolínea y la región comparten nombre y las
+  consultas los mezclan** — es la misma clase de envenenamiento de término que midió la 167.
+- 🥇 **Lo que distingue a esta región y no tiene equivalente en las otras tres: el Estado como
+  operador.** **Chile y Perú** han lanzado herramientas de viaje con AI respaldadas por el gobierno, y
+  la de **Perú** se presenta como **el primer asistente conversacional oficial de turismo de
+  Sudamérica** integrado en la plataforma nacional. **Ya hay receta publicada para replicarlo**
+  (`## Receta P173-5`).
+- 🔴 **Regulación — HUECO INFORMADO:** **ninguna norma de AI específica de travel en LATAM** en estas
+  consultas. El material disponible es global y dice que el esfuerzo sigue **fragmentado entre
+  fronteras**. **Consulta pendiente:** leyes nacionales de AI de **Brasil, México y Chile**.
+- 💡 **Entregable:** **licitación pública de asistente oficial de turismo**, con el precedente peruano
+  como prueba y piezas permisivas. Es el único plano del mapa donde **el comprador es el Estado**, y
+  por tanto el único donde la licencia permisiva es **requisito de pliego** y no preferencia.
+
+### 🔧 Higiene de esta pasada
+
+- **Las cuatro regiones llevan hueco regulatorio DECLARADO, no omitido.** Tres de las cuatro
+  (North America, APAC, LATAM) **no tienen instrumento nombrado en esta pasada**; sólo EMEA lo tiene,
+  y **su fecha es de fuente secundaria**. 🔑 **Esto CORRIGE el tono de las pasadas 171–173**, que
+  publicaron *«cada región tiene ya un reloj regulatorio con nombre de instrumento y fecha»* y *«los
+  cuatro están nombrados»*: **con las fuentes de esta pasada, tres de los cuatro relojes no se
+  vuelven a encontrar.** Se deja escrito el desacuerdo en vez de heredar la frase.
+- **Siete de las once cifras de adopción de esta pasada son de proveedor**, y están marcadas una a una.
+  La única independiente —**reservas por debajo del 1–2 %**— es la que se lleva a una propuesta.
+- **Dos huecos declarados por esta KB quedaron CORREGIDOS en este fichero** (`174-P1`): la cifra `0` de
+  asistencia en viaje (línea 218) y el *«en ninguna región del mundo»* de venta ferroviaria (línea
+  1410). **Se marcaron, no se borraron.**
+- **Cero repositorios nuevos de las consultas regionales: vigésima saturación consecutiva del canal.**

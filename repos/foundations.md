@@ -12490,3 +12490,56 @@ cambia la conclusión de las pasadas 169–172 (*el vertical sigue sin un segund
 veces**: `apache/ofbiz` es, a la vez, un prefijo de otro slug y un alias obsoleto de otro
 repositorio. **Un slug que es prefijo de otro slug no se puede contar con `grep -F`, ni confiar
 como identidad.** ⇒ `Receta P173-2`.
+
+## Añadido 2027-01-01 (pasada 174) — **Las «148 citas a un repo muerto» son 2 recomendaciones, 19 filas de medición, 77 líneas de hallazgo y 15 líneas sobre un repositorio VIVO**
+
+> **Serie de ruido #321.**
+
+La nominación 2 de la 173 mandaba *«arreglar las 148 citas a `apache/ofbiz`»*, con cota **≥ 120 de
+148**. Cumplirla al pie de la letra habría **reescrito 77 líneas de prosa que son el hallazgo mismo**
+y **15 líneas que hablan de otro repositorio que está vivo**. La cota se declara **REFUTADA**
+(`174-P2`) y **la refutación es lo que paga la pasada**.
+
+### El denominador, desmontado por capas (sólo los 8 ficheros de contenido)
+
+| Capa | Líneas | Qué es |
+|---|---|---|
+| `grep -F 'apache/ofbiz'` | **223** | Incluye **las anotaciones de arreglo** `apache/ofbiz-framework` (127 ocurrencias) |
+| …menos `-framework` | **147** | ⚠️ **La cifra que estuve a punto de publicar** (la nominación decía 148) |
+| …menos **`apache/ofbiz-plugins`** | **132** | 🔴 **`174-D1`: 15 líneas hablan de un repo VIVO** — `apache/ofbiz-plugins`, **199★, push 2026-12-29, Apache-2.0** |
+| …menos líneas ya anotadas | **96** | Las que de verdad citan el muerto sin marca |
+| …de ellas **filas de tabla** | **19** | Y **casi todas son registros de MEDICIÓN**, no recomendaciones |
+| …de ellas **recomendaciones reales** | **2** | ⇐ **lo único que podía engañar a un lector** |
+| Prosa (hallazgo, historia *append-only*) | **77** | 🔴 **NO SE REESCRIBE: el slug muerto ES el hallazgo** |
+
+🔑 **«Citas a un repo muerto» y «recomendaciones de un repo muerto» son poblaciones distintas, y esta
+KB ya lo había aprendido una vez** (la 162: *«las 82 filas que recomiendan repos archivados son 73
+recomendaciones y 86 líneas del PROPIO INFORME»*). **La nominación 2 lo volvió a olvidar, y la cota
+que escribió habría roto el archivo.**
+
+### Lo que sí se arregló: 2 de 2
+
+`verticals/solutions.md:6860` y `verticals/solutions.md:7526` presentaban `apache/ofbiz` **como base
+usable** sin marca alguna. Ambas llevan ya la anotación, con el destino verificado, y un `grep` que
+**excluye la anotación** lo comprueba.
+
+### El destino, verificado — y **no es un renombre**
+
+| Slug | `ls-remote` | ★ | `pushed_at` | `archived` | LICENSE leído |
+|---|---|---|---|---|---|
+| `apache/ofbiz` | ✅ `3f276d51` | 805 | **2020-04-27** | 🔴 **true** | Apache-2.0, **13.759 B**, `67f568ad…` |
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | ✅ `a11e1dda` | **1.195** | **2026-12-31** | false | Apache-2.0, **11.906 B**, `cbac9a0f…` |
+| [`apache/ofbiz-plugins`](https://github.com/apache/ofbiz-plugins) | ✅ | 199 | **2026-12-29** | false | Apache-2.0 |
+
+🔴 **El origen SIGUE RESOLVIENDO y los cuerpos DIFIEREN** (README **20.509 B** `6009f6a5…` vs
+**35.374 B** `905d5d7b…`). ⇒ **No es renombre: es ESCISIÓN**, y por eso la anotación escrita dice
+**«ARCHIVADO 2020-04-27 → sucesor activo»** y **no «trasladado a»**. **La palabra de la nominación
+era falsa y la de esta KB ya era correcta**: se usó la de la KB.
+
+### ⚠️ Y un repositorio permisivo de VENTA ferroviaria que esta KB ya publicaba
+
+`intel/market.md` afirmaba que no existe open source de reserva o emisión de tren **«en ninguna
+región del mundo»**. `verticals/solutions.md:2670` publica, en fila y en la capa **«Venta y
+lugares»**, [`mainmatter/reStations`](https://github.com/mainmatter/reStations) (**Apache-2.0**, 8★),
+*«la única implementación OSDM que existe»* — **OSDM = Open Sales and Distribution Model de la UIC,
+Apache-2.0**, nombrado en `compose/patterns.md:14066`. Corregido esta pasada (`174-P1`).

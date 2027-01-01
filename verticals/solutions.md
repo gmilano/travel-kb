@@ -6857,7 +6857,7 @@ las dos cosas con los bytes delante, porque es lo que cambia un anexo de propues
 | Plataforma | Concesión del core | Bytes del `LICENSE` | **Qué hay ADEMÁS del canónico** | ¿Entregable white-label? |
 |---|---|---|---|---|
 | **Odoo** [`odoo/odoo`](https://github.com/odoo/odoo) | **LGPL-3.0** | **43.529 B** @`20.0` | preámbulo LGPL + **texto íntegro del GPL-3.0** (la LGPL es *«a set of additional permissions on top of the GPL»*) + 🔶 *«Some external libraries and contributions bundled with Odoo may be published under other GPL-compatible licenses»* | 🔶 Sí vía **addon**, nunca forkeando el core. ⚠️ **Odoo Enterprise NO es esto** |
-| **Apache OFBiz** [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | **13.759 B** @`trunk` | 🔶 **+2.402 B de apéndice** que empaqueta componentes **EPL-1.0 y MIT** | ✅ Sí, **con anexo de licencias** |
+| **Apache OFBiz** [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | **13.759 B** @`trunk` | 🔶 **+2.402 B de apéndice** que empaqueta componentes **EPL-1.0 y MIT** | ✅ Sí, **con anexo de licencias** 🔴 **ARCHIVADO 2020-04-27 (805★, `pushed_at` leído)** → sucesor activo [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) (**Apache-2.0 leída del fichero**, 11.906 B, 1.195★, push **2026-12-31**). ⚠️ **NO es un renombre y no se anota como «trasladado»:** `apache/ofbiz` **sigue resolviendo** (`ls-remote` HEAD `3f276d51`) y el **cuerpo difiere** (README 20.509 B `6009f6a5…` vs 35.374 B `905d5d7b…`; LICENSE 13.759 B `67f568ad…` vs 11.906 B `cbac9a0f…`) — es **ESCISIÓN**, la clase que halló la 165 (p174). |
 
 ### 📌 Dónde encaja, y qué NO prometer
 
@@ -7523,7 +7523,7 @@ Consulta obligatoria `open source platform travel ERP CRM MIT Apache`, re-ejecut
 | **Icaro** (app de agencia de viajes y turoperador, SourceForge) | **GPLv2** | ❌ copyleft, y **no está en GitHub** |
 | **PHPTRAVELS** | núcleo libre + **licencia comercial** para el *self-hosted* Pro | ❌ no es open source para producto |
 | **Travilo** (SourceForge) | **no declarada en la ficha** | ❌ sin concesión legible |
-| [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | ⚠️ **lo más cercano**, pero es un framework ERP **genérico**, sin dominio de viaje |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | ⚠️ **lo más cercano**, pero es un framework ERP **genérico**, sin dominio de viaje 🔴 **ARCHIVADO 2020-04-27 (805★, `pushed_at` leído)** → sucesor activo [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) (**Apache-2.0 leída del fichero**, 11.906 B, 1.195★, push **2026-12-31**). ⚠️ **NO es un renombre y no se anota como «trasladado»:** `apache/ofbiz` **sigue resolviendo** (`ls-remote` HEAD `3f276d51`) y el **cuerpo difiere** (README 20.509 B `6009f6a5…` vs 35.374 B `905d5d7b…`; LICENSE 13.759 B `67f568ad…` vs 11.906 B `cbac9a0f…`) — es **ESCISIÓN**, la clase que halló la 165 (p174). |
 | [`frappe/erpnext`](https://github.com/frappe/erpnext) | **GPL-3.0** | ❌ copyleft |
 | [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | **BSL-1.1** | ❌ **no es una licencia aprobada por la OSI** |
 
@@ -7583,3 +7583,38 @@ existencia, dueño y concesión dan verde en ambos. **La recomendación dominant
 `NOASSERTION`), y **LGPL-3.0 permite módulos propietarios**, que es el dato más útil y peor
 reportado de todo este espacio. OFBiz es la alternativa **Apache-2.0** cuando el copyleft débil
 de la LGPL no se acepta; pero **sólo apuntando al repositorio vivo**.
+
+## Añadido 2027-01-01 (pasada 174) — **Las dos únicas filas que recomendaban un ERP muerto ya llevan marca, y la capa de venta ferroviaria permisiva estaba publicada aquí desde antes**
+
+> **Serie de ruido #323.**
+
+### Lo tocado en este fichero, con número de línea
+
+| Línea | Antes | Ahora |
+|---|---|---|
+| `6860` | **Apache OFBiz** presentado como base con anexo de licencias, **sin marca de estado** | + 🔴 **ARCHIVADO 2020-04-27 (805★) → sucesor activo `apache/ofbiz-framework`** (Apache-2.0 **leída**, 11.906 B, 1.195★, push **2026-12-31**), con la nota de que **no es renombre sino escisión** |
+| `7526` | *«⚠️ lo más cercano, pero es un framework ERP genérico»*, **sin marca de estado** | idem |
+
+**Son 2 de 2.** No hay una tercera fila en este fichero que recomiende el slug muerto: las otras 17
+coincidencias son **registros de medición** (bytes de licencia, recuentos de citas, veredictos de
+canal) o **prosa de hallazgo**, y reescribirlas habría falsificado una medición. Ver la
+descomposición completa en `repos/foundations.md`.
+
+### 🔑 La capa que esta KB ya tenía y `intel/market.md` declaraba inexistente
+
+La fila de `verticals/solutions.md:2670` —publicada antes de esta pasada— dice, en la capa
+**«Venta y lugares»**:
+
+| Capa | Plataforma | Licencia (leída) | ★ | Qué aporta |
+|---|---|---|---|---|
+| Venta y lugares | [`mainmatter/reStations`](https://github.com/mainmatter/reStations) | **Apache-2.0** | **8** | **La única implementación OSDM que existe** |
+
+**OSDM** es el *Open Sales and Distribution Model* de la **UIC** (**Apache-2.0**, citado en
+`compose/patterns.md:14066`): la norma ferroviaria de **venta y distribución**. Mientras tanto
+`intel/market.md` le decía a una propuesta de North America que **«no existe open source que lo haga
+en ninguna región del mundo»**.
+
+⚠️ **El matiz que hay que llevar a la propuesta, y es el verdadero valor de la corrección:** que
+exista **no** significa que esté maduro. **8★ y una sola implementación** es, exactamente, **el
+tamaño del hueco** — y es un argumento mucho más fuerte que un «no existe» que el cliente puede
+refutar con una búsqueda de treinta segundos. **Vender el tamaño medido, no la ausencia.**
