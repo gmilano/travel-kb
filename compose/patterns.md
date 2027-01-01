@@ -24097,3 +24097,142 @@ instancia es un titular que un cliente puede leer y repetir.
    del recurso (`Patrón 305`).
 5. 🔴 **No extrapolar de una `n` chica:** la 179 midió **22,2 % no comerciales sobre 9**; sobre **35**
    la tasa es **8,6 %**. **2,6× de diferencia.**
+
+## Patrón 440 — La familia de licencia se resuelve por la CABECERA y por el RECUENTO, nunca por la presencia de la cadena en el cuerpo
+
+> **Serie de ruido #382.** Patrones **440–444** y recetas **`P181-1`–`P181-3`** de la pasada 181.
+> Sobre sellado en `9557714` antes de la primera consulta.
+
+**Medido (`181-D1`, 5 casos, 4 fallos = 80,0 %):** el texto canónico de la **GPL-3.0** contiene
+`GNU Affero General Public License` **tres veces**, en su **§ 13**. Un clasificador que pruebe la
+cadena AGPL sobre el cuerpo entero, antes de resolver GPL-3.0, **etiqueta AGPL todo GPL-3.0**.
+
+**Regla, en dos formas, cualquiera sirve:**
+1. **Por cabecera:** resolver la familia con la **primera línea no vacía** o con la línea de título
+   (`GNU GENERAL PUBLIC LICENSE` / `Version 3`), no con `grep` sobre el fichero.
+2. **Por recuento:** `grep -c 'Affero'` = **3** ⇒ es la referencia cruzada del § 13 de una GPL-3.0;
+   **≥ 17** ⇒ es una concesión AGPL de verdad. (Ojo: un fichero que repliega líneas puede dar **2**;
+   el umbral discrimina, el valor exacto no.)
+
+**Por qué importa y no es contabilidad.** El **§ 13 de la AGPL** obliga a entregar fuente a quien
+interactúe **por red** — que es la forma de operar de un agente de reserva alojado. **Llamar AGPL a
+un GPL-3.0 bloquea un reúso permitido; llamar GPL a un AGPL embarca un incumplimiento.** El error es
+caro en las dos direcciones y **no se ve en revisión de código**.
+
+**Generalización.** La cadena de una familia aparece dentro del texto de OTRA familia siempre que haya
+cláusula de compatibilidad. Resuélvase **la familia NOMBRADA primero** (`89-D3` de `retail`) y
+**por cabecera**.
+
+## Patrón 441 — Un `UNKNOWN` de clasificación es del INSTRUMENTO hasta que se lee el cuerpo entero
+
+**Medido (`181-D2`):** la primera vuelta de `familia181.py` devolvió **36 `UNKNOWN` de 88 (40,9 %)**.
+No clasificaba el fichero: clasificaba **los 160 primeros bytes que el TSV había guardado**. Al leer
+el **cuerpo entero**, se resolvieron **35 de 36**, y quedó **1**.
+
+**Regla.** Antes de publicar una tasa de `UNKNOWN` como hallazgo sobre el corpus, **probar que el
+instrumento vio el dato entero**. Es la familia `89-D5` de `retail` (puntuar un instrumento más
+estrecho que su cota) y la familia `89-D1` (un defecto que produce una **causa equivocada**, no un
+fallo visible). 🔑 **Un `UNKNOWN` del instrumento y un `UNKNOWN` del corpus se escriben igual y
+significan lo contrario.**
+
+## Patrón 442 — El censo tiene DOS clases de exclusión, y sólo una es `Patrón 431`
+
+**Medido (`181-P3`, 44 adjudicaciones a mano): 5 de 44 no son adjudicables, y se reparten en dos
+clases que no se pueden contar juntas:**
+
+| clase | n | qué es | ejemplo |
+|---|---:|---|---|
+| **`Patrón 431`** — mide o cita el constructo | **3** | la frase no afirma: **cuenta** o **cita** la afirmación | `intel/trends.md:34236` (`grep -oic` = 77) |
+| 🆕 **Sujeto mal atribuido por el censo** | **2** | el sujeto regional de la etiqueta **no es el del texto** | `intel/market.md:10214` (APAC archivado como **EMEA**) · `intel/trends.md:6042` (formato **australiano** archivado como **LATAM**) |
+
+**Regla.** `Patrón 431` excluye del **numerador y del denominador** con razón (no hay afirmación que
+juzgar). La segunda clase **no es una exclusión: es un DEFECTO DE DATOS**, y excluirla en silencio
+oculta que **la estratificación por región sujeto se calcula sobre etiquetas con error**. **Cuéntense
+por separado y repórtense las dos.**
+
+## Patrón 443 — Medir la población de una nominación ANTES de sellarla, porque una cota con `n` inalcanzable no es ciega: es inválida
+
+**La regla la compró la 180 (nominación 9) y la 181 es la primera en cobrarla. Descartó una
+nominación entera y corrigió la población de otra:**
+
+| nominación | población que asumía | **población medida** | efecto |
+|---|---:|---:|---|
+| **4** — re-resolver citas a los dos ficheros que anteponen | **≥ 30** | 🔴 **5** | **cota aritméticamente imposible ⇒ reformulada como `181-P5`** |
+| **5** — sondear los slugs sin declaración | ~66 | **102** | cota válida, pero el `n` estaba **36 por debajo** |
+
+🔑 **Y el origen del primer error estaba DENTRO del defecto que generó la nominación:** `180-D5`
+escribió *«las **204** citas … a esos dos ficheros»*, y **204 es el censo entero**; a esos dos
+ficheros apuntan **5**. **Una sustitución de denominador viajó intacta del defecto a la nominación**
+y habría invalidado una cota de la pasada siguiente.
+
+**Regla.** Antes de sellar: **contar la población con el mismo predicado que usa la cota**, y
+escribir el número en el sobre. Si no se puede contar, la cota no se sella.
+
+## Patrón 444 — El calificador que salva una afirmación absoluta suele ser IMPUESTA vs ESTATUTARIA
+
+**Medido (`181-P2`):** la 180 declaró **mutuamente excluyentes** dos de sus propias celdas —
+*«EMEA es la única región donde la norma MUERDE»* (`intel/market.md:5609`) y *«APAC es la única
+región con una SANCIÓN REGULATORIA medible»* (`intel/market.md:10319`)— y escribió *«sólo una puede
+ser cierta»*.
+
+🔑 **Con un calificador, las DOS son ciertas, y el calificador es el mismo en los dos lados:**
+- EMEA tiene la sanción **ESTATUTARIA** más dura (hasta el **3 %** de facturación global en el
+  articulado del EU AI Act) — **un máximo legal, no una multa puesta**.
+- APAC tiene la sanción **IMPUESTA** medible (la **SAMR** china determinó que Trip.com Group violó la
+  ley antimonopolio, **763 M USD reportados**) — **una multa real, de un objeto distinto**.
+
+**Regla.** Cuando dos celdas de unicidad se contradicen, **antes de retirar una, probar si hablan de
+objetos distintos del mismo plano**. Los pares que más veces lo son en esta KB: **máximo legal vs
+multa impuesta**, **existencia de código vs código importable**, **plazo de trámite vs plazo de
+cumplimiento**. 🔴 **La 180 retiró una celda que no había que retirar.**
+
+## Receta P181-1 — Auditar un CONSTRUCTO, no una celda, y saber cuántas quedan
+
+**Cuándo.** Cuando una afirmación absoluta cae y la KB la repite en varios sitios (`Patrón 438`).
+
+1. **Censar el constructo**, no el fichero:
+   `grep -rnoiE '.{0,95}(única) (región)[^.]{0,150}' <los ocho ficheros> | grep -iE '<sujeto>' | grep -iE '<predicado>'`
+   con **`LC_ALL=C.UTF-8`** (`Patrón 427`: en locale `C`, `grep -i` no pliega vocal acentuada mayúscula).
+2. **Separar portadores de no-portadores A MANO.** Un encabezado que dice *«de esta pasada»* no es
+   portador: está acotado.
+3. **Cruzar con lo ya anotado**, para publicar **cuántas quedan**, que es el dato que convierte la
+   auditoría en trabajo medible.
+4. **Anotar por apéndice, nunca borrar**, y **con el calificador explícito** (`Patrón 439`).
+5. Probar cada anotación contra `Patrón 444` **antes** de declarar una celda falsa.
+
+**Rendimiento medido en la 181:** el constructo *«EMEA es la única región con obligación
+dura/real/exigible»* vive en **9 celdas**; la 180 anotó **2**; **7 seguían en pie**. **Coste: un
+`grep` y una lectura. Cero red.**
+
+## Receta P181-2 — Sondear el FICHERO de concesión cuando el manifiesto calla
+
+**Cuándo.** Un slug aparece como *«sin declaración»* y la única sonda previa fue el manifiesto.
+
+1. **Contar la población primero** (`Patrón 443`) y **quitar lo que no es un slug** (`181-D4`:
+   `dir/fichero.ext` tiene la misma forma que `owner/repo`; la extensión es **heurística, no
+   veredicto** — `digitalbazaar/jsonld.js` es un repositorio real).
+2. Barrer **10 grafías × 2 ramas**, corte al primer acierto:
+   `LICENSE LICENSE.md LICENCE LICENCE.md LICENSE.txt COPYING COPYING.md license LICENSE-MIT NOTICE` × `main master`.
+   **Medido: `LICENSE`+`main` pierde el 54,5 %.**
+3. `curl -s -o FICHERO -w '%{http_code}'`, **nunca `curl -sI`** (`Patrón 305`: devuelve el 200 del proxy).
+4. **Un positivo y un negativo conocidos antes de leer nada** (`89-D2` de `retail`: tres aserciones
+   negativas pasaron sin que el instrumento leyera fichero alguno).
+5. Si no hay fichero, **probar REUSE** (`REUSE.toml`, `LICENSES/`) antes de escribir *«no declara»*.
+6. Clasificar con **`Patrón 440`** (cabecera/recuento) y **`Patrón 441`** (cuerpo entero).
+
+**Rendimiento medido: 88 de 102 declaraban; la cifra publicable es 7 de 96 sin declarar, no 14 de 102.**
+
+## Receta P181-3 — Reparar una cita `fichero:línea` a un fichero que ANTEPONE
+
+**Cuándo.** Se va a reutilizar una cita guardada contra `agents/trending.md` o `repos/trending.md`.
+
+1. **No confiar en el número de línea.** Medido (`181-P5`, 204 citas): las **5** citas a los dos
+   ficheros que anteponen están **podridas al 100,0 %**; las **199** a los seis que apilan están
+   **intactas al 100,0 %**.
+2. **Re-resolver por TEXTO:** buscar la cadena guardada en el fichero de hoy y devolver la línea
+   nueva. **Funcionó en 5 de 5; cero desaparecidas.**
+3. El desplazamiento medido del censo de la 179 a hoy es **+98** (`agents/trending.md`) y **+99**
+   (`repos/trending.md`) — **casi idéntico**, así que un solo desplazamiento repara el lote; pero
+   **verifíquese por texto igual**, porque la uniformidad es del intervalo, no una garantía.
+4. **Al citar esos dos ficheros, citar COMMIT + línea, o citar por TEXTO** (regla de `180-D5`,
+   **confirmada** esta pasada, no refutada).

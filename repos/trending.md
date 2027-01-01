@@ -13,6 +13,65 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 181: 🥇🥇 **El «sin declaración» de esta KB nunca midió el repositorio: medía el CANAL — 88 de 102 sí declaraban, y la cifra publicable es 7 de 96, no 14 de 102**
+
+> **Serie de ruido #378.** Fichero **APPEND-ONLY**: sección nueva arriba, historia debajo.
+
+**`181-P4`, cota cumplida con la población entera.** Los 102 slugs entraron en esta población
+**precisamente por no declarar en el manifiesto** (`package.json`, `pyproject.toml`, `DESCRIPTION`,
+`composer.json`). Sondeados hoy en el **FICHERO de concesión** —10 grafías × 2 ramas, corte al primer
+acierto, `curl -s -o FICHERO -w '%{http_code}'`— **88 declaran**. ⇒ **El 86,3 % de los «sin
+declaración» estaba declarando todo el tiempo, en otro sitio.**
+
+| resultado | n |
+|---|---:|
+| Declaran en el fichero de concesión | **88** |
+| Declaran por **REUSE** (`REUSE.toml` + `LICENSES/`) | **1** — `KDE/itinerary` |
+| 🔴 **No son slugs de repositorio** | **6** |
+| **Sin declaración en NINGÚN canal probado** | **7 de 96 reales ⇒ 7,3 %** |
+
+🔑 **La respuesta ingenua —14 de 102 = 13,7 %— está a 1,9× de la verdadera, y las dos correcciones van
+en el mismo sentido: denominador inflado con no-repositorios, numerador inflado con un repositorio que
+sí declara.**
+
+### 🔴🔴 `181-D4` — el enumerador cosechó rutas de fichero, incluidas las de DENTRO de una licencia
+
+**7 de las 146 entradas de `slugs_limpios.txt` llevan extensión de fichero, y 6 no son repositorios:**
+
+| entrada | qué es en realidad |
+|---|---|
+| `agents/top.md` · `repos/foundations.md` · `repos/trending.md` | 🔴 **ficheros de ESTA KB** |
+| `lib/whop.ts` | una ruta de código |
+| `locations/allStations.csv` · `locations/associations.csv` | 🔴🔴 **los dos ficheros nombrados DENTRO del propio `LICENCE` de `swlines/CIFReader`** (las excepciones CC BY-SA 3.0 de su GPL-3.0 por fichero) |
+| `digitalbazaar/jsonld.js` | ✅ **un repositorio REAL** |
+
+🔑 **El enumerador leyó un cuerpo de licencia y cosechó como repositorios las rutas que contenía.** Y
+la séptima entrada demuestra que **la extensión es heurística, no veredicto**: `jsonld.js` es un repo.
+⇒ Es `89-D7` de `retail` (`owner/repo` y `dir/fichero.ext` tienen la MISMA FORMA), confirmado aquí con
+un mecanismo nuevo y peor: **la contaminación viene del dato que el propio sondeo descargó.**
+
+### 🔴 Una sonda estrecha habría perdido **más de la mitad**, medido
+
+| sonda | aciertos de 88 | perdidos |
+|---|---:|---|
+| `LICENSE` en `main` solamente | 40 | 🔴 **48 (54,5 %)** |
+| cualquier grafía, sólo `main` | 52 | 🔴 **36 (40,9 %)** |
+| sólo `LICENSE`, cualquier rama | 67 | **21 (23,9 %)** |
+| **10 grafías × 2 ramas** | **88** | — |
+
+**Grafías:** `LICENSE` 67 · `LICENSE.md` 12 · `LICENSE.txt` 6 · **`LICENCE` 2** · `LICENSE-MIT` 1.
+**Ramas:** `main` 52 · `master` 36.
+🥇 **Las dos grafías británicas son las dos de EMEA**, y eso no es azar de muestra sino de quién
+escribe: **`eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework`** (`LICENCE`,
+249 B, **CC BY 4.0 de la Comisión Europea**, y su texto dice *«is **licenced** under»*) y
+**`swlines/CIFReader`** (`LICENCE`, 32.607 B, ferroviario británico).
+
+### 📈 Repos de infraestructura nuevos: **cero. Canal regional de repos, 27.ª saturación, 0 slugs.**
+
+Las cuatro consultas por región devolvieron mercado y regulación, **y las 16 cifras y actores que
+trajeron YA ESTABAN en esta KB, una a una** (detalle en `intel/market.md`). **Es la segunda medición
+consecutiva a cero del canal regulatorio por región y la primera sin cota sellada.**
+
 ## 2027-01-01 — pasada 180: 🥇🥇 **Un censo construido con `grep` se cuenta a SÍ MISMO: 3 de las 48 «afirmaciones» auditadas son las frases con las que esta KB MIDE el constructo**
 
 > **Serie de ruido #370.** Fichero **APPEND-ONLY**: sección nueva arriba, historia debajo.

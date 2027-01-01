@@ -1,0 +1,2626 @@
+[
+ {
+  "fichero": "intel/market.md",
+  "linea": 2524,
+  "prep": "que",
+  "sujeto": "North America",
+  "origen_sujeto": "cabecera:2140",
+  "predicado": "creó un campo legible por máquina",
+  "texto": "#### Añadido 2026-12-03 (34.ª pasada) — plano de la propina: la única región que creó un campo legible por máquina",
+  "claves": [
+   "legible",
+   "máquina"
+  ],
+  "candidatos": [
+   {
+    "clave": "legible",
+    "donde": "agents/top.md:11644",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **Japan Travel Planner AI** | [CodeByYuxuan/japan-travel-planner-ai](https://github.com/CodeByYuxuan/japan-travel-planner-ai) | **MIT** (`main/LICENSE`, 1.067 B, atribución presente) | 64 | 2026-07-29 | Planificador de"
+   },
+   {
+    "clave": "legible",
+    "donde": "repos/foundations.md:1620",
+    "regiones": [
+     "EMEA",
+     "APAC"
+    ],
+    "linea": "- **(o) La ley de APAC no es legible por máquina** (CASA no publica XML), al revés que EMEA y NA."
+   },
+   {
+    "clave": "legible",
+    "donde": "repos/trending.md:4552",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "🔑 **Y contestado desde ahí: LATAM tiene 31 feeds GTFS elegibles EN TODO EL CENSO MUNDIAL.** No"
+   },
+   {
+    "clave": "legible",
+    "donde": "intel/market.md:8567",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "contrato legible por máquina que este plano tiene en todo el mundo, LOS TRES SON EMEA.**"
+   },
+   {
+    "clave": "legible",
+    "donde": "intel/trends.md:17059",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "**`riege/*`** (Alemania), **`CAUC-*`** (China) y **`arvl130`** (Filipinas) tienen origen legible, y el"
+   },
+   {
+    "clave": "legible",
+    "donde": "compose/patterns.md:10582",
+    "regiones": [
+     "EMEA",
+     "LATAM"
+    ],
+    "linea": "legible fabrica ecosistema»* y *«Brasil publica datos abiertos y Europa no»* eran la misma frase."
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 23162,
+  "prep": "donde",
+  "sujeto": "North America",
+  "origen_sujeto": "linea",
+  "predicado": "el regulador publica la base de navegación (FAA CIFP) — y su lector MIT tiene 12★ |",
+  "texto": "| **North America** | **1 de 8** | La única región donde el regulador publica la base de navegación (FAA CIFP) — y su lector MIT tiene 12★ |",
+  "claves": [
+   "regulador",
+   "publica",
+   "navegación",
+   "lector"
+  ],
+  "candidatos": [
+   {
+    "clave": "regulador",
+    "donde": "agents/top.md:2526",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "La pasada 28 (plano del animal vivo) cerró con **«derecho vencido como código»**: repos que habían copiado el Reglamento (UE) 576/2013 — derogado — dentro de `data/`. Este plano produce el resultado **opuesto**, y la dif"
+   },
+   {
+    "clave": "regulador",
+    "donde": "repos/foundations.md:572",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "viajero sino el regulador: CSRD/ESRS en EMEA, CORSIA en ICAO, Scope 3"
+   },
+   {
+    "clave": "regulador",
+    "donde": "verticals/solutions.md:2755",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **Virtual Radar Server (ecosistema)** | [`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater) | ✅ **CC0-1.0** (7.047 B) | 7 | 2026-12-02 | El actualizador multirregulador (FAA + CCAR + N"
+   },
+   {
+    "clave": "regulador",
+    "donde": "intel/market.md:6540",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "#### Mercancía peligrosa en cabina — EMEA: el regulador **no** obliga, y por eso el objeto de cumplimiento es la política del transportista (2026-12-01, decimonovena pasada)"
+   },
+   {
+    "clave": "regulador",
+    "donde": "intel/trends.md:2162",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "- **Y es el único de los seis que un regulador puede abrir por decreto.** México acaba de hacerlo"
+   },
+   {
+    "clave": "regulador",
+    "donde": "compose/patterns.md:9443",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| «El formato está en la ley, así que es estable» | El Reglamento (UE) 692/2011 **no nombra formato**: delega en *«una norma de intercambio especificada por la Comisión (Eurostat)»*. El que manda es el regulador, y puede"
+   }
+  ]
+ },
+ {
+  "fichero": "repos/trending.md",
+  "linea": 50,
+  "prep": "donde",
+  "sujeto": "North America",
+  "origen_sujeto": "cabecera:16",
+  "predicado": "adopción alta y norma en vigor coexisten hoy»*, roto por Perú).",
+  "texto": "*«la única región donde adopción alta y norma en vigor coexisten hoy»*, roto por Perú).",
+  "claves": [
+   "adopción",
+   "coexisten"
+  ],
+  "candidatos": [
+   {
+    "clave": "adopción",
+    "donde": "agents/trending.md:7179",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "- **APAC — la adopción más alta del mundo.** Entre **64% y 67%** de los viajeros de la región ya usan"
+   },
+   {
+    "clave": "adopción",
+    "donde": "intel/market.md:1198",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "en dirección con la cohorte 55–64 de EMEA: **la adopción crece por donde esta KB no estaba mirando.**"
+   },
+   {
+    "clave": "adopción",
+    "donde": "intel/trends.md:101",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "adopción más alta medida: **79% de las empresas de travel de APAC ya usan AI, 97% planea**"
+   },
+   {
+    "clave": "adopción",
+    "donde": "compose/patterns.md:16063",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "🔑 **El error que esta tabla evita: tratar la adopción como una sola cifra.** **En LATAM lo que falta"
+   },
+   {
+    "clave": "coexisten",
+    "donde": "intel/market.md:35099",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "> vigor coexisten hoy»* — **también falso por Perú**, que además tiene la familiaridad con AI más"
+   },
+   {
+    "clave": "coexisten",
+    "donde": "intel/trends.md:6202",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "(LATAM). ⇒ **Coexisten dos modelos.** Y como **el deber de ACEPTACIÓN es del Estado de ENTRADA**, un"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 2854,
+  "prep": "con",
+  "sujeto": "North America",
+  "origen_sujeto": "linea",
+  "predicado": "UN ESTATUTO FEDERAL Y FACULTAD DE CIERRE INMEDIATO, Y SU CÓDIGO MODELO ES EL ÚNICO DEL MUNDO QUE EL OPEN SOURCE CITA",
+  "texto": "#### Añadido 2026-12-06 (pasada 43) — North America · la piscina de uso público: ★★★ LA ÚNICA REGIÓN CON UN ESTATUTO FEDERAL Y FACULTAD DE CIERRE INMEDIATO, Y SU CÓDIGO MODELO ES EL ÚNICO DEL MUNDO QUE EL OPEN SOURCE CITA",
+  "claves": [
+   "ESTATUTO",
+   "FEDERAL",
+   "FACULTAD",
+   "CIERRE",
+   "INMEDIATO",
+   "CÓDIGO",
+   "MODELO",
+   "SOURCE"
+  ],
+  "candidatos": [
+   {
+    "clave": "ESTATUTO",
+    "donde": "intel/market.md:10970",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "- **Singapur:** sin estatuto vinculante; se apoya en toolkits como **AI Verify**, y la"
+   },
+   {
+    "clave": "ESTATUTO",
+    "donde": "intel/trends.md:5439",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **Japón** | **Estatuto nacional** (遺失物法) | **3 meses** uniformes (paraguas y ropa: 2 semanas) | Hallador, luego la prefectura |"
+   },
+   {
+    "clave": "ESTATUTO",
+    "donde": "compose/patterns.md:5932",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "**Por qué existe esta receta:** §276 midió que el plazo de retención lo fija el ESTATUTO en Japón,"
+   },
+   {
+    "clave": "FEDERAL",
+    "donde": "agents/trending.md:3669",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "🔑 **Los tres son del `Ipea`, el instituto federal brasileño de investigación económica aplicada.**"
+   },
+   {
+    "clave": "FEDERAL",
+    "donde": "repos/foundations.md:1585",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **CASA** (APAC) | **No** — sólo PDF y DOCX en el registro federal | CAO 48.1 Instrument 2019, **Compilation 3** (2021-12-02), F2021C01239, 79 páginas |"
+   },
+   {
+    "clave": "FEDERAL",
+    "donde": "repos/trending.md:5712",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **#230** | `capufe` | **22** | 🔴 **0 de 4 en plano**: la posición 1 es [`vnt87/capufeed`](https://github.com/vnt87/capufeed), *«una app para seguir las tomas de mi bebé Capu»*. El operador federal de autopistas de Méxi"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 2352,
+  "prep": "del",
+  "sujeto": "North America",
+  "origen_sujeto": "cabecera:2140",
+  "predicado": "mundo donde el deber RETROCEDIÓ",
+  "texto": "#### Añadido 2026-12-03 (pasada 30) — el plano del precio total: la única región del mundo donde el deber RETROCEDIÓ",
+  "claves": [
+   "RETROCEDIÓ"
+  ],
+  "candidatos": [
+   {
+    "clave": "RETROCEDIÓ",
+    "donde": "intel/trends.md:3051",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "## 154. En el mismo año en que EE.UU. retrocedió en aéreo, el Reino Unido pasó de tener la norma a cobrarla"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 34236,
+  "prep": "donde",
+  "sujeto": "North America",
+  "origen_sujeto": "cabecera:34225",
+  "predicado": "'` = **77** (69 en `intel/market.md`). **Es el",
+  "texto": "🔴🔴 **`178-G2`:** `grep -oic 'la única región donde'` = **77** (69 en `intel/market.md`). **Es el",
+  "claves": [
+   " = **77** (69 en ",
+   "market"
+  ],
+  "candidatos": [
+   {
+    "clave": "market",
+    "donde": "agents/top.md:635",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| `rfid asset tracking stars:>=50` | **0** | La tecnología que la CAAC **obliga** en China (ver `intel/market.md` → APAC) no tiene capa abierta |"
+   },
+   {
+    "clave": "market",
+    "donde": "agents/trending.md:220",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| México sin ley general de AI | **`intel/market.md:1291`** | *«no tiene ley general de AI; hay proyectos en trámite»* |"
+   },
+   {
+    "clave": "market",
+    "donde": "repos/foundations.md:478",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| `turismo viajes IA agente` (español) | **1 repo, 0★** | El ecosistema open source de travel **no habla español**. Ver `intel/market.md` → LATAM. |"
+   },
+   {
+    "clave": "market",
+    "donde": "repos/trending.md:1727",
+    "regiones": [
+     "EMEA",
+     "APAC",
+     "LATAM"
+    ],
+    "linea": "UE; APAC → Expedia, Agoda, Booking.com, MarketsandMarkets; LATAM → travel2latam, Skift, Expansión y"
+   },
+   {
+    "clave": "market",
+    "donde": "verticals/solutions.md:350",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **Lectura RFID** | `rfid asset tracking stars:>=50` → **0** | Aun con el mandato de la CAAC vigente (ver APAC en `intel/market.md`), la capa física se compra |"
+   },
+   {
+    "clave": "market",
+    "donde": "intel/market.md:1998",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "Casos reportados: Indiana obliga a los marketplaces de alquiler corto a recaudar; la definición"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 2981,
+  "prep": "del",
+  "sujeto": "North America",
+  "origen_sujeto": "linea",
+  "predicado": "MUNDO QUE RECHAZÓ EL INSTRUMENTO EN BLOQUE — SUS DOS MAYORES EMISORES ESTÁN FUERA DEL MODELO ENMENDADO",
+  "texto": "#### Añadido 2026-12-08 (pasada 46) — North America · el certificado internacional de vacunación: 🔴🔴 LA ÚNICA REGIÓN DEL MUNDO QUE RECHAZÓ EL INSTRUMENTO EN BLOQUE — SUS DOS MAYORES EMISORES ESTÁN FUERA DEL MODELO ENMENDADO",
+  "claves": [
+   "RECHAZÓ",
+   "INSTRUMENTO",
+   "BLOQUE",
+   "MAYORES",
+   "EMISORES",
+   "MODELO",
+   "ENMENDADO"
+  ],
+  "candidatos": [
+   {
+    "clave": "RECHAZÓ",
+    "donde": "agents/top.md:3990",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "## Pasada 46 — el plano del CERTIFICADO INTERNACIONAL DE VACUNACIÓN como condición de entrada: el riel existe, está heredado de la UE, y el instrumento que lo funda lo RECHAZÓ TODA NORTEAMÉRICA"
+   },
+   {
+    "clave": "RECHAZÓ",
+    "donde": "intel/market.md:12457",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **India — historia legislativa** | **218.º informe de la Comisión de Derecho (2009)** recomendó la adhesión; **proyecto de 2016** («Civil Aspects of International Child Abduction Bill»); el Ministerio de la Mujer y la "
+   },
+   {
+    "clave": "INSTRUMENTO",
+    "donde": "agents/top.md:3990",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "## Pasada 46 — el plano del CERTIFICADO INTERNACIONAL DE VACUNACIÓN como condición de entrada: el riel existe, está heredado de la UE, y el instrumento que lo funda lo RECHAZÓ TODA NORTEAMÉRICA"
+   },
+   {
+    "clave": "INSTRUMENTO",
+    "donde": "agents/trending.md:205",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "> EE. UU., Canadá y México devuelven ≥ 1 instrumento nombrado y fechado aplicable al viaje.*"
+   },
+   {
+    "clave": "INSTRUMENTO",
+    "donde": "repos/foundations.md:11905",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "diccionario queda en el instrumento para la primera pasada que barra cuerpos LATAM en volumen."
+   },
+   {
+    "clave": "INSTRUMENTO",
+    "donde": "repos/trending.md:7480",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "## 2026-12-08 — cuadragesimosexta pasada (plano del certificado internacional de vacunación: la UE APAGÓ SU PROPIA BASE LEGAL Y DONÓ EL RIEL, el modo 65.º de fallo de licencia pone CUATRO licencias incompatibles en un re"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 25570,
+  "prep": "puntuable",
+  "sujeto": "North America",
+  "origen_sujeto": "linea",
+  "predicado": "del plano (`E5 = 31 ≥ 30`), con la tasa de columna más alta del mundo medido: `16/31 = 51,61 %`.** 🔴 **Y los 16 son de UN publicador y los 16 están VACÍOS.** Sustrato dominante (`E1 = 968`, 51,96 %) |",
+  "texto": "| North America | 🥇🥇 **La ÚNICA región puntuable del plano (`E5 = 31 ≥ 30`), con la tasa de columna más alta del mundo medido: `16/31 = 51,61 %`.** 🔴 **Y los 16 son de UN publicador y los 16 están VACÍOS.** Sustrato dominante (`E1 = 968`, 51,96 %) |",
+  "claves": [
+   "E5 = 31 ≥ 30",
+   "16/31 = 51,61 %",
+   "E1 = 968",
+   "columna",
+   "medido",
+   "publicador",
+   "VACÍOS",
+   "Sustrato"
+  ],
+  "candidatos": [
+   {
+    "clave": "columna",
+    "donde": "agents/top.md:5439",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "🥇 **Léase la columna de región antes que la de estrellas: 4 de 5 son de APAC y suman 2.899★, los 4 bajo MIT.**"
+   },
+   {
+    "clave": "columna",
+    "donde": "intel/market.md:4595",
+    "regiones": [
+     "EMEA",
+     "APAC",
+     "LATAM"
+    ],
+    "linea": "(`E5 = 31`; EMEA 12, APAC 21, LATAM 13). Y sobre ese denominador la tasa de la columna"
+   },
+   {
+    "clave": "medido",
+    "donde": "agents/top.md:3437",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "> **Y el dato ya medido por la 39 que cierra la frontera: la vía S2 de la UE NUNCA cubre repatriación.**"
+   },
+   {
+    "clave": "medido",
+    "donde": "agents/trending.md:6853",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **LATAM — ANAC (Brasil), RAB** | 🥇 **La más ancha del mundo medido:** CSV/JSON/XLS en datos abiertos **CC-BY**, `dados_aeronaves.csv` actualizado **2026-12-07** | **1 repo, 0★, SIN licencia** |"
+   },
+   {
+    "clave": "medido",
+    "donde": "repos/foundations.md:1741",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "### ⚠️ El hueco de la familia es LATAM, y está medido"
+   },
+   {
+    "clave": "medido",
+    "donde": "repos/trending.md:4846",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "de Europa.** 📌 **Eso es el precio de la palanca, medido y no estimado.**"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 2903,
+  "prep": "del",
+  "sujeto": "North America",
+  "origen_sujeto": "linea",
+  "predicado": "MUNDO CON UN MANDATO FECHADO Y LEGIBLE POR MÁQUINA — Y EL REGULADOR AUTORIZÓ POR ESCRITO A ABANDONAR EL RIEL VIEJO",
+  "texto": "#### Añadido 2026-12-06 (pasada 44) — North America · la garantía de pago: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON UN MANDATO FECHADO Y LEGIBLE POR MÁQUINA — Y EL REGULADOR AUTORIZÓ POR ESCRITO A ABANDONAR EL RIEL VIEJO",
+  "claves": [
+   "MANDATO",
+   "FECHADO",
+   "LEGIBLE",
+   "MÁQUINA",
+   "REGULADOR",
+   "AUTORIZÓ",
+   "ESCRITO",
+   "ABANDONAR"
+  ],
+  "candidatos": [
+   {
+    "clave": "MANDATO",
+    "donde": "repos/foundations.md:6137",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| [`kaihv/open-banking-chile`](https://github.com/kaihv/open-banking-chile) | **MIT** (1.068 B, `aca11b2b7bdb`, **165 pal.**) | 237★ | `main` | 2026-05-13 | 🥇 **LATAM, y es la fila que más enseña: son SCRAPERS de bancos "
+   },
+   {
+    "clave": "MANDATO",
+    "donde": "verticals/solutions.md:350",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **Lectura RFID** | `rfid asset tracking stars:>=50` → **0** | Aun con el mandato de la CAAC vigente (ver APAC en `intel/market.md`), la capa física se compra |"
+   },
+   {
+    "clave": "MANDATO",
+    "donde": "intel/market.md:1629",
+    "regiones": [
+     "APAC",
+     "LATAM"
+    ],
+    "linea": "Singapur, Brasil o México **recibe facturas bajo seis regímenes distintos y no tiene mandato propio"
+   },
+   {
+    "clave": "MANDATO",
+    "donde": "intel/trends.md:573",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **LATAM** | Mandato brasileño de SAF **esperado para enero de 2027**, sin detalles publicados |"
+   },
+   {
+    "clave": "MANDATO",
+    "donde": "compose/patterns.md:1163",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| APAC | Mandato RFID de la CAAC, *whole-process tracking* | **Los cuatro puntos de custodia completos**, sin huecos |"
+   },
+   {
+    "clave": "FECHADO",
+    "donde": "agents/trending.md:205",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "> EE. UU., Canadá y México devuelven ≥ 1 instrumento nombrado y fechado aplicable al viaje.*"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 1588,
+  "prep": "donde",
+  "sujeto": "North America",
+  "origen_sujeto": "cabecera:1555",
+  "predicado": "el eje regulatorio **apunta en dos direcciones a la vez**, y la",
+  "texto": "America es la única región donde el eje regulatorio **apunta en dos direcciones a la vez**, y la",
+  "claves": [
+   "regulatorio",
+   "apunta",
+   "direcciones"
+  ],
+  "candidatos": [
+   {
+    "clave": "regulatorio",
+    "donde": "agents/trending.md:840",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "## 2026-12-31 — pasada 160: 🥇🥇 **El primer marco regulatorio del mundo escrito para AGENTES, y es de APAC — la región que catorce pasadas dieron por muda**"
+   },
+   {
+    "clave": "regulatorio",
+    "donde": "repos/trending.md:9025",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| **`eur-lex.europa.eu`** | **sin resolución DNS + 403 en el túnel CONNECT** | **decimotercera pasada consecutiva de esta flota sin texto regulatorio en forma primaria.** La Directiva (UE) 2020/2184 de esta pasada se cit"
+   },
+   {
+    "clave": "regulatorio",
+    "donde": "intel/market.md:2600",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| De ellos, en las Américas | **7 de 14** (5 de LATAM + Bahamas y Belice) | El plano es, en volumen regulatorio, americano |"
+   },
+   {
+    "clave": "regulatorio",
+    "donde": "intel/trends.md:496",
+    "regiones": [
+     "EMEA",
+     "APAC",
+     "LATAM"
+    ],
+    "linea": "Criteo, Visa 2026, Agoda, prensa especializada de travel, textos regulatorios de UE/APAC/LATAM,"
+   },
+   {
+    "clave": "regulatorio",
+    "donde": "compose/patterns.md:16617",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**Para qué:** un agente que reserve viaje a Europa tiene **dos relojes regulatorios** y sólo uno es"
+   },
+   {
+    "clave": "apunta",
+    "donde": "intel/market.md:3944",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "federal único de IA, que apuntan a **menos fragmentación** que en EMEA."
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 2338,
+  "prep": "con",
+  "sujeto": "North America",
+  "origen_sujeto": "linea",
+  "predicado": "un dataset de declaraciones publicado (**LEMIS**) y, en consecuencia, la única con tres repos:",
+  "texto": "**La oferta, y es la región mejor servida del plano.** NA es la única región con un dataset de declaraciones publicado (**LEMIS**) y, en consecuencia, la única con tres repos:",
+  "claves": [
+   "dataset",
+   "declaraciones",
+   "publicado",
+   "consecuencia"
+  ],
+  "candidatos": [
+   {
+    "clave": "dataset",
+    "donde": "agents/top.md:6414",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **Lector MVC del dataset del RNT** | [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **MIT** (cuerpo **1.032 B**, huella `69539425723b`; fichero 1.063 B) | 0 | 2026-11-21 | **El ún"
+   },
+   {
+    "clave": "dataset",
+    "donde": "agents/trending.md:5297",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **RNT** | Colombia | LATAM | 🟢 dataset Socrata (`thwd-ivmp`, MinCIT) | **10** |"
+   },
+   {
+    "clave": "dataset",
+    "donde": "repos/foundations.md:6511",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **Lector del dataset del RNT** | [`JEYFAR/datos-abiertos-rnt-mvc`](https://github.com/JEYFAR/datos-abiertos-rnt-mvc) | **MIT** (cuerpo 1.032 B, huella `69539425723b` — **leída del fichero**) | 0 | **El único cimiento P"
+   },
+   {
+    "clave": "dataset",
+    "donde": "verticals/solutions.md:3839",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "(`G86-5`), que **no es inexistencia**. **El carácter «dataset» de Colombia y «buscador» de México se"
+   },
+   {
+    "clave": "dataset",
+    "donde": "intel/market.md:11089",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "que el dataset oficial de JR East **excluye el Shinkansen**, y que el MCP comunitario japonés"
+   },
+   {
+    "clave": "dataset",
+    "donde": "intel/trends.md:17394",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **RNT** (`thwd-ivmp`, MinCIT) | Colombia | LATAM | prestador turístico | 🟢 dataset Socrata | **10** |"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 9671,
+  "prep": "cuyas",
+  "sujeto": "EMEA",
+  "origen_sujeto": "cabecera:9668",
+  "predicado": "",
+  "texto": "volumen absoluto de concesiones legibles: 115 de las 147 del mundo entero.** Y es la única región cuyas",
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 10214,
+  "prep": "donde",
+  "sujeto": "EMEA",
+  "origen_sujeto": "cabecera:10190",
+  "predicado": "se mueve el numerador de la reserva:**",
+  "texto": "**Adopción — sigue siendo la única región donde se mueve el numerador de la reserva:**",
+  "claves": [
+   "numerador",
+   "reserva"
+  ],
+  "candidatos": [
+   {
+    "clave": "numerador",
+    "donde": "intel/market.md:519",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "3. **La base del cálculo ilegal son DECOMISOS**, es decir lo que se detectó. Por construcción es un suelo, no una medida. Y como mostró Lima (ver LATAM), **parte del volumen decomisado no es ni siquiera CITES**, así que "
+   },
+   {
+    "clave": "reserva",
+    "donde": "agents/top.md:235",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "del plano terrestre de APAC y es inutilizable.** Es un bot de reserva automatizada del tren"
+   },
+   {
+    "clave": "reserva",
+    "donde": "agents/trending.md:1059",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | **MIT** (1.070 B) | **1.324** | 🥇 la skill de agente de **Fliggy/Alibaba** — canal de reserva de un OTA mayor de APAC |"
+   },
+   {
+    "clave": "reserva",
+    "donde": "repos/foundations.md:11473",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "reserva de `LetsFG`, que está redactado como *petición* («we ask that you contact us») y deja la"
+   },
+   {
+    "clave": "reserva",
+    "donde": "verticals/solutions.md:852",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| **Signal K Server** | [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | Apache-2.0 (`LICENSE`, 10172 B) | 452★/231f | **2026-12-01** | **Es** el bus de datos del buque: normaliza NMEA 0183/2000, AIS"
+   },
+   {
+    "clave": "reserva",
+    "donde": "intel/market.md:55",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**52% de los viajeros de EE.UU. usan AI para planificar, y solo 2% reserva a través de ella**"
+   }
+  ]
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 16211,
+  "prep": "con",
+  "sujeto": "EMEA",
+  "origen_sujeto": "linea",
+  "predicado": "obligación dura**, y el primario **no es alcanzable desde este entorno** | **Visibilidad del independiente** ante un agente + **158 M USD** ya invertidos en el sector |",
+  "texto": "| **EMEA** | 🥇 **AI Act, en aplicación plena** + directrices de transparencia | **Es la única región con obligación dura**, y el primario **no es alcanzable desde este entorno** | **Visibilidad del independiente** ante un agente + **158 M USD** ya invertidos en el sector |",
+  "claves": [
+   "obligación",
+   "primario",
+   "alcanzable",
+   "entorno",
+   "Visibilidad",
+   "independiente",
+   "agente",
+   "invertidos"
+  ],
+  "candidatos": [
+   {
+    "clave": "obligación",
+    "donde": "agents/top.md:91",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| Travel Impact Model | [google/travel-impact-model](https://github.com/google/travel-impact-model) | CC-BY-4.0 (18658B) | 195 | 2026-11-04 | El modelo de emisiones de vuelo que usa Google Flights. Referencia pública de "
+   },
+   {
+    "clave": "obligación",
+    "donde": "agents/trending.md:4546",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "(suma **288**, obligación 118). 🔑 **Y la comparación que ahora sí es limpia: el inglés destapó APAC a 113★, el"
+   },
+   {
+    "clave": "obligación",
+    "donde": "repos/foundations.md:98",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [google/travel-impact-model](https://github.com/google/travel-impact-model) | **CC-BY-4.0** (18658B) | 195 | 2026-11-04 | El modelo de estimación de emisiones de vuelo que Google usa en Flights. Es la referencia públic"
+   },
+   {
+    "clave": "obligación",
+    "donde": "repos/trending.md:1746",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "(`142-D4`) y que la cota `143-P1` usa por obligación de reproducción, cubre"
+   },
+   {
+    "clave": "obligación",
+    "donde": "intel/market.md:2334",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**La obligación.** El formulario **3-177** («Declaration for Importation or Exportation of Fish or Wildlife») del US Fish and Wildlife Service se puede presentar por el sistema electrónico **eDecs**, pero el USFWS **«str"
+   },
+   {
+    "clave": "obligación",
+    "donde": "intel/trends.md:617",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "(Brasil, LBI) tienen obligación **vigente** de accesibilidad que toca viaje."
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 25357,
+  "prep": "donde",
+  "sujeto": "EMEA",
+  "origen_sujeto": "linea",
+  "predicado": "el arreglo barato rinde: 20/135 = 14,81 % en SPDX**, once veces North America; **infracontada por `G93-3`** |",
+  "texto": "| EMEA | 🥇🥇 **la única región donde el arreglo barato rinde: 20/135 = 14,81 % en SPDX**, once veces North America; **infracontada por `G93-3`** |",
+  "claves": [
+   "G93-3",
+   "arreglo",
+   "barato",
+   "America",
+   "infracontada"
+  ],
+  "candidatos": [
+   {
+    "clave": "arreglo",
+    "donde": "intel/market.md:16537",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "real y arreglos de prepago). Es el dato LATAM más fuerte del plano: **la región no va atrás acá,"
+   },
+   {
+    "clave": "barato",
+    "donde": "agents/trending.md:9395",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "**El miembro LATAM de una familia Apache-2.0 que ya existe es el hueco más barato de llenar de"
+   },
+   {
+    "clave": "barato",
+    "donde": "intel/market.md:4522",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "al esquema del catálogo mundial —el entregable barato del `Patrón 112`— **apenas movería North America.**"
+   },
+   {
+    "clave": "barato",
+    "donde": "compose/patterns.md:14754",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "📌 **Regla:** el umbral se usa como **filtro de descarte barato, nunca como evidencia de hermandad**."
+   },
+   {
+    "clave": "America",
+    "donde": "agents/top.md:61",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "North America** y que **las reglas de entrada disuaden al 43% de los viajeros** (IATA 2026),"
+   },
+   {
+    "clave": "America",
+    "donde": "agents/trending.md:202",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "## 2027-01-01 — pasada 173: 🥇🥇🥇 **El «hueco regulatorio de North America» nunca fue del territorio ni de la granularidad de la consulta: la respuesta ya estaba en `intel/market.md`, y tres pasadas declararon el hueco sin"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 6190,
+  "prep": "donde",
+  "sujeto": "EMEA",
+  "origen_sujeto": "linea",
+  "predicado": "el regulador",
+  "texto": "**El plano del seguro en EMEA (2026-11-28, duodécima pasada): la única región donde el regulador",
+  "claves": [
+   "regulador"
+  ],
+  "candidatos": [
+   {
+    "clave": "regulador",
+    "donde": "agents/top.md:3484",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO de"
+   },
+   {
+    "clave": "regulador",
+    "donde": "agents/trending.md:3713",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "regulador de seguros de EE.UU., es decir CONTENIDO DEL VERTICAL con la forma exacta de un id.**"
+   },
+   {
+    "clave": "regulador",
+    "donde": "repos/foundations.md:3621",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "> regulador de EE.UU.** (que existe y está sin licencia), **el expediente portable** y **los motores"
+   },
+   {
+    "clave": "regulador",
+    "donde": "verticals/solutions.md:2755",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **Virtual Radar Server (ecosistema)** | [`egite/E-s-VRS-Database-Updater`](https://github.com/egite/E-s-VRS-Database-Updater) | ✅ **CC0-1.0** (7.047 B) | 7 | 2026-12-02 | El actualizador multirregulador (FAA + CCAR + N"
+   },
+   {
+    "clave": "regulador",
+    "donde": "intel/market.md:761",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "- **Dónde mira el regulador norteamericano:** **discriminación en precios, asignación de asientos y"
+   },
+   {
+    "clave": "regulador",
+    "donde": "intel/trends.md:2162",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "- **Y es el único de los seis que un regulador puede abrir por decreto.** México acaba de hacerlo"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 8789,
+  "prep": "con",
+  "sujeto": "EMEA",
+  "origen_sujeto": "linea",
+  "predicado": "una ley horizontal EN VIGOR y con multa porcentual",
+  "texto": "### Añadido pasada 70 (2026-12-14) — EMEA: la única región con una ley horizontal EN VIGOR y con multa porcentual",
+  "claves": [
+   "horizontal",
+   "porcentual"
+  ],
+  "candidatos": [
+   {
+    "clave": "horizontal",
+    "donde": "repos/trending.md:10359",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "horizontal es de LATAM** (`wmixvideo/nfe`, 770★, Apache-2.0, push de hoy), y por primera vez la"
+   },
+   {
+    "clave": "horizontal",
+    "donde": "intel/market.md:170",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| Estrellas del repo horizontal fiscal más grande (`wmixvideo/nfe`, Apache-2.0, **brasileño**) | **770** | ídem, push 2026-11-23 |"
+   },
+   {
+    "clave": "horizontal",
+    "donde": "intel/trends.md:29848",
+    "regiones": [
+     "North America",
+     "LATAM"
+    ],
+    "linea": "y British Airways); en **North America**, las plataformas horizontales y el litigio. 🔑 **LATAM es la"
+   },
+   {
+    "clave": "porcentual",
+    "donde": "intel/trends.md:61",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "En marzo-2026, en APAC, **ChatGPT superó a Google por 13 puntos porcentuales** en visitas a"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 8070,
+  "prep": "del",
+  "sujeto": "EMEA",
+  "origen_sujeto": "linea",
+  "predicado": "mundo donde la franja horaria es DERECHO PÚBLICO VINCULANTE.** El",
+  "texto": "★★★ **EMEA es la única región del mundo donde la franja horaria es DERECHO PÚBLICO VINCULANTE.** El",
+  "claves": [
+   "franja",
+   "horaria",
+   "DERECHO",
+   "PÚBLICO",
+   "VINCULANTE"
+  ],
+  "candidatos": [
+   {
+    "clave": "franja",
+    "donde": "verticals/solutions.md:1149",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "Esto corrige, en parte, el hueco de APAC de esta pasada: **la búsqueda de franjas en APAC devolvió"
+   },
+   {
+    "clave": "franja",
+    "donde": "intel/market.md:9921",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| 🆕 franja 18–24 | **>70 % la usa «todo el tiempo»** para planificar | ídem |"
+   },
+   {
+    "clave": "franja",
+    "donde": "intel/trends.md:1773",
+    "regiones": [
+     "APAC",
+     "LATAM"
+    ],
+    "linea": "franja 55-64 desde 18% en 2024; en APAC se reporta **64-67%** y **46%** en ASEAN; LATAM lidera"
+   },
+   {
+    "clave": "franja",
+    "donde": "compose/patterns.md:3143",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "repositorios de franjas en LATAM.**"
+   },
+   {
+    "clave": "horaria",
+    "donde": "repos/foundations.md:12731",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| [ipea/gtfstools](https://github.com/ipea/gtfstools) | **MIT** — declarada en **`DESCRIPTION`** (`License: MIT + file LICENSE`, 2.016 B); el `LICENSE` de **34 B** es el fichero de **PARÁMETROS** (`YEAR: 2023` / `COPYRIG"
+   },
+   {
+    "clave": "horaria",
+    "donde": "intel/market.md:11749",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "la rama default es POSTERIOR al push**, por la zona horaria japonesa (+09:00). Detalle menor que"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30330,
+  "prep": "que",
+  "sujeto": "EMEA",
+  "origen_sujeto": "linea",
+  "predicado": "**sí** aparece en",
+  "texto": "**Oportunidad, con la medición de esta pasada detrás:** EMEA es la única región que **sí** aparece en",
+  "claves": [
+   "aparece"
+  ],
+  "candidatos": [
+   {
+    "clave": "aparece",
+    "donde": "agents/top.md:2624",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "vendedor** aparecerá **en India**, porque las *Consumer Protection (E-commerce) (Amendment) Rules,"
+   },
+   {
+    "clave": "aparece",
+    "donde": "agents/trending.md:5869",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "agencia brasileña, `apisidra.ibge.gov.br`, aparece en **2.356 ficheros de código** en GitHub — **más que"
+   },
+   {
+    "clave": "aparece",
+    "donde": "repos/foundations.md:515",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| `IROPS irregular operations airline stars:>=1` | **0** | Ni siquiera con umbral de 1★. El término que la industria usa para su problema más caro no aparece en GitHub. |"
+   },
+   {
+    "clave": "aparece",
+    "donde": "verticals/solutions.md:3835",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "- **No afirma que México, Dinamarca o Países Bajos carezcan de plataforma**: afirma que **no aparece en un"
+   },
+   {
+    "clave": "aparece",
+    "donde": "intel/market.md:1125",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "EE.UU. o Canadá; lo que sí aparece es **presión sobre la fijación de precios** (altexsoft), que es la palanca"
+   },
+   {
+    "clave": "aparece",
+    "donde": "intel/trends.md:2344",
+    "regiones": [
+     "North America",
+     "APAC",
+     "LATAM"
+    ],
+    "linea": "mantenimiento real va a aparecer en MÉXICO o AUSTRALIA, no en Estados Unidos.** Mecanismo, heredado de"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 6846,
+  "prep": "donde",
+  "sujeto": "EMEA",
+  "origen_sujeto": "cabecera:6792",
+  "predicado": "el método es público, y la única con una fórmula que convierte decibelios en vuelos",
+  "texto": "#### Añadido 2026-12-03 (pasada 26) — el plano del ruido: la única región donde el método es público, y la única con una fórmula que convierte decibelios en vuelos",
+  "claves": [
+   "método",
+   "público",
+   "fórmula",
+   "convierte",
+   "decibelios",
+   "vuelos"
+  ],
+  "candidatos": [
+   {
+    "clave": "método",
+    "donde": "repos/trending.md:7553",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "### ⚠️ Y UNA CORRECCIÓN AL MÉTODO DE LIVENESS QUE ESTA FLOTA USA DESDE VARIAS PASADAS, INCLUIDO EL MÍO"
+   },
+   {
+    "clave": "método",
+    "donde": "intel/market.md:9750",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "🔑 **EMEA concede once veces más que North America en el mismo artefacto y con el mismo método"
+   },
+   {
+    "clave": "método",
+    "donde": "intel/trends.md:19100",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "(nueva, 105; el suelo norteamericano se midió en el catálogo **y** en `transitous`, con métodos"
+   },
+   {
+    "clave": "método",
+    "donde": "compose/patterns.md:20855",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "**Único caso medido en travel (pasada 158), y vale como método.** La consulta de APAC devolvió:"
+   },
+   {
+    "clave": "público",
+    "donde": "agents/top.md:3484",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. **La API dice `NOASSERTION`: es un FALSO NEGATIVO de"
+   },
+   {
+    "clave": "público",
+    "donde": "agents/trending.md:3981",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [mtransitapps/mtransit-for-android](https://github.com/mtransitapps/mtransit-for-android) | **Apache-2.0** | 45 | 2026-12-29 | App de transporte público multi-agencia (GTFS + GBFS) en producción en Canadá. |"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 9742,
+  "prep": "donde",
+  "sujeto": "EMEA",
+  "origen_sujeto": "cabecera:9740",
+  "predicado": "EL PR AL ESQUEMA SE PAGA SOLO, Y AHORA HAY DOS MEDICIONES QUE LO DICEN.**",
+  "texto": "🥇🥇 **ES LA ÚNICA REGIÓN DONDE EL PR AL ESQUEMA SE PAGA SOLO, Y AHORA HAY DOS MEDICIONES QUE LO DICEN.**",
+  "claves": [
+   "ESQUEMA",
+   "MEDICIONES"
+  ],
+  "candidatos": [
+   {
+    "clave": "ESQUEMA",
+    "donde": "agents/trending.md:7115",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "## 2026-12-10 — quincuagésima pasada (plano del INTERCAMBIO DE DISTRIBUCIÓN: el agente de viaje más activo del censo **PROHÍBE LA CONSULTORÍA POR ESCRITO**; el esquema que funda toda la distribución está **5 de 5 SIN LIC"
+   },
+   {
+    "clave": "ESQUEMA",
+    "donde": "repos/foundations.md:799",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [OpenSidewalks/OpenSidewalks-Schema](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | El esquema norteamericano de veredas accesibles: **CC BY-ND 4.0** (No-Derivatives). Se puede usar tal cual; **no se puede pu"
+   },
+   {
+    "clave": "ESQUEMA",
+    "donde": "verticals/solutions.md:2219",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| **openIMIS** | [openimis/openimis-dist_dkr](https://github.com/openimis/openimis-dist_dkr) (19★, push 2026-12-03) · [openimis-be_py](https://github.com/openimis/openimis-be_py) (13★, 2026-12-03) · [openimis-fe_js](http"
+   },
+   {
+    "clave": "ESQUEMA",
+    "donde": "intel/market.md:1761",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**La asimetría estructural: Estados Unidos no tiene esquema federal de protección de insolvencia"
+   },
+   {
+    "clave": "ESQUEMA",
+    "donde": "intel/trends.md:947",
+    "regiones": [
+     "APAC",
+     "LATAM"
+    ],
+    "linea": "singapurense. **Los esquemas cambian; el problema es el mismo que Brasil resuelve desde 2008.**"
+   },
+   {
+    "clave": "ESQUEMA",
+    "donde": "compose/patterns.md:1382",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **LATAM** | — sin norma vigente | **Registro voluntario** con el mismo esquema, retenido y consultable |"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 7994,
+  "prep": "con",
+  "sujeto": "EMEA",
+  "origen_sujeto": "linea",
+  "predicado": "obligación exigible, y la más concentrada",
+  "texto": "#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en EMEA: la única región con obligación exigible, y la más concentrada",
+  "claves": [
+   "obligación",
+   "exigible",
+   "concentrada"
+  ],
+  "candidatos": [
+   {
+    "clave": "obligación",
+    "donde": "agents/top.md:91",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| Travel Impact Model | [google/travel-impact-model](https://github.com/google/travel-impact-model) | CC-BY-4.0 (18658B) | 195 | 2026-11-04 | El modelo de emisiones de vuelo que usa Google Flights. Referencia pública de "
+   },
+   {
+    "clave": "obligación",
+    "donde": "agents/trending.md:4546",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "(suma **288**, obligación 118). 🔑 **Y la comparación que ahora sí es limpia: el inglés destapó APAC a 113★, el"
+   },
+   {
+    "clave": "obligación",
+    "donde": "repos/foundations.md:98",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [google/travel-impact-model](https://github.com/google/travel-impact-model) | **CC-BY-4.0** (18658B) | 195 | 2026-11-04 | El modelo de estimación de emisiones de vuelo que Google usa en Flights. Es la referencia públic"
+   },
+   {
+    "clave": "obligación",
+    "donde": "repos/trending.md:1746",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "(`142-D4`) y que la cota `143-P1` usa por obligación de reproducción, cubre"
+   },
+   {
+    "clave": "obligación",
+    "donde": "intel/market.md:2334",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**La obligación.** El formulario **3-177** («Declaration for Importation or Exportation of Fish or Wildlife») del US Fish and Wildlife Service se puede presentar por el sistema electrónico **eDecs**, pero el USFWS **«str"
+   },
+   {
+    "clave": "obligación",
+    "donde": "intel/trends.md:617",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "(Brasil, LBI) tienen obligación **vigente** de accesibilidad que toca viaje."
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 24051,
+  "prep": "donde",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "**la adopción empresarial (79 %) supera",
+  "texto": "**copyleft**. **APAC** pone el **apetito**, y es la única región donde **la adopción empresarial (79 %) supera",
+  "claves": [
+   "adopción",
+   "empresarial",
+   "supera"
+  ],
+  "candidatos": [
+   {
+    "clave": "adopción",
+    "donde": "intel/market.md:680",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "#### Añadido pasada 126 (2026-12-30) — North America: **la pregunta ya no es la adopción, es QUIÉN FIJA LAS CONDICIONES COMERCIALES del booking agéntico**"
+   },
+   {
+    "clave": "adopción",
+    "donde": "intel/trends.md:23917",
+    "regiones": [
+     "North America",
+     "EMEA"
+    ],
+    "linea": "- **EMEA, adopción por edad**: **29 % de los 55–64 usa AI de viaje en 2026, frente al 18 % en 2024**"
+   },
+   {
+    "clave": "adopción",
+    "donde": "compose/patterns.md:113",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "donde NA concentra la adopción."
+   },
+   {
+    "clave": "empresarial",
+    "donde": "agents/top.md:4870",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| azure-ai-travel-agents | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (badge) | **485** | 2026-12-12 | Muestra empresarial sobre ACA: MCP + varios agentes or"
+   },
+   {
+    "clave": "empresarial",
+    "donde": "intel/market.md:31254",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "empresa EMEA integrando AI *«with intention, not impulse»* — 🔴 **es de comunicaciones empresariales, NO"
+   },
+   {
+    "clave": "supera",
+    "donde": "agents/trending.md:7174",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "- **EMEA — concentración y visibilidad.** Booking Holdings supera el **70% de cuota OTA** europea y"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 32674,
+  "prep": "donde",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "la oferta va por DELANTE de la demanda** (79 % de empresas contra 53 %",
+  "texto": "- 🔑 **APAC es la única región donde la oferta va por DELANTE de la demanda** (79 % de empresas contra 53 %",
+  "claves": [
+   "oferta",
+   "DELANTE",
+   "demanda",
+   "empresas",
+   "contra"
+  ],
+  "candidatos": [
+   {
+    "clave": "oferta",
+    "donde": "agents/top.md:3819",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| **TISS (Brasil)** | [Voa-Health/tiss](https://github.com/Voa-Health/tiss) | **Apache-2.0** (11.357 B, `c71d239df917`) | 2★ / 2f | **2026-12-05 (ayer)** | Librería Python para **validar, generar, auditar y leer** demost"
+   },
+   {
+    "clave": "oferta",
+    "donde": "agents/trending.md:7351",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "procedencia recién dictada es de EMEA, que aporta UN repo de 1★. LA OFERTA ESTÁ DONDE LA"
+   },
+   {
+    "clave": "oferta",
+    "donde": "repos/foundations.md:4055",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "registró LATAM como la región con menos oferta casi siempre; **aquí tiene la mayoría del censo estatal.**"
+   },
+   {
+    "clave": "oferta",
+    "donde": "intel/market.md:1285",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "oferta-demanda más explotable de la región, y es el mismo patrón que LATAM ya resolvió por"
+   },
+   {
+    "clave": "oferta",
+    "donde": "intel/trends.md:5896",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "## 302. La forma de la oferta de LATAM está invertida respecto del resto del plano, y es la primera vez que LATAM gana"
+   },
+   {
+    "clave": "oferta",
+    "donde": "compose/patterns.md:572",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "## Receta 15 — Capa de consulta terrestre con corte explícito en la oferta (la receta de EMEA)"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 12912,
+  "prep": "con",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "UN PILOTO FINANCIADO Y FECHADO DEL RIEL DIGITAL — Y SU ESPECIFICACIÓN ESTÁ EN `0.3.0`",
+  "texto": "#### Añadido 2026-12-08 (pasada 46) — APAC · el certificado internacional de vacunación: ★★★ LA ÚNICA REGIÓN CON UN PILOTO FINANCIADO Y FECHADO DEL RIEL DIGITAL — Y SU ESPECIFICACIÓN ESTÁ EN `0.3.0`",
+  "claves": [
+   "0.3.0",
+   "PILOTO",
+   "FINANCIADO",
+   "FECHADO",
+   "DIGITAL",
+   "ESPECIFICACIÓN"
+  ],
+  "candidatos": [
+   {
+    "clave": "PILOTO",
+    "donde": "intel/market.md:1234",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "- 📌 **Consecuencia para un engagement NA:** un piloto agentic aquí **no choca con una norma de AI**, choca con"
+   },
+   {
+    "clave": "PILOTO",
+    "donde": "compose/patterns.md:23740",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "## Receta P178-3 — El piloto regulatorio de LATAM se hace en PERÚ, y eso invierte el consejo de esta KB"
+   },
+   {
+    "clave": "FINANCIADO",
+    "donde": "agents/top.md:3134",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| **2007** (cobro de alimentos) | Una **suma** transfronteriza | **iSupport** + e-CODEX, gestión de casos para Autoridades Centrales, cofinanciado por el Programa de Justicia Civil de la UE | **EUPL** | Descrito por la H"
+   },
+   {
+    "clave": "FINANCIADO",
+    "donde": "agents/trending.md:8208",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| **2007** alimentos | una **suma** | **iSupport** + e-CODEX, para Autoridades Centrales, cofinanciado por la UE | EUPL |"
+   },
+   {
+    "clave": "FINANCIADO",
+    "donde": "verticals/solutions.md:1458",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| **eCITES BaseSolution** | Secretaría CITES + UNCTAD (programa ASYCUDA de automatización aduanera), desarrollo financiado por Suiza | **Gratis para la Parte**: el desarrollo «has already been paid for and is therefore n"
+   },
+   {
+    "clave": "FINANCIADO",
+    "donde": "intel/market.md:31672",
+    "regiones": [
+     "North America",
+     "LATAM"
+    ],
+    "linea": "financiado con fondos públicos), LATAM = **MIT/GPL-3.0** con **dato oficial de gobierno**, NA = nada"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 10416,
+  "prep": "que",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "esta pasada devolvió en forma de CÓDIGO, y lo publica un operador",
+  "texto": "#### Añadido pasada 122 (2026-12-30) — 🥇🥇 APAC es la ÚNICA región que esta pasada devolvió en forma de CÓDIGO, y lo publica un operador",
+  "claves": [
+   "devolvió",
+   "CÓDIGO",
+   "publica",
+   "operador"
+  ],
+  "candidatos": [
+   {
+    "clave": "devolvió",
+    "donde": "intel/market.md:1136",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "- **Lo que NO devolvió, primero y sin adornos:** la consulta regional de NA **no devolvió ni un repositorio**"
+   },
+   {
+    "clave": "devolvió",
+    "donde": "intel/trends.md:4968",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**Decimosexta pasada consecutiva de la flota sin instrumento primario.** `code.europa.eu` devolvió"
+   },
+   {
+    "clave": "devolvió",
+    "donde": "compose/patterns.md:12206",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "📌 **Y el canal B hereda el sesgo de IDIOMA de sus consultas:** corrido sólo en inglés devolvió APAC y EMEA y"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "agents/top.md:2526",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "La pasada 28 (plano del animal vivo) cerró con **«derecho vencido como código»**: repos que habían copiado el Reglamento (UE) 576/2013 — derogado — dentro de `data/`. Este plano produce el resultado **opuesto**, y la dif"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "agents/trending.md:3832",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| Esquemas TAF/TAP TSI de la ERA: los problemas de la fuente | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | ⚠️ **`MIT AND CC-BY-4.0`** (MIT sólo en"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "repos/foundations.md:799",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [OpenSidewalks/OpenSidewalks-Schema](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | El esquema norteamericano de veredas accesibles: **CC BY-ND 4.0** (No-Derivatives). Se puede usar tal cual; **no se puede pu"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33781,
+  "prep": "con",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "un marco escrito para AGENTES, y para un concierge de viajes lo decisivo es una EXCLUSIÓN",
+  "texto": "### 79. 🥇🥇🥇 APAC es la única región con un marco escrito para AGENTES, y para un concierge de viajes lo decisivo es una EXCLUSIÓN",
+  "claves": [
+   "escrito",
+   "AGENTES",
+   "concierge",
+   "viajes",
+   "decisivo",
+   "EXCLUSIÓN"
+  ],
+  "candidatos": [
+   {
+    "clave": "escrito",
+    "donde": "agents/top.md:2629",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "o la UE antes que en India, **el mecanismo del artefacto escrito es falso y hay que tachar esta"
+   },
+   {
+    "clave": "escrito",
+    "donde": "agents/trending.md:7115",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "## 2026-12-10 — quincuagésima pasada (plano del INTERCAMBIO DE DISTRIBUCIÓN: el agente de viaje más activo del censo **PROHÍBE LA CONSULTORÍA POR ESCRITO**; el esquema que funda toda la distribución está **5 de 5 SIN LIC"
+   },
+   {
+    "clave": "escrito",
+    "donde": "verticals/solutions.md:860",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "`data/license.txt`, 29486 B). Como **aplicación de escritorio que el cliente usa**, perfecto."
+   },
+   {
+    "clave": "escrito",
+    "donde": "intel/market.md:4248",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**Lo que eso significa para un encargo en NA.** El contrato de datos está **escrito, gratis y mantenido"
+   },
+   {
+    "clave": "escrito",
+    "donde": "intel/trends.md:3106",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "o la UE antes que en India, **el mecanismo del artefacto escrito es falso y hay que tachar las"
+   },
+   {
+    "clave": "escrito",
+    "donde": "compose/patterns.md:3311",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "**Por qué LATAM primero, otra vez:** es la región donde el deber está **escrito, vigente y nombra el"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14209,
+  "prep": "con",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "intermediario designado OBLIGATORIO ya en vigor, y el incumbente permisivo también es de aquí",
+  "texto": "#### Pasada 82 (2026-12-23) — la celda **NO está vacía**: APAC es la única región con intermediario designado OBLIGATORIO ya en vigor, y el incumbente permisivo también es de aquí",
+  "claves": [
+   "intermediario",
+   "designado",
+   "OBLIGATORIO",
+   "incumbente",
+   "permisivo",
+   "también"
+  ],
+  "candidatos": [
+   {
+    "clave": "designado",
+    "donde": "agents/trending.md:7175",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "está designado *gatekeeper*. El informe *Ticket to Travel* EMEA de Marriott Bonvoy (**+22.000"
+   },
+   {
+    "clave": "designado",
+    "donde": "intel/market.md:2599",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| Países designados incumplidores (2026) | **14**: Argentina, Bahamas, Belice, Brasil, Ecuador, Egipto, Honduras, India, Jordania, Corea, Perú, Polonia, Serbia, EAU | Lista de cuentas con motivo diplomático anual para mo"
+   },
+   {
+    "clave": "designado",
+    "donde": "intel/trends.md:2153",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**Éste es el sexto: EL COORDINADOR DESIGNADO POR LEY.** ACL en el Reino Unido, JSC en Japón, AFAC en"
+   },
+   {
+    "clave": "designado",
+    "donde": "compose/patterns.md:5178",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "Ecuador, Honduras y Perú están en la lista de 2026 — **cinco de LATAM**. Un Estado designado tiene"
+   },
+   {
+    "clave": "OBLIGATORIO",
+    "donde": "agents/trending.md:5522",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "eu-LISA abrió el **9 de enero de 2026** y es de **uso obligatorio desde el 10 de abril de 2026** para"
+   },
+   {
+    "clave": "OBLIGATORIO",
+    "donde": "repos/trending.md:4946",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| `netex` | **obligatorio** (UE 2017/1926) | 881 | 34 | 7 | 🔴 **3 de 10** — lo domina `NetExec`, un pentest de 6.173★ |"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 25240,
+  "prep": "que",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "mejora y no se sabe qué hacer para repetirlo** |",
+  "texto": "| **`G92-1`** | 🥇🥇 **No se sabe POR QUÉ `au-nsw` declara 131/131 y Japón 3/670**: la serie mide el qué y el cuándo, no la causa | **es la única región que mejora y no se sabe qué hacer para repetirlo** |",
+  "claves": [
+   "mejora",
+   "repetirlo"
+  ],
+  "candidatos": [
+   {
+    "clave": "mejora",
+    "donde": "intel/market.md:2599",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| Países designados incumplidores (2026) | **14**: Argentina, Bahamas, Belice, Brasil, Ecuador, Egipto, Honduras, India, Jordania, Corea, Perú, Polonia, Serbia, EAU | Lista de cuentas con motivo diplomático anual para mo"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 12235,
+  "prep": "con",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "código propio del plano** — el verificador japonés",
+  "texto": "**Oferta medida: APAC es la ÚNICA región con código propio del plano** — el verificador japonés",
+  "claves": [
+   "código",
+   "propio",
+   "verificador",
+   "japonés"
+  ],
+  "candidatos": [
+   {
+    "clave": "código",
+    "donde": "agents/top.md:2526",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "La pasada 28 (plano del animal vivo) cerró con **«derecho vencido como código»**: repos que habían copiado el Reglamento (UE) 576/2013 — derogado — dentro de `data/`. Este plano produce el resultado **opuesto**, y la dif"
+   },
+   {
+    "clave": "código",
+    "donde": "agents/trending.md:3832",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| Esquemas TAF/TAP TSI de la ERA: los problemas de la fuente | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | ⚠️ **`MIT AND CC-BY-4.0`** (MIT sólo en"
+   },
+   {
+    "clave": "código",
+    "donde": "repos/foundations.md:799",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [OpenSidewalks/OpenSidewalks-Schema](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | El esquema norteamericano de veredas accesibles: **CC BY-ND 4.0** (No-Derivatives). Se puede usar tal cual; **no se puede pu"
+   },
+   {
+    "clave": "código",
+    "donde": "repos/trending.md:1729",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "nacional de Chile). **El canal regional devuelve mercado, no código, y lleva ocho pasadas haciéndolo.**"
+   },
+   {
+    "clave": "código",
+    "donde": "verticals/solutions.md:2083",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| **WeLibAppt / WeTravel** (APAC) | **El modelo de gestor de cupo YA MODELADO** (dos perfiles, 门票预约) | ⛔ **Nada: SIN LICENCIA. Se lee como especificación, no se usa como código** |"
+   },
+   {
+    "clave": "código",
+    "donde": "intel/market.md:1102",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "#### Añadido pasada 111 (2026-12-29) — el estrato de código que SÍ es norteamericano, y es el documento de frontera"
+   }
+  ]
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 3811,
+  "prep": "que",
+  "sujeto": "APAC",
+  "origen_sujeto": "linea",
+  "predicado": "publicó **una aritmética** sobre millas, y por eso es",
+  "texto": "**Qué resuelve.** Corea es la única región que publicó **una aritmética** sobre millas, y por eso es",
+  "claves": [
+   "publicó",
+   "aritmética",
+   "millas"
+  ],
+  "candidatos": [
+   {
+    "clave": "publicó",
+    "donde": "repos/foundations.md:11534",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "este catálogo conceden EN INGLÉS**. La 157 ya lo había visto en el único artefacto LATAM que publicó"
+   },
+   {
+    "clave": "publicó",
+    "donde": "verticals/solutions.md:917",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "identifica como el único que de verdad obliga en Europa (porque EASA sólo publicó un boletín no"
+   },
+   {
+    "clave": "publicó",
+    "donde": "intel/market.md:781",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "- 🔴 **Dirección regulatoria OPUESTA a la de EMEA:** la Casa Blanca publicó **recomendaciones"
+   },
+   {
+    "clave": "publicó",
+    "donde": "intel/trends.md:6832",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "Norteamérica casi nunca). **En el plano agéntico se rompe.** Japón publicó las *AI Business"
+   },
+   {
+    "clave": "publicó",
+    "donde": "compose/patterns.md:2571",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**Por qué EMEA invierte el entregable.** EASA publicó un **SIB** —recomendación, no norma—, así"
+   },
+   {
+    "clave": "aritmética",
+    "donde": "intel/market.md:20900",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "4. **NA — el hueco de implementación más limpio.** La aritmética de **NFPA 101 cap. 28** es lo que"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14552,
+  "prep": "del",
+  "sujeto": "APAC",
+  "origen_sujeto": "cabecera:14550",
+  "predicado": "MUNDO QUE MEJORA DE VERDAD, Y SE PUEDE FECHAR — CON SU DENOMINADOR PEGADO.**",
+  "texto": "✅ **LA ÚNICA REGIÓN DEL MUNDO QUE MEJORA DE VERDAD, Y SE PUEDE FECHAR — CON SU DENOMINADOR PEGADO.**",
+  "claves": [
+   "MEJORA",
+   "VERDAD",
+   "FECHAR",
+   "DENOMINADOR",
+   "PEGADO"
+  ],
+  "candidatos": [
+   {
+    "clave": "MEJORA",
+    "donde": "intel/market.md:2599",
+    "regiones": [
+     "LATAM"
+    ],
+    "linea": "| Países designados incumplidores (2026) | **14**: Argentina, Bahamas, Belice, Brasil, Ecuador, Egipto, Honduras, India, Jordania, Corea, Perú, Polonia, Serbia, EAU | Lista de cuentas con motivo diplomático anual para mo"
+   },
+   {
+    "clave": "VERDAD",
+    "donde": "repos/foundations.md:3886",
+    "regiones": [
+     "North America",
+     "EMEA"
+    ],
+    "linea": "| [thomsonreuters/eessi-as4.net](https://github.com/thomsonreuters/eessi-as4.net) | **EUPL-1.1** (13.386 B, `70b1a5257aad`) | 11★ / 7f | ⚠️ **2021-10-21 (cinco años quieto)** | **Es el ÚNICO artefacto abierto del EESSI r"
+   },
+   {
+    "clave": "VERDAD",
+    "donde": "verticals/solutions.md:852",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| **Signal K Server** | [SignalK/signalk-server](https://github.com/SignalK/signalk-server) | Apache-2.0 (`LICENSE`, 10172 B) | 452★/231f | **2026-12-01** | **Es** el bus de datos del buque: normaliza NMEA 0183/2000, AIS"
+   },
+   {
+    "clave": "VERDAD",
+    "donde": "intel/market.md:2374",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**Quién hace cumplir de verdad en EE.UU.: los fiscales generales estatales, no la FTC.** Esto es lo"
+   },
+   {
+    "clave": "VERDAD",
+    "donde": "intel/trends.md:28095",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "descubrieron la trampa de verdad.** La forma correcta, que esta flota ya usa:"
+   },
+   {
+    "clave": "VERDAD",
+    "donde": "compose/patterns.md:3403",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**Lo único que de verdad protege al comprador en EE.UU. hoy es un plazo de días, y varía por estado:**"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30705,
+  "prep": "donde",
+  "sujeto": "APAC",
+  "origen_sujeto": "cabecera:30701",
+  "predicado": "la adopción EMPRESARIAL medida",
+  "texto": "~**63 %** probable para el próximo viaje. 🔑 **Es la única región donde la adopción EMPRESARIAL medida",
+  "claves": [
+   "adopción",
+   "EMPRESARIAL",
+   "medida"
+  ],
+  "candidatos": [
+   {
+    "clave": "adopción",
+    "donde": "intel/market.md:680",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "#### Añadido pasada 126 (2026-12-30) — North America: **la pregunta ya no es la adopción, es QUIÉN FIJA LAS CONDICIONES COMERCIALES del booking agéntico**"
+   },
+   {
+    "clave": "adopción",
+    "donde": "intel/trends.md:23917",
+    "regiones": [
+     "North America",
+     "EMEA"
+    ],
+    "linea": "- **EMEA, adopción por edad**: **29 % de los 55–64 usa AI de viaje en 2026, frente al 18 % en 2024**"
+   },
+   {
+    "clave": "adopción",
+    "donde": "compose/patterns.md:113",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "donde NA concentra la adopción."
+   },
+   {
+    "clave": "EMPRESARIAL",
+    "donde": "agents/top.md:4870",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| azure-ai-travel-agents | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (badge) | **485** | 2026-12-12 | Muestra empresarial sobre ACA: MCP + varios agentes or"
+   },
+   {
+    "clave": "EMPRESARIAL",
+    "donde": "intel/market.md:31254",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "empresa EMEA integrando AI *«with intention, not impulse»* — 🔴 **es de comunicaciones empresariales, NO"
+   },
+   {
+    "clave": "medida",
+    "donde": "agents/top.md:4134",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "El Reglamento (UE) 2026/2202 crea obligaciones **de software con plazo**, medidas en su texto:"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 15221,
+  "prep": "donde",
+  "sujeto": "LATAM",
+  "origen_sujeto": "cabecera:15182",
+  "predicado": "esta KB tiene una razón ESTRUCTURAL, y no sólo una",
+  "texto": "guiado por AI. **Es la única región donde esta KB tiene una razón ESTRUCTURAL, y no sólo una",
+  "claves": [
+   "ESTRUCTURAL"
+  ],
+  "candidatos": [
+   {
+    "clave": "ESTRUCTURAL",
+    "donde": "agents/trending.md:5964",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "terceros con licencia permisiva.** Es el movimiento estructural de la semana en APAC."
+   },
+   {
+    "clave": "ESTRUCTURAL",
+    "donde": "repos/foundations.md:6836",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "### 🔴 El cimiento estructural de la pasada: **el suelo norteamericano es una línea plana, no una fotografía**"
+   },
+   {
+    "clave": "ESTRUCTURAL",
+    "donde": "intel/market.md:1761",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**La asimetría estructural: Estados Unidos no tiene esquema federal de protección de insolvencia"
+   },
+   {
+    "clave": "ESTRUCTURAL",
+    "donde": "compose/patterns.md:6557",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**HCERT**, y el GDHCN lo heredó. ⇒ **los fixtures del EU DCC son estructuralmente reutilizables para el"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 18219,
+  "prep": "donde",
+  "sujeto": "LATAM",
+  "origen_sujeto": "cabecera:18176",
+  "predicado": "SE PUEDE CONSTRUIR LA CAPA ANTES DE LA LEY",
+  "texto": "#### Pasada 53 — derechos del pasajero ferroviario: 🔴🔴 NO HAY DEBER PORQUE NO HAY FERROCARRIL — Y ES LA ÚNICA REGIÓN DONDE SE PUEDE CONSTRUIR LA CAPA ANTES DE LA LEY",
+  "claves": [
+   "CONSTRUIR"
+  ],
+  "candidatos": [
+   {
+    "clave": "CONSTRUIR",
+    "donde": "agents/top.md:3961",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "(American Truck Simulator / ETS2): su *issue* #270 propone construir el motor de horas de la UE **para el"
+   },
+   {
+    "clave": "CONSTRUIR",
+    "donde": "intel/market.md:2436",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**Consecuencia comercial, y es contraintuitiva:** en NA el encargo **no es** construir un reintegro."
+   },
+   {
+    "clave": "CONSTRUIR",
+    "donde": "intel/trends.md:943",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "desde 2008; Europa empezó a obligar en 2024–2026. LATAM tuvo dieciocho años para construir lo que"
+   },
+   {
+    "clave": "CONSTRUIR",
+    "donde": "compose/patterns.md:1783",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| **EMEA (UE)** | Reglamento (UE) 2024/1028, aplicable desde el **2026-05-20**: transmisión **mensual** a la autoridad (**trimestral** para plataformas pequeñas) | Noches alquiladas + huéspedes + países de residencia + d"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 17252,
+  "prep": "con",
+  "sujeto": "LATAM",
+  "origen_sujeto": "linea",
+  "predicado": "CÓDIGO** |",
+  "texto": "| **`85-P3`** presencia por región | ✅ **ACIERTO 4/4 por la letra** | NA fragmentada sin cifra nacional ✔ · EMEA con cifra ✔ · APAC sin cifra del emisor ✔ · LATAM sin esquema de insolvencia numerado ✔ — 🔴 **y la letra fue demasiado estrecha para ver que LATAM es la única región CON CÓDIGO** |",
+  "claves": [
+   "CÓDIGO"
+  ],
+  "candidatos": [
+   {
+    "clave": "CÓDIGO",
+    "donde": "agents/top.md:2526",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "La pasada 28 (plano del animal vivo) cerró con **«derecho vencido como código»**: repos que habían copiado el Reglamento (UE) 576/2013 — derogado — dentro de `data/`. Este plano produce el resultado **opuesto**, y la dif"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "agents/trending.md:3832",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| Esquemas TAF/TAP TSI de la ERA: los problemas de la fuente | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | ⚠️ **`MIT AND CC-BY-4.0`** (MIT sólo en"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "repos/foundations.md:799",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [OpenSidewalks/OpenSidewalks-Schema](https://github.com/OpenSidewalks/OpenSidewalks-Schema) | El esquema norteamericano de veredas accesibles: **CC BY-ND 4.0** (No-Derivatives). Se puede usar tal cual; **no se puede pu"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "repos/trending.md:4025",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "🥇 **Y el estrato de datos destapa lo que tres idiomas de búsqueda de CÓDIGO no destaparon: EMEA.** Los corpus"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "verticals/solutions.md:2083",
+    "regiones": [
+     "North America",
+     "APAC"
+    ],
+    "linea": "| **WeLibAppt / WeTravel** (APAC) | **El modelo de gestor de cupo YA MODELADO** (dos perfiles, 门票预约) | ⛔ **Nada: SIN LICENCIA. Se lee como especificación, no se usa como código** |"
+   },
+   {
+    "clave": "CÓDIGO",
+    "donde": "intel/market.md:1102",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "#### Añadido pasada 111 (2026-12-29) — el estrato de código que SÍ es norteamericano, y es el documento de frontera"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 16412,
+  "prep": "donde",
+  "sujeto": "LATAM",
+  "origen_sujeto": "cabecera:16410",
+  "predicado": "el límite de tripulación nace de una LEY LABORAL, y la única ausente del",
+  "texto": "**La única región donde el límite de tripulación nace de una LEY LABORAL, y la única ausente del",
+  "claves": [
+   "límite",
+   "tripulación",
+   "LABORAL",
+   "ausente"
+  ],
+  "candidatos": [
+   {
+    "clave": "límite",
+    "donde": "agents/top.md:1184",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "por la que EASA, la FAA, CASA y Transport Canada permiten **apartarse** de los límites"
+   },
+   {
+    "clave": "límite",
+    "donde": "repos/foundations.md:4076",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**lista de dominios permitidos** y no un límite de capacidad. Lo confirmé y lo extendí: `eur-lex.europa.eu`,"
+   },
+   {
+    "clave": "límite",
+    "donde": "verticals/solutions.md:2744",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "midió el caso límite: **el padrón de aeronaves del Reino Unido está publicado ÍNTEGRO —con nombre y"
+   },
+   {
+    "clave": "límite",
+    "donde": "intel/market.md:15",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "> **Límite del entorno de ingesta, declarado (2026-11-23):** los dominios oficiales de la UE"
+   },
+   {
+    "clave": "límite",
+    "donde": "intel/trends.md:274",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "⚠️ **Límite de verificación declarado.** `ai-act-service-desk.ec.europa.eu`,"
+   },
+   {
+    "clave": "límite",
+    "donde": "compose/patterns.md:1187",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "1. **Agregar por reserva en lugar de por pasajero** (EMEA). El límite de Montreal es **por"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 15168,
+  "prep": "donde",
+  "sujeto": "LATAM",
+  "origen_sujeto": "cabecera:15153",
+  "predicado": "lo es.** **Perú:**",
+  "texto": "- 🥇 **El comprador de referencia es el ESTADO, y es la única región donde lo es.** **Perú:**",
+  "claves": [],
+  "candidatos": []
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 6042,
+  "prep": "del",
+  "sujeto": "LATAM",
+  "origen_sujeto": "cabecera:5896",
+  "predicado": "mundo donde todavía se puede influir en él en vez de sufrirlo.**",
+  "texto": "es la única región del mundo donde todavía se puede influir en él en vez de sufrirlo.**",
+  "claves": [
+   "todavía",
+   "influir",
+   "sufrirlo"
+  ],
+  "candidatos": [
+   {
+    "clave": "todavía",
+    "donde": "repos/trending.md:4639",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "el comité y por otra vía; el comité especificó una vía distinta y todavía no la usa nadie.**"
+   },
+   {
+    "clave": "todavía",
+    "donde": "intel/market.md:1832",
+    "regiones": [
+     "North America",
+     "EMEA"
+    ],
+    "linea": "en NA tiene un sistema real contra el que integrar; en EMEA todavía no."
+   },
+   {
+    "clave": "todavía",
+    "donde": "intel/trends.md:2982",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "Lo que importa comercialmente es la fecha intermedia: **hasta el 28 de junio de 2026 las autoridades europeas no podían exigir el permiso de importación del 338/97 para especies del Anexo B.** Es decir, entre el **5 de m"
+   },
+   {
+    "clave": "todavía",
+    "donde": "compose/patterns.md:10038",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**Cómo se usa en una propuesta.** Cuando un cliente pregunta «¿por qué nadie ha construido esto todavía?», esta"
+   },
+   {
+    "clave": "influir",
+    "donde": "intel/trends.md:6166",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "- **(e) ★ EL EWD AUSTRALIANO MIENTRAS SE DISEÑA.** Única ventana del mundo para influir en un formato. ⚠️"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 16741,
+  "prep": "de",
+  "sujeto": "LATAM",
+  "origen_sujeto": "cabecera:16738",
+  "predicado": "las cuatro que convierte el registro de franjas",
+  "texto": "el margen más grande, porque es la única región de las cuatro que convierte el registro de franjas",
+  "claves": [
+   "cuatro",
+   "convierte",
+   "registro",
+   "franjas"
+  ],
+  "candidatos": [
+   {
+    "clave": "cuatro",
+    "donde": "agents/top.md:4221",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "⇒ 📌 **Y cuatro de los seis son APAC.** El único régimen con obligación de **procedencia** recién"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "agents/trending.md:1847",
+    "regiones": [
+     "North America",
+     "EMEA",
+     "APAC"
+    ],
+    "linea": "Las cuatro consultas regionales (`AI travel {North America|EMEA|APAC|LATAM} 2026 adoption regulation"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "repos/foundations.md:3647",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | **Dominio público EE.UU. + renuncia CC0 1.0** — `LICENSE.md` 1.369 B, sha `1dc3471d9b8b`. API: `NOASSERTION` (**falso negativo**) | 5 / 14 | 574 KB · "
+   },
+   {
+    "clave": "cuatro",
+    "donde": "repos/trending.md:4553",
+    "regiones": [
+     "North America",
+     "EMEA"
+    ],
+    "linea": "31 en la muestra: **31 en el mundo**, contra 968 de North America y 771 de EMEA. **Cuatro"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "intel/market.md:1486",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "reseñas más dura de las cuatro regiones y la única de alcance federal en EE.UU. Prohíbe"
+   },
+   {
+    "clave": "cuatro",
+    "donde": "intel/trends.md:1281",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "2. **Vinculante hoy, en las cuatro regiones**, y con **dos regímenes sólo en North America**"
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 29763,
+  "prep": "cuyo",
+  "sujeto": "LATAM",
+  "origen_sujeto": "linea",
+  "predicado": "comprador de 2026 fue un MINISTERIO** (Perú ×1, Argentina ×1,",
+  "texto": "2. **LATAM es la única región cuyo comprador de 2026 fue un MINISTERIO** (Perú ×1, Argentina ×1,",
+  "claves": [
+   "comprador",
+   "MINISTERIO",
+   "Argentina"
+  ],
+  "candidatos": [
+   {
+    "clave": "comprador",
+    "donde": "intel/market.md:5139",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**Oportunidad Globant en EMEA:** **la EUPL es la licencia del comprador público europeo y es"
+   },
+   {
+    "clave": "comprador",
+    "donde": "intel/trends.md:961",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "El equivalente en India va por el comprador y no por el tipo de servicio: la reserva corporativa"
+   },
+   {
+    "clave": "comprador",
+    "donde": "compose/patterns.md:3403",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**Lo único que de verdad protege al comprador en EE.UU. hoy es un plazo de días, y varía por estado:**"
+   },
+   {
+    "clave": "MINISTERIO",
+    "donde": "agents/trending.md:8222",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| Autor | Ministerio de Justicia del Reino Unido | una persona |"
+   },
+   {
+    "clave": "MINISTERIO",
+    "donde": "verticals/solutions.md:1930",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| **Nusuk Hajj** (`hajj.nusuk.sa`) | Ministerio de Hajj y Umrah, **Arabia Saudí** | Estatal, propietaria, **canal único** | Registro y contratación de paquetes aprobados para peregrinos **internacionales de 126+ países**"
+   },
+   {
+    "clave": "MINISTERIO",
+    "donde": "intel/market.md:12457",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "| **India — historia legislativa** | **218.º informe de la Comisión de Derecho (2009)** recomendó la adhesión; **proyecto de 2016** («Civil Aspects of International Child Abduction Bill»); el Ministerio de la Mujer y la "
+   }
+  ]
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 16489,
+  "prep": "con",
+  "sujeto": "LATAM",
+  "origen_sujeto": "linea",
+  "predicado": "una obligación *nueva* y fechada en este plano, y no es de",
+  "texto": "- **LATAM es la única región con una obligación *nueva* y fechada en este plano, y no es de",
+  "claves": [
+   "obligación",
+   "fechada"
+  ],
+  "candidatos": [
+   {
+    "clave": "obligación",
+    "donde": "agents/top.md:91",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| Travel Impact Model | [google/travel-impact-model](https://github.com/google/travel-impact-model) | CC-BY-4.0 (18658B) | 195 | 2026-11-04 | El modelo de emisiones de vuelo que usa Google Flights. Referencia pública de "
+   },
+   {
+    "clave": "obligación",
+    "donde": "agents/trending.md:4546",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "(suma **288**, obligación 118). 🔑 **Y la comparación que ahora sí es limpia: el inglés destapó APAC a 113★, el"
+   },
+   {
+    "clave": "obligación",
+    "donde": "repos/foundations.md:98",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [google/travel-impact-model](https://github.com/google/travel-impact-model) | **CC-BY-4.0** (18658B) | 195 | 2026-11-04 | El modelo de estimación de emisiones de vuelo que Google usa en Flights. Es la referencia públic"
+   },
+   {
+    "clave": "obligación",
+    "donde": "repos/trending.md:1746",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "(`142-D4`) y que la cota `143-P1` usa por obligación de reproducción, cubre"
+   },
+   {
+    "clave": "obligación",
+    "donde": "intel/market.md:2142",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**La región se mueve en dirección contraria a EMEA: aquí la obligación se está estrechando.**"
+   },
+   {
+    "clave": "obligación",
+    "donde": "intel/trends.md:858",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| EMEA | Precio **personalizado por decisión automatizada** (sin requerir dato personal identificable) | Aviso de que el precio fue personalizado. **Sin obligación de revelar parámetros** |"
+   }
+  ]
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 17717,
+  "prep": "donde",
+  "sujeto": "LATAM",
+  "origen_sujeto": "linea",
+  "predicado": "una licencia",
+  "texto": "tres veces** (Perú 2026-04-07, Argentina 2026-05-11, Chile). **Es la única región donde una licencia",
+  "claves": [
+   "licencia"
+  ],
+  "candidatos": [
+   {
+    "clave": "licencia",
+    "donde": "agents/top.md:91",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| Travel Impact Model | [google/travel-impact-model](https://github.com/google/travel-impact-model) | CC-BY-4.0 (18658B) | 195 | 2026-11-04 | El modelo de emisiones de vuelo que usa Google Flights. Referencia pública de "
+   },
+   {
+    "clave": "licencia",
+    "donde": "agents/trending.md:1765",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "🔑 **Un directorio `LICENSES/` es el CONJUNTO DE LICENCIAS QUE EL ÁRBOL USA, no la concesión del"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/foundations.md:98",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "| [google/travel-impact-model](https://github.com/google/travel-impact-model) | **CC-BY-4.0** (18658B) | 195 | 2026-11-04 | El modelo de estimación de emisiones de vuelo que Google usa en Flights. Es la referencia públic"
+   },
+   {
+    "clave": "licencia",
+    "donde": "repos/trending.md:5165",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "**El único dato del trámite de NA con licencia abierta** (su contenido sin abrir, `G83-8`)."
+   },
+   {
+    "clave": "licencia",
+    "donde": "verticals/solutions.md:27",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "| **EU Digital Identity Wallet** (capa de librerías) | [eu-digital-identity-wallet](https://github.com/eu-digital-identity-wallet) | **Apache-2.0 las librerías y servicios; EUPL-1.2 las apps; CC BY 4.0 la especificación*"
+   },
+   {
+    "clave": "licencia",
+    "donde": "intel/market.md:2690",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "licenciamiento de operadores de Hajj en EE.UU. ni Canadá (ni a nivel federal ni estatal/provincial),"
+   }
+  ]
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21640,
+  "prep": "donde",
+  "sujeto": "LATAM",
+  "origen_sujeto": "linea",
+  "predicado": "el canal devolvió **despliegues de AI",
+  "texto": "**Por qué esta receta y no otra para LATAM:** es la única región donde el canal devolvió **despliegues de AI",
+  "claves": [
+   "devolvió",
+   "despliegues"
+  ],
+  "candidatos": [
+   {
+    "clave": "devolvió",
+    "donde": "agents/top.md:4382",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "**no pudo cerrar**: la lista de traducción japonesa. La web devolvió seis países y dijo"
+   },
+   {
+    "clave": "devolvió",
+    "donde": "agents/trending.md:3238",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "regional de APAC sólo devolvió como prosa.** 🔴 **Es un adaptador MIT contra un backend"
+   },
+   {
+    "clave": "devolvió",
+    "donde": "repos/foundations.md:2243",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "- **Corea, Vietnam, Tailandia y Nueva Zelanda: no medidos.** La búsqueda de APAC devolvió"
+   },
+   {
+    "clave": "devolvió",
+    "donde": "verticals/solutions.md:1149",
+    "regiones": [
+     "APAC"
+    ],
+    "linea": "Esto corrige, en parte, el hueco de APAC de esta pasada: **la búsqueda de franjas en APAC devolvió"
+   },
+   {
+    "clave": "devolvió",
+    "donde": "intel/market.md:1136",
+    "regiones": [
+     "North America"
+    ],
+    "linea": "- **Lo que NO devolvió, primero y sin adornos:** la consulta regional de NA **no devolvió ni un repositorio**"
+   },
+   {
+    "clave": "devolvió",
+    "donde": "intel/trends.md:4968",
+    "regiones": [
+     "EMEA"
+    ],
+    "linea": "**Decimosexta pasada consecutiva de la flota sin instrumento primario.** `code.europa.eu` devolvió"
+   }
+  ]
+ }
+]

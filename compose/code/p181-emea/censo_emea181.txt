@@ -1,0 +1,28 @@
+intel/market.md:2774:#### Añadido 2026-12-05 (pasada 41) — NORTH AMERICA · el cupo de visitante: ★ LA ÚNICA REGIÓN CON EL CÓDIGO, Y ESTÁ DESMONTANDO LA MITAD DE LA NORMA QUE LO PRODUJO
+intel/market.md:5609:  agosto de 2026 y multas de hasta el 3 %; **EMEA sigue siendo la única región donde la norma MUERDE**;
+intel/market.md:5633:  2026, multas de hasta el 3 %, y **EMEA como unica region donde la norma MUERDE hoy**
+intel/market.md:5638:#### Añadido pasada 106 (2026-12-29) — la transparencia del AI Act ya es exigible, y es la única región donde la norma MUERDE
+intel/market.md:6476:#### Crucero y pasajero marítimo — la única región con las cuatro obligaciones vigentes a la vez, y la que define el plano (2026-12-01, decimoctava pasada)
+intel/market.md:6531:**La oportunidad.** EMEA es la **única región con las cuatro obligaciones vigentes a la vez** y
+intel/market.md:6675:#### Añadido 2026-12-03 (pasada 22) — el plano de la franja: la única región que publica el artefacto de sanción
+intel/market.md:7279:**Oportunidad EMEA:** es la única región donde **la obligación es documental** (política escrita +
+intel/market.md:7320:**Es la única región con un plazo normativo más exigente que el propio Convenio, y es la región
+intel/market.md:7797:⇒ ***!!! **EMEA ES LA ÚNICA REGIÓN QUE YA OPERÓ ESTE RIEL A ESCALA, DURANTE AÑOS Y EN PRODUCCIÓN
+intel/market.md:7994:#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en EMEA: la única región con obligación exigible, y la más concentrada
+intel/market.md:8070:★★★ **EMEA es la única región del mundo donde la franja horaria es DERECHO PÚBLICO VINCULANTE
+intel/market.md:8377:🔧 **Oportunidad:** EMEA es **la única región donde el entregable se puede vender por obligación legal y no
+intel/market.md:8789:### Añadido pasada 70 (2026-12-14) — EMEA: la única región con una ley horizontal EN VIGOR y con multa porcentual
+intel/market.md:8822:### Añadido pasada 71 (2026-12-14) — EMEA: la única región que SÍ fabrica el formato obligatorio, y lo que fabrica son traductores
+intel/market.md:8969:**Posicionamiento Globant.** EMEA es la única región de esta pasada donde **la obligación ya está en vigor y es
+intel/market.md:9057:#### Pasada 78 (2026-12-19) — la única región donde la clausura contractual la está abriendo la LEY, y ya hay un API que lo prueba
+intel/market.md:9086:### Añadido pasada 79 (2026-12-19) — EMEA: la única región donde la obligación está EN VIGOR en los dos planos, y la que publica 1
+intel/market.md:10490:#### Añadido pasada 120 (2026-12-30) — la única región que publica adopción de EMPRESA y no sólo de viajero, y una sanción de nueve cifras que no es de AI
+intel/market.md:12773:#### Añadido 2026-12-06 (pasada 43) — APAC · la piscina de uso público: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON REGISTRO OBLIGATORIO Y CERTIFICADO CON CADUCIDAD — UN RELOJ, QUE ES LO QUE ESTA FLOTA SABE MODELAR, Y SIGUE SIN UNA LÍNEA DE CÓDIGO
+intel/market.md:18219:da 53 — derechos del pasajero ferroviario: 🔴🔴 NO HAY DEBER PORQUE NO HAY FERROCARRIL — Y ES LA ÚNICA REGIÓN DONDE SE PUEDE CONSTRUIR LA CAPA ANTES DE LA LEY
+intel/market.md:20389:EMEA** | **El cómputo de dos regímenes divergentes + el reloj de bloques** (Recetas 67 y 68) | Única región que **publica sanciones nominales**; UK y UE divergiendo sobre el mismo mensaje |
+intel/market.md:23668:| **EMEA** | única región con ley horizontal **en vigor** (agosto de 2026) y multa porcentual; más el Reglamento (UE) 2024/1028, aplicable desde el **20-05-2026** |
+intel/market.md:23744:| **EMEA** | **única región con oferta real del formato obligatorio**, y toda es traductores/validadores (5 piezas, ~23★ entre todas); oportunidad = **encargo de emisión** |
+intel/market.md:34818:## Oportunidades por región — pasada 174 (2027-01-01): **EMEA es la única región con una fecha de cumplimiento dura en el calendario de 2027, y es el 2 de agosto**
+intel/market.md:34936:tiene la primera ley de AI de aplicación general que ENTRA EN VIGOR HOY, y APAC resulta ser la única región con un marco escrito para AGENTES**
+intel/market.md:35716:  - `:5609` — *«EMEA sigue siendo la única región donde la norma MUERDE»*
+compose/patterns.md:16211:| **EMEA** | 🥇 **AI Act, en aplicación plena** + directrices de transparencia | **Es la única región con obligación dura**, y el primario **no es alcanzable desde este entorno** | **Visibilidad del independiente** ante un agente + **158 M USD** ya in

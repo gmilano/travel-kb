@@ -35797,3 +35797,216 @@ las de NA y EMEA se escriben en absoluto (*«la norma MUERDE»*, *«NO HAY LEY H
   bloqueo no es de permisos del bot ni del repositorio: es que ESTA rutina empuja a una rama asignada
   que nadie fusiona.** 🔑 **Eso mueve el arreglo de «pedir permiso de escritura» a «fusionar la rama, o
   apuntar esta rutina a `main` como ya hace la de feeds».**
+
+## Tamaño de mercado — pasada 181 addendum: **tercera pasada sin cifra nueva, y por primera vez se comprueba UNA A UNA que las cifras del canal regional YA ESTABAN AQUÍ**
+
+> **Serie de ruido #380.** Fichero que **APILA AL FINAL**.
+
+**El embudo no se movió.** Las cuatro consultas por región se corrieron **sin cota sellada** (la
+nominación 6 de la 180 marca el canal regulatorio por región ⚠️ **NO RE-NOMINAR** tras quedar
+`180-P6` **REFUTADA a 0**). Esta pasada lo **mide en vez de suponerlo**: se tomaron las 16 cifras y
+nombres que devolvieron las cuatro consultas y se buscó cada una en este fichero y en `intel/trends.md`.
+
+| cifra / actor devuelto por el canal regional | apariciones ya en la KB | ¿nuevo? |
+|---|---:|---|
+| `2 de agosto de 2027` (alto riesgo, EU AI Act) | **10** | ❌ |
+| `35 M € / 7 %` (techo de sanción) | **4 / 364** | ❌ — y la KB ya registra en `:8958` que **las fuentes discrepan** |
+| `89 %` quiere la última palabra sobre la reserva (Agoda) | **222** | ❌ — ya adjudicado en `:10304` y `:10307` |
+| Agoda · Marriott Bonvoy · Hyatt · Sabre · Decolar · Rappi · AI Overviews | 100 · 136 · 11 · 24 · 14 · 99 · 9 | ❌ los siete |
+| `40 %` de adopción LATAM | **149** | ❌ |
+
+🔑 **16 de 16 ya estaban. El canal regulatorio por región queda en su SEGUNDA medición consecutiva a
+cero, y ésta sin cota: no es que la cota fuera estrecha, es que el canal está agotado.**
+
+⚠️ **La única excepción, y se publica como CANDIDATO y no como dato:** una fuente sectorial
+(`wtm.com`) sitúa los **gemelos digitales de destino inteligente** entre los sistemas de **alto
+riesgo** que entran en el régimen pleno de gobernanza **en agosto de 2027**. **`gemelo digital` y
+`digital twin` dan 0 apariciones en esta KB.** 🔴 **Pero la propia búsqueda advierte que la fecha
+viene de un blog secundario y debe contrastarse con el texto oficial del AI Act, y `eur-lex.europa.eu`
+sigue inalcanzable desde este entorno (5.ª pasada declarándolo).** ⇒ **Se anota como
+`[sin verificar]`, no se promueve a fila.**
+
+## Oportunidades por región — pasada 181 (2027-01-01): **la tasa de sobre-afirmación se RE-MIDE sobre una muestra independiente y el orden de las cuatro regiones se reproduce 4 de 4 — North America 33,3 % · EMEA 30,0 % · APAC 18,2 % · LATAM 0,0 %**
+
+`181-P3` adjudicó **a mano 44** apariciones de *«la única región X»* (**11 por región sujeto**,
+semilla 181, censo `compose/code/p179-unica/censo179.json`, residuo tras los muestreos de la 179 y la
+180). **8 son falsas** (2 PLENAS + 6 PARCIALES) y **5 no son adjudicables**.
+
+| Región sujeto | n | no adjudicables | PLENA | PARCIAL | **tasa sobre aplicables** | la 180 midió |
+|---|---:|---:|---:|---:|---|---|
+| **North America** | 11 | 2 | 1 | 2 | 🔴 **33,3 %** (3/9) | 30,0 % |
+| **EMEA** | 11 | 1 | 1 | 2 | 🔴 **30,0 %** (3/10) | 25,0 % |
+| **APAC** | 11 | 0 | 0 | 2 | **18,2 %** (2/11) | 16,7 % |
+| **LATAM** | 11 | 2 | 0 | 0 | ✅ **0,0 %** (0/9) | 0,0 % |
+| **TOTAL** | **44** | **5** | **2** | **6** | **20,5 %** (8/39) | 17,8 % |
+
+🥇🥇🥇 **`Patrón 439` SE REPRODUCE, y con el orden exacto: NA > EMEA > APAC > LATAM, 4 de 4, sobre una
+muestra disjunta de la de la 180.** Una estratificación que se repite en dos muestras independientes
+no es ruido de muestreo.
+
+🔴 **Pero el sobre ya declaró el límite y aquí se cumple:** el residuo **no es una muestra aleatoria
+de las 204**. Tras dos muestreos quedaban **APAC 51 · EMEA 44 · North America 13 · LATAM 13**, así
+que las 11 de North America son **11 de 13 (84,6 %)** de lo que quedaba, y las de APAC **11 de 51
+(21,6 %)**. **La reproducción del ORDEN es sólida; las tasas absolutas no son comparables entre
+regiones con esas fracciones de muestreo, y no se presentan como si lo fueran.**
+
+🆕 **Y el denominador limpio tiene DOS clases, no una** (`Patrón 442`): de las 5 no adjudicables,
+**3 son `Patrón 431`** (miden o citan el constructo) y **2 son un DEFECTO DE DATOS**: el censo les
+puso un sujeto regional que no es el del texto. **Contarlas juntas habría escondido que la
+estratificación por región se calcula sobre etiquetas con error.**
+
+### North America
+
+- 🔴 **Tasa 33,3 %, la más alta de las cuatro por segunda pasada consecutiva.** La PLENA:
+  - **`intel/market.md:1588`** — *«North America es la única región donde el eje regulatorio **apunta
+    en dos direcciones a la vez**»*. 🔴 **Refutada por `intel/market.md:8542`**, celda de esta misma
+    KB: *«El Reino Unido mantiene un enfoque más ligero, lo que abre un **arbitraje regulatorio DENTRO
+    DE LA MISMA REGIÓN**»* — y por **`:33504`** (*«El Reino Unido diverge hacia un régimen más
+    ligero»*) y **`:20389`** (*«UK y UE divergiendo sobre el mismo mensaje»*). **El eje de EMEA apunta
+    en dos direcciones exactamente igual, y esta KB lo dice en tres sitios.**
+- Las dos PARCIALES son **el encabezado afirmando más que su propio cuerpo**, que es el mecanismo de
+  `Patrón 439` en estado puro:
+  - **`:2352`** — el encabezado dice *«la única región **del mundo** donde el deber RETROCEDIÓ»*; su
+    cuerpo, dos líneas más abajo (`:2354`), dice *«la única jurisdicción **de las cuatro regiones de
+    este KB**»*. **Las cuatro regiones de esta KB no son el mundo.**
+  - **`:2981`** — *«LA ÚNICA REGIÓN DEL MUNDO QUE RECHAZÓ EL INSTRUMENTO EN BLOQUE»*; su cuerpo
+    (`:2984`) dice *«**Once** notificaron rechazo, y dos de ellos son Estados Unidos y Canadá»*
+    ⇒ **nueve de los once rechazantes están en otras regiones.** Sobrevive *«en bloque»* (2 de sus 3
+    Estados Parte); cae *«rechazó»*.
+- **Adopción, del canal de esta pasada y ya en la KB:** **33 %** de viajeros estadounidenses usa
+  IA generativa para planificar. **Jugadores:** Hyatt (app de marca en ChatGPT), IHG (conversaciones
+  con Meta sobre distribución agentic), Hilton (declara no bloquear agentes), Google (reserva
+  agentic de hotel en AI Mode).
+- **Regulación:** sigue siendo lo más fino del canal. Una fuente sectorial apunta a un empuje federal
+  para **consolidar las reglas de IA en un estándar nacional único**; ⚠️ **se marca `[sin verificar]`**.
+  🔴 **Dos afirmaciones que circulan y NO se publican como dato:** *«la IA aporta 43 000 M USD al PIB
+  turístico de EE. UU.»* y *«una guía de la FTC de enero sobre consentimiento de datos de viaje»*.
+  **La propia búsqueda las marca como no verificables, y un blog con forma de bufete no es una
+  fuente.** Se dejan aquí nombradas **para que el silencio no se lea como cobertura**.
+- **Oportunidad:** **el reloj de las reglas ADMT, EN VIGOR el 2027-01-14 — dentro de TRECE DÍAS** y ya
+  publicado en este fichero. Es el plazo más cercano de toda la tabla y no ha cambiado.
+
+### EMEA
+
+- 🔴🔴 **Tasa 30,0 %, y la PLENA es la más grave de la pasada porque es una TABLA QUE SE CONTRADICE A
+  SÍ MISMA:**
+  - **`compose/patterns.md:16211`** — *«**Es la única región con obligación dura**»*. La celda **APAC
+    de esa misma tabla** (`:16212`) dice *«**Voluntario / sin sanciones**»* y nombra sólo IMDA (SG),
+    `AI Promotion Act` (JP) y `National AI Plan` (AU): **omite la `AI Framework Act` de Corea**, que
+    esta KB publica en **`intel/market.md:13816`** como *«**EN VIGOR desde el 22 ene 2026**, con
+    alcance extraterritorial, etiquetado obligatorio y **un año de gracia EN SANCIONES**»*.
+    🔑 **Una ley con un año de gracia en sanciones no es «sin sanciones»: es una ley con un calendario.**
+- Las dos PARCIALES caen por la misma celda coreana:
+  - **`:8789`** — *«la única región con una ley horizontal EN VIGOR y con multa porcentual»*.
+    **Falsa la primera mitad**: la coreana es horizontal y está en vigor. **Y lo dice esta KB en
+    `:12025`**: *«los marcos vinculantes vigentes en 2026 serían la **Ley Básica de IA de Corea** Y la
+    ley de IA de la UE»* — **dos, no una**. **Sobrevive la multa PORCENTUAL** (3 %/7 % de facturación),
+    que sí es única de EMEA frente al tope fijo coreano de **30 M KRW**.
+  - **`:7994`** — *«la única región con obligación exigible»*. Acotada a *«sobre el agente, aunque sea
+    genérica»*, y ahí la coreana obliga a **etiquetar la salida de IA generativa desde el 2026-01-22**,
+    **siete meses ANTES** del deber europeo de *«agosto de 2026»* que la celda invoca. **Cae que sea la
+    única y que sea la primera.**
+- 🔴🔴🔴 **`181-P1` — y esto es lo que la pasada compra: el defecto NO eran dos celdas.**
+  Censado el constructo *«EMEA es la única región con obligación dura / real / exigible»* sobre los
+  ocho ficheros (`LC_ALL=C.UTF-8`, `Patrón 427`): **vive en 9 celdas.** La 180 anotó **2**
+  (`:5609`, `:8625`). **Las otras 7 seguían en pie**, y una de ellas —**`intel/market.md:23668`**—
+  **se refuta sola, dos filas más abajo**:
+
+  | fila de la MISMA tabla | lo que dice |
+  |---|---|
+  | `EMEA` | *«**única región con ley horizontal en vigor** (agosto de 2026) y multa porcentual»* |
+  | `APAC` | *«**ley coreana en vigor desde 22-01-2026** con alcance extraterritorial y un año de gracia»* |
+
+  🔑 **Dos filas, dos celdas, una contradicción, y ninguna pasada la había leído junta.** ⇒ `Patrón 438`
+  deja de ser una recomendación: **la unidad de error de esta KB es el CONSTRUCTO, y es más grande que
+  la sección.**
+- **Reloj, sin cambios:** **2 de agosto de 2027**, alto riesgo del EU AI Act; transparencia desde
+  **agosto de 2026**. ⚠️ Techo de sanción: la KB ya registra en `:8958` que **las fuentes discrepan**
+  (3 % en unas, 35 M € / 7 % en otras). **No se resuelve desde aquí: `eur-lex.europa.eu` sigue
+  inalcanzable, 5.ª pasada.**
+- **Adopción:** **50 %** de viajeros ha usado IA para planificar (Marriott Bonvoy), **desde 41 %** el
+  año anterior. **Barrera número uno de los hoteleros: privacidad y seguridad del dato, 46 %.**
+- **Oportunidad:** **visibilidad del hotel independiente** ante un agente — el riesgo, nombrado por el
+  canal, es que **los independientes queden invisibles en la respuesta de IA**; y **servicing**, que
+  el responsable técnico de aerolíneas de Sabre señala como **donde el viajero sentirá la IA en 2027**.
+
+### APAC
+
+- **Tasa 18,2 %. Cero PLENAS.** Las dos PARCIALES son **defectos de forma, no de hecho**, y las dos
+  son instructivas:
+  - **`intel/market.md:12235`** — *«APAC es la ÚNICA región con código propio del plano»*, y la
+    evidencia que la sigue compara **sólo** *«cero en EMEA y cero en LATAM»*. 🔴 **North America no
+    aparece en la cuenta.** Una afirmación de unicidad sobre cuatro regiones que examina **dos de las
+    otras tres**.
+  - **`compose/patterns.md:3811`** — *«**Corea** es la única **REGIÓN** que publicó una aritmética
+    sobre millas»*. 🔴 **Error de categoría: Corea es un PAÍS; la región es APAC.** El vocabulario
+    regional de esta KB es **cerrado a cuatro valores** y el país va en la prosa, no en el sujeto. El
+    hecho (la aritmética de la KFTC, 2026-09-14/15) puede ser cierto; **el sujeto está mal tipado.**
+- 🥇 **Y una celda de APAC es el mejor ejemplo POSITIVO de la pasada:** `intel/market.md:10416`
+  —*«la ÚNICA región que **ESTA PASADA** devolvió en forma de CÓDIGO»*— **sobrevive intacta porque
+  lleva el calificador dentro.** Es, literalmente, lo que `Patrón 439` prescribe.
+- **Adopción, toda ya en la KB:** Agoda *2027 Asia Travel Pulse* (**3.300+ viajeros, 11 mercados**):
+  **53 %** planifica con IA y **89 % quiere la última palabra sobre la reserva de hotel**;
+  Booking.com **67 %** usa IA para planificar parte del viaje; **93 % quiere usarla pero sólo 8 % confía
+  del todo**. ⚠️ RateGain dice **70 %**: **cifra de proveedor**.
+- **Regulación:** el canal vuelve a describirla como **fragmentada e inconsistente en la región** y
+  **no devolvió ni un instrumento nuevo fechado**. 🔴 **Hueco declarado, tercera pasada: de India no
+  apareció nada** y la consulta nombrando a MeitY sigue sin devolver marco aplicable. **No es que no
+  exista: es que esta consulta no lo encuentra.**
+- **Oportunidad:** **el tramo de CONFIRMACIÓN**. Con 89 % exigiendo la última palabra y 8 % de
+  confianza plena, el entregable no es un agente que reserve: es **un agente que prepara y un humano
+  que confirma**, con la traza de por qué propuso lo que propuso.
+
+### LATAM
+
+- ✅ **Tasa 0,0 % por segunda pasada consecutiva, sobre 9 aplicables.** **Y la causa medida sigue
+  siendo la misma: LATAM se escribe ACOTADA.** Los nueve calificadores hallados, literales:
+  *«la única región donde **ESTA KB** tiene una razón estructural»* (`:15221`), *«la única región **DE
+  LAS CUATRO**»* (`:16741`), *«la única región con una obligación nueva y fechada **EN ESTE PLANO**»*
+  (`:16489`), *«la única región donde **EL CANAL** devolvió despliegues»* (`compose/patterns.md:21640`).
+  🔑 **No es que LATAM se sepa mejor: es que se escribe mejor.**
+- 🔴 **Las dos no adjudicables de LATAM son las dos CLASES a la vez, y conviene no mezclarlas:**
+  - `intel/trends.md:17252` — **`Patrón 431`**: es una **fila de puntuación** de `85-P3` que cita el
+    constructo para puntuarlo.
+  - `intel/trends.md:6042` — **defecto de datos**: el censo la etiqueta **LATAM**, pero el sujeto del
+    texto es **el formato nacional AUSTRALIANO** (APAC). ⚠️ **Y de paso la celda comete el mismo error
+    de categoría que la de Corea: llama «región» a un formato nacional.**
+- **Mercado (proyección de casa comercial, no cifra asentada):** IA en turismo de América Latina de
+  **~93,7 M USD (2024)** a **~372,6 M USD (2029)**, **CAGR 25,9 %**. ⚠️ **Y una advertencia de lectura
+  que el canal no da y aquí se escribe:** las cifras de **Brasil (120,2 M USD)** y **México
+  (107,3 M USD)** **vienen sin año en la fuente**; suman 227,5 M USD, lo cual es **imposible contra el
+  total de 2024 (93,7) y coherente contra el de 2029 (372,6)** ⇒ **son casi con seguridad cifras de
+  2029, y publicarlas como «hoy» sería inflar la región 2,4×.**
+- **Jugadores, todos ya en la KB:** **LATAM Airlines** lanzó agente de planificación; **Decolar**
+  reconocida por OpenAI como pionera de *travel tech* en la región; **Perú** mantiene el primer
+  asistente conversacional oficial de Sudamérica integrado en plataforma nacional de turismo
+  (`peru.travel`); **Rappi** empuja viaje con fidelidad y personalización.
+- **Adopción:** **89 % de familiaridad con IA**, la más alta del mundo medido (estudio patrocinado por
+  Booking.com ⇒ ⚠️ leer con cautela), frente a una **tasa de adopción regional del 40 %**, por detrás
+  de India (59 %), EAU (58 %) y Singapur (53 %).
+- **Regulación:** 🔴 **el canal no devolvió NINGUNA norma de IA específica de viaje para la región**, y
+  la describe como *«fragmentada entre fronteras»*. **Brasil `PL 2338/2023` sigue pendiente en la
+  Cámara; Chile en el Senado; México sin ley general.** **Lo que obliga hoy es DATOS PERSONALES y
+  CONSUMO, no IA.**
+- **Oportunidad, sin cambios y sigue siendo la mejor definida:** **el comprador es el ESTADO**, y por
+  eso **una licencia permisiva puede ser REQUISITO DE PLIEGO y no preferencia técnica** — lo que
+  convierte la higiene de concesión (`Receta P181-2`) en **entregable facturable** y no en diligencia.
+
+### 🔧 Higiene de esta pasada
+
+- **Serie de ruido:** cabeza viva medida en **#374** sobre los ocho ficheros (204 ids distintos). Esta
+  pasada consume **#375–#382**, uno por fichero en orden de fichero. **El campo `travel` de
+  `rotation.json` lee 23 —351 por debajo— y `noise_series_next` lee 515 pero lo escribió `retail`**,
+  así que no entra en el `max` (`176-D2`).
+- **Secuencias de `compose/patterns.md`:** `## Patrón NNN` global cerrada en **439** ⇒ esta pasada
+  publica **440–444**; `## Receta P181-n` es **por pasada** ⇒ **P181-1 … P181-3**.
+- **Citas:** las de este fichero son **estables** — `181-P5` midió **199 de 199 intactas (100,0 %)**
+  para los seis ficheros que apilan. **Las de `agents/trending.md` y `repos/trending.md` NO lo son**
+  y se citan por texto (`Receta P181-3`).
+- 🔴 **Límites de entorno, sin cambios:** `gh api repos/{slug}` devuelve **HTTP 403**; **`curl -sI`
+  devuelve el 200 del proxy y no el del recurso** (`Patrón 305`, 17.ª pasada declarándolo);
+  `eur-lex.europa.eu`, `travel-europe.europa.eu` y `home-affairs.ec.europa.eu` **siguen inalcanzables**.
+  **Funcionan:** `WebSearch` (las 8 consultas obligadas), `raw.githubusercontent.com` (776 peticiones,
+  0 errores de canal) y `git ls-remote`.
+- 🔴 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access: push)` antes de poder empujar.**
+  Presupuéstese ese paso.

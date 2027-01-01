@@ -7857,3 +7857,51 @@ Sin cambios: la recomendación del vertical sigue siendo **QloApps** (hotel) y *
 y cambiaría si apareciera una plataforma de **gestión hotelera o de agencia** con **concesión
 permisiva leída del fichero** y **push en los últimos 12 meses**. **Nueve pasadas preguntando, cero
 candidatos.**
+
+## 2027-01-01 — pasada 181: **décima pasada sin plataforma vertical nueva, y la consulta del vertical devolvió por segunda vez el dominio que vende la versión comercial del 404 de la 180**
+
+> **Serie de ruido #379.** Fichero que **APILA AL FINAL**.
+
+### La consulta obligada del vertical, corrida y reportada sin cota
+
+`open source platform travel ERP CRM MIT Apache`. **Devolvió, otra vez, páginas de
+`phptravels.com`** — el mismo dominio cuya supuesta pieza abierta (`phptravels/phptravels`) **la
+pasada 180 midió como 404**. Lo demás del canal:
+
+| candidato | licencia que declara la fuente | veredicto |
+|---|---|---|
+| **Icaro** (SourceForge) | **GPLv2** | ✅ real, pero **copyleft fuerte** y **no está en GitHub** ⇒ fuera del criterio de esta tabla |
+| **Travilo** | no declarada en la fuente | ⚠️ sin concesión legible ⇒ no entra |
+| **travelcrm** (PyPI) | no declarada en la fuente | ⚠️ sin concesión legible ⇒ no entra |
+| **ERPNext** | **GPLv3** | ya en censo; copyleft |
+| **EspoCRM**, **NocoBase** | permisiva / mixta | ya en censo; **no son de viaje** |
+
+🔑 **Los cinco estaban ya en el censo y ninguno cumple las dos condiciones a la vez** (concesión
+permisiva **y** ser una plataforma de viaje). **No se añade fila.**
+
+### Qué haría cambiar la recomendación (sexta pasada que se escribe, y sigue sin cumplirse)
+
+Sin cambios: **QloApps** (hotel) y **Odoo** (back-office). Cambiaría si apareciera una plataforma de
+**gestión hotelera o de agencia** con **concesión permisiva leída del fichero** y **push en los
+últimos 12 meses**. **Diez pasadas preguntando, cero candidatos.**
+
+### 🔴 Lo que esta pasada sí aporta al vertical, y no viene del canal de descubrimiento
+
+**Viene de leer concesiones** (`181-P4`), y cambia una decisión de arquitectura real:
+
+- **`n8n-io/n8n`** —el orquestador que media receta de esta KB nombra como pegamento— declara
+  **Sustainable Use License**, que **NO es open source**: restringe el uso a fines internos y prohíbe
+  revender el producto como servicio. **Para un entregable de estudio, eso es una cláusula de
+  contrato, no una nota al pie.**
+- **`visa/trusted-agent-protocol`** —pieza del plano de **pago agentic**, que es justo donde va este
+  vertical en 2027— **no trae concesión: trae un acuerdo de click** (*«By using, downloading, or
+  installing this code, you agree to the terms and conditions contained in the Visa…»*, **398 B**).
+  🔑 **Un acuerdo de click no se audita leyendo el repositorio: se audita leyendo el contrato que
+  enlaza.** Se marca así y no como «licencia desconocida», que es lo que diría un clasificador.
+- **Seis piezas bajo PolyForm Noncommercial 1.0.0** (ver `repos/foundations.md`). **PolyForm-NC
+  prohíbe el uso comercial de forma explícita y moderna** — es más legible que una CC-BY-NC y
+  **igual de incompatible** con un entregable facturable.
+
+⇒ **Para el vertical, el hallazgo operativo de la pasada es que tres de las piezas que una receta
+de esta KB daba por utilizables no lo son a título comercial, y ninguna de las tres lo dice en el
+campo que un pipeline mira.**

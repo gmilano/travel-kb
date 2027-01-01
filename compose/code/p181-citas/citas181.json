@@ -1,0 +1,1838 @@
+[
+ {
+  "fichero": "agents/trending.md",
+  "linea_censo": 8839,
+  "veredicto": "DESPLAZADA",
+  "linea_hoy": 8937,
+  "desplazamiento": 98,
+  "grupo": "ANTEPONE",
+  "texto": "| EMEA | ~1.409 comuni italianos (blog sectorial, sin confirmar) + 59 de 200 ciudades alemanas comparadas (Steuerzahlerb"
+ },
+ {
+  "fichero": "repos/trending.md",
+  "linea_censo": 49,
+  "veredicto": "DESPLAZADA",
+  "linea_hoy": 148,
+  "desplazamiento": 99,
+  "grupo": "ANTEPONE",
+  "texto": "`178-P1` falsificó **un** titular de forma *«la única región donde X»* (el de APAC de la 176:"
+ },
+ {
+  "fichero": "repos/trending.md",
+  "linea_censo": 50,
+  "veredicto": "DESPLAZADA",
+  "linea_hoy": 149,
+  "desplazamiento": 99,
+  "grupo": "ANTEPONE",
+  "texto": "*«la única región donde adopción alta y norma en vigor coexisten hoy»*, roto por Perú)."
+ },
+ {
+  "fichero": "repos/trending.md",
+  "linea_censo": 51,
+  "veredicto": "DESPLAZADA",
+  "linea_hoy": 150,
+  "desplazamiento": 99,
+  "grupo": "ANTEPONE",
+  "texto": "**Entonces se contó el constructo:** `grep -oic 'la única región donde'` da **77 apariciones** —"
+ },
+ {
+  "fichero": "repos/trending.md",
+  "linea_censo": 10344,
+  "veredicto": "DESPLAZADA",
+  "linea_hoy": 10443,
+  "desplazamiento": 99,
+  "grupo": "ANTEPONE",
+  "texto": "publicado desde un posgrado de la UFSC. Brasil vuelve a ser la única región con una implementación"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 836,
+  "veredicto": "INTACTA",
+  "linea_hoy": 836,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "📌 **Sigue siendo la única región con infraestructura de liquidación propia (ICH y ACH; ARC"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 1588,
+  "veredicto": "INTACTA",
+  "linea_hoy": 1588,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "America es la única región donde el eje regulatorio **apunta en dos direcciones a la vez**, y la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 1814,
+  "veredicto": "INTACTA",
+  "linea_hoy": 1814,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Liquidación interlineal — North America es la única región con infraestructura propia, y la única donde las órdenes"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2338,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2338,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La oferta, y es la región mejor servida del plano.** NA es la única región con un dataset de declaraciones publicado ("
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2352,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2352,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 30) — el plano del precio total: la única región del mundo donde el deber RETROCEDIÓ"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2413,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2413,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 31) — plano de la devolución al viajero: la única región donde el deber NO EXISTE y adem"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2524,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2524,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (34.ª pasada) — plano de la propina: la única región que creó un campo legible por máquina"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2695,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2695,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-04 (pasada 39) — el traslado del paciente vivo: LA ÚNICA REGIÓN CON DEBER DE DATOS, Y LA SILLA DEL "
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2730,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2730,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-05 (pasada 40) — el turismo médico electivo: ★ LA ÚNICA REGIÓN DONDE EL REGULADOR PUBLICA EL EXAMEN"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2765,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2765,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "125). Es la única región donde el lado de origen tiene fichero auditable; **el lado de destino no"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2774,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2774,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-05 (pasada 41) — NORTH AMERICA · el cupo de visitante: ★ LA ÚNICA REGIÓN CON EL CÓDIGO, Y ESTÁ DESM"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2822,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2822,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-06 (pasada 42) — NORTH AMERICA · el objeto perdido en custodia: ⚠️ LA ÚNICA REGIÓN DONDE EL PLAZO N"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2854,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2854,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-06 (pasada 43) — North America · la piscina de uso público: ★★★ LA ÚNICA REGIÓN CON UN ESTATUTO FED"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2903,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2903,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-06 (pasada 44) — North America · la garantía de pago: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON UN MANDATO "
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 2981,
+  "veredicto": "INTACTA",
+  "linea_hoy": 2981,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-08 (pasada 46) — North America · el certificado internacional de vacunación: 🔴🔴 LA ÚNICA REGIÓN DEL"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 3267,
+  "veredicto": "INTACTA",
+  "linea_hoy": 3267,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-14 (pasada 55) — padrón de aeronaves: la única región donde la publicación SE ESTRECHÓ, y el *tier*"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 3542,
+  "veredicto": "INTACTA",
+  "linea_hoy": 3542,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-14 (pasada 63) — el plan de vuelo visto desde North America: la única región donde el REGULADOR pub"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 3569,
+  "veredicto": "INTACTA",
+  "linea_hoy": 3569,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Micromovilidad compartida — la única región con DEBER MUNICIPAL de datos, y la oportunidad es el obligado, no el fo"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 4078,
+  "veredicto": "INTACTA",
+  "linea_hoy": 4078,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### Añadido pasada 79 (2026-12-19) — North America: la única región donde el carril de acceso obligado está JUDICIALMENT"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 5189,
+  "veredicto": "INTACTA",
+  "linea_hoy": 5189,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 120 (2026-12-30) — la primera serie de DOS PUNTOS con el mismo encuestador sobre el tramo de edad al"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 5609,
+  "veredicto": "INTACTA",
+  "linea_hoy": 5609,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "agosto de 2026 y multas de hasta el 3 %; **EMEA sigue siendo la única región donde la norma MUERDE**;"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 5638,
+  "veredicto": "INTACTA",
+  "linea_hoy": 5638,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 106 (2026-12-29) — la transparencia del AI Act ya es exigible, y es la única región donde la norma M"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 5653,
+  "veredicto": "INTACTA",
+  "linea_hoy": 5653,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "turísticas (Comisión Europea, *Transition Pathway for Tourism*). 📌 **Es la única región con un canal público"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 5846,
+  "veredicto": "INTACTA",
+  "linea_hoy": 5846,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Agregado en la cuarta pasada del 2026-11-23 — visibilidad agentic: la única región donde la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6190,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6190,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**El plano del seguro en EMEA (2026-11-28, duodécima pasada): la única región donde el regulador"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6221,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6221,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "1. **El módulo de derivación (Receta 34, segundo estado).** EMEA es la única región donde la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6476,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6476,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Crucero y pasajero marítimo — la única región con las cuatro obligaciones vigentes a la vez, y la que define el pla"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6609,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6609,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "la única región que ya tiene la materia prima publicada. Ver `compose/patterns.md`, Receta 59."
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6610,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6610,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 21) — el tributo de pernoctación: la única región con ecosistema abierto, y el único Est"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6675,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6675,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 22) — el plano de la franja: la única región que publica el artefacto de sanción"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6794,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6794,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La única región de las cuatro cuyo libro de reglas se acaba de reescribir — y el resultado"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6846,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6846,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 26) — el plano del ruido: la única región donde el método es público, y la única con una"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6946,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6946,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 28) — el plano del animal vivo: la única región cuyo libro de reglas se reemplazó entero"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 6995,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6995,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 29) — plano de la especie protegida: la única región cuyo libro de reglas se reescribió "
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7144,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7144,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 32) — el menor que cruza la frontera: la única región que digitalizó el control y dejó e"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7183,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7183,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 33) — plano del certificado: la única región con DOS plazos ya VENCIDOS, y por eso la ve"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7279,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7279,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Oportunidad EMEA:** es la única región donde **la obligación es documental** (política escrita +"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7320,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7320,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Es la única región con un plazo normativo más exigente que el propio Convenio, y es la región"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7516,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7516,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**El hallazgo regional, y es de bytes clonados:** EMEA es la única región con **infraestructura"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7700,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7700,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "desde este entorno):** EMEA es la única región donde la garantía de pago **ya es un derecho"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7739,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7739,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-08 (pasada 45) — EMEA · el tiempo de conducción del autocar: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON UNA "
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7797,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7797,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "⇒ ***!!! **EMEA ES LA ÚNICA REGIÓN QUE YA OPERÓ ESTE RIEL A ESCALA, DURANTE AÑOS Y EN PRODUCCIÓN. Y HOY"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 7994,
+  "veredicto": "INTACTA",
+  "linea_hoy": 7994,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en EMEA: la única región con obligación exigible, y"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8038,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8038,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 51 — el *gate* de superficie antes de volar: la única región con norma de producto, y la única con muertos c"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8068,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8068,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 52 — la franja horaria: ★★★ LA ÚNICA REGIÓN CON DEBER ESTATUTARIO, Y SU REFORMA LLEVA QUINCE AÑOS ATASCADA M"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8070,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8070,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "★★★ **EMEA es la única región del mundo donde la franja horaria es DERECHO PÚBLICO VINCULANTE.** El"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8106,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8106,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 53 — derechos del pasajero ferroviario: ★★★ LA ÚNICA REGIÓN CON DEBER DURO, Y DENTRO DE ELLA EL MISMO 25% SI"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8136,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8136,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 54 — alegación ambiental: ★★★ LA ÚNICA REGIÓN CON DEBER DURO Y FECHA CUMPLIDA — Y EL FORMATO SE CAYÓ SEIS SE"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8377,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8377,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🔧 **Oportunidad:** EMEA es **la única región donde el entregable se puede vender por obligación legal y no"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8383,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8383,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La única región del censo donde los DOS deberes existen sobre el mismo dato.** MET Norway"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8423,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8423,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🎯 **Posicionamiento Globant:** EMEA es la única región donde se puede vender el **paquete completo**:"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8464,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8464,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🎯 **Posicionamiento Globant:** EMEA es la única región donde se vende el **paquete comparado**: el mismo"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8531,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8531,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "y es la única región donde conviven operadores en v2 y operadores en v3 **en el mismo mercado**. 🔴 **Medido"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8625,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8625,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "(`Patrón 75`). En la única región con obligación real de transparencia, *«puedo demostrar de qué fichero"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8657,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8657,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "ingeniería** (`Patrón 76`). En la única región con deber de transparencia exigible, *«puedo demostrar de qué"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8786,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8786,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "0 de EMEA**, igual que el de castellano. **EMEA es, de las cuatro, la única región que NINGÚN canal de API"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8789,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8789,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### Añadido pasada 70 (2026-12-14) — EMEA: la única región con una ley horizontal EN VIGOR y con multa porcentual"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8806,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8806,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🥇 **La oportunidad, y es la de mayor margen del mapa: EMEA es la única región donde el cumplimiento es un"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8822,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8822,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### Añadido pasada 71 (2026-12-14) — EMEA: la única región que SÍ fabrica el formato obligatorio, y lo que fabrica son t"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8840,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8840,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🥇🥇 **Lo que esta pasada añade y nadie más tiene: EMEA es la ÚNICA región con oferta real del formato que la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8856,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8856,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🎯 **Oportunidad concreta: el encargo de EMISIÓN.** Es la única región donde un cliente obligado a **producir**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8896,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8896,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**guías de transparencia para sistemas de IA en julio de 2026**; es la única región de las cuatro con una ley"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 8969,
+  "veredicto": "INTACTA",
+  "linea_hoy": 8969,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Posicionamiento Globant.** EMEA es la única región de esta pasada donde **la obligación ya está en vigor y es"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 9004,
+  "veredicto": "INTACTA",
+  "linea_hoy": 9004,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Regla, y es la única región con ley horizontal EN VIGOR aplicándose este año.** Las obligaciones de"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 9032,
+  "veredicto": "INTACTA",
+  "linea_hoy": 9032,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Plano AIS.** **EMEA es la única región con afiliación institucional ESCRITA en el código del plano**, y es"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 9057,
+  "veredicto": "INTACTA",
+  "linea_hoy": 9057,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 78 (2026-12-19) — la única región donde la clausura contractual la está abriendo la LEY, y ya hay un API que"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 9086,
+  "veredicto": "INTACTA",
+  "linea_hoy": 9086,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### Añadido pasada 79 (2026-12-19) — EMEA: la única región donde la obligación está EN VIGOR en los dos planos, y la que"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 9138,
+  "veredicto": "INTACTA",
+  "linea_hoy": 9138,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 80 (2026-12-19) — la única región con las DOS puertas en vigor, y la obligatoria de viaje tiene **CERO** cód"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 9671,
+  "veredicto": "INTACTA",
+  "linea_hoy": 9671,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "volumen absoluto de concesiones legibles: 115 de las 147 del mundo entero.** Y es la única región cuyas"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 9742,
+  "veredicto": "INTACTA",
+  "linea_hoy": 9742,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🥇🥇 **ES LA ÚNICA REGIÓN DONDE EL PR AL ESQUEMA SE PAGA SOLO, Y AHORA HAY DOS MEDICIONES QUE LO DICEN.**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10214,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10214,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Adopción — sigue siendo la única región donde se mueve el numerador de la reserva:**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10219,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10219,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🔑 **APAC es la única región donde el dato duro lo declara el NEGOCIO y no el viajero** — y por eso"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10293,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10293,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 126 (2026-12-30) — APAC: **la única región donde la adopción la declara el NEGOCIO y no sólo el viaj"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10319,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10319,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 125 (2026-12-30) — APAC: **la única región con una SANCIÓN REGULATORIA medible, y la única donde la "
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10330,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10330,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "EMPRESAS de viaje usando AI hoy** y **97 % con planes de usarla**. 🔑 **Es la única región de esta"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10396,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10396,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "AI en su próximo viaje (Agoda, vía Web in Travel). 🔑 **APAC es la única región donde la cifra de"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10416,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10416,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 122 (2026-12-30) — 🥇🥇 APAC es la ÚNICA región que esta pasada devolvió en forma de CÓDIGO, y lo publ"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10445,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10445,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Oportunidad Globant en APAC:** es la única región donde la pieza open source **ya existe, es"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10450,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10450,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 121 (2026-12-30) — la única región donde la adopción EMPRESARIAL supera a la del viajero, y la única"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10465,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10465,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Regulación — y aquí APAC es la única región con una medida ejecutada, no anunciada:**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10480,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10480,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🔑 **Es la única región cuya capa agentic tiene una pieza abierta y ADOPTADA en el corpus de esta"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10490,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10490,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 120 (2026-12-30) — la única región que publica adopción de EMPRESA y no sólo de viajero, y una sanci"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10536,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10536,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "incorporado en la pasada 118. 🔑 **APAC es la única región donde esta KB puede nombrar, a la vez, la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 10546,
+  "veredicto": "INTACTA",
+  "linea_hoy": 10546,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido pasada 118 (2026-12-29) — es la única región de esta pasada cuya afirmación de prensa tiene un ARTEFACTO AB"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 11199,
+  "veredicto": "INTACTA",
+  "linea_hoy": 11199,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La única región donde el rastreo de equipaje es una obligación regulatoria nacional — y no"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 11256,
+  "veredicto": "INTACTA",
+  "linea_hoy": 11256,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**APAC es la única región del mundo que ya multó a una empresa de viajes por sus algoritmos de"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 11503,
+  "veredicto": "INTACTA",
+  "linea_hoy": 11503,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La única región del mundo que BORRÓ su protección.** Conviene decirlo en esos términos porque"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 11638,
+  "veredicto": "INTACTA",
+  "linea_hoy": 11638,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "es la única región donde la **Receta 53** (servicing) no tiene un equivalente local porque no se"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 11857,
+  "veredicto": "INTACTA",
+  "linea_hoy": 11857,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 24) — tiempo compartido: la única región donde esto es un producto financiero, y la únic"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 11861,
+  "veredicto": "INTACTA",
+  "linea_hoy": 11861,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "financiero**, no un contrato de consumo. Es la única región medida donde eso es cierto, y cambia el"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12125,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12125,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**El hecho que ordena la región:** APAC es la única región donde el deber de este plano tiene"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12235,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12235,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Oferta medida: APAC es la ÚNICA región con código propio del plano** — el verificador japonés"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12292,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12292,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (pasada 33) — plano del certificado: la ÚNICA región donde el deber se mueve y el código que lo "
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12481,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12481,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**En este plano APAC no es un hueco de cobertura: es la única región del mundo con oferta de software"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12537,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12537,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**APAC ES EL PLANO.** Concentra los tres cupos mayores del mundo, es la única región con una"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12538,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12538,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**fórmula de reparto escrita en ley**, y es **la única región donde existe código de este plano**."
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12677,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12677,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-05 (pasada 41) — APAC · el cupo de visitante: ★ LA ÚNICA REGIÓN QUE ESTÁ CONSTRUYENDO EL PORTERO EN"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12729,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12729,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-06 (pasada 42) — APAC · el objeto perdido en custodia: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON CÓDIGO DEL"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12773,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12773,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-06 (pasada 43) — APAC · la piscina de uso público: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON REGISTRO OBLIG"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12816,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12816,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-06 (pasada 44) — APAC · la garantía de pago: ★★★ LA ÚNICA REGIÓN DEL MUNDO CON UN RIEL ESTATAL NACI"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12845,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12845,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "confirmar contra fuente oficial.** Si es cierto, **APAC pasa a ser la única región con un RELOJ sobre la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12900,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12900,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "⇒ **Es la única región del mundo donde todavía se puede influir en el FORMATO en vez de sufrirlo**, y la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 12912,
+  "veredicto": "INTACTA",
+  "linea_hoy": 12912,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-08 (pasada 46) — APAC · el certificado internacional de vacunación: ★★★ LA ÚNICA REGIÓN CON UN PILO"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 13019,
+  "veredicto": "INTACTA",
+  "linea_hoy": 13019,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "China, nominal-con-gracia en Corea y voluntario en Japón. Es la única región de la flota donde"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 13088,
+  "veredicto": "INTACTA",
+  "linea_hoy": 13088,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-10 (pasada 50) — el intercambio de distribución en APAC: 🥇 LA ÚNICA REGIÓN CON GOBERNANZA ESCRITA P"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 14049,
+  "veredicto": "INTACTA",
+  "linea_hoy": 14049,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🥇 **es la única región del conjunto donde la adopción EMPRESARIAL supera a la del viajero, y eso invierte el"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 14089,
+  "veredicto": "INTACTA",
+  "linea_hoy": 14089,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**En `travel` APAC no tiene obligación de portabilidad**, y sin embargo **es la única región con un agente de"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 14209,
+  "veredicto": "INTACTA",
+  "linea_hoy": 14209,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 82 (2026-12-23) — la celda **NO está vacía**: APAC es la única región con intermediario designado OBLIGATORI"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 14215,
+  "veredicto": "INTACTA",
+  "linea_hoy": 14215,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "excluidos** del Changi Airfreight Centre. ⇒ **APAC es la única región del censo donde el intermediario"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 14552,
+  "veredicto": "INTACTA",
+  "linea_hoy": 14552,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "✅ **LA ÚNICA REGIÓN DEL MUNDO QUE MEJORA DE VERDAD, Y SE PUEDE FECHAR — CON SU DENOMINADOR PEGADO.**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 14692,
+  "veredicto": "INTACTA",
+  "linea_hoy": 14692,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🔑 **Y la inversión que importa para un estudio: APAC es la única región donde la brecha entre adopción"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 14886,
+  "veredicto": "INTACTA",
+  "linea_hoy": 14886,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🔑 **Es la única región donde la cifra de la OFERTA supera a la de la DEMANDA**, y eso invierte el cuello de"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 15168,
+  "veredicto": "INTACTA",
+  "linea_hoy": 15168,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🥇 **El comprador de referencia es el ESTADO, y es la única región donde lo es.** **Perú:**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 15221,
+  "veredicto": "INTACTA",
+  "linea_hoy": 15221,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "guiado por AI. **Es la única región donde esta KB tiene una razón ESTRUCTURAL, y no sólo una"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 15933,
+  "veredicto": "INTACTA",
+  "linea_hoy": 15933,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La asimetría a favor, y es la única región donde aparece.** LATAM es, en esta KB, la región"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 16272,
+  "veredicto": "INTACTA",
+  "linea_hoy": 16272,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La oportunidad, y es la única región donde se puede vender «exportar» en lugar de «cumplir».**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 16412,
+  "veredicto": "INTACTA",
+  "linea_hoy": 16412,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La única región donde el límite de tripulación nace de una LEY LABORAL, y la única ausente del"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 16489,
+  "veredicto": "INTACTA",
+  "linea_hoy": 16489,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- **LATAM es la única región con una obligación *nueva* y fechada en este plano, y no es de"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 16741,
+  "veredicto": "INTACTA",
+  "linea_hoy": 16741,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "el margen más grande, porque es la única región de las cuatro que convierte el registro de franjas"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 17012,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17012,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "flota: es la única región con un proyecto de ley específico sobre puntos y millas.**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 17287,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17287,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "margen es el mayor medido.** Es la única región del mundo donde la autorización de viaje de un menor"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 17396,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17396,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Añadido 2026-12-03 (34.ª pasada) — plano de la propina: LATAM es la única región cuyo deber crea una institución"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 18176,
+  "veredicto": "INTACTA",
+  "linea_hoy": 18176,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 52 — la franja horaria: 🥇🥇 LATAM VUELVE A INVERTIR LA HISTORIA — ES LA ÚNICA REGIÓN DEL MUNDO QUE PUBLICA SU"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 18219,
+  "veredicto": "INTACTA",
+  "linea_hoy": 18219,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "#### Pasada 53 — derechos del pasajero ferroviario: 🔴🔴 NO HAY DEBER PORQUE NO HAY FERROCARRIL — Y ES LA ÚNICA REGIÓN DON"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 19454,
+  "veredicto": "INTACTA",
+  "linea_hoy": 19454,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "matiz: **en el peldaño de la población obligada, LATAM es la única región del mundo donde hay código, y"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 21244,
+  "veredicto": "INTACTA",
+  "linea_hoy": 21244,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- **APAC — vender la CONSTRUCCIÓN y los DERECHOS.** Es la única región levantando el portero (Fuji 2026)."
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 21670,
+  "veredicto": "INTACTA",
+  "linea_hoy": 21670,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| **Regla de las 3 horas** del cashless indio | ⚠️ ABIERTO — **ÍTEM DE MAYOR VALOR DEL PLANO** | Una fuente secundaria a"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 23162,
+  "veredicto": "INTACTA",
+  "linea_hoy": 23162,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| **North America** | **1 de 8** | La única región donde el regulador publica la base de navegación (FAA CIFP) — y su le"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 23234,
+  "veredicto": "INTACTA",
+  "linea_hoy": 23234,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| **North America** | Micromovilidad — deber municipal de datos | **La única región donde el dato se exige por permiso ("
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 24051,
+  "veredicto": "INTACTA",
+  "linea_hoy": 24051,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**copyleft**. **APAC** pone el **apetito**, y es la única región donde **la adopción empresarial (79 %) supera"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 24384,
+  "veredicto": "INTACTA",
+  "linea_hoy": 24384,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| APAC | 🥇 **la única región con intermediario obligatorio YA VIGENTE** (Singapur/AVS) **y cero código abierto** |"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 25240,
+  "veredicto": "INTACTA",
+  "linea_hoy": 25240,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| **`G92-1`** | 🥇🥇 **No se sabe POR QUÉ `au-nsw` declara 131/131 y Japón 3/670**: la serie mide el qué y el cuándo, no l"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 25331,
+  "veredicto": "INTACTA",
+  "linea_hoy": 25331,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| EMEA | 🥇🥇 **la única región donde el arreglo barato rinde: 20/135 = 14,81 % en SPDX, once veces North America, y Franc"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 25357,
+  "veredicto": "INTACTA",
+  "linea_hoy": 25357,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| EMEA | 🥇🥇 **la única región donde el arreglo barato rinde: 20/135 = 14,81 % en SPDX**, once veces North America; **inf"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 25570,
+  "veredicto": "INTACTA",
+  "linea_hoy": 25570,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| North America | 🥇🥇 **La ÚNICA región puntuable del plano (`E5 = 31 ≥ 30`), con la tasa de columna más alta del mundo m"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 25696,
+  "veredicto": "INTACTA",
+  "linea_hoy": 25696,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| APAC | 🥇🥇 **la única región donde la empresa (79 %, Expedia) va por DELANTE del viajero (64 %, Booking.com)**: el comp"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 26148,
+  "veredicto": "INTACTA",
+  "linea_hoy": 26148,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "4. 🔴 **EMEA es la única región que NINGÚN canal de API ha destapado en TRES idiomas** (inglés 0, castellano 0,"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 26742,
+  "veredicto": "INTACTA",
+  "linea_hoy": 26742,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "3. **APAC sigue siendo la única región donde la OFERTA va por delante de la demanda** (79 % de empresas contra"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 27498,
+  "veredicto": "INTACTA",
+  "linea_hoy": 27498,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "2. **LA INVERSIÓN OFERTA/DEMANDA SEPARA APAC DEL RESTO.** APAC es la única región donde la adopción"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 27592,
+  "veredicto": "INTACTA",
+  "linea_hoy": 27592,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "5. 🥇 **APAC ES LA ÚNICA REGIÓN DONDE EL PLANO COMERCIAL TOCA EL PLANO DE CÓDIGO DE ESTA KB.** La"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 27662,
+  "veredicto": "INTACTA",
+  "linea_hoy": 27662,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### 🥇 La única región donde la OFERTA va por delante de la DEMANDA"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 27798,
+  "veredicto": "INTACTA",
+  "linea_hoy": 27798,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🔑 **APAC es la única región donde el numerador de la reserva se mueve, y es también la única donde"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 28098,
+  "veredicto": "INTACTA",
+  "linea_hoy": 28098,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- **Regulación — la única región con una obligación NOMBRADA, FECHADA y YA EXIGIBLE sobre el habla"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 28419,
+  "veredicto": "INTACTA",
+  "linea_hoy": 28419,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "*medir* dónde se cae entre recomendación y reserva. **Es la única región donde la pieza de"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 28436,
+  "veredicto": "INTACTA",
+  "linea_hoy": 28436,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Regulación: es la única región con obligación exigible HOY** — art. 50 del Reglamento de IA, que"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 28754,
+  "veredicto": "INTACTA",
+  "linea_hoy": 28754,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La única región con obligación vinculante y calendario, y esta pasada se verifica en EUR-Lex, no"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 29656,
+  "veredicto": "INTACTA",
+  "linea_hoy": 29656,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Regulación — y es la única región donde el movimiento de 2026 fue DESREGULADOR.** En marzo de 2026"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 29763,
+  "veredicto": "INTACTA",
+  "linea_hoy": 29763,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "2. **LATAM es la única región cuyo comprador de 2026 fue un MINISTERIO** (Perú ×1, Argentina ×1,"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 29765,
+  "veredicto": "INTACTA",
+  "linea_hoy": 29765,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "venta, el pliego y la exigencia de código abierto son otros — y es la única región donde una"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 29875,
+  "veredicto": "INTACTA",
+  "linea_hoy": 29875,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🥇🥇 **Es la única región donde el COMPRADOR de 2026 fue un gobierno, y ahora van cuatro casos.** A"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 30043,
+  "veredicto": "INTACTA",
+  "linea_hoy": 30043,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Civitatis** publica sobre confianza *«AI-powered, human-led»*. 🔑 **Es la única región donde el"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 30158,
+  "veredicto": "INTACTA",
+  "linea_hoy": 30158,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "mercado de distribución estructuralmente distinto?*—. **Es la única región donde la regulación"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 30176,
+  "veredicto": "INTACTA",
+  "linea_hoy": 30176,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "Agoda, **~63 % probable para el próximo viaje**. **Es la única región donde el dato de adopción"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 30330,
+  "veredicto": "INTACTA",
+  "linea_hoy": 30330,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Oportunidad, con la medición de esta pasada detrás:** EMEA es la única región que **sí** aparece en"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 30705,
+  "veredicto": "INTACTA",
+  "linea_hoy": 30705,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "~**63 %** probable para el próximo viaje. 🔑 **Es la única región donde la adopción EMPRESARIAL medida"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 30752,
+  "veredicto": "INTACTA",
+  "linea_hoy": 30752,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "3. **La única región donde la adopción EMPRESARIAL supera a la de consumidor es APAC** (79 % vs 64 %)."
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 31678,
+  "veredicto": "INTACTA",
+  "linea_hoy": 31678,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "4. ⚖️ **La única región con desregulación en marcha es NA** (marco federal único, marzo 2026) **y es la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 32033,
+  "veredicto": "INTACTA",
+  "linea_hoy": 32033,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🎯 **Oportunidad:** **es la única región donde el titular regional tiene un artefacto MIT debajo.**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 32414,
+  "veredicto": "INTACTA",
+  "linea_hoy": 32414,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Regulación — y es la única región con una sanción grande sobre la mesa:** el regulador de mercado"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 32490,
+  "veredicto": "INTACTA",
+  "linea_hoy": 32490,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Regulación — y es la única región con movimiento declarado:** el foco de los reguladores es la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 32547,
+  "veredicto": "INTACTA",
+  "linea_hoy": 32547,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Oportunidad para el estudio:** es la única región donde el cliente probable **ya tiene la IA"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 32674,
+  "veredicto": "INTACTA",
+  "linea_hoy": 32674,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🔑 **APAC es la única región donde la oferta va por DELANTE de la demanda** (79 % de empresas contra 53 %"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 33060,
+  "veredicto": "INTACTA",
+  "linea_hoy": 33060,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Regulación — la única región con fuente de verdad.** El **EU AI Act** entra en aplicación plena, y la"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 33100,
+  "veredicto": "INTACTA",
+  "linea_hoy": 33100,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La oportunidad para el estudio.** **APAC es la única región que aporta código al plano abierto** —"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 33177,
+  "veredicto": "INTACTA",
+  "linea_hoy": 33177,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "convierte en la única región donde se documenta adopción creciente y confianza decreciente a la vez."
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 33195,
+  "veredicto": "INTACTA",
+  "linea_hoy": 33195,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- 🥇 **La ÚNICA región con una FECHA.** El **AI Act** de la UE clasifica las herramientas de viaje por"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 33369,
+  "veredicto": "INTACTA",
+  "linea_hoy": 33369,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🥇 **La única región donde el canal de CÓDIGO devolvió algo, y sólo al preguntar en el idioma"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 33524,
+  "veredicto": "INTACTA",
+  "linea_hoy": 33524,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- **Canal de código:** **la única región que volvió a producir algo** — `1sdv/TripStar`"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 34386,
+  "veredicto": "INTACTA",
+  "linea_hoy": 34386,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- **Oportunidad:** es la única región donde **el inventario se está exponiendo a agentes ajenos por"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 34731,
+  "veredicto": "INTACTA",
+  "linea_hoy": 34731,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**La única región cuyo instrumento principal NO está en vigor** — y la que, aun así, tiene el"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 34818,
+  "veredicto": "INTACTA",
+  "linea_hoy": 34818,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "## Oportunidades por región — pasada 174 (2027-01-01): **EMEA es la única región con una fecha de cumplimiento dura en e"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 34936,
+  "veredicto": "INTACTA",
+  "linea_hoy": 34936,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "## Oportunidades por región — pasada 175 (2027-01-01): **North America tiene la primera ley de AI de aplicación general "
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 34983,
+  "veredicto": "INTACTA",
+  "linea_hoy": 34983,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🥇🥇🥇 **Es la única región con un marco de gobernanza escrito específicamente para AGENTES, y esta KB"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 35098,
+  "veredicto": "INTACTA",
+  "linea_hoy": 35098,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "> la 176 (`intel/market.md:35150`) afirma ser *«la única región donde adopción alta y norma en"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 35150,
+  "veredicto": "INTACTA",
+  "linea_hoy": 35150,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "- **Oportunidad de estudio:** es la única región donde **adopción alta y norma en vigor coexisten"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 35262,
+  "veredicto": "INTACTA",
+  "linea_hoy": 35262,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "la única región de esta tabla donde dos regímenes vecinos divergen a propósito**, y eso es"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea_censo": 35431,
+  "veredicto": "INTACTA",
+  "linea_hoy": 35431,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "77 VECES.** `grep -oic 'la única región donde'`: **69 en `intel/market.md`**, 3 en `intel/trends.md`,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 1405,
+  "veredicto": "INTACTA",
+  "linea_hoy": 1405,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### Tendencia 51 — APAC es la única región que *borró* su protección, y conviene decirlo así"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 3224,
+  "veredicto": "INTACTA",
+  "linea_hoy": 3224,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "(fecha exacta discrepante entre fuentes) y es hoy la única región donde el derecho **retrocedió**;"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 3591,
+  "veredicto": "INTACTA",
+  "linea_hoy": 3591,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "## 193. Corea es la única región donde el deber se mueve y el código que lo implementa ya existe"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 5944,
+  "veredicto": "INTACTA",
+  "linea_hoy": 5944,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "alta**, APAC es **la única región con un plazo citable sobre la garantía de pago**, y esta flota sabe"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 6042,
+  "veredicto": "INTACTA",
+  "linea_hoy": 6042,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "es la única región del mundo donde todavía se puede influir en él en vez de sufrirlo.**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 17182,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17182,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "## 642. 🥇🥇🥇 **LATAM rompe seis pasadas de cero y resulta ser la ÚNICA región del plano con código** — 2026-12-28, pasada"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 17184,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17184,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Seis pasadas consecutivas midieron LATAM a cero en el plano nominado. En ésta es la única región que no"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 17252,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17252,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| **`85-P3`** presencia por región | ✅ **ACIERTO 4/4 por la letra** | NA fragmentada sin cifra nacional ✔ · EMEA con cif"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 30408,
+  "veredicto": "INTACTA",
+  "linea_hoy": 30408,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### 2. APAC es la única región donde la OFERTA va por delante de la DEMANDA"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 32085,
+  "veredicto": "INTACTA",
+  "linea_hoy": 32085,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### 5. 🔴 Regulación: EMEA es la única región con fuente, y van DOS pasadas con APAC y LATAM mudas"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 32177,
+  "veredicto": "INTACTA",
+  "linea_hoy": 32177,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### 15. EMEA es la única región del vertical con una FECHA de cumplimiento, y es el 2 de agosto de 2027"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 33781,
+  "veredicto": "INTACTA",
+  "linea_hoy": 33781,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "### 79. 🥇🥇🥇 APAC es la única región con un marco escrito para AGENTES, y para un concierge de viajes lo decisivo es una "
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 34236,
+  "veredicto": "INTACTA",
+  "linea_hoy": 34236,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "🔴🔴 **`178-G2`:** `grep -oic 'la única región donde'` = **77** (69 en `intel/market.md`). **Es el"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea_censo": 34339,
+  "veredicto": "INTACTA",
+  "linea_hoy": 34339,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "1. 🥇🥇🥇 **AUDITAR LAS 76 APARICIONES RESTANTES DE «LA ÚNICA REGIÓN DONDE» (`178-G2`, § 2).**"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 793,
+  "veredicto": "INTACTA",
+  "linea_hoy": 793,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Por qué esta receta es de EMEA y no global.** Es la única región donde esto"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 1415,
+  "veredicto": "INTACTA",
+  "linea_hoy": 1415,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "2. **La rama de LATAM no es un *no-op*: es `retain: True`.** Es la única región donde hoy no hay"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 3811,
+  "veredicto": "INTACTA",
+  "linea_hoy": 3811,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Qué resuelve.** Corea es la única región que publicó **una aritmética** sobre millas, y por eso es"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 16211,
+  "veredicto": "INTACTA",
+  "linea_hoy": 16211,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| **EMEA** | 🥇 **AI Act, en aplicación plena** + directrices de transparencia | **Es la única región con obligación dura"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 17717,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17717,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "tres veces** (Perú 2026-04-07, Argentina 2026-05-11, Chile). **Es la única región donde una licencia"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 17839,
+  "veredicto": "INTACTA",
+  "linea_hoy": 17839,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "| **LATAM** | **pliego público** | la higiene de licencia COMO ENTREGABLE: cuatro compradores de gobierno en 2026 (Perú "
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 21640,
+  "veredicto": "INTACTA",
+  "linea_hoy": 21640,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Por qué esta receta y no otra para LATAM:** es la única región donde el canal devolvió **despliegues de AI"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea_censo": 23669,
+  "veredicto": "INTACTA",
+  "linea_hoy": 23669,
+  "desplazamiento": 0,
+  "grupo": "APILA",
+  "texto": "**Cuándo.** Se va a escribir *«la única región donde…»*, *«ninguno…»*, *«no existe…»*, *«el primero…»*"
+ }
+]

@@ -12875,3 +12875,125 @@ Re-medida con `LC_ALL=C.UTF-8` (`Patrón 427`): `sin concesión` da **615** apar
 ficheros, de las cuales **264 son `SIN CONCESIÓN` en mayúscula**. En locale `C` —el del entorno— el
 mismo `grep -i` devuelve **351**. **La diferencia es EXACTAMENTE el recuento en mayúsculas**, y esa
 identidad se verificó en **9 de 9** términos acentuados probados. Detalle y tabla en `intel/trends.md`.
+
+## 2027-01-01 — pasada 181: **cero fundacionales nuevos por DÉCIMA pasada, y lo que entra son 88 concesiones LEÍDAS DEL FICHERO — más la prueba de que el «sin declaración» de esta KB medía el CANAL, no el repositorio**
+
+> **Serie de ruido #377.** Fichero que **APILA AL FINAL**.
+
+### `181-P4` — ACIERTO: 102 sondeados de una población de 102, y la cifra honesta es **7, no 14**
+
+**La cota pedía ≥ 60 de 102.** Se sondearon **los 102**, en el **fichero de concesión** y no en el
+manifiesto: **10 grafías × 2 ramas**, corte al primer acierto, con `curl -s -o FICHERO -w '%{http_code}'`
+(**nunca `curl -sI`** — `Patrón 305`). **776 peticiones, 88 × `200` y 688 × `404`, y ningún otro
+código**: el canal salió limpio. Controles antes de leer nada: un **positivo** conocido
+(`Bahmni/openmrs-module-bahmniapps`, 18.072 B) y un **negativo** (`…/NO_SUCH_LICENCE_FILE_181`, 404).
+**Los dos sostuvieron.**
+
+| resultado | n | nota |
+|---|---:|---|
+| **Declaran en el FICHERO de concesión** | **88** | con grafía, rama y bytes, abajo |
+| Declaran por **REUSE** (`REUSE.toml` + `LICENSES/`) | **1** | `KDE/itinerary` — **no estaba sin declarar: declaraba POR FICHERO** |
+| 🔴 **No son slugs de repositorio** | **6** | rutas de fichero admitidas por su FORMA — ver `181-D4` |
+| **Sin declaración en NINGÚN canal probado** | **7** | sobre **96 slugs reales ⇒ 7,3 %** |
+
+🔑 **La respuesta ingenua habría sido «14 de 102 = 13,7 %». La respuesta verdadera es «7 de 96 =
+7,3 %», y está a 1,9× de distancia.** Las dos correcciones van en el mismo sentido: **el denominador
+estaba inflado con no-repositorios y el numerador con un repositorio que sí declara.**
+
+### 🥇🥇🥇 Lo que esta pasada compra de verdad: **86,3 % de los «sin declaración» SÍ declaraban**
+
+**88 de los 102** tienen fichero de concesión. Estos 102 entraron en la población **precisamente por
+no declarar en el manifiesto** (`package.json`, `pyproject.toml`, `DESCRIPTION`, `composer.json`).
+⇒ **El `sin declaración en manifiesto` de esta KB nunca midió el repositorio: medía el canal.**
+**Y el canal equivocado, para 88 de 102.**
+
+| familia leída del fichero | n |
+|---|---:|
+| **Apache-2.0** | 12 |
+| **MIT** | 11 + 3 resueltos en 2.ª vuelta = **14** |
+| **GPL-3.0** | 1 + 4 (rescatados de un falso `AGPL`, ver `181-D1`) + 2 = **7** |
+| **PolyForm-Noncommercial-1.0.0** | **6** (5 por texto + 1 por expresión SPDX) |
+| **CC-BY-NC / CC-BY-SA (no comerciales)** | 4 |
+| **LGPL** | 4 + 2 = **6** |
+| **CC-BY** | 4 + 1 = **5** |
+| **PROPIETARIA declarada** | 6 |
+| **MPL-2.0** · **BSD** | 3 · 3 |
+| **AGPL-3.0 (real, una sola)** | **1** |
+| CC0-1.0 · EUPL · GPL-2.0 | 1 · 1 · 1 |
+| **Aviso de copyright SIN concesión** | **8** |
+| Dominio público del Gobierno de EE. UU. | 1 |
+| `n8n` *Sustainable Use License* (no es open source) | 1 |
+| Acuerdo de click (`visa/trusted-agent-protocol`) | 1 |
+| Licencia W3C de contribuidores | 1 |
+
+### 🔴🔴 **8 de las 88 PROHÍBEN FACTURAR, y seis son la misma licencia poco conocida**
+
+| repo | grafía | bytes | familia |
+|---|---|---:|---|
+| [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | `LICENSE` | 16.696 | CC BY-NC-SA 4.0 |
+| [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | `LICENSE` | 20.276 | CC BY-NC-SA 4.0 |
+| [`gadec-uk/departures-board`](https://github.com/gadec-uk/departures-board) | `LICENSE` | 225 | CC BY-NC-SA 4.0 |
+| [`apljacob/travel-agent`](https://github.com/apljacob/travel-agent) | `LICENSE` | 1.607 | CC BY-NC 4.0 |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | `LICENSE` | 4.623 | **PolyForm Noncommercial 1.0.0** |
+| [`majidkabir/Carbonara`](https://github.com/majidkabir/Carbonara) | `LICENSE` | 4.563 | **PolyForm Noncommercial 1.0.0** |
+| [`majidkabir/Sootcase`](https://github.com/majidkabir/Sootcase) | `LICENSE` | 4.563 | **PolyForm Noncommercial 1.0.0** |
+| [`mater1996/travel-planning`](https://github.com/mater1996/travel-planning) | `LICENSE` | 4.626 | **PolyForm Noncommercial 1.0.0** |
+| [`ianTPE/tetra-unfold`](https://github.com/ianTPE/tetra-unfold) | `LICENSE` | 4.749 | **PolyForm Noncommercial 1.0.0** |
+| [`CarregaErvilhas/nap-dashboard`](https://github.com/CarregaErvilhas/nap-dashboard) | `LICENSE` | 6.495 | **PolyForm-NC vía expresión SPDX** |
+
+🔑 **`majidkabir/Carbonara` y `majidkabir/Sootcase` traen el MISMO cuerpo, 4.563 B exactos** — el
+mismo dueño aplicando la misma plantilla. **No es un doble recuento** (lección `89-D4` de `retail`):
+son **dos repositorios reales** con el mismo texto. **Ocho repositorios, seis cuerpos distintos.**
+
+### 🔴 `181-D8` — una sonda estrecha habría perdido **más de la mitad**, y está medido
+
+| sonda | aciertos de 88 | **perdidos** |
+|---|---:|---|
+| `LICENSE` en `main` solamente | 40 | 🔴 **48 (54,5 %)** |
+| cualquier grafía, pero sólo `main` | 52 | 🔴 **36 (40,9 %)** |
+| sólo `LICENSE`, cualquier rama | 67 | **21 (23,9 %)** |
+| **10 grafías × 2 ramas (la de esta pasada)** | **88** | — |
+
+**Grafías que acertaron:** `LICENSE` 67 · `LICENSE.md` 12 · `LICENSE.txt` 6 · **`LICENCE` 2** ·
+`LICENSE-MIT` 1. **Ramas:** `main` 52 · `master` 36.
+
+🥇 **Y las DOS grafías británicas son las dos de EMEA**, lo cual no es casualidad de muestra sino de
+quién escribe:
+- [`eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework`](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework)
+  — `LICENCE`, **249 B**, y su texto usa *«is **licenced** under»*: **CC BY 4.0**, de la **Comisión
+  Europea**. Artefacto de identidad del viajero, que es capa fundacional de este vertical.
+- [`swlines/CIFReader`](https://github.com/swlines/CIFReader) — `LICENCE`, **32.607 B**, ferroviario
+  del Reino Unido.
+
+⇒ **`89-D9` de `retail` se re-compra aquí con datos propios: cuatro grafías no son un barrido.**
+
+### 🔴 `181-D3` — una concesión **en italiano y DOBLE**, clasificada como `MIT` a secas
+
+[`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it),
+`LICENSE`, **2.082 B**. Mi primera vuelta devolvió **`MIT`**. El fichero empieza así:
+
+> *«Questo repository usa **due licenze**. 1. Script (cartella `green-claims-it/scripts/`): licenza
+> **MIT** … 2. **Tutto il resto** (`SKILL.md`, `references/`, `assets/`, README e documentazione):
+> **Creative Commons Attribuzione 4.0** (CC BY 4.0)»*
+
+🔑 **MIT cubre SÓLO la carpeta `scripts/`. El SKILL, las referencias y los assets —es decir, la parte
+que un estudio querría reutilizar— son CC BY 4.0, con atribución obligatoria.** Un lector que se
+quede con «MIT» **se equivoca justo en la parte que le importa**. Es la clase `P89-4` de `retail`
+(la frontera de licencia dentro del módulo) y aquí llega en un **cuarto idioma: italiano**, después
+de inglés, español y portugués.
+
+### 🔴 Dos concesiones más que son **por fichero**, no por repositorio
+
+- **`swlines/CIFReader`**: *«All files with exception of those listed below are under GPL v3»*, y las
+  excepciones nombradas son `locations/allStations.csv` y `locations/associations.csv`, **CC BY-SA 3.0**.
+- **`KDE/itinerary`**: nada en 10 grafías × 2 ramas, pero **`REUSE.toml` (200)** y
+  **`LICENSES/LGPL-2.0-or-later.txt` (200)**. ⇒ **Sexto canal de declaración de esta KB: la
+  especificación REUSE.** (Los cinco anteriores: fichero de concesión, manifiesto, badge de README,
+  campo de API, expresión SPDX.)
+
+### 📋 Fundacionales nuevos: **cero, décima pasada consecutiva**
+
+El canal global devolvió **25 de 25 ya en censo** y el canal regional de repos **0 slugs** (27.ª
+saturación). **No se promueve ninguna fila a fundacional**, porque promover sin candidato es
+exactamente el relleno que esta KB prohíbe. El criterio sigue siendo el de la 172: **concesión
+permisiva LEÍDA DEL FICHERO + push en los últimos 12 meses + que no sea un proyecto personal.**

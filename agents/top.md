@@ -12313,3 +12313,74 @@ Dos filas de este fichero **no** se tocan porque la auditoría no las alcanzó; 
 que **3 de las 48 apariciones adjudicadas no son afirmaciones**, sino las frases con las que esta KB
 **cuenta el constructo**. Detalle en `intel/market.md` → `## Oportunidades por región — pasada 180` y
 en `compose/code/p180-unica/adjudicacion180.tsv`.
+
+## 2027-01-01 — pasada 181: **el texto de la GPL-3.0 NOMBRA a la AGPL en su § 13, y por eso 4 de cada 5 veredictos «AGPL» de esta pasada eran GPL-3.0 — el error más caro que puede cometer un estudio que aloja un agente de reserva**
+
+> **Serie de ruido #375.** Fichero que **APILA AL FINAL**: esta sección se añade al final y no se
+> reescribe nada de lo de arriba.
+
+### 🔴🔴🔴 `181-D1` — la cadena `GNU Affero General Public License` aparece DENTRO de la GPL-3.0
+
+**Medido, y reproducible con una línea.** El texto canónico de la **GPL-3.0** contiene la cadena
+`GNU Affero General Public License` **tres veces**, todas en su **§ 13** (*«13. Use with the GNU
+Affero General Public License»*), que es la cláusula de compatibilidad. ⇒ **Cualquier clasificador
+que pruebe la cadena AGPL sobre el CUERPO ENTERO antes de resolver GPL-3.0 etiqueta como AGPL-3.0
+todos los ficheros GPL-3.0 que encuentre.**
+
+**Daño medido en esta pasada: 4 de 5 veredictos `AGPL-3.0` eran falsos (80,0 %).**
+
+| slug | veredicto 1.ª vuelta | apariciones de `Affero` | cabecera real | **veredicto correcto** |
+|---|---|---:|---|---|
+| [`Abrechen2/TravStats`](https://github.com/Abrechen2/TravStats) | AGPL-3.0 | **17** | *«under the terms of the GNU Affero General Public Lic…»* | ✅ **AGPL-3.0** (correcto) |
+| [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | AGPL-3.0 | **3** | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+| [`interline-io/transitland-lib`](https://github.com/interline-io/transitland-lib) | AGPL-3.0 | **3** | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+| [`swlines/CIFReader`](https://github.com/swlines/CIFReader) | AGPL-3.0 | **3** | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+| [`nick-knowles/NeTEx-XML`](https://github.com/nick-knowles/NeTEx-XML) | AGPL-3.0 | **2** | *«free software: you can redistribute it … under the terms of the GNU General Public License … version 3»* | 🔴 **GPL-3.0** |
+
+🔑 **El discriminador es el RECUENTO, y es nítido: exactamente 3 apariciones = la referencia cruzada
+del § 13; ≥ 17 = una concesión AGPL de verdad.** (`NeTEx-XML` da 2 porque su fichero repliega las
+líneas: el § 13 está entero en su línea 180.) El discriminador alternativo, y más barato, es **leer
+la CABECERA** y no el cuerpo. ⇒ **`Patrón 440`.**
+
+### 🔴 Por qué este defecto es el caro, y no uno de contabilidad
+
+**GPL-3.0 y AGPL-3.0 no son una gradación: se separan exactamente en lo que hace un agente de
+viajes.** El **§ 13 de la AGPL** obliga a ofrecer el código fuente **a quien interactúe con el
+programa A TRAVÉS DE UNA RED** — que es, literalmente, la forma de operar de un concierge o un motor
+de reserva alojado. ⇒ **El error muerde en las DOS direcciones:**
+
+- **Llamar AGPL a un GPL-3.0** (lo que pasó 4 veces) **bloquea un reúso que SÍ estaba permitido.**
+- **Llamar GPL a un AGPL** (lo que pasaría con `Abrechen2/TravStats` si el recuento se leyera al
+  revés) **embarca un incumplimiento en producción.**
+
+**Ninguna de las dos se detecta en revisión de código: se detecta leyendo la cabecera del fichero.**
+
+### 📋 Canal global — **décima saturación consecutiva, y la más limpia: 25 de 25**
+
+Las cuatro consultas globales obligadas se corrieron y se reportan **sin cota** (la nominación 6 de
+la 180 marca el canal ⚠️ **NO RE-NOMINAR**; sellar aquí habría sido gastar cota en descubrimiento).
+**Resultado: 25 de 25 candidatos YA ESTABAN EN EL CENSO.** Cero filas nuevas, y **cero filas de
+relleno**: no se escribe una fila por tener algo que escribir.
+
+| candidato devuelto por el canal global | ¿en el censo? |
+|---|---|
+| `yealexchen/flyai` · `Azure-Samples/azure-ai-travel-agents` · `nirbar1985/ai-travel-agent` | ✅ ya, las tres |
+| `bytewiz3/TravelGPT` · `tonykipkemboi/trip_planner_agent` · `virajmishra1/wander-agent` | ✅ ya, las tres |
+| `michaelpersonal/trip-optimizer` · `JourniOne-ai/JourniOne-Planning-Skills` · `busrarafa/ai-travel-planner` | ✅ ya, las tres |
+| `pydevcasts/travelai` · `birajcoder/travel-guide-ai` · `luillyfe/travel-agent` · `lohiyah/tripwhisperer` | ✅ ya, las cuatro |
+| `ezahpizza/travel-agent-backend` · `angelfire/traveling` · `philipposk/Travel` | ✅ ya, las tres |
+| `Qloapps/QloApps` · `icaro` · `travilo` · `travelcrm` · `espocrm` · `nocobase` · `imcody/ASP.NET-MVC-…` | ✅ ya, los siete |
+| `otaip` (`TelivityAI/otaip`) | ✅ ya |
+| `phptravels/phptravels` | ✅ ya — y **sigue siendo el 404 que midió la 180** |
+
+🔑 **Y el patrón de la fuente no cambió:** la consulta del vertical vuelve a devolver **páginas de
+`phptravels.com`**, que vende una versión comercial junto a la abierta. **La 180 ya midió que
+`phptravels/phptravels` no resuelve.** Una consulta que devuelve marketing del mismo dominio por
+segunda pasada no es una fuente: es un resultado de SEO.
+
+### 📋 Celdas de este fichero tocadas por `181-P4`
+
+**Ninguna fila se reescribe en esta pasada.** Las 88 concesiones leídas hoy del **fichero** (no del
+manifiesto) se publican en `repos/foundations.md` con grafía, rama y bytes, porque es ahí donde
+viven los slugs afectados. Lo que cambia aquí es **cómo se clasifica**, no qué se publica: ver
+`Patrón 440` y `Patrón 441` en `compose/patterns.md`.

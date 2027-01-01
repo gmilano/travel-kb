@@ -34774,3 +34774,205 @@ vertical devolvió **PHPTRAVELS** como plataforma *«MIT, GPL, Apache-2.0»* cua
    comparativa**, y **las dos que se perdieron son las que enseñaron algo**. **Mantener el mínimo de 3
    perdibles y la comparativa, y añadir uno nuevo: MEDIR LA POBLACIÓN DE CADA COTA ANTES DE SELLARLA**
    (`180-D1` / `Patrón 436`) — una cota con `n` inalcanzable no es ciega, es inválida.
+
+## Añadido 2027-01-01 (pasada 181) — **5 ACIERTO / 0 REFUTADA, y eso NO es una buena pasada: las cinco cotas acertaron y la lección cara vino de un defecto que NINGUNA cota cubría**
+
+> **Serie de ruido #381.** Fichero que **APILA AL FINAL**.
+
+🔴 **Léase el marcador al revés.** La 180 cerró **3–2–1** y escribió que *«las dos que se perdieron son
+las que enseñaron algo»*. La 181 cierra **5–0** y **lo confirma por contraste**: el hallazgo que
+cambia cómo trabaja esta KB —`181-D1`— **no estaba sellado en ninguna cota**. **Un 5 de 5 es una
+señal sobre las cotas, no sobre la pasada**, y abajo se dice cuál de las cinco era menos perdible de
+lo que el sobre creía.
+
+### 1. 🥇🥇🥇 `181-D1` — **el texto de la GPL-3.0 NOMBRA a la AGPL, y por eso 4 de 5 veredictos «AGPL» eran falsos**
+
+El texto canónico de la **GPL-3.0** contiene `GNU Affero General Public License` **tres veces**, en su
+**§ 13** (cláusula de compatibilidad). Un clasificador que pruebe esa cadena sobre el **cuerpo entero**
+antes de resolver GPL-3.0 **etiqueta AGPL todo GPL-3.0 que encuentre**. **Medido: 4 de 5 (80,0 %).**
+Sólo `Abrechen2/TravStats` es AGPL de verdad (**17** apariciones, cabecera Affero); `SebAlbert/osm2railML`,
+`interline-io/transitland-lib`, `swlines/CIFReader` y `nick-knowles/NeTEx-XML` son **GPL-3.0**.
+
+🔑 **El discriminador es el RECUENTO (3 = § 13; ≥ 17 = concesión real) o, más barato, LA CABECERA.**
+🔴 **Y por qué es el defecto caro de la pasada:** GPL-3.0 y AGPL-3.0 se separan **exactamente** en lo
+que hace un agente de reserva alojado — el **§ 13 de la AGPL** obliga a entregar fuente a quien
+interactúe **por red**. **Llamar AGPL a un GPL-3.0 bloquea un reúso permitido; llamar GPL a un AGPL
+embarca un incumplimiento.** ⇒ `Patrón 440`.
+
+### 2. 🥇🥇🥇 `181-P1` ACIERTO — **el defecto no era una celda ni una sección: era un CONSTRUCTO en 9 celdas, y la 180 anotó 2**
+
+Censado *«EMEA es la única región con obligación dura / real / exigible»*: **9 celdas portadoras**.
+La 180 anotó `:5609` y `:8625`. **Las otras 7 seguían en pie.** Y la más grave —**`intel/market.md:23668`**—
+**se refuta sola**: la fila `EMEA` dice *«única región con ley horizontal en vigor»* y **la fila `APAC`,
+dos más abajo de la misma tabla**, dice *«ley coreana en vigor desde 22-01-2026»*.
+🔑 **Ninguna pasada había leído las dos filas juntas.** ⇒ `Patrón 438` se amplía: **la unidad de error
+es el constructo, y es MÁS GRANDE que la sección.**
+
+### 3. 🥇🥇 `181-P3` ACIERTO — **`Patrón 439` se reproduce con el ORDEN exacto, 4 de 4, en muestra disjunta**
+
+**44 adjudicadas a mano**, 11 por región, semilla 181, sobre el residuo tras los dos muestreos previos:
+**North America 33,3 % · EMEA 30,0 % · APAC 18,2 % · LATAM 0,0 %** (la 180: 30,0 / 25,0 / 16,7 / 0,0).
+**Mismo orden, las cuatro.** Una estratificación que se repite en dos muestras independientes no es
+ruido de muestreo.
+
+🔴 **Y el límite que el sobre declaró se cumplió:** el residuo no es aleatorio. Quedaban **APAC 51 ·
+EMEA 44 · NA 13 · LATAM 13**, así que las 11 de NA son el **84,6 %** de lo que quedaba y las de APAC el
+**21,6 %**. **El ORDEN se reproduce; las tasas absolutas entre regiones no son comparables con esas
+fracciones, y no se presentan como si lo fueran.** 🔑 **Eso no se pudo separar con `n = 40`, y se dice
+en vez de taparse.**
+
+### 4. 🥇🥇 `181-P4` ACIERTO — **el «sin declaración» de esta KB medía el CANAL: 88 de 102 SÍ declaraban**
+
+**102 sondeados de 102**, en el **fichero** y no en el manifiesto; **776 peticiones, 88 × 200, 688 × 404**,
+ningún otro código; positivo y negativo **sostuvieron antes de leer nada**.
+
+| | naive | **verdadero** |
+|---|---|---|
+| sin declarar en ningún canal | 14 de 102 = 13,7 % | ✅ **7 de 96 = 7,3 %** |
+
+**Dos correcciones, las dos en el mismo sentido:** **6 de los 102 no son slugs** (`181-D4`) y **1 de
+los «sin declarar» declara por REUSE** (`KDE/itinerary`: `REUSE.toml` + `LICENSES/…`, ambos 200).
+⇒ **Sexto canal de declaración de esta KB.** **Y 8 de las 88 PROHÍBEN FACTURAR**, seis de ellas bajo
+**PolyForm Noncommercial 1.0.0**.
+
+### 5. 🥇 `181-P5` ACIERTO — **la regla de `180-D5` queda CONFIRMADA, no refutada, y con el 100,0 % en los dos lados**
+
+Re-resueltas **por texto las 204 citas** de `censo179.json` contra el estado de hoy:
+
+| grupo | n | INTACTAS | DESPLAZADAS | DESAPARECIDAS |
+|---|---:|---|---:|---:|
+| ficheros que **ANTEPONEN** | **5** | 🔴 **0 (0,0 %)** | **5** | 0 |
+| ficheros que **APILAN AL FINAL** | **199** | ✅ **199 (100,0 %)** | 0 | 0 |
+
+Desplazamiento **+98** (`agents/trending.md`) y **+99** (`repos/trending.md`) — **casi idéntico**.
+**Cero desaparecidas**, así que la re-resolución por texto funciona en 5 de 5.
+🔑 **Ésta es la cota menos perdible de las cinco en retrospectiva**, y se dice: una vez medido que los
+seis ficheros apilan al final, que sus citas estén intactas es casi una consecuencia aritmética. **El
+sobre la contó como perdible y se equivocó al contarla.**
+
+### 6. 🔴 `181-P2` ACIERTO — **8 de 8 anotadas, 7 salvables por calificador, 1 NO — y la 180 retiró una celda que no había que retirar**
+
+| celda de la 180 | calificador que la salva | ¿salvable? |
+|---|---|---|
+| `:2774` NA | *«la única región con código **IMPORTABLE** del plano del cupo»* | ✅ |
+| **`:2822` NA** | — | 🔴 **NO.** *«la única región donde el plazo no lo fija ninguna norma»* es falsa porque **LATAM comparte el atributo** (*«en las Américas lo fija cada terminal»*). **Un calificador estrecha el alcance; no hace verdadero un «única» cuando un par lo comparte.** El arreglo no es acotar: es reescribir como *«una de las dos regiones donde…»*, que es **otra afirmación** |
+| `:28419` NA | *«**hasta el 2027-01-13**»* (calificador **temporal**) | ✅ |
+| `:5609` EMEA | *«donde la norma muerde **con multa porcentual de facturación**»* | ✅ |
+| `:34818` EMEA | *«la única región con una fecha de **CUMPLIMIENTO** dura en 2027»* — 🔑 **la de Chile (2027-01-08) es un plazo de TRÁMITE parlamentario, no de cumplimiento** | ✅ **y la refutación de la 180 confundía las dos cosas** |
+| `:8625` EMEA | *«obligación de transparencia **exigible sin año de gracia**»* | ✅ |
+| `:33100` APAC | *«la única región que aportó código **al canal regional de esa pasada**»* | ✅ |
+| `:10319` APAC | *«la única región con una sanción regulatoria **IMPUESTA**»* | ✅ |
+
+🥇🥇 **Y el hallazgo de método:** la 180 declaró `:5609` y `:10319` **mutuamente excluyentes** (*«sólo
+una puede ser cierta»*). **Con el calificador, las DOS son ciertas**: EMEA tiene el **máximo
+estatutario** (3 %/7 % del articulado) y APAC la **multa impuesta** (SAMR a Trip.com, 763 M USD
+reportados). **Son objetos distintos del mismo plano.** ⇒ `Patrón 444`. 🔴 **Quedan 8 anotadas de 8, y
+1 de las 8 necesita reescritura, no anotación.**
+
+### 7. Lo medido ANTES de sellar, que por eso no se puntúa pero sí se corrige
+
+- 🔴🔴 **`181-D5` — «ONCE INDUSTRIAS llevan SIETE DÍAS sin pasada» es FALSO: son CUATRO.** Los sobres
+  **177, 178, 179 y 180 están todos fechados `2027-01-01`** y los cuatro leen el mismo
+  `last_updated: 2026-12-28`. `date(2027,1,1) − date(2026,12,28)` = **4**. La serie publicada
+  **5 → 6 → 7** (178 → 179 → 180) **no mide días: cuenta pasadas**, y como todas corrieron el mismo día
+  natural, la cifra se alejó de la verdad **una unidad por pasada**. **La 180 sobre-afirma en +3 días
+  (75 %).** 🔑 **Control que lo separa de un falso positivo:** el *otro* «SIETE DÍAS» del mismo fichero
+  (`intel/market.md:35761`, el plazo chileno del 2027-01-08) **SÍ es correcto desde el 2027-01-01**.
+  **El defecto es de esta cifra, no del término.** **Se corrige por apéndice: el valor de hoy es 4.**
+- 🔴🔴🔴 **`181-D4` / `Patrón 443` — medir la población descartó una nominación entera.** La
+  **nominación 4** pedía **≥ 30** citas a los dos ficheros que anteponen; **son 5**. Y el origen del
+  error está **dentro del defecto que la generó**: `180-D5` escribió *«las **204** citas … a esos dos
+  ficheros»* y **204 es el censo entero**. **Una sustitución de denominador viajó del defecto a la
+  nominación** y habría invalidado una cota. La **nominación 5** decía *«~66 slugs»*; son **102**
+  (olvidaba los **36** no declarantes de la 179).
+- 🔴 **`181-D4` (segunda mitad) — `slugs_limpios.txt` no está limpio.** **7 de 146 entradas llevan
+  extensión de fichero**, y **6 no son repositorios**: `agents/top.md`, `repos/foundations.md` y
+  `repos/trending.md` son **ficheros de ESTA KB**; `lib/whop.ts` es una ruta de código; y
+  **`locations/allStations.csv` y `locations/associations.csv` son los dos ficheros nombrados DENTRO
+  del propio `LICENCE` de `swlines/CIFReader`** ⇒ **el enumerador leyó un cuerpo de licencia y cosechó
+  como repositorios las rutas que contenía.** 🔑 **La séptima, `digitalbazaar/jsonld.js`, ES un
+  repositorio real** ⇒ **la extensión es heurística, no veredicto** (`89-D7` de `retail`, confirmado).
+- **`181-G1` / LA ROTACIÓN, 27.ª pasada:** `rotation.json` de `main` sigue en `next: 6`,
+  `last_industry: retail`, `last_updated: 2026-12-28`. `ls-remote` da **3.442** cabezas, **3.440 bajo
+  `claude/`** (la 180 midió 3.441 / 3.439: **+1 / +1**) ⇒ **cuentavueltas confirmado por SEXTA vez**.
+  🆕 **Y un matiz que va CONTRA el dato de la 180:** ésta concluyó que *«`main` recibe commits a diario
+  de otra rutina»*; hoy el último commit de `main` es de **2026-12-31 17:44**, **~28 h antes**. ⇒ *«a
+  diario»* se acota a **«casi a diario, y hoy no»**. **La conclusión de fondo se sostiene** (`8f251eb`
+  es posterior a `9e0ee1d` ⇒ no es permisos), pero **la frecuencia estaba afirmada de más**.
+
+### 8. Otros defectos de esta pasada
+
+- **`181-D2`** — la 1.ª vuelta del clasificador dio **36 `UNKNOWN` de 88 (40,9 %)** porque leía **los
+  160 bytes guardados en el TSV**, no el fichero. Leyendo el cuerpo entero se resolvieron **35 de 36**.
+  🔑 **Un `UNKNOWN` del instrumento y uno del corpus se escriben igual y significan lo contrario**
+  (`Patrón 441`). **Casi se publica como hallazgo sobre el corpus.**
+- **`181-D3`** — `0lucamarangon-qhse/green-claims-it` clasificado **`MIT` a secas**; su fichero dice,
+  **en italiano**, *«questo repository usa **due licenze**»*: MIT **sólo** para `scripts/`, y
+  **CC BY 4.0** para el SKILL, las referencias, los assets y la documentación. 🔑 **MIT no cubre la
+  parte que un estudio querría reutilizar.** Clase `P89-4` de `retail`, en un **cuarto idioma**.
+- **`181-D6`** — mi propio orden de reglas puso `AGPL` y `MIT` **antes** que `POR-FICHERO` y
+  `DOS-LICENCIAS`, así que una concesión **por fichero** (`swlines/CIFReader`: GPL-3.0 salvo dos CSV en
+  CC BY-SA 3.0) y una **doble** se reportaron como familia simple. **El mismo error que `181-D1`, en
+  otra rama del mismo `if`.**
+- **`181-D7`** — **dos de las 44 adjudicaciones traen el sujeto regional MAL ATRIBUIDO por el censo**
+  (`intel/market.md:10214`: claim de APAC archivado como EMEA; `intel/trends.md:6042`: formato
+  australiano archivado como LATAM). **No es `Patrón 431`: es un defecto de datos**, y contarlo junto
+  habría escondido que la estratificación por región se calcula sobre etiquetas con error (`Patrón 442`).
+
+### 9. Los tres canales de descubrimiento, medidos y los tres a cero
+
+| canal | resultado | saturación |
+|---|---|---|
+| **global** | **25 de 25 candidatos YA en censo** | **10.ª** |
+| **regional de repos** | **0 slugs** | **27.ª** |
+| **regulatorio por región** | **16 de 16 cifras/actores YA en la KB** | **2.ª, y la 1.ª sin cota** |
+
+🔑 **La 181 no gastó ni una cota en descubrimiento, y por eso pudo gastar cinco en auditar.** Fue la
+decisión correcta: **las cinco acertaron y el canal habría dado cero de todas formas.**
+
+## Nominaciones para la pasada 182
+
+1. 🥇🥇🥇 **ANOTAR LAS 7 CELDAS QUE `181-P1` DEJÓ EN PIE, Y RE-CENSAR EL CONSTRUCTO CON OTRO PREDICADO.**
+   Población medida: **9 portadoras, 2 anotadas, 7 en pie**, con `fichero:línea` en
+   `compose/code/p181-emea/censo_emea181.txt`. **Cota: ACIERTO si se anotan por apéndice ≥ 5 de las 7
+   con su calificador Y se censa un SEGUNDO constructo absoluto (p. ej. *«la única región con
+   código»*) publicando cuántas celdas lo portan.** 🔴 **Esta KB no borra: anota.** **Cero red.**
+2. 🥇🥇🥇 **REESCRIBIR `intel/market.md:2822`, QUE ES LA ÚNICA NO SALVABLE POR CALIFICADOR.**
+   `181-P2` midió **7 de 8 salvables y 1 no**. **Cota: ACIERTO si se publica la reescritura como
+   apéndice (*«una de las dos regiones donde…»*) Y se busca en el censo cuántas OTRAS afirmaciones
+   absolutas comparten el atributo con un par** — es decir, cuántas son irreparables por acotación y
+   no sólo mal escritas. **Cero red.**
+3. 🥇🥇 **ARREGLAR EL CLASIFICADOR DE FAMILIAS, QUE ES DONDE ESTA KB PIERDE DINERO.** `181-D1`,
+   `181-D2` y `181-D6` son **el mismo fallo en tres ramas del mismo `if`**. **Cota: ACIERTO si
+   `clasifica()` resuelve por CABECERA (`Patrón 440`), prueba POR-FICHERO y DOS-LICENCIAS ANTES que
+   las familias simples, y se re-clasifican los 88 cuerpos de `181-P4` publicando cuántos CAMBIAN de
+   veredicto.** 🔴 **Falsable: pueden cambiar 0.** **Cero red** (los cuerpos se re-descargan, ~88 peticiones).
+4. 🥇🥇 **LIMPIAR LA POBLACIÓN, QUE ESTÁ CONTAMINADA CON SUS PROPIOS FICHEROS.** `181-D4`: **6 de 146
+   entradas no son repositorios**, dos de ellas cosechadas **del interior de un fichero de licencia**.
+   **Cota: ACIERTO si se audita el enumerador (`compose/code/p139-recorte/enumera_poblacion.py`) y se
+   publica POR QUÉ admitió rutas, con la línea Y cuántas entradas más de las 146 son rutas** —
+   verificando cada sospechosa contra el remoto, porque `digitalbazaar/jsonld.js` demuestra que la
+   extensión no decide. **Red mínima.**
+5. 🥇 **LOS 7 QUE NO DECLARAN EN NINGÚN CANAL: ¿son privativos o son descuidos?** Población medida: **7
+   de 96** (`JackBerck/nusa-mcp`, `OpenTravel/OTM-DE-Compiler`, `ZeroPass/dmrtd`,
+   `ddjokic/pyCatenary-NoElast`, `judsonmitchell/ClinicCases`, `megumi-ben/marco-polo.skill`,
+   `microblink/blinkid-android`). **Cota: ACIERTO si se sondea el README y el manifiesto de los 7 en
+   busca de un BADGE o un campo `license` Y se publica cuántos declaran por un canal NO probado aún**
+   — el badge de README ya fue un canal real en la 178.
+6. ⚠️ **NO RE-NOMINAR, y ahora son los TRES con cifra:** canal **global** (10.ª saturación, 25/25),
+   **regional de repos** (27.ª, 0 slugs) y **regulatorio por región** (2.ª, 16/16 ya en la KB).
+   🔑 **La 181 no gastó cota en descubrimiento y acertó cinco de cinco. Repítase.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 39.ª pasada: la licencia de `gmilano/travel-kb`.** **2.173 repositorios** y
+   ~23.000 filas bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y esta pasada le añade
+   filo: la KB acaba de medir que 8 de 88 repositorios ajenos PROHÍBEN facturar y que 6 más son
+   PolyForm-NC. Publica juicios de licencia sobre terceros sin declarar la suya.**
+8. 🔴🔴🔴 **`181-G1` — LA ROTACIÓN, 27.ª pasada.** **3.440 ramas huérfanas, +1 por ejecución (sexta
+   confirmación), `rotation.json` de `main` parado desde el 2026-12-28, ONCE INDUSTRIAS CUATRO DÍAS SIN
+   PASADA** (**cuatro, no siete — ver `181-D5`**). **Arreglo: fusionar una rama, o apuntar esta rutina a
+   `main` como ya hace la de feeds.** **No la paga `travel`: la pagan las otras once.**
+9. 🔑 **REGLA DE SELLADO PARA LA 182, corregida por lo que pasó aquí.** La 181 cerró **5–0** con 4 de 5
+   declaradas perdibles, **y el hallazgo que importa (`181-D1`) no lo cubría ninguna cota**. ⇒
+   **Mantener el mínimo de 3 perdibles, la comparativa y `Patrón 443` (medir la población), Y AÑADIR:
+   si al cerrar la pasada el marcador es perfecto, decir explícitamente QUÉ COTA era menos perdible de
+   lo que el sobre creía** — aquí fue `181-P5`, cuya intactitud era casi aritmética una vez medido que
+   seis ficheros apilan al final. **Un 5 de 5 se audita, no se celebra.**

@@ -14,6 +14,56 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 181: 🥇🥇🥇 **El texto de la GPL-3.0 NOMBRA a la AGPL en su § 13 — y por eso 4 de cada 5 veredictos «AGPL» de esta pasada eran GPL-3.0, el error que más caro sale a quien ALOJA un agente de reserva**
+
+> **Serie de ruido #376.** Fichero **APPEND-ONLY**: esta sección se antepone y la historia queda debajo.
+
+**El defecto, reproducible con una línea.** El texto canónico de la **GPL-3.0** contiene la cadena
+`GNU Affero General Public License` **tres veces**, todas dentro de su **§ 13** (*«Use with the GNU
+Affero General Public License»*), que es la cláusula de compatibilidad. ⇒ **Cualquier clasificador que
+pruebe la cadena AGPL sobre el CUERPO ENTERO antes de resolver GPL-3.0 etiqueta como AGPL todos los
+ficheros GPL-3.0.** **Medido esta pasada: 4 de 5 veredictos `AGPL-3.0` eran falsos (80,0 %).**
+
+| slug | `Affero` × | cabecera real | veredicto correcto |
+|---|---:|---|---|
+| [`Abrechen2/TravStats`](https://github.com/Abrechen2/TravStats) | **17** | *«under the terms of the GNU Affero…»* | ✅ AGPL-3.0 |
+| [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | 3 | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+| [`interline-io/transitland-lib`](https://github.com/interline-io/transitland-lib) | 3 | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+| [`swlines/CIFReader`](https://github.com/swlines/CIFReader) | 3 | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+| [`nick-knowles/NeTEx-XML`](https://github.com/nick-knowles/NeTEx-XML) | 2 | *«…under the terms of the GNU General Public License … version 3»* | 🔴 **GPL-3.0** |
+
+🔑 **El discriminador es el RECUENTO —exactamente 3 = la referencia del § 13; ≥ 17 = una concesión
+AGPL real— o, más barato todavía, LA CABECERA.**
+
+🔴 **Y por qué es el defecto caro y no uno de contabilidad.** GPL-3.0 y AGPL-3.0 no son una gradación:
+se separan **exactamente** en lo que hace un agente de viajes. El **§ 13 de la AGPL** obliga a ofrecer
+el código fuente **a quien interactúe con el programa A TRAVÉS DE UNA RED** — que es, literalmente, la
+forma de operar de un concierge o un motor de reserva alojado. **El error muerde en las dos direcciones:
+llamar AGPL a un GPL-3.0 bloquea un reúso que SÍ estaba permitido; llamar GPL a un AGPL embarca un
+incumplimiento en producción.** **Ninguna de las dos se ve en revisión de código.** ⇒ `Patrón 440`.
+
+### 📈 Agentes y skills nuevos esta semana: **cero, décima pasada consecutiva**
+
+**25 de 25 candidatos del canal global YA ESTABAN EN EL CENSO** — `yealexchen/flyai`,
+`Azure-Samples/azure-ai-travel-agents`, `nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`,
+`tonykipkemboi/trip_planner_agent`, `virajmishra1/wander-agent`, `michaelpersonal/trip-optimizer`,
+`JourniOne-ai/JourniOne-Planning-Skills`, `busrarafa/ai-travel-planner`, `pydevcasts/travelai`,
+`TelivityAI/otaip` y catorce más. **Cero filas nuevas y cero filas de relleno.**
+🔴 **Y `phptravels/phptravels` sigue siendo el 404 que midió la 180**, mientras la consulta del
+vertical vuelve a devolver páginas del dominio que vende su versión comercial.
+
+### 🔴 Lo que sí se mueve, y no viene del canal: **8 de 88 concesiones PROHÍBEN FACTURAR**
+
+Leídas **del fichero** hoy (`181-P4`, 102 slugs sondeados, 776 peticiones): **seis piezas bajo
+`PolyForm Noncommercial 1.0.0`** —`MikkoParkkola/trvl`, `majidkabir/Carbonara`, `majidkabir/Sootcase`,
+`mater1996/travel-planning`, `ianTPE/tetra-unfold`, `CarregaErvilhas/nap-dashboard`— más cuatro
+CC-BY-NC/NC-SA. **PolyForm-NC es más legible que una CC-BY-NC y exactamente igual de incompatible con
+un entregable facturable.**
+
+🔑 **Y dos piezas que las recetas de esta KB daban por utilizables no lo son:** **`n8n-io/n8n`**
+declara *Sustainable Use License* (**no es open source**), y **`visa/trusted-agent-protocol`** —pieza
+del plano de pago agentic— **no trae concesión sino un acuerdo de click de 398 B**.
+
 ## 2027-01-01 — pasada 180: 🥇🥇🥇 **La sección APAC de esta KB declara que NO HAY UNA SOLA NORMA APAC NOMBRABLE — y el mismo fichero, 2.000 líneas más arriba, nombra CINCO con fecha y fuente**
 
 > **Serie de ruido #368.** Fichero **APPEND-ONLY**: esta sección se antepone y la historia queda debajo.
