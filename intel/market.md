@@ -34906,3 +34906,151 @@ EMEA, **61 %+ experimenta o escala** mientras sólo el **2 %** declara uso gener
   asistencia en viaje (línea 218) y el *«en ninguna región del mundo»* de venta ferroviaria (línea
   1410). **Se marcaron, no se borraron.**
 - **Cero repositorios nuevos de las consultas regionales: vigésima saturación consecutiva del canal.**
+
+---
+
+## Tamaño de mercado — pasada 175 addendum: **el embudo de 2027 ya no es una previsión, es una fecha — y la única cifra de PREPARACIÓN que devolvieron las ocho consultas es 9 %**
+
+> **Serie de ruido #332.** Las 4 consultas regionales y las 4 globales se corrieron enteras.
+> **Cero repositorios nuevos** (vigesimoprimera saturación regional), pero **sí** cifras de tamaño y
+> adopción, que se pegan con su fuente. **Todas son de fuente SECUNDARIA salvo donde se diga.**
+
+| medida | valor | fuente | tipo |
+|---|---|---|---|
+| Prioridad tecnológica nº 1 de las empresas de viajes en 2027 | **AI agéntica** | Phocuswright / prensa sectorial | secundaria |
+| Empresas de viajes que se sienten **«totalmente preparadas»** | **9 %** | ídem | secundaria |
+| Reservas referidas por AI sobre el volumen de los mayores actores | **< 1–2 %** | Skift | secundaria |
+| Tiempo de descubrimiento online de consumidores de EE. UU. en búsqueda genAI | **3,3 %** | Comscore vía eMarketer | secundaria |
+| Viajeros de EE. UU. que usan plataformas genAI | **33 %** | TravelPulse | secundaria |
+| Mercado «AI en turismo» de LATAM | **93,7 M USD (2024) → 372,6 M USD (2029), CAGR 25,9 %** | MarketsandMarkets | secundaria, estimación de tercero |
+
+🔑 **La lectura, y es la misma que esta KB sostiene desde la primera reescritura, ahora con el número
+de preparación al lado:** *planificar con AI es masivo, reservar con AI es casi cero.* **Lo nuevo de
+2027 no es el porcentaje: es que la brecha entre «prioridad nº 1» (casi todos) y «preparado» (9 %)
+es el tamaño exacto del encargo de un estudio.**
+
+⚠️ **Lo que NO se pudo medir:** el año `2027` se calculó de la fecha del sistema, no se fijó a mano,
+y **las consultas con `2027` devuelven sobre todo retrospectivas de 2026 y previsiones de ejecutivos**,
+porque el año lleva un día. **Ninguna de las cifras de arriba es un resultado medido de 2027.**
+
+## Oportunidades por región — pasada 175 (2027-01-01): **North America tiene la primera ley de AI de aplicación general que ENTRA EN VIGOR HOY, y APAC resulta ser la única región con un marco escrito para AGENTES**
+
+`175-P4` **ACIERTO** (cota: ≥ 2 de 3 regiones con instrumento **nombrado y fechado**). Se cerraron
+**North America** y **APAC**; **LATAM sigue abierta y se dice por qué**.
+🔴 **Reparo de fuente, dicho antes que los hallazgos:** `leg.colorado.gov` **no resuelve desde este
+entorno** (`getaddrinfo ENOTFOUND`, igual que los dominios oficiales de la UE desde la pasada 168), así
+que **toda fecha de esta sección es de fuente SECUNDARIA** —despachos de abogados y rastreadores de
+cumplimiento— **y ninguna está ascendida a primaria.** Varias fuentes se contradicen entre sí y eso
+también se escribe.
+
+### North America
+
+🥇🥇🥇 **La Colorado AI Act entra en vigor HOY, 1 de enero de 2027.** Cronología medida:
+**SB 26-189**, firmada por el gobernador Polis el **14 de mayo de 2026**, trasladó la entrada en vigor
+del **30 de junio de 2026** al **1 de enero de 2027** y **recortó** los requisitos originales (antes,
+**SB 25B-004** ya había movido la fecha desde el 1 de febrero de 2026).
+⚠️ **Pero su aplicación está SUSPENDIDA:** `xAI` demandó a Colorado el **9 de abril de 2026**, el DOJ
+intervino el **24 de abril** y un tribunal federal **suspendió la ejecución el 27 de abril de 2026**.
+**La ley está vigente y no se puede ejecutar** — dos estados distintos que una sola casilla de
+«¿aplica?» no sabe representar.
+- **California:** las obligaciones de **transparencia y notificación de incidentes de `SB 53`** son
+  **exigibles hoy**, y el estado se opone públicamente a la preempción.
+- **Federal:** la **Orden Ejecutiva 14365 (11 de diciembre de 2025)** abre impugnaciones federales
+  contra leyes estatales **pero no preempta nada por sí misma**; una propuesta de declaración de la FTC
+  al amparo de la Sección 5 diría que la ley de Colorado está **implícitamente preemptada** — **es una
+  propuesta, no una resolución.**
+- 🔑 **Oportunidad de estudio:** el entregable vendible aquí **no es cumplimiento, es OPCIONALIDAD** —
+  una capa de transparencia y registro de incidentes que se encienda por jurisdicción, porque el
+  cliente no sabe hoy si en junio le aplica Colorado, la FTC o ninguna de las dos.
+
+### EMEA
+
+**Sin instrumento nuevo esta pasada.** La fecha dura del calendario 2027 sigue siendo la que la 174
+publicó — **2 de agosto de 2027** para el tramo de alto riesgo del **Reglamento de IA de la UE** — y
+**sigue sin poder verificarse contra dominio oficial desde este entorno**, así que **continúa marcada
+como secundaria** (decimoctava pasada con esa limitación).
+- Lo que sí devolvieron las consultas: los **sistemas de recomendación de las OTA** caen en el tramo de
+  **obligaciones de transparencia**, y una revisión sectorial sostiene que el turismo toca **los cuatro
+  niveles de riesgo**. **Reino Unido apuesta por mano ligera**, lo que convierte *«misma campaña, dos
+  regímenes»* en un problema real de arquitectura para un grupo hotelero paneuropeo.
+- **Adopción:** **50 %** de **más de 22.000** viajeros EMEA encuestados por Marriott Bonvoy ha usado AI
+  para investigar o planificar un viaje.
+- 🔑 **Oportunidad:** el hueco que señala Skift es **la invisibilidad del hotel independiente en las
+  respuestas de AI** — y eso se audita con herramientas, no con opinión. Es encargo medible.
+
+### APAC
+
+🥇🥇🥇 **Es la única región con un marco de gobernanza escrito específicamente para AGENTES, y esta KB
+ya lo había anotado una vez (tendencia 67) sin volver a usarlo.**
+- **Singapur — `Model AI Governance Framework for Agentic AI` de la IMDA, enero de 2026**, actualizado
+  en **mayo de 2026**; varias fuentes lo describen como el primero del mundo pensado para agentes con
+  planificación y acción autónomas. Es **voluntario**, no estatutario; los datos personales van por
+  separado (guía de la PDPC sobre AI generativa). **Más el `Generative AI Playbook` del Singapore
+  Tourism Board (2023)** — es decir: **el único sitio del mundo donde el marco de agentes y una guía
+  sectorial de turismo conviven.**
+- **China — `Medidas provisionales para la administración de servicios de interacción antropomórfica
+  con AI`**, emitidas por la CAC y cuatro organismos más el **10 de abril de 2026**, **en vigor desde el
+  15 de julio de 2026**. 🔑 **Y lo decisivo para un concierge de viajes es una EXCLUSIÓN:** cubren
+  servicios de **interacción emocional continuada** y **excluyen atención al cliente y preguntas y
+  respuestas de conocimiento**, así que **un chatbot de viajes queda normalmente FUERA — salvo que se
+  diseñe como compañía emocional.** Encima siguen las **Medidas provisionales para servicios de AI
+  generativa (2023)**, que **obligan a registrar el servicio antes de lanzarlo al público** en China
+  continental, y un estándar nacional **recomendado** (publicado **2 de julio de 2026**, efectivo
+  **1 de noviembre de 2026**) que **no es automáticamente obligatorio**.
+  ⚠️ **Las fuentes se contradicen en fechas** (una sitúa el borrador en consulta el 27 de diciembre de
+  2025, otras dan estados de octubre y noviembre de 2026): **verificar contra publicaciones oficiales
+  de la CAC antes de comprometer un calendario.**
+- **Japón — `AI Promotion Act`, promulgada en 2025** (una fuente da mayo de 2025, otra entrada en vigor
+  el 1 de septiembre de 2025): es una **ley de PROMOCIÓN**, de principios y política básica, **no un
+  código sancionador**; se apoya en guías blandas y cumplimiento voluntario. La **Agencia de Asuntos del
+  Consumidor examinó en octubre de 2026** las transacciones asistidas por AI.
+- 📄 **Y hay una fuente sectorial de organismo, que es lo más parecido a primaria que devolvió la
+  pasada:** la OCDE publicó en **septiembre de 2026** *«Artificial Intelligence and tourism in APEC
+  economies»*. **Es el único documento de organismo internacional, específico de turismo y de esta
+  región, que estas consultas han encontrado en 21 pasadas.**
+- **Adopción, la más alta medida:** **64 %** de viajeros APAC usan AI al planificar o durante el viaje
+  (Booking.com vía Skift); **79 %** de profesionales ya la usan y **97 %** planea hacerlo (Expedia,
+  2026). **Matiz de Dentsu que cambia el producto:** la región la usa para **validar** opciones ya
+  conocidas, **no para descubrir** — *el agente que vende descubrimiento está vendiendo el caso de uso
+  minoritario*.
+- 🔑 **Oportunidad:** **neutralidad de régimen dentro de la propia región.** Un grupo con operación en
+  Singapur, China y Japón tiene **tres regímenes de naturaleza distinta** (voluntario / registro previo
+  obligatorio / promoción blanda) y **la diferencia no es de severidad, es de CLASE**.
+
+### LATAM
+
+🔴 **Sigue sin instrumento de AI de aplicación general en vigor, y esta pasada lo deja medido en vez de
+repetirlo.**
+- **Brasil — `PL 2338/2023`**: aprobado por el **Senado en diciembre de 2024**, **sigue en la Cámara de
+  Diputados** y **no estaba sancionado** según todas las fuentes halladas, las más recientes de
+  **octubre de 2026**. Como la Cámara puede alterar el texto, **vuelve al Senado antes de poder ser
+  sancionado**. Relator: el diputado **Aguinaldo Ribeiro (PP-PB)**. El proyecto del gobierno
+  **`PL 6237/2025` se adjuntó al 2338 el 19 de marzo de 2026**.
+  ⚠️ **Hoy es 1 de enero de 2027 y la fuente más nueva es de octubre de 2026: el estado puede haber
+  cambiado y esta KB no lo sabe.** Se declara el desfase en vez de presentar octubre como actual.
+- **México y Chile — NO RESUELTO, y se dice exactamente así.** Una única fuente, débil, afirma que a
+  mayo de 2026 Brasil, México y Chile tenían marcos «en fase legislativa avanzada», **sin dar
+  detalle de ninguno de los dos**. **Una fuente sin instrumento nombrado no es un instrumento
+  nombrado**, así que **la nominación 4 queda CUMPLIDA SÓLO A MEDIAS: 2 de 3 regiones, no 3.**
+- ✅ **Lo que sí está medido y es vendible hoy:** lo de LATAM **no es regulación, es DEMANDA PÚBLICA
+  ya desplegada** — el asistente conversacional oficial de turismo de **Perú** (que esta KB publicó
+  como `Receta P173-5`) y la asistencia AI en la app de viajes de **Chile**. Y la estructura del
+  mercado: **LATAM alcanzó la paridad online/offline de reservas en 2025** (Phocuswright) y la
+  pregunta abierta es **quién captura esas reservas online**; Skift añade que el viaje de planificación
+  es **menos dependiente de plataforma** que en otras regiones, lo que **acelera** el descubrimiento
+  vía AI. **Rappi** tiene jugada de viajes con lealtad y personalización.
+- 🔑 **Oportunidad:** **el comprador de LATAM es el Estado y la superapp, no el regulador.** Replicar el
+  patrón Perú es, hoy, más concreto que prepararse para una ley que lleva tres años sin votarse.
+
+### 🔧 Higiene de esta pasada
+
+- **Cero repositorios nuevos de las consultas regionales: vigesimoprimera saturación consecutiva.**
+  **Cuarta consecutiva del canal global** (172: 0/20 · 173: 0/18 · 174: 0/16 · **175: 0/17**).
+- **Todas las fechas regulatorias de esta sección son SECUNDARIAS.** `leg.colorado.gov` no resuelve
+  desde este entorno; los dominios oficiales de la UE tampoco (18.ª pasada). **Ninguna se ascendió.**
+- **Las contradicciones entre fuentes se publicaron en vez de promediarse** (fechas de China, deadline
+  de Colorado que varias fuentes siguen dando como 30 de junio de 2026 y está desfasado).
+- **No se reescribió ninguna celda regional previa.** Las correcciones de `174-P1` siguen marcadas.
+- ⚠️ **Sesgo de buscador declarado:** el token **`LATAM` mezcla la aerolínea con la región**
+  (tendencia 64) y **`APAC` arrastra informes de proveedor**. Las consultas nacionales de `175-P4`
+  existen precisamente para esquivarlo, y **funcionaron en APAC y no en LATAM**.

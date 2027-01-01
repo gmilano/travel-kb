@@ -33654,3 +33654,204 @@ recibe su **19.ª pasada consecutiva** con **los dos canales de descubrimiento m
 
 **Arreglo, y es de una línea:** fusionar a `main`, **o** dar a la rutina permiso de empuje a `main` en
 `gmilano/globant-kb`. **Ninguna de las dos es ejecutable desde esta sesión.**
+
+---
+
+## Añadido 2027-01-01 (pasada 175) — **3 ACIERTO / 3 REFUTADA, y las tres refutadas valen más que los tres aciertos: una se perdió por 0,04 pp, otra descubrió que la pregunta estaba mal hecha y la tercera encontró el canal que faltaba**
+
+> **Serie de ruido #333.** Sobre sellado en `8b759c7` **antes de la primera `WebSearch`** y no anotado
+> después. Las 8 consultas obligadas + 4 consultas nacionales se corrieron enteras.
+
+### 69. 🥇🥇🥇 La serie `###` de ESTE fichero tiene la misma trampa que la de ruido, y la pasada 174 cayó en ella
+
+La 174 selló *«continúa desde la 57, medido: la 173 cerró en la 56»* leyendo **la COLA del fichero**.
+Medida la **ocupación entera**: `### 57.` y `### 58.` ya existían en las líneas **31492** y **31520**
+(los escribió la 159), `### 59.`–`### 64.` en las líneas **1615–1694** (era anterior) y
+`### 65.`–`### 68.` en **31577–31655** (los escribió la 160, cuyo sobre dice *«el primer id libre es
+65»*). ⇒ **La 174 re-emitió ocho ids en uso y el primer id libre era el 69** — el que encabeza esta
+línea. **Los ids 1–64 aparecen dos o más veces cada uno.**
+🔑 **Y la lección estaba publicada en este mismo fichero:** el `### 58.` de la línea 31520 se titula
+*«La rotura de la convención de la serie de ruido es RECURRENTE»*. **Esta KB publicó el síntoma en una
+línea y repitió la causa 2.000 líneas más abajo.** ⇒ `Patrón 409`. **Cero red.**
+
+### 70. 🥇🥇🥇 La serie de ruido no tiene duplicados: tiene 27 HUECOS — y mi primer instrumento dijo 142
+
+`175-P3` **REFUTADA** (cota: ≥ 1 id de la línea viva emitido dos veces; medido **0**). Pero la
+auditoría que la refutó encontró otra cosa. **Cuatro versiones del instrumento, y cada una cambió el
+número:**
+
+| versión | qué barre | ids | «huecos» |
+|---|---|---:|---:|
+| v1 | `serie de ruido #N` (la grafía de la 174) | 161 | **142** 🔴 falso |
+| v2 | + `Ruido #N` + extremos de rango | 204 | **113** 🔴 falso |
+| v3 con `[–-]` | + expansión de rangos | 204 | — 🔴 **el defecto: no movió el número** |
+| **v3 corregido** | + alternación `(–\|-)` | **304** | **27** ✅ |
+
+**Los 27 huecos reales:** `#214`–`#231`, `#254`–`#260`, `#269`–`#270`. **Habría publicado una cifra
+5,3 veces mayor.** La causa: la serie tiene **TRES etiquetas** (`Serie de ruido #N`, `Ruido #N`,
+`Censo de ruido #A–#B`) y **DOS UNIDADES** — un id suelto **y un RANGO, uno por consulta**. Ninguna
+pasada declaró la segunda. ⇒ `Patrón 409`. **Cero red.**
+
+### 71. 🥇🥇 Una etiqueta citada no es una etiqueta emitida — y la línea que lo demuestra es la que documenta el defecto
+
+Los **8 «duplicados»** que `175-P3` encontró en la línea viva (`#238`–`#245`) **son citas, no
+emisiones**, comprobado abriendo las 6 líneas implicadas. Y la que mi instrumento contó como segunda
+emisión de `#241`–`#245` es **`agents/trending.md:1278`, la línea que explica que
+`grep -oE 'ruido #[0-9]+'` sólo captura la cabeza de un rango**.
+🔑 **En un corpus que escribe sobre su propia convención, la frecuencia de una etiqueta mide cuánto se
+habla de ella, no cuántas veces se usó.** ⇒ `Patrón 410`. **Cero red.**
+
+### 72. 🥇🥇🥇 El hash del cuerpo NIEGA un renombre pero no lo confirma; el canal positivo es el índice de búsqueda
+
+`Receta P174-2` trataba el hash como decisorio. **No lo es:** cuerpos distintos concluyen *no es
+renombre*; cuerpos **idénticos no concluyen nada**, porque un fork recién hecho tiene el `README`
+idéntico. El canal positivo **ya estaba medido en esta flota y nadie lo había usado como instrumento**:
+`retail` 89 midió que *«`raw` sigue un renombre; el índice de búsqueda no»*. ⇒
+`repo:VIEJO` da **422** y `repo:NUEVO` da `full_name`. Con eso, **14 de 17 pares quedan confirmados y
+2 refutados**. ⇒ `Patrón 411` + `Receta P175-2`.
+
+### 73. 🥇🥇🥇 `apache/ofbiz → apache/ofbiz-framework` no es un renombre, y eso CIERRA la deuda que la 174 dejó abierta
+
+Los dos slugs están **indexados como sí mismos**, los dos viven, rama `trunk` los dos, y sus `README`
+miden **20.508 B** y **35.373 B**. **No hubo traslado: son dos repositorios de la misma fundación.**
+🔑 **Por eso `174-P2` no podía cumplirse:** se selló para *«repuntar las citas al slug vivo»* y **no
+hay slug de destino**. Las **223 líneas** que citan `apache/ofbiz` en los 8 ficheros **no están
+enfermas**. Sumado a `174-D1` (el regex admitía `-plugins` y marcó 15 líneas de un repo vivo),
+**la deuda nunca fue de citas: era de una flecha mal leída.** ⇒ **`174-G2` cerrada.**
+
+### 74. 🥇🥇 Existe una CADENA de renombres y esta KB la tiene publicada como dos flechas sueltas
+
+Tres slugs comparten el hash de cuerpo `78906b36c764` (16.194 B):
+`anthonyrodrigues443/checkout-auditor` → `manasshete/checkout-auditor` → `anthonyrodrigues443/unticked`.
+**Tres nombres, dos dueños, un repositorio — y termina en el dueño original con nombre nuevo.** Leídas
+por separado, ninguna de las dos flechas dice eso.
+⚠️ **El primer eslabón queda CIEGO** (`422` en los dos extremos): **no se afirma su dirección.**
+⇒ `Receta P175-2`, paso 5.
+
+### 75. 🥇🥇🥇 Contra un residuo de pertenencia, cambiar la FUENTE funciona donde dos endurecimientos de regex fracasaron — y cuesta el 28 % de la población
+
+`175-P1` **ACIERTO**. Regla sellada (*sólo slugs dentro de una URL `github.com/owner/repo`*): la tasa
+de no-repositorios en una muestra aleatoria de 60 (semilla `175`) cae de **10 de 60 (16,7 %)** a
+**0 de 60**, y una búsqueda dirigida halla **3 marcadores en 2.179 (0,14 %)**.
+🔴 **El coste, que se publica junto al resultado:** la población pasa de **3.023 a 2.179**; **salen
+1.018 y entran 174**. Lo que sale es basura real (`APAC/LATAM`, `iOS/Apple`, `Perplexity/Gemini`,
+`amadeus-node/LICENSE`, `SLUG-INVENTADO-140-B/nada`), pero **recortar el 28 % de una población no es
+gratis y hay que decir el número.** Residuo restante: URLs **dentro de ejemplos de código**.
+⇒ `Patrón 412` + `Receta P175-1`.
+
+### 76. 🥇🥇 Una cota estadística refutada por 0,04 pp, y el pre-cálculo de viabilidad de su propio sobre estaba mal
+
+`175-P2` **REFUTADA**. Con **n = 200 sorteados** y **192 resueltos (96 %)**: **47 de 192 (24,5 %)** con
+`pushed_at` de más de 12 meses, Wilson 95 % **[18,94 %, 31,02 %]**, semiamplitud **6,0426 pp**.
+La cota pedía excluir el 26,9 % **o** confirmarlo **con semiamplitud < 6 pp**: lo contiene y
+**6,0426 ≥ 6**. **Refutada por 0,0426 pp, y no se redondea.**
+🔑 **Lo que falló es el sobre, no la medida:** declaró que *por debajo de 150 resueltos* la cota sería
+inviable, y con 192 tampoco llegó, porque el pre-cálculo usó la `p` **heredada** (26,9 %) y la medida
+fue **24,5 %**; con esa `p` el mínimo es **n = 195**. **Faltaron tres repositorios.**
+Contexto útil igualmente: **mediana 2,4 meses**, **71 de 192 empujados en los últimos 30 días**, y el
+más rancio es `quankiquanki/skytrax-reviews-dataset` con **136 meses**. ⇒ `Patrón 413` + `Receta P175-4`.
+
+### 77. 🥇🥇🥇 «Nadie puede escribir en `main`» es FALSO, y bastaba un `git log`: la causa que publicaron la 173 y la 174 queda refutada
+
+`175-G1`. `origin/main` de `gmilano/globant-kb` **recibió 17 commits entre el 2026-12-28 y el
+2026-12-31**, de **otra rutina programada de la misma cuenta** (`research: rss/reddit/news/github
+feeds (scheduled)`, autor `Gastón Milano`), el último el **2026-12-31 17:44**. Y el commit de rotación
+atascado, **`9e0ee1d` del 2026-12-28 12:06**, **es de esta misma rutina** (autor
+`Globant KB Curator`). **`main` no está congelada y esta rutina llegó a ella una vez.**
+**La causa real:** cada sesión nace anclada a una rama `claude/…` propia y **3.431 de ellas siguen sin
+fusionar** (`git ls-remote --heads`: **3.433 cabezas**, 2 son `main` y `master`).
+🔴 **Sigue sin ser ejecutable desde aquí** (esta sesión sólo puede empujar a su rama), **pero el arreglo
+ya no es «dar permiso»: es fusionar, o devolver el canal del 2026-12-28.** ⇒ `Patrón 414`.
+**Coste: 11 industrias llevan desde el 2026-12-28 sin una sola actualización, `gaming` (índice 0,
+prioritaria) entre ellas, y `travel` va por su 20.ª pasada consecutiva.**
+
+### 78. 🥇🥇 North America tiene una ley de AI que entra en vigor HOY y que NO se puede ejecutar — dos casillas, no una
+
+`175-P4` **ACIERTO** (2 de 3 regiones con instrumento nombrado y fechado). La **Colorado AI Act** entra
+en vigor el **1 de enero de 2027** por **SB 26-189**, firmada el **14 de mayo de 2026** (que la retrasó
+desde el 30 de junio de 2026 **y recortó** sus requisitos). **Y su ejecución está SUSPENDIDA** desde el
+**27 de abril de 2026** por un tribunal federal, tras la demanda de `xAI` (9 de abril) y la intervención
+del DOJ (24 de abril). En paralelo, **`SB 53` de California es exigible hoy** y la **EO 14365
+(11-12-2025) no preempta nada por sí misma**.
+🔑 **Vigencia y ejecutabilidad son dos preguntas distintas**, y una tabla de cumplimiento con una sola
+columna da la respuesta equivocada en los dos sentidos. ⇒ `Receta P175-3`.
+🔴 **Todas estas fechas son de fuente SECUNDARIA:** `leg.colorado.gov` **no resuelve** desde este
+entorno. **No se ascendió ninguna.**
+
+### 79. 🥇🥇🥇 APAC es la única región con un marco escrito para AGENTES, y para un concierge de viajes lo decisivo es una EXCLUSIÓN
+
+- **Singapur:** `Model AI Governance Framework for Agentic AI` de la **IMDA, enero de 2026**
+  (actualizado mayo de 2026), descrito como el primero del mundo para agentes autónomos — **voluntario**.
+  Más el `Generative AI Playbook` del **Singapore Tourism Board (2023)**: **el único lugar del mundo
+  donde un marco de agentes y una guía sectorial de turismo conviven.**
+- **China:** `Medidas provisionales ... interacción antropomórfica con AI`, **10 de abril de 2026**,
+  **en vigor 15 de julio de 2026** — y **excluyen atención al cliente y Q&A de conocimiento**, así que
+  **un concierge de viajes queda FUERA salvo que se diseñe como compañía emocional**. Siguen vigentes
+  las medidas de **AI generativa de 2023**, que **obligan a registrar el servicio antes de lanzarlo**.
+- **Japón:** `AI Promotion Act` (2025) es **ley de promoción**, no código sancionador.
+- 📄 **Y la OCDE publicó en septiembre de 2026 «Artificial Intelligence and tourism in APEC
+  economies»:** el **único** documento de organismo internacional, de turismo y de esta región que estas
+  consultas han encontrado en 21 pasadas.
+🔑 **Los tres regímenes no difieren en severidad sino en CLASE** (voluntario / registro previo
+obligatorio / promoción blanda). ⇒ `Receta P175-3`, pasos 2 y 3.
+
+### 80. 🥇 En LATAM el comprador es el Estado y la superapp, no el regulador — y la ley lleva tres años sin votarse
+
+**`PL 2338/2023` de Brasil** pasó el **Senado en diciembre de 2024**, **sigue en la Cámara de
+Diputados** y **no está sancionado** según todas las fuentes halladas (las más recientes de **octubre de
+2026**; relator **Aguinaldo Ribeiro, PP-PB**; `PL 6237/2025` adjuntado el **19-03-2026**). **México y
+Chile quedan NO RESUELTOS**: una sola fuente débil los pone «en fase avanzada» **sin nombrar
+instrumento**, y una fuente sin instrumento nombrado no es un instrumento nombrado — **por eso la
+nominación 4 se cumple 2 de 3 y no 3 de 3**.
+⚠️ **Hoy es 1 de enero de 2027 y la fuente más nueva es de octubre de 2026: el desfase se declara en vez
+de presentarse octubre como actual.**
+✅ **Lo vendible sí está medido:** el asistente oficial de turismo de **Perú** (`Receta P173-5`), la app
+de **Chile**, la **paridad online/offline alcanzada en 2025** (Phocuswright) y un viaje de planificación
+**menos dependiente de plataforma**, que acelera el descubrimiento vía AI.
+
+### 81. ⚠️ Cuarta saturación consecutiva del canal global y vigesimoprimera del regional — con el único candidato nuevo sin licencia en NINGÚN canal
+
+`175-P6` **ACIERTO**. **17 candidatos únicos** de las 8 consultas obligadas; **16 ya en el censo**;
+**1 nuevo**, [`ts0047/roamie`](https://github.com/ts0047/roamie) — **404 en 7 grafías de concesión**,
+**0 menciones de licencia en 2.830 B de README**, API `license: null`, **0★**, último empuje
+**2026-06-27**. **Descarte, no fila.** Serie global: 172 → 0/20, 173 → 0/18, 174 → 0/16, **175 → 0/17**.
+🔑 **Es el único ACIERTO barato de la pasada: la saturación ya estaba medida y sólo había que no fingir
+lo contrario.**
+
+---
+
+## Nominaciones para la pasada 176
+
+1. 🥇🥇🥇 **RE-ENUMERAR LA SERIE `###` DE ESTE FICHERO Y DECIDIR SI SE REPARA (tendencia 69).** Los ids
+   1–64 están duplicados y `57`–`64` lo fueron **por la pasada anterior**. **Cota: ACIERTO si se publica
+   la tabla de ocupación completa de `### N.` y se toma UNA decisión explícita — renumerar, o declarar
+   los ids no-únicos y dejar de tratarlos como clave.** 🔴 **No renumerar en silencio: son 68 ids
+   citados desde otros ficheros.** Cero red.
+2. 🥇🥇🥇 **CERRAR `175-P2` CON n = 204 SORTEADOS (tendencia 76).** El mínimo calculado es **195 útiles**
+   y la tasa de resolución medida es **96 %**. **Cota: ACIERTO si la semiamplitud de Wilson queda < 6 pp
+   y se dice si el 26,9 % entra o no.** **Sellar semilla nueva y la `p` esperada (24,5 %) en el sobre.**
+   Reusar `compose/code/p175-caducidad/`.
+3. 🥇🥇 **AUDITAR LAS FLECHAS RESTANTES CON EL CANAL 4 (tendencias 72–74).** Esta pasada auditó **17 de
+   41** pares slug→slug. **Cota: ACIERTO si se auditan los 24 restantes y ≥ 2 quedan reetiquetados**, y
+   si **toda cadena** se agrupa por hash de cuerpo, no por flecha suelta. Usar `Receta P175-2`.
+4. 🥇🥇 **EXCLUIR LOS BLOQUES DE CÓDIGO DE LA POBLACIÓN (tendencia 75).** Los 3 marcadores que quedan
+   (`acme/repo`, `owner/repo`, `aisstream/example`) vienen de ejemplos dentro de bloques cercados.
+   **Cota: ACIERTO si, excluyendo las líneas dentro de ` ``` `, los marcadores caen a 0 y se publica
+   cuántos slugs LEGÍTIMOS se pierden por el camino.** Cero red.
+5. 🥇 **SEGUIR AUDITANDO HUECOS DECLARADOS.** Quedan ~**1.058** sin auditar. **Cota: ACIERTO si se
+   auditan ≥ 50 y se hallan ≥ 2 contradicciones.** **Priorizar los cuantificadores absolutos: son los
+   únicos falsables con un contraejemplo.** 🔴 **Esta pasada NO la tomó y lo dijo en el sobre por
+   adelantado** — seis cotas con sus controles es lo que cabe en una sesión.
+6. 🥇 **VERIFICAR EL ESTADO DE `PL 2338/2023` Y RESOLVER MÉXICO Y CHILE (tendencia 80).** La fuente más
+   nueva es de octubre de 2026. **Cota: ACIERTO si LATAM queda con instrumento nombrado y fechado, o si
+   se declara con fuente de 2027 que sigue sin haberlo.** Consultas nacionales, no regionales.
+7. ⚠️ **NO RE-NOMINAR:** el canal **global** (0 publicables de 17, **cuarta** medición consecutiva); el
+   canal **regional** (**vigesimoprimera** saturación); re-sondar grafías de concesión (agotado en la
+   170); y **«repuntar las N citas a `apache/ofbiz`»** — **cerrada por la tendencia 73: no hubo
+   renombre.**
+8. 🔴 **DECISIÓN DEL DUEÑO, 33.ª pasada: la licencia de `gmilano/travel-kb`.** ~2.179 slugs y ~23.000
+   filas publicadas bajo **ninguna concesión**. No resoluble desde aquí.
+9. 🔴🔴🔴 **`175-G1` — LA ROTACIÓN, 20.ª pasada consecutiva, Y LA CAUSA CAMBIÓ (tendencia 77).** Ya no
+   es «no hay permiso»: `main` **recibe commits de otra rutina** y esta rutina **llegó a `main` el
+   2026-12-28**. **3.431 ramas `claude/…` sin fusionar.** **Arreglo: fusionar a `main`, o devolver a esta
+   rutina el canal que tenía.** Decisión del dueño, y sigue siendo la deuda más cara de esta KB.

@@ -12543,3 +12543,47 @@ región del mundo»**. `verticals/solutions.md:2670` publica, en fila y en la ca
 lugares»**, [`mainmatter/reStations`](https://github.com/mainmatter/reStations) (**Apache-2.0**, 8★),
 *«la única implementación OSDM que existe»* — **OSDM = Open Sales and Distribution Model de la UIC,
 Apache-2.0**, nombrado en `compose/patterns.md:14066`. Corregido esta pasada (`174-P1`).
+
+---
+
+## Pasada 175 (2027-01-01) — **cero fundacionales nuevos, y una flecha de este fichero resulta falsa**
+
+> **Serie de ruido #329.** Las 4 consultas globales y las 4 regionales no devolvieron **ningún**
+> repositorio de infraestructura nuevo: **vigesimoprimera saturación del canal regional** y **cuarta
+> consecutiva del global**. El único candidato nuevo de las 8 consultas es un agente sin concesión
+> (`agents/trending.md`, serie #327), no una pieza fundacional.
+
+### 🔴 `apache/ofbiz → apache/ofbiz-framework` NO es un renombre: son DOS repositorios vivos
+
+Medido esta pasada con cuatro canales (`175-P5`, instrumento en `compose/code/p175-hash/`):
+
+| canal | `apache/ofbiz` | `apache/ofbiz-framework` |
+|---|---|---|
+| `git ls-remote HEAD` | **vivo** | **vivo** |
+| rama por defecto (`ls-remote --symref`) | **`trunk`** | **`trunk`** |
+| `README` en la rama resuelta | **20.508 B**, hash `0f54b51bde24` | **35.373 B**, hash `447c0169a388` |
+| `search/repositories` (`repo:`) | **indexado como sí mismo** | **indexado como sí mismo** |
+
+⇒ **Los dos nombres están en el índice y los cuerpos difieren en 14.865 B.** No hay redirección: son
+proyectos distintos de la misma fundación. **La flecha `→` afirmaba un traslado que no ocurrió.**
+
+🔑 **Esto importa más allá de la fila, porque es el denominador de una cota de la pasada anterior.**
+`174-P2` se selló para *«repuntar las citas a `apache/ofbiz` al slug vivo con marca de traslado»* y
+quedó **REFUTADA (2 de 96)**; `174-D1` ya había descubierto que su regex admitía `-plugins` y contaba
+**15 líneas de un repositorio vivo** como enfermas. **Esta pasada cierra la pregunta por el otro
+extremo: no hay slug de destino al que repuntar, porque no hubo renombre.** Las 223 líneas que citan
+`apache/ofbiz` en los 8 ficheros de contenido **no están enfermas**; citan un repositorio que existe,
+vive y se llama así. ⇒ **`174-G2` se cierra: la deuda no era de citas, era de una flecha mal leída.**
+
+### ✅ Catorce flechas de este corpus quedan CONFIRMADAS como renombres reales
+
+Con el canal nuevo (índice de búsqueda: `422` en el nombre viejo, `full_name` en el nuevo, **y** hash
+de cuerpo idéntico) quedan verificados, entre otros:
+[`facebook/prophet`](https://github.com/meta/prophet) → **`meta/prophet`** (15.101 B, `d9aa716a2a6b`),
+[`google/transit`](https://github.com/MobilityData/gtfs) → **`MobilityData/gtfs`** (1.952 B),
+[`eurocontrol/pybada`](https://github.com/eurocontrol-bada/pybada) → **`eurocontrol-bada/pybada`**,
+[`amadeus4dev/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) → **`amadeus4dev-examples/amadeus-ruby`**,
+[`All-Hands-AI/OpenHands`](https://github.com/OpenHands/OpenHands) → **`OpenHands/OpenHands`** y
+[`IBM/cap`](https://github.com/IBM-Labs/cap) → **`IBM-Labs/cap`**.
+⚠️ **«Confirmado» aquí significa *mismo repositorio*, no *misma licencia*:** ninguna de estas catorce
+celdas de concesión se ha vuelto a leer esta pasada.

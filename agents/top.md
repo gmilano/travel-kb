@@ -11987,3 +11987,34 @@ Una fila viaja a una propuesta de cliente; la concesión que nunca estuvo, no.
 🔑 **`0` y «el único» son la misma afirmación con dos números distintos, en el mismo repositorio.**
 Corregido en `intel/market.md:218` esta pasada (`174-P1`), **marcando y no borrando**. La cifra
 correcta es **1, MIT, leído**.
+
+---
+
+## Pasada 175 (2027-01-01) — **cero filas nuevas, y el descarte se publica con su medida**
+
+> **Serie de ruido #327.** Las 8 consultas obligadas corridas enteras. **17 candidatos, 16 ya en el
+> censo, 1 nuevo — y el nuevo no declara concesión en ninguno de los tres canales.** Detalle y tabla
+> de canales en `agents/trending.md` (publicación canónica del descarte).
+
+**Un descarte, no una fila:** [`ts0047/roamie`](https://github.com/ts0047/roamie) (0★, creado
+2025-12-20, último empuje **2026-06-27**) — **404 en 7 grafías de fichero de concesión**, **cero
+menciones de licencia en 2.830 B de `README`**, campo `license` de la API `null`. **No se publica
+como agente.** Se registra para que la 176 no vuelva a gastar ocho consultas en él.
+
+### 🔧 Corrección de identidad sobre una fila de agente de este fichero
+
+🔴 **`yealexchen/flyai` tiene DOS flechas publicadas en esta KB y sólo UNA es un renombre.** Medido
+con cuatro canales esta pasada (`175-P5`):
+
+- `yealexchen/flyai` **→ renombrado a** [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai)
+  — cuerpo **idéntico** (4.814 B, hash `1326456eb5a0`), nombre viejo **fuera del índice de búsqueda**
+  (`422`), nombre nuevo dentro. ✅ **renombre real.**
+- `yealexchen/flyai` **→** [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill)
+  — cuerpo **distinto** (4.814 B vs **18.882 B**). 🔴 **NO es un renombre: es un repositorio HERMANO
+  del mismo dueño nuevo.** La flecha `→` escribía las dos relaciones igual.
+
+⚠️ **Y la concesión de `flyai` sigue sin resolverse por fichero.** La pasada 142 midió que
+`yealexchen/flyai` tenía **15 celdas `MIT` en esta KB y ningún fichero de concesión en 5 grafías**.
+**Esta pasada no ha vuelto a sondear las grafías** (la nominación 6 de la 174 lo prohíbe) y por tanto
+**no cambia esa celda**: se deja dicho que el renombre traslada el slug, **no la concesión**.
+**Un renombre verificado no es una licencia verificada.**

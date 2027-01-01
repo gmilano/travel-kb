@@ -7618,3 +7618,44 @@ en ninguna región del mundo»**.
 exista **no** significa que esté maduro. **8★ y una sola implementación** es, exactamente, **el
 tamaño del hueco** — y es un argumento mucho más fuerte que un «no existe» que el cliente puede
 refutar con una búsqueda de treinta segundos. **Vender el tamaño medido, no la ausencia.**
+
+---
+
+## Pasada 175 (2027-01-01) — **cero plataformas nuevas, y el renombre de QloApps queda verificado por cuatro canales**
+
+> **Serie de ruido #331.** La consulta obligada `open source platform travel ERP CRM MIT Apache` se
+> corrió entera. **Devolvió cero plataformas nuevas de travel.** Lo que devolvió, y se escribe porque
+> un hueco informado es información:
+>
+> - **Ninguna plataforma ERP/CRM específica de travel con licencia permisiva.** Lo vertical que
+>   aparece es **copyleft o sin licencia declarada**: `ICARO` (agencias y turoperadores) es **GPLv2**
+>   — copyleft, no permisiva — y `Travilo` y `TravelCRM` **no publican licencia en la ficha**.
+>   `PHPTravels` menciona MIT, GPL y Apache-2.0 **en genérico, sin decir cuál aplica a su producto**:
+>   por `Patrón 279` eso **no concede nada**.
+> - **Lo permisivo sigue siendo horizontal y ya está en este fichero:** `krayin/laravel-crm` (MIT) y
+>   `hcengineering/platform` / Huly (Apache-2.0) — **los dos ya en el censo, en 8 ficheros cada uno** —
+>   y `apache/ofbiz` (Apache-2.0). **Ninguno es de travel; la capa de reserva y proveedores hay que
+>   ponerla encima.**
+> - ⇒ **Sin cambios en la lectura que esta KB sostiene desde la 123:** en este vertical *lo grande es
+>   copyleft y lo permisivo es infraestructura*. **Cuarta pasada consecutiva sin un contraejemplo.**
+
+### ✅ `webkul/hotelcommerce → Qloapps/QloApps`: renombre REAL, verificado hoy por cuatro canales
+
+La fila de **QloApps** de este fichero se apoya en esa flecha. Medida esta pasada (`175-P5`):
+
+| canal | resultado |
+|---|---|
+| `ls-remote HEAD` en los dos extremos | **los dos responden** |
+| rama por defecto, resuelta con `--symref` | **`develop`** en los dos (no `main`) |
+| `README@develop`, bytes y hash | **5.314 B / `c54057355885` en AMBOS — idéntico** |
+| `search/repositories` (`repo:`) | `webkul/hotelcommerce` **fuera del índice (422)**, `Qloapps/QloApps` **dentro** |
+
+⇒ **Mismo repositorio, nombre nuevo.** La fila de QloApps puede seguir citándose, **con el slug
+`Qloapps/QloApps`**.
+
+🔴 **Lo que este renombre NO toca, y conviene decirlo junto a la fila:** la medición de la pasada 123
+sigue en pie — de los **61 módulos** de QloApps, los **24** que contienen la funcionalidad hotelera,
+**incluido el motor de reserva `hotelreservationsystem`**, traen **EULA comercial de Webkul Software
+Pvt. Ltd.** que **prohíbe obras derivadas**. **Un renombre verificado no mueve ni un byte de esa
+restricción**, y la recomendación permisiva del vertical sigue siendo
+[`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) (Apache-2.0 leída del fichero).

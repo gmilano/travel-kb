@@ -1,0 +1,18 @@
+izq	der	canon_izq	canon_der	hash_igual	lectura
+All-Hands-AI/OpenHands	OpenHands/OpenHands	NO_INDEXADO	OpenHands/OpenHands	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+IBM/cap	IBM-Labs/cap	NO_INDEXADO	IBM-Labs/cap	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+aleccaputo/ski-lift	alanec0/ski-lift	NO_INDEXADO	alanec0/ski-lift	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+amadeus4dev/amadeus-ruby	amadeus4dev-examples/amadeus-ruby	NO_INDEXADO	amadeus4dev-examples/amadeus-ruby	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+anthonyrodrigues443/checkout-auditor	manasshete/checkout-auditor	NO_INDEXADO	NO_INDEXADO	si	CANAL_CIEGO
+apache/ofbiz	apache/ofbiz-framework	apache/ofbiz	apache/ofbiz-framework	no	NO_ES_RENOMBRE(cuerpos distintos)
+craveup-oss/opensource-loyalty	craveup-oss/openregulars	NO_INDEXADO	craveup-oss/openregulars	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+danatoku/travelcrm-suite	djay93/travelcrm-suite	NO_INDEXADO	djay93/travelcrm-suite	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+eurocontrol/pybada	eurocontrol-bada/pybada	NO_INDEXADO	eurocontrol-bada/pybada	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+facebook/prophet	meta/prophet	NO_INDEXADO	meta/prophet	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+google/transit	MobilityData/gtfs	NO_INDEXADO	MobilityData/gtfs	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+jpsingleton/Huxley	jpsingleton/Huxley2	jpsingleton/Huxley	jpsingleton/Huxley2	no	NO_ES_RENOMBRE(cuerpos distintos)
+manasshete/checkout-auditor	anthonyrodrigues443/unticked	NO_INDEXADO	anthonyrodrigues443/unticked	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+szilrdmate/voyagio	0xszilard/voyagio	NO_INDEXADO	0xszilard/voyagio	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+webkul/hotelcommerce	Qloapps/QloApps	NO_INDEXADO	Qloapps/QloApps	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+yealexchen/flyai	alibaba-flyai/flyai	NO_INDEXADO	alibaba-flyai/flyai	si	RENOMBRE(izq fuera del indice, der dentro, cuerpo igual)
+yealexchen/flyai	alibaba-flyai/flyai-skill	NO_INDEXADO	alibaba-flyai/flyai-skill	no	NO_ES_RENOMBRE(cuerpos distintos)

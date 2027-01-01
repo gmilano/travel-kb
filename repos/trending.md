@@ -13,6 +13,47 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 175: 🥇🥇🥇 **El hash del cuerpo NIEGA un renombre pero no lo CONFIRMA — el canal positivo es el índice de búsqueda, y con él aparece una CADENA de tres nombres para un solo repositorio**
+
+> **Serie de ruido #330.** `175-P5` **REFUTADA** (2 flechas mal etiquetadas, la cota pedía ≥ 3), y
+> como en la 174 **lo que paga la pasada es la refutada**.
+>
+> **17 pares `A → B` auditados** con los tres canales que manda `Receta P174-2` (`ls-remote` en los
+> dos extremos, `raw` de la rama **resuelta**, hash del cuerpo). Los pares salieron de las flechas del
+> corpus filtradas por la **regla de pertenencia de `175-P1`**, no por forma.
+>
+> 🔑 **La asimetría que esta pasada mide y que la receta no decía:** **cuerpos distintos DEMUESTRAN
+> que no es un renombre; cuerpos idénticos no demuestran nada**, porque un fork recién hecho tiene el
+> `README` idéntico. El hash es un canal **negativo**. El positivo es otro:
+>
+> 🆕 **CUARTO CANAL — el índice de búsqueda no sigue los renombres, y por eso los delata.**
+> `gh api search/repositories -f q="repo:OWNER/REPO"` devuelve **HTTP 422** para el nombre VIEJO y
+> `full_name` para el nuevo. `retail` 89 ya había medido *«`raw` sigue un renombre; el índice de
+> búsqueda no»*; **esta pasada convierte ese síntoma en instrumento**: `422` a la izquierda + `200` a
+> la derecha + **mismo hash** = renombre; `200` en los dos + **hash distinto** = dos repositorios
+> vivos e independientes. Con ese canal, **14 de 17 pares quedan confirmados como renombres reales** y
+> **2 como NO-renombres**:
+>
+> | par publicado por esta KB | izq / der en el índice | cuerpos | lectura corregida |
+> |---|---|---|---|
+> | [`apache/ofbiz`](https://github.com/apache/ofbiz) `→` [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **los DOS indexados** | **20.508 B** vs **35.373 B** (rama `trunk`) | 🔴 **NO es un renombre: dos repositorios vivos** |
+> | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) `→` [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | izq `422`, der indexado | **4.814 B** vs **18.882 B** | 🔴 **ESCISIÓN/hermano, no renombre** |
+> | `yealexchen/flyai` `→` [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | izq `422`, der indexado | **4.814 B = 4.814 B**, hash `1326456eb5a0` | ✅ **renombre real** |
+>
+> ⇒ **El mismo slug de origen tiene DOS flechas y sólo una es un renombre.** `flyai` se renombró a
+> `alibaba-flyai/flyai`; `flyai-skill` es **otro repositorio del mismo dueño nuevo**. La flecha `→`
+> las escribía igual.
+>
+> 🆕 **Y una forma que esta KB no tenía nombre para: la CADENA DE RENOMBRES.** Tres slugs comparten el
+> hash de cuerpo **`78906b36c764`** (16.194 B):
+> `anthonyrodrigues443/checkout-auditor` **→** [`manasshete/checkout-auditor`](https://github.com/manasshete/checkout-auditor)
+> **→** [`anthonyrodrigues443/unticked`](https://github.com/anthonyrodrigues443/unticked).
+> **Tres nombres, dos dueños, un solo repositorio — y vuelve al dueño original con nombre nuevo.**
+> Esta KB lo tiene publicado como **dos flechas sueltas**, y leídas por separado ninguna dice que el
+> destino final es el punto de partida. ⇒ `Patrón 411` + `Receta P175-2`.
+> ⚠️ **El primer eslabón queda `CANAL_CIEGO`**: los dos extremos dan `422` y sólo coincide el hash, así
+> que **no se afirma la dirección** de ese tramo. Se publica sin resolver, no resuelto a medias.
+
 ## 2027-01-01 — pasada 174: 🥇🥇🥇 **Un renombre publicado por esta KB NO es un renombre: `jpsingleton/Huxley → Huxley2` tiene DOS HEADs vivos y cuerpos de 111 B y 3.399 B. El hash del cuerpo lo caza; la flecha `→` lo escondía**
 
 > **Serie de ruido #322.** `174-P4` **ACIERTO**. La nominación 5 de la 173 pedía añadir el hash del

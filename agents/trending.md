@@ -14,6 +14,38 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 175: 🥇🥇🥇 **Cuarta saturación consecutiva del canal global: 17 candidatos de las 8 consultas obligadas, 16 ya en el censo, y el único nuevo no declara licencia en NINGUNO de los tres canales**
+
+> **Serie de ruido #328.** Las cuatro consultas globales y las cuatro regionales que manda la rutina
+> se corrieron **enteras**, con el año calculado (`2027`) y no fijado a mano. **Resultado escrito
+> aunque sea cero, porque un hueco informado es información y el silencio es indistinguible de la
+> cobertura.**
+>
+> **El recuento, con denominador:** **17 candidatos únicos** con forma `github.com/owner/repo`
+> salieron de las 8 consultas. **16 ya estaban en el censo de esta KB** (`grep -ril` sobre los 8
+> ficheros de contenido; entre ellos `1216-dev/TravelAI` en 5 ficheros, `pydevcasts/travelai` en 7,
+> `zero-to-mastery/travel-guide` en 7, `krayin/laravel-crm` y `hcengineering/platform` en 8 cada
+> uno). **Uno era nuevo: [`ts0047/roamie`](https://github.com/ts0047/roamie).**
+>
+> 🔴 **Y `roamie` es un DESCARTE, no una fila.** Medido hoy, rama resuelta con `ls-remote --symref`
+> (`main`):
+>
+> | canal | resultado |
+> |---|---|
+> | Fichero de concesión, **7 grafías** (`LICENSE`, `LICENSE.md`, `LICENSE.txt`, `LICENCE`, `COPYING`, `license`, `LICENSE-MIT`) | **404 las siete** |
+> | Declaración en el `README` (4.º canal, el que `retail` 89 descubrió) | **nada**: `grep -inE 'licen[cs]\|MIT\|Apache\|GPL\|BSD\|propriet'` sobre 2.830 B devuelve **0 líneas** |
+> | Campo `license` de la API (afirmación de tercero) | `null` |
+> | Estrellas / último empuje / creación | **0★** / **2026-06-27** (6 meses) / 2025-12-20 |
+>
+> ⇒ **No declara nada en ningún canal.** Por la regla que la 174 dejó escrita —*«sin licencia» no es
+> una fila, es un descarte*— **no entra en esta tabla**, y se escribe aquí para que la próxima pasada
+> no vuelva a gastar las mismas ocho consultas en él.
+>
+> 🔑 **Lo que esto mide no es que no haya repos: es que el canal está agotado.** Cuarta medición
+> consecutiva del canal **global** (172: 0 de 20 · 173: 0 de 18 · 174: 0 de 16 · **175: 0 de 17**) y
+> **vigesimoprimera** del **regional**. `175-P6` **ACIERTO**, y es el único ACIERTO de esta pasada
+> que no costó trabajo: la saturación ya estaba medida y sólo había que no fingir lo contrario.
+
 ## 2027-01-01 — pasada 174: 🥇🥇🥇 **Tercera saturación consecutiva del canal global, y el único candidato nuevo de 16 no tiene concesión en 5 grafías × 2 ramas: «sin licencia» no es una fila, es un descarte**
 
 > **Serie de ruido #320.** Las cuatro consultas globales y las cuatro regionales que manda la rutina

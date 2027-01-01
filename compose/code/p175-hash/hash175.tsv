@@ -1,0 +1,18 @@
+izq	der	izq_vivo	der_vivo	izq_rama	der_rama	izq_bytes	izq_hash	der_bytes	der_hash	veredicto
+All-Hands-AI/OpenHands	OpenHands/OpenHands	SI	SI	main	main	16530	2066951bac67	16530	2066951bac67	RENOMBRE(cuerpo identico)
+IBM/cap	IBM-Labs/cap	SI	SI	master	master	2705	6e2b45c32ff1	2705	6e2b45c32ff1	RENOMBRE(cuerpo identico)
+aleccaputo/ski-lift	alanec0/ski-lift	SI	SI	master	master	111	75a26e602e79	111	75a26e602e79	RENOMBRE(cuerpo identico)
+amadeus4dev/amadeus-ruby	amadeus4dev-examples/amadeus-ruby	SI	SI	master	master	10332	7924195df63c	10332	7924195df63c	RENOMBRE(cuerpo identico)
+anthonyrodrigues443/checkout-auditor	manasshete/checkout-auditor	SI	SI	main	main	16194	78906b36c764	16194	78906b36c764	RENOMBRE(cuerpo identico)
+apache/ofbiz	apache/ofbiz-framework	SI	SI	trunk	trunk	20508	0f54b51bde24	35373	447c0169a388	DOS_VIVOS_CUERPO_DISTINTO
+craveup-oss/opensource-loyalty	craveup-oss/openregulars	SI	SI	main	main	13346	0456659548a9	13346	0456659548a9	RENOMBRE(cuerpo identico)
+danatoku/travelcrm-suite	djay93/travelcrm-suite	SI	SI	main	main	1594	4c44b37b39bb	1594	4c44b37b39bb	RENOMBRE(cuerpo identico)
+eurocontrol/pybada	eurocontrol-bada/pybada	SI	SI	main	main	2551	aaa0d1f42f92	2551	aaa0d1f42f92	RENOMBRE(cuerpo identico)
+facebook/prophet	meta/prophet	SI	SI	main	main	15101	d9aa716a2a6b	15101	d9aa716a2a6b	RENOMBRE(cuerpo identico)
+google/transit	MobilityData/gtfs	SI	SI	master	master	1952	4a10056a93d4	1952	4a10056a93d4	RENOMBRE(cuerpo identico)
+jpsingleton/Huxley	jpsingleton/Huxley2	SI	SI	master	master	110	073735d419f5	3398	e074575ea46d	DOS_VIVOS_CUERPO_DISTINTO
+manasshete/checkout-auditor	anthonyrodrigues443/unticked	SI	SI	main	main	16194	78906b36c764	16194	78906b36c764	RENOMBRE(cuerpo identico)
+szilrdmate/voyagio	0xszilard/voyagio	SI	SI	main	main	7333	a59990d40670	7333	a59990d40670	RENOMBRE(cuerpo identico)
+webkul/hotelcommerce	Qloapps/QloApps	SI	SI	develop	develop	5314	c54057355885	5314	c54057355885	RENOMBRE(cuerpo identico)
+yealexchen/flyai	alibaba-flyai/flyai	SI	SI	main	main	4814	1326456eb5a0	4814	1326456eb5a0	RENOMBRE(cuerpo identico)
+yealexchen/flyai	alibaba-flyai/flyai-skill	SI	SI	main	main	4814	1326456eb5a0	18882	37886909ef57	DOS_VIVOS_CUERPO_DISTINTO

@@ -23137,3 +23137,185 @@ DETRÁS de un proceso separado**, nunca enlazados al código propietario. `OpenT
 —esta KB lo desmintió a sí misma— sino **«existe UNA implementación de OSDM y tiene 8 estrellas»**.
 **La cifra de madurez ES el argumento comercial**, y además es verdad, que es más de lo que se puede
 decir de un «no existe» que el cliente refuta con una búsqueda.
+
+---
+
+> **Serie de ruido #334.** Patrones **409–414** y recetas **`P175-1..4`**, de la pasada 175
+> (2027-01-01). La secuencia de `Patrón` es **global** y venía cerrada en **408**; la de `Receta` es
+> **por pasada**. **Cero red en 409, 410, 412 y 413; 411 y 414 se midieron con red.**
+
+## Patrón 409 — Una serie de ids se audita por OCUPACIÓN, no por CABEZA
+
+**Diez pasadas de esta flota midieron «la cabeza» de la serie de ruido y ninguna midió quién ocupa el
+rango.** La regla heredada —*publicar desde `max(campo, máximo local leído) + 1`*— **protege contra
+re-emitir un id y no protege contra SALTARSE 113**.
+
+Medido en la pasada 175 sobre los 8 ficheros de contenido de `travel`: en el rango `#105`–`#326`
+(222 ids posibles) hay **195 emitidos y 27 huecos** (`#214`–`#231`, `#254`–`#260`, `#269`–`#270`).
+Y la cabeza saltó de `#120` (pasada 166) a `#261` **porque la pasada 158 la re-midió como `#245`**
+tomando el extremo superior del rango más alto que encontró.
+
+- **Síntoma de que estás midiendo la cabeza y no la ocupación:** tu instrumento devuelve **un número**
+  y no **una lista**.
+- **Qué hacer:** emitir la tabla de ocupación entera (`sort -n | uniq -c`), con huecos y repeticiones,
+  **y correr un control de colisión sobre los ids que vas a publicar** (se exige **0 apariciones** de
+  cada uno) más **positivos conocidos**.
+- 🔑 **Regla:** *la cabeza responde «¿desde dónde escribo?». La ocupación responde «¿está libre?». Son
+  preguntas distintas y sólo la segunda evita el daño.*
+
+## Patrón 410 — Una etiqueta CITADA no es una etiqueta EMITIDA
+
+Un corpus que **escribe sobre su propia convención** contiene la etiqueta dos veces: una como
+publicación y otra como **cita dentro de la prosa que la discute**. Ningún `grep` de la etiqueta los
+separa.
+
+Caso medido (pasada 175): la auditoría de duplicados de la serie de ruido devolvió **8 ids de la línea
+viva con dos emisiones** (`#238`–`#245`). **Abriéndolos uno a uno, los 8 son CITAS.** Y el colmo:
+la línea que mi instrumento contó como segunda emisión de `#241`–`#245`
+(`agents/trending.md:1278`) es **la línea que explica que `grep -oE 'ruido #[0-9]+'` sólo captura la
+cabeza de un rango**. **El fichero que documenta el defecto es el que lo dispara.**
+
+- **Qué hacer:** clasificar **antes de contar** — una emisión vive en su bloque de pasada, una cita
+  vive dentro de comillas, de un bloque de código o de una frase con verbo de discurso. **Si no puedes
+  separarlas con el instrumento, ábrelas: 8 líneas se leen en dos minutos.**
+- 🔑 **Regla:** *en un corpus reflexivo, la frecuencia de una etiqueta mide cuánto se habla de ella,
+  no cuántas veces se usó.*
+
+## Patrón 411 — El hash del cuerpo NIEGA un renombre; el índice de búsqueda lo CONFIRMA
+
+`Receta P174-2` pedía tres canales y trataba el hash como si decidiera. **No decide: decide a medias.**
+
+| evidencia | conclusión |
+|---|---|
+| cuerpos **distintos** | ✅ **NO es un renombre** (concluyente) |
+| cuerpos **idénticos** | ⚠️ **no concluye nada** — un fork recién hecho tiene el `README` idéntico |
+
+**El canal positivo es el índice de búsqueda, porque NO sigue los renombres** (lo midió `retail` 89 y
+esta pasada lo convierte en instrumento): `gh api search/repositories -f q="repo:VIEJO"` devuelve
+**HTTP 422** y `repo:NUEVO` devuelve `full_name`.
+
+- **`422` a la izquierda + `200` a la derecha + mismo hash** ⇒ **renombre**.
+- **`200` en los dos + hash distinto** ⇒ **dos repositorios vivos** (`apache/ofbiz` vs
+  `apache/ofbiz-framework`: 20.508 B vs 35.373 B, rama `trunk` los dos).
+- **`422` en los dos + mismo hash** ⇒ **CANAL CIEGO: no afirmes dirección.**
+- 🔴 **Y exige un control de FORMA sobre la respuesta** (`^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$`): un
+  cuerpo de error 422 **no es `null`**, así que `--jq '.items[0].full_name // "NADA"'` devuelve **el
+  objeto de error entero** y tu comparación falla hacia «son distintos». Eso produjo **11 pares mal
+  etiquetados** en esta misma pasada (`175-D3`), y es `174-D4` y `89-D8` por tercera vez.
+
+## Patrón 412 — Contra un residuo de PERTENENCIA, cambia la fuente; no endurezcas el regex
+
+La pasada 174 endureció **dos veces** el extractor de slugs y siguió con **10 de 60 (16,7 %)** de
+valores que no eran repositorios (`0/10`, `lib/refund.ts`, `BR/DE`, `Node/Express`).
+**La 175 no tocó el regex: cambió la FUENTE** — *un slug entra sólo si aparece dentro de una URL
+`github.com/owner/repo`* — y la tasa cayó a **0 de 60**, con **3 marcadores de posición en 2.179
+(0,14 %)** en una búsqueda dirigida.
+
+- **Coste que hay que publicar junto al resultado:** la población pasa de **3.023 a 2.179** slugs.
+  **1.018 salen y 174 entran.** Lo que sale es basura real (`APAC/LATAM`, `iOS/Apple`,
+  `Perplexity/Gemini`, `amadeus-node/LICENSE`, `SLUG-INVENTADO-140-B/nada`), pero **una regla de
+  pertenencia que recorta el 28 % de la población no es gratis y hay que decir el número.**
+- **Residuo conocido:** los marcadores que quedan (`acme/repo`, `owner/repo`) vienen de **URLs dentro
+  de EJEMPLOS DE CÓDIGO**. Siguiente fuente a excluir: los bloques cercados.
+- 🔑 **Regla:** *si dos endurecimientos de un patrón no bajan el residuo, el residuo no es de patrón:
+  es de qué cuenta como miembro.*
+
+## Patrón 413 — La viabilidad de una cota estadística se calcula con la `p` esperada, no con la `n` deseada
+
+El sobre de la 175 declaró por adelantado: *«si los repositorios resueltos caen por debajo de 150, la
+semiamplitud no baja de 6 pp»*. **Resolvieron 192 — por encima de 150 — y la semiamplitud salió
+`6,0426 pp`: la cota quedó REFUTADA por 0,04 pp.**
+
+El pre-cálculo estaba mal porque se hizo con la `p` **heredada** (26,9 %) y la `p` **medida** fue
+24,5 %; con `p = 0,245` el mínimo real es **n = 195**. **Faltaron tres repositorios.**
+
+- **Qué hacer:** antes de sellar, resolver `n` para la **peor `p` plausible** (la más cercana a 0,5) y
+  **sobredimensionar la muestra**, porque parte de ella no resolverá. Con una tasa de resolución
+  medida del **96 %** (192 de 200), pedir `n = 195` útiles obliga a sortear **≥ 204**.
+- 🔑 **Regla:** *una cota estadística cuyo pre-cálculo de viabilidad usa la cifra que intenta refutar
+  no es una cota: es una apuesta con la aritmética de otro.*
+  Y el corolario de conducta: **`6,0426` no se redondea a `6,0` para salvar la casilla.**
+
+## Patrón 414 — «No hay permiso» se refuta mirando el registro de la rama, no razonando
+
+Dos pasadas de `travel` (173 y 174) publicaron que la rotación no avanza porque **nadie puede escribir
+en `main`** de `gmilano/globant-kb`. **Es falso y bastaba un `git log`:** `origin/main` recibió
+**17 commits entre el 2026-12-28 y el 2026-12-31** de **otra rutina programada de la misma cuenta**
+(`research: rss/reddit/news/github feeds (scheduled)`), y el commit atascado **`9e0ee1d` es de esta
+misma rutina** (autor `Globant KB Curator`).
+
+- **La causa real es otra:** las sesiones de esta rutina **nacen ancladas a una rama `claude/…` por
+  sesión** y **3.431 de esas ramas siguen sin fusionar** (`git ls-remote --heads`: 3.433 cabezas, 2 son
+  `main` y `master`).
+- 🔑 **Regla:** *antes de escribir «no hay permiso», corre `git log` sobre la rama que dices que está
+  cerrada y mira si alguien escribió en ella ayer.* Un bloqueo tiene **autor, fecha y mecanismo**; si
+  tu explicación no nombra los tres, es una conjetura.
+
+---
+
+## Receta P175-1 — Enumerar la población de slugs de una KB (y decir lo que cuesta)
+
+**Para:** cualquier medida cuyo denominador sean «los repositorios que esta KB cita».
+
+1. **Fuente, no forma.** Extraer sólo de URLs: `grep -ohE 'github\.com/[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._-]*'`.
+2. **Limpiar la cola** (`sed -E 's/[.,;:)\]}>"'"'"'*`]+$//'`) y **quitar `.git`**.
+3. **Excluir rutas reservadas de `github.com`** que tienen forma de slug: `orgs`, `topics`, `features`,
+   `search`, `users`, `marketplace`, `apps`, `sponsors`, `collections`, `enterprise`, `trending`…
+4. **Buscar marcadores de posición a mano**: `^(acme|owner|user|org|example|foo|bar|test)/` y
+   `/(repo|example|placeholder|nada)$`. **Los que queden vienen de ejemplos de código.**
+5. **Publicar los DOS tamaños y el solape** (`comm -12/-23/-13`), no sólo el nuevo.
+6. **Abrir la muestra entera antes de medirla.** Instrumento:
+   `compose/code/p175-poblacion/extrae_poblacion.sh`.
+
+## Receta P175-2 — Resolver una flecha `→` entre dos slugs, con el canal positivo correcto
+
+**Para:** toda celda de esta KB que afirme «A pasó a ser B».
+
+1. `git ls-remote https://github.com/A HEAD` y lo mismo con B. **Un solo HEAD vivo ⇒ no concluye.**
+2. Rama por defecto **de cada extremo**, con `ls-remote --symref` (**no asumir `main`**: `ofbiz` es
+   `trunk`, `QloApps` es `develop`, media docena son `master`).
+3. `README` de la **rama resuelta** por `raw`, bytes **y** `sha256`. **Distinto ⇒ NO es renombre, y ahí
+   termina.**
+4. **Si es idéntico, canal 4:** `gh api search/repositories -f q="repo:A"` y `repo:B`, **con control de
+   forma sobre `full_name`**. `422`/`200` ⇒ renombre. `200`/`200` ⇒ fork o espejo. `422`/`422` ⇒
+   **ciego, se publica sin dirección**.
+5. **Escribir la palabra correcta en la línea**: *renombre*, *escisión*, *sucesión*, *fork*, *hermano*.
+   **Y comprobar si hay CADENA:** agrupar por hash de cuerpo — `anthonyrodrigues443/checkout-auditor`,
+   `manasshete/checkout-auditor` y `anthonyrodrigues443/unticked` comparten `78906b36c764`: **tres
+   nombres, un repositorio, y vuelve al dueño original.**
+6. 🔴 **No ascender el hallazgo a licencia:** un renombre verificado **no es** una concesión verificada.
+   Instrumentos: `compose/code/p175-hash/audita_flechas.sh` y `canal4.sh`.
+
+## Receta P175-3 — Presentar el reloj regulatorio de un cliente multirregión
+
+**Para:** la primera reunión de un encargo con operación en más de una región.
+
+1. **Separar VIGENCIA de EJECUTABILIDAD.** Colorado **está en vigor desde hoy** y **su ejecución está
+   suspendida** por un tribunal federal desde el 27 de abril de 2026. Son dos casillas, no una.
+2. **Separar la CLASE de régimen, no su severidad.** APAC tiene tres clases distintas en tres países:
+   **voluntaria** (Singapur, IMDA), **registro previo obligatorio** (China, medidas de 2023),
+   **promoción blanda** (Japón). *Un cliente con operación en los tres no tiene un problema de rigor:
+   tiene tres problemas de naturaleza.*
+3. **Buscar la EXCLUSIÓN antes que la obligación.** Las medidas chinas de interacción antropomórfica
+   (10-04-2026, vigentes 15-07-2026) **excluyen atención al cliente y Q&A de conocimiento**: un
+   concierge de viajes queda fuera **salvo que se diseñe como compañía emocional**. **La exclusión es
+   el entregable de diseño.**
+4. **Marcar cada fecha como primaria o secundaria, y no ascender.** Desde este entorno
+   `leg.colorado.gov` y los dominios oficiales de la UE **no resuelven**: todo va como secundario.
+5. **Publicar las contradicciones entre fuentes** en vez de promediarlas.
+6. **Para LATAM, vender demanda pública, no cumplimiento:** `PL 2338/2023` lleva desde diciembre de
+   2024 sin sancionarse; el patrón replicable es el asistente oficial de turismo de Perú
+   (`Receta P173-5`) y la app de Chile.
+
+## Receta P175-4 — Sellar una cota estadística que pueda acertar
+
+**Para:** cualquier predicción con intervalo de confianza en esta KB.
+
+1. Escribir **la `p` esperada** y **la peor `p` plausible** (la más próxima a 0,5).
+2. Resolver `n` para la semiamplitud objetivo **con la peor `p`**, no con la esperada.
+3. **Medir la tasa de resolución del canal** (aquí: **96 %**, 192 de 200) y **sobredimensionar**:
+   `n_sorteada = n_util / tasa`.
+4. **Sellar la semilla** y publicar población y muestra como ficheros.
+5. **Control de FORMA en cada respuesta del canal** antes de contarla como éxito (`Receta P174-3`).
+6. **Declarar antes de mirar qué significará una REFUTADA.** Si significa «no se pudo distinguir», se
+   dice en el sobre — y **no se reinterpreta después, ni se redondea la semiamplitud para salvarla.**
