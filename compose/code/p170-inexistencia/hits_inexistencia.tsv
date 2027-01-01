@@ -1,0 +1,94 @@
+agents/top.md	1116:`gh api search/repositories`, `total_count`, 2026-11-28:
+agents/top.md	2135:| US DOT denegación de embarque | `lowPct: 200` tope `1075`; `highPct: 400` tope `2150`; umbrales 60/120 min doméstico, 60/240 internacional | Sí — 14 CFR 250.5, topes vigentes desde 2025-01-22 |
+agents/top.md	7495:**45**. **De esos 45, `GDS NDC open source client` aportó 0 con `total_count` = 0** — una aguja que no devuelve
+agents/top.md	7930:la concesión LEÍDA DEL FICHERO.** La sonda se montó para juzgar el umbral `total_count ≤ 100` que la
+agents/top.md	8019:`ITxPT` tiene un `total_count` de 10 — el estrato entero cabe en una sonda— mientras `HTNG` compite
+agents/top.md	11179:be searched»*) y **9 dan `total_count: 0`**. **No son la misma causa:** `422` es *«este nombre ya no
+agents/top.md	11524:| `yealexchen/flyai` | [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | `214bfcc6…` | ✅ resuelve | 🔴 **`total_count = 0`** |
+agents/top.md	11525:| `telivity-otaip/otaip` | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | `1be0d6fe…` | ✅ resuelve | 🔴 **`total_count = 0`** |
+agents/top.md	11621:| `microsoft/ai-travel-agents` | **No existe con ese slug** (`ESTADO_422`). El repositorio real es `Azure-Samples/azure-ai-travel-agents`, **ya en el censo**. Un *roundup* que nombra al vendedor y no al slug **no es una cita** |
+agents/trending.md	154:  `total_count = 0`.** 🔴 **`TelivityAI/otaip` era un DESTINO del mapa de la 164: el mapa es una
+agents/trending.md	438:que el censo no resolvió, **24 dan 422 y viven** (renombrados), **9 dan `total_count: 0` y viven** (sin
+agents/trending.md	1548:| `medusajs/medusa@develop/NO_EXISTE_P141_XYZ.md` (NEG) | **404** |
+agents/trending.md	2218:| **CONTROL −** (término inexistente) | ✅ `total_count=0` — **el cero significa algo** |
+agents/trending.md	3283:`116-P1` probó la regla *«la sonda devuelve el estrato ENTERO»* (`total_count ≤ 30`) contra la clase
+agents/trending.md	3351:La 114 cerró `total_count ≤ 100` (5 de 10 contra 8 de la mayoritaria) y lo dejó **empatado** con
+agents/trending.md	3375:| `total_count ≤ 100` | **8 de 10** | **4 agujas** (`GTFS`, `AIXM`, `OCPI`, `TAP TSI`) |
+agents/trending.md	3398:- **`ITxPT`** — `total_count` **10**: el estrato ENTERO cabe en la sonda. 9 positivos, **1 SIN
+agents/trending.md	3460:## 2026-12-29 — pasada 114: 🥇🥇🥇 **el umbral `total_count ≤ 100` que la 113 ajustó con un 11 de 12 PIERDE contra «di siempre que no» por 3 de 10 en cuanto sale de su muestra — y un `total_count` bajo nunca dijo «esto 
+agents/trending.md	3467:🔑 **EL RESULTADO, Y LAS TRES COTAS CAYERON.** La 113 dejó nominado el umbral `total_count ≤ 100`
+agents/trending.md	3472:| `total_count ≤ 100` | **11 de 12** | **5 de 10** |
+agents/trending.md	4077:🔴 **Una de las cuatro, `GDS NDC open source client`, devolvió `total_count` = 0**: una aguja que no devuelve
+agents/trending.md	4558:  `"feed_info.txt"`, `"attributions.txt"` y `"licenses.txt" gtfs` dieron **`total_count` 0**
+repos/foundations.md	1469:   10/12/2024, que parece un error de la propia agencia. **Conflicto registrado y no resuelto.**
+repos/foundations.md	8361:cierre `padis ndc converter`, `total_count` **0**»* y concluyó que el puente no existe. **Existe.**
+repos/foundations.md	8808:`gh api search/repositories -f q='repo:aiconec/garp-hotel'` devuelve **`total_count: 0`**, y lo
+repos/foundations.md	12101:`repo:manasshete/checkout-auditor` devuelve **`{"total_count":0,"incomplete_results":false,"items":[]}`**
+repos/foundations.md	12111:| **`total_count: 0`** bien formado | **`git` resuelve pero el índice no tiene fila.** Ni muerto, ni renombrado-por-422 |
+repos/foundations.md	12253:0 de 12 ficheros responden 200 y `search/repositories` no lo encuentra. El slug bueno es
+repos/trending.md	27:| `imorte/passport-index-dataset` | **NO_EXISTE** — 0 de 12 | `ESTADO_CERO_BIEN_FORMADO` | ❌ **NO EXISTE.** Es el slug que la 168 escribió como sucesor en su marcador: **una `set` de más** |
+repos/trending.md	34:**es incompleto**, y un `total_count: 0` sólo dice *«no está en mi índice»*.
+repos/trending.md	84:| `aiconec/garp-hotel` | no encontrado | sin coincidencia de nombre | **NO_EXISTE** |
+repos/trending.md	85:| `beans69584/around-nippon` | no encontrado | sin coincidencia de nombre | **NO_EXISTE** |
+repos/trending.md	86:| `blip456/openskimap-planner` | no encontrado | sin coincidencia de nombre | **NO_EXISTE** |
+repos/trending.md	87:| `gribadan/renttools` | no encontrado | **9 owners distintos** con un repo `renttools`, **ninguno `gribadan`** | **NO_EXISTE** |
+repos/trending.md	100:| `ESTADO_422` | `facebook/prophet`, `aleccaputo/ski-lift`, `all-hands-ai/openhands` | no indexado / renombrado — **y tumba el lote** |
+repos/trending.md	2668:`-f q='repo:aiconec/garp-hotel'` ⇒ **`total_count: 0`**, igual que `wilsonccccc/mcp-tb-1493965247`.
+repos/trending.md	2941:`padis ndc converter`, `total_count` **0**»* y lo dio por hueco estructural. **Esta pasada lo
+repos/trending.md	3013:  `ssim ndc` devuelve **`total_count` 0** — medido, no supuesto. 🔑 **El horario aéreo se SABE LEER y
+repos/trending.md	3016:  fichero de concesión**). `padis ndc converter` ⇒ **`total_count` 0**. 📌 **La migración
+repos/trending.md	3020:  devuelven **`total_count` 0 los dos**. Lo que hay va **de nacional a CEN**
+repos/trending.md	3391:Esta KB tenía una sola regla para esto: **`total_count = 0` ⇒ aguja mal formada, no inventario ausente**
+repos/trending.md	4185:(tres consultas, `total_count` 0 las tres).
+repos/trending.md	4324:| `schemas/gtfs_realtime_source_schema.json` | **14** | 2022-02-22 | 2026-08-10 | **`NO_EXISTE_EL_CAMPO` en los 3 primeros**, luego **`PROHIBE_SPDX` en los 11** desde 2022-05-25 |
+repos/trending.md	6798:**no** devuelve `total_count: 0`. Devuelve **HTTP 422** con este cuerpo:
+verticals/solutions.md	4593:`hotel channel manager` (`total_count` **80**) lo destapa. **Licencia leída del fichero con el lector extendido.**
+intel/market.md	149:| Repos de explicación/transparencia de precio | **0** | `price explanation transparency algorithm` → `total_count: 0` |
+intel/market.md	14936:(`ssim ndc` y `padis ndc converter` ⇒ `total_count` **0** los dos).
+intel/market.md	21644:  `total_count`, 2026-12-06.
+intel/market.md	22677:**0/12**, **0/9**, **0/2**); las **ocho longitudes MIT** distintas; la **identidad byte a byte** del
+intel/market.md	27050:puentes, `ssim ndc` ⇒ `total_count` **0**. `EDIFACT/PADIS`→NDC: **un** candidato en todo GitHub, sin
+intel/trends.md	7475:| `53-P8` | 60/120 min · 25%/50% · suelo ~4 EUR | 60–119=25%, ≥120=50%, tope **4 EUR** | **ACIERTO**, las cuatro cifras |
+intel/trends.md	16604:   `usesIntermediary` **5/5** frente a `relying party intermediary` **0/12**.
+intel/trends.md	19574:| `schemas/gtfs_realtime_source_schema.json` | **14** | 2022-02-22 → 2026-08-10 | **`NO_EXISTE_EL_CAMPO` en los 3 primeros**, luego **`PROHIBE_SPDX` en los 11** desde 2022-05-25 |
+intel/trends.md	20610:`"attributions.txt"` y `"licenses.txt" gtfs` dieron **`total_count` 0** las tres. El índice
+intel/trends.md	22137:🔴 **Una de las cuatro, `GDS NDC open source client`, dio `total_count` = 0**: una aguja que no devuelve nada
+intel/trends.md	22507:**86 nuevos** con `total_count` **80 · 14 · 56 · 72**, **mediana 1,0★**, **63 de 86 con 0–1★**, **3 de 86 con
+intel/trends.md	23038:   nuevos devuelve cada variante, y confirma el test de homonimia de `Patrón 164` (`total_count` > 5.000 con
+intel/trends.md	23149:| **`109-P4a`** | **≥ 2 de 3** variantes con `total_count` < 5.000 | **3 de 3** | ✅ **ACIERTO** |
+intel/trends.md	23827:ordena mejor que los dos: las **2** agujas con `total_count < 100` son exactamente las **2** que
+intel/trends.md	23955:   diez agujas de artefacto nunca sondeadas, ¿clasifica `total_count ≤ 100` al menos 7 de 10
+intel/trends.md	24006:La 113 ajustó **en muestra** el umbral `total_count ≤ 100` (11 de 12) y tuvo el acierto de **no
+intel/trends.md	24012:| `total_count ≤ 100` | 11 de 12 | **5 de 10** |
+intel/trends.md	24189:| `total_count ≤ 100` | **8** | 4 agujas (`GTFS`, `AIXM`, `OCPI`, `TAP TSI`) |
+intel/trends.md	24216:**`total_count` 0 las cuatro**. ⇒ `Patrón 199`.
+intel/trends.md	25549:  flag «indexado» salió **True en 2 de 9** repos con `total_count: 0`. **Familia de `89-D8`, y el
+intel/trends.md	31763:individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**) y **9 dan `total_count: 0`**
+intel/trends.md	32619:   **422** (no indexado / renombrado, **y tumba el lote**) ≠ **`total_count: 0` bien formado**
+intel/trends.md	32835:3. **`total_count: 0` no es prueba de ausencia.** `manasshete/checkout-auditor` existe y `raw` lo ve
+intel/trends.md	32846:   (`NO_EXISTE`, «no existe con ese slug», `ESTADO_422` usado como ausencia) y re-clasificarlos con los
+compose/patterns.md	11251:        NO_EXISTE_EL_CAMPO | LIBRE | PIDE_SPDX | PROHIBE_SPDX | OTRA_RESTRICCION
+compose/patterns.md	11273:| `NO_EXISTE_EL_CAMPO` | aportar el campo | días |
+compose/patterns.md	13047:`total_count` < 20, no hay corpus; si `total_count` > 5.000 y las cinco primeras son de otro campo, hay
+compose/patterns.md	13052:**La regla que esta KB tenía (obligación 82) era una sola: `total_count = 0` ⇒ aguja mal formada, no inventario
+compose/patterns.md	13066:1. **Modo VACÍO:** `total_count` = 0 ⇒ la aguja no nombra nada. **Test: el `total_count`.**
+compose/patterns.md	13536:sola ficha.** En esta pasada, las 2 agujas con `total_count < 100` son exactamente las 2 que
+compose/patterns.md	13662:`total_count ≤ 100` con **11 de 12** y lo dejó nominado como predictor. Nadie midió qué saca
+compose/patterns.md	13667:| `total_count ≤ 100` | 11 | **5** |
+compose/patterns.md	13894:mecanismos incompatibles —**rareza** (`total_count ≤ 100`), **pertenencia institucional** (la
+compose/patterns.md	13921:`trias gtfs converter` y `ojp gtfs converter` devuelven **`total_count` 0 las cuatro**.
+compose/patterns.md	14030:**TRIAS/OJP**, no hay puente a GTFS (`total_count` **0** en las dos consultas de cierre) y hay que
+compose/patterns.md	14048:         ↓   🔴 NO EXISTE: 26 candidatos examinados, CERO conversores, `ssim ndc` ⇒ total_count 0
+compose/patterns.md	14073:obtuvo `total_count` **0** y lo declaró hueco estructural. La 116 preguntó por **`SKDUPD`** —el nombre
+compose/patterns.md	14088:3. **Un `total_count` de 0 sobre una consulta mal nombrada NO es un hueco: es una consulta vacía.**
+compose/patterns.md	15104:**Agravante de canal.** `gh api search/repositories -f q='repo:<fork>'` devuelve **`total_count: 0`**
+compose/patterns.md	21243:## Patrón 391 — `422` y `total_count: 0` son dos causas distintas, y agrupar qualifiers convierte la primera en silencio
+compose/patterns.md	21250:| `total_count: 0` | **vive** | nombre válido, **sin indexar** (nuevo o sin señal) | citar con `ls-remote` como prueba de existencia |
+compose/patterns.md	21843:3. **Renombre:** si el paso 2 devuelve `total_count: 0` con un `422`, **no es ausencia**
+compose/patterns.md	22124:      total_count: 0 bien formado -> git resuelve, el indice no tiene fila
+compose/patterns.md	22130:🔴 **El paso 4 existe porque mi propio bucle de esta pasada guardó un `total_count: 0` como `null`
+compose/patterns.md	22300:**El hallazgo.** `manasshete/checkout-auditor` devuelve **`total_count: 0` bien formado** en
+compose/patterns.md	22309:         tres estados: 422 (no indexado, TUMBA EL LOTE) | total_count:0 | FILA
+compose/patterns.md	22310:         un total_count:0 significa "no esta en mi indice", NUNCA "no existe"
+compose/patterns.md	22316:           NO_EXISTE   solo si A y B coinciden en ausencia, con >= 12 sondas en A
+compose/patterns.md	22320:`imorte/passport-index-dataset` **NO_EXISTE** (los dos de acuerdo — era una `set` de más en el marcador
