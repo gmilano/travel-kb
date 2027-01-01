@@ -12260,3 +12260,56 @@ conectores, **no es una cláusula**).
 
 🔑 **Regla que deja: «X B del fichero no son la licencia» es una afirmación sobre BYTES que se lee
 como una afirmación sobre DERECHOS.** Antes de escribirla, decir **qué son** esos bytes.
+
+## 2027-01-01 — pasada 180: **novena saturación consecutiva del canal global, y el único nombre que esta KB no tenía es un 404 — `phptravels/phptravels` no resuelve**
+
+> **Serie de ruido #367.** Sobre sellado en `9ceea7a`, **commit propio anterior al de contenido**;
+> el sobre **no se anota**. Convenciones de `travel` re-medidas en código esta pasada, no heredadas
+> de `retail`.
+
+### El marcador del canal global, 9.ª medición
+
+La rutina exige las consultas globales y **se corrieron las cuatro**
+(`top open source AI agents travel 2027 github MIT`, `github trending travel AI 2027`,
+`open source platform travel ERP CRM MIT Apache`, `AI travel industry trends 2027`).
+**No llevaban cota**: la nominación 6 de la 179 marca este canal ⚠️ **NO RE-NOMINAR** tras ocho
+saturaciones. Se reporta igual.
+
+| Candidato devuelto por el canal global | Celdas que ya tiene en esta KB |
+|---|---|
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | **313** |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | **190** |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | **141** |
+| [`zero-to-mastery/travel-guide`](https://github.com/zero-to-mastery/travel-guide) | **88** |
+| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **72** |
+| [`RajveerSingh-24/ai_travel_agent`](https://github.com/RajveerSingh-24/ai_travel_agent) | **63** |
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | **49** |
+| [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | **39** |
+| [`All-Hands-AI/OpenHands`](https://github.com/All-Hands-AI/OpenHands) | **36** |
+| [`bytewiz3/TravelGPT`](https://github.com/bytewiz3/TravelGPT) | **13** |
+| [`tonykipkemboi/trip_planner_agent`](https://github.com/tonykipkemboi/trip_planner_agent) | **11** |
+| [`sugeerth/agentic_data`](https://github.com/sugeerth/agentic_data) | **8** |
+| 🔴 `phptravels/phptravels` | **0** — **y no existe** |
+
+**12 de 13 ya estaban en el censo. El decimotercero es un 404.**
+`git ls-remote https://github.com/phptravels/phptravels HEAD` **no resuelve**; el nombre viene de
+`phptravels.com`, que es **una página de venta**, no un repositorio — y la propia respuesta de
+búsqueda lo advierte (*«the page is a sales page, so check the actual repository license»*).
+⇒ **0 filas nuevas, novena pasada consecutiva.** 🔑 **Y el coste de no haberlo verificado habría sido
+publicar una fila con licencia «MIT, GPL, Apache-2.0» tomada de un folleto.**
+
+### 🔴 Lo que el canal global sí hizo esta pasada, y es nuevo: repetir una fecha que esta KB ya tiene CORREGIDA
+
+La consulta de North America devolvió, de tres fuentes distintas, que **la ley de Colorado entra en
+vigor el 1 de enero de 2027 — hoy**. **Esta KB tiene una celda mejor**: `intel/market.md:35394`
+registra la **carta del fiscal general Philip Weiser del 2026-12-11**, que abstiene de aplicación
+durante tres meses ⇒ **la fecha vendible es el 2027-04-14, no hoy, y las reglas entran el 2027-01-14**.
+🔑 **Por primera vez se mide en esta dirección: el canal global no sólo no aporta, sino que aporta
+PEOR que lo publicado.** ⇒ `Patrón 437`.
+
+### 📋 Celdas de este fichero tocadas por `180-P2` (auditoría de *«la única región X»*)
+
+Dos filas de este fichero **no** se tocan porque la auditoría no las alcanzó; lo que sí se registra es
+que **3 de las 48 apariciones adjudicadas no son afirmaciones**, sino las frases con las que esta KB
+**cuenta el constructo**. Detalle en `intel/market.md` → `## Oportunidades por región — pasada 180` y
+en `compose/code/p180-unica/adjudicacion180.tsv`.

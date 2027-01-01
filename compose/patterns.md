@@ -23917,3 +23917,183 @@ este entorno): sólo `ls-remote`, `raw` y `search/repositories`.
    `PolyForm-Noncommercial`, `CC BY-NC` y `*-NonCommercial` **son un NO**, no un «pendiente».
 6. Publicar **grafía, bytes y rama**; si los canales discrepan, publicar **los dos** y decir cuál
    manda (manda **el fichero**, salvo que el ecosistema exija otra cosa — R/CRAN exige `DESCRIPTION`).
+
+## Patrón 431 — Un censo construido con `grep` se incluye a SÍ MISMO
+
+> **Serie de ruido #374.** Pasada 180. Sobre sellado en `9ceea7a`.
+
+**Medido:** `censo179.json` enumera 204 apariciones de *«la única región X»* y las trata todas como
+afirmaciones. De 48 adjudicadas a mano, **3 (6,3 %) no son afirmaciones**: dos son las frases con las
+que la KB **mide** el constructo (*«`grep -oic 'la única región donde'` da 77 apariciones»*) y una es la
+KB **citándose** dentro de una auditoría (*«la 176 afirma ser …»*).
+
+**Regla.** Antes de fijar el denominador de un censo por `grep`, **excluir las frases que MIDEN o CITAN
+el constructo**. Un `grep` no distingue *usar* de *hablar de*.
+
+**Cómo.** Descartar las líneas que contienen el propio comando de medida (`grep`, `wc`, `=`), las que
+citan una pasada anterior (`la NNN afirma`, `la NNN midió`) y las que están dentro de un bloque de
+código. **Y publicar el denominador limpio junto al bruto**, porque la diferencia es la tasa.
+
+## Patrón 432 — Una cifra medida sobre un árbol de trabajo SIN COMMITEAR no es auditable
+
+**Medido:** el desglose publicado *«69 en `intel/market.md`»* **no reproduce en ningún estado
+commiteado**: 68 antes de escribir la 178 (`c79abdd`, `e12868e`) y 70 después (`4824d6b`). Cae en medio.
+
+**Regla.** Toda cifra publicada se mide **sobre un commit** y **se cita el commit**.
+
+**Cómo.** `git show <commit>:<fichero> | <medida>`, nunca sobre el fichero del directorio de trabajo
+mientras la pasada está escribiendo. 🔑 **Corolario: si una cifra no reproduce en el commit anterior ni
+en el posterior, no hubo error de medida — hubo medida sobre un árbol sucio, y nadie puede reproducirla,
+ni quien la escribió.**
+
+## Patrón 433 — `grep -c` ignora `-o`: `-oc` cuenta LÍNEAS, no apariciones
+
+**Medido:** el `77` de `178-G2` se publicó con `grep -oic 'la única región donde'`. **`-c` anula `-o`.**
+Lo que se publicó como *«77 apariciones»* es, en el mejor caso, un recuento de **líneas**.
+
+**Regla.** Para contar **apariciones**: `grep -oh PATRÓN f… | wc -l`. Para contar **líneas**: `grep -c`.
+**Nunca los dos juntos**, porque no avisa: devuelve un número plausible.
+
+## Patrón 434 — Una estratificación sin la asignación por elemento no es reproducible
+
+**Medido:** la 179 publicó *«NORMA/LEY 2/25 = 8,0 %; las otras 55 a 0,0 %»* como su respuesta a *«qué
+TIPO de hueco rinde»*. `adjudicacion_t4_179.md` tiene **52 líneas** y **no dice cuáles eran los 25**.
+La 180 no pudo reproducir la partición: tuvo que **definir la suya**.
+
+**Regla.** Quien publica una tasa por estrato **publica el clasificador** (el código) **o la asignación
+por elemento** (la tabla). Una tabla de tasas sin una de las dos cosas **no es un resultado: es una
+afirmación**.
+
+## Patrón 435 — `license = {file = "..."}` es un PUNTERO, no una concesión
+
+**Medido:** `Hsuant/LifeLens` declara `license = {file = "LICENSE"}` en su `pyproject.toml` (872 B). La
+179 lo registró como **`LICENSE"}`** y lo contó entre sus **9 concesiones recuperadas**. **No concede
+nada: apunta.** ⇒ las 9 son **8 como mucho**.
+
+**Regla.** Al leer un manifiesto, **clasificar antes de registrar**:
+
+| Forma | Qué es |
+|---|---|
+| `license = {text = "MIT"}` / `"license": "MIT"` | ✅ **CONCESIÓN** |
+| `license = {file = "LICENSE"}` | 🔴 **PUNTERO** — hay que seguir el puntero |
+| `"license": "SEE LICENSE.md"` | 🔴 **PUNTERO en prosa** |
+| `License: MIT + file LICENSE` (`DESCRIPTION` de R) | ⚠️ **HÍBRIDO**: nombra familia **y** apunta |
+| `"license": "UNLICENSED"` | 🔴 **NEGATIVA EXPRESA**, no ausencia |
+
+🔑 **`UNLICENSED` y `NOASSERTION` son respuestas OPUESTAS y esta KB las venía archivando juntas.**
+
+## Patrón 436 — La `n` de una cota se mide contra la población ANTES de sellarla
+
+**Medido:** `180-P3` selló *«≥ 60 huecos `T4` de NORMA/LEY»* tomando el *«~195 sin auditar»* de la
+nominación. La población real era **117** (los ~195 eran el estado **anterior** a que la 179 tomara sus
+80) y la subfamilia, **39**. **La cota era inalcanzable desde el momento en que se escribió.**
+
+**Regla.** Antes de sellar una cota con umbral de `n`, **contar la población y escribir el recuento en
+el sobre**. Una cota cuya `n` no existe **no es ciega: es inválida**, y puntuarla —en cualquier
+dirección— es puntuar contra una regla que la pasada no podía cumplir (`89-D5`).
+
+## Patrón 437 — El canal de búsqueda puede aportar PEOR que lo ya publicado
+
+**Medido, dos veces en una pasada:**
+1. Tres fuentes dan *«la ley de Colorado entra en vigor el 1 de enero de 2027»*. Esta KB tiene la
+   **carta del fiscal general del 2026-12-11**: reglas el **2027-01-14**, **sin aplicación hasta el
+   2027-04-14**.
+2. La consulta del vertical devuelve **PHPTRAVELS** como plataforma *«MIT, GPL, Apache-2.0»*;
+   `git ls-remote https://github.com/phptravels/phptravels` **no resuelve**.
+
+**Regla.** Un canal saturado no es inocuo. **Antes de escribir una fecha o una licencia que viene del
+canal, comprobar si la KB ya tiene una celda MÁS PRECISA**, y si la tiene, **preferirla y decir que el
+canal discrepa**. Y **verificar existencia antes que licencia**: un folleto no es una concesión.
+
+## Patrón 438 — El objeto auditable no es la celda: es la SECCIÓN de canal regional
+
+**Medido, dos pasadas seguidas:** la 179 halló que la sección de Perú repetía el mismo defecto en el
+encabezado y en el cuerpo (*«el defecto no es una celda: es la sección entera»*). La 180 halla que la
+sección de canal regional de APAC produce **una PLENA** (*«no hay una sola norma de jurisdicción APAC
+nombrable»*, refutada por una celda **2.000 líneas más arriba del mismo fichero**) **y una PARCIAL**
+(*«la única región que aporta código al plano abierto»*).
+
+**Regla.** Cuando una afirmación absoluta cae, **auditar la sección entera que la contiene antes de
+pasar a la siguiente celda**. La unidad de escritura de esta KB es la sección, así que la unidad de
+error también lo es.
+
+## Patrón 439 — La sobre-afirmación crece con el conocimiento, porque lo que cambia es la REDACCIÓN
+
+**Medido (`180-P2`, 48 adjudicaciones a mano):** tasa de afirmaciones falsas **por región sujeto** —
+**North America 30,0 % · EMEA 25,0 % · APAC 16,7 % · LATAM 0,0 %**.
+
+**Lo que NO explica el dato:** falta de conocimiento. Es al revés: las regiones mejor cubiertas son las
+que más afirman de más.
+**Lo que SÍ lo explica:** LATAM se escribe **acotada** (*«en el peldaño de la población obligada»*, *«el
+plano de la propina»*) y NA/EMEA se escriben **en absoluto** (*«la norma MUERDE»*, *«NO HAY LEY
+HORIZONTAL DE IA»*).
+
+**Regla.** El calificador no es cortesía: es lo que hace falsable una afirmación sin hacerla falsa.
+**Escribir *«a nivel federal»*, *«en el plano X»*, *«en el corpus de esta KB»* — y si no se puede
+acotar, no se puede afirmar.**
+
+## Receta P180-1 — Corregir un recuento heredado en locale `C` sin re-medirlo
+
+**Problema.** `LANG` está vacía en este entorno ⇒ `grep` corre en locale `C` ⇒ `-i` **no pliega vocales
+acentuadas en mayúscula** (`Patrón 427`). Todo recuento histórico de un término acentuado está bajo.
+
+**Medida que lo resuelve, verificada en 9 de 9 términos:**
+
+```
+delta(T) = recuento_C.UTF-8(T) - recuento_C(T) == recuento EXACTO de T EN MAYÚSCULAS
+```
+
+| término | `C` | `C.UTF-8` | delta | MAYÚSCULA |
+|---|---|---|---|---|
+| `sin concesión` | 351 | 615 | 264 | `SIN CONCESIÓN` 264 |
+| `región` | 2.829 | 2.962 | 133 | `REGIÓN` 133 |
+| `nominación` | 1.083 | 1.193 | 110 | `NOMINACIÓN` 110 |
+
+**Receta.**
+1. **Control positivo primero, SIEMPRE:** `LC_ALL=C.UTF-8 grep -ohi 'sin concesión' <8 ficheros> | wc -l`
+   debe dar **615** en el estado del sobre. Si da 0, el instrumento no está leyendo — **no leer ningún
+   resultado más** (`180-D2`).
+2. Corregir sin re-medir: `real = heredado + grep -oh 'TÉRMINO EN MAYÚSCULAS' | wc -l`.
+3. Medir **sobre un commit** (`Patrón 432`) y citarlo, para no confundir sesgo con crecimiento.
+
+## Receta P180-2 — Adjudicar un cuantificador absoluto, y publicar la tasa POR REGIÓN SUJETO
+
+**Para qué.** *«La única región donde X»* es el recurso retórico dominante de `intel/market.md`. Cada
+instancia es un titular que un cliente puede leer y repetir.
+
+**Receta.**
+1. **Limpiar el denominador** (`Patrón 431`): fuera las frases que miden o citan el constructo.
+2. **Estratificar por REGIÓN SUJETO** y tomar **n igual por región** (12 y 12 y 12 y 12, semilla
+   fijada), no proporcional: el objetivo es **comparar tasas**, no estimar el total.
+3. **Adjudicar A MANO.** El generador propone candidatos; **no juzga** (`178-D3`). Veredictos:
+   **PLENA** (falsa), **PARCIAL** (le falta un calificador), **EN PIE**, **NO APLICA**.
+4. **Aplicar `Patrón 430`:** una afirmación sobre **lo que medimos** (*«no se encontró»*, *«en el corpus
+   de esta KB»*, *«de la flota»*) **no puede contradecirse**. En el censo de `T4` eso fue **31 de 36**
+   EN PIE.
+5. **Publicar la tasa por región Y el arreglo:** si una región saca 0,0 % porque **acota**, ése es el
+   patrón a copiar (`Patrón 439`), no una medalla.
+
+## Receta P180-3 — Resolver un `NOASSERTION` por manifiesto, distinguiendo concesión de puntero
+
+**Medido sobre 101 slugs (`180-P4`): 37 declaraciones en 35 slugs.** Reparto útil para un estudio:
+
+| Clase | n | Qué hacer |
+|---|---|---|
+| Permisiva (`MIT`, `Apache-2.0`, `BSD-3-Clause`) | 22 | ✅ importable |
+| **PUNTERO** (`file = "LICENSE"`, `SEE LICENSE.md`) | **3** | 🔁 **seguir el puntero; aún no se sabe nada** |
+| **HÍBRIDO** (`MIT + file LICENSE`, R) | **8** | ⚠️ familia fiable, **términos en el fichero** |
+| **NO COMERCIAL** (`PolyForm-Noncommercial`, `CC BY-NC 4.0`) | **3** | ⛔ **fuera de entregable de cliente** |
+| **Source-available** (`Elastic-2.0`) | **1** | ⛔ **prohíbe servicio gestionado** ⇒ fuera de un SaaS |
+| **Negativa expresa** (`UNLICENSED`) | **1** | ⛔ **no es ausencia: es un «no»** |
+| Copyleft (`GPL-3.0-only`, `AGPL-3.0`, `MPL-2.0`) | 5 | ⚠️ según el acoplamiento |
+
+**Receta.**
+1. Sondear, por rama `main` y luego `master`: `DESCRIPTION`, `pyproject.toml`, `package.json`,
+   `composer.json`, `Cargo.toml`, `setup.cfg`.
+2. **Extraer con un parser, no con `sed`.** El `sed` de la 179 publicó `Apache-2.0"}` y `MIT" }`
+   (`180-P5`). Usar `compose/code/p180-manifiesto/lee_lic180.py`.
+3. **Clasificar con `Patrón 435`** antes de escribir la celda.
+4. `curl -s -o FICHERO -w '%{http_code}'` — **nunca `curl -sI`**, que devuelve el 200 del proxy y no el
+   del recurso (`Patrón 305`).
+5. 🔴 **No extrapolar de una `n` chica:** la 179 midió **22,2 % no comerciales sobre 9**; sobre **35**
+   la tasa es **8,6 %**. **2,6× de diferencia.**

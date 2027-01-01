@@ -35649,3 +35649,151 @@ Instrumento y adjudicación fila a fila en `compose/code/p179-unica/`.
   (semilla 179), **no estratificada por región**. Que salieran 70 EMEA / 70 APAC / 30 LATAM /
   29 North America en el censo **no** significa que las falsas se repartan así. **Los 174 restantes
   siguen sin auditar.**
+
+## Tamaño de mercado — pasada 180 addendum: **el embudo no se movió por segunda pasada, y la única cifra nueva del canal es de blog de proveedor — se marca [sin verificar] en vez de publicarse como dato**
+
+> **Serie de ruido #372.** Sobre sellado en `9ceea7a`, commit propio anterior al de contenido.
+
+Las cuatro consultas globales y las cuatro regionales se corrieron. **Sobre cifras de mercado no
+aportaron ni una que esta KB no tenga**, y las que trajeron ya están aquí **con la misma fuente**:
+
+| Cifra devuelta por el canal | Estado en esta KB |
+|---|---|
+| Reservas globales **1,85 billones USD** al cierre de 2027 (Phocuswright) | **ya publicada** (`1,85 billones`, 4 celdas) |
+| **9 %** de las empresas de viaje «totalmente preparadas» para AI | **ya publicada**, y sigue siendo la cifra que importa para vender |
+| **52 %** de viajeros de EE. UU. usan AI para planificar / **2 %** reserva | **ya publicada** (tendencia 1) |
+| **35 %** confía en pagar dentro de una plataforma AI vs **57 %** en una OTA | **ya publicada** (`35 %`, 34 celdas) |
+| **56 %** de viajeros usó AI en algún viaje en 12 meses (Phocuswright, vía TravelPulse) | ⚠️ conviven **52 %** y **56 %** en esta KB; **son encuestas y recortes distintos**, no una corrección |
+| **6 %** de las empresas de viaje «escalando activamente» AI agéntica en producción | 🆕 **[sin verificar]** — única cifra nueva de la pasada, y la fuente es **un blog de proveedor**. **No se asciende a dato** |
+
+🔑 **Dos pasadas seguidas sin mover el embudo. La cifra de PREPARACIÓN (9 %) sigue siendo la única
+vendible**, y el `6 %` —si se confirmara— diría lo mismo con otra palabra.
+
+## Oportunidades por región — pasada 180 (2027-01-01): **por primera vez se mide CUÁNTO afirma de más cada región, y el resultado invierte el sesgo que esta KB temía: North America 30,0 % · EMEA 25,0 % · APAC 16,7 % · LATAM 0,0 %**
+
+`180-P2` adjudicó **a mano** 48 apariciones de *«la única región X»* (12 por región sujeto, semilla
+180, censo `compose/code/p179-unica/censo179.json`). **8 son falsas** (6 PLENAS + 2 PARCIALES) y **3 no
+son afirmaciones**. Tasa sobre las aplicables:
+
+| Región sujeto | n | no aplica | FALSAS | **tasa** |
+|---|---|---|---|---|
+| **North America** | 12 | 2 | **3** | 🔴 **30,0 %** |
+| **EMEA** | 12 | 0 | **3** | 🔴 **25,0 %** |
+| **APAC** | 12 | 0 | **2** | **16,7 %** |
+| **LATAM** | 12 | 1 | **0** | ✅ **0,0 %** |
+| **TOTAL** | **48** | **3** | **8** | **17,8 %** |
+
+🔑 **La 179 declaró el sesgo por región sujeto como riesgo y no lo midió. Medido, va al revés de lo
+esperado: esta KB afirma de más sobre North America y EMEA —las regiones de las que más sabe— y no
+afirma de más sobre LATAM en absoluto.** La explicación que los datos sostienen: **las celdas de LATAM
+se escriben acotadas** (*«en el peldaño de la población obligada»*, *«el plano de la propina»*) mientras
+las de NA y EMEA se escriben en absoluto (*«la norma MUERDE»*, *«NO HAY LEY HORIZONTAL DE IA»*).
+⇒ **No es un problema de conocimiento: es de redacción.**
+
+### North America
+
+- 🔴 **La tasa de sobre-afirmación más alta de las cuatro: 30,0 %.** Dos PLENAS:
+  - `intel/market.md:2822` — *«la única región donde el plazo no lo fija ninguna norma»* (objeto
+    perdido). **Refutada por `intel/trends.md:5444`**, tabla de esta misma KB que pone a **Brasil,
+    México y Perú** en *«⚠️ LA INSTALACIÓN»* y remata *«**en las Américas lo fija cada terminal**»*.
+  - `intel/market.md:28419` — *«cero obligación de divulgación … la única región donde la
+    transparencia se vende como confianza y no como obligación»*. **Refutada por la propia sección
+    North America de este fichero** (`:35439`): reglas **ADMT en vigor el 2027-01-14**.
+- 🥇 **Reloj regulatorio, sin cambios y CONFIRMADO contra el canal:** reglas **ADMT el 2027-01-14**,
+  **abstención escrita del AG hasta el 2027-04-14**. 🔴 **Y esta pasada aporta un contraste nuevo:
+  tres fuentes del canal global dan «1 de enero de 2027» como fecha de entrada en vigor de la ley de
+  Colorado. Esta KB tiene la celda mejor** — la carta del fiscal general **Philip Weiser del
+  2026-12-11** (`:35394`). ⇒ **Primera vez medido en esta dirección: el canal no sólo no aporta, aporta
+  PEOR.**
+- **Oportunidad, sin cambios:** la ventana **14-ene → 14-abr** es un **periodo de ensayo sin sanción**.
+  Vendible: **ensayar la subsanación del `§ 6-1-1706`** antes de que haya multa.
+- ⚠️ **Hueco informado, cuarta pasada: sigue sin aparecer norma de AI específica de viajes** para
+  EE. UU. o Canadá.
+
+### EMEA
+
+- 🔴 **Tasa 25,0 %, y las TRES PLENAS son el mismo constructo absoluto:**
+  - `:5609` — *«EMEA sigue siendo la única región donde la norma MUERDE»*. **Refutada por `:34706`**:
+    la *AI Basic Act* de Corea del Sur está **en vigor desde el 2026-01-22**, con multas de hasta
+    **₩30 M** y prisión.
+  - `:8625` — *«la única región con obligación real de transparencia»*. **Refutada por `:34706`**: la
+    ley coreana obliga a **avisar al usuario** y **etiquetar contenido generado**.
+  - `:34818` — encabezado de `## Oportunidades por región` de la **pasada 174**: *«la única región con
+    una fecha de cumplimiento dura en el calendario de 2027, y es el 2 de agosto»*. 🔴 **Refutada por
+    `:34072`: la ventana de Chile del 8 de enero de 2027 ya estaba EN ESTE FICHERO, anotada por la
+    pasada 168 — SEIS pasadas antes de escribirse el encabezado.**
+- **Reloj, sin cambios:** **2 de agosto de 2027**, obligaciones de alto riesgo del EU AI Act; la
+  transparencia aplica desde **agosto de 2026**. Sanción: hasta el **3 % de facturación global** para
+  empresas de viaje (PhocusWire).
+- **Oportunidad:** el encargo de **alto riesgo en frontera y biometría** (migración, asilo y control
+  fronterizo son alto riesgo explícito), más **precio dinámico** bajo escrutinio conjunto FTC/UE.
+- ⚠️ **Límite de entorno, 4.ª pasada:** `travel-europe.europa.eu` y `home-affairs.ec.europa.eu`
+  **siguen inalcanzables** desde este entorno.
+
+### APAC
+
+- 🔴🔴🔴 **EL HALLAZGO DE LA PASADA, y es de esta región: `:33097` declara *«No hay una sola norma de
+  jurisdicción APAC nombrable con fuente»* mientras `:31121` —~2.000 líneas ANTES, en este mismo
+  fichero— nombra CINCO con fecha y fuente:** Corea del Sur (*AI Basic Act*, **2026-01-22**, con
+  alcance extraterritorial), **Vietnam** (**2026-03-01**), **Taiwán** (**2026-01-14**), **China**
+  (etiquetado desde **2025-09-01**) e **India** (etiquetado). Y `:31270` abre la sección con *«dos
+  leyes entraron en vigor este año»*.
+  🔑 **La celda que refuta no llegó después: ya estaba escrita, más arriba.** ⇒ `180-P3`, **PLENA**.
+  🔑 **Y la MISMA sección produce la PARCIAL `:33100`** (*«la única región que aporta código al plano
+  abierto … y la que no tiene regulador citable»*). **El objeto defectuoso es la SECCIÓN de canal
+  regional, no la celda** — igual que la sección de Perú en la 179.
+- 🥇 **El reloj VIVO más cercano de la región, y esta KB lo tenía sin contar: Vietnam exige que los
+  sistemas de ALTO RIESGO cumplan antes del 1 de marzo de 2027 — dentro de 59 días.** La ley rige
+  desde el 2026-03-01 y el plazo de alto riesgo es de **un año**.
+- **Oportunidad:** **Corea es el único estatuto con alcance a proveedores extranjeros con usuarios
+  coreanos** ⇒ una OTA europea o latinoamericana con tráfico coreano **ya está dentro**. Vendible:
+  **etiquetado y aviso previo**, que es trabajo de producto, no de abogado.
+- **Singapur** sigue siendo la referencia **voluntaria** (Model AI Governance Framework **extendido a
+  AI agéntica**, herramientas **AI Verify**): es el marco con el que un cliente **demuestra**
+  rendición de cuentas sin que se lo exija una ley.
+
+### LATAM
+
+- ✅ **Tasa 0,0 % — la única de las cuatro sin una sola afirmación falsa en la muestra.** Y el motivo
+  está medido: **las celdas de LATAM se escriben acotadas.** `:19454` dice *«en el peldaño de la
+  población obligada»* antes de afirmar; `:17396`, *«el plano de la propina»*. 🔑 **Es el modelo de
+  redacción que las otras tres regiones deberían copiar, y se publica como tal.**
+- 🔴 **EL RELOJ MÁS CERCANO DE TODA ESTA TABLA SIGUE SIENDO DE AQUÍ, Y VENCE EN SIETE DÍAS:** el plazo
+  de **indicaciones del Senado de Chile** a su proyecto de AI es el **8 de enero de 2027**. **La 168 lo
+  anotó a una semana vista; han pasado doce pasadas y sigue a una semana vista porque la rotación no
+  avanza** (§ Higiene). ⚠️ **`senado.cl` sigue inalcanzable desde este entorno** ⇒ la fecha se sostiene
+  en **fuente secundaria** y así se marca.
+- **Brasil:** `PL 2338/2023` **aplazado el 2026-12-21 a la primera semana de febrero de 2027**, ya en la
+  legislatura siguiente. ⚠️ **Las fuentes se contradicen** y van **cinco fechas fijadas y falladas**
+  desde noviembre de 2025. 📌 **Si la Câmara cambia el texto del Senado, VUELVE al Senado.**
+- **Perú y El Salvador siguen siendo los únicos con ley de AI sancionada**; Perú con enfoque de riesgo
+  al estilo UE (`Ley 31814` + `DS 115-2025-PCM`, vigente desde ~enero de 2026), El Salvador con
+  enfoque de fomento. **Colombia, Chile, Uruguay y Argentina, sin ley.**
+- **Oportunidad, sin cambios:** el **pliego público** como canal real de compra (Perú `Peru.travel` vía
+  MINCETUR/PROMPERÚ, Argentina, Chile Travel App) ⇒ **la higiene de licencia ES el entregable.**
+
+### 🔧 Higiene de esta pasada
+
+- **`180-P6` REFUTADA a 0.** La cota pedía **≥ 1 hito regulatorio fechado que esta KB no tuviera, en
+  ≥ 2 regiones**. Se comprobaron uno a uno contra el fichero: Chile `8 de enero` (**6 celdas**), Brasil
+  `PL 2338` (**61**), `ADMT` (**11**), Colorado (**38**), `AI Basic Act` (**19**), Vietnam (**84**),
+  `1,85 billones` (**4**), `35 %` (**34**). **Cero nuevos.** 🔑 **Y es la primera vez que se mide la
+  saturación del canal REGULATORIO: la nominación 6 lo llamaba «la vía probada» y lo mandaba usar como
+  presupuesto de descubrimiento. Medido, también está agotado.**
+- **Canal global: 9.ª saturación** (12 de 13 candidatos ya en el censo; el 13.º no existe).
+  **Canal regional de repos: 26.ª saturación** (0 slugs).
+- **`180-P1` REFUTADA** con 2 cifras cambiadas de 23 re-medidas — y la refutación es **buena noticia**:
+  **las 18 cifras de la tabla de la 179 reproducen EXACTAMENTE** en su propio commit (`ad16f64`).
+  Detalle en `intel/trends.md`.
+- **`180-P3` NO PUNTUABLE en su cláusula de `n`**: pedía ≥ 60 huecos `T4` de NORMA/LEY y **sólo existen
+  39**. La cláusula de **tasa sí se mide y se cumple: 7,7 %** (3 de 39) contra el **8,0 %** de la 179.
+- 🔴🔴🔴 **`180-G1` — LA ROTACIÓN, 26.ª pasada consecutiva sobre `travel`.** `rotation.json` en
+  `origin/main` de `gmilano/globant-kb` sigue con **`next: 6`** y `last_updated` **2026-12-28**: **siete
+  días.** `git ls-remote --heads origin` da **3.441** cabezas, **3.439 bajo `claude/`**, y **las 3.439
+  son `claude/ecstatic-mccarthy-*`** (la 179 midió 3.436: **+3**). **Once industrias llevan siete días
+  sin una sola pasada.**
+  🆕 **Causa acotada esta pasada: `main` NO está muerto.** Su último commit es `8f251eb`, del
+  **2026-12-31**, de **otra rutina programada** (*research: rss/reddit/news/github feeds*). ⇒ **El
+  bloqueo no es de permisos del bot ni del repositorio: es que ESTA rutina empuja a una rama asignada
+  que nadie fusiona.** 🔑 **Eso mueve el arreglo de «pedir permiso de escritura» a «fusionar la rama, o
+  apuntar esta rutina a `main` como ya hace la de feeds».**

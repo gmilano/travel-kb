@@ -1,0 +1,26 @@
+# pasada 180 -- 180-P1. Cifras PUBLICADAS re-medidas, cada una en el commit en que se publico.
+# estado: OK = reproduce exactamente; DIFIERE = el valor publicado no es el verdadero.
+grupo	cifra_publicada	donde	valor_publicado	valor_medido	commit_medido	estado
+179-tabla	sin concesión / LC_ALL=C	intel/trends.md:34388	338	338	ad16f64	OK
+179-tabla	sin concesión / C.UTF-8	intel/trends.md:34388	597	597	ad16f64	OK
+179-tabla	sin concesión / oculto	intel/trends.md:34388	259	259	ad16f64	OK
+179-tabla	única / LC_ALL=C	intel/trends.md:34389	1071	1071	ad16f64	OK
+179-tabla	única / C.UTF-8	intel/trends.md:34389	1176	1176	ad16f64	OK
+179-tabla	única / oculto	intel/trends.md:34389	105	105	ad16f64	OK
+179-tabla	región / LC_ALL=C	intel/trends.md:34390	2803	2803	ad16f64	OK
+179-tabla	región / C.UTF-8	intel/trends.md:34390	2934	2934	ad16f64	OK
+179-tabla	región / oculto	intel/trends.md:34390	131	131	ad16f64	OK
+179-tabla	licencia pública / LC_ALL=C	intel/trends.md:34391	15	15	ad16f64	OK
+179-tabla	licencia pública / C.UTF-8	intel/trends.md:34391	15	15	ad16f64	OK
+179-tabla	licencia pública / oculto	intel/trends.md:34391	0	0	ad16f64	OK
+179-formas	sin concesión (minúscula)	agents/trending.md:31	294	294	ad16f64	OK
+179-formas	SIN CONCESIÓN	agents/trending.md:31	259	259	ad16f64	OK
+179-formas	Sin concesión	agents/trending.md:32	27	27	ad16f64	OK
+179-formas	SIN concesión	agents/trending.md:32	17	17	ad16f64	OK
+179-formas	SIN CONCESION	agents/trending.md:32	2	2	ad16f64	OK
+179-formas	sin concesion	agents/trending.md:32	1	1	ad16f64	OK
+178-G2	la única región donde / TOTAL	intel/trends.md:34236 + repos/trending.md:84 + intel/market.md:35431	77	82	e12868e	DIFIERE
+178-G2	la única región donde / intel/market.md	intel/market.md:35431	69	68 (pre) / 70 (post)	e12868e / 4824d6b	DIFIERE
+178-G2	la única región donde / intel/trends.md	intel/market.md:35431	3	3	e12868e	OK
+178-G2	la única región donde / compose/patterns.md	intel/market.md:35431	5	5	e12868e	OK
+178-G2	la única región donde / repos/trending.md	intel/market.md:35431 (omitido)	0	0	e12868e	OK

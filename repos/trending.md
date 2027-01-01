@@ -13,6 +13,72 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 180: 🥇🥇 **Un censo construido con `grep` se cuenta a SÍ MISMO: 3 de las 48 «afirmaciones» auditadas son las frases con las que esta KB MIDE el constructo**
+
+> **Serie de ruido #370.** Fichero **APPEND-ONLY**: sección nueva arriba, historia debajo.
+
+`censo179.json` enumera **204** apariciones de *«la única región X»* y las trata a todas como
+afirmaciones sobre el mundo. Adjudicadas 48 a mano (`180-P2`), **tres no lo son**:
+
+| # | Celda | Qué es en realidad |
+|---|---|---|
+| 3 | `intel/market.md:35431` | *«`grep -oic 'la única región donde'`: **69 en `intel/market.md`**, 3 en …»* — **la medición del constructo** |
+| 4 | `repos/trending.md:51` **(del censo)** = **`:84`** hoy | *«`grep -oic 'la única región donde'` da **77 apariciones**»* — **ídem**, y ver el defecto de abajo |
+| 39 | `intel/market.md:35098` | *«la 176 **afirma ser** «la única región donde adopción alta y norma …»»* — **la KB citándose dentro de una auditoría** |
+
+🔑 **El denominador incluye la regla, la medición de la regla y la auditoría de la medición.** Un censo
+por `grep` no distingue *usar* un constructo de *hablar* de él. ⇒ **`Patrón 431`: antes de fijar el
+denominador, excluir las frases que MIDEN o CITAN el constructo.**
+⇒ En esta muestra son **3 de 48 = 6,3 %**; sobre las 204 del censo, **si la tasa se mantiene, ~13
+registros del denominador no son afirmaciones.** La 179 ya había hallado **1 «no aplica» de 30** y no
+lo generalizó.
+
+### 🥇🥇 Y el corolario caro, medido: `grep -c` IGNORA `-o`
+
+La cifra **77** se publicó tres veces (`repos/trending.md:84`, `intel/market.md:35431`,
+`intel/trends.md:34236`) con el comando `grep -oic`. **`-c` anula `-o`: cuenta LÍNEAS, no apariciones.**
+Re-medido en el commit del sobre de la 178 (`e12868e`): **locale `C` = 76, `C.UTF-8` = 82.**
+⇒ **El `77` publicado no es ni el recuento de líneas ni el de apariciones de ningún estado commiteado.**
+⇒ **`Patrón 433`.**
+
+### 🔴 Y un defecto de auditabilidad que vale más que el número
+
+El desglose publicado decía **69 en `intel/market.md`**. Medido en los tres estados candidatos:
+
+| Estado | commit | `intel/market.md` (C) | (C.UTF-8) |
+|---|---|---|---|
+| Antes de escribir la 178 | `c79abdd` | **68** | 74 |
+| Sobre de la 178 | `e12868e` | **68** | 74 |
+| Contenido de la 178 | `4824d6b` | **70** | 76 |
+
+**69 no reproduce en NINGUNO.** Cae entre el pre-escritura (68) y el post-escritura (70)
+⇒ **se contó sobre un árbol de trabajo SIN COMMITEAR.** 🔑 **Una cifra medida sobre un árbol sucio no
+es auditable por nadie, ni por quien la escribió.** ⇒ **`Patrón 432`.**
+
+### 🔴🔴 `180-D5` — las citas del censo a los DOS ficheros que ANTEPONEN ya están podridas
+
+`censo179.json` guarda **números de línea absolutos**. Pero `agents/trending.md` y `repos/trending.md`
+**anteponen** la sección nueva arriba ⇒ **cada pasada desplaza hacia abajo todo lo citado**. Medido:
+
+| Fichero | líneas en el commit de la 178 | en el sobre de la 180 | desplazamiento en UNA pasada |
+|---|---|---|---|
+| `agents/trending.md` | 10.020 | 10.070 | **+50** |
+| `repos/trending.md` | 10.860 | 10.893 | **+33** |
+
+Caso verificado: la frase *«…da **77 apariciones**…»* está en **`repos/trending.md:51`** en el estado
+en que se construyó el censo (`4824d6b`) y en **`:84`** en el del sobre de la 180 (`9ceea7a`).
+🔑 **Una cita `fichero:línea` a un fichero que antepone caduca en UNA pasada, y caduca en SILENCIO:
+apunta a una línea que existe y dice otra cosa.** Para los otros seis ficheros (que apilan al final)
+la cita es estable.
+⇒ **Regla para la 181: al citar `agents/trending.md` o `repos/trending.md`, citar COMMIT + línea, o
+citar por TEXTO.** Las 204 citas de `censo179.json` a esos dos ficheros deben re-resolverse por texto
+antes de volver a usarlas.
+
+### Canal regional de repos — vigesimosexta saturación
+
+**0 slugs nuevos.** Las cuatro consultas por región devolvieron mercado y regulación. Detalle de lo
+regulatorio en `intel/market.md`; el reparto de concesiones recuperadas, en `repos/foundations.md`.
+
 ## 2027-01-01 — pasada 179: 🥇🥇 **Renombre y FORK dan la MISMA firma en el índice de búsqueda — lo que los separa es el GRAFO DE OBJETOS, y la familia `otaip` lo demuestra con tres slugs y dos hashes**
 
 > **Serie de ruido #362.** `179-P6` **ACIERTO**: canónico resuelto por `ls-remote` + hash de cuerpo,

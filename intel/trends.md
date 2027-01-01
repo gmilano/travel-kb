@@ -34532,3 +34532,245 @@ de la sesión, no los sitios.**
    se perdió se perdió **por un canal declarado de antemano**. **Mantener el mínimo de 3 perdibles y
    añadir uno nuevo: al menos UNA cota debe ser COMPARATIVA** (como `179-P2`), porque son las únicas
    que no se satisfacen haciendo el encargo.
+
+## Añadido 2027-01-01 (pasada 180) — **3 ACIERTO / 2 REFUTADA / 1 NO PUNTUABLE, y lo que paga la pasada son las DOS REFUTADAS: una dice que el método de la 179 era correcto, y la otra que el último canal que quedaba vivo también está agotado**
+
+> **Serie de ruido #373.** Sobre sellado en `9ceea7a`, **commit propio anterior al de contenido**, con
+> **6 cotas, 5 perdibles y una COMPARATIVA** — la regla que pidió la nominación 9 de la 179.
+> El sobre **no se anota**.
+
+### 1. 🥇🥇🥇 La sección APAC afirma que no hay norma APAC nombrable, y el mismo fichero nombra cinco más arriba
+
+`intel/market.md:33097`: *«**No hay una sola norma de jurisdicción APAC nombrable con fuente.**»*
+`intel/market.md:31121`, **~2.000 líneas ANTES del mismo fichero**: *«Es la región con **más
+obligaciones ya en vigor**»*, y nombra **Corea del Sur** (*AI Basic Act*, **2026-01-22**), **Vietnam**
+(**2026-03-01**), **Taiwán** (**2026-01-14**), **China** (etiquetado **2025-09-01**) e **India**.
+`:31270` abre la sección APAC con *«dos leyes entraron en vigor este año»*.
+
+🔑 **No caducó: nació falsa, con la refutación ya escrita más arriba en su propio fichero.**
+🔑 **Y el defecto es de SECCIÓN, no de celda:** la misma sección de canal regional produce también la
+PARCIAL `:33100`. La 179 concluyó lo mismo de la sección de Perú. ⇒ **El objeto que hay que auditar en
+esta KB es la sección de canal regional.** ⇒ `Patrón 438`.
+
+### 2. 🥇🥇🥇 `180-P2` ACIERTO — y por primera vez la tasa de sobre-afirmación POR REGIÓN SUJETO, que va al revés de lo temido
+
+**48 adjudicadas a mano** (cota ≥ 40; 12 por región, semilla 180): **6 PLENAS · 2 PARCIALES · 37 EN PIE
+· 3 NO APLICA.**
+
+| Región sujeto | n | no aplica | FALSAS | tasa |
+|---|---|---|---|---|
+| **North America** | 12 | 2 | 3 | 🔴 **30,0 %** |
+| **EMEA** | 12 | 0 | 3 | 🔴 **25,0 %** |
+| **APAC** | 12 | 0 | 2 | **16,7 %** |
+| **LATAM** | 12 | 1 | 0 | ✅ **0,0 %** |
+
+🔑 **La 179 declaró este sesgo como riesgo y no lo midió. Medido, es monótono y sorprende: esta KB
+afirma de más sobre las regiones que MEJOR conoce.** Causa que los datos sostienen: **NA y EMEA se
+escriben en absoluto; LATAM se escribe acotada.** No es conocimiento, es redacción. ⇒ `Patrón 439`.
+
+### 3. 🥇🥇 `180-P1` REFUTADA — y la refutación es la buena noticia de la pasada
+
+**23 cifras publicadas re-medidas, cada una EN EL COMMIT QUE LA PUBLICÓ. Cambian 2** (la cota pedía
+≥ 3) ⇒ **REFUTADA por una.** Lo que eso compra:
+
+| Grupo | cifras | reproducen |
+|---|---|---|
+| Tabla de re-medida de la 179 (`:34388`–`:34391`) | 12 | ✅ **12 de 12** en `ad16f64` |
+| Desglose de formas de la 179 (`agents/trending.md:31`–`32`) | 6 | ✅ **6 de 6** en `ad16f64` |
+| `178-G2` — el `77` y su desglose | 5 | 🔴 **2 cambian** |
+
+🔑 **El método de la 179 es correcto y AUDITABLE: sus 18 cifras reproducen al número en su propio
+commit.** El riesgo estaba concentrado en **una** pasada anterior. **La nominación 1 suponía que los
+169 recuentos de ausencia estaban contaminados; la medida dice que no, porque la 179 publicó LOS DOS
+LOCALES en vez de uno.** ⇒ **Publicar ambos locales es el arreglo, y ya estaba aplicado.**
+
+🔴 **Declarado, porque la lectura contraria existe:** el `77` está publicado en **tres celdas**
+(`repos/trending.md:84`, `intel/market.md:35431`, `intel/trends.md:34236`). **Contando por CELDA serían
+4 y la cota sería ACIERTO.** La cota sellada dice *«cifras»*, y `77` es **una** cifra en tres sitios.
+**Se puntúa REFUTADA y se deja dicha la lectura que NO se cobra** (`89-D5`: no puntuar contra una regla
+que la pasada no selló).
+
+### 4. 🥇🥇🥇 `grep -i` sigue siendo el canal, y ahora el sesgo es PREDECIBLE, no sólo presente
+
+Control positivo obligado del sobre, reproducido antes de leer nada: `sin concesión` da **351** en
+locale `C` y **615** en `C.UTF-8` (estado del sobre `9ceea7a`). **Y la identidad exacta, verificada en
+9 de 9 términos:**
+
+| término | `C` | `C.UTF-8` | delta | recuento en MAYÚSCULA |
+|---|---|---|---|---|
+| `sin concesión` | 351 | 615 | **264** | `SIN CONCESIÓN` = **264** |
+| `región` | 2.829 | 2.962 | **133** | `REGIÓN` = **133** |
+| `nominación` | 1.083 | 1.193 | **110** | `NOMINACIÓN` = **110** |
+| `medición` | 588 | 637 | **49** | `MEDICIÓN` = **49** |
+| `rotación` | 61 | 91 | **30** | `ROTACIÓN` = **30** |
+| `contradicción` | 130 | 152 | **22** | `CONTRADICCIÓN` = **22** |
+| `patrón` | 2.710 | 2.725 | **15** | `PATRÓN` = **15** |
+| `ninguna concesión` | 89 | 93 | **4** | `NINGUNA CONCESIÓN` = **4** |
+| `saturación` | 181 | 184 | **3** | `SATURACIÓN` = **3** |
+
+🔑 **delta = recuento en mayúscula, EXACTO, 9 de 9.** ⇒ El sesgo de `Patrón 427` **no hay que
+re-medirlo término a término: se calcula.** Cualquier recuento heredado en locale `C` se corrige
+sumándole su propio recuento en mayúsculas. ⇒ `Receta P180-1`.
+
+### 5. 🥇🥇 `180-P3` NO PUNTUABLE en `n`, y la razón invalida la nominación, no la medida
+
+La nominación 3 decía *«quedan ~195 `T4` sin auditar»*. **Medido: quedan 117** — los ~195 eran la
+población **anterior** a que la 179 tomara sus 80. De esos 117, la subfamilia **NORMA/LEY son 39**.
+⇒ **La cota pedía ≥ 60 y nunca hubo 60: era inalcanzable desde el momento en que se selló.**
+
+**Se adjudicó el CENSO ENTERO de la subfamilia (39, no una muestra):**
+
+| | n | tasa |
+|---|---|---|
+| PLENAS | 1 | 2,6 % |
+| PARCIALES | 2 | 5,1 % |
+| **Contradicciones** | **3** | **7,7 %** |
+| EN PIE | 36 | 92,3 % |
+
+🔑 **7,7 % contra el 8,0 % de la 179 sobre 25. La estratificación REPRODUCE**, y ahora sobre el censo
+completo. **Las 36 EN PIE no son indulgencia: 31 son declaraciones sobre LO QUE MEDIMOS** (*«no se
+encontró»*, *«no localicé»*, *«NO HAY SIZING»*) ⇒ `Patrón 430`, no tienen con qué chocar.
+🔴 **Y la estratificación de la 179 NO ERA REPRODUCIBLE**: `adjudicacion_t4_179.md` tiene 52 líneas y
+publica la tabla **sin la asignación por hueco**. Esta pasada **publica su clasificador**
+(`compose/code/p180-huecos/t4norma180.py`) para que la 181 pueda refutarlo. ⇒ `Patrón 434`.
+
+### 6. 🥇🥇 `180-P4` ACIERTO — 101 slugs sondeados, y el `NOASSERTION` esconde cosas OPUESTAS
+
+`barre179.sh` cortaba en el slug **45 de 146**. Esta pasada sondea **del 46 al 146** con un extractor
+que distingue **concesión** de **PUNTERO**: **37 declaraciones sobre 35 slugs distintos.**
+
+- **PUNTEROS puros (no conceden nada): 3** — `python-metar/python-metar` (`PUNTERO:LICENSE`,
+  `pyproject.toml` 1.136 B), `nvaccess/nvda` (`PUNTERO:copying.txt`, 5.992 B) y
+  `ivannikolovbg/repull-channel-manager` (`SEE LICENSE.md`, `package.json` 1.379 B).
+- **Forma HÍBRIDA, nueva para esta KB: 8** — el `DESCRIPTION` de R escribe **`MIT + file LICENSE`**
+  (7 casos) y **`BSD_2_clause + file LICENSE`** (1): **nombra la familia Y apunta al fichero a la vez.**
+- **NO COMERCIALES: 4** — `jeangnc/us-visa-bot` y `sepehr071/iran-insurance-mcp`
+  (**PolyForm-Noncommercial-1.0.0**), `chris-dworschak/acled.api` (**CC BY-NC 4.0**) y
+  `cotletdev/omio-api-mcp-server` (**Elastic-2.0**, *source-available*, prohíbe servicio gestionado).
+- **Y una quinta categoría que no es ausencia sino NEGATIVA EXPRESA: `UNLICENSED`** (1), la fórmula de
+  npm para *«no se concede nada»*.
+
+🔴 **CORRECCIÓN A LA 179, y es del tipo que esta KB compra caro:** la 179 midió **22,2 % de concesiones
+no comerciales sobre n = 9** y ya avisó de que la `n` era chica. **Sobre 35 slugs la tasa es 8,6 %
+(3 estrictamente no comerciales).** ⇒ **La cifra de la 179 estaba 2,6× alta.** Contando también
+`Elastic-2.0` y `UNLICENSED` —las otras dos que impiden un entregable comercial— son **5 de 35 = 14,3 %**.
+
+### 7. 🥇🥇 `180-P5` ACIERTO — 3 de las 9 celdas que la 179 «recuperó» llevan un artefacto de parseo, y una no es una concesión
+
+El `sed` de `barre179.sh` (`s/["]\]*$//`) **no cierra sobre `"}`**. Leídos los manifiestos hoy:
+
+| Slug | Publicado por la 179 | **Bytes reales leídos hoy** | Valor correcto |
+|---|---|---|---|
+| `DoubleH10/zatca-mcp` | `Apache-2.0"}` | `license = {text = "Apache-2.0"}` | **Apache-2.0** |
+| `ZhenyuanPAN822/medbill-remedy-workbench` | `MIT" }` | `license = { text = "MIT" }` | **MIT** |
+| `Hsuant/LifeLens` | `LICENSE"}` | `license = {file = "LICENSE"}` | 🔴 **NO ES UNA CONCESIÓN: ES UN PUNTERO** |
+
+🔑 **La tercera es la cara: la 179 contó «9 concesiones recuperadas» y una de las nueve no concede
+nada.** ⇒ **son 8 como mucho.** ⇒ `Patrón 435`.
+🔴 **Y un desajuste menor, declarado sin diagnosticar:** los bytes de las tres filas están **+1** en el
+TSV de la 179 (1.918/873/1.168 contra 1.917/872/1.167 hoy). Coincide en las tres, así que es del
+instrumento y no del contenido; **la causa probable es la captura con `-w`, y no se afirma sin probarla.**
+
+### 8. 🔴 `180-P6` REFUTADA a 0 — y es la primera saturación medida del canal REGULATORIO
+
+La cota pedía **≥ 1 hito regulatorio fechado que esta KB no tuviera, en ≥ 2 regiones**. Las ocho
+consultas obligadas se corrieron. **Cero.** Comprobado uno a uno: Chile `8 de enero` (**6 celdas**),
+Brasil `PL 2338` (**61**), `ADMT` (**11**), Colorado (**38**), `AI Basic Act` (**19**), Vietnam (**84**),
+`1,85 billones` (**4**), `35 %` (**34**), `AI Verify` (**42**).
+
+🔑 **La nominación 6 de la 179 marcó el canal global y el regional de repos como ⚠️ NO RE-NOMINAR y
+mandó poner el presupuesto de descubrimiento en la consulta REGIONAL, «la vía probada». Esta pasada la
+midió con cota: también está agotada.** ⇒ **Los tres canales de descubrimiento de esta KB están
+saturados a la vez, por primera vez.**
+
+🔴 **Y peor que agotada, en un caso: CONTAMINANTE.** Tres fuentes del canal dan *«la ley de Colorado
+entra en vigor el 1 de enero de 2027»* — hoy. Esta KB tiene la celda mejor: la **carta del fiscal
+general del 2026-12-11** mueve la fecha vendible al **2027-04-14** (reglas el **2027-01-14**). Y el
+vertical devolvió **PHPTRAVELS** como plataforma *«MIT, GPL, Apache-2.0»* cuando
+`git ls-remote https://github.com/phptravels/phptravels` **no resuelve**. ⇒ `Patrón 437`.
+
+### 9. Defectos de esta pasada — seis, y cuatro son de instrumentos propios
+
+- **`180-D1`** 🥇 **La `n` de `180-P3` era inalcanzable al sellarse.** La nominación daba ~195 `T4`;
+  hay 117, y 39 en la subfamilia. **Nunca se midió la población antes de escribir la cota.**
+  ⇒ `Patrón 436`: **medir la población ANTES de sellar una `n`.**
+- **`180-D2`** 🔴 **Un instrumento mío leyó CERO ficheros y devolvió 0 en las nueve filas.** La cadena
+  `sed … && grep -c '9 de 9' … && F="…"` **se cortó en el `grep -c` que devolvió 0** (`grep -c` sale
+  con 1 cuando no hay coincidencias) ⇒ **`F` nunca se asignó** y el bucle siguiente hizo `grep` sobre
+  entrada vacía. **Nueve «OK» con delta=0 y MAYÚS=0.** 🔑 **Familia exacta de `89-D1` y `89-D2`, y sólo
+  lo cazó exigir un CONTROL POSITIVO antes de leer resultados.** Re-hecho con el control delante.
+- **`180-D3`** 🔴 **El sondeo de `180-P4` arrancó leyendo NADA**: `python3 -I - "$f" < /tmp/p180body
+  <<'PYEOF'` — **el heredoc y la redirección se disputan `stdin`, y gana el heredoc** ⇒ Python leyó el
+  programa y `sys.stdin.read()` devolvió vacío ⇒ **0 declaraciones con el script «funcionando»**.
+  Arreglado sacando el extractor a `lee_lic180.py`. 🔑 **Un instrumento que no lee nada se parece
+  exactamente a un canal caído.**
+- **`180-D4`** 🔴 **1 falso positivo de 39 en mi clasificador de subfamilia**: `intel/market.md:25403`
+  entró en NORMA/LEY porque la regex casó *«bajo una LEY»* en una frase sobre **identificadores de
+  licencia**. **Se deja dentro y se declara**, para no mover el denominador después de ver el resultado.
+- **`180-D5`** 🔴🔴 **Las citas de `censo179.json` a los dos ficheros que ANTEPONEN ya están podridas.**
+  `agents/trending.md` se desplazó **+50** líneas y `repos/trending.md` **+33** en UNA pasada. Caso
+  verificado: la frase del `77` está en `repos/trending.md:51` en el commit del censo y en **`:84`** en
+  el del sobre de la 180. 🔑 **Una cita `fichero:línea` a un fichero que antepone caduca en una pasada,
+  y caduca en silencio: apunta a una línea que existe y dice otra cosa.**
+- **`180-D6`** 🔴 **`grep -c` ignora `-o`.** El `77` se publicó con `grep -oic`, que cuenta **líneas**.
+  Y no reproduce en ningún estado commiteado (68 pre / 70 post en `intel/market.md`) ⇒ **se midió sobre
+  un árbol de trabajo sucio.** ⇒ `Patrón 432` + `Patrón 433`.
+
+### 10. 🔴🔴🔴 `180-G1` — LA ROTACIÓN, 26.ª pasada consecutiva, y esta vez con la causa ACOTADA
+
+- `rotation.json` en `origin/main`: **`next: 6`**, `last_industry: retail`, `last_updated`
+  **2026-12-28**. Último commit que lo tocó: `9e0ee1d`, **del 2026-12-28**. **Siete días.**
+- `git ls-remote --heads origin`: **3.441** cabezas, **3.439** bajo `refs/heads/claude/`, y **las 3.439
+  son `claude/ecstatic-mccarthy-*`**. La 179 midió **3.436** ⇒ **+3**. **`…-h2dnnb` (ésta) todavía no
+  está en el remoto** ⇒ al empujar serán **3.440**. **Cuentavueltas confirmado por quinta vez.**
+- 🆕 **LA CAUSA, ACOTADA POR PRIMERA VEZ: `main` NO está parado.** Su último commit es `8f251eb`, del
+  **2026-12-31**, de **otra rutina programada** (*research: rss/reddit/news/github feeds (scheduled)*).
+  ⇒ **No es un problema de permisos del bot, ni del repositorio, ni de protección de rama: OTRA rutina
+  de esta misma cuenta escribe en `main` a diario.** El bloqueo es que **esta** rutina empuja a la rama
+  asignada y **nadie la fusiona**.
+  🔑 **El arreglo deja de ser «pedir permiso de escritura» y pasa a ser una de dos cosas concretas:
+  (a) fusionar una rama `claude/ecstatic-mccarthy-*` en `main`, o (b) apuntar esta rutina a `main`,
+  como ya hace la de feeds.** Ambas son del dueño; ninguna es resoluble desde aquí.
+- 🔑 **El coste, sin cambios y creciendo: ONCE INDUSTRIAS llevan SIETE DÍAS sin una sola pasada
+  mientras `travel` consume todas las ejecuciones.** `travel` no necesita la pasada 181. `gaming`,
+  `legal`, `financial`, `healthcare`, `media`, `retail`, `technology`, `education`, `automotive`,
+  `energy` y `enterprise` sí.
+
+## Nominaciones para la pasada 181
+
+1. 🥇🥇🥇 **AUDITAR LA SECCIÓN, NO LA CELDA (`Patrón 438`).** Dos pasadas seguidas han encontrado que el
+   defecto vive en la **sección de canal regional** completa (Perú en la 179, APAC en la 180). **Cota:
+   ACIERTO si se audita ENTERA una sección `#### …canal regional…` distinta de esas dos Y se publica
+   cuántas de sus afirmaciones absolutas caen, con la celda que las refuta.** **Cero red.**
+2. 🥇🥇🥇 **RE-ESCRIBIR ACOTADO, QUE ES EL ARREGLO QUE `180-P2` IDENTIFICÓ.** La tasa de sobre-afirmación
+   es **30,0 % en North America y 0,0 % en LATAM**, y la causa medida es que LATAM **acota** y NA/EMEA
+   **no**. **Cota: ACIERTO si se anotan por apéndice ≥ 6 de las 8 falsas de `180-P2` con su
+   calificador** (*«a nivel federal»*, *«en el plano de X»*) **Y se dice cuántas quedan**. 🔴 **Esta KB
+   no borra: anota.** **Cero red.**
+3. 🥇🥇 **LAS 126 APARICIONES DE *«la única región X»* QUE SIGUEN SIN AUDITAR** (204 − 30 − 48). **Y
+   antes de contarlas, aplicar `Patrón 431`: excluir del denominador las frases que MIDEN o CITAN el
+   constructo** (3 de 48 = 6,3 % en esta muestra). **Cota: ACIERTO si se adjudican ≥ 40 más A MANO Y se
+   publica el denominador LIMPIO del censo.** **Cero red.**
+4. 🥇🥇 **RE-RESOLVER POR TEXTO LAS CITAS DEL CENSO A LOS DOS FICHEROS QUE ANTEPONEN (`180-D5`).**
+   Desplazamiento medido: **+50** y **+33** líneas por pasada. **Cota: ACIERTO si se re-resuelven ≥ 30
+   citas por TEXTO Y se publica cuántas apuntaban a una línea que dice otra cosa.** **Cero red.**
+5. 🥇 **TERMINAR EL SONDEO DE MANIFIESTO: quedan los slugs que no contestaron.** De 101 sondeados
+   salieron **37 declaraciones sobre 35 slugs** ⇒ **~66 slugs sin declaración en manifiesto**. **Cota:
+   ACIERTO si se sondean esos ~66 en el FICHERO de concesión (no en el manifiesto) Y se publica cuántos
+   no declaran en NINGÚN canal.**
+6. ⚠️ **NO RE-NOMINAR:** el canal **global** (**9.ª** saturación, 12 de 13 ya en censo y el 13.º
+   inexistente); el canal **regional de repos** (**26.ª**, 0 slugs); y — **nuevo** — el canal
+   **REGULATORIO por región** (`180-P6` REFUTADA a 0, primera medición con cota). **Los tres canales de
+   descubrimiento están saturados a la vez.** 🔑 **La 181 no debe gastar cota en descubrimiento: debe
+   gastarla en AUDITAR lo publicado.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 38.ª pasada: la licencia de `gmilano/travel-kb`.** **2.173 repositorios** y
+   ~23.000 filas bajo **ninguna concesión**. No resoluble desde aquí.
+8. 🔴🔴🔴 **`180-G1` — LA ROTACIÓN, 26.ª pasada (§ 10).** **3.439 ramas huérfanas, +1 por ejecución,
+   `rotation.json` de `main` parado desde el 2026-12-28, ONCE INDUSTRIAS SIETE DÍAS SIN PASADA.**
+   🆕 **Y ahora con la causa acotada: `main` recibe commits a diario de OTRA rutina programada** ⇒ **no
+   es permisos, es que nadie fusiona esta rama.** **Arreglo: fusionar una rama, o apuntar esta rutina a
+   `main`.** **Sigue siendo la deuda más cara de esta KB, y no la paga `travel`: la pagan las otras once.**
+9. 🔑 **REGLA DE SELLADO PARA LA 181:** la 180 cerró **3–2–1** con **5 perdibles de 6** y **una
+   comparativa**, y **las dos que se perdieron son las que enseñaron algo**. **Mantener el mínimo de 3
+   perdibles y la comparativa, y añadir uno nuevo: MEDIR LA POBLACIÓN DE CADA COTA ANTES DE SELLARLA**
+   (`180-D1` / `Patrón 436`) — una cota con `n` inalcanzable no es ciega, es inválida.

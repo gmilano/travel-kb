@@ -12821,3 +12821,57 @@ regulation players`) devolvieron **0 slugs de `github.com`**: prensa sectorial, 
 proveedor y páginas de investigación de mercado. **Se corre porque la rutina lo exige y se reporta
 porque el silencio se parece demasiado a la cobertura.** La nominación 7 lo marcaba
 **⚠️ NO RE-NOMINAR** y por eso **no se selló cota** sobre él.
+
+## 2027-01-01 — pasada 180: **cero fundacionales nuevos por novena pasada, y lo que entra es CONCESIÓN: el sondeo de manifiesto resuelve licencia para repos que este fichero ya publicaba con `NOASSERTION`**
+
+> **Serie de ruido #369.** Sobre sellado en `9ceea7a`, commit propio anterior al de contenido.
+
+### Canal global — novena saturación consecutiva, y completa
+
+13 candidatos, **12 ya en el censo**, y el decimotercero (`phptravels/phptravels`) **no resuelve por
+`git ls-remote`**: es una página de venta, no un repositorio. **0 filas nuevas.** Tabla en
+`agents/top.md` → pasada 180.
+
+### Canal regional — vigesimosexta saturación
+
+**0 slugs nuevos.** Las cuatro consultas por región devolvieron **mercado y regulación, no código** —
+por vigesimosexta pasada consecutiva. Lo devuelto se trata en `intel/market.md`.
+
+### 🥇 Lo que SÍ entra: concesión leída del MANIFIESTO para fundacionales del censo (`180-P4`)
+
+`barre179.sh` cortaba en el slug 45 de 146 (`[ "$n" -gt 45 ] && break`). Esta pasada sondea **del 46 al
+146** con un extractor que **distingue concesión de PUNTERO** (`compose/code/p180-manifiesto/lee_lic180.py`).
+Filas de interés fundacional, **con grafía y bytes leídos hoy**:
+
+| Repo | Manifiesto (bytes) | Concesión LEÍDA | Nota |
+|---|---|---|---|
+| [`digitalbazaar/jsonld.js`](https://github.com/digitalbazaar/jsonld.js) | `package.json` (4.460 B) | **BSD-3-Clause** | ✅ permisiva; base JSON-LD del plano de identidad |
+| [`earthobservations/wetterdienst`](https://github.com/earthobservations/wetterdienst) | `pyproject.toml` (33.921 B) | **MIT AND CC-BY-4.0** | ⚠️ **licencia COMPUESTA**: código MIT, datos CC-BY ⇒ la atribución es obligatoria aunque el código no la pida |
+| [`jembi/openhim-core-js`](https://github.com/jembi/openhim-core-js) | `package.json` (4.286 B) | **MPL-2.0** | ⚠️ copyleft **por fichero**, no viral al proyecto |
+| [`openscope/openscope`](https://github.com/openscope/openscope) | `package.json` (3.666 B) | **MIT** | ✅ simulador de control aéreo |
+| [`opensourcepos/opensourcepos`](https://github.com/opensourcepos/opensourcepos) | `package.json` (2.843 B) **y** `composer.json` (2.705 B) | **MIT** en **ambos** | ✅ **dos manifiestos que CONCUERDAN** — el caso que esta KB no había registrado |
+| [`bis-med-it/pysdmx`](https://github.com/bis-med-it/pysdmx) | `pyproject.toml` (4.697 B) | **Apache-2.0** | ✅ SDMX: estadística oficial |
+| [`ipea/gtfstools`](https://github.com/ipea/gtfstools) | `DESCRIPTION` (2.016 B) | **MIT + file LICENSE** | ✅ mejor base permisiva de LATAM |
+| [`python-metar/python-metar`](https://github.com/python-metar/python-metar) | `pyproject.toml` (1.136 B) | 🔴 **`PUNTERO:LICENSE`** | **el manifiesto NO concede: apunta** (`Patrón 425`) |
+| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) | `package.json` (1.379 B) | 🔴 **`SEE LICENSE.md`** | **puntero en prosa** — tercera grafía de puntero medida |
+| [`gcaguilar/bizidashboard`](https://github.com/gcaguilar/bizidashboard) | `package.json` (3.553 B) | **GPL-3.0-only** | 🔴 copyleft fuerte |
+| [`ryersondmp/sa11y`](https://github.com/ryersondmp/sa11y) | `package.json` (2.330 B) | **GPL-2.0-or-later** | 🔴 copyleft fuerte; auditoría de accesibilidad |
+| [`cotletdev/omio-api-mcp-server`](https://github.com/cotletdev/omio-api-mcp-server) | `pyproject.toml` (1.157 B) | ⚠️ **Elastic-2.0** | **source-available, NO open source**: prohíbe ofrecerlo como servicio gestionado. **Descarta el MCP de Omio para un entregable SaaS** |
+| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | `DESCRIPTION` (1.520 B) | 🔴 **CC BY-NC 4.0** | **NO COMERCIAL** |
+| [`jeangnc/us-visa-bot`](https://github.com/jeangnc/us-visa-bot) | `package.json` (843 B) | 🔴 **PolyForm-Noncommercial-1.0.0** | **NO COMERCIAL** |
+
+### 🥇🥇 Un dato que MATIZA `Patrón 356`, y hay que decirlo
+
+`Patrón 356` manda *«CITAR `ipea/`, NUNCA `ipeaGIT/`: el slug viejo da 422»*. Medido hoy:
+**`raw.githubusercontent.com` sirve el `DESCRIPTION` de AMBOS slugs, con los MISMOS 2.016 bytes.**
+⇒ El 422 es del **índice de búsqueda**, no de `raw`. **La regla sigue siendo correcta para citar**
+(el slug canónico es `ipea/`), **pero el canal `raw` no la valida ni la invalida** — y una pasada que
+use `raw` como prueba de canonicidad concluirá que los dos son canónicos. ⇒ Refuerza `Patrón 429`:
+**renombre y fork dan la misma firma; lo que separa es el grafo de objetos, no el canal de ficheros.**
+
+### 🔴 Una nota de método sobre la cifra de ausencia de concesión de este fichero
+
+Re-medida con `LC_ALL=C.UTF-8` (`Patrón 427`): `sin concesión` da **615** apariciones en los ocho
+ficheros, de las cuales **264 son `SIN CONCESIÓN` en mayúscula**. En locale `C` —el del entorno— el
+mismo `grep -i` devuelve **351**. **La diferencia es EXACTAMENTE el recuento en mayúsculas**, y esa
+identidad se verificó en **9 de 9** términos acentuados probados. Detalle y tabla en `intel/trends.md`.

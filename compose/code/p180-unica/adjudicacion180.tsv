@@ -1,0 +1,49 @@
+#	fichero:linea	sujeto	veredicto	celda_que_contradice	nota
+1	intel/market.md:2774	North America	PARCIAL	verticals/solutions.md:2083	«LA ÚNICA REGIÓN CON EL CÓDIGO» (cupo de visitante). APAC SÍ tiene el modelo de gestor de cupo YA MODELADO (WeLibAppt/WeTravel, 门票预约) — pero SIN LICENCIA. Cierto para código IMPORTABLE; falso para EXISTENCIA de código
+2	intel/market.md:2822	North America	PLENA	intel/trends.md:5444	«LA ÚNICA REGIÓN DONDE EL PLAZO NO LO FIJA NINGUNA NORMA» (objeto perdido). La tabla de la propia KB pone a Brasil, México y Perú en «⚠️ LA INSTALACIÓN», y su resumen dice «EN LAS AMÉRICAS LO FIJA CADA TERMINAL» — plural
+3	intel/market.md:35431	North America	NO APLICA	-	🔴 NO ES UNA AFIRMACIÓN: es la frase con que la KB CUENTA el constructo («grep -oic … 69 en intel/market.md»). El censo metió su propia medición en el denominador
+4	repos/trending.md:51	North America	NO APLICA	-	🔴 Ídem: «grep -oic 'la única región donde' da 77 apariciones». Meta-frase, no afirmación sobre el mundo
+5	intel/market.md:23234	North America	EN PIE	-	Acotado a micromovilidad y al mecanismo (MDS por permiso vs GBFS voluntario); ninguna celda atribuye exigencia-por-permiso a otra región
+6	intel/market.md:3542	North America	EN PIE	-	Acotado al padrón de aeronaves y a que el REGULADOR publique la base; repos/foundations.md:6535 lo corrobora («ceros de PUBLICACIÓN DEL PADRÓN»)
+7	intel/market.md:28419	North America	PLENA	intel/market.md:35439	«cero obligación de divulgación» + «la única región donde la transparencia se vende como confianza y no como obligación». La propia sección North America publica reglas ADMT EN VIGOR el 2027-01-14 con abstención del AG hasta el 2027-04-14
+8	intel/market.md:29656	North America	EN PIE	-	Acotado al movimiento de 2026 y corroborado por intel/market.md:851 (el movimiento federal de marzo de 2026 va en dirección contraria a EMEA)
+9	intel/market.md:3569	North America	EN PIE	-	«la única región con DEBER MUNICIPAL de datos». compose/patterns.md:20160 nombra «municipal según la 151» en LATAM pero NO establece un deber; insuficiente para contradecir. Conservador
+10	intel/market.md:3267	North America	EN PIE	-	Acotado a que la publicación del padrón SE ESTRECHÓ y el tier creció; ninguna celda mide estrechamiento en otra región
+11	intel/market.md:4078	North America	EN PIE	-	Hecho jurídico puntual (carril de acceso judicialmente suspendido); sin celda contradictoria
+12	intel/market.md:1814	North America	EN PIE	-	Acotado a liquidación interlineal; los candidatos (EUDI Wallet, railML) son de OTRO plano
+13	intel/market.md:5609	EMEA	PLENA	intel/market.md:34706	«EMEA sigue siendo la única región donde la norma MUERDE». La AI Basic Act de Corea del Sur está EN VIGOR desde el 2026-01-22 con multas de hasta ₩30 M y prisión — cuatro celdas de esta KB la fechan (34706, 35280, 35465, 33891)
+14	intel/market.md:34818	EMEA	PLENA	intel/market.md:34072	Encabezado de `## Oportunidades por región` de la pasada 174: «la única región con una fecha de cumplimiento dura en el calendario de 2027, y es el 2 de agosto». 🔴 La ventana de Chile del 8 de enero de 2027 ya estaba EN ESTE FICHERO, anotada por la pasada 168 — SEIS pasadas antes. Y las reglas ADMT entran el 2027-01-14
+15	intel/market.md:8840	EMEA	EN PIE	-	Acotado a «oferta real del formato»; sin celda que atribuya esa oferta a otra región
+16	intel/market.md:7700	EMEA	EN PIE	-	Acotado a la garantía de pago como derecho; sin contradicción
+17	intel/market.md:6946	EMEA	EN PIE	-	Hecho puntual (Reglamento 576/2013 derogado y reemplazado entero); sin contradicción
+18	intel/market.md:7739	EMEA	EN PIE	-	Acotado a una excepción ESCRITA EXPRESAMENTE para el turismo en tiempos de conducción; sin contradicción
+19	intel/market.md:5653	EMEA	EN PIE	-	Acotado a canal público (Transition Pathway for Tourism); LATAM tiene canal público vivo pero de OTRA naturaleza (compra, no vía de transición)
+20	intel/market.md:7797	EMEA	EN PIE	-	Acotado a «ya operó este riel a escala, en producción»; histórico y verificable
+21	intel/market.md:8856	EMEA	EN PIE	-	Acotado al encargo de EMISIÓN con cliente OBLIGADO a producir; se apoya en CSRD/ESRS
+22	intel/market.md:8625	EMEA	PLENA	intel/market.md:34706	«la única región con obligación real de transparencia». La AI Basic Act coreana obliga a AVISAR al usuario y ETIQUETAR el contenido generado desde el 2026-01-22. Eso es obligación de transparencia, en vigor
+23	intel/market.md:5189	EMEA	EN PIE	-	Acotado a «el regulador es un factor de diseño» dentro de una serie de encuesta concreta
+24	intel/trends.md:32085	EMEA	EN PIE	-	🔑 Acotado a LO QUE MEDIMOS («van DOS pasadas con APAC y LATAM mudas» = el canal de esta KB), no al mundo ⇒ `Patrón 430`: no puede contradecirse
+25	intel/market.md:33369	APAC	EN PIE	-	Ídem `Patrón 430`: habla del CANAL DE CÓDIGO de una pasada, no del mundo
+26	intel/market.md:33100	APAC	PARCIAL	intel/market.md:19454	«APAC es la única región que aporta código al plano abierto» SIN nombrar el plano. LATAM aporta código en el peldaño de la población obligada (Cadastur). Cierto para el canal regional de esa pasada; falso como universal
+27	intel/market.md:10480	APAC	EN PIE	-	Acotado a «pieza abierta y ADOPTADA en el corpus de esta KB» ⇒ afirmación sobre el corpus, `Patrón 430`
+28	intel/market.md:10319	APAC	PLENA	intel/market.md:5609	«la única región con una SANCIÓN REGULATORIA medible». 🔴 La propia KB publica multas de hasta el 3 % de facturación global bajo el EU AI Act. 🥇🥇 Y es MUTUAMENTE EXCLUYENTE con la #13: ambas sin acotar, en el MISMO fichero, y sólo una puede ser cierta
+29	intel/market.md:13019	APAC	EN PIE	-	«la única región DE LA FLOTA» ⇒ afirmación sobre nuestra medición, `Patrón 430`
+30	intel/market.md:12481	APAC	EN PIE	-	Acotado a «oferta de software» en un plano nombrado
+31	intel/market.md:14089	APAC	EN PIE	-	Acotado a la existencia de un agente concreto sin obligación de portabilidad
+32	intel/market.md:14692	APAC	EN PIE	-	Acotado a la BRECHA entre adopción empresarial y del viajero, con cifra de encuesta
+33	intel/market.md:12677	APAC	EN PIE	-	Acotado a «está construyendo el portero EN 2026»; temporal y verificable
+34	intel/trends.md:1405	APAC	EN PIE	-	Hecho puntual (borró una protección); sin celda contradictoria
+35	intel/market.md:10396	APAC	EN PIE	-	Acotado a una cifra de encuesta concreta (Agoda, vía Web in Travel)
+36	intel/market.md:12773	APAC	EN PIE	-	Acotado a registro obligatorio + certificado CON CADUCIDAD en piscina de uso público
+37	intel/market.md:15933	LATAM	EN PIE	-	«es la única región donde aparece» la asimetría a favor ⇒ afirmación sobre esta KB, `Patrón 430`
+38	intel/market.md:16272	LATAM	EN PIE	-	Acotado a vender «exportar» en vez de «cumplir»; posicional, no factual-absoluto
+39	intel/market.md:35098	LATAM	NO APLICA	-	🔴 NO ES UNA AFIRMACIÓN: es la KB CITANDO a la 176 dentro de una auditoría («la 176 afirma ser…»). Tercera meta-frase del censo
+40	repos/trending.md:10344	LATAM	EN PIE	-	Acotado a una implementación concreta publicada desde la UFSC
+41	intel/market.md:19454	LATAM	EN PIE	-	Acotado EXPLÍCITAMENTE a «el peldaño de la población obligada» (Cadastur). Es la #26 la que no acota, no ésta
+42	intel/market.md:17287	LATAM	EN PIE	-	Acotado a la autorización de viaje de un menor; mecanismo nombrado
+43	intel/market.md:29765	LATAM	EN PIE	-	Acotado a pliego público + exigencia de código abierto
+44	intel/market.md:30043	LATAM	EN PIE	-	Acotado a un posicionamiento de marca concreto (Civitatis)
+45	intel/market.md:17396	LATAM	EN PIE	-	Acotado al plano de la propina y a que el deber CREE UNA INSTITUCIÓN
+46	intel/market.md:17012	LATAM	EN PIE	-	Acotado a un proyecto de ley específico sobre puntos y millas
+47	intel/market.md:18176	LATAM	EN PIE	-	Absoluta («del mundo») pero sin celda contradictoria en el corpus; NO verificada contra fuente ⇒ se deja EN PIE por conservadurismo, no por prueba
+48	compose/patterns.md:17839	LATAM	EN PIE	-	Duplica la #43 (mismo constructo, mismo plano, otro fichero); acotado a pliego público

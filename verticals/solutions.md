@@ -7812,3 +7812,48 @@ heredarlo.** ⇒ `Receta P179-3`.
 `https://github.com/{slug}` (HTML) devuelve **HTTP 403** en este entorno para **los cinco** slugs de
 la tabla. **Lo que sí responde es `raw.githubusercontent.com` (200) y `git ls-remote`.**
 **Toda la tabla de arriba se verificó por esos dos canales**, no por la página del repositorio.
+
+## 2027-01-01 — pasada 180: **novena pasada sin plataforma vertical nueva, y la consulta devolvió UN NOMBRE QUE NO EXISTE; lo que sí entra son dos plataformas del censo con concesión LEÍDA hoy**
+
+> **Serie de ruido #371.** Sobre sellado en `9ceea7a`, commit propio anterior al de contenido.
+
+### Lo que devolvió la consulta del vertical, con su concesión real
+
+La consulta obligada (`open source platform travel ERP CRM MIT Apache`) devolvió, por novena pasada,
+**marketing de proveedor o copyleft fuerte** — exactamente lo que midieron la 176, la 178 y la 179:
+
+| Nombre devuelto | Qué es | Concesión | ¿Entra? |
+|---|---|---|---|
+| 🔴 **PHPTRAVELS** | `phptravels.com` anuncia *«MIT, GPL, Apache-2.0 y similares»* | **`git ls-remote https://github.com/phptravels/phptravels` NO RESUELVE** | ⛔ **No existe el repositorio. Un folleto no es una concesión** |
+| **Travilo** (SourceForge) | booking, ticketing, finanzas, B2B, CRM | **sin licencia declarada en la ficha** | ⛔ no verificable |
+| **Icaro** (SourceForge) | agencia de viajes y tour operador | **GPLv2** | ⛔ copyleft fuerte |
+| **ERPNext** | ERP/CRM general | **GPL-3.0** | ⛔ copyleft fuerte |
+| **Odoo** | ERP/CRM general | par `AGPL-3.0`/`LGPL-3.0` (ya en **27 celdas** de esta KB) | ✅ ya publicado |
+
+🔑 **Novena pasada sin un segundo Odoo, y esta vez el canal no devolvió «nada»: devolvió un 404
+presentado como producto con tres licencias permisivas.** ⇒ La advertencia de la 179 (*«el vertical
+devuelve páginas de marketing»*) se endurece: **ahora devuelve páginas de marketing DE REPOSITORIOS
+INEXISTENTES.** ⇒ `Patrón 437`.
+
+### 🥇 Lo que sí entra: dos plataformas del censo, con la concesión leída del manifiesto HOY (`180-P4`)
+
+| Plataforma | Repo | Manifiesto (bytes) | Concesión LEÍDA | Para qué sirve en un encargo |
+|---|---|---|---|---|
+| **Open Source Point of Sale** | [`opensourcepos/opensourcepos`](https://github.com/opensourcepos/opensourcepos) | `package.json` **2.843 B** y `composer.json` **2.705 B** | **MIT** en **los dos** | 🟢 TPV para la capa de punto de venta de hotel/restaurante. **Primer caso de esta KB con DOS manifiestos que CONCUERDAN** — hasta ahora sólo se habían medido discordancias |
+| **OpenHIM** | [`jembi/openhim-core-js`](https://github.com/jembi/openhim-core-js) | `package.json` **4.286 B** | **MPL-2.0** | ⚠️ bus de interoperabilidad (salud). Copyleft **por fichero**: se puede enlazar desde código propietario, pero **cada fichero modificado queda MPL** |
+
+### 🔴 Y una pieza del vertical que queda DESCARTADA por concesión, no por calidad
+
+[`cotletdev/omio-api-mcp-server`](https://github.com/cotletdev/omio-api-mcp-server) — MCP sobre la API
+de Omio, justo la capa de venta terrestre que esta KB viene pidiendo — declara **`Elastic-2.0`** en su
+`pyproject.toml` (**1.157 B**, leído hoy). **Elastic-2.0 NO es open source**: prohíbe ofrecer el
+producto como **servicio gestionado** a terceros. 🔑 **Para un entregable SaaS de AI Studios eso es una
+exclusión, y el censo lo tenía como `NOASSERTION`, que se lee como «por averiguar» y no como
+«prohibido».** ⇒ `Patrón 426` confirmado con un segundo caso, y ahora en el plano del vertical.
+
+### Qué haría cambiar la recomendación (quinta pasada que se escribe, y sigue sin cumplirse)
+
+Sin cambios: la recomendación del vertical sigue siendo **QloApps** (hotel) y **Odoo** (back-office),
+y cambiaría si apareciera una plataforma de **gestión hotelera o de agencia** con **concesión
+permisiva leída del fichero** y **push en los últimos 12 meses**. **Nueve pasadas preguntando, cero
+candidatos.**

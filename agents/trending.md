@@ -14,6 +14,54 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 180: 🥇🥇🥇 **La sección APAC de esta KB declara que NO HAY UNA SOLA NORMA APAC NOMBRABLE — y el mismo fichero, 2.000 líneas más arriba, nombra CINCO con fecha y fuente**
+
+> **Serie de ruido #368.** Fichero **APPEND-ONLY**: esta sección se antepone y la historia queda debajo.
+
+**`intel/market.md:33097`** (canal regional APAC) dice, literal:
+
+> 🔴 **Regulación: CERO fuente, segunda pasada consecutiva.** […] **No hay una sola norma de
+> jurisdicción APAC nombrable con fuente.**
+
+**`intel/market.md:31121`** — **~2.000 líneas ANTES, en el mismo fichero** — dice:
+
+> **Lo medido.** Es la región con **más obligaciones ya en vigor**, y son **divergentes**: **Corea del
+> Sur**, *AI Basic Act* en vigor el **22 de enero de 2026** […]; **Vietnam**, ley de AI desde el **1 de
+> marzo de 2026**; **Taiwán**, *AI Basic Act* desde el **14 de enero de 2026**; **China**, reglas
+> vinculantes […] con **etiquetado desde el 1 de septiembre de 2025**; **India**, etiquetado desde […]
+
+Y `intel/market.md:31270` abre la sección APAC con *«**dos leyes entraron en vigor este año**»*.
+
+🔑 **Cinco jurisdicciones, cinco fechas, con fuente. La celda que refuta no llegó después: ya estaba
+escrita, más arriba, en el mismo fichero.** Es el hallazgo de `180-P3` y es **PLENA**.
+
+🔑 **Y no es una línea suelta: es la SECCIÓN.** La misma sección produce la afirmación *«APAC es la
+única región que aporta código al plano abierto … y a la vez la que no tiene regulador citable»*
+(`intel/market.md:33100`), adjudicada **PARCIAL** en `180-P2`. **Dos defectos, una sección** —
+exactamente lo que la 179 concluyó de la sección de Perú. ⇒ **El objeto auditable de esta KB no es la
+celda: es la sección de canal regional.**
+
+### El marcador de agentes de esta pasada
+
+**Cero agentes nuevos, novena saturación del canal global.** 12 de 13 candidatos ya en el censo
+(`yealexchen/flyai` **313** celdas, `TelivityAI/otaip` **190**, `michaelpersonal/trip-optimizer`
+**141**); el decimotercero, `phptravels/phptravels`, **no resuelve por `ls-remote`** — es una página
+de venta. Detalle en `agents/top.md`.
+
+### 🔴 Lo que sí cambió de estado: dos concesiones NO COMERCIALES dentro del censo `NOASSERTION`
+
+El sondeo de manifiesto de `180-P4` (101 slugs que la 179 no tocó) recupera, entre otras:
+
+| Slug | Manifiesto | Concesión LEÍDA | Consecuencia para el estudio |
+|---|---|---|---|
+| [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | `DESCRIPTION` (1.520 B) | **CC BY-NC 4.0** | 🔴 **NO COMERCIAL** — no entra en entregable de cliente |
+| [`jeangnc/us-visa-bot`](https://github.com/jeangnc/us-visa-bot) | `package.json` (843 B) | **PolyForm-Noncommercial-1.0.0** | 🔴 **NO COMERCIAL** |
+| [`cotletdev/omio-api-mcp-server`](https://github.com/cotletdev/omio-api-mcp-server) | `pyproject.toml` (1.157 B) | **Elastic-2.0** | ⚠️ *source-available*, **no open source**: prohíbe ofrecerlo como servicio gestionado |
+| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) | `package.json` (1.379 B) | **`SEE LICENSE.md`** | 🔴 **PUNTERO, no concesión** (`Patrón 425`) |
+
+🔑 **`NOASSERTION` no significa «permisivo por averiguar»: significa «sin averiguar», y al averiguar
+aparece lo que un estudio no puede facturar.**
+
 ## 2027-01-01 — pasada 179: 🥇🥇🥇 **`grep -i` no sabe bajar una vocal acentuada MAYÚSCULA, y por eso `SIN CONCESIÓN` —259 apariciones— ha sido INVISIBLE para todos los recuentos de esta KB**
 
 > **Serie de ruido #360.** Sobre sellado en `ad16f64` **antes** de la primera `WebSearch`.
