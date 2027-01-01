@@ -1,0 +1,9 @@
+sobre	item	titular_abreviado	veredicto	patron_que_ya_lo_cubria	pasada_del_patron	nota
+178	§3	183-G1 LA ROTACION, 23.a pasada	REPETICION-AUTODECLARADA	NINGUNO	-	se presenta como "23.a pasada" y se declara NO PUNTUABLE: no se presenta como nuevo. Y 29 pasadas despues SIGUE SIN ASCENDER A PATRON
+179	§3	LA ROTACION, 25.a pasada	REPETICION-AUTODECLARADA	NINGUNO	-	idem
+180	§3	LA ROTACION, 26.a pasada	REPETICION-AUTODECLARADA	NINGUNO	-	idem
+181	§3	LA ROTACION, 27.a pasada	REPETICION-AUTODECLARADA	NINGUNO	-	idem
+182	§3	LA ROTACION, 28.a pasada	REPETICION-AUTODECLARADA	NINGUNO	-	idem
+181	§4	una cifra de titular heredada esta mal: un contador de PASADAS haciendo de contador de DIAS	PARCIAL	Patron 319	147	319 publica la REGLA ("una poblacion heredada se RE-DERIVA, nunca se cita") pero su sujeto es la volatilidad de total_count, no un contador de pasadas. La regla estaba; el mecanismo no
+181	§5	Patron 436 aplicado a las nominaciones: dos no sobreviven la medida	CITA-EXPLICITA	Patron 436	180	no es re-descubrimiento: CITA el patron por su numero. Es una APLICACION declarada
+182	§4	181-P4 no clasifico ficheros: clasifico los primeros 160 caracteres	RE-DESCUBRIMIENTO	Patron 441	181	confesado por el propio 182-D1. El patron se publico UNA PASADA ANTES y el sobre lo presento con triple marca roja como hallazgo nuevo
