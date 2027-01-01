@@ -1,0 +1,48 @@
+MEDIDOR=si POBLACION=no :: - **Adopción:** el uso de Gen AI para planificar viaje **se triplicó de 2023 a 2025**, con los millennials   al frente (Deloitte). Las reservas referidas por AI siguen **por debajo del 1–2 %** en los mayores   (Skift
+
+MEDIDOR=si POBLACION=no :: - **Adopción:** LATAM **lidera el mundo en familiaridad declarada con AI — 89 %** (investigación   patrocinada por Booking.com, **[sin verificar]** por patrocinio). Skift sostiene que el viaje   latinoamericano es **
+
+MEDIDOR=no POBLACION=no :: 1. 🥇 **La saturación regional es del CANAL, no del MUNDO — y esta pasada lo demuestra con un caso.**    `155-P5` **ACIERTO, decimosexta vez**: las 4 consultas regionales obligadas devolvieron **0 slugs    nuevos pu
+
+MEDIDOR=si POBLACION=no :: - **LATAM, IA en turismo:** de **≈ 93,7 M USD (2024)** a **≈ 372,6 M USD (2029)**, **CAGR 25,9 %**   (MarketsandMarkets). **Es la única serie regional con tamaño y horizonte en las fuentes de hoy.** - **EMEA, capit
+
+MEDIDOR=si POBLACION=no :: - **Adopción:** LATAM **lidera el mundo en familiaridad declarada con IA: 89 %** (investigación   patrocinada por Booking.com). **Y la reserva real sigue en el mismo 1–2 % que el resto.** - **Jugadores:** **gobiernos
+
+MEDIDOR=si POBLACION=no :: **Adopción.** La adopción estadounidense **se estancó en torno al 50 %** y la reserva por AI sigue en **~2 %**; sólo **35 % confiaría credenciales de pago a una plataforma de AI** *[Phocuswright vía agregador — d
+
+MEDIDOR=si POBLACION=no :: **Adopción, y es la cifra que desinfla el resto:** Deloitte sitúa en **cerca de una cuarta parte** los viajeros que usan gen AI, con el uso en planificación **triplicado de 2023 a 2025**. Pero Skift mide que **las res
+
+MEDIDOR=si POBLACION=no :: **Adopción, y el dato es de FAMILIARIDAD, no de uso:** un estudio patrocinado por Booking.com pone a LATAM **líder mundial en familiaridad con AI, con 89 %** declarando conocerla. ⚠️ **Familiaridad no es adopción 
+
+MEDIDOR=no POBLACION=no :: ## Oportunidades por región — pasada 159 (2026-12-31): la adopción declarada va de **50 % a 79 %** según la región y el medidor, y la reserva real sigue por debajo del **2 %** en todas ellas
+
+MEDIDOR=si POBLACION=no :: **El dato que ordena las cuatro regiones, y que sobrevive al cruce de fuentes:** la adopción *declarada* por el viajero y la reserva *efectiva* por agente están separadas por dos órdenes de magnitud. Skift sitúa las 
+
+MEDIDOR=si POBLACION=no :: **Adopción:** Deloitte mide que el uso de IA generativa en planificación de viaje **se triplicó de 2023 a 2025**, liderado por *millennials* [encuesta]. Un pronóstico citado en la cobertura de Phocuswright 2026 dice 
+
+MEDIDOR=si POBLACION=no :: **Adopción:** el estudio patrocinado por Booking.com sitúa a Latinoamérica **primera del mundo en familiaridad con la IA, 89 %** [🔴 patrocinado]. El caso público más sólido es **Perú**: MINCETUR y PROMPERÚ int
+
+MEDIDOR=si POBLACION=no :: - **🥇 Y aquí la consulta por órgano también rompe el silencio:** **Brasil, `PL 2338/2023`.** La **Câmara   dos Deputados aprobó el régimen de urgencia el 16 de diciembre de 2026**, lo que habilita votación   di
+
+MEDIDOR=si POBLACION=no :: **Adopción, que en APAC es la más alta del mundo:** Booking.com **64 %**; Expedia **79 % ya usándola y 97 % con intención**; Agoda **~63 % probable en el próximo viaje** **[las tres, de marca]**. **Antimonopolio, no
+
+MEDIDOR=si POBLACION=no :: **Adopción.** **Perú** integró en **abril de 2026** un asistente conversacional de viaje en la plataforma oficial **Peru.travel** (MINCETUR + PROMPERÚ), presentado por el gobierno como **el primero oficial de Sudamé
+
+MEDIDOR=no POBLACION=no :: ## Oportunidades por región — pasada 162 (2026-12-31): **la adopción declarada ya va del 50 % al 79 % según región y medidor, la reserva sigue por debajo del 2 %, y APAC y LATAM vuelven a quedarse SIN FUENTE DE REG
+
+MEDIDOR=no POBLACION=si :: **Oportunidad para el estudio.** **79 % de negocios ya usando AI + 89 % de viajeros que quieren decidir la reserva** describe un producto muy concreto: **agente que prepara y el humano confirma**, con el punto de confirm
+
+MEDIDOR=no POBLACION=no :: ## Oportunidades por región — pasada 163 (2026-12-31): la adopción declarada ya va del 52 % al 91 % según quién mida, la reserva sigue por debajo del 2 %, y APAC y LATAM siguen SIN FUENTE DE REGULACIÓN
+
+MEDIDOR=si POBLACION=no :: **Adopción.** Deloitte mide que el uso de AI generativa para planificar viaje **se triplicó entre 2023 y 2025**, con los *millennials* al frente. **Pero la reserva no sigue:** Skift publica que las reservas referidas p
+
+MEDIDOR=si POBLACION=no :: **Pronóstico, marcado como tal.** Phocuswright plantea que los agentes podrían reservar **entre el 15 % y el 50 % de los billetes de avión en dos años**. 🔴 **Un rango de 15 a 50 no es una previsión, es un interva
+
+MEDIDOR=no POBLACION=no :: **La oportunidad para el estudio.** **La brecha planificar/reservar es el encargo.** 52 % planifica y <2 % reserva: lo que falta no es el modelo, es **la capa de responsabilidad** — quién responde si el agente compró
+
+MEDIDOR=no POBLACION=no :: 🔑 **Las cuatro cifras NO son comparables y la KB las venía apilando como si lo fueran.** «Usar para planificar», «estar abierto a», «empresas que usan» y «usar durante el viaje» son cuatro preguntas. **El ran
+
+MEDIDOR=si POBLACION=no :: **Adopción.** Un estudio patrocinado por Booking.com sitúa a **LATAM a la cabeza mundial en familiaridad con AI, con el 89 %** ⚠️ **[patrocinado — «familiaridad» no es uso, y la diferencia es la noticia]**. Ski
+
+MEDIDOR=si POBLACION=no :: - **Las 4 consultas regionales mandadas devolvieron 0 slugs de `github.com`** — **20.ª pasada consecutiva**.   **Control positivo en la misma corrida:** las 4 consultas **globales** sí devolvieron slugs (**8**, todos
+

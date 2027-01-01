@@ -7085,3 +7085,41 @@ patrón del segmento entero, no una rareza de QloApps. **La extensión propietar
   **TravelCRM** *sin licencia publicada en la fuente*, y **ERPNext (GPL-3.0)**. **Ni un MIT ni un Apache
   vertical de viaje.** Es el mismo resultado que las pasadas anteriores, y se escribe como lo que es:
   **una propiedad del vertical, no una laguna de la búsqueda.**
+
+## Pasada 164 (2027-01-01) — la plataforma nº 1 de este fichero y el slug «irresoluble» más citado de la KB son EL MISMO REPOSITORIO
+
+> **Serie de ruido #104.** Cero plataformas nuevas: las 4 consultas globales y las 4 regionales no
+> devolvieron ninguna vertical de travel con concesión permisiva que el catálogo no tuviera ya. La
+> consulta `open source platform travel ERP CRM MIT Apache` devolvió **cero ERP/CRM de travel bajo MIT o
+> Apache** y sólo genéricos (OFBiz, Huly, Krayin) más verticales de licencia no declarada (PHPTravels,
+> TravelCRM, Travilo) o copyleft (Icaro, GPLv2). **Hueco informado: sigue sin existir un ERP de travel
+> open source permisivo, y por eso la recomendación de este fichero sigue siendo «ERP genérico + módulos».**
+
+### 🔑 `webkul/hotelcommerce` ≡ `Qloapps/QloApps`
+
+**Verificado con `git ls-remote` sobre los dos nombres: HEAD idéntico
+`3e218eb0c71dcba34b0b9c1e3ea37b27f546ba4f`.** Son un solo repositorio.
+
+- **`Qloapps/QloApps`** es la **primera fila de la tabla «Plataformas recomendadas»** de este fichero
+  —«el Odoo del hotel», 14.750★, OSL-3.0 el core + AFL-3.0 los módulos— con **175 citas** en la KB.
+- **`webkul/hotelcommerce`** era, según la 163, **el slug «irresoluble» más citado** y la prioridad nº 1
+  de su nominación 1, con **27 citas** en los 8 entregables.
+
+**Esta KB llevaba recomendando la misma plataforma bajo dos nombres, y contándola como dos cosas.**
+El nombre viejo es el del fork original de Webkul; el proyecto se movió a su propia organización.
+**La recomendación NO cambia —sigue siendo la vertical más madura del segmento— pero el nombre correcto
+a escribir en una propuesta es `Qloapps/QloApps`**, y la asimetría de licencia que la hace útil
+(core OSL-3.0, módulos AFL-3.0 permisiva ⇒ la extensión propietaria va en un módulo) se verifica en
+ese repositorio, no en el viejo.
+
+### Lo mismo, dos veces más, en el mismo emisor
+
+| Nombre viejo | Canónico | Estado |
+|---|---|---|
+| `telivity-otaip/otaip` | **`TelivityAI/otaip`** | Viva, 50★, **Apache-2.0 leído del fichero (11.357 B)** — plataforma open-core de agentes para operación de viaje |
+| `telivity-otaip/haip` | **`TelivityAI/haip`** | Viva, 73★, Apache-2.0 |
+
+🔴 **El censo de la 163 tenía `TelivityAI/otaip` como fila VIVA y `telivity-otaip/otaip` en la lista de
+AUSENTES a la vez.** Un repositorio contado como uno vivo y uno muerto. **`TelivityAI/otaip` es la
+plataforma vertical permisiva que esta pasada puede recomendar**, y estaba ya en el catálogo bajo su
+nombre bueno sin que ninguna fila lo dijera.

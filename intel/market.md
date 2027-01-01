@@ -33145,3 +33145,137 @@ entregable diferencial es **un asistente de destino con criterio de recomendaci�
   según región y medidor»* como si el rango fuera regional. **Con el 91 % de Klook dentro, el rango es
   52–91 % y lo que lo explica es la PREGUNTA, no la geografía.** La comparación regional de adopción que
   esta KB publica desde la pasada 155 **no es válida**, y se dice aquí antes de que un *deck* la use.
+
+## Tamaño de mercado — pasada 164 addendum: las cifras globales siguen siendo de UNA fuente y no concuerdan entre sí
+
+**Serie de ruido #104.** Lo que las 8 consultas de hoy devolvieron sobre tamaño, con su fuente pegada:
+
+| Cifra | Fuente | Estado |
+|---|---|---|
+| **≈ 47,0 mM USD** mercado global de AI en viaje para **2027** | agregador de estadísticas (`worldmetrics.org`) | 🔴 **[sin verificar]** — fuente única, sin metodología publicada |
+| **North America = 40 %** del mercado global de AI en viaje (2023) | mismo agregador | 🔴 **[sin verificar]**, y es de **2023**: cuatro años vieja |
+| **LATAM: ≈ 93,7 M USD (2024) → ≈ 372,6 M USD (2029)**, CAGR **25,9 %** | MarketsandMarkets | ⚠️ Proveedor de informes de pago. **Sigue siendo la única serie regional con tamaño y horizonte**, cuarta pasada consecutiva |
+| **2032 como «año horizonte»** en que la AI transformará el viaje | Amadeus (`tailored-horizons-report.pdf`) | ⚠️ Investigación de proveedor de GDS sobre su propio mercado |
+
+🔴 **Dos cifras globales de 2027 que no se pueden conciliar:** «47,0 mM USD de mercado AI en viaje» frente
+a «reservas referidas por AI **por debajo del 1–2 %** del volumen en los mayores jugadores» (Skift).
+**No son la misma magnitud —una es gasto en tecnología, la otra es cuota de reserva— y esta KB las ha
+publicado en secciones contiguas sin decirlo.** Se escribe la distinción aquí.
+
+## Oportunidades por región — pasada 164 (2027-01-01): la adopción DECLARADA va del 33 % al 97 % según qué se pregunte y a quién, la reserva sigue por debajo del 2 %, y sólo EMEA tiene una fecha de regulación
+
+> **Convención reforzada en esta pasada (nominación 5 de la 163):** cada cifra lleva pegado **QUÉ se
+> preguntó** y **A QUIÉN**. Medido antes de escribir: **24 de 44 párrafos de adopción publicados desde la
+> pasada 155 NO lo llevaban** (`164-P4`, cero red, con ≥ 1 falso positivo impreso para auditoría en
+> `compose/code/p164-adopcion/sin_traza164.txt`). Las cifras de abajo se escriben ya con la traza.
+
+### North America
+
+- **Adopción — *«¿usas IA generativa para viajar?»*, a viajeros estadounidenses: 33 %** (TravelPulse,
+  dic-2026). **El mismo informe dice que el escepticismo sobre su exactitud está SUBIENDO**, lo que la
+  convierte en la única región donde se documenta adopción creciente y confianza decreciente a la vez.
+- **Reserva real — *«qué cuota del volumen llega referida por AI»*, medido sobre los mayores jugadores:
+  **por debajo del 1–2 %** (Skift). 🔑 **Séptima pasada consecutiva en que el hueco planificar→reservar
+  no se mueve.** Lo nuevo es el encuadre de Skift: *«los términos comerciales se están fijando ahora»*.
+- **Jugadores, con el movimiento concreto:** **Hyatt** rehízo la búsqueda del sitio para intención
+  conversacional y lanzó **app propia en ChatGPT**; **IHG** está en conversaciones con **Meta** sobre
+  distribución agentic **sin conclusión** (declarado así por la fuente, no como acuerdo); **Google** lleva
+  reserva de hotel agentic a **AI Mode**; un directivo de **Hilton** declara que los agentes de AI ponen a
+  las OTAs *«bajo amenaza real»*.
+- 🔴 **Regulación: HUECO DECLARADO.** Las 4 consultas no devolvieron **ninguna norma federal de EE. UU. ni
+  de Canadá** específica de AI en viaje para 2027. Lo único: Deloitte lista una *«policy watchlist»*
+  (supervisión tecnológica, viaje internacional, clima) **sin detalle de normas**. **El riesgo regulatorio
+  que sí afecta a una empresa norteamericana es el EUROPEO, por sus clientes europeos** — ver EMEA.
+  **Ninguna fuente primaria de regulador NA fue alcanzable ni citada: esto es ausencia de hallazgo, no
+  ausencia de norma.**
+
+### EMEA
+
+- 🥇 **La ÚNICA región con una FECHA.** El **AI Act** de la UE clasifica las herramientas de viaje por
+  niveles de riesgo; **los recomendadores de las OTAs necesitan aviso de transparencia**, y
+  **el 2 de agosto de 2027 los sistemas de «destino inteligente» de alto riesgo entran en el régimen de
+  cumplimiento pleno**. Sanción máxima citada: **35 M EUR o el 7 % de la facturación global**.
+  🔴 **FUENTE SECUNDARIA (WTM / hub.wtm.com). Los dominios oficiales de la UE siguen SIN SER ALCANZABLES
+  desde este entorno (límite declarado desde la 2026-11-23, re-confirmado hoy). Antes de comprometer esa
+  fecha con un cliente hay que confirmarla contra el texto oficial.**
+- **Adopción — *«¿has usado IA para planificar o investigar un viaje?»*, a viajeros de EMEA: ~50 %,
+  desde el 41 % del año anterior** (investigación de **Marriott Bonvoy**, cadena hotelera, sobre
+  **> 22.000 viajeros**). ⚠️ **Encuesta patrocinada por una cadena sobre su propio mercado.**
+  🔴 **Ojo a la serie: esta KB publicó «50 %, desde el 26 % de hace dos años» y hoy la misma casa dice
+  «desde el 41 % el año anterior». Las dos bases (26 % y 41 %) no son compatibles con un único 50 %
+  actual; se publican las dos y se marca la inconsistencia en vez de elegir la que cuadra.**
+- **Barreras — *«qué te frena»*, a propietarios de hotel: privacidad y seguridad del dato 46 %, coste
+  42 %, integración con sistemas legados 40 %** (encuesta sectorial).
+- **Adopción por el lado del proveedor:** **Amadeus** describe la adopción del viajero como *«desigual y
+  vacilante»*; el director comercial de **Sabre** sitúa el impacto en **2027 en el SERVICIO**
+  (*«servicing»*), no en la búsqueda ni en la reserva. 🔑 **Es la predicción más accionable del trimestre
+  para un estudio: el dinero de 2027 está en post-venta, no en inspiración.**
+- **Jugadores:** **Accor** despliega revenue management con AI en **5.800 propiedades**; **Finnair** lanzó
+  sistema nativo de órdenes con AI; las **AI Overviews de Google** ya responden consultas de viaje dentro
+  del buscador, que es la presión estructural sobre las OTAs europeas.
+
+### APAC
+
+- **Adopción, la más alta del mundo por el lado de la EMPRESA — *«¿usa su empresa IA hoy?»*, a
+  profesionales de viaje de APAC: 79 % sí, 97 % tiene intención** (Expedia Group, *Future of APAC Travel
+  2026*). ⚠️ **Investigación encargada por una OTA.**
+- **Adopción por el lado del VIAJERO, y las fuentes NO concuerdan — se publican las tres con su
+  pregunta:** **64 %** *«usa IA al planificar o durante el viaje»* (Booking.com, sobre **32.800
+  encuestados en 34 países**); **67 %** misma familia de pregunta (informe vinculado a Booking.com);
+  **53 %** *«planifica con IA»*, desde el 33 % el año anterior (**Agoda, 2027 Asia Travel Pulse**).
+  🔑 **Agoda añade el contrapeso: 89 % quiere la última palabra sobre la reserva de hotel.**
+- **Agentic en concreto — *«¿usa IA agentic?»*, a líderes de viaje: 84 % usa genAI, 56 % usa agentic**
+  (encuesta TransPerfect). **Es la cifra de agentic más alta que esta KB ha registrado en cualquier región.**
+- **Jugadores:** **Trip.com** descrito como de los más adelantados del mundo en experimentación;
+  **Expedia** y **Booking.com** invirtiendo fuerte; **superapps** entrando en viaje apalancando frecuencia
+  de uso; **HBX Group** posicionándose como plataforma coordinadora regional; **Fliggy** (Alibaba) publicó
+  la skill **`flyai`** para empotrar reserva en agentes — **cuyo repositorio canónico es
+  `alibaba-flyai/flyai` y NO TIENE FICHERO DE CONCESIÓN** (ver `agents/top.md`).
+- 🔴 **Regulación: HUECO DECLARADO, tercera pasada consecutiva.** Cero normas de **China, Japón, Singapur,
+  Australia o India** específicas de AI en viaje en las 4 consultas. Lo único: HBX describe *«diversidad
+  regulatoria»* como presión. **Para un encargo APAC hay que presupuestar investigación jurídica por
+  jurisdicción: esta KB no la tiene y decirlo es el dato.**
+
+### LATAM
+
+- **Adopción — y aquí la pregunta es DISTINTA, que es justo el error que la nominación 5 señalaba:** la
+  cifra insignia de esta KB, **«LATAM lidera el mundo en familiaridad declarada con AI: 89 %»**, mide
+  **familiaridad declarada**, no uso ni reserva (investigación **patrocinada por Booking.com**,
+  **[sin verificar]** por patrocinio). 🔴 **No es comparable con el 33 % de NA (uso), el 50 % de EMEA
+  (planificación) ni el 79 % de APAC (empresas). Apilarlas en un ranking regional —como esta KB hizo
+  desde la pasada 155— compara cuatro preguntas distintas.**
+- **Lo que sí es específico y útil:** Phocuswright mide que **LATAM alcanzó la paridad online-offline en
+  2025** y sostiene que **la capa HUMANA es el sitio más probable de valor temprano para la AI** en la
+  región. **Skift** describe el viaje latinoamericano como **más abierto y menos dependiente de
+  plataforma**, con fuerte apoyo en buscador — *condición de entrada para descubrimiento guiado por AI*.
+- **Fraude de pago:** LATAM entre las regiones con **mayor preocupación por fraude en pago online**
+  (fuente sectorial). 🔑 **Cruzado con el plano de pago agentic de esta KB, es la oportunidad concreta:
+  el corte en el pago y el *merchant of record* pesan más aquí que en ninguna otra región.**
+- **Jugadores y Estado:** **Perú** describe su asistente como **el primer asistente conversacional oficial
+  de viaje de Sudamérica integrado en una plataforma nacional de turismo**; **Chile** con app de viaje con
+  asistencia AI; **México** y **Jamaica** empujando herramientas de turismo con AI; **Rappi** construyendo
+  oferta de viaje con fidelización y personalización.
+- 🔴 **Regulación: HUECO DECLARADO, cuarta pasada consecutiva.** Cero normas de **Brasil, México, Chile o
+  Argentina** específicas de AI en viaje. Lo que devolvieron las consultas como «regulación» para LATAM
+  **era el AI Act europeo**, que no es un marco latinoamericano. **Con despliegues de Estado en Perú y
+  Chile en este mismo mapa, la ausencia de marco citable es el riesgo, y es del dueño decidir si se
+  encarga investigación jurídica.**
+
+### 🔧 Higiene de esta pasada
+
+1. **`164-P5` ACIERTO — séptima saturación regional consecutiva.** Las 4 consultas por región devolvieron
+   **0 repositorios** de cualquier clase: **cero slugs de GitHub**, sólo prensa sectorial (Skift,
+   PhocusWire, TravelPulse, Expedia, Deloitte, Amadeus). **La saturación es del CANAL, no del mundo:
+   la consulta regional mandada está redactada para prensa de adopción y regulación, y eso devuelve.**
+2. **`164-P6` ACIERTO, y la cota era mala.** Pedía «≥ 1 repo de travel, ausente del censo, con concesión
+   permisiva leída» y se cumplió **6 veces** — con repos de **0–26 ★**. **Una cota sin piso de salud ni
+   de tracción se cumple con demos.** La única fila realmente publicable de la pasada
+   (`TelivityAI/otaip`, Apache-2.0, 50★, viva) **no vino de las 8 consultas mandadas sino del canal de
+   renombre.** 🔑 **El canal que produjo el valor de esta pasada no es ninguno de los ocho obligados.**
+3. **Las cifras de adopción de arriba llevan pregunta y población pegadas; las 24 viejas NO.** Quedan
+   identificadas en `compose/code/p164-adopcion/sin_traza164.txt` para que una pasada futura las marque
+   o retire. **No se reescriben hoy: son prosa de pasadas cerradas.**
+4. **Límite de entorno re-confirmado:** dominios oficiales de la UE inalcanzables; **`github.com` en HTML
+   devuelve 403 para TODO** (incluido el control positivo), así que el canal de redirección HTTP —que
+   habría sido el modo natural de resolver un renombre— **no existe aquí**; `gh api repos/{slug}` sigue
+   en **403**. **Los tres se probaron con control positivo antes de declararlos inservibles.**

@@ -11854,3 +11854,52 @@ probado. Y no se dan por sanos: no hay prueba de que el nombre que publicamos se
 - 🔴 **`gmilano/travel-kb` sigue sin publicar concesión de ningún tipo** (`162-G4`, enésima pasada). El
   repositorio publica ~2.098 slugs y decenas de miles de celdas **bajo ninguna licencia**. **Decisión del
   dueño; se nombra, no se resuelve.**
+
+## Pasada 164 (2027-01-01) — el canal de renombre, y los 6 repos que esta KB cita SÓLO por su nombre muerto
+
+> **Serie de ruido #104.** Cero filas fundacionales nuevas: las 4 consultas globales y las 4 regionales
+> mandadas **no devolvieron ni una base de infraestructura** (ruteo, datos de transporte, GDS, identidad).
+> Se escribe en lugar de omitirse: **es un hueco informado, no cobertura.**
+
+### El mapa canónico, para resolver cualquier nombre viejo de este fichero
+
+`gh api -X GET search/commits -f q='hash:<HEAD del nombre viejo>'` → repositorio canónico, una consulta.
+Los 27 pares probados están en `compose/code/p164-renombre/pares27.tsv`; las citas por fichero, en
+`citas164.tsv`.
+
+🔴 **Los 6 que esta KB cita SÓLO por el nombre muerto — y por qué ninguna verificación de URL los
+detecta:**
+
+| Citado en esta KB como | Repositorio real | Citas | Estado real |
+|---|---|---|---|
+| `IBM/cap` | `IBM-Labs/cap` | 16 | 🔴 **ARCHIVADO desde 2019-04-29** (7,7 años), Apache-2.0, 21★ |
+| `craveup-oss/opensource-loyalty` | `craveup-oss/openregulars` | 15 | Viva, 7★, Apache-2.0 |
+| `jakehadar/gbfs-client` | `jakehadar/bikeshare-client-python` | 11 | Viva, 10★, MIT |
+| `caiofelipe04/Roteiro-de-Viagem` | `caiofreitas-lab/Roteiro-de-Viagem` | 8 | Viva, 0★, MIT |
+| `travelswitch/farelens` | `travelswitch/amadeus-fare-rules-amenities-ai-switch` | 8 | Viva, 1★, MIT |
+| `aleccaputo/ski-lift` | `alanec0/ski-lift` | 3 | 🔴 Sin push desde **2018-09-29**, **sin fichero de licencia** |
+
+**Por qué importa el modo de fallo, y no sólo el dato:** GitHub **redirige** el nombre viejo, así que
+`curl`, `git ls-remote`, el navegador y cualquier comprobador de enlaces devuelven **200** para los seis.
+🔑 **Un enlace muerto se detecta; un enlace que apunta al sitio correcto bajo un nombre que ya no existe,
+no.** La única señal es comparar el HEAD contra el repositorio canónico. **El prompt de ingesta manda
+«verificar cada URL con `curl -sI`»: eso no habría encontrado ninguno de los seis** — y en este entorno
+`curl -sI` además devuelve el `200 Connection Established` del proxy para cualquier cosa (`164-D0`).
+
+### `ropensci-archive/citesdb`: una concesión que no concede nada
+
+Su `LICENSE` son **48 bytes** y dicen literalmente `YEAR: 2019` seguido del titular. Es el **fichero de
+PARÁMETROS** de la plantilla de licencia de GitHub, no un otorgamiento: no contiene ni un término.
+La API reporta `NOASSERTION`. **Primera instancia confirmada en `travel` de la clase que `retail` p89
+midió (14 de 38 cuerpos de su residuo eran ficheros de parámetros) y nominó sin que `travel` la
+ejecutara.** 🔑 **Ningún clasificador puede clasificar un fichero de parámetros, porque no hay concesión
+dentro: es un problema de PERTENENCIA al corpus, no de clasificación.**
+
+### Nominación 7, ejecutada y con su resultado declarado
+
+Se añadió al lector de familias de licencia el diccionario **español y portugués** que `retail` p89
+nominó y `travel` nunca ejecutó: `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`,
+`TODOS OS DIREITOS RESERVADOS`, `Licencia Pública General`, `Licença Pública Geral`
+(`compose/code/p164-candidatos/verifica164.sh`). **Sobre los 12 candidatos de esta pasada disparó 0
+veces.** Se deja escrito: **cero no es «no hay sesgo», es «este corpus de 12 no lo contenía».** El
+diccionario queda en el instrumento para la primera pasada que barra cuerpos LATAM en volumen.

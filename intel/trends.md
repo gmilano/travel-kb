@@ -32149,3 +32149,108 @@ sobre `browser-use` (un listado dice MIT, otro Apache-2.0) y sobre `AutoGPT` (MI
 9. 🔴 **DECISIÓN DEL DUEÑO, no de una pasada de ingesta:** los **8 dominios de regulador** (`162-G2`,
    19.ª) y **la licencia de `gmilano/travel-kb`** (`162-G4`), que publica ~2.098 slugs bajo ninguna
    concesión.
+
+## Añadido 2027-01-01 (pasada 164) — **un enlace que redirige bien es indetectable por cualquier verificador de URL, y esta KB tiene 617 citas así**, más la primera fecha de cumplimiento regulatorio que el vertical ha tenido nunca
+
+**Serie de ruido #104.** Las tendencias 1–13 siguen vigentes. Esta pasada añade tres y corrige una.
+
+### 14. El modo de fallo que ninguna verificación de URL encuentra
+
+**Medido, no argumentado:** 27 repositorios de esta KB cambiaron de nombre; los 8 entregables los citan
+**617 veces por el nombre muerto**; y **21 de los 27 tienen los DOS nombres citados**, es decir, el mismo
+repositorio recomendado dos veces como si fueran dos.
+
+🔑 **GitHub redirige el nombre viejo. Por eso `curl`, `git ls-remote`, el navegador y cualquier
+comprobador de enlaces devuelven 200 para los 617.** El enlace no está roto: apunta al sitio correcto
+bajo un nombre que ya no existe. **Es un fallo que sólo aparece si se compara el HEAD contra el
+repositorio canónico** — y el canal que lo hace es una consulta:
+`gh api -X GET search/commits -f q='hash:<HEAD>'`.
+
+**Consecuencia para la industria, no sólo para esta KB:** cualquier inventario de dependencias, SBOM o
+catálogo de *approved open source* que se valide comprobando que la URL responde **está ciego a los
+cambios de nombre y de dueño**. Y el cambio de dueño es exactamente lo que pasa en una **adquisición**
+o en un **archivado organizacional** — los dos eventos que más importan para decidir si una base es
+segura. `IBM/cap` → `IBM-Labs/cap` **archivado desde 2019** y `ropensci/citesdb` →
+`ropensci-archive/citesdb` son los dos casos de manual, y los dos devuelven 200.
+
+### 15. EMEA es la única región del vertical con una FECHA de cumplimiento, y es el 2 de agosto de 2027
+
+El AI Act europeo pone los sistemas de **«destino inteligente»** de alto riesgo en régimen de cumplimiento
+pleno el **2-ago-2027**, con aviso de transparencia exigible a los recomendadores de OTA y sanción máxima
+citada de **35 M EUR o 7 % de facturación global**. 🔴 **Fuente secundaria (WTM): los dominios oficiales de
+la UE no son alcanzables desde este entorno. Confírmese contra el texto oficial antes de comprometerla.**
+
+**Por qué es tendencia y no una nota legal:** es **la primera vez en 164 pasadas que este vertical tiene
+una fecha dura frente a la cual planificar**. North America, APAC y LATAM siguen **sin fuente de
+regulación citable** —tercera, tercera y cuarta pasada consecutiva respectivamente— y eso significa que
+**para un cliente global, el reloj de cumplimiento lo pone Europa**, incluso si la empresa no es europea.
+
+### 16. El consenso de 2027 se ha movido de la inspiración al SERVICIO, y la reserva sigue sin moverse
+
+- El director comercial de **Sabre**: *«En 2027, el servicio (*servicing*) será donde los viajeros sientan
+  de verdad el impacto de la AI»*.
+- **Skift** espera que antes de que acabe 2027 **al menos una gran compañía de viaje deje que la AI del
+  viajero trate directamente con la suya** (agente-a-agente), y lo sitúa en *«muy pocas reservas»* al
+  principio.
+- **Phocuswire/Travel Forward 2027:** las empresas de viaje ya ponen la **AI agentic como prioridad
+  tecnológica nº 1**, pero **sólo el 9 % se siente plenamente preparada**.
+- Y el número que no se mueve: **reservas referidas por AI por debajo del 1–2 %** del volumen en los
+  mayores jugadores (Skift).
+
+🔑 **La tendencia 1 de esta KB («el agente planifica; el humano todavía paga») NO se corrige: se
+confirma por séptima pasada.** Lo que cambia es dónde pone la industria el dinero mientras tanto:
+**post-venta y servicio**, no inspiración. **Para un estudio, eso es lo accionable del trimestre.**
+
+### 17. Corrección a la tendencia de adopción regional de esta KB
+
+La comparación regional que esta KB publica desde la pasada 155 **apila preguntas distintas**: NA mide
+**uso** (33 %), EMEA **planificación** (~50 %), APAC **empresas que usan** (79 %) y **viajeros** (64 / 67 / 53 %),
+LATAM **familiaridad declarada** (89 %). **Medido: 24 de 44 párrafos de adopción desde la 155 no llevan
+pegada la pregunta ni la población.** A partir de esta pasada la llevan. **Las cifras no se pueden
+ordenar en un ranking regional y esta KB lo hizo durante nueve pasadas.**
+
+## Nominaciones para la pasada 165
+
+1. 🥇🥇🥇 **ARREGLAR LAS 617 CITAS MUERTAS, EMPEZANDO POR LAS 6 QUE NO TIENEN EL NOMBRE BUENO EN NINGÚN
+   SITIO.** Mapa completo y verificado en `compose/code/p164-renombre/citas164.tsv` y `pares27.tsv`.
+   **Prioridad: `IBM/cap` (16 citas, destino ARCHIVADO desde 2019), `craveup-oss/opensource-loyalty` (15),
+   `jakehadar/gbfs-client` (11), `caiofelipe04/Roteiro-de-Viagem` (8), `travelswitch/farelens` (8),
+   `aleccaputo/ski-lift` (3, sin licencia y parado desde 2018)** — estos 6 se citan **sólo** por el nombre
+   muerto. **Cota: las 6 filas vivas que los recomiendan llevan el nombre canónico, o la marca de que el
+   destino está archivado. CERO RED** (todo está medido). 🔴 **No reescribir los dos `trending.md`:
+   `164-P3` midió que sólo 52 de 230 ocurrencias viven allí, así que el resto SÍ es editable.**
+2. 🥇🥇 **DECLARAR `webkul/hotelcommerce` ≡ `Qloapps/QloApps` EN LA FILA 1 DE `verticals/solutions.md`.**
+   HEAD idéntico `3e218eb0…`, verificado. **Cota: una sola fila para la plataforma, con los dos nombres,
+   y las 27 citas al viejo resueltas.** Cero red.
+3. 🥇 **EJECUTAR LA NOMINACIÓN 4 DE LA 163, QUE AHORA SE SABE EJECUTABLE.** `164-P3` salió **REFUTADA**
+   (52 de 230 en los append-only, no ≥ 100): **178 de 230 superlativos están en ficheros editables.**
+   **Cota: reescribir o borrar ≥ 60 de los que no nombran conjunto**, empezando por `agents/top.md` (60)
+   y `repos/foundations.md` (36). Cero red. 🔴 **Usar el acento literal `más`, nunca una clase
+   `m[aá]s`: `164-D2` midió que la clase devuelve 0 donde la verdad es 230.**
+4. 🔴 **RE-SONDEAR TODO SLUG QUE ESTA KB HAYA DECLARADO AUSENTE POR UN `422`.** `164-D1`: el `422` de
+   `q=repo:OWNER/NAME` es **firma de renombre**, no ausencia; dos instancias positivas medidas. **Cota:
+   barrer los 2.046 slugs del censo con `git ls-remote` (que sí discrimina, exit 128) y contar cuántas
+   «ausencias» históricas eran renombres.** Instrumento listo: `compose/code/p164-renombre/resto164.sh`.
+5. **BARRER LAS ORGANIZACIONES EMISORAS QUE FALTAN** (heredada, nominación 6 de la 163, **no ejecutada
+   esta pasada**). Hechas 6. **Cota: ≥ 5 más** (`OpenTravelAlliance`, `opentripplanner`, `valhalla`,
+   `graphhopper`, `komoot`). Instrumento: `compose/code/p163-emisores/barre_org163.sh`.
+6. 🔴 **RE-ESCRIBIR LA CONSULTA REGIONAL, QUE LLEVA 7 PASADAS DEVOLVIENDO CERO REPOSITORIOS.**
+   `AI {industria} {región} {año} adoption regulation players` está redactada para prensa y devuelve
+   prensa. **Cota: una variante que nombre el canal de código (`site:github.com`, `in:readme`, idioma
+   local) devuelve ≥ 1 repositorio de travel por región, o se declara que el canal regional de CÓDIGO no
+   existe y se deja de gastar 4 consultas por pasada en él.** 🔑 **Siete saturaciones seguidas con la
+   misma redacción no miden el mundo: miden la redacción.**
+7. ✅ **CERRADA la clase de los 52 ausentes del censo** (27 renombres + 25 ausencias reales).
+   ✅ **CERRADA la nominación 1 de la 163** (9 de 9, cota era ≥ 4). **No re-nominar.**
+   ⚠️ **Nominación 7 de la 163 (español/portugués) EJECUTADA y disparó 0 veces sobre 12 candidatos:
+   el diccionario está en `verifica164.sh`; hace falta un corpus LATAM en volumen para medirla de verdad.**
+8. 🔴 **DECISIÓN DEL DUEÑO, 21.ª pasada que se nombra:** los **8 dominios de regulador** (`162-G2`) y la
+   **licencia de `gmilano/travel-kb`** (`162-G4`), que publica ~2.098 slugs bajo ninguna concesión.
+9. 🔴🔴🔴 **`164-G0` — LA ROTACIÓN DE LA FLOTA ESTÁ ATASCADA Y NINGUNA PASADA DE INGESTA PUEDE
+   ARREGLARLA. ES LA NOMINACIÓN MÁS CARA DE ESTA LISTA Y NO ES TÉCNICA.** Medido con `git`:
+   `rotation.json` en `main` de `gmilano/globant-kb` lee `{"next": 6, "last_industry": "retail"}` desde
+   el **2026-12-28**; `origin` tiene **3.421 ramas `claude/ecstatic-mccarthy-*`** y cada pasada empuja su
+   `rotation.json` a la suya, **que nadie fusiona**. **Consecuencia: las pasadas 156–163 se corrieron
+   TODAS contra `travel` —siete de ellas el mismo día— y esta es la novena.** Las otras **once
+   industrias llevan cuatro días sin tocarse.** **Arreglo: fusionar la rama de rotación a `main`, o dar
+   a la rutina permiso de empuje a `main`. Es decisión del dueño del repositorio.**

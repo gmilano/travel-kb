@@ -21692,3 +21692,108 @@ linea = linea[:j].rstrip() + MARCA + " " + linea[j:]
 
 🔑 **Una deuda declarada con número de línea es accionable por la pasada siguiente. Una edición silenciosa
 en una sección fechada es una pérdida que nadie volverá a detectar.**
+
+## Patrón 401 — Para resolver un renombre, la clave es el HEAD, no el nombre
+
+> **Serie de ruido #104** — patrones 401–406 y recetas P164-1..4, de la pasada 164 (2027-01-01).
+
+`gh api -X GET search/commits -f q='hash:<sha del HEAD>'` devuelve el repositorio **canónico**.
+Ve el cambio de **nombre** y el de **dueño** a la vez. Los tres canales que esta KB probó antes
+(mismo nombre, mismo dueño con `fork:true`, `<nombre> in:name`) **fallan todos** cuando cambian las dos
+cosas — que es el caso de `google/transit` → `MobilityData/gtfs`.
+**Control positivo obligatorio antes de usarlo:** ese par, `total_count` 1. **Negativo:** sha inventado → 0.
+
+## Patrón 402 — Un `422` de `q=repo:OWNER/NAME` es firma de RENOMBRE, no prueba de ausencia
+
+Medido con dos instancias positivas (`yealexchen/flyai`, `hiborn4/travel-bot`): devuelven `422` **y
+existen**. El índice de búsqueda no sigue los renombres; `git ls-remote` y `raw.githubusercontent.com`
+sí. **Para ausencia usar `git ls-remote` (exit 128). Un control negativo con un repo INVENTADO no
+distingue las dos causas, porque las dos dan `422`.**
+
+## Patrón 403 — Un enlace que redirige bien es indetectable por cualquier verificador de URL
+
+GitHub redirige el nombre viejo ⇒ `curl`, `git ls-remote`, el navegador y todo comprobador de enlaces
+devuelven **200**. La única señal es comparar el HEAD con el canónico (Patrón 401).
+**Corolario operativo: «verificar cada URL» NO verifica que el nombre siga siendo el bueno.** Afecta a
+SBOMs, inventarios de dependencias y catálogos de *approved open source*, y el cambio de dueño es
+justamente lo que ocurre en una **adquisición** o un **archivado organizacional**.
+
+## Patrón 404 — Antes de medir una duplicación, comprobar que el corpus PUEDE contenerla
+
+Buscar nombres viejos en el fichero de **salida** de una resolución da **0 necesariamente**: los viejos
+fueron a la lista de fallos, no a la salida. Un 0 estructural es indistinguible de un 0 limpio.
+**Regla: escribir qué corpus podría contener el hallazgo ANTES de contar, y si la respuesta es
+«ninguno», la medición está mal planteada, no el mundo.**
+
+## Patrón 405 — Una cota sin piso de salud se cumple con demos
+
+`164-P6` pedía «≥ 1 repo de travel, ausente del censo, con concesión permisiva leída» y se cumplió
+**6 veces** con repositorios de **0–26 ★**, varios parados 18–32 meses. La cota era verdadera y no medía
+nada. **Regla: toda cota sobre «repositorios nuevos» lleva pegado un piso de ★ y una ventana de
+`pushed_at`, o no se sella.** (Hermana de `retail` `89-P1`: una cota cumplida al doble sobre una taxonomía
+con cajón de sastre.)
+
+## Patrón 406 — Un fichero de PARÁMETROS de licencia no es una concesión
+
+`ropensci-archive/citesdb` sirve un `LICENSE` de **48 bytes** que dice `YEAR: 2019` y el titular: es el
+fichero de parámetros de la plantilla de GitHub. No contiene términos. **Regla: por debajo de ~200 bytes,
+leer el cuerpo antes de asignar familia; y `NOASSERTION` de la API sobre un fichero así es correcto, no
+un fallo del badge.**
+
+## Receta P164-1 — Auditar el catálogo de open source de un cliente contra renombres (2 horas, sin analizar código)
+
+1. Sacar la lista de slugs del inventario / SBOM.
+2. Por cada uno: `git ls-remote https://github.com/<slug> HEAD` — **sin tubería** (`| head` devuelve el
+   código de `head`, no el de git). Exit 128 ⇒ **ausencia real**; HEAD ⇒ vivo o redirigido.
+3. Por cada HEAD: `gh api -X GET search/commits -f q="hash:$HEAD"` ⇒ nombre canónico (Patrón 401).
+4. Donde canónico ≠ declarado: `gh api -X GET search/repositories -f q="repo:<canónico>"` ⇒ `archived`,
+   `pushed_at`, `stargazers_count`, `license.spdx_id`.
+5. Entregable: tabla de tres columnas —declarado, canónico, salud— **y la lista de los que se citan sólo
+   por el nombre muerto**, que son los que ningún comprobador de enlaces del cliente ha detectado nunca.
+
+Instrumentos listos: `compose/code/p164-renombre/hash164.sh`, `resto164.sh`, `citas164.sh`.
+
+## Receta P164-2 — Plataforma de operación hotelera con capa agentic, con los nombres CANÓNICOS
+
+```
+[Vertical que ya opera el hotel]   Qloapps/QloApps      (OSL-3.0 core + AFL-3.0 módulos)
+   ⚠️ NO escribir `webkul/hotelcommerce`: mismo repo (HEAD 3e218eb0…), nombre muerto, 27 citas en esta KB
+          ↓  la extensión propietaria va en un MÓDULO (AFL-3.0 permisiva), nunca en el core
+[Plataforma de agentes de viaje]   TelivityAI/otaip     (Apache-2.0, 11.357 B leídos, 50★, viva)
+   ⚠️ NO escribir `telivity-otaip/otaip`: el censo lo tenía a la vez VIVO y AUSENTE bajo sus dos nombres
+          ↓
+[Ruteo y geo]                      valhalla / graphhopper / photon   (MIT / Apache-2.0)
+   ⚖️ El deber ODbL viaja con el DATO de OpenStreetMap, no con estas licencias
+          ↓
+[Datos de transporte]              MobilityData/gtfs    (Apache-2.0, 1.120★)
+   ⚠️ NO escribir `google/transit`: mismo repo, nombre muerto, 40 citas en esta KB
+```
+
+**El punto de la receta no son las piezas —esas ya estaban— sino que tres de las cuatro capas se venían
+citando con un nombre que ya no existe.** Una propuesta a cliente con `webkul/hotelcommerce` y
+`google/transit` parece verificada (los enlaces abren) y nombra repositorios que nadie mantiene bajo ese
+nombre.
+
+## Receta P164-3 — Qué ofrecer a un cliente EMEA con la fecha del 2-ago-2027 encima
+
+Único reloj duro del vertical: recomendadores de OTA con aviso de transparencia y sistemas de «destino
+inteligente» de alto riesgo en cumplimiento pleno el **2-ago-2027** (🔴 fuente secundaria WTM; confirmar
+contra el texto oficial — los dominios de la UE no son alcanzables desde este entorno).
+
+1. **Inventario de sistemas de recomendación** que tocan al viajero europeo, con su nivel de riesgo.
+2. **Capa de trazabilidad sobre el vertical**: registrar qué se recomendó, con qué datos y por qué.
+   `Qloapps/QloApps` y `TelivityAI/otaip` son extensibles por módulo/plugin, así que el registro va
+   en un módulo propio y no toca el core.
+3. **Aviso de transparencia** en el punto de recomendación.
+4. Vender la fase de **servicio/post-venta**, no la de inspiración: es donde Sabre sitúa el impacto de
+   2027 y donde el riesgo regulatorio del recomendador es menor.
+
+## Receta P164-4 — Pagos agentic en LATAM, que es donde más pesan
+
+LATAM está entre las regiones con mayor preocupación por **fraude en pago online**, y a la vez lidera la
+**familiaridad declarada con AI (89 %, [sin verificar], patrocinio de Booking.com)** mientras la reserva
+real sigue por debajo del 2 % en todas partes. **El cuello no es el planificador: es el corte en el pago
+y quién es *merchant of record*.**
+Receta: agente de itinerario sobre la capa de ruteo + **interrupción humana obligatoria en el pago**
++ registro de quién autorizó cada cargo. **Es, además, lo que Phocuswright predice para la región: el
+valor temprano de la AI en LATAM está en la CAPA HUMANA, no en sustituirla.**

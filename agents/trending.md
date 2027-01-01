@@ -14,6 +14,48 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 164: 🥇🥇🥇 **617 citas de esta KB apuntan a un nombre que ya no es el canónico, y 21 de 27 repositorios están recomendados DOS VECES bajo sus dos nombres**
+
+> **Serie de ruido #104.** Agentes y skills: **8 filas nuevas con concesión leída del fichero**, y se
+> rompe la racha de seis pasadas a cero — pero **siete de las ocho son demos de 0–26 ★** y sólo una,
+> `TelivityAI/otaip` (Apache-2.0, 50★, viva), es recomendable a un cliente. **La cota `164-P6` pedía
+> «≥ 1 repo de travel, ausente del censo, con concesión permisiva leída» y se cumplió seis veces: la
+> cota era DEMASIADO DÉBIL, porque no pedía salud ni tracción.** Es la lección de `retail` p89 otra vez:
+> una cota cumplida al séxtuplo que no discrimina nada.
+>
+> 🥇🥇🥇 **EL HALLAZGO.** Resueltos **27 renombres** (15 de la 163 + 9 + 3 nuevos), se contó cuántas veces
+> los 8 entregables citan el nombre **viejo** y cuántas el **nuevo**:
+> **617 citas al nombre muerto**, y **21 de los 27 pares tienen LOS DOS nombres citados en la misma KB.**
+>
+> | Repositorio | Citas al nombre VIEJO | Citas al nombre NUEVO |
+> |---|---|---|
+> | `yealexchen/flyai` → `alibaba-flyai/flyai` | **271** | 282 |
+> | `google/transit` → `MobilityData/gtfs` | **40** | 125 |
+> | `webkul/hotelcommerce` → `Qloapps/QloApps` | **27** | 175 |
+> | `All-Hands-AI/OpenHands` → `OpenHands/OpenHands` | 26 | 16 |
+> | `eurocontrol/pybada` → `eurocontrol-bada/pybada` | 22 | 5 |
+> | `danatoku/travelcrm-suite` → `djay93/travelcrm-suite` | 20 | 4 |
+> | `IBM/cap` → `IBM-Labs/cap` | 16 | **0** |
+> | `craveup-oss/opensource-loyalty` → `craveup-oss/openregulars` | 15 | **0** |
+>
+> 🔑 **`webkul/hotelcommerce` y `Qloapps/QloApps` son EL MISMO REPOSITORIO** — HEAD idéntico
+> `3e218eb0c71dcba34b0b9c1e3ea37b27f546ba4f`, verificado con `git ls-remote` sobre los dos nombres.
+> **QloApps es la plataforma nº 1 recomendada en `verticals/solutions.md` («el Odoo del hotel», 14.750★)
+> y `webkul/hotelcommerce` era el slug «irresoluble» más citado de la KB (18 citas según la 163).**
+> Esta KB llevaba 27 + 175 citas recomendando la misma cosa como si fueran dos.
+>
+> 🔴 **Seis repositorios se citan SÓLO por su nombre muerto** (`IBM/cap` 16, `craveup-oss/opensource-loyalty`
+> 15, `jakehadar/gbfs-client` 11, `caiofelipe04/Roteiro-de-Viagem` 8, `travelswitch/farelens` 8,
+> `aleccaputo/ski-lift` 3): el enlace funciona por redirección, así que **ninguna comprobación de URL
+> detecta jamás este fallo.** `curl`, `git ls-remote` y el navegador dan 200 en los seis.
+>
+> **Salud de los destinos (`164-P2`, ACIERTO a 5 de 15, cota ≥ 4, CERO RED):** probar el nombre y probar
+> la salud son dos preguntas. `IBM-Labs/cap` está **ARCHIVADO desde 2019-04-29** (7,7 años);
+> `alanec0/ski-lift` sin push desde **2018-09-29** y sin licencia; `ropensci/citesdb` →
+> **`ropensci-archive/citesdb`**, archivado, y **su `LICENSE` son 48 bytes que dicen `YEAR: 2019`** —
+> un **fichero de PARÁMETROS de plantilla de GitHub, no una concesión**. Es la primera instancia
+> confirmada en `travel` de la clase que `retail` p89 documentó y nominó.
+
 ## 2026-12-31 — pasada 163: 🥇🥇🥇 **El nombre canónico SÍ era legible: 15 de 24 «irresolubles» tienen destino PROBADO por identidad de HEAD, y el instrumento que los halló tiene un punto ciego con forma de cambio de nombre**
 
 > **Serie de ruido #103.** Agentes y skills: **cero filas nuevas**, **sexta pasada consecutiva**, y el

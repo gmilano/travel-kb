@@ -1,0 +1,12 @@
+yealexchen/flyai	EXISTE	{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}	SIN_FICHERO	0	SIN_CONCESION	214bfcc62740276aeb29a2f6e4df852c89694646
+bjornmelin/openai-agents-travel-graph	EXISTE	false	false	26	2025-05-07T06:01:07Z	MIT	main	LICENSE@main	1068	MIT	2b7ef845dac5427d99bc8485f9d96bc6563878d7	
+lohiyah/tripwhisperer	EXISTE	false	false	0	2025-08-03T14:41:51Z	null	main	SIN_FICHERO	0	SIN_CONCESION	684f629b30fe400378a18e8a4b8587dd277b6500
+ezahpizza/travel-agent-backend	EXISTE	false	false	0	2025-06-29T08:50:17Z	MIT	master	LICENSE@master	1074	MIT	9ec176d87760011ed3b3a26ecf78e3e554e6a195	
+hiborn4/travel-bot	EXISTE	{"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"}	SIN_FICHERO	0	SIN_CONCESION	8071ad0b449124a3e7b4176579ba46824559aad9
+luillyfe/travel-agent	EXISTE	false	false	0	2025-03-27T15:08:57Z	null	main	SIN_FICHERO	0	SIN_CONCESION	ed6f06af0273fdfaa07bc7c150d09f2ba75a77f1
+birajcoder/travel-guide-ai	EXISTE	false	false	1	2024-05-08T12:03:08Z	MIT	main	LICENSE@main	1065	MIT	a27f5fdcddbec008ec5c698381fc785179b6ad3e	
+busrarafa/ai-travel-planner	EXISTE	false	false	1	2026-05-16T04:33:48Z	MIT	main	LICENSE@main	1073	MIT	b9982901433809a9437530a7eb1011c9d92c409e	
+philipposk/Travel	EXISTE	false	false	1	2026-11-19T18:45:37Z	MIT	main	LICENSE@main	1085	MIT	e26e86ed0ea5ebad3cff51accd88a8aafcf1c7c5	
+angelfire/traveling	EXISTE	false	false	0	2023-02-01T00:49:59Z	null	main	SIN_FICHERO	0	SIN_CONCESION	024f3df44fcb1abd893a3e5e09b41e03a688db64
+sugeerth/agentic_data	EXISTE	false	false	1	2026-07-29T07:54:40Z	MIT	main	LICENSE@main	1065	MIT	5d7d2b4f116a349f3dbedec23cb05fddc21a88d9	
+pydevcasts/travelai	NO_EXISTE	-	-	-	-	-	-

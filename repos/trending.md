@@ -13,6 +13,55 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 164: 🥇🥇🥇 **La clase de los 52 slugs «ausentes» queda CERRADA: 27 renombres probados + 25 ausencias reales, y el canal que lo hace es UNA consulta por slug**
+
+> **Serie de ruido #104.** Repos de infraestructura: **cero filas nuevas de infraestructura** — las 8
+> filas de esta pasada son de agente y están en `agents/top.md`. Lo que esta pasada aporta aquí es el
+> **cierre de una clase que llevaba abierta desde la 155**.
+>
+> **El canal, y es barato:** `gh api -X GET search/commits -f q='hash:<HEAD>'` → repositorio canónico.
+> **Una consulta por slug.** Ve el cambio de nombre **y** el de dueño simultáneamente, que es lo que
+> ninguno de los tres canales anteriores (mismo nombre / mismo dueño / `in:name`) podía hacer.
+> **Control positivo de la nominación 1 recuperado** (`google/transit` → `MobilityData/gtfs`, `total_count` 1);
+> **control negativo** (sha inventado) → `0`. **DISCRIMINA.**
+>
+> **Reparto final de los 52 ausentes del censo de la 163:**
+>
+> | Clase | N | Cómo se probó |
+> |---|---|---|
+> | Renombre probado por identidad de HEAD | **27** | 15 (p163) + 9 (los `VIVO_SIN_CANDIDATO`) + 3 (de los 28 nunca sondeados) |
+> | Ausencia real | **25** | `git ls-remote` exit ≠ 0 |
+>
+> **Los 12 destinos que esta pasada añade:**
+>
+> | Nombre viejo | Nombre canónico | Salud |
+> |---|---|---|
+> | `webkul/hotelcommerce` | **`Qloapps/QloApps`** | viva, 14.750★, OSL-3.0 — **es la plataforma nº 1 de `verticals/solutions.md`** |
+> | `google/transit` | `MobilityData/gtfs` | viva, 1.120★, Apache-2.0 |
+> | `IBM/cap` | `IBM-Labs/cap` | 🔴 **ARCHIVADO 2019-04-29**, 21★ |
+> | `aleccaputo/ski-lift` | `alanec0/ski-lift` | 🔴 sin push desde **2018-09-29**, sin licencia |
+> | `craveup-oss/opensource-loyalty` | `craveup-oss/openregulars` | viva, 7★, Apache-2.0 |
+> | `jakehadar/gbfs-client` | `jakehadar/bikeshare-client-python` | viva, 10★, MIT |
+> | `majidkabir/Carbonara` | `majidkabir/Sootcase` | viva, 1★, `NOASSERTION` |
+> | `caiofelipe04/Roteiro-de-Viagem` | `caiofreitas-lab/Roteiro-de-Viagem` | viva, 0★, MIT |
+> | `travelswitch/farelens` | `travelswitch/amadeus-fare-rules-amenities-ai-switch` | viva, 1★, MIT |
+> | `aryamantodkar/oneglanse` | `oneglanse/oneglanse` | viva, 288★, MIT leído (1.071 B) |
+> | `ropensci/citesdb` | `ropensci-archive/citesdb` | 🔴 **ARCHIVADO**, y su `LICENSE` son **48 B: `YEAR: 2019`** |
+> | `telivity-otaip/otaip` | `TelivityAI/otaip` | viva, 50★, **Apache-2.0 leído (11.357 B)** |
+>
+> 🔑 **El caso `otaip` es el que enseña:** el censo de 2.046 slugs tenía `TelivityAI/otaip` como fila
+> **VIVA** y `telivity-otaip/otaip` en la lista de **AUSENTES**, al mismo tiempo. **Eran el mismo
+> repositorio, y el censo lo contaba como uno vivo y uno muerto.** Igual con `telivity-otaip/haip` ↔
+> `TelivityAI/haip`.
+>
+> 🔴 **`164-D3` — pregunté al corpus equivocado primero, y la medida salió «limpia».** La primera versión
+> de esta medición buscó la doble identidad **en `censo163.tsv`** y devolvió **0 de 27**, un resultado
+> que parecía cerrar el asunto. **Es estructuralmente imposible que diera otra cosa: el censo es la
+> SALIDA de la resolución, así que los nombres viejos nunca pudieron estar en él** — fueron a
+> `censo163.tsv.missing` justamente por fallar. La pregunta correcta era por la **PROSA RECOMENDADORA**,
+> no por el censo, y ahí hay **617 citas muertas**. (Familia de `retail` p89: *el residuo no era un
+> problema de clasificación sino de PERTENENCIA AL CORPUS*.)
+
 ## 2026-12-31 — pasada 163: 🥇🥇🥇 **Amadeus ha archivado su open source ENTERO — 60 de 60 repositorios en dos organizaciones — y el censo con `fork:true` refuta su propia cota**
 
 > **Serie de ruido #103.** Repos de infraestructura: **cero filas nuevas.** Esta pasada **mide el catálogo

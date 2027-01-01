@@ -11360,3 +11360,49 @@ conflicto entre «retirar la fila» y «append-only» se resuelve declarándolo,
 fila de tabla que lo recomiende sin marca**: las pasadas anteriores ya lo marcaron. **`162-G3` («está
 recomendado y no resuelve») está CERRADA por trabajo previo, no por esta pasada.** Lo que queda son
 menciones en prosa que documentan su ausencia, y ésas se conservan: **son el registro del fallo.**
+
+## Pasada 164 (2027-01-01) — el canal que resuelve un renombre existía y es UNA consulta: `search/commits q=hash:<HEAD>`
+
+> **Serie de ruido #104.** La nominación 1 de la 163 pedía «≥ 4 de los 9 con destino probado, o la clase
+> declarada vacía con un canal que sí vea cambios de nombre». Resultado: **9 de 9**, y además **3 de los
+> 28 «ausentes» que la 163 nunca llegó a sondear**. La clase de los **52 slugs ausentes del censo queda
+> CERRADA: 27 renombres probados + 25 ausencias reales.**
+>
+> 🔑 **El canal: `gh api search/commits -f q='hash:<sha del HEAD>'` devuelve el repositorio canónico.**
+> Ve el cambio de **nombre** y el de **dueño** a la vez, que es justo el punto ciego de los tres canales
+> que esta KB probó antes (mismo nombre, mismo dueño, `in:name`). **Control positivo exigido por la
+> nominación, recuperado: `google/transit` (HEAD `68a4380e…`) → `MobilityData/gtfs`, `total_count` 1.**
+> Control negativo: sha inventado → `0`.
+
+### Filas nuevas, concesión LEÍDA DEL FICHERO (no el badge)
+
+| Agente / repo | Licencia (leída, bytes) | ★ | Último push | Qué es | Veredicto para un encargo |
+|---|---|---|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (11.357 B) | 50 | 2026-12-29 | Plataforma open-core de agentes para operación de viaje (OTAIP) | ✅ **La única fila publicable de esta pasada.** Viva, permisiva, concesión leída. **Su nombre viejo `telivity-otaip/otaip` figuraba como AUSENTE en el censo mientras el canónico figuraba VIVO: eran el mismo repositorio.** |
+| [oneglanse/oneglanse](https://github.com/oneglanse/oneglanse) | **MIT** (1.071 B, `6a76a37b…`) | 288 | 2026-11-13 | Agente de consolidación de itinerario | ⚠️ Viva y permisiva. Nombre canónico de `aryamantodkar/oneglanse`. |
+| [bjornmelin/openai-agents-travel-graph](https://github.com/bjornmelin/openai-agents-travel-graph) | **MIT** (1.068 B, `8ca0b0b2…`) | 26 | 2025-05-07 | Planificador multiagente sobre OpenAI Agents SDK + LangGraph | 🔴 **~20 meses sin push.** Referencia de arquitectura, no base de producto. |
+| [sugeerth/agentic_data](https://github.com/sugeerth/agentic_data) | **MIT** (1.065 B, `dcf97e06…`) | 1 | 2026-07-29 | Seis agentes LangGraph/LangChain para planificar viaje | 🔴 1★. Demo, no base. |
+| [busrarafa/ai-travel-planner](https://github.com/busrarafa/ai-travel-planner) | **MIT** (1.073 B, `6e957562…`) | 1 | 2026-05-16 | Planificador de viaje con LLM | 🔴 1★. Demo. |
+| [philipposk/Travel](https://github.com/philipposk/Travel) | **MIT** (1.085 B, `61c4b4dd…`) | 1 | 2026-11-19 | Asistente conversacional de viaje multilingüe | 🔴 1★. Demo. |
+| [ezahpizza/travel-agent-backend](https://github.com/ezahpizza/travel-agent-backend) | **MIT** (1.074 B, `886a10dd…`) | 0 | 2025-06-29 | Backend de agente de viaje | 🔴 0★ y 18 meses parado. |
+| [birajcoder/travel-guide-ai](https://github.com/birajcoder/travel-guide-ai) | **MIT** (1.065 B, `fd7ae1f6…`) | 1 | 2024-05-08 | Guía de viaje con IA | 🔴 **32 meses parado.** |
+
+**Las siete huellas MIT son SIETE y distintas** (1.065–1.085 B, `sha256` todos distintos): son la plantilla
+de GitHub con año y titular sustituidos, **no** una huella compartida. Se deja medido para cerrar la
+sospecha que abrieron las pasadas 159 y 160 sobre este segmento.
+
+### Lo que NO concede nada, y hay que decirlo
+
+| Repo | Qué se barrió | Resultado |
+|---|---|---|
+| [alibaba-flyai/flyai](https://github.com/alibaba-flyai/flyai) (canónico de `yealexchen/flyai`) | 11 grafías × 3 ramas en el nombre viejo, 8 × 2 en el canónico | **SIN FICHERO DE CONCESIÓN.** API: `license: null`. 16★, push 2026-04-01. 🔴 **El roundup global lo presenta como «released under the MIT license». No lo sostiene ningún fichero.** Es la 158 otra vez, con repo nuevo. |
+| [lohiyah/tripwhisperer](https://github.com/lohiyah/tripwhisperer) | 11 × 3 | SIN FICHERO. 0★. |
+| [luillyfe/travel-agent](https://github.com/luillyfe/travel-agent) | 11 × 3 | SIN FICHERO. 0★. |
+| [angelfire/traveling](https://github.com/angelfire/traveling) | 11 × 3 | SIN FICHERO. 0★, push 2023-02-01. |
+
+🔴 **`164-D1`, y alcanza a toda esta KB: un `422` de `search/repositories q=repo:OWNER/NAME` NO es prueba
+de ausencia — es una FIRMA DE RENOMBRE.** Medido con dos instancias positivas: `yealexchen/flyai` y
+`hiborn4/travel-bot` devuelven `422` y **existen** (`git ls-remote` da HEAD), y el canal de hash los
+resuelve a `alibaba-flyai/flyai` y `HiBorn4/Travel-Agent`. **Mi propio control negativo sellado —un repo
+inventado da `422`— confundía «ausente» con «renombrado»: los dos dan `422`.** El canal que sí
+discrimina ausencia es `git ls-remote` (exit 128), y así se midieron las 25 ausencias reales.
