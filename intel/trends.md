@@ -32436,6 +32436,30 @@ equipo de estudio leería como catálogo.
 mismo repositorio bajo dos nombres, y el canal de *roundups* lo recomienda por el nombre que la KB
 no había conectado.
 
+### 18. 🥇 Sí hay corpus de travel en español y portugués. Lo que no hay es tracción
+
+`166-P6` **ACIERTO a 67 contra una cota de ≥ 5.** Ocho pasadas de esta KB concluyeron que **no
+existía** corpus de travel en es/pt; la 165 lo declaró *«inmedible»* y dedujo que **todo sesgo LATAM
+de esta KB era inmedible**. **Era el canal, no el mundo:** la 165 preguntó por **README en es/pt**
+(0 resultados); preguntar por **`in:name,description`** con ocho términos (`viaje`, `vuelo`,
+`reserva hotel`, `itinerario`, `viagem`, `voo`, `passagem`, `agencia de viajes`) devuelve **158
+repositorios, 67 con descripción en es/pt y 54 de dominio de viaje real**.
+
+🔴 **Y el resultado útil es el opuesto al que la cota celebra: 0 de los 54 pasa el piso de salud.**
+El máximo es `fabiomb/TravelMap` con **34★**. El resto son proyectos de curso, trabajos de clase y
+landings de agencia. **Existe población; no existe tracción.**
+
+⚠️ **Filtro obligatorio, medido aquí: en prosa de desarrollador `viaje`/`viagem` es mayoritariamente
+METAFÓRICO** — *«Viaje al futuro del frontend»*, *«Viagem no Tempo»*, *«un viaje profundo al Red
+Team»*, y `aquecedor de passagem`, que es **un calentador de paso, no un billete**. **13 de los 67
+se descartan por eso.** Quien repita esta barrida sin filtro de metáfora contará proyectos de React
+como repositorios de viaje.
+
+🔑 **Reescritura del hueco LATAM, que ya no es «inmedible»: hay corpus en es/pt y no hay tracción.**
+Para un encargo no se parte de un repositorio local, **se parte de una base global permisiva con la
+capa de idioma y de pago encima** — que es lo que esta KB ya recomendaba, ahora por una razón medida
+en vez de por ausencia de datos.
+
 ## Nominaciones para la pasada 167
 
 1. 🥇🥇🥇 **TERMINAR EL BARRIDO DE `archived` Y SEPARAR EL 422 DEL SILENCIO.** La 166 barrió sólo
@@ -32464,9 +32488,13 @@ no había conectado.
    SON TRES PASADAS INTENTÁNDOLO.** 164-P3 dio 230; esta pasada, tres instrumentos sucesivos dieron
    **435, 93 y 127**, y al leerlos **la mayoría nombraba su conjunto**. **No re-nominar como
    barrido. Re-nominar acotado: sólo las tablas de cabecera vivas, a mano, con tope de 15.**
-6. 🔴 **DECISIÓN DEL DUEÑO, 24.ª pasada:** los **8 dominios de regulador** (`162-G2`) y la
+6. ✅ **LA PREGUNTA DEL CORPUS es/pt QUEDA CERRADA — no re-nominar.** `166-P6` la contestó: **hay
+   corpus (54 repos de dominio) y no hay tracción (0 sobre 50★)**. Lo que SÍ queda abierto es otra
+   cosa y es más barata: **releer con filtro de metáfora las barridas es/pt de pasadas anteriores**,
+   porque `viaje`/`viagem` es mayoritariamente «journey» en prosa técnica.
+7. 🔴 **DECISIÓN DEL DUEÑO, 24.ª pasada:** los **8 dominios de regulador** (`162-G2`) y la
    **licencia de `gmilano/travel-kb`** (`162-G4`), que publica ~2.377 slugs bajo ninguna concesión.
-7. 🔴🔴🔴 **`166-G0` — LA ROTACIÓN DE LA FLOTA SIGUE ATASCADA, Y EL DIAGNÓSTICO DE LA 165 ERA
+8. 🔴🔴🔴 **`166-G0` — LA ROTACIÓN DE LA FLOTA SIGUE ATASCADA, Y EL DIAGNÓSTICO DE LA 165 ERA
    INCOMPLETO.** `rotation.json` en `main` de `gmilano/globant-kb` sigue leyendo
    `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}` y `origin` tiene ahora
    **3.422 ramas `claude/ecstatic-mccarthy-*` sobre 3.424 cabezas** (la 165 midió 3.421/3.423).

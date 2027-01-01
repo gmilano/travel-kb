@@ -33551,10 +33551,28 @@ lectura del primario: los dominios oficiales de la UE no son alcanzables desde e
   **consolidación** (Phocuswright), que además alcanzó **paridad online-offline en 2025**.
 - **Por qué LATAM encaja (Skift):** la búsqueda de viaje está **menos dominada por plataformas**,
   lo que deja sitio al descubrimiento guiado por AI.
-- **Canal de código:** 🔴 **CERO por segunda pasada.** Las consultas en **español** y **portugués**
-  devolvieron directorios comerciales, cursos y artículos de marketing — **ni un repositorio de
-  travel en es/pt**. Ver `166-P6` en `### 🔧 Higiene`: **esto ya no es un problema de diccionario,
-  es una pregunta de existencia de corpus, y la respuesta de momento es que no lo hay.**
+- 🥇 **Canal de código: EL CORPUS es/pt EXISTE, y ocho pasadas lo dieron por inexistente porque
+  preguntaban por el canal equivocado.** `166-P6` **ACIERTO**: una barrida de `search/repositories`
+  con ocho términos (`viaje`, `vuelo`, `reserva hotel`, `itinerario`, `viagem`, `voo`, `passagem`,
+  `agencia de viajes`) sobre **`in:name,description`** devuelve **158 repositorios, 67 con
+  descripción en es/pt, y 54 de dominio de viaje real.** La 165 buscó **«README en es/pt»** y obtuvo
+  **0**. **No era el mundo: era el canal.**
+  🔴 **Pero el hallazgo que importa para un pliego es el contrario del que parece:** **0 de los 54
+  pasa el piso de salud.** El máximo es [`fabiomb/TravelMap`](https://github.com/fabiomb/TravelMap)
+  con **34★**; le siguen [`LucasGarcez/digital-nomad-app`](https://github.com/LucasGarcez/digital-nomad-app)
+  (26★) y [`Alvarosanchezz3/Microservicios_Booking`](https://github.com/Alvarosanchezz3/Microservicios_Booking)
+  (23★). Lo demás son **proyectos de curso, trabajos de clase y landings de agencia**. Piezas
+  reales, pequeñas: [`Parzi-Py/opentrip`](https://github.com/Parzi-Py/opentrip) se describe como
+  **«ERP Open Source para agencias de viajes»** (3★) y
+  [`nbellocam/travel-agent`](https://github.com/nbellocam/travel-agent) es un **agente de viajes
+  sobre MCP** (11★). ⚠️ **Y un filtro obligatorio, medido aquí: en prosa de desarrollador
+  `viaje`/`viagem` es mayoritariamente METAFÓRICO** —*«Viaje al futuro del frontend»*, *«Viagem no
+  Tempo»*, y `aquecedor de passagem`, que es un calentador de paso y no un billete—: **13 de los 67
+  se descartan por eso.**
+  🔑 **Redacción honesta del hueco LATAM, que ya NO es «inmedible»: hay corpus en es/pt y no hay
+  tracción. Ningún repositorio de travel en es/pt alcanza 50★.** Eso **no** es razón para no
+  entregar en LATAM; es razón para **no partir de un repositorio local** y sí de una base global
+  permisiva con la capa de idioma y de pago encima.
 - **Oportunidad:** **asistente con el corte en el pago** (antifraude + *merchant of record*) y
   **encargo de comprador público auditable** siguiendo el precedente de Perú — ahora con el
   **argumento de transparencia del PL 2338** si prospera.
@@ -33570,6 +33588,12 @@ lectura del primario: los dominios oficiales de la UE no son alcanzables desde e
   **falla el piso de salud: 11★ y 16 meses parado.** ⇒ **`166-P3` REFUTADA a 0 de 3** (cota: ≥ 2
   regiones con repo ausente del censo **y** piso de salud). 🔑 **Separarlas fue correcto y hay que mantenerlo: juzgarlas juntas calificaba de
   «saturado» un canal que sí rinde en lo suyo.**
+- ✅ **`166-P6` ACIERTO a 67 contra una cota de ≥ 5 — y la cota se cumplió a 13,4×, así que
+  discrimina poco por sí sola.** Lo que vale no es el número: es que **refuta una conclusión que
+  esta KB sostenía desde la 158** (*«no hay corpus de travel en es/pt»*) **y nombra la causa: la 165
+  preguntó por el README y había que preguntar por `in:name,description`.** El resultado útil es el
+  segundo: **existe corpus y no existe tracción (0 de 54 sobre 50★)**, que es una frase que sí se le
+  puede decir a un cliente de LATAM.
 - 🔴 **`166-D5`: la contradicción de fecha descrita arriba vivía en ESTE fichero desde la 165 y
   ninguna pasada la reconcilió.** La nominación 4 de la 165 tenía razón en el diagnóstico general
   —*«la KB admite dos valores distintos para el mismo hecho»*— **y se equivocó de columna**: la
