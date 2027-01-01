@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,79 @@ updated: 2026-12-31
 > ciclo tienen contenido distinto.
 
 
+
+## 2026-12-31 — pasada 163: 🥇🥇🥇 **Amadeus ha archivado su open source ENTERO — 60 de 60 repositorios en dos organizaciones — y el censo con `fork:true` refuta su propia cota**
+
+> **Serie de ruido #103.** Repos de infraestructura: **cero filas nuevas.** Esta pasada **mide el catálogo
+> entero** (2.098 slugs, 263 consultas, **0 errores de API**) y **barre `archived` sobre 6 organizaciones
+> emisoras**. ⏱️ El sello y las 8 consultas son del **2026-12-31**; el censo terminó pasadas las 00:00 UTC
+> del **2027-01-01**. Se dice porque una medición sin fecha es la causa raíz de `159-G1`.
+
+### 1. 🥇🥇🥇 El patrimonio público del mayor GDS del mundo está completo en el archivo
+
+| Organización emisora | Total | Vivos | Archivados |
+|---|---|---|---|
+| `amadeus4dev` | **20** | **0** | **20** |
+| `amadeus4dev-examples` | **40** | **0** | **40** |
+| `duffelhq` | 39 | 11 | **28** |
+| `MobilityData` | 52 | **43** | 9 |
+| `phpvms` | 14 | **8** | 6 |
+| `TelivityAI` | 7 | **7** | **0** |
+
+`amadeus-python` (261★), `amadeus-node` (225★), `amadeus-java` (111★), `amadeus-open-api-specification`
+(43★) — **todos MIT, todos archivados.** Las pasadas 161 y 162 midieron `amadeus4dev` a 18 de 18; **lo
+nuevo es `amadeus4dev-examples`, 40 de 40, que ninguna pasada había barrido** — y **es donde vive el
+renombre que la 162 probó.**
+
+**Duffel** retiró **sus cuatro SDK de lenguaje a la vez en septiembre de 2024** (`python`, `ruby`,
+`dotnet`, `php`, todos MIT). ✅ **El sucesor que esta KB recomienda,
+[`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript), está VIVO: MIT,
+61★, push del 2026-12-31.** Verificado hoy.
+
+**Consecuencia para un encargo:** quien integre Amadeus parte de **una especificación OpenAPI archivada** y
+escribe su propio cliente. **Eso es coste de proyecto y va en la estimación el primer día.**
+
+### 2. 🔴 El censo con `fork:true` REFUTA su propia cota, y el motivo es un muestreo sesgado
+
+La nominación 1 de la 162 pedía re-censar con `fork:true` y fijó la cota en **«> 1.980 resueltos»** y
+**«≥ 3 archivados nuevos»**, extrapolando de **9 forks en una muestra de 51**.
+
+| Medido | Resultado |
+|---|---|
+| Resueltos sobre el denominador de la 161 (1.991) | **1.948** — la 161 dio 1.940 ⇒ **+8**, no +40. 🔴 **REFUTADA** |
+| Archivados nuevos | **9** ⇒ ✅ **cota superada** |
+| **Forks en el catálogo entero** | **10 de 2.046 = 0,48 %** |
+| Forks **archivados** | **1** (`FATMAP/liftie`, BSD-3-Clause, 4★, push 2023-12-20) |
+
+🔑 **La muestra de 51 de la 162 eran los «invisibles» — precisamente los slugs que `search` no veía, que
+por construcción están enriquecidos en forks.** Extrapolar el 17,6 % de esa muestra al catálogo predecía
+~370 forks; **hay 10.** ⇒ `Patrón 394` **es correcto como mecanismo** (un fork archivado existe y era
+invisible: `FATMAP/liftie`) **y era marginal como magnitud.** **Una tasa medida sobre el subconjunto que
+falló no se extrapola a la población.**
+
+### 3. Los 9 archivados que ningún censo anterior había visto
+
+| Repositorio | ★ | Último push | Licencia |
+|---|---|---|---|
+| `transitive-bullshit/create-react-library` | **4.742** | 2023-04-04 | `null` |
+| `amadeus4dev/amadeus-code-examples` | 114 | 2024-10-09 | MIT |
+| `amadeus4dev/developer-guides` | 76 | 2026-07-17 | MIT |
+| `duffelhq/duffel-api-dotnet` | 6 | 2024-09-05 | MIT |
+| `FATMAP/liftie` | 4 | 2023-12-20 | BSD-3-Clause **(fork)** |
+| `duffelhq/duffel-api-php` | 3 | 2024-09-09 | MIT |
+| `department-for-transport-BODS/reference-data-service` | 2 | 2025-12-17 | MIT |
+| `pengelana/VTL` | 1 | 2022-01-25 | MIT |
+| `GZCIM/ibge-mcp-server` | 0 | 2026-01-26 | `null` |
+
+**5 de los 9 están en una fila de tabla de esta KB** (los dos de `amadeus4dev`, los dos de `duffelhq`,
+`FATMAP/liftie`). **Una fila cada uno, nombradas para la 164.**
+
+### 4. Deuda nombrada que NO se edita aquí, porque este fichero es APPEND-ONLY
+
+🔴 **`repos/trending.md:10080`** (`atlasforcn/startup-luggage-guardian`, *«✅ vivo»*) y
+🔴 **`repos/trending.md:5400`** (`traveltime-dev/traveltime-openapi-specification`). **Los dos slugs se
+re-midieron hoy con `ls-remote`: exit 128, NO EXISTEN.** Se nombran con fichero y línea en vez de marcarse
+en sitio. `Receta P163-4`.
 
 ## 2026-12-31 — pasada 162: 🥇🥇🥇 **Las «82 filas que recomiendan repos archivados» son 73 recomendaciones y 86 líneas del PROPIO INFORME de la 161 — y 32 de las 73 ya imprimían su fecha de muerte**
 

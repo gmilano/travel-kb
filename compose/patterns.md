@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -21499,6 +21499,9 @@ estrellas cambian a diario), `la única región …` (**135**) y `el mayor GDS d
 **Instrumento:** `compose/code/p162-superlativos/clasifica_superlativos.sh`.
 
 ## Patrón 397 — Para un repositorio RENOMBRADO, `repo:owner/name` es el canal equivocado; `<nombre> in:name` es el correcto
+
+> **Serie de ruido #103.** (La pasada 162 omitió el id en este fichero y lo puso en los otros siete; la
+> regla sellada es **un id por pasada repetido en los OCHO entregables**, así que aquí se restituye.)
 
 **El síntoma.** `gh api search/repositories -f q='repo:facebook/prophet'` devuelve **HTTP 422**
 *«the listed users and repositories cannot be searched either because the resources do not exist or you do

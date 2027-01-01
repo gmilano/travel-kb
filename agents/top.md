@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -11288,7 +11288,7 @@ destino se **prueba por identidad de HEAD** (`Patrón 395`), nunca por parecido 
 | `nabeelio/phpvms` | [`phpvms/phpvms`](https://github.com/phpvms/phpvms) | — | — | ✅ `MISMO_REPO` |
 | `telivity-otaip/haip` | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | — | — | ✅ `MISMO_REPO` |
 | `webkul/hotelcommerce` | — | — | — | ⚠️ `VIVO_SIN_CANDIDATO` |
-| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | — | — | ✅ `MISMO_REPO` |
+| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | 16 | MIT | ✅ `MISMO_REPO` 🔴 **pero el DESTINO está ARCHIVADO** (último push **2022-12-21**) |
 | `eurocontrol/pybada` | [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | — | — | ✅ `MISMO_REPO` |
 | `yealexchen/flyai` | [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | — | — | ✅ `MISMO_REPO` (`214bfcc62740…`) |
 | `ApertureLabsLtd/RFIDler` | [`AdamLaurie/RFIDler`](https://github.com/AdamLaurie/RFIDler) | — | — | ✅ `MISMO_REPO` |

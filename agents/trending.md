@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,70 @@ updated: 2026-12-31
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2026-12-31 — pasada 163: 🥇🥇🥇 **El nombre canónico SÍ era legible: 15 de 24 «irresolubles» tienen destino PROBADO por identidad de HEAD, y el instrumento que los halló tiene un punto ciego con forma de cambio de nombre**
+
+> **Serie de ruido #103.** Agentes y skills: **cero filas nuevas**, **sexta pasada consecutiva**, y el
+> motivo se nombra con control: las **4 consultas globales mandadas** devolvieron **8 repositorios del
+> dominio de viaje** y **los 8 ya estaban publicados aquí**, comprobado slug a slug. Lo que esta pasada
+> añade no es catálogo: es **el destino probado de 15 repositorios** que llevaban cuatro pasadas
+> descritos como *«nombre canónico no legible con los canales de este entorno»*.
+
+### 1. La frase que cuatro pasadas publicaron sobre 24 slugs era falsa
+
+`repo:owner/name` devuelve **HTTP 422** para un repositorio renombrado. Cuatro pasadas leyeron ese 422
+como *«el nombre canónico no es legible»*. **Es legible: el canal correcto es `<nombre> in:name`, y el
+destino se prueba por identidad de HEAD** (`Patrón 397`).
+
+| Clase (sin cajón de sastre, suma = 24) | N |
+|---|---|
+| `RENOMBRE_PROBADO` | **15** |
+| `VIVO_SIN_CANDIDATO` | **9** |
+| `CANON` / `AUSENTE` / `ERROR_API` | **0 / 0 / 0** |
+
+Destinos de agente y skill: **`All-Hands-AI/OpenHands` → [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands)
+(96.792★, MIT)**, **`facebook/prophet` → [`meta/prophet`](https://github.com/meta/prophet) (20.577★, MIT)**,
+**`yealexchen/flyai` → [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai)**,
+**`telivity-otaip/haip` → [`TelivityAI/haip`](https://github.com/TelivityAI/haip) (73★, Apache-2.0, push 2026-12-24)**.
+
+🔑 **El HEAD de `flyai` (`214bfcc62740…`) y el de `google/transit` (`68a4380eff47…`) reproducen EXACTAMENTE
+los que publicó la 162, medidos hoy con un instrumento escrito desde cero.** Dos pasadas independientes,
+el mismo byte.
+
+### 2. 🔴 Y el instrumento no ve lo que no puede buscar
+
+**Los 15 renombres conservan el nombre del repositorio y cambian el dueño. Cero cambian el nombre.**
+Eso no es una propiedad de los renombres: `<nombre> in:name` busca por el nombre VIEJO.
+**Contraejemplo que la 162 ya tenía:** `google/transit` → **`MobilityData/gtfs`** — el nombre cambia, y mi
+instrumento lo devolvió `VIVO_SIN_CANDIDATO`. ⇒ **Esa clase significa «sin sucesor QUE CONSERVE EL
+NOMBRE», no «sin sucesor». Los 9 quedan abiertos.** `Patrón 398`.
+
+### 3. 🔴 Lo que publiqué hace una hora y tuve que corregir yo mismo
+
+La 162 probó `amadeus4dev/amadeus-ruby` → `amadeus4dev-examples/amadeus-ruby`. Esta pasada lo publicó como
+corrección, y **después midió que el destino está ARCHIVADO: 16★, último push 2022-12-21.**
+**Probar el nombre y probar la salud son dos preguntas. Se publicaron juntas y la primera tapó a la
+segunda.** Fila corregida en sitio, `1/1` en `numstat`.
+
+### 4. `TelivityAI`, el único emisor del barrido con CERO archivados
+
+7 de 7 vivos, Apache-2.0 o MIT: `haip` (73★), `careerops` (56★), `otaip` (50★, push 2026-12-29),
+`personality-protect`, `asil`, `agent-skills`, `agent-wallclock`. **Frente a Amadeus, 60 de 60 archivados.**
+**El plano de agentes de viaje está mejor sostenido hoy que el de los SDK de los incumbentes.**
+
+### 5. Cláusula anti-padding, cumplida y declarada
+
+Las consultas devolvieron `Langflow` (MIT, ~158k★), `LangChain` (MIT), `browser-use` y `AutoGPT`.
+**Ninguno es de viaje: cero filas.** ⚠️ Y dos agregadores **se contradicen** sobre `browser-use`
+(MIT vs Apache-2.0) y sobre `AutoGPT` (MIT vs licencia propia). **Una licencia que dos agregadores
+discuten no es una licencia, es un rumor.**
+
+### 6. Deuda nombrada que NO se edita aquí, porque este fichero es APPEND-ONLY
+
+🔴 **`agents/trending.md:9331`** recomienda `atlasforcn/startup-luggage-guardian` como *«✅ vivo, sin
+licencia»*. **Re-medido hoy: `ls-remote` exit 128, NO EXISTE.** No se marca en sitio: marcar una sección
+fechada es reescribir la historia que este fichero existe para conservar. **Se nombra con número de línea
+para que la 164 pueda actuar.** `Receta P163-4`.
 
 ## 2026-12-31 — pasada 162: 🥇🥇🥇 **El canal que cuenta los repositorios de esta KB EXCLUYE LOS FORKS, y por eso 9 de los 51 «invisibles» estaban sanos y uno archivado era invisible al censo**
 

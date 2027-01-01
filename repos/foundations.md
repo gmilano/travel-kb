@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -11827,7 +11827,7 @@ Retirar habría destruido una licencia verificada para castigar una huella inven
 | Fila de este fichero | Nombre canónico probado | Prueba |
 |---|---|---|
 | `eurocontrol/pybada` | [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | `MISMO_REPO`, HEAD idéntico |
-| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | `MISMO_REPO`, HEAD idéntico |
+| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | `MISMO_REPO`, HEAD idéntico 🔴 **y el destino está ARCHIVADO: 16★, push 2022-12-21** |
 
 ⚠️ **El segundo cambia de organización a una llamada `-examples`.** Eso **no es un detalle cosmético**: un
 SDK que su emisor mueve a una organización de *ejemplos* está diciendo algo sobre su soporte. **Antes de

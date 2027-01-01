@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -32010,3 +32010,142 @@ repositorio** (4 observados, 3,2 esperados): **se publica como empate, no como h
    resuelto. ⇒ La 163 RETIRA las 25 celdas o nombra la fuente; no cabe una quinta nominación.**
 8. 🔴 **PEDIR AL DUEÑO LOS 8 DOMINIOS DE REGULADOR** (`162-G2`, 18.ª pasada) y **la licencia de
    `gmilano/travel-kb`** (`162-G4`). **Las dos son decisión del dueño, no de una pasada de ingesta.**
+
+## Añadido 2026-12-31 (pasada 163) — **el emisor de inventario más grande del mundo ha archivado SU OPEN SOURCE ENTERO: 60 de 60 repositorios**, y el destino del renombre que la pasada anterior probó es uno de ellos
+
+> **Serie de ruido #103.** Investigación: las **8 consultas mandadas**, global y una por región.
+> **Medición:** censo de **2.098 slugs** con `fork:true` (263 consultas, 0 errores de API) + barrido de
+> `archived` sobre **6 organizaciones emisoras**.
+> ⏱️ **El sello y las 8 consultas son del 2026-12-31; el censo terminó pasadas las 00:00 UTC del
+> 2027-01-01.** Se dice porque una medición sin fecha es la causa raíz de `159-G1`.
+
+### 1. 🥇🥇🥇 Amadeus: 60 de 60 repositorios archivados, en DOS organizaciones
+
+| Organización | Total | Vivos | Archivados |
+|---|---|---|---|
+| `amadeus4dev` | **20** | **0** | **20** |
+| `amadeus4dev-examples` | **40** | **0** | **40** |
+| `duffelhq` | 39 | 11 | **28** |
+| `MobilityData` | 52 | **43** | 9 |
+| `phpvms` | 14 | **8** | 6 |
+| `TelivityAI` | 7 | **7** | **0** |
+
+**Amadeus es el mayor GDS del mundo y su patrimonio público de desarrollador está completo en el
+archivo:** `amadeus-python` (261★, MIT), `amadeus-node` (225★), `amadeus-java` (111★),
+`amadeus-open-api-specification` (43★) — **todos MIT, todos archivados.** Las pasadas 161 y 162 ya habían
+medido `amadeus4dev` a **18 de 18**; lo nuevo es **`amadeus4dev-examples`, 40 de 40**, que ninguna pasada
+había barrido.
+
+🔑 **Y aquí las dos líneas de esta pasada se cruzan y una corrige a la otra.** La 162 probó por identidad
+de HEAD que `amadeus4dev/amadeus-ruby` vive en **`amadeus4dev-examples/amadeus-ruby`**. Esta pasada
+publicó ese destino como corrección… y **luego midió que el destino está ARCHIVADO, con 16★ y último push
+el 2022-12-21** — **cuatro años sin tocarse.**
+🔴 **Un renombre probado no es un repositorio sano. Son dos preguntas, y esta pasada estuvo una hora
+publicando la respuesta a la primera como si contestara a la segunda.**
+
+**Duffel** retiró en **septiembre de 2024** sus cuatro SDK de lenguaje a la vez —`duffel-api-python`
+(20★), `-ruby` (6★), `-dotnet` (6★), `-php` (3★), todos MIT—. ✅ **El sucesor que esta KB recomienda,
+[`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript), está VIVO y sano:
+MIT, 61★, push del 2026-12-31.** Verificado hoy, no heredado.
+
+**Qué significa para un encargo.** **El acceso a contenido aéreo ya no viene con SDK mantenido por el
+emisor.** Quien integre Amadeus parte de **una especificación OpenAPI archivada** y escribe su propio
+cliente, o usa uno de terceros. **Eso es coste de proyecto, y va en la estimación desde el primer día.**
+Contraste: `MobilityData` (43 vivos de 52) y `TelivityAI` (7 de 7) **sí mantienen**; el dato abierto de
+transporte y los agentes de viaje nuevos están mejor sostenidos que los SDK de los incumbentes.
+
+### 2. El año en que el agente planifica y sigue sin reservar — cuarta medición consecutiva
+
+Las consultas de 2026 coinciden en el titular: Phocuswright llama a 2026 **el año en que la AI agentic
+pasa de herramienta útil a eje de diferenciación competitiva**, y a la vez dice que **la industria no está
+preparada**. El techo no se movió: **las reservas referidas por AI siguen por debajo del 1–2 % del volumen
+en los mayores actores**, y eso se repite **en las cuatro regiones**.
+
+🔑 **Lo que sí cambió es que ya se puede decir por qué el rango de adopción no significa nada:** 52 %
+(Phocuswright, EE. UU.), 64 % (Skift, APAC), *«más de la mitad»* (Marriott, EMEA, 22.000 encuestados),
+79 %/97 % (Expedia, **empresas** APAC), **89 %** (Booking.com, LATAM, *«familiaridad»*), **91 %** (Klook,
+11.000 viajeros). **Son seis preguntas distintas, no seis regiones.**
+🔴 **La comparación regional de adopción que esta KB publica desde la pasada 155 NO ES VÁLIDA**, y se dice
+aquí antes de que un *deck* la use.
+
+### 3. La preparación de la empresa va MUY por detrás del consumidor, y hay una cifra
+
+EMEA lo pone en números: **2 % de los ejecutivos de viaje declara uso extendido de AI agentic**, frente a
+**más del 61 % que experimenta o escala**. Entre hoteleros las barreras son **privacidad y seguridad del
+dato (46 %)**, **coste (42 %)** e **integración de sistemas heredados**.
+**La brecha 2 % / 61 % es el mercado del estudio**: no falta interés, falta llevar un piloto a producción.
+
+### 4. El Estado como comprador es un fenómeno LATAM
+
+**Perú** (MINCETUR + PROMPERÚ, asistente con AI en `Peru.travel`) y **Chile** (app oficial con asistente,
+geolocalización e información personalizada) son **los únicos despliegues de AI de viaje operados por un
+Estado que devolvieron las 8 consultas**. Ninguna otra región los tiene. ⇒ `Receta P163-3`.
+
+### 5. 🔴 Regulación: EMEA es la única región con fuente, y van DOS pasadas con APAC y LATAM mudas
+
+| Región | Fuente regulatoria en el canal |
+|---|---|
+| **EMEA** | EU AI Act en aplicación plena; directrices de transparencia de la Comisión, **julio de 2026** ⚠️ secundaria |
+| **North America** | Recomendaciones legislativas de la Casa Blanca para marco nacional, **marzo de 2026**; foco en **discriminación de precio** ⚠️ secundaria |
+| **APAC** | 🔴 **NINGUNA.** La única frase es de un operador, no de un órgano |
+| **LATAM** | 🔴 **NINGUNA.** Brasil y México legislan AI, pero **no lo devolvió la consulta y no se escribe como dato** |
+
+🔴 **`162-G2`, 19.ª pasada: los dominios oficiales de regulador no se alcanzan desde este entorno.
+Mientras siga así, NINGUNA afirmación regulatoria de esta KB es primaria.** Es configuración de red.
+
+### 6. Lo que las 8 consultas mandadas devolvieron de código: nada nuevo, sexta vez
+
+**4 consultas globales → 8 repositorios del dominio de viaje → los 8 YA publicados aquí**
+(`zero-to-mastery/travel-guide`, `michaelpersonal/trip-optimizer`, `carlyrichmond/context-engineering-ai-agent`,
+`alibaba-flyai/flyai-skill`, `mater1996/travel-planning`, `Trunks820/Yuntu`, `1sdv/TripStar`,
+`alibaba-flyai/flyai`). **4 consultas regionales → 0 slugs de `github.com`, 20.ª vez consecutiva.**
+
+**Cláusula anti-padding cumplida:** aparecieron `Langflow` (MIT, ~158k★), `LangChain` (MIT), `browser-use`
+y `AutoGPT`. **Ninguno es de viaje; no se escribe fila para ninguno.** ⚠️ Y el canal se contradice solo
+sobre `browser-use` (un listado dice MIT, otro Apache-2.0) y sobre `AutoGPT` (MIT vs licencia propia):
+**una licencia que dos agregadores discuten no es una licencia, es un rumor.**
+
+## Nominaciones para la pasada 164
+
+1. 🥇🥇🥇 **RESOLVER LOS 9 `VIVO_SIN_CANDIDATO` CON UN CANAL QUE VEA LOS CAMBIOS DE NOMBRE**
+   (`163-D4` / `Patrón 398`). El instrumento de la 163 halló **15 renombres, los 15 con el nombre intacto
+   y 0 con el nombre cambiado** — es su punto ciego, no una propiedad del mundo.
+   🔑 **Control positivo ya disponible y gratis: `google/transit` → `MobilityData/gtfs` (HEAD
+   `68a4380e…`), que la 162 probó y la 163 clasificó mal.** Un canal que no lo recupere no sirve.
+   **Propuesta concreta:** barrer `user:<dueño> fork:true` de cada uno (coge los cambios de nombre dentro
+   del mismo dueño) y comparar HEAD contra **todos** los repos del dueño. **Cota: ≥ 4 de los 9 con destino
+   probado por HEAD, o la clase declarada vacía CON un canal que sí vea cambios de nombre.**
+   Lista en `compose/code/p163-nocanon/canon163.tsv`. Prioridad por citas: **`webkul/hotelcommerce` (18)**,
+   `IBM/cap`, `jakehadar/gbfs-client`.
+2. 🥇🥇 **RE-VERIFICAR LOS 15 DESTINOS PROBADOS COMO REPOSITORIOS, NO COMO NOMBRES.** Esta pasada probó 15
+   renombres y **publicó uno archivado desde 2022 como si fuera la corrección**
+   (`amadeus4dev-examples/amadeus-ruby`). **Cota: `archived` + `pushed_at` de los 15, y marca en la celda
+   de cada uno que lleve más de 12 meses de parón.** ~2 consultas. 🔴 **Probar el nombre y probar la salud
+   son dos preguntas; no se publiquen juntas otra vez.**
+3. 🥇 **MARCAR LAS 5 FILAS DE LOS 9 ARCHIVADOS NUEVOS.** Medido: `amadeus4dev/amadeus-code-examples`,
+   `amadeus4dev/developer-guides`, `duffelhq/duffel-api-dotnet`, `duffelhq/duffel-api-php`,
+   `FATMAP/liftie` — **una fila de tabla cada uno**. **Cero red: los datos están en
+   `compose/code/p163-censo/censo163.tsv`.**
+4. 🔴 **FECHAR LOS SUPERLATIVOS NO LOS ARREGLA** (`163-P5`, medido). De las **229** ocurrencias de
+   «más estrellado», **85 no nombran NINGÚN conjunto** y **139 nombran uno que esta KB nunca enumera**:
+   **224 de 229 (97,8 %) son infalsificables con los datos de la propia KB, y sólo 2 son comprobables.**
+   **Una fecha sobre una afirmación infalsificable la deja infalsificable.**
+   **Cota: REESCRIBIR o BORRAR las 85 que no nombran conjunto** — un superlativo sin conjunto no es una
+   afirmación. **Cero red.**
+5. 🔴 **LA COMPARACIÓN REGIONAL DE ADOPCIÓN ESTÁ ROTA DESDE LA PASADA 155** (medido arriba): seis cifras
+   de seis preguntas distintas apiladas como si fueran seis regiones. **Cota: cada celda de adopción
+   lleva, pegada, QUÉ se preguntó y a QUIÉN, o se retira.** **Cero red.**
+6. **BARRER LAS ORGANIZACIONES EMISORAS QUE FALTAN.** Hechas 6 (`amadeus4dev`, `amadeus4dev-examples`,
+   `duffelhq`, `MobilityData`, `phpvms`, `TelivityAI`). **Cota: ≥ 5 más** (`OpenTravelAlliance`,
+   `opentripplanner`, `valhalla`, `graphhopper`, `komoot`) con la proporción viva/total en la fila de cada
+   una. Instrumento listo: `compose/code/p163-emisores/barre_org163.sh`.
+7. 🔴 **AÑADIR ESPAÑOL Y PORTUGUÉS A CUALQUIER LECTOR DE FAMILIA DE LICENCIA** —`PROPIETARIO`,
+   `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública General`, `Licença Pública Geral`. **Heredada de
+   `retail` p89 y nunca ejecutada en `travel`.** En una KB con despliegues de Estado en Perú y Chile en
+   su mapa, **el sesgo hacia `UNKNOWN` en LATAM parece un fallo de red y es un fallo de diccionario.**
+8. ✅ **`159-G1` CERRADA** por sustitución (cinco cuerpos re-leídos, ninguno 11.041 B). **No re-nominar.**
+   ✅ **`162-G3` (`pydevcasts/travelai`) CERRADA**: re-medida hoy como ausente, y ya no queda fila sin
+   marca que la recomiende.
+9. 🔴 **DECISIÓN DEL DUEÑO, no de una pasada de ingesta:** los **8 dominios de regulador** (`162-G2`,
+   19.ª) y **la licencia de `gmilano/travel-kb`** (`162-G4`), que publica ~2.098 slugs bajo ninguna
+   concesión.
