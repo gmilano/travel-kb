@@ -13,6 +13,35 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 169: 🥇🥇🥇 **El par de renombres cierra 12/12, y lo hace porque los DOS canales DISCREPAN: `raw` encuentra el repositorio que la API dice no tener**
+
+> **Serie de ruido #282.** `168-G6` dejó `manasshete/checkout-auditor` como el único destino de renombre
+> con `ESTADO_CERO_BIEN_FORMADO`, es decir: `search/repositories` respondió bien y dijo **cero**.
+> La cota `169-P5` pedía clasificarlo con los dos canales de `168-P2`, **sin** `ls-remote` ni el código
+> HTTP de `github.com`. **ACIERTO, y con un resultado que no era el esperado.**
+
+| Slug | Canal 1 — `raw` (2 ramas × 6 ficheros) | Canal 2 — `search/repositories` `in:name` | Veredicto |
+|---|---|---|---|
+| [`manasshete/checkout-auditor`](https://github.com/manasshete/checkout-auditor) | **EXISTE** — 4 de 12 ficheros responden **200** | **`ESTADO_CERO_BIEN_FORMADO`** — no está entre los 8 resultados de `checkout-auditor in:name` | ✅ **EXISTE**. Par de renombres **12/12 CERRADO** |
+| [`imorte/passport-index-data`](https://github.com/imorte/passport-index-data) | **EXISTE** — 6 de 12 ficheros 200 | **FILA** — 89★, push 2026-12-23, `archived:false` | ✅ EXISTE (los dos canales de acuerdo) |
+| `imorte/passport-index-dataset` | **NO_EXISTE** — 0 de 12 | `ESTADO_CERO_BIEN_FORMADO` | ❌ **NO EXISTE.** Es el slug que la 168 escribió como sucesor en su marcador: **una `set` de más** |
+| [`ilyankou/passport-index-dataset`](https://github.com/ilyankou/passport-index-dataset) | — | **FILA** — 311★, push 2026-02-18, `archived:false` | ✅ Existe, y `archived:false` **contradice a su propio README**, que se declara archivado |
+
+🔑 **El hallazgo no es que exista: es que `ESTADO_CERO_BIEN_FORMADO` NO ES PRUEBA DE AUSENCIA.**
+La 168 construyó una guardia de tres estados precisamente para no confundir *«la API falló»* con *«la
+API dice cero»*, y acertó al construirla — pero **dejó el `cero bien formado` implícitamente como
+«no existe»**. Medido: **el repositorio está ahí y `raw` lo ve.** El índice de `search/repositories`
+**es incompleto**, y un `total_count: 0` sólo dice *«no está en mi índice»*.
+⇒ **Regla nueva: para escribir «no existe» hacen falta DOS canales EN ACUERDO. Uno solo, aunque
+responda bien, sólo puede escribir «no indexado».** Misma clase que `yealexchen/flyai`, que esta
+pasada tampoco está indexado y cuyo README responde 200.
+
+🔴 **Y `archived` de la API no es el estado del proyecto:** `ilyankou/passport-index-dataset` responde
+`archived: false` mientras su propio README dice *«This repo … is now archived»*. **El campo describe
+el ajuste administrativo de GitHub; el README describe la intención del autor.** Por eso el piso de
+salud necesita los tres canales (`169-P2`) y no basta con los metadatos.
+
+
 ## 2027-01-01 — pasada 168: 🥇🥇🥇 **Pre-traducir con el mapa de renombres resucita 11 de 12 ausencias, y los 4 «irresolubles» por fin tienen veredicto con DOS canales**
 
 > **Serie de ruido #274.** Tres clases de slug cerradas esta pasada: las **ausencias por renombre**

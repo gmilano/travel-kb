@@ -7330,3 +7330,41 @@ ajeno»**.
 Sigue siendo el PMS hotelero más grande del open source **y sigue sin ser permisivo**: la
 recomendación de customizarlo con una capa agentic encima se mantiene, con la **recíproca de la
 OSL-3.0** como condición de encargo, no como nota al pie.
+
+## Añadido 2027-01-01 (pasada 169) — El barrido de plataformas verticales no produjo ninguna de clase Odoo, y eso es el dato
+
+> **Serie de ruido #283.** La consulta obligatoria de plataformas
+> (*«open source platform travel ERP CRM MIT Apache»*) se corrió entera. **Devolvió cuatro productos
+> travel-específicos y NINGUNO es verificable desde este entorno ni permisivo:** iCaro (agencia de
+> viajes y turoperador: reservas, pagos, perfiles de cliente) está bajo **GPLv2**; Travilo y
+> `travelcrm` **no declaran licencia en los resultados**; PHPTravels es **material de marketing**.
+> 🔴 **Los cuatro viven en SourceForge y PyPI, y todo host ajeno a GitHub responde 403 por política de
+> red en este entorno (`168-G2`, 17 de 17, cerrado como bloqueo del entorno).** No se puede leer su
+> fichero de concesión desde aquí, así que **no entran**: la regla de este fichero es concesión leída.
+
+**Hueco informado, no silencio:** a esto se suma que el barrido por API de `hotel management system`,
+`property management system hotel` y `travel agency` devolvió **5 repositorios** sobre el piso de salud
+fuera del censo, y **ninguno es una plataforma que opere un hotel**. Se listan con lo que realmente son:
+
+| Candidato | Licencia (leída del fichero) | Stars | Push | Qué es DE VERDAD |
+|---|---|---|---|---|
+| [Leandro-Juan/paladio](https://github.com/Leandro-Juan/paladio) | **AGPL-3.0** (`main/LICENSE`, 33.669 B) | 180 | 2026-12-31 | *«Una agencia de viajes en casa»*: planifica viajes realistas con vuelos reales. **Del dominio y activo**, pero **AGPL-3.0 es la licencia más exigente del catálogo**: obliga a liberar el derivado **incluso si sólo se ofrece como servicio en red**. Para un encargo SaaS es, en la práctica, un bloqueo |
+| [contactvaibhavi/Online-Hotel-Management-System](https://github.com/contactvaibhavi/Online-Hotel-Management-System) | **MIT** (`master/LICENSE`, 1.071 B) | 70 | 2026-09-18 | Aplicación **Flask** de gestión hotelera con listado dinámico de habitaciones. **Es un proyecto académico, no un PMS**: útil como referencia de modelo de datos, no como base de encargo |
+| [mojahidhasan/fullstack-nextjs-golobe-travel-agency](https://github.com/mojahidhasan/fullstack-nextjs-golobe-travel-agency) | **MIT** (`master/LICENSE`, 1.070 B) | 99 | 2026-05-07 | Su propio README lo declara: *«a full-stack nextjs project to practice and showcase the work»*. **Es un portafolio.** Se registra para que la próxima pasada no vuelva a evaluarlo |
+| [`ashraf-kabir/travel-agency`](https://github.com/ashraf-kabir/travel-agency) | **sin concesión** | 67 | 2026-06-19 | Web de gestión de viajes en PHP/MySQL. Sin licencia ⇒ no adoptable |
+| [`anmolitor/travelm-agency`](https://github.com/anmolitor/travelm-agency) | — | 52 | 2026-02-09 | **NO es del vertical**: compilador de internacionalización para **Elm**. Entró por `travel agency` porque el slug contiene `travelm-agency` — **envenenamiento por subcadena en el slug**, no en la descripción (`169-D4`) |
+
+🔑 **Conclusión honesta de la pasada: el vertical de travel NO tiene un segundo Odoo.**
+[`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) (14.751★, **OSL-3.0** el core + **AFL-3.0** los
+módulos) **sigue siendo la única plataforma de clase Odoo del vertical**, y sigue **sin ser permisiva**.
+Tres pasadas seguidas buscando una alternativa permisiva de clase plataforma han devuelto **cero**.
+⇒ **Para un encargo hotelero, la decisión no es «qué plataforma permisiva elegimos»: es «aceptamos la
+recíproca de la OSL-3.0 y extendemos por MÓDULO AFL-3.0, o construimos».** Es una decisión de encargo,
+y esta KB ya puede afirmar que **no hay tercera opción en el open source de hoy**.
+
+🟢 **Lo que sí apareció, y va en `repos/foundations.md` y no aquí:** plataformas *self-hosted* de
+**viajero**, no de operador — [`itskovacs/trip`](https://github.com/itskovacs/trip) (MIT, 1.988★),
+[`seanmorley15/AdventureLog`](https://github.com/seanmorley15/AdventureLog) (GPL-3.0, 4.009★) y
+[`chairemobilite/transition`](https://github.com/chairemobilite/transition) (MIT, planificación de red
+de transporte público). **El open source de travel es fuerte del lado del viajero y del dato, y débil
+del lado del operador** — que es exactamente donde están los encargos.

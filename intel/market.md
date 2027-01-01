@@ -33951,3 +33951,144 @@ de gobernanza reutilizable) antes que en **cumplimiento de una ley que aún no e
 - **No se escribió ninguna sección sólo-LATAM**: las cuatro regiones van bajo el mismo
   `## Oportunidades por región`, con un `###` cada una y **sin `### Global`**, como exige la
   convención medida de este fichero.
+
+## Tamaño de mercado — pasada 169 addendum: la única cifra regional nueva sigue siendo de un solo proveedor
+
+> **Serie de ruido #284.** Las cuatro consultas regionales obligatorias se corrieron enteras y **las
+> cuatro devolvieron material**. **Ninguna cifra de esta sección está verificada contra fuente
+> primaria**, y a partir de `168-G2` (17 de 17 hosts ajenos a GitHub rechazados por política de red,
+> con controles) **eso dejó de ser una deuda corregible desde aquí**: toda cifra lleva su base y su marca.
+
+- **LATAM:** [MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/geography/ai-in-tourism-market/Latin-America)
+  sitúa el mercado regional de AI en turismo en **~93,7 M USD (2024) → ~372,6 M USD (2029)**.
+  🔴 **Cifra de UN proveedor de estudios, séptima pasada consecutiva siendo la única que esta KB tiene
+  para la región.** Se repite porque no hay otra, no porque se haya confirmado.
+- **Preparación, global, y es la cifra más útil de la pasada:** según un dato de PhocuswWire recogido
+  en varias piezas, las empresas de viajes **sitúan la AI agentic como su prioridad tecnológica nº 1 y
+  sólo el 9 % se siente plenamente preparada**. **La brecha entre prioridad y preparación es el encargo.**
+- **Horizonte:** Amadeus, citado por [Euronews](https://www.euronews.com/2026/11/23/how-will-ai-change-travel-and-tourism-what-it-could-mean-for-how-we-plan-and-book-holidays),
+  mantiene **2032** como «año horizonte» y describe la adopción como **«desigual y vacilante»**.
+
+## Oportunidades por región — pasada 169 (2027-01-01): la regulación es el reloj en EMEA, el volumen es el argumento en APAC, y en LATAM por fin hay sector
+
+### North America
+
+**Adopción.** [Oliver Wyman](https://www.oliverwyman.com/en/insights/generative-ai-leisure-travel-planning-and-inspiration/)
+midió **41 % de ~2.100 viajeros norteamericanos** usando AI generativa para planificar (marzo 2024,
+desde **34 %** en agosto 2023). 🔴 **Es un dato de 2024 y sigue siendo el mejor que esta KB tiene para
+la región**; [L.E.K.](https://www.lek.com/sites/default/files/insights/pdf-attachments/AI-travel-ecosystem.pdf)
+añade que **la adopción de AI específica de viajes sigue siendo incipiente** aunque las herramientas
+generalistas dominen. **La distancia entre «el viajero usa ChatGPT» y «la empresa usa AI de viajes» es
+la región entera.**
+
+**Regulación.** El foco declarado de las autoridades norteamericanas es **evitar la discriminación en
+precios, asignación de asientos y priorización de atención al cliente**; en paralelo,
+[AltexSoft](https://www.altexsoft.com/travel-industry-news/trump-ai-push-may-ease-travel-tech-rules-price-fights-grow/)
+describe un empuje federal hacia **un estándar nacional único** con **las disputas por precios
+creciendo igualmente**. ⚠️ **Fuentes secundarias, sin confirmar contra el texto normativo.**
+
+🔑 **Oportunidad concreta y distinta de las otras tres:** aquí **no hay un plazo que vender**, hay un
+**riesgo de precio** que auditar. El encargo típico es **auditoría de discriminación algorítmica en
+pricing y *ancillaries*** — explicar por qué un motor de revenue cobró lo que cobró — más
+**antifraude**: Expedia ya señaló el **riesgo de fraude derivado de la adopción acelerada de AI**.
+
+### EMEA
+
+**Regulación: es la región con reloj, y el reloj marca agosto.** Según el análisis de
+[WTM](https://www.wtm.com/portfolio/en-gb/blog/industry-news/ai-regulation-tourism-global-ethics.html),
+el turismo **toca los cuatro niveles de riesgo del EU AI Act**, los **sistemas de recomendación de las
+OTAs necesitan avisos de transparencia**, y **agosto de 2027 es el hito de cumplimiento para los
+sistemas de alto riesgo** (por ejemplo, gemelos digitales de destinos inteligentes), con multas de
+hasta **35 M EUR o el 7 % de la facturación global** — **techo más alto que el del RGPD**.
+🔴 **Marcado como afirmación del artículo: la fuente primaria del Reglamento está bloqueada desde este
+entorno (`168-G2`) y así seguirá.** Añádase que **el Reino Unido apuesta por un enfoque más ligero**,
+de modo que **vender en Europa y vender en UK son dos regímenes, no uno**.
+
+**Adopción.** Marriott Bonvoy, en EMEA: **50 % de los viajeros ha usado AI para planificar o investigar
+un viaje**, desde **41 %** el año anterior y **26 %** el previo — **la serie de tres puntos más limpia
+que esta KB tiene de cualquier región**. Las barreras declaradas por hoteleros son operativas:
+**privacidad y seguridad del dato 46 %, coste 42 %, integración con sistemas heredados 40 %**.
+
+🔑 **Oportunidad concreta:** el hito de **agosto de 2027 es el único plazo duro y fechado de toda esta
+tabla regional**, y cae **dentro del año fiscal en curso**. El encargo es **clasificación de riesgo +
+avisos de transparencia del recomendador + expediente técnico**, y el comprador natural son las OTAs y
+los destinos. Segundo frente, ya medido por Skift: **los hoteles independientes europeos corren el
+riesgo de ser invisibles en las respuestas de AI antes de competir por una reserva** — *visibilidad en
+respuesta generativa* es un encargo nuevo y la **integración con sistemas heredados (40 %)** es el
+trabajo que lo sostiene.
+
+### APAC
+
+**Adopción: es la región con el argumento de volumen, y es el más fuerte de las cuatro.**
+[Skift](https://skift.com/2026/04/27/64-of-apac-travelers-use-ai-to-plan-trips-booking-com-laura-houldsworth-on-what-that-means/)
+cifra en **64 %** los viajeros APAC que usan AI para planificar, y Booking.com eleva a **67 %** los que
+ya la han usado **en algún aspecto del viaje**. Del lado profesional, el informe *Future of APAC Travel*
+de Expedia da **79 % ya usándola y 97 % con intención de usarla**.
+
+🔑 **Y el matiz que cambia el encargo:** una encuesta de **dentsu** en Australia, China, India, Malasia
+y Vietnam encuentra que la región **lidera la adopción global pero usa la AI para VALIDAR elecciones
+conocidas, no para descubrir opciones nuevas**. ⇒ **El valor no está en el motor de descubrimiento
+—que es donde casi todos invierten— sino en la capa de CONFIANZA y confirmación.**
+
+**Jugadores.** **Trip.com** es de las plataformas más adelantadas del mundo; **Booking.com** y
+**Expedia Group** invierten fuerte; las ***superapps*** entran al vertical apalancando frecuencia de
+uso; y **Fliggy** lanzó la *skill* **`flyai`** para incrustar reserva de viajes en agentes de terceros.
+🔧 **Nota de esta pasada:** el repositorio `yealexchen/flyai` que los *roundups* asocian a esa *skill*
+**existe pero no tiene concesión legible en 24 grafías** (ver `agents/top.md`). **El anuncio de producto
+y la disponibilidad open source no son el mismo hecho.**
+
+**Regulación.** ⚠️ **Hueco informado:** la consulta **no devolvió ninguna norma de AI específica de
+viajes para APAC**. Lo único regional es una caracterización de **diversidad regulatoria,
+infraestructura desigual y adopción digital rápida** (HBX Group). **No es que la región no regule: es
+que la consulta obligatoria no lo alcanza, y conviene decirlo en vez de dejar el hueco en blanco.**
+
+### LATAM
+
+🟢 **Cambio respecto de la 168: esta vez la consulta regional SÍ devolvió sector.** La 168 registró
+*«silencio de sector, no de región»* —ni aerolíneas, ni OTAs, ni hotelería—. Esta pasada aparecen
+**tres hechos del vertical**:
+1. **Perú** presentó **el primer asistente de viajes conversacional oficial de Sudamérica integrado en
+   una plataforma nacional de turismo**.
+2. **Rappi** empuja viajes en la región combinando **lealtad, personalización y AI** — es decir, la
+   *superapp* de APAC replicada en LATAM.
+3. **Phocuswright** sitúa a Latinoamérica en **paridad online-offline en 2025** y sostiene que **la capa
+   humana es donde la AI aporta valor antes** en la región.
+
+**Adopción.** [travel2latam](https://en.travel2latam.com/news-102982-ai-redefines-the-behavior-of-the-latin-american-traveler)
+describe **adopción avanzada** de herramientas AI que ya afectan a **cómo se busca, compara, paga y
+elige experiencias**; [Skift](https://skift.com/2026/03/18/the-next-phase-of-latin-america-travel-growth-but-not-at-any-price/)
+añade que el viaje de planificación es **más abierto y menos dominado por plataformas**, con **fuerte
+dependencia del buscador** — condiciones para un **descubrimiento liderado por AI muy rápido**.
+🔴 **Y el hueco de seis pasadas SIGUE ABIERTO: no existe dato de adopción a nivel de EMPRESA para
+ningún país de la región.** Lo dice una de las propias revisiones regionales: **no es que esta KB no lo
+encuentre, es que no está publicado.**
+
+**Regulación.** **Ninguna norma de AI específica de viajes en LATAM**, séptima pasada consecutiva.
+Lo vigente sigue siendo el marco general que esta KB ya registró: **Perú y El Salvador** como primeros
+países de la región con legislación de AI aprobada e implementada (la peruana **basada en riesgo, al
+estilo del EU AI Act**), y **Colombia, Brasil, Chile, Uruguay y Argentina sin estatuto**.
+🔴 **FECHA VIVA, Y ES LA MÁS CERCANA DE TODA ESTA TABLA: el plazo de indicaciones del Senado de Chile a
+su proyecto de AI vence el 8 de enero de 2027 — dentro de SIETE DÍAS.** La 168 la anotó a una semana
+vista y **sigue sin vencer**: esta pasada la confirma, no la descubre.
+
+🔑 **Oportunidad concreta, y es distinta a la de las otras tres:** con **paridad online-offline ya
+alcanzada**, **dependencia del buscador** y **la capa humana como mejor punto de entrada**, el encargo
+LATAM no es cumplimiento —no hay ley que cumplir fuera de Perú y El Salvador— sino
+**capacidad entregada**: equipo, plantilla de gobernanza reutilizable y **antifraude de pago**, porque
+la región está **entre las de mayor preocupación por fraude en pagos online**. La barrera declarada
+sigue siendo **densidad de talento senior**, no la norma.
+
+### 🔧 Higiene de esta pasada
+
+- **Las cuatro regiones fueron consultadas y las cuatro están escritas.** Esta vez **ninguna quedó sin
+  sector**: la novedad medible de la pasada es que **LATAM dejó de estar en silencio** (Perú, Rappi,
+  Phocuswright) mientras **APAC pasó a ser la que no devuelve regulación**. **El hueco se movió de
+  región; conviene no heredarlo de la pasada anterior sin volver a mirar.**
+- **Ninguna cifra está verificada contra fuente primaria** (`168-G2`, cerrado como bloqueo del entorno).
+  Cada una lleva su base y su marca; **la de LATAM lleva además la advertencia de proveedor único**.
+- **No se escribió ninguna sección sólo-LATAM:** las cuatro regiones van bajo el mismo
+  `## Oportunidades por región`, con un `###` cada una y **sin `### Global`**, como exige la convención
+  medida de este fichero.
+- 🔴 **Dos afirmaciones regulatorias de esta sección —el hito de agosto de 2027 y el techo de multa del
+  7 %— descansan en UN artículo de WTM.** Van marcadas como afirmación del artículo. **Un plazo que se
+  va a vender a un cliente merece fuente primaria, y desde este entorno no se puede conseguir.**

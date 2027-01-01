@@ -14,6 +14,38 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 169: 🥇🥇🥇 **El inglés está MÁS envenenado que el español: `transit` devuelve transiciones de UI en 73 de 100, peor que `voyage` (65 %) y `turismo` (52 %)**
+
+> **Serie de ruido #280.** La 167 midió el envenenamiento de es/fr, la 168 lo corrigió con términos de
+> dos palabras, y **las dos dieron el inglés por limpio sin medirlo**. Medido esta pasada con el mismo
+> método (`Receta P168-3`): **3 de los 6 términos ingleses de una palabra del barrido global superan el
+> 20 % de contaminación.**
+
+| Término (1 palabra) | n | Contaminados | Tasa | Homónimo DECLARADO | Reemplazo de 2 palabras | Tasa nueva |
+|---|---|---|---|---|---|---|
+| `transit` | 100 | 73 | **73,0 %** | `transition` / `transitions` — animaciones de UI (`react-transition-group`, 10.206★) | `transit feed` | **0,0 %** |
+| `airline` | 100 | 39 | **39,0 %** | *statusline* de Vim (`vim-airline`, 17.952★) **+** videojuego de gestión | `airline booking` | **0,0 %** |
+| `travel` | 100 | 21 | **21,0 %** | *time-travel debugging* (`redpanda-data/console`, 4.362★) | `travel planner` | **0,0 %** |
+| `trip` | 100 | 16 | 16,0 % | `triplet loss` de ML (`siamese-triplet`, 3.172★) | — (limpio) | — |
+| `booking` | 100 | 12 | 12,0 % | agenda de citas médicas / peluquería | — (limpio) | — |
+| `hospitality` | 100 | n/d | **n/d** | **ninguno declarable**: los co-términos son `hotel`, `restaurant`, `pos`, `oracle` — todos del vertical | — | — |
+
+🔑 **`transit` es el peor término de todo el vocabulario de esta KB, en cualquier idioma.** Y el motivo
+es **de subcadena, no de sentido**: `transition` CONTIENE `transit`, así que el buscador lo devuelve por
+construcción. **Es la familia de `eol` → `Seoul` (`168-D5`), pero en el canal de CONSULTA en vez de en
+el del *matcher*** — y por eso cinco pasadas de arreglar el *matcher* no la tocaron.
+
+🟢 **`hospitality` es el primer término de una palabra que esta KB mide y no puede ensuciar: no hay otro
+dominio que declarar.** Un término limpio medido vale tanto como uno sucio: dice dónde SÍ buscar.
+
+**Los seis reemplazos de dos palabras bajan a 0,0–1,0 %** (`public transit` 1,0 · `transit feed` 0,0 ·
+`airline booking` 0,0 · `airline reservation` 1,0 · `travel itinerary` 1,0 · `travel planner` 0,0).
+⇒ **La `Receta P168-3` generaliza: no era un arreglo del español, era un arreglo de los términos de una
+palabra.** Y a diferencia de la 168 —donde limpiar los términos regionales dio **cero** repositorios
+nuevos— **aquí el re-barrido SÍ produjo altas: 7 repositorios del dominio, fuera del censo, con
+concesión leída.** El canal global con términos limpios **no está saturado**.
+
+
 ## 2027-01-01 — pasada 168: 🥇🥇🥇 **Los términos limpios funcionan y el canal regional sigue vacío: 0,0 % de contaminación en 10 términos es/pt/fr y CERO agentes nuevos sobre el piso de salud**
 
 > **Serie de ruido #272.** La 167 descubrió que las consultas regionales estaban **envenenadas** y

@@ -1,0 +1,18 @@
+[
+ {
+  "slug": "AndyQ/NFCPassportReader",
+  "termino": "no longer supported",
+  "frase": "OSLog is no longer written to by default - see the logging section below** **In addition, initial PACE-IM support has been implemented - but NOT yet tested against real passports** **NOTE: C",
+  "sujeto_malo": "cocoapods",
+  "sujeto_bueno": null,
+  "veredicto": "DESCARTADO_SUJETO"
+ },
+ {
+  "slug": "ilyankou/passport-index-dataset",
+  "termino": "archived",
+  "frase": "# 2019-2025 Passport Index Dataset ## Travel visa requirements for 199 countries, in .csv This repo was last updated on 12 January 2025 and is *now archived*.",
+  "sujeto_malo": null,
+  "sujeto_bueno": "this repo",
+  "veredicto": "MARCADO"
+ }
+]

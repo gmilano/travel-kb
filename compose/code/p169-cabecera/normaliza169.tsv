@@ -1,0 +1,51 @@
+slug	publicado	leido_cabecera	canal	nota	fichero	veredicto_norm	familia_pub	familia_leida
+graphhopper/graphhopper	Apache-2.0	Apache-2.0	CABECERA		master/LICENSE.txt	IGUAL	APACHE	APACHE
+valhalla/valhalla	MIT	NO_RESUELVE	NINGUNO		master/LICENSE.md	NO_RESUELVE	MIT	NO
+opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	CABECERA		master/LICENSE	IGUAL	LGPL	LGPL
+motis-project/motis	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL	MIT	MIT
+opentripplanner/otp-react-redux	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL	MIT	MIT
+osm-search/Nominatim	GPL-3.0	GPL-3.0	CABECERA		master/COPYING	IGUAL	GPL	GPL
+komoot/photon	Apache-2.0	Apache-2.0	CABECERA		master/LICENSE	IGUAL	APACHE	APACHE
+headwaymaps/headway	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+BlinkTagInc/node-gtfs	MIT	MIT	CABECERA	atribucion	main/LICENSE.md	IGUAL	MIT	MIT
+MobilityData/gtfs-realtime-bindings	Apache-2.0	Apache-2.0	CABECERA		master/LICENSE	IGUAL	APACHE	APACHE
+ibi-group/datatools-ui	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL	MIT	MIT
+punitarani/fli	MIT	MIT	CABECERA	atribucion	main/LICENSE.txt	IGUAL	MIT	MIT
+amadeus4dev/amadeus-python	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL	MIT	MIT
+AndyQ/NFCPassportReader	MIT (1065B)	MIT	CABECERA	atribucion	main/LICENSE	IGUAL	MIT	MIT
+konstantint/PassportEye	MIT (1064B)	NO_RESUELVE	NINGUNO		master/LICENSE	NO_RESUELVE	MIT	NO
+sivakumar-mahalingam/fastmrz	Apache-2.0 (11356B)	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+eu-digital-identity-wallet/eudi-srv-verifier-endpoint	Apache-2.0 (9425B+)	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+zkpassport/circuits	Apache-2.0 (11340B)	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+rarimo/passport-zk-circuits	MIT (1085B)	MIT	CABECERA	atribucion	main/LICENSE	IGUAL	MIT	MIT
+imorte/passport-index-data	MIT (1056B)	MIT	CABECERA	atribucion	main/LICENSE	IGUAL	MIT	MIT
+ilyankou/passport-index-dataset	SIN_FILA_DE_TABLA	MIT	CABECERA	atribucion	master/LICENSE	SIN_FILA	SIN	MIT
+xoolive/traffic	MIT (`license.md` minúscula, 1069B)	SIN_FICHERO	NINGUNO		-	NO_COMPARABLE	MIT	SIN
+davidmegginson/ourairports-data	Unlicense — dominio público (1211B)	NO_RESUELVE	NINGUNO		main/LICENSE	NO_RESUELVE	UNLICENSE	NO
+mborsetti/airportsdata	MIT (1191B)	MIT	CABECERA	atribucion	main/LICENSE	IGUAL	MIT	MIT
+rsadsb/adsb_deku	MIT (1071B)	MIT	CABECERA	atribucion	master/LICENSE	IGUAL	MIT	MIT
+JeanExtreme002/FlightRadarAPI	MIT (1089B)	MIT	CABECERA	atribucion	main/LICENSE	IGUAL	MIT	MIT
+google/travel-impact-model	CC-BY-4.0 (18658B)	CC	CABECERA		main/LICENSE	IGUAL	CC	CC
+CPLX/flighty-mcp-server	MIT (1079B)	MIT	CABECERA	atribucion	main/LICENSE	IGUAL	MIT	MIT
+wiedehopf/tar1090	GPL-2.0-or-later (18339B)	GPL-2.0	CABECERA		master/LICENSE	IGUAL	GPL	GPL
+jpatokal/openflights	AGPL-3.0 (34523B)	AGPL-3.0	CABECERA		master/LICENSE	IGUAL	AGPL	AGPL
+wiedehopf/readsb	GPL-3.0-or-later (2155B, remite a `COPYING`)	BSD-2-Clause	CUERPO	sin titulo, resuelto por clausulas	master/LICENSE	CAMBIA	GPL	BSD
+junzis/pyModeS	GPL-3.0 (35140B)	GPL-3.0	CABECERA		main/LICENSE	IGUAL	GPL	GPL
+sdr-enthusiasts/docker-adsb-ultrafeeder	GPL-3.0 (35149B)	GPL-3.0	CABECERA		main/LICENSE	IGUAL	GPL	GPL
+openskynetwork/opensky-api	GPL-3.0 (35147B)	GPL-3.0	CABECERA		master/LICENSE.txt	IGUAL	GPL	GPL
+dirkhh/adsb-feeder-image	GPL-3.0 (35149B)	GPL-3.0	CABECERA		main/LICENSE	IGUAL	GPL	GPL
+x402-foundation/x402	Apache-2.0 (11324B)	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+Universal-Commerce-Protocol/ucp	Apache-2.0 (11358B)	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+google-agentic-commerce/AP2	Apache-2.0 (11359B)	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+agentic-commerce-protocol/agentic-commerce-protocol	Apache-2.0 (10947B)	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+forter/trusted-agentic-commerce-protocol	MIT (1062B)	MIT	CABECERA	atribucion	main/LICENSE	IGUAL	MIT	MIT
+schemaorg/schemaorg	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+google/schema-dts	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+scrapinghub/extruct	BSD-3-Clause	BSD-3-Clause	CUERPO	sin titulo, resuelto por clausulas	master/LICENSE	IGUAL	BSD	BSD
+digitalbazaar/jsonld.js	BSD-3-Clause (leída del archivo)	BSD-3-Clause	CUERPO	sin titulo, resuelto por clausulas	main/LICENSE	IGUAL	BSD	BSD
+api-platform/schema-generator	MIT (leída del archivo)	NO_RESUELVE	NINGUNO		main/LICENSE	NO_RESUELVE	MIT	NO
+AnswerDotAI/llms-txt	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL	APACHE	APACHE
+OvertureMaps/schema	CC-BY-4.0	CC	CABECERA		main/LICENSE	IGUAL	CC	CC
+webmachinelearning/webmcp	W3C Software and Document License	NO_RESUELVE	NINGUNO		main/LICENSE.md	NO_RESUELVE	W	NO
+UnionInternationalCheminsdeFer/OSDM	Apache-2.0 (`LICENSE`, 11374B)	Apache-2.0	CABECERA		master/LICENSE	IGUAL	APACHE	APACHE

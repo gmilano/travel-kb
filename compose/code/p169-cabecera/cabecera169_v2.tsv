@@ -1,0 +1,51 @@
+slug	publicado	leido_v2	canal	nota	veredicto
+graphhopper/graphhopper	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+valhalla/valhalla	**MIT**	MIT	PUNTERO->CABECERA	el fichero de 200 era un puntero de 43 B	IGUAL
+opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	CABECERA+INCORPORA	cita otras licencias	IGUAL
+motis-project/motis	MIT	MIT	CABECERA	atribucion	IGUAL
+opentripplanner/otp-react-redux	MIT	MIT	CABECERA	atribucion	IGUAL
+osm-search/Nominatim	GPL-3.0	GPL-3.0	CABECERA		IGUAL
+komoot/photon	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+headwaymaps/headway	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+BlinkTagInc/node-gtfs	MIT	MIT	CABECERA	atribucion	IGUAL
+MobilityData/gtfs-realtime-bindings	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+ibi-group/datatools-ui	MIT	MIT	CABECERA	atribucion	IGUAL
+punitarani/fli	MIT	MIT	CABECERA	atribucion	IGUAL
+amadeus4dev/amadeus-python	MIT	MIT	CABECERA	atribucion	IGUAL
+AndyQ/NFCPassportReader	MIT (1065B)	MIT	CABECERA	atribucion	IGUAL
+konstantint/PassportEye	MIT (1064B)	MIT	CLAUSULA	sin titulo	IGUAL
+sivakumar-mahalingam/fastmrz	Apache-2.0 (11356B)	Apache-2.0	CABECERA		IGUAL
+eu-digital-identity-wallet/eudi-srv-verifier-endpoint	Apache-2.0 (9425B+)	Apache-2.0	CABECERA		IGUAL
+eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+zkpassport/circuits	Apache-2.0 (11340B)	Apache-2.0	CABECERA		IGUAL
+rarimo/passport-zk-circuits	MIT (1085B)	MIT	CABECERA	atribucion	IGUAL
+imorte/passport-index-data	MIT (1056B)	MIT	CABECERA	atribucion	IGUAL
+ilyankou/passport-index-dataset	SIN_FILA_DE_TABLA	MIT	CABECERA	atribucion	SIN_FILA
+xoolive/traffic	**MIT** (`license.md` minúscula, 1069B)	SIN_FICHERO	NINGUNO		NO_COMPARABLE
+davidmegginson/ourairports-data	**Unlicense — dominio público** (1211B)	Unlicense	CLAUSULA	sin titulo	IGUAL
+mborsetti/airportsdata	**MIT** (1191B)	MIT	CABECERA	atribucion	IGUAL
+rsadsb/adsb_deku	**MIT** (1071B)	MIT	CABECERA	atribucion	IGUAL
+JeanExtreme002/FlightRadarAPI	**MIT** (1089B)	MIT	CABECERA	atribucion	IGUAL
+google/travel-impact-model	**CC-BY-4.0** (18658B)	CC-BY-4.0	CABECERA		IGUAL
+CPLX/flighty-mcp-server	**MIT** (1079B)	MIT	CABECERA	atribucion	IGUAL
+wiedehopf/tar1090	**GPL-2.0-or-later** (18339B)	GPL-2.0	CABECERA+INCORPORA	cita otras licencias	IGUAL
+jpatokal/openflights	**AGPL-3.0** (34523B)	AGPL-3.0	CABECERA		IGUAL
+wiedehopf/readsb	**GPL-3.0-or-later** (2155B, remite a `COPYING`)	GPL-3.0	PRIMERA_FRASE	texto que INCORPORA codigo ajeno	IGUAL
+junzis/pyModeS	**GPL-3.0** (35140B)	GPL-3.0	CABECERA		IGUAL
+sdr-enthusiasts/docker-adsb-ultrafeeder	**GPL-3.0** (35149B)	GPL-3.0	CABECERA		IGUAL
+openskynetwork/opensky-api	**GPL-3.0** (35147B)	GPL-3.0	CABECERA		IGUAL
+dirkhh/adsb-feeder-image	**GPL-3.0** (35149B)	GPL-3.0	CABECERA		IGUAL
+x402-foundation/x402	Apache-2.0 (11324B)	Apache-2.0	CABECERA		IGUAL
+Universal-Commerce-Protocol/ucp	Apache-2.0 (11358B)	Apache-2.0	CABECERA		IGUAL
+google-agentic-commerce/AP2	Apache-2.0 (11359B)	Apache-2.0	CABECERA		IGUAL
+agentic-commerce-protocol/agentic-commerce-protocol	Apache-2.0 (10947B)	Apache-2.0	CABECERA		IGUAL
+forter/trusted-agentic-commerce-protocol	MIT (1062B)	MIT	CABECERA	atribucion	IGUAL
+schemaorg/schemaorg	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+google/schema-dts	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+scrapinghub/extruct	BSD-3-Clause	BSD-3-Clause	CLAUSULA	sin titulo	IGUAL
+digitalbazaar/jsonld.js	BSD-3-Clause (leída del archivo)	BSD-3-Clause	CLAUSULA	sin titulo	IGUAL
+api-platform/schema-generator	MIT (leída del archivo)	MIT	CLAUSULA	sin titulo	IGUAL
+AnswerDotAI/llms-txt	Apache-2.0	Apache-2.0	CABECERA		IGUAL
+OvertureMaps/schema	**CC-BY-4.0**	CC-BY-4.0	CABECERA		IGUAL
+webmachinelearning/webmcp	**W3C Software and Document License**	W3C	PUNTERO_URL	puntero de 159 B a una URL	IGUAL
+UnionInternationalCheminsdeFer/OSDM	**Apache-2.0** (`LICENSE`, 11374B)	Apache-2.0	CABECERA		IGUAL

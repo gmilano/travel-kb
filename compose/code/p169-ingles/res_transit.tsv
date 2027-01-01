@@ -1,0 +1,101 @@
+full_name	stars	pushed_at	archived	lic_api	description
+reactjs/react-transition-group	10206	2026-03-05	False	NOASSERTION	An easy way to perform animations when a React component enters or leaves the DOM
+Jakubantalik/transitions.dev	8739	2026-12-27	False	NOASSERTION	UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.
+a-b-street/abstreet	8224	2025-09-10	False	Apache-2.0	Transportation planning and traffic simulation software for creating cities friendlier to walking, biking, and public transit
+MassTransit/MassTransit	7804	2026-12-13	False	Apache-2.0	Distributed Application Framework for .NET
+rstacruz/jquery.transit	7214	2022-01-18	False	None	Super-smooth CSS3 transformations and transitions for jQuery
+pytransitions/transitions	6612	2025-09-11	False	MIT	A lightweight, object-oriented finite state machine implementation in Python with many extensions
+andkulikov/Transitions-Everywhere	4766	2020-04-08	False	Apache-2.0	 Set of extra Transitions on top of Jetpack Transitions Library
+MoZhouqi/KMNavigationBarTransition	3340	2023-10-02	False	MIT	A drop-in universal library helps you to manage the navigation bar styles and makes transition animations smooth between different navigation bar styles while pushing or popping a view controller for all orientations. And you don't need to write any line of code for it, it all happens automatically.
+andreamazz/BubbleTransition	3289	2020-11-04	False	MIT	A custom modal transition that presents and dismiss a controller with an expanding bubble effect.
+xmuSistone/ViewpagerTransition	3012	2017-05-03	False	None	viewpager with parallax pages, together with vertical sliding (or click) and activity transition
+Subhan-code/Amicro--Micro-transitions-	2931	2026-11-17	False	MIT	
+fram-x/FluidTransitions	2904	2022-12-09	False	MIT	Fluid Transitions for React Navigation
+Touchwonders/Transition	2618	2020-11-02	False	MIT	Easy interactive interruptible custom ViewController transitions
+maisano/react-router-transition	2569	2021-04-30	False	MIT	painless transitions built for react-router, powered by react-motion
+jedisct1/piknik	2531	2026-04-13	False	BSD-2-Clause	Copy/paste anything over the network.
+shu223/AnimatedTransitionGallery	2497	2024-04-30	False	None	A gallery app of custom animated transitions for iOS.
+zoonooz/ZFDragableModalTransition	2433	2018-01-21	False	MIT	Custom animation transition for present modal view controller
+shuding/next-view-transitions	2381	2026-03-06	False	MIT	Use CSS View Transitions API in Next.js App Router.
+andreamazz/AMWaveTransition	2334	2020-06-07	False	MIT	Custom transition between viewcontrollers holding tableviews
+gl-transitions/gl-transitions	2331	2026-12-28	False	NOASSERTION	The open collection of GL Transitions
+codrops/PageTransitions	2322	2024-08-05	False	None	A showcase collection of various page transition effects using CSS animations.
+takuoka/TKSubmitTransition	2251	2026-11-12	False	MIT	Animated UIButton of Loading Animation and Transition Animation. Inspired by  https://dribbble.com/shots/1945593-Login-Home-Screen
+HarshilShah/DeckTransition	2171	2022-05-17	False	MIT	A library to recreate the iOS Apple Music now playing transition
+lkzhao/ElasticTransition	2157	2020-05-10	False	MIT	A UIKit custom transition that simulates an elastic drag. Written in Swift.
+Ramotion/preview-transition	2069	2020-04-06	False	MIT	:octocat: PreviewTransition is a simple preview gallery UI controller with animated tranisitions. Swift UI library made by @Ramotion
+dianqk/TransitionTreasury	2053	2019-08-26	True	MIT	Easier way to push your viewController.
+dev-labs-bg/transitioner	2040	2020-04-24	False	MIT	A library for dynamic view-to-view transitions
+argyleink/transition.css	2020	2025-06-16	False	Apache-2.0	:octocat: Drop-in CSS transitions
+canaone-ca/canada-one	1954	2026-12-31	False	CC-BY-4.0	Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
+cognitect/transit-format	1928	2026-02-24	False	None	A data interchange format.
+gboeing/osmnx-examples	1903	2026-12-30	False	MIT	Gallery of OSMnx tutorials, usage examples, and feature demonstrations.
+MobilityData/awesome-transit	1891	2026-12-03	False	CC0-1.0	Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam_locomotive:
+CezaryKopacz/CKWaveCollectionViewTransition	1840	2019-10-13	False	NOASSERTION	Cool wave like transition between two or more UICollectionView
+taoensso/sente	1792	2026-12-03	False	NOASSERTION	Realtime web comms library for Clojure/Script
+sdras/page-transitions-travelapp	1708	2023-10-17	False	None	Travel App, Native-like Page Transitions
+eds2002/react-native-screen-transitions	1700	2026-11-12	False	MIT	Easy screen transitions 😎
+recruit-mp/RMPZoomTransitionAnimator	1686	2017-08-23	False	MIT	A custom zooming transition animation for UIViewController
+codrops/SidebarTransitions	1654	2024-08-05	False	None	Some inspiration for transition effects for off-canvas navigations.
+marcosgriselli/EasyTransitions	1652	2022-10-06	False	MIT	A simple way to create custom interactive UIViewController transitions
+ImmortalZ/TransitionHelper	1647	2018-02-28	False	None	This is a simple util to create Activity transition animation
+snail-z/DawnTransition	1505	2026-06-04	False	MIT	DawnTransition is a lightweight iOS transition framework for smooth, customizable animations and native-like interactive swipe-back gestures. It solves common gesture conflicts in custom transitions and is proven in real projects.
+dan-silver/ElementTransitions	1486	2016-05-23	True	None	Simple transitions for web pages
+AladinWay/TransitionButton	1474	2022-09-05	False	MIT	UIButton sublass for loading and transition animation.
+blakewatters/TransitionKit	1316	2017-08-16	False	Apache-2.0	An Objective-C library for elegantly implementing state machines. 
+takahirom/PreLollipopTransition	1286	2017-04-29	False	None	Simple tool which help you to implement activity and fragment transition for pre-Lollipop devices.
+AlexeyBelezeko/TBIconTransitionKit	1231	2023-04-25	False	MIT	TBIconTransitionKit is an easy to use icon transition kit that allows to smoothly change from one shape to another.
+toddway/MaterialTransitions	1218	2019-06-18	False	None	Sample material transition animations for Android
+cosinekitty/astronomy	1192	2025-01-27	False	MIT	Astronomy Engine: multi-language calculation of Sun, Moon, and planet positions. Predicts lunar phases, eclipses, transits, oppositions, conjunctions, equinoxes, solstices, rise/set times, and other events. Provides vector and angular coordinate transforms among equatorial, ecliptic, horizontal, and galactic orientations.
+linfaxin/TransitionPlayer	1137	2016-07-13	False	None	Android library to control Transition animates. A simple way to create a interactive animation.
+davdroman/swiftui-navigation-transitions	1096	2026-12-10	False	MIT	Pure SwiftUI Navigation transitions ✨
+jaweii/Vueg----page-transition-plugin	1038	2021-02-23	False	None	为Vue应用添加页面间的转场特效( Page level transition plugin for vue-router)
+codebutler/farebot	997	2026-03-22	False	GPL-3.0	Read data from public transit cards using your NFC Android phone!
+saulsharma/react-native-sheet-transitions	962	2025-11-06	False	None	Beautiful iOS-like sheet transitions for React Native
+exeldro/obs-move-transition	958	2026-12-29	False	GPL-2.0	Move transition for OBS Studio
+johnvuko/JTMaterialTransition	946	2019-01-17	False	MIT	An iOS transition for controllers based on material design.
+osmlab/name-suggestion-index	904	2027-01-01	False	BSD-3-Clause	Canonical common brand names, operators, transit, and flags for OpenStreetMap.
+NewAmsterdamLabs/ZOZolaZoomTransition	885	2016-11-01	False	MIT	Zoom transition that animates the entire view heirarchy. Used extensively in the Zola iOS application.
+WICG/view-transitions	847	2026-08-21	True	NOASSERTION	
+naru-jpn/View2ViewTransition	843	2018-12-23	False	MIT	Custom interactive view controller transition from one view to another view.
+fahidattique55/FAPanels	841	2019-12-09	False	Apache-2.0	FAPanels - Swift
+yiplee/YPNavigationBarTransition	828	2026-04-10	False	MIT	A Full functional UINavigationBar framework for making bar transition more natural! You don't need to call any UINavigationBar api, implementing YPNavigationBarConfigureStyle protocol for your view controller instead.                （类似微信 iOS Navigation Bar 的切换方案）
+Proxycraft116/baby-audio-transit-2	807	2026-12-31	False	NOASSERTION	Baby Audio Transit 2; transition effects plugin for the Windows desktop; riser and impact generators, filter sweeps, beat-synced modulation. Music producers and sound designers.
+ParkGwangBeom/TransitionableTab	804	2022-05-13	False	MIT	TransitionableTab makes it easy to animate when switching between tab.
+public-transport/transitous	795	2026-12-31	False	None	Free and open public transport routing.
+mcmatan/ImageOpenTransition	789	2018-07-14	False	MIT	Beautiful and precise transitions between ViewControllers images written in Swift.
+gre/gl-transition-libs	776	2026-12-26	False	MIT	libraries to run GL Transitions and source code of
+BinarCode/vue2-transitions	773	2022-12-08	False	None	✨ Reusable Vue 2 transition components
+cognitect/transit-js	746	2024-07-16	False	Apache-2.0	Transit for JavaScript
+borkdude/jet	740	2026-09-11	False	EPL-1.0	CLI to transform between JSON, EDN, YAML and Transit using Clojure
+codrops/FullscreenLayoutPageTransitions	725	2013-04-23	False	None	This responsive layout is based on an initial grid of four boxes. Once a box is clicked, it gets resized to fullscreen and the other boxes scale down and fade out. In the work section we experiment with another transition which is to show a panel by making it appear from the bottom while scaling the current one down. To see it in action, open the work section and click on one of the portfolio items and navigate through them.
+transitive-bullshit/ffmpeg-gl-transition	721	2024-07-23	False	None	FFmpeg filter for applying GLSL transitions between video streams.
+conveyal/transitive.js	702	2026-06-21	False	MIT	Transit data visualization
+google/transitfeed	684	2022-09-28	True	Apache-2.0	A Python library for reading, validating, and writing transit schedule information in the GTFS format.
+metrodroid/metrodroid	677	2026-10-02	False	GPL-3.0	Read data from public transit cards using your NFC Android phone! (iOS 13 and PC/SC support coming soon)
+WorldDownTown/ZoomTransitioning	670	2019-07-01	False	MIT	ZoomTransitioning provides a custom transition with image zooming animation and swiping the screen edge.
+motis-project/motis	668	2026-12-31	False	MIT	multimodal routing, geocoding, and map tiles
+ad-si/Transity	663	2026-12-07	False	AGPL-3.0	Keep track of your 💵, 🕘, 🐖, 🐄, 🍻 on your command line with the plain text accounting tool of the future! 🚀
+igorm84/spotify-astro-transitions	649	2026-11-28	False	MIT	Clone of Spotify with Astro 7 View Transitions integration for fluid navigation
+asdfghj1237890/mini-macau	647	2027-01-01	False	MIT	Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation
+WinterCore/react-text-transition	640	2026-05-19	False	MIT	Animate your text changes
+xxxAIRINxxx/MusicPlayerTransition	635	2019-03-27	False	MIT	Custom interactive transition like Apple Music iOS App (iOS 9). written in Swift. 
+michaelhenry/MHNatGeoViewControllerTransition	633	2013-08-25	True	MIT	A new 3D Effect ViewController transition inspired by NatGeo (City Guides by National Geographic)
+vikramkakkar/ImageTransition	631	2016-10-18	False	Apache-2.0	A small android library to transition between a circular ImageView from one Activity to a rectangular ImageView in the launched Activity.
+Minecraft-Transit-Railway/Minecraft-Transit-Railway	616	2026-12-07	False	MIT	A Minecraft mod that allows you to build your own transport network with automated trains, boats, cable cars, and planes!
+kaichunlin/android-transition	608	2018-05-04	False	Apache-2.0	Allows the easy creation of animated transition effects when the state of Android UI has changed
+appssemble/appstore-card-transition	596	2022-02-08	False	MIT	Appstore card animation transition. UICollectionView and UITableView card expand animated transition for iOS
+Taishi-Y/InstagramLikeColorTransitionAndroid	591	2020-05-16	False	MIT	How to create instagram like Gradient color transition in android.📸
+OneBusAway/onebusaway-android	588	2026-12-29	False	NOASSERTION	The official Android app for OneBusAway
+peering-manager/peering-manager	582	2026-12-27	False	Apache-2.0	BGP sessions management tool
+guerwan/TransitionsBackport	573	2014-07-25	False	None	A backport of the new Transitions API for Android
+loopeer/AlertTransition	568	2017-12-28	False	MIT	AlertTransition is a extensible library for making view controller transitions, especially for alert transitions.
+shprink/ionic-native-transitions	566	2017-03-17	False	MIT	[Maintenance only] Native transitions (iOS & Android) for Ionic Framework
+googlearchive/android-transition-examples	566	2019-09-05	True	None	Migrated:
+JeasonWong/SignUpTransition	553	2016-08-20	False	None	A cool material sign up transition.
+trungdq88/react-router-page-transition	548	2020-11-18	True	MIT	Highly customizable page transition component for your React Router
+boycechang/BCMagicTransition	544	2017-04-17	False	MIT	A MagicMove Style Custom VC Transition
+illinois/next-page-transitions	543	2023-03-10	True	MIT	Simple and customizable page transitions for Next.js apps
+alexjlockwood/adp-activity-transitions	541	2018-10-14	False	None	This sample app accompanies a series of blog posts I wrote on transitions in Android
+cashew-olddew/Universal-Transition-Shader	540	2026-03-18	False	CC0-1.0	Most common transitions inside one Godot shader. 🎬
+troessner/transitions	536	2022-03-31	False	MIT	State machine extracted from ActiveModel

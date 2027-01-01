@@ -1,0 +1,27 @@
+slug	stars	push	lic_api	termino	descripcion
+seanmorley15/AdventureLog	4009	2026-12-31	GPL-3.0	travel_planner	Self-hostable travel tracker and trip planner.
+itskovacs/trip	1988	2026-10-02	MIT	travel_planner	🗺️ Minimalist POI Map Tracker and Trip Planner. Self-hosted.
+codebutler/farebot	997	2026-03-22	GPL-3.0	public_transit	Read data from public transit cards using your NFC Android phone!
+metrodroid/metrodroid	677	2026-10-02	GPL-3.0	public_transit	Read data from public transit cards using your NFC Android phone! (iOS 13 and PC/SC support coming soon)
+OSU-NLP-Group/TravelPlanner	584	2026-11-25	MIT	travel_planner	[ICML'24 Spotlight] "TravelPlanner: A Benchmark for Real-World Planning with Language Agents"
+Avril-Exoplanet/Avril	467	2026-11-05	Apache-2.0	public_transit	AI-guided, evidence-preserving exoplanet candidate discovery for public TESS data.
+Polestar-Guides/polestar	450	2027-01-01	NOASSERTION	travel_planner	Leveling guides for World of Warcraft: Forever: an in-game guide addon with simulated 1-60 routes, a waypoint arrow and travel planner, plus the data 
+bcefghj/multi-agent-travel-planner	362	2026-04-06	None	travel_planner	多Agent智能旅游行程规划系统 | Python+Java+Go三语言实现 | 面试全套资料 | 八股文+STAR法则+面试QA
+rohitkumbhar/surmai	335	2026-12-31	MIT	travel_itinerary	Surmai is a personal/family travel organizer
+jonthornton/MTAPI	327	2026-09-19	None	transit_feed	JSON proxy server for the MTA's realtime New York City subway feed
+Esri/public-transit-tools	199	2026-09-16	Apache-2.0	public_transit	Tools for working with GTFS public transit data in ArcGIS
+Leandro-Juan/paladio	180	2026-12-31	AGPL-3.0	travel_itinerary	A travel agency at home — plan realistic trips tailored to your tastes, catch real flight and hotel deals, and keep every booking private on your own 
+r-transit/tidytransit	174	2026-10-27	None	public_transit	R package for working with GTFS data
+EastsideUrbanism/transit-tracker	165	2026-12-20	NOASSERTION	public_transit	🚏 Open-source DIY public transit arrivals board for your home
+santawho/oeffi-ng	109	2026-12-23	GPL-3.0	public_transit	Öffi NG - The emperor of the public transit tangle! Solving the mother of Gordian knots.
+Zaczero/osm-relatify	108	2026-01-30	AGPL-3.0	public_transit	🚍 OpenStreetMap Public Transport Made Easy! — Web Editor
+ImNoammm/Kav	100	2026-12-31	GPL-3.0	public_transit	Kav (קו), a free public transport app for Israel on Android: live buses, trip planning, trains and light rail, and a map and timetable that work offli
+AT1URI/RailVani	78	2026-11-21	None	public_transit	Authentic Indian Railways & Metro station public address (PA) announcement simulator with pre-recorded human voice broadcasts, retro LED dot-matrix di
+YongyanLiututu/Yan-AutoTravel-	72	2026-01-03	None	travel_planner	AI Travel Planner 是一个基于 Spring Boot + Spring AI 的后端与 Vue 3 + Vite 的前端组合项目，面向智能旅游场景，提供 智能行程规划、多模态问答与个性化推荐 能力。  系统集成了 MCP (Model Context Protocol) 工具链，支
+elad661/curlbus	68	2026-06-23	None	public_transit	Terminal based UI for Israeli public transit data
+LoicViennois/ksp-deltav-planner	65	2026-12-31	GPL-3.0	travel_planner	Work out the Delta-V your rocket needs for interplanetary travel in Kerbal Space Program.
+CodeByYuxuan/japan-travel-planner-ai	64	2026-07-29	MIT	travel_planner	AI-powered Japan travel planner rebuild
+thekampany/tripproject	52	2026-12-31	MIT	travel_itinerary	Trippanion is a Trip Planning Companion application for family and friends
+SyedMuhammadFaheem/AirOpsManager-AirlinesManagementSystem	52	2026-08-11	None	airline_reservation	AirOpsManager is an open-source full-stack airline operations and reservation platform designed to demonstrate production-style authentication, author
+chairemobilite/transition	52	2026-12-31	MIT	public_transit	Transition is a modern new approach to transit planning. It's a web application to model, simulate and plan public transit and alternative transportat
+kevinbioj/bus-tracker-2	52	2026-12-31	GPL-3.0	public_transit	Bus Tracker is a public transit vehicle monitoring app providing real-time information for many transit networks in France.

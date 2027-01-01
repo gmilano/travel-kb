@@ -1,0 +1,51 @@
+slug	publicado	leido_cabecera	canal	nota	fichero	veredicto
+graphhopper/graphhopper	Apache-2.0	Apache-2.0	CABECERA		master/LICENSE.txt	IGUAL
+valhalla/valhalla	MIT	NO_RESUELVE	NINGUNO		master/LICENSE.md	CAMBIA
+opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	CABECERA		master/LICENSE	IGUAL
+motis-project/motis	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL
+opentripplanner/otp-react-redux	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL
+osm-search/Nominatim	GPL-3.0	GPL-3.0	CABECERA		master/COPYING	IGUAL
+komoot/photon	Apache-2.0	Apache-2.0	CABECERA		master/LICENSE	IGUAL
+headwaymaps/headway	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL
+BlinkTagInc/node-gtfs	MIT	MIT	CABECERA	atribucion	main/LICENSE.md	IGUAL
+MobilityData/gtfs-realtime-bindings	Apache-2.0	Apache-2.0	CABECERA		master/LICENSE	IGUAL
+ibi-group/datatools-ui	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL
+punitarani/fli	MIT	MIT	CABECERA	atribucion	main/LICENSE.txt	IGUAL
+amadeus4dev/amadeus-python	MIT	MIT	CABECERA	atribucion	master/LICENSE	IGUAL
+AndyQ/NFCPassportReader	MIT (1065B)	MIT	CABECERA	atribucion	main/LICENSE	CAMBIA
+konstantint/PassportEye	MIT (1064B)	NO_RESUELVE	NINGUNO		master/LICENSE	CAMBIA
+sivakumar-mahalingam/fastmrz	Apache-2.0 (11356B)	Apache-2.0	CABECERA		main/LICENSE	CAMBIA
+eu-digital-identity-wallet/eudi-srv-verifier-endpoint	Apache-2.0 (9425B+)	Apache-2.0	CABECERA		main/LICENSE	CAMBIA
+eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL
+zkpassport/circuits	Apache-2.0 (11340B)	Apache-2.0	CABECERA		main/LICENSE	CAMBIA
+rarimo/passport-zk-circuits	MIT (1085B)	MIT	CABECERA	atribucion	main/LICENSE	CAMBIA
+imorte/passport-index-data	MIT (1056B)	MIT	CABECERA	atribucion	main/LICENSE	CAMBIA
+ilyankou/passport-index-dataset	SIN_FILA_DE_TABLA	MIT	CABECERA	atribucion	master/LICENSE	CAMBIA
+xoolive/traffic	MIT (`license.md` minúscula, 1069B)	SIN_FICHERO	NINGUNO		-	NO_COMPARABLE
+davidmegginson/ourairports-data	Unlicense — dominio público (1211B)	NO_RESUELVE	NINGUNO		main/LICENSE	CAMBIA
+mborsetti/airportsdata	MIT (1191B)	MIT	CABECERA	atribucion	main/LICENSE	CAMBIA
+rsadsb/adsb_deku	MIT (1071B)	MIT	CABECERA	atribucion	master/LICENSE	CAMBIA
+JeanExtreme002/FlightRadarAPI	MIT (1089B)	MIT	CABECERA	atribucion	main/LICENSE	CAMBIA
+google/travel-impact-model	CC-BY-4.0 (18658B)	CC	CABECERA		main/LICENSE	CAMBIA
+CPLX/flighty-mcp-server	MIT (1079B)	MIT	CABECERA	atribucion	main/LICENSE	CAMBIA
+wiedehopf/tar1090	GPL-2.0-or-later (18339B)	GPL-2.0	CABECERA		master/LICENSE	CAMBIA
+jpatokal/openflights	AGPL-3.0 (34523B)	AGPL-3.0	CABECERA		master/LICENSE	CAMBIA
+wiedehopf/readsb	GPL-3.0-or-later (2155B, remite a `COPYING`)	BSD-2-Clause	CUERPO	sin titulo, resuelto por clausulas	master/LICENSE	CAMBIA
+junzis/pyModeS	GPL-3.0 (35140B)	GPL-3.0	CABECERA		main/LICENSE	CAMBIA
+sdr-enthusiasts/docker-adsb-ultrafeeder	GPL-3.0 (35149B)	GPL-3.0	CABECERA		main/LICENSE	CAMBIA
+openskynetwork/opensky-api	GPL-3.0 (35147B)	GPL-3.0	CABECERA		master/LICENSE.txt	CAMBIA
+dirkhh/adsb-feeder-image	GPL-3.0 (35149B)	GPL-3.0	CABECERA		main/LICENSE	CAMBIA
+x402-foundation/x402	Apache-2.0 (11324B)	Apache-2.0	CABECERA		main/LICENSE	CAMBIA
+Universal-Commerce-Protocol/ucp	Apache-2.0 (11358B)	Apache-2.0	CABECERA		main/LICENSE	CAMBIA
+google-agentic-commerce/AP2	Apache-2.0 (11359B)	Apache-2.0	CABECERA		main/LICENSE	CAMBIA
+agentic-commerce-protocol/agentic-commerce-protocol	Apache-2.0 (10947B)	Apache-2.0	CABECERA		main/LICENSE	CAMBIA
+forter/trusted-agentic-commerce-protocol	MIT (1062B)	MIT	CABECERA	atribucion	main/LICENSE	CAMBIA
+schemaorg/schemaorg	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL
+google/schema-dts	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL
+scrapinghub/extruct	BSD-3-Clause	BSD-3-Clause	CUERPO	sin titulo, resuelto por clausulas	master/LICENSE	IGUAL
+digitalbazaar/jsonld.js	BSD-3-Clause (leída del archivo)	BSD-3-Clause	CUERPO	sin titulo, resuelto por clausulas	main/LICENSE	CAMBIA
+api-platform/schema-generator	MIT (leída del archivo)	NO_RESUELVE	NINGUNO		main/LICENSE	CAMBIA
+AnswerDotAI/llms-txt	Apache-2.0	Apache-2.0	CABECERA		main/LICENSE	IGUAL
+OvertureMaps/schema	CC-BY-4.0	CC	CABECERA		main/LICENSE	CAMBIA
+webmachinelearning/webmcp	W3C Software and Document License	NO_RESUELVE	NINGUNO		main/LICENSE.md	CAMBIA
+UnionInternationalCheminsdeFer/OSDM	Apache-2.0 (`LICENSE`, 11374B)	Apache-2.0	CABECERA		master/LICENSE	CAMBIA

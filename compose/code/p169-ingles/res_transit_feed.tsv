@@ -1,0 +1,101 @@
+full_name	stars	pushed_at	archived	lic_api	description
+jonthornton/MTAPI	327	2026-09-19	False	None	JSON proxy server for the MTA's realtime New York City subway feed
+ad-freiburg/pfaedle	308	2026-12-13	False	GPL-3.0	Precise map-matching for public transit feeds. Generates high-quality GTFS shapes from OSM data.
+transitland/transitland-atlas	204	2026-12-31	False	CC-BY-4.0	an open directory of mobility feeds and operators — powers both Transitland v1 and v2
+UrbanAnalyst/gtfsrouter	107	2026-11-09	False	None	Routing and analysis engine for GTFS (General Transit Feed Specification) data
+CUTR-at-USF/gtfs-realtime-validator	99	2023-09-14	True	NOASSERTION	Java-based tool that validates General Transit Feed Specification (GTFS)-realtime feeds. See https://github.com/MobilityData/gtfs-realtime-validator for the latest!
+simovilab/databus-admin	84	2025-08-22	False	Apache-2.0	Web-based administrative dashboard for transit operators to manage GTFS datasets and configure real-time feeds
+itinero/GTFS	72	2022-04-25	False	MIT	.NET implementation of a General Transit Feed Specification (GTFS) feed parser.
+public-transport/gtfs-rt-inspector	60	2026-02-26	False	ISC	Web app to inspect & analyze any GTFS Realtime feed.
+ipea/gtfstools	58	2026-11-09	False	NOASSERTION	General Transit Feed Specification (GTFS) Editing and Analysing Tools
+tulsawebdevs/django-multi-gtfs	55	2023-02-10	False	Apache-2.0	Django app to import and export General Transit Feed Specification (GTFS)
+public-transport/european-transport-operators	51	2021-07-23	True	None	NOT UP-TO-DATE ANYMORE, UNMAINTAINED. CHECK european-transport-feeds INSTEAD. List of european long-distance transport operators, available API endpoints, GTFS feeds and client modules.
+planarnetwork/gb-transit	40	2027-01-01	False	None	DTD feed importing, timetable conversion and GTFS tooling
+richwolf/transit	38	2022-08-22	False	MIT	The Swiftiest way to work with GTFS data feeds.
+denysvitali/gtfs-server	38	2022-12-07	False	MIT	A General Transit Feed Specification (GTFS) server written in Rust
+MobilityData/GTFS_Schedule_Best-Practices	33	2024-05-21	True	NOASSERTION	Best Practices for structuring General Transit Feed Specification Schedule data
+planarnetwork/transxchange2gtfs	30	2026-10-01	True	None	tool to convert transxchange data into a GTFS feed
+transitland/mapzen-gtfs	29	2018-12-07	False	MIT	Python library for reading and writing GTFS feeds
+jcwong86/GTFS_Explore_Tool	29	2012-08-01	False	None	A postgres based analysis of transit service from a GTFS feed using TCQSM based methodologies and batch analysis tools.
+transitland/gtfs-archives-not-hosted-elsewhere	29	2026-03-19	True	None	A source for GTFS feed files available nowhere else. URLs are stable. To send in an updated archive or add a new feed, e-mail file to hello@transit.land
+Jouca/IDFM_GTFS-RT	26	2026-12-29	False	MIT	Real-time transit data bridge converting IDFM (Île-de-France Mobilités) feeds to standardized GTFS-Realtime Protocol Buffers
+mapbox/nepomuk	24	2023-03-24	False	MIT	A public transit router for GTFS feeds (currently only static) written in modern c++
+nolanbconaway/underground	23	2026-09-01	False	None	Utilities for NYC's realtime MTA data feeds.
+transitland/distributed-mobility-feed-registry	21	2026-12-17	False	None	a JSON-based data schema to catalog mobility/transit/transportation data feeds
+derhuerst/hafas-gtfs-rt-feed	21	2024-04-18	False	NOASSERTION	Format HAFAS data as GTFS Realtime.
+r-transit/gtfsio	19	2026-10-08	False	NOASSERTION	Read and Write General Transit Feed Specification (GTFS)
+transitland/feed-registry	19	2020-10-29	True	MIT	a directory of public-transit operators and their authoriative data feeds; a view into the Transitland v1 Datastore API
+jamespfennell/gtfs	18	2025-07-16	False	MIT	Go library for parsing GTFS static and realtime feeds
+livarb/transitmap-realtime	17	2017-02-02	False	None	Webapp for fetching vehicle positions from a SIRI Vehicle Monitoring (VM)-feed and displaying a map via Leaflet w/ plugins.
+noisecapella/bostonbusmap	17	2025-11-21	False	NOASSERTION	An app which uses the MBTA's data feed to display public transit predictions and vehicle locations
+ishan-marikar/metro-colombo	17	2026-12-30	False	MIT	Live bus map and trip planner for Lanka Metro Transit (LMT) buses in Colombo. No account, no NIC, in English, Sinhala and Tamil. Open API, GTFS feeds and a public archive of every bus position.
+npaton/gogtfs	15	2013-10-04	False	MIT	GTFS (Google Transit feed specification) package for the Go language. Also an infant Go webapp to visualize and eventually edit/save GTFS data.
+gocarta/gtfs	13	2026-08-21	False	None	the official General Transit Feed Specification for Chattanooga's transit agency
+transitland/transitland-feed-registry	13	2015-10-06	True	NOASSERTION	[DEPRECATED] a machine-readable registry of transit data feeds
+ai4up/gtfs2nx	13	2026-10-09	False	MIT	Convert GTFS feeds to realistic, routable NetworkX graph.
+hiposfer/o2g	13	2019-08-13	False	MIT	A simple tool to extract GTFS feed from OpenStreetMap.
+public-transport/sample-gtfs-feed	13	2024-06-25	False	ISC	An imaginary GTFS data set used for testing.
+derhuerst/berlin-gtfs-rt-server	13	2026-09-16	True	NOASSERTION	Expose Berlin & Brandenburg transit data as a GTFS-RT feed.
+nelsonquesado/GTFSwizard	13	2026-11-28	False	None	GTFSwizard is a set of tools for creating, exploring and manipulating General Transit Feed Specification (GTFS) files in R.
+dahlbys/GTFSimple	12	2014-03-08	False	None	Creates a general transit feed used by Google Transit.
+bretwalker/gtfs-realtime-display	12	2013-09-13	False	None	Google Transit Feed Specificiation viewer
+vycius/gtfs-realtime-inspector	12	2023-05-12	False	MIT	Inspect, visualise and analyse GTFS Realtime feeds in your browser
+MobilityData/GTFS_Realtime_Best-Practices	11	2024-05-21	True	None	Best Practices for structuring General Transit Feed Specification Realtime data
+WorldBank-Transport/Transitime	10	2014-12-06	False	None	Code for improving accuracy of GTFS feeds with transit GPS data (alpha version)
+4rterius/cgtfs	10	2019-08-22	False	MIT	C library to read GTFS feeds
+hove-io/ntfs-specification	8	2026-07-24	False	Apache-2.0	Navitia Transit Feed Specification
+wlach/halifax-transit-feed	8	2010-01-30	True	None	Compilable and useable Google Transit Feed for Halifax
+ipublic/live_transit_api	8	2013-05-29	False	None	RESTful API for accessing Montgomery County, Maryland Ride On bus feeds
+transitnownash/gtfs-rails-api	8	2027-01-01	False	None	🚌🚈 General Transit Feed Specification (GTFS) API in Rails
+Esri/gtfsrealtime-for-geoevent	8	2024-09-19	False	Apache-2.0	ArcGIS GeoEvent Server sample connector for GTFS (Google Transit Feed Specification) real-time feed.
+OPATP/GTFSwizard	8	2026-11-17	False	None	GTFSwizard is a set of tools for creating, exploring and manipulating General Transit Feed Specification (GTFS) files in R.
+nirholas/x402-transit	8	2026-12-26	False	Apache-2.0	Pay-per-query transit trip planner and live delay API over x402: plans ($0.002) and delay snapshots ($0.001) from a public GTFS and GTFS-Realtime feed (MBTA by default), paid in USDC on Base or Solana. Self-hosted, keyless feed, no fixtures.
+kuwayamamasayuki/GTFS-FukuokaCitySubway	8	2026-06-26	False	NOASSERTION	福岡市地下鉄のGTFS(General Transit Feed Specification )データです。
+ttezer/gtfs-analyzer	8	2026-12-31	False	MIT	EN: Browser-based open-source GTFS validator & feed quality analyzer; data stays on-device. TR: Tarayıcıda çalışan açık kaynak GTFS doğrulayıcı ve kalite analiz aracı; veri cihazınızda kalır. JP: ブラウザで動作するオープンソースGTFSバリデーター・品質分析ツール。データは端末内で処理されます。
+anastasiaclark/MTA-Mass-Transit	7	2024-06-04	False	MIT	Scripts to convert MTA Static Data feeds into shapefiles
+cookieguru/phpgtfs	7	2022-12-01	False	None	Data modeling and object writer for General Transit Feed Specification (GTFS)
+WSDOT-GIS/GTFS.NET	7	2022-06-22	False	Unlicense	A .NET library for reading General Transit Feet Specification files.
+CUTR-at-USF/transit-feed-quality-calculator	7	2022-06-28	True	NOASSERTION	A tool that uses the gtfs-realtime-validator to calculate the quality of a large number of GTFS-realtime feeds
+theandrewbailey/t-time	7	2024-03-17	False	None	GTFS (public transit feed) to HTML time table processor
+roataway/gtfs-data	7	2023-03-30	False	None	Google Transit Feed Specification (GTFS) data for public transport in Chișinău
+planarnetwork/eurostar2gtfs	7	2025-02-19	True	None	Create a GTFS feed from the Eurostar timetable
+U-Shift/GTFShift	7	2026-11-26	False	GPL-3.0	Explore and analyse General Transit Feed Specification (GTFS) files with a focus on urban mobility
+jamesrwilliams/gtfs-to-sql	7	2019-07-09	True	MIT	A SQL load script for importing General Transit Feed Specification (GTFS) files into an SQL database.
+JPhant/JPhant_Java_Based_Phant_Library	7	2014-07-29	False	None	JPhant: Java Library for PHant Access  https://github.com/JPhant/JPhant_Java_Based_Phant_Library  *** Features ***   Fully Configurable (Public/Private/Delete Keys, Fieldnames, BaseURL, ProxyHost & Port, use GET or POST.)   Can Handle multiple simultaneous Phant Data Streams in same program.   Can use GET or POST (Using POST will encrypt your PrivateKey and Data in transit.)   Can Send/Receive any Character 0 through 127   Support for Paging (Data > 50K.)    * Add Data using Get or Post Methods (Configurable.)   * Get Data in efficient Format: String[][] aaExample = { {"Field1", "Field2"}, {"Value1", "Value2"}... }   * (Or Get Data in Raw Formats - Csv, Json, Jsonp.)   * Clear all Data   * Get Status in efficient Format (a Stats class encapsulating Cap, PageCount, Remaining, and Used.)   * (Or Get Status in Raw Formats - Csv, Json, Jsonp.)   * Get Rate Limits (Limit, Remaining, Reset - only valid after addData().)   * Convert to/from supported Data Structures (String[][] and ArrayList<ArrayList<String>>.)   * Smart CSV Extraction (handles embedded Quotes, Commas, Carriage Returns, and Line Feeds.)   * Automatic Retries on HTTPConnection Errors (up to 5 retries.)   * Can optionally use a ProxyHost and Port (if you're behind a company Firewall/Proxy Server.)  -------------------------------------------------------------------------   I'm going to be very busy for the next few months, and can't develop this further.  I hereby put this "as is" in the Public Domain, I hope someone will pick it up and run with it. Here is a quick overview...  ------------------------------------------------------------------------- To use:  1) --- Initialize --- 1a) Create a class that implements JPhantConfig and enter the appropriate Keys and Fieldnames.     (see JPhant_Config_0.java for an example.)  2) --- Configure --- 2a) Instantiate a JPhant instance, for example...     JPhant jPhant0 = new JPhant(new JPhant_Config_0());  3) --- High Level Commands --- 3a) To Clear All data...     jPhant0.clear();  3b) To Add Data (Fieldnames must exactly match Fields Phant Stream was created with...     String[][] aasAddData = new String[][] { {"Field1", "Field2"}, {"Value1", "Value2"} };     jPhant0.addData(aasAddData);  3c) To Get Data...     String[][] aasGetData = jPhant0.getData();     for(String[] asRow : aasGetData) {         for(String sField : asRow) {             System.out.print(sField+", ");         }         System.out.println();     }  3d) To Get Status...     jPhant.Stats jpsStats0 = jPhant0.getStatus();     System.out.println("jpsStats0="+jpsStats0.toString());  3e) To Get Rate Limits...     System.out.println("getXRateLimitLimit()="+jPhant0.getXRateLimitLimit());     System.out.println("getXRateLimitRemaining()="+jPhant0.getXRateLimitRemainin());     System.out.println("getXRateLimitReset()="+jPhant0.getXRateLimitReset());  4) --- Low Level Raw Data Commands --- 4a) To get Data in Raw Format...     System.out.println("getData.CSV="+jPhant0.getData(JPhant.Format.csv).replace("\r", "\\r").replace("\n", "\\n"));     System.out.println("getData.JSON="+jPhant0.getData(JPhant.Format.json).replace("\r", "\\r").replace("\n", "\\n"));     System.out.println("getData.JSONP="+jPhant0.getData(JPhant.Format.jsonp).replace("\r", "\\r").replace("\n", "\\n"));  4b) To get Status in Raw Format...     System.out.println("getStatus.CSV="+jPhant0.getStatus(JPhant.Format.csv).replace("\r", "\\r").replace("\n", "\\n"));     System.out.println("getStatus.JSON="+jPhant0.getStatus(JPhant.Format.json).replace("\r", "\\r").replace("\n", "\\n"));     System.out.println("getStatus.JSONP="+jPhant0.getStatus(JPhant.Format.jsonp).replace("\r", "\\r").replace("\n", "\\n"));  ------------------------------------------------------------------------- Phant returns data in CSV Format like...   Field1, Field2   Value1, Value2   ...   , ...  So the most obvious data structure to use is something like...   String[][] aaExample = { {"Field1", "Field2"}, {"Value1", "Value2"}... }  And the Collection equivalent...   ArrayList<ArrayList<String>> alalData = new ArrayList<ArrayList<String>>();  There are functions to support converting to/from String[][] and ArrayList<ArrayList<String>>.   toStringArrayListOfStringArrayLists(String[][])   toStringArrayOfStringArrays(ArrayList<ArrayList<String>>)  As a convenience, if these two functions are passed null, they return the first element filled in with Fieldnames.  You can handle multiple Phant Streams in one program with separate Phant variables and Configurations, like...   JPhant jPhant0 = new JPhant(new JPhant_Config_0());   JPhant jPhant1 = new JPhant(new JPhant_Config_1());  ------------------------------------------------------------------------- What isn't working yet...   * It should support the entire UTF-8 Character set, but appears to only work for characters 0 through 127.   * Has support for Paging when Data > 50K, but doesn't appear to be working as I expected.   * I was going to add support for the Timestamp Field that Phant automatically returns.   * AddData() only adds the first row of data passed to it, I was going to add Bulk Updates when multiple rows of data are passed in.  ------------------------------------------------------------------------- I hope that when this other project that is pulling me away is over, I can get back to this. In the mean time, feel free to develop it as you see fit.
+derhuerst/generate-gtfs-flex	6	2025-03-13	False	ISC	Given a GTFS Static feed, add GTFS Flex v2 to model on-demand public transport service.
+OpenDataVBB/gtfs-rt-feed	6	2026-12-04	False	ISC	Continuously matches realtime VDV-454 transit data against GTFS Schedule and generates GTFS Realtime.
+ChelseaKR/tods-validate	6	2027-01-01	False	Apache-2.0	Beta. Validator for Transit Operational Data Standard feeds: the crew runs, deadheads and vehicle assignments that GTFS does not cover. Checks against TODS v2.1.0 with rule IDs that are never renumbered or reused, reports drift against a baseline, and ships a GitHub Action so an agency gates a bad feed before publishing.
+niyalist/gtfs-semantic-diff	6	2026-11-02	False	MIT	Semantic diff for GTFS feeds — compares two versions and reports the changes as human-recognizable events (routes discontinued, service reduced, stops renamed) ｜ 複数世代の GTFS フィードを比較し、ダイヤ改正を人間が認識できる意味的な変化として抽出・レポートする
+VolpeUSDOT/gtfs-measures	5	2018-01-25	False	CC0-1.0	Source code for OST-P/Volpe project exploring estimation of segment-level transit ridership and other measures from GTFS feeds.
+azavea/gtfs-feed-fetcher	5	2023-05-01	True	MIT	Fetch and validate transit feeds
+Trillium-Solutions/gtfs-feed-archive	5	2023-05-18	False	None	GTFS (general transit feed) archive utility
+jdamcd/gtfs-mcp	5	2026-11-15	False	MIT	MCP for GTFS public transit feeds
+vinc/timetable	5	2021-04-28	False	MIT	Construct timetables from General Transit Feed Specification (GTFS)
+pailakka/manual-gtfsrt	5	2017-04-28	False	MIT	Serves GTFS-RT feed created from editable JSON 
+bernerdschaefer/gtfs	5	2008-07-25	False	None	DataMapper models for interacting with Google Transit Feed Spec data.
+mocnik-science/gtfs2graph	5	2024-07-07	False	GPL-3.0	A command line application to convert a GTFS transit feed into different graph formats
+derhuerst/gtfs-rt-differential-to-full-dataset	5	2026-03-23	False	ISC	Transform a stream of DIFFERENTIAL-mode GTFS Realtime (GTFS-RT) FeedEntities into a FULL_DATASET-mode feed.
+conveyal/regional-commute-analysis	5	2016-10-24	False	None	Using LODES data, the OTP Journey Profiler, OSM Street Data, & transit feeds - analyze commutes for a region
+tspannhw/gtfs	5	2024-09-19	False	Apache-2.0	GTFS / ProtoBuf Data
+five59/GTFS-Builder	4	2015-04-03	False	Apache-2.0	Tool to generate General Transit Feed Spec (GTFS)-Compliant Packages for Transit authorities
+lodenrogue/GTFS-Builder	4	2016-07-30	False	None	A simple way for agencies to create and edit General Transit Feed Specification (GTFS) data.
+whubsch/gtfstoosm	4	2026-01-24	False	MIT	🚌 Python tool that converts GTFS transit feeds to OpenStreetMap relations.
+ottawatransitauthority/ottawa-transit-feed	4	2010-04-19	False	NOASSERTION	Generates a General Transit Feed for Ottawa.
+Inbakumana-U/pulse-transit-feeder	4	2026-09-07	False	None	
+MobilityData/gtfs-reference	4	2018-06-25	False	None	A reference for structuring General Transit Feed Specification data
+derhuerst/hamburg-gtfs-rt-server	4	2023-05-05	True	NOASSERTION	Expose Hamburg transit data as a GTFS-RT feed.
+jestin/CivicTransit	4	2013-06-02	False	None	My project for the National Day of Civic Hacking.  This is to read and standardize the data feeds of public transit systems.
+gabrielAHN/gtfs-duckdb	4	2026-12-29	False	MIT	GTFS DuckDB Extension: GTFS transit feed functions for DuckDB (native and WASM)
+aytee17/gtfs-to-sqlite	4	2018-07-19	False	MIT	Generate an SQLite database from a GTFS feed. 
+deryclem/trenitalia-gtfs	4	2026-12-28	False	NOASSERTION	GTFS feed for Trenitalia, converted from their official NeTEx feed
+transitland/transitland-ruby-client	4	2016-06-27	False	MIT	This Ruby library wraps the Transitland Datastore API, which allows querying of feeds, stops, routes, and other public-transit data from around the world
+jqueguiner/gtfs	4	2026-12-21	False	None	Open public-transport catalog — every operator's GTFS, organised country/city/operator. 2879 feeds, 75 countries. Priority FR+US.
+GreaterDenverTransit/RTD-gtfs-data	4	2025-09-04	False	None	(Static GTFS Feeds) and (Ridership by Trip and Stop) for RTD network
+strada-360/gtfs-lens	4	2026-05-28	False	None	GTFS Lens lets anyone inside a transit agency actually see what their feed contains, without touching a spreadsheet or writing SQL. 
+trein/gtfs-java	3	2014-09-28	False	MIT	General Transit Feed Specification implementation in Java.
+kthompson23/SQL-Server---GTFS-parser-builder-	3	2012-04-05	False	None	A small utility to parse General Transit Feed Specification (GTFS) text files and build a relational database.
+kurtishouser/gtfs-viewer	3	2020-08-11	False	None	GTFS Viewer is a single page application that displays transit information using the General Transit Feed Specification (GTFS).
+derhuerst/nahsh-gtfs-rt-server	3	2022-01-18	False	NOASSERTION	Expose Schleswig-Holstein & Hamburg transit data as a GTFS-RT feed.
+randomf/spark-gtfs	3	2018-01-05	False	BSD-2-Clause	Apache Spark library for handling General Transit Feed Specification data files.
+TripBlazer/TripBlazer	3	2015-08-19	False	None	Desktop application for viewing and editing General Transit Feed Specification (GTFS) data.
+TheAntiCarCollective/transitland-rest-client	3	2023-11-23	False	MIT	Easy to use, minimal, and simple implementation of the Transitland v2 REST API for fetching GTFS, GTFS Realtime, GBFS, and MDS data in Javascript and/or Typescript.

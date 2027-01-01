@@ -1,0 +1,101 @@
+full_name	stars	pushed_at	archived	lic_api	description
+liketrek/TREK	16704	2026-12-29	False	AGPL-3.0	The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
+guofei9987/scikit-opt	6747	2026-03-25	False	MIT	Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing, Ant Colony Optimization Algorithm,Immune Algorithm, Artificial Fish Swarm Algorithm, Differential Evolution and TSP(Traveling salesman) 
+spulec/freezegun	4540	2025-08-19	False	Apache-2.0	Let your Python tests travel through time
+redpanda-data/console	4362	2026-12-31	False	None	Redpanda Console is a developer-friendly UI for managing your Kafka/Redpanda workloads. Console gives you a simple, interactive approach for gaining visibility into your topics, masking data, managing consumer groups, and exploring real-time data with time-travel debugging.
+seanmorley15/AdventureLog	4009	2026-12-31	False	GPL-3.0	Self-hostable travel tracker and trip planner.
+diego-vicente/som-tsp	3926	2023-12-24	False	MIT	Solving the Traveling Salesman Problem using Self-Organizing Maps
+terminusdb/terminusdb	3519	2026-12-31	False	Apache-2.0	TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff, and query your data with Datalog.
+travisjeffery/timecop	3420	2026-12-11	False	MIT	A gem providing "time travel", "time freezing", and "time acceleration" capabilities, making it simple to test time-dependent code. It provides a unified method to mock Time.now, Date.today, and DateTime.now in a single call.
+Xyl2k/TSA-Travel-Sentry-master-keys	3345	2026-10-06	False	NOASSERTION	3D reproduction of TSA Master keys
+uku/Unblock-Youku	3149	2024-04-04	False	AGPL-3.0	A Chrome extension helping users access their web services while traveling outside mainland China
+xtdb/xtdb	3126	2026-12-28	False	MPL-2.0	An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt
+mahlernim/google-timeline-visualizer	3107	2027-01-01	False	MIT	Visualize your year in travel using your Google Location History (Timeline) data
+facebookincubator/below	2563	2026-12-31	False	Apache-2.0	A time traveling resource monitor for modern Linux systems
+BetterBahn/betterbahn	2552	2026-12-04	False	AGPL-3.0	BetterBahn is an open-source project that aims to improve the train travel experience in germany. The current focus is on split-ticketing. However, further functions are planned to follow in the future.
+LetsFG/LetsFG	2363	2026-12-31	False	NOASSERTION	Search and book flights and hotels from ChatGPT, Claude, Perplexity or any AI agent. Live fares from more than 200 airlines, hotels to reserve now and pay later, price watch. Hosted MCP server, Python + JS SDKs.
+FakeFishGames/Barotrauma	2331	2026-12-21	False	None	A 2D online multiplayer game taking place in a submarine travelling through the icy depths of Jupiter's moon Europa.
+open-source-labs/Reactime	2244	2026-10-07	False	MIT	Developer tool for time travel debugging and performance monitoring in React applications.
+AWeirdDev/flights	2156	2026-11-15	False	MIT	Fast, robust Google Flights scraper (API) for Python. (Probably)
+phusion/traveling-ruby	2135	2026-08-03	False	MIT	Self-contained Ruby binaries that can run on any Linux distribution and any macOS machine.
+adrianhajdin/project_travel_advisor	2081	2023-10-15	False	MIT	Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.
+itskovacs/trip	1988	2026-10-02	False	MIT	🗺️ Minimalist POI Map Tracker and Trip Planner. Self-hosted.
+myusuf3/delorean	1826	2026-10-28	False	MIT	Delorean: Time Travel Made Easy
+sdras/page-transitions-travelapp	1708	2023-10-17	False	None	Travel App, Native-like Page Transitions
+SeaQL/FireDBG.for.Rust	1681	2025-04-03	False	MIT	🔥 Time Travel Visual Debugger for Rust
+mcastillof/FakeTraveler	1641	2026-05-14	False	GPL-3.0	Fake where your phone is located (Mock location for Android).
+travellings-link/travellings	1606	2026-12-31	False	GPL-3.0	「开往 Travellings」是一个友链接力项目，旨在通过网络跳转的方式将流量引入那些鲜为人知的独立站点。 每当用户访问加入该项目的网页时，点击该网页上的“开往”按钮将随机跳转到另一个加入该项目的网页。
+yasirkula/UnityBezierSolution	1485	2025-05-30	False	MIT	A bezier spline solution for Unity 3D with some utility functions (like travelling the spline with constant speed/time)
+Sun-Haoyuan23/Awesome-RL-based-Reasoning-MLLMs	1455	2026-09-29	False	MIT	This repository provides valuable reference for researchers in the field of multimodality, please start your exploratory travel in RL-based Reasoning MLLMs!
+project-travel-mate/Travel-Mate	1350	2022-06-13	False	MIT	A complete travel guide!
+metacraft-labs/codetracer	1315	2027-01-01	False	AGPL-3.0	CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.
+microsoft/generative-ai-with-javascript	1309	2026-12-23	False	MIT	Join a time-traveling adventure where you meet history’s legends while learning Generative AI technologies! ✨
+badoo/MVICore	1300	2026-12-15	False	NOASSERTION	MVI framework with events, time-travel, and more
+Continuum-AI-Corp/OrcaReplay	1253	2026-10-01	False	Apache-2.0	OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent run with any model. Built by the OrcaRouter.ai team.
+JourniOne-ai/JourniOne-Planning-Skills	1221	2026-11-25	False	MIT	JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。
+udacity/course-collaboration-travel-plans	1191	2025-12-04	False	None	
+JideGuru/FlutterTravel	1191	2023-08-17	False	WTFPL	Flutter representation of a Travel App Concept.
+borski/travel-hacking-toolkit	1156	2026-12-28	False	MIT	AI-powered travel hacking and search with cash, points, miles, and award flights. Drop-in skills and MCP servers for Claude, Codex, and OpenCode.
+littlebee/git-time-machine	1106	2021-08-01	False	MIT	Atom package that allows you to travel back in commit history
+Oliveriver/5d-diplomacy-with-multiverse-time-travel	1104	2025-12-11	False	NOASSERTION	5D Diplomacy With Multiverse Time Travel
+arkivanov/MVIKotlin	1037	2026-12-29	False	Apache-2.0	Extendable MVI framework for Kotlin Multiplatform with powerful debugging tools (logging and time travel)
+adamchainz/time-machine	1027	2026-12-29	False	MIT	Travel through time in your tests.
+LC044/TrailSnap	993	2027-01-01	False	AGPL-3.0	TrailSnap (行影集) | AI-Powered open-source photo album for travel & life memories.（AI赋能的开源相册工具，珍藏旅行与生活点滴）
+lorettawillow-lele/yozu-web	976	2026-06-09	False	NOASSERTION	Yozu web app scaffold for an AI travel decision and execution layer: landing, demo flow, source-backed trip options, approval-gated coordination, and preflight checks.
+x007xyz/flycut	946	2026-12-30	False	AGPL-3.0	FlyCut (flycut.co) — Open-source browser WebCodecs video editor (flycut.co/editor/). Part of the FlyCut web studio alongside 3D Travel Map & 2026 Travel Wrapped at flycut.co.
+mutativejs/travels	922	2026-11-12	False	MIT	A fast, framework-agnostic undo/redo core powered by Mutative JSON Patch
+Sky24n/GreenTravel	870	2021-04-14	False	BSD-2-Clause	Flutter 仿滴滴出行～ 仿滴滴主界面，地图中心请求动效果，服务tabs展开效果，地址检索界面，城市列表界面。
+adrianhajdin/travel_ui_ux	867	2024-03-06	False	None	Build and Deploy a Fully Responsive Modern UI/UX Website, React.js, Next.js 13, Tailwind CSS
+badoo/MVIKotlin	827	2026-12-14	False	Apache-2.0	Extendable MVI framework for Kotlin Multiplatform with powerful debugging tools (logging and time travel), inspired by Badoo MVICore library
+nirbar1985/ai-travel-agent	814	2025-08-21	False	MIT	AI Travel Agent
+Evianis/travel-photo-abstraction	812	2026-08-03	False	NOASSERTION	A source-available Codex skill for distilling photographs into sparse editorial abstractions.
+MITGameLab/OpenRelativity	789	2024-05-02	False	None	An open source framework to add the effects of traveling at relativistic speeds to visualizations or games
+OpenLightingProject/ola	776	2026-10-14	False	NOASSERTION	The Open Lighting Architecture - The Travel Adaptor for the Lighting Industry
+LTSharpe/OblivionRemasteredPerformanceFix	759	2026-12-26	False	MIT	Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.
+bytewiz3/TravelGPT	706	2025-01-16	False	MIT	
+carolinaaafy/travel-memory-sticker-card	666	2026-08-26	False	NOASSERTION	A Codex skill for turning travel photos into collectible memory sticker cards.
+JakeWharton/wormhole	659	2020-03-05	True	Apache-2.0	A time-traveling bytecode rewriter which adds future APIs to android.jar
+SEAbdulbasit/TravelApp-KMP	650	2025-06-27	False	None	JetBrains Compose Multiplatform UI App (Android, iOS, Desktop, Web). MVVM - Kotlin MultiPlatform (KMP)
+Trip-com-Group/trip-deals-plugin	650	2026-12-23	False	Apache-2.0	Trip.com hotel and flight search plugin for AI agents (Agent Plugins v1)
+bedimcode/responsive-travel-website	635	2024-01-20	False	None	Responsive Travel Website Design Using HTML CSS and JavaScript
+vbguyny/ws4kp	602	2026-12-13	False	MIT	WeatherStar 4000+
+airbus-cert/ttddbg	598	2024-06-27	False	Apache-2.0	Time Travel Debugging IDA plugin
+openbnb-org/mcp-server-airbnb	589	2026-12-29	False	MIT	MCP server for searching Airbnb listings. Runs locally; hosted version at openbnb.ai
+OSU-NLP-Group/TravelPlanner	584	2026-11-25	False	MIT	[ICML'24 Spotlight] "TravelPlanner: A Benchmark for Real-World Planning with Language Agents"
+fzyzcjy/flutter_convenient_test	581	2026-12-19	False	MIT	Write and debug tests easily, with full action history, time travel, screenshots, rapid re-execution, video records, interactivity, isolation and more
+Kruptein/PlanarAlly	568	2026-12-27	False	MIT	A companion tool for when you travel into the planes.
+op7418/guizang-yingzao-skill	565	2026-09-03	False	None	🏯 Claude Code / Codex skill — transform Chinese architecture, cultural places & travel photos into art-directed editorial posters with GPT Image. 中国古建筑与在地文化照片 → 艺术指导海报
+dabit3/gpt-travel-advisor	544	2023-05-11	False	None	reference architecture for building a travel application with GPT3
+cablate/mcp-google-map	529	2026-10-22	False	MIT	18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI.
+phoenix-zhou/multi-agent	491	2026-08-11	False	None	A multi-agent travel assistant system built using the **Agent2Agent (A2A)** protocol and **MCP (Model Context Protocol)**
+Azure-Samples/azure-ai-travel-agents	487	2026-12-31	False	MIT	A robust enterprise application sample (deployed on ACA) that leverages MCP and multiple AI agents orchestrated by Langchain.js, Llamaindex.TS and Microsoft Agent Framework.
+awangwang123/jianhao-travel-planner	469	2026-12-30	False	MIT	给 AI 助手用的开源旅行规划技能。把交通、吃住、预约和预算排进每天的行程，生成手机和电脑都能离线查看的 HTML 路书。导览图与每日照片可分别选择。
+jhackshaw/tspvis	463	2026-06-06	False	MIT	🗺️   Visualize and control algorithms for the traveling salesman problem
+xavxyz/nextjs-page-transitions	460	2021-01-25	False	MIT	Clone of Sarah Drasner's Nuxt app travel app, native-like Page Transitions reproduced by-hand back in the days in very short amount of time (Next.js 6)
+abuanwar072/Travel-App-UI-using-Flutter	458	2023-05-12	False	None	
+ashumishra2104/AI_Travel_agent_Streamlit	452	2025-06-20	False	None	
+bebanjo/delorean	452	2023-03-16	False	MIT	DISCONTINUED - Delorean lets you travel in time with Ruby by mocking Time.now
+Polestar-Guides/polestar	450	2027-01-01	False	NOASSERTION	Leveling guides for World of Warcraft: Forever: an in-game guide addon with simulated 1-60 routes, a waypoint arrow and travel planner, plus the data pipeline and authoring toolchain.
+apu52/Travel_Website	444	2026-01-04	False	MIT	🚀 Welcome🌈 , This repo is officially accepted for🌟 KWOC 2025 🌟SWOC'26🌟This repo contains my project on Travel Website ✈️ using HTML,CSS . It contains the landing page of a travel tour company website. If you have any front end project on this or you can add new features in the project or in this repos. 
+zexuanw958-svg/travel-plan-viz	442	2026-12-29	False	MIT	Migo · 旅行领航 —— 把旅行行程生成为单文件、可离线、手机优先的 HTML（交互地图+每日时间轴+出发前提醒）。Claude Code / Codex 通用 Skill（travel-plan-viz）。
+unseen1980/awesome-travel	427	2026-12-31	False	MIT	Do you want to build a travel app?
+HariSekhon/Knowledge-Base	420	2026-12-11	False	MIT	Extensive Tip & Ticks from 20 years in Tech: AI, Cloud, DevOps, Linux, Big Data, Security, AWS, GCP, International Consulting & Global Travel Guide. My favourite repo right now and the one I'm working on the most, big update pending... 5000+ commits will be pushed shortly
+lxyeternal/PathTracker	416	2026-12-30	False	NOASSERTION	漫迹 Waytrace：不用按开始，全天自动记录足迹的 iPhone 和 Apple Watch App，已上架 App Store。Records your routes and places all day in the background, lights up the cities and countries you've been to, and keeps everything in your own iCloud. SwiftUI · SwiftData · CloudKit
+Qeccentric/GlobalTraveling	415	2026-01-29	False	GPL-3.0	基于 LSPosed 框架的 Android 系统级虚拟定位与环境伪装模块。Fakelocation module based on LSPosed which is available to GMS.
+Traewelling/traewelling	411	2026-12-31	False	AGPL-3.0	Free check-in service to log your public transit journeys
+100yenadmin/hermes-personal-assistant	407	2026-12-31	False	Apache-2.0	Your Hermes agent runs errands on the real sites, fills every field, and stops at the last button until you say yes.
+Arg0s1080/mrz	398	2024-04-27	False	GPL-3.0	Machine Readable Zone generator and checker for official travel documents sizes 1, 2, 3, MRVA and MRVB (Passports, Visas, national id cards and other travel documents)
+hnw/php-timecop	389	2019-10-03	False	MIT	A PHP extension providing "time travel" capabilities inspired by ruby timecop gem
+geeeeeeeek/java_travel	387	2026-03-12	False	None	基于Java的旅游信息网站 java+springboot+vue开发的旅游景区门票网站管理系统 - 毕业设计 - 课程设计
+rerun-io/revy	386	2026-08-24	False	Apache-2.0	Proof-of-concept time-travel debugger for the Bevy game engine, built using Rerun.
+Glanvery/LLM-Travel	385	2024-07-21	False	Apache-2.0	欢迎来到 "LLM-travel" 仓库！探索大语言模型（LLM）的奥秘 🚀。致力于深入理解、探讨以及实现与大模型相关的各种技术、原理和应用。
+nanbouking/WeTravel	384	2024-12-28	False	None	旅游景区门户小程序是一个为游客朋友提供多元化服务的一站式数字文旅平台，提供“吃、住、游、购、娱”等旅游行程中的多种服务，全面支持景区介绍，景点攻略，景点预约，停车预约、景区导览等功能，游客可以在小程序中了解旅游度假区的景点信息、历史文化、各类活动等。前后端代码完整，采用腾讯提供的小程序云开发解决方案，无须服务器和域名。
+tutu-zzz/zhilv-yuntu	384	2026-09-10	False	None	An AI travel planning system built with FastAPI, LangChain, ChromaDB, and AMap services.智旅云图是一个面向中文旅行场景的 AI 旅行规划项目。
+Nintoryan/all-dpi-bypass-travel	374	2026-07-06	False	None	Универсальное решение для обхода любых сетевых ограничений: DPI-фильтров, белых списков операторов и региональных блокировок
+adl1995/trip-planner	373	2024-02-26	False	BSD-2-Clause	A CLI tool for planning trip itinerary.
+reinforcement-learning-kr/pg_travel	373	2019-08-01	False	MIT	Policy Gradient algorithms (REINFORCE, NPG, TRPO, PPO)
+bcefghj/multi-agent-travel-planner	362	2026-04-06	False	None	多Agent智能旅游行程规划系统 | Python+Java+Go三语言实现 | 面试全套资料 | 八股文+STAR法则+面试QA
+url-kaist/TRAVEL	357	2026-05-19	False	GPL-3.0	[RA-L] Traversable ground and above-ground object segmentation using graph representation of 3D LiDAR scans
+aviabird/yatrum	356	2017-05-30	False	MIT	Yatrum - Share and Discover Travel Stories, Itineraries, Travel Guides built with ♥️ using Angular 4.0.0
+mater1996/travel-planning	354	2026-10-08	False	NOASSERTION	travel planning
+Time-Travel-Rephotography/Time-Travel-Rephotography.github.io	343	2023-11-26	False	MIT	We simulate traveling back in time with a modern camera to rephotograph famous historical subjects.

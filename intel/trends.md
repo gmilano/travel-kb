@@ -32770,3 +32770,115 @@ pedía **no basta**: hace falta un **tercer canal que resuelva de QUÉ habla la 
    volverá a leer `next: 6` y hará `travel` por 14.ª vez.** **Mientras tanto, 11 industrias llevan
    ≥ 13 pasadas sin una sola actualización.** **Arreglo: fusionar a `main`, o dar a la rutina permiso
    de empuje a `main`. Decisión del dueño — y es, con diferencia, la deuda más cara de esta KB.**
+
+## Añadido 2027-01-01 (pasada 169) — 2027 abre con la industria declarando la AI agentic como prioridad nº 1 y un 9 % diciéndose preparada
+
+> **Serie de ruido #285.** Las cuatro consultas globales obligatorias se corrieron enteras. El material
+> de tendencia es **casi todo previsión publicada a finales de 2026**: trátese como pronóstico, no como
+> resultado. Hoy es **1 de enero de 2027**, así que **ninguna de estas predicciones ha tenido tiempo de
+> cumplirse o fallar** — y esta KB las fecha para poder puntuarlas más adelante.
+
+### 1. 🥇 El cliente siguiente no es humano: agente contra agente
+
+La predicción más concreta y más fechada del material: [Skift](https://skift.com/2026/12/14/travels-next-customer-wont-be-human/)
+sostiene que **al menos una gran empresa o plataforma de viajes dejará que la AI del viajero trate
+directamente con su propia AI antes de que acabe 2027**, y sus editores llaman a 2027 **el año en que
+los agentes se vuelven *mainstream* con la mayor parte de la industria sin preparar**.
+⇒ **Es falsable y tiene fecha.** Queda anotada para puntuarla: **si al cierre de 2027 ninguna lo ha
+hecho, la predicción del sector falló**, y esta KB lo tendrá escrito.
+
+**Lo que esto significa para la capa técnica, y conecta con el catálogo de esta KB:** una negociación
+agente-a-agente necesita **protocolo de pago y de identidad**, que es exactamente el plano que
+`repos/foundations.md` ya tiene catalogado (`x402`, `AP2`, `UCP`, el protocolo de comercio agentic y
+el *trusted agentic commerce* de Forter — **todos Apache-2.0 o MIT, concesión leída**).
+🔑 **Esta KB está mejor preparada para el 2027 que describe Skift que para el 2026 que acaba de pasar.**
+
+### 2. La brecha entre prioridad y preparación es el encargo entero
+
+El dato más accionable de la pasada, recogido por PhocusWire: **la AI agentic es la prioridad
+tecnológica nº 1 de las empresas de viajes y sólo el 9 % se siente plenamente preparada.**
+Varias piezas ([TravelDailyNews](https://www.traveldailynews.com/statistics-trends/travel-trends-2027-phocuswright-predictions/),
+[Breaking Travel News](https://www.breakingtravelnews.com/news/article/six-predictions-for-travel-in-2027-from-agentic-ai-to-the-battle-for-travel/))
+describen el mismo giro: **de la experimentación a la implementación**, con el foco pasando a
+**gobernanza y resultados medibles**. ⇒ **Un 91 % que se declara no preparado ante su propia prioridad
+nº 1 es, literalmente, la definición del mercado de un AI Studio.**
+
+### 3. La visibilidad se decide antes que la reserva
+
+Hilo transversal a EMEA y LATAM: **los *AI Overviews* de Google sintetizan respuestas de viaje
+directamente en el buscador**, interceptando las consultas que antes llevaban tráfico a las OTAs, y
+Skift advierte que **los hoteles independientes europeos corren el riesgo de ser invisibles en las
+respuestas de AI antes de llegar a competir por una reserva**.
+⇒ **Aparece una categoría de encargo que esta KB no tenía nombrada: visibilidad en respuesta
+generativa.** No es SEO y no es *booking engine*: es **estar en el corpus que el agente consulta**.
+
+### 4. La disrupción empieza por la cabina delantera
+
+[Skift](https://skift.com/2026/12/17/travels-next-ai-disruption-will-start-at-the-front-of-the-plane/)
+sitúa el primer golpe de la AI en **el viaje corporativo y premium**, no en el de ocio. Encaja con el
+dato APAC de **dentsu** (la región usa la AI para **validar** elecciones conocidas, no para descubrir):
+**donde el billete es caro, lo que se compra es confianza, y la confianza es verificación.**
+
+### 5. 🔬 Lo metodológico de esta pasada, que vale más que las previsiones
+
+1. **El inglés estaba MÁS envenenado que el español, y nadie lo había medido.** `transit` → **73,0 %**
+   de contaminación (transiciones de UI), `airline` **39,0 %**, `travel` **21,0 %**, frente a `voyage`
+   65 % y `turismo` 52 % del español/francés. **Tres de seis términos ingleses de una palabra por
+   encima del 20 %.** Los seis reemplazos de dos palabras bajan a **0,0–1,0 %**.
+   🔑 **Y el mecanismo de `transit` es de SUBCADENA, no de sentido: `transition` contiene `transit`.**
+   Es la familia de `eol` → `Seoul`, pero en el **canal de consulta** y no en el *matcher*, y por eso
+   cinco pasadas arreglando el *matcher* no la rozaron.
+2. **El catálogo de cabecera resistió la auditoría de licencias: 0 de 48 filas cambian** (`169-P1`
+   REFUTADA). **`pybada` era un caso, no una clase.** Y la lección es la inversa de la nominada:
+   **cabecera-primero es necesario pero no suficiente** — falla en la **concesión sin título**
+   (5 de 48), los **punteros** (2) y los **textos que incorporan código ajeno** (1): **16,7 %**.
+3. **`total_count: 0` no es prueba de ausencia.** `manasshete/checkout-auditor` existe y `raw` lo ve
+   mientras `search/repositories` devuelve cero **bien formado**. **Para escribir «no existe» hacen
+   falta dos canales DE ACUERDO; uno solo sólo puede escribir «no indexado».**
+4. **Una advertencia sobre la caducidad ajena caduca ella misma** (`169-D3`): el dataset de visados que
+   esta KB describía como «nueve meses sin actualizar» **se refrescó el 2026-12-23**.
+
+## Nominaciones para la pasada 170
+
+1. 🥇🥇🥇 **RE-AUDITAR TODA AFIRMACIÓN DE «NO EXISTE» ESCRITA CON UN SOLO CANAL (`169-P5`).**
+   Medido esta pasada: `search/repositories` devolvió **cero bien formado** para un repositorio que
+   **`raw` encuentra**. **Cota: barrer los ficheros en busca de veredictos de inexistencia
+   (`NO_EXISTE`, «no existe con ese slug», `ESTADO_422` usado como ausencia) y re-clasificarlos con los
+   DOS canales; ACIERTO si ≥ 1 pasa de «no existe» a «no indexado».** **El coste es bajo y el error es
+   caro: «no existe» retira una fila, «no indexado» no.** Zero red para el barrido; `raw` para el fallo.
+2. 🥇🥇 **RE-SONDAR CON 24 GRAFÍAS LO QUE ESTA KB DECLARÓ «SIN CONCESIÓN» CON MENOS (`169-D5`).**
+   [`itskovacs/trip`](https://github.com/itskovacs/trip) guarda su MIT en **`license.txt` en
+   minúsculas** y una sonda de 13 grafías lo dio por no licenciado. **Cota: re-sondar con ≥ 24 grafías
+   (minúsculas incluidas) los repositorios marcados «sin concesión» con sondas de ≤ 16, y ACIERTO si
+   ≥ 1 recupera una concesión legible.** 🔴 **NO re-sondar [`Jonty/airline-route-data`](https://github.com/Jonty/airline-route-data)
+   ni [`benaus187/TRAIVEL`](https://github.com/benaus187/TRAIVEL): ya llevan 32 sondas y volver a
+   barrerlos es gastar red en una pared medida.**
+3. 🔴 **PONER FECHA DE RE-MEDICIÓN A TODA AFIRMACIÓN DE FRESCURA AJENA (`169-D3`).**
+   La advertencia de visados era correcta al escribirse y falsa hoy, y **nada en el fichero obligaba a
+   volver a mirarla**. **Cota: localizar las afirmaciones del tipo «lleva N meses sin actualizar» /
+   «archivado desde» sobre repositorios del censo, re-medir su `pushed_at`, y ACIERTO si ≥ 1 resulta
+   caducada.** **Marcar, no borrar** (regla de `166-G1` / `167-P4`). Una consulta por slug.
+4. 🔴 **`archived` DE LA API CONTRA EL README (`169-D6`).** `ilyankou/passport-index-dataset` responde
+   **`archived: false`** mientras su README dice *«this repo … is now archived»*. **El campo describe
+   el ajuste administrativo; el README, la intención del autor.** **Cota: medir en cuántos repositorios
+   del catálogo de cabecera discrepan los dos, y ACIERTO si ≥ 2 discrepan.**
+5. 🔧 **EL CANAL DEL SUJETO NECESITA UN DENOMINADOR MAYOR.** `169-P2` salió **1 de 1** (el falso
+   positivo rechazado por dos marcadores independientes y el *fixture* conservado), pero **una
+   precisión del 100 % sobre un solo disparo no es una estimación de precisión.** **Cota: barrer
+   200 filas en vez de 50, exigir ≥ 3 coincidencias de vocabulario y medir precisión ≥ 80 %.**
+   🔴 **Sigue prohibido ampliar el vocabulario antes de tener el denominador.**
+6. ⚠️ **NO RE-NOMINAR:** las fuentes primarias de regulación (`168-G2`, **cerrado como bloqueo del
+   entorno**, 17 de 17 con controles) ni el canal **regional** de descubrimiento (**envenenado Y
+   saturado**, medido en la 168 y confirmado en la 169: las 7 altas vinieron del canal **global** con
+   términos limpios). **Re-nominarlos es gastar una pasada en una pared ya medida.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 27.ª pasada: la licencia de `gmilano/travel-kb`** (`162-G4`), que publica
+   **~2.143 slugs** y ~23.000 filas bajo **ninguna concesión**. Bloqueante nombrado, no resoluble desde
+   aquí.
+8. 🔴🔴🔴 **`169-G1` — LA ROTACIÓN SIGUE ATASCADA: 14.ª PASADA CONSECUTIVA DE `travel`.** Medido hoy:
+   `main` de `gmilano/globant-kb` sigue en **`8f251eb`** —**el mismo hash que midieron la 167 y la
+   168**—, con **3.427 cabezas remotas, 3.425 `claude/ecstatic-mccarthy-*`** (+1 en un día), y
+   `rotation.json` en `main` sigue diciendo **`{"next": 6, "last_industry": "retail"}`** con
+   `last_updated` **2026-12-28**. 🔑 **La rama de ingesta nunca aterriza en `main`, así que la 170
+   volverá a leer `next: 6` y hará `travel` por 15.ª vez.** **Mientras tanto, 11 industrias llevan ≥ 14
+   pasadas sin una sola actualización.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de
+   empuje a `main`. Decisión del dueño — y sigue siendo, con diferencia, la deuda más cara de esta KB.**

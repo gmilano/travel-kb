@@ -11627,3 +11627,33 @@ De los candidatos que los *roundups* y el barrido global presentaron:
 Los otros 8 se caen por dominio (3) o por ausencia de concesión (5) — y ninguno de los dos motivos
 lo ve la API: el campo `license` dice `null` tanto para «no hay fichero» como para «hay fichero y no
 lo sé leer», y `stargazers_count` no sabe que un repositorio es un videojuego.**
+
+## Añadido 2027-01-01 (pasada 169) — Los *roundups* de «mejores agentes de viaje open source» recomiendan tres repositorios MIT con 16, 23 y 30 MESES sin un push
+
+> **Serie de ruido #279.** Esta pasada volvió a correr el canal de descubrimiento con una regla nueva:
+> además de leer la concesión del fichero, se midió el **`pushed_at`**. De los cuatro agentes que las
+> búsquedas de *«top open source AI agents travel»* nombran por su slug, **tres están vivos como
+> repositorio y muertos como proyecto**, y el cuarto **no tiene concesión legible**.
+> 🔑 **La licencia es lo que esta KB venía comprobando; la FECHA es lo que descarta a la mayoría.**
+
+### Altas de esta pasada (concesión leída del fichero, piso de salud y cabecera limpia)
+
+| Agente / skill | Repo | Licencia (leída del fichero) | Stars | Último push | Qué hace y por qué entra |
+|---|---|---|---|---|---|
+| **TravelPlanner** | [OSU-NLP-Group/TravelPlanner](https://github.com/OSU-NLP-Group/TravelPlanner) | **MIT** (`main/LICENSE`, 1.088 B, cláusula de atribución presente) | 584 | 2026-11-25 | *Benchmark* de planificación de viajes en el mundo real para agentes de lenguaje (ICML'24 *Spotlight*). **Es el único banco de pruebas del vertical que esta KB tiene**: mide si un agente de itinerarios cumple restricciones duras (presupuesto, fechas, lógica de conexión), no si suena bien. **Úsese como test de aceptación, no como producto.** |
+| **Japan Travel Planner AI** | [CodeByYuxuan/japan-travel-planner-ai](https://github.com/CodeByYuxuan/japan-travel-planner-ai) | **MIT** (`main/LICENSE`, 1.067 B, atribución presente) | 64 | 2026-07-29 | Planificador de viajes a Japón con AI. Pequeño y de un solo destino, pero **es un agente de itinerario completo y legible**, útil como plantilla de encargo regional (APAC) más que como base. |
+
+### Rechazos, con el motivo medido al lado
+
+| Candidato | Por qué NO entra |
+|---|---|
+| [`nirbar1985/ai-travel-agent`](https://github.com/nirbar1985/ai-travel-agent) | **MIT y 814★**, pero último push **2025-08-21** ⇒ **16 meses**. No pasa el piso de salud (push ≤ 12 meses). Es el primer resultado de varios *roundups* |
+| [`bytewiz3/TravelGPT`](https://github.com/bytewiz3/TravelGPT) | **MIT y 706★**, último push **2025-01-16** ⇒ **23 meses** |
+| [`tonykipkemboi/trip_planner_agent`](https://github.com/tonykipkemboi/trip_planner_agent) | **MIT y 142★**, último push **2024-06-19** ⇒ **30 meses**. Agentes CrewAI para planificar vacaciones: la arquitectura sigue siendo didáctica, el repositorio no está mantenido |
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | Un *roundup* lo declara *«fully open source under the MIT license»*. **No hay concesión en 24 grafías × 2 ramas** (incluidas `licence`, `license.txt` en minúsculas y `COPYING`), y **`search/repositories` no lo indexa**. Su README sí responde 200, así que **existe**: lo que no existe es la licencia que el artículo le atribuye |
+| [`Esri/public-transit-tools`](https://github.com/Esri/public-transit-tools) | 199★, push 2026-09-16, **del dominio** (herramientas GTFS para ArcGIS) y el campo `license` de la API dice **Apache-2.0**, pero **no hay fichero de concesión en 24 grafías** sobre `master`. **Regla de esta KB: el campo de la API es una afirmación de terceros.** Queda como `169-G2`, no como alta |
+| `Avril-Exoplanet/Avril` · `Polestar-Guides/polestar` · `LoicViennois/ksp-deltav-planner` | **No son del vertical**, y los tres pasan el piso de salud: descubrimiento de exoplanetas (467★), un *addon* de World of Warcraft (450★) y un calculador de Delta-V para **Kerbal Space Program** (65★). El tercero entró por *«travel planner»* — ***interplanetary travel* es un envenenamiento nuevo del término inglés** (`169-D4`) |
+
+🔑 **De 26 candidatos con piso de salud que devolvió el barrido con términos limpios, 7 son del dominio
+y adoptables y 3 son de otro plano por completo. La diferencia entre «26 resultados» y «7 filas» no la
+ve ningún campo de la API: hay que LEER la descripción** (`168-D7`, confirmado por tercera vez).

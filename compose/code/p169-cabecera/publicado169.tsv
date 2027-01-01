@@ -1,0 +1,50 @@
+graphhopper/graphhopper	Apache-2.0
+valhalla/valhalla	**MIT**
+opentripplanner/OpenTripPlanner	LGPL-3.0
+motis-project/motis	MIT
+opentripplanner/otp-react-redux	MIT
+osm-search/Nominatim	GPL-3.0
+komoot/photon	Apache-2.0
+headwaymaps/headway	Apache-2.0
+BlinkTagInc/node-gtfs	MIT
+MobilityData/gtfs-realtime-bindings	Apache-2.0
+ibi-group/datatools-ui	MIT
+punitarani/fli	MIT
+amadeus4dev/amadeus-python	MIT
+AndyQ/NFCPassportReader	MIT (1065B)
+konstantint/PassportEye	MIT (1064B)
+sivakumar-mahalingam/fastmrz	Apache-2.0 (11356B)
+eu-digital-identity-wallet/eudi-srv-verifier-endpoint	Apache-2.0 (9425B+)
+eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt	Apache-2.0
+zkpassport/circuits	Apache-2.0 (11340B)
+rarimo/passport-zk-circuits	MIT (1085B)
+imorte/passport-index-data	MIT (1056B)
+ilyankou/passport-index-dataset	SIN_FILA_DE_TABLA
+xoolive/traffic	**MIT** (`license.md` minúscula, 1069B)
+davidmegginson/ourairports-data	**Unlicense — dominio público** (1211B)
+mborsetti/airportsdata	**MIT** (1191B)
+rsadsb/adsb_deku	**MIT** (1071B)
+JeanExtreme002/FlightRadarAPI	**MIT** (1089B)
+google/travel-impact-model	**CC-BY-4.0** (18658B)
+CPLX/flighty-mcp-server	**MIT** (1079B)
+wiedehopf/tar1090	**GPL-2.0-or-later** (18339B)
+jpatokal/openflights	**AGPL-3.0** (34523B)
+wiedehopf/readsb	**GPL-3.0-or-later** (2155B, remite a `COPYING`)
+junzis/pyModeS	**GPL-3.0** (35140B)
+sdr-enthusiasts/docker-adsb-ultrafeeder	**GPL-3.0** (35149B)
+openskynetwork/opensky-api	**GPL-3.0** (35147B)
+dirkhh/adsb-feeder-image	**GPL-3.0** (35149B)
+x402-foundation/x402	Apache-2.0 (11324B)
+Universal-Commerce-Protocol/ucp	Apache-2.0 (11358B)
+google-agentic-commerce/AP2	Apache-2.0 (11359B)
+agentic-commerce-protocol/agentic-commerce-protocol	Apache-2.0 (10947B)
+forter/trusted-agentic-commerce-protocol	MIT (1062B)
+schemaorg/schemaorg	Apache-2.0
+google/schema-dts	Apache-2.0
+scrapinghub/extruct	BSD-3-Clause
+digitalbazaar/jsonld.js	BSD-3-Clause (leída del archivo)
+api-platform/schema-generator	MIT (leída del archivo)
+AnswerDotAI/llms-txt	Apache-2.0
+OvertureMaps/schema	**CC-BY-4.0**
+webmachinelearning/webmcp	**W3C Software and Document License**
+UnionInternationalCheminsdeFer/OSDM	**Apache-2.0** (`LICENSE`, 11374B)

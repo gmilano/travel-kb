@@ -1,0 +1,101 @@
+full_name	stars	pushed_at	archived	lic_api	description
+a-b-street/abstreet	8224	2025-09-10	False	Apache-2.0	Transportation planning and traffic simulation software for creating cities friendlier to walking, biking, and public transit
+codebutler/farebot	997	2026-03-22	False	GPL-3.0	Read data from public transit cards using your NFC Android phone!
+public-transport/transitous	795	2026-12-31	False	None	Free and open public transport routing.
+metrodroid/metrodroid	677	2026-10-02	False	GPL-3.0	Read data from public transit cards using your NFC Android phone! (iOS 13 and PC/SC support coming soon)
+asdfghj1237890/mini-macau	647	2027-01-01	False	MIT	Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation
+Avril-Exoplanet/Avril	467	2026-11-05	False	Apache-2.0	AI-guided, evidence-preserving exoplanet candidate discovery for public TESS data.
+Traewelling/traewelling	411	2026-12-31	False	AGPL-3.0	Free check-in service to log your public transit journeys
+conveyal/r5	411	2026-12-28	False	MIT	Developed to power Conveyal's web-based interface for scenario planning and land-use/transport accessibility analysis, R5 is our routing engine for multimodal (transit/bike/walk/car) networks with a particular focus on public transit
+mapnificent/mapnificent	408	2024-04-19	False	NOASSERTION	Mapnificent shows you areas you can reach with public transport in a given time.
+public-transport/hafas-client	374	2026-12-31	False	ISC	JavaScript client for HAFAS public transport APIs.
+ad-freiburg/pfaedle	308	2026-12-13	False	GPL-3.0	Precise map-matching for public transit feeds. Generates high-quality GTFS shapes from OSM data.
+cartesapp/cartes	290	2026-09-09	True	AGPL-3.0	⚠️ Migré sur https://codeberg.org/cartes/web. L'appli Web de cartes grand public. 
+Esri/public-transit-tools	199	2026-09-16	False	Apache-2.0	Tools for working with GTFS public transit data in ArcGIS
+econaxis/time2reach	196	2024-03-18	False	None	Public-transit travel time map
+r-transit/tidytransit	174	2026-10-27	False	None	R package for working with GTFS data
+EastsideUrbanism/transit-tracker	165	2026-12-20	False	NOASSERTION	🚏 Open-source DIY public transit arrivals board for your home
+WRI-Cities/static-GTFS-manager	159	2022-06-05	False	GPL-3.0	GUI interface for creating, editing, exporting of static GTFS data for a public transit authority
+OneBusAway/onebusaway-gtfs-modules	149	2026-12-30	False	NOASSERTION	A Java-based library for reading, writing, and transforming public transit data in the GTFS format, including database support.
+derhuerst/vbb-rest	146	2025-10-21	False	ISC	An HTTP API for Berlin & Brandenburg public transport.
+planarnetwork/raptor	122	2026-12-31	False	None	Implementation of the Route Based Public Transit Algorithm (Raptor)
+hasadna/open-bus	113	2022-12-09	False	None	:bus: Analysing Israel's public transport data
+santawho/oeffi-ng	109	2026-12-23	False	GPL-3.0	Öffi NG - The emperor of the public transit tangle! Solving the mother of Gordian knots.
+Zaczero/osm-relatify	108	2026-01-30	False	AGPL-3.0	🚍 OpenStreetMap Public Transport Made Easy! — Web Editor
+ImNoammm/Kav	100	2026-12-31	False	GPL-3.0	Kav (קו), a free public transport app for Israel on Android: live buses, trip planning, trains and light rail, and a map and timetable that work offline. No ads, no account, no tracking.
+transnetlab/transit-routing	96	2024-05-04	False	MIT	Repository of algorithms and data for public transit routing 
+munterfi/hereR	91	2025-02-23	False	GPL-3.0	R package that provides an interface to the HERE REST APIs: Geocoder API, Routing API, Traffic API, Public Transit API and Destination Weather API. Locations and routes are returned as 'sf' objects.
+AT1URI/RailVani	78	2026-11-21	False	None	Authentic Indian Railways & Metro station public address (PA) announcement simulator with pre-recorded human voice broadcasts, retro LED dot-matrix display, and live dispatch telemetry.
+derhuerst/vbb-cli	71	2021-05-12	False	ISC	A CLI for Berlin & Brandenburg public transport.
+derhuerst/vbb-modules	71	2024-10-11	False	None	List of JavaScript modules for Berlin & Brandenburg public transport.
+elad661/curlbus	68	2026-06-23	False	None	Terminal based UI for Israeli public transit data
+matsim-org/pt2matsim	63	2026-12-25	False	GPL-2.0	Package to create a multi-modal MATSim network and schedule from public transit data (GTFS or HAFAS) and an OSM map of the area.
+ljuba/Transporter-iPhone	61	2015-04-25	False	None	The best-designed public transit app for the Bay Area
+thantthet/YBS-Data	59	2022-06-19	False	CC-BY-SA-4.0	Yangon Bus Service data
+chairemobilite/transition	52	2026-12-31	False	MIT	Transition is a modern new approach to transit planning. It's a web application to model, simulate and plan public transit and alternative transportation.
+kevinbioj/bus-tracker-2	52	2026-12-31	False	GPL-3.0	Bus Tracker is a public transit vehicle monitoring app providing real-time information for many transit networks in France.
+mk-fg/trip-based-public-transit-routing-algo	51	2017-05-14	False	WTFPL	Python implementation of Trip-Based public transit routing algorithm
+luqmanoop/lara-dotng	51	2020-03-03	True	MIT	Twitter Bot for the awesome Public Transit Directions Assistant - Lara.ng
+WorldBank-Transport/open-transit-indicators	47	2015-12-11	False	GPL-3.0	An open-source tool to support transport agencies in planning and managing public transit systems
+dvejsada/PID_integration	47	2026-10-04	False	None	Home Assistant custom component for PID (Prague) public transit departure boards API.
+transitnownash/wego-bus-map	46	2027-01-01	False	MIT	🚍🗺 Bus tracking for Nashville's WeGo Public Transit
+elija-7580/Publit	44	2026-12-31	False	AGPL-3.0	One app for local and long-distance public transport across Europe. Live departures, door-to-door routes, no account, no tracking. Open source (AGPL-3.0). publit.eu
+dymajo/waka	40	2026-09-14	True	MIT	Your realtime guide to public transport in New Zealand
+public-transport/ideas	38	2021-07-23	False	CC-BY-SA-4.0	How to make public transport more comfortable, more accessible, more transparent?
+mphasize/vbb-hafas-docs	38	2012-11-30	True	None	Documentation effort for the HAFAS XML API in use with the VBB (Public Transit Provider Berlin-Brandenburg, Germany)
+public-transport/vbb-hafas	33	2022-12-15	False	ISC	A JavaScript client for Berlin & Brandenburg public transport HAFAS API.
+san089/Optimizing-Public-Transportation	32	2023-08-14	False	MIT	A real-time event pipeline around Kafka Ecosystem for Chicago Transit Authority.
+elechantelepate/bip_hack	30	2014-10-22	False	None	Sample app for hacking the BIP! card on the Santiago Public Transit system.
+cfpb/transit_subsidy	29	2014-01-29	False	None	Open source version of a simple Transit Subsidy intake form.  This is what is commonly used by United Stated federal government agencies. This is a public domain work of the US Government.
+trynmaps/metrics-mvp	28	2023-09-20	False	MIT	Prototype of public transit data visualization system
+konhi/poland-public-transport-api	28	2026-04-08	False	None	🚌 • community maintained APIs for Poland's public transport
+d3d9/dm_tomatrixled	26	2026-08-03	False	NOASSERTION	Display (real-time) public transport departures using Raspberry Pi and LED matrices
+codefornola/nola-transit-map	24	2026-12-28	False	MIT	Realtime view of all NOLA public transit vehicles https://nolatransit.fly.dev/
+mapbox/nepomuk	24	2023-03-24	False	MIT	A public transit router for GTFS feeds (currently only static) written in modern c++
+derf/Travel-Status-DE-HAFAS	23	2026-12-10	False	NOASSERTION	Commandline Public Transit Departure Monitor
+dssg/cta-sim	22	2017-04-26	False	None	Big data simulation of Chicago's public transportation to improve transit planning and reduce bus crowding
+cbick/gps2gtfs	21	2011-02-13	False	MIT	Match raw AVL/GPS tracking data of public transit vehicles to their GTFS-defined schedules
+public-transport/why-linked-open-transit-data	21	2021-07-23	False	CC0-1.0	Why do we need linked open public transport data?
+josh-lang/where-cycle	21	2024-11-08	False	MIT	Automated pipeline that uses Citibike, NYC TLC, & Yelp data to map out ideal locations for Citibike expansion as people return to work & entertainment without covid-safe public transit
+enroute-mobi/ara	21	2026-11-14	False	AGPL-3.0	Ara is a golang server for real-time public transport data exchange, using the SIRI protocol.
+Mallonbacka/custom-component-digitransit	20	2026-12-21	False	MIT	HSL, Waltti and other public transit data in Finland in Home Assistant using the Digitransit API
+Lemma1/Multimodal-DUE	19	2018-06-18	False	MIT	A general formulation for multi-modal dynamic traffic assignment considering multi-class vehicles, public transit and parking
+jdamcd/arrivals-kmp	19	2026-11-24	False	Apache-2.0	Multiplatform public transit arrival times
+transitland/feed-registry	19	2020-10-29	True	MIT	a directory of public-transit operators and their authoriative data feeds; a view into the Transitland v1 Datastore API
+derhuerst/vbb-telegram	18	2022-01-27	False	ISC	A Telegram bot for Berlin & Brandenburg public transport.
+RushabhK02/Routed-Dynamic-Bus-Scheduling-and-Allocation	18	2018-08-04	False	None	We developed a dynamic Bus scheduling and Allocation system in collaboration with public transit service BEST operating in Mumbai, India. The given system provides three different methods for forecasting bus schedules for the next week (ARIMAX, SARIMAX, LSTM RNNs) and results in automation of services with better utilization of buses across Mumbai. The product has been developed after discussions with the public bus transport service in Mumbai, India. The system takes spreadsheet files containing all the data related to daily bus operations and generates forecasts for number of trips required on each route and per hour. Using these forecasts, we generate Bus Timetables and schedules with maximal reuse and minimal waiting time for passengers. The technologies used are python for business logic and back-end framework while PyQt framework was used for developing the GUI. Libraries used are Keras, Pandas and Statsmodel for developing the LSTM RNNs and statistical models (ARIMAX and SARIMAX) respectively.
+georust/transitfeed	17	2021-11-14	False	Apache-2.0	Public transit serializer/deserializer and manipulation library for Rust
+noisecapella/bostonbusmap	17	2025-11-21	False	NOASSERTION	An app which uses the MBTA's data feed to display public transit predictions and vehicle locations
+ishan-marikar/metro-colombo	17	2026-12-30	False	MIT	Live bus map and trip planner for Lanka Metro Transit (LMT) buses in Colombo. No account, no NIC, in English, Sinhala and Tamil. Open API, GTFS feeds and a public archive of every bus position.
+kaihendry/mrt	16	2015-09-20	False	None	Sane SVG MRT map for Singapore public transit
+joined/ESPTransit	16	2026-06-20	False	MIT	ESP32-P4 public transit departures display open firmware
+IDUclub/IduEdu	16	2026-12-28	False	BSD-3-Clause	Street, public transport and multimodal city networks from OpenStreetMap and GTFS: shortest paths, travel time matrices and accessibility, with a Rust core
+psukhopompos/transitive-learning	15	2026-07-18	False	MIT	Protocols that improve when reality pushes back — a public human-AI research program.
+ailersic/ttc-service-map	15	2026-06-25	False	GPL-3.0	Web app that displays a real-time network status map of Toronto public transit
+vasile/swiss-transit-colors	15	2026-10-24	False	None	Repo hosting vehicle line colors used by public transport operators in Switzerland
+AHolliday/transit_learning	14	2026-05-28	False	GPL-3.0	A project applying graph neural networks to the planning of public transit systems.
+derhuerst/generate-vbb-transit-map	14	2018-05-06	False	ISC	Generate an SVG transit map for Berlin public transport.
+tmelliott/TransitNetworkModel	14	2018-08-01	False	None	A realtime model of the Auckland Public Transport Network
+trolleway/osmot	14	2022-04-27	False	Unlicense	Preprocessor for make public transit maps from Openstreetmap data
+thariq-shanavas/MMM-PublicTransit	13	2026-06-24	False	MIT	MagicMirror module to show upcoming public transit times using the Transit App API
+naviqore/public-transit-service	13	2027-01-01	False	MIT	Public transit schedule information and connection routing service based on GTFS data and the RAPTOR algorithm.
+public-transport/european-transport-modules	13	2018-04-05	False	None	[DISCONTINUED in favour of public-transport-operators] Collection of european transport JavaScript modules.
+urschrei/vulture	13	2026-11-17	False	NOASSERTION	Rust implementation of RAPTOR (Round-bAsed Public Transit Routing)
+arielmission-space/ExoSim2-public	13	2026-12-23	False	BSD-3-Clause	ExoSim 2 is the next generation of the Exoplanet Observation Simulator (ExoSim) tailored for spectro-photometric observations of transiting exoplanets from space, ground, and sub-orbital platforms. This software is a complete rewrite implemented in Python 3, embracing object-oriented design principles.
+lhl/transita	12	2009-06-25	False	None	Public Transit Mobile App
+imjustafox/publictransit-systems	11	2026-12-16	False	MIT	
+fabianzeiher/transitmap	11	2025-06-06	False	MIT	Transitmap is an interactive realtime visualisation of all public transport in Sweden.
+angelospk/staseis-map	11	2027-01-01	False	MIT	Live public transport map of staseis.gr across 30 Greek cities (Svelte 5 + MapLibre)
+tyleragreen/frequency-visualization	11	2025-02-08	False	MIT	NYC public transit frequency visualization using Transitland.
+TransitRouting/FLASH-TB	11	2026-03-23	False	MIT	FLASH-TB: Integrating Arc-Flags and Trip-Based Public Transit Routing
+ownerofglory/transport-simulator	11	2026-12-31	False	MIT	Transit Simulator lets you explore and drive subway, buses, trams, and trains across multiple cities in your browser. It combines GTFS routes, 3D city scenery, terrain relief, dynamic weather, and live public transport tracking in Stuttgart
+millionco/public-transit	10	2026-03-27	False	MIT	WebSocket relay for bridging agent handlers with browser clients.
+k-nut/osm-gtfs-checker	10	2023-05-22	True	MIT	Compares the public transit data in OSM to the data published by the VBB
+d3d9/hst-svg-netzplan	10	2026-09-09	False	ISC	Interactive public transport network map of Hagen
+kerrickstaley/transit-panel	10	2024-02-27	False	None	Web app that displays nearby public transit options
+derhuerst/generate-vbb-graph	10	2021-04-16	False	ISC	Generate a JSON graph from Berlin & Brandenburg public transport.
+derhuerst/hvv-rest	10	2022-11-22	True	ISC	An HTTP API for Hamburg public transport.
+sgtpepperpt/stcp-api	10	2025-12-02	False	GPL-3.0	Unofficial API to retrieve STCP information for public transit buses in Porto, Portugal
+vincbro/blaise	10	2026-11-21	False	Apache-2.0	A multi-threaded public transit routing engine library built in Rust. Handles GTFS data with high-performance fuzzy searching and raptor algorithms.
+filippofinke/swissreach	10	2026-10-06	False	MIT	🚆 Open-source isochrone maps for Swiss public transport
+luyuliu/Realizable-Accessibility	10	2022-06-06	False	MIT	This repository hosts the scripts of the paper "Realizable Accessibility: Evaluating the Reliability of Public Transit Accessibility using High-resolution Real-time Data".

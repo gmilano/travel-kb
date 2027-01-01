@@ -1,0 +1,101 @@
+full_name	stars	pushed_at	archived	lic_api	description
+fujiapple852/trippy	8318	2027-01-01	False	Apache-2.0	A network diagnostic tool 
+VAST-AI-Research/TripoSR	7882	2026-06-04	False	MIT	TripoSR: Fast 3D Object Reconstruction from a Single Image
+Aufree/trip-to-iOS	7858	2022-05-17	False	None	A curated list of delightful iOS resources.
+seanmorley15/AdventureLog	4009	2026-12-31	False	GPL-3.0	Self-hostable travel tracker and trip planner.
+alyssaxuu/mapus	3543	2022-07-02	False	MIT	A map tool with real-time collaboration 🗺️
+adambielski/siamese-triplet	3172	2023-04-29	False	BSD-3-Clause	Siamese and triplet networks with online pair/triplet mining in PyTorch
+aspen-cloud/triplit	3126	2026-01-19	False	AGPL-3.0	A full-stack, syncing database that runs on both server and client. Pluggable storage (indexeddb, sqlite, durable objects), syncs over websockets, and works with your favorite framework (React, Solid, Vue, Svelte).
+nextify-limited/saasfly	2977	2025-08-04	False	MIT	Your Next SaaS Template or Boilerplate ! A magic trip start with `bun create saasfly` . The more stars, the more surprises
+opentripplanner/OpenTripPlanner	2818	2026-12-31	False	NOASSERTION	An open source multi-modal trip planner
+1sdv/TripStar	2675	2026-12-25	False	GPL-2.0	TripStar 是一个创新的 AI 文旅智能体应用，致力于打造多智能体协作文旅规划平台，有别于传统的旅游攻略网站，本项目的创新模式更像是一位经验丰富的人类旅行管家一样，自动搜索小红书旅行信息、查询天气、精选酒店并在地图上规划最优景点路线，快速生成旅游攻略路书。
+VAST-AI-Research/TripoSG	2200	2026-12-24	False	MIT	TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models
+AWeirdDev/flights	2156	2026-11-15	False	MIT	Fast, robust Google Flights scraper (API) for Python. (Probably)
+toddwschneider/nyc-taxi-data	2087	2026-09-25	False	MIT	Import public NYC taxi and for-hire vehicle (Uber, Lyft) trip data into a PostgreSQL or ClickHouse database
+h3xduck/TripleCross	1996	2024-04-07	False	GPL-3.0	A Linux eBPF rootkit with a backdoor, C2, library injection, execution hijacking, persistence and stealth capabilities.
+itskovacs/trip	1988	2026-10-02	False	MIT	🗺️ Minimalist POI Map Tracker and Trip Planner. Self-hosted.
+triplea-game/triplea	1616	2026-12-31	False	GPL-3.0	TripleA is a turn based strategy game and board game engine, similar to Axis & Allies or Risk.
+VAST-AI-Research/TripoSplat	1560	2026-08-13	False	MIT	TripoSplat converts a single 2D image into high-quality and variable number of 3D Gaussians, developed by TripoAI.
+tess1o/geopulse	1533	2026-12-31	False	NOASSERTION	A self-hosted location timeline platform and Google Timeline alternative. Lightweight, features automatic trip detection, rich analytics, and Immich integration.
+skyming/Trip-to-iOS-Design-Patterns	1488	2018-05-29	False	MIT	iOS 设计模式相关资料整理
+wwenj/tripRecord	1471	2023-01-03	False	None	咔咔出行——基于高德地图API，Vue+Express实现的移动端webapp，服务器受到攻击网站暂时下掉了
+ra1028/RACollectionViewReorderableTripletLayout	1469	2015-07-07	False	MIT	The custom collectionView layout that can perform reordering of cells by dragging it.
+romainguy/road-trip	1452	2017-03-24	False	Apache-2.0	A sample Android application that demonstrates how to implement various visual effects.
+project-travel-mate/Travel-Mate	1350	2022-06-13	False	MIT	A complete travel guide!
+pmndrs/triplex	1344	2026-06-11	False	None	The open source visual workspace for React / Three Fiber. Build the 2D and 3D web. React Three Editor.
+andrewjiang/palantir-for-family-trips	1168	2026-04-13	False	MIT	A Palantir-ish dashboard for family trip planning.
+omoindrot/tensorflow-triplet-loss	1124	2019-05-09	False	MIT	Implementation of triplet loss in TensorFlow
+lorettawillow-lele/yozu-web	976	2026-06-09	False	NOASSERTION	Yozu web app scaffold for an AI travel decision and execution layer: landing, demo flow, source-backed trip options, approval-gated coordination, and preflight checks.
+Tripwire/tripwire-open-source	946	2024-02-12	False	GPL-2.0	Open Source Tripwire®
+VAST-AI-Research/TriplaneGaussian	928	2024-03-05	False	Apache-2.0	TriplaneGaussian: A new hybrid representation for single-view 3D reconstruction.
+liuhuanyong/EventTriplesExtraction	927	2022-11-26	False	None	An experiment and demo-level tool for text information extraction (event-triples extraction),  which can be a route to the event chain and topic graph, 基于依存句法与语义角色标注的事件三元组抽取，可用于文本理解如文档主题链，事件线等应用。
+ctripcorp/flybirds	917	2025-08-27	False	MIT	基于自然语言的，跨端跨框架 BDD UI 自动化测试方案，BDD testing, Python style, Present by Trip Flight
+VAST-AI-Research/TripoSF	797	2025-04-07	False	MIT	SparseFlex: High-Resolution and Arbitrary-Topology 3D Shape Modeling
+EragonJ/Trip.js	788	2019-03-13	False	MIT	🚀 Trip.js is a plugin that can help you customize a tutorial trip easily with more flexibilities.
+aaronpk/Overland-iOS	761	2026-11-29	False	Apache-2.0	📌 GPS logger for iOS devices
+RWTHVision/triplet-reid	760	2019-03-23	False	MIT	Code for reproducing the results of our "In Defense of the Triplet Loss for Person Re-Identification" paper.
+fivethirtyeight/uber-tlc-foil-response	739	2022-05-08	False	None	Uber trip data from a freedom of information request to NYC's Taxi & Limousine Commission
+Trip-com-Group/trip-deals-plugin	650	2026-12-23	False	Apache-2.0	Trip.com hotel and flight search plugin for AI agents (Agent Plugins v1)
+PiLastDigit/TRIP-workflow	647	2026-12-13	False	None	Simple & BS-free Dev Workflow for AI Coding Agents
+AndyShaman/BYDMate	629	2026-12-28	False	GPL-3.0	BYD DiLink app (3.0/5.0/5.1, UI7): split screen 1/3+2/3, navigation on instrument cluster, Yandex Navigator on HUD, blind-spot cameras, Russian voice AI agent, real BMS consumption, trips/charges journal, automation, ABRP telemetry. EVs and DM-i/DM-o hybrids: Leopard 3 / Bao 3, Leopard 5, Sea Lion 07, Song, Song Pro DM-i, Atto 3.
+doyoe/trip	587	2017-10-19	False	Apache-2.0	移动前端开发经验指南
+lfranke/TRIPS	560	2024-06-14	False	MIT	
+flowtyone/ComfyUI-Flowty-TripoSR	547	2024-06-16	False	GPL-3.0	TripoSR custom node for comfyui
+ateliware/triplex	501	2024-07-09	False	MIT	Database multitenancy for Elixir applications!
+huanghoujing/person-reid-triplet-loss-baseline	484	2019-01-06	False	None	Rank-1 89% (Single Query) on Market1501 with raw triplet loss, In Defense of the Triplet Loss for Person Re-Identification, using Pytorch
+sandromancuso/trip-service-kata	457	2024-06-24	False	None	Kata for a legacy code hands-on session. The objective is to write tests and refactor the given legacy code.
+landskape-ai/triplet-attention	444	2025-02-11	False	MIT	Official PyTorch Implementation for "Rotate to Attend: Convolutional Triplet Attention Module."  [WACV 2021]
+maciejkula/triplet_recommendations_keras	419	2020-01-25	False	Apache-2.0	An example of doing MovieLens recommendations using triplet loss in Keras
+FacilMap/facilmap	414	2026-12-23	False	AGPL-3.0	FacilMap is a privacy-friendly, open-source versatile online map that combines different services based on OpenStreetMap and makes it easy to find places, plan trips and add markers, lines and routes to custom maps with live collaboration.
+keybase/triplesec	402	2023-04-15	True	MIT	Triple Security for the browser and Node.js
+Tripo-Developer/ComfyUI-Tripo	396	2026-11-30	False	MIT	Official custom nodes for using Tripo in ComfyUI.
+soltia48/suica-viewer	384	2026-12-02	False	MIT	Suica Viewer is a CLI and GUI tool that reads FeliCa-based transit IC cards, resolving detailed card, balance, and trip history data via a remote authentication server.
+andreasveit/triplet-network-pytorch	375	2019-07-28	False	None	
+adl1995/trip-planner	373	2024-02-26	False	BSD-2-Clause	A CLI tool for planning trip itinerary.
+taishan1994/pytorch_triple_extraction	366	2023-05-12	False	None	基于pytorch的中文三元组提取（命名实体识别+关系抽取）
+CANBus-Triple/CANBus-Triple	361	2019-11-11	False	MIT	CANBus Triple – The car hacking platform
+wkl007/flutter_trip	353	2023-03-21	False	MIT	Flutter 仿携程网 App，支持 Android 与 iOS 双平台
+twjiang/fact_triple_extraction	332	2016-03-11	False	None	使用句法依存分析抽取事实三元组
+keijiro/StandardTriplanar	330	2017-10-02	False	None	Unity's standard shader with triplanar mapping
+luhaofang/tripletloss	320	2017-04-11	False	MIT	tripletloss in caffe
+berndruecker/trip-booking-saga-java	319	2022-04-19	False	Apache-2.0	Example implementation of the Saga pattern for the classic trip booking example using the lightweight open source workflow engine (Camunda).
+Garfield-kh/PoseTriplet	319	2022-11-19	False	MIT	[CVPR 2022] PoseTriplet: Co-evolving 3D Human Pose Estimation, Imitation, and Hallucination under Self-supervision (Oral)
+niziming/tripweb	309	2024-05-16	False	None	基于SSM和SpringBoot的毕业设计<动态旅游网站>
+blackhillsinfosec/skyhook	295	2024-05-10	False	MIT	A round-trip obfuscated HTTP file transfer setup built to bypass IDS detections.
+transitland/transitland-processing-animation	290	2020-01-22	False	MIT	Animating scheduled transit trips using the Transitland API and Processing
+leopro/trip-planner	285	2015-10-11	False	None	Code sample of a DDD application
+TakefiveInteractive/WeatherMap	284	2015-09-05	False	Apache-2.0	WeatherMap combines weather info with map display. You can view the ongoing weather change of an entire region in one scroll! A tool designed for those of you who road-trip or travel around often.
+hiyeshu/trip-map-builder	272	2026-07-08	False	None	旅行行程规划技能：规划 → 小红书调研 → 交互式地图页面 | Agent Skill for trip planning with 小红书 research and interactive map generation
+alexpetros/triptych	269	2026-08-01	False	None	HTTP Buttons, PUT/DELETE Forms, and Partial Page Replacement - three proposals for the HTML standard
+ClanRadar/Clan-Radar	263	2027-01-01	False	AGPL-3.0	Private family locator for Home Assistant: live map, trips, alerts, crash check and end-to-end encrypted locations. Uses the free OwnTracks app on iPhone and Android.
+NSFW-API/TripleX	258	2025-05-06	False	MIT	
+simonmclean/triptych.nvim	258	2026-04-14	False	Apache-2.0	Directory browser plugin for Neovim, inspired by Ranger
+AfterShip/clickhouse-sql-parser	256	2026-12-30	False	MIT	Go library and CLI that parses ClickHouse-dialect SQL into a typed AST. Supports lexing, parsing, AST walking, round-trip formatting, and beautification. Use for query linting, static analysis, rewriting,  access-control enforcement, schema validation, and SQL formatting.
+Tripo-Developer/tripo-mcp	254	2025-04-14	False	MIT	Official MCP server for Tripo
+katmeister/tokyo-2019	246	2021-03-21	False	None	Everything I ate and coffee I drank during my Tokyo 2019 trip 🍡☕🍛🍙🍱🍢🍜
+ctripcorp/tripdocs	245	2023-03-12	False	MIT	TripDocsSDK是基于携程内部在线文档编辑器内核，提炼的一款通用的，现代的、稳定的、支持协同的、可用于生产环境的在线文档编辑器
+heistp/irtt	240	2026-08-01	False	GPL-2.0	Isochronous Round-Trip Tester
+superpoweredSDK/SuperpoweredLatency	235	2024-08-06	False	GPL-2.0	This application measures round-trip audio latency on an iOS or Android device. Low round-trip audio latency is a strong indicator of how well any mobile device is optimized for professional audio. Lower latency confers significant benefits to users of all sorts of apps like games, augmented hearing apps, VOIP and other interactive apps.  Read more: http://superpowered.com/latency
+rhiever/optimal-roadtrip-usa	233	2026-09-29	False	NOASSERTION	Contains maps for the article, "Computing the optimal road trip across the U.S." and similar articles
+zhenxuan00/triple-gan	222	2020-09-03	False	None	See Triple-GAN-V2 in PyTorch: https://github.com/taufikxu/Triple-GAN
+zsctju/triplets-extraction	219	2017-11-24	False	None	Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme 
+omkarcloud/tripadvisor-scraper	215	2026-12-26	False	MIT	⚡ Tripadvisor Scraper helps you extract Tripadvisor data quickly and accurately, including hotel and restaurant names, ratings, reviews, contact information, and more. ⚡
+NegatioN/OnlineMiningTripletLoss	215	2023-04-12	False	MIT	PyTorch conversion of https://omoindrot.github.io/triplet-loss
+City-Form-Lab/madina	214	2026-08-25	True	MIT	A Python library modeling pedestrian and bicycle trips over networks.
+xjtuiair-cag/XJTU-Tripler	213	2024-01-10	False	None	XJTU-Tripler is based on HiPU100, an FPGA-friendly DNN accelerator, developed by CAG, Institute of AI & Robotics, XJTU.
+shaikhspeare/wanderlog-mcp	211	2026-12-21	False	MIT	MCP server for Wanderlog — build and edit trip itineraries through conversation
+idstcv/SoftTriple	210	2024-07-22	False	Apache-2.0	PyTorch Implementation for SoftTriple Loss
+tallbl0nde/TriPlayer	209	2022-08-20	False	MIT	A feature-rich background audio player for Nintendo Switch (requires Atmosphere)
+littlecodersh/trip	208	2023-08-14	False	NOASSERTION	Async HTTP for Humans, coroutine Requests :tent:
+SpikeKing/triplet-loss-mnist	208	2018-05-02	False	None	Triplet Loss 损失函数
+nchah/freebase-triples	203	2019-04-15	False	BSD-2-Clause	A methodology to process triples data from the Freebase data dumps.
+GoSSIP-SJTU/TripleDoggy	200	2019-05-08	False	Apache-2.0	基于clang static analyzer的源码漏洞检测插件
+SilkCommunity/TrippyGL	197	2025-03-10	False	MIT	A simple, lightweight yet highly versatile OpenGL graphics library
+mamaral/Follower	197	2015-06-15	False	MIT	Track trip distance, speed, altitude, and duration like a boss.
+ingelibre/ingecad	196	2026-12-28	False	GPL-3.0	Free 2D DWG/DXF CAD for Linux in the spirit of classic AutoCAD — keyboard drafting with acad.pgp aliases, faithful DWG round-trip, paper space and dimensions, plus surveying and terrain plugins (points, construction chart, contours, profiles, earthworks, UTM georeferencing, global DEM, satellite imagery, Google Earth KML)
+layumi/Person-reID-triplet-loss	192	2025-02-19	False	None	Person re-ID baseline with triplet loss
+grahamking/latency	190	2016-03-30	False	GPL-3.0	Measure network round-trip latency by sending a TCP SYN packet.
+eladhoffer/TripletNet	187	2017-05-08	False	MIT	Deep metric learning using Triplet network
+kenrick95/ikuyo	186	2026-12-31	False	MIT	Plan your next trip!
+BilyHurington/MiriaGo	186	2026-11-11	False	MIT	An open-source cross-platform anime pilgrimage helper with trip planning, map spots, Bangumi/Anitabi work linking, and camera reference tools.
+KaleidoZhouYN/Angular-Triplet-Loss	184	2018-01-10	False	None	ATL(Angular Triplet Loss):A new loss function based on sphereface & triplet loss

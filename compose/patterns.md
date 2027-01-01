@@ -22260,3 +22260,133 @@ de `see ... below`**, que marca una nota de *changelog* y no un aviso de fin de 
 updated on 12 January 2025 and is **now archived**»* (canal 2 dispara), sujeto = **el repositorio**
 (canal 3 confirma), y remite a `imorte/passport-index-dataset`. 🔴 **`repos/foundations.md` lista
 las dos, adyacentes (`168-G4`).**
+
+## Receta P169-1 — Leer una concesión en el orden correcto: **puntero → cabecera → cláusula**
+
+**Serie de ruido #286.** La 168 arregló el orden *«cabecera antes que subcadena»* y la 169 midió su
+alcance: **0 de 48 filas cambiaban**, pero **8 de 48 (16,7 %) no se resuelven por cabecera**. El orden
+completo, medido sobre las 50 filas de cabecera de `repos/foundations.md`:
+
+```
+paso 0  PUNTERO     un 200 NO es una concesion.
+        valhalla/valhalla  LICENSE = 44 B: "For license information see [here](COPYING)"
+        webmachinelearning/webmcp LICENSE = 159 B: apunta a una URL de la W3C
+        -> si el fichero mide < 300 B y dice "see"/"licensed under", RESOLVER EL DESTINO
+paso 1  CABECERA    la familia NOMBRADA en los primeros 400 B gana siempre            (168-D1)
+        un texto que CITA otras licencias rompe cualquier clasificador por subcadena:
+        el apendice de compatibilidad de la EUPL enumera GPL/AGPL/LGPL/MPL/EPL
+paso 2  CLAUSULA    la concesion SIN TITULO solo se resuelve por su clausula operativa
+        konstantint/PassportEye y api-platform/schema-generator: MIT que empieza por
+        "Copyright (c) ..." y NUNCA escribe "MIT License"          -> 5 de 48 (10,4 %)
+        davidmegginson/ourairports-data: Unlicense sin la cabecera "The Unlicense"
+paso 3  INCORPORA   wiedehopf/readsb declara GPL v3 y LUEGO incorpora codigo ajeno,
+        cuyo aviso BSD dispara la regla de clausulas -> leer la PRIMERA FRASE
+paso 4  NORMALIZAR  tr '\n' ' ' SIEMPRE antes de buscar una frase                     (168-D4)
+        MIT != MIT-0: lo que distingue a MIT-0 es una AUSENCIA -> comprobar la
+        clausula de atribucion, no solo "permission is hereby granted"                (167-D1)
+paso 5  GRAFIAS     >= 24, MINUSCULAS INCLUIDAS. itskovacs/trip guarda su MIT en
+        `license.txt` y una sonda de 13 grafias lo dio por NO LICENCIADO              (169-D5)
+        y 19 de 49 concesiones viven en `master`: sondar solo `main` pierde el 38,8 %
+```
+
+Implementación completa y corrida: **`compose/code/p169-cabecera/lector_cabecera169_v2.py`**.
+Con ella, **las 48 filas comparables del catálogo de cabecera dan `IGUAL`**.
+🔴 **Y el comparador importa tanto como el lector:** la v1 reportó **32 filas «CAMBIA»** y **las 32 se
+deshicieron al leerlas** — `MIT (1.065 B)` y `MIT` son la misma concesión (`169-D2`). **Normalizar
+paréntesis, negritas y sufijos `-or-later` ANTES de contar**, o el recuento mide el formato de la celda.
+
+## Receta P169-2 — Para escribir «no existe» hacen falta **dos canales DE ACUERDO**
+
+**El hallazgo.** `manasshete/checkout-auditor` devuelve **`total_count: 0` bien formado** en
+`search/repositories` y **4 de 12 ficheros con HTTP 200** en `raw`. **Existe.** La 168 construyó la
+guardia de tres estados para no confundir *«la API falló»* con *«la API dice cero»* —y acertó— pero
+dejó el **cero bien formado** funcionando como ausencia.
+
+```
+canal A  raw.githubusercontent.com/{slug}/{rama}/{fichero}   >= 2 ramas x >= 6 ficheros
+         un solo 200 prueba EXISTENCIA. cero 200 NO prueba ausencia (puede faltar el fichero)
+canal B  gh api search/repositories -f q='{repo} in:name'    con el owner SUELTO
+         tres estados: 422 (no indexado, TUMBA EL LOTE) | total_count:0 | FILA
+         un total_count:0 significa "no esta en mi indice", NUNCA "no existe"
+canal PROHIBIDO  el codigo HTTP de github.com/{slug} es 403 CONSTANTE: no separa nada (167-D4)
+canal PROHIBIDO  ls-remote como UNICO decisor (era el unico canal que tenia la 167)
+
+veredicto  EXISTE      si A o B lo encuentran
+           NO_INDEXADO si B dice cero y A no encuentra fichero   <- NO es "no existe"
+           NO_EXISTE   solo si A y B coinciden en ausencia, con >= 12 sondas en A
+```
+
+**Casos medidos:** `imorte/passport-index-data` **EXISTE** (los dos de acuerdo) ·
+`imorte/passport-index-dataset` **NO_EXISTE** (los dos de acuerdo — era una `set` de más en el marcador
+de la 168) · `manasshete/checkout-auditor` **EXISTE por A, cero por B** · `yealexchen/flyai` **igual**.
+🔴 **Corolario para los metadatos: `archived` tampoco es el estado del proyecto.**
+`ilyankou/passport-index-dataset` responde `archived: false` y su README dice *«this repo … is now
+archived»*. **El campo es el ajuste administrativo de GitHub; el README es la intención del autor.**
+
+## Receta P169-3 — El envenenamiento de términos es de **subcadena**, no de idioma
+
+**Qué añade sobre la `P168-3`.** La 167 midió es/fr, la 168 construyó el reemplazo de dos palabras, y
+**las dos dieron el inglés por limpio sin medirlo.** Medido con el mismo método:
+
+| Término | Contaminación | Homónimo declarado | Reemplazo | Nueva |
+|---|---|---|---|---|
+| `transit` | **73,0 %** | `transition`/`transitions` (animación de UI) | `transit feed` | **0,0 %** |
+| `airline` | **39,0 %** | *statusline* de Vim **+** videojuego de gestión | `airline booking` | **0,0 %** |
+| `travel` | **21,0 %** | *time-travel debugging* | `travel planner` | **0,0 %** |
+| `trip` · `booking` | 16,0 % · 12,0 % | `triplet loss` · agenda de citas | — | — |
+| `hospitality` | **n/d** | **ninguno declarable** | — | — |
+
+🔑 **`transit` es el peor término del vocabulario de esta KB en cualquier idioma, y el mecanismo es
+léxico: `transition` CONTIENE `transit`.** Es la familia de `eol` → `Seoul` (`168-D5`) **en el canal de
+CONSULTA**, donde cinco pasadas de arreglar el *matcher* no podían verla.
+⚠️ **Y el envenenamiento también entra por el SLUG, no sólo por la descripción:** `anmolitor/travelm-agency`
+—un compilador de i18n para **Elm**— entra por `travel agency` porque su slug contiene `travelm-agency`.
+**Al medir contaminación hay que leer `full_name` + `description`, no sólo la descripción.**
+**Regla práctica: ningún término de UNA palabra entra en un barrido sin medir su contaminación primero.**
+
+## Receta P169-4 — Montar un planificador de viajes con **lo que esta KB ya verificó**, y cómo probarlo
+
+Todas las piezas tienen **concesión leída del fichero**, **≥ 50★**, **push ≤ 12 meses** y **cabecera de
+README limpia**. **Ninguna es un *roundup*.**
+
+```
+CAPA 1  DATO Y RUTEO  (ya en repos/foundations.md, concesion leida)
+  graphhopper/graphhopper     Apache-2.0  ruteo multimodal sobre OpenStreetMap
+     ⚖️ el deber ODbL viaja con el DATO de OSM, no con esta licencia: atribuir la fuente
+  chairemobilite/transition   MIT   planificacion de RED de transporte publico  <- NUEVO 169
+     es la pieza que graphhopper/valhalla no cubren: red y accesibilidad, no un viaje
+  imorte/passport-index-data  MIT   requisitos de visado, 39.402 pares pasaporte-destino
+     usar la TAXONOMIA como esquema; los VALORES no deciden si alguien puede volar
+
+CAPA 2  ESTADO DEL VIAJE  (el modelo de datos que casi todo prototipo reinventa)
+  itskovacs/trip              MIT   POI + itinerario, self-hosted, 1.988*        <- NUEVO 169
+     la concesion esta en `license.txt` EN MINUSCULAS (169-D5)
+  rohitkumbhar/surmai         MIT   organizador familiar: el caso multi-persona  <- NUEVO 169
+
+CAPA 3  AGENTE
+  el planificador propio, con las CAPAS 1-2 expuestas como tools
+     NO usar nirbar1985/ai-travel-agent (16 meses), bytewiz3/TravelGPT (23) ni
+     tonykipkemboi/trip_planner_agent (30): MIT los tres y sin mantenimiento los tres
+
+CAPA 4  PAGO E IDENTIDAD AGENTICA  (ya catalogado, y es lo que 2027 va a pedir)
+  x402-foundation/x402 · google-agentic-commerce/AP2 · Universal-Commerce-Protocol/ucp
+  forter/trusted-agentic-commerce-protocol        Apache-2.0 / MIT, concesion leida
+     la prediccion de Skift (la AI del viajero negociando con la AI del vendedor antes
+     de cerrar 2027) se apoya exactamente en esta capa
+
+CAPA 5  PRUEBA  <- la pieza que esta KB no tenia hasta hoy
+  OSU-NLP-Group/TravelPlanner  MIT  benchmark ICML'24 de planificacion real     <- NUEVO 169
+     mide si el agente respeta restricciones DURAS: presupuesto, fechas, logica de
+     conexion. Usese como TEST DE ACEPTACION del encargo, no como producto
+```
+
+🔑 **El orden de montaje importa y es contraintuitivo: empezar por la CAPA 5.** Un planificador de
+itinerarios se demuestra solo si respeta restricciones duras, y **`TravelPlanner` convierte «el agente
+parece razonable» en un número antes de escribir la capa 3.** Es la primera vez que esta KB puede
+proponer **una prueba de aceptación del vertical con licencia permisiva y concesión leída**.
+
+⚠️ **Lo que esta receta NO resuelve, dicho aquí para que no se venda:** el lado **operador**.
+Para PMS/booking real sigue sin haber alternativa permisiva de clase plataforma —
+[`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) es **OSL-3.0** el core con **AFL-3.0** los
+módulos—, así que la extensión propietaria va **en un módulo, no en el core**, y eso es una condición
+de encargo, no una nota al pie. **Tres pasadas buscando una segunda opción han devuelto cero.**

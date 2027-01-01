@@ -12191,3 +12191,84 @@ Barridos los **primeros 400 B** del README de las **primeras 50 filas** de este 
 🔑 **La cota pedía ≥ 2 y salió 1: REFUTADA. Y el falso positivo enseña más que el verdadero** —
 un barrido de prosa **no tiene noción de SUJETO**, y con 1 acierto y 1 fallo en 2 disparos
 (**50 % de precisión**) el método **todavía no es desplegable** tal y como lo pedía la nominación.
+
+## Añadido 2027-01-01 (pasada 169) — Las 50 filas de cabecera se releyeron con un lector CABECERA-PRIMERO y NINGUNA cambia de licencia
+
+> **Serie de ruido #281.** La nominación 1 pedía releer las concesiones de las 50 primeras filas
+> resolviendo **la familia nombrada en la cabecera** antes de buscar subcadenas, porque la 168 publicó
+> **AGPL** donde `LICENCE.txt` dice **EUPL-1.2** (el apéndice de compatibilidad de la EUPL *enumera*
+> GPL/AGPL/LGPL/MPL/EPL). La cota era de **alcance**: ≥ 1 fila debía cambiar.
+> **Resultado: 0 de 48 comparables cambian. `169-P1` REFUTADA.**
+> **El catálogo de cabecera de este fichero está limpio, y `pybada` era un caso aislado, no una clase.**
+
+### Cómo se midió, y el recuento que se deshizo al leerlo
+
+**49 de 50 repositorios tienen fichero de concesión** (13 grafías × 2 ramas). **19 de esos 49 viven en
+`master`**, así que **una sonda que sólo mirase `main` habría declarado «sin licencia» a 19 repositorios
+con licencia** — el 38,8 %.
+
+🔴 **El lector v1 reportó 32 filas «CAMBIA» y las 32 se deshicieron al leerlas** (`169-D2`):
+`MIT (1.065 B)` y `MIT` son **la misma concesión**; lo que cambiaba era el **comparador**, no la
+licencia. Normalizado el comparador quedaron **1 cambio aparente y 5 sin resolver**, y **los 6 eran
+defectos del lector, no del fichero**:
+
+| Slug | Lo que publicaba la KB | Lo que hizo fallar al lector v1 | Quién tenía razón |
+|---|---|---|---|
+| [`valhalla/valhalla`](https://github.com/valhalla/valhalla) | MIT | `LICENSE` son **44 B**: *«For license information see [here](COPYING)»*. **Un 200 no es una concesión** | **La KB.** `master/COPYING` (1.135 B) empieza por *«The MIT License (MIT)»* |
+| [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | GPL-3.0-or-later | `LICENSE` (2.155 B) declara GPL v3 **y luego INCORPORA código ajeno**, cuyo aviso BSD disparó la regla de cláusulas ⇒ leyó `BSD-2-Clause` | **La KB.** `master/COPYING` (35.149 B) es la **GNU GPL v3** literal |
+| [`konstantint/PassportEye`](https://github.com/konstantint/PassportEye) · [`api-platform/schema-generator`](https://github.com/api-platform/schema-generator) | MIT | **MIT SIN TÍTULO**: el fichero empieza por `Copyright (c) …`, no por *«MIT License»* ⇒ **la resolución por cabecera NO las ve** | **La KB** |
+| [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) | Unlicense — dominio público | **Unlicense SIN TÍTULO**: *«This is free and unencumbered software…»* sin la cabecera `The Unlicense` | **La KB** |
+| [`webmachinelearning/webmcp`](https://github.com/webmachinelearning/webmcp) | W3C Software and Document License | **159 B que apuntan a una URL** de la W3C. Tampoco otorga nada por sí mismo | **La KB** |
+
+🔑 **La lección es la contraria de la que la nominación esperaba: CABECERA-PRIMERO es NECESARIO pero NO
+SUFICIENTE.** Falla justo en **la concesión sin título**, que aquí son **5 de 48 (10,4 %)**, más
+**2 punteros** y **1 texto que incorpora código ajeno**: **8 de 48 (16,7 %) no se resuelven por
+cabecera.** El orden correcto, ya implementado en `compose/code/p169-cabecera/lector_cabecera169_v2.py`,
+es **puntero → cabecera → cláusula operativa**, y con él las **48 comparables dan IGUAL**.
+**Alcance declarado sin puntuar: 9 de las 48 citan una familia inducible por apéndice (7 GPL, 1 LGPL,
+1 AGPL); ninguna resultó inducida.**
+
+## Añadido 2027-01-01 (pasada 169) — 🔴 La advertencia de visados de este fichero SE QUEDÓ VIEJA: el dataset se actualizó hace nueve días
+
+Este fichero lleva pasadas diciendo que [`imorte/passport-index-data`](https://github.com/imorte/passport-index-data)
+declaraba *«Last updated: 17 February 2026»* con push del **2026-03-01**, y concluía que **la única
+fuente abierta de requisitos de visado del mundo lleva nueve meses sin actualizar**.
+
+**Medido hoy: 89★, `archived: false`, último push `2026-12-23`, y el README declara
+«Last updated: 23 December 2026»**, ahora con **39.402 pares pasaporte–destino**.
+⇒ **La cadena ya no está desactualizada: el sucesor se refrescó hace nueve días.**
+
+🔑 **`169-D3`: una advertencia sobre la caducidad AJENA caduca ella misma.** La frase era correcta
+cuando se escribió y falsa hoy, y **nada en el fichero obligaba a volver a mirarla** porque no llevaba
+fecha de re-medición. **Toda afirmación de frescura sobre un tercero necesita su propia fecha de
+caducidad, no sólo la fecha del dato.** La recomendación de fondo **no cambia** —usar la *taxonomía*
+como esquema y no los *valores* para decidir si alguien puede volar— pero **el motivo ya no es la
+desactualización, sino la ausencia de garantía contractual**.
+
+🟢 **Y `168-G4` queda CERRADA como MALA LECTURA** (ver `169-P3` en `intel/trends.md`): este fichero
+**no** lista las dos filas adyacentes. Lista **una** (`imorte/passport-index-data`, línea 62) y menciona
+la muerta **sólo en prosa**, **ya marcada** como *«archivado explícitamente desde enero de 2025»*.
+**El arreglo que pedía la nominación habría escrito una marca redundante.**
+🔴 **Y el slug que la 168 escribió como sucesor, `imorte/passport-index-dataset` (con `set`), NO EXISTE**:
+0 de 12 ficheros responden 200 y `search/repositories` no lo encuentra. El slug bueno es
+`imorte/passport-index-data`, el que este fichero ya traía.
+
+## Añadido 2027-01-01 (pasada 169) — Cinco bases nuevas del dominio, con la concesión leída del fichero
+
+| Repo | Licencia (leída del fichero) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|------|------------------------------|-------|-------------|-----------------|----------------|
+| [itskovacs/trip](https://github.com/itskovacs/trip) | **MIT** (`main/license.txt`, 1.062 B, atribución presente) | 1988 | 2026-10-02 | Rastreador de POI sobre mapa y planificador de viajes, *self-hosted* y minimalista. **La base autoalojada más estrellada que esta KB haya encontrado bajo licencia permisiva.** | Sí — modelo de datos de POI + itinerario ya resuelto; el agente se monta encima |
+| [seanmorley15/AdventureLog](https://github.com/seanmorley15/AdventureLog) | **GPL-3.0** (`main/LICENSE`, 34.888 B) | 4009 | 2026-12-31 | Rastreador de viajes y planificador *self-hostable*. **El repositorio de viajes más grande del descubrimiento de esta pasada.** | ⚠️ Sí técnicamente, **no** comercialmente sin aceptar la recíproca: **GPL-3.0 obliga a liberar el derivado**. Dato, no nota al pie |
+| [rohitkumbhar/surmai](https://github.com/rohitkumbhar/surmai) | **MIT** (`main/LICENSE`, 1.070 B, atribución presente) | 335 | 2026-12-31 | Organizador de viajes personal y familiar. Activo esta misma semana | Sí — el caso «viaje compartido entre varias personas», que ninguna otra base de este fichero cubría |
+| [chairemobilite/transition](https://github.com/chairemobilite/transition) | **MIT** (`main/LICENSE`, 1.080 B, atribución presente) | 52 | 2026-12-31 | Plataforma web de **planificación de transporte público**: cálculo de rutas, accesibilidad y análisis de red. De la cátedra de movilidad de Polytechnique Montréal | Sí — es el lado **planificador de red** que `graphhopper`/`valhalla` (ruteo de un viaje) no cubren |
+| [thekampany/tripproject](https://github.com/thekampany/tripproject) | **MIT** (`main/LICENSE`, 1.066 B, atribución presente) | 52 | 2026-12-31 | «Trippanion», acompañante de planificación de viajes para familias y grupos de amigos | Sí, con reservas: 52★ es el mínimo del piso de salud |
+
+**Las cinco están FUERA del censo de esta KB** (2.143 slugs) y **las cinco pasan el piso de salud**
+(≥ 50★, push ≤ 12 meses, `archived: false`) **y la cabecera de README limpia por los tres canales**.
+**Dos de ellas tienen más estrellas que cualquier agente de viaje que los *roundups* recomiendan.**
+
+🔴 **`169-D5`, comprada otra vez: [`itskovacs/trip`](https://github.com/itskovacs/trip) guarda su
+concesión en `license.txt` TODO EN MINÚSCULAS.** La sonda de 13 grafías la dio por **SIN_CONCESION**
+pese a tener MIT legible; la de 24 grafías la encontró. **Esta KB ha barrido 12, 15, 26, 41 y 45
+grafías en pasadas anteriores y esta pasada volvió a empezar por 13.** La lección se vuelve a comprar
+cada vez que alguien escribe una sonda nueva porque **13 grafías es rápido**.
