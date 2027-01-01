@@ -12445,3 +12445,48 @@ peticiones— **no habría encontrado ninguna de las tres**. Sólo aparecen leye
 **Verificado con `grep -F` sobre el fichero ya escrito**, no con una nota al pie: las tres celdas
 llevan la marca y la fecha de re-medición **dentro de la celda**. Total de celdas arregladas en la
 pasada: **10** (la cota pedía 3).
+
+## Añadido 2027-01-01 (pasada 173) — **El slug fundacional de ERP que esta KB cita 148 veces lleva 80 meses sin un push, y el vivo, con 1.195★ y push de ayer, lo cita 91**
+
+> **Serie de ruido #313.** Ninguna base nueva esta pasada: las cuatro consultas globales de 2027
+> no devolvieron un solo repositorio de dominio travel que esta KB no citara ya (`173-P2`
+> **REFUTADA**, 0 de 18). Lo que sí devolvieron fue **un slug mal dirigido en la capa fundacional**.
+
+### Las tres concesiones leídas del fichero esta pasada
+
+No son filas nuevas — las tres ya estaban citadas. Son **re-verificaciones con el canal correcto**,
+y las tres se sostienen:
+
+| Repo | Concesión **leída del fichero** | Fichero y rama | Bytes | Stars | Último push |
+|------|--------------------------------|----------------|-------|-------|-------------|
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (`Apache License / Version 2.0, January 2004` en cabecera) | `LICENSE`@`master` | 11.906 | 1195 | **2026-12-31** |
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (texto completo) | `LICENSE`@`master` | 11.357 | 50 | 2026-12-29 |
+| [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (`Copyright (c) Microsoft Corporation`) | `LICENSE.md`@`main` | 1.141 | 487 | **2026-12-31** |
+
+**Tres filas reales, tres ficheros leídos, cero filas de ejemplo.**
+
+### 🔴 La corrección que importa para cualquier recomendación de back-office
+
+| Slug | Stars | Último push | Meses | Concesión | Citas en esta KB (con frontera) | Estado |
+|---|---|---|---|---|---|---|
+| [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | 2020-04-27 | **≈ 80** | Apache-2.0 | **148** | **Espejo retirado** |
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | 1195 | 2026-12-31 | 0,0 | Apache-2.0 | 91 | **Vivo y canónico** |
+
+**Por qué ningún control anterior lo vio:** los dos existen (`git ls-remote` responde en ambos),
+los dos son **Apache-2.0**, y los dos pertenecen a la **Apache Software Foundation**. Existencia,
+dueño y concesión coinciden. **El único canal que los separa es `pushed_at`** — el mismo que la
+pasada 169 estableció como detector de caducidad y que la 171 midió sano al 99,3 % sobre la
+columna de fechas. Aquí no falló la columna: **falló el slug al que apunta la fila.**
+
+📌 **Consecuencia práctica para una implantación:** `apache/ofbiz` es el repositorio de código
+histórico; el desarrollo del framework vive en `apache/ofbiz-framework`. Una recomendación de
+ERP open source para back-office de agencia o tour operador **debe apuntar al segundo**. Esto no
+cambia la conclusión de las pasadas 169–172 (*el vertical sigue sin un segundo Odoo*): cambia
+**a qué URL se manda al cliente**.
+
+### Lo que esto dice del método, no sólo del dato
+
+`173-D1` (contar citas por subcadena) y este defecto de dato **son el mismo error visto dos
+veces**: `apache/ofbiz` es, a la vez, un prefijo de otro slug y un alias obsoleto de otro
+repositorio. **Un slug que es prefijo de otro slug no se puede contar con `grep -F`, ni confiar
+como identidad.** ⇒ `Receta P173-2`.

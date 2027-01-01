@@ -7538,3 +7538,48 @@ hotelero que no existe.
 `verticals/solutions.md:2441` — [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms):
 decía `✅ Apache-2.0`, dice ahora ⚠️ **`Apache-2.0` sólo fuera de `src/commercial/`, `BUSL-1.1`
 dentro hasta 2030-10-04**, con la marca y la fecha **dentro de la celda**.
+
+## Añadido 2027-01-01 (pasada 173) — **La consulta de plataformas verticales devuelve, por quinta pasada, ningún segundo Odoo; y el ERP genérico que esta KB sí recomienda estaba apuntado al espejo retirado**
+
+> **Serie de ruido #315.** `open source platform travel ERP CRM MIT Apache` se ejecutó otra vez.
+> **Resultado: ninguna plataforma vertical de travel bajo MIT o Apache-2.0 que esta KB no tuviera.**
+> Lo que la consulta sí produjo es una corrección sobre la recomendación existente.
+
+### Lo que devolvió la consulta, con su concesión real
+
+| Candidato | Concesión | ¿Vertical de travel? | Veredicto |
+|---|---|---|---|
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (leída, 11.906 B) | No — framework de negocio genérico | **Sirve, y es el slug que hay que citar** (ver abajo) |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | **GPL-3.0** | No — ERP genérico | Copyleft fuerte: descartado para producto propietario |
+| iCaro (SourceForge) | **GPL-2.0** | Sí — gestión de viajes | Copyleft fuerte; además no está en GitHub |
+| Travilo (SourceForge) | **sin concesión localizable** | Sí — booking, ticketing, visados, CRM | **No publicable como recomendación**: sin licencia no hay permiso |
+| PHPTravels | páginas de marketing que nombran *«MIT, GPL, Apache-2.0»* sin producto ni fichero | Sí | 🔴 **No es una concesión: es una lista de palabras.** Descartado |
+
+**Cinco filas reales. Ninguna de ejemplo. Y ninguna es un segundo Odoo.**
+
+🔴 **El patrón que ya lleva cinco pasadas:** el vertical de travel **no tiene** una plataforma
+open source permisiva de clase Odoo/OpenMRS/Moodle. Lo que hay es **(a)** PMS hotelero permisivo
+(Kamra PMS Apache-2.0, HAIP Apache-2.0, ambos ya en la tabla principal), **(b)** el core OSL-3.0
+de QloApps con módulos AFL-3.0, y **(c)** un ERP **genérico** al que se le monta travel encima.
+**Eso último es la recomendación real, y es donde estaba el error de slug.**
+
+### 🔴 La corrección: `apache/ofbiz` → `apache/ofbiz-framework`
+
+Esta KB cita **`apache/ofbiz` 148 veces** (recuento con frontera de palabra) y
+**`apache/ofbiz-framework` 91**. Medido esta pasada:
+
+- `apache/ofbiz` — 805★, **último push 2020-04-27**, ≈ **80 meses**. Espejo retirado.
+- `apache/ofbiz-framework` — **1.195★**, **último push 2026-12-31**, Apache-2.0 leída del fichero.
+
+**Los dos existen, los dos son Apache-2.0 y los dos son de la ASF**, así que los controles de
+existencia, dueño y concesión dan verde en ambos. **La recomendación dominante de esta KB, 148 a
+91, apunta al muerto.** Para un back-office de agencia o tour operador sobre OFBiz, el slug es
+**`apache/ofbiz-framework`**.
+
+### Y el contraste que vale la pena registrar
+
+**Odoo sigue siendo la respuesta correcta para este hueco** —
+[odoo/odoo](https://github.com/odoo/odoo), **LGPL-3.0** leída del `LICENSE` (GitHub reporta
+`NOASSERTION`), y **LGPL-3.0 permite módulos propietarios**, que es el dato más útil y peor
+reportado de todo este espacio. OFBiz es la alternativa **Apache-2.0** cuando el copyleft débil
+de la LGPL no se acepta; pero **sólo apuntando al repositorio vivo**.

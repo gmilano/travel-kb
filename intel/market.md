@@ -34585,3 +34585,209 @@ multipaís, México es el que **no** va a tener reloj regulatorio a corto plazo.
   una propiedad de la granularidad de la consulta, no del territorio.** North America es el caso de
   control: allí **la consulta nacional tampoco existe porque no hay instrumento que encontrar**, y
   tres pasadas coincidentes ya lo sostienen.
+
+## Tamaño de mercado — pasada 173 addendum: **las cuatro regiones tienen ya un instrumento nombrado y fechado, así que la asimetría NO es de presencia — es de ENTRADA EN VIGOR**
+
+> **Serie de ruido #316.** `173-P3` sellaba: *ACIERTO si ≥ 3 de las 4 regiones devuelven al menos
+> un instrumento nombrado y fechado Y al menos una región devuelve CERO.*
+> **Medido: las cuatro devuelven al menos uno ⇒ REFUTADA.** Y la refutación es el hallazgo:
+> la pregunta «¿qué regiones tienen regulación?» ya no discrimina nada en este vertical.
+
+La pregunta que sí discrimina es **«¿está en vigor, o es un proyecto?»**:
+
+| Región | Instrumento principal | Estado | Fecha que manda |
+|---|---|---|---|
+| North America | **NY GBL § 349-a**, *Algorithmic Pricing Disclosure Act* | **EN VIGOR** | 2025-11-10 |
+| EMEA | **Reglamento (UE) 2026/1744** (*Digital Omnibus*) sobre el Reglamento (UE) 2024/1689 | **EN VIGOR** desde 2026-07-27 | **Anexo III autónomo ⇒ 2027-12-02** |
+| APAC | **DPDP Rules** (India), notificadas 2025-11-13 | **EN VIGOR por fases** | **Grueso ⇒ 2027-05-13** |
+| LATAM | **PL 2338/2023** (Brasil) | 🔴 **NO ESTÁ EN VIGOR** | Aprobado en Senado 2024-12-10; **parado en Cámara desde 2025-03-17** |
+
+🔑 **Tres regiones operan bajo obligación vigente; LATAM opera bajo un proyecto de ley.** Para una
+propuesta de Studios eso invierte el argumento comercial: en NA/EMEA/APAC se vende *cumplimiento
+con fecha*; en LATAM se vende *preparación antes de que la fecha exista*, y prometer cumplimiento
+de una ley que no está en vigor sería vender humo.
+
+⚠️ **Las cifras de adopción siguen sin poder sumarse ni promediarse** (la advertencia que la
+pasada 170 dejó escrita para EE. UU. vale igual aquí): **53 %** (Agoda, *2027 Asia Travel Pulse*,
+3.300+ viajeros en 11 mercados asiáticos), **64 %** (Skift sobre Booking.com, abril-2026, APAC),
+**67 %** (otro estudio de Booking.com, APAC) y **50 %** (Marriott Bonvoy, 22.000+ viajeros EMEA)
+**miden cosas distintas con poblaciones distintas en fechas distintas**. Se registran las cuatro
+con su fuente y **no se construye una media**.
+
+📌 **El embudo sigue estrecho en el extremo que paga:** Skift mantiene que las reservas referidas
+por IA siguen **por debajo del 1–2 % del volumen** en los mayores operadores, mientras los
+términos comerciales se están fijando ahora. **Adopción alta, conversión mínima, contratos
+abiertos** — es el mismo diagnóstico de la pasada 172 y no ha cambiado.
+
+## Oportunidades por región — pasada 173 (2027-01-01): **North America resulta ser la región MEJOR documentada de esta KB, y tres pasadas la reportaron como hueco**
+
+### North America
+
+🥇🥇🥇 **El hallazgo de la pasada: el hueco era de la memoria, no del territorio.** Las consultas
+nacionales (EE. UU., Canadá, México) pedidas por la nominación 5 devolvieron instrumentos
+nombrados y fechados de inmediato — y **ya estaban publicados en este mismo fichero**:
+
+- **NY GBL § 349-a, *Algorithmic Pricing Disclosure Act*** — `intel/market.md:1561`: en vigor
+  **2025-11-10**, exige la frase literal en pantalla, hasta **USD 1.000 por violación**, aplica la
+  Fiscalía General; exentas aseguradoras e instituciones financieras reguladas. Litigio: la
+  National Retail Federation perdió en primera instancia (SDNY), apelación **argumentada el
+  2026-10-19** en el Segundo Circuito, **sin fallo localizado**.
+- **Cinco leyes estatales de AI** vinculantes a agosto-2026, la de modelos frontera de California
+  y **TRAIGA** en Texas — `intel/market.md:1291`.
+- **Canadá:** sin estatuto federal de AI. **AIDA murió en el Order Paper con la prórroga
+  parlamentaria del 2025-01-06** y nunca estuvo en vigor. Lo vinculante es la ley federal de
+  privacidad y la **Ley 25 de Quebec** (notificación y explicación de decisiones basadas
+  exclusivamente en tratamiento automatizado) — `intel/market.md:1291`. **Bill C-36**, presentado
+  el 2026-06-15, exigiría explicar decisiones automatizadas: **las fuentes discrepan sobre su
+  trámite** (primera vs. segunda lectura) ⇒ **[sin verificar]**.
+- **México:** sin ley general de AI; iniciativas en trámite — `intel/market.md:1291`.
+
+**Nuevo esta pasada:** la **regla de la FTC sobre reseñas falsas** alcanza reseñas **generadas por
+IA** que aparenten venir de alguien que no existe, y **aplica a reseñas de hoteles y sitios de
+reserva** — es la norma estadounidense más directamente accionable sobre contenido generado en
+este vertical.
+
+🔴 **Trampa registrada: un instrumento FANTASMA.** Varias páginas de contenido comercial describen
+una regla del **DOT «Algorithmic Accountability in Air Travel», finalizada en enero de 2026 con
+plazos a finales de 2026**. **No existe en ninguna fuente primaria localizable.** Tiene la forma
+exacta de un hallazgo válido (nombrada, fechada, específica de travel). Verificado:
+`grep -rni "Algorithmic Accountability"` sobre esta KB ⇒ **0**. **No se ingesta.**
+
+**Oportunidad Studios:** la obligación más literal de toda esta KB sigue siendo § 349-a — *una
+frase exacta en pantalla cuando el precio lo fija un algoritmo con dato personal*. Y esta KB ya
+midió que **no existe repositorio que la implemente** (`algorithmic pricing disclosure` ⇒ 1 repo
+y de otro tema; `price explanation transparency algorithm` ⇒ 0). **Sigue siendo componente a
+escribir, no a forkear**, y ahora con un segundo motor: la *One Fair Price Act* (S.8623B/A.9349B).
+
+### EMEA
+
+**El reloj de 2027 de esta región tiene nombre de reglamento y fecha exacta.** El **Reglamento
+(UE) 2026/1744** (*Digital Omnibus on AI*), **en vigor desde el 2026-07-27**, reordenó los plazos
+del Reglamento (UE) 2024/1689:
+
+- **Anexo III (alto riesgo autónomo) ⇒ 2027-12-02**, movido desde el 2026-08-02. **Incluye
+  biometría**, que es exactamente el plano de identidad del viajero y embarque biométrico que
+  esta KB sigue en `repos/foundations.md`. **Es la fecha regulatoria más cercana que afecta a un
+  plano técnico que esta KB ya cubre.**
+- **Anexo I (IA embebida en producto regulado) ⇒ 2028-08-02**, movido desde el 2027-08-02.
+- **NO se movieron:** el **Artículo 50** (transparencia: revelar que es IA y por cuenta de quién
+  actúa, exigible desde **2026-08-02**), las obligaciones de modelos de propósito general, ni las
+  prohibiciones — y el Omnibus **añadió dos prohibiciones nuevas**.
+- ⚠️ Las fuentes discrepan sobre si el acuerdo es definitivo: una firma lo describe como *acuerdo
+  político provisional*, otras reportan adopción formal (Parlamento 2026-06-16, Consejo
+  2026-06-29, firma 2026-07-08). **Se registra la discrepancia** ⇒ contrastar contra el DOUE.
+- 🔧 **Corregido esta pasada:** `compose/patterns.md:690` difería el Anexo III al `2026-12-02`
+  — un aplazamiento a una fecha **ya pasada**, dentro de la fila que existe para desmentir *«hay
+  tiempo»*. Era **1 de 7** apariciones; las otras 6 ya decían 2027. Ver `173-D2`.
+
+**Adopción:** **50 %** de 22.000+ viajeros EMEA han usado IA para investigar o planificar un viaje
+(Marriott Bonvoy). **Reino Unido apuesta por un enfoque más ligero que el de la UE.**
+**Players:** Amadeus, Accor, Finnair, la **European Travel Commission** (que encuestó a las
+organizaciones nacionales de turismo sobre adopción y gobernanza de IA), y las OTAs golpeadas por
+los AI Overviews de Google.
+
+**Oportunidad Studios:** Skift señala que **los hoteles independientes europeos corren riesgo de
+volverse invisibles en las respuestas de IA**. Eso es un encargo concreto y fechado: visibilidad
+en respuesta generativa **antes** del 2027-12-02, combinada con el expediente de alto riesgo del
+Anexo III si hay biometría en el flujo.
+
+### APAC
+
+**La región con más relojes simultáneos, y el más caro vence a mitad de 2027:**
+
+- **India — DPDP Rules**, notificadas el **2025-11-13**. Las **sanciones ya están vigentes desde
+  el 2026-11-13**, y el grueso del régimen (**Reglas 3, 5–16, 22 y 23**) **entra el 2027-05-13**.
+  Multas citadas **hasta ₹250 crore** por violación ⇒ **[sin verificar: confirmar contra la
+  notificación oficial del Gazette/MeitY]**. 🔑 **Las OTAs reciben el dato del huésped antes que
+  el hotel y son *Data Fiduciaries* por derecho propio en el momento de la reserva** — fuente
+  secundaria, **[sin verificar]**, pero si se confirma es la obligación más directa del vertical
+  en la región.
+- **Corea del Sur — AI Basic Act**, **en vigor desde el 2026-01-22**, el único estatuto de AI
+  integral y vinculante de las tres grandes economías. Periodo de gracia de **al menos un año**
+  ⇒ **las multas muerden a principios de 2027**.
+- **Japón — AI Promotion Act (Ley n.º 53 de 2025)**, en vigor con efecto pleno desde el
+  **2025-09-01**. **Ley marco, sin sanciones**: la obligación vinculante sigue en los estatutos
+  sectoriales existentes.
+- **Singapur — sin estatuto**. Gobernanza por marcos voluntarios: **Model AI Governance Framework,
+  3.ª edición (2026), que ya cubre IA agentic**.
+
+**Adopción (las cuatro cifras, sin promediar):** **53 %** planifica con IA y **89 % quiere la
+última palabra en la reserva de hotel** (Agoda, *2027 Asia Travel Pulse*, 3.300+ viajeros,
+11 mercados); **64 %** (Skift/Booking.com, abril-2026); **67 %** (Booking.com); **93 %** quiere IA
+en sus planes futuros pero **sólo un 8 % confía plenamente** (WebInTravel).
+**Players:** **Trip.com** descrito como de los más agresivos del mundo en ritmo de
+experimentación, con Booking.com y Expedia Group invirtiendo fuerte; superapps entrando por
+frecuencia de uso.
+
+**Oportunidad Studios:** el **2027-05-13 de India** es la fecha con más superficie de trabajo del
+vertical: consentimiento, residencia del dato y el rol de *Data Fiduciary* de la OTA, sobre
+mercados fragmentados con contenido y pago localizados (el informe APAC de Expedia nombra
+Australia, China, India, Japón y Tailandia). Y el hueco de producto es **la confianza**: 93 %
+de demanda contra 8 % de confianza plena es un encargo de *explicabilidad*, no de capacidad.
+
+### LATAM
+
+**La única región cuyo instrumento principal NO está en vigor** — y la que, aun así, tiene el
+despliegue público más concreto de las cuatro.
+
+- **Brasil — PL 2338/2023.** Aprobado en el **Senado el 2024-12-10**; **parado en la Cámara desde
+  el 2025-03-17**. Una fuente afirma que pasó a **régimen de urgencia el 2026-12-16** y espera
+  votación en el Plenario; otras lo sitúan esperando dictamen desde la Comisión Especial de
+  abril-2025 ⇒ **versiones en conflicto, [sin verificar]**. **Vigencia** en el texto del Senado:
+  regla general **730 días** tras la publicación, con **180 días** para prohibiciones, IA
+  generativa y derechos de autor; un sustitutivo de la Cámara del 2026-12-16 la reduciría a
+  **12 meses** ⇒ **[sin verificar]**. 🔴 **Ninguna fuente da fecha de entrada en vigor en 2027, y
+  ninguna menciona turismo ni viajes.**
+- **México — sin ley federal de AI.** El gobierno federal **planea iniciar la discusión en 2027**
+  mediante foros sobre educación, actividad empresarial, economía y espacios públicos, **sin fecha
+  fijada ni para los foros ni para un eventual proyecto**. Hay iniciativas en el Senado, entre
+  ellas una **Ley Nacional de Inteligencia Artificial** de la senadora Karina Ruiz, con reglas
+  para sistemas de alto riesgo y transparencia. **No hay legislación específica de IA para el
+  sector turismo**, y lo que alcanza hoy es la protección de datos personales.
+- **Perú — el único despliegue ESTATAL operativo del vertical en la región.** **Mincetur y
+  PROMPERÚ** presentaron el **2026-04-14** un asistente virtual de viajes con IA integrado en la
+  plataforma nacional **Peru.travel**, anunciado por el propio gobierno como **el primero oficial
+  de Sudamérica** (reivindicación del comunicado, **no verificada de forma independiente**).
+  Tecnología atribuida a la startup estadounidense **Mindtrip** — **fuente única, [sin
+  verificar]**. Mincetur instaló además un **Comité de Expertos para la adopción de la IA en el
+  sector turismo**.
+
+**Mercado:** AI en turismo LATAM estimada en **USD 93,7 M (2024) → USD 372,6 M (2029), CAGR
+25,9 %** (MarketsandMarkets) ⇒ **[estimación de proveedor]**. Phocuswright sitúa la **paridad
+online-offline en 2025**. Skift argumenta que la dependencia regional del buscador la hace
+especialmente apta para adopción rápida de descubrimiento por IA. **Players nombrados:** **Rappi**
+(empuje de viajes con foco en lealtad, personalización e IA) y **Accor** (revenue management con
+IA). Fuera de ahí, **las fuentes no nombran jugadores locales de AI-travel** — y eso se registra
+como **hueco declarado**, no como cobertura.
+
+**Oportunidad Studios:** Perú es el caso de referencia regional y es **de sector público**: un
+asistente oficial sobre plataforma nacional de turismo, con comité de expertos detrás. Eso es un
+patrón replicable para otros ministerios de turismo de la región **antes** de que exista
+obligación legal — exactamente la ventana que Brasil y México dejan abierta al no tener ley en
+vigor. Vender cumplimiento aquí sería prematuro; **vender despliegue y preparación, no**.
+
+### 🔧 Higiene de esta pasada
+
+1. 🔴 **`173-D2` — una celda difería el Anexo III del AI Act al `2026-12-02`**, fecha **ya
+   pasada**, en `compose/patterns.md:690`, **dentro de la fila que existe para desmentir «las
+   obligaciones se aplazaron, hay tiempo»**. La fecha correcta es **2027-12-02**. Era **1 de 7**
+   apariciones (las otras 6 correctas). **Corregida en la celda** (receta `P171-2`) y verificada
+   con `grep`.
+2. 🔴 **`173-D4` — «se marca, no se borra» ROMPE el verificador por `grep`.** Tras corregir la
+   celda, `grep 'Anexo III' | grep -c '2026-12-02'` **seguía devolviendo 1**: la propia anotación
+   de corrección **cita la fecha mala textualmente**. El verificador debe excluir la anotación
+   (`grep -v 'corregido en la pasada 173'`) — hecho: **0 afirmaciones vivas con la fecha mala, 2
+   con la buena**. 🔑 **Toda marca de corrección de esta KB re-dispara el detector que la
+   encontró, y ninguna pasada anterior lo había registrado.**
+3. **`173-P3` REFUTADA** y la refutación es útil: la pregunta «¿qué regiones tienen regulación
+   nombrada?» ya no discrimina (las cuatro la tienen). La que discrimina es **«¿en vigor o
+   proyecto?»**.
+4. **Ninguna cifra de adopción se promedió.** Cuatro cifras APAC/EMEA registradas con fuente,
+   población y fecha, explícitamente no sumables.
+5. **Marcado `[sin verificar]`** donde la fuente es única o de proveedor: Mindtrip como proveedor
+   del asistente peruano, ₹250 crore, el rol de *Data Fiduciary* de las OTAs, el trámite de Bill
+   C-36, el régimen de urgencia y la vigencia a 12 meses del PL 2338, y las estimaciones de
+   MarketsandMarkets.
+6. ⚠️ **Fuente primaria de regulación sigue inalcanzable desde este entorno** (`168-G2`, cerrada
+   como BLOQUEADA): todo lo anterior viene de prensa sectorial y firmas de abogados coincidentes,
+   **no del DOUE, del Gazette de India ni del Diário Oficial**. Se mantiene el bloqueo declarado.

@@ -11811,3 +11811,129 @@ búsqueda, vuelos, hoteles y atracciones) y fue **transferido a la organización
 es una concesión, así que la fila **sigue sin escribirse** — y ahora por el motivo correcto.
 🔴 **Y el resumen de buscador que dice «fully open source under the MIT license» está CITANDO ESE
 MISMO README: no son dos fuentes que coinciden, es una fuente leída dos veces.**
+
+## Añadido 2027-01-01 (pasada 173) — **Los 18 repositorios que devolvieron las cuatro consultas globales de 2027 YA ESTABAN TODOS en esta KB, y 21 de 78 filas re-medidas llevan más de un año sin un push**
+
+> **Serie de ruido #311.** Esta pasada **no añade ni una fila nueva a la tabla de agentes**, y esa
+> es su medida principal, no su fracaso. `173-P2` pedía ≥ 1 repositorio de dominio travel no citado
+> todavía, con la concesión leída del fichero. **Medido: 0 de 18 ⇒ REFUTADA.**
+> Segunda medición consecutiva del mismo resultado: el canal global es **confirmación**, no
+> descubrimiento. *Padding con una licencia verificada sigue siendo padding.*
+
+### El censo de candidatos, con la columna que faltaba
+
+Las cuatro consultas globales mandatadas (`top open source AI agents travel 2027 github MIT`,
+`github trending travel AI 2027`, `open source platform travel ERP CRM MIT Apache`,
+`AI travel industry trends 2027`) devolvieron **18 slugs** de dominio travel o adyacente. Se
+contrastó cada uno contra esta KB **antes** de escribir nada:
+
+| Slug devuelto por la búsqueda 2027 | Citas en esta KB (con frontera) | ¿Fila nueva? |
+|---|---|---|
+| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 302 | No |
+| [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | 37 | No |
+| [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | 27 | No |
+| [bytewiz3/TravelGPT](https://github.com/bytewiz3/TravelGPT) | 6 | No |
+| [tonykipkemboi/trip_planner_agent](https://github.com/tonykipkemboi/trip_planner_agent) | 3 | No |
+| [virajmishra1/wander-agent](https://github.com/virajmishra1/wander-agent) | 82 | No |
+| [apache/ofbiz](https://github.com/apache/ofbiz) | 148 | No — **y mal dirigida, ver abajo** |
+| [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | 115 | No |
+| [RajveerSingh-24/ai_travel_agent](https://github.com/RajveerSingh-24/ai_travel_agent) | 44 | No |
+| `pydevcasts/travelai` 🔴 **DESAPARECIDO** (sin enlace a propósito) | 130 | No — **y hay que retirarlo, ver `173-D3`** |
+| [philipposk/Travel](https://github.com/philipposk/Travel) | 3 | No |
+| [lohiyah/tripwhisperer](https://github.com/lohiyah/tripwhisperer) | 6 | No |
+| [bjornmelin/openai-agents-travel-graph](https://github.com/bjornmelin/openai-agents-travel-graph) | 1 | No |
+| [luillyfe/travel-agent](https://github.com/luillyfe/travel-agent) | 1 | No |
+| [ezahpizza/travel-agent-backend](https://github.com/ezahpizza/travel-agent-backend) | 2 | No |
+| [busrarafa/ai-travel-planner](https://github.com/busrarafa/ai-travel-planner) | 4 | No |
+| [birajcoder/travel-guide-ai](https://github.com/birajcoder/travel-guide-ai) | 2 | No |
+| [zero-to-mastery/travel-guide](https://github.com/zero-to-mastery/travel-guide) | 69 | No |
+
+**18 filas reales, ninguna de ejemplo, y las 18 dicen «No».**
+
+### 🔴 `173-D3` — una de las 18 **ya no existe**, y esta KB la cita 130 veces
+
+El control de URL (`git ls-remote` sobre los 39 slugs nuevos de esta pasada) falló en **1**:
+**`pydevcasts/travelai`**. Resuelto con la `Receta P173-3` de esta misma pasada, **cuatro canales
+coinciden**:
+
+| Canal | Resultado |
+|---|---|
+| `raw.githubusercontent` `main` y `master`, 3 grafías | **404** en las seis combinaciones |
+| `gh api search/repositories -f q=repo:pydevcasts/travelai` | **422** *Validation Failed* |
+| `git ls-remote https://github.com/pydevcasts/travelai HEAD` | **falla** |
+| `gh api search/repositories -f q="user:pydevcasts travel"` | **`total_count: 0`** |
+
+⇒ **Estado: DESAPARECIDO** (no renombrado: no hay cuerpo que hashear ni destino que resolver).
+🔑 **Lo devolvió una consulta global de 2027**, vía el agregador `awesome.ecosyste.ms`, que **sigue
+listándolo**. Y esta KB **lo cita 130 veces**. *Un 404 no es un hallazgo*: la fila se publica sin
+enlace y marcada, y **retirar o marcar las 130 citas es trabajo de la 174**.
+📌 **El agregador es un canal que sobrevive a la muerte del repositorio** — igual que los
+*roundups* que las pasadas 169 y 170 midieron recomendando repos muertos. **Tercera vez que esta
+KB mide lo mismo: las listas curadas de terceros no se verifican solas.**
+
+### 🔴 `173-D1` — contar citas por SUBCADENA infló los recuentos, y `apache/ofbiz` es el caso caro
+
+El primer recuento usó `grep -Fic "<slug>"`. **`apache/ofbiz` es prefijo de
+`apache/ofbiz-framework`**, así que el recuento devolvió **234** donde la cifra con frontera de
+palabra es **148**: **86 citas (36,8 %) eran de otro repositorio.** Misma familia que `89-D7` de
+`retail` (un valor con FORMA de slug tomado como slug). Siete de 18 slugs estaban inflados.
+**Regla: al contar citas de un slug, exigir que no le siga `[A-Za-z0-9_-]`.**
+
+### 🔴 Y debajo del defecto de conteo había uno de DATO: la KB recomienda el espejo muerto de OFBiz
+
+| Slug | Stars | Último push | Concesión (leída del fichero) | Citas en esta KB |
+|---|---|---|---|---|
+| [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | **2020-04-27** (≈ 80 meses) | Apache-2.0 | **148** |
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | 1195 | **2026-12-31** (ayer) | Apache-2.0 (`LICENSE`@`master`, 11.906 B leídos) | 91 |
+
+**La cita dominante de esta KB apunta, 148 a 91, al repositorio retirado.** Los dos son
+Apache-2.0 y los dos existen, así que ningún control de licencia ni de existencia lo detecta:
+sólo lo detecta `pushed_at`. **Para cualquier recomendación de ERP/back-office el slug vivo es
+`apache/ofbiz-framework`.**
+
+### 🥇🥇 `raw` 200 **no** distingue un renombre de un fork — el hash del contenido sí
+
+Tres dueños publican `otaip`. Los tres devuelven `raw` **200**, que es justo donde la firma de
+renombre establecida por la pasada 164 (`raw` 200 + `search` 422) se queda corta:
+
+| Slug | `raw` README | `search/repositories` | sha256 del README | Veredicto |
+|---|---|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | 200 | `total_count: 1`, 50★, push 2026-12-29 | `a96705427819c356` (17.231 B) | **Canónico y vivo.** Apache-2.0 **leída de `LICENSE`@`master`, 11.357 B** |
+| `telivity-otaip/otaip` | 200 | **422** *Validation Failed* | `a96705427819c356` (17.231 B) — **idéntico** | **Renombre** ⇒ `TelivityAI/otaip` |
+| [shakguru/otaip](https://github.com/shakguru/otaip) | 200 | `total_count: 0` | `04ffc39b12ff82b0` (11.018 B) — **distinto** | **Fork no indexado, NO un renombre** |
+
+🔑 **`422` y `0` no son el mismo estado, y `raw` 200 con contenido DISTINTO es un fork, no un
+traslado.** La firma de dos canales habría archivado `shakguru/otaip` como renombre de un repo
+que no lo renombró. **El tercer canal que lo decide es el hash del cuerpo, y cuesta un `curl`.**
+El post de `dev.to` que anuncia OTAIP enlaza el **nombre muerto**.
+
+### 🥇🥇 `173-P4` — **ACIERTO**: 21 de 78 filas publicadas como vivas llevan > 12 meses sin push
+
+Re-medición de `pushed_at` vía `gh api search/repositories` sobre una **muestra declarada: los 80
+primeros slugs en orden alfabético de los 1.094 que aparecen en FILAS DE TABLA de este fichero**.
+El instrumento lleva **columna de estado obligatoria** (lección de la tendencia 44): **78 `OK`,
+1 `NO_INDEXADO`, 1 `API_ERROR`** — y los dos últimos **no votan** en el denominador.
+
+**21 de 78 (26,9 %) superan los 12 meses.** Las diez peores:
+
+| Meses sin push | Slug | Stars | Último push | Licencia (API, sin verificar) |
+|---|---|---|---|---|
+| **150,3** | [Axxiss/driving-time](https://github.com/Axxiss/driving-time) | 0 | 2014-06-23 | Apache-2.0 |
+| 84,6 | [CDCgov/National-Vital-Statistics-Mortality-Data](https://github.com/CDCgov/National-Vital-Statistics-Mortality-Data) | 5 | 2019-12-12 | Apache-2.0 |
+| 72,0 | [Collen-Roller/flydenity](https://github.com/Collen-Roller/flydenity) | 11 | 2020-12-29 | MIT |
+| 60,2 | [AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking](https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking) | 1 | 2021-12-24 | — |
+| 51,4 | [AntonioKOD/PoolingTips](https://github.com/AntonioKOD/PoolingTips) | 0 | 2022-09-19 | MIT |
+| 47,2 | [AK-Homberger/NMEA2000-AIS-Gateway](https://github.com/AK-Homberger/NMEA2000-AIS-Gateway) | 42 | 2023-01-23 | GPL-3.0 |
+| 44,1 | [BB-Computerteknikk-AS/BCBPSharp](https://github.com/BB-Computerteknikk-AS/BCBPSharp) | 2 | 2023-04-28 | MPL-2.0 |
+| 42,7 | [ClearAerospace/faa-aircraft-registry](https://github.com/ClearAerospace/faa-aircraft-registry) | 10 | 2023-06-09 | MIT |
+| 39,6 | [CUTR-at-USF/gtfs-realtime-validator](https://github.com/CUTR-at-USF/gtfs-realtime-validator) | 99 | 2023-09-14 | NOASSERTION |
+| 36,3 | [CIA-Oceanix/GeoTrackNet](https://github.com/CIA-Oceanix/GeoTrackNet) | 174 | 2023-12-22 | NOASSERTION |
+
+⚠️ **Límite del instrumento, declarado en lugar de omitido:** la muestra es **alfabéticamente
+primera, no aleatoria**, así que sobre-representa nombres que empiezan por dígito o mayúscula
+(proyectos pequeños y de afición). **El 26,9 % NO se puede proyectar al corpus de 1.094**; es una
+medida sobre 78 filas nombradas. Una muestra aleatoria es trabajo de la 174.
+
+📌 **Además: 31 de 78 (39,7 %) devuelven `NOASSERTION` o nada en el campo `license` de la API** —
+es decir, para ~4 de cada 10 filas **la columna de licencia no puede salir del API** y hay que
+leer el fichero. Es la misma lección que esta KB compró en las pasadas 170 y 172.

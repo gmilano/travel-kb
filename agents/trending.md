@@ -14,6 +14,55 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 173: 🥇🥇🥇 **El «hueco regulatorio de North America» nunca fue del territorio ni de la granularidad de la consulta: la respuesta ya estaba en `intel/market.md`, y tres pasadas declararon el hueco sin hacer `grep` a su propio fichero**
+
+> **Serie de ruido #312.** `173-P1` sellaba la nominación 5: *ACIERTO si consultas nacionales por
+> EE. UU., Canadá y México devuelven ≥ 1 instrumento nombrado y fechado aplicable al viaje.*
+> **Medido: ACIERTO.** Pero el valor no está en el acierto, está en **dónde aparecieron los
+> instrumentos**: ya estaban publicados en esta KB, con más detalle del que devolvió la búsqueda.
+
+**Lo que devolvió la consulta nacional** (y que la consulta *regional* llevaba tres pasadas sin
+devolver): **NY General Business Law § 349-a — *Algorithmic Pricing Disclosure Act***, en vigor,
+y la **regla de la FTC sobre reseñas falsas**, que alcanza a reseñas generadas por IA en sitios
+de reserva y hoteles.
+
+**Dónde ya estaban, antes de esta pasada:**
+
+| Hallazgo «nuevo» | Ya publicado en | Qué dice allí |
+|---|---|---|
+| NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación argumentada 2026-10-19 en el 2.º Circuito) y la ley siguiente (*One Fair Price Act*, S.8623B/A.9349B) |
+| Canadá sin estatuto federal, **Ley 25 de Quebec** alcanza | **`intel/market.md:1291`** | Literal, y además **cinco leyes estatales de AI** vinculantes a agosto-2026, la de modelos frontera de California y **TRAIGA** en Texas |
+| México sin ley general de AI | **`intel/market.md:1291`** | *«no tiene ley general de AI; hay proyectos en trámite»* |
+
+🔑 **El hueco no era del mundo. Era de la memoria.** La consulta regional devolvió «nada» tres
+pasadas seguidas y cada una lo registró como un vacío **externo**, mientras el fichero al que
+esas mismas pasadas estaban apilando la sección contenía la respuesta. `intel/market.md` tiene
+**34.587 líneas**: nadie la recuerda, y por eso hay que consultarla, no recordarla.
+📌 **El contrato ya lo exigía:** `AGENTS.md` M1 dice *«Cite or disclaim… If the fact is not in the
+KB, say "not in KB"»*. **Declarar un hueco es una afirmación sobre la KB, y requiere la misma
+cita que cualquier otra.** ⇒ `Receta P173-1`.
+
+### 🔴 Un instrumento FANTASMA que casi entra, y el control que lo paró
+
+La consulta por EE. UU. devolvió, en contenido de marketing, una supuesta regla del **DOT
+«Algorithmic Accountability in Air Travel», finalizada en enero de 2026 con plazos de
+cumplimiento a finales de 2026**. Es **nombrada, fechada y específica de travel** — exactamente
+la forma de lo que esta pasada estaba buscando. **No existe en ninguna fuente primaria
+localizable.** Verificado: `grep -rni "Algorithmic Accountability"` sobre esta KB devuelve **0**
+⇒ **el fantasma no ha contaminado el corpus**. Y la disciplina que lo para ya está escrita en
+`intel/market.md:1291`, donde el *«AI AGENT Act»* del senador Warner está registrado como
+**borrador de discusión, no ley**, precisamente porque un ciclo anterior lo arrastró sin poder
+verificarlo. **La disciplina existe para los instrumentos; faltaba para los huecos.**
+
+### Segundo control negativo que pasó: AIDA
+
+`grep -rn "AIDA"` sobre esta KB ⇒ **0 citas**. AIDA (Canadá) **murió en el Order Paper con la
+prórroga del Parlamento el 2025-01-06** y nunca estuvo en vigor ni parcialmente. Una KB que la
+citara como regulación futura estaría arrastrando un cadáver legislativo de dos años.
+**Esta no la cita. Se registra el control porque un negativo sólo es control si algo positivo
+pasa a su lado** (lección de `89-D2`), y el positivo de esta pasada es § 349-a, encontrado.
+
+
 ## 2027-01-01 — pasada 172: 🥇🥇🥇 **Un `comm` sensible a mayúsculas sobre un censo en minúsculas invirtió un veredicto: `72,7 %` publicado donde la cifra es `95,5 %`**
 
 > **Serie de ruido #304.** Tercer artefacto de canal de esta pasada, y el tercero que estuvo a punto

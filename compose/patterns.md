@@ -687,7 +687,7 @@ obviedad: es el entregable.**
 | "Integramos FlightRadar24 con una librería MIT" | La licencia MIT cubre **el SDK no oficial**, no el dato ni los términos de servicio de FR24 | Lo mismo que con los conectores de LetsFG: piloto interno sí, entregable a cliente con contrato de datos |
 | "Usamos el proyecto de seguimiento de aeronaves más popular" | [`Jxck-S/plane-notify`](https://github.com/Jxck-S/plane-notify) tiene 2554★ y una **licencia source-available propia** (PolyForm Shield + Elastic 2.0): **no es open source** | `tar1090`/`readsb` (GPL, como servicio separado) o `adsb_deku`/`traffic` (MIT, embebibles) |
 | "El AI Act nos obliga a tratar el check-in biométrico como alto riesgo" | El Anexo III punto 7 **excluye la verificación de documentos de viaje** de su literal (d): la verificación **1:1** contra el chip del propio pasaporte queda fuera; el matching **1:N** contra listas queda dentro | Separar los dos productos y presupuestarlos distinto — y confirmar el texto en EUR-Lex, que esta KB no pudo leer por restricción de red |
-| "Las obligaciones de alto riesgo del AI Act se aplazaron, hay tiempo" | El Reglamento (UE) 2026/1744 difiere el Anexo III autónomo al **2026-12-02**, pero el **Artículo 50 (transparencia) sigue aplicando desde el 2026-08-02** | Decirlo entero: es una prórroga parcial, no una derogación. Avisar que se habla con una AI y etiquetar lo generado ya es obligatorio |
+| "Las obligaciones de alto riesgo del AI Act se aplazaron, hay tiempo" | El Reglamento (UE) 2026/1744 difiere el Anexo III autónomo al **2027-12-02** ⟵ *corregido en la pasada 173: esta celda decía `2026-12-02`, un aplazamiento a una fecha YA PASADA, dentro de la fila que existe para desmentir «hay tiempo»*, pero el **Artículo 50 (transparencia) sigue aplicando desde el 2026-08-02** | Decirlo entero: es una prórroga parcial, no una derogación. Avisar que se habla con una AI y etiquetar lo generado ya es obligatorio |
 | "Predecimos el retraso con un modelo open source" | `flight delay prediction stars:>=50` devuelve **un** resultado y es un tutorial de AWS que usa retrasos como dataset de ejemplo. **No hay modelos reutilizables** | Vender el motor de derechos (Receta 10), que opera sobre el hecho ya ocurrido y tiene regla citable, en vez de una predicción sin base abierta |
 | "Integramos OSDM, el estándar ferroviario europeo, partiendo de una implementación existente" | `osdm client implementation` devuelve **0** repos. Lo único que toca OSDM (`mainmatter/reStations`, 8★) cubre **solo estaciones** y está dormido desde 2025-04 | Vender **implementación** del estándar Apache-2.0, no integración. Son dos presupuestos distintos |
 | "El agente reserva el tren / el bus" | No existe open source de oferta, tarificación, reserva de plaza ni emisión **en ninguna región del mundo** (cuatro consultas, las cuatro en 0) | Receta 15: entregar la consulta y cortar en la oferta, con enlace al canal oficial del operador |
@@ -22862,3 +22862,157 @@ IFC: **aislar por proceso o consumir como servicio.**
 **quinta pasada consecutiva midiéndolo** (Icaro GPLv2 y fuera de GitHub, PHPTRAVELS con licencia
 comercial para el Pro, ERPNext GPL-3.0, Twenty **BSL-1.1** que no es OSI, y `apache/ofbiz` Apache-2.0
 pero **sin dominio de viaje**).
+
+## Receta P173-1 — Declarar un hueco como AFIRMACIÓN CITADA, no como resultado de búsqueda
+
+> **Serie de ruido #318.** Nace de la tendencia 49: tres pasadas publicaron «North America: nada
+> en regulación» mientras `intel/market.md:1561` contenía la norma con fecha, sanción y litigio.
+
+**El error que corrige:** un «no hay X» derivado de que *la consulta* no devolvió X. Eso mide el
+canal, no el mundo — y menos aún la KB.
+
+**Procedimiento, tres pasos y ninguno cuesta red:**
+
+```bash
+# 1. ANTES de escribir "no existe X": preguntarle a la KB.
+grep -rniE "<termino>|<sinonimo>|<sigla>" --include='*.md' . | head -20
+
+# 2. Si devuelve algo, el hueco NO es del mundo: es del canal o de la memoria.
+#    Citar la linea y corregir el canal, no publicar el hueco.
+
+# 3. Si devuelve 0, el hueco se publica CON la consulta que lo produjo y su fecha:
+#    "no localizado con <consulta> el <fecha>; canal: <WebSearch|search/repositories|raw>"
+```
+
+**Cableado con el contrato:** `AGENTS.md` **M1** (*cite or disclaim*) y **M4** (*truncation is not
+silence*) ya lo exigían. Lo que faltaba es que **una ausencia es una afirmación sobre la KB** y
+por tanto cae bajo M1. **Un hueco sin la consulta que lo produjo es indistinguible de no haber
+mirado** — que es exactamente lo que pasó tres pasadas seguidas.
+
+**Control de aceptación:** ningún «no existe / no hay / cero resultados» nuevo sin (a) un `grep` a
+la KB registrado y (b) la consulta externa y su fecha en la propia línea.
+
+## Receta P173-2 — Resolver la IDENTIDAD de un slug antes de contarlo o recomendarlo
+
+> Nace de la tendencia 51: `apache/ofbiz` es, a la vez, **prefijo** de `apache/ofbiz-framework` y
+> **alias obsoleto** del mismo proyecto.
+
+```bash
+# (a) CONTAR citas: exigir frontera de palabra; grep -F cuenta prefijos ajenos.
+S='apache/ofbiz'
+grep -rEic "(^|[^A-Za-z0-9_/-])${S//\//\\/}([^A-Za-z0-9_-]|$)" --include='*.md' . \
+  | awk -F: '{t+=$2} END{print t+0}'     # 148, no 234
+
+# (b) DESAMBIGUAR vivo/muerto: existencia y licencia NO sirven, pushed_at si.
+for s in apache/ofbiz apache/ofbiz-framework; do
+  gh api -X GET search/repositories -f q="repo:$s" \
+    --jq '"\(.items[0].full_name) \(.items[0].stargazers_count)* \(.items[0].pushed_at)"'
+done
+```
+
+**Por qué hacen falta los dos pasos:** `apache/ofbiz` (805★, push **2020-04-27**) y
+`apache/ofbiz-framework` (**1.195★**, push **2026-12-31**) **existen los dos**, son **Apache-2.0
+los dos** y son **de la ASF los dos**. Todo control de existencia, dueño o concesión da verde en
+ambos. **Sólo `pushed_at` los separa.**
+
+**Regla:** en una tabla de recomendación, el par `(slug, pushed_at)` es la identidad mínima. Un
+slug sin fecha de push es un nombre, no una recomendación.
+
+## Receta P173-3 — Separar RENOMBRE de FORK con tres canales, el tercero es el hash del cuerpo
+
+> Nace de la tendencia 52. La firma de la pasada 164 (`raw` 200 + `search` 422) es correcta pero
+> cubre dos canales, y hay un tercer estado que también da `raw` 200.
+
+```bash
+resolver(){  # $1 = owner/repo
+  raw=$(curl -s -o /dev/null -w '%{http_code}' "https://raw.githubusercontent.com/$1/main/README.md")
+  [ "$raw" != 200 ] && raw=$(curl -s -o /dev/null -w '%{http_code}' "https://raw.githubusercontent.com/$1/master/README.md")
+  api=$(gh api -X GET search/repositories -f q="repo:$1" --jq '.total_count' 2>&1)
+  sha=$(curl -s "https://raw.githubusercontent.com/$1/main/README.md" | sha256sum | cut -c1-16)
+  printf '%-26s raw=%s api=%s sha=%s\n' "$1" "$raw" "$api" "$sha"
+}
+```
+
+| `raw` | `search/repositories` | sha del cuerpo | Estado |
+|---|---|---|---|
+| 200 | `total_count: 1` | — | **Canónico y vivo** |
+| 200 | **422** *Validation Failed* | **idéntico** al canónico | **Renombre** ⇒ apuntar al canónico |
+| 200 | **`total_count: 0`** | **distinto** | **Fork no indexado** ⇒ NO es un traslado |
+| 404 | `0` / 422 | — | **Desaparecido** |
+
+**Caso medido:** `TelivityAI/otaip` y `telivity-otaip/otaip` comparten sha `a96705427819c356`
+(17.231 B) ⇒ renombre. `shakguru/otaip` da `tc: 0` y sha `04ffc39b12ff82b0` (11.018 B) ⇒ fork.
+🔑 **`422` y `0` no son sinónimos: `422` es un nombre que el índice no resuelve; `0` es una
+búsqueda válida sin resultados, que es lo que devuelve un fork.** Sin el tercer canal se sale a
+buscar el destino de un traslado que no ocurrió.
+
+## Receta P173-4 — Montar el expediente del Anexo III para identidad del viajero, con fecha 2027-12-02
+
+**El reloj:** el **Reglamento (UE) 2026/1744** (*Digital Omnibus*, en vigor 2026-07-27) difiere el
+**Anexo III autónomo al 2027-12-02**. El Anexo III **incluye biometría**, que es el plano de
+identidad y embarque biométrico. **No se movieron** el **Art. 50** (transparencia, exigible desde
+**2026-08-02**), las obligaciones de modelos de propósito general, ni las prohibiciones.
+
+**Piezas, con la concesión leída del fichero y la caducidad medida** — y las dos advertencias van
+en la misma tabla, no en una nota al pie:
+
+| Pieza | Papel | Concesión | Último push | Advertencia |
+|---|---|---|---|---|
+| [Arg0s1080/mrz](https://github.com/Arg0s1080/mrz) | Parseo de la zona legible por máquina del documento | **GPL-3.0** | 2024-04-27 | 🔴 **Doble**: copyleft fuerte **y 32,1 meses sin push** (medido en `173-P4`) |
+| [valhalla/valhalla](https://github.com/valhalla/valhalla) | Isócronas y matrices de tiempo del trayecto | **MIT** (`COPYING` literal; GitHub dice `NOASSERTION`) | 2026-11-20 | Ninguna |
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | Orquestación de agentes del ciclo de reserva aérea | **Apache-2.0** (`LICENSE`@`master`, 11.357 B) | 2026-12-29 | 50★: proyecto joven |
+| [TelivityAI/haip](https://github.com/TelivityAI/haip) | Equivalente hotelero, API-first | **Apache-2.0** | — | 60★ |
+
+**Cableado:**
+
+1. **El flujo de identidad es el sistema de alto riesgo**, no el agente. El expediente del Anexo III
+   se abre sobre el componente que trata biometría o documento — en esta receta, el parseo MRZ.
+2. 🔴 **`Arg0s1080/mrz` es GPL-3.0: enlazarlo desde producto propietario contamina.** Para un
+   entregable de cliente se aísla **tras un servicio con interfaz propia** (proceso separado, no
+   librería enlazada) o se sustituye. **Y lleva 32 meses sin push**, así que además hay que
+   auditarlo antes de ponerlo en un camino crítico.
+3. **El Art. 50 aplica YA, no el 2027-12-02**: el agente debe revelar **(a)** que es IA y **(b)**
+   por cuenta de quién actúa. Esa obligación **no se aplazó** y es la que un piloto incumple
+   primero.
+4. El plano de ruteo (`valhalla`, MIT) **no es alto riesgo** y no entra en el expediente: mantenerlo
+   separado evita arrastrar un componente permisivo a un régimen que no le toca.
+
+## Receta P173-5 — Replicar el patrón Perú: asistente oficial de turismo en LATAM, con piezas permisivas
+
+**El precedente, verificado:** **Mincetur y PROMPERÚ** integraron el **2026-04-14** un asistente de
+viajes con IA en la plataforma nacional **Peru.travel**, anunciado por el gobierno como el primero
+oficial de Sudamérica (*reivindicación del comunicado, no verificada de forma independiente*;
+tecnología atribuida a **Mindtrip** por **fuente única ⇒ [sin verificar]**). Mincetur instaló
+además un **Comité de Expertos para la adopción de la IA en el sector turismo**.
+
+**Por qué la ventana está abierta:** en LATAM **no hay obligación vigente**. Brasil (**PL
+2338/2023**) sigue **parado en la Cámara desde 2025-03-17** y México **no tiene ley federal**; los
+foros federales mexicanos apenas **empiezan la discusión en 2027, sin fecha**. ⇒ **Se vende
+despliegue y preparación, NO cumplimiento**: prometer cumplimiento de una ley que no está en vigor
+es vender humo, y quedaría por escrito en la propuesta.
+
+**Stack de partida, todo con concesión leída y permisiva:**
+
+| Capa | Pieza | Concesión | Por qué ésta |
+|---|---|---|---|
+| Orquestación de agentes | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | **Apache-2.0** (leída, 11.357 B) | Cubre el ciclo de reserva; **Apache-2.0 permite el módulo propietario encima** |
+| PMS / inventario | [Kamra-PMS/kamra-pms](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** (`license.txt`, 11.358 B) | El PMS permisivo más grande del vertical, diseñado para que lo opere un agente |
+| Ruteo y trayecto | [motis-project/motis](https://github.com/motis-project/motis) | **MIT** | Ruteo multimodal + geocoding + tiles en un binario |
+| Back-office del operador | [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (leída, 11.906 B) | 🔴 **El slug vivo. NO `apache/ofbiz`, que lleva ≈ 80 meses sin push** |
+| Referencia de agente | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (`LICENSE.md`, Microsoft) | 487★, push 2026-12-31: referencia viva, no plantilla muerta |
+
+**Cableado:**
+
+1. **OTAIP orquesta; Kamra expone el inventario.** Ambos Apache-2.0 ⇒ la capa de producto del
+   ministerio o la DMO puede ser cerrada sin conflicto.
+2. **El asistente público se mide por cobertura de destino, no por conversión.** El caso peruano
+   apunta a promover destinos fuera del circuito tradicional (cultura, naturaleza, aventura,
+   gastronomía): eso es un objetivo de **distribución de demanda**, y es el KPI que lo justifica
+   ante un ministerio.
+3. **Art. 50 europeo como estándar voluntario de partida**, aunque LATAM no lo exija: revelar que
+   es IA y por cuenta de quién actúa **cuesta poco ahora y es obligatorio después**. Es la forma
+   barata de no rehacer el producto cuando el PL 2338 entre en vigor.
+4. **Evitar AGPL en el núcleo de un servicio público**: [liketrek/TREK](https://github.com/liketrek/TREK)
+   trae MCP server propio y es excelente para PoC, pero su **AGPL-3.0 es copyleft de red** y obliga
+   a publicar el fuente modificado si se ofrece como servicio. Para PoC sí; para el portal
+   nacional, revisar con legales primero.

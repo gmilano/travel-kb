@@ -13,6 +13,43 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 173: 🥇🥇 **Tres dueños publican `otaip`, los tres devuelven `raw` 200, y sólo el hash del cuerpo separa el renombre del fork. `422` y `0` NO son el mismo estado**
+
+> **Serie de ruido #314.** La firma de renombre que estableció la pasada 164 y confirmó la 172
+> (`raw` 200 + `search/repositories` 422) **es correcta pero incompleta**: cubre dos canales y hay
+> un tercer estado que produce `raw` 200 sin ser un traslado.
+
+| Slug | `raw` README | `search/repositories` | sha256 (16) | Bytes | Veredicto |
+|---|---|---|---|---|---|
+| [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | 200 | `total_count: 1` · 50★ · push 2026-12-29 · Apache-2.0 | `a96705427819c356` | 17.231 | **Canónico, vivo** |
+| `telivity-otaip/otaip` | 200 | **422** *Validation Failed* | `a96705427819c356` | 17.231 | **Renombre** ⇒ `TelivityAI/otaip` |
+| [shakguru/otaip](https://github.com/shakguru/otaip) | 200 | **`total_count: 0`** | `04ffc39b12ff82b0` | 11.018 | **Fork no indexado** |
+
+**Los tres READMEs abren con la misma línea** (`# OTAIP — Open Travel AI Platform`), así que el
+título no distingue nada. Lo que distingue:
+
+1. **`422` vs `0` son estados DISTINTOS.** `422` es *«el recurso no existe o no tienes permiso»* —
+   la respuesta de un nombre que el índice no resuelve. `total_count: 0` es una **búsqueda
+   válida con cero resultados** — lo que devuelve un **fork**, porque los forks no entran en el
+   índice de búsqueda por defecto. Tratar ambos como «no encontrado» los confunde.
+2. **El hash del cuerpo decide.** `TelivityAI/otaip` y `telivity-otaip/otaip` devuelven bytes
+   **idénticos** ⇒ es el mismo árbol tras un renombre. `shakguru/otaip` devuelve **11.018 B
+   distintos** ⇒ es una copia divergente, más antigua. **Un renombre no puede tener un cuerpo
+   distinto, y un fork casi siempre lo tiene.**
+
+🔑 **La firma de dos canales habría archivado `shakguru/otaip` como «renombrado a algo» y habría
+salido a buscar un destino que no existe.** El tercer canal cuesta **un `curl` y un `sha256sum`**.
+⇒ `Receta P173-3`.
+
+📌 **Dato de procedencia:** el post de `dev.to` que anuncia OTAIP (*«70 AI agents for airline and
+hotel booking, open source, Apache 2.0»*) enlaza el **nombre muerto** `telivity-otaip/otaip`. Las
+fuentes discrepan además sobre el número de agentes — **70** (dev.to), **75** (README del repo),
+**81** (Crunchbase) —; se registra el rango y **no se publica una cifra como dato**, porque las
+tres pueden ser ciertas en momentos distintos. Lo verificado es la concesión: **Apache-2.0 leída
+de `LICENSE`@`master`, 11.357 B.** OTAIP es el hermano de aerolínea de **HAIP**
+([TelivityAI/haip](https://github.com/TelivityAI/haip)), que esta KB ya sigue en `verticals/`.
+
+
 ## 2027-01-01 — pasada 172: 🥇🥇🥇 **El `422` tiene DOS causas y las dos se nombran: traslado (5 repos, destino resuelto en cada uno) y repositorio desaparecido (2). `171-G3` queda CERRADA — y no había «otra cosa»**
 
 > **Serie de ruido #306.** `172-P5` pedía ≥ 2 causas distintas con ≥ 2 repositorios cada una.

@@ -33367,3 +33367,166 @@ vigor**, con **México bloqueado por un prerrequisito constitucional** que ning�
    🔑 **Cada pasada empuja a una rama que nadie fusiona, así que la 173 volverá a leer `next: 6` y
    hará `travel` por 18.ª vez.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de empuje a
    `main`. Decisión del dueño, y sigue siendo con diferencia la deuda más cara de esta KB.**
+
+## Añadido 2027-01-01 (pasada 173) — **2 ACIERTO / 2 REFUTADA, y las dos refutadas valen más: una mató la hipótesis del «hueco regional» y la otra mató la pregunta entera**
+
+> **Serie de ruido #317.** Marcador: `173-P1` **ACIERTO**, `173-P4` **ACIERTO**,
+> `173-P2` **REFUTADA**, `173-P3` **REFUTADA**.
+> 🔑 **2 de 4 no es un mal resultado aquí.** `P1` acertó y el acierto reveló un fallo de método
+> más grave que cualquier hueco; `P3` refutada jubiló la pregunta que esta KB llevaba seis pasadas
+> haciéndole a la regulación regional.
+
+### 49. 🥇🥇🥇 Declarar un hueco es una afirmación SOBRE LA KB, y necesita la misma cita que cualquier otra
+
+Tres pasadas registraron «North America: nada en regulación» desde el canal de consulta regional.
+Esta pasada preguntó a nivel nacional y encontró instrumentos de inmediato — **y los encontró
+publicados en `intel/market.md:1561` y `:1291`, con más detalle del que devolvió la búsqueda**:
+§ 349-a con fecha de vigencia, frase literal exigida, sanción, exenciones y estado de apelación.
+🔑 **El hueco no era del territorio ni de la granularidad de la consulta: era de la memoria.**
+`intel/market.md` tiene **34.587 líneas** y nadie la recuerda. `AGENTS.md` **M1** ya lo exigía
+(*«Cite or disclaim… if the fact is not in the KB, say "not in KB"»*) y la regla se venía
+aplicando a los hallazgos pero **no a las ausencias**. ⇒ **Antes de escribir «no hay X», `grep`
+a la KB por X.** Coste: un `grep`. Coste de no hacerlo: tres pasadas de hueco falso.
+
+### 50. 🥇🥇🥇 Un instrumento fantasma tiene exactamente la forma de un hallazgo válido
+
+La consulta por EE. UU. devolvió una supuesta regla del DOT, *«Algorithmic Accountability in Air
+Travel»*, **finalizada en enero de 2026 con plazos a finales de 2026**: nombrada, fechada,
+específica del vertical y con plazo de cumplimiento — los cuatro atributos que esta KB usa como
+criterio de calidad. **No existe en ninguna fuente primaria localizable**; aparece sólo en
+contenido de marketing. 🔑 **Los cuatro atributos de calidad no son prueba de existencia.** Lo que
+lo paró fue que la fuente no era primaria, no que le faltara un atributo. Esta KB ya tenía el
+precedente correcto (`intel/market.md:1291` registra el *«AI AGENT Act»* de Warner como borrador),
+pero lo tenía **para instrumentos que cita**, no como filtro de entrada.
+
+### 51. 🥇🥇 Un slug que es PREFIJO de otro slug no se puede contar con `grep -F` ni usar como identidad
+
+`apache/ofbiz` devolvió **234** citas por subcadena y **148** con frontera de palabra: **86
+(36,8 %) eran de `apache/ofbiz-framework`**. Y el mismo nombre es además un **alias obsoleto**:
+`apache/ofbiz` es el espejo retirado (805★, último push **2020-04-27**, ≈ 80 meses) mientras
+`apache/ofbiz-framework` es el vivo (**1.195★, push 2026-12-31**). **Los dos existen, los dos son
+Apache-2.0, los dos son de la ASF** ⇒ existencia, dueño y concesión dan verde en ambos y **sólo
+`pushed_at` los separa**. Familia de `89-D7`: *un valor con la FORMA de un slug no es un slug*.
+Aquí: **un slug que es prefijo de otro no es un identificador.**
+
+### 52. 🥇🥇 `raw` 200 no distingue un renombre de un fork; `422` y `total_count: 0` no son el mismo estado
+
+Tres dueños publican `otaip` y los tres devuelven `raw` **200**. `TelivityAI/otaip` (`tc: 1`, 50★,
+Apache-2.0 leída) y `telivity-otaip/otaip` (**422**) devuelven **el mismo sha256**
+(`a96705427819c356`, 17.231 B) ⇒ **renombre**. `shakguru/otaip` devuelve **`tc: 0`** y un sha
+**distinto** (`04ffc39b12ff82b0`, 11.018 B) ⇒ **fork no indexado**. 🔑 **`422` = nombre que el
+índice no resuelve; `tc: 0` = búsqueda válida sin resultados, que es lo que devuelve un fork.**
+La firma de dos canales de la pasada 164 habría salido a buscar el «destino del traslado» de un
+repositorio que nunca se trasladó. **El tercer canal es `sha256` del cuerpo y cuesta un `curl`.**
+
+### 53. 🥇🥇 El canal global de descubrimiento está saturado, y ahora está medido dos veces seguidas
+
+`173-P2` pedía ≥ 1 repositorio de dominio travel no citado ya, de las cuatro consultas globales
+mandatadas. **0 de 18.** Los 18 slugs devueltos por las consultas de 2027 ya estaban en esta KB
+(recuento con frontera). Y lo mismo pasó con la **inteligencia regional**: PROMPERÚ (**121**
+citas), Peru.travel (**158**), Mincetur (**107**), Mindtrip (**32**) — todo ya estaba.
+🔑 **Lo que esta KB necesita ya no es descubrimiento, es CORRECCIÓN de lo que sostiene.** Las dos
+correcciones de esta pasada (el slug de OFBiz y la fecha del Anexo III) valen más que cualquier
+fila nueva que las consultas no dieron.
+
+### 54. 🥇🥇 El 26,9 % de las filas re-medidas lleva más de un año sin push, y la peor lleva 150 meses
+
+`173-P4` **ACIERTO**. Sobre una **muestra declarada** (los 80 primeros slugs en orden alfabético de
+los 1.094 en filas de tabla de `agents/top.md`), con **columna de estado obligatoria**: **78 `OK`,
+1 `NO_INDEXADO`, 1 `API_ERROR`** — los dos últimos **no votan**. **21 de 78 superan los 12 meses**;
+la peor, [Axxiss/driving-time](https://github.com/Axxiss/driving-time), **150,3 meses** (0★, push
+2014-06-23), publicada en una fila de tabla. ⚠️ **La muestra es alfabéticamente primera, no
+aleatoria**, así que **el 26,9 % NO se proyecta al corpus**. 📌 Además **31 de 78 (39,7 %)** dan
+`NOASSERTION` o nada en el campo `license` del API: para ~4 de cada 10 filas **la columna de
+licencia no puede salir del API**.
+
+### 55. 🥇 «Se marca, no se borra» re-dispara el verificador que encontró el error
+
+Tras corregir `compose/patterns.md:690` (Anexo III: `2026-12-02` → `2027-12-02`), el verificador
+`grep 'Anexo III' | grep -c '2026-12-02'` **seguía devolviendo 1**, porque la anotación de
+corrección **cita la fecha mala textualmente**. 🔑 **Toda corrección marcada de esta KB deja tras
+de sí una cadena que vuelve a disparar el detector.** El verificador tiene que excluir la
+anotación para leer 0. Ninguna pasada anterior lo registró, y esta KB lleva **muchas** pasadas
+marcando correcciones: **cualquier recuento histórico de «errores residuales» hecho por `grep`
+desnudo está inflado por sus propias correcciones.**
+
+### 56. 🥇 La pregunta «¿qué regiones tienen regulación?» dejó de discriminar; la que sirve es «¿en vigor o proyecto?»
+
+`173-P3` **REFUTADA**: las cuatro regiones devuelven al menos un instrumento nombrado y fechado.
+La asimetría real es de **entrada en vigor** — North America (**NY § 349-a, 2025-11-10**), EMEA
+(**Reg. (UE) 2026/1744, en vigor; Anexo III ⇒ 2027-12-02**) y APAC (**DPDP Rules, grueso ⇒
+2027-05-13**; **Korea AI Basic Act** vigente desde 2026-01-22 con la gracia venciendo a principios
+de 2027) operan bajo **obligación vigente**, mientras LATAM opera bajo un **proyecto**
+(**PL 2338/2023**, parado en la Cámara desde 2025-03-17, **sin fecha de vigencia en 2027 y sin una
+sola mención a turismo**). 🔑 **Para una propuesta eso invierte el argumento: cumplimiento con
+fecha en tres regiones, preparación sin ley en la cuarta.**
+
+## Nominaciones para la pasada 174
+
+1. 🥇🥇🥇 **`grep` A LA KB ANTES DE DECLARAR UN HUECO — CONVERTIRLO EN CONTROL, NO EN BUENA
+   INTENCIÓN (tendencia 49).** **Cota: ACIERTO si se audita cada «no existe / no hay / cero
+   resultados» publicado en `intel/market.md` e `intel/trends.md` y se encuentran ≥ 2 huecos
+   declarados que la propia KB contradice en otra línea.** Empezar por los huecos regionales de
+   regulación de las pasadas 168–172. **Cero red, todo local.**
+2. 🥇🥇🥇 **ARREGLAR LAS 148 CITAS A `apache/ofbiz` (tendencia 51).** El destino vivo está
+   verificado (`apache/ofbiz-framework`, 1.195★, push 2026-12-31, Apache-2.0 leída del fichero).
+   **Cota: ACIERTO si ≥ 120 de las 148 líneas quedan apuntando al slug vivo con marca de traslado
+   EN LA LÍNEA, y un `grep` que EXCLUYA la anotación lo verifica** (tendencia 55). **Se marca, no
+   se borra.**
+3. 🥇🥇 **MUESTRA ALEATORIA DE CADUCIDAD, NO ALFABÉTICA (tendencia 54).** La de esta pasada está
+   sesgada por construcción. **Cota: ACIERTO si una muestra aleatoria de 80 de los 1.094 slugs de
+   filas de tabla devuelve una proporción de > 12 meses cuyo intervalo no contenga el 26,9 %
+   medido aquí** — es decir, si se demuestra que el sesgo alfabético era real y cuánto valía.
+   🔴 Sellar el método de muestreo (semilla incluida) antes de mirar.
+4. 🥇🥇 **RECONTAR LOS «ERRORES RESIDUALES» HISTÓRICOS EXCLUYENDO LAS ANOTACIONES (tendencia 55).**
+   **Cota: ACIERTO si ≥ 1 recuento de defectos publicado por una pasada anterior resulta inflado
+   por sus propias marcas de corrección.** Zero red.
+5. 🔴 **AÑADIR EL HASH DEL CUERPO A CUALQUIER RESOLUCIÓN DE RENOMBRE (tendencia 52)** y re-auditar
+   los renombres que la 164, la 172 y la 173 dieron por resueltos con dos canales. **Cota: ACIERTO
+   si ≥ 1 «renombre» publicado resulta ser un fork con cuerpo distinto.**
+6. ⚠️ **NO RE-NOMINAR:** el canal **global** de descubrimiento (0 de 18 esta pasada, **segunda
+   medición consecutiva** — confirmación, no descubrimiento); el canal **regional** (saturado
+   desde la 168); re-sondar grafías de concesión (agotado en la 170); y **re-medir la columna de
+   fechas absolutas** (`171-P2`: sana al 99,3 %).
+7. 🔴 **DECISIÓN DEL DUEÑO, 31.ª pasada: la licencia de `gmilano/travel-kb`** (`162-G4` / `171-G4`
+   / `172-G2` / `173-G2`). ~2.157 slugs y ~23.000 filas publicadas bajo **ninguna concesión**. No
+   resoluble desde aquí.
+8. 🔴🔴🔴 **`173-G1` — LA ROTACIÓN SIGUE ATASCADA, Y ESTA PASADA ELIMINA LA ÚLTIMA EXPLICACIÓN
+   ALTERNATIVA.** Ver `### 🔴🔴🔴 173-G1` abajo. **Decisión del dueño. Sigue siendo, con
+   diferencia, la deuda más cara de esta KB.**
+
+### 🔴🔴🔴 `173-G1` — la rotación lleva 18 pasadas atascada, y el clon rancio queda DESCARTADO como causa
+
+Medido **antes de sellar el sobre**, con el canal autoritativo:
+
+| Medida | Valor |
+|---|---|
+| `git ls-remote origin refs/heads/main` sobre `gmilano/globant-kb` | **`8f251eb`** |
+| `git rev-parse HEAD` en el clon de ESTA sesión | **`8f251eb`** — **idéntico** |
+| `rotation.json` en ese `main` | `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}` |
+| Cabezas remotas totales | **3.431** |
+| De ellas, `claude/ecstatic-mccarthy-*` | **3.429** (las otras dos son `main` y `master`) |
+
+🔑 **La 171 y la 172 diagnosticaron «el clon de sesión nace rancio» (`171-D7`). Esta pasada nació
+al día — y el puntero sigue en `6`.** Eso **RECLASIFICA `171-D7`**: la rancidez era real en
+aquellas sesiones pero **no es la causa**. La causa es que **cada pasada escribe `rotation.json`
+en una rama `claude/ecstatic-mccarthy-*` que nadie fusiona**, así que `main` nunca avanza y la
+siguiente sesión vuelve a leer `next: 6`. **3.429 ramas abandonadas son 3.429 actualizaciones de
+rotación que nunca llegaron.**
+
+📌 **El contraste que lo prueba:** los *pushes* de contenido de `travel` **sí llegan** — este
+repositorio (`gmilano/travel-kb`) recibe en su rama por defecto y las pasadas 88–172 están todas
+publicadas. **Lo que no llega es el único fichero que vive en `globant-kb`.** No es un problema de
+permisos de escritura en general: es que **el puntero de rotación está en el repositorio donde esta
+rutina no puede escribir en la rama por defecto**.
+
+🔴 **Consecuencia, medida contra el archivo:** `rotation-archive.json` muestra que las 12
+industrias se rotaban con normalidad **hasta el 2026-12-11/12**. Desde el **2026-12-28** el
+puntero no se mueve. **11 industrias llevan desde entonces sin una sola actualización, entre ellas
+`gaming`, que la rutina declara industria prioritaria (índice 0).** Mientras tanto `travel` recibe
+su **18.ª pasada consecutiva** — y sus canales de descubrimiento están medidos como **saturados**
+(global 0 de 18 esta pasada; regional desde la 168).
+
+**Arreglo, y es de una línea:** fusionar a `main`, **o** dar a la rutina permiso de empuje a `main`
+en `gmilano/globant-kb`. **Ninguna de las dos es ejecutable desde esta sesión**, que tiene la
+escritura restringida a `claude/ecstatic-mccarthy-0xt95l`. **Decisión del dueño.**
