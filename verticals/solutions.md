@@ -2438,7 +2438,7 @@ procedencia de la estrella — **y ese es el espacio del encargo**.
 | [`Kamra PMS`](https://github.com/Kamra-PMS/kamra-pms) | PMS completo, sin coste por habitación, **con MCP propio** | 132 | ✅ Apache-2.0 | **Sí, por MCP — el mejor encaje** | 🔴 **No** |
 | [`HAIP`](https://github.com/TelivityAI/haip) | PMS *API-first*: reservas, folios, facturación, *night audit*, gobernanta, tarifas | 65 | ✅ Apache-2.0 | Sí (API REST) | 🔴 **No** |
 | [`open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | PMS de operación para hotel independiente | 7 | ✅ MIT | Sí | 🔴 **No** |
-| [`fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | PMS autoalojado de núcleo abierto, diseño *AI-native* | 4 | ✅ Apache-2.0 | Sí, por diseño | 🔴 **No** |
+| [`fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | PMS autoalojado de núcleo abierto, diseño *AI-native* | 4 | ⚠️ **Apache-2.0 sólo fuera de `src/commercial/`; `BUSL-1.1` dentro hasta 2030-10-04** ⟵ *corregido 2027-01-01 (p172); decía «✅ Apache-2.0»* | Sí, por diseño | 🔴 **No** |
 | [`hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | Servidor MCP que deja a un asistente hablar con el PMS | 2 | ✅ MIT | **Es la capa** | 🔴 **No** |
 
 ⇒ ***!!! **SEIS PLATAFORMAS, SEIS VECES «NO». NINGÚN PMS ABIERTO DEL VERTICAL MODELA LA CATEGORÍA
@@ -7480,3 +7480,61 @@ los dos más llamativos, **ninguno es una contradicción**:
 un valor corregido y su corrección conviven por diseño. Sólo el ÚLTIMO valor en orden de fichero es
 la afirmación de la KB.** Contar valores distintos como contradicciones mide **historia**, no
 conflicto. Familia de `89-D4` de `retail` (un recuento de contenido duplicado leído como doble conteo).
+
+## Añadido 2027-01-01 (pasada 172) — **El stack de datos de transporte de la UE NO es permisivo: son 10 repos bajo EUPL-1.2, y es una decisión de arquitectura, no de preferencia**
+
+> **Serie de ruido #307.** Hallazgo lateral del barrido de concesiones de `172-P1`, y el más útil
+> para un encargo EMEA. Diez repositorios del corpus publican un fichero de ~13,8 kB cuya primera
+> línea es **`EUROPEAN UNION PUBLIC LICENCE v. 1.2`**. El detector de familias los marcó como
+> `AGPL LGPL GPL CC EPL` **porque el apéndice de la EUPL LISTA sus licencias compatibles** — cinco
+> nombres, una sola concesión (`172-D1`).
+
+| Repo | ★ | `pushed_at` | Qué es |
+|---|---|---|---|
+| [`entur/netex-gtfs-converter-java`](https://github.com/entur/netex-gtfs-converter-java) | — | — | Conversor **NeTEx ⇄ GTFS** de **Entur**, la autoridad noruega de datos de transporte público |
+| [`cefriel/convergo`](https://github.com/cefriel/convergo) | 3 | **2025-10-23** | Conversor **GTFS/GTFS-RT → NeTEx/SIRI** |
+| [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | 3 | **2026-12-03** | Implementación de **Transmodel**, el modelo de datos de referencia del transporte público europeo |
+| [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) | 7 | **2026-12-30** | **Single Digital Entry Point** de la Comisión Europea |
+| [`eu-digital-identity-wallet/eudi-app-android-wallet-ui`](https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui) | — | — | **Cartera de Identidad Digital de la UE** — la base de la credencial de viaje digital |
+| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | — | — | **DATEX II**, el estándar europeo de datos de tráfico por carretera |
+| [`cre8/eudi-pcaf`](https://github.com/cre8/eudi-pcaf) · [`es-ine/mcp`](https://github.com/es-ine/mcp) · [`edutap-eu/edutap.wallet_apple`](https://github.com/edutap-eu/edutap.wallet_apple) · [`tyclipso/dac7_reporter`](https://github.com/tyclipso/dac7_reporter) | — | — | Identidad, estadística oficial, *wallet* y reporte fiscal DAC7 |
+
+🔴 **La EUPL-1.2 es COPYLEFT.** Su artículo 5 obliga a distribuir las obras derivadas bajo la propia
+EUPL o una de las licencias compatibles de su apéndice (GPL, AGPL, LGPL, EPL, MPL, CeCILL, OSL…).
+**No es un Apache-2.0 con acento europeo.** Para un encargo esto significa:
+
+- **Usar como servicio externo / convertidor fuera del producto: sin problema.**
+- **Derivar el producto del código: obliga**, y la licencia compatible que se elija arrastra su
+  propio alcance — si se escoge AGPL, el alcance llega **al uso en red**.
+- ⇒ **Misma decisión de arquitectura que `opensourceBIM/BIMserver` (AGPL) en el plano IFC: aislar
+  por proceso o consumir como servicio, no enlazar.**
+
+🔑 **Y el dato de encuadre: el campo `license` de la API acertó EUPL-1.2 en los diez.** Esta KB lleva
+varias pasadas mostrando que ese campo miente (`NOASSERTION` sobre MIT limpios, `Apache-2.0` sobre
+un árbol con BUSL dentro). **Acierta cuando el fichero es un texto canónico intacto y falla cuando
+la concesión está compuesta o acotada** — que es exactamente cuando hace falta.
+
+### El segundo Odoo del vertical: **QUINTA pasada sin encontrarlo, y ahora con el barrido hecho**
+
+Consulta obligatoria `open source platform travel ERP CRM MIT Apache`, re-ejecutada:
+
+| Candidato | Licencia | ¿Sirve de base permisiva? |
+|---|---|---|
+| **Icaro** (app de agencia de viajes y turoperador, SourceForge) | **GPLv2** | ❌ copyleft, y **no está en GitHub** |
+| **PHPTRAVELS** | núcleo libre + **licencia comercial** para el *self-hosted* Pro | ❌ no es open source para producto |
+| **Travilo** (SourceForge) | **no declarada en la ficha** | ❌ sin concesión legible |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | ⚠️ **lo más cercano**, pero es un framework ERP **genérico**, sin dominio de viaje |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | **GPL-3.0** | ❌ copyleft |
+| [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | **BSL-1.1** | ❌ **no es una licencia aprobada por la OSI** |
+
+⇒ **No existe un ERP/CRM de viaje bajo MIT/Apache/BSD.** Cinco pasadas consecutivas con el mismo
+resultado y el mismo barrido. 🔑 **Esto ya no es un hueco de búsqueda: es una propiedad del
+vertical, y conviene tratarla como tal en una propuesta.** La ruta realista sigue siendo la que la
+170 dejó escrita: **tomar el CONTRATO del PMS dominante** y construir encima, no buscar un Odoo
+hotelero que no existe.
+
+### Celda arreglada en este fichero (`172-P2`)
+
+`verticals/solutions.md:2441` — [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms):
+decía `✅ Apache-2.0`, dice ahora ⚠️ **`Apache-2.0` sólo fuera de `src/commercial/`, `BUSL-1.1`
+dentro hasta 2030-10-04**, con la marca y la fecha **dentro de la celda**.

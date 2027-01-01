@@ -13,6 +13,69 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 172: 🥇🥇🥇 **El `422` tiene DOS causas y las dos se nombran: traslado (5 repos, destino resuelto en cada uno) y repositorio desaparecido (2). `171-G3` queda CERRADA — y no había «otra cosa»**
+
+> **Serie de ruido #306.** `172-P5` pedía ≥ 2 causas distintas con ≥ 2 repositorios cada una.
+> **Medido: 2 causas, 5 y 2 repositorios ⇒ ACIERTO.** Cuatro canales independientes por slug:
+> `raw.githubusercontent`, `git ls-remote`, `search/repositories` con `fork:true` y
+> **`search/commits hash:<HEAD>`** — el canal de renombre que la **pasada 164** ya había establecido.
+
+| Slug que da `422` | `raw` | `ls-remote HEAD` | `fork:true` | `search/commits hash:HEAD` ⟶ | Causa |
+|---|---|---|---|---|---|
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | `200@main` | `214bfcc6` | — | **`alibaba-flyai/flyai`** | **A · traslado** |
+| [`amadeus4dev/amadeus-ruby`](https://github.com/amadeus4dev/amadeus-ruby) | `200@master` | `856cba06` | — | **`amadeus4dev-examples/amadeus-ruby`** | **A · traslado** |
+| [`travelswitch/farelens`](https://github.com/travelswitch/farelens) | `200@main` | `58fd4dc5` | — | **`travelswitch/amadeus-fare-rules-amenities-ai-switch`** | **A · traslado** |
+| [`craveup-oss/opensource-loyalty`](https://github.com/craveup-oss/opensource-loyalty) | `200@main` | `b0ef366f` | — | **`craveup-oss/openregulars`** | **A · traslado** |
+| [`ropensci/citesdb`](https://github.com/ropensci/citesdb) | `200@master` | `8986014e` | — | **`ropensci-archive/citesdb`** | **A · traslado** |
+| [`nirholas/x402-campsites`](https://github.com/nirholas/x402-campsites) | — | **sin respuesta** | — | — | **B · desaparecido** |
+| [`hr-hristov/london-bus-timetable`](https://github.com/hr-hristov/london-bus-timetable) | — | **sin respuesta** | — | — | **B · desaparecido** |
+
+**Los cinco destinos verificados vivos por `raw` (200).** `fork:true` no resolvió ni uno:
+🔴 **la hipótesis «el `422` es porque es un fork» queda REFUTADA** — un negativo limpio.
+
+### 🔑 `171-G3` estaba equivocada, y la prueba que faltaba ya existía en este repositorio
+
+La 171 escribió que `ropensci/citesdb` era *«mismo slug, existe, `raw` 200, `ls-remote` responde»* y
+de ahí dedujo **una segunda causa distinta del renombre**. No lo es: **fue transferido a la
+organización `ropensci-archive`** (`archived=true`, último push `2023-05-11`).
+⇒ **No hay «otra cosa». Hay una causa, el traslado, y una ausencia real.**
+🔴 **Y el canal que lo resuelve —`search/commits hash:HEAD`— lo estableció la pasada 164, ocho
+pasadas antes.** Es la **cuarta vez en esta pasada** que el canal correcto estaba documentado en
+esta KB y no se usó: igual que `171-D7` (`ls-remote` vs `rev-parse`) y que el barrido insensible a
+mayúsculas de la 170.
+
+### 🔴🔴 `172-D2` — 77 de 200 consultas «fallaron», y 74 de esas 77 eran el CANAL, no el repositorio
+
+Barrido de `search/repositories` sobre 200 slugs. A partir de la **consulta 55** empezaron a llegar
+respuestas sin `.items`. El instrumento las marcó **`EOTHER`** en vez de leerlas como «no existe».
+Re-ejecutadas **a 25/min**: **74 → `OK`**, 1 → `NO_INDEX`, 2 → `E422`
+(`amadeus4dev/amadeus-ruby`, `travelswitch/farelens`).
+
+⇒ **El canal se degrada tras ~54 consultas consecutivas y devuelve algo que NO es una negativa.**
+🔑 **Un instrumento que hubiera leído «sin `.items`» como «no encontrado» habría retirado 74
+repositorios VIVOS de esta KB en una sola pasada** — y el informe habría dicho *«37 % del corpus no
+existe»*, una cifra lo bastante grande para parecer un hallazgo y lo bastante plausible para
+publicarse. **Es la familia de `171-D1` y de `89-D8`, a escala de corpus.**
+🔴 **Regla: en un barrido de API, la columna de CÓDIGO/ESTADO no es opcional, y el reintento
+estrangulado es parte del instrumento, no una comprobación posterior.**
+
+### Citas de esta KB que apuntan a un nombre muerto
+
+| Slug muerto | Líneas de esta KB que lo citan |
+|---|---|
+| `yealexchen/flyai` | **248** |
+| `craveup-oss/opensource-loyalty` | 20 |
+| `ropensci/citesdb` | 16 |
+| `amadeus4dev/amadeus-ruby` | 11 |
+| `travelswitch/farelens` | 10 |
+| `nirholas/x402-campsites` | 8 |
+| `hr-hristov/london-bus-timetable` | 2 |
+| **Total** | **315** |
+
+*(Recuento de LÍNEAS, no de ocurrencias: son 292 ocurrencias sólo para `flyai` en 248 líneas. Se
+declara la unidad porque `89-D4` de `retail` nació exactamente de no declararla.)*
+⚠️ **No se reescriben las 315 en esta pasada**, que sería una edición masiva sin control. Se dejan
+nombradas con su destino resuelto, que es lo que la 173 necesita para arreglarlas por lote.
 ## 2027-01-01 — pasada 171: 🥇🥇 **El canal GLOBAL también se saturó: 19 de 20 candidatos ya estaban en el censo, y el único nuevo lleva 20 meses parado**
 
 > **Serie de ruido #298.** Censo de contraste: `compose/code/p171-descubre/censo_total.txt`, **2.157
@@ -7001,7 +7064,7 @@ es el **tercer** respaldo independiente de su Apache-2.0.
 | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | 132 | 95 | ✅ Apache-2.0 | 2026-12-09 |
 | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | 65 | 46 | ✅ Apache-2.0 | 2026-11-30 |
 | [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | 7 | 4 | ✅ MIT | 2026-10-09 |
-| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | 4 | 1 | ✅ Apache-2.0 | 2026-10-07 |
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | 4 | 1 | ⚠️ **Apache-2.0 sólo fuera de `src/commercial/`; `BUSL-1.1` dentro hasta 2030-10-04** ⟵ *corregido 2027-01-01 (p172); decía «✅ Apache-2.0»* | 2026-10-07 |
 | [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | 2 | 0 | ✅ MIT | 2026-11-13 |
 
 ⇒ 📌 **Cuatro Apache/MIT contra un OSL-3.0 de 14.600★. El líder en estrellas es el único con

@@ -33194,3 +33194,176 @@ error a cuatro pasadas que acertaron cuesta más que el error que pretendía cor
 **Regla, para la 172 y para cualquier industria:** 🔴 **para afirmar algo sobre una rama remota,
 `git ls-remote`. `git rev-parse origin/<rama>` responde sin preguntar, y un clon de sesión nace con
 la caché tan rancia como el clon.**
+
+## Añadido 2027-01-01 (pasada 172) — **5 ACIERTO / 1 REFUTADA, y lo que paga la pasada es la refutada: el «arreglo» de la nominación 3 BORRÓ UN VERDADERO POSITIVO**
+
+> **Serie de ruido #309.** Cuatro veces en esta pasada el canal correcto estaba **ya documentado en
+> este repositorio** y no se usó. Es el hilo que une casi todos los defectos de abajo, y es el mismo
+> que `171-D7` dejó escrito hace una pasada.
+
+### 39. 🥇🥇🥇 Un «arreglo» razonable que destruye la señal que pretendía limpiar
+
+`171-G2` observó que el umbral de posición de 400 B es **vacuo** para READMEs más cortos que la
+ventana (`ropensci/citesdb`: 356 B, disparo al 81,2 % del documento). La nominación 3 propuso el
+suelo relativo **`min(400 B, 15 % del documento)`**, sellado antes de mirar. Medido sobre las filas
+**401–600** (rebanada disjunta de las dos anteriores, `comm -12` = 0 contra ambas):
+
+| Umbral | Disparos | Aciertos | Precisión |
+|---|---|---|---|
+| **400 B absoluto** (el de la 170/171) | **3** | **3** | **100 %** |
+| **`min(400, 0,15·len)`** (el «arreglo») | **2** | 2 | 100 % |
+
+🔴 **El disparo que el suelo relativo eliminó —`USDA/RIDB`— era CORRECTO.** Su README entero son
+196 bytes: *«The Recreation Information Database (RIDB) GitHub repository has been archived»*.
+`archived=true`, último push **2018-10-13**.
+
+🔑 **El razonamiento de `171-G2` está invertido. Un documento corto no es un caso vacuo: es una
+LÁPIDA.** El README es corto **porque** el proyecto murió y alguien lo vació dejando el aviso. Exigir
+que el aviso aparezca en el primer 15 % de un documento de 196 B es pedir que quepa en 29 bytes.
+⇒ **La regla correcta es la opuesta a la nominada:** por debajo de ~400 B, **la brevedad misma es
+señal**, y el umbral de posición debería **desactivarse**, no encogerse.
+⇒ **`172-P3` REFUTADA por su propia cota (< 3 disparos) — y la refutación vale más que el acierto
+que buscaba**, porque invalida una nominación de prioridad 🥇 antes de que nadie la implementara.
+
+### 40. 🥇🥇 Un detector de familias de licencia tiene un suelo de falsos positivos del 89 % sobre este corpus
+
+De **1.031** concesiones leídas byte a byte, **130** nombran ≥ 2 familias. Sólo **14** son
+composiciones reales. Las otras **116** son **una licencia que cita a otras**: el texto AGPL y el
+LGPL nombran a la GPL (**89 repos**), la **EUPL v1.2** lista sus licencias compatibles en el apéndice
+(**10 repos**), y *«All rights reserved»* es parte del aviso BSD/MIT (**12 repos** — la trampa
+`89-D3` de `retail`, reproducida aquí sin haberla buscado).
+🔑 **Más vocabulario no baja ese suelo; lo sube.** El orden correcto es **resolver primero la familia
+TITULAR** —la del encabezado— y sólo entonces preguntar si hay una segunda concesión.
+
+### 41. 🥇🥇 La composición peligrosa es rara, va en sentido permisivo, y vive DENTRO de un solo fichero
+
+De 14 composiciones reales, **13 son la convención dual de Rust** (`LICENSE-MIT` + `LICENSE-APACHE`
+= `Apache-2.0 OR MIT`): publicar una sola de las dos es **más estrecho**, es decir **seguro**. La
+peligrosa —publicar **más ancho** de lo concedido— apareció en **cinco filas**, y **tres de las
+cinco tienen UN SOLO fichero de concesión**: `Matdata-eu/...` (MIT de código + CC-BY-4.0 de
+diapositivas + carve-out de marca), `robotumbel/IndoHotelABSA` (código MIT, **dataset CC BY 4.0 y
+fuera del repositorio**) y `Hsuant/LifeLens` (**`CC-BY-NC`: NO COMERCIAL**, publicado como `MIT`).
+🔴 **Las 8.180 peticiones del barrido de «¿hay un segundo fichero?» no habrían encontrado ninguna de
+las tres.** La heurística de contar ficheros mide la convención de Rust, no el riesgo.
+
+### 42. 🥇🥇 El límite de una concesión es cada vez más una RUTA o un SOPORTE, no un repositorio
+
+Las cinco filas más anchas no se equivocan de licencia: **se equivocan de ALCANCE**.
+`sensepraxis/fangmanle-ai-native-pms` concede Apache-2.0 **fuera de `src/commercial/`** y BUSL-1.1
+dentro (*Additional Use Grant: **None***, hasta **2030-10-04**). `mainmatter/reStations` no tiene
+`LICENSE`, y el catálogo de estaciones de Trainline EU que empaqueta va por **ODbL-1.0**, que es
+*share-alike* **sobre la base de datos derivada**.
+🔑 **«¿Qué licencia tiene este repo?» ya no es la pregunta correcta. Es «¿qué licencia tiene la
+PARTE que voy a usar, y en qué soporte está?»** — y para un dataset la respuesta suele estar en otro
+sitio (Mendeley, OSM, el emisor del dato).
+
+### 43. 🥇🥇 Un `comm` sensible a mayúsculas sobre un censo normalizado invirtió un veredicto
+
+El censo `censo_total.txt` está **100 % en minúsculas** (`0` de `2.157` líneas con mayúscula). La
+lista de candidatos venía de resultados de búsqueda con su capitalización original. `comm` compara
+bytes ⇒ **`172-P6` se leyó primero como REFUTADA (16/22 = 72,7 %) cuando el valor es ACIERTO
+(21/22 = 95,5 %)**, reproduciendo el 95 % de la 171.
+🔴 **Y la 170 ya había comprado exactamente esta lección** para el barrido de la serie de ruido.
+**Se aplicó a un fichero y no al de al lado.**
+
+### 44. 🥇🥇🥇 En un barrido de API, 74 de 77 «no encontrado» eran el canal
+
+`search/repositories` sobre 200 slugs: a partir de la consulta **55** empiezan a llegar respuestas
+sin `.items`. Marcadas **`EOTHER`** en vez de leerlas como ausencia; re-ejecutadas a **25/min**:
+**74 → `OK`**, 1 → `NO_INDEX`, **2 → `E422` reales**.
+🔑 **Un instrumento que leyera «sin `.items`» como «no existe» habría retirado 74 repositorios VIVOS
+en una pasada, y habría publicado «el 37 % del corpus no existe»** — cifra lo bastante grande para
+parecer hallazgo y lo bastante plausible para no revisarse. **Familia de `171-D1` y `89-D8`, a escala
+de corpus.** ⇒ **La columna de código/estado y el reintento estrangulado son PARTE del instrumento.**
+
+### 45. 🥇🥇 El `422` tiene una causa y una ausencia, no dos causas — y `171-G3` se cierra
+
+Cuatro canales por slug sobre los 8 repos conocidos con `422`: **5 son TRASLADOS** con destino
+resuelto y vivo (`yealexchen/flyai` → **`alibaba-flyai/flyai`**; `amadeus4dev/amadeus-ruby` →
+`amadeus4dev-examples/...`; `travelswitch/farelens` → `travelswitch/amadeus-fare-rules-...`;
+`craveup-oss/opensource-loyalty` → `craveup-oss/openregulars`; **`ropensci/citesdb` →
+`ropensci-archive/citesdb`**) y **2 han desaparecido** (ningún canal responde).
+🔴 **`ropensci/citesdb` era el único ejemplo de la supuesta «otra causa» de `171-G3`. No lo era: fue
+transferido a la organización de archivo.** La 171 lo declaró causa nueva porque **no corrió el canal
+de renombre que la pasada 164 ya había establecido** (`search/commits hash:HEAD`).
+**`fork:true` no resolvió ninguno ⇒ la hipótesis del fork queda REFUTADA**, negativo limpio.
+
+### 46. 🥇🥇🥇 Declarado no es concedido — y dos canales que coinciden pueden ser una sola fuente
+
+`alibaba-flyai/flyai` es un agente de viaje real y vivo de Fliggy/Alibaba. **Cero ficheros de
+concesión en 60 sondas** (20 grafías × 3 ramas); campo `license` de la API **`null`**; `package.json`
+sin clave `license`. **Y su README declara `MIT` dos veces.**
+🔑 **El `MIT` está DECLARADO y no CONCEDIDO**, así que la fila sigue sin escribirse — ahora por el
+motivo correcto, tras **248 líneas** de esta KB tratándolo como control negativo por un `422`.
+🔴 **Y lo nuevo, que es metodológico:** el resumen de buscador que afirma *«fully open source under
+the MIT license»* **está citando ese mismo README**. Parecían dos canales concordando; **es una
+fuente leída dos veces.** Una coincidencia entre una búsqueda y un repositorio **no es
+corroboración** cuando la búsqueda leyó el repositorio.
+
+### 47. 🥇 El cuello de botella del vertical está en la OFERTA, y por fin tiene las cuatro cifras
+
+**52 %** de los viajeros de EE. UU. usó IA para viajar · **43 %** reservaría dentro de una IA ·
+**20 %** de las empresas de viaje está haciendo su inventario reservable por agentes ·
+**< 1–2 %** del volumen real en los mayores actores.
+🔑 **La demanda declarada dobla a la capacidad de atenderla, y el volumen es dos órdenes de magnitud
+menor que el uso.** Lo escaso no son usuarios ni modelos: **es inventario que un agente pueda
+reservar.** Y el freno está medido: **35 %** confía en pagar dentro de una IA frente a **64 %** en el
+portal de su banco.
+
+### 48. 🥇 En EMEA hay dos leyes en vigor y dos grandes economías sin autoridad designada
+
+**Alemania** tiene el `KI-MIG` publicado en el Bundesgesetzblatt y a la **Bundesnetzagentur** operando
+desde el **29-07-2026**; **Emiratos** emitió su Decreto-Ley federal el **08-12-2026**. **España** está
+en enmiendas (BOCG **12-06-2026**, AESIA). **Francia** no ha designado autoridades (borrador con 17
+y la DGCCRF como contacto único) y **Reino Unido no tiene ley**.
+🔑 **Un operador paneuropeo necesita una arquitectura de cumplimiento y se encuentra cuatro relojes
+distintos.** Y en LATAM, **4 de 4 países tienen instrumento nombrado y fechado y ninguno está en
+vigor**, con **México bloqueado por un prerrequisito constitucional** que ningún vecino comparte.
+
+## Nominaciones para la pasada 173
+
+1. 🥇🥇🥇 **INVERTIR EL UMBRAL CORTO, NO ENCOGERLO (tendencia 39).** Por debajo de ~400 B,
+   **desactivar** el umbral de posición y tratar la brevedad como señal propia. **Cota: ACIERTO si
+   sobre las filas 601–800 la regla «`len < 400 B` ⇒ clasificar por presencia, sin posición»
+   mantiene precisión ≥ 80 % sobre ≥ 3 disparos Y recupera al menos 1 verdadero positivo que
+   `min(400, 0,15·len)` habría descartado.** 🔴 **Sellar la regla antes de mirar.** Empezar por
+   releer `USDA/RIDB` (196 B) y `ropensci/citesdb` (356 B) como los dos casos ya conocidos.
+2. 🥇🥇🥇 **RESOLVER LA FAMILIA TITULAR ANTES DE CONTAR FAMILIAS (tendencias 40 y 41).** Leer el
+   **encabezado** del fichero, fijar la licencia titular, y sólo entonces buscar una segunda
+   concesión en el cuerpo. **Cota: ACIERTO si sobre las mismas 1.031 concesiones el recuento de
+   «≥ 2 familias» baja de 130 a ≤ 20 sin perder ninguna de las 14 composiciones reales ya
+   nombradas.** 🔴 **Añadir `EUPL-1.2` al vocabulario: faltaba, y son 10 repos de este vertical.**
+3. 🥇🥇 **ARREGLAR LAS 315 CITAS A NOMBRES MUERTOS, POR LOTE (tendencia 45).** Los siete destinos
+   están resueltos y verificados vivos. **Cota: ACIERTO si ≥ 200 de las 315 líneas quedan
+   actualizadas al nombre vivo con marca de traslado EN LA LÍNEA, y un `grep` lo verifica.**
+   🔴 **Se marca, no se borra**, y **no se resuelve escribiendo otra nota** (regla de `171-D2`,
+   cumplida en la 172 y que hay que seguir cumpliendo).
+4. 🥇🥇 **UN BARRIDO DE API SIN COLUMNA DE ESTADO ES UN INSTRUMENTO ROTO (tendencia 44).** Auditar
+   los barridos de API ya publicados en esta KB y comprobar cuáles leyeron «sin resultado» como
+   ausencia. **Cota: ACIERTO si se encuentran ≥ 2 tablas publicadas cuyo denominador incluya
+   respuestas de error.** Empezar por `p171-caducidad/remedido171.tsv`, que **almacena el objeto de
+   error `422` crudo dentro de la columna `archived`**.
+5. 🔴 **CONSULTA NACIONAL PARA NORTH AMERICA, COMO CONTROL (tendencia 48).** Tres pasadas de
+   consulta regional dan «nada». **Cota: ACIERTO si consultas por EE. UU., Canadá y México a nivel
+   estatal/federal devuelven ≥ 1 instrumento nombrado y fechado aplicable al viaje; REFUTADA si
+   devuelven cero** — y una refutación aquí **confirma que el vacío es del territorio y no de la
+   granularidad**, que es justo lo que falta para cerrar la tendencia 32.
+6. ⚠️ **NO RE-NOMINAR:** re-sondar grafías de concesión (agotado en la 170: 28 grafías × 2 ramas,
+   recuperación cero; la 172 volvió a sondar 20 × 3 sólo sobre **un** slug y con justificación);
+   el canal **regional** de descubrimiento (saturado desde la 168) **ni el GLOBAL** (95,5 % esta
+   pasada, segunda medición consecutiva — confirmación obligatoria, no descubrimiento); y
+   **re-medir la columna de fechas absolutas** (`171-P2`: sana al 99,3 %).
+7. 🔴 **DECISIÓN DEL DUEÑO, 30.ª pasada: la licencia de `gmilano/travel-kb`** (`162-G4` / `171-G4` /
+   `172-G2`). ~2.157 slugs y ~23.000 filas publicadas bajo **ninguna concesión**. No resoluble desde
+   aquí.
+8. 🔴🔴🔴 **`172-G1` — LA ROTACIÓN LLEVA 17 PASADAS ATASCADA, Y ESTA VEZ LA EVIDENCIA SE MIDIÓ CON EL
+   CANAL CORRECTO.** `git ls-remote origin refs/heads/main` sobre `gmilano/globant-kb` ⇒ **`main` es
+   `8f251eb`**, mientras `git rev-parse origin/main` en el clon de ESTA sesión devolvía `3c12ca5`.
+   **El clon de sesión vuelve a nacer tres commits rancio: `171-D7` no era un accidente de aquel
+   clon, es una propiedad del entorno, y se reprodujo al primer intento.** `rotation.json` en `main`
+   sigue diciendo `{"next": 6, "last_industry": "retail", "last_updated": "2026-12-28"}`; hay
+   **3.428 cabezas `claude/ecstatic-mccarthy-*` de 3.430** (las otras dos son `main` y `master`);
+   **11 industrias llevan ≥ 17 pasadas sin una sola actualización.**
+   🔑 **Cada pasada empuja a una rama que nadie fusiona, así que la 173 volverá a leer `next: 6` y
+   hará `travel` por 18.ª vez.** **Arreglo: fusionar a `main`, o dar a la rutina permiso de empuje a
+   `main`. Decisión del dueño, y sigue siendo con diferencia la deuda más cara de esta KB.**

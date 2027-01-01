@@ -1,0 +1,16 @@
+angelfire/traveling
+apache/ofbiz
+birajcoder/travel-guide-ai
+bjornmelin/openai-agents-travel-graph
+busrarafa/ai-travel-planner
+ezahpizza/travel-agent-backend
+frappe/erpnext
+lohiyah/tripwhisperer
+luillyfe/travel-agent
+michaelpersonal/trip-optimizer
+nirbar1985/ai-travel-agent
+odoo/odoo
+pydevcasts/travelai
+tonykipkemboi/trip_planner_agent
+virajmishra1/wander-agent
+yealexchen/flyai

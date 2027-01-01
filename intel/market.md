@@ -34424,3 +34424,164 @@ por API de `civitatis` devuelve sólo clones y trabajos de estudiantes (`Kaz9487
   directivos): miden preguntas distintas y van con su pregunta al lado.
 - **`region` de la cabecera YAML sigue siendo `Global`** y las regiones siguen siendo las **cuatro**
   `###` del vocabulario cerrado, **sin `### Global`**, como en las 44 pasadas anteriores de este fichero.
+
+## Tamaño de mercado — pasada 172 addendum: **el embudo entero tiene ya las cuatro cifras, y se estrecha de 52 % a «menos del 1–2 %»**
+
+> **Serie de ruido #308.** Por primera vez esta KB puede poner los cuatro peldaños del embudo
+> agentic uno debajo de otro con fuente en cada uno. **El resultado no es una curva de adopción: es
+> un cuello de botella, y está en el lado de la OFERTA.**
+
+| Peldaño | Cifra | Fuente |
+|---|---|---|
+| Viajeros de EE. UU. que **usaron** IA para viajar en el último año | **52 %** (desde **33 %** a principios de 2025) | Phocuswright / Phocuswire |
+| Viajeros de EE. UU. **dispuestos a reservar** dentro de una plataforma de IA | **43 %** | Phocuswright |
+| Empresas de viaje que **desarrollan o planean** hacer su inventario reservable por asistentes de IA | 🔴 **20 %** | Phocuswright |
+| **Reservas realmente referidas por IA** en los mayores actores | 🔴🔴 **< 1–2 % del volumen** | Skift |
+
+🔑 **La demanda declarada dobla a la capacidad de atenderla (43 % contra 20 %), y el volumen real
+es dos órdenes de magnitud menor que el uso.** Para un estudio esto invierte el argumento
+comercial habitual: **lo escaso no son los usuarios ni los modelos, es el inventario reservable por
+un agente.** Ahí es donde hay trabajo de integración que nadie ha hecho.
+
+**Las cifras de encuadre del año**, con su fuente y su fecha:
+
+- **Reservas globales de viaje: 1,85 billones USD en 2027**, con la cuota online subiendo al **66 %**
+  (Phocuswright, *Travel Forward*). Es la única cifra global del vertical con fuente de industria,
+  año y metodología declarados.
+- **45 % de las empresas encuestadas escalan o ya escalaron IA agentic** (desde **28 %** en la
+  encuesta del año anterior) — y **sólo el 9 % se considera plenamente preparada para la IA**.
+  ⚠️ **El 45 % y el 9 % son de la misma encuesta: no se contradicen, miden inversión contra
+  preparación.**
+- **Confianza, que es el freno medido:** **35 %** confía en pagar dentro de una plataforma de IA,
+  frente a **57 %** en una OTA y **64 %** en el portal de viaje de su banco o tarjeta.
+  **57 %** prefiere un humano ante una disrupción grave y **40 %** quiere aprobación explícita antes
+  de que una IA reserve.
+
+🔴 **Aviso de conflación, tercera pasada consecutiva: «33 %» aparece este año en DOS sentidos
+distintos** — *33 % usa plataformas de IA generativa para investigar el viaje* (quintuplicado desde
+2024) y *33 % era el nivel de uso general a principios de 2025, que hoy es 52 %*. **Son numerador y
+denominador diferentes.** Desglose generacional de la primera: **millennials 74 %, Gen Z 72 %,
+boomers del 13 % al 27 % en seis meses**.
+⚠️ La estimación de **25–30 mil millones USD para «agentes de viaje IA»** circula en blogs sin
+metodología: **[sin verificar]**, no se usa.
+
+## Oportunidades por región — pasada 172 (2027-01-01): **cada región tiene ya un reloj regulatorio con nombre de instrumento y fecha, y EMEA tiene DOS leyes en vigor mientras dos de sus mayores economías siguen sin designar autoridad**
+
+> `172-P4` pedía ≥ 3 países de EMEA y ≥ 2 de LATAM con **instrumento NOMBRADO Y FECHADO** que la
+> consulta regional no hubiera dado. **Medido: EMEA 3 de 5, LATAM 4 de 4 ⇒ ACIERTO.**
+> Generaliza el `171-P5`, que acertó 5 de 5 en APAC. **Nueve consultas nacionales nuevas.**
+
+### North America
+
+🔴 **Tercera pasada consecutiva sin UN SOLO instrumento de regulación de IA aplicado al viaje, y a
+estas alturas eso es el dato y no el hueco.** La consulta regional devuelve adopción, actores e
+investigación en abundancia — Phocuswright, Skift, eMarketer, Amadeus, un estudio de Cornell sobre
+los límites de confianza — y **nada normativo**. Lo más cercano a gobernanza es privado: Skift
+anticipa que **más aerolíneas y grupos hoteleros decidirán qué agentes de IA entran** a su
+inventario.
+
+- **Oportunidad:** es el mercado donde **el volumen y la disposición a reservar son máximos y la
+  obligación legal es mínima** ⇒ el diferenciador no puede ser el cumplimiento, porque no hay nada
+  que cumplir. **Es gobernanza contractual: quién puede consultar el inventario, con qué límites,
+  con qué trazabilidad y quién responde de un error.** Eso se vende como producto, no como informe.
+- **Riesgo nombrado:** TravelPulse y Mindtrip plantean un *backlash* de 2027 por errores de IA en
+  planificación. Con **< 1–2 %** del volumen referido por IA, **un incidente pesa más que la cuota
+  que protege.**
+
+### EMEA
+
+**Dos leyes EN VIGOR y dos de las mayores economías del bloque sin autoridad designada.** El marco
+de fondo es el **Reglamento (UE) 2024/1689 (AI Act)**, en vigor desde agosto de 2024, con las
+obligaciones de alto riesgo del Anexo III fijadas originalmente para el **2 de agosto de 2026**.
+
+| País | Instrumento, **nombrado y fechado** | Estado |
+|---|---|---|
+| 🇩🇪 **Alemania** | **Ley de implementación del AI Act (`KI-MIG`)**, aprobada por el Bundestag y **publicada en el Bundesgesetzblatt**; la **Bundesnetzagentur** asume vigilancia de mercado, punto de contacto único y de reclamaciones (**nota de prensa del 29-07-2026, con efecto inmediato**) | ✅ **EN VIGOR** |
+| 🇪🇸 **España** | **Proyecto de Ley Orgánica para el buen uso y la gobernanza de la IA** — anteproyecto **11-03-2025**, aprobado para el Congreso **26-05-2026**, publicado en el BOCG **12-06-2026**; **AESIA** con potestad sancionadora y el *sandbox* nacional obligatorio | ⏳ en enmiendas |
+| 🇦🇪 **Emiratos** | **Decreto-Ley Federal sobre el uso de IA por entidades federales**, emitido el **08-12-2026**; **Autoridad Federal de IA y Datos** creada en **junio de 2026**; objetivo de IA agentic en el **50 % de las operaciones federales para abril de 2028** | ✅ **EN VIGOR** (sólo sector público) |
+| 🇬🇧 **Reino Unido** | **No hay ley de IA.** *Regulating for Growth Bill* anunciado en el **Discurso del Rey del 13-05-2026**, **sin presentar**; *Artificial Intelligence (Regulation) Bill [HL]* de Lord Holmes, ficha actualizada **30-04-2026**, sin respaldo del Gobierno | ❌ **sin instrumento** |
+| 🇫🇷 **Francia** | **Autoridades sin designar** a junio de 2026. El borrador **no crea organismos nuevos**: nombra **17 autoridades de vigilancia** y a la **DGCCRF** como punto de contacto único, pendiente de aprobación parlamentaria | ❌ **sin designar** |
+
+- **Oportunidad 1 — la asimetría es el producto.** Un operador paneuropeo necesita **una** arquitectura
+  de cumplimiento y se encuentra con **BNetzA ya operativa en Alemania, AESIA aún en trámite en
+  España, 17 autoridades sin confirmar en Francia y nada en Reino Unido.** El entregable no es un
+  informe de AI Act: es **una capa de trazabilidad y clasificación de riesgo por sistema que se
+  pueda presentar a cualquiera de las cuatro**. Skift lo llama la *Prove-It Phase*.
+- **Oportunidad 2 — el stack de datos de transporte de la UE es EUPL-1.2, no MIT.** Diez
+  repositorios medidos esta pasada (Entur, Transmodel, DATEX II, NeTEx/SIRI, EUDI Wallet). **Es
+  copyleft**: se consume como servicio o se aísla por proceso. Quien lo sepa antes de cotizar no
+  rehace la arquitectura a mitad del proyecto.
+- **Adopción:** **50 %** de más de **22.000** viajeros EMEA encuestados por Marriott Bonvoy ha usado
+  IA para investigar o planificar. Despliegues citados: **Finnair, Accor (con IDeaS), Amadeus**.
+- **Riesgo:** las *AI Overviews* de Google sintetizan respuestas de viaje en el propio buscador;
+  Skift pregunta si **los hoteles independientes quedan invisibles** en las respuestas de IA.
+
+### APAC
+
+**La región con más adopción medida y la que la 171 ya resolvió país por país (5 de 5).**
+
+- **Viajeros:** **64 %** usa herramientas de IA al planificar o durante el viaje (Skift /
+  Booking.com). Dentsu sitúa a la región como líder global, **pero usando la IA para confirmar
+  elecciones ya conocidas más que para descubrir**.
+- **Empresas:** **79 %** de las empresas de viaje APAC ya usa IA y **97 %** planea hacerlo (Expedia
+  Group, *Future of APAC Travel*). Sus dos frenos declarados son de producto, no de modelo:
+  **33 % falta de contenido localizado** y **34 % dificultad de descubrimiento** en buscadores y
+  plataformas de IA.
+- **Actores:** Booking.com, Expedia, **Trip.com** entre los más agresivos, **superapps** que
+  capitalizan la frecuencia de uso, **HBX Group** como plataforma de ecosistema, y **Fliggy**, que
+  en marzo de 2026 lanzó una *skill* de viaje para incrustar reserva en agentes.
+- 🥇 **Hallazgo propio de esta pasada, y cierra un cabo suelto de muchas:** el asistente de viaje de
+  Fliggy que esta KB citaba en **248 líneas** como `yealexchen/flyai` («declarada MIT, no
+  verificada, 422») **fue transferido a `alibaba-flyai/flyai`, está vivo (push 2026-04-01) y NO
+  TIENE FICHERO DE CONCESIÓN** — 60 sondas, cero. **El `MIT` sólo existe en su README.**
+  ⇒ **Para un encargo APAC: el agente de referencia del mayor OTA chino es legalmente inutilizable
+  tal cual, y hay que pedir licencia, no clonar.**
+- **Oportunidad:** con 97 % de intención y frenos de **localización y descubribilidad**, el trabajo
+  vendible es **contenido e inventario localizados y hechos descubribles por agentes** — exactamente
+  el cuello de botella del 20 % global, pero aquí con presupuesto ya aprobado.
+
+### LATAM
+
+**Cuatro de cuatro países devuelven instrumento nombrado y fechado, y ninguno está en vigor.**
+Es la región con más actividad legislativa y menos derecho vigente.
+
+| País | Instrumento, **nombrado y fechado** | Estado |
+|---|---|---|
+| 🇧🇷 **Brasil** | **PL 2338/2023** — aprobado por el **Senado en diciembre de 2024**, remitido a la Cámara en **marzo de 2025**, en comisión especial; audiencia pública en Fortaleza **24-11-2025** | ⏳ en la Cámara |
+| 🇨🇱 **Chile** | **Boletín 16821-19** (refundido con el **15869-19**) — despachado por la Cámara el **13-10-2025**; **aprobado en general por el Senado, 34 votos a 4**; primer informe de comisión **10-11-2026** | ⏳ segundo trámite |
+| 🇨🇴 **Colombia** | **PL 043/2025 Senado / 324/2025 Cámara** (ponencia positiva, diciembre de 2025) y **PL 025/2026 Cámara**, radicado el **21-07-2026** por 45 congresistas; clasificación de riesgo en **cuatro niveles** | ⏳ primer debate |
+| 🇲🇽 **México** | Iniciativa del Senado de **29-04-2026** (Saúl Monreal Ávila) y **Ley General para la Regulación y Uso Ético de la IA** del PRI (**junio de 2026**) | 🔴 **bloqueado por requisito constitucional** |
+
+🔑 **México es el caso distinto y conviene no mezclarlo:** antes de una Ley General hace falta
+**reformar la Constitución**, lo que exige **dos tercios de ambas cámaras y el respaldo de al menos
+17 congresos estatales**. Expansión lo describe como una ley discutida *«en medio de un vacío
+institucional»*. **Ningún otro país de la región tiene ese prerrequisito** ⇒ en un encargo
+multipaís, México es el que **no** va a tener reloj regulatorio a corto plazo.
+
+- **Sector público como comprador, y es específico de la región:** **Perú** desplegó lo que su
+  gobierno describe como **el primer asistente conversacional de viaje oficial de Sudamérica**
+  integrado en la plataforma nacional de turismo; **Chile** incorporó asistencia de IA a una app
+  para viajeros. **Son compradores de integración, no de modelos.**
+- **Comercial:** **Rappi** empuja viaje en la región apoyado en lealtad, personalización e IA.
+  Phocuswright sitúa la **paridad online/offline alcanzada en 2025** y sostiene que **la capa humana
+  es donde la IA rinde antes** en la región.
+- **Fricción medida:** Latinoamérica está entre las regiones con **mayor preocupación por fraude en
+  pagos online** — y el peldaño de confianza global más bajo es justamente **pagar dentro de la IA
+  (35 %)**. ⇒ **Aquí el producto es el pago agentic con garantías, no el planificador.**
+- ⚠️ La cifra de **93,7 M USD (2024) → 372,6 M USD (2029)** para IA en turismo LATAM procede de **un
+  solo proveedor de informes**: **[sin verificar]**, direccional.
+
+### 🔧 Higiene de esta pasada
+
+- **Región en el frontmatter de este fichero: `Global`**, y las cuatro regionales como `###` bajo un
+  único `## Oportunidades por región`. **Sin `### Global`** (verificado: `grep -c '^### Global'` = 0).
+  Vocabulario cerrado respetado: *North America*, *EMEA*, *APAC*, *LATAM* — el país va en la prosa.
+- **17 consultas `WebSearch`**: 8 obligatorias (4 globales + 4 regionales) + **9 nacionales nuevas**
+  (Reino Unido, Alemania, Francia, España, Emiratos; Brasil, México, Chile, Colombia).
+- **Toda cifra lleva fuente.** Lo que sólo aparece en blogs de proveedor va marcado **[sin verificar]**
+  y **no se usa** en ninguna conclusión.
+- 🔴 **La consulta REGIONAL volvió a devolver «regulación: nada» en APAC y LATAM, y la nacional
+  devolvió 5 de 5 y 4 de 4.** Segunda confirmación de la tendencia 32: **un hueco regional puede ser
+  una propiedad de la granularidad de la consulta, no del territorio.** North America es el caso de
+  control: allí **la consulta nacional tampoco existe porque no hay instrumento que encontrar**, y
+  tres pasadas coincidentes ya lo sostienen.

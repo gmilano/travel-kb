@@ -22704,3 +22704,161 @@ Apache-2.0      Apache-2.0/MIT     OSL-3.0 + AFL-3.0          no estatutario
 🔴 **Lo que esta receta NO afirma.** No hay repositorio oficial de Civitatis que enchufar: la búsqueda
 por API devuelve sólo clones y trabajos de estudiantes (`Kaz9487/ordo-civitatis` MIT 3★ y cuatro más a
 0★). **El MCP de Civitatis es inteligencia de mercado, no una dependencia disponible.**
+
+## Receta P172-1 — Resolver una concesión cuyo límite es una RUTA o un SOPORTE, no un repositorio
+
+> **Serie de ruido #310.** Las cinco recetas de esta pasada nacen de `172-P1` (ACIERTO: 5 filas
+> publicadas más anchas que su concesión), de `172-P5` (ACIERTO: el `422` tiene una causa y una
+> ausencia, no dos causas) y de **tres artefactos de canal que estuvieron a punto de publicarse como
+> dato**: un `comm` sensible a mayúsculas, 77 respuestas de error leídas casi como ausencia, y un
+> suelo relativo que borró un verdadero positivo.
+
+**Cuándo.** Siempre que vayas a escribir una licencia en una celda. Cinco filas de esta KB publicaban
+algo más ancho que el árbol, y ninguna se equivocaba de *familia*: se equivocaban de **alcance**.
+
+**El orden correcto, y por qué ése.**
+
+```bash
+SLUG=sensepraxis/fangmanle-ai-native-pms
+# 1. El NOTICE antes que el LICENSE: es donde se escribe el reparto por rutas.
+curl -s "https://raw.githubusercontent.com/$SLUG/main/NOTICE"
+#    -> "The OpenCore portions (everything outside src/commercial/, unless a file states
+#        otherwise) are licensed under the Apache License, Version 2.0 ...
+#        src/commercial/ is licensed under Business Source License 1.1 (LICENSE-BUSL)"
+# 2. Sólo entonces el segundo fichero, y se leen SUS PARÁMETROS, no su título.
+curl -s "https://raw.githubusercontent.com/$SLUG/main/LICENSE-BUSL" | sed -n '1,14p'
+#    -> Additional Use Grant: None   |   Change Date: 2030-10-04
+```
+
+**Los tres soportes donde se esconde el resto del alcance:**
+
+| Soporte | Caso medido | Dónde está la otra concesión |
+|---|---|---|
+| **Ruta del árbol** | `sensepraxis/fangmanle-ai-native-pms` | `NOTICE` ⇒ `src/commercial/` es BUSL-1.1 |
+| **Tipo de contenido** | `Matdata-eu/slides-telematics-xsd-source-issues` | el propio `LICENSE`: código MIT, `slides.md`/`outline.md` **CC BY 4.0**, logos de Bane NOR **sin cubrir** |
+| **Otro repositorio / otro sitio** | `robotumbel/IndoHotelABSA` · `mainmatter/reStations` | el dataset va por **CC BY 4.0 en Mendeley** (DOI `10.17632/9vhzg5wkf9.1`); el catálogo de estaciones por **ODbL-1.0** desde Trainline EU |
+
+🔴 **La pregunta que hay que escribir en la celda no es «¿qué licencia tiene este repo?» sino «¿qué
+licencia tiene la PARTE que voy a usar, y en qué soporte vive?»**
+🔴 **Y `GPL-3.0` a secas es ambiguo entre `-only` y `-or-later`: `-only` es la lectura estrecha y la
+que se publica** si los encabezados de fichero no dicen otra cosa.
+
+## Receta P172-2 — Barrer una API sin que el error vote
+
+**Cuándo.** Cualquier barrido de > 50 llamadas. `search/repositories` se degrada a partir de la
+consulta ~54 y devuelve algo que **no es una negativa**. Leerlo como ausencia retira repositorios
+vivos.
+
+```bash
+# La columna de ESTADO no es opcional: es la que distingue "no existe" de "no me respondió".
+sonda() {
+  o=$(gh api -X GET search/repositories -f q="repo:$1" 2>&1)
+  if echo "$o" | jq -e '.items' >/dev/null 2>&1; then      # <- COMPROBAR LA FORMA primero
+    [ "$(echo "$o" | jq '.items|length')" = 0 ] \
+      && printf '%s\tNO_INDEX\n' "$1" || printf '%s\tOK\n' "$1"
+  elif echo "$o" | grep -q '"status": *"422"'; then printf '%s\tE422\n' "$1"
+  else printf '%s\tEOTHER\n' "$1"; fi                       # <- NUNCA "no encontrado"
+}
+# Reintento ESTRANGULADO de los EOTHER: es parte del instrumento, no una comprobación posterior.
+awk -F'\t' '$2=="EOTHER"{print $1}' crudo.tsv \
+  | while read -r s; do sonda "$s"; sleep 2.4; done > reintento.tsv
+```
+
+**Medido esta pasada: 200 slugs ⇒ 77 `EOTHER`; reintentados a 25/min ⇒ 74 `OK`, 1 `NO_INDEX`,
+2 `E422`.** 🔑 **Sin la columna de estado el informe habría dicho «el 37 % del corpus no existe»** —
+grande para parecer hallazgo, plausible para no revisarse.
+⚠️ **Lo mismo con `raw.githubusercontent`:** el barrido de 8.180 sondas de esta pasada registró
+`8.106` × `404` + `74` × `200` y **cero fallos de canal** — y sólo se puede afirmar eso porque se
+guardó el código. **`curl -sI` sigue dando 403 aquí (18.ª pasada): usar
+`curl -s -o /dev/null -w '%{http_code}'`.**
+
+## Receta P172-3 — Convertir un `422` en «trasladado a X» o en «no existe», con cuatro canales
+
+**Cuándo.** Antes de retirar una fila por «no existe». El `422` de `search/repositories` **no
+distingue** un repositorio movido de uno borrado; los otros tres canales sí.
+
+```bash
+SLUG=ropensci/citesdb
+curl -s -o /dev/null -w '%{http_code}\n' "https://raw.githubusercontent.com/$SLUG/master/README.md"  # 200
+GIT_TERMINAL_PROMPT=0 git ls-remote "https://github.com/$SLUG" HEAD                                  # 8986014e…
+gh api -X GET search/repositories -f q="repo:$SLUG fork:true" | jq -r '.items[0].full_name // "-"'    # -
+HEAD=$(GIT_TERMINAL_PROMPT=0 git ls-remote "https://github.com/$SLUG" HEAD | awk '{print $1}')
+gh api -X GET search/commits -f q="hash:$HEAD" | jq -r '[.items[].repository.full_name]|unique|@csv'
+#   -> "ropensci-archive/citesdb"        <- EL DESTINO, nombrado
+```
+
+| Patrón de respuesta | Diagnóstico | Acción |
+|---|---|---|
+| `raw` 200 · `ls-remote` responde · `search/commits` da **otro slug** | **TRASLADO** | actualizar al nombre vivo, marcando el traslado **en la línea** |
+| `raw` — · `ls-remote` **sin respuesta** · `search/commits` — | **DESAPARECIDO** | retirar, citando los cuatro canales |
+
+🔴 **`GIT_TERMINAL_PROMPT=0` es obligatorio:** `ls-remote` sobre un slug inexistente **pide usuario**
+en vez de dar 404 (`171-D6`), y un script que lo lea como fallo de auth convierte una errata en un
+corte de entorno. 🔴 **Y `fork:true` no explicó ni un caso: la hipótesis del fork está REFUTADA.**
+
+## Receta P172-4 — Contrastar contra un censo: normalizar antes de comparar
+
+**Cuándo.** Cada vez que uses `comm`, `join` o `grep -F -f` contra `censo_total.txt`.
+
+```bash
+# El censo está 100% en minúsculas:  grep -c '[A-Z]' censo_total.txt  ->  0  (de 2.157)
+# Los candidatos vienen de resultados de búsqueda CON su capitalización original.
+tr 'A-Z' 'a-z' < candidatos.txt | sort -u > cand_lc.txt
+tr 'A-Z' 'a-z' < censo_total.txt | sort -u > censo_lc.txt
+comm -12 cand_lc.txt censo_lc.txt   # ya en el censo
+comm -23 cand_lc.txt censo_lc.txt   # realmente nuevos
+```
+
+**Medido: sin normalizar, 16/22 = 72,7 % (REFUTADA). Normalizando, 21/22 = 95,5 % (ACIERTO).**
+🔑 **El mismo dato y el veredicto opuesto.** Y la lección ya estaba comprada: la 170 estableció el
+barrido **insensible a mayúsculas** para la serie de ruido. **Se aplicó a un fichero y no al de al
+lado.**
+
+## Receta P172-5 — Canalizar datos de transporte público europeos sin que la EUPL alcance al producto
+
+**Para qué sirve.** Un encargo EMEA que necesite horarios, paradas, rutas o incidencias de
+transporte público: el estándar del sector es **NeTEx/SIRI** (y **Transmodel** como modelo de
+referencia), y las piezas open source que lo implementan están bajo **EUPL-1.2**, que es **copyleft**
+(su artículo 5 obliga a liberar la obra derivada bajo EUPL o una compatible del apéndice: GPL, AGPL,
+LGPL, EPL, MPL, CeCILL, OSL).
+
+**Las piezas, con la concesión leída del fichero:**
+
+| Pieza | Licencia | Papel |
+|---|---|---|
+| [`entur/netex-gtfs-converter-java`](https://github.com/entur/netex-gtfs-converter-java) | **EUPL-1.2** | NeTEx ⇄ GTFS, de la autoridad noruega de transporte público |
+| [`cefriel/convergo`](https://github.com/cefriel/convergo) | **EUPL-1.2** | GTFS/GTFS-RT → NeTEx/SIRI |
+| [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | **EUPL-1.2** | modelo de datos Transmodel |
+| [`datex2-tools/datex2-xml2json`](https://github.com/datex2-tools/datex2-xml2json) | **EUPL-1.2** | DATEX II (tráfico por carretera) |
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | BSD-2 | ruteo — ⚠️ **su README dice `read-only`: verificar antes de apoyarse** |
+| [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | **MIT** (`LICENSE`) | el borde MCP donde un agente lee el PMS |
+
+**El cableado que mantiene la EUPL fuera del producto:**
+
+```
+  [datos del operador: NeTEx / SIRI / DATEX II]
+              │
+              ▼
+   ┌───────────────────────────────┐   PROCESO SEPARADO, ejecutable SIN MODIFICAR,
+   │ convergo / netex-gtfs-converter│   invocado por CLI o HTTP. No se enlaza, no se
+   │        (EUPL-1.2)              │   deriva  ⇒  el artículo 5 no alcanza al producto.
+   └───────────────┬───────────────┘
+                   ▼  GTFS / JSON normalizado  (el DATO no hereda la licencia del CONVERSOR)
+   ┌───────────────────────────────┐
+   │  tu capa de dominio (propia)  │
+   └───────────────┬───────────────┘
+                   ▼
+   ┌───────────────────────────────┐
+   │ hospitality-mcp (MIT) ──► agente│   el agente habla MCP, no habla NeTEx
+   └───────────────────────────────┘
+```
+
+🔴 **Las dos reglas que hacen que esto funcione:** (1) **invocar, no enlazar** — contenedor o binario
+sin parchear, y si hay que parchearlo, ese parche se publica bajo EUPL y se mantiene **fuera** del
+repositorio del producto; (2) **la frontera es el DATO de salida**, no el conversor. Es la misma
+decisión de arquitectura que esta KB ya escribió para `opensourceBIM/BIMserver` (AGPL) en el plano
+IFC: **aislar por proceso o consumir como servicio.**
+⚠️ **Y lo que NO se puede usar de base:** no existe ERP/CRM de viaje bajo MIT/Apache/BSD —
+**quinta pasada consecutiva midiéndolo** (Icaro GPLv2 y fuera de GitHub, PHPTRAVELS con licencia
+comercial para el Pro, ERPNext GPL-3.0, Twenty **BSL-1.1** que no es OSI, y `apache/ofbiz` Apache-2.0
+pero **sin dominio de viaje**).

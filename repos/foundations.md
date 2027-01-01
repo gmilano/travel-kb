@@ -3147,7 +3147,7 @@ que el deber exige —el certificado— **no tiene esquema abierto en ninguna re
 | Repo | Licencia (archivo leído) | ★ | Push | Para qué sirve aquí |
 |---|---|---|---|---|
 | [`IfcOpenShell/IfcOpenShell`](https://github.com/IfcOpenShell/IfcOpenShell) | **LGPL-3.0** (`COPYING`, 32 473 B, `1b3782ccad7b`) | 3 014 | 2026-12-03 | Leer, escribir y recorrer IFC. Es la base de hecho. **LGPL: enlazar está bien; un derivado del toolkit obliga.** Rama por defecto `v0.9.0`, no `main`. |
-| [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | MIT (1 087 B, `165b16f08276`) | 96 | **2025-04-02** | **La pieza clave y la más frágil**: vóxeles sobre IFC con **análisis de distancia de evacuación** — justo la aritmética que pide NFPA 101 cap. 28, el NFTC 203 coreano y el GB 55037-2022 chino. MIT, reutilizable sin condiciones, y **~20 meses sin push**. Riesgo de mantenimiento, no de licencia. |
+| [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | MIT (1 087 B, `165b16f08276`) | **98** | ✅ **2026-12-28** ⟵ *re-medido 2027-01-01 (p172); esta celda decía `2025-04-02`* | **La pieza clave, y YA NO la más frágil**: vóxeles sobre IFC con **análisis de distancia de evacuación** — justo la aritmética que pide NFPA 101 cap. 28, el NFTC 203 coreano y el GB 55037-2022 chino. MIT, reutilizable sin condiciones, y **con push del 2026-12-28** (re-medido 2027-01-01). 🔴 **El «riesgo de mantenimiento» que esta celda publicaba durante cinco pasadas era un registro caducado: el repositorio está vivo.** |
 | [`opensourceBIM/BIMserver`](https://github.com/opensourceBIM/BIMserver) | **AGPL-3.0** (34 520 B, `76a97c878c9c`) | 1 783 | 2026-03-13 | Servidor de modelos. **Decisión de arquitectura: AGPL alcanza el uso en red**, así que exponerlo como SaaS a un cliente obliga a liberar el servicio. Para un encargo cerrado, descartar o aislar por proceso. |
 | [`MariaLysiukq/ifc_checker`](https://github.com/MariaLysiukq/ifc_checker) | MIT (1 069 B, `f679d81d0619`) | 0 | 2026-11-16 | Validador de salud IFC + COBie con **arquitectura de plugins para reglas**. Permisivo, vivo y pensado para que le cuelguen reglas: **el punto de enganche limpio de todo el plano.** |
 | [`iaac-maai/structure_compliance_check`](https://github.com/iaac-maai/structure_compliance_check) | **Apache-2.0 canónico** (11 357 B, `c71d239df917`; normalizado `283ea6cc2997`) | 1 | 2026-02-19 | Precedente de chequeo normativo sobre CTE español. Vale como **patrón de implementación**, no como motor. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
@@ -4217,7 +4217,7 @@ sacar los datos.
 | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | 132 | 95 | ✅ **Apache-2.0** (`license.txt`) | **`develop`** | 2026-12-09 | PMS permisivo vivo **con capa MCP**. El mejor punto de partida del vertical |
 | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | 65 | 46 | ✅ Apache-2.0 (`LICENSE`) | `main` | 2026-11-30 | PMS *API-first* TypeScript: reservas, folios, facturación, *night audit* |
 | [`peeraseepat-cell/open-hotel-pms`](https://github.com/peeraseepat-cell/open-hotel-pms) | 7 | 4 | ✅ MIT (`LICENSE`) | `main` | 2026-10-09 | PMS «operations-first» para hotel independiente |
-| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | 4 | 1 | ✅ Apache-2.0 (`LICENSE`) | `main` | 2026-10-07 | PMS *AI-native* autoalojado, núcleo abierto |
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | 4 | 1 | ⚠️ **Apache-2.0 SÓLO fuera de `src/commercial/`** · `BUSL-1.1` dentro (`LICENSE-BUSL`, *Additional Use Grant: **None***, *Change Date* **2030-10-04**) ⟵ *corregido 2027-01-01 (p172); esta celda decía «✅ Apache-2.0 (`LICENSE`)», más ancha que la concesión real* | `main` | 2026-10-07 | PMS *AI-native* autoalojado, núcleo abierto. 🔴 **El límite de la concesión es una RUTA del árbol, y la parte cerrada es justo el núcleo comercial.** |
 | [`Mik2503/hospitality-mcp`](https://github.com/Mik2503/hospitality-mcp) | 2 | 0 | ✅ MIT (`LICENSE`) | `main` | 2026-11-13 | **MCP de hospitalidad**: el borde donde un agente lee el PMS |
 | [`MartDevelopers-Inc/KEA-Hotel-ERP`](https://github.com/MartDevelopers-Inc/KEA-Hotel-ERP) | 15 | 12 | ✅ MIT (`LICENSE`) | `master` | **2021-02-05** | ⚠️ **ERP hotelero MIT pero SIN PUSH EN 5 AÑOS.** No partir de aquí |
 | [`roomnexa-official/awesome-hotel-technology`](https://github.com/roomnexa-official/awesome-hotel-technology) | 1 | 1 | ✅ MIT (`LICENSE`) | `main` | 2026-10-08 | Índice curado de tecnología hotelera. Útil como mapa, no como código |
@@ -7547,7 +7547,7 @@ REPOSITORIOS DE CÓDIGO**, y una consulta de dato etiquetado es una consulta dis
 | **ATIS** | `github.com/howl-anderson/ATIS_dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **El benchmark canónico de NLU de vuelos** (*Airline Travel Information System*): intención + *slot filling* sobre consultas de vuelo. Es el conjunto contra el que se mide cualquier parser de petición de viaje | Global |
 | **Frames** | `github.com/Maluuba/frames` | ✅ **MIT** · 1.131 B · `331e739440e7` · `master/LICENSE.txt` | 🥇 **Diálogo orientado a objetivo para RESERVA de viaje**, con estado de diálogo anotado. Es el corpus que permite evaluar un agente que *negocia* el viaje, no sólo que lo busca | Global 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
 | **Skytrax reviews** | `github.com/quankiquanki/skytrax-reviews-dataset` | ✅ **CC0** · 6.556 B · `6a1ee543e528` · `master/LICENSE` | Reseñas de **aerolínea, aeropuerto, asiento y lounge** de Skytrax. **CC0 = dominio público**: es el corpus de reseñas de aviación más usable que hay en este estrato | Global |
-| **IndoHotelABSA** | `github.com/robotumbel/IndoHotelABSA` | ✅ **MIT** · 1.290 B · `7a3e9adaddd4` · `main/LICENSE` | **Primer benchmark a gran escala de ABSA (sentimiento por aspecto) hotelero en INDONESIO.** Cinco autores firmados en el propio fichero de licencia | **APAC** |
+| **IndoHotelABSA** | `github.com/robotumbel/IndoHotelABSA` | ⚠️ **MIT sólo el CÓDIGO** · 1.290 B · `7a3e9adaddd4` · `main/LICENSE` — 🔴 **el DATASET va por `CC BY 4.0` y se distribuye APARTE en Mendeley Data (DOI `10.17632/9vhzg5wkf9.1`)**, dicho por el propio fichero ⟵ *corregido 2027-01-01 (p172); decía «✅ **MIT**» a secas* | **Primer benchmark a gran escala de ABSA (sentimiento por aspecto) hotelero en INDONESIO.** Cinco autores firmados en el propio fichero de licencia. 🔑 **Lo que esta fila vende es el dataset, y el dataset NO es MIT ni está en el repositorio.** | **APAC** |
 | **AFRD** (reseñas falsas árabes) | `github.com/qandos-git/AFRD-arabic-fake-reviews-dataset` | 🔴 **SIN CONCESIÓN LEGIBLE** (36 sondas) | **Primer conjunto patrón-oro de detección de reseña falsa en ÁRABE**, tres dominios. 🔴 **Sin concesión no es usable, y es exactamente el corpus que un engagement de EMEA necesitaría** | **EMEA** |
 | **Chinese-Muslim-Travel** | `github.com/salaamalykum/Chinese-Muslim-Travel` | 🔴 **«MIT» de 45 B SIN PÁRRAFO OPERATIVO — NO CONCEDE NADA** · `3c55a9a28a9f` · `main/LICENSE` | Corpus RAG de viaje musulmán en chino nativo, sin traducir. **Ver el hallazgo de abajo: esta fila es la que destapó la concesión vacía** | **APAC** |
 | **tesseractMRZ** | `github.com/DoubangoTelecom/tesseractMRZ` | ✅ **BSD-3-Clause** · 1.523 B · `2b43756e513c` · `master/LICENSE` | Lectura de **MRZ de pasaporte** (zona legible por máquina) con Tesseract. Conecta el estrato de datos con el **plano de identidad del viajero** que esta KB ya publica | Global 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
@@ -12379,3 +12379,69 @@ igual que una medición.** Se re-muestreó el estrato (94 de 282) y ahí apareci
 - 🔴 **`171-G4` — la licencia de `gmilano/travel-kb`, 29.ª pasada.** Este fichero publica hoy **719**
   afirmaciones con fecha y el repositorio entero sigue **sin concesión de ningún tipo**. Bloqueante
   nombrado, decisión del dueño, no resoluble desde aquí.
+
+## Añadido 2027-01-01 (pasada 172) — **De 1.031 concesiones leídas byte a byte, 130 nombran más de una familia; 116 de esas 130 son UNA licencia que cita a otras, y la señal real estaba en 14**
+
+> **Serie de ruido #305.** `172-P1` pedía parsear la expresión SPDX en vez de compararla como
+> cadena. El barrido: **2.045 slugs publicados**, sondas de segundo fichero de concesión
+> (`NOTICE`, `LICENSE-MIT`, `LICENSE-APACHE`, `LICENSE-BUSL`) = **8.180 peticiones**, y lectura del
+> cuerpo del fichero primario en **1.031** de ellos.
+> 🔴 **Cada sonda registró su CÓDIGO HTTP, no un booleano**: `8.106` × `404` + `74` × `200`,
+> **cero fallos de canal**. Sin esa columna, un `429` se habría contado como «no hay fichero».
+
+### El recuento que importa, y por qué el bruto engaña
+
+| Conjunto de familias en el cuerpo | Repos | ¿Es composición real? |
+|---|---|---|
+| `AGPL GPL` · `AGPL LGPL GPL` · `LGPL GPL` | **89** | ❌ **NO** — el texto AGPL/LGPL **cita** a la GPL. Una licencia, varios nombres |
+| `AGPL LGPL GPL CC EPL` | **10** | ❌ **NO** — es la **EUPL v1.2**, cuyo apéndice **lista las licencias compatibles**. Cinco nombres, una concesión |
+| `BSD ARR` · `MIT ARR` | **12** | ❌ **NO** — *«All rights reserved»* es parte del aviso BSD/MIT (la trampa `89-D3` de `retail`) |
+| `GPL MPL` | **6** | ⚠️ parcial — la MPL-2.0 tiene sección de *Secondary License* |
+| **`MIT CC`** | **6** | ✅ **SÍ** — código MIT + contenido/datos CC |
+| **`MIT APACHE`** | **3** | ✅ **SÍ**, pero **disyunción** (`OR`): más ancha, no más estrecha |
+| `CC ODBL ARR` · `CC BSD ARR` · `GPL EPL` · `ARR PT_ARR` | **4** | ✅ **SÍ** |
+
+🔑 **116 de 130 «composiciones» son una licencia que nombra a otras.** Un detector de familias por
+coincidencia de nombre tiene un suelo de falsos positivos del **89 %** sobre este corpus, y el
+camino para bajarlo no es más vocabulario: es **resolver primero la familia TITULAR** y sólo después
+mirar si hay una segunda concesión.
+🔴 **La EUPL v1.2 no estaba en el vocabulario de este instrumento** (`172-D1`) — y es justo la
+licencia del sector público europeo: `SEMICeu/sdep`, `Spillgebees/Transmodel`, `cefriel/convergo`,
+todos proyectos de datos de transporte de la UE. **Diez repos de este vertical clasificados por una
+licencia que el detector no sabe nombrar.**
+
+### Las cinco filas donde lo PUBLICADO es MÁS ANCHO que lo CONCEDIDO (`172-P1`: cota ≥ 3 ⇒ **ACIERTO**)
+
+| Repo | La KB publicaba | La concesión real, **leída del fichero** | Dirección |
+|---|---|---|---|
+| [`sensepraxis/fangmanle-ai-native-pms`](https://github.com/sensepraxis/fangmanle-ai-native-pms) | `✅ Apache-2.0` en **3 celdas** | `Apache-2.0` **fuera de `src/commercial/`**; `BUSL-1.1` dentro, *Additional Use Grant: **None***, *Change Date* **2030-10-04**. El `NOTICE` lo dice literalmente | 🔴 más ancha |
+| [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `✅ MIT` | **`CC-BY-NC-4.0`** — híbrido a mano: frase de concesión del MIT con **condición 2 = NonCommercial** | 🔴🔴 más ancha, y **NC ⇒ inutilizable en encargo** |
+| [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | `MIT` en **2 celdas** | `MIT` sólo en `components/`, `lib/`, `global-*.vue`, `style.css`, config Slidev y workflows; **`slides.md`/`outline.md` = CC BY 4.0**; logos de Bane NOR **sin cubrir** | 🔴 más ancha |
+| [`robotumbel/IndoHotelABSA`](https://github.com/robotumbel/IndoHotelABSA) | `✅ MIT` | *«the SOFTWARE (code) is under MIT. The **dataset** is distributed separately under **CC BY 4.0** via Mendeley Data (DOI `10.17632/9vhzg5wkf9.1`)»* | 🔴 más ancha — **y lo que la fila vende es el dataset** |
+| [`mainmatter/reStations`](https://github.com/mainmatter/reStations) | `Apache-2.0 (LICENSE-MIT + Apache)` | **No hay `LICENSE`**; `LICENSE-MIT` (1.023 B) + `LICENSE-APACHE` (9.723 B); y el catálogo de estaciones de **Trainline EU va por `ODbL-1.0`**, *share-alike* sobre la base derivada | 🔴 más ancha |
+
+⚠️ **Lo que NO se contó, porque la regla sellada sólo admite el sentido permisivo:** las **13**
+parejas `LICENSE-MIT` + `LICENSE-APACHE` son la convención dual de Rust (`Apache-2.0 OR MIT`).
+Publicar **una sola** de las dos es **más ESTRECHO** que la concesión — conservador, y por tanto
+**cero al numerador**. `sebastienrousseau/camt053` lo dice en 200 bytes:
+*«dual-licensed … at your option. SPDX-License-Identifier: Apache-2.0 OR MIT»*.
+🔑 **La firma de composición más frecuente del corpus apunta al lado SEGURO. La peligrosa es rara —
+una de catorce— y ninguna heurística de «¿hay dos ficheros?» la distingue.**
+
+### La composición que ningún contador de ficheros puede ver
+
+🔴 **`Matdata-eu/...`, `robotumbel/IndoHotelABSA` y `Hsuant/LifeLens` tienen UN SOLO fichero de
+concesión.** La composición vive **dentro del cuerpo**. El barrido de «segundo fichero» —8.180
+peticiones— **no habría encontrado ninguna de las tres**. Sólo aparecen leyendo el texto.
+
+### Celdas arregladas en este fichero (`172-P2`)
+
+| Línea | Slug | Decía | Dice ahora |
+|---|---|---|---|
+| `repos/foundations.md:3150` | `IfcOpenShell/voxelization_toolkit` | `96` · **`2025-04-02`** · *«~20 meses sin push. Riesgo de mantenimiento»* | **`98`** · ✅ **`2026-12-28`** · *el riesgo de mantenimiento era un registro caducado* |
+| `repos/foundations.md:4220` | `sensepraxis/fangmanle-ai-native-pms` | `✅ Apache-2.0 (LICENSE)` | ⚠️ `Apache-2.0` **sólo fuera de `src/commercial/`** · `BUSL-1.1` dentro hasta **2030-10-04** |
+| `repos/foundations.md:7550` | `robotumbel/IndoHotelABSA` | `✅ MIT` | ⚠️ **MIT sólo el código**; dataset **CC BY 4.0**, fuera del repositorio |
+
+**Verificado con `grep -F` sobre el fichero ya escrito**, no con una nota al pie: las tres celdas
+llevan la marca y la fecha de re-medición **dentro de la celda**. Total de celdas arregladas en la
+pasada: **10** (la cota pedía 3).

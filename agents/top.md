@@ -217,7 +217,7 @@ la misma región.*
 | Agente | Repo | Licencia (archivo) | Stars | Último push | Qué hace |
 |--------|------|--------------------|-------|-------------|----------|
 | RailGPT | [EasonWheng/RailGPT](https://github.com/EasonWheng/RailGPT) | MIT (`LICENSE`, 1115B) | 5 | 2026-08-17 | Agente ferroviario con herramientas estructuradas y contexto. Southeast University. Es investigación, no producto. |
-| reStations | [mainmatter/reStations](https://github.com/mainmatter/reStations) | Apache-2.0 (`LICENSE-MIT` + Apache) | 8 | 2025-04-02 | **La única implementación de una API OSDM que existe**: solo Places (estaciones). Dormido ~19 meses. |
+| reStations | [mainmatter/reStations](https://github.com/mainmatter/reStations) | ⚠️ **`(MIT AND Apache-2.0) AND ODbL-1.0`** — no hay fichero `LICENSE`, sólo `LICENSE-MIT` (1.023 B) y `LICENSE-APACHE` (9.723 B); 🔴 **y el catálogo de estaciones de Trainline EU que empaqueta va por `ODbL-1.0`, que es SHARE-ALIKE sobre la base de datos derivada** ⟵ *corregido 2027-01-01 (p172); decía «Apache-2.0 (`LICENSE-MIT` + Apache)»* | 8 | 2025-04-02 ✅ *re-medido 2027-01-01: la fecha es CORRECTA, el repositorio sí lleva ~21 meses parado* | **La única implementación de una API OSDM que existe**: solo Places (estaciones). Dormido ~19 meses. |
 
 ### ⚠️ Trampas medidas en este plano
 
@@ -2905,7 +2905,7 @@ construir —y es la mejor que existe— no como base de código.
 |---|---|---|---|---|
 | [`IfcOpenShell/IfcOpenShell`](https://github.com/IfcOpenShell/IfcOpenShell) | **LGPL-3.0** (`COPYING`, 32 473 B, `1b3782ccad7b`) | 3 014 | 2026-12-03 | El toolkit IFC de referencia. Copyleft débil: enlazable, derivados del propio toolkit no. |
 | [`opensourceBIM/BIMserver`](https://github.com/opensourceBIM/BIMserver) | **AGPL-3.0** (34 520 B, `76a97c878c9c`) | 1 783 | 2026-03-13 | Servidor de modelos IFC. **AGPL: si se expone como servicio, obliga a liberar.** Decisión de arquitectura, no de preferencia. |
-| [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | MIT (1 087 B, `165b16f08276`) | 96 | **2025-04-02** | Geometría por vóxeles sobre IFC: volúmenes, **análisis de distancia de evacuación**, chequeos de código. **La única pieza permisiva y útil del plano — y lleva ~20 meses sin push.** |
+| [`IfcOpenShell/voxelization_toolkit`](https://github.com/IfcOpenShell/voxelization_toolkit) | MIT (1 087 B, `165b16f08276`) | **98** | ✅ **2026-12-28** ⟵ *re-medido 2027-01-01 (p172); esta celda decía `2025-04-02`, que era falso por 20,9 meses* | Geometría por vóxeles sobre IFC: volúmenes, **análisis de distancia de evacuación**, chequeos de código. **La única pieza permisiva y útil del plano — y está VIVA: push del 2026-12-28, cuatro días antes de esta medición.** ⚠️ *La advertencia de «~20 meses sin push» que ocupaba esta celda queda retirada: era un registro caducado, no un repositorio parado.* |
 | [`mrfu7777/AI-Automated-Code-Compliance-Checking-System`](https://github.com/mrfu7777/AI-Automated-Code-Compliance-Checking-System) | **«No open-source license has been selected yet. Until a license is added, all rights are reserved.»** | 1 | 2026-09-16 | Revisión preliminar de incendios para **reforma de edificio existente** sobre **GB 55037-2022** (China). Catálogo de 15 insumos: altura, uso, nº de plantas, resistencia al fuego, **dimensión de salida, distancia de recorrido**. Regla determinista + trazabilidad cláusula↔evidencia. **Se niega a crear un rule pack de producción desde el PDF sin revisión de arquitecto**, y si no puede evaluar, rotula la salida «checklist por información insuficiente», no «conforme». |
 | [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | **Sin licencia** | 2 | 2026-11-09 | FastAPI + Vite/Svelte 5, ISO 19650, IFC/BCF/IDS + LLM, nomenclatura de contenedores (anexo nacional UK). |
 | [`Batool-Jaber/ifc-compliance-checker`](https://github.com/Batool-Jaber/ifc-compliance-checker) | ⚠️ **El badge del README dice `license-MIT-green`; NO hay archivo de licencia en los 92 ficheros del árbol, GitHub reporta `spdx = null`, y no hay sección «License».** | 1 | 2026-09-30 | IfcOpenShell + RAG + validación determinista. Devuelve **PASS / FAIL / CANNOT_BE_EVALUATED**, que es la tripleta correcta para cumplimiento. |
@@ -7438,7 +7438,7 @@ lector se las comía.** **El corpus estaba mejor de lo que su propio instrumento
 | **flight-price-monitor** | `github.com/zhanglong-ustc/flight-price-monitor` | ✅ **MIT** · 1.084 B · `4900db1ef543` · `main/LICENSE` | 23 | 2026-08 | Comparador de precio sobre **cinco** plataformas chinas (携程 / 飞猪 / 去哪儿 / 同程 / 途牛), aviso por WeChat e histórico de precio en base de datos |
 | **hotel-comparer** | `github.com/greenzorro/hotel-comparer` | ✅ **MIT** · 1.066 B · `aaddfbbbc292` · `main/LICENSE` | 35 | 2026-11 | Extensión que extrae hotel, tipos de habitación y reseñas de la ficha de **Ctrip** y compara varios hoteles con exportación a Excel |
 | **Atour_Collection** | `github.com/LIN-ZECHENG/Atour_Collection` | ✅ **MIT** · 1.086 B · `aea26ec721cc` · `main/LICENSE` | 37 | **2026-12-28** | Filtro en tiempo real de la cadena **Atour (亚朵)**: 31 provincias, 262 ciudades, filtro por fecha de apertura, precio y tipo. **El push más reciente de la tabla** |
-| **LifeLens** | `github.com/Hsuant/LifeLens` | ✅ **MIT** · 1.817 B · `d666a91667a4` · `main/LICENSE` | 44 | 2026-11 | Agregador de experiencias de viaje sobre 去哪儿 / 携程 / 美团 / 马蜂窝. 🔴 **La API de GitHub dice `NOASSERTION` y el fichero dice MIT** — ver nota de abajo |
+| **LifeLens** | `github.com/Hsuant/LifeLens` | 🔴 **`CC-BY-NC-4.0` (NO COMERCIAL)** · 1.817 B · `d666a91667a4` · `main/LICENSE` ⟵ *corregido 2027-01-01 (p172); esta celda decía «✅ **MIT**», y la propia KB ya había resuelto `CC-BY-NC-4.0` más abajo sin tocar la celda* ⚠️ **Inutilizable en un encargo de cliente** | 44 | 2026-11 | Agregador de experiencias de viaje sobre 去哪儿 / 携程 / 美团 / 马蜂窝. 🔴 **La API de GitHub dice `NOASSERTION` y el fichero dice MIT** — ver nota de abajo |
 | **indian-railway-mcp** | `github.com/amith-vp/indian-railway-mcp` | ⚠️ **MIT, pero SÓLO en `package.json`** — **no hay fichero de licencia** | — | — | Servidor MCP de ferrocarril indio. **Entró por la nominación 4, no por el barrido CJK:** esta KB lo tenía marcado «sin concesión» y **su manifiesto sí concede** (`Patrón 144`) |
 
 🔴 **UNA FILA MÁS DE CORRECCIÓN, EN DIRECCIÓN NUEVA PARA ESTA KB.** `Hsuant/LifeLens`: el campo `license` de la
@@ -8011,7 +8011,7 @@ tránsito, contra la familia genómica `GTF`/`GFF` (`AGAT` 586★, `Liftoff` 566
 | `xstatusParsing` | [LassiHeikkila/xstatusParsing](https://github.com/LassiHeikkila/xstatusParsing) | **MIT** | `main/LICENSE` · 1071 B | 0 | 2021-04-20 | Parser de `ModuleInventory xstatus` de ITxPT en JS |
 | ITxPT de Keolis Orléans | [keolis-metropole-orleans/ITxPT](https://github.com/keolis-metropole-orleans/ITxPT) | **MIT** | `main/LICENSE.md` · 1080 B | 2 | 2021-08-26 | **Implantación de un OPERADOR real** (Keolis), no de un proveedor |
 | Tests de servicios ITxPT | [LMontalbano/Tests_Services_ITxPT](https://github.com/LMontalbano/Tests_Services_ITxPT) | **MIT** | `main/LICENSE.md` · 1080 B | 1 | 2021-08-20 | Banco de pruebas de los servicios ITxPT |
-| Esquemas TAF/TAP TSI (ERA) | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | **MIT** 🔴 *(la API dice `NOASSERTION`)* | `main/LICENSE` · 1878 B | 0 | 2026-11-09 | Los problemas de los esquemas XSD de telemática ferroviaria de la UE, documentados |
+| Esquemas TAF/TAP TSI (ERA) | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | ⚠️ **`MIT AND CC-BY-4.0`** — MIT sólo en `components/`, `lib/`, `global-*.vue`, `style.css`, config Slidev y workflows; **`slides.md`/`outline.md` van por CC BY 4.0**; los logos de Bane NOR en `public/assets/` **no los cubre ninguna de las dos** ⟵ *corregido 2027-01-01 (p172); decía «**MIT**» a secas* 🔴 *(la API dice `NOASSERTION`)* | `main/LICENSE` · 1878 B | 0 | 2026-11-09 | Los problemas de los esquemas XSD de telemática ferroviaria de la UE, documentados |
 
 📌 **`ITxPT` es el caso opuesto a `HTNG` de la 114 y conviene leerlos juntos: las dos son siglas
 auténticas de una asociación del vertical con cuenta propia en GitHub; `HTNG` devuelve 4 positivos de
@@ -11764,3 +11764,50 @@ Y hay **una segunda copia que la 170 no nombró**: `repos/foundations.md:3150`, 
 
 🔑 **La lección, que es de proceso y no de dato: una corrección escrita en PROSA AL FINAL DE OTRO
 FICHERO no es una corrección.** El compilador lee la celda, y la celda no cambió. ⇒ `Receta P171-2`.
+
+## Añadido 2027-01-01 (pasada 172) — **Cuatro celdas de esta KB publicaban una concesión MÁS ANCHA que la del árbol, y la peor convierte un `CC-BY-NC` en `MIT`**
+
+> **Serie de ruido #303.** Cero filas de agente nuevas, y la razón está medida: de 22 candidatos
+> devueltos por las 8 consultas obligatorias, **21 ya estaban en el censo (95,5 %)**. El único
+> ausente es `twentyhq/twenty` — un CRM bajo `BSL-1.1`, **que no es travel y por tanto no se
+> escribe**. Lo que esta pasada aporta aquí no son filas nuevas: son **celdas arregladas**.
+
+### Lo que se arregló EN LA CELDA (no en una nota al pie)
+
+`171-D2` denunciaba que la corrección de la 170 se había escrito «en prosa, al final de otro
+fichero». Esta pasada **no escribe la corrección en prosa: la escribe en la celda**, y un `grep` de
+cadena fija lo verifica sobre el fichero ya guardado. Celdas tocadas en este fichero:
+
+| Línea | Slug | Decía | Dice ahora | Por qué |
+|---|---|---|---|---|
+| `agents/top.md:2908` | `IfcOpenShell/voxelization_toolkit` | `96` · **`2025-04-02`** · *«~20 meses sin push»* | **`98`** · ✅ **`2026-12-28`** | 🔴 **El repositorio está VIVO**: push cuatro días antes de esta medición. La advertencia era un registro caducado |
+| `agents/top.md:7441` | `Hsuant/LifeLens` | ✅ **`MIT`** | 🔴 **`CC-BY-NC-4.0` (NO COMERCIAL)** | La propia KB ya había resuelto `CC-BY-NC-4.0` más abajo **y dejó la celda intacta** |
+| `agents/top.md:8014` | `Matdata-eu/slides-telematics-xsd-source-issues` | **`MIT`** | ⚠️ **`MIT AND CC-BY-4.0`** + carve-out de marca | MIT sólo en rutas de código; diapositivas por CC BY 4.0; logos de Bane NOR **sin cubrir por ninguna** |
+| `agents/top.md:220` | `mainmatter/reStations` | `Apache-2.0 (LICENSE-MIT + Apache)` | ⚠️ **`(MIT AND Apache-2.0) AND ODbL-1.0`** | **No existe fichero `LICENSE`**; y el catálogo de estaciones de Trainline EU que empaqueta es **ODbL-1.0, share-alike sobre la base derivada** |
+
+🔑 **`Hsuant/LifeLens` es el caso caro:** `CC-BY-NC` publicado como `MIT` no es un matiz de
+etiquetado — **es la diferencia entre usable e inutilizable en un encargo de cliente**, y la fila
+llevaba el ✅ verde.
+
+### 🥇🥇🥇 `yealexchen/flyai`: el `422` era un TRASLADO, el repositorio está vivo, y el `MIT` no existe
+
+Esta KB cita `yealexchen/flyai` en **248 líneas** a lo largo de muchas pasadas, casi siempre como
+**control negativo**: *«declarada MIT, NO verificada por mí, no obtenible (422)»*. Resuelto hoy:
+
+| Canal | Resultado |
+|---|---|
+| `gh api search/repositories` `repo:yealexchen/flyai` | **HTTP 422** (17.ª pasada que lo ve) |
+| `gh api search/commits` `hash:<HEAD>` | ⟶ **`alibaba-flyai/flyai`** |
+| `raw.githubusercontent` en el nombre nuevo | **200** |
+| `search/repositories` en el nombre nuevo | **OK**, 16★, push **2026-04-01**, `archived=false` |
+| Fichero de concesión, **20 grafías × 3 ramas = 60 sondas** | 🔴 **CERO** |
+| Campo `license` de la API | **`null`** |
+| `README.md` | **declara `MIT` dos veces**: en prosa (*«fully open source under the MIT license»*) y en una sección `## License` cuyo cuerpo es la palabra `MIT` |
+| `package.json` | existe, **sin clave `license`** |
+
+⇒ El repositorio es **real y es travel** (asistente de viaje sobre Fliggy MCP, orquesta agentes de
+búsqueda, vuelos, hoteles y atracciones) y fue **transferido a la organización de Alibaba**.
+🔑 **Pero el `MIT` vive sólo en el README: está DECLARADO y no CONCEDIDO.** Una frase de README no
+es una concesión, así que la fila **sigue sin escribirse** — y ahora por el motivo correcto.
+🔴 **Y el resumen de buscador que dice «fully open source under the MIT license» está CITANDO ESE
+MISMO README: no son dos fuentes que coinciden, es una fuente leída dos veces.**

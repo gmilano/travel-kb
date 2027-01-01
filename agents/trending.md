@@ -14,6 +14,35 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 172: 🥇🥇🥇 **Un `comm` sensible a mayúsculas sobre un censo en minúsculas invirtió un veredicto: `72,7 %` publicado donde la cifra es `95,5 %`**
+
+> **Serie de ruido #304.** Tercer artefacto de canal de esta pasada, y el tercero que estuvo a punto
+> de publicarse como dato. El censo `p171-descubre/censo_total.txt` está **100 % en minúsculas**
+> (`0` de `2.157` líneas con mayúscula, medido). La lista de candidatos salía de los resultados de
+> búsqueda **con su capitalización original**. `comm -12` compara bytes ⇒ `Azure-Samples/...` y
+> `azure-samples/...` contaron como slugs distintos.
+> 🔴 **Consecuencia: `172-P6` se leyó primero como REFUTADA (16/22 = 72,7 %) cuando el valor real es
+> ACIERTO (21/22 = 95,5 %)**, y reproduce exactamente el 95 % que midió la 171.
+> 🔑 **La lección ya estaba comprada en esta KB:** la 170 estableció el barrido **insensible a
+> mayúsculas** para la serie de ruido. **Se compró la lección para un fichero y no se aplicó al de
+> al lado.** Cuarta vez esta pasada que el canal correcto estaba documentado aquí y no se usó.
+
+### Los tres repos que «descubrí» ya estaban publicados
+
+Antes de corregir el caso, tres candidatos parecían nuevos y se verificaron a fondo. Los tres están
+en la KB desde antes. **La verificación no fue inútil —devolvió metadatos frescos— pero las filas
+NO son nuevas y escribirlas habría sido duplicar y rellenar:**
+
+| Slug | Concesión **leída del fichero** | ★ hoy | ★ en la KB | `pushed_at` hoy | Estado |
+|---|---|---|---|---|---|
+| [`Azure-Samples/azure-ai-travel-agents`](https://github.com/Azure-Samples/azure-ai-travel-agents) | **MIT** (`LICENSE.md`, 1.140 B, *Copyright (c) Microsoft Corporation*) | **487** | 485 | **2026-12-31** | ya en `agents/top.md:41` |
+| [`bytewiz3/TravelGPT`](https://github.com/bytewiz3/TravelGPT) | **MIT** (`LICENSE`, 1.058 B) | **706** | — | **2025-01-16** ⚠️ ~23,5 meses | ya citado |
+| [`philipposk/Travel`](https://github.com/philipposk/Travel) | **MIT** (`LICENSE`, 1.085 B) | 1 | — | 2026-11-19 | ya citado |
+
+⚠️ **`bytewiz3/TravelGPT` merece una nota: 706★ y sin push desde 2025-01-16.** Es el patrón que la
+169 y la 170 ya midieron — los *roundups* de «mejores agentes de viaje open source» siguen
+recomendando repositorios con muchas estrellas y años sin tocar. **La estrella es un histórico, no
+un signo vital.**
 ## 2027-01-01 — pasada 171: 🥇🥇🥇 **Un `422` contado como «no archivado» convirtió un ACIERTO en una REFUTACIÓN: la matriz imprimió `precisión 66,7 %` sobre una predicción que vale `100 %`**
 
 > **Serie de ruido #296.** El umbral de posición de la 170 se aplicó **sin tocar** (md5
@@ -3566,7 +3595,7 @@ séptima pasada: **el organismo de norma del vertical sigue sin conceder.**
 | `xstatusParsing` — parser de `ModuleInventory xstatus` de ITxPT | [LassiHeikkila/xstatusParsing](https://github.com/LassiHeikkila/xstatusParsing) | **MIT** | `main/LICENSE` (1071 B) | 0 | 2021-04-20 |
 | ITxPT de Keolis Métropole Orléans (operador real) | [keolis-metropole-orleans/ITxPT](https://github.com/keolis-metropole-orleans/ITxPT) | **MIT** | `main/LICENSE.md` (1080 B) | 2 | 2021-08-26 |
 | Tests de servicios ITxPT | [LMontalbano/Tests_Services_ITxPT](https://github.com/LMontalbano/Tests_Services_ITxPT) | **MIT** | `main/LICENSE.md` (1080 B) | 1 | 2021-08-20 |
-| Esquemas TAF/TAP TSI de la ERA: los problemas de la fuente | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | **MIT** | `main/LICENSE` (1878 B) | 0 | 2026-11-09 |
+| Esquemas TAF/TAP TSI de la ERA: los problemas de la fuente | [Matdata-eu/slides-telematics-xsd-source-issues](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | ⚠️ **`MIT AND CC-BY-4.0`** (MIT sólo en las rutas de código; las diapositivas por CC BY 4.0; logos de Bane NOR sin cubrir) ⟵ *corregido 2027-01-01 (p172); decía «**MIT**»* | `main/LICENSE` (1878 B) | 0 | 2026-11-09 |
 
 🔴 **El campo `license` de la API dice `NOASSERTION` para
 `Matdata-eu/slides-telematics-xsd-source-issues` y el fichero es un MIT entero de 1878 B.**
