@@ -34976,3 +34976,147 @@ decisión correcta: **las cinco acertaron y el canal habría dado cero de todas 
    si al cerrar la pasada el marcador es perfecto, decir explícitamente QUÉ COTA era menos perdible de
    lo que el sobre creía** — aquí fue `181-P5`, cuya intactitud era casi aritmética una vez medido que
    seis ficheros apilan al final. **Un 5 de 5 se audita, no se celebra.**
+
+## Añadido 2027-01-01 (pasada 182) — 🥇🥇🥇 **El sobre de esta pasada presentó como hallazgo nuevo algo que la pasada anterior YA había publicado como `Patrón 441`, y lo hizo por auditar el instrumento antes de leer el fichero que documenta el instrumento**
+
+> **Serie de ruido #389.** Sobre sellado en `2b3e112` antes de la primera consulta.
+> Marcador: **4 ACIERTO / 1 REFUTADA**. La refutada es **la comparativa, y refuta al propio sobre**.
+
+### 1. La brecha de 2027 es de preparación, no de interés
+
+**Prioridad tecnológica nº 1 = IA agéntica; preparados = 9 %** (PhocusWire). Y la reserva referida
+por IA sigue **por debajo del 1–2 %** del volumen (Skift). **El tercer año consecutivo en que esta KB
+mide lo mismo: el agente planifica, el humano paga.** Lo nuevo no es la brecha: es que **ya hay
+consenso de que es de ejecución y gobernanza**, no de capacidad del modelo.
+
+### 2. La misma adopción medida dos veces da 56 % y 2 %
+
+**84 % IA generativa / 56 % IA agéntica** (TransPerfect, a líderes de viaje) ⚠️ contra **2 % de
+ejecutivos que la declara «en uso generalizado»** (ATM Yearbook 2026). 🔑 **No se contradicen: miden
+«la tocamos» contra «está en producción». Publicar una sin la otra es elegir titular**, y esta KB ha
+citado cifras de adopción de proveedor como hechos en pasadas anteriores.
+
+### 3. En APAC la IA VALIDA, no descubre — y eso cambia el entregable
+
+Dentsu (Q1 2026, cinco mercados) mide que los viajeros usan IA **para confirmar opciones que ya
+conocían**. Con **64 % de uso declarado** (Skift/Booking.com ⚠️), **uso alto ≠ influencia alta sobre
+la elección.** ⇒ **El producto que se vende en APAC es un VERIFICADOR, no un recomendador**, y eso es
+coherente con el plano de registro obligatorio con caducidad que la KB ya tiene censado.
+
+### 4. El control de acceso agéntico es CONTRACTUAL en North America y NORMATIVO en EMEA
+
+**Hyatt** publicó app propia en ChatGPT y reconstruyó su buscador; **IHG** negocia con **Meta**.
+Skift: **aerolíneas y cadenas decidirán qué agentes entran.** En EMEA lo que decide es el **AI Act**.
+🔴 **Por segunda pasada la consulta regional de North America devuelve norma EUROPEA y ninguna
+norteamericana.** Se registra como **hueco informado del canal**, no como ausencia de la región.
+
+### 5. La licencia dejó de ser diligencia y es riesgo de entregable
+
+Medido esta pasada sobre 88 concesiones leídas del fichero: **9 (10,2 %) prohíben facturar** y
+**ninguna lo dice en el campo que un pipeline mira**. Y de las 46 celdas en disputa, **lo publicado
+acertaba 6 (13,0 %)**. ⇒ **La auditoría de concesión es trabajo facturable en sí misma**, sobre todo
+en LATAM, donde el comprador es el Estado y la licencia permisiva es **requisito de pliego**.
+
+## Defectos de la pasada 182 — siete, y el primero es del SOBRE
+
+1. 🔴🔴🔴 **`182-D1` — EL QUE HAY QUE LLEVARSE: el sobre vendió como hallazgo nuevo lo que la 181 ya
+   había publicado.** El § 4 del sobre declara con 🔴🔴🔴 que *«`181-P4` no clasificó ficheros de
+   licencia: clasificó los primeros 160 caracteres»* y lo presenta como **el defecto que invalida la
+   nominación 3**. **`Patrón 441`, escrito por la 181, dice literalmente: *«No clasificaba el fichero:
+   clasificaba los 160 primeros bytes que el TSV había guardado»*.** 🔑 **Mecanismo, y es general:
+   audité el INSTRUMENTO (`barre181.sh`, `familia181.py`) antes de leer el FICHERO QUE DOCUMENTA EL
+   INSTRUMENTO (`compose/patterns.md`).** El orden correcto es **patrones primero, código después**.
+   **Coste:** todo el encuadre de `182-P1` se montó sobre una novedad falsa — **y la cota, que era
+   comparativa, lo refutó sola**. Ver `182-D2`.
+2. 🔴🔴 **`182-D2` — la cota sellada midió CAMBIO, y cambio no es acierto.** `182-P1` se selló como
+   *«ACIERTO si A > B»* contando **veredictos que cambian** contra `familia181.tsv`. **Un recuento de
+   cambios mete en el mismo saco la mejora y la REGRESIÓN:** de los 21 cambios del brazo A, **al menos
+   2 empeoran la celda** (`odoo/odoo` y `entur/osm-to-netex`, donde lo publicado era **correcto**).
+   Sólo la **adjudicación a mano** separó las dos cosas: **A acierta 26,1 %, B acierta 32,6 %** ⇒ **el
+   veredicto REFUTADA se sostiene también con la métrica buena.** 🔑 **Pero eso fue SUERTE, no diseño:
+   la cota pudo haber sido satisfecha por un brazo que cambiara mucho y acertara menos.** ⇒ **Regla:
+   una cota sobre un clasificador se sella contra un PATRÓN DE ORO adjudicado, no contra el estado
+   anterior.**
+3. 🔴🔴 **`182-D3` — arreglé el error de `Patrón 440` y metí su IMAGEN ESPECULAR.** Mi clasificador
+   (brazo C) tiene **4 regresiones propias**: buscar la **expresión SPDX sobre el cuerpo entero** pisa
+   una familia correcta declarada en cabecera (`openmrs/openmrs-core` **MPL-2.0 → `SPDX-expr`**;
+   `tsegers/opendeco` **MIT-0 → `SPDX-expr`**); y **quitar *«All rights reserved»* de la clase
+   privativa** —correcto para no llamar privativa a una BSD— **perdió dos EULA privativos reales**
+   (`kish210/airload`, `meleknurb/agentic-trip-planner` → `AVISO-COPYRIGHT`). **El SPDX sólo debe
+   mandar si está EN LA CABECERA.**
+4. 🔴 **`182-D4` — el ORDEN de una lista de reglas es un parámetro silencioso.** Puse la frase de
+   cuerpo de BSD (*«Redistribution and use in source and binary forms»*) **antes** que W3C y que el
+   aviso GNU ⇒ `w3c/baggage` salió **`BSD`** (es la mitad *tests* de un fichero MULTI) y
+   `wiedehopf/readsb` salió **`BSD`** cuando dice *«licensed under the GPL, v3 or any later version»*.
+   **Nada en el código marca que ese orden decide; se lee como una lista, no como una prioridad.**
+5. 🔴 **`182-D5` — acusé una lista negra usando otra lista negra.** Para encontrar las rutas
+   infiltradas en `slugs_limpios.txt` usé `\.(md|txt|json|tsv|py|sh|toml|ya?ml)$` — **sin `.csv`** ⇒
+   encontré **3 de 5**. Las dos de `CIFReader` aparecieron por **cruce con el cuerpo del `LICENCE`**,
+   no por forma. **El defecto que estaba denunciando en `barre179.sh` es el que acababa de cometer.**
+6. 🔴 **`182-D6` — una cifra de titular que no cuadra con su propia enumeración, durante una pasada
+   entera.** `181-D4` publica *«6 de 146 no son repositorios»* y a continuación enumera **3 ficheros +
+   2 rutas = 5**. **La sexta no la nombra nadie.** Corregido por apéndice a **5 de 146 (3,4 %)**, con
+   las cinco verificadas contra el remoto. 🔑 **Estaba a un `wc -l` de distancia y nadie lo corrió.**
+7. 🔴 **`182-D7` — `grep -c 'licen'` cuenta CLAVES DE PRODUCTO como declaraciones.**
+   `microblink/blinkid-android` dice *«a valid **license key** is required»*. Sin leer las cinco
+   apariciones, `182-P5` habría publicado **4 de 7 declarando** en vez de **3**. (Sigue siendo
+   privativo, pero **por reserva de derechos, no por conceder nada**.)
+8. 🔴🔴🔴 **`182-G1` — LA ROTACIÓN, 28.ª pasada. Medida antes de sellar ⇒ no puntúa.**
+   `origin/main` de `gmilano/globant-kb` sigue con `next: 6`, `last_industry: retail`,
+   `last_updated: 2026-12-28`. **`git ls-remote --heads` da 3.443 cabezas, 3.441 bajo
+   `refs/heads/claude/`** (la 181 midió 3.442 / 3.440) ⇒ **+1 / +1, SÉPTIMA confirmación de que el
+   contador sube una rama huérfana por ejecución.** **Once industrias llevan 4 días sin pasada**
+   (`date(2027,1,1) − date(2026,12,28)`, **4, no 5 ni 8**: la serie «cinco→seis→siete» que corrigió la
+   181 contaba pasadas, no días). **No la paga `travel`: la pagan las otras once.**
+
+## Nominaciones para la pasada 183
+
+1. 🥇🥇🥇 **LEER `compose/patterns.md` ANTES DE AUDITAR NINGÚN INSTRUMENTO, Y MEDIR CUÁNTO DE LO QUE
+   LA 182 LLAMÓ NUEVO YA ESTABA ESCRITO.** `182-D1` no es un descuido: es un **orden de trabajo
+   equivocado**. **Cota: ACIERTO si se censan los hallazgos «nuevos» de los sobres 178–182 contra los
+   `## Patrón` ya publicados Y se publica cuántos eran RE-DESCUBRIMIENTOS, con el número de patrón que
+   ya los cubría.** 🔴 **Falsable: pueden ser 0 y entonces `182-D1` fue un caso aislado.** **Cero red.**
+2. 🥇🥇🥇 **CONSTRUIR EL PATRÓN DE ORO Y PUNTUAR LOS TRES CLASIFICADORES CONTRA ÉL, NO CONTRA EL ESTADO
+   ANTERIOR** (`182-D2`). Ya hay **46 filas adjudicadas a mano** en
+   `compose/code/p182-entrada/adjudica182.tsv`; faltan **42 de las 88**. **Cota: ACIERTO si se
+   adjudican a mano las 42 restantes Y se publica la exactitud de los tres brazos sobre las 88
+   completas**, no sobre el subconjunto en disputa — **que está sesgado por construcción, porque es
+   justo donde los clasificadores discrepan.** **Red: cero (los 88 cuerpos ya están descargados).**
+3. 🥇🥇 **ARREGLAR LAS 4 REGRESIONES DE MI PROPIO CLASIFICADOR** (`182-D3`, `182-D4`): **SPDX sólo si
+   está en cabecera**; **W3C y el aviso GNU antes que la frase de cuerpo de BSD**; y **una clase
+   `PRIVATIVA` que distinga el *«All rights reserved»* del preámbulo BSD del de un EULA** —la señal
+   discriminante medida es *«End User Licence»* / *«portfolio purposes only»*, no la cadena sola.
+   **Cota: ACIERTO si las 4 se resuelven SIN romper ninguna de las 23 que el brazo C ya acierta**
+   (prueba de regresión sobre las 46). **Cero red.**
+4. 🥇🥇 **DAR AL ESQUEMA CARDINALIDAD Y ÁMBITO** (`Patrón 449`). `MULTI` es **8 de 46**, la clase más
+   grande, y hoy se publica como una etiqueta que es falsa por construcción. **Cota: ACIERTO si
+   `agents/top.md`, `repos/foundations.md` y `verticals/solutions.md` pasan a admitir
+   `{familia, ámbito}` para las 8 filas `MULTI` nombradas Y se publica, POR COMPONENTE, qué parte de
+   `OpenTripPlanner` es Apache-2.0 y cuál LGPL.** **Red mínima.**
+5. 🥇 **CERRAR LAS DOS LISTAS DE `Patrón 446` CON UNA LISTA BLANCA.** Barrer **`pom.xml`,
+   `build.gradle`, `pubspec.yaml`, `*.gemspec`, `go.mod`** y la grafía `LICENSE.<FAMILIA>` sobre **los
+   139 slugs restantes**, no sobre los 7. **Cota: ACIERTO si se publica cuántos de los 139 declaran
+   por un canal que `barre179.sh` no cubría.** 🔴 **Falsable: pueden ser 0.** **Red: ~700 peticiones.**
+6. 🥇 **RE-ENUMERAR LA POBLACIÓN CON LISTA BLANCA** (`Patrón 448`): aceptar sólo lo que **resuelve
+   contra el remoto**. **Cota: ACIERTO si se publica el censo re-enumerado con su cifra de entradas
+   descartadas Y se resuelve el duplicado por caja `OpenTripPlanner/OpenTripPlanner` vs
+   `opentripplanner/OpenTripPlanner`.** **Red: 146 `git ls-remote`.**
+7. ⚠️ **NO RE-NOMINAR, y ahora son los TRES con cifra actualizada:** canal **global** (**11.ª**
+   saturación, 6/6 ya en censo), **regional de repos** (**28.ª**, 0 slugs) y **regulatorio por región**
+   (**3.ª**; esta pasada NA y LATAM devolvieron **cero** norma propia y APAC casi nada).
+   🔑 **La 182 no gastó ni una cota en descubrimiento. Repítase.**
+8. 🔴 **DECISIÓN DEL DUEÑO, 40.ª pasada: la licencia de `gmilano/travel-kb`.** **2.173 repositorios**
+   y ~23.000 filas bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y esta pasada le añade
+   filo otra vez: la KB acaba de publicar que 9 de 88 repositorios ajenos PROHÍBEN facturar y que lo
+   publicado acertaba el 13,0 % de las licencias en disputa. Emite juicios de licencia sobre terceros
+   sin declarar la suya.**
+9. 🔴🔴🔴 **`182-G1` — LA ROTACIÓN, 28.ª pasada y SÉPTIMA confirmación del contador (+1 rama huérfana
+   por ejecución, 3.441 bajo `refs/heads/claude/`).** **Arreglo: fusionar una rama a `main`, o apuntar
+   esta rutina a `main` como ya hace la de feeds.** **No la paga `travel`: la pagan las otras once, y
+   llevan 4 días.**
+10. 🔑 **REGLA DE SELLADO PARA LA 183.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa y medir la
+    población antes de sellar** (`Patrón 443`), y **AÑADIR, por `182-D2`: toda cota sobre un
+    clasificador o un extractor se puntúa contra un PATRÓN DE ORO ADJUDICADO A MANO, nunca contra el
+    estado publicado anteriormente** — porque un recuento de diferencias no distingue mejora de
+    regresión. **La 182 cerró 4–1 y la única refutada fue la comparativa; eso es lo que se buscaba al
+    sellarla, y por eso la comparativa se mantiene como obligatoria.**

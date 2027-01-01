@@ -13,6 +13,58 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 182: 🥇🥇 **La «guarda de forma» que esta KB declara contra `89-D7` es una LISTA NEGRA de nombres de fichero de licencia — y por eso el censo contiene tres ficheros de esta misma KB y dos rutas cosechadas del INTERIOR de un `LICENCE`**
+
+> **Serie de ruido #386.** Sobre sellado en `2b3e112`. **Cero red salvo 6 `git ls-remote` de verificación.**
+
+**`182-P4` se selló PREDICIENDO QUE LA NOMINACIÓN 4 SEÑALABA AL INSTRUMENTO EQUIVOCADO, y acertó.**
+La nominación mandaba auditar `compose/code/p139-recorte/enumera_poblacion.py`. **Ese fichero es
+inocente:** su regex (`línea 4`) sólo emite lo que sigue a `https://github.com/`, así que **no puede
+emitir `agents/top.md`**.
+
+**El culpable es `compose/code/p179-manifiesto/barre179.sh`, líneas 8–9:**
+
+```bash
+# --- guarda de forma: descartar lo que es una RUTA, no un slug ---
+grep -vE '^(main|master|refs|blob|tree|raw|heads)/' "$IN"  | grep -vE '/(LICENSE|LICENCE|COPYING|NOTICE|README)(\.[a-zA-Z]+)?$' > slugs_limpios.txt
+```
+
+🔑 **El predicado culpable es la estructura, no el patrón: son DOS LISTAS NEGRAS donde sólo puede
+funcionar una LISTA BLANCA.** Se excluye lo que *parece* una ruta conocida; **todo lo demás con forma
+`a/b` pasa**. Y la línea 3 del mismo fichero **declara por escrito** que es *«guarda contra
+`89-D7`/`87-D1`»* — **el comentario nombra el defecto exacto que el código no impide.**
+
+### 📋 Las entradas contaminadas, las 5, cada una verificada contra el remoto
+
+| Entrada en `slugs_limpios.txt` | Línea | `git ls-remote` | Qué es en realidad |
+|---|---|---|---|
+| `agents/top.md` | L46 | ❌ **NO EXISTE** | Fichero de esta KB |
+| `repos/foundations.md` | L124 | ❌ **NO EXISTE** | Fichero de esta KB |
+| `repos/trending.md` | L125 | ❌ **NO EXISTE** | Fichero de esta KB |
+| `locations/allStations.csv` | — | ❌ **NO EXISTE** | 🔴 Ruta nombrada **DENTRO del `LICENCE` de `swlines/CIFReader`** |
+| `locations/associations.csv` | — | ❌ **NO EXISTE** | 🔴 Ídem: el enumerador **cosechó rutas del cuerpo que él mismo descargó** |
+| `digitalbazaar/jsonld.js` | L59 | ✅ **EXISTE** | Repositorio real: **la extensión es heurística, no veredicto** (`89-D7`) |
+
+🔴 **Y `181-D4` se corrige por apéndice: son 5 de 146 (3,4 %), no 6.** `181-D4` escribe *«6 de 146»*
+y a continuación enumera **3 ficheros + 2 rutas = 5**. **La sexta no la nombra ni ese defecto ni
+ninguna otra celda**, y un barrido de forma sobre las 146 no la encuentra. **La cifra de titular no
+cuadraba con su propia enumeración, y nadie lo comprobó durante una pasada entera.**
+
+⚠️ **Matiz que el propio barrido de forma casi vuelve a comer:** mi primer `grep` de extensión buscaba
+`.(md|txt|json|tsv|py|sh|toml|yaml)$` y **no incluía `.csv`** ⇒ encontró 3 de las 5. Las dos de
+`CIFReader` salieron por **cruce con el cuerpo del `LICENCE`**, no por forma. **Una lista de
+extensiones es otra lista negra, y falla igual que la que acabo de acusar.**
+
+### 📋 Un duplicado en la población, de propina
+
+[`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) y
+[`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) están **las
+dos** en la población, devuelven **el mismo fichero de 2.195 B byte a byte** y son **el mismo
+repositorio con otra caja en el `owner`**. El censo las cuenta como **dos**. (La 176 ya midió que
+*«5 de 20 parecerían nuevos por la CAJA de sus letras»*; **aquí la caja no produce un falso nuevo:
+produce un falso DOS**.)
+
+
 ## 2027-01-01 — pasada 181: 🥇🥇 **El «sin declaración» de esta KB nunca midió el repositorio: medía el CANAL — 88 de 102 sí declaraban, y la cifra publicable es 7 de 96, no 14 de 102**
 
 > **Serie de ruido #378.** Fichero **APPEND-ONLY**: sección nueva arriba, historia debajo.

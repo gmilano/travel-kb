@@ -14,6 +14,43 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 182: 🥇🥇🥇 **Los 7 «que no declaran en NINGÚN canal» declaran 3 — y ninguno de los 3 por un canal que esta KB hubiera sondeado: una grafía nº 11, una propiedad de `pom.xml` y un badge**
+
+> **Serie de ruido #384.** Sobre sellado en `2b3e112`. Instrumentos en `compose/code/p182-entrada/`.
+
+`181-P4` publicó **7 de 96 repositorios (7,3 %) sin declaración en ningún canal**. `182-P5` sondeó
+**los 7** en README y manifiesto. **Tres sí declaran**, y el patrón es que **ninguno lo hace donde el
+barrido miraba**:
+
+| Repo | ¿Declara? | Canal y cadena literal | Por qué el barrido no lo vio |
+|------|-----------|------------------------|------------------------------|
+| [ZeroPass/dmrtd](https://github.com/ZeroPass/dmrtd) | ✅ **LGPL-3.0** | badge `shields.io/badge/License-LGPL_v3` **y fichero `LICENSE.LGPL` @`master` (200)**, cabecera *«GNU LESSER GENERAL PUBLIC LICENSE Version 3»* | 🔴 **`LICENSE.LGPL` es la GRAFÍA Nº 11**: no está en las 10 de `barre181.sh` |
+| [OpenTravel/OTM-DE-Compiler](https://github.com/OpenTravel/OTM-DE-Compiler) | ✅ **Apache-2.0** | `pom.xml:108` → `<license.file>${basedir}/apache2-license.txt</license.file>`; **`apache2-license.txt` existe (200)** | 🔴 **`pom.xml` NO está en la lista de manifiestos** (`DESCRIPTION pyproject.toml package.json composer.json Cargo.toml setup.cfg`) |
+| [judsonmitchell/ClinicCases](https://github.com/judsonmitchell/ClinicCases) | ✅ **MIT** | prosa del `README.md`: *«License (MIT)»* + el texto de permiso | El canal badge existía desde la 178; la **prosa** del README, no |
+
+**Los otros cuatro, adjudicados uno a uno entre privativo y descuido:**
+
+| Repo | Veredicto | Evidencia |
+|------|-----------|-----------|
+| [microblink/blinkid-android](https://github.com/microblink/blinkid-android) | 🔴 **PRIVATIVO** | *«A valid **license key** is required…»*, clave de prueba previo registro, atada al *application ID*. **Reserva de derechos explícita** |
+| [JackBerck/nusa-mcp](https://github.com/JackBerck/nusa-mcp) | **DESCUIDO** | cero señal: ni README, ni manifiesto, ni badge, ni `pom`/`gradle`/`pubspec` |
+| [ddjokic/pyCatenary-NoElast](https://github.com/ddjokic/pyCatenary-NoElast) | **DESCUIDO** | cero señal en los mismos canales |
+| [megumi-ben/marco-polo.skill](https://github.com/megumi-ben/marco-polo.skill) | **DESCUIDO** | `README.md` 19.384 B y `SKILL.md` 17.537 B con **0 apariciones de «licen» y 0 de «copyright»** |
+
+🔴 **Y un falso positivo que importa más que los aciertos:** la sonda marcó `blinkid-android` por la
+cadena «license», que ahí es una **CLAVE DE PRODUCTO**, no una concesión. **«licen» en un README no
+es una declaración**; hubo que leer las cinco apariciones para separarlo. Un recuento de
+`grep -c licen` habría publicado **4 de 7 declarando** en vez de 3.
+
+⇒ **La cifra publicable cambia de «7 de 96 no declaran» a «4 de 96 no declaran (4,2 %), y de esos 4
+uno es privativo declarado y tres son descuido».** `Patrón 446`.
+
+⚠️ **Lo que esto NO dice, declarado en el sobre:** `n = 7`. **Ninguna tasa de aquí se extrapola a los
+otros 139 slugs.** Lo que sí generaliza es el mecanismo: **la ausencia se midió con una lista de
+grafías y una lista de manifiestos, y las dos listas tienen agujeros con forma de ecosistema** —
+Java/Maven (`pom.xml`) y Dart/Flutter (`pubspec.yaml`) no estaban en ninguna.
+
+
 ## 2027-01-01 — pasada 181: 🥇🥇🥇 **El texto de la GPL-3.0 NOMBRA a la AGPL en su § 13 — y por eso 4 de cada 5 veredictos «AGPL» de esta pasada eran GPL-3.0, el error que más caro sale a quien ALOJA un agente de reserva**
 
 > **Serie de ruido #376.** Fichero **APPEND-ONLY**: esta sección se antepone y la historia queda debajo.

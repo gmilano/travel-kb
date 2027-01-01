@@ -12384,3 +12384,77 @@ segunda pasada no es una fuente: es un resultado de SEO.
 manifiesto) se publican en `repos/foundations.md` con grafía, rama y bytes, porque es ahí donde
 viven los slugs afectados. Lo que cambia aquí es **cómo se clasifica**, no qué se publica: ver
 `Patrón 440` y `Patrón 441` en `compose/patterns.md`.
+
+## Añadido 2027-01-01 (pasada 182) — 🥇🥇🥇 **De las 46 celdas de licencia en disputa, lo publicado acierta 6 — el 13,0 % — y la clase verdadera más grande (`MULTI`, 8 de 46) NO TIENE CASILLA en ningún clasificador de esta KB**
+
+> **Serie de ruido #383.** Sobre sellado en `2b3e112` antes de la primera consulta.
+> Instrumentos: `compose/code/p182-entrada/`. **88 cuerpos íntegros, 88 × `200`, cero errores de canal.**
+
+**Lo que se midió.** Se re-descargaron **los 88 ficheros de concesión** que la 181 halló (no los 160
+primeros caracteres: el fichero entero) y se adjudicaron **A MANO, leyendo la cabecera una por una**,
+las **46 filas donde los clasificadores no coinciden**. Resultado contra la adjudicación:
+
+| Fuente del veredicto | Acierta | Tasa |
+|---|---|---|
+| **Lo PUBLICADO por la 181** (`familia181.tsv`) | **6 de 46** | **13,0 %** |
+| Clasificador original + cuerpo íntegro (brazo A) | 12 de 46 | 26,1 % |
+| Clasificador arreglado + prefijo de 160 car. (brazo B) | 15 de 46 | 32,6 % |
+| Clasificador arreglado + cuerpo íntegro (brazo C) | **23 de 46** | **50,0 %** |
+
+🔑 **Ni el mejor brazo pasa del 50 %, y la razón no es el `if`: es que la pregunta «¿qué licencia
+tiene este repositorio?» presupone UNA, y 8 de las 46 tienen VARIAS.** Ver `Patrón 445`.
+
+### 📋 Las 8 filas `MULTI`, que son el hallazgo y no el residuo
+
+| Repo | Lo que dice el fichero | Lo que publicaba la KB |
+|------|------------------------|------------------------|
+| [w3c/baggage](https://github.com/w3c/baggage) | **W3C Software and Document** para los *Reports* + **W3C 3-clause BSD** para los *tests*, 341 B | `UNKNOWN` |
+| [OpenTripPlanner/OpenTripPlanner](https://github.com/OpenTripPlanner/OpenTripPlanner) | **LGPL-3.0 + Apache-2.0 + LGPL-2.1 en el MISMO fichero** (líneas 2, 23 y 40), 2.195 B | `LGPL` |
+| [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) | idéntico byte a byte — **es el MISMO repo con otra caja** | `LGPL` (duplicado) |
+| [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap) | `## Licenses`: **MIT** el proyecto, otras los datos, 4.118 B | `UNKNOWN` |
+| [interline-io/transitland-lib](https://github.com/interline-io/transitland-lib) | *«released under a **dual license** model»*, 35.434 B | `UNKNOWN` |
+| [backmarket-oss/dac7](https://github.com/backmarket-oss/dac7) | `## Licenses`: *tooling* por un lado, resto por otro, 922 B | `UNKNOWN` |
+| [0lucamarangon-qhse/green-claims-it](https://github.com/0lucamarangon-qhse/green-claims-it) | *«usa **due licenze**»*: MIT para `scripts/`, otra para el resto, 2.082 B | `UNKNOWN` |
+| [CIA-Oceanix/GeoTrackNet](https://github.com/CIA-Oceanix/GeoTrackNet) | `SPDX-License-Identifier: (MIT OR CECILL-C)` — **disyunción**, 385 B | `UNKNOWN` |
+
+⚠️ **`w3c/baggage` es el caso que cierra el argumento:** el brazo B dice `W3C`, el brazo C dice `BSD`,
+y **las dos son verdad a medias del mismo fichero**. Un clasificador de etiqueta única **no está
+equivocado aquí: está mal planteado**, y el `UNKNOWN` publicado era, para un estudio, el menos malo
+de los tres.
+
+### 📋 Una clase que esta KB tampoco tenía: `FUENTE-DISPONIBLE`
+
+**4 de las 46** no son abiertas ni privativas, sino **fuente-disponible** — el código se lee, el uso
+comercial no se concede:
+
+| Repo | Concesión leída del fichero | Consecuencia para el estudio |
+|------|------------------------------|------------------------------|
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | **Sustainable Use License**, 4.445 B | No facturable sin acuerdo |
+| [Jxck-S/plane-notify](https://github.com/Jxck-S/plane-notify) | **«Plane Notify Source-Available License 1.0»**, 12.453 B | No facturable |
+| [SauloCruz/TipPool](https://github.com/SauloCruz/TipPool) | **Elastic License 2.0**, 3.889 B | No facturable |
+| [ianTPE/tetra-unfold](https://github.com/ianTPE/tetra-unfold) | *«Commercial use is not covered»* + licencia comercial aparte, 4.749 B | No facturable |
+
+🔑 **Más las 5 `PolyForm-NC` ya conocidas, son 9 de 88 que prohíben facturar (10,2 %) y que un
+pipeline que sólo distingue «abierta / privativa / desconocida» clasifica en la casilla equivocada
+las nueve veces.**
+
+### 📋 Canal global: **6 de 6 ya en censo — 11.ª saturación consecutiva**
+
+Las consultas obligadas devolvieron `yealexchen/flyai`, `Azure-Samples/azure-ai-travel-agents`,
+`nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`, `michaelpersonal/trip-optimizer` y
+`RajveerSingh-24/ai_travel_agent`. **Los seis ya estaban en este fichero.** No se añade ninguna fila:
+**añadir una fila que ya existe es relleno con cita.**
+
+Dos apuntes verificados de paso, **sin cobrarse como cota** (la 182 tiene prohibido gastar en
+descubrimiento):
+- 🔴 **[yealexchen/flyai](https://github.com/yealexchen/flyai) — firma de renombre.** `git ls-remote`
+  **VIVO** y `raw.githubusercontent` **200** para `README.md` en `main` *y* `master`, pero
+  `search/repositories repo:yealexchen/flyai` devuelve **HTTP 422** (*«the resources do not exist or
+  you do not have permission»*). **`raw` 200 + índice 422 es la firma que esta KB ya midió en la 179.**
+  **Sin fichero de concesión en 5 grafías × 2 ramas.**
+- **[michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer)**: **36★**,
+  push **2026-04-02**, `license.spdx_id` = **null** y **sin fichero de concesión en 5 grafías × 2
+  ramas** ⇒ entra en la clase «sin declaración», no en la tabla.
+
+**Ninguna fila de este fichero se reescribe en esta pasada.** Las correcciones de licencia afectan a
+slugs que viven en `repos/foundations.md` y `verticals/solutions.md`, y se publican allí.

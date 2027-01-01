@@ -12997,3 +12997,48 @@ El canal global devolvió **25 de 25 ya en censo** y el canal regional de repos 
 saturación). **No se promueve ninguna fila a fundacional**, porque promover sin candidato es
 exactamente el relleno que esta KB prohíbe. El criterio sigue siendo el de la 172: **concesión
 permisiva LEÍDA DEL FICHERO + push en los últimos 12 meses + que no sea un proyecto personal.**
+
+## Añadido 2027-01-01 (pasada 182) — 🥇🥇🥇 **Corregidas 6 licencias de repos fundacionales, y las 2 más caras las rompió LEER MÁS TEXTO: la LGPL incorpora la GPL y la EUPL lista la AGPL, así que el cuerpo entero DELATA una familia ajena que la cabecera no tiene**
+
+> **Serie de ruido #385.** Sobre sellado en `2b3e112`. Adjudicación a mano en
+> `compose/code/p182-entrada/adjudica182.tsv`; los dos brazos, en `brazos182.tsv`.
+
+`Patrón 440` (pasada 181) midió que **el § 13 de la GPL-3.0 nombra la AGPL** y que por eso un
+clasificador que busque la cadena en el cuerpo etiqueta AGPL todo GPL-3.0. **Esta pasada encuentra la
+MISMA forma en dos pares más, y los dos golpean a repositorios fundacionales de este fichero:**
+
+| Repo | Licencia CORRECTA (cabecera del fichero) | Lo que da el clasificador sobre el cuerpo ENTERO | La cadena ajena que lo rompe |
+|------|------------------------------------------|---------------------------------------------------|------------------------------|
+| [odoo/odoo](https://github.com/odoo/odoo) | **LGPL-3.0** — *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»*, 43.529 B | ❌ `GPL-3.0` | La LGPL-3.0 **incorpora por referencia** el texto de la GPL-3.0: `lesser`×11 pero `GNU General Public License`×12 |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | **EUPL-1.2** — *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»*, 13.793 B | ❌ `AGPL-3.0` | El **apéndice de compatibilidad de la EUPL LISTA la AGPL-3.0** como licencia compatible |
+| [OpenTripPlanner/OpenTripPlanner](https://github.com/OpenTripPlanner/OpenTripPlanner) | **MULTI: LGPL-3.0 + Apache-2.0 + LGPL-2.1**, un solo fichero de 2.195 B | ❌ `Apache-2.0` (se queda con el bloque central) | Tres concesiones apiladas: líneas **2**, **23** y **40** |
+
+🔑 **Esto invierte la intuición con la que se selló la pasada.** La 181 clasificó sobre **160
+caracteres** y eso parecía la causa de todo. Medido: **truncar al prefijo PROTEGÍA accidentalmente al
+clasificador**, porque 160 caracteres caen dentro de la cabecera, donde sólo está la familia propia.
+**Cuanto más texto lee, más familias ajenas encuentra.** ⇒ `Patrón 445`.
+
+### 📋 Celdas corregidas, con grafía y bytes
+
+| Repo | Publicado por la 181 | **Corregido** | Fichero leído |
+|------|----------------------|---------------|---------------|
+| [odoo/odoo](https://github.com/odoo/odoo) | `LGPL` | ✅ **LGPL-3.0** (se confirma) | `master/LICENSE`, 43.529 B |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | `EUPL` | ✅ **EUPL-1.2** (se confirma) | `main/LICENSE`, 13.793 B |
+| [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) | `MPL-2.0` | ✅ **MPL-2.0** (se confirma) | `master/LICENSE`, 18.199 B |
+| [sfomuseum/go-bcbp](https://github.com/sfomuseum/go-bcbp) | 🔴 `PROPIETARIA` | ✅ **BSD-3-Clause** | `main/LICENSE`, 1.689 B |
+| [sfomuseum/go-bcbp-wasm](https://github.com/sfomuseum/go-bcbp-wasm) | 🔴 `PROPIETARIA` | ✅ **BSD-3-Clause** | `main/LICENSE`, 1.689 B |
+| [Abrechen2/TravStats](https://github.com/Abrechen2/TravStats) | 🔴 `UNKNOWN` | ✅ **AGPL-3.0** (Affero×19 ⇒ concesión real, no referencia cruzada) | `main/LICENSE`, 35.323 B |
+| [wiedehopf/tar1090](https://github.com/wiedehopf/tar1090) | 🔴 `UNKNOWN` | ✅ **GPL-2.0-or-later** | `main/LICENSE`, 18.339 B |
+| [wiedehopf/readsb](https://github.com/wiedehopf/readsb) | 🔴 `UNKNOWN` | ✅ **GPL-3.0-or-later** | `main/LICENSE`, 2.155 B |
+| [swlines/CIFReader](https://github.com/swlines/CIFReader) | 🔴 `UNKNOWN` | ✅ **POR-FICHERO**: GPL-3.0 salvo los ficheros listados | `main/LICENCE`, 32.607 B |
+| [NOAA-MDL/iwxxm-us-modelling](https://github.com/NOAA-MDL/iwxxm-us-modelling) | 🔴 `UNKNOWN` | ✅ **Dominio público federal EE.UU.** (17 U.S.C. 105) | `main/LICENSE`, 526 B |
+
+🔴 **Las dos `sfomuseum/*` son `89-D3` de `retail` reapareciendo EN DATO PUBLICADO de `travel`:** el
+*«All rights reserved»* de la cabecera de San Francisco es el **preámbulo BSD**, y se publicó como
+licencia privativa durante toda la vida de esa celda. **Son BSD-3-Clause y son usables.**
+
+### 📋 Fundacionales nuevos: **cero, undécima pasada consecutiva**
+
+El canal global devolvió **6 de 6 ya en censo** y el canal regional de repos **0 slugs** (**28.ª
+saturación**). **No se promueve ninguna fila.** El criterio sigue siendo el de la 172: **concesión
+permisiva LEÍDA DEL FICHERO + push en los últimos 12 meses + que no sea un proyecto personal.**

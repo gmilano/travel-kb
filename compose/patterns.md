@@ -24236,3 +24236,159 @@ dura/real/exigible»* vive en **9 celdas**; la 180 anotó **2**; **7 seguían en
    **verifíquese por texto igual**, porque la uniformidad es del intervalo, no una garantía.
 4. **Al citar esos dos ficheros, citar COMMIT + línea, o citar por TEXTO** (regla de `180-D5`,
    **confirmada** esta pasada, no refutada).
+
+## Patrón 445 — Leer MÁS texto de una licencia empeora el veredicto, porque la compatibilidad mete la familia ajena en el cuerpo y nunca en la cabecera
+
+> **Serie de ruido #390.** Patrones **445–449** y recetas **`P182-1`–`P182-3`** de la pasada 182.
+> Sobre sellado en `2b3e112` antes de la primera consulta.
+
+**Medido (`182-P1`, 88 cuerpos íntegros, 46 filas adjudicadas a mano):**
+
+| Entrada × clasificador | Acierta (de 46) |
+|---|---|
+| original + **prefijo 160 car.** (lo publicado por la 181) | **6 (13,0 %)** |
+| original + **cuerpo íntegro** | 12 (26,1 %) |
+| arreglado + **prefijo 160 car.** | 15 (32,6 %) |
+| arreglado + **cuerpo íntegro** | 23 (50,0 %) |
+
+**La regla, contraintuitiva y por eso vale:** con el clasificador ORIGINAL, pasar del prefijo al
+cuerpo entero **añade aciertos pero también REGRESIONES**, y las regresiones caen sobre las piezas
+más grandes del stack:
+
+- **`odoo/odoo`** → la **LGPL-3.0 incorpora por referencia el texto de la GPL-3.0** ⇒ `GNU General
+  Public License`×12 contra `lesser`×11. Veredicto `GPL-3.0`. **Falso, y caro: la LGPL permite
+  enlazar, la GPL no.**
+- **`entur/osm-to-netex`** → el **apéndice de compatibilidad de la EUPL-1.2 LISTA la AGPL-3.0**.
+  Veredicto `AGPL-3.0`. **Falso.**
+- **`OpenTripPlanner/OpenTripPlanner`** → **tres concesiones apiladas** (LGPL-3.0 línea 2, Apache-2.0
+  línea 23, LGPL-2.1 línea 40). Cualquier etiqueta única es falsa.
+
+🔑 **Generalización:** `Patrón 440` lo dijo para GPL-3.0 ⊃ AGPL. **La forma es más general: toda
+cláusula de compatibilidad mete el NOMBRE de otra familia en el cuerpo, y el cuerpo es precisamente
+lo que un `grep` ve. La cabecera es el único sitio donde sólo está la familia propia.** Truncar a
+160 caracteres **protegía por accidente** — no por acierto.
+
+**Cómo aplicarlo.** Resolver por **cabecera** (primeras ~12 líneas no vacías) y, para la familia GNU,
+por **recuento** (`Affero` ≥ 17 ⇒ AGPL real; = 3 ⇒ referencia cruzada del § 13). Implementado en
+`compose/code/p182-entrada/clasifica182.py`, **escrito y commiteado ANTES de abrir ningún cuerpo**.
+
+## Patrón 446 — La ausencia de declaración se midió con DOS LISTAS, y las dos tienen agujeros con forma de ecosistema
+
+**Medido (`182-P5`, los 7 slugs que `181-P4` dio como «sin declaración en ningún canal»): 3 de 7 sí
+declaran, y ninguno donde el barrido miraba.**
+
+| Agujero | Qué se perdía | Caso |
+|---|---|---|
+| La lista de **10 grafías** de fichero de concesión | `LICENSE.LGPL` — **grafía nº 11** | `ZeroPass/dmrtd` (LGPL-3.0, badge + fichero @`master`) |
+| La lista de **6 manifiestos** (`DESCRIPTION pyproject.toml package.json composer.json Cargo.toml setup.cfg`) | **`pom.xml`** ⇒ **todo Java/Maven**; **`pubspec.yaml`** ⇒ **todo Dart/Flutter** | `OpenTravel/OTM-DE-Compiler` (Apache-2.0 vía `pom.xml:108` → `apache2-license.txt`, que existe) |
+| El canal *badge* (abierto en la 178) no cubría la **prosa** del README | *«License (MIT)»* en texto corrido | `judsonmitchell/ClinicCases` (MIT) |
+
+**Regla.** Antes de publicar una tasa de ausencia, **enumerar los canales que la sonda NO cubre y
+decir qué ecosistemas quedan fuera**. Una lista de grafías es una **lista negra**, y una lista negra
+mide *«no encontré»*, nunca *«no hay»* (familia `89-D9` de `retail`, ya comprada dos veces).
+
+🔴 **Y el control que hay que correr con ella:** `grep -c 'licen'` sobre un README **cuenta claves de
+producto como declaraciones**. `microblink/blinkid-android` dice *«a valid **license key** is
+required»* cinco veces: **es reserva de derechos, no concesión.** Sin leer las cinco, la cifra
+publicada habría sido **4 de 7** en vez de 3.
+
+## Patrón 447 — Auditar un constructo CONTAMINA su propio censo, y la contaminación crece con la atención
+
+**Medido (`182-P2`, segundo constructo):** de las **8** celdas que portan *«la única región con
+código»*, **4 son afirmaciones y 4 son frases que MIDEN el constructo** ⇒ **50,0 %**, contra las
+**3 de 48 (6,3 %)** que midió la 180 sobre *«la única región X»*.
+
+**Mecanismo:** cada auditoría **cita** la frase que audita, y la cita queda en el corpus. `:35742`,
+`compose/patterns.md:24014`, `intel/trends.md:34857` y `:34863` **son las cuatro citas de las
+auditorías 180 y 181**. ⇒ **`Patrón 431` no es una corrección de una vez: es una corrección cuyo
+tamaño CRECE cada vez que se aplica.**
+
+**Regla.** Al censar un constructo, **filtrar primero las celdas que lo nombran dentro de una tabla de
+auditoría o de una cita en cursiva**, y publicar **denominador bruto y denominador limpio por
+separado** — y **nunca comparar la tasa de un constructo recién auditado con la de uno virgen**.
+
+## Patrón 448 — Una guarda de forma escrita como lista negra acusa el defecto que no impide
+
+**Medido (`182-P4`):** `compose/code/p179-manifiesto/barre179.sh` **declara en su línea 3** que es
+*«guarda contra `89-D7`/`87-D1`: `dir/fichero` tiene la MISMA FORMA que `owner/repo`»*, y la
+implementa en las líneas 8–9 como **dos `grep -v`**: un prefijo de refs y **una lista de nombres de
+fichero de licencia**. **Todo lo demás con forma `a/b` pasa.**
+
+Coste medido: **5 de 146 entradas del censo no son repositorios** — 3 son **ficheros de esta misma
+KB** (`agents/top.md`, `repos/foundations.md`, `repos/trending.md`) y **2 son rutas cosechadas del
+INTERIOR del `LICENCE` de `swlines/CIFReader`** (`locations/allStations.csv`,
+`locations/associations.csv`). **Las 5 verificadas contra el remoto: no existen.**
+
+**Regla.** Una guarda de pertenencia se escribe como **lista blanca** (*«acepto `owner/repo` que
+RESUELVE contra el remoto»*), nunca como lista negra de lo que se reconoce como no-repo. 🔑 **Y el
+comentario que nombra el defecto no es una guarda: es una declaración de intención que el código no
+cumple, y se lee como si lo cumpliera.**
+
+## Patrón 449 — `MULTI` no es un residuo de clasificación: es la clase verdadera más grande, y una etiqueta única es falsa en ella por construcción
+
+**Medido (`182-P1`):** de las **46** filas adjudicadas a mano, **8 son `MULTI`** — la clase más
+numerosa por encima de `GPL-3.0` (8 empatada), `PolyForm-NC` (5) y `FUENTE-DISPONIBLE` (4).
+
+**El caso que cierra el argumento: `w3c/baggage`, 341 B.** Dice *«W3C Software and Document License»*
+para los *Reports* y *«W3C 3-clause BSD License»* para los *tests*. El brazo B devuelve `W3C`, el
+brazo C devuelve `BSD`: **las dos son verdad a medias del mismo fichero, y ninguna es el fichero.**
+
+**Regla.** El esquema debe admitir **cardinalidad > 1 y ÁMBITO** (`{familia, ámbito}`), y un
+clasificador de etiqueta única debe **devolver `MULTI` y negarse a elegir**. 🔑 **Un `UNKNOWN` sobre
+un fichero multi-licencia es, para un estudio, MENOS dañino que una etiqueta única: el primero manda
+a leer, el segundo autoriza a facturar.**
+
+## Receta P182-1 — Auditar la licencia de un repositorio antes de prometerlo en una propuesta
+
+**Cuándo.** Una receta de esta KB va a citar un repo como base facturable.
+
+1. **Descargar el fichero, no el prefijo.** `curl -s -o CUERPO -w '%{http_code}'` (nunca `curl -sI`:
+   `Patrón 305`). Barrer **al menos 11 grafías** × 2 ramas, con `LICENSE.LGPL` y `COPYING` dentro.
+2. **Clasificar por CABECERA**, con `compose/code/p182-entrada/clasifica182.py`. Para la familia GNU,
+   decidir por **recuento de `Affero`** (≥ 17 ⇒ AGPL; = 3 ⇒ § 13 de una GPL-3.0).
+3. **Probar ÁMBITO antes que familia:** ¿dice `## Licenses`, *«due licenze»*, *«dual license»*,
+   *«All files with exception of»*? ⇒ **`MULTI` o `POR-FICHERO`, y se para aquí**: hay que leer por
+   componente (`Patrón 449`).
+4. **Buscar la prohibición comercial explícita:** `PolyForm Noncommercial`, `Elastic License`,
+   `Sustainable Use`, *«Commercial use is not covered»*. **9 de 88 repos de este censo (10,2 %) la
+   llevan y ninguno lo dice en el campo de API.**
+5. **Si no hay fichero:** mirar **badge del README, prosa del README, `pom.xml`, `build.gradle`,
+   `pubspec.yaml`** (`Patrón 446`) — y **leer las apariciones de «licen» una a una**, porque una
+   *license key* no es una concesión.
+6. **Nunca** cerrar con el campo `license.spdx_id` de la API: **es afirmación de tercero**.
+
+## Receta P182-2 — Reparar una afirmación absoluta: primero contar, después acotar
+
+**Cuándo.** Una celda dice *«la única región/el único X»* y hay que decidir qué hacer con ella.
+
+1. **Censar las portadoras por TEXTO**, y **separar afirmaciones de frases que MIDEN el constructo**
+   (`Patrón 431`, y ahora `Patrón 447`: esa fracción crece con cada auditoría).
+2. **Leer la celda ENTERA, no el encabezado.** Medido en `182-P2`: **2 de 7** supuestas absolutas
+   **ya llevaban el calificador dentro**; el censo las marcó porque se construyó sobre el encabezado.
+3. **Buscar un PAR que comparta el atributo.** Si lo hay dentro del mismo alcance, **un calificador NO
+   la salva**: hay que **CONTAR** — *«la única»* → *«una de las dos»* (`intel/market.md:2822`).
+4. **Si no hay par, acotar el plano** y anotar por apéndice. **Esta KB no borra: anota.**
+5. **Esperar que lo irreparable sea raro:** **3 de 52 adjudicadas (5,8 %)**. Lo común es **mal
+   escrito, no falso** — 31 EN PIE y 6 PARCIAL de las 44 de la 181.
+
+## Receta P182-3 — Montar el plano de licencia de un entregable travel con lo corregido en esta pasada
+
+```
+[Base ERP / back-office]     odoo/odoo            LGPL-3.0   ✅ enlazable: módulo cerrado encima
+[Ruteo multimodal]           OpenTripPlanner      MULTI      ⚠️ leer POR COMPONENTE antes de prometer
+[NeTEx / datos de red]       entur/osm-to-netex   EUPL-1.2   ✅ (el AGPL que se ve es compatibilidad)
+[Horarios ferroviarios]      swlines/CIFReader    GPL-3.0*   ⚠️ *salvo 2 CSV en CC BY-SA 3.0: atribuir
+[Clínico / salud en viaje]   openmrs/openmrs-core MPL-2.0    ✅ copyleft POR FICHERO
+[Tarjeta de embarque]        sfomuseum/go-bcbp    BSD-3      ✅ corregido: NO era privativo
+[Automatización de flujo]    n8n-io/n8n           SUL        🔴 NO facturable sin acuerdo
+```
+
+1. **Enchufe exacto:** `odoo/odoo` aporta el back-office facturable; la capa agéntica se monta como
+   **módulo Odoo enlazado** (permitido por LGPL, **prohibido si fuera GPL** — ése es el valor de la
+   corrección de `Patrón 445`).
+2. `OpenTripPlanner` se integra **por API**, no por enlace, hasta que alguien lea el fichero por
+   componente: **tres concesiones apiladas no se resuelven con una línea en una propuesta.**
+3. **`swlines/CIFReader`** entra con **aviso de atribución** en los dos CSV, y el aviso va en el
+   entregable, no en el repositorio interno.
+4. 🔴 **`n8n` sale del plano facturable** y se sustituye o se licencia. Estaba en `UNKNOWN`, **que es
+   la casilla que un comercial lee como «probablemente sí»**.

@@ -36010,3 +36010,192 @@ estratificación por región se calcula sobre etiquetas con error.**
   0 errores de canal) y `git ls-remote`.
 - 🔴 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access: push)` antes de poder empujar.**
   Presupuéstese ese paso.
+
+## Tamaño de mercado — pasada 182 addendum: **la cifra que ordena 2027 no es de tamaño sino de BRECHA — la IA agéntica es la prioridad tecnológica nº 1 del sector y sólo el 9 % se declara preparado**
+
+> **Serie de ruido #388.** Sobre sellado en `2b3e112` antes de la primera consulta.
+> **Convención de evidencia sin cambios:** lo que sólo aparece en blog de proveedor va marcado
+> **[sin verificar]**; lo patrocinado lleva ⚠️.
+
+- **Prioridad vs preparación:** las empresas de viaje sitúan la **IA agéntica como su prioridad
+  tecnológica nº 1**, y **sólo el 9 % se siente plenamente preparada** (PhocusWire, dic 2026).
+  🔑 **Ésa es la brecha que vende el estudio, y es más accionable que cualquier CAGR.**
+- **Reserva real, el techo de 2027:** **por debajo del 1–2 % del volumen** en los mayores actores
+  procede de referidos de IA (Skift). **La planificación se movió; el pago no.** Coherente con la
+  tendencia 1 de `intel/trends.md` y **sin cambio desde la 174**.
+- **Uso declarado por las propias empresas:** **84 % usa IA generativa y 56 % IA agéntica**
+  (encuesta TransPerfect a líderes de viaje) ⚠️ **encuesta de proveedor**. Contrástese con
+  **2 % de ejecutivos que declara IA agéntica «en uso generalizado»** (ATM Yearbook 2026).
+  🔴 **El mismo plano medido por dos encuestas da 56 % y 2 %: la diferencia es «la usamos en algo»
+  contra «está en producción», y publicar una sin la otra es elegir un titular.**
+
+## Oportunidades por región — pasada 182 (2027-01-01): **las cuatro regiones convergen en la misma brecha (intención alta, reserva ~0) y DIVERGEN en quién manda — norma en EMEA, distribuidor en North America, plataforma en APAC y ESTADO en LATAM**
+
+### North America
+
+- **Adopción:** **33 %** de los viajeros estadounidenses usa plataformas de IA generativa
+  (ChatGPT, Gemini) para planificar. **Reserva referida por IA: < 1–2 %** del volumen.
+- **Quién manda: el DISTRIBUIDOR, no el regulador.** **Hyatt** reconstruyó su buscador para
+  intención conversacional y publicó **app propia en ChatGPT**; **IHG** negocia distribución agéntica
+  con **Meta** sin acuerdo cerrado. Skift lo resume como que **aerolíneas y cadenas decidirán qué
+  agentes entran** — es decir, **el control de acceso es contractual**.
+- **Regulación:** 🔴 **el canal NO devolvió NINGUNA norma de IA específica de viaje para la región,
+  por segunda pasada consecutiva.** Deloitte lista *«tech oversight»* en su vigilancia de política
+  **sin detalle**. **Lo único concreto que devolvió la consulta de North America fue el AI Act
+  EUROPEO** — es decir, **la consulta regional de NA devuelve norma de EMEA**. Se escribe como
+  **hueco informado**, no como cobertura.
+- **Oportunidad:** **negociar y construir el contrato de acceso agéntico** (qué agente entra, con qué
+  límites, con qué trazabilidad). **Es trabajo de integración y de registro, no de cumplimiento.**
+
+### EMEA
+
+- **Adopción:** **50 %** de los viajeros EMEA ha usado IA para planificar (investigación Marriott
+  Bonvoy) ⚠️ **patrocinada por cadena hotelera**. **Barreras declaradas por hoteleros:** privacidad y
+  seguridad **46 %**, coste **42 %**, integración con sistemas heredados **40 %**.
+- **Quién manda: la NORMA.** El **AI Act** es el motor; los chatbots deben declararse como IA y los
+  recomendadores de una OTA requieren aviso de transparencia. **El Reino Unido va más ligero que la UE**
+  (Skift) ⇒ **dos regímenes divergentes sobre el mismo mensaje**, que es el activo de las Recetas 67 y 68.
+- 🔴 **Fecha de 2027 — y va con reserva explícita:** un blog de WTM sitúa el **2 de agosto de 2027**
+  como entrada de los sistemas de alto riesgo en el régimen formal, con multas de hasta **35 M EUR o
+  el 7 %**. **[sin verificar]: el primario (`eur-lex.europa.eu`) sigue INALCANZABLE desde este entorno,
+  19.ª pasada declarándolo.** **No se publica como fecha establecida.**
+- **Jugadores:** **Finnair** (pedido sobre Nevio), **Accor** (IDeaS de revenue management en **5.800
+  propiedades**). Las OTA sufren porque **AI Overviews de Google sintetiza la respuesta en el propio buscador**.
+- **Oportunidad, sin cambios:** **el entregable se vende por obligación legal**. Es la región donde la
+  higiene de concesión (`Receta P181-2`) es **requisito**, no diligencia.
+
+### APAC
+
+- **Adopción, la más alta medida:** **64 %** de los viajeros APAC usa IA al planificar o durante el
+  viaje (Skift/Booking.com) ⚠️; **95 % de familiaridad, 2.º del mundo** ⚠️ **patrocinado por Booking.com**.
+  Del lado profesional, **79 % de los profesionales de viaje ya usa IA y 97 % planea hacerlo**
+  (Expedia Group, *Future of APAC Travel 2026*) ⚠️ **informe de proveedor**.
+- 🔑 **El matiz que contradice el titular de adopción:** Dentsu (Q1 2026, Australia, China, India,
+  Malasia, Vietnam) mide que **los viajeros usan IA para VALIDAR opciones que ya conocían, no para
+  descubrir**. **Uso alto ≠ influencia alta sobre la elección**, y eso mueve el entregable de
+  «recomendador» a «verificador».
+- **Quién manda: la PLATAFORMA.** **Trip.com** es el más agresivo del mundo en experimentación;
+  **Fliggy** publicó una *skill* que permite **incrustar la reserva dentro de un agente** (mar 2026);
+  **HBX Group** se posiciona como eje regional; las **superapps** entran en viaje por frecuencia de uso.
+- **Regulación:** 🔴 **el canal devolvió MUY POCO de 2027 para la región** — sólo una pieza de HBX
+  sobre *«diversidad regulatoria»*. **Pero esta KB YA TIENE normas APAC nombradas con fecha y fuente**
+  (entre ellas la `AI Framework Act` coreana, en vigor desde el **22-01-2026**, y el registro
+  obligatorio con certificado de caducidad de `:12773`). **El hueco es DEL CANAL DE ESTA PASADA, no de
+  la región** — distinción que la 180 tuvo que aprender por defecto (`180-D`: *«la sección APAC declara
+  que no hay norma nombrable y el mismo fichero nombra cinco»*).
+- **Oportunidad:** **el reloj**. Registro con caducidad = renovación recurrente = producto, no proyecto.
+
+### LATAM
+
+- **Tamaño:** **~93,7 M USD (2024) → ~372,6 M USD (2029), CAGR 25,9 %** (MarketsandMarkets).
+  ⚠️ **La advertencia de lectura de la 181 se mantiene**: las cifras de **Brasil (120,2 M)** y
+  **México (107,3 M)** **vienen sin año en la fuente** y suman 227,5 M, imposible contra el total de
+  2024 ⇒ **son casi con seguridad de 2029**.
+- **Adopción:** la región muestra adopción avanzada en **buscar, comparar, PAGAR y priorizar
+  experiencias**. Phocuswright sitúa el valor temprano **en la capa HUMANA de la reserva** y registra
+  la **paridad online-offline alcanzada en 2025**. Skift describe un recorrido **más abierto y menos
+  dominado por plataforma**, con fuerte dependencia del buscador ⇒ **condiciones para adopción rápida
+  de descubrimiento por IA**.
+- **Quién manda: el ESTADO.** **Perú** mantiene el primer asistente conversacional oficial de
+  Sudamérica integrado en plataforma nacional (`peru.travel`); **Chile** sumó asistencia IA en su app
+  de viaje; **LATAM Airlines** con agente de planificación; **Rappi** empuja fidelidad y personalización.
+- **Regulación:** 🔴 **el canal NO devolvió NINGUNA norma de IA de viaje para la región, 3.ª pasada
+  consecutiva.** **Brasil `PL 2338/2023` sigue pendiente; Chile en el Senado; México sin ley general.**
+  **Lo que obliga hoy es DATOS PERSONALES y CONSUMO.** Además, la región figura entre las de **mayor
+  preocupación por fraude en pago en línea**, lo que empuja el entregable hacia **verificación**.
+- **Oportunidad, la mejor definida y sin cambios:** **el comprador es el ESTADO**, y por eso **una
+  licencia permisiva puede ser REQUISITO DE PLIEGO**. Las correcciones de licencia de esta pasada
+  (`repos/foundations.md`) **son directamente entregable facturable aquí**.
+
+## Pasada 182 (2027-01-01) — anotación de celdas absolutas y corrección de una cifra de titular
+
+### 📋 `182-P2` — las 7 celdas en pie del constructo *«EMEA es la única región con obligación dura/real/exigible»*, anotadas una a una
+
+`181-P1` midió **9 portadoras**; la 180 anotó **2** (`:5609`, `:8625`) ⇒ **7 en pie**. Se anotan
+**las 7** (la cota pedía ≥ 5). **Esta KB no borra: anota.**
+
+| Celda | Lo que afirma | Calificador que la salva |
+|---|---|---|
+| `intel/market.md:6531` | *«única región con las cuatro obligaciones vigentes a la vez»* | ✅ **«de las cuatro regiones que esta KB sigue, y SÓLO en el plano de crucero y pasajero marítimo»** |
+| `intel/market.md:7279` | *«única región donde la obligación es documental»* | ✅ **«en el plano de accesibilidad: política escrita, no resultado»** |
+| `intel/market.md:7994` | *«única región con obligación exigible»* (intercambio de distribución) | ⚠️ **«sobre el AGENTE, aunque sea genérica»** — y aun así `:10196` la acota a PARCIAL: la `AI Framework Act` coreana alcanza el mismo plano |
+| `intel/market.md:8377` | *«única región donde el entregable se puede vender por obligación legal»* | ✅ **«en el plano de la franja horaria aeroportuaria»** |
+| `intel/market.md:8789` | *«única región con ley horizontal EN VIGOR y con multa porcentual»* | 🔴 **La primera mitad es FALSA** (`:13816`: la ley coreana es horizontal y está en vigor). **Sólo se salva por «y con multa PORCENTUAL»**, que es la mitad que sí discrimina |
+| `intel/market.md:8969` | *«única región de esta pasada donde la obligación ya está en vigor»* | ✅ **El calificador YA ESTABA en la celda**: *«de esta pasada»*. No requiere anotación, requiere **leerla entera** |
+| `intel/market.md:9086` | *«única región donde la obligación está EN VIGOR en los dos planos»* | ✅ **El calificador YA ESTABA**: *«en los dos planos»* |
+
+🔑 **Resultado que no se cumple anotando: 2 de las 7 NO NECESITABAN anotación** — llevaban el
+calificador dentro. **El censo las contó como absolutas porque se construyó con `grep` sobre el
+encabezado, y el encabezado es justo donde el calificador no cabe.** Quedan **0 en pie**.
+
+### 📋 `182-P2`, segundo constructo: *«la única región con código»* — **8 celdas, y 4 de las 8 no son afirmaciones**
+
+| Celda | ¿Afirmación o medición? | Sujeto |
+|---|---|---|
+| `intel/market.md:12538` | **Afirmación** | EMEA (*«única región donde existe código de este plano»*) |
+| `intel/market.md:19454` | **Afirmación** | **LATAM** (*«la única región del mundo donde hay código»*) |
+| `intel/market.md:33100` | **Afirmación** | **APAC** (*«única región que aporta código al plano abierto»*) |
+| `intel/trends.md:3591` | **Afirmación** (error de categoría: Corea es PAÍS) | APAC |
+| `intel/market.md:35742` | 🔑 **MIDE el constructo** (`Patrón 431`) | — |
+| `compose/patterns.md:24014` | 🔑 **MIDE el constructo** | — |
+| `intel/trends.md:34857` | 🔑 **MIDE el constructo** (fila de la auditoría 181) | — |
+| `intel/trends.md:34863` | 🔑 **MIDE el constructo** (fila de la auditoría 181) | — |
+
+🔴🔴 **Dos hallazgos, y el segundo es el que vale:**
+1. **Tres regiones distintas —EMEA, LATAM y APAC— reclaman «la única región con código» en el MISMO
+   fichero.** Las tres son salvables **sólo porque cada una acota a un plano distinto**; sin el plano,
+   **al menos dos son falsas por construcción**.
+2. 🔑 **La fracción de «frases que miden» NO es una constante: aquí es 4 de 8 (50,0 %), contra las
+   3 de 48 (6,3 %) que midió la 180.** Y el mecanismo es claro: **cada auditoría de un constructo
+   AÑADE citas de ese constructo al corpus.** ⇒ **Cuanto más se audita una frase, más se contamina su
+   propio censo, y la contaminación crece con la atención.** `Patrón 447`.
+
+### 📋 `182-P3` — reescritura de `intel/market.md:2822` y cuántas otras son irreparables
+
+**La celda, tal como está en la línea 2822:**
+> *«NORTH AMERICA · el objeto perdido en custodia: ⚠️ LA ÚNICA REGIÓN DONDE EL PLAZO NO LO FIJA
+> NINGUNA NORMA, Y DONDE EL MERCADO YA SE ESTÁ CONSOLIDANDO»*
+
+**Reescritura publicada como apéndice** (la celda no se borra):
+> ✅ *«NORTH AMERICA · el objeto perdido en custodia: **UNA DE LAS DOS REGIONES DONDE EL PLAZO NO LO
+> FIJA NINGUNA NORMA —LATAM comparte el atributo— Y LA ÚNICA DE LAS DOS DONDE EL MERCADO YA SE ESTÁ
+> CONSOLIDANDO»*
+
+🔑 **Por qué ésta no se salvaba con un calificador y las 8 de `181-P2` sí:** un calificador **estrecha
+el alcance**, pero **no convierte en verdadero un «única» cuando un PAR comparte el atributo dentro
+del mismo alcance**. Lo que la salva **no es acotar: es CONTAR** — pasar de *«la única»* a *«una de
+las dos»*, y mover el «única» a la mitad que sí es exclusiva (*el mercado se consolida*).
+
+**Cuántas otras comparten atributo con un par (irreparables por acotación): 3 celdas nombradas, sobre
+las 52 adjudicadas a mano entre la 181 y la 182 (5,8 %).**
+
+| Celda irreparable | Sujeto | La celda que la refuta |
+|---|---|---|
+| `intel/market.md:1588` | North America (*«única región donde el eje regulatorio apunta en dos direcciones»*) | `intel/market.md:8542` (la KB escribe lo mismo del Reino Unido) |
+| `compose/patterns.md:16211` | EMEA (*«la única región con obligación dura»*) | `intel/market.md:13816` (celda APAC de la MISMA tabla) |
+| `intel/market.md:2822` | North America (plazo no fijado por norma) | LATAM comparte el atributo |
+
+⚠️ **Y la clase mayoritaria NO es ésta:** de las 44 adjudicadas por la 181, **31 están EN PIE** y
+**6 son PARCIAL** (media falsa). **Lo irreparable es raro (3); lo mal escrito es común.** El coste del
+constructo no está en que mienta: está en que **obliga a adjudicar 52 celdas a mano para saber cuáles 3**.
+
+### 🔧 Higiene de esta pasada
+
+- **Serie de ruido:** cabeza viva medida en **#382** sobre los ocho ficheros (**242 ids distintos**);
+  el máximo por fichero sube 375→382 **en orden de fichero** ⇒ la 181 consumió **#375–#382**. Esta
+  pasada consume **#383–#390**, uno por fichero en orden de fichero. **El campo `travel` de
+  `rotation.json` lee 23 —359 por debajo— y `noise_series_next` lee 515 pero lo escribió `retail`**,
+  así que no entra en el `max` (`176-D2`).
+- **Secuencias de `compose/patterns.md`:** `## Patrón NNN` global cerrada en **444** ⇒ esta pasada
+  publica **445–449**; `## Receta P182-n` es **por pasada** ⇒ **P182-1 … P182-3**.
+- **Citas:** las de este fichero son **estables** (`181-P5`: 199 de 199 intactas). Las de
+  `agents/trending.md` y `repos/trending.md` **NO lo son** y se citan por **texto o commit**.
+- 🔴 **Límites de entorno, sin cambios:** `gh api repos/{slug}` devuelve **HTTP 403**; **`curl -sI`
+  devuelve el 200 del proxy y no el del recurso** (`Patrón 305`, **18.ª pasada** declarándolo);
+  `eur-lex.europa.eu`, `travel-europe.europa.eu` y `home-affairs.ec.europa.eu` **siguen inalcanzables**.
+  **Funcionan:** `WebSearch` (las 8 consultas obligadas), `raw.githubusercontent.com` (**88 de 88 =
+  `200`, cero errores de canal**), `git ls-remote` y `gh api search/repositories`.
+- 🔴 **`gh api search/repositories` devolvió HTTP 422 para `repo:yealexchen/flyai`** mientras
+  `git ls-remote` lo da VIVO: **firma de renombre**, no ausencia.
+- 🔴 **`gmilano/travel-kb` hubo que adjuntarlo con `add_repo(access: push)` antes de poder empujar.**
+  Presupuéstese ese paso.

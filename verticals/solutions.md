@@ -7905,3 +7905,27 @@ Sin cambios: **QloApps** (hotel) y **Odoo** (back-office). Cambiaría si apareci
 ⇒ **Para el vertical, el hallazgo operativo de la pasada es que tres de las piezas que una receta
 de esta KB daba por utilizables no lo son a título comercial, y ninguna de las tres lo dice en el
 campo que un pipeline mira.**
+
+## Añadido 2027-01-01 (pasada 182) — 🥇🥇 **Odoo vuelve a la lista de usables y `OpenTripPlanner` sale de «una licencia» para entrar en «tres»: las dos correcciones cambian lo que se puede facturar**
+
+> **Serie de ruido #387.** Sobre sellado en `2b3e112`. Licencias **leídas del fichero**, no del badge
+> ni del campo de API.
+
+| Plataforma | Licencia publicada antes | **Licencia verificada hoy** | Qué cambia para un entregable |
+|------------|--------------------------|------------------------------|-------------------------------|
+| [odoo/odoo](https://github.com/odoo/odoo) | `GPL-3.0` según el clasificador sobre el cuerpo | ✅ **LGPL-3.0** (cabecera explícita) | 🟢 **Cambio grande:** LGPL permite **enlazar** un módulo propietario; la GPL-3.0 no. Odoo CE **sí** sirve de base ERP para un entregable con capa cerrada encima |
+| [OpenTripPlanner/OpenTripPlanner](https://github.com/OpenTripPlanner/OpenTripPlanner) | `LGPL` | ⚠️ **MULTI: LGPL-3.0 + Apache-2.0 + LGPL-2.1 en el mismo fichero** | 🟡 **Hay que leer POR COMPONENTE antes de prometer nada.** Un único veredicto sobre este repo es falso cualquiera que sea |
+| [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) | `MPL-2.0` | ✅ **MPL-2.0** (confirmada en cabecera) | 🟢 Sin cambio: copyleft **por fichero**, compatible con entregable mixto |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | `EUPL` | ✅ **EUPL-1.2** (confirmada) | 🟢 Sin cambio. **El `AGPL` que un clasificador ve aquí es el apéndice de compatibilidad**, no la concesión |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | `UNKNOWN` | 🔴 **Sustainable Use License** (fuente-disponible) | 🔴 **No facturable sin acuerdo.** Estaba en la casilla «desconocida», que es la que un comercial lee como «probablemente sí» |
+| [swlines/CIFReader](https://github.com/swlines/CIFReader) | `UNKNOWN` | ⚠️ **GPL-3.0 salvo ficheros listados**; las excepciones (`locations/allStations.csv`, `locations/associations.csv`) son **CC BY-SA 3.0** | 🟡 Usable con **atribución obligatoria** en los dos CSV |
+
+🔑 **El patrón comercial de la pasada:** de las seis, **la única que mejora la posición de Globant es
+`odoo/odoo`**, y mejoró **porque se dejó de creer al clasificador y se leyó la cabecera**. Las otras
+cinco o no se mueven o empeoran. **Una auditoría de licencias honesta no produce buenas noticias de
+media; produce noticias correctas.**
+
+🔴 **Y el recuento que un estudio debe llevar encima:** **9 de los 88 repositorios con concesión leída
+(10,2 %) PROHÍBEN el uso comercial** — 5 × PolyForm-NC, más Elastic 2.0, n8n SUL,
+«Source-Available License 1.0» y un carve-out comercial explícito. **Ninguno de los nueve lo dice en
+el campo que un pipeline mira.**

@@ -1,0 +1,47 @@
+slug	adjudicado_a_mano	oro_181	A	B	C	nota
+0lucamarangon-qhse/green-claims-it	MULTI	UNKNOWN	MIT	DOS-LICENCIAS	DOS-LICENCIAS	MIT para scripts/, otra para el resto (italiano)
+Abrechen2/TravStats	AGPL-3.0	UNKNOWN	AGPL-3.0	UNKNOWN	AGPL-3.0	Affero x19 => concesion AGPL real, no referencia cruzada
+CIA-Oceanix/GeoTrackNet	MULTI	UNKNOWN	MIT	SPDX-expr	SPDX-expr	SPDX (MIT OR CECILL-C)
+CarregaErvilhas/nap-dashboard	PolyForm-NC	UNKNOWN	PROPIETARIA	UNKNOWN	SPDX-expr	SPDX PolyForm-Noncommercial-1.0.0
+EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer	GPL-3.0	GPL-3.0	GPL-3.0	SPDX-expr	SPDX-expr	SPDX GPL-3.0-only EN CABECERA
+HL7/davinci-pas	HL7-FHIR	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	licencia FHIR de HL7, no es aviso suelto
+HL7/fhir-ips	HL7-FHIR	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	licencia FHIR de HL7, no es aviso suelto
+Jxck-S/plane-notify	FUENTE-DISPONIBLE	PROPIETARIA	PROPIETARIA	UNKNOWN	AVISO-COPYRIGHT	Plane Notify Source-Available License 1.0
+MikkoParkkola/trvl	PolyForm-NC	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	titulo canonico en cabecera
+NOAA-EMC/NCEPLIBS-bufr	LGPL	UNKNOWN	LGPL	AVISO-COPYRIGHT	LGPL	aviso NOAA + LGPL
+NOAA-MDL/iwxxm-us-modelling	USGov-PD	UNKNOWN	UNKNOWN	USGov-PD	USGov-PD	17 USC 105, obra de empleado federal
+OpenTripPlanner/OpenTripPlanner	MULTI	LGPL	Apache-2.0	LGPL	LGPL	LGPL-3.0 + Apache-2.0 + LGPL-2.1 EN EL MISMO FICHERO
+SauloCruz/TipPool	FUENTE-DISPONIBLE	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	Elastic License 2.0
+SebAlbert/osm2railML	GPL-3.0	UNKNOWN	GPL-3.0	GPL-3.0	GPL-3.0	GPL v3 reproducida
+TaskarCenterAtUW/AccessMap	GPL-3.0	UNKNOWN	UNKNOWN	UNKNOWN	GPL-3.0	aviso GPL v3
+backmarket-oss/dac7	MULTI	UNKNOWN	UNKNOWN	DOS-LICENCIAS	DOS-LICENCIAS	## Licenses, tooling vs resto
+efphe/ZaK	GPL-3.0	UNKNOWN	UNKNOWN	GPL-3.0	GPL-3.0	pure GPL3 license
+entur/osm-to-netex	EUPL	EUPL	AGPL-3.0	EUPL	EUPL	EUPL v1.2 en cabecera; el AGPL del apendice es COMPATIBILIDAD
+gpgoodman/ridb-normalizer	SIN-CONCESION	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	demonstration and educational purposes only: no concede nada
+hsdn/metar-taf	GPL-3.0	UNKNOWN	UNKNOWN	UNKNOWN	GPL-3.0	aviso GPL v3
+hyperknot/openfreemap	MULTI	UNKNOWN	MIT	DOS-LICENCIAS	DOS-LICENCIAS	## Licenses: MIT el proyecto, otras los datos
+ianTPE/tetra-unfold	FUENTE-DISPONIBLE	UNKNOWN	UNKNOWN	UNKNOWN	PolyForm-NC	uso comercial excluido, licencia comercial aparte
+interline-io/transitland-lib	MULTI	UNKNOWN	GPL-3.0	GPL-3.0	GPL-3.0	dual license model, declarado en cabecera
+kish210/airload	PROPIETARIA	PROPIETARIA	PROPIETARIA	UNKNOWN	AVISO-COPYRIGHT	End User Licence, all rights reserved
+legalize-dev/legalize-eu	MIT	UNKNOWN	MIT	UNKNOWN	MIT	MIT para software/pipeline
+lexifina/european-union-law	CC0-1.0	UNKNOWN	CC0-1.0	UNKNOWN	UNKNOWN	textos dedicados al dominio publico CC0 1.0
+majidkabir/Carbonara	PolyForm-NC	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	titulo canonico en cabecera
+majidkabir/Sootcase	PolyForm-NC	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	titulo canonico en cabecera
+mater1996/travel-planning	PolyForm-NC	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	titulo canonico en cabecera
+meleknurb/agentic-trip-planner	PROPIETARIA	PROPIETARIA	PROPIETARIA	AVISO-COPYRIGHT	AVISO-COPYRIGHT	all rights reserved, portfolio purposes only
+mgoberfield/GIFTs	GPL-3.0	UNKNOWN	UNKNOWN	UNKNOWN	GPL-3.0	aviso GPL v3
+n8n-io/n8n	FUENTE-DISPONIBLE	UNKNOWN	UNKNOWN	UNKNOWN	n8n-SUL	Sustainable Use License de n8n
+nick-knowles/NeTEx-XML	GPL-3.0	UNKNOWN	GPL-3.0	UNKNOWN	GPL-3.0	copyright CEN + GPL v3
+odoo/odoo	LGPL	LGPL	GPL-3.0	LGPL	LGPL	LGPL v3; el GPL v3 que cita es el texto que la LGPL INCORPORA
+openimis/openimis-be_py	ACUERDO-CLICK	UNKNOWN	UNKNOWN	ACUERDO-CLICK	ACUERDO-CLICK	users must agree to the following terms
+openimis/openimis-dist_dkr	ACUERDO-CLICK	UNKNOWN	UNKNOWN	ACUERDO-CLICK	ACUERDO-CLICK	users must agree to the following terms
+openmrs/openmrs-core	MPL-2.0	MPL-2.0	MPL-2.0	MPL-2.0	SPDX-expr	MPL 2.0 en cabecera; el SPDX posterior no manda
+opentripplanner/OpenTripPlanner	MULTI	LGPL	Apache-2.0	LGPL	LGPL	DUPLICADO por caja de OpenTripPlanner/OpenTripPlanner
+sfomuseum/go-bcbp-wasm	BSD	PROPIETARIA	BSD	AVISO-COPYRIGHT	BSD	all rights reserved es el PREAMBULO BSD (89-D3)
+sfomuseum/go-bcbp	BSD	PROPIETARIA	BSD	AVISO-COPYRIGHT	BSD	all rights reserved es el PREAMBULO BSD (89-D3)
+swlines/CIFReader	POR-FICHERO	UNKNOWN	GPL-3.0	POR-FICHERO	POR-FICHERO	GPL v3 salvo los ficheros listados
+tsegers/opendeco	MIT-0	MIT	MIT	MIT	SPDX-expr	MIT No Attribution; el SPDX posterior no manda
+visa/trusted-agent-protocol	ACUERDO-CLICK	UNKNOWN	UNKNOWN	ACUERDO-CLICK	ACUERDO-CLICK	acuerdo de click a un contrato externo
+w3c/baggage	MULTI	UNKNOWN	BSD	W3C	BSD	W3C Software and Document para Reports + W3C 3-clause BSD para tests
+wiedehopf/readsb	GPL-3.0	UNKNOWN	BSD	GPL-3.0	BSD	GPL v3 or any later version
+wiedehopf/tar1090	GPL-2.0	UNKNOWN	LGPL	UNKNOWN	GPL-2.0	GPL v2 or later, titulo Version 2

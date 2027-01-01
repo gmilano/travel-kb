@@ -1,0 +1,89 @@
+slug	bytes_integro	oro_181	A_orig_integro	B_arreglado_prefijo	C_arreglado_integro	evidencia_C
+0lucamarangon-qhse/green-claims-it	2082	UNKNOWN	MIT	DOS-LICENCIAS	DOS-LICENCIAS	usa due licenze
+Abrechen2/TravStats	35323	UNKNOWN	AGPL-3.0	UNKNOWN	AGPL-3.0	GNU Affero General Public License
+Bahmni/openmrs-module-bahmniapps	18072	MPL-2.0	MPL-2.0	MPL-2.0	MPL-2.0	Mozilla Public License
+Boosted-Chat/LFG	2173	MIT	MIT	MIT	MIT	MIT License
+BrasilNFe/brasilnfe-mcp	1405	MIT	MIT	MIT	MIT	MIT License
+CIA-Oceanix/GeoTrackNet	385	UNKNOWN	MIT	SPDX-expr	SPDX-expr	SPDX-License-Identifier: MIT OR CECILL-C
+CUTR-at-USF/GTFS-OSM-Sync	624	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+CUTR-at-USF/gtfs-realtime-validator	620	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+CarregaErvilhas/nap-dashboard	6495	UNKNOWN	PROPIETARIA	UNKNOWN	SPDX-expr	SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+ClickHouse/adsb.exposed	16696	CC-BY-NC	CC-BY-NC	CC-BY-NC	CC-BY-NC	Attribution-NonCommercial
+EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer	35188	GPL-3.0	GPL-3.0	SPDX-expr	SPDX-expr	SPDX-License-Identifier: GPL-3.0-only
+HL7/davinci-pas	167	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	Copyright
+HL7/fhir-ig-publisher	11357	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+HL7/fhir-ips	167	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	Copyright
+Jxck-S/plane-notify	12453	PROPIETARIA	PROPIETARIA	UNKNOWN	AVISO-COPYRIGHT	Copyright
+LetsFG/LetsFG	2173	MIT	MIT	MIT	MIT	MIT License
+MikkoParkkola/trvl	4623	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	PolyForm Noncommercial
+MobilityData/gbfs	19467	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	
+MobilityData/gtfs-realtime-validator	620	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+MobilityData/gtfs-validator	11327	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+NOAA-EMC/NCEPLIBS-bufr	996	UNKNOWN	LGPL	AVISO-COPYRIGHT	LGPL	GNU Lesser General Public License
+NOAA-MDL/iwxxm-us-modelling	526	UNKNOWN	UNKNOWN	USGov-PD	USGov-PD	not subject to copyright in the United States
+OneBusAway/onebusaway-gtfs-modules	547	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+OneBusAway/onebusaway-gtfs-realtime-from-siri-cli	547	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+OpenTripPlanner/OpenTripPlanner	2195	LGPL	Apache-2.0	LGPL	LGPL	GNU Lesser General Public License
+RCushmaniii/expat-driver-license-prep	767	PROPIETARIA	PROPIETARIA	PROPIETARIA	PROPIETARIA	PROPRIETARY
+SauloCruz/TipPool	3889	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	Copyright
+SebAlbert/osm2railML	32892	UNKNOWN	GPL-3.0	GPL-3.0	GPL-3.0	GNU GENERAL PUBLIC LICENSE
+SuperQuentin/UnitSportSwitzerland	1248	MIT	MIT	MIT	MIT	MIT License
+TadaSoftware/PyNFe	7854	LGPL	LGPL	LGPL	LGPL	GNU LESSER GENERAL PUBLIC LICENSE
+TaskarCenterAtUW/AccessMap	698	UNKNOWN	UNKNOWN	UNKNOWN	GPL-3.0	GNU General Public License
+YONHKAN11/child-abduction-family-law-research	7	CC0-1.0	CC0-1.0	CC0-1.0	CC0-1.0	CC0 1.0
+aixm/browser	1700	BSD	BSD	BSD	BSD	BSD 3-Clause License
+aixm/symbols	1641	BSD	BSD	BSD	BSD	BSD 3-Clause License
+apljacob/travel-agent	1607	CC-BY-NC	CC-BY-NC	CC-BY-NC	CC-BY-NC	Attribution-NonCommercial
+backmarket-oss/dac7	922	UNKNOWN	UNKNOWN	DOS-LICENCIAS	DOS-LICENCIAS	# Licenses
+contentauth/c2pa-rs	1083	MIT	MIT	MIT	MIT	MIT License
+efphe/ZaK	467	UNKNOWN	UNKNOWN	GPL-3.0	GPL-3.0	aviso GNU GPL sin titulo canonico
+entur/osm-to-netex	13793	EUPL	AGPL-3.0	EUPL	EUPL	EUROPEAN UNION PUBLIC LICENCE
+eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework	249	UNKNOWN	UNKNOWN	UNKNOWN	UNKNOWN	
+gadec-uk/departures-board	225	CC-BY-NC	CC-BY-NC	CC-BY-NC	CC-BY-NC	Attribution-NonCommercial
+ghosthack/turismo	588	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+gotify/server	1216	MIT	MIT	MIT	MIT	MIT License
+gpgoodman/ridb-normalizer	458	UNKNOWN	UNKNOWN	AVISO-COPYRIGHT	AVISO-COPYRIGHT	Copyright
+hsdn/metar-taf	731	UNKNOWN	UNKNOWN	UNKNOWN	GPL-3.0	GNU General Public License
+hyperknot/openfreemap	4118	UNKNOWN	MIT	DOS-LICENCIAS	DOS-LICENCIAS	## Licenses
+ianTPE/tetra-unfold	4749	UNKNOWN	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm Noncommercial
+ibelinp/libaisdemod	1072	MIT	MIT	MIT	MIT	MIT License
+interline-io/transitland-lib	35434	UNKNOWN	GPL-3.0	GPL-3.0	GPL-3.0	GNU GENERAL PUBLIC LICENSE
+kelvinn/capparselib	25755	MPL-2.0	MPL-2.0	MPL-2.0	MPL-2.0	MOZILLA PUBLIC LICENSE
+kish210/airload	3458	PROPIETARIA	PROPIETARIA	UNKNOWN	AVISO-COPYRIGHT	Copyright
+ledger/ledger	1492	BSD	BSD	BSD	BSD	Redistribution and use in source and binary forms
+ledgersmb/LedgerSMB	12339	GPL-2.0	GPL-2.0	GPL-2.0	GPL-2.0	GNU GENERAL PUBLIC LICENSE
+legalize-dev/legalize-eu	768	UNKNOWN	MIT	UNKNOWN	MIT	MIT License
+lexifina/european-union-law	2320	UNKNOWN	CC0-1.0	UNKNOWN	UNKNOWN	
+majidkabir/Carbonara	4563	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	PolyForm Noncommercial
+majidkabir/Sootcase	4563	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	PolyForm Noncommercial
+mater1996/travel-planning	4626	UNKNOWN	UNKNOWN	PolyForm-NC	PolyForm-NC	PolyForm Noncommercial
+medusajs/medusa	1075	MIT	MIT	MIT	MIT	MIT License
+meleknurb/agentic-trip-planner	390	PROPIETARIA	PROPIETARIA	AVISO-COPYRIGHT	AVISO-COPYRIGHT	Copyright
+mgoberfield/GIFTs	711	UNKNOWN	UNKNOWN	UNKNOWN	GPL-3.0	GNU General Public License
+moryakovdv/iwxxmConverter	9158	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+n8n-io/n8n	4445	UNKNOWN	UNKNOWN	UNKNOWN	n8n-SUL	Sustainable Use License
+nick-knowles/NeTEx-XML	32732	UNKNOWN	GPL-3.0	UNKNOWN	GPL-3.0	GNU General Public License
+novuhq/novu	1070	MIT	MIT	MIT	MIT	MIT License
+odoo/odoo	43529	LGPL	GPL-3.0	LGPL	LGPL	GNU LESSER GENERAL PUBLIC LICENSE
+openimis/openimis-be_py	1852	UNKNOWN	UNKNOWN	ACUERDO-CLICK	ACUERDO-CLICK	must agree to the following terms
+openimis/openimis-dist_dkr	1852	UNKNOWN	UNKNOWN	ACUERDO-CLICK	ACUERDO-CLICK	must agree to the following terms
+openmobilityfoundation/mobility-data-specification	14527	CC-BY	CC-BY	CC-BY	CC-BY	Creative Commons Attribution
+openmrs/openmrs-core	18199	MPL-2.0	MPL-2.0	MPL-2.0	SPDX-expr	SPDX-License-Identifier: MPL-2.0
+openstr-protocol/protocol	9761	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+opentripplanner/OpenTripPlanner	2195	LGPL	Apache-2.0	LGPL	LGPL	GNU Lesser General Public License
+oriongroh-groh/oriongroh-groh.github.io	17065	CC-BY	CC-BY	CC-BY	CC-BY	Creative Commons Attribution
+phax/phive-rules	12021	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+realtimetrains/nr-reference-data	14526	CC-BY	CC-BY	CC-BY	CC-BY	Creative Commons Attribution
+rmickel81/SES-Hospedajes-API	19124	CC-BY	CC-BY	CC-BY	CC-BY	Creative Commons Attribution
+sansastra/Anomaly-Detection	1076	MIT	MIT	MIT	MIT	MIT License
+schwehr/libais	9732	Apache-2.0	Apache-2.0	Apache-2.0	Apache-2.0	Apache License
+sfomuseum/go-bcbp-wasm	1689	PROPIETARIA	BSD	AVISO-COPYRIGHT	BSD	Redistribution and use in source and binary forms
+sfomuseum/go-bcbp	1689	PROPIETARIA	BSD	AVISO-COPYRIGHT	BSD	Redistribution and use in source and binary forms
+swlines/CIFReader	32607	UNKNOWN	GPL-3.0	POR-FICHERO	POR-FICHERO	All files with exception
+tbsalling/aismessages	20276	CC-BY-NC	CC-BY-NC	CC-BY-NC	CC-BY-NC	Attribution-NonCommercial
+tejoesperanto/pasportaservo	34589	AGPL-3.0	AGPL-3.0	AGPL-3.0	AGPL-3.0	GNU AFFERO GENERAL PUBLIC LICENSE
+tsegers/opendeco	939	MIT	MIT	MIT	SPDX-expr	SPDX-License-Identifier: MIT-0
+visa/trusted-agent-protocol	398	UNKNOWN	UNKNOWN	ACUERDO-CLICK	ACUERDO-CLICK	By using, downloading, or installing
+w3c/baggage	341	UNKNOWN	BSD	W3C	BSD	BSD License
+wiedehopf/readsb	2155	UNKNOWN	BSD	GPL-3.0	BSD	BSD-style license
+wiedehopf/tar1090	18339	UNKNOWN	LGPL	UNKNOWN	GPL-2.0	GNU GENERAL PUBLIC LICENSE
