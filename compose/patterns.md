@@ -22023,3 +22023,116 @@ las restricciones del cliente (ventanas horarias, jornada de conductor, capacida
 `krayin` llevan la parte comercial. **El agente LLM no optimiza: formula las restricciones en
 lenguaje natural y lee el resultado.** 🔑 **Meter la optimización dentro del prompt es el error
 recurrente de este plano: existe un solver Apache-2.0 y es determinista.**
+
+## Receta P167-1 — Planificador de itinerario con concesión permisiva de punta a punta
+
+> **Serie de ruido #268.** Receta de producto, con **toda la pila verificada por lectura del
+> fichero de licencia** esta pasada o la anterior. Es la primera de esta KB que puede montarse
+> **sin una sola pieza copyleft**.
+
+| Capa | Repo | Licencia (leída del fichero) | Estado |
+|---|---|---|---|
+| Itinerario personalizado (LLM) | [`aws-samples/personalized-travel-itinerary-planner`](https://github.com/aws-samples/personalized-travel-itinerary-planner) | **MIT-0** (`main/LICENSE`, 947 B) | 🟢 54★, push 2026-02-12 |
+| Datos de transporte público | [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | **Apache-2.0** (`master/LICENSE`, 11.328 B) | 🟢 1.120★, push 2026-12-22 — **era `google/transit`** |
+| Ruteo / isócronas | [`valhalla/valhalla`](https://github.com/valhalla/valhalla) | **MIT** (`COPYING`) | 🟢 Matriz de tiempos |
+| Geocoding | [`komoot/photon`](https://github.com/komoot/photon) | **Apache-2.0** | 🟢 Ya censado |
+| Solver de restricciones | [`TimefoldAI/timefold-solver`](https://github.com/TimefoldAI/timefold-solver) | **Apache-2.0** (`LICENSE.txt`, 11.358 B) | 🟢 1.915★ |
+| CRM de agencia | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | **MIT** (`master/LICENSE`, 1.078 B) | 🟢 24.473★ |
+
+**Cableado.** `photon` resuelve texto → coordenada → `MobilityData/gtfs` aporta horarios y paradas
+→ `valhalla` entrega la matriz de tiempos → `timefold-solver` ordena la secuencia con las
+restricciones duras (ventanas horarias, aforo, jornada) → **el planificador de AWS redacta el
+itinerario y lo explica** → `krayin` lleva la relación comercial.
+🔑 **El LLM NO optimiza: formula restricciones en lenguaje natural y lee el resultado del solver.**
+⚠️ **MIT-0 no exige atribución, pero conservarla es gratis y evita la discusión:** es una muestra
+oficial de AWS y está pensada como punto de partida, no como producto.
+🔴 **No sustituir la capa de datos por `QloApps` sin pasar por el abogado del cliente: es
+OSL-3.0**, copyleft con el despliegue tratado como distribución (ver `verticals/solutions.md`).
+
+## Receta P167-2 — Piso de salud de DOS canales: metadatos **y** la prosa del README
+
+**El caso.** `fankcoder/findtrip` tiene **497★**, `pushed_at` **2026-02-23** y `archived: false`
+—**pasa cualquier piso de salud basado en metadatos**— y su README empieza con
+`作者声明：此项目不在维护`. **Un detector de obsolescencia que sólo mire la API lo publica como
+fundacional vivo.**
+
+```
+canal 1 (metadatos, ya existente)      gh api search/repositories
+   -> stars, pushed_at, archived, license.spdx_id
+canal 2 (prosa, NUEVO y obligatorio)   curl raw .../{main,master}/README.md | head -c 400
+   -> busca aviso de abandono, MULTILINGUE
+PUBLICAR sólo si los DOS pasan.  Si discrepan, gana el canal 2.
+```
+
+**Vocabulario mínimo del canal 2**, y multilingüe **desde el principio** —porque `166-D4` ya
+costó una pasada por tener el vocabulario corto, y `89-D9`/`167-D3` costaron otra por tener pocas
+grafías:
+
+`不在维护` · `不再维护` · `no longer maintained` · `unmaintained` · `not maintained` ·
+`deprecated` · `this project is archived` · `sin mantenimiento` · `ya no se mantiene` ·
+`não é mais mantido` · `EOL` · `end of life` · `use X instead` · `moved to`
+
+🔑 **Regla general, y es la cuarta vez que esta KB la paga: `pushed_at` mide COMMITS, no
+INTENCIÓN.** CI y bots de dependencias mantienen fresco un repositorio enterrado.
+⚠️ **Coste: una petición `raw` por fila.** Para las 50 filas de cabecera de `repos/foundations.md`
+son 50 peticiones — **menos de lo que cuesta publicar una fila muerta a un cliente.**
+
+## Receta P167-3 — Elegir los términos de un barrido regional por LIMPIEZA MEDIDA
+
+**El caso.** Las consultas regionales obligatorias piden `AI travel {región} {año}`. Traducidas a
+código, el término natural en español y portugués es **`turismo`** — que en GitHub es
+**Gran Turismo**: **19 de 27 resultados (70,4 %)**. En francés, `voyage` es **Voyager**:
+**23 de 30 (76,7 %)**. **Seis pasadas de «el canal regional está saturado» medían, en parte, esto.**
+
+```
+1. NO traducir el término: CANDIDATEARLO.
+2. Para cada candidato:  gh api search/repositories -f q='<term> in:name,description'
+                         -f per_page=30 -f sort=stars
+3. Medir CONTAMINACION = (resultados fuera de plano) / (resultados totales)
+   - leyendo el nombre, NO el recuento: un nombre propio grande se come el token
+4. Descartar todo candidato con contaminacion >= 20 %.
+5. Barrer solo con los supervivientes.
+```
+
+| Idioma | Término usado | Contaminación medida | Candidatos a probar en la 168 |
+|---|---|---|---|
+| es | `turismo` | 🔴 **70,4 %** (Gran Turismo) | `hotelaria`, `reserva de hotel`, `pasajes`, `aerolínea` |
+| pt | `turismo` | 🔴 Mismo token | `hotelaria`, `passagens`, `itinerário`, `companhia aérea` |
+| fr | `voyage` | 🔴 **76,7 %** (Voyager) | `réservation hôtel`, `compagnie aérienne`, `billetterie` |
+| de | `Reise` | ⚪ **1 resultado total** — vacío, no contaminado | `Buchung`, `Fluggesellschaft` |
+| zh | `旅行/酒店/机票` | 🟢 **Único canal que rindió dominio real** | mantener |
+
+🔑 **Un token limpio puede seguir siendo la pregunta equivocada (lección `#132` de esta KB), pero
+un token SUCIO no llega ni a hacer la pregunta.** Es la familia de `#125 G-INFO` y `#126 N-Number`.
+🔴 **Orden importa: este test va ANTES del barrido, no después de leer sus resultados vacíos.**
+
+## Receta P167-4 — Censar un catálogo sin fabricar muertos
+
+**El caso.** El barrido por lotes de la 166 dejó **185 slugs sin fila** y **181 estaban vivos**
+(**97,8 %**). Un censo que confunde «sin fila» con «muerto» **fabrica bajas** y luego las publica.
+
+```
+0. PRE-TRADUCIR con el mapa de renombres (pares27.tsv): 12 de 27 nombres viejos
+   estaban entre los "sin fila", y UN SOLO 422 TUMBA UN LOTE DE 10 ENTERO.
+1. Consultar por lotes (barato) -> conjunto RESUELTOS.
+2. DIFERENCIA esperados - resueltos = candidatos, NUNCA "muertos".
+3. Re-sondear la diferencia UNO A UNO, y el sondeo NO puede ser la consulta
+   por lotes que los omitio:   git ls-remote https://github.com/{slug} HEAD
+4. Clasificar la respuesta de la API en TRES estados, con un guardia que aborte
+   ante un cuarto:
+      HTTP 422                -> no indexado / renombrado  (Y TUMBA EL LOTE)
+      total_count: 0 bien formado -> git resuelve, el indice no tiene fila
+      total_count: 1          -> normal
+5. Para escribir "no existe" hacen falta DOS canales.
+   En este entorno el codigo HTTP de github.com es 403 CONSTANTE: no es un canal.
+```
+
+🔴 **El paso 4 existe porque mi propio bucle de esta pasada guardó un `total_count: 0` como `null`
+tras un `--jq` con `2>/dev/null`**, y estuvo a un paso de publicarlo como ausencia — que es el
+`89-D8` de `retail` (*«un test de canal contó sus propios errores como aciertos»*). **Se detectó
+releyendo la respuesta CRUDA, no el resumen.**
+🔑 **Las cinco causas de «sin fila», ninguna de las cuales es la muerte del repositorio:**
+**422** por un owner inexistente en el lote · **amontonamiento de página** de un owner prolífico ·
+**límite secundario de la API** (14 respuestas en el log de la 166, causa que la 166 no nombró) ·
+**renombre** (12 de 27) · **índice sin fila con `git` resolviendo**.
+**Instrumentos:** `compose/code/p167-sinfila/`, `compose/code/p167-destinos/`.

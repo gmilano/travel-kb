@@ -310,6 +310,7 @@ son las vigentes.
 
 ## ⚠️ Verificar antes de usar — trampas medidas este ciclo
 
+> 🔒 **FILAS FALSAS POR DISEÑO (`166-G1`, protegidas en la pasada 167).** La columna marcada es la **CREENCIA QUE ESTA KB CORRIGE**, no una afirmación suya. **No reconciliar: «repararlas» destruye un aviso correcto.**
 | Repo | Lo que parece | Lo que es realmente |
 |------|---------------|---------------------|
 | [MikkoParkkola/trvl](https://github.com/MikkoParkkola/trvl) | "Travel MCP server + CLI" con 95★, aparece junto a los MIT en toda búsqueda | **PolyForm Noncommercial 1.0.0** (4624B, leído). GitHub lo muestra como `NOASSERTION`. **Globant no puede construir sobre esto en un engagement comercial.** |
@@ -433,6 +434,7 @@ nada de **un umbral, una rampa, una ducha o un ascensor**.
 
 ### ⚠️ Trampas medidas en este plano
 
+> 🔒 **FILAS FALSAS POR DISEÑO (`166-G1`, protegidas en la pasada 167).** La columna marcada es la **CREENCIA QUE ESTA KB CORRIGE**, no una afirmación suya. **No reconciliar: «repararlas» destruye un aviso correcto.**
 | Repo | Lo que parece | Lo que es | Consecuencia |
 |---|---|---|---|
 | [ctoldigital/axuse](https://github.com/ctoldigital/axuse) | El más estrellado del plano (805★, push 2026-11-03), "accessibility-first browser & computer use for AI agents" | **PolyForm Noncommercial 1.0.0** en `package.json` | **No usar en trabajo de cliente.** Misma trampa que `trvl` en el plano de vuelo. |
@@ -1091,6 +1093,7 @@ una plataforma que falte: es **un conector por registro**, y es el hueco constru
 
 ### Trampas verificadas en esta pasada
 
+> 🔒 **FILAS FALSAS POR DISEÑO (`166-G1`, protegidas en la pasada 167).** La columna marcada es la **CREENCIA QUE ESTA KB CORRIGE**, no una afirmación suya. **No reconciliar: «repararlas» destruye un aviso correcto.**
 | Repo | Lo que parece | Lo que dice el archivo | Consecuencia |
 |---|---|---|---|
 | [`ivannikolovbg/repull-channel-manager`](https://github.com/ivannikolovbg/repull-channel-manager) 6★, commit 2026-11-10 | Su descripción dice literalmente «**Open-source** channel manager starter — fork it, deploy to Vercel, ship your own» | `LICENSE.md` (11.134 B) es una licencia propia, «**Repull Channel Manager Community License Agreement**», que **contiene “All rights reserved”**. `NOTICE` (301 B), © Divanova Inc. | ⚠️ **No es open source — y SÍ es usable bajo umbral** (corregido en la pasada 140). `COMMERCIAL.md` (3.512 B): gratis hasta **100 anuncios activos propios**; pago sólo si operas anuncios **de terceros** **Y** pasas de 100 anuncios o **1 M USD ARR**. 🔴 **El veto real para un estudio no es el umbral: es la insignia «Powered by Repull» OBLIGATORIA en todo despliegue público, cruce o no el umbral — incompatible con un encargo *white-label*.** Es la quinta vez en esta red de KBs que «open source» en la descripción contradice el archivo. La API de GitHub dice `NOASSERTION`, y acá **acierta** |
@@ -11543,3 +11546,41 @@ no es una afirmación de esta KB.** La cabecera de esa columna, tres líneas má
 destruido un aviso correcto.** ⇒ **`166-G1`: hay 5 tablas y 36 filas así en toda la KB, con
 cabeceras «Lo que parece» / «Lo que se creía» / «Lo que el correo del committer dice». Son FALSAS
 POR DISEÑO y no se tocan.** Enumeradas por `compose/code/p166-concesion/parece166.py`.
+
+## Añadido 2027-01-01 (pasada 167) — UNA fila nueva de 126 candidatos, y las tres exclusiones valen más que la fila
+
+> **Serie de ruido #261.** Agentes: **UNA fila nueva**. 126 candidatos únicos de 10 consultas
+> (4 globales + 6 de idioma local), 99 ausentes del censo, y **una sola sobrevive a los tres
+> filtros: dominio, concesión LEÍDA DEL FICHERO y piso de salud.**
+> 🔑 **Tercera pasada seguida en la que el cuello de botella NO es encontrar repos: es el DOMINIO.**
+
+### La fila
+
+| Agente | Repo | Licencia (leída del fichero) | Stars | Último push | Qué hace |
+|---|---|---|---|---|---|
+| Planificador de itinerario personalizado | [`aws-samples/personalized-travel-itinerary-planner`](https://github.com/aws-samples/personalized-travel-itinerary-planner) | **MIT-0** (`main/LICENSE`, 947 B, *«MIT No Attribution»*) | 54★ | 2026-02-12 | Itinerario personalizado sobre Amazon Bedrock; muestra oficial de AWS |
+
+**Verificación:** `git ls-remote` → `606f4839d27c`; `archived: false`; `fork: false`.
+
+🔴 **`167-D1` — MI PROPIO LECTOR DEVOLVIÓ `MIT` Y LA CONCESIÓN ES `MIT-0`, QUE NO ES LO MISMO.**
+El patrón `"permission is hereby granted, free of charge"` casa **las dos**, porque
+**lo que distingue a MIT-0 es una AUSENCIA**: le falta la cláusula *«the above copyright notice
+shall be included in all copies»*. **Una subcadena no puede ver una cláusula que no está.**
+El campo `license` de la API sí dijo `MIT-0` — **y es la primera vez en esta KB que la API acierta
+donde el lector de bytes se queda corto**, así que la regla *«la API es una afirmación de
+terceros»* sigue valiendo, pero **no al revés: leer el fichero tampoco basta si sólo se buscan
+presencias.** Dirección del error: **subestima** los permisos (MIT-0 es más permisivo), así que
+no crea riesgo legal — pero es dato equivocado.
+
+### Las tres exclusiones, con su razón (no son filas, y por qué)
+
+| Candidato | ★ | Concesión | Por qué NO entra |
+|---|---|---|---|
+| [`bcefghj/travel-agent-guide`](https://github.com/bcefghj/travel-agent-guide) | 165★ | **MIT** (`main/LICENSE`, 1.056 B) | 🔴 **Es PREPARACIÓN DE ENTREVISTAS disfrazada de travel.** `商旅-agent-guide` usa el «asistente de viaje corporativo» como **escenario didáctico**: trae *200+ 面试题* (preguntas de entrevista), guion STAR, plantilla de CV y cómics. **Colisión de PROPÓSITO, no de keyword** |
+| [`onvoyage-ai/voyage-geo-agent`](https://github.com/onvoyage-ai/voyage-geo-agent) | 385★ | **MIT** (`main/LICENSE`, 1.080 B) | 🔴 **`GEO` aquí es *Generative Engine Optimization*, no geoespacial.** *«SEO analytics, but for AI search engines»*. **`voyage` es el nombre del proveedor** |
+| [`Pactum7/ticket-grabbing`](https://github.com/Pactum7/ticket-grabbing) | 2.030★ | **Apache-2.0** (`main/LICENSE`, 11.337 B) | 🔴 **Entradas de CONCIERTO, no transporte** (猫眼 Maoyan, 大麦 Damai, 纷玩岛). Además es automatización de compra con AutoX.js: **reventa-adyacente, no recomendable para un encargo** |
+
+🔑 **Las tres tienen concesión permisiva verificada y piso de salud. Si el filtro fuera
+«licencia + estrellas», las tres estarían escritas aquí como agentes de viaje.**
+**Padding con licencia verificada sigue siendo padding** — regla comprada por `retail` en su
+`89-P5` y aplicada aquí por tercera vez.

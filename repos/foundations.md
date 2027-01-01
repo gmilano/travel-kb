@@ -12027,3 +12027,91 @@ lo mismo —nada— y significan cosas opuestas**:
 ⇒ **Regla: un slug sin fila NO es un slug muerto.** Para escribir «no existe» hacen falta **dos
 canales**, y uno **no puede ser la consulta por lotes que lo omitió**. Nominación 1 de la 167:
 rehacer el barrido **por slug, registrando el código HTTP**.
+
+## Añadido 2027-01-01 (pasada 167) — `pushed_at` pasa el piso de salud de un repo que su propio autor declara muerto
+
+> **Serie de ruido #263.** Fundacionales: **cero filas nuevas adoptables**, y **dos hallazgos que
+> cambian cómo se mide la salud** de todo lo que ya está escrito aquí.
+
+### 🥇🥇🥇 `167-D2` — el piso de salud basado en `pushed_at` NO VE una nota de abandono
+
+[`fankcoder/findtrip`](https://github.com/fankcoder/findtrip) — **497★**, push **2026-02-23**
+(10 meses: **pasa** el piso de salud sellado), `archived: false`, vivo por `ls-remote`
+(`627f532c724b`). Es un **crawler de billetes de avión** basado en Scrapy: dominio correcto,
+tracción real, métricas sanas.
+
+🔴 **Y la PRIMERA LÍNEA de su README dice: `作者声明：此项目不在维护`** — *«declaración del autor:
+este proyecto no está en mantenimiento»* — seguida de *«el código está basado en python2, ya es una
+versión muy muy antigua»* y un puntero al sucesor ([`Suysker/Ctrip-Crawler`](https://github.com/Suysker/Ctrip-Crawler)).
+
+🔑 **`retail` compró en su `89-P3` la regla «construye el detector de obsolescencia sobre
+`pushed_at`» con una mejora de 29×, y es correcta — pero `pushed_at` mide COMMITS, no INTENCIÓN.**
+Un repo con CI, bots de dependencias o un README retocado tiene `pushed_at` fresco **el día después
+de que su autor lo declare muerto**. La 166 aprendió que *«el vocabulario de muerte era corto»*
+(`166-D4`: `true` desnudo, `dormida`); **esto es el mismo error un nivel más abajo: la señal no
+está en los metadatos, está en la PROSA del README, y ningún campo de la API la contiene.**
+⇒ **Regla: antes de publicar un repo como fundacional, leer la cabecera de su README.** Coste:
+una petición `raw` por fila. **Nominación 1 de la 168.**
+⚠️ *Además es un scraper de una OTA: aparte del mantenimiento, los términos de servicio del sitio
+objetivo son un riesgo de encargo que esta KB debe marcar, no recomendar.*
+
+### 🔴 `167-D3` — `LICENCE.txt` otra vez, y esta vez en EUROCONTROL
+
+[`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) (**68★**, push
+**2026-12-31**) publica su concesión en **`LICENCE.txt`** — **la grafía británica** — y es
+**AGPL** (13.826 B). **Una sonda de 4 grafías lo habría publicado como «sin concesión».**
+Esta KB y `retail` ya habían pagado esta lección (`89-D9`: `gs1/GS1DigitalLinkToolkit.js` con
+`LICENCE`, `zxing-android-embedded` con `COPYING@master`). **El lector de esta pasada barre 16
+grafías × 2 ramas** (`compose/code/p167-canal/lee_concesion167.sh`) y por eso lo vio.
+🔑 **AGPL en la librería de rendimiento de aeronaves de EUROCONTROL es un dato de encargo, no una
+curiosidad: es el modelo de performance que usa media industria de planificación de vuelo.**
+
+### Refresco de los 27 destinos canónicos del mapa de renombres (`167-P3`)
+
+Sondeados uno a uno con `ls-remote` + `search/repositories`, con `archived` y `pushed_at` al lado
+como exige la regla de la 166. **Instrumento:** `compose/code/p167-destinos/`.
+
+| Destino | ★ | Último push | Estado |
+|---|---|---|---|
+| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | **96.799** | 2027-01-01 | 🟢 Vivo (era `All-Hands-AI/OpenHands`) |
+| [`meta/prophet`](https://github.com/meta/prophet) | **20.577** | 2026-12-07 | 🟢 Vivo (era `facebook/prophet`) |
+| [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | **14.751** | 2026-12-15 | 🟢 Vivo — **OSL-3.0**, ver `verticals/solutions.md` |
+| [`MobilityData/gtfs`](https://github.com/MobilityData/gtfs) | 1.120 | 2026-12-22 | 🟢 Vivo (era `google/transit`) — **Apache-2.0** (`master/LICENSE`, 11.328 B) |
+| [`AdamLaurie/RFIDler`](https://github.com/AdamLaurie/RFIDler) | 492 | 2024-09-22 | 🟡 Vivo, **27 meses parado** |
+| [`oneglanse/oneglanse`](https://github.com/oneglanse/oneglanse) | 288 | 2026-11-13 | 🟢 Vivo — **MIT** (1.071 B) |
+| [`phpvms/phpvms`](https://github.com/phpvms/phpvms) | 204 | 2027-01-01 | 🟢 Vivo — **BSD** (`main/LICENSE`, 1.508 B) |
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | 73 | 2026-12-24 | 🟢 Vivo |
+| [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | 68 | 2026-12-31 | 🟢 Vivo — **AGPL** vía `LICENCE.txt` |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | 50 | 2026-12-29 | 🟢 Vivo |
+| ~~[`IBM-Labs/cap`](https://github.com/IBM-Labs/cap)~~ | 21 | 2019-04-29 | ⛔ **ARCHIVADO** |
+| ~~[`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby)~~ | 16 | 2022-12-21 | ⛔ **ARCHIVADO** |
+| ~~[`ropensci-archive/citesdb`](https://github.com/ropensci-archive/citesdb)~~ | 14 | 2023-05-11 | ⛔ **ARCHIVADO** |
+| ~~[`0xszilard/voyagio`](https://github.com/0xszilard/voyagio)~~ | 25 | 2025-07-15 | ⛔ **ARCHIVADO** |
+| ~~[`SL-Mar/windmar-demo`](https://github.com/SL-Mar/windmar-demo)~~ | 51 | 2026-07-10 | ⛔ **ARCHIVADO** |
+| [`manasshete/checkout-auditor`](https://github.com/manasshete/checkout-auditor) | — | — | ⚠️ **Ver abajo: un TERCER estado** |
+
+**Resultado: 5 de 27 destinos están ARCHIVADOS y 0 resuelven a un tercer nombre confirmado.**
+🔑 **La advertencia de la 166 —«un destino canónico puede ya tener otro nombre»— se confirma en su
+forma débil (el mapa envejece) y NO en la fuerte (no hubo renombres encadenados).**
+Los 11 restantes están vivos y sin marca.
+
+### ⚠️ `167-G1` — un TERCER estado de la API, que no es ni 422 ni fila
+
+`manasshete/checkout-auditor` **resuelve por `git ls-remote`** (`b823abae32db`) y
+`repo:manasshete/checkout-auditor` devuelve **`{"total_count":0,"incomplete_results":false,"items":[]}`**
+— una respuesta **bien formada con cero filas**, *no* un error.
+
+Y el control lo separa del otro caso: `repo:facebook/prophet` (nombre VIEJO tras un renombre)
+devuelve **HTTP 422 `Validation Failed`** — *«The listed users and repositories cannot be
+searched…»*. **Son respuestas DISTINTAS para cosas distintas:**
+
+| Respuesta | Significado medido |
+|---|---|
+| **HTTP 422** | El slug **no está en el índice**: renombrado o inexistente. **Y tumba la consulta ENTERA si va en un lote** (causa 1 de la 166) |
+| **`total_count: 0`** bien formado | **`git` resuelve pero el índice no tiene fila.** Ni muerto, ni renombrado-por-422 |
+| **`total_count: 1`** | Normal |
+
+🔴 **Mi propio bucle de destinos guardó ese caso como `null` tras un `--jq` con `2>/dev/null`**, es
+decir, **estuvo a un paso de contar un estado desconocido como «sin fila»** — que es
+literalmente el `89-D8` de `retail` (*«un test de canal contó sus propios errores como
+aciertos»*). Se detectó **releyendo la respuesta cruda**, no el resumen.

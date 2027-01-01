@@ -33599,3 +33599,178 @@ lectura del primario: los dominios oficiales de la UE no son alcanzables desde e
   —*«la KB admite dos valores distintos para el mismo hecho»*— **y se equivocó de columna**: la
   buscó en las licencias de `agents/top.md`, donde no está (`166-P4` REFUTADA a 0), mientras estaba
   **en una fecha de regulación, que es lo que de verdad se le promete a un cliente.**
+
+## Tamaño de mercado — pasada 167 addendum: el año en que la reserva agentic se vuelve medible, y tres cifras que NO concuerdan
+
+> **Serie de ruido #266.** Cifras de mercado: **secundarias**, con la fuente al lado. Lo que sólo
+> aparece en blog de proveedor va marcado **[sin verificar]**.
+
+| Cifra | Valor | Fuente |
+|---|---|---|
+| Reservas brutas de viaje mundiales, cierre de 2027 | **1,85 billones USD** (*trillion*), cuota online **66 %** | Phocuswright, vía [IndexBox](https://www.indexbox.io/blog/global-travel-bookings-to-hit-185-trillion-by-2027-as-ai-adoption-outpaces-readiness/) |
+| Empresas de viaje que se declaran **totalmente preparadas** para AI | **9 %** (45 % escalando o ya escalado) | Phocuswright, vía IndexBox |
+| Viajeros de EE. UU. cómodos **reservando** dentro de una plataforma AI | **43 %** | Phocuswright, vía [PAX](https://www.paxnews.com/news/buzz/six-predictions-travel-2027-agentic-ai-battle-traveller-trust) |
+| Empresas de viaje que **están construyendo** inventario reservable por AI | **20 %** | Phocuswright, vía PAX |
+| Cómodos **pagando** dentro de una plataforma AI | **35 %** (vs **57 %** una OTA, **64 %** el portal de su banco/tarjeta) | Phocuswright, vía PAX |
+| Prefieren un **humano** ante una disrupción grave | **57 %** | Mozio, vía [TravelDailyNews](https://www.traveldailynews.com/statistics-trends/ai-travel-trends-2027-tourism-industry/) |
+| Cuota de ingresos de **Norteamérica** | **38,9 %** AI en turismo · **34,8 %** *smart hospitality*; **APAC es la de mayor crecimiento** | vía [Travel And Tour World](https://www.travelandtourworld.com/news/article/global-travel-is-about-to-change-forever-in-2027-as-ai-bookings-and-digital-passports-surge/) |
+
+🔑 **La brecha que define 2027 es de OFERTA, no de demanda: 43 % de viajeros reservaría dentro de
+un agente y sólo 20 % de las empresas está construyendo el inventario para que puedan.** Es el
+hueco exacto donde entra un estudio de ingeniería, y es más accionable que cualquier cifra de
+adopción.
+
+### 🔴 `167-D6` — TRES CIFRAS DE ADOPCIÓN QUE NO CONCUERDAN, y la KB publica las tres en vez de elegir
+
+| Afirmación | Valor | Fuente |
+|---|---|---|
+| Viajeros de EE. UU. que usaron AI para viajar en los últimos 12 meses | **52 %**, desde **33 %** a principios de 2025 | Phocuswright, vía TravelDailyNews / PAX |
+| Lo mismo | **56 %**, desde **43 %** a finales de 2025 | Phocuswright, vía [TravelPulse](https://www.travelpulse.ca/news/technology/will-there-be-an-ai-travel-backlash-in-2027) |
+| Empresas de viaje **escalando agentic AI en producción** | **6 %** | vía Travel And Tour World |
+| Empresas **escalando o ya escalado** | **45 %** | Phocuswright, vía IndexBox |
+
+**Las dos primeras se atribuyen al MISMO instituto y difieren en 4 puntos con bases distintas
+(33 % «principios de 2025» vs 43 % «finales de 2025»).** Las dos últimas difieren en **7,5×**, casi
+seguro porque *«escalando en producción»* y *«escalando o ya escalado»* **no son la misma
+pregunta**. 🔑 **La 166 se dejó una contradicción de fecha de regulación viviendo en este fichero
+desde la 165 (`166-D5`); la lección aplicada aquí es publicar el desacuerdo EN LA MISMA TABLA en
+lugar de escoger en silencio la cifra que suena mejor.** **Ninguna de las cuatro se cita como «el
+dato» en una propuesta sin decir cuál es su base.**
+🔴 **Esta KB ya tenía escrito «52 % planifica y 2 % reserva (Phocuswright 2026)».** El **2 %** y el
+**43 % «estaría cómodo reservando»** **no se contradicen** —uno es conducta, el otro intención— y
+**confundirlos es la forma más fácil de prometerle a un cliente un mercado que no existe todavía.**
+
+## Oportunidades por región — pasada 167 (2027-01-01): dónde hay fecha de regulación y dónde sólo hay ruido
+
+### North America
+
+**Regulación — y hay una fecha que es HOY.** No hay ley federal integral; lo vinculante es
+estatal. **Colorado SB 26-189 entra en vigor el 1 de enero de 2027** — es decir, **hoy**
+([Airia](https://airia.com/blog/the-world-is-regulating-ai-a-deployers-effective-date-timeline/)).
+En dirección contraria, la **Executive Order 14365** (dic. 2025) empuja un enfoque nacional más
+laxo y creó un grupo de trabajo del Departamento de Justicia **para impugnar leyes estatales de
+AI**. Canadá tiene estrategia y **no tiene estatuto**.
+🔑 **Oportunidad concreta: un operador con presencia en Colorado necesita hoy trazabilidad de
+decisiones automatizadas (pricing, denegación, reacomodo). Es trabajo de ingeniería con fecha
+puesta, no un discurso de gobernanza** — y el riesgo de encargo es que la EO federal cambie el
+suelo a mitad del proyecto, así que el entregable debe ser *auditable*, no *específico de Colorado*.
+
+**Jugadores.** Google lanzó **reserva de hotel en AI Mode el 27-ago-2026** (inglés, EE. UU.).
+El agente de Airbnb atiende ya **~1/3 de las incidencias de soporte en Norteamérica**, con un
+agente de viaje previsto para **el 1.º semestre de 2027**. **Cuota de ingresos: 38,9 %** (AI en
+turismo), la mayor del mundo.
+**Barrera declarada:** privacidad — **47 %** de los compradores la cita como freno; **59 %** teme
+brechas de datos (cifra atribuida a IATA, **[sin verificar]**).
+
+### EMEA
+
+**Regulación — y la contradicción sigue abierta, declarada y no resuelta.** El **EU AI Act** es el
+marco. **El control de fronteras es ALTO RIESGO por el Anexo III §7**, que es el punto que toca
+directamente a viaje. Multas de hasta el **3 % de la facturación global**.
+🔴 **Dos fuentes se contradicen sobre CUÁNDO muerden las obligaciones de alto riesgo:**
+[Skift](https://skift.com/2026/09/29/travel-ai-in-europe-across-borders/) dice que la
+**transparencia** empezó a aplicarse en agosto y que **el alto riesgo llega después**; una página
+de proveedor afirma *«Fully Enforced for High-Risk AI»*. **Se publican las dos y no se elige.**
+⚠️ **Límite del entorno, 3.ª pasada declarándolo:** los dominios oficiales de la UE no son
+alcanzables desde este entorno de ingesta, así que **esta fecha NO se ha podido verificar contra la
+fuente primaria** y **no debe citarse a un cliente sin hacerlo**. Es la misma clase de defecto que
+`166-D5`: una fecha de regulación es lo que de verdad se le promete a alguien.
+**Reino Unido:** sin ley propia, vía reguladores existentes.
+
+**Adopción y jugadores.** AWS (Tanuja Randery) declara *«casi un 30 % más de adopción de AI en
+Europa sólo en el último año»* — **[sin verificar]**, es cifra de proveedor.
+**Booking Holdings** se declara *«extremadamente favorable»* al AI Act y dice llevar **años**
+trabajando en su cumplimiento: en EMEA el cumplimiento es **argumento comercial**, no sólo coste.
+🔑 **Oportunidad: el Anexo III §7 convierte identidad y frontera en un plano regulado, y esta KB
+ya tiene censado ese plano.** Un encargo EMEA se vende como *evidencia de conformidad*.
+
+### APAC
+
+**Regulación — la región con más fechas duras de 2027, y ninguna es de viaje.**
+
+| País | Estado | Fecha |
+|---|---|---|
+| **Corea del Sur** | Primera ley integral y **obligatoria** de la región; alcanza a proveedores extranjeros con usuarios coreanos | **en vigor desde 22-ene-2026** |
+| **Vietnam** | Sistemas de **alto riesgo** listados deben cumplir | **1-mar-2027** |
+| **Singapur** | Marcos voluntarios, pero las guías **MAS** (financiero) aplican | **oct-2027** |
+| **India** | Sin ley de AI; obligaciones de datos personales escalonadas | **hasta may-2027** |
+| **Japón** | Deliberadamente **no vinculante** | — |
+| **Malasia** | Proyecto de ley pendiente en el parlamento | **principios de 2027** |
+| **Taiwán** | AI Basic Act — 🔴 **dos fuentes dan dic-2025 y ene-2026** | **en disputa** |
+
+**PECC** mide el freno: **casi 60 % de los encuestados dice que la regulación es un impedimento
+moderado o muy importante** para adoptar AI, y correlaciona negativamente la adopción con
+**licencias ocupacionales rígidas** — que en viaje es exactamente el régimen de agencias y guías.
+
+**Jugadores.** **TripGenie de Trip.com** habría subido los pedidos asistidos por AI **~400 %
+interanual** (mar-2026) — **[sin verificar]**, cifra de la propia compañía. **APAC es la región de
+mayor crecimiento** en AI turística y *smart hospitality*.
+🔑 **Y el hallazgo de código de esta pasada es de APAC: es el ÚNICO canal regional que produjo
+repositorios de dominio real** (`zhilv-yuntu` 384★ con LLM+RAG+Amap, `trip-map-builder`,
+`multi-agent-travel-planner`, `java_travel`). 🔴 **5 de 6 no declaran licencia.**
+⇒ **Oportunidad APAC, y es de construcción, no de adopción:** existe producto, existe tracción y
+**no existe concesión** — el activo reutilizable es la arquitectura, no el código.
+
+### LATAM
+
+🔴 **GAP DECLARADO, Y ES EL HALLAZGO DE LA REGIÓN: la consulta regional obligatoria
+(`AI travel LATAM 2027 adoption regulation players`) devolvió CERO fuentes específicas de viaje.**
+Todo lo que sigue es AI general o servicios financieros, y **lo de viaje sería una inferencia,
+no un hallazgo**. Se escribe el hueco en vez de rellenarlo: **un gap informado es información;
+el silencio se lee igual que la cobertura.**
+🔴 **Y una de las causas ya no es una hipótesis:** el término natural en español y portugués para
+este plano es **`turismo`**, que en GitHub devuelve **Gran Turismo** (19 de 27 resultados, 70,4 %,
+medido esta pasada — ver `agents/trending.md`). **Parte de «LATAM no tiene corpus» era un choque
+de tokens, no una ausencia de corpus.**
+
+**Regulación — lo que sí hay, y tiene fechas:**
+
+| País | Estado | Fecha |
+|---|---|---|
+| **Perú** | Primera ley de AI de la región, **enfoque de riesgo tipo EU AI Act** | en vigor |
+| **El Salvador** | Ley de AI orientada a **innovación** | en vigor |
+| **Chile** | Política Nacional de AI actualizada + proyecto de ley de riesgo; **plazo de indicaciones del Senado** | **8-ene-2027** |
+| **Chile** | Ley de protección de datos personales **entra en vigor** | **15-oct-2027** |
+| **Brasil** | **PL 2338** — 🔴 **fuentes en conflicto, ver abajo** | **en disputa** |
+| **Argentina** | Desregulación + incentivos de infraestructura (proyecto de centro de datos *Stargate*, 20–25 mil M USD) | anunciado |
+| **Colombia, Uruguay** | Sin legislación específica de AI; se apoyan en protección de datos y reguladores sectoriales | — |
+
+🔴 **`167-D7` — CONTRADICCIÓN ABIERTA SOBRE EL PL 2338 BRASILEÑO, y la 166 escribió la mitad.**
+[Access Partnership](https://accesspartnership.com/opinion/final-quarter-decisions-shape-global-tech-policy/)
+dice que **ya pasó la Cámara de Diputados y espera al Senado**;
+[Puente LATAM](https://puentelatam.substack.com/p/puente-latam-weekly-digest-december-6d6)
+dice que **el voto en la Cámara se espera a principios de febrero de 2027**. **No pueden ser las
+dos.** La 166 escribió *«Brasil apareció … con el argumento de transparencia del PL 2338 si
+prospera»* **sin fijar en qué cámara está**, que es justo el dato del que depende la fecha.
+**Queda marcado como EN DISPUTA y NO se cita el estado del PL 2338 en una propuesta.**
+
+⚠️ **Y el límite de medición, declarado:** un estudio regional encontró **cero datos de adopción a
+nivel de empresa para cualquier país de América Latina**. Es decir: **para LATAM no hay
+denominador.** Cualquier porcentaje de adopción que aparezca en un deck de LATAM es, hasta que se
+demuestre lo contrario, **una extrapolación de otra región**.
+🔑 **Oportunidad LATAM:** Perú y Chile dan el mismo patrón que la 166 ya había detectado —
+**encargo de comprador público auditable con enfoque de riesgo**— y ahora con **dos fechas de
+calendario reales (8-ene-2027 y 15-oct-2027)** en vez de un «si prospera».
+
+### 🔧 Higiene de esta pasada
+
+- **Las 8 consultas obligatorias se lanzaron** (4 globales + 4 regionales) **más 6 de idioma local
+  para el canal (b)**, que la 166 dejó separado del canal (a) y **se mantiene separado: fue
+  correcto.** Canal (a) regulación/jugadores **rindió** —Colorado hoy, Vietnam, Chile, Corea—;
+  canal (b) código **rindió sólo en ZH**.
+- 🔴 **Pero esta pasada midió POR QUÉ el canal (b) no rinde, y no es saturación: es el token.**
+  `turismo` → Gran Turismo (70,4 %); `voyage` → Voyager (76,7 %); `Reise` → **1 resultado en
+  total**. ⇒ **Seis pasadas de «regional saturado» descansaban en parte sobre consultas
+  envenenadas.** Es la familia de `#125 G-INFO` / `#126 N-Number` del censo de ruido de esta KB.
+- **`167-P5` ACIERTO a 1 de 4 regiones** (cota: ≥ 1) — **APAC**, con `zhilv-yuntu` (384★,
+  2026-09-10, ausente del censo). 🔴 **Y la cota midió poco: no exigía CONCESIÓN, y el repo no
+  tiene ninguna.** Cumplirla no produjo nada adoptable. **Así se sella mal una cota.**
+- **`167-P6` REFUTADA a 1** (cota: ≥ 2). Sobrevive `aws-samples/personalized-travel-itinerary-planner`
+  (MIT-0). **Las tres exclusiones están escritas con su razón en `agents/top.md`**, porque una
+  exclusión razonada es dato y un hueco silencioso no.
+- **`167-G0` RE-VERIFICADO HOY:** `origin` de `gmilano/globant-kb` tiene **3.425 cabezas, 3.423
+  `claude/ecstatic-mccarthy-*`** (la 166 midió 3.424/3.422: **+1 en un día**, la tasa que la 166
+  anticipó). `rotation.json` en `main` sigue leyendo `{"next": 6, "last_industry": "retail",
+  "last_updated": "2026-12-28"}` y el `HEAD` de `main` sigue siendo **`8f251eb`, del 2026-12-31
+  17:44** — **la otra rutina tampoco ha empujado hoy.** Ésta es la **12.ª pasada consecutiva de
+  `travel`**. **Decisión del dueño, sin cambios.**

@@ -14,6 +14,46 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 167: 🥇🥇🥇 **Los términos de las consultas regionales obligatorias están ENVENENADOS: `turismo` devuelve Gran Turismo (19 de 27) y `voyage` devuelve Voyager (23 de 30)**
+
+> **Serie de ruido #262.** Agentes y skills: **CERO filas nuevas aquí** (la única de la pasada va
+> en `agents/top.md`). Lo medido es **por qué** el canal regional de código lleva seis pasadas
+> devolviendo nada: **el token, no la región.**
+
+### Lo medido
+
+Diez consultas por API (`in:name,description`, `stars:>=50`, `pushed:>=2026-01-01`), 126
+candidatos únicos, **99 ausentes del censo y de la prosa**. Clasificación del ruido por canal:
+
+| Canal | Resultados | Contaminación medida | Veredicto |
+|---|---|---|---|
+| **ES** (`viaje OR turismo OR itinerario`) | 27 | 🔴🔴 **19 de 27 (70,4 %) son Gran Turismo / carreras** (`GT3-revisited`, `gt7-udp`, `Gran-Turismo-6-PC`, `RyGT`, `gt7dashboard`, `GT4SaveEditor`…) | **CATÁSTROFE DE TOKEN** |
+| **FR** (`voyage OR itinéraire`) | 30 | 🔴🔴 **23 de 30 (76,7 %) contienen `voyager`** y ninguno es viaje: agente de Minecraft (`voyager-crew/voyager`, 21.134★), visor GraphQL, navegación Android, cliente de Lemmy, vecino-más-cercano de Spotify, ingress de Kubernetes, 3D de Tencent | **HOMÓNIMO DE NOMBRE DE PRODUCTO** |
+| **DE** (`Reise OR Reiseplanung`) | **1** | — | **Canal vacío, no contaminado** |
+| **ZH** (`旅行 OR 酒店 OR 机票`) | 30 | Mixto: quant trading (`abu`, `ai_quant_trade`), pero **también dominio real** | **Único canal que rinde** |
+| **JA** (`旅行 OR ホテル OR 旅程`) | 30 | `CS61A`, `vscode-cc-switch` — la mayoría fuera de plano | Pobre |
+| **PT** (`viagem OR turismo OR roteiro`) | 30 | Mismo problema que ES por `turismo` | Contaminado |
+
+🔑 **`turismo` no es un término de viaje en GitHub: es el nombre de un videojuego de coches con
+25 años de repositorios.** Es exactamente la familia de `#125 G-INFO` y `#126 N-Number` del censo
+de ruido de esta KB: **un nombre propio grande se come el token.**
+🔴 **Consecuencia para el encargo:** las consultas regionales **obligatorias** de la rutina piden
+literalmente `AI travel {región} {año}` y, en código, su traducción natural al español y al
+portugués es `turismo`. **Seis pasadas de «LATAM no tiene corpus» estaban midiendo, en parte,
+un choque de tokens.** La 166 ya había encontrado que había que preguntar por `in:name,description`
+y no por el README; **esto es la mitad que faltaba: el QUÉ, no sólo el DÓNDE.**
+
+### Los candidatos de *roundup* siguen siendo los mismos de siempre
+
+Las dos consultas globales de *roundup* (`top open source AI agents travel 2027 github MIT`,
+`github trending travel AI 2027`) devolvieron **los mismos nombres que la 166**: `yealexchen/flyai`,
+`1216-dev/TravelAI`, `lohiyah/tripwhisperer`, `Fieldy76/Agentic-Travel-Planner`,
+`busrarafa/ai-travel-planner`, `RajveerSingh-24/ai_travel_agent`, `szilrdmate/voyagio`,
+`zero-to-mastery/travel-guide`, `JourniOne-ai/JourniOne-Planning-Skills`,
+`virajmishra1/wander-agent`, `michaelpersonal/trip-optimizer`, `pydevcasts/travelai`.
+**Los 6 comprobados están TODOS en el censo** (`pob_catalogo166.txt`). **Cero descubrimiento por
+esta vía, tercera pasada consecutiva.** 🔑 **El canal de *roundup* está saturado; el de API no.**
+
 ## 2027-01-01 — pasada 166: 🥇🥇🥇 **De 14 candidatos que los *roundups* presentan como open source de viaje, 3 se anuncian MIT y no tienen concesión, y 11 ya estaban en el censo: cero filas nuevas**
 
 > **Serie de ruido #114.** Agentes y skills: **CERO filas nuevas** — segunda pasada seguida, y se

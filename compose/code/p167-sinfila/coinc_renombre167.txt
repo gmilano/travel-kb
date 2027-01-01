@@ -1,0 +1,12 @@
+aleccaputo/ski-lift
+all-hands-ai/openhands
+amadeus4dev/amadeus-ruby
+anthonyrodrigues443/checkout-auditor
+aperturelabsltd/rfidler
+caiofelipe04/roteiro-de-viagem
+craveup-oss/opensource-loyalty
+danatoku/travelcrm-suite
+eurocontrol/pybada
+facebook/prophet
+google/transit
+ibm/cap

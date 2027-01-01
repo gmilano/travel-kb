@@ -14462,6 +14462,7 @@ charge»*) acierta. Está implementado así en `compose/pasada73_puerta.py`.
 **Obligación heredada de `retail`: en un token de población pequeña, comprobar el dueño de TODAS las filas.** Se
 hizo, y la mitad de lo que parecía oficial no lo es, mientras que lo que no lo parecía sí:
 
+> 🔒 **FILAS FALSAS POR DISEÑO (`166-G1`, protegidas en la pasada 167).** La columna marcada es la **CREENCIA QUE ESTA KB CORRIGE**, no una afirmación suya. **No reconciliar: «repararlas» destruye un aviso correcto.**
 | Lo que parece | Lo que el correo del committer dice |
 | --- | --- |
 | [`datex2-tools/*`](https://github.com/datex2-tools/datex2-xml2json) — nombre de herramienta oficial, **licencia EUPL** (la licencia de las instituciones europeas) | 🔴 **sociedad civil alemana**: `hb@mfdz.de` (MFDZ) y `ernesto.ruge@binary-butterfly.de`. **No es una agencia** |
@@ -32502,3 +32503,138 @@ en vez de por ausencia de datos.
    `HEAD` es del **2026-12-31 17:44**, de otra rutina (*«research: rss/reddit/news/github feeds»*).
    **No es que nadie escriba en `main`: es que la rama de ingesta nunca aterriza en él.** **Arreglo:
    fusionar a `main`, o dar a la rutina permiso de empuje a `main`. Decisión del dueño.**
+
+## Añadido 2027-01-01 (pasada 167) — **el término de la consulta estaba envenenado, el piso de salud no ve un aviso de abandono, y el 97,8 % del «catálogo muerto» nunca estuvo muerto**
+
+> **Serie de ruido #267.** Tres de los cuatro hallazgos de esta pasada **no son del vertical: son
+> del INSTRUMENTO con el que esta KB mira el vertical.** Se publican igual, porque un instrumento
+> que miente sobre el vertical es una afirmación sobre el vertical.
+> *(Numeración `###` **acotada a esta pasada**, como hicieron la 165 y la 166 — que ya se solapan
+> entre sí en 16–18. **Se señala y NO se renumera**: tocar encabezados históricos para
+> «arreglarlos» es exactamente lo que `166-G1` prohíbe.)*
+
+### 14. La brecha de 2027 es de OFERTA: 43 % reservaría dentro de un agente, 20 % de las empresas lo está construyendo
+
+La cifra que define el año no es de adopción, es de **capacidad**. Phocuswright: **43 %** de los
+viajeros de EE. UU. estaría cómodo reservando dentro de una plataforma AI y sólo **20 %** de las
+empresas está desarrollando o planificando inventario reservable por AI. A la vez, **9 %** se
+declara totalmente preparada para AI y las reservas brutas mundiales irán a **1,85 billones USD**
+al cierre de 2027, con **66 %** online.
+🔑 **Para un estudio de ingeniería esto es mejor noticia que cualquier curva de adopción: el cuello
+de botella es construible.** La confianza, en cambio, no: **35 %** paga dentro de una plataforma AI
+frente a **57 %** en una OTA y **64 %** en el portal de su banco — y **57 %** quiere un humano ante
+una disrupción grave. **El corte sigue estando en el pago, que es justo donde esta KB abrió el
+plano de pago agentic en la 3.ª pasada.**
+
+### 15. 🥇🥇🥇 Los términos de las consultas regionales obligatorias están ENVENENADOS
+
+Medido esta pasada, con `in:name,description`, `stars:>=50` y `pushed:>=2026-01-01`:
+
+- **`turismo` (es/pt) → Gran Turismo: 19 de 27 resultados (70,4 %)** son del videojuego de coches.
+- **`voyage` (fr) → Voyager: 23 de 30 (76,7 %)**, y ninguno es viaje (agente de Minecraft con
+  21.134★, visor GraphQL, navegación Android, cliente de Lemmy, vecino-más-cercano de Spotify,
+  ingress de Kubernetes, mundo 3D de Tencent).
+- **`Reise` (de) → 1 resultado en total.** Canal vacío, no contaminado: es un diagnóstico distinto.
+
+🔑 **Es la familia de `#125 G-INFO` y `#126 N-Number` del censo de ruido de esta KB: un nombre
+propio grande se come el token.** 🔴 **Y la consecuencia corrige una conclusión que esta KB
+sostenía desde la 158: «LATAM/EMEA no tienen corpus» era, EN PARTE, una consulta envenenada.**
+La 166 ya había encontrado el **dónde** (`in:name,description`, no el README); **esto es el qué.**
+⇒ **Los términos de barrido regional se eligen por su limpieza medida, no por su traducción.**
+
+### 16. 🥇🥇 Un piso de salud basado en `pushed_at` no ve un aviso de abandono escrito en el README
+
+[`fankcoder/findtrip`](https://github.com/fankcoder/findtrip): **497★**, push **2026-02-23**,
+`archived: false` — **pasa el piso de salud**. Su README empieza literalmente con
+**`作者声明：此项目不在维护`** (*«el autor declara: este proyecto no está en mantenimiento»*),
+dice estar en **python2** y apunta a un sucesor.
+🔑 **`retail` compró en su `89-P3` la regla «construye el detector de obsolescencia sobre
+`pushed_at`» con una mejora de 29×, y la regla es correcta — pero `pushed_at` mide COMMITS, no
+INTENCIÓN.** CI, bots de dependencias o un README retocado mantienen `pushed_at` fresco el día
+después del entierro. **Es `166-D4` un nivel más abajo:** allí el vocabulario de muerte era corto
+(`true` desnudo, `dormida`); aquí **la señal no está en ningún campo de la API.**
+⇒ **Leer la cabecera del README antes de publicar una fila como fundacional. Una petición `raw`.**
+
+### 17. El 97,8 % del «catálogo muerto» de la pasada anterior nunca estuvo muerto
+
+**181 de 185** slugs que el barrido por lotes de la 166 dejó **sin fila** están **vivos**
+(`ls-remote`); **4** no resuelven (**0,47 %** de los 845 barridos). La 166 escribió la regla
+—*«un slug sin fila NO es un slug muerto»*— y esta pasada le pone el número.
+**Y el renombre es la cuarta causa, con 12 de los 27 pares del mapa de la 164 entre los 185**,
+incluidos **`facebook/prophet`** y **`google/transit`**. 🔴 **El mecanismo queda probado:
+`repo:facebook/prophet` devuelve HTTP 422, y un solo 422 tumba un lote de 10 entero.**
+⇒ **El mapa de renombres no es documentación: es un predictor de qué slugs desaparecerán del
+barrido, y estaba en disco desde la 164.**
+
+### 18. El plano regulatorio de 2027 tiene por fin fechas de calendario, y una es hoy
+
+**Colorado SB 26-189 entra en vigor el 1-ene-2027 (hoy)**; **Vietnam** exige cumplimiento de alto
+riesgo el **1-mar-2027**; **Singapur/MAS** aplica en **oct-2027**; **India** escalona hasta
+**may-2027**; **Chile** tiene plazo de indicaciones del Senado el **8-ene-2027** y su ley de datos
+entra el **15-oct-2027**; **Malasia** lleva su proyecto al parlamento a **principios de 2027**.
+**Corea del Sur** ya tiene en vigor la primera ley integral y obligatoria de APAC (22-ene-2026).
+🔴 **En contra: la Executive Order 14365 (EE. UU.) creó un grupo del DOJ para impugnar leyes
+estatales de AI** — el suelo puede moverse a mitad de un proyecto.
+🔑 **Cambio de régimen para esta KB: durante 16 pasadas todo instrumento normativo fue SECUNDARIO
+y sin fecha. Ahora hay seis fechas. Ninguna es específica de viaje** — el vertical hereda el
+régimen general, salvo el **Anexo III §7** del AI Act (frontera = alto riesgo), que sí es suyo.
+
+### 19. El software vertical de APAC existe, tiene tracción y no concede nada
+
+El canal ZH fue **el único de seis idiomas** que devolvió dominio real: `zhilv-yuntu` (384★,
+LLM+RAG+Amap), `trip-map-builder` (272★), `multi-agent-travel-planner` (362★), `java_travel`
+(387★), `findtrip` (497★). **5 de 6 no declaran licencia en 16 grafías × 2 ramas.**
+🔑 **«Existe corpus y no existe tracción» era la frase de la 166 para es/pt. Para APAC la frase es
+otra y es peor: existe corpus, existe tracción y no existe CONCESIÓN.**
+⇒ **Un encargo APAC se construye; no se adopta.** El activo reutilizable es la arquitectura.
+
+## Nominaciones para la pasada 168
+
+`travel` lee **las suyas primero**; éstas son deudas de `travel`/flota medidas esta pasada.
+
+1. 🥇🥇🥇 **LEER LA CABECERA DEL README ANTES DE PUBLICAR UNA FILA FUNDACIONAL (`167-D2`).**
+   `findtrip` pasa el piso de salud y su autor lo declara muerto en la línea 1. **Cota: barrer los
+   primeros 400 B del README de las **primeras 50 filas** de `repos/foundations.md` y contar
+   cuántas llevan un aviso de abandono en prosa con `pushed_at` fresco. ACIERTO si ≥ 2.**
+   Vocabulario mínimo, y **multilingüe desde el principio**: `不在维护`, `no longer maintained`,
+   `unmaintained`, `deprecated`, `archived`, `sin mantenimiento`, `não é mais mantido`, `EOL`.
+2. 🔴 **UN SEGUNDO CANAL PARA LOS 4 `NO_RESUELVE` (`167-D4`).** El código HTTP es **403 constante**
+   en este entorno y **no sirve**. Para escribir «no existe» hacen falta dos canales y hoy sólo hay
+   uno. **Cota: clasificar los 4 con un canal que NO sea `ls-remote` ni el HTML de `github.com`**
+   (p. ej. `raw` sobre 2 ramas, o `search/repositories` por nombre con el owner suelto).
+   **Zero coste si se hace junto a la nominación 1.**
+3. 🥇 **PRE-TRADUCIR LOS SLUGS CON EL MAPA DE RENOMBRES ANTES DE BARRER (`167-P2`).**
+   12 de 27 pares de `pares27.tsv` están entre los «sin fila» y **un 422 tumba un lote de 10**.
+   **Cota: rehacer el barrido del catálogo sustituyendo primero los 27 nombres viejos por sus
+   destinos, y medir cuántas ausencias desaparecen. ACIERTO si ≥ 10.**
+4. 🔴 **ELEGIR LOS TÉRMINOS DE BARRIDO REGIONAL POR LIMPIEZA MEDIDA, NO POR TRADUCCIÓN (`167`, tend. 15).**
+   `turismo` → 70,4 % Gran Turismo; `voyage` → 76,7 % Voyager. **Cota: para es/pt/fr, encontrar
+   ≥ 2 términos por idioma con < 20 % de contaminación** (candidatos a probar: `hotelaria`,
+   `reserva de hotel`, `pasajes`, `itinerário`, `réservation hôtel`, `compagnie aérienne`),
+   **y re-barrer con ellos.** Es la mitad que le faltaba al hallazgo de la 166.
+5. ⚠️ **NO SELLAR UNA COTA DE HALLAZGO SIN EXIGIR CONCESIÓN.** `167-P5` se cumplió con un repo
+   **sin licencia**: la cota se cumplió y **no produjo nada adoptable**. **Toda cota futura de
+   «repo nuevo» debe llevar dominio + concesión LEÍDA + piso de salud en la misma frase.**
+6. 🔧 **DISTINGUIR LOS TRES ESTADOS DE `search/repositories` EN TODO INSTRUMENTO (`167-G1`).**
+   **422** (no indexado / renombrado, **y tumba el lote**) ≠ **`total_count: 0` bien formado**
+   (`git` resuelve, el índice no tiene fila) ≠ **fila**. Mi propio bucle guardó el segundo como
+   `null` y estuvo a un paso de publicarlo como ausencia (`89-D8` de `retail`).
+   **Cota: un guardia que aborte si la respuesta no es uno de los tres, en todo script que consulte.**
+7. 🔴 **RESOLVER O RETIRAR LAS DOS CONTRADICCIONES ABIERTAS, CON FUENTE PRIMARIA:**
+   (a) **alto riesgo del EU AI Act** — Skift dice «después», un proveedor dice «*fully enforced*»;
+   (b) **PL 2338 de Brasil** — una fuente lo da ya pasado por la Cámara, otra espera el voto en
+   **feb-2027**. ⚠️ **Los dominios oficiales de la UE no son alcanzables desde este entorno: si
+   sigue siendo así, la nominación se cierra como BLOQUEADA y se marca en el fichero**, no se
+   deja viviendo una tercera pasada (que es exactamente lo que pasó con `166-D5`).
+8. 🔴 **DECISIÓN DEL DUEÑO, 25.ª pasada:** los **8 dominios de regulador** (`162-G2`) y la
+   **licencia de `gmilano/travel-kb`** (`162-G4`), que publica ~2.377 slugs bajo ninguna concesión.
+9. 🔴🔴🔴 **`167-G0` — LA ROTACIÓN SIGUE ATASCADA: 12.ª PASADA CONSECUTIVA DE `travel`.**
+   `main` de `gmilano/globant-kb` tiene **3.425 cabezas, 3.423 `claude/ecstatic-mccarthy-*`**
+   (+1 en un día). `rotation.json` en `main` sigue en `{"next": 6, "last_industry": "retail"}` y el
+   `HEAD` de `main` sigue siendo `8f251eb` del **2026-12-31 17:44** — **hoy no ha empujado nadie,
+   ni siquiera la otra rutina.** El diagnóstico de la 166 se mantiene: **la rama de ingesta nunca
+   aterriza en `main`.** **Arreglo: fusionar a `main`, o dar permiso de empuje a `main`.
+   Decisión del dueño.**
+10. ✅ **CERRADA — `166-G1` / nominación 4 de la 166.** Las **5 cabeceras** llevan ya su nota de
+    protección y las **36 filas siguen intactas** (`167-P4`, 0 líneas borradas).
+    **No re-nominar.** Instrumento: `compose/code/p167-protege/protege167.py`.

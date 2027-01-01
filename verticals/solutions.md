@@ -7230,3 +7230,54 @@ por lotes que lo omitió**.
 releídos esta pasada), **24.473★** (desde 24.467), push **2026-12-31**, `archived: false`. **Ya
 estaba en este fichero desde la 152.** Se refresca la cifra y **no se presenta como hallazgo**:
 era el séptimo «descubrimiento» de esta pasada que ya estaba escrito en el fichero.
+
+## Añadido 2027-01-01 (pasada 167) — el PMS hotelero más grande del open source es OSL-3.0, y el lector tuvo razón en NO adivinar
+
+> **Serie de ruido #265.** Verticales: **una plataforma nueva con su concesión leída, y es
+> copyleft**; más un vertical real de APAC que **no se puede adoptar porque no concede nada**.
+
+### QloApps — 14.751★, hotel PMS completo, **OSL-3.0**
+
+| Plataforma | Repo | Licencia (leída del fichero) | Stars | Último push | Stack | Caso de uso |
+|---|---|---|---|---|---|---|
+| **QloApps** | [`Qloapps/QloApps`](https://github.com/Qloapps/QloApps) | 🔴 **OSL-3.0** (`master/LICENSE.md`, 10.365 B, *«Open Software License ("OSL") v. 3.0»*) | **14.751★** | 2026-12-15 | PHP (base PrestaShop), MySQL | PMS + motor de reservas + canal directo para hotel independiente y cadena pequeña |
+
+**Verificación:** `ls-remote` → `3e218eb0c71d`; `archived: false`.
+
+🔑 **Es, con diferencia, el vertical hotelero más grande del catálogo de esta KB —y no es
+permisivo.** La **OSL-3.0** es **copyleft fuerte** y, a diferencia de la LGPL-3.0 de `odoo`
+(donde los módulos propietarios **sí** están permitidos y esta KB lo tiene escrito), la OSL
+**alcanza las obras derivadas** y su cláusula 5 trata el **despliegue como distribución** —
+es decir, se comporta como una licencia de red. ⚠️ **Para un encargo esto NO es equivalente a
+Odoo: montar una capa agentic propietaria encima de QloApps es una pregunta para el abogado del
+cliente, no una decisión de arquitectura.** Se publica **marcada**, no recomendada sin más.
+
+🟢 **`167-D5` (positivo, por una vez): mi lector devolvió `SIN_FAMILIA_RECONOCIDA`, no una
+familia inventada.** Ninguno de los 9 patrones de familia casa el texto de la OSL, y el lector
+**dijo que no sabía en vez de adivinar**. 🔑 **Es el comportamiento contrario al `89-D3` de
+`retail`** (allí el clasificador llamó PROPIETARIA a la OpenLDAP Public License por un *«All
+rights reserved»*). **Una clase residual honesta vale más que una familia equivocada** — y por eso
+la concesión se resolvió a mano, leyendo las primeras líneas del fichero.
+
+### 智旅云图 (`zhilv-yuntu`) — vertical real de APAC, **sin concesión ninguna**
+
+[`tutu-zzz/zhilv-yuntu`](https://github.com/tutu-zzz/zhilv-yuntu) — **384★**, push **2026-09-10**,
+vivo (`73378d5d4b1e`), **ausente del censo**. Es un **sistema de planificación de viaje en chino**
+que combina LLM + RAG + guías locales + **API de Amap (高德地图)**: el usuario da destino, fechas,
+presupuesto, nº de personas y preferencias, y el sistema genera un plan estructurado con puntos
+sobre el mapa. **Dominio correcto, tracción real, el caso de uso exacto de un encargo APAC.**
+
+🔴 **Y no tiene concesión: `NINGUNA_EN_32_SONDAS`** (16 grafías × 2 ramas). **Sin grant no hay
+derecho de uso**, así que **no entra en la tabla de plataformas recomendadas**: se registra aquí
+como **inteligencia de mercado**, que es lo que es. 🔑 **Es el patrón dominante del canal ZH en
+esta pasada: 5 de los 6 repos de dominio real encontrados (`findtrip`, `zhilv-yuntu`,
+`multi-agent-travel-planner`, `trip-map-builder`, `java_travel`) NO declaran licencia.**
+⇒ **El cuello de botella de APAC no es encontrar software: es que el software existe y no concede
+nada.** Eso es una frase que sí se le puede decir a un cliente — y es **accionable**: significa que
+un encargo APAC se construye, no se adopta.
+
+### Refresco sin hallazgo
+
+[`phpvms/phpvms`](https://github.com/phpvms/phpvms) — **BSD** (`main/LICENSE`, 1.508 B), **204★**,
+push **2027-01-01**. Gestión de aerolínea virtual; ya censado. Se refresca y **no se presenta como
+hallazgo**.

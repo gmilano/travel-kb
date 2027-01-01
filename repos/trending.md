@@ -13,6 +13,69 @@ updated: 2027-01-01
 
 
 
+## 2027-01-01 — pasada 167: 🥇🥇🥇 **181 de los 185 slugs «sin fila» están VIVOS (97,8 %): la regla que la 166 escribió sin medir, ahora medida**
+
+> **Serie de ruido #264.** Repos de infraestructura: **cero filas nuevas de descubrimiento** y
+> **la tasa que convierte una regla en un número.**
+
+### `167-P1` ACIERTO a 181 de 185, contra una cota de ≥ 120
+
+La 166 dejó escrita la regla *«un slug sin fila NO es un slug muerto»* y la nominación 1 pedía
+**rehacer el barrido por slug, registrando el código HTTP**. Hecho, con el conjunto exacto que la
+166 dejó en disco: `esperados166.txt` (845) − `resueltos166.txt` (660) = **185 slugs**.
+**Instrumento:** `compose/code/p167-sinfila/` (entrada, sonda y salida, 185 filas).
+
+| Canal | Resultado |
+|---|---|
+| `git ls-remote` por slug | **181 VIVO / 4 NO_RESUELVE** |
+| Código HTTP de `github.com/{slug}` | **403 en los 185** |
+
+🔑 **El 97,8 % del «catálogo muerto» de la 166 nunca estuvo muerto.** El barrido por lotes no
+midió la vida de los repositorios: midió su propia fragilidad. Las tres causas que la 166
+nombró —**422** por un owner inexistente en el lote, **amontonamiento de página** de un owner
+prolífico— más la cuarta y la quinta de abajo, explican la ausencia de fila **sin que ningún
+repositorio haya desaparecido**.
+
+🔴 **`167-D4` — LA INSTRUCCIÓN DE LA NOMINACIÓN ERA INERTE EN ESTE ENTORNO.** Se pedía *«registrar
+el código HTTP»* y el código HTTP es **403 para los 185, incluidos los 4 que NO resuelven**. El
+proxy de este entorno devuelve 403 para el HTML de `github.com` (es la misma causa por la que
+`curl -sI` lleva 17 pasadas siendo 403 aquí). **Un canal cuyo valor es constante no separa nada:
+no distingue vivo de muerto, y si se hubiera usado SOLO él, el veredicto habría sido «185 de 185
+muertos».** ⇒ **El veredicto de `167-P1` descansa entero en `ls-remote`.** La nominación pedía el
+canal equivocado y **sólo se vio al correr los dos a la vez**; por eso se corrieron los dos.
+
+### Los 4 que de verdad no resuelven
+
+| Slug | HTTP | `ls-remote` |
+|---|---|---|
+| [`aiconec/garp-hotel`](https://github.com/aiconec/garp-hotel) | 403 | ❌ NO_RESUELVE |
+| [`beans69584/around-nippon`](https://github.com/beans69584/around-nippon) | 403 | ❌ NO_RESUELVE |
+| [`blip456/openskimap-planner`](https://github.com/blip456/openskimap-planner) | 403 | ❌ NO_RESUELVE |
+| [`gribadan/renttools`](https://github.com/gribadan/renttools) | 403 | ❌ NO_RESUELVE |
+
+**4 de 845 del catálogo barrido (0,47 %).** Para escribir «no existe» hacen falta **dos canales**
+(regla de la 166) y aquí sólo hay **uno útil**, así que estos cuatro quedan como
+**NO_RESUELVE, no como MUERTOS**. Segundo canal pendiente: **nominación 2 de la 168.**
+
+### `167-P2` ACIERTO a 12 de 27 — el RENOMBRE es la cuarta causa, y estaba ya en disco
+
+**12 de los 27 nombres VIEJOS del mapa de renombres de la pasada 164 (`pares27.tsv`) están entre
+los 185 «sin fila»:**
+
+`aleccaputo/ski-lift` · `all-hands-ai/openhands` · `amadeus4dev/amadeus-ruby` ·
+`anthonyrodrigues443/checkout-auditor` · `aperturelabsltd/rfidler` · `caiofelipe04/roteiro-de-viagem` ·
+`craveup-oss/opensource-loyalty` · `danatoku/travelcrm-suite` · `eurocontrol/pybada` ·
+**`facebook/prophet`** · **`google/transit`** · `ibm/cap`
+
+🔑 **6,5 % de los «sin fila» se explican con un fichero que esta KB ya tenía desde la 164.** Y el
+mecanismo queda probado, no supuesto: `repo:facebook/prophet` devuelve **422**, y **un solo 422 en
+un lote de 10 tumba la consulta entera**. ⇒ **El mapa de renombres no es documentación: es un
+PREDICTOR de qué slugs van a desaparecer del barrido.** Usarlo para pre-traducir los slugs antes de
+consultar habría evitado 12 ausencias de golpe.
+🔴 **Y dos de los doce son `facebook/prophet` y `google/transit`** — dos de los repositorios más
+conocidos del plano. **Si el barrido los da por ausentes, el problema nunca fue la cola del
+catálogo.**
+
 ## 2027-01-01 — pasada 166: 🥇🥇🥇 **26 archivados en el catálogo y 25 ya marcados — el catálogo de cabecera está sano y la podredumbre está en la cola**
 
 > **Serie de ruido #116.** Repos de infraestructura: **cero filas nuevas de descubrimiento** y
@@ -5718,6 +5781,7 @@ terceros ejecutado, 31.ª pasada consecutiva, y es política.**
 
 ### Lo que la flota tenía por cierto y esta pasada corrige
 
+> 🔒 **FILAS FALSAS POR DISEÑO (`166-G1`, protegidas en la pasada 167).** La columna marcada es la **CREENCIA QUE ESTA KB CORRIGE**, no una afirmación suya. **No reconciliar: «repararlas» destruye un aviso correcto.**
 | # | Lo que se creía | Lo medido aquí |
 |---|---|---|
 | `R62-5` | GPL-3.0 tiene tres cuerpos distintos en este plano (35.147 · 35.149 · 35.821 B) | **35.821 B es la de 35.149 EN CRLF**: 673 líneas, las 673 con retorno de carro; normalizada a LF da 35.148 B y, con el salto final, es **byte-idéntica**. ⇒ **Una longitud mide, en parte, la configuración de `git`** |
