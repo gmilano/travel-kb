@@ -13,6 +13,78 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 195: ✅ **Los 22 pares heredados son renombrados los 22 — y un filtro anti-ruido que rechaza por PREFIJO estuvo a punto de publicar un cero sobre un nombre citado 14 veces**
+
+> **Serie de ruido #490.** Cota `195-P4` ✅ **ACIERTO en 0** (pedía `[0,3]` NO renombrados).
+> Cota `195-P5` ✅ **ACIERTO en 571** (pedía `[560,640]` repositorios distintos).
+
+### `195-P4` — los 22 de la 192, re-verificados por HEAD: los 22 aguantan
+
+La 194 publicó 32 filas de alias verificando **sólo los 10 nuevos** y dejó **los 22 de la 192 como
+herencia declarada**. Hoy: **`git ls-remote … HEAD` sobre los 44 extremos, cada sonda REPETIDA**
+(`187-D3`, **88 sondas**), con **positivo y negativo en la misma corrida** (`pytorch/torchrec` ↔
+`meta-pytorch/torchrec` IGUAL; `valhalla/valhalla` ↔ `graphhopper/graphhopper` DISTINTO), **el positivo
+re-verificado antes de usarse** (`Patrón 488`). **Los 22 dan HEAD idéntico. Cero `NO_RENOMBRADO`, cero
+`NO_RESUELVE`, cero `INESTABLE`.**
+
+🔑 **Es el resultado aburrido que uno quiere y nunca celebra**, y acota a la 194: *«el mapa de la 192
+estaba incompleto»* era cierto en el sentido de **faltaban pares**, no en el de **los que había estaban
+mal**. Entre ellos, dos que importan al catálogo: **`ropensci/citesdb` → `ropensci-archive/citesdb`**
+(renombrado **de archivo**) y **`yealexchen/flyai` → `alibaba-flyai/flyai`** (el slug más citado de la KB).
+
+### 🔴🔴 `195-D5` — el defecto más instructivo de la pasada, y fabricó un CERO
+
+El índice de entidades descartaba el owner con `re.match(r'^(https?|www|\d+|[A-Za-z]$)')`.
+**`\d+` sin `$`, con `re.match`, casa el `0` inicial de `0xszilard`** ⇒ **todo slug cuyo dueño empieza
+por dígito desaparecía**: `0xszilard/…`, `0chu0/…`, `1sdv/…`, `1216-dev/…`.
+
+| | entradas | `0xszilard/voyagio` | lectura que producía |
+|---|---:|---:|---|
+| **v1** (rechaza por prefijo) | 5.000 | **0 apariciones** | 🔴 *«su nombre vivo no se cita NI UNA VEZ»* |
+| **v2** (`^…$`, token entero) | **5.081** | **14 apariciones** | ✅ **el vivo se cita MÁS que el retirado (14 vs 10)** |
+
+**Monotonía (`194-D4`): estrechar el filtro sólo puede AÑADIR entradas — +81 slugs, dirección POSIBLE.**
+🔴 **Coste evitado por poco: la tabla de deriva iba a titular «1 de 22 nombres vivos no aparece nunca»
+sobre un nombre citado 14 veces.** **Un cero es la celda que más se mira.** ⇒ `Patrón 517`.
+⚠️ **Y el filtro hacía falta:** `0/100`, `0/1.298` y `2024/1689` tienen forma de slug y no lo son —
+**693 cadenas así en el contenido.** **Lo que no vale es rechazar por PREFIJO lo que sólo es ruido cuando
+es el TOKEN ENTERO.** Es **`89-D6` en otra costura.**
+
+### `195-P5` — el corpus de cuerpos es un 12,3 % más pequeño que su denominador
+
+| Medida | Valor |
+|---|---|
+| Slugs del corpus (denominador de la 194) | **651** |
+| **Repositorios distintos tras des-duplicar** | **571** |
+| Ficheros sobrantes por duplicado | **80** (en **75** repositorios) |
+| Miembro dominante del lado duplicado | `0lucamarangon-qhse/green-claims-it`, **3 ficheros = 2,5 %** de los sobrantes |
+
+`repo()` es **copia LITERAL** de `dedup194.py:16` (`192-D6`, comparado línea a línea). **Controles:** los
+**4 casos a mano** de `dedup194.py` conservados sin tocar (3 positivos + 1 negativo) **más 2 positivos
+nuevos del corpus real** (`oracle__hospitality-api-docs__main__LICENSE.txt`,
+`visa_trusted-agent-protocol__main__LICENSE.md`), **verificados contra la población antes de usarse**
+(`Patrón 488`). **Control de monotonía dentro del instrumento:** el normalizador ensanchado da **566** ≤ 571 ✅.
+
+⚠️ **`Patrón 509`, los cuatro ejes, declarados antes de medir:** la 194 midió *«4 repositorios
+duplicados»* **sobre 39 filas `CLAUSULA`**; esto es **75 sobre 651**. **Alcance distinto, unidad igual,
+exclusiones ninguna, fronteras las mismas 4 sustituciones. NO se comparan como serie temporal.**
+
+### El catálogo, repos archivados y estado de fuente
+
+- **`.archived` sobre los 1.169: sin cambio esta pasada.** La 194 cerró en **56 (4,91 %)** con
+  extrapolación validada; **no se re-barre** (`193-D8` y presupuesto: `195-P2` consumió el canal `raw`).
+- 🔴 **Límite de entorno, re-sondado hoy, y con un dominio MÁS:** `gh api repos/{slug}` **403**;
+  `curl -sI` devuelve **`HTTP/1.1 200 Connection Established`** sobre un 404 conocido (**no es hallazgo:
+  es `139-P7` / `Patrón 305`, de hace 56 pasadas — se cita**); **y `eur-lex.europa.eu`,
+  `digital-strategy.ec.europa.eu` y ahora también `artificialintelligenceact.eu` devuelven 403 del
+  proxy.** **El tercero NO es institucional**, y la KB venía declarando el límite sólo para los `.europa.eu`.
+- ✅ **Canales que funcionan:** `gh api -X GET search/repositories` (trae `archived`, `pushed_at`,
+  `stargazers_count`, `license.spdx_id`), `raw.githubusercontent.com` (200/404 limpios) y
+  **`git ls-remote`, que no consume cuota de `gh`** — **método estándar de esta KB desde hace decenas de
+  pasadas (`agents/top.md:10`), citado y no re-anunciado.**
+
+---
+
 ## 2027-01-02 — pasada 194: ✅ **El barrido de `.archived` completo sobre los 1.169: 56 archivados, la extrapolación de la 193 acertó — y 33 de los 41 nuevos ya estaban marcados**
 
 > **Serie de ruido #482.** Cota `194-P4` ✅ **ACIERTO en 56** (pedía `[35,75]`; la 193 predijo **≈ 59**).

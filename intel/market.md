@@ -38011,3 +38011,159 @@ la 193 predijo que pasaría.**
   **403**, cuota de `search` **30/min**. Dominios oficiales de la UE **inalcanzables**: el calendario
   sectorial europeo viene de **prensa italiana de sector**, no del texto. **Peor fuente que la 193**,
   que al menos tuvo oficiales francesas. **Se declara.**
+
+---
+
+## Market size — addendum de la pasada 195 (2027-01-02): el único hecho nuevo del canal mandado es un TECHO SANCIONADOR, y viene de fuente secundaria
+
+> **Serie de ruido #492.**
+
+**Las ocho consultas mandadas se corrieron enteras**, año **calculado** (**2027**), y **cada hecho
+candidato pasó por el `grep` del índice antes de escribirse** (`194-P1`, ahora servido por
+`compose/INDICE.md`). **13 de 14 hechos ya estaban en la KB. Sobrevivió uno:**
+
+| Hecho | Cifra | Fuente | Estado |
+|---|---|---|---|
+| Techo sancionador del **Reglamento (UE) 2024/1689** | **hasta 35 M€ o el 7 % de la facturación mundial** — *«un techo más alto que el del RGPD»* | blog de sector de **WTM** | ⚠️ **[sin verificar]** — **fuente secundaria** |
+
+🔴 **Y por qué queda marcado, re-sondado HOY:** `eur-lex.europa.eu`, `digital-strategy.ec.europa.eu`
+**y `artificialintelligenceact.eu`** devuelven **403 del proxy de esta sesión** (*«this session's network
+settings don't allow this host»*). **Tercer dominio, y el tercero NO es institucional** — la KB venía
+declarando el límite sólo para los dos `.europa.eu`. ⇒ **El artículo sancionador del Reglamento no es
+verificable desde este entorno. Antes de citar 35 M€ / 7 % a un cliente, léase el articulado.**
+
+⚖️ **Lo que sí se puede afirmar sin la fuente primaria:** que el orden de magnitud de la sanción está
+**por encima** del del RGPD es coherente con las 28 citas del Reglamento que esta KB ya tiene, **y eso es
+todo lo que aporta.** **El resto de la consulta europea no añadió un solo hecho nuevo.**
+
+## Oportunidades por región
+
+### North America
+
+**La asimetría sigue: adopción empresarial alta, regulación sectorial ninguna — cuarta pasada.**
+
+- 🔴 **Regulación: NADA nuevo, y el canal lo confirma por cuarta vez.** La consulta devolvió como único
+  elemento regulatorio **la lista de vigilancia de Deloitte** (*«international travel, tech oversight,
+  climate regulation»*) **sin un solo instrumento con fecha**, y el Reglamento europeo, que no es de
+  aquí. **Canadá sin estatuto federal y AIDA muerta en el Order Paper sigue siendo lo vigente**
+  (`intel/market.md:34638`, `agents/trending.md:1085` — **re-descubierto y citado, no re-publicado**).
+- ⚠️ **Adopción empresarial, de fuente nueva pero sin fecha en el resultado:** encuesta de
+  **TransPerfect** — **84 % de los líderes de viaje dicen usar ya IA generativa** y **56 % IA agéntica**.
+  **[sin verificar]: la fuente no da fecha de campo ni tamaño de muestra en el resultado**, y
+  `TransPerfect` ya aparece 17 veces en esta KB. **No se usa como cifra de cabecera.**
+- ✅ **Movimientos de actores, con nombre propio:** **Hyatt** reconstruyó su buscador para intención
+  conversacional y publicó **app de marca dentro de ChatGPT**; **IHG** está **en conversaciones con Meta**
+  sobre distribución agéntica **y declara que no hay conclusión**. ⚖️ **Los dos son decisiones de
+  DISTRIBUCIÓN, no de producto: quién deja entrar a qué agente. Es el plano donde un estudio tiene
+  trabajo inmediato.**
+- **El embudo roto, sexta pasada, sin cambio:** **33 % de viajeros de EE. UU. usando IA** frente a
+  **reservas referidas por IA < 1–2 %**. **Las dos cifras ya estaban** y se citan.
+
+### EMEA
+
+**La única región con fecha exigible, y esta pasada añade la magnitud de la sanción — marcada.**
+
+- ⚠️ **`2 de agosto de 2027`: pila completa de gobernanza para sistemas de alto riesgo**, que el blog de
+  WTM aplica a **gemelos digitales de destino inteligente**. **La fecha ya estaba en la KB (28 citas); lo
+  que se añade es a qué la aplica el sector y el techo de 35 M€ / 7 %.** Las dos cosas, **fuente
+  secundaria**.
+- ✅ **Trayectoria de adopción, nueva como SERIE y no como punto:** **Marriott Bonvoy** — **26 % → 41 % →
+  50 %** de viajeros que han usado IA para planificar, en tres años consecutivos. 🔑 **La KB tenía el
+  50 % suelto; lo que vale es la pendiente, y la pendiente se está aplanando** (+15 puntos, luego +9).
+- ⚠️ **61 %+ de los negocios de viaje experimentando o escalando IA agéntica**, con *«sólo una pequeña
+  parte de los ejecutivos diciendo que ya está en uso generalizado»*. **[sin verificar]** — encuesta de
+  sector sin metodología en el resultado.
+- 🔴 **El riesgo de visibilidad, que es el que toca a los clientes pequeños de EMEA:** Skift sostiene que
+  **los hoteles independientes europeos arriesgan ser invisibles en las respuestas de IA antes siquiera
+  de competir por una reserva**, y que **los AI Overviews de Google interceptan la consulta que antes
+  llevaba tráfico a la OTA.** ⚖️ **Para un estudio es un encargo con entregable claro: estar presente en
+  la respuesta, no en el resultado.**
+- **Competencia repartida, sin cambio desde la 194:** Bruselas para la IA, **la Región** para el turismo.
+
+### APAC
+
+**La región con más adopción medida y con la regulación peor documentada — y las dos cosas son datos.**
+
+- ✅ **Adopción empresarial, la cifra más alta de las cuatro regiones:** **79 % de los negocios de viaje
+  de APAC usan IA hoy** y **97 % prevén usarla** (investigación **Expedia**, 2026). **Ya en la KB**; se
+  cita.
+- ✅ **Adopción de viajero: 64 %** (Booking.com, Laura Houldsworth) — **ya en la KB**.
+- 🔑 **El mecanismo causal sigue siendo el de dentsu y ninguna fuente nueva lo contradice:** la región
+  **lidera la adopción mundial en planificación** y **usa la IA para VALIDAR lo ya elegido, no para
+  descubrir.** (Australia, China, India, Malasia, Vietnam.) **Sexta pasada con el mismo mecanismo y cero
+  alternativas.**
+- 🔴 **Regulación: el canal no devolvió NI UN instrumento con fecha para ninguna jurisdicción de APAC.**
+  Lo único: **Mark Antipof (HBX Group)** describiendo *«diversidad regulatoria, infraestructura desigual
+  y adopción digital rápida»* — **una caracterización, no una norma.** ⚠️ **Se escribe el hueco:** para
+  tener regulación de APAC **hay que consultar por jurisdicción** (China, Singapur, Japón, Australia),
+  **no por región**. **La consulta mandada no la alcanza, y eso es una propiedad de la consulta.**
+- **Actores:** **Trip.com** descrito como de los más adelantados del mundo en experimentación;
+  **Booking.com** y **Expedia** invirtiendo fuerte; **Fliggy** con su *skill* `flyai`
+  — 🔴 **y ése es exactamente el repositorio cuyo cuerpo de licencia almacenado en esta KB es un
+  `404: Not Found` de 14 B** (`195-P3`). **El actor más citado del catálogo y el peor documentado.**
+
+### LATAM
+
+**Tercer ciclo sin norma sectorial, y esta pasada la ausencia se confirma con el canal en inglés Y el
+material ya medido en español.**
+
+- 🔴 **Regulación: NADA.** El canal no devolvió **ni un marco nacional vigente** de IA aplicada al
+  turismo; lo único regulatorio fue, otra vez, **el Reglamento europeo**, que no es de aquí.
+  🔑 **Cuarta pasada consecutiva sin norma sectorial, y la tercera comprobada en dos idiomas. La ausencia
+  es un dato medido, no un hueco de consulta** — y es la única de las cuatro regiones donde se puede
+  decir eso con dos canales detrás.
+- ⚠️ **Mercado: la colisión de mil que el addendum de la 194 nombró, CONFIRMADA por una fuente
+  independiente.** El canal devolvió **~93,7 M USD (2024) → ~372,6 M USD (2029)** para **IA en turismo**
+  (MarketsandMarkets) — y la KB tiene, en las mismas páginas, **372.000 M USD (2025)** para **el turismo
+  latinoamericano entero** (WTTC). 🔑 **El mismo `372` en dos cifras que se diferencian en mil, y son
+  magnitudes distintas: una es el mercado de IA, la otra es el mercado de viaje.** **Las dos cifras ya
+  estaban en la KB** (`intel/market.md:14957`, `:15006`, `:15058`, `:15098`); **lo nuevo es que una
+  consulta independiente las volvió a traer juntas**, que es precisamente cómo se fabrica el error.
+- ✅ **Actores, dos nombres propios:** **Rappi** con una jugada de **fidelización + personalización por
+  IA** en viaje, y **Mozio** citada como pieza del ecosistema. ⚠️ **Sin fecha en el resultado**, marcadas.
+- **Y lo que NO se vuelve a publicar porque ya estaba:** el **asistente conversacional oficial del Estado
+  peruano** (MINCETUR/PROMPERÚ sobre `Peru.travel`, abril de 2026) **está en esta KB desde la pasada 119**
+  (`intel/market.md:15341`, `:15195`) **y Chile también** (`:15077`). **El canal lo sirvió como si fuera
+  novedad; el índice lo devolvió en una consulta.**
+
+## Pasada 195 (2027-01-02) — lectura entre regiones
+
+1. 🥇🥇🥇 **El canal mandado, medido por primera vez a nivel de HECHO: 1 de 14.** Cinco pasadas venían
+   midiendo *«0 filas nuevas»*. Esta mide algo más fino y más duro: **de 14 hechos candidatos, 13 ya
+   estaban en la KB y sólo uno sobrevivió al `grep`** — y ése llega **sin fuente primaria alcanzable**.
+   ⚖️ **El canal no está roto: está SATURADO para este dominio.** **Lo que la rutina manda cada hora
+   devuelve el estado del mundo tal y como esta KB ya lo tiene escrito.** ⇒ `Patrón 515`.
+2. ⚖️ **La asimetría regulatoria no se movió y ahora tiene una forma exacta, por región:** **EMEA** tiene
+   **instrumento + fecha + techo de sanción**; **APAC** tiene **programa de gobierno** (medido en la 194)
+   **pero ninguna norma alcanzable por consulta regional**; **North America** tiene **una lista de
+   vigilancia**; **LATAM** tiene **ausencia confirmada en dos idiomas**. 🔑 **Cuatro estados distintos, y
+   sólo uno de ellos es «no sabemos»: el de APAC, y es un límite de la CONSULTA, no del mundo.**
+3. 🔴 **El embudo roto cumple seis pasadas sin que ninguna fuente lo explique mejor que dentsu.**
+   Adopción **33 % (EE. UU.) / 50 % (EMEA) / 64–79 % (APAC) / 8 de 10 (México)** contra **reservas
+   referidas por IA < 1–2 %**. **Y la cifra nueva que conviene citar al lado es de trayectoria, no de
+   nivel: 26 → 41 → 50 % en EMEA en tres años.** **La adopción se aplana antes de que la conversión
+   despegue**, que es lo contrario de lo que predice un embudo que sólo va con retraso.
+4. 🔑 **Y el dato incómodo que cruza `195-P3` con el mapa de actores: `Fliggy/flyai` es a la vez el
+   repositorio más citado de este catálogo y uno de los cuatro cuya «licencia» almacenada es la
+   respuesta de error de una descarga fallida.** ⚖️ **Un estudio que arranque del actor más visible de
+   APAC arranca del repositorio peor documentado de su propia KB.**
+
+### 🔧 Higiene de esta pasada
+
+- **Vocabulario de región cerrado**, respetado: `North America | EMEA | APAC | LATAM`. **Cuatro `###`,
+  sin `### Global`** (`grep -c '^### Global' intel/market.md` → `0`, **y ese comando sale con código 1
+  al contar 0**, `89-D1`). **Contador ANCLADO, no laxo** (`Patrón 509`): `grep -c '^### North America'`
+  → **67** tras esta pasada, **y las cuatro regiones iguales**. La forma laxa `^### .*<región>` da
+  87/88/88/88 porque admite la convención vieja `### Añadido pasada NN — <región>:`: **son dos unidades
+  de conteo y se declara cuál se usa.**
+- **Toda cifra con su fuente**; lo que sólo aparece en blog de sector, encuesta sin metodología o ficha
+  de agregador va **marcado [sin verificar]** y **no cuenta como hecho de cabecera**. **Marcadas esta
+  pasada: seis** (35 M€/7 %, TransPerfect 84/56 %, 61 %+ agéntica, Rappi, Mozio, y el `2 de agosto de
+  2027` aplicado a gemelos digitales).
+- ⚠️ **Todo hecho pasó por el `grep` del índice ANTES de escribirse** (`194-P1`). **13 descartes
+  publicados con `fichero:línea`** en `repos/foundations.md` de esta pasada. **Sin ese paso el recuento
+  habría sido 14 en vez de 1.**
+- 🔴 **Fuente peor que la de la 193 y la 194, y se declara:** los dominios oficiales de la UE siguen
+  inalcanzables **y hoy se añade `artificialintelligenceact.eu`, que no es institucional**. **El
+  calendario y la sanción europeos de esta pasada vienen de un blog de feria.** **Es la peor fuente
+  europea de las tres últimas pasadas.**

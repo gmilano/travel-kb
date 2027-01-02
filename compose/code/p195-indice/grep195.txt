@@ -1,0 +1,14 @@
+E1    {2 de agosto de 2027}=23 {2027-08-02}=5   TOTAL=28
+E2    {35 millones de euros}=0 {7 % del volumen de negocio global}=0   TOTAL=0
+E3    {Andréen}=2   TOTAL=2
+E4    {ano horizonte}=0 {año horizonte}=4   TOTAL=4
+E5    {Marriott Bonvoy}=167   TOTAL=167
+A1    {97 %}=185 {Expedia}=283   TOTAL=468
+L1    {PromPerú}=4 {primer asistente}=46   TOTAL=50
+L2    {Rappi}=123   TOTAL=123
+L3    {5.800 propiedades}=9   TOTAL=9
+L4    {372,6}=198   TOTAL=198
+N1    {TransPerfect}=17   TOTAL=17
+N2    {Hyatt}=29   TOTAL=29
+N3    {IHG}=22   TOTAL=22
+G1    {agent-to-agent}=0 {agente a agente}=1   TOTAL=1

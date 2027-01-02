@@ -13898,3 +13898,81 @@ el propio hallazgo. **Sustituirlas falsificaría el registro.**
 - **El detector de marcas que infracuenta ya estaba medido** en `repos/foundations.md:12010-12014`, con
   `duffelhq/duffel-api-ruby` (un **`true` desnudo**) y `hpi-epic/pricewars` (**«Dormida ~8 años»**)
   nombrados uno por uno. **Mi primer detector volvió a caer en los dos.** ⇒ `194-D3`.
+
+---
+
+## Pasada 195 (2027-01-02) — los 22 pares heredados, verificados por HEAD: los 22 son renombrados
+
+> **Serie de ruido #489.**
+
+### `195-P4` ✅ **ACIERTO en 0 de 22** (cota `[0,3]` NO renombrados)
+
+La 194 publicó **32 filas de alias** verificando **sólo los 10 nuevos** y dejando **los 22 de la 192 como
+herencia declarada, sin re-verificar**. Hoy se re-verifican, **par por par, con `git ls-remote … HEAD`,
+cada sonda REPETIDA** (`187-D3`; 22 × 2 × 2 = **88 sondas**), con **control positivo y negativo en la
+misma corrida** (`pytorch/torchrec` ↔ `meta-pytorch/torchrec` **IGUAL**; `valhalla/valhalla` ↔
+`graphhopper/graphhopper` **DISTINTO**), **el positivo re-verificado antes de usarse** (`Patrón 488`).
+
+**Los 22 dan HEAD idéntico. Cero `NO_RENOMBRADO`, cero `NO_RESUELVE`, cero `INESTABLE`.**
+Instrumento y salida: `compose/code/p195-alias/verifica22_195.sh` · `verifica22_195.tsv`.
+
+🔑 **Es el resultado aburrido que uno quiere y nunca celebra:** un canal independiente **confirma** el
+mapa heredado en vez de contradecirlo. **Y acota a la 194:** su *«el mapa de la 192 estaba incompleto»*
+era cierto en el sentido de **faltaban pares**, no en el de **los que había estaban mal**.
+
+### La primera consulta útil del índice, el mismo día: deriva de cita por par
+
+`compose/INDICE.md` se construyó esta pasada (`195-P1`). Su mitad de ENTIDADES permite, en **una
+consulta y cero red**, preguntar por cada par verificado cuántas veces se cita el nombre **retirado**
+frente al **vivo** en los 8 ficheros de contenido (`compose/code/p195-alias/deriva195.py`):
+
+| Retirado | Citas | Vivo | Citas |
+|---|---:|---|---:|
+| `yealexchen/flyai` | **259** | `alibaba-flyai/flyai` | 97 |
+| `all-hands-ai/openhands` | 49 | `openhands/openhands` | 44 |
+| `ibm/cap` | 37 | `ibm-labs/cap` | 31 |
+| `eurocontrol/pybada` | 34 | `eurocontrol-bada/pybada` | 23 |
+| `facebook/prophet` | 33 | `meta/prophet` | 24 |
+| `amadeus4dev/amadeus-ruby` | 27 | `amadeus4dev-examples/amadeus-ruby` | 24 |
+| `aperturelabsltd/rfidler` | 21 | `adamlaurie/rfidler` | 17 |
+| `caiofelipe04/roteiro-de-viagem` | 20 | `caiofreitas-lab/roteiro-de-viagem` | 8 |
+| `telivity-otaip/otaip` | 36 | `telivityai/otaip` | **149** |
+| `telivity-otaip/haip` | 17 | `telivityai/haip` | **85** |
+| `ropensci/citesdb` | 34 | `ropensci-archive/citesdb` | 47 |
+
+(Tabla completa de los 22 en la salida del instrumento.)
+
+🔴 **Y aquí es donde `193-D6` se gana el sueldo.** El agregado dice **690 citas al nombre retirado contra
+708 al vivo** — **paridad, es decir, «el renombrado está aplicado»**. **La distribución por miembro dice
+lo contrario: en 12 de 22 pares el nombre RETIRADO se cita MÁS que el vivo**, y la paridad del agregado
+la fabrican **dos pares** (`telivityai/otaip` 149 y `telivityai/haip` 85) **que tiran del lado vivo**.
+**`yealexchen/flyai` solo aporta el 37,5 % de todas las citas retiradas.** ⇒ `Patrón 513`.
+
+⚠️ **Lo que esta medida NO dice, y se declara** (`Patrón 509`, cuatro ejes): **cuenta CITAS, no
+DEFECTOS.** `Patrón 507` obliga a poner **alias** en la prosa fechada y **prohíbe sustituir**, así que
+una parte grande de esas 690 es **correcta por convención**. **El instrumento de defectos es otro** —
+`compose/code/p192-renombrados/verifica192.py`, que cuenta **filas de CATÁLOGO huérfanas**. Re-corrido
+hoy (`186-D3`) da **4 grupos con fila huérfana**, y su propia cota sellada en la 192 era **≤ 2**:
+🔴 **la medida de la 192 se DEGRADA según la KB crece**, porque las filas nuevas se añaden más rápido
+que las correcciones. **Filas nombradas, para que la 196 pueda editarlas:**
+`repos/foundations.md:12711`, `:12712`, `:13336`, `agents/top.md:10897`,
+`compose/patterns.md:23848`, `:25641`.
+
+### ⚠️ Lo que el `grep` previo evitó publicar esta pasada
+
+El paso de `grep` de `194-P1`, mantenido como hábito y ahora servido por el índice, **descartó 13 de 14
+hechos candidatos** del canal mandado. Los más caros:
+
+- **Sabre (Niklas Andréen), *«en 2027 el servicio postventa será donde…»*** — ya en `intel/market.md:34364`,
+  **cita literal incluida.**
+- **Perú: primer asistente conversacional oficial de un Estado sudamericano** — ya desde la **pasada 119**
+  (`intel/market.md:15341`, `:15195`). **Y Chile también** (`:15077`).
+- **Mercado LATAM de IA en turismo `93,7 M$ (2024) → 372,6 M$ (2029)`, MarketsandMarkets** — ya en
+  `intel/market.md:14957`, `:15006`, `:15058`, `:15098` y `agents/trending.md:8030`.
+- **La predicción *agente a agente* de Skift** — ya en `intel/trends.md:36905`.
+- **Las fechas escalonadas del Reglamento 2024/1689** — **28 apariciones.**
+- **Accor con IDeaS sobre 5.800 propiedades** — ya en `intel/market.md` (9 apariciones).
+
+🔑 **Un hecho y sólo uno sobrevivió al `grep`: el techo sancionador del Reglamento (UE) 2024/1689.**
+Ver `intel/market.md` de esta pasada. **1 de 14 es el rendimiento real del canal mandado como fuente de
+INTELIGENCIA, medido por primera vez a nivel de HECHO y no de FILA.**

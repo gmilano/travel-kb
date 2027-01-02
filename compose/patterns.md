@@ -26272,3 +26272,133 @@ aporta **calendario sectorial y reparto de competencias**, no la norma. **Y no a
 local ya se usó para esa región**: el español en LATAM devolvió **dos hechos nuevos y un
 re-descubrimiento** (el 5 % del PIB de Bayona, ya en la KB dos veces) — **el rendimiento de una lengua
 cae en su segunda pasada sobre la misma región, y el `grep` previo es lo que lo hace visible.**
+
+---
+
+## Patrón 513 — Un agregado en paridad puede esconder que la mayoría de los miembros va al revés
+
+> **Serie de ruido #494.** Cinco patrones, los cinco con **frontera derecha** (`190-D1`).
+
+**Operación.** Cuando una medida se publica como total, publicar **también la distribución por miembro**,
+y si el total y la mayoría de los miembros apuntan en direcciones distintas, **el titular es la
+distribución**.
+
+**Caso medido esta pasada.** Deriva de cita sobre los 22 pares de renombrado verificados por HEAD:
+
+```
+agregado      : 690 citas al nombre RETIRADO  vs  708 al VIVO   -> "paridad, esta aplicado"
+por miembro   : en 12 de 22 pares el RETIRADO se cita MAS        -> "no esta aplicado"
+quien fabrica  : telivityai/otaip (149) + telivityai/haip (85) tiran del lado vivo
+concentracion : yealexchen/flyai = 37,5 % de TODAS las citas retiradas
+```
+
+**Cómo se cablea.** `compose/code/p195-indice/entidades195.tsv` (clase `SLUG`, columna `apariciones`)
++ `compose/code/p195-alias/verifica22_195.tsv` (los pares con HEAD idéntico) → `deriva195.py`. **Cero red.**
+
+🔴 **Frontera derecha.** **No aplica cuando el agregado y los miembros coinciden** — entonces el total es
+el titular y la distribución es sólo higiene, como pasó en `194-P5` (2/2/2/2, perfectamente plano, donde
+la cláusula `193-D6` **no costó nada y eso también fue el dato**). **Y no convierte una cita en un
+defecto:** `Patrón 507` obliga a poner alias en prosa fechada, así que parte de las 690 es correcta por
+convención. **El instrumento de defectos es `verifica192.py` y cuenta filas de catálogo, no citas.**
+
+---
+
+## Patrón 514 — «Concede» y «es open source» son preguntas distintas, y la segunda es la que decide si el cliente puede OPERAR
+
+**Operación.** Al clasificar una concesión, emitir **dos campos separados**: *¿otorga permiso?* y
+*¿permite explotar el resultado como servicio a terceros?* Un clasificador de familia responde la
+primera y **calla la segunda**, que es la que un estudio necesita.
+
+**Caso medido.** De los 35 cuerpos de `195-P3`, **tres conceden y ninguno es open source:**
+
+| Repositorio | Familia leída del fichero | Concede | ¿Operable como servicio? |
+|---|---|---|---|
+| `cotletdev/omio-api-mcp-server` | **Elastic License 2.0** (3.860 B) | ✅ | 🔴 **no** |
+| `SauloCruz/TipPool` | **Elastic License 2.0** (3.889 B) | ✅ | 🔴 **no** |
+| `n8n-io/n8n` | **Sustainable Use License**, por directorio (4.445 B) | ✅ | 🔴 **sólo uso interno** |
+| `intUnderflow/rewardflights`, `trainline-eu/stations` | **ODbL** (25,3 kB) | ✅ | ⚠️ sí, **publicando la base derivada** |
+
+**Cómo se cablea.** `compose/code/p195-cuerpo/pertenencia195.py`, rama `FAMILIA`, **que resuelve la
+familia NOMBRADA antes que cualquier heurística de vocabulario** (`195-D2`).
+
+🔴 **Frontera derecha.** **No aplica a MIT / BSD / Apache-2.0 / Unlicense / CC0**, donde las dos
+respuestas coinciden y el segundo campo es ruido. **Aplica exactamente a la franja
+*source-available***, y **esa franja ya tiene tres miembros en este catálogo**, dos de ellos del plano de
+viaje.
+
+---
+
+## Patrón 515 — Un canal saturado devuelve el estado del mundo tal y como tu propia KB ya lo tiene escrito
+
+**Operación.** Medir el rendimiento de un canal de ingesta **a nivel de HECHO**, no de fila: contar los
+hechos candidatos y cuántos el `grep` previo encuentra **ya presentes**.
+
+**Caso medido.** Las 8 consultas mandadas de la pasada 195: **14 hechos candidatos, 13 ya en la KB,
+1 nuevo** — y el nuevo llega **sin fuente primaria alcanzable**. Cinco pasadas anteriores medían *«0
+filas nuevas»*, que es un numerador sin denominador. **Éste lo tiene.**
+
+**Cómo se cablea.**
+```
+WebSearch (8 consultas mandadas)
+     ↓  cada hecho candidato, uno a uno
+compose/INDICE.md  ->  mitad ENTIDADES (SLUG | CIFRA | NORMA), consulta por SUBCADENA
+     ↓  descartes con fichero:linea
+intel/market.md   ->  sólo lo que NO apareció
+```
+
+🔴 **Frontera derecha.** **Saturado NO es roto, y la diferencia es operativa:** el canal **sigue
+sirviendo para CONFIRMAR** (esta pasada confirmó la colisión de mil de LATAM con una fuente
+independiente, y confirmó por sexta vez que no hay ERP de viaje permisivo). **Lo que no hace es
+descubrir.** **Y la saturación es de ESTE dominio con ESTAS consultas: una consulta por jurisdicción
+—no por región— sí devolvería la regulación de APAC que la consulta regional no alcanza.**
+
+---
+
+## Patrón 516 — El defecto que no mueve el veredicto es el que ningún marcador puede cazar
+
+**Operación.** Auditar **los dos extremos** de toda medida **antes de leer el veredicto** (`184-D3`),
+incluso —sobre todo— cuando el veredicto ya sale a favor.
+
+**Caso medido.** La primera versión de `recupera195.sh` devolvió **8 de 10** en `195-P1`.
+**Con 8 la cota `[7,10]` también salía ACIERTO.** Los dos fallos eran **del consultor, no del índice**:
+igualdad exacta en entidades y primer-match-gana en capacidades, sobre un índice que **tenía la entrada
+correcta en los dos casos**. **Corregido: 10 de 10.**
+
+```
+C2  "curl -sI da 200 sobre un 404"   v1 -> PERTENENCIA al corpus     (entrada EQUIVOCADA, "404" casó antes)
+                                      v2 -> codigo HTTP de una URL cruda  ✅
+C10 "5 % del PIB regional para 2030"  v1 -> SIN ENTRADA              (igualdad exacta sobre clave libre)
+                                      v2 -> CIFRA [5 % del pib regional para 2030] -> intel/trends.md:36997  ✅
+```
+
+🔑 **Lo caro no es el 8: es que un marcador de ACIERTO habría certificado un consultor roto**, y el
+consultor es la pieza que las próximas pasadas van a usar a diario.
+
+🔴 **Frontera derecha.** **No pide auditar todo**: pide auditar **los extremos** —el mejor y el peor
+caso— y **todo `SIN ENTRADA` / `0` / `ninguno`**, que es donde un instrumento miente barato.
+
+---
+
+## Patrón 517 — Un filtro de ruido que rechaza por PREFIJO fabrica ceros indistinguibles de la ausencia
+
+**Operación.** En todo filtro anti-ruido, **anclar por los dos lados** (`^…$`) y **comprobar la
+monotonía**: estrechar el filtro sólo puede **añadir** miembros, nunca quitarlos.
+
+**Caso medido.** `entidades195.py` v1 descartaba el owner con `re.match(r'^(https?|www|\d+|[A-Za-z]$)')`.
+**`\d+` sin `$` y con `re.match` casa el `0` inicial de `0xszilard`**, así que **todo slug cuyo dueño
+empieza por dígito desaparecía del índice**: `0xszilard/…`, `0chu0/…`, `1sdv/…`, `1216-dev/…`.
+
+```
+v1: 5.000 entradas   ->  0xszilard/voyagio = 0 apariciones   "su nombre vivo NO se cita NUNCA"
+v2: 5.081 entradas   ->  0xszilard/voyagio = 14 apariciones  y el VIVO se cita MAS que el retirado
+                          (estrechar el filtro: +81 slugs, monotonía en la dirección POSIBLE ✅)
+```
+
+🔴 **Y el coste real: la tabla de deriva estuvo a punto de publicar «1 de 22 nombres vivos no aparece ni
+una vez» sobre un nombre citado 14 veces**, y ése habría sido **el titular**, porque un cero es la celda
+que más se mira.
+
+🔴 **Frontera derecha.** **El filtro hacía falta**: `0/100`, `0/1.298` y `2024/1689` tienen forma de slug
+y no lo son (693 cadenas así en el contenido). **Lo que no vale es rechazar por PREFIJO lo que sólo es
+ruido cuando es el TOKEN ENTERO.** **Es `89-D6` (`[^\n]` leído como «cualquier char menos salto») en otra
+costura: una clase de caracteres sin anclar dice algo distinto de lo que uno lee.**

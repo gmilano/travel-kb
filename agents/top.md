@@ -13389,3 +13389,76 @@ La nominación 5 de la 193 lo puso de ejemplo de *«MIT sin línea de título»*
 > `| wcampbell0x2a/asterix-rs | LICENSE-MIT | MIT sin línea de título | 15 | 2025-04-27 | MIT ✅ coincide |`
 
 **Se cita, no se re-publica** (`193-D3`, ahora `Patrón 505`). Es el disparo `C3` de `194-P1`.
+
+---
+
+## Pasada 195 (2027-01-02) — cero filas nuevas, sexta vez, y ahora el cero tiene índice
+
+> **Serie de ruido #487.** Publicada desde `max(máximo local LEÍDO por etiqueta 486) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, que es el contador de `retail`, **ni desde el campo
+> `travel` de `rotation.json` (23, 463 ids por debajo)**. `noise_series_semantics` prohíbe leer el
+> primero como global. **Décima pasada publicando desde la serie propia.**
+
+**Las ocho consultas obligadas de la rutina, corridas enteras.** Año **calculado**, no fijado: **2027**.
+**Canal global como fuente de FILAS: 0 — sexta pasada consecutiva, y se escribe el cero** en vez de
+rellenar hasta el mínimo de 5 que pide la rutina.
+
+### Lo que devolvió el canal global, y por qué no hay fila
+
+La consulta `top open source AI agents travel 2027 github MIT` devolvió **`yealexchen/flyai`,
+`Azure-Samples/azure-ai-travel-agents`, `nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`,
+`tonykipkemboi/trip_planner_agent`** y un puñado de demos de 1–4★. **Los cinco primeros ya están en el
+censo de esta KB**, y el `grep` previo lo dice con `fichero:línea` en una sola consulta — que es para lo
+que se construyó `compose/INDICE.md` esta misma pasada.
+
+🔴 **Y el hallazgo de método que el buscador regala, por sexta pasada:** la consulta sigue sirviendo
+**`github.com/yealexchen/flyai`**, el nombre que **GitHub ya retiró**. Verificado hoy por `ls-remote`:
+`yealexchen/flyai` y `alibaba-flyai/flyai` **tienen el mismo HEAD** (`195-P4`, par 6 de 22). **El índice
+web va por detrás del renombrado y un catálogo que se alimente de él importa nombres muertos.**
+
+### Las 35 filas que `194-P3` dejó en `NINGUNO`, clasificadas por PERTENENCIA (`195-P3` ✅)
+
+**Regla de pertenencia sellada ANTES de abrir un cuerpo** (`compose/predictions_pasada195.md`): un
+fichero pertenece al corpus de concesiones **si y sólo si otorga permisos a un tercero sobre la obra**.
+
+| Clase | Filas | ¿Pertenece? | Qué es |
+|---|---|---|---|
+| `CONCESION_REAL` | **7** | ✅ sí | cláusula de permiso explícita |
+| `CONCESION_REAL_ODBL` | **2** | ✅ sí | **ODbL**, copyleft de BASE DE DATOS con *share-alike* |
+| `CONCESION_REAL_ELASTIC` | **2** | ✅ sí | **Elastic License 2.0** — concede, pero **no es open source** |
+| `DEDICACION_DOMINIO_PUBLICO` | **2** | ✅ sí | `CC0 1.0` y **Unlicense** |
+| `CONCESION_REAL_SUSTAINABLE` | **1** | ✅ sí | `Sustainable Use License` (n8n), **alcance partido** |
+| `404_ALMACENADO` | **4** | 🔴 no | el cuerpo **`404: Not Found`, 14 B**, guardado como si fuera licencia |
+| `AVISO_COPYRIGHT` | **4** | 🔴 no | *«All rights reserved»* sin cláusula de permiso |
+| `SIN_CLAUSULA_DE_PERMISO` | **4** | 🔴 no | aceptación de términos que **no están en el fichero** |
+| `MANIFIESTO` | **4** | 🔴 no | `pyproject.toml` / `Cargo.toml` (`Patrón 279`) |
+| `PARAMETROS_PLANTILLA` | **3** | 🔴 no | `YEAR: 2022` / `COPYRIGHT HOLDER: Ipea` **y nada más** |
+| `README` | **1** | 🔴 no | `ARB_odoo_odoo__master__README.md` |
+| `NOTICE` | **1** | 🔴 no | `stev-0/TransXChange2GTFS`, 117 B |
+
+**21 de 35 NO PERTENECEN** ⇒ cota `[20,35]` ✅ **ACIERTO**. **Ninguna clase pasa del 50 %** (la mayor es
+`CONCESION_REAL` con 20,0 %), así que el guardia de dominancia que el sobre declaró **no llegó a
+disparar** — pero estaba puesto antes de medir (`193-D6`).
+
+⚠️ **Las dos clases NO son nuevas y se citan en vez de re-anunciarse** (`193-D3`): el cuerpo de 404 de
+14 B entrando al corpus como licencia ya está en **`agents/top.md:6132`** y **`agents/trending.md:5188`**;
+el fichero de parámetros de plantilla, en **`agents/top.md:12187`** y **`:12059`**. **Lo nuevo es el
+recuento sobre este corpus, y es lo único que se sella.**
+
+🔑 **El caso que vale por los otros 34: `yealexchen_flyai` es uno de los cuatro cuerpos de 14 B.** Es
+decir, **el slug más citado del catálogo** (*«153 ficheros de esta KB lo citan»*, `agents/top.md:11213`;
+**259 apariciones** según el índice de entidades de hoy) **tiene como «licencia» almacenada la respuesta
+de error de una descarga fallida.**
+
+### Cuatro filas que merecen una advertencia de licencia, no una fila de agente
+
+| Repositorio | Lo que dice su fichero | Por qué importa a un estudio |
+|---|---|---|
+| `cotletdev/omio-api-mcp-server` | **Elastic License 2.0** (3.860 B, leído) | Concede, **pero prohíbe ofrecerlo como servicio gestionado a terceros**. **No es open source** y un badge no lo dice |
+| `SauloCruz/TipPool` | **Elastic License 2.0** (3.889 B, leído) | Idem. **Dos repositorios del plano de viaje bajo ELv2 y ninguno marcado como tal en este catálogo** |
+| `n8n-io/n8n` | *«Portions of this software are licensed as follows»* (4.445 B) | **Concesión PARTIDA por directorio.** La KB lo cita como base de automatización: **el alcance hay que leerlo por carpeta, no por repositorio** |
+| `visa/trusted-agent-protocol` | *«By using, downloading, or installing this code, you agree to the terms»* (398 B) | 🔴 **Los términos NO están en el fichero.** Es un puntero a una aceptación, no una concesión. **Y aparece TRES veces en el corpus** bajo la doble convención de nombre |
+
+⚖️ **Para el plano de pago agentic que esta KB abrió en la tercera pasada, `visa/trusted-agent-protocol`
+es pieza de referencia — y su concesión no es legible desde el repositorio.** **Eso se declara en la
+fila, no se resuelve.**

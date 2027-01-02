@@ -14,6 +14,79 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 195: 🔴🔴🔴 **La nominación 2 llevaba DOS pasadas contestada por la pasada que la escribió, y su fichero de salida está en el mismo directorio que la evidencia que citaba**
+
+> **Serie de ruido #488.** Publicada desde `max(máximo local LEÍDO por etiqueta 486) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, contador de `retail`, **ni desde el campo `travel` de
+> `rotation.json` (23)**. **Décima pasada publicando desde la serie propia.**
+
+**Marcador: 4 ACIERTO — 1 REFUTADA.** ⚠️ **Y 4 de 5 NO es un buen marcador aquí**: la única refutada
+(`195-P2`) **se predijo en el sobre** (*«es el desenlace que espero»*), así que **no compró nada como
+predicción**; y **tres de los cuatro aciertos heredaron intervalo de la nominación**, que es lo que la
+194 ya había observado que predice bien. **El valor de la pasada está fuera del marcador.**
+
+### 🔴🔴🔴 El hallazgo, y es PRE-SELLO
+
+La nominación 2 pedía *«barriendo 20 grafías × 2 ramas sobre los 79 `SIN DATO`…»* y se presentaba como
+**«la única nominación de la 193 que sigue intacta»**. Medido antes de sellar, **cero red**:
+`grafias193.sh:8` barre **exactamente 20 grafías × 2 ramas**; su entrada fueron **84 slugs**; **los 79
+son subconjunto** (intersección 79, sin barrer **0**); y **el conjunto de los 79 `NADA` de
+`grafias193.tsv` es IDÉNTICO al conjunto `sin_dato`**. ⇒ **La respuesta era `0 de 79` y llevaba dos
+pasadas publicada. Presupuesto que iba a consumir: ~3.160 sondas.**
+
+🔑 **La 194 tenía la cláusula `Patrón 508` puesta y la aplicó a sus HALLAZGOS, no a sus NOMINACIONES.**
+**En un hallazgo, re-descubrir cuesta un párrafo. En una nominación, 3.160 sondas.**
+
+### Agentes: cero filas nuevas, SEXTA pasada — y ahora el cero tiene denominador
+
+El canal mandado global devolvió **`yealexchen/flyai`, `Azure-Samples/azure-ai-travel-agents`,
+`nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`, `tonykipkemboi/trip_planner_agent`** y demos de
+1–4★. **Los cinco ya estaban en el censo.** Medido a nivel de **HECHO** y no de fila: **14 candidatos,
+13 ya en la KB, 1 nuevo** ⇒ `Patrón 515`. **El canal no está roto: está SATURADO.**
+
+🔴 **Y el slug que el buscador sigue sirviendo es el que GitHub ya retiró:** `yealexchen/flyai` y
+`alibaba-flyai/flyai` **comparten HEAD** (verificado hoy, `195-P4`). **Sexta pasada con la misma
+observación.**
+
+### 🔑 El cuerpo de licencia del agente más citado del catálogo es un error de descarga
+
+`195-P3` leyó los 35 cuerpos que `194-P3` dejó en `NINGUNO`. **Cuatro son el cuerpo `404: Not Found` de
+14 B guardado como si fuera una licencia** — y uno de los cuatro es **`yealexchen_flyai`**, el slug más
+citado del catálogo (**259 apariciones** según el índice de hoy; *«153 ficheros»* según
+`agents/top.md:11213`). ⚠️ **La clase NO es nueva** (`agents/top.md:6132`, `agents/trending.md:5188`) **y
+se cita en vez de re-anunciarse**; **lo nuevo es de quién es el cuerpo.**
+⇒ **Nominación 4 de la 196: re-descargarlos AL NOMBRE VIVO, porque los cuatro se bajaron por el retirado.**
+
+### Tres agentes del plano de viaje conceden y ninguno es open source
+
+| Repositorio | Familia leída del fichero | ¿El cliente puede OPERARLO como servicio? |
+|---|---|---|
+| `cotletdev/omio-api-mcp-server` | **Elastic License 2.0** (3.860 B) | 🔴 **no** |
+| `SauloCruz/TipPool` | **Elastic License 2.0** (3.889 B) | 🔴 **no** |
+| `n8n-io/n8n` | **Sustainable Use License**, alcance por directorio (4.445 B) | 🔴 **sólo uso interno** |
+| `visa/trusted-agent-protocol` | *«you agree to the terms»*, **398 B, sin los términos dentro** | ⚠️ **no legible desde el repositorio** |
+
+⇒ `Patrón 514`: **«concede» y «es open source» son preguntas distintas, y la segunda es la que decide.**
+
+### Cuatro defectos, y TRES fabricaron un número antes de que nadie mirara el dato
+
+| Id | Defecto | Coste real |
+|---|---|---|
+| **`195-D1`** | La regla de pertenencia **sellada** decía *«otorga permisos a un tercero»* y **deja fuera la DEDICACIÓN AL DOMINIO PÚBLICO** (Unlicense, CC0), que no concede: **renuncia** | 🔑 **Lo cazó el CONTROL POSITIVO antes de contar un solo dato.** Y el ensanche **bajó** el número puntuado de **25 a 21**: el arreglo **hizo la cota más difícil**, así que no pudo ser interesado |
+| **`195-D2`** | La rama ensanchada clasificó la **ODbL** (25 kB de copyleft de BASE DE DATOS con *share-alike*) como **«dominio público»**, por el vocabulario de su PREÁMBULO | **El error INVERSO de `89-D3` de `retail`** (que llamó propietaria a la OpenLDAP por un *«All rights reserved»* de estilo BSD). Arreglado resolviendo **la FAMILIA NOMBRADA primero**. **Veredicto sin cambio (21 → 21); el desglose, entero** |
+| **`195-D3`** | El consultor del índice usaba **igualdad exacta** en entidades y **primer-match-gana** en capacidades, y **fabricó 2 fallos sobre un índice que tenía la entrada** | 🔑 **Devolvía 8 de 10, y 8 TAMBIÉN era ACIERTO**: el marcador habría certificado un consultor roto. ⇒ `Patrón 516` |
+| **`195-D4`** | `grep --include` escrito **DESPUÉS** de los directorios: GNU grep lo trata como fichero inexistente, **avisa y barre el árbol entero** | **Infló TODOS los recuentos de novedad**: `372,6` leyó **228** donde son **47 ficheros**; `Perú`, **515**. **Y esos recuentos se usaban para juzgar si un hecho era nuevo.** Cazado por **mirar un número inverosímil**, no por un control |
+
+🔑 **El quinto, `195-D5`, está en `repos/trending.md` porque su coste cae del lado de los repos** — y es
+el más instructivo de los cinco: **un filtro anti-ruido que rechaza por PREFIJO fabricó un cero**
+(`Patrón 517`).
+
+⚖️ **Y el patrón de la 193 y la 194 se repite por sexta pasada: tres de los cinco defectos los cazó
+MIRAR EL DATO, no un control.** **El único que cazó un control fue `195-D1` — y fue el control POSITIVO,
+no el negativo.**
+
+---
+
 ## 2027-01-02 — pasada 194: 🔴 **La capacidad que la 193 nominó ya estaba construida TRES veces en este repositorio, y la más antigua tiene 117 pasadas**
 
 > **Serie de ruido #480.** Cota `194-P1` 🔴 **REFUTADA por la pierna ALTA** (**10 de 20**, pedía `[1,6]`):

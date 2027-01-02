@@ -1,0 +1,23 @@
+### C1  clasificar por el cuerpo, no por el titulo
+  CAP  clasificar por CLAUSULA (concesion sin linea de titulo)  ->  compose/lector_concesion_v7.py:68
+### C2  curl -sI da 200 sobre un 404
+  CAP  codigo HTTP de una URL cruda  ->  compose/lector_concesion_mod.py:61
+### C3  wcampbell0x2a/asterix-rs es MIT sin titulo
+  ENT  SLUG [wcampbell0x2a/asterix-rs] 15 aps -> agents/top.md:13280
+### C6  Quittio/quittio sin clasificar
+  ENT  SLUG [quittio/quittio] 18 aps -> agents/top.md:837
+### C7  git ls-remote como canal de existencia
+  CAP  existencia de un repositorio ajeno  ->  compose/lector_concesion_v2.py:131
+### C8  apache/ofbiz no es renombre sino escision
+  ENT  SLUG [apache/ofbiz] 166 aps -> agents/top.md:10119
+  ENT  SLUG [apache/ofbiz-framework] 114 aps -> agents/top.md:8591
+  ENT  SLUG [apache/ofbiz-plugins] 20 aps -> repos/foundations.md:11594
+### C9  Canada sin estatuto federal; AIDA murio
+  ENT  NORMA [aida] 7 aps -> agents/trending.md:1085
+### C10 ONU Turismo: 5 % del PIB regional para 2030
+  ENT  CIFRA [5 % del pib regional para 2030] 1 aps -> intel/trends.md:36997
+### C11 fechas escalonadas del Reglamento 2024/1689
+  ENT  NORMA [reglamento (ue) 2024/1689] 11 aps -> intel/market.md:4907
+  ENT  NORMA [reglamento 2024/1689] 4 aps -> intel/market.md:33364
+### C12 un detector de marcas estrecho infracuenta
+  CAP  detectar MARCAS de estado en una fila (archivado/dormido)  ->  compose/denominadores.py:40

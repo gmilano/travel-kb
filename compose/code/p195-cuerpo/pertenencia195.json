@@ -1,0 +1,230 @@
+{
+ "no_pertenecen": 21,
+ "total": 35,
+ "tally": {
+  "MANIFIESTO": 4,
+  "README": 1,
+  "404_ALMACENADO": 4,
+  "CONCESION_REAL": 7,
+  "AVISO_COPYRIGHT": 4,
+  "CONCESION_REAL_ELASTIC": 2,
+  "DEDICACION_DOMINIO_PUBLICO": 2,
+  "SIN_CLAUSULA_DE_PERMISO": 4,
+  "CONCESION_REAL_ODBL": 2,
+  "PARAMETROS_PLANTILLA": 3,
+  "CONCESION_REAL_SUSTAINABLE": 1,
+  "NOTICE": 1
+ },
+ "filas": [
+  [
+   "0chu0_Triply-travel-planner__master__pyproject.toml",
+   "MANIFIESTO",
+   1335,
+   "[project] name = \"langgraph-travel-planner\" version = \"1.11.5\" require"
+  ],
+  [
+   "ARB_odoo_odoo__master__README.md",
+   "README",
+   2044,
+   "# Odoo  [![Build Status](https://runbot.odoo.com/runbot/badge/flat/1/m"
+  ],
+  [
+   "Esri_public-transit-tools",
+   "404_ALMACENADO",
+   14,
+   "404: Not Found"
+  ],
+  [
+   "NOAA-MDL_iwxxm-us-modelling__LICENSE.md",
+   "CONCESION_REAL",
+   526,
+   "﻿Software code created by U.S. Government employees is not subject to "
+  ],
+  [
+   "Naresh1401_hotel-revenue-management__main__pyproject.toml",
+   "MANIFIESTO",
+   623,
+   "[build-system] requires = [\"setuptools>=68.0\", \"wheel\"] build-backend "
+  ],
+  [
+   "OpenDataVBB_gtfs-rt-feed__main__license.md",
+   "CONCESION_REAL",
+   727,
+   "Copyright (c) 2026, Jannis R  Permission to use, copy, modify, and/or "
+  ],
+  [
+   "RCushmaniii_expat-driver-license-prep__LICENSE",
+   "AVISO_COPYRIGHT",
+   767,
+   "Copyright (c) 2026 Robert Cushman. All Rights Reserved.  PROPRIETARY A"
+  ],
+  [
+   "SauloCruz_TipPool__LICENSE",
+   "CONCESION_REAL_ELASTIC",
+   3889,
+   "Copyright (c) 2026 Saulo Cruz  Elastic License 2.0  URL: https://www.e"
+  ],
+  [
+   "YONHKAN11_child-abduction-family-law-research__LICENSE",
+   "DEDICACION_DOMINIO_PUBLICO",
+   7,
+   "CC0 1.0"
+  ],
+  [
+   "andaryjo_trias-client",
+   "CONCESION_REAL",
+   720,
+   "Copyright 2021 Andary  Permission to use, copy, modify, and/or distrib"
+  ],
+  [
+   "ciaranmccormick_transidate__main__pyproject.toml",
+   "MANIFIESTO",
+   1033,
+   "[tool.poetry] name = \"transidate\" version = \"0.4.0\" description = \"Com"
+  ],
+  [
+   "cotletdev_omio-api-mcp-server",
+   "CONCESION_REAL_ELASTIC",
+   3860,
+   "Elastic License 2.0  URL: https://www.elastic.co/licensing/elastic-lic"
+  ],
+  [
+   "efphe_ZaK__LICENSE",
+   "AVISO_COPYRIGHT",
+   467,
+   "Zak (including all files included on the suite) is released with a pur"
+  ],
+  [
+   "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__LICENCE",
+   "SIN_CLAUSULA_DE_PERMISO",
+   249,
+   "# Licence  The European Digital Identity Wallet Architecture and Refer"
+  ],
+  [
+   "gpgoodman_ridb-normalizer__LICENSE",
+   "AVISO_COPYRIGHT",
+   458,
+   "Copyright (c) 2025 Glenn Goodman  This code is provided for demonstrat"
+  ],
+  [
+   "intUnderflow_rewardflights__main__LICENSE",
+   "CONCESION_REAL_ODBL",
+   25289,
+   "## Open Data Commons Open Database License (ODbL)  ### Preamble  The O"
+  ],
+  [
+   "ipeaGIT_flightsbr__main__LICENSE",
+   "PARAMETROS_PLANTILLA",
+   34,
+   "YEAR: 2022 COPYRIGHT HOLDER: Ipea"
+  ],
+  [
+   "ipeaGIT_flightsbr__master__LICENSE",
+   "PARAMETROS_PLANTILLA",
+   34,
+   "YEAR: 2022 COPYRIGHT HOLDER: Ipea"
+  ],
+  [
+   "knapply_maritime__LICENSE",
+   "PARAMETROS_PLANTILLA",
+   42,
+   "YEAR: 2020 COPYRIGHT HOLDER: Brendan Knapp"
+  ],
+  [
+   "lexifina_european-union-law__LICENSE",
+   "DEDICACION_DOMINIO_PUBLICO",
+   2320,
+   "The legal texts are acts of the European Union as published by the Pub"
+  ],
+  [
+   "meleknurb_agentic-trip-planner__LICENSE",
+   "AVISO_COPYRIGHT",
+   390,
+   "Copyright © 2026 Melek Nur. All rights reserved.  This repository and "
+  ],
+  [
+   "n8n-io_n8n__LICENSE.md",
+   "CONCESION_REAL_SUSTAINABLE",
+   4445,
+   "# License  Portions of this software are licensed as follows:  - Conte"
+  ],
+  [
+   "openimis_openimis-be_py__LICENSE.md",
+   "CONCESION_REAL",
+   1852,
+   "The program users must agree to the following terms:  License notices "
+  ],
+  [
+   "openimis_openimis-dist_dkr__LICENSE.md",
+   "CONCESION_REAL",
+   1852,
+   "The program users must agree to the following terms:  License notices "
+  ],
+  [
+   "openimis_openimis-fe_js",
+   "CONCESION_REAL",
+   1852,
+   "The program users must agree to the following terms:  License notices "
+  ],
+  [
+   "oracle__hospitality-api-docs__main__LICENSE.txt",
+   "CONCESION_REAL",
+   1844,
+   "Copyright (c) 2021, 2026 Oracle and/or its affiliates.  The Universal "
+  ],
+  [
+   "polachok_atpco-types__master__Cargo.toml",
+   "MANIFIESTO",
+   365,
+   "[package] name = \"atpco-types\" version = \"0.1.0\" authors = [\"Alexander"
+  ],
+  [
+   "stev-0_TransXChange2GTFS__master__NOTICE",
+   "NOTICE",
+   117,
+   "GoogleTransitDataFeed transxchange2GoogleTransit Copyright 2007, 2008,"
+  ],
+  [
+   "t2",
+   "404_ALMACENADO",
+   14,
+   "404: Not Found"
+  ],
+  [
+   "tmp",
+   "404_ALMACENADO",
+   14,
+   "404: Not Found"
+  ],
+  [
+   "trainline-eu_stations__LICENCE.txt",
+   "CONCESION_REAL_ODBL",
+   25317,
+   "﻿## ODC Open Database License (ODbL)  ### Preamble  The Open Database "
+  ],
+  [
+   "visa_trusted-agent-protocol",
+   "SIN_CLAUSULA_DE_PERMISO",
+   398,
+   "By using, downloading, or installing this code, you agree to the terms"
+  ],
+  [
+   "visa_trusted-agent-protocol__LICENSE.md",
+   "SIN_CLAUSULA_DE_PERMISO",
+   398,
+   "By using, downloading, or installing this code, you agree to the terms"
+  ],
+  [
+   "visa_trusted-agent-protocol__main__LICENSE.md",
+   "SIN_CLAUSULA_DE_PERMISO",
+   398,
+   "By using, downloading, or installing this code, you agree to the terms"
+  ],
+  [
+   "yealexchen_flyai",
+   "404_ALMACENADO",
+   14,
+   "404: Not Found"
+  ]
+ ]
+}

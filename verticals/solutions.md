@@ -8487,3 +8487,50 @@ aplicación, **sin cuenta ni servicio alojado**.
 push** de este repositorio en **tres sitios** y **ni una línea de qué hace**. **Con esos metadatos
 bastaba para publicarlo como agente de viaje.** **Lo único que lo impidió fue leer el README.**
 ⇒ `Patrón 508`.
+
+---
+
+## Pasada 195 (2027-01-02) — el ERP/CRM de viaje permisivo, SEXTA pasada: sigue sin existir
+
+> **Serie de ruido #491.**
+
+La consulta mandada `open source platform travel ERP CRM MIT Apache` se corrió entera. **Resultado,
+idéntico al de las cinco pasadas anteriores y se escribe en vez de rellenar:**
+
+| Lo que devolvió el canal | Licencia real | ¿Sirve de base permisiva de viaje? |
+|---|---|---|
+| **Icaro** (agencia / tour operador, SourceForge) | **GPL-2.0** | 🔴 No — copyleft fuerte, y **no está en GitHub** |
+| **Travilo** (booking, ticketing, B2B, visados, CRM) | **no declarada en la ficha** | 🔴 No — **sin concesión localizable**, que es el modo de fallo número uno de este vertical |
+| **travelcrm** (PyPI, Pyramid) | **no mostrada** | 🔴 No — ver arriba |
+| **PHPTRAVELS** | *«Free: open source · Pro self-hosted: comercial»* | 🔴 No — **licencia por NIVEL DE PRODUCTO**, no por repositorio |
+| **Apache OFBiz** | **Apache-2.0** ✅ | ✅ **Sí, pero es ERP GENÉRICO**, no de viaje |
+| **ERPNext** | **GPL-3.0** | ⚠️ Copyleft — sirve, con la obligación puesta |
+| **Odoo** | **LGPL-3.0** el core | ⚠️ Ya en esta tabla desde hace pasadas |
+
+⇒ **Conclusión sin cambio, ahora por sexta vez: no existe un ERP/CRM de VIAJE bajo licencia permisiva.
+El camino sigue siendo ERP genérico permisivo + módulo de dominio**, que es lo que esta tabla recomienda
+desde la pasada 190.
+
+🔴 **Y la trampa que el propio canal volvió a tender, nombrada para que no se vuelva a caer en ella:**
+el resultado de más arriba del buscador fue **`apache/ofbiz`**. **Esta KB ya tiene medido que
+`apache/ofbiz` → `apache/ofbiz-framework` NO es un renombre sino una ESCISIÓN**
+(`verticals/solutions.md:7566`, desde la **pasada 174**, confirmado por `ls-remote` en la 194).
+**Quien arranque de la URL que el buscador sirve arranca del repositorio equivocado.**
+
+### La advertencia de licencia que esta tabla se lleva de `195-P3`
+
+`195-P3` leyó 35 cuerpos de concesión y encontró **dos plataformas del plano de viaje bajo
+`Elastic License 2.0`** (`cotletdev/omio-api-mcp-server`, `SauloCruz/TipPool`) y **una bajo
+`Sustainable Use License`** (`n8n-io/n8n`, con **alcance partido por directorio**).
+
+| Licencia | Concede | ¿Open source? | Qué prohíbe, en una línea |
+|---|---|---|---|
+| **Elastic License 2.0** | ✅ sí | 🔴 **NO** | ofrecer el producto **como servicio gestionado a terceros** |
+| **Sustainable Use License** (n8n) | ✅ sí | 🔴 **NO** | uso **más allá del interno**, salvo lo que el fichero exceptúe |
+| **ODbL** | ✅ sí | ✅ sí (de DATOS) | **no redistribuir la base derivada sin publicarla** (*share-alike*) |
+
+⚖️ **Para un estudio la distinción operativa no es «libre o no»: es si el cliente puede OPERAR el
+resultado como servicio.** **ELv2 y SUL conceden para construir y niegan exactamente eso.** **Ninguna de
+las tres estaba marcada como tal en este catálogo antes de hoy** — **la ODbL sí, pero sólo como
+obligación sobre el DATO de OpenStreetMap** (`repos/foundations.md`, celda de `graphhopper`), **no como
+familia de licencia de un repositorio.** ⇒ `Patrón 514`.

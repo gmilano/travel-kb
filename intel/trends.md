@@ -37097,3 +37097,137 @@ descubrir.** **Se registra la ausencia de novedad, que es lo que impide contarlo
    - **Por `194-D1`:** **todo des-duplicador lleva control positivo Y negativo en la misma corrida**, con
      casos escritos a mano. El primero de esta pasada devolvió *«0 duplicados»* sobre una lista que los
      tenía a simple vista.
+
+---
+
+## Añadido 2027-01-02 (pasada 195) — la nominación que ya estaba contestada por la pasada que la escribió
+
+> **Serie de ruido #493.**
+
+### 1. 🔴🔴🔴 `195-G1` — la nominación 2 llevaba dos pasadas resuelta, y su fichero de salida está al lado del de su evidencia
+
+La nominación 2 de la 194 pedía *«barriendo 20 grafías × 2 ramas sobre los 79 `SIN DATO`, entre 3 y 25
+resultan tener concesión»* y se presentaba como **«la única nominación de la 193 que sigue intacta, y se
+dice»**. **No estaba intacta.** Medido **antes de sellar**, cero red:
+
+| Comprobación | Resultado |
+|---|---|
+| `compose/code/p193-concesion/grafias193.sh:8` barre… | **exactamente 20 grafías** (`wc -w` → 20) **× 2 ramas** (`HEAD`, `master`) |
+| Su entrada fue… | `solo_fichero84.txt`, **84 slugs** |
+| Los 79 `SIN DATO` son… | **subconjunto de esos 84**: intersección **79**, sin barrer **0** |
+| El conjunto de los 79 `NADA` de `grafias193.tsv` es… | **IDÉNTICO** al conjunto `sin_dato` (igualdad de conjuntos → `True`) |
+| Los 5 `CONCEDE` son… | **exactamente los 5 que SALIERON de la clase**, ninguno está en `sin_dato` |
+
+⇒ **La respuesta era `0 de 79` y llevaba dos pasadas publicada.** **La pasada que escribió la nominación
+es la que ya la había contestado.** **Presupuesto que iba a consumir: ~3.160 sondas.**
+
+🔑 **Es `Patrón 508` al precio máximo.** No un hallazgo re-descubierto: **una MEDIDA re-nominada tres
+veces** (193, 194, 195). **Y la 194 tenía la cláusula puesta** —*«antes de nominar una capacidad, `grep`
+el árbol»*— **y la aplicó a los hallazgos, no a sus propias nominaciones.** ⇒ **La cláusula de la 196 es
+aplicarla a las NOMINACIONES, que es donde cuesta 3.160 sondas en vez de un párrafo.**
+
+### 2. `195-P2` — se re-barrió igual, y reproduce el `0` exacto
+
+El intervalo `[3,25]` se conservó **sabiendo que se iba a perder** (`192-P1`: el intervalo no se mueve
+por costumbre), y la pierna baja se declaró en el sobre como *«el desenlace que espero»*.
+
+| Población | Sondas | `CONCEDE` | Tasa |
+|---|---|---|---|
+| 193 (`grafias193.tsv`) | 79 slugs × ≤ 40 | **0** | **0,0 %** |
+| **195 (`grafias195.tsv`)** | **79 slugs × ≤ 40, `FIN n=79`** | **0** | **0,0 %** |
+
+**Diferencia: 0,0 puntos**, muy por debajo del umbral de 3 que el sobre selló ⇒ **la medida de concesión
+de esta KB NO caduca en dos pasadas: es estable.** Controles `CTL+` (200) y `CTL-` (404) en la misma
+corrida. Instrumento: copia literal de `grafias193.sh` con **sólo la ruta de salida y la entrada
+cambiadas** (`diff` publicado, `193-D7`).
+⚖️ **Lo que compró la cota no fue la predicción —que era trivial— sino la REPRODUCCIÓN: ahora se sabe que
+el `0` de la 193 no era un fallo de red de aquel día.**
+
+### 3. 🥇🥇🥇 Existe el índice, y su primer día ya separó dos poblaciones que la nominación daba por una
+
+`compose/INDICE.md`, construido enumerando los **883 instrumentos** del árbol (`195-P1`, **10 de 10**).
+**El hallazgo no es el 10: es que los 10 candidatos de la 194 no son una población.**
+
+| Clase | Cuántos de los 10 | Clave de índice | Dónde vive |
+|---|---|---|---|
+| **CAPACIDAD** | **4** (`C1`,`C2`,`C7`,`C12`) | la operación | `compose/**/*.py`, `*.sh` |
+| **ENTIDAD** | **6** (`C3`,`C6`,`C8`,`C9`,`C10`,`C11`) | el nombre propio | los 8 ficheros de contenido |
+
+**Un índice de instrumentos no puede recuperar un hecho sobre Canadá.** La nominación pedía **un** índice
+de capacidades y lo puntuaba contra una población **mixta**: con sólo la mitad de capacidades el techo
+era **4 de 10** y la cota `[7,10]` era **imposible de cumplir**. ⇒ **Se construyeron las dos mitades, y
+se dice que la cota, tal y como estaba escrita, no era satisfacible.**
+
+🔴 **Y el límite propio del índice, declarado:** la columna *«se busca como»* **la escribió una persona**
+que **ya conocía los 10 loci**. **Es la superficie de consulta y es el punto débil de `195-P1`.** Lo que
+sí es mecánico y re-ejecutable es **de dónde sale cada entrada**: el constructor enumera el árbol, y
+**aborta si una ruta o una línea citada no existe** (`184-D1`).
+
+### 4. La asimetría de clave que el índice destapa, y que vale para cualquier KB de este tipo
+
+**`SLUG` y `NORMA` tienen clave canónica; `CIFRA` no.** El sujeto de una cifra vive **en otra celda de la
+misma fila** que el valor, así que `5 % del PIB regional para 2030` se indexa por el valor y **sólo se
+recupera por subcadena**. ⇒ **Una KB de inteligencia es recuperable por nombre propio y NO lo es por
+magnitud**, salvo que el indexador se lleve también la celda vecina. **Queda nominado.**
+
+### 5. El corpus de cuerpos es un 12,3 % más pequeño de lo que decía su denominador
+
+`195-P5` ✅ **ACIERTO en 571** (cota `[560,640]`): los **651** slugs del corpus son **571 repositorios**.
+**80 ficheros sobrantes repartidos en 75 repositorios**, ninguno dominante (el mayor aporta **2,5 %** de
+los sobrantes). ⚠️ **`Patrón 509`, los cuatro ejes:** la 194 midió *«4 repositorios duplicados»* **sobre
+39 filas**; esto es **75 sobre 651**. **No son la misma medida y no se comparan como serie temporal.**
+
+## Nominaciones para la pasada 196
+
+1. 🥇🥇🥇 **APLICAR `Patrón 508` A LAS NOMINACIONES, NO SÓLO A LOS HALLAZGOS.** `195-G1`: la nominación 2
+   llevaba dos pasadas contestada y su salida (`grafias193.tsv`) está en el mismo directorio que la
+   evidencia que la nominación citaba. **Cota: ACIERTO si, pasando las 8 nominaciones de esta lista por
+   `compose/INDICE.md` y por un `ls` de `compose/code/p*/`, entre 0 y 1 resultan ya contestadas.**
+   🔴 **Perdible por arriba:** `> 1` ⇒ **el problema no es de disciplina de hallazgos sino de que la lista
+   de nominaciones nunca se audita contra el árbol.** **Cero red.**
+2. 🥇🥇🥇 **INDEXAR LA CELDA VECINA DE CADA CIFRA.** Punto 4 de arriba: `CIFRA` no tiene clave canónica y
+   por eso `C10` sólo se recupera por subcadena. **Cota: ACIERTO si, añadiendo al índice el SUJETO de
+   cada cifra (la primera celda de su fila de tabla, o las 8 palabras anteriores en prosa), entre 400 y
+   700 de las 712 cifras quedan con sujeto no vacío.** 🔴 **Perdible por abajo:** `< 400` ⇒ **la mayoría
+   de las cifras de esta KB no están en tabla y el sujeto no es recuperable por posición.** **Cero red.**
+3. 🥇🥇 **LAS 6 FILAS HUÉRFANAS NOMBRADAS, EDITADAS.** `verifica192.py` re-corrido hoy da **4 grupos** donde
+   su cota sellada en la 192 era **≤ 2**: la medida **se degrada según la KB crece**. Las filas están
+   nombradas: `repos/foundations.md:12711`, `:12712`, `:13336`, `agents/top.md:10897`,
+   `compose/patterns.md:23848`, `:25641`. **Cota: ACIERTO si, tras editarlas, `verifica192.py` devuelve
+   entre 0 y 1 grupos huérfanos.** ⚠️ **Respetando `Patrón 507`: en prosa fechada va ALIAS, no
+   sustitución** — **sólo se tocan filas de CATÁLOGO.** **Cero red.**
+4. 🥇🥇 **LOS 4 CUERPOS DE 14 B, RE-DESCARGADOS.** `195-P3`: cuatro miembros del corpus son el cuerpo
+   `404: Not Found`, y uno es **`yealexchen_flyai`, el slug más citado del catálogo (259 apariciones)**.
+   **Cota: ACIERTO si, barriendo las 20 grafías × 2 ramas sobre los 4 slugs AL NOMBRE VIVO
+   (`alibaba-flyai/flyai`, no al retirado), entre 2 y 4 devuelven un cuerpo de concesión real.**
+   🔴 **Perdible por abajo:** `< 2` ⇒ **no es un fallo de descarga, es que no conceden**, y entonces el
+   actor más visible de APAC no tiene licencia. **Red: ~160 sondas.** 🔑 **Y la causa a comprobar: los 4
+   se descargaron por el nombre RETIRADO.**
+5. 🥇 **MARCAR LA FRANJA *SOURCE-AVAILABLE* EN EL CATÁLOGO** (`Patrón 514`). Tres repositorios conceden y
+   **ninguno es open source** (`cotletdev/omio-api-mcp-server` y `SauloCruz/TipPool` bajo **ELv2**,
+   `n8n-io/n8n` bajo **SUL** con alcance por directorio). **Cota: ACIERTO si, barriendo el texto de los
+   571 cuerpos des-duplicados por las marcas `Elastic License`, `Sustainable Use`, `Business Source`,
+   `Commons Clause` y `PolyForm`, entre 3 y 20 repositorios resultan estar en la franja.** **Cero red.**
+6. ⚠️ **NO RE-NOMINAR, y ahora con denominador:** **el canal mandado global como fuente de FILAS** —
+   **0, sexta pasada**; como fuente de **HECHOS**, **1 de 14** (`Patrón 515`). **El ERP/CRM de viaje
+   permisivo** — **sexta pasada: no existe.** **El canal regional como fuente de REPOSITORIOS** —
+   cerrado. **Los 79 `SIN DATO`** — 🔴 **CERRADO DEFINITIVAMENTE: `0 de 79`, medido dos veces.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 55.ª pasada: la licencia de `gmilano/travel-kb`.** Sin cambio. **Y el filo de
+   esta pasada:** se publica un **índice de 5.081 entidades** y una clasificación de **35 cuerpos de
+   licencia ajenos**, desde un repositorio **sin fichero de concesión de ningún tipo.**
+8. 🔴🔴🔴 **`195-G3` — LA ROTACIÓN, DECIMOQUINTA PASADA CONSECUTIVA DE `travel`.** `next: 6`,
+   `last_updated: 2026-12-28`, `last_industry: retail`, **sin cambio desde la 181**. Rama de esta sesión:
+   **`claude/ecstatic-mccarthy-g3fsn0`** — **cuarta confirmación de que cada sesión recibe una rama
+   nueva** (`z1gobw` 194, `tzmu15` 193, `tm9heo` 192). ⚖️ **`gmilano/travel-kb` acepta el empuje a `main`
+   sin problema: el bloqueo es de `globant-kb`.** **No se declara arreglado.**
+9. 🔑 **REGLA DE SELLADO PARA LA 196.** Mantener todo lo heredado, **y añadir las tres cláusulas que
+   compró esta pasada:**
+   - **Por `Patrón 516`:** **auditar los dos extremos y todo `SIN ENTRADA`/`0`/`ninguno` ANTES de leer el
+     veredicto, también —sobre todo— cuando el veredicto sale a favor.** La v1 del consultor de `195-P1`
+     daba **8 de 10** y **8 también era ACIERTO**: el marcador habría certificado un consultor roto.
+   - **Por `Patrón 517`:** **todo filtro anti-ruido se ancla por los DOS lados (`^…$`)** y se acompaña de
+     su control de monotonía. `re.match(r'\d+')` sobre `0xszilard` casa, y el descarte **es
+     indistinguible de «ese nombre no se cita nunca»**.
+   - **Por `195-D1`:** 🔴 **una regla de pertenencia sellada se prueba contra un POSITIVO antes de
+     aplicarla al corpus.** La de esta pasada decía *«otorga permisos a un tercero»* y **dejaba fuera la
+     Unlicense**, que no concede: **renuncia**. **Lo cazó el control positivo, no la redacción.**

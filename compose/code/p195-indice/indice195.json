@@ -1,0 +1,291 @@
+{
+ "clasificar por CLAUSULA (concesion sin linea de titulo)": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "clasificar por el cuerpo y no por el titulo; licencia sin cabecera; MIT sin titulo",
+  "n": 46,
+  "canonica": [
+   0,
+   "compose/lector_concesion_v7.py",
+   68,
+   "# ADMITEN version/numero de clausula; `MIT` no tiene versiones."
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-grep/grep194.sh",
+   18,
+   "q C1 \"El canal CLAUSULA (concesion sin titulo) ya implementado\" \\"
+  ]
+ },
+ "clasificar por CABECERA / linea de titulo": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "leer la familia de la primera linea; titulo de la licencia",
+  "n": 227,
+  "canonica": [
+   0,
+   "compose/lector_concesion_v2.py",
+   13,
+   "ARREGLO: se resuelve por LINEA DE TITULO antes que por cuerpo."
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-cuerpo/denominador194.py",
+   4,
+   "La LINEA BASE es el canal CABECERA de `p169-cabecera/lector_cabecera169_v2.py`,"
+  ]
+ },
+ "resolver PUNTERO (el fichero remite a otro)": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "el LICENSE apunta a otro fichero; licencia por referencia",
+  "n": 99,
+  "canonica": [
+   0,
+   "compose/lector_concesion_v3.py",
+   75,
+   "# ---------------------------- el PUNTERO que solo REMITE (no otorga)"
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-cuerpo/clausula194.py",
+   43,
+   "# 0. PUNTERO"
+  ]
+ },
+ "detectar NEGACION / anti-concesion (propietario)": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "proprietary; todos los derechos reservados; no concede",
+  "n": 115,
+  "canonica": [
+   0,
+   "compose/lector_concesion_mod.py",
+   47,
+   "NO_CONCEDE = [r'All rights reserved\\.?\\s*$', r'Proprietary', r'COPYRIGHT HOLDER', r'YEAR:']"
+  ],
+  "reciente": [
+   193,
+   "compose/code/p193-concesion/aplica193b.py",
+   16,
+   "DECLARA=re.compile(r'propietari|propriet|todos los derechos reservados|all rights reserved|no conced"
+  ]
+ },
+ "separar AUSENCIA de NO-CONCESION (SIN DATO)": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "una ausencia no es un valor; no hay fichero de licencia; UNKNOWN",
+  "n": 24,
+  "canonica": [
+   0,
+   "compose/pass46_icvp_dual_model_router.py",
+   18,
+   "sin dato personal, sin credencial."
+  ],
+  "reciente": [
+   193,
+   "compose/code/p193-concesion/aplica193b.py",
+   35,
+   "sin_dato  =[s for s in sorted(union) if s not in concede and s not in declara_por_celda]"
+  ]
+ },
+ "barrido de GRAFIAS del fichero de concesion": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "LICENSE LICENCE COPYING minuscula; cuantos nombres de fichero probar",
+  "n": 123,
+  "canonica": [
+   0,
+   "compose/lector_concesion_v2.py",
+   15,
+   "122-D4           Las 26 grafias son sensibles a MAYUSCULAS y no cubrian `.LESSER`."
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-archivados/marca194c.py",
+   11,
+   "Aqui: vocabulario ANCHO **y** `re.I`, con CONTROLES de las tres grafias en la misma corrida."
+  ]
+ },
+ "clasificar por MANIFIESTO (pyproject/Cargo)": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "licencia declarada en el manifiesto del paquete",
+  "n": 53,
+  "canonica": [
+   57,
+   "compose/pasada57_tres_locus_licencia.py",
+   16,
+   "3. MANIFIESTO-> el campo `license` de package.json / gemspec / setup.py / pyproject / Cargo.toml."
+  ],
+  "reciente": [
+   191,
+   "compose/code/p191-concesion/otrocanal191.py",
+   14,
+   "\"package.json\":[r\"package\\.json\", r\"\\bpackage-lock\", r\"\\bpyproject\\.toml\", r\"\\bsetup\\.py\", r\"\\bcompo"
+  ]
+ },
+ "PERTENENCIA al corpus (que NO es una concesion)": {
+  "familia": "clasificador de licencia",
+  "se_busca_como": "fichero de parametros de plantilla; NOTICE; 404 guardado como licencia",
+  "n": 43,
+  "canonica": [
+   87,
+   "compose/pasada87_serie_ruido.py",
+   30,
+   "# vocabulario de pertenencia: alojamiento / padron / viaje. Se aplica al par"
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-alias/prosa194_union32.py",
+   3,
+   "# 192-D7 / 190-D1: frontera derecha obligatoria.  188-D5: pertenencia con -i."
+  ]
+ },
+ "existencia de un repositorio ajeno": {
+  "familia": "canal de red",
+  "se_busca_como": "saber si un repo existe; comprobar un slug; HEAD de un repositorio",
+  "n": 107,
+  "canonica": [
+   0,
+   "compose/lector_concesion_v2.py",
+   131,
+   "r = subprocess.run([\"git\",\"ls-remote\",\"--heads\",\"https://github.com/%s.git\" % slug],"
+  ],
+  "reciente": [
+   192,
+   "compose/code/p192-archivados/barre192.sh",
+   8,
+   "h=$(timeout 25 git ls-remote \"https://github.com/$1\" HEAD 2>/dev/null </dev/null | awk '{print subst"
+  ]
+ },
+ "codigo HTTP de una URL cruda": {
+  "familia": "canal de red",
+  "se_busca_como": "comprobar si una URL da 404; verificar un enlace; curl -sI NO sirve",
+  "n": 155,
+  "canonica": [
+   0,
+   "compose/lector_concesion_mod.py",
+   61,
+   "r = subprocess.run([\"curl\",\"-s\",\"-m\",\"12\",\"-w\",\"\\n%{http_code}\",url],"
+  ],
+  "reciente": [
+   193,
+   "compose/code/p193-concesion/grafias193.sh",
+   9,
+   "est(){ curl -s -o /dev/null -w '%{http_code}' --max-time 12 \"$1\" </dev/null; }   # 193-D1"
+  ]
+ },
+ "estrellas / pushed_at / archived / licencia del API": {
+  "familia": "canal de red",
+  "se_busca_como": "cuantas estrellas tiene; cuando fue el ultimo push; esta archivado",
+  "n": 162,
+  "canonica": [
+   77,
+   "compose/pasada77_licencia_por_bytes.py",
+   8,
+   "`search/repositories?q=repo:o/n`         -> OK, y trae `default_branch`"
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-archivados/barre194.sh",
+   20,
+   "a=$(gh api -X GET search/repositories -f q=\"repo:$ctl\" --jq '.items[0].archived' 2>/dev/null </dev/n"
+  ]
+ },
+ "descargar el CUERPO de un fichero de concesion": {
+  "familia": "canal de red",
+  "se_busca_como": "bajar el LICENSE; leer el fichero de licencia de verdad",
+  "n": 180,
+  "canonica": [
+   0,
+   "compose/lector_concesion_mod.py",
+   60,
+   "url = f\"https://raw.githubusercontent.com/{slug}/{rama}/{n}\""
+  ],
+  "reciente": [
+   193,
+   "compose/code/p193-concesion/grafias193.sh",
+   12,
+   "echo -e \"CTL+\\tvalhalla/valhalla\\tLICENSE.md\\t$(est https://raw.githubusercontent.com/valhalla/valha"
+  ]
+ },
+ "leer FILAS de tabla Markdown de la KB": {
+  "familia": "lector de tabla",
+  "se_busca_como": "contar filas de catalogo; recorrer las tablas de agents/top.md",
+  "n": 155,
+  "canonica": [
+   0,
+   "compose/denominadores.py",
+   63,
+   "if linea.lstrip().startswith(\"|\") and MARCADOR.search(linea) and SLUG.search(linea):"
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-archivados/marca194c.py",
+   43,
+   "filas = [(i+1, ln) for i, ln in enumerate(texto) if rx.search(ln) and ln.lstrip().startswith('|')]"
+  ]
+ },
+ "contar MENCIONES en prosa (con frontera derecha)": {
+  "familia": "lector de tabla",
+  "se_busca_como": "cuantas veces se cita un slug; menciones de un repo en el texto",
+  "n": 27,
+  "canonica": [
+   101,
+   "compose/pasada101_dos_dominios.py",
+   82,
+   "if re.search(rf'(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])', crudo)]"
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-archivados/marca194c.py",
+   42,
+   "rx = re.compile(r'(?<![A-Za-z0-9._/-])'+re.escape(slug)+r'(?![A-Za-z0-9._-])', re.I)"
+  ]
+ },
+ "recuperar el SLUG de una fila o de un nombre de cuerpo": {
+  "familia": "lector de tabla",
+  "se_busca_como": "sacar owner/repo de un nombre de fichero; des-duplicar cuerpos",
+  "n": 19,
+  "canonica": [
+   0,
+   "compose/denominadores.py",
+   46,
+   "m[\"cuerpos FANTASMA `__master__` (135-D1, historico)\"] = jget(\"pasada135_denominador.json\", \"fantasm"
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-grep/grep194.sh",
+   25,
+   "'owner_repo|dos convenciones|convenciones de nombre|__main__|__master__'"
+  ]
+ },
+ "detectar MARCAS de estado en una fila (archivado/dormido)": {
+  "familia": "lector de tabla",
+  "se_busca_como": "ya esta marcado como archivado; buscar la marca en la fila",
+  "n": 35,
+  "canonica": [
+   0,
+   "compose/denominadores.py",
+   40,
+   "# 🔴 pasada 138: la REPARACION retiro los 38 cuerpos mal archivados, asi que el valor"
+  ],
+  "reciente": [
+   194,
+   "compose/code/p194-archivados/marca194c.py",
+   5,
+   "`194-D3`  vocabulario ESTRECHO (`archivad` solo) => 31 marcados / 10 nuevos."
+  ]
+ },
+ "serie de ruido: maximo local por ETIQUETA": {
+  "familia": "lector de tabla",
+  "se_busca_como": "que id de ruido toca; maximo local publicado",
+  "n": 102,
+  "canonica": [
+   0,
+   "compose/denominadores.py",
+   72,
+   "# --- serie de ruido, LEIDA de los ficheros (nunca del campo de rotacion)"
+  ],
+  "reciente": [
+   175,
+   "compose/code/p175-ocupacion/ocupacion_v3.sh",
+   3,
+   "#  v1: grafia \"serie de ruido #N\"        -> 161 ids, 142 \"huecos\"  (FALSO)"
+  ]
+ }
+}
