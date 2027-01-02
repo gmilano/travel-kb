@@ -1,0 +1,15 @@
+{
+ "A (mandadas, global)": [],
+ "B (artefacto curado)": [
+  "derhuerst/awesome-gtfs",
+  "CUTR-at-USF/awesome-transit",
+  "kleag/otripy",
+  "soren-olympus/amadeus-mcp",
+  "fiqcodes/amadeus-mcp-server",
+  "smamidipaka6/flights-mcp-server",
+  "NeTEx-CEN/NeTEx",
+  "walker76-school/hotel-management-system",
+  "awesomelistsio/awesome-travel-blogging",
+  "kevit/awesome-flights"
+ ]
+}

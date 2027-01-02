@@ -35648,3 +35648,161 @@ como ya hace la de feeds** (su último commit en `main` es `8f251eb`, 2026-12-31
    comparar SIGNIFICA lo mismo en todos — una etiqueta no es una cita.**
    **Y por `185-D2`: toda cifra de un control de fidelidad se LEE corriendo el instrumento viejo, no
    se recuerda.**
+
+## Añadido 2027-01-02 (pasada 186) — 🥇🥇🥇 **Una pasada diagnosticó «se perdió por mi puntuador»; corregir 8 celdas de oro de 88 demuestra que se perdió por el ORO, y los dos brazos se intercambian exactamente**
+
+> **Serie de ruido #421.** Sobre sellado en `1a1ab34`, **antes** de la primera `WebSearch`, en su
+> propio commit y **sin anotar**. Cuaderno de puntuación en `compose/predictions_pasada186_scored.md`.
+
+### 1. El hallazgo central: la referencia, no la métrica
+
+`185-P2` midió que arreglar el brazo F borraba **24 degradaciones (24 → 0)** y aun así **perdía 8
+aciertos exactos (71 → 63)**. El **cuaderno** de la 185 lo atribuyó al **puntuador**: *«se perdió por
+mi puntuador, no por el arreglo»*. ⚠️ **Y sin embargo el corolario de su propio `Patrón 465` ya decía
+lo contrario** —*«si lo que hay son refinamientos, el defecto está en el oro, no en el arreglo»*—:
+**la hipótesis correcta estaba escrita y sin medir, y el titular publicado fue el otro.** Medida hoy:
+
+Adjudicadas a mano las **8** celdas donde el cuerpo es más específico que el oro (`186-P1`, ACIERTO),
+el resultado es **de suma cero exacta**: brazo F **63 → 71**, brazo E **71 → 63**. **Los mismos ocho
+cuerpos, en sentido contrario.** Ninguna de las dos métricas estaba rota —la jerárquica daba
+`77 = 77`, la exacta `71 / 63`—; lo que estaba mal era **aquello contra lo que ambas medían**.
+
+🔑 **La regla que se compra:** cuando dos métricas discrepan sobre cuál de dos brazos es mejor, **la
+sospecha va primero al ORO y sólo después a la métrica.** Una métrica mide; un oro **define**.
+🔴 **Y la regla de segundo orden, que es la que esta pasada paga:** cuando un patrón y un titular de
+la misma pasada se contradicen, **lo que falta no es otra hipótesis — es la medición que decide entre
+las dos.** `Patrón 465` tenía la respuesta en su corolario durante una pasada entera. ⇒ **`Patrón 466`.** Y el corolario operativo: **una métrica jubilada puede ser la correcta en
+cuanto cambia lo que se compara** — la igualdad exacta, aquí, es la única que distingue *«el oro
+estaba grueso»* de *«el oro tenía razón»*, porque la jerárquica es **insensible por construcción**.
+
+### 2. El agotamiento era de la consulta: 0 de 26 contra 9 de 21
+
+`186-P5`, la comparativa, repitió sobre el canal de **descubrimiento** el movimiento que `185-P5`
+hizo sobre el regulatorio. **Canal A (las 4 consultas mandadas, literales): 0 de 26 nuevos, 100,0 %
+ya en censo. Canal B (las 4 mismas intenciones por ARTEFACTO CURADO): 9 de 21 nuevos.**
+El superlativo (*«top»*, *«trending»*) devuelve **prensa**, que esta KB lleva 14 pasadas extrayendo;
+el artefacto curado (`awesome`, catálogos MCP, `topics`) devuelve **el catálogo que hay debajo**.
+⇒ **`Patrón 467`.** **5 repos publicados con la concesión leída del cuerpo, 2 agentes nuevos.**
+
+### 3. Dos cotas caras REFUTADAS, y las dos acusan a una nominación de esta KB
+
+- **`186-P2` (REFUTADA en 0):** el arreglo de una línea que la nominación 2 prescribía para el guion
+  bajo es **INERTE sobre el corpus de flechas** — las cuatro combinaciones de `LIMPIA` × `TOK` dan las
+  mismas **106** crudas y los mismos **47** pares. El defecto es **real** (3 de 3 slugs reparados
+  resuelven y los rotos no) pero vive **en el canal del censo**, no en el de las flechas.
+  **La nominación apuntó el arreglo correcto al instrumento equivocado.** ⇒ **`Patrón 468`.**
+- **`186-P4` (REFUTADA en 198):** la 185 estimó que la población verdadera de celdas CC era **174**.
+  Medida con el patrón ensanchado: **198 en bruto, 190 descontada la prosa**. **La estimación se
+  queda corta por 16 celdas, no por 2** — y es el **tercer anidamiento** del mismo error (la 184 lo
+  tuvo con el censo, la 185 con `CC BY`, la 186 con el ensanchado mismo).
+- **`186-P3` (REFUTADA en 0):** **0 de 129 READMEs** mencionan una licencia en modo propositivo.
+  `Patrón 463` sigue descansando sobre **1 caso de 130 (0,8 %)**: es una **rareza**, no un canal.
+
+## Defectos de la pasada 186 — seis, y cuatro los imprimió un control antes de tocar dato
+
+- **`186-D1`** 🔑 **El sobre declaró un riesgo QUE NO EXISTE.** Avisó de que `normaliza()` colapsa
+  `BSD-N-Clause` → `BSD` en los dos lados y que por eso *«las 5 celdas BSD podrían no poder puntuar
+  en absoluto»* — 5 de 8, más de la mitad de la cota. **Es falso: la ruta de acierto exacto compara
+  cadenas CRUDAS y nunca llama a `normaliza()`.** Razoné sobre una función sin comprobar que
+  estuviera en la ruta que iba a puntuar. ⇒ **antes de declarar que un componente limita una cota,
+  comprobar que la cota PASA POR ÉL.** (Un riesgo declarado de más no rompe nada; pero habría
+  justificado rebajar la cota, y ésa es la forma en que un riesgo inventado hace daño.)
+- **`186-D2`** **Re-enuncié al revés un patrón de esta KB, en el sobre.** Escribí que el `TOK` de la
+  178 *«declara `_` no legal: el carácter ausente de `[A-Za-z0-9._-]` es precisamente `_`»*.
+  `[A-Za-z0-9._-]` contiene `.`, `_` y `-`: **`_` SÍ es legal**. `re.fullmatch(TOK, 'a/b_c')` ⇒
+  `True`. El `Patrón 464` de la 185 estaba bien enunciado (*la limpieza destruye un carácter que la
+  búsqueda declara legal*) y mal copiado por mí. ⇒ **una convención «heredada» se re-mide en código
+  incluso cuando lo que se hereda es una FRASE, no un número.**
+- **`186-D3`** 🔑 **EL QUE MÁS CARO HABRÍA SALIDO, Y ES EL DEFECTO QUE ESTA KB ACABABA DE PUBLICAR.**
+  Comparé el censo ensanchado contra `compose/code/p184-celdas/censo_cc184.tsv`, **el TSV
+  COMMITEADO**, cuyos números de línea quedaron caducos cuando la 185 **antepuso** 67 y 125 líneas a
+  los dos `trending.md`. Resultado: *«65 celdas nuevas»*, con **198 − 65 ≠ 172**. **La aritmética fue
+  el control**: no cerraba. Re-corrido el censo de la 184 **sobre el árbol de hoy**, el recuento es
+  **172 + 26 = 198**, con **0 filas perdidas** (control de superconjunto). 🔴 **`185-P1`, `185-P6` y
+  `Receta P185-1` avisan exactamente de esto, y aun así caí: leer el TSV commiteado es cómodo.**
+  ⇒ **un instrumento que cite `fichero:linea` se RE-CORRE, nunca se lee de su TSV.**
+- **`186-D4`** El control positivo del detector de modo **reventó con `NameError: __file__`** al
+  inyectar el espacio de nombres. **Y ése es el caso bueno:** si hubiera fallado en silencio, el
+  **0,0 %** del barrido habría pasado por medición con dos controles «verdes» al lado. **Familia
+  `89-D2`, evitada por ruido y no por mérito.**
+- **`186-D5`** **Conté 10 repos nuevos donde hay 9: uno es un ALIAS DE RENOMBRADO.**
+  `CUTR-at-USF/awesome-transit` y `MobilityData/awesome-transit` tienen **el mismo HEAD**
+  (`5a983e319c44…`) y **el mismo `sha256` de `LICENSE.md`** (`f099c1224023…`). ⇒ **la prueba de
+  novedad del censo se deja engañar por un renombrado, y la firma `raw` 200 + `search` 422 de
+  `retail` lo detecta.** Dos candidatos más muestran la firma y quedan **UNCONFIRMED**: sin sucesor
+  que nombrar, la firma no dice a dónde fue.
+- **`186-D6`** **Ensanchar un patrón para tapar un punto ciego abrió otro: la prosa.** Admitir el
+  espacio como separador hace que `[-_ ][A-Za-z0-9.]+` se trague frases enteras: **8 de las 26 celdas
+  nuevas NO son identificadores** (*«CC0-1.0 en sushi-config.yaml»*, *«CC BY-NC-SA 4.0 con el EMISOR
+  en una cabecera POR ENCIMA de la familia»*, *«CC0-1.0 7.048 B a2010f343487»*). Por eso la población
+  limpia es **190** y no 198. ⚠️ **Caso frontera declarado:** *«CC0 1.0 Universal»* es el nombre
+  oficial de la licencia y se contó como prosa por aparecer en cita de cuerpo, no como celda.
+
+## Nominaciones para la pasada 187
+
+1. 🥇🥇🥇 **PROPAGAR `oro186` A LAS TABLAS, que es lo que la 184 nominó y midió que NO debía hacerse
+   con el oro de entonces.** La 184 midió que escribir el brazo E en las tablas **degradaría 24
+   celdas**; con `oro186` y el brazo F, las degradaciones son **0** y los exactos **71 de 88**.
+   **Cota: ACIERTO si se escriben en `agents/top.md`, `repos/foundations.md` y
+   `verticals/solutions.md` las celdas donde brazo F coincide con `oro186`, y un re-censo posterior
+   mide ≥ 68 celdas con identificador completo SIN degradar ninguna.** 🔴 **Perdible: la escritura
+   puede chocar con el selector de columna (`elige_col`), que la 184 midió frágil.** **Cero red.**
+   Artefactos: `compose/code/p186-oro/oro186.tsv`, `puntua186.py`.
+2. 🥇🥇🥇 **EL CANAL B, AHORA COMO PROCEDIMIENTO Y NO COMO HALLAZGO.** `186-P5` dio **9 de 21** con
+   cuatro consultas de artefacto curado. **Cota: ACIERTO si se corren ≥ 8 consultas de artefacto
+   curado (listas `awesome` por subdominio, `github/topics/*`, catálogos MCP) y el rendimiento de
+   nuevos se mantiene ≥ 25 %, con la concesión LEÍDA DEL CUERPO en todos los publicados.**
+   🔴 **Perdible, y es la pregunta: las 4 primeras pueden haber agotado el artefacto curado igual que
+   el superlativo, y entonces el canal B es un pozo y no una fuente.** **Red: ~8 consultas + sondas.**
+3. 🥇🥇 **LA FIRMA DE RENOMBRADO SOBRE EL CENSO ENTERO** (`186-D5`). Hoy hay **3 candidatos con la
+   firma y 1 probado al nivel del commit**. **Cota: ACIERTO si se barren ≥ 300 slugs de
+   `censo_total.txt` con `raw` 200 + `search` 422 y se publica cuántos la disparan Y de cuántos se
+   puede NOMBRAR el sucesor por identidad de HEAD.** 🔴 **Perdible: la firma puede disparar sobre
+   repos simplemente ausentes del índice, sin renombrado alguno — y entonces no es una firma.**
+   **Red: ~600 peticiones.** 🔑 **Y mide de paso lo que `186-P2` dejó abierto: cuántos de los 119
+   slugs del censo con `_` resuelven en su forma reparada.**
+4. 🥇🥇 **LIMPIAR EL PATRÓN DEL CENSO CC, que `186-D6` ensució.** La población es **190**, no 172, 174
+   ni 198. **Cota: ACIERTO si `censo_cc187.py` devuelve exactamente 190 celdas con un patrón que
+   admite `CC BY` con espacio Y rechaza prosa, verificado contra las 8 celdas de prosa nombradas en
+   `186-D6` como conjunto de prueba.** **Cero red.**
+5. 🥇 **APLICAR `LIMPIA = r'[`*]'` DONDE SÍ SIRVE** (`Patrón 468`): no en los extractores de flechas
+   —donde `186-P2` midió delta **+0**— sino en **el constructor del censo**. **Cota: ACIERTO si se
+   re-deriva `censo_total.txt` con la `LIMPIA` reparada y se publica cuántos slugs cambian de grafía
+   Y cuántos de los cambiados resuelven con `git ls-remote`.** 🔴 **Perdible: los 564 del corpus
+   pueden reducirse a pocos dentro del censo.** **Red: 1 petición por slug cambiado.**
+6. 🥇 **EL CANAL WIKI, que esta KB no ha barrido nunca** (hallado de rebote en `verticals/solutions.md`).
+   `Kamra-PMS/kamra-pms` **no tiene fichero de concesión tras 32 sondas** y su **wiki** declara
+   `AGPL-3.0`; los buscadores sirven esa declaración como si fuera la licencia del repo. **Cota:
+   ACIERTO si se barren los wikis de ≥ 60 slugs del censo SIN fichero de concesión y se publica
+   cuántos declaran una licencia sólo ahí.** 🔴 **Perdible: la mayoría de repos no tiene wiki, y el
+   canal puede ser de un solo caso como `Patrón 463`.** **Red: ~120 peticiones.**
+7. ⚠️ **NO RE-NOMINAR:** canal **global mandado** — **0 de 26, saturación al 100,0 % AUDITADA**
+   candidato a candidato; **sellarlo como umbral (≤ 1), nunca como cero**, que es lo que hizo
+   `186-P6` y ganó. **Canal regional de repos: 32.ª saturación, 0 slugs.** **Modo gramatical del
+   README (`Patrón 463`): CERRADO en 0 de 129 — es una rareza, no un canal; no volver a barrerlo.**
+   **Regulatorio por región: RESUELTO desde la 185; no sellar «cero norma» sin correr antes el
+   canal B.**
+8. 🔴 **DECISIÓN DEL DUEÑO, 45.ª pasada: la licencia de `gmilano/travel-kb`.** ~23.000 filas y 2.410
+   slugs bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y el filo se afila solo: esta
+   pasada acaba de publicar que `Patrón 463` —mencionar una licencia sin concederla— es una rareza
+   de 1 entre 130. Esta KB no menciona ninguna.**
+9. 🔴🔴🔴 **`186-G1` — LA ROTACIÓN (§ 3 del sobre). 32.ª pasada, 11.ª confirmación del contador, 10
+   pasadas sin que `main` se mueva.** **Y esta pasada puede NOMBRAR LA CAUSA, no sólo el síntoma:**
+   la sesión sólo puede publicar en `claude/ecstatic-mccarthy-yhw5aj`, así que `rotation.json` se
+   escribe en esa rama y **nunca llega a `main`**; la rotación vuelve a leer `next: 6` y vuelve a
+   caer en `travel`. **Cada pasada deja +1 cabeza `refs/heads/claude/` (3.445 hoy) y las otras once
+   industrias llevan 5 días sin pasada.** **Sigue sin ser resoluble desde dentro: requiere que alguien
+   con escritura en `main` fusione un `rotation.json`, o que la rutina apunte a una rama que sí se
+   fusione.**
+10. 🔑 **REGLA DE SELLADO PARA LA 187.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población
+   medida antes de sellar** (`Patrón 443`), **oro adjudicado a mano** (`182-D2`), **el comando al lado
+   de toda convención re-medida** (`183-D6`), **tachar las clases casi-universales** (`184-D6`),
+   **auditar todo extremo antes del titular** (`184-D3`), **declarar la métrica y comprobar que no
+   esté jubilada** (`185-D3`), **comprobar que la columna significa lo mismo** (`185-D1`) y **leer
+   toda cifra de control corriendo el instrumento viejo** (`185-D2`).
+   **AÑADIR, por `186-D1`: antes de declarar que un componente LIMITA una cota, comprobar que la cota
+   PASA POR ÉL.**
+   **Y por `186-D3`: todo instrumento que cite `fichero:linea` se RE-CORRE; leer su TSV commiteado es
+   leer números de línea caducos. Si una resta no cierra, la resta tiene razón.**
+   **Y por `186-D6`: al ensanchar un patrón para tapar un punto ciego, publicar el conjunto de prueba
+   que demuestra que no abrió otro.**

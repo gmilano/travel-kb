@@ -14,6 +14,57 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 186: 🔴 **El detector de modo gramatical barre 129 READMEs del censo y encuentra CERO menciones propositivas — `Patrón 463` descansaba sobre 1 caso y sigue descansando sobre 1 caso**
+
+> **Serie de ruido #416.** Sobre sellado en `1a1ab34` antes de la primera consulta.
+> Agentes y skills: **2 filas nuevas en `agents/top.md`** (ver allí), las dos del canal B.
+> **Red: 135 slugs × hasta 8 sondas de README.** Instrumento: `compose/code/p186-modo/`.
+
+`186-P3` selló que el canal README tiene **modo gramatical**: que mencionar una licencia en modo
+**PROPOSITIVO** (*«Suggested `LICENSE`: MIT»*) no es concederla. La cota pedía barrer ≥ 120 READMEs y
+encontrar **≥ 3 slugs propositivos**. **Sale REFUTADA: 0.**
+
+| Clase | Slugs | % |
+|---|---:|---:|
+| `DECLARATIVO` (*licensed under*, *released under*, *see LICENSE*) | 52 | 40,3 % |
+| `SIN_MENCION` (el README no nombra licencia alguna) | 50 | 38,8 % |
+| `INDETERMINADO` (menciona sin verbo: insignia suelta, entrada de índice) | 27 | 20,9 % |
+| **`PROPOSITIVO`** | **0** | **0,0 %** |
+| `AMBOS` | 0 | 0,0 % |
+
+**Muestra:** `censo_total.txt` (2.157 slugs), **uno de cada 16** para cubrir todo el censo y no su
+cabeza ⇒ **135 slugs**, de los que **129 READMEs** se alcanzaron (95,6 %) y 6 no.
+
+### 🔴 El 0,0 % se auditó ANTES de escribir esta sección (`184-D3` + `89-D2`)
+
+**Un cero sólo es un cero si algo POSITIVO pasa a su lado.** Dos controles, corridos contra el mismo
+detector, antes de leer el veredicto:
+
+| Control | Esperado | Medido | |
+|---|---|---|---|
+| [`hiborn4/travel-bot`](https://github.com/hiborn4/travel-bot) (15.684 B, el caso de la 185) | `PROPOSITIVO` | **`PROPOSITIVO`** | ✅ dispara en **L389**: *«Suggested `LICENSE`: MIT (change as desired).»* |
+| [`gondola-ai/gondola-mcp`](https://github.com/gondola-ai/gondola-mcp) (13.156 B) | `DECLARATIVO` | **`DECLARATIVO`** | ✅ dispara en **L299**: *«MIT — see [LICENSE](LICENSE).»* |
+
+**El instrumento funciona y el 0,0 % es un hallazgo, no un defecto.** (El control positivo falló la
+primera vez con `NameError: __file__`, **en voz alta**; un control que hubiera fallado en silencio
+habría impreso el mismo 0,0 % y lo habría hecho pasar por medición. Es `89-D2` evitado por ruido, no
+por mérito.)
+
+🔑 **Lo que queda medido:** la tasa de modo propositivo en el censo de `travel` es
+**0 de 129**, y contando `travel-bot` —que NO está en el censo— **1 de 130 (0,8 %)**.
+⇒ **`Patrón 463` describe UNA RAREZA, no un canal.** Una pasada lo nominó como quinto canal de
+declaración a partir de un solo caso; 130 lecturas después sigue teniendo un solo caso.
+**Y el orden importa: la nominación pedía barrer «slugs SIN fichero de concesión», lo que exige una
+sonda de concesión por slug ANTES de empezar. Invertido el orden —barrer READMEs primero, sondear
+sólo los propositivos— el coste cae un orden de magnitud y la respuesta es la misma: no hay
+propositivos que sondear.** `Receta P186-2`.
+
+⚠️ **Límite declarado:** las **27** `INDETERMINADO` son insignias y entradas de índice sin verbo. No
+se cuentan como declarativas —meterlas ahí inflaría el denominador del modo— **ni** como propositivas.
+Si alguna pasada quiere atacarlas, el canal es la **insignia del README**, que `retail` ya midió como
+cuarto canal de declaración, no el modo gramatical.
+
+
 ## 2027-01-02 — pasada 185: 🥇🥇 **Los 2 candidatos nuevos del canal global, medidos: uno sin concesión alguna tras 22 sondas, el otro con 7★ y 21 meses parado**
 
 > **Serie de ruido #408.** Sobre sellado en `8064a4e` antes de la primera consulta.

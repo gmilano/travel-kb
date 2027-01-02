@@ -36630,3 +36630,124 @@ pasada** — y es la nominación 6 de la 184, ahora con la prueba al lado.
   encuesta de proveedor marcadas **[sin verificar]**. **Conflictos declarados sin resolver: 1** (la
   serie LATAM 93,7 vs 372,6).
 - **Cero cifras de esta sección se usaron para puntuar ninguna cota.**
+
+## Tamaño de mercado — addendum de la pasada 186: la brecha entre PRIORIDAD y PREPARACIÓN, que es la cifra que se puede vender
+
+> **Serie de ruido #420.** Sobre sellado en `1a1ab34` antes de la primera consulta.
+> **Las 4 consultas regionales mandadas corridas, y escrito su resultado, el cero regulatorio
+> incluido.**
+
+La cifra más accionable de este ciclo no es un tamaño de mercado: es un **desfase**. Phocuswire
+publica que las empresas de viaje sitúan la **IA agéntica como su prioridad tecnológica nº 1**, y que
+**sólo el 9 % se siente plenamente preparada**. Skift añade el hito: *«al menos una gran compañía o
+plataforma de viaje permitirá que la IA del viajero trate directamente con la suya antes de que acabe
+2027»*.
+
+⚠️ **Los tamaños de mercado por región siguen siendo estimaciones de consultora y se marcan como
+tales:** MarketsandMarkets da para **LATAM** ~**93,7 M USD (2024) → ~372,6 M USD (2029), CAGR 25,9 %**
+y para **North America** un **CAGR 23,2 % hasta 2029**. **No se leyeron los informes; se leyó la ficha
+pública.** 🔑 **Y el contrapeso, de Skift: las reservas REFERIDAS POR IA siguen por debajo del
+1-2 % del volumen en los mayores operadores.** **La prioridad es del 100 %, la preparación del 9 % y
+la conversión del 1-2 %: ésas son las tres cifras que definen el encargo, y apuntan a integración y
+datos, no a un nuevo front de reserva.**
+
+## Oportunidades por región — pasada 186 (2027-01-02): **el reloj regulatorio de EMEA tiene FECHA (2 de agosto de 2027) y es el único de las cuatro que la consulta mandada sabe nombrar — en las otras tres el canal mandado vuelve a dar cero norma propia**
+
+### North America
+
+- **Adopción, con la serie que existe:** Oliver Wyman midió el uso de IA generativa para planificar
+  viaje de ocio en **34 % (ago-2023) → 41 % (mar-2024)**, concentrado en viajeros jóvenes, socios
+  élite de fidelización y crucero. L.E.K. describe la adopción de IA **específica de viaje** como
+  **naciente**, dominada por herramientas de propósito general.
+- **Regulación — el canal mandado da CERO norma propia nombrable.** Lo que devuelve es temático: los
+  reguladores norteamericanos miran **discriminación en precios, asignación de asiento y prioridad en
+  atención al cliente**, y hay un empuje federal hacia **un estándar único** en vez de un mosaico
+  estatal. **Ningún texto, número de proyecto ni fecha.** 🔑 **No se vuelve a sellar «cero norma»:
+  la 185 ya demostró (`185-P5`) que el cero es de la CONSULTA y nombró `SB 26-189` preguntando por
+  PAÍS + INSTRUMENTO. Se registra el cero del canal mandado como lo que es —una propiedad de la
+  consulta, no del mundo— y se remite a esa medición en lugar de repetirla.**
+- **Oportunidad para el estudio:** la brecha prioridad/preparación es aquí máxima porque la adopción
+  es de herramienta general, no de producto de viaje. **Recorrido: capa de integración sobre PMS/CRS
+  existentes, con trazabilidad de decisión de precio** — que es exactamente lo que el regulador mira.
+
+### EMEA
+
+- **🥇 Regulación, y es la única región con RELOJ Y FECHA:** el **EU AI Act** clasifica en cuatro
+  niveles de riesgo; los **chatbots y recomendadores de OTA** caen en **riesgo limitado** (deberes de
+  transparencia), y **el 2 de agosto de 2027 entra en aplicación el régimen pleno de gobernanza para
+  sistemas de ALTO riesgo** —que una fuente extiende a los *gemelos digitales* de destino
+  inteligente—. Sanciones de hasta **35 M € o el 7 % de la facturación global**. **El Reino Unido va
+  por la vía contraria, de toque ligero.**
+- **Adopción:** Marriott Bonvoy mide **50 % de viajeros que ya han usado IA** para planificar o
+  investigar un viaje, **frente al 41 % del año anterior**. Amadeus la describe como **«desigual y
+  titubeante»**. Barreras declaradas por hoteleros: **privacidad y seguridad del dato 46 %, coste
+  42 %, integración con sistemas heredados 40 %**.
+- **Jugadores:** **Finnair** citada como primera aerolínea en crear un *Native Order* sobre **Nevio**;
+  **Accor** desplegando gestión de ingresos con IA en toda su cartera. Riesgo declarado: **los hoteles
+  independientes europeos pueden quedar invisibles en las respuestas de IA antes de competir por una
+  reserva**.
+- **Oportunidad:** **la fecha es el producto.** Un encargo EMEA que empiece hoy tiene **siete meses**
+  hasta el 2-ago-2027. **Recorrido: clasificación de riesgo del sistema + expediente de transparencia,
+  como entregable, no como documentación.**
+
+### APAC
+
+- **Adopción, y es la más alta de las cuatro:** **Agoda 2027 Asia Travel Pulse** mide **53 % de
+  viajeros asiáticos que ya planifican con IA, frente al 33 % del año anterior**, con los mayores
+  incrementos en **Vietnam y Taiwán**; **89 % quiere la última palabra sobre la reserva de hotel**.
+  Booking.com mide **93 % que quiere usar IA** en sus próximos viajes y **sólo un 8 % que confía
+  plenamente en ella**.
+- **Regulación — el canal mandado da CERO regulador de viaje nombrable.** Devuelve que los marcos
+  APAC *«están tomando forma»* sobre sistemas de alto impacto, etiquetado de IA generativa y
+  supervisión humana, y que **la gobernanza sigue fragmentada e inconsistente en el Sudeste
+  Asiático, por detrás de la adopción**. **Ningún regulador de viaje identificado.** Misma nota que
+  en North America: la 185 nombró `Korea AI Framework Act` y `DPDP Rules 2025` por el canal B.
+- **Jugadores nombrados:** Booking.com (Laura Houldsworth, directora general Asia-Pacífico), Agoda,
+  Trip.com, Expedia, **Singapore Tourism Board**.
+- **Oportunidad:** **el 53 % que planifica contra el 89 % que exige decidir y el 8 % que confía es el
+  hueco más limpio de las cuatro regiones.** **Recorrido: agente de PLANIFICACIÓN con confirmación
+  humana obligatoria en el paso de pago** — no autonomía de reserva, que es lo que el viajero APAC
+  rechaza explícitamente.
+
+### LATAM
+
+- **Adopción:** travel2latam describe adopción ya visible en la temporada alta de 2025 en **cómo se
+  busca, se compara y se PAGA**. Skift sitúa la ventaja estructural: **la planificación en la región
+  es menos dependiente de plataforma y más de búsqueda, lo que favorece el descubrimiento guiado por
+  IA**. Phocuswright apunta que **la capa humana del viaje es donde la IA rinde antes** en la región.
+- **Jugadores:** **Rappi** (viaje + fidelización + personalización), **Accor**. Y un actor público:
+  **Perú** lanzó lo que su gobierno describe como **el primer asistente conversacional de viaje
+  oficial de Sudamérica integrado en una plataforma nacional de turismo**.
+- **Regulación — el canal mandado da CERO norma LATAM.** Literalmente: lo único regulatorio que
+  devuelve es el **EU AI Act** (relevante sólo para quien sirve a clientes europeos) y la
+  observación genérica de que el turismo es sector sensible por dato personal, patrones de movimiento
+  y biometría. **Ninguna norma brasileña, mexicana ni regional.** La 185 nombró `PL 2338/2023` y
+  `PL 6.237/2025` por el canal B.
+- **Oportunidad:** **descubrimiento, no reserva.** Donde la planificación no pasa por plataforma, el
+  agente que gana no es el que cierra la transacción sino el que **aparece en la respuesta**.
+  **Recorrido: capa de descubrimiento + pago local**, que es donde travel2latam sitúa la adopción
+  medida.
+
+## Pasada 186 (2027-01-02) — lectura cruzada de las cuatro regiones
+
+1. **La adopción declarada ordena APAC (53 %) > EMEA (50 %) > North America (41 %, y de 2024) > LATAM
+   (sin cifra propia).** 🔴 **Pero las cuatro cifras vienen de encuestas de empresas distintas, con
+   preguntas distintas y años distintos: ordenarlas es una tentación, no una medición.** Se publican
+   con su fuente y su fecha, y **no se calcula ningún ratio entre ellas.**
+2. **La reserva converge en ~0 en las cuatro:** Skift mide las reservas referidas por IA **por debajo
+   del 1-2 %** en los mayores operadores. **12.ª pasada consecutiva en que la adopción sube y la
+   reserva no se mueve.**
+3. 🥇 **EMEA es la única región con una FECHA.** Las otras tres tienen dirección regulatoria sin
+   instrumento en el canal mandado. **Para el estudio eso invierte el orden habitual: EMEA es donde el
+   encargo tiene plazo, y el plazo es 2-ago-2027.**
+4. 🔴 **El canal regulatorio mandado vuelve a dar cero propio en 3 de 4 regiones — sexta pasada
+   seguida.** **Y ya NO se registra como defecto de rutina:** `185-P5` demostró que la consulta es la
+   culpable y exoneró al mundo. **Queda como propiedad conocida del canal A, y la nominación 6 de la
+   185 sigue vigente: no volver a sellar «cero norma» sin correr antes el canal B.**
+
+### 🔧 Higiene de esta pasada
+
+- **Vocabulario de región:** cuatro `###` bajo un solo `## Oportunidades por región`, y
+  `grep -c '^### Global' intel/market.md` sigue dando **0**. Ninguna sección LATAM-only.
+- **Ninguna cifra de esta sección se presenta como medida por esta KB.** Todas son de prensa sectorial
+  o de consultora, con el emisor nombrado al lado. **Los informes no se leyeron.**

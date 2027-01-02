@@ -1,0 +1,9 @@
+slug	oro186	oro185	canal_leido_a_mano	evidencia_textual_del_CUERPO
+entur/osm-to-netex	EUPL-1.2	EUPL	titulo del cuerpo	L1: "EUROPEAN UNION PUBLIC LICENCE v. 1.2"
+odoo/odoo	LGPL-3.0	LGPL	frase de concesion	L4: "Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3"
+TadaSoftware/PyNFe	LGPL-3.0	LGPL	titulo + linea de version	L1-L3: "GNU LESSER GENERAL PUBLIC LICENSE" / "Version 3, 29 June 2007"
+aixm/browser	BSD-3-Clause	BSD	titulo del cuerpo + recuento	L1: "BSD 3-Clause License"; clausulas 1,2,3 numeradas; no-endoso en L20; sin clausula de publicidad
+aixm/symbols	BSD-3-Clause	BSD	titulo del cuerpo + recuento	L1: "BSD 3-Clause License"; clausulas 1,2,3 numeradas; no-endoso en L19; sin clausula de publicidad
+sfomuseum/go-bcbp	BSD-3-Clause	BSD	RECUENTO DE CLAUSULAS (sin titulo)	sin titulo; clausulas 1,2,3 numeradas (L10,L12,L15); no-endoso en L15; sin clausula de publicidad
+sfomuseum/go-bcbp-wasm	BSD-3-Clause	BSD	RECUENTO DE CLAUSULAS (sin titulo)	sin titulo; clausulas 1,2,3 numeradas (L10,L12,L15); no-endoso en L15; sin clausula de publicidad
+ledger/ledger	BSD-3-Clause	BSD	RECUENTO POR CONTENIDO (sin titulo NI numeros)	sin titulo; clausulas en VINETAS, no numeradas; no-endoso en L14-L15; sin clausula de publicidad

@@ -1,0 +1,71 @@
+# Guardian ADM
+
+(TODO: dependency handling)
+
+Detect ticketing discrepancies **before** a ticket is emitted, so airlines can't
+hit the agency with an unjustified or mismatched **ADM (Agency Debit Memo)**.
+
+The agent enters a structured ticket; Guardian ADM retrieves the relevant airline
+regulation text (RAG) and asks a **local LLM** (via Ollama — no API keys, no cloud)
+whether anything in the ticket would violate a rule, and whether a would-be ADM fee
+looks justified. Every finding is grounded in quoted regulation text.
+
+## Architecture
+
+Five containers, wired by `docker-compose.yml`:
+
+| Service    | Port  | Role |
+|------------|-------|------|
+| `frontend` | 8000  | Jinja UI; the only thing the browser talks to |
+| `backend`  | 8001  | Business API + SQLite persistence / audit log |
+| `ai`       | 8002  | RAG + LLM orchestration (`/ingest`, `/retrieve`, `/analyze`) |
+| `ollama`   | 11434 | Local LLM + embedding runtime |
+| `chroma`   | —     | Persistent vector store |
+
+```
+browser → frontend → backend → ai → ollama
+                                 └─→ chroma
+```
+
+## Quick start
+
+```bash
+cp .env.example .env
+make up            # build + start all five containers
+make pull-models   # pull qwen2.5:7b-instruct + nomic-embed-text into the ollama container
+make ingest        # embed data/regulations/* into the vector store
+```
+
+Then open <http://localhost:8000>.
+
+> First run downloads model weights (several GB) into the `ollama_models` volume.
+
+## Common tasks
+
+```bash
+make logs          # tail all logs
+make test          # run the pytest suite
+make eval          # score the LLM on synthetic cases
+make down          # stop
+make clean         # stop + delete volumes (DESTRUCTIVE)
+```
+
+## Adding regulations
+
+Drop regulation files into `data/regulations/` named `<CARRIER>__<topic>.<ext>`
+(e.g. `AA__changes_refunds.txt`, `IATA__reso850m.pdf`). The part before `__` is parsed
+as the carrier code. Supported formats: `.txt`, `.md`, `.pdf`, `.docx`, `.doc`,
+`.pptx`, `.html`.
+
+PDFs and other binary formats are converted to markdown by Docling on first ingest and
+cached in `data/regulations/converted/`. You can edit those cached `.md` files to fix
+extraction artefacts — re-running `make ingest` will use your edited version as long as
+it is newer than the source file.
+
+Re-run `make ingest` after adding or updating files.
+
+## Status / roadmap
+
+- No labeled data yet — runs zero-shot/RAG with synthetic few-shot examples.
+- Audit log accumulates real cases for future fine-tuning.
+- Input adapters (GDS/PNR, PDF) can be added without touching the validator core.

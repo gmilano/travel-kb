@@ -13,6 +13,82 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 186: 🥇🥇🥇 **El agotamiento del canal global era de la CONSULTA: las 4 consultas mandadas dan 0 de 26 repos nuevos (100,0 %, la 15.ª saturación) y preguntar por ARTEFACTO CURADO da 9 de 21 en las mismas 4 intenciones**
+
+> **Serie de ruido #418.** Sobre sellado en `1a1ab34` antes de la primera consulta.
+> **Infraestructura y plataforma: 5 repos nuevos publicados** con la concesión **leída del cuerpo**.
+> **32.ª saturación del canal regional de repos (0 slugs).** Instrumento: `compose/code/p186-canal/`.
+
+`186-P5` repitió sobre el canal de **descubrimiento** el movimiento que `185-P5` hizo sobre el
+**regulatorio**: si un canal lleva catorce pasadas dando casi-cero, ¿el cero es del **campo** o de la
+**consulta**? Dos canales, mismas cuatro intenciones, mismo censo de referencia
+(`censo_total.txt`, 2.157 slugs, más todo slug citado en el corpus = **8.285**):
+
+| Canal | Candidatos | Ya en censo | **Nuevos** |
+|---|---:|---:|---:|
+| **A** — las 4 consultas **mandadas**, literales (*top open source AI agents…*, *github trending…*) | 26 | **26 (100,0 %)** | **0** |
+| **B** — las 4 mismas intenciones por **ARTEFACTO CURADO** (listas `awesome`, catálogos MCP, `topics`) | 21 | 12 | **9 (42,9 %)** |
+
+**COTA (≥ 2 nuevos en B que A no devuelve): ACIERTO, 9.** 🔑 **El cero no era del campo. Era de la
+forma de preguntar: el superlativo (*«top»*, *«trending»*) devuelve roundups de prensa que esta KB
+lleva 14 pasadas extrayendo; el artefacto curado devuelve el catálogo que hay debajo.** `Patrón 467`.
+
+### 🔴 El 100,0 % del canal A se auditó antes de titular (`184-D3`)
+
+Un 100 % es sospechoso por construcción —el universo tiene 8.285 slugs y admite cualquier token
+`owner/repo`, incluida una **ruta de fichero** (`87-D1` / `89-D7`)—. Auditado candidato a candidato:
+**los 26 están en el censo Y en el corpus, los 26 citados como REPO con URL `github.com` en
+`agents/top.md`, y ninguno casa una ruta.** El 100,0 % es real: `flyai`, `azure-ai-travel-agents`,
+`ai-travel-agent`, `TravelGPT`, `trip_planner_agent`, `OpenHands`, `wander-agent`, `ofbiz`,
+`erpnext`… todos ya publicados aquí, con su licencia y su fecha.
+
+### Los 5 repos nuevos, con la concesión LEÍDA DEL CUERPO
+
+| Repo | Licencia (del cuerpo, no de la API) | ★ | Último push | Qué es |
+|---|---|---:|---|---|
+| [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | ✅ **Apache-2.0** (`main/LICENSE`, 10.760 B) | 73 | 2026-12-24 | **PMS hotelero autoalojado**: reservas, folio, facturación, *night audit*. **El único PMS permisivo que aparece** |
+| [`unseen1980/awesome-travel`](https://github.com/unseen1980/awesome-travel) | ✅ **MIT** — 🔴 en **`LICENCE`**, grafía británica | 428 | 2027-01-01 | Lista curada de recursos de viaje para quien construye apps de viaje |
+| [`MobilityData/awesome-transit`](https://github.com/MobilityData/awesome-transit) | **CC0-1.0** (`master/LICENSE.md`, 6.974 B) | 1.891 | 2026-12-03 | El catálogo de referencia de transporte público: normas, APIs, datasets, conversores NeTEx↔GTFS |
+| [`NeTEx-CEN/NeTEx`](https://github.com/NeTEx-CEN/NeTEx) | 🔴 **GPL-3.0** (`master/LICENSE`, 35.147 B) | n/d (`search` → 422) | n/d | Los esquemas de la **norma CEN NeTEx**. **Copyleft fuerte sobre un estándar europeo de transporte** |
+| [`kevit/awesome-flights`](https://github.com/kevit/awesome-flights) | 🔴 **GPL-3.0** (`master/LICENSE`, 35.147 B) | 133 | 2026-12-24 | Lista curada de herramientas de búsqueda de vuelos |
+
+🔴 **Y el dato que cambia una decisión de estudio: `NeTEx-CEN/NeTEx` es GPL-3.0.** Los esquemas de la
+norma europea de intercambio de datos de transporte no son permisivos. Cualquier recorrido que los
+**incorpore** —no que los consuma— arrastra copyleft fuerte. Idéntico cuerpo (35.147 B, byte a byte)
+que `kevit/awesome-flights`: **es la GPL-3.0 verbatim, 2 concesiones reales, no una contada dos
+veces** (`89-D4`, evitado).
+
+🔴 **`unseen1980/awesome-travel` ship `LICENCE`, la grafía BRITÁNICA — la trampa `89-D9` otra vez.**
+Una sonda de 4 grafías lo habría publicado como «sin concesión». Se barrieron **16 grafías × 2 ramas
+= 32 sondas** por slug; de 14 slugs, **9 tienen fichero y 5 no lo tienen tras las 32**.
+
+### 🔑 LA FIRMA DE RENOMBRADO RECORTA EL PROPIO HALLAZGO DE 10 A 9
+
+`186-P5` contó **10** nuevos en bruto. **Uno no es nuevo: es un ALIAS.**
+`CUTR-at-USF/awesome-transit` devuelve **`raw` 200 + `search` 422** —la firma de renombrado que
+`retail` publicó en su pasada 89— y se confirma **al nivel del commit**:
+
+| | HEAD | `sha256` del `LICENSE.md` |
+|---|---|---|
+| `CUTR-at-USF/awesome-transit` | `5a983e319c44…` | `f099c1224023…` |
+| `MobilityData/awesome-transit` | **`5a983e319c44…`** | **`f099c1224023…`** |
+
+**Mismo commit, mismo byte.** El repositorio se transfirió de CUTR-at-USF a MobilityData y `git`
+sigue el renombrado mientras el índice de búsqueda no. ⇒ **la prueba de novedad del censo se deja
+engañar por un alias de renombrado, y la firma `raw` 200 + `search` 422 lo detecta.**
+`Receta P186-3`. Otros **2** candidatos muestran la misma firma (`derhuerst/awesome-gtfs`,
+`awesomelistsio/awesome-travel-blogging`) y quedan **UNCONFIRMED**: sin un sucesor que nombrar, la
+firma no prueba a dónde fue.
+
+### El canal regional, 32.ª saturación, sellada como UMBRAL y no como cero
+
+`186-P6` aplicó al pie de la letra la nominación 6 de la 185 (*«la cota de saturación al 100 % ya se
+perdió dos veces y debería sellarse como umbral, no como cero»*): cota **≤ 1** slug nuevo.
+**Medido: 0.** Las cuatro consultas regionales mandadas **no devolvieron un solo repositorio** —ni
+nuevo ni conocido—: devuelven prensa de mercado y regulación, que es otro entregable y está en
+`intel/market.md`. **ACIERTO, y con el umbral la cota ya no es frágil al primer hallazgo.**
+
+
 ## 2027-01-02 — pasada 185: 🥇🥇🥇 **Un instrumento de esta KB borra el guion bajo de TODO slug que registra — 0 de 317 filas lo llevan — porque su regex de LIMPIEZA destruye un carácter que su propio regex de BÚSQUEDA declara legal**
 
 > **Serie de ruido #410.** Sobre sellado en `8064a4e` antes de la primera consulta.

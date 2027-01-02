@@ -8020,3 +8020,51 @@ facturable.**
 (varias licencias en el árbol), no `LGPL-3.0`. **El brazo F acierta la versión y sigue sin ver la
 cardinalidad.** Antes de prometerle a un cliente que OTP es «LGPL-3.0 y por tanto enlazable», hay que
 resolver **qué** partes del árbol están bajo qué concesión. **No se resolvió en esta pasada.**
+
+## 2027-01-02 — pasada 186 (#419): el primer PMS hotelero **permisivo** que aparece en 12 pasadas, y lo que el oro corregido cambia **en este fichero**
+
+> **Serie de ruido #419.** Sobre sellado en `1a1ab34` antes de la primera consulta. **Cero red** salvo la verificación de
+> concesión (32 sondas) del repo nuevo.
+
+### Una plataforma vertical nueva, y rompe una racha de once pasadas
+
+Las once pasadas anteriores cerraron **sin plataforma vertical nueva**. Esta sí, y del canal B
+(`186-P5`), no de las consultas mandadas:
+
+| Plataforma | Repo | Licencia (del cuerpo) | ★ | Push | Personalizable con IA encima |
+|---|---|---|---:|---|---|
+| **HAIP** | [`TelivityAI/haip`](https://github.com/TelivityAI/haip) | ✅ **Apache-2.0** (`main/LICENSE`, 10.760 B) | 73 | 2026-12-24 | PMS autoalojado: reservas, folio, facturación, *night audit*. **Apache-2.0 = el estudio puede construir encima y facturar** |
+
+🔑 **Por qué importa el matiz de licencia aquí y no en otros ficheros.** El comparable directo,
+[`Qloapps/QloApps`](https://github.com/Qloapps/QloApps), tiene **~4.680★ frente a 73** —sesenta
+veces más masa— y es el que cualquiera elegiría por popularidad. **Pero su cuerpo, leído
+(`master/LICENSE.md`, 10.365 B), es la `Open Software License ("OSL") v. 3.0`**: copyleft, con
+cláusula de patentes y de terminación. 🔴 **Y los resultados de búsqueda que lo sirven dicen
+*«Apache»* refiriéndose al SERVIDOR WEB que ejecuta, no a su concesión** — un agregador que clasifique
+por palabra clave lo publicaría como Apache-2.0.
+
+🔴 **El tercer PMS del mercado, y es el caso más sucio: `Kamra-PMS/kamra-pms` NO TIENE FICHERO DE
+CONCESIÓN tras 16 grafías × 2 ramas = 32 sondas.** Su **wiki** declara `AGPL-3.0` —así lo sirven los
+buscadores— pero **el repositorio no concede nada en ninguna rama**. Una declaración en un wiki no es
+una concesión, igual que *«Suggested `LICENSE`: MIT»* en un README no lo es (`Patrón 463`). **Esta
+pasada midió que el modo propositivo es raro en READMEs (0 de 129); el canal WIKI no se ha barrido
+nunca y acaba de dar su primer caso.**
+
+⇒ **en PMS hotelero open source, masa y permisividad apuntan a repositorios distintos (73★ Apache-2.0
+contra 4.680★ OSL-3.0 contra un tercero sin concesión), y la decisión es de producto, no de
+ingeniería.**
+
+### Lo que el oro corregido (`186-P1`) cambia en las celdas de ESTE fichero
+
+`verticals/solutions.md` es una de las tres tablas que el puntuador de licencias lee. Dos de sus
+plataformas quedan con identificador **más específico**, leído del cuerpo:
+
+| Plataforma | Antes | **Ahora** | Consecuencia para el estudio |
+|---|---|---|---|
+| [`odoo/odoo`](https://github.com/odoo/odoo) | `LGPL` | **`LGPL-3.0`** | La versión **decide** si un módulo enlazado se puede distribuir cerrado. `LGPL` a secas no contestaba esa pregunta |
+| [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | `EUPL` | **`EUPL-1.2`** | La **1.2** trae la cláusula de compatibilidad que la 1.1 no tenía; con `EUPL` a secas no se sabe si es compatible con AGPL |
+
+🔴 **Y una advertencia nueva aguas arriba de `osm-to-netex`:** los esquemas de la norma que consume,
+[`NeTEx-CEN/NeTEx`](https://github.com/NeTEx-CEN/NeTEx), son **GPL-3.0** (cuerpo leído, 35.147 B).
+**Consumir el formato es libre; incorporar los esquemas arrastra copyleft fuerte.** Ninguna tabla de
+esta KB lo decía.

@@ -1,0 +1,406 @@
+<h1 align="center">
+  <img src="https://www.offlined.org/readme/offlined_favicon_01.png"
+       width="32"
+       style="vertical-align:middle; margin-right:10px;">
+  Offlined
+</h1>
+<p align="center">
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest"><img src="https://img.shields.io/github/v/release/Aruvaro-Chulvi/OFFLINED?label=latest%20release&color=2ea44f" alt="latest release"></a>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/issues"><img src="https://img.shields.io/github/issues/Aruvaro-Chulvi/OFFLINED?color=f0883e" alt="issues"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Custom%20Non--Commercial-8957e5" alt="license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases"><img src="https://img.shields.io/github/downloads/Aruvaro-Chulvi/OFFLINED/total?color=d73a49" alt="downloads"></a>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions"><img src="https://img.shields.io/github/discussions/Aruvaro-Chulvi/OFFLINED?color=e3b341" alt="discussions"></a>
+  <img src="https://img.shields.io/badge/Windows%2010%2F11-x64-0078D6?logo=windows&logoColor=white" alt="Windows 10/11 x64">
+  <img src="https://img.shields.io/badge/languages-10-1abc9c" alt="languages">
+</p>
+<h2 align="center">
+Wikipedia, offline maps, courses, an office suite and a private AI, on your own computer or USB stick. No internet required.
+</h2>
+<p align="center">
+  <img src="readme_images/offlined_laptop.gif"
+     alt="Offlined in 20 seconds on a laptop: reading Wikipedia offline, asking the local AI (it cites Wikipedia), offline maps with layers and the Universe in 3D"
+     style="width:98%; max-width:960px; height:auto;" />
+</p>
+<p align="center">
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest"><b>⬇️ Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.offlined.org/"><b>🌐 Website</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions"><b>💬 Discussions</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/watch?v=zLaBIJ1OePs"><b>▶️ 3-minute video</b></a>
+</p>
+<p align="center"><em>Leaving the cloud isn't a step back. It's a step forward. Your files. Your rules.</em></p>
+<p align="center"><sub>⭐ If Offlined is useful to you, a star helps other people find it. Click <b>Watch → Custom → Releases</b> to hear about each new version.</sub></p>
+
+**The problem:** Wikipedia, maps, your documents, your photos and your AI live on other people's servers — when the connection, the account or the service goes away, so does everything you rely on. **Offlined puts all of it on your own computer or USB drive, and it keeps working with no internet.**
+
+- 📖 **Wikipedia and courses offline**, with an AI tutor (Michael Knowledge) that answers from the articles and cites them.
+- 🤖 **A private AI chat** that runs on your computer: nothing you type ever leaves it.
+- 🏢 **A full office suite**: documents, spreadsheets, presentations, databases, charts and dashboards, PDF editor, whiteboards and notes — opens and saves Word, Excel and PowerPoint files.
+- 🗺️ **Offline maps of the world**, with directions on foot, by bike or by car, plus flights and dives in 3D.
+- 🌐 **A browser that tells you who is behind each website**, and saves pages to read offline.
+- 🖼️ **Your photos, music, videos, books, mail, contacts and calendar**, imported from Google, Apple, Microsoft, WhatsApp and more.
+- 👨‍👩‍👧 **For the whole family**: a profile for each person, parental control, and no installation — it runs from a folder or a USB stick.
+
+🎉 **Offlined v5.0.0 is now available — directions on your offline maps, a transparent browser, databases and dashboards, and much more.**
+
+### 🚀 Quick start (Windows 10/11)
+
+1. **Download** [Offlined.v5.0.0.Windows.x64.zip](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/download/v5.0.0/Offlined.v5.0.0.Windows.x64.zip) and **extract it** anywhere — a folder, an external drive or a USB stick.
+2. **Open `Offlined.exe`.** Windows will warn you because the app isn't code-signed yet: click *More info → Run anyway*.
+3. **Click «Set up your Offlined»** on Home: in three steps it builds a download plan for your computer. Sample photos, music, mail and documents are already there to try from the first minute.
+
+> 🛡️ **Antivirus:** because the app isn't code-signed yet, some antivirus programs may flag it as suspicious. If yours blocks it, you may need to allow Offlined or pause the antivirus while you open it.
+>
+> 📦 **Download size:** about 1 GB, because it includes sample images, music, contacts, documents and email so you have something to try from the first launch. You can delete all of it afterwards.
+>
+> 🔄 **Coming from v4 or v3?** Close your old Offlined and copy your `Offlined Data` folder next to the new `Offlined.exe` **before opening v5 for the first time** (if you already opened it, close it and replace the new `Offlined Data` folder with yours — don't merge them). Your profiles, documents, progress, chats and downloads carry over.
+>
+> 🐞 v5 is a big release made by a very small team, so more bugs will surely come up. Please [report them](../../issues): many of the fixes in this version started with a message from one of you.
+
+**"Your files used to be yours. On your drive. Shared by you. No middlemen. We wanted that back, and it turns out we weren't alone."**
+
+----------------------------------------------------------------------------------------
+
+After the first download, everything runs locally — no cloud services, no telemetry, no analytics — and Offlined only connects to the internet when you choose to: to download something, read a wiki online or browse the web.
+
+---
+
+# 🔍 How is Offlined different?
+
+Offlined stands on the shoulders of great projects. It reads the same ZIM files as [Kiwix](https://kiwix.org/), and its maps come from OpenStreetMap. What it adds is having everything together, in one app, for the whole family:
+
+| | **Offlined** | **Kiwix** | **Cloud apps** (online maps, docs, AI chats) |
+|---|---|---|---|
+| Wikipedia and other wikis with no internet | ✅ | ✅ | ❌ |
+| Offline maps of the world, with directions and 3D flights | ✅ | ❌ | Partly (small saved areas) |
+| AI chat that runs on your computer and cites Wikipedia | ✅ | ❌ | ❌ (runs on their servers) |
+| Office suite (Word, Excel, PowerPoint, PDF) | ✅ | ❌ | ✅ (mostly online) |
+| School courses with exercises | ✅ | Partly (ZIM courses) | Varies |
+| Your photos, mail, contacts and calendar, imported from Google, Apple or Microsoft | ✅ | ❌ | ✅ (stored on their servers) |
+| Profiles and parental control | ✅ | ❌ | Varies |
+| Runs from a USB stick, no installation | ✅ | ✅ (portable version) | ❌ |
+| Account needed | No | No | Yes |
+| Platforms | Windows (Linux coming) | Windows, macOS, Linux, Android, iOS | Any, with internet |
+| Open source | No (free for personal use) | Yes | No |
+
+<sub>If you only need Wikipedia on your phone, Kiwix is a wonderful choice. Offlined is for when you want your whole digital life on your own drive.</sub>
+
+---
+
+# 📑 Index
+
+- [🚀 Quick start](#-quick-start-windows-1011)
+- [🔍 How is it different?](#-how-is-offlined-different)
+- [✨ What's new in v5](#-whats-new-in-v5)
+- [🌐 Sister projects](#-sister-projects)
+- [✅ Requirements](#-requirements)
+- [🌍 Who is it for?](#-who-is-offlined-for)
+- [🙋 FAQ](#-faq)
+- [⚖️ License & Usage Summary](#%EF%B8%8F-license--usage-summary)
+- [🛡️ Legal Notice & Disclaimer](#%EF%B8%8F-legal-notice--disclaimer)
+- [👋 Who makes Offlined](#-who-makes-offlined)
+- [🤝 Feedback & Support](#-feedback--support)
+- [📜 Licenses](#-licenses)
+
+<br>
+
+---
+
+# ✨ What's new in v5
+
+- 🗺️ **Directions and My routes** — routes on foot, by bike or by car worked out on your computer, with the maps you have already downloaded. Save them, import and export them, print them or travel along them in 3D.
+- 🌐 **Transparent Browser** — each website gets a grade from A+ to F, and you see who is behind it and what was blocked. Save pages to read offline, keep your favourites and downloads inside Offlined, and choose for each child: no internet, only the websites you pick, or filtered internet.
+- 🗃️ **Databases** *(new Office app)* — customers, collections or stock in related tables, with forms, queries and reports. Imports Access, Excel, CSV and SQLite files.
+- 📊 **Data Visualizer** *(new Office app)* — bring your tables together and turn them into panels with charts, maps and filters.
+- 🟨 **Quick Notes** *(new Office app)* — sticky notes on a board, in columns or in rows.
+- 🏢 **A more complete Office** — a ribbon of tabs, pivot tables and charts, mail merge, footnotes and comments, and a distraction-free mode.
+- 🖼️ **AI photo retouch** — erase objects, remove the background, upscale or colourize, on your computer and always on a copy.
+- 🔗 **Linked folders** — see the photos, music and documents on your NAS or other drives without copying them.
+- 🔔 **Reminders and alarms** — events, tasks, birthdays and papers about to expire, plus a timer and a stopwatch.
+- 🔐 **My papers and backups** — ID, insurance and warranties encrypted in the Safe, and backups you can now restore from Offlined.
+- ✈️ **3D Map Flight** *(until now Wiki Flight)* — its own start screen with a big map, flights you can continue later, and 171 landmarks rebuilt in much more detail.
+- 🌊 **Wiki Submarine** — straight to the wreck, 125 wrecks and underwater sites in 3D, and many you can go inside.
+- 🧩 **Add-ons kept apart from your data** — each one runs isolated and asks before using your contacts or files. New installations include three new family games played with your phones as controllers: a quiz, kart races and Sky Defender 3.
+- ⚡ **Faster and more reliable** — quicker start, faster Wikipedia search, folder names in any alphabet, and a long list of fixes.
+
+👉 The full list is in the [v5.0.0 release notes](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v5.0.0). Coming from an older version? See also [what was new in v4](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v4.0.0).
+
+<br>
+
+---
+
+# 🌐 Sister projects
+
+Parts of the Offlined ecosystem are published as their own projects, so anyone can use, check and improve them:
+
+| Project | What it is | License |
+|---|---|---|
+| [**OfflinedAddons**](https://github.com/Aruvaro-Chulvi/OfflinedAddons) | Addon SDK, template and the signed catalogue of official addons | MIT (each addon has its own open licence) |
+| [**OfflinedSea3DModels**](https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels) | 3D models of shipwrecks and underwater sites for Wiki Submarine | Models CC BY 4.0 / CC0 · code MIT |
+| [**OfflinedLandmarks3D**](https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D) | 3D models of monuments and landmarks for 3D Map Flight | Models CC BY 4.0 / CC0 · code MIT |
+| [**OfflinedTours**](https://github.com/Aruvaro-Chulvi/OfflinedTours) | Guided tours for 3D Map Flight, made by the community | CC BY 4.0 / CC0 · code MIT |
+| [**WikiTrees**](https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees) | The WikiTrees study diagrams, community trees, and a web viewer you can use online: [aruvaro-chulvi.github.io/OfflinedWikiTrees](https://aruvaro-chulvi.github.io/OfflinedWikiTrees/) | CC BY-NC-SA 4.0 |
+| [**WikiClassroom**](https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom) | The WikiAula courses as ZIM files, in 7 languages (Spanish, English, French, German, Hindi, Italian and Russian), readable in Offlined or any Kiwix reader | CC BY-SA 4.0 |
+| [**OfflinedSeafloor**](https://github.com/Aruvaro-Chulvi/OfflinedSeafloor) | Seafloor and relief packs built from GEBCO 2026 | CC BY-NC-SA 4.0 |
+| [**OfflinedSeaCharts**](https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts) | Nautical sea marks by country, from OpenStreetMap | ODbL 1.0 |
+
+Which part of the app each one feeds, what the licences mean in plain words and how to help with each: **[🧩 the Offlined ecosystem](https://www.offlined.org/en/ecosystem/)**.
+
+<br>
+
+---
+
+# ✅ Requirements
+
+This project is designed to run **fully offline** on a modest CPU-only machine. Below are the **technical requirements** for your workstation.
+
+### Hardware (recommended)
+- **CPU:** x86_64 with **AVX2** support (for good `llama-cpp-python` performance).
+- **RAM:** 8 GB minimum (16 GB recommended for smoother multitasking or larger contexts). With less than 6 GB the app still works, but the AI features are disabled.
+- **Disk:** from 8 to 200 GB depending on the **GGUF** model(s) you keep plus **Wikipedia ZIM** files and **pmtiles** files.
+- **GPU:** *Not required* (CPU-only). If you have an NVIDIA (CUDA) or Vulkan-capable GPU, Offlined uses it automatically for faster AI.
+
+### Languages
+English, Español, Français, Português, Deutsch, Italiano, 中文, हिन्दी, العربية, Русский — the whole app, its help and its guided tour.
+
+### Operating Systems
+- **Windows 10/11 x64**
+- **Linux** (coming soon)
+
+### Storage
+- **You can run it from a folder on your PC’s drive, from an external hard drive, or even from a USB stick.**
+- **We recommend a fast external SSD (USB 3.2), as big as you want.**
+<br><br>
+
+---
+
+## 🌍 Who is Offlined for?
+
+**Offlined** is designed for individuals and organizations that require reliable access to knowledge and tools without depending on continuous internet connectivity, including:
+
+- **Privacy-conscious users** who prefer fully local computation, storage, and control over their data.
+- **Students at Schools, libraries, and educational programs** in low-connectivity or high-cost connectivity regions.
+- **Families** who want a safe place to learn together, with profiles for each member and parental control.
+- **Researchers, archivists, and educators** who value self-hosted, long-term access to reference material.
+- **People from Preparedness and outdoor communities** seeking dependable offline information and tools.
+
+While these groups represent the core use cases today, Offlined is also relevant to anyone who values **resilient access to knowledge**, **digital autonomy**, and **offline-first workflows** in an increasingly cloud-dependent world.
+
+<br><br>
+
+---
+
+## 🙋 FAQ
+
+### Q1. Do I need an internet connection to use Offlined?
+No. All core components run locally, including the LLM, knowledge agents, maps, Wikipedia, courses, the Office apps, and your document library.  
+An internet connection is only required initially to download models, Wikipedia ZIM files, courses, map data (PMTiles), 3D models or addons — or if you choose to read a wiki online or use the Transparent Browser.
+
+---
+
+### Q2. Can I use Offlined in portable mode (no installation)?
+Yes. Offlined is fully portable.  
+Simply launch the `.exe` file — the application can run from a local folder, an external drive, or a USB stick.
+
+---
+
+### Q3. Do my data ever leave my computer, external drive, or USB stick?
+No. Offlined does not transmit user data externally.  
+There is no cloud backend, telemetry or analytics.  
+All processing and storage occur locally on your device.  
+The **Privacy report** (Help menu, or the shield in the status bar) logs the connections Offlined makes, and the **fully offline mode** blocks them all unless you allow one.  
+Two options contact another server only if you turn them on: the weekly check for a new version (it reads a small file from offlined.org) and filtered internet for children (it checks website names with Cloudflare's family DNS). And when you browse the web, the websites you visit see your visit, as in any browser.
+
+---
+
+### Q4. Does Offlined send my chats to Microsoft, Google, OpenAI, or any other company?
+No.  
+All inference and data handling occur locally. Conversations are not transmitted to external services.
+
+---
+
+### Q5. How much disk space does Offlined require?
+Disk usage depends on the components you choose to install:
+
+- Base application → ~1 GB  
+- One GGUF model → ~3–12 GB  
+- Wikipedia Maxi ZIM files (language-dependent) → ~40–120 GB  
+- WikiAula courses → ~13 MB per language  
+- 3D landmarks and shipwrecks → from a few MB to a few hundred MB, per country  
+- Maps → from a few MB (a small country, a region or an area you draw on the map) to ~120 GB (the whole planet in full detail)  
+- Seafloor and relief → ~0.7 GB (standard) or ~2.1 GB (HD)  
+- Personal documents and media → user-defined  
+
+You control the size of your offline environment.
+
+---
+
+### Q6. Does the app use CPU resources when idle?
+When the language model is not actively processing a request, CPU usage is minimal.  
+Resource usage increases only during active inference or media processing.  
+After 15, 30 or 60 minutes without use (you choose it in **Models** in the status bar), Offlined also frees the model from memory, and loads it again when you need it. You can also free any model by hand at any moment from that same **Models** button.
+
+---
+
+### Q7. How much RAM does Offlined need?
+The model catalogue (**+ Models**, or the model name at the top of the chat) shows how much RAM each model needs and whether it fits your computer.  
+The recommended model, **Qwen 3.5 · 4B**, runs well on most computers with **8 GB of RAM**; larger models such as **gpt-oss 20B** typically need **16 GB** or more.  
+The application itself is lightweight; memory demand is driven primarily by the selected model.  
+The **Models (X)** button in the status bar shows which models are loaded and how much RAM each one is using, and lets you free them with one click.
+
+---
+
+### Q8. Do I need to download Wikipedia?
+No. If you have internet, you can read **Wikipedia, Wiktionary, Wikivoyage and Wikiquote online** inside Offlined (choose *Start without downloading the Wikipedias* when you set it up, or change it in Settings). It is off by default and Offlined always warns you before connecting.  
+Downloading Wikipedia is still recommended: it works without internet, and a few features (WikiNets, the geographic index, WikiMed) need the downloaded version.  
+
+---
+
+### Q9. Does Offlined work on Linux?
+Windows x64 is the primary supported platform today.  
+Linux support is planned and tracked in the project roadmap.
+
+---
+
+### Q10. How do I migrate my data to a new version?
+User data is stored in:
+- `Offlined Data`, next to `Offlined.exe` (it is created the first time you run the app, with some sample content).
+
+To move to a newer version, copy your `Offlined Data` folder next to the new `Offlined.exe` **before running it for the first time**. If you already ran it, close it and replace the new `Offlined Data` folder with yours (don't merge the two). Your profiles, downloads, documents and media are preserved.
+
+---
+
+### Q11. What happens if I delete something by mistake?  
+It goes to the **Trash** (Files menu), where you can restore it: files, AI chats and agents, mail, events, tasks and favourite places. Many deletions also show an **Undo** button right away.
+
+---
+
+### Q12. Can several people use Offlined on the same computer?
+Yes. Each person can have their own profile, with its own PIN, progress, album and chats.  
+Child profiles can be protected with **parental control**, and the **family ranking** shows everyone's progress.
+
+---
+
+### Q13. Can I open Word, Excel and PowerPoint files?
+Yes. The **Office** menu imports and exports Word (.docx), Excel (.xlsx) and basic PowerPoint (.pptx) files, plus LibreOffice (.odt, .ods), PDF, CSV and Markdown. **Databases** also imports Access files (.accdb, .mdb), as a copy. Everything runs on your computer.
+
+---
+
+### Q14. Can I use Offlined without AI?
+Yes. AI is optional: you can turn it off completely for any profile in **Settings → AI** (or by hiding the AI group in **Settings → Menu**), and every AI button disappears and the models are freed from memory. Nothing is deleted, and everything else keeps working.
+
+---
+
+### Q15. What are addons, and are they safe?
+Addons are optional extras. New installations already include the 13 official ones: **Sudoku, Chess, Circuit, Minesweeper, Calcudoku, Arcade Flow Sky Defender, Arcade Flow Offlined Karts, Edu Games Wiki Party, Edu Games Wiki Links, Learn Geography, Learn Astronomy, QR generator and File converter**. You can uninstall any of them, and install others or get updates from **Addons → Manage Addons → Available** with one click. If you are updating from an earlier version, Offlined keeps the addons you had and doesn't add the rest. Official addons are **signed**, and Offlined checks the signature before installing them. Each addon runs **isolated**: it can't reach your Safe, mail or chats, and it asks you before using your contacts or files. Uninstalling an addon keeps its data in case you install it again. Developers can build their own with the SDK in [OfflinedAddons](https://github.com/Aruvaro-Chulvi/OfflinedAddons).
+
+---
+
+### Q16. Can I download maps of just one area?
+Yes. In **Maps** you can download a whole country, one or several regions, states or provinces of large countries, or an area you draw by hand on the map. Offlined shows the exact size before downloading, and you can also link map files you already have on a USB drive.
+
+---
+
+### Q17. Does Offlined give directions without internet?
+Yes. In **Maps → Directions** it works out routes on foot, by bike, by car or in a straight line, using the maps you have downloaded. Walking and cycling need a map with full detail. Driving routes are **for guidance only**: the map doesn't know turn restrictions or speed limits, so always follow the road signs.
+
+---
+
+### Q18. Is Offlined made with AI?
+Yes, the code is **written with AI tools** (Claude and ChatGPT). Offlined is designed, directed and tested by Álvaro C. Chulvi. Those tools are used to build the app: your data never goes through them.
+
+<br><br>
+
+---
+
+# ⚖️ License & Usage Summary
+
+**Offlined** is **free software for personal use** (freeware). It is **not open source**: its source code is not published.
+
+- **Personal use:** free, for individuals and families, at home and for private study.
+  See [`LICENSE.md`](./LICENSE.md) for the full terms.
+
+- **Professional use** (companies, freelancers, schools, administrations, NGOs and other organizations): requires a **paid license**. Contact **offlined_os@proton.me**.
+
+- **Redistribution:** you may not sell, rehost or redistribute Offlined without written permission from the authors. Share the link to this page instead.
+
+- **Assets (avatars, agent texts, creative content):** licensed under **Creative Commons CC BY-NC-ND 4.0** when shared outside the app. They may be shared **unaltered**, with attribution; **commercial use and derivative works are not permitted**. See [`LICENSE-ASSETS.md`](./LICENSE-ASSETS.md).
+
+- **Third-party components** (Wikipedia, OpenStreetMap, AI models, libraries and tools) keep their own licenses: see the [`licenses/`](./licenses) folder. Nothing in Offlined's license limits the rights those licenses give you.
+
+
+
+<br><br>
+
+---
+
+# 🛡️ Legal Notice & Disclaimer
+
+Offlined is provided **"as is"**, collects **no data**, and works **fully offline** after the initial download.
+AI answers, the medical encyclopedia, and maps/routes/nautical charts/seafloor data are for reference only — do not rely on them for critical, medical, or navigation-safety decisions.
+
+Full text: [Legal Notice / Disclaimer](DISCLAIMER.md).
+
+---
+
+# 👋 Who makes Offlined
+
+<p align="center">
+  <img src="readme_images/creators_card.png"
+     alt="Álvaro C. Chulvi and Eric Uguet, creators of Offlined"
+     style="width:max(98%, 400px); height:auto;" />
+</p>
+
+---
+
+# 🤝 Feedback & Support
+
+We welcome **issues** for bug reports, ideas, and translations (EN, ES, FR, PT, DE, IT, ZH, HI, AR, RU).
+The source code of Offlined is not public, so **pull requests are not accepted** — but there are many other ways to take part (see below).
+
+- 💬 **[Discussions](../../discussions)**: ask a question, share how you use Offlined, or vote on what should come next.
+- Open an [Issue](../../issues) to:
+  - Report a bug (include steps, logs, and OS).
+  - Suggest a feature or UI copy improvement.
+  - Propose translation fixes (EN, ES, FR, PT, DE, IT, ZH, HI, AR, RU).
+- Found a wrong link in a WikiTree? Use the [WikiTrees issue form](https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees/issues).
+- If you wish to contribute code, please **contact the maintainers first** for written approval.
+
+### 🙌 Other ways to take part
+
+Everything you make in the sister projects reaches every Offlined user in the next update:
+
+- 🏛️ **Model a monument** from the [wanted list](https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D/blob/HEAD/WANTED.md) for 3D Map Flight.
+- 🧭 **Write a guided tour** of your city or your favourite coast in [OfflinedTours](https://github.com/Aruvaro-Chulvi/OfflinedTours).
+- 🧩 **Build an addon** — a game or a small tool — with the [Addon SDK](https://github.com/Aruvaro-Chulvi/OfflinedAddons).
+- 🎓 **Share a course** in [WikiClassroom](https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom).
+- 🌊 **Report a wrong undersea feature** (name, depth or Wikipedia link) in [OfflinedSeafloor](https://github.com/Aruvaro-Chulvi/OfflinedSeafloor/issues/new/choose).
+- ⚓ **Fix a lighthouse or buoy** in [OpenStreetMap](https://www.openstreetmap.org/fixthemap): it reaches the nautical charts of [OfflinedSeaCharts](https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts) with the next release.
+
+All the repositories, what they feed and their licences on one page: **[offlined.org/en/ecosystem](https://www.offlined.org/en/ecosystem/)**.
+
+Look for issues labelled [`good first issue`](https://github.com/search?q=user%3AAruvaro-Chulvi+label%3A%22good+first+issue%22+state%3Aopen&type=issues) to get started.
+
+---
+
+# 📜 Licenses
+
+| Component            | License                                                                            |
+|----------------------|------------------------------------------------------------------------------------|
+| **Offlined (the app)** | Free for personal use; paid license for professional use (see [`LICENSE.md`](./LICENSE.md)) |
+| **Avatars & bios**   | CC BY-NC-ND 4.0 (see [`LICENSE-ASSETS.md`](./LICENSE-ASSETS.md))                   |
+| **Third-party code** | Licensed under their respective licenses (see `/licenses`)                         |
+| **Sister projects**  | Each under its own license (see [🌐 Sister projects](#-sister-projects))           |
+
+<br><br>
+
+---
+
+© 2026 Álvaro C. Chulvi & Eric Uguet. All rights reserved.  
+Free for personal use; professional use (including schools) requires a license.  
+"Offlined" and its logo are trademarks of Álvaro C. Chulvi & Eric Uguet.

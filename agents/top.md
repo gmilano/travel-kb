@@ -12662,3 +12662,72 @@ misma KB auditó en su día que **5 de 10 filas «trending» estaban muertas** y
 ordena por trending sin piso de estrellas ni chequeo de dominio produce ruido con forma de datos»*.
 **Rellenar con una licencia verificada colgada sigue siendo rellenar.** Las dos quedan registradas en
 `agents/trending.md` con sus medidas, que es el fichero cuyo trabajo es justamente ése.
+
+## 2027-01-02 — pasada 186: 🥇🥇🥇 **Corregir 8 celdas de ORO de 88 invierte el veredicto de DOS pasadas: el brazo F pasa de 63 a 71 exactos y el E de 71 a 63 — los mismos 8, en sentido contrario**
+
+> **Serie de ruido #415.** Sobre sellado en `1a1ab34` antes de la primera consulta.
+> **Agentes nuevos publicados: 2.** Los dos con MIT **leída del cuerpo**, no de la API.
+> Instrumentos: `compose/code/p186-oro/` (oro + puntuador), `compose/code/p186-canal/` (censo del canal).
+
+`186-P1` pedía refinar a mano las 8 celdas donde el cuerpo es más específico que la adjudicación, y
+**sale ACIERTO: 8 de 8 cuerpos traen versión o recuento de cláusulas legible** (la cota pedía ≥ 7) y
+el brazo F sube de **63 a 71** aciertos exactos (pedía ≥ 70), **sin tocar `clasifica185f.py`**.
+
+🔑 **Pero la cifra que importa no es el 71: es que la corrección es EXACTAMENTE DE SUMA CERO.**
+
+| oro | brazo E | brazo F |
+|---|---:|---:|
+| `oro185` (el vigente hasta hoy) | **71** | 63 |
+| `oro186` (8 celdas corregidas a mano) | 63 | **71** |
+
+**Los dos brazos se INTERCAMBIAN, por los mismos 8 cuerpos y en sentido contrario.** Y de ahí sale la
+corrección de una afirmación publicada por esta KB:
+
+⚠️ **Crédito donde toca, y es un matiz que cambia el titular.** El **cuaderno** de la 185 atribuyó
+`185-P2` al puntuador (*«se perdió por mi puntuador, no por el arreglo»*), **pero el corolario de su
+propio `Patrón 465` ya apuntaba al oro**: *«si lo que hay son refinamientos, el defecto está en el
+oro, no en el arreglo»*. **La 185 escribió la hipótesis correcta y no la midió; el titular que
+publicó fue el otro.** Lo que añade la 186 es la **medición**, y resulta ser de suma cero exacta:
+ninguna de las dos métricas estaba equivocada —la jerárquica daba `77 = 77`, la exacta `71 / 63`—;
+lo equivocado era la **REFERENCIA** contra la que ambas medían. `Patrón 466`.
+
+### Las 8 celdas, adjudicadas a mano leyendo el cuerpo
+
+| slug | oro 185 | **oro 186** | canal leído | evidencia textual del cuerpo |
+|---|---|---|---|---|
+| [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | `EUPL` | **`EUPL-1.2`** | título | L1: *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»* |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | `LGPL` | **`LGPL-3.0`** | frase de concesión | L4: *«Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»* |
+| [`TadaSoftware/PyNFe`](https://github.com/TadaSoftware/PyNFe) | `LGPL` | **`LGPL-3.0`** | título + línea de versión | L1–L3: *«GNU LESSER GENERAL PUBLIC LICENSE»* / *«Version 3, 29 June 2007»* |
+| [`aixm/browser`](https://github.com/aixm/browser) | `BSD` | **`BSD-3-Clause`** | título **y** recuento | L1 *«BSD 3-Clause License»*; cláusulas 1-2-3; no-endoso L20; sin publicidad |
+| [`aixm/symbols`](https://github.com/aixm/symbols) | `BSD` | **`BSD-3-Clause`** | título **y** recuento | L1 *«BSD 3-Clause License»*; cláusulas 1-2-3; no-endoso L19; sin publicidad |
+| [`sfomuseum/go-bcbp`](https://github.com/sfomuseum/go-bcbp) | `BSD` | **`BSD-3-Clause`** | **recuento, sin título** | sin título; cláusulas numeradas L10/L12/L15; no-endoso L15; sin publicidad |
+| [`sfomuseum/go-bcbp-wasm`](https://github.com/sfomuseum/go-bcbp-wasm) | `BSD` | **`BSD-3-Clause`** | **recuento, sin título** | sin título; cláusulas numeradas L10/L12/L15; no-endoso L15; sin publicidad |
+| [`ledger/ledger`](https://github.com/ledger/ledger) | `BSD` | **`BSD-3-Clause`** | 🔑 **recuento POR CONTENIDO** | **ni título ni números**: cláusulas en **viñetas**; no-endoso L14-L15; sin publicidad |
+
+🔑 **`ledger/ledger` es el caso que enseña el método.** No tiene título de licencia **ni cláusulas
+numeradas**: un contador de cláusulas por número habría devuelto **0** y un lector de título,
+**nada**. Se resuelve preguntando por **CONTENIDO** —¿está la cláusula de no-endoso? ¿está la de
+publicidad?—, que es lo único que distingue `BSD-2` de `BSD-3` de `BSD-4`. `Receta P186-1`.
+
+⚠️ **Límite declarado, y el sobre se equivocó al declararlo.** El sobre avisó de que `normaliza()`
+colapsa `BSD-N-Clause` → `BSD` en los dos lados y que por eso *«las 5 celdas BSD podrían no poder
+puntuar en absoluto»*. **Es falso: la ruta de acierto exacto compara cadenas CRUDAS y nunca llama a
+`normaliza()`.** Razoné sobre una función sin comprobar que estuviera en la ruta. Las 5 `BSD`
+puntuaron con normalidad. ⇒ **`186-D1`**.
+
+### Los 2 agentes nuevos, con la concesión leída del cuerpo
+
+Salen del **canal B** de `186-P5` (ver `repos/trending.md`), no de las consultas mandadas, que este
+ciclo devolvieron **0 de 26** candidatos nuevos.
+
+| Agente | Repo | Licencia (leída del CUERPO) | ★ | Último push | Qué hace |
+|---|---|---|---|---:|---|
+| gondola-mcp | [`gondola-ai/gondola-mcp`](https://github.com/gondola-ai/gondola-mcp) | **MIT** (`main/LICENSE`, 1.067 B, *«Copyright (c) 2026 Gondola AI»*) | 13 | 2026-11-24 | Servidor MCP de viaje: expone `search_hotels` y `search_flights`, y compara **efectivo contra puntos** de fidelización |
+| flights-mcp-server | [`smamidipaka6/flights-mcp-server`](https://github.com/smamidipaka6/flights-mcp-server) | **MIT** (`main/LICENSE`, 1.073 B, *«Copyright (c) 2025 Sahit Mamidipaka»*) | 30 | 2025-03-27 (**21 meses**) | Servidor MCP de vuelos sobre `fast_flights`: opción más barata y filtros por franja horaria |
+
+🔴 **Y los 3 que NO ascienden, con el motivo medido, no supuesto:**
+`soren-olympus/amadeus-mcp` (**1★**) y `fiqcodes/amadeus-mcp-server` (**1★**) no tienen fichero de
+concesión **tras 16 grafías × 2 ramas = 32 sondas**, y el campo `license` de la API también devuelve
+`null`: **dos canales independientes de acuerdo en que no hay concesión**.
+`walker76-school/hotel-management-system` (**0★, push 2022-04-18**) igual, y además lleva **56 meses
+parado**. **Padding con licencia verificada sigue siendo padding; padding sin licencia es peor.**

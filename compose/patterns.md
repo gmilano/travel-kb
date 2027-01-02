@@ -24941,3 +24941,156 @@ lectura fácil es «el mundo está mudo». **Es falsa: una región no es un suje
    citarla como vigente sería un error de cumplimiento, no de redacción.
 5. ⚠️ **Marcar la fuente:** todo lo anterior viene de **análisis de despachos y trackers**; los textos
    promulgados **no se leyeron**. **Quien comprometa una obligación con un cliente abre el texto.**
+
+## Patrón 466 — Cuando dos métricas discrepan sobre cuál brazo es mejor, la sospecha va primero al ORO
+
+> **Serie de ruido #422.** Patrones **466-468** y recetas **P186-1..3** de la pasada 186.
+
+**Medido en `186-P1`.** La 185 dejó un cuadro aparentemente contradictorio: el brazo F borraba las 24
+degradaciones **y** perdía 8 aciertos exactos; la métrica jerárquica daba `77 = 77` y la exacta
+`71 / 63`. Adjudicadas a mano las 8 celdas leyendo el cuerpo, el cuadro se resuelve:
+
+| oro | brazo E | brazo F |
+|---|---:|---:|
+| `oro185` | **71** | 63 |
+| `oro186` (8 de 88 celdas corregidas) | 63 | **71** |
+
+**Suma cero exacta: los dos brazos se intercambian por los mismos 8 cuerpos.**
+
+**Una métrica MIDE; un oro DEFINE.** Si dos métricas razonables ordenan dos brazos al revés, lo más
+probado no es que una métrica esté rota: es que **ambas miden contra una referencia equivocada** —y
+una referencia equivocada se ve como desacuerdo entre métricas, nunca como error propio.
+
+🔴 **Corolario de segundo orden, que es lo que esta pasada paga de verdad:** `Patrón 465` **ya
+contenía la respuesta** en su corolario (*«si lo que hay son refinamientos, el defecto está en el oro,
+no en el arreglo»*) mientras el cuaderno de esa misma pasada titulaba *«se perdió por mi puntuador»*.
+**Cuando un patrón y un titular de la misma pasada se contradicen, lo que falta no es otra hipótesis:
+es la medición que decide entre las dos.** Estuvo escrita y sin medir una pasada entera.
+
+**Y el corolario práctico sobre métricas jubiladas:** una métrica jubilada **vuelve a ser la correcta
+en cuanto cambia lo que se compara**. Aquí la igualdad exacta —jubilada por `Patrón 456`— es la
+**única** que distingue *«el oro estaba grueso»* de *«el oro tenía razón»*, porque la jerárquica es
+**insensible por construcción** (daba `77 = 77` antes y después). **Jubilar una métrica es jubilarla
+PARA UNA PREGUNTA, no para siempre.**
+
+## Patrón 467 — El agotamiento de un canal de búsqueda puede ser de la FORMA de preguntar: superlativo contra artefacto curado
+
+**Medido en `186-P5`**, la comparativa, y es el mismo movimiento que `185-P5` hizo con el canal
+regulatorio. Catorce pasadas de casi-cero en el canal global de descubrimiento:
+
+| Canal | Candidatos | Ya en censo | **Nuevos** |
+|---|---:|---:|---:|
+| **A** — consultas mandadas, literales (*top open source…*, *github trending…*) | 26 | **26 (100,0 %)** | **0** |
+| **B** — mismas 4 intenciones por **artefacto curado** (`awesome`, catálogos MCP, `topics`) | 21 | 12 | **9** |
+
+**El superlativo devuelve PRENSA; el artefacto curado devuelve CATÁLOGO.** *«Top»* y *«trending»* son
+palabras de titular: recuperan roundups redactados para lectores, y esta KB lleva 14 pasadas
+extrayendo los mismos roundups. *«Awesome»*, *«topics»*, *«catálogo MCP»* son palabras de
+**artefacto**: recuperan la lista que los roundups resumen.
+
+**La regla:** antes de declarar agotado un campo, **cambiar la FORMA de la consulta y volver a
+contar**. Un canal saturado y una consulta mal formulada **dan exactamente la misma cifra**, y sólo
+la comparativa de dos canales sobre la misma intención los distingue.
+**Pareja obligatoria:** sellar la saturación como **UMBRAL** (`≤ 1`), nunca como **cero** —`186-P6`
+ganó así lo que `185-P4` perdió con la misma medición.
+
+## Patrón 468 — Un arreglo correcto apuntado al instrumento equivocado mide delta CERO y parece refutar el defecto
+
+**Medido en `186-P2`.** La nominación prescribía cambiar `LIMPIA = r'[`*_]'` por `r'[`*]'` en tres
+extractores de flechas, y predecía ≥ 10 filas recuperadas. Las **cuatro** combinaciones de
+`LIMPIA` × `TOK` devuelven **106 crudas y 47 pares únicos: delta +0 en las cuatro.**
+
+| Población | Filas |
+|---|---:|
+| líneas con flecha | 2.578 |
+| …con un `_` en la línea | 204 |
+| …con el `_` **dentro de un token con forma de slug** | 34 |
+| …con ese slug **a un lado de la flecha** | **0** |
+
+**El arreglo es correcto y el defecto es real** —`jonaspoelmans/crew_rostering_open_source`,
+`mileswwatkins/lookout_hunter` y `rmjacobson/recgov_daemon` resuelven con `git ls-remote` y sus formas
+mutiladas no, 3 de 3— **pero el daño está en el canal del CENSO, no en el de las flechas.**
+
+**La regla:** un arreglo trae consigo **dónde** se mide, y nominarlo sin nombrar el instrumento que
+debe moverse produce una refutación que **parece** negar el defecto. **Antes de sellar un arreglo,
+medir la POBLACIÓN QUE LO VERÍA** — aquí, 0 filas — y si es cero, **cambiar de instrumento, no de
+arreglo.**
+
+## Receta P186-1 — Adjudicar a mano la variante de una familia de licencia cuando el cuerpo no trae título
+
+**Problema:** hay que decidir `BSD-2` vs `BSD-3` vs `BSD-4` (o `LGPL-2.1` vs `LGPL-3.0`) y el cuerpo
+**no tiene título de licencia ni cláusulas numeradas**. Un lector de título devuelve nada; un contador
+de cláusulas por número devuelve 0. Medido sobre `ledger/ledger`, que es exactamente ese caso.
+
+**Piezas:** el cuerpo (`compose/code/p183-oro/cuerpos/owner_repo__LICENSE`) · `grep -inE` · nada más.
+
+1. **Casar por nombre EXACTO, no con `grep`.** `ls cuerpos/ | grep go-bcbp` devuelve **2** ficheros
+   (`go-bcbp` y `go-bcbp-wasm`) y `ledger` otros 2. Usar `grep -x "${slug}__.*"`.
+2. **Intentar el título primero:** `head -4 cuerpo`. Si dice *«BSD 3-Clause License»* o
+   *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»*, ya está — y se anota **«canal: título»**.
+3. **Si no hay título, intentar la frase de concesión:**
+   `grep -inE 'is published under|licensed under|Version [0-9]'`. `odoo/odoo` se resuelve aquí
+   (*«published under the GNU LESSER GENERAL PUBLIC LICENSE, Version 3»*).
+4. **Si tampoco, contar por CONTENIDO — y es el paso que salva el caso difícil.** La variante de BSD
+   **no** la define cuántos números hay, sino **qué cláusulas están**:
+   - `grep -iE 'neither the name|may be used to endorse'` ⇒ existe la de **no-endoso** ⇒ al menos 3.
+   - `grep -iE 'all advertising materials'` ⇒ existe la de **publicidad** ⇒ es 4.
+   - Ninguna de las dos ⇒ es 2.
+   **`ledger/ledger` lleva las cláusulas en VIÑETAS, no numeradas: el paso 4 lo resuelve y los pasos
+   2-3 no.**
+5. **Escribir el oro con la EVIDENCIA TEXTUAL al lado**, no sólo el veredicto: `oro186.tsv` lleva
+   columnas `canal_leido_a_mano` y `evidencia_textual_del_CUERPO` con el número de línea. **Un oro sin
+   evidencia citada es una opinión con formato de tabla.**
+6. **Re-puntuar cambiando UNA sola variable.** `puntua186.py` reutiliza `clasifica185f.py`,
+   `brazos184.py` y el mismo selector de columna **sin tocarlos**; lo único nuevo es la capa de oro.
+   **Control obligatorio:** imprimir *«corregidas SIN cuerpo legible»* ⇒ debe dar **0**.
+
+## Receta P186-2 — Medir un canal de declaración invirtiendo el orden del filtro, y exigirle un control positivo al cero
+
+**Problema:** se quiere saber si los README mencionan licencias en **modo propositivo**
+(*«Suggested `LICENSE`: MIT»* — que **no es una concesión**) o declarativo. La formulación natural
+—*«barre los slugs SIN fichero de concesión»*— exige **una sonda de concesión por slug antes de
+empezar** (la 185 gastó 22 sondas en UN slug): ~2.000 sondas para empezar a medir.
+
+**Piezas:** `censo_total.txt` · `curl -s -o f -w '%{http_code}'` (**`curl -sI` es 403, 18.ª pasada**) ·
+`xargs -P 8` · `compose/code/p186-modo/`.
+
+1. **Invertir el filtro.** Barrer **READMEs primero**, clasificar el modo, y **sondear la concesión
+   sólo de los propositivos**. Mismo resultado, un orden de magnitud menos red. Si salen 0
+   propositivos, **no hay nada que sondear y la pregunta ya está contestada**.
+2. **Muestrear con paso, no con cabeza:** `slugs[::16]` cubre todo el censo; `slugs[:135]` cubre su
+   cabeza, que está ordenada por descubrimiento y sesga.
+3. **Clasificar por VERBO, y dejar una clase para lo que no tiene verbo.** `LICENSE` a secas y una
+   insignia `![License](…)` **no llevan modo**: van a `INDETERMINADO`, **no** a `DECLARATIVO`.
+   Meterlas con las declarativas infla el denominador y hace pequeño cualquier numerador.
+4. 🔴 **Exigirle al cero un control POSITIVO que pase AL LADO** (`89-D2`, `184-D3`). Un `0,0 %` y un
+   instrumento que no lee nada imprimen lo mismo. Controles de esta pasada: `hiborn4/travel-bot`
+   (15.684 B) **debe** salir `PROPOSITIVO` por su L389, y `gondola-ai/gondola-mcp` **debe** salir
+   `DECLARATIVO` por su L299. **Los dos pasaron; sin eso el 0 no se publica.**
+5. **Publicar el alcance con el cero:** *«129 de 135 READMEs alcanzados (95,6 %), 6 no»*. Un 0 sobre
+   un denominador que no se declara no se puede auditar.
+
+## Receta P186-3 — Distinguir un repositorio NUEVO de un ALIAS DE RENOMBRADO antes de contarlo
+
+**Problema:** una prueba de novedad contra un censo de slugs cuenta como **nuevo** un repositorio que
+ya está censado **bajo otro nombre**. Medido en `186-D5`: `186-P5` contó 10 nuevos y había **9**.
+
+**Piezas:** `git ls-remote` · `gh api search/repositories` · `sha256sum` · los cuerpos ya descargados.
+
+1. **La firma barata, de `retail` (`89-P3`): `raw.githubusercontent.com` devuelve 200 y
+   `gh api search/repositories -f q="repo:OWNER/REPO"` devuelve 422 o vacío.** `git` y `raw` siguen un
+   renombrado; **el índice de búsqueda no.** Disparó en 3 de 14 candidatos.
+2. **La firma NO prueba un renombrado por sí sola** — también dispara sobre repos simplemente ausentes
+   del índice. Es un **cribado**, no un veredicto.
+3. **Confirmar al nivel del commit, que es lo que decide:**
+   `git ls-remote https://github.com/A/x HEAD` y `…/B/x HEAD`. **Mismo SHA ⇒ mismo repositorio.**
+   Medido: `CUTR-at-USF/awesome-transit` y `MobilityData/awesome-transit` comparten HEAD
+   `5a983e319c44…`.
+4. **Segundo testigo independiente, gratis:** `sha256sum` de los dos cuerpos de licencia ya
+   descargados ⇒ `f099c1224023…` en los dos. 🔴 **Ojo `89-D4`: cuerpos idénticos NO prueban identidad
+   de repo por sí solos** —45 repos distintos pueden traer la GPL-3.0 verbatim byte a byte, y en esta
+   misma pasada `NeTEx-CEN/NeTEx` y `kevit/awesome-flights` comparten los 35.147 B de la GPL-3.0 sin
+   tener nada que ver—. **Vale como CONFIRMACIÓN del HEAD, nunca como prueba sola.**
+5. **Sin sucesor que nombrar, registrar `UNCONFIRMED`** y no descontar del recuento.
+   **Y las estrellas no sirven de desempate:** se conservan en un renombrado y se reinician en un
+   fork, así que a 0★ el test no distingue (`89-P3`).

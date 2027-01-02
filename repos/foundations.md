@@ -13232,3 +13232,56 @@ dejado de tener una sola variable.
 `opentripplanner/OpenTripPlanner` (el mismo repositorio, cerrado por `git ls-remote` en la 183)
 tienen oro **`MULTI`** y F dice `LGPL-3.0`. **Es cardinalidad, no versión**, y sigue fallando igual
 que en E. El eje perpendicular del `Patrón 449` no lo arregla leer versiones.
+
+## 2027-01-02 — pasada 186: 🥇🥇 **El arreglo que esta KB llevaba una pasada prescribiendo para el guion bajo es INERTE sobre el corpus de flechas (0 filas), y el defecto que sí arregla está en otro canal — verificado repo a repo**
+
+> **Serie de ruido #417.** Sobre sellado en `1a1ab34` antes de la primera consulta.
+> **5 repos fundacionales nuevos** (tabla en `repos/trending.md`, con la concesión leída del cuerpo).
+> **Cero red** para el hallazgo de abajo: es código y `grep`. Instrumento: `compose/code/p186-guion/`.
+
+La nominación 2 de la 185 prescribía un arreglo de una línea en tres sitios
+(`extrae178.py:14`, `extrae178_cadena.py:11`, `extrae178_defA.py:10`): cambiar
+`LIMPIA = re.compile(r'[`*_]')` por `r'[`*]'`, y predecía **≥ 10 filas recuperando un slug que hoy
+no existe en el corpus**.
+
+**`186-P2` sale REFUTADA en 0.** Y el desglose es el entregable:
+
+| Población | Filas |
+|---|---:|
+| líneas del corpus con una **flecha** (`→` / `->`) | 2.578 |
+| …de ellas, con un `_` en **algún sitio de la línea** | 204 |
+| …de ellas, con el `_` **dentro de un token con forma de slug** | **34** |
+| …de ellas, con ese slug **a un lado de la flecha** (lo que el extractor lee) | **0** |
+
+**Las cuatro combinaciones (`LIMPIA` rota/reparada × `TOK` roto/arreglado) devuelven las MISMAS 106
+flechas crudas y los MISMOS 47 pares únicos: delta +0 en las cuatro.** El arreglo prescrito no
+recupera nada porque en todo el corpus **no hay una sola flecha con un slug con guion bajo a sus
+lados**.
+
+### 🔴 Y el propio sobre de esta pasada se equivocó al explicar por qué
+
+El sobre escribió que el `TOK` de la 178 *«declara `_`… no legal: el carácter ausente de
+`[A-Za-z0-9._-]` es precisamente `_`»*. **Es falso, y al revés.** `[A-Za-z0-9._-]` contiene `.`, `_`
+y `-`: **`_` SÍ es legal en `TOK`**, y por eso `Patrón 464` estaba bien enunciado por la 185 —la
+regex de LIMPIEZA destruye un carácter que la regex de BÚSQUEDA declara legal— y mal re-enunciado por
+mí. Comprobado con `re.fullmatch(TOK, 'a/b_c')` ⇒ `True`. ⇒ **`186-D2`.**
+
+### El defecto es REAL y está en el canal del CENSO, no en el de las flechas
+
+Lo que la reparación sí cambia, verificado con `git ls-remote` en los dos sentidos:
+
+| Forma **reparada** (conserva `_`) | | Forma **rota** (borra `_`) | |
+|---|---|---|---|
+| [`jonaspoelmans/crew_rostering_open_source`](https://github.com/jonaspoelmans/crew_rostering_open_source) | ✅ resuelve | `jonaspoelmans/crewrosteringopensource` | ❌ no resuelve |
+| [`mileswwatkins/lookout_hunter`](https://github.com/mileswwatkins/lookout_hunter) | ✅ resuelve | `mileswwatkins/lookouthunter` | ❌ no resuelve |
+| [`rmjacobson/recgov_daemon`](https://github.com/rmjacobson/recgov_daemon) | ✅ resuelve | `rmjacobson/recgovdaemon` | ❌ no resuelve |
+
+**3 de 3.** El slug reparado es el repositorio real; el roto no existe. Sobre el corpus de 9 ficheros,
+**564 slugs distintos difieren entre las dos `LIMPIA`**; sobre `censo_total.txt`, la 185 midió **119**
+de 2.157.
+
+🔑 **La lección, que vale más que la cota: la nominación apuntó el arreglo correcto al INSTRUMENTO
+EQUIVOCADO.** El guion bajo borrado no daña el extractor de flechas —que casi no ve slugs con `_`—;
+daña **el censo y toda prueba de existencia construida sobre él**, porque convierte un repositorio
+vivo en un slug que no resuelve. **Arreglar `LIMPIA` sigue siendo correcto; esperar que mueva el
+contador de flechas no lo era.** `Patrón 468`.

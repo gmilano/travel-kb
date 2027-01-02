@@ -1,0 +1,141 @@
+# travel — AI-agent-native CLI for Online Travel Agents
+
+**Search hotels, flights, and activities across Agoda, Trip.com, Airbnb, and Booking.com from the command line.** Pure HTTP where possible — no API keys, no browser (except Booking.com results, which need a headed CDP browser for Akamai). Built for AI agents: pointer-JSON output, compact keys, structured errors.
+
+[![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![No API keys](https://img.shields.io/badge/no%20API%20keys-✓-brightgreen.svg)](#)
+[![AI-agent-native](https://img.shields.io/badge/AI%20agent%20native-pointer%20JSON-orange.svg)](#)
+
+## Platform coverage
+
+| Platform | Status | Method | Commands |
+|----------|--------|--------|----------|
+| **Agoda** | ✅ full | Pure HTTP (reverse-engineered GraphQL + REST) | `suggest search hotel reviews trend fsearch flight act` |
+| **Trip.com** | ✅ full | Pure HTTP (homepageSuggest API + SSR pages) | `suggest search hotel` |
+| **Airbnb** | ✅ full | Pure HTTP (AutoSuggestionsQuery + SSR deferred-state) | `suggest search hotel` |
+| **Booking.com** | ✅ suggest / search via CDP | `dml/graphql` HTTP + headed CDP browser (Akamai) | `suggest search` |
+| **Expedia** | ❌ bot-walled | Akamai "Bot or Not?" — human only | `search` (error) |
+| **Priceline** | ❌ bot-walled | PerimeterX press-hold — human only | `search` (error) |
+
+## Quick start
+
+```bash
+pip install -r requirements.txt   # stdlib only; playwright needed only for booking search
+
+# Agoda
+travel agoda suggest "Tokyo"                          # -> cityId 5085
+travel agoda search 5085 --in 2026-09-01 --out 2026-09-03
+travel agoda hotel 706347                             # Hotel Gracery Shinjuku
+travel agoda reviews 706347
+travel agoda trend 5085                               # price trend
+travel agoda fsearch "Hong Kong"                      # -> airport code HKG
+travel agoda flight --from HKG --to TYO --dep 2026-09-01 --ret 2026-09-03
+travel agoda act 5085                                 # activities/tours
+
+# Trip.com
+travel trip suggest "Tokyo"                           # -> hotelCityId 228
+travel trip search 228 --in 2026-09-01 --out 2026-09-03
+travel trip hotel 12255760 --city 228
+
+# Airbnb
+travel airbnb search "Tokyo, Japan" --in 2026-09-01 --out 2026-09-03
+travel airbnb hotel 35488738
+
+# Booking.com (suggest is HTTP; search needs the headed CDP server)
+travel booking suggest "Tokyo"
+travel booking search "Tokyo" --in 2026-09-01 --out 2026-09-03
+
+# Blocked platforms — clear error, no silent failure
+travel expedia search "Tokyo"
+travel priceline search "Tokyo"
+```
+
+## Agent-native output contract
+
+```jsonc
+// pointer JSON on stdout (default) — full data written to disk:
+{"ok": true, "f": "/tmp/agoda_search.json", "s": 9413}
+
+// --json prints the full response inline
+// errors are always structured, never crashes:
+{"ok": false, "err": "bot-walled", "msg": "Expedia blocks automated access..."}
+```
+
+Compact keys everywhere: `n` name, `id`, `p` price, `r` rating, `rc` review
+count, `st` stars, `u` URL, `pos` neighborhood, `cancel` cancellation policy.
+
+## Examples (real data, verified 2026-08-14)
+
+```bash
+$ travel --json trip search 228 --in 2026-09-01 --out 2026-09-03
+{"city": 228, "n": 12, "hotels": [
+  {"id": "12255760", "n": "Hotel Musse Ginza Meitetsu", "st": 4, "r": 9.0,
+   "rc": "1,021", "p": 193.0, "pos": ["Ginza", "Near Nihonbashi"], ...}]}
+
+$ travel --json airbnb search "Tokyo, Japan" --in 2026-09-01 --out 2026-09-03
+{"matched": true, "n": 18, "listings": [
+  {"id": "1715239768403466028", "n": "Hotel Shu", "r": 4.69, "rc": 1350,
+   "p": "$139", "img": "https://a0.muscache.com/...", ...}]}
+```
+
+Cross-verified against the live sites: Trip.com `$193 / 9.0 / 1,021 reviews`
+matches the site byte-for-byte; Airbnb `$139 / 4.69 / 1,350 reviews` matches;
+Booking.com `$123 Shinjuku Washington Annex` matches.
+
+## Install
+
+```bash
+./install.sh            # copies to ~/.hermes/scripts/travel/ + symlinks ~/.local/bin/travel
+# or manually:
+cp travel.py agoda.py ota.py *.json ~/.hermes/scripts/travel/
+ln -sf ~/.hermes/scripts/travel/travel.py ~/.local/bin/travel
+```
+
+Python 3.9+ stdlib only. Booking.com search additionally needs
+[Playwright](https://playwright.dev/python/) + a **headed** CDP server on
+port 9223 (`CDP_URL` env to override). Agoda/Trip/Airbnb need nothing.
+
+## Notes for AI agents
+
+- `travel agoda ...` commands are at the top level of the Agoda parser;
+  `travel trip/airbnb/booking ...` take a platform sub-command. Global flags
+  (`--json`, `--currency`) go BEFORE the platform name.
+- City IDs are NOT guessable — always resolve via `suggest` first.
+  Trip.com's `suggest` returns both the district id and the hotel-search
+  `hotelCityId` (they differ: Tokyo 294 vs 228, Bangkok 191 vs 359).
+- Airbnb search returns `matched: true/false` — a `false` means the query
+  didn't resolve to a place and the listings are geo-fallback; don't trust them.
+- Booking.com search results require the CDP server running **headed**
+  (headless shows only the header nav). Suggest is plain HTTP.
+- Expedia/Priceline: never retry-loop — hard interactive bot walls.
+- Respect each site's Terms of Service. For personal research / AI trip
+  planning, not commercial scraping.
+
+## File layout
+
+```
+travel.py                        unified CLI entry (dispatcher)
+agoda.py                         Agoda implementation (GraphQL + REST)
+ota.py                           Trip.com / Airbnb / Booking.com implementation
+agoda_city_template.json         captured citySearch GraphQL request template
+agoda_property_template.json     captured propertyDetailsSearch request template
+booking_autocomplete_template.json  captured Booking AutoComplete GraphQL request
+travel_tool.py                   optional native Hermes tool wrapper
+```
+
+## Reverse-engineering
+
+All endpoints were reverse-engineered from each site's web client
+(Aug 2026): capture requests in a CDP browser, replay with curl to confirm
+pure-HTTP viability, then build compact parsers. See `AGENTS.md` for the
+full endpoint map and workflow so the tooling can be extended to other OTAs.
+
+## Related
+
+- [hermes-agoda-cli](https://github.com/lesterppo/hermes-agoda-cli) — archived; Agoda-only predecessor
+- [hermes-ota-cli](https://github.com/lesterppo/hermes-ota-cli) — archived; Trip/Airbnb/Booking predecessor
+
+## License
+
+MIT
