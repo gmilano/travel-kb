@@ -14,6 +14,33 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 185: 🥇🥇 **Los 2 candidatos nuevos del canal global, medidos: uno sin concesión alguna tras 22 sondas, el otro con 7★ y 21 meses parado**
+
+> **Serie de ruido #408.** Sobre sellado en `8064a4e` antes de la primera consulta.
+> Agentes y skills: **cero filas nuevas en `agents/top.md`**; las dos de abajo se registran **aquí**,
+> que es el fichero cuyo trabajo es guardar lo medido aunque no ascienda.
+
+`185-P4` selló la **14.ª saturación** del canal global y **sale REFUTADA: 2 de 26 candidatos son
+nuevos** para el censo (2.410 slugs en la unión `censo_total.txt` + todo slug citado en el corpus).
+**Las 4 consultas globales mandadas se corrieron literales.**
+
+| Repo | Licencia **leída** | Stars | `pushed_at` | Estado |
+|------|--------------------|-------|-------------|--------|
+| [quantumcoderrr/raahi](https://github.com/quantumcoderrr/raahi) | **MIT** (`LICENSE`, 1.063 B, `sha256:eef81e45b925`, igual en `main` y `master`) | **7** | **2025-04-05** (21 meses) | ✅ vivo · ❌ no asciende: sin masa ni actividad |
+| [hiborn4/travel-bot](https://github.com/hiborn4/travel-bot) | 🔴 **NINGUNA** — 11 grafías × 2 ramas = **22 sondas, 0 × HTTP 200** | n/d (`search` → **422**) | n/d | ✅ vivo (`8071ad0b…`) · ❌ **sin concesión** |
+
+🔑 **`travel-bot` es el caso que vale.** Su README (15.684 B) menciona la licencia una sola vez:
+**`* Suggested `LICENSE`: MIT (change as desired).`** — una **sugerencia al lector**, no una concesión.
+Un barrido por palabra clave sobre el README lo habría publicado como MIT. ⇒ **`Patrón 463`**: los
+cinco canales de declaración de esta KB **no prueban el MODO GRAMATICAL** de la mención.
+
+**Los otros 24 candidatos ya estaban en censo** (`flyai`, `TravelAI`, `wander-agent`,
+`trip_planner_agent`, `TripStar`, `trip-optimizer`, `Yuntu`, `ai_travel_agent`,
+`JourniOne-Planning-Skills`, `voyagio`, `travelai`, `travel-guide-ai`, `ofbiz-framework`,
+`erpnext`, `twenty`, …). **Saturación real medida: 24 de 26 (92,3 %)** — alta, pero **no 100 %**, y la
+cota pedía 100 %.
+
+
 ## 2027-01-02 — pasada 184: 🥇🥇 **13.ª saturación del canal global, y esta vez con 20 candidatos: `20 de 20` ya estaban en el censo — el 100,0 % más ancho que ha medido esta KB**
 
 > **Serie de ruido #400.** Sobre sellado en `e80ad9c` **antes de la primera `WebSearch`**; no anotado.

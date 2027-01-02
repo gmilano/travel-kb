@@ -7991,3 +7991,32 @@ es la parte facturable del dato.
 la cláusula de ley y foro; `w3c/baggage` → `MULTI`, W3C-SDL para *reports* y BSD-3 para tests;
 `swlines/CIFReader` → `POR-FICHERO`, GPL-3.0 salvo dos CSV en CC BY-SA 3.0). **Ninguna cambia de
 familia: las tres ganan la cardinalidad que les faltaba.**
+
+---
+
+## 2027-01-02 — pasada 185 (#411): lo que el arreglo de versiones cambia **en este fichero**, y por qué aquí sí importa la versión
+
+> **Serie de ruido #411.** Sobre sellado en `8064a4e`. **Cero plataformas nuevas**: las 4 consultas
+> de verticales se corrieron y no devolvieron ninguna plataforma de travel con concesión MIT/Apache
+> que no estuviera ya en censo (ver `intel/market.md`, § hallazgo del canal vertical).
+
+La 184 midió que re-escribir este fichero con el **brazo E** habría sido un error en **13 de 14
+celdas**, porque E emitía `LGPL` donde aquí se publica **`LGPL-3.0`**. El **brazo F** de esta pasada
+(`compose/code/p185-versiones/clasifica185f.py`) lee la versión de su propia línea y **ahora coincide
+con lo publicado**:
+
+| Plataforma | Publicado aquí | Brazo E (184) | Brazo F (185) | Efecto |
+|---|---|---|---|---|
+| [odoo/odoo](https://github.com/odoo/odoo) | **LGPL-3.0** | `LGPL` ❌ degrada | **`LGPL-3.0`** ✅ | 8 celdas dejan de estar en riesgo |
+| [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) | **LGPL-3.0** | `LGPL` ❌ degrada | **`LGPL-3.0`** ✅ (oro dice `MULTI`: ver nota) | 5 celdas |
+
+🔑 **Aquí la versión no es un adorno y ésta es la frase que lo explica:** **`LGPL` a secas no dice si
+se puede ENLAZAR un módulo propietario.** `LGPL-3.0` sí. Para **Odoo** ésa es *la* pregunta del
+encargo — el dato más útil y peor reportado del espacio (GitHub dice `NOASSERTION`). **Un
+clasificador que emite la familia sin la versión no degrada el dato: lo vacía de la parte
+facturable.**
+
+⚠️ **Y la nota que no se puede omitir:** el **oro de esta KB** para `OpenTripPlanner` dice **`MULTI`**
+(varias licencias en el árbol), no `LGPL-3.0`. **El brazo F acierta la versión y sigue sin ver la
+cardinalidad.** Antes de prometerle a un cliente que OTP es «LGPL-3.0 y por tanto enlazable», hay que
+resolver **qué** partes del árbol están bajo qué concesión. **No se resolvió en esta pasada.**

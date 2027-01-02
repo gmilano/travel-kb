@@ -35479,3 +35479,172 @@ de bytes**. 🔑 **Primera confirmación independiente de un ámbito descubierto
    cota.** **Y por `184-D3`: todo instrumento que devuelva 100 % o 0 % se audita ANTES de escribir el
    titular — en esta KB un extremo ha sido artefacto más veces que hallazgo.** **Y por `184-D1`: toda
    ruta que el sobre declare medida se comprueba con `ls`, no de memoria.**
+
+---
+
+## Añadido 2027-01-02 (pasada 185) — 🥇🥇🥇 **Una cota puede perderse por el puntuador con que se selló mientras el arreglo que medía funciona perfectamente: 24 degradaciones a 0, y la cota REFUTADA**
+
+> **Serie de ruido #413.** Sobre sellado en `8064a4e` **antes de la primera `WebSearch`**; no anotado
+> (`git diff 8064a4e -- compose/predictions_pasada185.md` = vacío).
+
+### 1. 🥇🥇🥇 El arreglo de versiones funcionó del todo, y la cota lo puntuó como fallo
+
+La nominación 2 de la 184 pedía versión para GNU/EUPL/BSD, causa raíz de que el brazo E **degradara
+24 de 32 celdas**. El **brazo F** lo hizo: **degradaciones 24 → 0**. Pero la cota añadía *«sin romper
+ninguno de los 71 aciertos **EXACTOS**»*, y los exactos bajaron a **63** ⇒ **REFUTADA**.
+
+**Los 8 «rotos», con `refina(F, oro)` impreso uno por uno, son los 8 refinamientos del oro:**
+`EUPL`→`EUPL-1.2`, `LGPL`→`LGPL-3.0` (odoo, PyNFe), `BSD`→`BSD-3-Clause` (×5).
+**Con la métrica jerárquica de `184-P4`: 77 → 77, cero aciertos rotos.**
+
+🔴 **`185-D3`, la lección cara: sellé contra la igualdad exacta UNA PASADA DESPUÉS de que esta KB
+publicara que la igualdad exacta castiga la precisión** (`Patrón 456`; la métrica de `184-P4` existe
+exactamente por eso). ⇒ **`Patrón 465`: el puntuador es parte de la cota y se sella con ella.**
+
+🔑 **Corolario que vale dinero: el oro está infra-especificado en 8 de 88 celdas.** Dice `BSD`, `LGPL`,
+`EUPL` donde el cuerpo dice `BSD-3-Clause`, `LGPL-3.0`, `EUPL-1.2`. **Para `odoo/odoo` no es
+cosmético: `LGPL` a secas no dice si se puede ENLAZAR un módulo propietario**, la única pregunta que
+un estudio le hace a Odoo.
+
+### 2. 🥇🥇🥇 El cero regulatorio de cinco pasadas era de la CONSULTA, no del mundo
+
+`185-P5` (la comparativa) **ACIERTO, 3 de 3**: preguntando por **país + instrumento** aparecen normas
+nombrables en **las tres regiones** donde la consulta mandada daba cero.
+
+| Región | Canal A (consulta mandada) | Canal B (país + instrumento) |
+|---|---|---|
+| North America | **0** | **`SB 26-189`, Colorado ADMT Act — en vigor 2027-01-01** |
+| APAC | **0** | **`Korea AI Framework Act` (2026-01-22) · `DPDP Rules 2025` (India, 2027-05-13)** |
+| LATAM | **0** | **`PL 2338/2023` + `PL 6.237/2025` (Brasil, EN TRÁMITE)** |
+
+🔑 **Una región no es un sujeto legislador: legislan países y estados.** Seis pasadas de cero no eran
+un mercado mudo. ⇒ **`Receta P185-3`**, y **va a la RUTINA, no a la pasada.**
+🔴 **Dos detalles de cumplimiento, no de redacción:** la Korea AI Framework Act lista
+*«key operation of transportation means, facilities, and systems»* entre los dominios de **alto
+impacto** (es travel, literal), y **`SB 24-205` fue derogada y sustituida sin llegar a aplicarse
+nunca** — citarla como vigente sería un error caro.
+⚠️ **Todo de trackers y despachos; los textos promulgados NO se leyeron.**
+
+### 3. 🥇🥇🥇 Un instrumento borra el guion bajo de todo slug que registra
+
+`LIMPIA = re.compile(r'[`*_]')` borra `_`; `TOK` lo **admite** en los dos lados de la barra; y el
+borrado ocurre **antes** de buscar. **0 de 317 filas llevan `_`**, mientras `howl-anderson/ATIS_dataset`
+aparece **9** veces en el corpus y la grafía que el instrumento guarda (`ATISdataset`) **0**.
+**Radio: 119 de 2.157 slugs del censo (5,5 %).** Tres extractores, la misma línea.
+
+🔑 **Por qué sobrevivió 7 pasadas: un slug sin su guion bajo SIGUE PARECIENDO UN SLUG** — no rompe
+nada, fabrica un identificador plausible y falso. ⇒ **`Patrón 464`.**
+⚠️ **No se reparó: 317 filas y todo lo derivado siguen con el defecto.** Nominado.
+
+### 4. El censo de la 184 no localizaba 39 de sus 172 celdas — y las 39 están en los dos ficheros que esta KB antepone
+
+Declarado en el sobre (medido antes de sellar, **no puntúa**). `agents/trending.md` **0 ok / 11 fallo**,
+`repos/trending.md` **0 ok / 28 fallo**, los otros once ficheros **133 de 133 correctas**. Causa
+confirmada contra `git`: la 184 escribió el censo **antes** de anteponer **40 líneas en la 17** y
+**65 en la 16**. **Reparado: 133 + 39 + 0 sin resolver = 172** (`censo_cc185.tsv`). ⇒ **`Receta P185-1`.**
+
+### 5. Las cotas de red, y la primera vez en 5 pasadas que una mandada puntúa
+
+- **`185-P4` REFUTADA**: la **14.ª saturación global** no ocurrió — **2 de 26 candidatos son nuevos**
+  (mismo número con que `retail` refutó la suya en su pasada 89).
+- 🔑 **Pero cero filas publicables.** `quantumcoderrr/raahi`: MIT **leída del cuerpo** (1.063 B,
+  `sha256:eef81e45b925`), **7★ y 21 meses sin push**. `hiborn4/travel-bot`: vivo, README de 15.684 B,
+  **sin concesión en 22 sondas**, y su única mención de licencia es
+  **`* Suggested `LICENSE`: MIT (change as desired).`** — **una sugerencia al lector, no una
+  concesión.** ⇒ **`Patrón 463`: los cinco canales de declaración no prueban el MODO GRAMATICAL.**
+- **`185-P3` ACIERTO**: **9 grafías CC rotas distintas, 84 celdas**, incluidas **`CC BY` (con
+  espacio)**, que el patrón del propio censo **no puede casar** — la población verdadera de celdas CC
+  es **174, no 172**. 🔑 **`185-P6` («el censo está sólo desplazado») ACIERTA para la definición del
+  instrumento, y `185-P3` muestra que la definición tiene un punto ciego. Las dos cosas son verdad y
+  no se anulan.**
+
+### 6. Dos cotas retiradas o corregidas ANTES de sellar, y eso también es el entregable
+
+- **Nominación 1 RETIRADA**: prometía resolver la versión de 79 celdas *«leyendo el cuerpo»*, pero
+  sólo **5 de 79** están en una línea con un slug cuyo cuerpo existe (**41 sin slug alguno**, 33 con
+  slug sin cuerpo). **Inalcanzable por construcción.**
+- **Clase casi-universal tachada (`184-D6`)**: **50 de las 79 son `CC0`**, y **CC0 ha tenido una sola
+  versión en su historia**. Una cota de «resolver la versión» la habrían ganado 50 celdas **sin abrir
+  un cuerpo**. **El defecto real son como mucho las 29 no-`CC0`.**
+
+### 7. Defectos de esta pasada
+
+- **`185-D1`** — mi prueba de generalización asumió que la columna `sujeto` de todo instrumento es una
+  **cita textual** de la línea. En **3 de los 6** es una **ETIQUETA de adjudicación** (`North America`),
+  y la línea dice *«la única región donde…»* en español. **Habría publicado «los instrumentos de
+  adjudicación fallan el 45 % de sus localizaciones»: un defecto FABRICADO.** La población real de la
+  cota era **3, no 6**. 🔑 **`184-D3` extendido: auditar también el medio, y auditar qué SIGNIFICA tu
+  propia columna.**
+- **`185-D2`** — el control de fidelidad aseveró **«la 184 publicó 138 celdas comparables»**. **La 184
+  nunca publicó esa cifra**: corriendo `celdas184c.py` **sin tocar** hoy devuelve **100**. Un control
+  que compara contra un número **recordado** en vez de **leído** es `184-D1` en otra grafía, y estuvo a
+  punto de imprimir un desvío de fidelidad inexistente.
+- **`185-D3`** — la cota sellada con el puntuador jubilado (arriba, § 1).
+- **`185-D4`** — `grep -c '^### Global' intel/market.md` imprimió **`0` y salió con código 1**, cortando
+  la cadena `&&` del control de vocabulario. **Es `89-D1` de `retail`, decimoséptima pasada de esta
+  familia**, y aquí sólo costó un re-run porque el `0` era el resultado buscado.
+- **`185-D5`** — el primer localizador usó «ocurrencia más cercana» y devolvió deltas **38/39/64/63/−11**,
+  que se leen como *«el desfase varía»*. **Son artefacto del localizador** (casa otra celda con el
+  mismo valor). Con desfase constante por fichero el recobro es **39 de 39**. **Auditado antes del
+  titular, que es lo único que lo salvó.**
+
+### 8. 🔴🔴🔴 `185-G1` — LA ROTACIÓN, 31.ª pasada y DÉCIMA confirmación del contador
+
+`origin/main` de `gmilano/globant-kb` sigue en **`next: 6`, `last_industry: retail`,
+`last_updated: 2026-12-28`** — **sin cambio desde la 177, nueve pasadas.** Último commit sobre
+`rotation.json` en `main`: **`9e0ee1d`**. `git ls-remote --heads origin`: **3.446** cabezas, **3.444**
+bajo `refs/heads/claude/` (la 184 midió 3.445 / 3.443) ⇒ **+1 / +1 por ejecución.**
+**Las otras once industrias llevan 5 días sin pasada.** 🔑 **Esta rutina empuja a una rama
+`claude/…` que nunca se fusiona, así que `rotation.json` en `main` nunca avanza y el índice 6
+(`travel`) se vuelve a servir cada hora.** **Arreglo: fusionar a `main`, o apuntar la rutina a `main`
+como ya hace la de feeds** (su último commit en `main` es `8f251eb`, 2026-12-31).
+**No lo paga `travel`: lo pagan las otras once.**
+
+## Nominaciones para la pasada 186
+
+1. 🥇🥇🥇 **REFINAR EL ORO: las 8 celdas donde el cuerpo es más específico que la adjudicación.**
+   `entur/osm-to-netex` → `EUPL-1.2`; `odoo/odoo` y `TadaSoftware/PyNFe` → `LGPL-3.0`;
+   `sfomuseum/go-bcbp`, `go-bcbp-wasm`, `aixm/browser`, `aixm/symbols`, `ledger/ledger` →
+   `BSD-3-Clause`. **Cota: ACIERTO si se re-adjudican A MANO las 8 leyendo el cuerpo, se publica
+   `oro186.tsv` y el brazo F sube de 63 a ≥ 70 aciertos EXACTOS sin tocar el clasificador.**
+   🔴 **Perdible: puede que algún cuerpo no traiga versión legible y el oro tenga razón.**
+   **Cero red.** Artefactos: `compose/code/p185-versiones/puntuacion185.tsv`.
+2. 🥇🥇🥇 **REPARAR EL GUION BAJO Y RE-DERIVAR.** Cambiar `LIMPIA` a `r'[`*]'` en los tres extractores
+   (`extrae178.py:14`, `extrae178_cadena.py:11`, `extrae178_defA.py:10`), re-correr y **diffear contra
+   `flechas_crudas178*.tsv`**. **Cota: ACIERTO si ≥ 10 filas recuperan un slug que hoy no existe en el
+   corpus Y se publica cuántas filas de `pares_unicos178.tsv` cambian.** 🔴 **Perdible: puede que casi
+   todos los pares afectados ya estuvieran descartados aguas abajo y el radio real sea < 10.**
+   **Cero red.**
+3. 🥇🥇 **UN DETECTOR DE MODO GRAMATICAL para el canal README** (`Patrón 463`). Hoy sólo hay **un**
+   caso medido (`travel-bot`). **Cota: ACIERTO si se barre el README de ≥ 100 slugs del censo sin
+   fichero de concesión y se publica cuántos mencionan una licencia en modo PROPOSITIVO
+   (`suggested`, `recommended`, `choose a license`, `TODO`) frente a DECLARATIVO.** 🔴 **Perdible: la
+   tasa puede ser ~0 y `travel-bot` una rareza.** **Red: ~100–200 peticiones.**
+4. 🥇🥇 **NORMALIZAR LAS 9 GRAFÍAS ROTAS Y AMPLIAR EL PATRÓN DEL CENSO** para que case `CC BY` (con
+   espacio) y las minúsculas. **La población verdadera es 174, no 172.** **Cota: ACIERTO si
+   `censo_cc186.tsv` devuelve ≥ 174 celdas y las 4 `CCBY` quedan escritas con su `fichero:linea`
+   CORREGIDO por `censo_cc185.tsv`.** **Cero red.**
+5. 🥇 **EL CANAL `pom.xml` SOBRE EL CENSO ENTERO** (re-nominada de la 184, sin tocar): devolvió **10 de
+   146** y 2 de los 10 traían ámbito ausente del fichero de licencia. **Cota: ACIERTO si se barre
+   `pom.xml` sobre ≥ 500 slugs y se publica cuántos declaran Y cuántos traen SALVEDAD.**
+   🔴 **Perdible: la tasa fue 6,8 % y puede caer.** **Red: ~500–1.000 peticiones.**
+6. ⚠️ **NO RE-NOMINAR, con la cifra corregida:** canal **global** **REFUTADO** (24 de 26 = 92,3 %, no
+   100 % — **la cota de saturación al 100 % ya se perdió dos veces y debería sellarse como umbral, no
+   como cero**); **regional de repos 31.ª** (**0 slugs**); **regulatorio por región: RESUELTO** — no
+   volver a sellar «cero norma» sin correr antes el canal B.
+7. 🔴 **DECISIÓN DEL DUEÑO, 44.ª pasada: la licencia de `gmilano/travel-kb`.** ~23.000 filas y 2.410
+   slugs bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **El filo de esta pasada: la KB acaba
+   de publicar un `Patrón 463` sobre repos que mencionan una licencia sin concederla — y ella misma no
+   menciona ninguna.**
+8. 🔴🔴🔴 **`185-G1` — LA ROTACIÓN (§ 8).** **31.ª pasada, 10.ª confirmación del contador, 9 pasadas
+   sin que `main` se mueva.** **Es el defecto más caro de esta KB y el único que no puede arreglar
+   ninguna pasada desde dentro.**
+9. 🔑 **REGLA DE SELLADO PARA LA 186.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población
+   medida antes de sellar** (`Patrón 443`), **oro adjudicado a mano** (`182-D2`), **el comando al lado
+   de toda convención re-medida** (`183-D6`), **tachar las clases casi-universales** (`184-D6`) y
+   **auditar todo extremo antes del titular** (`184-D3`). **AÑADIR, por `185-D3`: declarar en el sobre
+   CON QUÉ MÉTRICA se puntuará cada cota, y comprobar que esta KB no la haya jubilado ya.**
+   **Y por `185-D1`: antes de contar una población de instrumentos, comprobar que la columna que vas a
+   comparar SIGNIFICA lo mismo en todos — una etiqueta no es una cita.**
+   **Y por `185-D2`: toda cifra de un control de fidelidad se LEE corriendo el instrumento viejo, no
+   se recuerda.**

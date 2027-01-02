@@ -24783,3 +24783,161 @@ Sustituye a las **dos** métricas que la 183 tuvo que publicar y **reproduce su 
 ⚠️ **Límite medido, que hay que decir al usarla: NO cambia el orden de ningún brazo** (`E > D > C > B
 > A` bajo las dos métricas). **Compra interpretación, no decisión.** Úsese para explicar por qué un
 «fallo» no lo es; **no** para justificar la elección de brazo.
+
+---
+
+## Patrón 463 — Los cinco canales de declaración de licencia no prueban el MODO GRAMATICAL de la mención
+
+**Serie de ruido #414.**
+
+Esta KB cataloga cinco canales para resolver la licencia de un repositorio: el **fichero de
+concesión**, el **campo `license` de la API**, el **`pom.xml`**, el **badge de README** y la **prosa
+del README**. Los cinco preguntan *«¿aparece un identificador de licencia aquí?»*. **Ninguno pregunta
+en qué MODO aparece.**
+
+Caso medido (pasada 185): [hiborn4/travel-bot](https://github.com/hiborn4/travel-bot) está vivo
+(`ls-remote` → `8071ad0b…`), su README pesa 15.684 B y **no tiene fichero de concesión en 11 grafías ×
+2 ramas = 22 sondas, 0 × HTTP 200**. Su README menciona la licencia **una sola vez**, en la línea 389:
+
+```
+* Suggested `LICENSE`: MIT (change as desired).
+```
+
+**Eso no concede nada.** Es una sugerencia **dirigida al lector** sobre qué licencia podría poner él.
+El repositorio está, por defecto, «todos los derechos reservados».
+
+**La regla:** un barrido por palabra clave **no puede distinguir** `este software es MIT` de
+`deberías elegir MIT`. Antes de registrar una licencia leída de prosa, **exigir verbo declarativo en
+primera persona del proyecto** (*«is licensed under»*, *«Permission is hereby granted»*, *«se publica
+bajo»*) y **rechazar** lo propositivo (*«suggested»*, *«recommended»*, *«change as desired»*,
+*«TODO»*, *«choose a license»*).
+
+🔴 **Ausencia de fichero de concesión NO es ausencia de declaración** (`retail`, pasada 89) — **y
+presencia de un identificador en el README tampoco es presencia de concesión.** Las dos mitades hacen
+falta.
+
+## Patrón 464 — El regex que LIMPIA no puede borrar un carácter que el regex que BUSCA declara legal
+
+**Medido en `compose/code/p178-flechas/` (pasada 185).** Los tres extractores comparten:
+
+```python
+LIMPIA = re.compile(r'[`*_]')                                        # borra el guion bajo
+TOK    = r'[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._-]*'    # ...que aquí es LEGAL
+l = LIMPIA.sub('', linea)                                            # y se borra ANTES de buscar
+```
+
+Resultado: **0 de 317 filas del instrumento llevan `_`**, mientras los slugs que registra sí lo
+llevan en el corpus (`howl-anderson/ATIS_dataset` → 9 apariciones; la grafía que el instrumento
+guarda, `ATISdataset` → **0**). **Radio: 119 de 2.157 slugs del censo (5,5 %) contienen `_`.**
+
+**Por qué sobrevivió 7 pasadas: un slug sin su guion bajo SIGUE PARECIENDO UN SLUG.** No lanza
+excepción, no deja hueco, no rompe ninguna aserción: **produce un identificador plausible y falso.**
+Es `89-D7` (*forma de slug ≠ slug*) agravado, porque aquí **el instrumento fabrica la forma**.
+
+**La regla, comprobable en un `grep`:** para todo par (limpiador, buscador) que actúe sobre el mismo
+texto, **la intersección de «lo que el limpiador borra» con «lo que el buscador admite» tiene que ser
+vacía**, y eso se verifica leyendo las dos expresiones **juntas**, no por separado.
+**Control barato y decisivo:** si el buscador admite un carácter, **alguna** fila de la salida debería
+llevarlo. `0 de 317` es una respuesta, no un silencio.
+
+## Patrón 465 — Una cota se puede perder por el PUNTUADOR con que se selló, mientras lo que medía funciona perfectamente
+
+**Medido en `185-P2`.** El arreglo (brazo F = brazo E + versión de GNU/EUPL/BSD) hizo exactamente lo
+que la nominación pedía:
+
+| | Brazo E | Brazo F |
+|---|---:|---:|
+| degradaciones (`E_MAS_BASTO`) | 24 | **0** |
+| aciertos con **igualdad exacta** | 71 | **63** |
+| aciertos con la **métrica jerárquica** de `184-P4` | 77 | **77** |
+
+La cota decía *«sin romper ninguno de los 71 aciertos **exactos**»* ⇒ **REFUTADA**. Pero **los 8
+«rotos» son los 8 refinamientos del oro**, con `refina(F, oro) = True` impreso uno por uno
+(`EUPL`→`EUPL-1.2`, `LGPL`→`LGPL-3.0` ×2, `BSD`→`BSD-3-Clause` ×5). **Aciertos jerárquicos rotos: 0.**
+
+**Lo grave no es el veredicto: es la fecha.** Esta KB había **comprado y publicado una pasada antes**
+(`Patrón 456`, y la métrica de `184-P4` existe por eso) que **la igualdad exacta castiga que el brazo
+sea más preciso que el oro**. Sellar contra ella después de eso es sellar contra una métrica ya
+jubilada.
+
+**La regla:** **el puntuador es parte de la cota y se sella con ella.** Antes de cerrar un sobre,
+responder por escrito: *¿con qué métrica se va a puntuar esto, y esta KB ya la ha refutado?*
+**Corolario:** cuando un arreglo mejora la clase que se quería arreglar y «empeora» otra, **mirar qué
+hay dentro de la que empeora antes de escribir el veredicto** — y si lo que hay son refinamientos,
+**el defecto está en el oro, no en el arreglo.**
+
+## Receta P185-1 — Reparar un censo que cita `fichero:linea` de un fichero que se ANTEPONE
+
+**Problema:** un instrumento registra `fichero`, `linea` y `valor`; la misma pasada que lo escribe
+**antepone** secciones nuevas; todas las líneas por debajo del punto de inserción se desplazan y el
+censo deja de localizar sus propias celdas. Medido: **39 de 172 celdas (22,7 %)**, y **las 39 en los
+dos únicos ficheros que esta KB antepone** (`agents/trending.md` 11/11, `repos/trending.md` 28/28);
+los otros once ficheros, **133 de 133 correctas**.
+
+**Piezas:** `git diff -U0 <commit_anterior> <commit_de_la_pasada> -- <fichero>` · el censo ·
+`compose/code/p185-versiones/repara185.py`.
+
+1. **Sacar el desfase del propio `git`, no estimarlo.** La cabecera `@@ -16,0 +17,40 @@` dice
+   literalmente: *insertadas 40 líneas a partir de la 17*. Para `repos/trending.md`,
+   `@@ -15,0 +16,65 @@` ⇒ **+65 desde la 16**.
+2. **Aplicar el desfase sólo a las líneas por debajo del punto de inserción**
+   (`m = n + d if n >= linea_insercion else n`).
+3. 🔴 **Verificar celda a celda: escribir la reparación SÓLO si el valor aparece de verdad en la línea
+   reparada.** Resultado: **133 ya correctas + 39 reparadas + 0 sin resolver = 172.**
+4. **No usar un localizador «por ocurrencia más cercana».** Devuelve deltas falsos (38/39/64/63/−11)
+   porque casa **otra celda con el mismo valor**; con desfase constante el recobro es **39 de 39**.
+   (`184-D3`: auditar el instrumento antes del titular.)
+5. **Emitir columnas `linea_184` y `linea_185` y un `estado`** (`YA_CORRECTA` / `REPARADA_POR_DESFASE`
+   / `NO_RESUELTA`), para que la próxima pasada pueda auditar la reparación y no sólo confiarla.
+
+🔑 **Prevención, que vale más que la reparación:** **un instrumento que cite números de línea de un
+fichero que se antepone debe correr DESPUÉS de la anteposición, o citar un ancla estable** (el slug de
+la fila, un `sha` del contenido) **en vez del número de línea.**
+
+## Receta P185-2 — Darle versión a un clasificador de licencias sin romper su línea base
+
+**Problema:** el clasificador emite el **token de familia** (`LGPL`, `EUPL`, `BSD`) porque casa el
+nombre y no lee la línea de versión que viene debajo. Para Odoo eso borra la única respuesta que el
+encargo necesita: **`LGPL` a secas no dice si se puede enlazar un módulo propietario.**
+
+**Piezas:** `compose/code/p183-oro/clasifica183e.py` (brazo E) ·
+`compose/code/p185-versiones/clasifica185f.py` (brazo F) · `metrica184.py` · el oro de 88.
+
+1. **Envolver, no editar.** F importa E y **sólo interviene cuando E devolvió un token pelado** de las
+   familias afectadas. Así el arreglo **no puede romper un acierto que E ya tenía**.
+2. **Leer la versión de SU PROPIA LÍNEA**, que es lo que la regla `E4` ya hacía con la MPL:
+   - `GNU\s+(LESSER|AFFERO)?\s*GENERAL\s+PUBLIC\s+LICENSE[\s\S]{0,120}?Version\s+(\d)` → `LGPL-3.0`
+   - `(European Union Public Licence|EUPL)[\s\S]{0,40}?v?\.?\s*(\d\.\d)` → `EUPL-1.2`
+   - BSD: **recuento de cláusulas** (binario / publicidad / endoso) → `BSD-3-Clause`
+3. 🔴 **Control de fidelidad ANTES de puntuar** (`183-D1`): el brazo viejo tiene que reproducir las
+   cifras publicadas (**71 exactos, 24 degradaciones, 88 cuerpos**). Si no, la comparación mide una
+   reconstrucción distinta. **Y comprobar la cifra esperada LEYÉNDOLA, no de memoria** (`185-D2`: mi
+   control aseveró «138 celdas comparables», una cifra que la 184 nunca publicó; correr
+   `celdas184c.py` sin tocar devuelve **100**).
+4. **Experimento de UNA variable:** no tocar oro, métrica, selector de columna ni `normaliza()`.
+5. **Puntuar con las DOS métricas y publicar las dos.** Exacta: 71 → 63. Jerárquica: 77 → 77.
+   **La diferencia entre ambas ES el hallazgo** (`Patrón 465`).
+6. ⚠️ **Declarar lo que la métrica neutraliza:** `normaliza()` colapsa `BSD-N-Clause` → `BSD` en los
+   dos lados, así que **el recuento de cláusulas no puede puntuar**. Se emite igual porque es el
+   identificador correcto, pero **no se le atribuye mejora**.
+
+## Receta P185-3 — Preguntarle al canal regulatorio por PAÍS + INSTRUMENTO, no por región
+
+**Problema:** la consulta mandada `AI {industria} {región} {año} adoption regulation players` devolvió
+**cero norma propia nombrable** en North America, APAC y LATAM durante **cinco pasadas seguidas**. La
+lectura fácil es «el mundo está mudo». **Es falsa: una región no es un sujeto legislador.**
+
+1. **Montar los dos canales sobre las MISMAS regiones** y puntuar la diferencia, no cada uno por
+   separado. (Canal A = la consulta mandada, literal. Canal B = país + instrumento.)
+2. **Consultar por el nombre del instrumento**, que es como lo indexa la prensa jurídica:
+   `"Colorado AI Act 2026 effective date"`, `"Korea AI Framework Act enforcement date"`,
+   `"Brasil PL 2338 inteligência artificial sancionada"`, `"India DPDP Rules 2025 deadline"`.
+3. **Resultado medido (pasada 185): B nombra instrumento en 3 de las 3 regiones donde A da 0.**
+   `SB 26-189` (Colorado ADMT Act, en vigor **2027-01-01**); `Korea AI Framework Act`
+   (**2026-01-22**, con *«key operation of transportation means»* entre los dominios de alto impacto);
+   `PL 2338/2023` + `PL 6.237/2025` (Brasil, **en trámite, no sancionados**).
+4. 🔴 **Registrar el ESTADO del instrumento, no sólo su nombre**: en vigor / en trámite / derogado y
+   sustituido. `SB 24-205` fue **derogada y sustituida por `SB 26-189` sin llegar a aplicarse nunca** —
+   citarla como vigente sería un error de cumplimiento, no de redacción.
+5. ⚠️ **Marcar la fuente:** todo lo anterior viene de **análisis de despachos y trackers**; los textos
+   promulgados **no se leyeron**. **Quien comprometa una obligación con un cliente abre el texto.**

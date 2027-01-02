@@ -13,6 +13,73 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 185: 🥇🥇🥇 **Un instrumento de esta KB borra el guion bajo de TODO slug que registra — 0 de 317 filas lo llevan — porque su regex de LIMPIEZA destruye un carácter que su propio regex de BÚSQUEDA declara legal**
+
+> **Serie de ruido #410.** Sobre sellado en `8064a4e` antes de la primera consulta.
+> Infraestructura y plataforma: **cero repos nuevos** (**31.ª saturación** del canal regional de repos).
+> **Cero red** para este hallazgo: es lectura del código del instrumento y `grep` sobre los ficheros.
+
+`185-P1` preguntaba si la **deriva por anteposición** (ver abajo) generaliza a los otros instrumentos
+que citan `fichero:linea`. **Sale REFUTADA (1 de 6)** — pero auditar por qué destapó un defecto
+mayor y de otra familia en `compose/code/p178-flechas/`.
+
+### El defecto, con la línea de código al lado
+
+Los tres extractores comparten esta pareja de expresiones:
+
+```python
+LIMPIA = re.compile(r'[`*_]')                                  # extrae178.py:14
+TOK    = r'[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._-]*'   # extrae178.py:16
+...
+l = LIMPIA.sub('', linea)                                      # extrae178.py:23
+```
+
+🔴 **`LIMPIA` borra `_` (lo trata como marcador de cursiva markdown). `TOK` admite `_`
+explícitamente, en los dos lados de la barra.** El limpiador destruye un carácter que el buscador
+declara legal, y lo hace **antes** de buscar. Misma línea en `extrae178.py:14`,
+`extrae178_cadena.py:11` y `extrae178_defA.py:10`: **los tres extractores, idéntico.**
+
+### Medida del daño
+
+| Medida | Comando | Resultado |
+|---|---|---|
+| Filas del instrumento con `_` | `awk -F'\t' 'NR>1{if($3~/_/\|\|$4~/_/)n++}END{print n+0}'` | **0 de 317** |
+| ¿Existen esos slugs con `_`? | `grep -roh 'howl-anderson/ATIS_dataset' --include=*.md \| wc -l` | **9** apariciones |
+| ¿Y la grafía que guarda el instrumento? | `grep -roh 'howl-anderson/ATISdataset' --include=*.md \| wc -l` | **0** apariciones |
+| Radio: slugs del censo con `_` | `grep -c '_' compose/code/p171-descubre/censo_total.txt` | **119 de 2.157 (5,5 %)** |
+
+Tres casos confirmados uno a uno: `howl-anderson/ATIS_dataset` → `ATISdataset`,
+`CVxTz/travel_dataset` → `traveldataset`, `szabadkaiadam/GDHCN_Hungary` → `GDHCNHungary`.
+**Las tres grafías mutiladas tienen 0 apariciones en el corpus; las tres reales, 9, 5 y 6.**
+
+⚠️ **Precisión sobre el tercero, comprobada al verificar las URLs de esta pasada:**
+`szabadkaiadam/GDHCN_Hungary` **NO resuelve hoy** por `git ls-remote` (los otros dos sí:
+`24ef702b74…` y `f1428f185c…`). **Eso no toca el hallazgo** — el defecto es de TRANSCRIPCIÓN, no de
+vivacidad, y se mide contra las apariciones en el corpus, no contra el remoto. **Pero se escribe
+porque esta KB afirmó en su día** (`intel/trends.md:6244`, con el número de línea ya corregido por
+`censo_cc185.tsv`) **que ese slug «EXISTE»: hoy no.** Por eso no se publica como enlace.
+
+🔑 **Por qué nadie lo vio en 7 pasadas: un slug sin su guion bajo SIGUE PARECIENDO UN SLUG.**
+No produce error, no produce hueco, produce un identificador plausible y falso. Es la familia de
+`89-D7` (*un valor con FORMA de slug no es evidencia de un slug*) en una grafía nueva y peor, porque
+aquí **el instrumento fabrica la forma él mismo.** ⇒ **`Patrón 464`.**
+
+⚠️ **Lo que este hallazgo NO autoriza:** no se han reparado las 317 filas. `pares_unicos178.tsv` y
+todo lo derivado arrastran el defecto, y **ninguna tabla publicada se ha reescrito** a partir de
+esto. Se nombra el fichero, la línea y el arreglo (`r'[`*]'`, sin `_`); reparar y re-derivar es
+trabajo de la 186, y está nominado.
+
+### Y la deriva que sí se midió, aunque la cota la perdiera
+
+De los 6 instrumentos, **3 no eran población válida** para la prueba (su columna `sujeto` es una
+ETIQUETA de adjudicación — `North America` —, no una cita textual de la línea), y `cambios184.tsv`
+**no tiene ni una referencia a los dos `trending.md`**, así que la firma no podía dispararse.
+**Queda `flechas_crudas178.tsv`, que la reproduce exacta: `0 ok / 31 fallo` sobre los ficheros que se
+anteponen, `67 ok / 0 fallo` sobre los que se apilan.** 1 de 6 ⇒ **REFUTADA**, y bien refutada: **la
+cota contó 6 donde la población real era 3.**
+
+---
+
 ## 2027-01-02 — pasada 184: 🥇🥇🥇 **Las 1.290 apariciones de `CC-*` que esta KB parecía tener son 172 CELDAS: el 86,7 % del recuento era PROSA, y la predicción que la 183 selló sobre ese recuento sale REFUTADA**
 
 > **Serie de ruido #402.** Sobre sellado en `e80ad9c` antes de la primera consulta.

@@ -12608,3 +12608,57 @@ mismo fenómeno que las «4 regresiones» de la 183, no un fallo. Con esto son *
 leyó** (el presupuesto de red se fue en `184-P5`). La celda se apoya en la **caracterización que HL7
 hace de su propia licencia**, no en el texto autoritativo. **Quien prometa `CC0` a un cliente debe
 abrir esa URL.**
+
+---
+
+## 2027-01-02 — pasada 185: 🥇🥇 **El canal global devuelve 2 repos NUEVOS (la 14.ª saturación sale REFUTADA) y aun así se publican CERO filas: uno declara la licencia en modo SUGERENCIA y el otro lleva 21 meses parado**
+
+> **Serie de ruido #407.** Sobre sellado en `8064a4e` **antes de la primera `WebSearch`**; no anotado.
+> Agentes y skills: **cero filas nuevas**. Las **8 consultas mandadas se corrieron igual** y su
+> resultado está escrito, el cero incluido.
+
+`185-P4` selló la **14.ª saturación del canal global**: *ACIERTO si 0 de los candidatos son nuevos
+para el censo*. **Sale REFUTADA: 2 de 26 son nuevos.** Y es la segunda vez que esta cota cae fuera de
+casa y dentro (la pasada 89 de `retail` la refutó con 2, exactamente el mismo número).
+
+🔑 **Pero refutada no quiere decir cosechada. Los 2 nuevos se verificaron uno a uno y NINGUNO entra
+en esta tabla.** El detalle importa más que el recuento:
+
+| Candidato nuevo | Existencia (`ls-remote`) | Estrellas / `pushed_at` | Concesión, **leída** | Veredicto |
+|---|---|---|---|---|
+| [hiborn4/travel-bot](https://github.com/hiborn4/travel-bot) | ✅ `8071ad0b…`, rama única `main` | `search/repositories` → **HTTP 422** | 🔴 **NINGUNA.** 11 grafías × 2 ramas = **22 sondas, 0 respuestas 200** | ❌ **NO PUBLICABLE: sin concesión** |
+| [quantumcoderrr/raahi](https://github.com/quantumcoderrr/raahi) | ✅ `9885503d…` | **7★**, `pushed_at` **2025-04-05** ⇒ **21 meses parado** | ✅ **MIT**, leída del cuerpo (`LICENSE`, 1.063 B, `sha256:eef81e45b925`, idéntico en `main` y `master`) | ❌ **NO PUBLICABLE: 7★ y 21 meses** |
+
+### 🥇🥇🥇 `travel-bot`: un README que dice «MIT» **sin conceder nada**
+
+`hiborn4/travel-bot` está vivo y su README pesa **15.684 B** — no es un repo vacío. No tiene fichero
+de concesión en ninguna de **22 sondas**. Siguiendo el **cuarto canal de declaración** (el badge de
+README, que `retail` encontró en su pasada 89), el README **sí** menciona la licencia, una sola vez,
+en la línea 389:
+
+```
+* Suggested `LICENSE`: MIT (change as desired).
+```
+
+🔴 **Eso NO es una concesión: es una SUGERENCIA DIRIGIDA AL LECTOR sobre qué licencia podría poner
+él.** Está en modo **imperativo/propositivo**, no declarativo. El repositorio, a efectos legales,
+está **«todos los derechos reservados» por defecto**.
+
+🔑 **Y aquí está el filo: un barrido por palabra clave sobre el README no puede distinguir
+«este software es MIT» de «deberías elegir MIT».** Los dos contienen `MIT`. Esta KB tiene
+**cinco canales de declaración** catalogados (fichero de concesión, campo `license` de la API,
+`pom.xml`, badge de README, y prosa del README) y **ninguno de los cinco lleva una prueba de MODO
+GRAMATICAL**. ⇒ **`Patrón 463`.**
+
+⚠️ **Límite declarado:** el modo gramatical se adjudicó **a mano** leyendo la línea. No se
+implementó detector automático, así que **el catálogo de los cinco canales sigue sin cobertura para
+esta clase** y `travel-bot` es, de momento, el único caso medido.
+
+### Lo que NO se hizo, y por qué
+
+**No se añadió ninguna fila.** `raahi` es travel de verdad y su MIT está leída del cuerpo, pero
+**7★ y 21 meses sin push** no es una pieza sobre la que un estudio arranque un encargo — y esta
+misma KB auditó en su día que **5 de 10 filas «trending» estaban muertas** y que *«un pipeline que
+ordena por trending sin piso de estrellas ni chequeo de dominio produce ruido con forma de datos»*.
+**Rellenar con una licencia verificada colgada sigue siendo rellenar.** Las dos quedan registradas en
+`agents/trending.md` con sus medidas, que es el fichero cuyo trabajo es justamente ése.

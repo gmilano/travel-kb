@@ -13144,3 +13144,91 @@ algo POSITIVO pasa a su lado*): positivo **200** en `n8n-io/n8n@master/package.j
 prosa libre en `<name>`, así que este canal **nombra la familia pero no la versión fiable**: es un
 canal de **corroboración**, no de sustitución. Tratarlo como autoritativo repetiría `89-D*` en una
 grafía nueva.
+
+---
+
+## 2027-01-02 — pasada 185: 🥇🥇🥇 **El arreglo de versiones borra las 24 degradaciones (24 → 0) y aun así la cota sale REFUTADA — porque la sellé contra la igualdad exacta, el puntuador que esta misma KB había jubilado una pasada antes**
+
+> **Serie de ruido #409.** Sobre sellado en `8064a4e` antes de la primera consulta.
+> **Cero repos nuevos** en este fichero. **Cero red:** es clasificar 88 cuerpos ya cacheados.
+
+La nominación 2 de la 184 pedía darle versión al **brazo E** para las familias GNU, la EUPL y BSD,
+porque ésa era la causa raíz de que el brazo **degradara 24 de las 32 celdas que tocaría**. Se
+construyó el **brazo F** (`compose/code/p185-versiones/clasifica185f.py`), que lee la versión **de su
+propia línea** — el mismo arreglo que la regla `E4` ya hacía con la MPL, generalizado:
+
+| Regla | Qué lee | Ejemplo |
+|---|---|---|
+| **F1** | `GNU [LESSER\|AFFERO] GENERAL PUBLIC LICENSE` + `Version N` | `LGPL` → **`LGPL-3.0`** |
+| **F2** | `European Union Public Licence v. N.N` | `EUPL` → **`EUPL-1.2`** |
+| **F3** | recuento de cláusulas (binario / publicidad / endoso) | `BSD` → **`BSD-3-Clause`** |
+
+**Experimento de UNA variable:** el aparato de medida (oro de 88 adjudicado a mano, métrica de
+`184-P4`, selector de columna consciente del papel, `normaliza()`) es el de `celdas184c.py`
+**sin tocar**. Lo único que cambia es el clasificador.
+
+**Control de fidelidad (`183-D1`), corrido ANTES de puntuar:** 88 cuerpos legibles, **71 aciertos
+exactos** y **24 `E_MAS_BASTO`** — las dos cifras que publicó la 184. ✅ La reconstrucción es la suya.
+
+### El resultado
+
+| Clase | Brazo E | Brazo F | Δ |
+|---|---:|---:|---:|
+| `IGUAL` | 68 | **91** | **+23** |
+| `E_MAS_PRECISO` | 2 | 3 | +1 |
+| 🔴 `E_MAS_BASTO` (**degradación**) | **24** | **0** | **−24** |
+| `FAMILIA_DISTINTA` | 6 | 6 | 0 |
+| **aciertos EXACTOS** | **71** | **63** | **−8** |
+
+**La cota decía:** *ACIERTO si las degradaciones bajan de 24 a ≤ 5 **sin romper ninguno de los 71
+aciertos exactos***. Degradaciones: **24 → 0**, cumplido de sobra. Aciertos exactos: **71 → 63**.
+⇒ **`185-P2` REFUTADA.**
+
+### 🔑 Por qué la refutación es un defecto de MI COTA y no del arreglo
+
+Los 8 aciertos «rotos», **uno por uno, con `refina(F, oro)` impreso al lado**:
+
+| Slug | Oro (adjudicado a mano) | Brazo F | ¿refina el oro? |
+|---|---|---|---|
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | `EUPL` | **`EUPL-1.2`** | ✅ |
+| [odoo/odoo](https://github.com/odoo/odoo) | `LGPL` | **`LGPL-3.0`** | ✅ |
+| [TadaSoftware/PyNFe](https://github.com/TadaSoftware/PyNFe) | `LGPL` | **`LGPL-3.0`** | ✅ |
+| [sfomuseum/go-bcbp](https://github.com/sfomuseum/go-bcbp) | `BSD` | **`BSD-3-Clause`** | ✅ |
+| [sfomuseum/go-bcbp-wasm](https://github.com/sfomuseum/go-bcbp-wasm) | `BSD` | **`BSD-3-Clause`** | ✅ |
+| [aixm/browser](https://github.com/aixm/browser) | `BSD` | **`BSD-3-Clause`** | ✅ |
+| [aixm/symbols](https://github.com/aixm/symbols) | `BSD` | **`BSD-3-Clause`** | ✅ |
+| [ledger/ledger](https://github.com/ledger/ledger) | `BSD` | **`BSD-3-Clause`** | ✅ |
+
+**Los 8 son refinamientos del oro. Ninguno es un error.** Puntuado con la **métrica jerárquica de
+`184-P4`** (igualdad **o** refinamiento), que es la métrica que esta KB construyó precisamente para
+esto:
+
+| Puntuador | Brazo E | Brazo F | Δ |
+|---|---:|---:|---:|
+| igualdad **exacta** | 71 | 63 | **−8** |
+| **jerárquica** (`184-P4`) | **77** | **77** | **0** |
+
+**Aciertos jerárquicos rotos por el arreglo: 0.**
+
+🔴 **`185-D3`, y es la lección cara de esta pasada: sellé «sin romper ninguno de los 71 aciertos
+EXACTOS» UNA PASADA DESPUÉS de que esta KB comprara y publicara que la igualdad exacta CASTIGA que el
+brazo sea más preciso que el oro** (`Patrón 456`, y la métrica de `184-P4` existe por eso). **La cota
+se puede perder por el puntuador con que se sella, mientras lo que medía funciona perfectamente.**
+⇒ **`Patrón 465`.**
+
+🔑 **Y el corolario que vale dinero: el oro está infra-especificado en 8 de 88 celdas.** Dice `BSD`,
+`LGPL` y `EUPL` donde el cuerpo dice `BSD-3-Clause`, `LGPL-3.0` y `EUPL-1.2`. **Para `odoo/odoo` eso
+no es cosmético**: `LGPL` a secas no dice si se puede **enlazar** un módulo propietario, que es la
+única pregunta que un estudio le hace a Odoo. **El oro debe refinarse antes de volver a puntuar nada
+contra él** — nominado para la 186.
+
+⚠️ **Límite declarado, escrito en el propio instrumento:** `normaliza()` colapsa `BSD-N-Clause` → `BSD`
+**en los dos lados** de la comparación, así que **el recuento de cláusulas de `F3` no puede puntuar
+en esta métrica**. Se emite porque es el identificador correcto, pero **no se le atribuye ninguna
+mejora**. Cambiar `normaliza()` habría cambiado la línea base de la 184 y el experimento habría
+dejado de tener una sola variable.
+
+⚠️ **Desacuerdo que el arreglo NO toca:** `OpenTripPlanner/OpenTripPlanner` y
+`opentripplanner/OpenTripPlanner` (el mismo repositorio, cerrado por `git ls-remote` en la 183)
+tienen oro **`MULTI`** y F dice `LGPL-3.0`. **Es cardinalidad, no versión**, y sigue fallando igual
+que en E. El eje perpendicular del `Patrón 449` no lo arregla leer versiones.

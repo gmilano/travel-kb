@@ -1,0 +1,7 @@
+instrumento	antepone_ok	antepone_falla	apila_ok	apila_falla	misma_firma
+p178-flechas/flechas_crudas178.tsv	0	31	67	0	True
+p178-flechas/flechas_crudas178_defA.tsv	1	84	156	5	False
+p184-celdas/cambios184.tsv	0	0	100	0	False
+p179-unica/adjudicacion179.tsv	0	1	11	18	False
+p180-unica/adjudicacion180.tsv	0	2	25	21	False
+p181-unica/adjudicacion181.tsv	0	0	23	20	False

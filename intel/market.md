@@ -36485,3 +36485,148 @@ referidas por IA por debajo del 1–2 %.** **Cuarta pasada consecutiva midiendo 
 - **Cifras nuevas incorporadas: 2** (LATAM 93,7 → 372,6 M USD, y el horizonte 2032 de Amadeus), **las
   dos marcadas [sin verificar]**. **Cifras descartadas por fuente única sin metodología: 1.**
 - **Cero cifras de esta sección se usaron para puntuar ninguna cota.**
+
+---
+
+## Tamaño de mercado — addendum de la pasada 185: el canal regulatorio, por fin con instrumentos nombrables
+
+> **Serie de ruido #412.** Sobre sellado en `8064a4e` **antes de la primera `WebSearch`**.
+> **Convención de evidencia de este fichero, respetada:** toda cifra lleva su fuente y lo que sólo
+> aparece en blog de proveedor va marcado **[sin verificar]**.
+
+**Cifras nuevas incorporadas esta pasada: 3.** Adopción EMEA **50 %** (encuesta Marriott Bonvoy,
+> 22.000 viajeros EMEA); adopción APAC **64 %** (Skift sobre datos Booking.com); y el dato que
+reordena el resto: **las reservas referidas por AI siguen por debajo del 1–2 % del volumen en los
+mayores actores** (Skift). 🔑 **Segunda pasada consecutiva en que la adopción diverge ~2× entre
+regiones y la RESERVA converge en ~0 en las cuatro.** Marcadas: las dos primeras son de encuesta de
+proveedor **[sin verificar]**.
+
+## Oportunidades por región — pasada 185 (2027-01-02): **🥇 el cero regulatorio de cinco pasadas era de la CONSULTA, no del mundo — preguntando por PAÍS + INSTRUMENTO aparecen normas nombrables en las TRES regiones que daban cero**
+
+`185-P5` selló la comparativa explícita de **dos canales sobre las mismas cuatro regiones**:
+
+- **Canal A** = la consulta mandada, literal: `AI travel {región} 2027 adoption regulation players`.
+- **Canal B** = consulta por **PAÍS + INSTRUMENTO**.
+
+**Cota: ACIERTO si en ≥ 2 de las 4 regiones el canal B nombra ≥ 1 instrumento concreto donde A da 0.**
+
+| Región | Canal A: ¿norma propia nombrable? | Canal B: instrumento, con fecha | Veredicto |
+|---|---|---|---|
+| **North America** | **0** (sólo cita el EU AI Act, que no es de aquí) | **SB 26-189 — Colorado ADMT Act** | 🔴 **B gana** |
+| **EMEA** | **1** — EU AI Act | EU AI Act (confirmado) | empate |
+| **APAC** | **0** («diversidad regulatoria» en prosa) | **Korea AI Framework Act** + **India DPDP Rules 2025** | 🔴 **B gana** |
+| **LATAM** | **0** (*«no LATAM-specific AI travel rules»*, literal) | **PL 2338/2023** + **PL 6.237/2025** (Brasil) | 🔴 **B gana** |
+
+⇒ **`185-P5` ACIERTO, y por 3 de 3 de las regiones que daban cero** (la cota pedía 2 de 4).
+🔑 **Seis pasadas de «cero norma» no eran seis casualidades ni un mercado mudo: eran la consulta.**
+`AI {industria} {región} {año} adoption regulation players` devuelve **prensa sectorial**, porque una
+región **no es un sujeto legislador**: legislan países y estados. **Esto va a la RUTINA, no a la
+pasada** — y es la nominación 6 de la 184, ahora con la prueba al lado.
+
+### North America
+
+- 🔴 **INSTRUMENTO, y entró en vigor ANTEAYER: `SB 26-189`, la Colorado ADMT Act.** Firmada por el
+  gobernador Polis el **2026-05-14**; **deroga y sustituye** la Colorado AI Act (`SB 24-205`) de 2024,
+  que nunca llegó a aplicarse (su fecha se movió de 2026-02-01 a 2026-06-30 vía `SB 25B-004`).
+  **La mayoría de sus disposiciones rigen desde el 2027-01-01.** Cambio de fondo: **se eliminó el
+  deber afirmativo de prevenir la discriminación algorítmica**; en su lugar se declara que la
+  normativa antidiscriminatoria existente (Colorado Anti-Discrimination Act) **aplica a los ADMT**,
+  con responsabilidad de desarrollador y desplegador **en proporción a su culpa relativa**.
+  ⚠️ **Fuente: análisis de despachos (Goodwin, GT, DLA Piper, Seyfarth) — NO se leyó el texto
+  promulgado. Antes de comprometer una obligación con un cliente hay que abrir `SB 26-189`.**
+- **Litigio vivo:** xAI demandó a la fiscalía de Colorado (**2026-04-09**) para frenar la aplicación
+  de la ley anterior. **No está medido si el pleito sobrevive a la sustitución.**
+- **Adopción:** 33 % de viajeros estadounidenses usan AI generativa para planificar (TravelPulse);
+  84 % de líderes de travel dicen usar AI generativa y 56 % AI agentic (encuesta TransPerfect
+  **[sin verificar]**). **Pero las reservas referidas por AI siguen < 1–2 %** (Skift).
+- **Players:** **Hyatt** reconstruyó su buscador para intención conversacional y lanzó app de marca
+  en ChatGPT; **IHG** negocia distribución agentic con Meta, **sin conclusión**.
+- 🎯 **Oportunidad para el estudio:** la ADMT Act es **el primer encargo de cumplimiento nombrable de
+  esta KB en NA**. Un motor de recomendación o de pricing de un OTA es un **ADMT**: toca inventario de
+  sistemas, aviso al consumidor y trazabilidad de la decisión. **Ventana: ya abierta.**
+
+### EMEA
+
+- **INSTRUMENTO (el de siempre, y el único que el canal A encuentra): EU AI Act.** Clasifica por
+  niveles de riesgo y el turismo toca **varios**: los chatbots y los recomendadores de OTA caen en
+  **deberes de transparencia** (WTM). Varias fuentes lo dan **«soon to be in full enforcement»**.
+- **Divergencia intra-regional real: el Reino Unido apuesta por mano ligera** (Skift) ⇒ **EMEA no es
+  un régimen, son dos**, y un despliegue paneuropeo tiene que decidir contra cuál se diseña.
+- **Adopción: 50 %** de los viajeros EMEA han usado AI para investigar o planificar (Marriott Bonvoy,
+  > 22.000 encuestados **[sin verificar]**).
+- **Players y presión:** los **AI Overviews de Google** sintetizan respuestas de viaje dentro del
+  buscador; Skift advierte que **los hoteles independientes europeos arriesgan ser invisibles en las
+  respuestas AI antes de competir por la reserva**. Despliegues operativos nombrados: **Finnair**,
+  **Accor**.
+- ⚠️ **Límite de entorno, 3.ª pasada que se declara:** los dominios oficiales de la UE
+  (`travel-europe.europa.eu`, `home-affairs.ec.europa.eu`) **siguen sin ser alcanzables desde este
+  entorno**. Todo lo de EES/ETIAS sigue siendo **fuente secundaria**.
+- 🎯 **Oportunidad:** **visibilidad en respuestas generativas** para hotelería independiente — datos
+  estructurados, feeds y medición de presencia. Es el hueco que Skift nombra y que ninguna
+  plataforma del censo cubre.
+
+### APAC
+
+- 🔴 **INSTRUMENTO, y es una ley de AI de verdad, no de datos: `Korea AI Framework Act` (AI Basic
+  Act) + su Decreto de Aplicación, en vigor el 2026-01-22.** Enfoque basado en riesgo. Dos piezas
+  directamente de travel: **los operadores de AI generativa deben dar aviso previo al usuario**
+  (forma y contenido detallados en el Decreto), y entre los dominios de **«alto impacto»** figura
+  expresamente **«key operation of transportation means, facilities, and systems»**. Umbral para
+  sistemas avanzados: **10²⁶ FLOP** acumulados de entrenamiento. **MSIT anunció al menos un año de
+  gracia antes de multas administrativas** ⇒ **la ventana de adecuación se cierra hacia 2027-01**.
+  ⚠️ **Fuentes: trackers de despacho e IAPP; el texto coreano oficial no se leyó.**
+- 🔴 **SEGUNDO INSTRUMENTO, con fecha a 4 meses vista: `DPDP Rules 2025` (India).** Notificadas en
+  noviembre de 2025; **el grueso de deberes operativos (aviso, seguridad, notificación de brechas,
+  retención, datos de menores y derechos) rige desde el 2027-05-13**; la regla de **Consent Managers**
+  ya rige desde **2026-11-13**. ⚠️ **Una fuente dice 14 de mayo; la mayoría y la fecha de
+  notificación apuntan al 13 — se toma el 13 por prudencia.**
+- **Adopción, la más alta medida: 64 %** de viajeros APAC usan AI al planificar o durante el viaje
+  (Skift/Booking.com); **79 %** de profesionales ya la usan y **97 %** piensa hacerlo (Expedia 2026
+  **[sin verificar]**).
+- **Players:** **Trip.com** como el más adelantado del mundo en experimentación AI; **Fliggy** publicó
+  la skill **`flyai`**, que permite empotrar reserva de viaje en agentes (y está en el censo de esta
+  KB); **superapps** regionales capitalizando frecuencia de uso. Encuesta Dentsu (Australia, China,
+  India, Malasia, Vietnam): **los viajeros usan AI para VALIDAR opciones conocidas, no para
+  descubrir** — matiz que contradice el relato de «descubrimiento AI».
+- 🎯 **Oportunidad:** **aviso previo + trazabilidad para agentes generativos de reserva en Corea**, y
+  **adecuación DPDP en India antes de mayo**. Las dos son fechas, no tendencias.
+
+### LATAM
+
+- 🟡 **INSTRUMENTO EN TRÁMITE, nombrable y fechado: `PL 2338/2023` (Brasil), el marco legal de IA.**
+  **Aprobado en el Senado**; la **Câmara dos Deputados aprobó el régimen de urgencia el 2026-12-16**,
+  lo que habilita votación directa en Plenario. **NO está sancionado**: ninguna fuente de 2027 lo
+  confirma. En paralelo, **`PL 6.237/2025`** propone un **Sistema Nacional de Regulación y Gobernanza
+  de IA**, y hay propuesta del ejecutivo para una agencia con poder de fiscalización y sanción.
+  🔑 **Ninguno de los dos textos encontrados trata el turismo específicamente** — se declara el hueco
+  en vez de inventar la aplicación sectorial.
+- **Adopción:** la región muestra adopción avanzada en búsqueda, comparación y **pago** durante el
+  viaje (travel2latam), y **Phocuswright da paridad online-offline alcanzada en 2025**, señalando la
+  **capa humana** como el sitio donde la AI rinde antes en la región.
+- **Cifra de mercado: ~93,7 M USD (2024) con CAGR 25,9 % a 2029** (marketsandmarkets) **[sin
+  verificar]**. 🔴 **Coherente con el 93,7 ya publicado por esta KB, pero NO con el «372,6 M» que la
+  184 incorporó: son horizontes distintos y la KB no debe citarlos como la misma serie.** Se deja
+  escrito el conflicto en vez de elegir.
+- **Sector público como comprador:** **Perú** habría lanzado el primer asistente de viaje
+  conversacional oficial de Sudamérica integrado en una plataforma nacional de turismo **[sin
+  verificar]**.
+- **Players:** **Rappi** empuja travel sobre fidelización, personalización y AI; **Accor** despliega
+  revenue management AI en su cartera. **LATAM es, además, de las regiones con mayor preocupación por
+  fraude en pago online** — relevante para cualquier corte en el pago agentic.
+- 🎯 **Oportunidad:** **pago agentic con control de fraude** (el plano que esta KB abrió en noviembre)
+  y **asistentes para turismo público**, con Perú como precedente citable.
+
+### 🔧 Higiene de esta pasada
+
+- **Las 8 consultas mandadas se corrieron** (4 globales + 4 regionales) **y se escribió su resultado,
+  el cero incluido.** 🔑 **Una sí puntuó esta vez, y en contra: `185-P4` (saturación global) salió
+  REFUTADA con 2 candidatos nuevos de 26** — la nominación 7 de la 183 («las mandadas no puntúan»)
+  **deja de cumplirse por primera vez en 5 pasadas, y conviene decirlo en vez de redondearlo.**
+- **Saturaciones actualizadas:** canal global **REFUTADO** (24 de 26 = 92,3 %, no 100 %); regional de
+  repos **31.ª** (**0 slugs**); **regulatorio por región: ROTO** — el canal B nombra instrumento en
+  **3 de las 3** regiones que daban cero. **La racha de 5 pasadas de cero queda EXPLICADA, no
+  continuada.**
+- **Cifras nuevas: 3** (adopción EMEA 50 %, APAC 64 %, reserva < 1–2 %), **todas con fuente**; 2 de
+  encuesta de proveedor marcadas **[sin verificar]**. **Conflictos declarados sin resolver: 1** (la
+  serie LATAM 93,7 vs 372,6).
+- **Cero cifras de esta sección se usaron para puntuar ninguna cota.**
