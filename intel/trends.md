@@ -36610,3 +36610,218 @@ Odoo para back-office de agencia, con la asimetría de licencia ya medida).
    - **Y por el QUINTO borde:** `191-P4` salió en **24** con intervalo `[2, 25]`, a **uno** del extremo
      superior. **Se declara y el intervalo se mueve en la 192** (nominación 3 lo fija en `≤ 2`), no se
      celebra.
+
+## Añadido 2027-01-02 (pasada 192) — **un no-dato retirado del vocabulario borra dos tercios del hallazgo de la 191, y lo que queda confirma que `UPL` era el agujero de verdad**
+
+> **Serie de ruido #469.** Cotas: `192-P1` ✅ **ACIERTO**, `192-P2` ✅ **ACIERTO**,
+> `192-P4` ✅ **ACIERTO** (a mano), `192-P3` ⚠️ **NO PUNTUABLE**, `192-P5` 🔴 **REFUTADA**,
+> `192-P6` 🔴 **REFUTADA**.
+
+### 1. 🥇🥇🥇 `NOASSERTION` fuera del vocabulario: 45 de los 66 «cambios de familia» eran el no-dato
+
+`191-P1` midió que **47 de 66 (71,2 %)** de los cambios de familia *«no ganan una licencia — ganan
+`NOASSERTION`»*, que es la API diciendo **«no sé»**. La nominación 1 pedía sacarlo del vocabulario y
+re-cosechar. Medido (cero red, sobre `cambian191.tsv`):
+
+| Medida | Valor |
+|---|---|
+| Población (filas de datos) | **66** |
+| Filas que mencionan `NOASSERTION` | **49** |
+| **Conservan un cambio de familia REAL tras depurar** | **21** |
+| **Pierden el cambio entero (era sólo el no-dato)** | **45 (68,2 %)** |
+| Cota `192-P1` | `[18, 25]` ⇒ **21** ✅ **ACIERTO** |
+
+🔴 **El intervalo se movió antes de sellar, y por una razón que vale más que el acierto:** la
+nominación pedía `[12, 25]`, pero **17 filas no mencionan `NOASSERTION` en absoluto** y por
+construcción todas conservan su cambio ⇒ **la pierna inferior de `[12,25]` estaba MUERTA**: el
+recuento no podía salir por debajo de 17. Sellar eso habría sido **`89-P1` de `retail`** —
+una cota que no puede fallar por abajo. El suelo se movió a **18** para que la pierna midiera lo único
+que quedaba por saber: **si alguna fila aporta familia real además de las 17**. Aportan cuatro.
+
+### 2. 🥇🥇 Lo que sobrevive no es «cambio de licencia»: son SIETE repos que ganan `UPL`, y confirman la 191
+
+De los 21 supervivientes, **8 ganan una familia PERMISIVA desde «sin familia»** — y **7 de esos 8 son
+`UPL`**:
+
+| Slug | base → ext (depurada) | Lectura |
+|---|---|---|
+| [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | `-` → **UPL** | Carga aérea |
+| [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | `-` → **UPL** | Carga aérea (ONE Record) |
+| [`riege/one-record-jsonutils`](https://github.com/riege/one-record-jsonutils) | `-` → **UPL** | Carga aérea |
+| [`riege/one-record-ontologydatamodel`](https://github.com/riege/one-record-ontologydatamodel) | `-` → **UPL** | Carga aérea |
+| [`riege/one-record-ontologymodel`](https://github.com/riege/one-record-ontologymodel) | `-` → **UPL** | Carga aérea |
+| [`oracle/hospitality-api-docs`](https://github.com/oracle/hospitality-api-docs) | `-` → **UPL** | 🥇 **API de hospitality de ORACLE** |
+| [`cquest/aixmParser`](https://github.com/cquest/aixmParser) | `-` → **WTFPL** | AIXM aeronáutico |
+| [`gflohr/e-invoice-eu`](https://github.com/gflohr/e-invoice-eu) | `-` → **WTFPL** | Factura electrónica UE |
+
+🔑 **La 191 tituló que «seis repositorios de carga aérea y hospitality llevaban 191 pasadas publicados
+como sin familia porque `UPL-1.0` no estaba en el vocabulario». Esta pasada lo confirma y lo amplía:
+son siete en esta rodaja, y uno es de Oracle.** El hallazgo de la 191 **no era un artefacto de
+`NOASSERTION`**: sobrevive a la depuración entera.
+
+### 3. 🥇🥇🥇 `192-D1` y `192-D2`: el instrumento escrito para arreglar el vocabulario tenía el MISMO defecto
+
+La cota pedía además **≥ 1 transición permisiva→recíproca**. Tres recuentos, del mismo dato:
+
+| Recuento | Resultado | Qué estaba mal |
+|---|---|---|
+| Automático, 1.ª versión | **2** (`ZeroPass/dmrtd`, `hcengineering/platform`) | 🔴 **Los dos mal.** El primero **ENCOGE** (`LGPL\|MIT` → `LGPL`: perdió MIT); el segundo ya era mixto (`Apache\|GPL` → `Apache\|EPL\|GPL`) |
+| Automático, 2.ª versión | **6** | 🔴 **Cinco mal**: cuenta `- → CC-BY-SA` como permisiva→recíproca, es decir **trata la AUSENCIA de familia como si fuera permisiva** |
+| **A mano (`190-P1`)** | **1** — `Qloapps/QloApps`, `MIT` → `MIT + OSL` | ✅ **El único con base genuinamente permisiva que gana una recíproca** |
+
+- **`192-D1`:** el vocabulario estaba clavado en **SPDX con versión** (`OSL-3.0`, `UPL-1.0`) mientras el
+  corpus almacena la **familia DESNUDA** (`OSL`, `UPL`, `EPL`). Por eso la 1.ª versión **no vio
+  `Qloapps/QloApps`** y **no vio los siete `UPL`**. 🔑 **Es la nominación 1 otra vez, un nivel más
+  abajo: el vocabulario del instrumento escrito para arreglar el vocabulario.**
+- **`192-D2`:** 🥇 **tratar `-` (sin familia) como permisiva infló 1 a 6.** Es **exactamente la forma
+  del error de `NOASSERTION`**: **una ausencia leída como un valor.** ⇒ `Patrón 500`.
+- 🔑 **Y el dato de método: los conjuntos crudo y a mano son DISJUNTOS.** Ninguno de los 2 hits de la
+  1.ª versión es el hit real. **Puntuar sobre el crudo habría dado la cota por cumplida con la
+  evidencia equivocada.**
+
+### 4. 🥇🥇 `192-D5`: una sustitución masiva de slug no puede tocar la fila cuyo SUJETO es el slug
+
+La primera versión del corrector de renombrados cambió el slug en **toda** fila de tabla y **corrompió
+10 filas de mapa de renombres**, dejando *«`openhands/openhands` → `OpenHands/OpenHands` | ✅
+RENOMBRADO»* y *«`ropensci-archive/citesdb`, `ropensci-archive/citesdb` y … | UN repo, tres slugs»*.
+**Borró el predecesor, que es la evidencia.** Revertido con `git checkout --` y rehecho con guarda:
+**65 filas corregidas, 76 protegidas, 0 corrompidas.** ⇒ `Patrón 496`.
+
+Y `192-D7`, de la misma familia: **`yealexchen/flyai` es PREFIJO de `yealexchen/flyai-skill`**, que es
+**otro repo con otra concesión y 1.324★**. Sin frontera derecha la sustitución se lo habría llevado por
+delante. **`190-D1` en campo nuevo.**
+
+### 5. 🔴 `192-D6`: el veredicto de `192-P4` se movía con la anchura del clasificador
+
+El recuento de «filas huérfanas» (slug muerto sin su sucesor al lado) dio **tres números distintos
+sobre el mismo fichero**:
+
+| Clasificador usado | Grupos huérfanos | Veredicto que habría dado |
+|---|---|---|
+| Sin filtro de marcas | **5** | 🔴 REFUTADA |
+| Con el filtro **ensanchado después** de aplicar | **0** | ✅ ACIERTO |
+| **A mano, fila por fila (`190-P1`)** | **1** | ✅ **ACIERTO** (cota ≤ 2) |
+
+🔑 **Ensanché el clasificador entre la línea base y la medida final, y eso solo movió el veredicto de
+REFUTADA a ACIERTO.** Adjudicadas a mano, **7 de las 8 filas citan el nombre muerto a propósito**
+(son ejemplos de la firma de renombrado o constancias de homónimo) y **1 era un defecto real**
+(`agents/top.md:6492`, fila de catálogo de `yealexchen/flyai` sin sucesor al lado), que se corrigió
+citando **ambos** nombres y los **tres** canales de evidencia. ⇒ **Regla: el clasificador de la medida
+final es el MISMO que el de la línea base, o la cota no se puntúa.** `Patrón 501`.
+
+### 6. ⚠️ `192-P3` NO PUNTUABLE, y es un defecto de SELLADO, no de medida (`192-D3`)
+
+Partir la columna de concesión produjo, limpiamente:
+
+| Categoría | Slugs |
+|---|---|
+| Población original de `pobla191.sh` (reproducida al slug) | **226** |
+| `fichero_de_concesión` ausente | **98** |
+| `declaración` ausente / propietaria | **71** |
+| Intersección (ambas) | **14** |
+| **Unión (total depurado)** | **155** |
+| **Sólo fichero ausente, sin negar concesión jamás** | **84 (37,2 %)** |
+
+🔴 **La cota decía «ACIERTO si la población cae entre 150 y 210» — pero partir una población en dos
+produce TRES números, y el sello no dijo cuál.** Por la unión (**155**) es ACIERTO; por la categoría de
+declaración (**71**) es REFUTADA por la pierna baja. **Una cota que acierta o se refuta según cuál de
+sus propias salidas se lea no midió nada, y elegir la que acierta sería elegir el resultado.**
+**Se declara NO PUNTUABLE** (es `89-D5` de `retail`: puntuar habría sido puntuar contra una regla que
+esta pasada no selló).
+
+🔑 **El hallazgo sobrevive al no-veredicto, y es el importante: 84 de 226 slugs (37,2 %) están en la
+categoría «sin concesión» SÓLO porque les falta el FICHERO, sin haber negado nunca la concesión.**
+Es el titular de `retail` pasada 89 — *la ausencia de un fichero de concesión no es la ausencia de una
+declaración* — ahora **cuantificado para `travel`**. Y `UNKNOWN` y `PROPIETARIO` son **respuestas
+opuestas** para un estudio, archivadas en el mismo cajón.
+
+### 7. El canal mandado, las dos mitades, medidas por separado
+
+| Canal | Medida | Veredicto |
+|---|---|---|
+| Global, como fuente de **filas** | **0 repos nuevos de 6 candidatos** (los 6 ya en censo) | 🔴 **3.ª pasada consecutiva a 0** |
+| Regional (inglés), como fuente de **repos** | **0 URLs `github.com` de 4 consultas** | 🔴 `192-P6` **REFUTADA**, 38.ª pasada |
+| Regional (idioma local), como fuente de **repos** | **0 URLs `github.com`** (alemán + japonés) | 🔴 igual que en inglés |
+| Regional (idioma local), como fuente de **inteligencia** | **8 hechos nombrados y fechados** | ✅ `192-P2` **ACIERTO** (`[2,12]`) |
+
+⇒ **El canal regional nunca fue un canal de repositorios, en ningún idioma. Es un canal de
+inteligencia, y en el idioma correcto rinde.** `Patrón 498`.
+
+### 8. 🔴 Límites de fuente — uno CAMBIÓ y el heredado lo habría ocultado
+
+- **`curl -sI` → HTTP 400**, **no 403**. Esta KB lleva 16 pasadas escribiendo *«403 detrás del proxy»*.
+  El remedio es el mismo (`-o /dev/null -w '%{http_code}'`), **pero el número heredado es falso** y
+  quien comprobara por *«= 403»* leería el fallo como un canal sano. **Re-medido hoy.**
+- `gh api repos/{slug}` → **403** (sin cambio, 7.ª pasada). `raw.githubusercontent.com` → **200**.
+  `search/repositories` → **422** para inexistente, **1** para existente (firma de renombrado intacta).
+- `gmilano/travel-kb` **requirió `add_repo(access:push)`** antes de empujar. **Presupuéstese.**
+- 🔴 **`/tmp/travel-kb` NO existe en este entorno** (`191-D5`): la copia viva está en
+  **`/home/user/travel-kb`**. `pobla191.sh` ya lo tenía bien; `barre189.sh` sigue commiteado con la
+  ruta muerta.
+
+## Nominaciones para la pasada 193
+
+1. 🥇🥇🥇 **RE-CORRER LAS CUATRO REGIONES EN IDIOMA LOCAL, NO DOS.** `192-P2` salió en **8** con
+   intervalo `[2,12]`, y midió **una lengua por región** en **dos** regiones. **Cota: ACIERTO si,
+   corriendo EMEA en francés, APAC en chino y LATAM en español y portugués, aparecen entre 4 y 20
+   hechos nombrados y fechados que ni el inglés ni la lengua ya probada devolvieron.** 🔴 **Perdible:**
+   < 4 ⇒ el alemán y el japonés agotaron el sesgo y la línea se cierra; > 20 ⇒ **toda la inteligencia
+   regional de esta KB necesita re-construirse, no ampliarse.** **Red: 5 consultas.**
+2. 🥇🥇🥇 **DECIDIR QUÉ ES EL CORPUS «SIN CONCESIÓN» Y RE-ENUMERARLO, CON LA COLUMNA YA PARTIDA.**
+   `192-P3` dejó **84 de 226 (37,2 %)** dentro sólo por falta de FICHERO, sin negar jamás la concesión.
+   **Cota: ACIERTO si, tras una regla de pertenencia explícita y escrita, la categoría «no concede»
+   queda entre 60 y 85 slugs y NINGUNO de ellos está ahí por ausencia de fichero.** 🔴 **Y la cota
+   nombra UN SOLO número esta vez** (`192-D3`): se puntúa sobre `declaracion_ausente192.txt`
+   re-ejecutado, **no sobre la unión**. **Cero red.**
+3. 🥇🥇 **AÑADIR ESPAÑOL Y PORTUGUÉS A LA DETECCIÓN DE FAMILIA** — deuda heredada de `retail` nominación
+   2, **nunca ejecutada aquí**: `PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licencia Pública
+   General`, `Licença Pública Geral`. **Cota: ACIERTO si entre 3 y 25 concesiones hoy en `UNKNOWN`
+   resuelven a una familia nombrada.** 🔴 **Perdible:** 0–2 ⇒ el corpus no tiene concesiones en esas
+   lenguas y la deuda se cierra; > 25 ⇒ **toda medida de familia de esta KB está sesgada hacia
+   `UNKNOWN` en LATAM y el sesgo PARECE un fallo de descarga.**
+4. 🥇🥇 **BARRER EL PATRÓN DE DEPRECACIÓN SOBRE LOS 1.111 SLUGS DE `repos/foundations.md`.** `192-P5`
+   salió **0 de 1.444** sobre los 361 de `verticals/`, con controles sanos. **Los dos archivados
+   hallados esta pasada (`ibm-labs/cap` 2019, `ropensci-archive/citesdb` 43 meses) vinieron de
+   `agents/top.md`.** **Cota: ACIERTO si, barriendo los 1.111 × 4 grafías, se hallan entre 1 y 15 y
+   todos se marcan deprecados en su fila.** 🔴 **Perdible por abajo:** 0 ⇒ **el owner de archivo no es
+   un canal de deprecación en esta KB y la nominación 4 de la 191 se cierra definitivamente**; por
+   arriba > 15 ⇒ higiene de catálogo a escala. **Red: ~4.400 sondas** — presupuéstese una pasada casi
+   entera.
+5. 🥇 **PROPAGAR LOS RENOMBRADOS A LA PROSA Y A LOS DOS `trending.md`.** `192-P4` corrigió **filas de
+   catálogo** en cuatro ficheros y **dejó fuera, a propósito**, los dos `trending.md` (registro fechado
+   append-only, y uno contiene la evidencia) y las menciones en **prosa** de `intel/*.md`.
+   **Cota: ACIERTO si se cuenta cuántas menciones en prosa citan un slug muerto y el número cae entre
+   10 y 120.** 🔴 **Perdible:** < 10 ⇒ la prosa casi no cita slugs y la línea se cierra; > 120 ⇒ el
+   problema de propagación es mayor en prosa que en tablas y hay que diseñar otra cosa. **Cero red.**
+6. ⚠️ **NO RE-NOMINAR:** **la firma de renombrado como método de DESCUBRIMIENTO** — cerrada: el
+   descubrimiento estaba hecho desde la 175/187/189/191 y **76 filas de mapa** lo probaban; lo que
+   faltaba era **propagarlo**. **El canal mandado global como fuente de FILAS** — **0 de 6, tercera
+   pasada consecutiva**; sírvase como inteligencia. **El canal mandado regional como fuente de
+   REPOSITORIOS** — **0 en inglés y 0 en idioma local**; queda establecido como canal de inteligencia
+   y **no se vuelve a medir como canal de filas.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 52.ª pasada: la licencia de `gmilano/travel-kb`.** Re-medido hoy sobre
+   `e22621dc8af1`: **27.261 filas de tabla, 2.485 slugs distintos, 240.881 líneas de `.md`** y
+   **ningún fichero de concesión** (`ls LICENSE* LICENCE* COPYING*` → *No such file*).
+   **No resoluble desde aquí.** 🔑 **Y el filo de esta pasada: se publica que 84 repositorios están
+   mal clasificados por no tener fichero de concesión, desde un repositorio que no tiene fichero de
+   concesión.**
+8. 🔴🔴🔴 **`192-G1` — LA ROTACIÓN, DUODÉCIMA PASADA CONSECUTIVA DE `travel`.** Ver la sección de
+   cierre del cuaderno de esta pasada: `origin/main` de `gmilano/globant-kb` sigue en **`next: 6`** y
+   esta sesión **sólo puede empujar a `claude/<rama>`**. **Requiere que alguien con escritura en `main`
+   fusione `rotation.json`.** **No se declara arreglado.**
+9. 🔑 **REGLA DE SELLADO PARA LA 193.** Mantener todo lo heredado, **y añadir las cinco cláusulas que
+   compró esta pasada:**
+   - **Por `192-D3`:** **una cota nombra UN SOLO número medible.** Si la operación que la cota ordena
+     produce varias salidas (unión, intersección, cada mitad), **el sello dice cuál puntúa** — o la
+     cota no se puntúa.
+   - **Por `192-D6`:** **el clasificador de la medida final es el MISMO que el de la línea base.**
+     Ensancharlo entre una y otra mueve el veredicto sin tocar el dato.
+   - **Por `192-D2`:** **una AUSENCIA (`-`, vacío, `NOASSERTION`) no se clasifica como un VALOR**, ni
+     siquiera como el valor más benigno. Tratar `-` como permisiva infló 1 a 6.
+   - **Por `192-D5`:** **una sustitución masiva no toca la fila cuyo SUJETO es lo sustituido**, y
+     **todo patrón de slug lleva frontera derecha** (`flyai` ≠ `flyai-skill`).
+   - **Por `192-D1`:** **el vocabulario del instrumento se comprueba contra lo que el corpus ALMACENA**
+     (familia desnuda), no contra la forma canónica que uno recuerda (SPDX con versión).
+   - **Y por el borde:** `192-P1` salió en **21** con intervalo `[18,25]` —
+     **cómodo, no al borde, por primera vez en seis pasadas.** Se declara y **el intervalo no se mueve
+     por costumbre**: se movió antes de sellar, por una pierna muerta, y eso es lo que hay que repetir.

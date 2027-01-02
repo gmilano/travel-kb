@@ -3021,7 +3021,7 @@ la vertical real es la **gestión de aerolínea** y el **despacho**.
 
 | Plataforma vertical | Licencia | Estado verificado | Qué se le monta encima con el plano de esta pasada |
 |---|---|---|---|
-| [nabeelio/phpvms](https://github.com/nabeelio/phpvms) | badge de la API, **no leída por bytes** | ✅ `ls-remote` → `main` | **Gestión completa de aerolínea** (rutas, flota, tripulación, vuelos). El enganche es el plan como entidad de ruta, no como fichero |
+| [phpvms/phpvms](https://github.com/phpvms/phpvms) | badge de la API, **no leída por bytes** | ✅ `ls-remote` → `main` | **Gestión completa de aerolínea** (rutas, flota, tripulación, vuelos). El enganche es el plan como entidad de ruta, no como fichero |
 | [flightgear/flightgear](https://github.com/flightgear/flightgear) | **GPL-2.0** (badge) | ✅ resuelve, y su rama por defecto es **`next`** | Simulador completo. **Consumidor de planes**: `tdammers/fg-simbrief-addon` (MIT) es el puente ya escrito |
 | [albar965/littlenavmap](https://github.com/albar965/littlenavmap) | **GPL-3.0**, 35.148 B `0ae0485a5bd3` (leída por bytes) | ✅ `master` | **El planificador de referencia del sector.** Emite `.fms` dialecto `1100 Version` — es el emisor contra el que hay que probar |
 | [openscope/openscope](https://github.com/openscope/openscope) | badge, **no leída por bytes** | ✅ resuelve, rama por defecto **`develop`** | Simulador de control de tráfico aéreo en navegador: la vertical de *formación* ATC |
@@ -3887,7 +3887,7 @@ inscripción en un padrón; lo que se ha publicado es el sistema que RECIBE LA T
 | plataforma | concesión | qué resuelve ya | lo que habría que añadir |
 |---|---|---|---|
 | [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) — **Punto de Entrada Digital Único** | 🔶 **EUPL-1.2** (cuerpo leído) | 🥇 **El trámite entero del lado del receptor**: ingesta de áreas reguladas desde la autoridad, entrega de áreas a las plataformas, ingesta de anuncios y de actividades de alquiler, reporte estadístico. Con **OAuth** (`client_secret` o `client_signed_jwt`), **ClamAV** sobre los ZIP de áreas, versionado de API y **deprecación mínima de 3 meses**. **En producción en los Países Bajos** y con **pre-producción para socios de integración** | **La nacionalización**: los componentes CA/AMA/STA/LSA/LMA son *guidance* y varían por Estado miembro. **Y el encargo es ÉSE**, no el núcleo |
-| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) + [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (cuerpo leído) | **Orquestación de ~75 agentes de viaje** con interfaz común, agentes sin estado y componibles | **Nada de cumplimiento**: no toca padrón ni transmisión. **Es la capa de ARRIBA** |
+| [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) + [`telivityai/haip`](https://github.com/telivityai/haip) | ✅ **Apache-2.0** (cuerpo leído) | **Orquestación de ~75 agentes de viaje** con interfaz común, agentes sin estado y componibles | **Nada de cumplimiento**: no toca padrón ni transmisión. **Es la capa de ARRIBA** |
 | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (cuerpo leído) | Búsqueda y reserva de vuelo, hotel y atracción como *skill* | La capa de cumplimiento, igual que arriba |
 | **FNRH** (MinTur de Brasil + Serpro) — **módulo de hospedaje** | *(API oficial documentada; el padrón no es un repo)* | **API v2.4 de producción** con **homologación**, TLS 1.2+, JSON UTF-8, versionado `/v2`, changelog y **clave de API para PMS** | **Un cliente cedible**: `prhost/fnrh-sdk` existe y **no tiene concesión — octava pasada** |
 | [`darkrei08/cron-alloggiati-web`](https://github.com/darkrei08/cron-alloggiati-web) *(6 repos)* | 🔴 **AGPL-3.0** *(por la API)* | Archivo y recuperación de recibos de Alloggiati: flujo completo | 🔴 **AGPL inservible como base de producto cerrado**: referencia de diseño |
@@ -6439,7 +6439,7 @@ permisiva o con `NOASSERTION`.**
 |---|---|---|---|---|
 | Camunda | [`camunda/camunda`](https://github.com/camunda/camunda) | `main` | 🔴 **`Camunda License 1.0`** + partes Apache-2.0 (README → `licenses/`) | 🔴 **NO el núcleo.** Frontera **por fichero** |
 | KDE Itinerary | [`KDE/itinerary`](https://github.com/KDE/itinerary) | `master` | ✅ **Apache-2.0 + CC0-1.0 + BSD-3-Clause** vía **REUSE** (`LICENSES/`) | ✅ **Sí**, leyendo la cabecera SPDX del fichero que se toque |
-| phpVMS | [`nabeelio/phpvms`](https://github.com/nabeelio/phpvms) | `main` | ✅ **BSD-3-Clause**, 1.508 B | ✅ **Sí**, con atribución y cláusula de no-endoso |
+| phpVMS | [`phpvms/phpvms`](https://github.com/phpvms/phpvms) | `main` | ✅ **BSD-3-Clause**, 1.508 B | ✅ **Sí**, con atribución y cláusula de no-endoso |
 | openScope | [`openscope/openscope`](https://github.com/openscope/openscope) | 🔴 **`develop`** | ✅ **MIT**, `LICENSE.md`, 1.184 B | ✅ **Sí** |
 | Krayin CRM | [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | 🔴 **`2.2`** | ✅ **MIT**, 1.078 B | ✅ **Sí** — **la rama por defecto es una VERSIÓN, no una rama de línea** |
 | Apache OFBiz | [`apache/ofbiz`](https://github.com/apache/ofbiz) | 🔴 **`trunk`** | ✅ **Apache-2.0**, 13.759 B (+ `NOTICE` 166 B, que **no** es concesión) | ✅ **Sí** 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
@@ -8358,3 +8358,47 @@ población «sin concesión»** (línea 60 de `poblacion191.txt`) **mientras est
 `LICENSE.md` de 10.365 B**. El comando de población captura una fila que **menciona** *«sin
 concesión»* en sus dos primeras celdas aunque la mención sea de otra cosa. **La categoría está rota
 por los dos extremos, y eso refuerza la conclusión en vez de debilitarla.**
+
+## 2027-01-02 — pasada 192 (#467): **tres plataformas verticales citaban un owner retirado, y el barrido de deprecación sobre los 361 slugs de este fichero sale en CERO controlado**
+
+> **Serie de ruido #467.** Este fichero aportó la **población declarada** de `192-P5`: los **361 slugs
+> distintos que aparecen en sus filas**. Cota 🔴 **REFUTADA por la pierna baja (0, pedía `[1,12]`)**.
+
+### Lo corregido aquí (3 filas)
+
+| Plataforma, antes | Hoy | Concesión ya leída del cuerpo | Estado |
+|---|---|---|---|
+| `nabeelio/phpvms` | **`phpvms/phpvms`** | BSD-3-Clause | ✅ Gestión completa de aerolínea. Push **2027-01-02** |
+| `telivity-otaip/otaip` | **`telivityai/otaip`** | **Apache-2.0** (11.357 B, leída del fichero) | ✅ Open-core de ~75 agentes de operación de viaje |
+| `telivity-otaip/haip` | **`telivityai/haip`** | Apache-2.0 | ✅ Gestión hotelera con AI |
+
+🔑 **Las tres son plataformas que esta KB recomienda como punto de partida de un *engagement*.** Un
+slug muerto en una fila de `agents/top.md` cuesta una búsqueda; en este fichero cuesta **el arranque
+de un proyecto**, porque es la fila que un estudio clona.
+
+### El barrido de deprecación por owner, sobre este fichero, y el cero que sí significa algo
+
+| Medida | Valor | Comando |
+|---|---|---|
+| Slugs distintos en filas de este fichero | **361** | `grep '^\|' verticals/solutions.md \| grep -oE 'github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+' \| sed 's\|.*github.com/\|\|' \| sort -u \| wc -l` |
+| Owners ya de archivo (excluidos) | **0** | — |
+| Sondas (361 × 4 grafías) | **1.444** | `barre192.sh`, `xargs -P 12`, `</dev/null` |
+| **Sucesores con owner de archivo** | **0** | — |
+| Control positivo / negativo | ✅ / ✅ | en la misma corrida |
+
+**Lectura para el estudio:** en este vertical, la deprecación **no se anuncia renombrando al owner**.
+`ropensci/citesdb → ropensci-archive/citesdb` existe, pero es **uno, y venía de `agents/top.md`, no de
+aquí**. ⇒ **el detector de proyecto muerto de este vertical tiene que seguir siendo `pushed_at`**
+(cerrado en la 189 con 29 de 30 frente a 1 de 30 del canal de año de copyright), **no el nombre del
+owner**. `Patrón 499`.
+
+### ⚠️ Lo que este fichero NO ganó esta pasada
+
+**Cero plataformas verticales nuevas.** Las consultas mandadas de plataforma
+(`open source platform travel ERP CRM MIT Apache`) devolvieron, otra vez, **ERP genéricos
+(Apache OFBiz bajo Apache-2.0, ERPNext bajo GPL-3.0) y verticales de viaje bajo GPL o licencia no
+declarada** (Icaro, GPL-2.0; Travilo y `travelcrm` de PyPI, **sin licencia visible en la fuente**;
+PHPTravels, **edición «open source» sin licencia nombrada y tier Pro comercial**). **Ninguna entra
+como fila**: una plataforma cuya licencia la fuente no nombra no es un punto de partida verificado.
+🔑 **Es el mismo resultado que la 188 y la 190: el vertical de travel no tiene ERP/CRM permisivo
+propio, y el camino sigue siendo ERP permisivo genérico + módulos de viaje encima.**

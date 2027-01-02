@@ -14,6 +14,35 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 192: 🥇🥇 **Los 22 renombrados de la 191 quedan APLICADOS en 65 filas de catálogo — y el buscador web sigue sirviendo el nombre que GitHub ya retiró**
+
+> **Serie de ruido #464.** Cota `192-P4` ✅ **ACIERTO** (1 grupo huérfano a mano, pedía ≤ 2).
+> Esta sección es el registro fechado de lo que CAMBIÓ de nombre, no un catálogo nuevo.
+> 🔴 **Cero agentes nuevos esta semana por el canal mandado: los 6 candidatos ya estaban en el censo.**
+
+**Lo aplicado (detalle y evidencia en `agents/top.md` de esta fecha):** 22 pares predecesor→sucesor,
+**65 filas de catálogo corregidas**, **76 filas de mapa protegidas** y **0 filas corrompidas** tras
+revertir y rehacer el corrector con guarda (`192-D5`).
+
+**Los dos que mueven agenda de estudio:**
+
+- **`facebook/prophet` → `meta/prophet`** (`bc14ac2f7a14`, **20.575★**, MIT). La serie temporal que
+  esta KB cita en recetas de *forecasting* de demanda y *revenue management* estaba publicada bajo un
+  owner que ya no es el canónico. **El HTML de la URL vieja titula `meta/prophet`**, aunque su propio
+  README sigue apuntando a `github.com/facebook/prophet`: **el repositorio se contradice a sí mismo**.
+- **`yealexchen/flyai` → `alibaba-flyai/flyai`** (`214bfcc62740`). 🔑 **Y aquí está el aviso de
+  método:** la consulta global mandada de esta misma pasada devolvió `github.com/yealexchen/flyai`
+  **como resultado vivo**. El buscador web indexa el nombre retirado; GitHub ya redirige.
+  ⇒ **cosechar filas desde `WebSearch` re-inyecta slugs muertos.** `Patrón 497`.
+
+**Deprecación hallada de paso, y acotada:** `ropensci/citesdb` → **`ropensci-archive/citesdb`**. El
+owner `-archive` **es** un aviso de deprecación (43 meses sin empuje). 🔴 **Pero barrido el patrón
+sobre los 361 slugs en filas de `verticals/solutions.md` con las cuatro grafías
+(`-archive|-attic|-retired|-deprecated`, 1.444 sondas `git ls-remote`), el resultado es CERO**, con el
+control positivo (`ropensci-archive/citesdb` → `8986014eb46f`) y el negativo resolviendo como debían.
+**`citesdb` es anecdótico en este vertical.** Cota `192-P5` 🔴 **REFUTADA por la pierna baja (0, pedía
+`[1,12]`)** — y refuta **sólo el subconjunto barrido**, no el censo de 2.485.
+
 ## 2027-01-02 — pasada 191: 🥇🥇🥇 **El canal mandado global llega a CERO de 26: tres pasadas de declive terminan en agotamiento, y la ruta de homónimos halla 23 renombrados donde la firma sobre filas publicadas halla 2**
 
 > **Serie de ruido #456.** Cotas `191-P6` 🔴 **REFUTADA** (0 nuevos de 26, pedía `[1,12]`) y

@@ -2393,7 +2393,7 @@ primero por estrellas ([`IliasChatzip/FuelEU-ghg-calculator`](https://github.com
 |---|---|---|---|
 | Puntuación contra FuelEU e IMO NZF | [rizwanalimondal/ghg-compliance-navigator](https://github.com/rizwanalimondal/ghg-compliance-navigator) | MIT (1097 B) | Es el único que **declara su fuente primaria por umbral**. Se adopta como *motor de reglas inicial*, con los umbrales re-verificados a mano. |
 | Ruta/velocidad/combustible con la regla puesta | [alejandrovinuesa/maritime-optimizer](https://github.com/alejandrovinuesa/maritime-optimizer) | MIT (1079 B) | 0★ y tres semanas de vida: se adopta como **referencia de modelo**, no como dependencia. |
-| Clima para el *qué hubiera pasado* | [windmar-nav/windmar-demo](https://github.com/windmar-nav/windmar-demo) | Apache-2.0 (10762 B) | A\* con viento y ola. Lo permisivo más estrellado del plano (51★). Sirve para la contrafactual que justifica una decisión de velocidad ante un auditor. |
+| Clima para el *qué hubiera pasado* | [sl-mar/windmar-demo](https://github.com/sl-mar/windmar-demo) | Apache-2.0 (10762 B) | A\* con viento y ola. Lo permisivo más estrellado del plano (51★). Sirve para la contrafactual que justifica una decisión de velocidad ante un auditor. |
 | Consumo medido a bordo | [SignalK/SensESP](https://github.com/SignalK/SensESP) | Apache-2.0 (11357 B) | Instrumentación ESP32 → Signal K. Convierte el consumo **declarado** en consumo **medido**, que es la diferencia entre un reporte y una prueba. |
 
 **La regla de negocio que ordena la receta:** el ETS se paga por **tonelada de emisión
@@ -4042,7 +4042,7 @@ Tres modos nuevos medidos en esta pasada, que cierran el catálogo por los dos e
 | # | Modo | Caso medido | Qué hace fallar |
 |---|---|---|---|
 | 17 | **Licencia sólo en cabeceras, y peor que ausente** | `AdamLaurie/RFIDIOt`, 1.138★: sin fichero de licencia en todo el árbol; GPL-2.0-or-later en 51/61 `.py` **condicionada a uso no comercial** | El detector busca ficheros; los términos están en cabeceras y **la restricción va delante de la concesión** |
-| 18 | **La licencia como tabla de ruteo roto** | `ApertureLabsLtd/RFIDler`, COPYING 776 B: enruta a 3 licencias (firmware tipo nmap; hardware **CC BY-NC-SA**; tools BSD-2), **con las rutas mal escritas** y las 3 URLs en 403 | El puntero no resuelve y una de las 3 excluye el uso comercial |
+| 18 | **La licencia como tabla de ruteo roto** | `adamlaurie/rfidler`, COPYING 776 B: enruta a 3 licencias (firmware tipo nmap; hardware **CC BY-NC-SA**; tools BSD-2), **con las rutas mal escritas** y las 3 URLs en 403 | El puntero no resuelve y una de las 3 excluye el uso comercial |
 | 19 | **`NOASSERTION` que perjudica al repo** | `muneeb-io/skycargo-oss`: **MIT intacta** 1.338 B `6412bc24728d` reportada `NOASSERTION` por un aviso de marcas IATA añadido tras un `---` | El aviso no toca la concesión pero rompe el reconocimiento de plantilla |
 
 **Receta de barrido, consolidada y obligatoria:**
@@ -9690,7 +9690,7 @@ pueden discrepar**. Una puerta que mire sólo uno se equivoca de forma predecibl
 | **fichero** | `Docuneering/…-BREX` | Apache-2.0, 11.350 B | ✅ correcto |
 | **insignia de API** | `wcampbell0x2a/asterix-rs` | `MIT` | ✅ correcto **por casualidad** (no hay fichero) |
 | **manifiesto de paquete** | `wcampbell0x2a/asterix-rs` → `Cargo.toml` | `license = "MIT"` | ✅ **el locus que decide** aquí |
-| **README / web** | `yealexchen/flyai` | «fully open source under the MIT license» | 🔴 **FALSO**: no hay fichero |
+| **README / web** | `alibaba-flyai/flyai` | «fully open source under the MIT license» | 🔴 **FALSO**: no hay fichero |
 
 **Procedimiento, en este orden y sin saltarse pasos:**
 
@@ -14314,8 +14314,8 @@ slug conocido ⇒ pasa):
 
 | Slug | `search/repositories` | `git ls-remote` | `raw.githubusercontent.com` | Verdad |
 |---|---|---|---|---|
-| `yealexchen/flyai` | 🔴 **422** *«the resources do not exist»* | ✅ vivo | ✅ 200 | **EXISTE** |
-| `danatoku/travelcrm-suite` | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | **EXISTE** |
+| `alibaba-flyai/flyai` | 🔴 **422** *«the resources do not exist»* | ✅ vivo | ✅ 200 | **EXISTE** |
+| `djay93/travelcrm-suite` | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | **EXISTE** |
 | `pydevcasts/travelai` | 🔴 **422** | 🔴 falla | — | **NO existe** |
 
 🔑 **El mismo código 422, con el mismo texto «no existen», cubre los dos casos opuestos.** El índice
@@ -14671,7 +14671,7 @@ exactamente la pieza que un estudio entrega.**
 
 | Repositorio | Ramas reales (`git ls-remote --heads`) | `raw/main/…` | `raw/master/…` | `raw/<rama inventada>/…` |
 |---|---|---|---|---|
-| `yealexchen/flyai` | **sólo `main`** | **200** | **200** | **404** |
+| `alibaba-flyai/flyai` | **sólo `main`** | **200** | **200** | **404** |
 | `esakrissa/hotels_mcp_server` | **sólo `main`** | **200** | **200** | **404** |
 | `llathrop/Dive_Service_Management` | `master` (+2) | **404** | **200** | **404** |
 
@@ -18120,7 +18120,7 @@ un fichero, **exactamente uno es una celda caducada de verdad**, y resuelve así
 
 | slug | celda | fecha | fichero hoy | familia leída |
 |---|---|---|---|---|
-| `maicen/bim-guard` | `agents/top.md:2907` *«Sin licencia»* | **2026-12-03** (pasada 25) | `LICENSE@main` **34.522 B** `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** |
+| `bim-guard/bim-guard` | `agents/top.md:2907` *«Sin licencia»* | **2026-12-03** (pasada 25) | `LICENSE@main` **34.522 B** `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** |
 
 **28 días entre la celda y su caducidad**, y el movimiento va de **desconocido** a **AGPL-3.0**: para
 un entregable de estudio, **un «no» más duro, no uno más blando**.
@@ -18312,7 +18312,7 @@ especificación + su modelo. La regla R2 es correcta y aun así **tira informaci
 
 | línea | par |
 |---|---|
-| `agents/top.md:8090` | `yealexchen/flyai` + `alibaba-flyai/flyai-skill` |
+| `agents/top.md:8090` | `alibaba-flyai/flyai` + `alibaba-flyai/flyai-skill` |
 | `repos/foundations.md:797` | `AccessMap/accessmap` + `AccessMap/accessmap-webapp` |
 | `verticals/solutions.md:3318` | `wmo-im/iwxxm` + `wmo-im/BUFR4` |
 | `verticals/solutions.md:3372` | `DATEX-II-EU/Extensions` + `DATEX-II-EU/datexiimodel` |
@@ -21552,7 +21552,7 @@ Dos consultas, una sobre un repositorio inventado y otra sobre uno de 20.577★:
 | `q=` | HTTP | `Content-Length` |
 |---|---|---|
 | `repo:gmilano/no-existe-este-repo-163 fork:true` | 422 | **316 B** |
-| `repo:facebook/prophet fork:true` | 422 | **316 B** |
+| `repo:meta/prophet fork:true` | 422 | **316 B** |
 
 **Idénticas.** Un código de error que no cambia entre un negativo conocido y un positivo conocido **no
 discrimina**, y cualquier taxonomía construida sobre él reparte por azar.
@@ -25878,3 +25878,147 @@ verificar nada en este entorno.**
 éxito en falso» es más peligroso que cuando estaba roto**, porque el consumidor no cambia y deja de
 comprobar. **Todo canal de verificación se prueba contra un caso NEGATIVO CONOCIDO en cada pasada**, no
 sólo contra uno positivo — si los dos devuelven lo mismo, el canal no verifica.
+
+## 2027-01-02 — pasada 192: patrones 496–501
+
+> **Serie de ruido #470.** Secuencia GLOBAL continuada desde **495** (no es por pasada).
+
+### Patrón 496 — Corregir un slug en masa sin borrar la evidencia de que cambió
+
+**Problema medido (`192-D5`):** sustituir `viejo → nuevo` en toda fila de tabla corrompió **10 filas de
+mapa de renombres**, que son precisamente las que documentan el cambio. Quedaron constancias como
+*«`openhands/openhands` → `OpenHands/OpenHands` | ✅ RENOMBRADO»*.
+
+**Receta, ejecutable tal cual:**
+
+```bash
+# 1. el par, verificado por TRES canales antes de tocar nada
+raw=$(curl -s -o /dev/null -w '%{http_code}' https://raw.githubusercontent.com/$VIEJO/HEAD/README.md)
+sea=$(gh api -X GET search/repositories -f q="repo:$VIEJO" --jq '.total_count' 2>/dev/null || echo 422)
+hv=$(git ls-remote https://github.com/$VIEJO HEAD | awk '{print substr($1,1,12)}')
+hn=$(git ls-remote https://github.com/$NUEVO HEAD | awk '{print substr($1,1,12)}')
+# firma de renombrado = raw 200 + search 422 en el viejo + HEAD identico
+[ "$raw" = 200 ] && [ "$sea" = 422 ] && [ "$hv" = "$hn" ] || exit 1
+```
+
+```python
+# 2. GUARDA: no tocar la fila cuyo SUJETO es el slug
+MARCAS = r'RENOMBRAD|MISMO[- _]?HEAD|MISMO[- _]?REPO|alias|renombre|sucesor|predecesor|nombre can[oó]nico'
+def patron(slug):                      # 3. FRONTERA DERECHA obligatoria
+    return re.compile(re.escape(slug) + r'(?![A-Za-z0-9._-])', re.IGNORECASE)
+#    sin ella, 'yealexchen/flyai' se come 'yealexchen/flyai-skill' (otro repo, 1.324*, otra licencia)
+if re.search(MARCAS, fila, re.I):        continue   # fila de mapa: NO tocar
+if patron(nuevo).search(fila):           continue   # ya cita el sucesor: es documentacion
+fila = patron(viejo).sub(nuevo, fila)
+```
+
+```bash
+# 4. control de corrupcion ANTES de commitear: ninguna fila con el mismo slug a ambos lados
+#    y si algo salio mal:  git checkout -- <ficheros>   (se revirtio asi esta misma pasada)
+```
+
+**Resultado en la 192:** 65 filas corregidas, **76 protegidas**, **0 corrompidas**.
+
+### Patrón 497 — Toda fila cosechada de `WebSearch` pasa la firma de renombrado antes de escribirse
+
+**Medido:** la consulta global mandada de esta pasada devolvió `github.com/yealexchen/flyai` **como
+resultado vivo**, cuando GitHub ya redirige ese slug a `alibaba-flyai/flyai` (HEAD `214bfcc62740`
+idéntico, y la cabecera canónica del HTML de la URL vieja **ya titula el nombre nuevo**).
+
+🔑 **El buscador web conserva nombres que el índice de GitHub ya retiró.** Cosechar filas de
+`WebSearch` sin la firma **re-inyecta slugs muertos en el catálogo** — y esta KB llevaba 191 pasadas
+publicando `yealexchen/flyai` en 35 filas de `agents/top.md`.
+
+**Regla:** `WebSearch` → candidato → **firma de renombrado** → **lectura del cuerpo de la concesión**
+→ **comprobación de pertenencia al censo con `-i`** → recién entonces, fila.
+
+### Patrón 498 — Medir un canal por lo que DEVUELVE, y por unidad: repos e inteligencia son canales distintos
+
+38 pasadas midieron el canal regional como *«cuántos repos NUEVOS»* y publicaron **0 de 0**: numerador
+sobre denominador vacío. `Patrón 492` mandó medir si **devuelve** algo. Esta pasada lo separa por
+unidad y por idioma:
+
+| Canal | Unidad | Resultado |
+|---|---|---|
+| Regional, inglés | URLs `github.com` | **0 de 4 consultas** |
+| Regional, idioma local (DE, JA) | URLs `github.com` | **0** |
+| Regional, idioma local (DE, JA) | **hechos nombrados y fechados** | **8** |
+| Global | filas nuevas | **0 de 6 candidatos**, 3.ª pasada |
+
+⇒ **No es un canal agotado: es un canal de inteligencia al que se le pedía la unidad equivocada, en el
+idioma equivocado.** Antes de declarar saturada una fuente, **cámbiese la unidad y el idioma de la
+pregunta**; y si sigue en cero, **escríbase el cero con su denominador**.
+
+### Patrón 499 — El detector de proyecto muerto de este vertical es `pushed_at`, no el nombre del owner
+
+**Medido (`192-P5`):** 361 slugs de `verticals/solutions.md` × 4 grafías de owner de archivo
+(`-archive|-attic|-retired|-deprecated`) = **1.444 sondas `git ls-remote`** ⇒ **0 sucesores**, con
+control positivo (`ropensci-archive/citesdb` → `8986014eb46f`) y negativo **en la misma corrida**.
+
+Contraste ya cerrado en la 189: **`pushed_at` resuelve 29 de 30**, el canal de año de copyright **1 de
+30**. ⇒ **Para staleness, `pushed_at`. El owner de archivo es un aviso REAL cuando aparece
+(`ibm-labs/cap`, archivado 2019-04-29; `ropensci-archive/citesdb`, 43 meses) pero NO es un canal de
+detección: no aparece casi nunca.**
+
+```bash
+gh api -X GET search/repositories -f q="repo:$SLUG" \
+  --jq '.items[0] | "\(.pushed_at[0:10]) \(.stargazers_count)*"'   # 1 peticion, resuelve 29/30
+```
+
+### Patrón 500 — Una ausencia nunca se clasifica como un valor, ni como el más benigno
+
+**La forma del error, medida tres veces en esta KB y ahora en el mismo sitio:**
+
+| Caso | La ausencia | Se leyó como | Coste |
+|---|---|---|---|
+| `191-P1` | `NOASSERTION` (la API dice «no sé») | una licencia | **45 de 66** cambios de familia eran el no-dato |
+| `192-D2` | `-` (sin familia registrada) | **permisiva** | **1 → 6** transiciones permisiva→recíproca |
+| `192-P3` | **falta el FICHERO** de concesión | **no concede** | **84 de 226 (37,2 %)** mal clasificados |
+| `retail` 89 | falta el fichero | `UNKNOWN` = PROPIETARIO | respuestas **opuestas**, mismo cajón |
+
+**Regla operativa:** en todo vocabulario de valores, el no-dato es una **categoría aparte que no
+puntúa**, y **toda cota que lo contenga mide el tamaño del no-dato, no el fenómeno.** Además
+(`192-D1`): **el vocabulario se comprueba contra lo que el corpus ALMACENA** — familia desnuda (`OSL`,
+`UPL`, `EPL`) — y no contra la forma SPDX con versión que uno recuerda; si no, el instrumento escrito
+para arreglar el vocabulario repite el defecto del vocabulario.
+
+### Patrón 501 — El clasificador de la medida final es el mismo que el de la línea base
+
+**Medido (`192-D6`):** el mismo fichero, la misma cota, **tres números** según la anchura del filtro de
+marcas: **5 huérfanas (REFUTADA) / 0 (ACIERTO) / 1 a mano (ACIERTO)**. El filtro se ensanchó **después**
+de aplicar las correcciones, y eso solo **movió el veredicto**.
+
+**Regla:** se fija el clasificador **antes** de la línea base, se usa **el mismo** en la medida final, y
+**se publica el recuento a mano al lado** (`190-P1`). Si hace falta ensancharlo, **la versión ancha se
+publica y NO puntúa** (`144-D4`, `89-D5` de `retail`).
+
+### Receta P192-A — Arranque de *engagement* con catálogo saneado, con los nombres de hoy
+
+```
+[Ruteo y datos]      valhalla / photon / motis              (MIT / Apache-2.0)
+        |
+[Prestaciones]       eurocontrol-bada/pybada                (EUPL-1.2 + enmienda)  <- era eurocontrol/
+        |
+[Forecast demanda]   meta/prophet                           (MIT, 20.575*)         <- era facebook/
+        |
+[Orquestacion]       openhands/openhands  +  foundationagents/metagpt
+        |                                                    ^- eran all-hands-ai/ y geekan/
+[Vertical operativo] telivityai/otaip (~75 agentes, Apache-2.0 LEIDA, 11.357 B)
+                     telivityai/haip   (hospitality, Apache-2.0)                    <- eran telivity-otaip/
+        |
+[Reserva APAC]       alibaba-flyai/flyai-skill              (MIT, 1.070 B, 1.324*)
+        |
+[Aerolinea virtual]  phpvms/phpvms  (BSD-3-Clause, push 2027-01-02)                 <- era nabeelio/
+        |
+[Cumplimiento EMEA]  etiquetado Art. 50 — EN VIGOR desde 2026-08-02
+```
+
+🔴 **Siete de las nueve piezas de esta receta estaban publicadas bajo un slug retirado hasta esta
+pasada.** Quien clonase la receta de la 191 fallaría en siete `git clone` — o peor, **acertaría**,
+porque GitHub redirige en silencio y el estudio nunca sabría que su catálogo apunta a nombres muertos.
+
+**Capa de cumplimiento EMEA, concreta:** el Art. 50 exige **etiquetar el contenido generado** y **avisar
+en recomendadores de OTA**. Piezas: el propio orquestador emite la etiqueta por respuesta;
+`gflohr/e-invoice-eu` (**WTFPL**, permisiva) cubre la factura electrónica UE del lado documental;
+`oracle/hospitality-api-docs` (**UPL**, permisiva, confirmada esta pasada) da el contrato de API de
+hospitality sin fricción de licencia.

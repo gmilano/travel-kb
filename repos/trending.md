@@ -13,6 +13,42 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 192: 🥇🥇 **38.ª pasada del canal mandado regional, y por primera vez el cero va con un denominador: 4 consultas, 0 URLs de `github.com`, en inglés Y en idioma local**
+
+> **Serie de ruido #466.** Cota `192-P6` 🔴 **REFUTADA** (0 URLs de `github.com` en las cuatro
+> consultas regionales, pedía ≥ 1). Cota `192-P5` 🔴 **REFUTADA** (0 de 1.444 sondas de archivo).
+> **Cero repos de infraestructura nuevos.** Tercera pasada consecutiva a cero por el canal global.
+
+### El canal regional, medido por fin por lo que DEVUELVE y no por lo que es nuevo
+
+`Patrón 492` mandó dejar de contar *«cuántos repos nuevos»* (numerador sobre denominador vacío, 37
+pasadas) y medir **si el canal devuelve repositorios en absoluto**. Medido:
+
+| Consulta regional mandada (inglés) | URLs `github.com` devueltas |
+|---|---|
+| `AI travel North America 2027 adoption regulation players` | **0** |
+| `AI travel EMEA 2027 adoption regulation players` | **0** |
+| `AI travel APAC 2027 adoption regulation players` | **0** |
+| `AI travel LATAM 2027 adoption regulation players` | **0** |
+| **Total** | **0 de 4** |
+
+🔑 **Y el control nuevo que esta pasada añade: las consultas en IDIOMA LOCAL tampoco devuelven repos.**
+La consulta de EMEA en alemán y la de APAC en japonés devolvieron, entre las dos, **0 URLs de
+`github.com`** — y en cambio **8 hechos nombrados y fechados** que el inglés no dio (`192-P2`
+✅ **ACIERTO**, ver `intel/market.md` e `intel/trends.md` de esta fecha).
+
+⇒ **Conclusión que cierra la línea, y no es «el canal está agotado»:** el canal regional **nunca fue
+un canal de repositorios, en ningún idioma**. Es un canal de **inteligencia**, y preguntado en el
+idioma correcto **rinde**. Lo que estaba agotado era la pregunta, no la fuente. `Patrón 498`.
+
+### 🔴 El canal mandado global devuelve nombres MUERTOS
+
+Los 6 candidatos del canal global ya estaban en el censo (0 filas nuevas, 3.ª pasada consecutiva), y
+uno de ellos llegó **bajo su slug retirado**: `github.com/yealexchen/flyai`, que GitHub ya redirige a
+`alibaba-flyai/flyai`. **El buscador web conserva el nombre que el índice de GitHub retiró.**
+⇒ toda fila cosechada de `WebSearch` debe pasar la firma de renombrado **antes** de escribirse.
+`Patrón 497`.
+
 ## 2027-01-02 — pasada 191: 🥇🥇 **37.ª vez que el canal mandado regional no devuelve un solo `github.com` — y esta vez se mide el DENOMINADOR y resulta que nunca hubo nada que descartar**
 
 > **Serie de ruido #458.** Cota `191-P5`: **ACIERTO POR LA LETRA** (0 slugs nuevos, pedía ≤ 1) —

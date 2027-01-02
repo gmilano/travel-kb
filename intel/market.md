@@ -37483,3 +37483,163 @@ sigue viene de la re-consulta en español; **ver `repos/trending.md` de esta fec
   **su origen (prensa secundaria / empresa) y lo que queda sin confirmar**.
 - 🔴 **Un hueco de método declarado contra esta misma KB:** la re-consulta en español **no se hizo en
   EMEA ni en APAC**, así que **no se afirma** que el sesgo de idioma sea igual allí. Se nomina.
+
+## Market size — addendum de la pasada 192 (2027-01-02): la única cifra regional con fuente sigue siendo la de LATAM, y ahora se le puede poner AÑO BASE
+
+> **Serie de ruido #468.**
+
+Sin cambio estructural respecto de la 190 y la 191: **EMEA, APAC y North America siguen sin una cifra
+de tamaño de mercado regional con fuente primaria alcanzable desde este entorno.** Lo medido hoy:
+
+| Región | Cifra hallada | Fuente | Veredicto |
+|---|---|---|---|
+| LATAM | **~USD 93,7 M (2024)**, CAGR **25,9 %** a 2029 | MarketsandMarkets, *AI in Tourism — Latin America* | ⚠️ **vendedor de informes**, y **año base 2024** — tres años atrás |
+| Global | **USD 47,0 B para 2027** | agregador único (`worldmetrics.org`) | 🔴 **[sin verificar]** — agregador sin fuente primaria; **no se usa** |
+| North America | — | — | 🔴 **CERO INFORMADO** (buscado explícitamente, 4.ª pasada) |
+| EMEA | — | — | 🔴 **CERO INFORMADO** |
+| APAC | — | — | 🔴 **CERO INFORMADO** |
+
+🔑 **Lo nuevo y es metodológico:** la cifra global de `worldmetrics.org` apareció **en la consulta de
+North America**, no en una consulta global. **Una cifra sin región, devuelta por una consulta
+regional, se lee como si fuera de esa región.** Queda marcada **[sin verificar]** y fuera de uso.
+
+## Oportunidades por región
+
+> Medido el **2027-01-02**, pasada 192. 🥇 **Esta pasada añade un canal que esta KB no tenía: las
+> consultas regionales corridas EN IDIOMA LOCAL** (`192-P2` ✅ **ACIERTO**: **8 hechos nombrados y
+> fechados** que la consulta en inglés no devolvió, intervalo pedido `[2,12]`).
+> ⚠️ **Alcance sellado:** EMEA se corrió **en alemán** y APAC **en japonés** — *una* lengua por
+> región, como se selló. **No se corrió francés ni chino**, así que el hallazgo **no mide el sesgo
+> completo**: lo acota por abajo.
+
+### North America
+
+- **Adopción que NO se convierte:** **33 % de los viajeros estadounidenses** usan IA generativa
+  (TravelPulse), **58 %** la usan para algo según Phocuswright — y las **reservas referidas por IA
+  siguen por debajo del 1–2 %** del volumen en los mayores actores (Skift). 🔑 **El embudo roto de la
+  190 sigue roto y es aquí donde más se nota.**
+- **Movimientos nombrados:** **Hyatt** reconstruyó la búsqueda del sitio para intención conversacional
+  y publicó una app de marca en ChatGPT; **IHG** negocia distribución agentic con **Meta**, sin
+  conclusión. **84 % de los líderes de viaje** usan IA generativa y **56 %** ya agentic (TransPerfect).
+- 🔴 **Hueco regulatorio: CERO INFORMADO, cuarta pasada consecutiva.** Buscado explícitamente: no
+  aparece marco federal ni de Canadá específico de IA en viaje. Lo único nombrado es el
+  **NIST AI RMF**, **voluntario**, exigible **sólo por la vía de la compra pública federal** — dato que
+  llegó por la **consulta en japonés**, no por la de North America.
+- **Oportunidad para el estudio:** la brecha *adopción 33–58 % / conversión < 2 %* es un encargo de
+  **atribución y de último tramo de reserva**, no de planificador. Quien mida el salto del chat al PNR
+  vende el proyecto.
+
+### EMEA
+
+🥇 **La región que más gana con la consulta en idioma local.** Seis de los ocho hechos nuevos son de aquí.
+
+- **La fecha que importa y que el inglés NO dio:** las obligaciones de **transparencia y etiquetado**
+  del **Art. 50 del Reglamento de IA** están **en vigor desde el 2 de agosto de 2026**, y la **WKO**
+  (cámara económica austríaca) las declara aplicables **también a las empresas de turismo y ocio**, no
+  sólo a los grandes proveedores de sistemas.
+- **Guía sectorial con fecha:** la **Comisión Europea** publicó sus **directrices finales sobre el
+  Art. 50 el 20 de julio de 2026**; el **IHA** (Hotelverband Deutschland) actualizó su guía para
+  incorporarlas junto al **Code of Practice on Transparency of AI-Generated Content**. ⚠️ **La
+  adhesión al código es voluntaria; las obligaciones legales de transparencia NO.**
+- **Plan público con hitos a 2027:** el **KI-Framework Tourismus austríaco**, en su **Umsetzungsplan
+  2027 (diciembre de 2026)**, compromete una **base de datos MICE legible por máquina**, un
+  **prototipo** y un informe *State of KI* con **≥ 1.000 participaciones del sector**.
+  🥇 **Es el único compromiso público, fechado y con meta numérica que esta KB ha encontrado en
+  cualquier región.**
+- **Ley nacional de aplicación en curso:** el **registro de lobby del Bundestag** recoge un proyecto
+  de *«Durchführungsgesetz»* **practicable** del Reglamento de IA (entrada de **2026-07-08**); estado
+  no deducible del registro.
+- ⚠️ **Contradicción de fechas, declarada:** para el **marcado técnico de contenido sintético**
+  (Art. 50.2) una fuente alemana cita **diciembre de 2026** y la fuente inglesa (WTM) sitúa en
+  **agosto de 2027** el régimen formal de los sistemas de destino inteligente (gemelos digitales de
+  ciudad), con multas de hasta **35 M € o el 7 % del volumen global**. 🔴 **Las dos no son la misma
+  obligación y esta KB no puede verificar ninguna**: los dominios oficiales de la UE siguen **fuera de
+  alcance** por política de red. **Fuente secundaria, 4.ª pasada.**
+- **Adopción:** **50 % de los viajeros EMEA** han usado IA para planificar (Marriott Bonvoy), frente
+  al 41 % del año anterior. Frenos de los hoteleros: **privacidad 46 %, coste 42 %, integración con
+  sistemas heredados 40 %**. **Finnair** y **Accor** citados como despliegues.
+- **Oportunidad:** **cumplimiento del Art. 50 como producto**. Etiquetado de contenido generado,
+  avisos de transparencia en recomendadores de OTA y trazabilidad documental. **La fecha de vigencia
+  ya pasó (2026-08-02) y el sector la está descubriendo tarde** — material de *assessment* inmediato.
+
+### APAC
+
+- **La región de mayor adopción declarada:** **79 % de los profesionales ya usan IA** y **97 % planea
+  usarla** (Expedia Group, *Future of APAC Travel 2026*); **64 % de los viajeros** usan IA al planificar
+  o durante el viaje (Skift / Booking.com, Laura Houldsworth).
+- **El matiz que cambia el encargo** (Dentsu, Q1 2026): APAC lidera la adopción global **pero usa la IA
+  para VALIDAR elecciones que ya conocía, no para descubrir**. 🔑 **Adopción alta y descubrimiento
+  bajo: el cuello de botella de APAC no es el modelo, es el catálogo.**
+- **Regulación nombrada, y llegó por la consulta en japonés:** **Filipinas** incentiva la IA en
+  alojamiento para ahorro energético y reducción de desperdicio alimentario **pero exige evaluación de
+  impacto a los sistemas que tratan datos de nacionalidad**. 🥇 **La consulta en inglés devolvió
+  explícitamente «no encontré regulación APAC concreta».**
+- **Precedente sancionador que el inglés no dio:** **Booking.com fue multada con 413,24 M € en España
+  (2024)** por abuso de posición dominante — citado en la prensa sectorial japonesa como la razón por
+  la que evitará el escrutinio del Reglamento de IA en fijación de precios.
+- **Sector organizado:** **JATA** dedicó su **Foro de Gestión 2026** a una base de datos de casos de
+  uso de IA y a la convivencia IA–persona en plantilla y organización.
+- **Actores:** **Trip.com** entre las plataformas más avanzadas del mundo en experimentación;
+  **Fliggy (Alibaba)** publicó su *skill* de reserva como producto para terceros
+  ([`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill), **MIT leída del
+  cuerpo**); **HBX Group** se posiciona como plataforma de ecosistema regional. Frenos: **sistemas
+  heredados 35 %**, **huecos de contenido localizado 33 %**.
+- **Oportunidad:** **contenido localizado y descubrimiento**, no asistente. El 33 % de hueco de
+  contenido localizado y el patrón «validar, no descubrir» apuntan al mismo trabajo.
+
+### LATAM
+
+- **Adopción por delante de la conciencia de uso:** la región muestra adopción avanzada de
+  herramientas de IA en búsqueda, comparación, **pago** y priorización de experiencias, con
+  **conciencia de estar usando IA por detrás del impacto real** (travel2latam).
+- **Paridad digital alcanzada:** Phocuswright sitúa la **paridad online/offline en 2025**, y señala
+  **la capa humana** como el lugar más probable donde la IA rinda pronto en la región.
+- **Actores nombrados:** 🥇 **el Gobierno de Perú lanzó el primer asistente de viaje conversacional
+  oficial de Sudamérica**, integrado en una plataforma nacional de turismo; **Rappi** empuja viaje en
+  LATAM combinando fidelidad, personalización e IA.
+- 🔴 **Fraude como freno propio de la región:** LATAM está entre las regiones con mayor preocupación
+  por fraude en pago online. **Es el freno que las otras tres regiones no tienen arriba.**
+- 🔴 **Regulación: CERO INFORMADO.** Buscado: no aparece norma de IA en viaje para Brasil, México ni
+  Chile. Lo encontrado es genérico (la clasificación europea en cuatro niveles de riesgo).
+  **Pendiente: proyectos nacionales de IA y protección de datos.**
+- ⚠️ **Y el sesgo de idioma de la 191 sigue en pie aquí:** `191-P5` midió que la consulta de LATAM
+  **en inglés devuelve 0 material propio** y en español devuelve material denso. **Esta pasada no
+  re-corrió LATAM en español** (el sello fijó EMEA y APAC); **el sesgo de LATAM se da por medido en la
+  191 y no por resuelto.**
+- **Oportunidad:** **pago y antifraude como primera capa agentic**, no planificación. Es la única
+  región donde el fraude encabeza la lista de frenos, y donde ya hay un asistente público al que
+  conectarse.
+
+## Pasada 192 (2027-01-02) — lectura entre regiones
+
+1. 🥇🥇🥇 **El idioma de la consulta es un actor del mercado, y ahora está medido en dos regiones más.**
+   La 191 lo midió en LATAM; la 192 lo mide en EMEA (alemán) y APAC (japonés): **8 hechos nombrados y
+   fechados** que el inglés no devolvió, incluyendo **la única fecha de vigencia real del Art. 50
+   (2026-08-02)**, **el único plan público con meta numérica** (Austria, ≥ 1.000 participaciones) y
+   **la única regulación APAC concreta** (Filipinas, evaluación de impacto por datos de nacionalidad)
+   — ésta última **después de que la consulta en inglés afirmara que no existía**.
+   🔴 **Tres regiones de cuatro muestran el sesgo. La inteligencia regional de esta KB fue construida
+   sobre un canal monolingüe y hay que re-correr las cuatro, no parchear dos.**
+2. **El embudo roto es el mismo en las cuatro regiones** (hallazgo de la 190, re-confirmado): adopción
+   del 33–79 % frente a reservas referidas por IA **por debajo del 1–2 %**. **Lo que cambia por región
+   no es el embudo, es dónde está el tapón**: conversión en North America, **cumplimiento** en EMEA,
+   **catálogo y contenido localizado** en APAC, **pago y fraude** en LATAM.
+3. ⚖️ **Asimetría de madurez regulatoria, con números:** EMEA tiene **fecha en vigor, directrices
+   fechadas, código de conducta, plan nacional con hitos y ley de aplicación en trámite**; APAC tiene
+   **una norma nacional concreta** (Filipinas); North America y LATAM tienen **cero informado**. 🔑 **No
+   es que no se haya buscado: se buscó explícitamente y el cero se escribe.**
+4. **El canal regional no está agotado: estaba mal preguntado.** En inglés devuelve **0 repositorios de
+   4 consultas** (`192-P6` REFUTADA, 38.ª pasada) y en idioma local **también 0 repositorios** — pero
+   **8 hechos** (`192-P2` ACIERTO). ⇒ **canal de inteligencia, nunca de filas, en ningún idioma.**
+
+### 🔧 Higiene de esta pasada
+
+- **Vocabulario de región cerrado**, respetado: `North America | EMEA | APAC | LATAM`. **Cuatro `###`,
+  sin `### Global`** (`grep -c '^### Global' intel/market.md` → `0`, y ese comando **sale con código 1
+  al contar 0**, `89-D1`).
+- **Toda cifra con su fuente**; lo que sólo aparece en agregador o en blog de proveedor va marcado
+  **[sin verificar]** y no se usa.
+- 🔴 **Límite de entorno sin cambios:** dominios oficiales de la UE **inalcanzables**; todo lo de
+  Art. 50 / EES / ETIAS sigue siendo **fuente secundaria**.
+- ⚠️ **Contradicción de fechas NO resuelta** (diciembre 2026 vs agosto 2027 para obligaciones
+  distintas del Art. 50). **Se publica la contradicción, no una de las dos fechas.**

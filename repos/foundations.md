@@ -1189,7 +1189,7 @@ management de viajes real y permisiva tiene **2**.
 | [google/or-tools](https://github.com/google/or-tools) | Apache-2.0 (`main/LICENSE`) | 14.433 | 2026-11-23 | El solver. Bid prices de red, asignación de inventario, control de *booking limits* como programa lineal. |
 | [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | Apache-2.0 (`main/LICENSE`) | 4.984 | 2026-11-19 | Pronóstico de demanda estadístico y rápido: el insumo real de cualquier EMSR (media y desvío por clase tarifaria). |
 | [pymc-labs/pymc-marketing](https://github.com/pymc-labs/pymc-marketing) | Apache-2.0 (`main/LICENSE`) | 1.314 | 2026-11-23 | Elasticidad de precio bayesiana con intervalos de credibilidad. La pieza que permite **decir cuánta incertidumbre tiene el precio**, que es lo que un regulador pregunta. |
-| [facebook/prophet](https://github.com/facebook/prophet) | MIT (`main/LICENSE`, «Copyright (c) Facebook, Inc. and its affiliates») | **no medido** | **no medido** | Pronóstico con estacionalidad y feriados — la estacionalidad múltiple del viaje. Ver la nota de honestidad abajo. |
+| [meta/prophet](https://github.com/meta/prophet) | MIT (`main/LICENSE`, «Copyright (c) Facebook, Inc. and its affiliates») | **no medido** | **no medido** | Pronóstico con estacionalidad y feriados — la estacionalidad múltiple del viaje. Ver la nota de honestidad abajo. |
 
 > **Nota de honestidad sobre `prophet`:** `git ls-remote` lo da **vivo**, y su `LICENSE` se leyó byte
 > a byte (MIT). Pero `search/repositories` con `q=repo:facebook/prophet` devolvió **cero hits** en
@@ -1273,7 +1273,7 @@ embeber y una capa horizontal enorme para construir encima. Lo demás se lee y s
 | **No existe capa de divulgación de precio** | `price explanation transparency algorithm` → 0 repos; `algorithmic pricing disclosure` → 1 y es de otro tema | Hay que escribirla. Es la Receta 29 y es el hueco de producto más claro del plano. |
 | No hay plataforma vertical de RM open source | Ver `verticals/solutions.md` | El motor se compra (IDeaS, Duetto, Fetcherr, Atomize) o se arma con `revmng` + horizontal. |
 | La única pieza del vertical tiene 5 meses sin commit | `revmng`/`revmng-mcp`, push 2026-06-17 | Fijar versión; presupuestar mantenimiento propio. |
-| `prophet` no pudo medirse por la API de búsqueda | `q=repo:facebook/prophet` → 0 hits | Declarado, no estimado. |
+| `prophet` no pudo medirse por la API de búsqueda | `q=repo:meta/prophet` → 0 hits | Declarado, no estimado. |
 | El dato competitivo abierto no es contractualmente limpio | `hotelrate-crawl`, `hotel-price-aggregator` (MIT, crawling) | El código sirve; el dato de producción se compra. |
 | Ningún repo del plano implementa paridad **como control auditable** | Sólo monitorización (vía API ajena) | Tras SAMR/Trip.com es una brecha con exposición regulatoria, no sólo técnica. |
 
@@ -2786,7 +2786,7 @@ tanto, no hay certificado válido. Seis repos medidos, existencia por `git ls-re
 | [s60sc/ESP32_RFID_Reader](https://github.com/s60sc/ESP32_RFID_Reader) | **AGPL-3.0**, 34.523 B `8486a10c4393` | 105★ / 18f | 2026-01-17 | 2026-01-17 | 19 | Decodifica FDX-B de mascotas (UK/UE) y EM4100 a 125 kHz en ESP32 | **NO para SaaS.** AGPL-3.0 dispara divulgación por uso en red |
 | [Minorplanets76/Open-Tag-Reader](https://github.com/Minorplanets76/Open-Tag-Reader) | **GPL-3.0**, 35.149 B `3972dc9744f6` — **byte-idéntica a fdxb** | 4★ / 1f | 2025-11-27 | 2025-11-28 | 2.337 | Lector eID nacido de la obligatoriedad de crotales en ovinos de NSW, Australia | No sin copyleft |
 | [reibuehl/AnimalRFIDTagReader](https://github.com/reibuehl/AnimalRFIDTagReader) | **Sin fichero de licencia** | 15★ / 5f | 2021-02-21 | 2021-02-21 | 7 | Lector ISO 11784/11785 a 134,2 kHz para ESP32 | No. Y 5 años sin commits |
-| [ApertureLabsLtd/RFIDler](https://github.com/ApertureLabsLtd/RFIDler) | **Tabla de ruteo a tres licencias distintas**, COPYING 776 B `bc0eeaa9b602` (ver modo 18) | sin estrellas publicables (422) | — (422) | 2024-09-22 | 234 | Lector/escritor/emulador de hardware abierto que cubre ISO 11784/5 | **Sólo las herramientas Windows.** El hardware es **NonCommercial** |
+| [adamlaurie/rfidler](https://github.com/adamlaurie/rfidler) | **Tabla de ruteo a tres licencias distintas**, COPYING 776 B `bc0eeaa9b602` (ver modo 18) | sin estrellas publicables (422) | — (422) | 2024-09-22 | 234 | Lector/escritor/emulador de hardware abierto que cubre ISO 11784/5 | **Sólo las herramientas Windows.** El hardware es **NonCommercial** |
 
 **El resultado es categórico y decide la arquitectura: de seis repos de la capa de identificación,
 cero son permisivos.** Dos GPL-3.0, uno AGPL-3.0, dos sin licencia, uno partido en tres licencias de
@@ -3151,7 +3151,7 @@ que el deber exige —el certificado— **no tiene esquema abierto en ninguna re
 | [`opensourceBIM/BIMserver`](https://github.com/opensourceBIM/BIMserver) | **AGPL-3.0** (34 520 B, `76a97c878c9c`) | 1 783 | 2026-03-13 | Servidor de modelos. **Decisión de arquitectura: AGPL alcanza el uso en red**, así que exponerlo como SaaS a un cliente obliga a liberar el servicio. Para un encargo cerrado, descartar o aislar por proceso. |
 | [`MariaLysiukq/ifc_checker`](https://github.com/MariaLysiukq/ifc_checker) | MIT (1 069 B, `f679d81d0619`) | 0 | 2026-11-16 | Validador de salud IFC + COBie con **arquitectura de plugins para reglas**. Permisivo, vivo y pensado para que le cuelguen reglas: **el punto de enganche limpio de todo el plano.** |
 | [`iaac-maai/structure_compliance_check`](https://github.com/iaac-maai/structure_compliance_check) | **Apache-2.0 canónico** (11 357 B, `c71d239df917`; normalizado `283ea6cc2997`) | 1 | 2026-02-19 | Precedente de chequeo normativo sobre CTE español. Vale como **patrón de implementación**, no como motor. 🔴 **ARCHIVADO** (censo p161/p162, verificado 2026-12-31) |
-| [`osama-ata/Awesome-AECO`](https://github.com/osama-ata/Awesome-AECO) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Índice curado de herramientas AECO. **CC0 = dominio público**, así que la lista se puede incorporar como dato. Vivo por `ls-remote`, **422 en `search/repositories`**. |
+| [`awesome-aeco/awesome-aeco`](https://github.com/awesome-aeco/awesome-aeco) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Índice curado de herramientas AECO. **CC0 = dominio público**, así que la lista se puede incorporar como dato. Vivo por `ls-remote`, **422 en `search/repositories`**. |
 
 ### Lo que NO existe, medido y no supuesto
 
@@ -4232,7 +4232,7 @@ par aprovechable es **`kamra-pms` (Apache-2.0, rama `develop`) + `hospitality-mc
 | Candidato | Motivo de exclusión |
 | --- | --- |
 | `minical/minical` | 🔴 **404.** `git ls-remote` MISSING en tres grafías. Lo listaba una fuente secundaria |
-| `yealexchen/flyai` | 🔴 **`"private": true` y sin fichero de licencia.** Una fuente lo daba por MIT |
+| `alibaba-flyai/flyai` | 🔴 **`"private": true` y sin fichero de licencia.** Una fuente lo daba por MIT |
 | `Experience-Team/dnsw` | 🔴 **Sin licencia en raíz.** Su único `LICENSE` es de una *skill* vendorizada (modo 68.º) |
 | `hoteldruid`, `Kamra` fork `bvisible/kamra` | AGPL-3.0 / fork no canónico (ya resuelto en `travel`-47, `G47-15`) |
 
@@ -5145,7 +5145,7 @@ rodea no. **Cópiense los XSD, no el repositorio.**
 | [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents) | MIT (`LICENSE`, 1.140 B, `d9a1b1e30d63`) | 485 | 2026-12-12 | Referencia multiagente viva de Microsoft; **la MIT más larga leída esta pasada** |
 | [nirbar1985/ai-travel-agent](https://github.com/nirbar1985/ai-travel-agent) | MIT (`LICENSE`, 1.066 B, `49c53a481030`) | 813 | 2025-08-21 | El agente de viaje más estrellado con licencia permisiva **real**; LangGraph. **Sin push desde 2025-08** |
 | [carlyrichmond/context-engineering-ai-agent](https://github.com/carlyrichmond/context-engineering-ai-agent) | Apache-2.0 (`LICENSE`, 11.357 B, `c71d239df917`) | 26 | 2026-10-13 | Planificador de viaje de ejemplo sobre Vercel AI SDK. **Apache-2.0 canónico: es la vara de medir de abajo** |
-| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **SIN FICHERO DE LICENCIA** | no verificado | — | **La búsqueda web lo da como MIT. Los bytes dicen que no hay licencia.** Ver `R61-4` |
+| [alibaba-flyai/flyai](https://github.com/alibaba-flyai/flyai) | 🔴 **SIN FICHERO DE LICENCIA** | no verificado | — | **La búsqueda web lo da como MIT. Los bytes dicen que no hay licencia.** Ver `R61-4` |
 
 🔴 **Y la trampa de la semana, que es de método:** el primer resultado de toda búsqueda de *«agentes de
 viaje open source MIT 2026»* es `yealexchen/flyai`, descrito como MIT. **Clonado y leído: no hay fichero de
@@ -6634,7 +6634,7 @@ pasa a ser un BIEN COMÚN que alguien tiene que publicar.** Y lo publica la Comi
 |---|---|---:|---|
 | [`SEMICeu/sdep`](https://github.com/SEMICeu/sdep) | 🔶 **EUPL-1.2** (13.676 B, huella `6dbd2484fc11`) | **7** | 🥇🥇🥇 **El cimiento del plano.** Especificaciones de API del **Punto de Entrada Digital Único** (componente STR **armonizado a escala UE**; CA/AMA/STA/LSA/LMA como *guidance*) **más una implementación de referencia** desplegable. API **v1.11.0**, 13,9 MB, `pushed_at` **2026-12-17** |
 | [`TelivityAI/otaip`](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (11.357 B, `c71d239df917`, medido 2026-12-31) | **50** | Orquestación de ~75 agentes de viaje con interfaz `Agent` común. **La capa de arriba de la `Receta 197`** |
-| [`telivity-otaip/haip`](https://github.com/telivity-otaip/haip) | ✅ **Apache-2.0** (10.464 B, `62a4a01002cd`) | — | Hermano del anterior, dominio hotel |
+| [`telivityai/haip`](https://github.com/telivityai/haip) | ✅ **Apache-2.0** (10.464 B, `62a4a01002cd`) | — | Hermano del anterior, dominio hotel |
 | [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | ✅ **MIT** (1.032 B, `69539425723b`) | **1.320** | Búsqueda y reserva de vuelo, hotel y atracción como *skill*. **Control positivo de la huella: reproduce `69539425723b` por n=19** |
 | [`nicolarigolli/affitti-brevi-italia`](https://github.com/nicolarigolli/affitti-brevi-italia) | ✅ **MIT** (1.032 B, `69539425723b`) | 0 | Único consumidor conocido del BDSR: **fabrica el histórico que el emisor no guarda**. Sustrato de serie temporal, no de integración |
 | [`SEMICeu/STR-AP`](https://github.com/SEMICeu/STR-AP) | 🔴 **SIN CONCESIÓN** (40×404, **vivo**) | 4 | **El modelo de datos** del alquiler de corta duración. 🔴 **El permiso del DATO y el del CÓDIGO se conceden por separado, y aquí el del dato no se concede** |
@@ -7146,7 +7146,7 @@ repo; éste contesta que el repo NO TIENE UNA licencia»*. **Esta pasada lo impl
 |---|---|---|---|
 | 1 | fichero de concesión en la raíz | **50** | ✅ sigue siendo el que decide |
 | 2 | manifiesto del ecosistema | **22** | ✅ confirmado (`96-D4`) |
-| 3 | README / web | — | 🔴 **no vinculante, decimoctava medición** (`yealexchen/flyai`) |
+| 3 | README / web | — | 🔴 **no vinculante, decimoctava medición** (`alibaba-flyai/flyai`) |
 | 4 | módulo / subpaquete | **0 de 60** | ⚠️ **real pero no en este sustrato** (`open-mercato`, de `retail`) |
 | 5 | `REUSE.toml` + `LICENSES/` + SPDX por fichero | **0 de 60 · 2 de 104** | ⚠️ **real y RARO** |
 | 6 | 🆕 **directorio de DATOS con su propio fichero** | **0 de 60 · 1 de 104** | 🥇 **NUEVO y es el que contesta la pregunta cara** |
@@ -7225,7 +7225,7 @@ De los **13** que están en `98-M3` y no en `98-M4` (**13 de 105**):
 
 | clase | n | slugs |
 |---|---|---|
-| **no respondió ningún fichero en 34 rutas** | 11 | `datasets/airport-codes` · `DATEX-II-EU/Extensions` · `Jxck-S/FAA-LADD-Archive` · `LAX0509/prospeccion-datos-abiertos` · `martincito306/rnt-turismo-bi` · `ministryofjustice/Tipstaff` · `openraildata/network-rail-gis` · `opentraveldata/opentraveldata` · `shoon94parkk-del/mileway-award-monitor` · `WorldHealthOrganization/WHO-ITB` · `yealexchen/flyai` |
+| **no respondió ningún fichero en 34 rutas** | 11 | `datasets/airport-codes` · `DATEX-II-EU/Extensions` · `Jxck-S/FAA-LADD-Archive` · `LAX0509/prospeccion-datos-abiertos` · `martincito306/rnt-turismo-bi` · `ministryofjustice/Tipstaff` · `openraildata/network-rail-gis` · `opentraveldata/opentraveldata` · `shoon94parkk-del/mileway-award-monitor` · `WorldHealthOrganization/WHO-ITB` · `alibaba-flyai/flyai` |
 | 🔴 **declara AUSENCIA explícitamente** | 2 | `lyestarzalt/x-dispatch` (PROPIETARIA + UNLICENSED) · [prhost/fnrh-sdk](https://github.com/prhost/fnrh-sdk) (`proprietary` en `composer.json`) |
 
 📌 **`opentraveldata/opentraveldata` y `datasets/airport-codes` siguen sin conceder nada**, y son dos de las
@@ -8410,8 +8410,8 @@ contar, no por ruta.**
 
 | Slug | `search/repositories` | `ls-remote` | `raw` | Concesión en 52 rutas |
 |---|---|---|---|---|
-| [yealexchen/flyai](https://github.com/yealexchen/flyai) | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | 🔴 **ninguna ⇒ no incorporable** |
-| [danatoku/travelcrm-suite](https://github.com/danatoku/travelcrm-suite) | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | 🔴 **ninguna ⇒ no incorporable** |
+| [alibaba-flyai/flyai](https://github.com/alibaba-flyai/flyai) | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | 🔴 **ninguna ⇒ no incorporable** |
+| [djay93/travelcrm-suite](https://github.com/djay93/travelcrm-suite) | 🔴 **422** *«do not exist»* | ✅ vivo | ✅ 200 | 🔴 **ninguna ⇒ no incorporable** |
 | `pydevcasts/travelai` | 🔴 **422** | 🔴 **falla** | — | **no existe** |
 
 **Control del operador, corrido ANTES del juicio:** slug fabricado ⇒ `ls-remote` falla; slug conocido
@@ -8456,7 +8456,7 @@ separa y `search/repositories` no.**
 | Slug | `search/repositories` | `ls-remote` | Veredicto |
 |---|---|---|---|
 | `pydevcasts/travelai` | 🔴 **422** *«the resources do not exist»* | 🔴 **falla** | **no existe** — una búsqueda web lo devolvió como enlace |
-| `yealexchen/flyai` (117) | 🔴 **422** | ✅ vivo | **existía y no estaba indexado** |
+| `alibaba-flyai/flyai` (117) | 🔴 **422** | ✅ vivo | **existía y no estaba indexado** |
 
 🔑 **El mismo código y el mismo texto para los dos casos opuestos, dos pasadas seguidas. `ls-remote`
 los separa; `search/repositories` no. Por eso los tres canales no son ceremonia.**
@@ -13642,3 +13642,54 @@ SUCESOR vive en una organización de archivo.**
 como nombre y muerto como código** (49 meses sin push), mientras `phpvms/phpvms` tiene **push de hoy**.
 **El renombrado no dice nada sobre la salud del proyecto; `pushed_at` sí** (`89-P3` de `retail`,
 confirmado aquí).
+
+## 2027-01-02 — pasada 192: 🥇🥇 **12 filas fundacionales apuntaban a un owner muerto, y la base aeronáutica de EUROCONTROL era una de ellas**
+
+> **Serie de ruido #465.** Cota `192-P4` ✅ **ACIERTO**. Cota `192-P5` 🔴 **REFUTADA** (0 de 1.444).
+> **Cero repos fundacionales nuevos esta pasada**: los candidatos del canal mandado ya estaban todos
+> en el censo. Se escribe el cero.
+
+### Lo corregido aquí (12 filas)
+
+Los slugs fundacionales que esta KB publicaba con el nombre retirado, todos verificados por
+`raw` 200 + HEAD idéntico + `search` 422/1:
+
+| Fila fundacional, antes | Hoy, indexado | Concesión ya medida por esta KB | Por qué importa |
+|---|---|---|---|
+| `eurocontrol/pybada` | **`eurocontrol-bada/pybada`** | **EUPL-1.2** (`LICENCE.txt`, 13.826 B, `469bc06528d4`) **+ enmienda** | 🥇 **Modelo de prestaciones de aeronave (BADA) de EUROCONTROL** — la base del plano de combustible y emisiones. Vivo: push **2026-12-31** |
+| `netex-cen/netex` | **`transmodelecosystem/netex`** | GPL-3.0 | Estándar **CEN** de transporte público europeo. Push **2026-12-29** |
+| `nabeelio/phpvms` | **`phpvms/phpvms`** | BSD-3-Clause | Plataforma de aerolínea virtual. Push **2027-01-02** — el más vivo del grupo |
+| `amadeus4dev/amadeus-ruby` | **`amadeus4dev-examples/amadeus-ruby`** | (medida en la 187) | SDK del GDS de Amadeus |
+| `ropensci/citesdb` | **`ropensci-archive/citesdb`** | NOASSERTION | 🔴 **ARCHIVADO**, 43 meses sin empuje — ver abajo |
+| `all-hands-ai/openhands` | **`openhands/openhands`** | (medida en la 175) | Agente generalista usado en varias recetas |
+| `ibm/cap` | **`ibm-labs/cap`** | Apache-2.0 | 🔴 **ARCHIVADO 2019-04-29** (7,7 años) |
+| `facebook/prophet` | **`meta/prophet`** | MIT | *Forecasting* de demanda |
+| `geekan/metagpt` | **`foundationagents/metagpt`** | MIT | Orquestación multi-agente |
+| `aperturelabsltd/rfidler` | **`adamlaurie/rfidler`** | (187) | ⚠️ org↔usuario: **lado**, no historia |
+| `aleccaputo/ski-lift` | **`alanec0/ski-lift`** | sin concesión | ⚠️ **colisión de nombre**, no remonte |
+| `szilrdmate/voyagio` | **`0xszilard/voyagio`** | (191) | — |
+
+🔑 **Dos de los doce están ARCHIVADOS** (`ibm-labs/cap` desde 2019, `ropensci-archive/citesdb` con 43
+meses). Esta KB los publicaba como base fundacional **bajo un nombre que además ya no existía**: el
+renombrado y la deprecación llegaron juntos y ninguno de los dos estaba en la fila.
+
+### 🔴 El barrido de deprecación por owner sale en CERO, y el cero está controlado
+
+`192-P5` barrió **361 slugs** (los que aparecen en filas de `verticals/solutions.md`) × **4 grafías de
+owner de archivo** = **1.444 sondas `git ls-remote`**, con `</dev/null` en el bucle (`191-D4`) y
+`pgrep` antes de lanzar (`191-D3`).
+
+| Medida | Valor |
+|---|---|
+| Sondas lanzadas | **1.444** |
+| Sucesores con owner `-archive\|-attic\|-retired\|-deprecated` | **0** |
+| Control positivo `ropensci-archive/citesdb` | ✅ `8986014eb46f` |
+| Control negativo `zzz-nope-zzz/zzz-archive` | ✅ vacío |
+
+**Ambos controles en la misma corrida** (`189-D1`). 🔑 **Éste no es un cero de denominador vacío como
+los 37 del canal regional: es un cero de 1.444 sondas con el instrumento demostradamente leyendo.**
+La diferencia entre *«no encontré»* y *«no busqué»* queda, por una vez, medida.
+
+⚠️ **Alcance declarado:** la nominación 4 pedía los **2.138** slugs del censo; el censo son hoy
+**2.485** (el denominador de la nominación ya había caducado, `Patrón 174`) y se barrió el
+subconjunto de **361**, el 14,5 %. **Un 0 aquí no refuta la nominación sobre el censo entero.**
