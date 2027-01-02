@@ -8292,3 +8292,69 @@ gobierna QloApps** (core OSL-3.0, módulos AFL-3.0), **la plataforma hotelera m�
 **`EPL-2.0` gobierna `hcengineering/platform`**. **Las dos decisiones de licencia más consecuentes del
 vertical están fuera del vocabulario que mide las licencias.** La propia KB ya lo había anotado a mano
 en `agents/top.md:10403` (*«`EPL` NO ESTÁ en el vocabulario sellado»*) — **y nadie lo había contado.**
+
+---
+
+## 2027-01-02 — pasada 191: **la plataforma más citada de este vertical está censada dos veces, y el censo lo sabía**
+
+> **Serie de ruido #459.** Procede de `191-P4` (✅ ACIERTO, 24 de 81 grupos) y de `191-P2`
+> (✅ ACIERTO, 36 de 226).
+
+### `Qloapps/QloApps` ≡ `webkul/hotelcommerce`: confirmado por HEAD, y cuesta una celda de licencia
+
+Esta KB ya afirmaba la equivalencia. **Verificada hoy en la misma corrida, con control negativo al
+lado:** `git ls-remote` devuelve **`3e218eb0c71d` para los dos**, y `zzz-nope-zzz/zzz` devuelve vacío.
+
+**Lo nuevo es la consecuencia sobre la licencia.** Al ensanchar el vocabulario con `OSL`
+(`191-P1`), **los DOS nombres ganan la familia `OSL` por separado**:
+
+| Slug | Familia antes del ensanche | Familia después | ¿Es otro repositorio? |
+|------|---------------------------|-----------------|------------------------|
+| `Qloapps/QloApps` | `MIT` 🔴 | `MIT, OSL` | **No** — `3e218eb0c71d` |
+| `webkul/hotelcommerce` | *(ninguna)* | `OSL` | **No** — `3e218eb0c71d` |
+
+🔑 **De los 17 slugs que ganan una familia de licencia REAL en `191-P1`, dos son el mismo
+repositorio.** El recuento honesto es **16 repositorios distintos, no 17**. Se corrige aquí en vez de
+dejarlo en el numerador.
+
+🔴 **Y el `MIT` de la primera fila sigue siendo el defecto que la 190 diagnosticó** (`190-P1`): el
+cosechador leyó *«**OSL-3.0** (recíproca, **ni MIT ni Apache**)»* y extrajo `MIT` de la **negación**.
+**El ensanche del vocabulario NO lo arregla: ahora la celda dice `MIT, OSL`, que es la unión de la
+respuesta correcta y la equivocada.** ⇒ Para el vertical, la fila de licencia de QloApps **sigue sin
+ser fiable** y la concesión real es **OSL-3.0 el core + AFL-3.0 los módulos**, leída del fichero en
+pasadas anteriores. ⇒ `Patrón 494`.
+
+### 🔴 «Sin concesión» en esta KB significa dos cosas opuestas: 36 de 226
+
+`191-P2` midió, **sin una sola petición de red**, cuántos de los **226 slugs publicados como SIN
+CONCESIÓN** llevan **en su propia fila publicada** una declaración nombrada en otro canal:
+
+| Canal donde SÍ hay declaración | Slugs |
+|---|---|
+| README | 12 |
+| la API (`spdx_id` / `NOASSERTION`) | 12 |
+| `package.json` / `pyproject.toml` / `composer.json` | 7 |
+| insignia (badge / REUSE) | 5 |
+| **Total** | **36 de 226 (15,9 %)** — dentro de la cota `[15, 120]` ⇒ ✅ **ACIERTO** |
+
+**Casos leídos enteros, con fichero y línea, porque la celda se contradice a sí misma en la misma fila:**
+
+| Slug | Lo que dice su propia celda publicada | Dónde |
+|---|---|---|
+| `777EICAS/UK-FTL-Calc` | *«**NINGUNA** — «MIT» sólo en el README»* | `agents/top.md:1169` |
+| `Y-66/Traveler` | *«sin concesión \| ✅ **MIT** en `master/pyproject.toml` · 1505 B»* | `agents/top.md:8108` |
+| `MobilityData/gbfs` | *«`FICHERO SIN CONCESIÓN LEGIBLE` \| 🥇 **CC-BY-3.0**»* | `agents/top.md:7065` |
+| `OpenCPN/OpenCPN` | *«**`data/license.txt`** @`master` \| **GPL-2.0**»* | `agents/top.md:10665` |
+| `OpenRailAssociation/osrd` | *«**LGPL-3.0-only** vía **REUSE** — badge»* | `repos/foundations.md:4590` |
+| `alibaba-flyai/flyai` | *«🔴 **ninguno** \| `MIT` \| **sólo el README**»* | `agents/top.md:11230` |
+
+🔑 **La categoría mezcla «no concede nada» con «concede, pero no en un fichero en la ruta que barrió la
+sonda».** Para un estudio son decisiones **opuestas**: la primera bloquea el uso, la segunda sólo pide
+leer otro fichero. ⇒ La columna hay que **partirla en dos**: `fichero_de_concesión` y `declaración`.
+⇒ `Patrón 495`.
+
+🔴 **Y la población de 226 tiene además falsos positivos, medido aquí:** `Qloapps/QloApps` **está en la
+población «sin concesión»** (línea 60 de `poblacion191.txt`) **mientras esta misma KB lo publica con
+`LICENSE.md` de 10.365 B**. El comando de población captura una fila que **menciona** *«sin
+concesión»* en sus dos primeras celdas aunque la mención sea de otra cosa. **La categoría está rota
+por los dos extremos, y eso refuerza la conclusión en vez de debilitarla.**

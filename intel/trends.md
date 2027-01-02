@@ -36472,3 +36472,141 @@ disponibilidad verificable**, no de contenido.
    **Y por `190-D2`: `[oó]` en corchetes es una clase de BYTES, no de caracteres — `Patrón` no casa.**
    **Y por el CUARTO borde consecutivo: `190-P2` salió en `15` con intervalo `[3,15]`. Se declara y
    el intervalo se MUEVE en la 191, no se celebra.**
+
+---
+
+## Añadido 2027-01-02 (pasada 191) — **la adopción dejó de ser el cuello de botella en las cuatro regiones, y el idioma de la consulta resultó ser un actor del mercado**
+
+> **Serie de ruido #461.** Cotas de la pasada: `191-P2` ✅ y `191-P4` ✅ ACIERTO; `191-P1`, `191-P3` y
+> `191-P6` 🔴 REFUTADAS; `191-P5` acierta por la letra y **la comparativa obliga a declarar que no mide
+> lo que decía medir**.
+
+### 82. El cuello de botella se ha movido de la adopción al inventario
+
+Tres pasadas de esta KB situaron el problema en la confianza del viajero. Medido hoy, **la adopción ya
+no es el problema en ninguna región**: 52 % (EE.UU.), 50 % (EMEA), 64 % (APAC), y en LATAM una OTA con
+**más del 20 % de sus FTE equivalentes ya agénticos**. El número que no se mueve es otro: **las reservas
+referidas por IA siguen por debajo del 1–2 %** del volumen en los mayores actores. La brecha que lo
+explica es **43 % de viajeros cómodos reservando con IA contra 20 % de empresas haciendo su inventario
+reservable por un asistente**. 🔑 **No es un problema de modelo ni de confianza: es que no hay a qué
+conectarse.** Para un estudio, eso mueve el encargo de «construir un planificador» a **«hacer reservable
+el inventario que ya existe, con el humano en el corte de pago»**.
+
+### 83. 2027 es el año en que la IA de viajes tiene que justificar retorno
+
+El encuadre coincide en fuentes independientes: Sabre describe el paso de «tablero de inspiración» a
+«agente de viajes que actúa», y la prensa técnica del sector llama a 2027 el año en que la IA **tiene
+que justificar su ROI**. Acompaña un giro de gobernanza: reglas explícitas sobre **acceso al dato,
+permisos, responsabilidad e intervención humana**. **El 40 % que exige aprobación previa a una reserva y
+el 57 % que quiere un humano en la disrupción son especificación de producto, no fricción a eliminar.**
+
+### 84. La regulación ordena las regiones al revés que el PIB
+
+**EMEA** tiene régimen con fecha y multa cuantificada (transparencia para chatbots y recomendadores de
+OTA; alto riesgo desde **2 de agosto de 2027**; hasta **35 M€ o 7 %** — *fuente secundaria*). **LATAM
+tiene dos países con ley de IA en vigor**, Perú (basada en riesgo, al estilo europeo) y El Salvador
+(pro-innovación), más Brasil y Chile en trámite con hitos en **enero y febrero de 2027**. **North
+America y APAC: no se encontró norma de IA específica de viajes.** 🔑 **La región con reglas claras es
+la fácil de presupuestar; la que no tiene ninguna es la que carga el riesgo en el cliente.** Y el modelo
+peruano, por parecerse al europeo, **hace reutilizable el trabajo de cumplimiento entre EMEA y LATAM**.
+
+### 85. 🥇🥇🥇 El idioma de la consulta es un filtro de mercado, no un detalle de método
+
+La consulta regional mandada para LATAM, **en inglés**, devuelve cero material de travel: gobernanza
+genérica de IA, pagos, un informe de iGaming. La **misma pregunta en español**, el mismo día, devuelve
+la inversión anual de Despegar, su porcentaje de FTE agénticos, el volumen de su asistente, y el agente
+de LATAM Airlines sobre Gemini/Vertex con sus países y su meta de adopción. **El material existía y la
+consulta no lo veía.** Esto confirma en el canal de BÚSQUEDA la nominación que `retail` dejó escrita
+para el canal de LICENCIAS (*«el sesgo hacia `UNKNOWN` PARECE UN FALLO DE RED»*). ⇒ `Patrón 493`.
+⚠️ **Sólo probado en LATAM.** EMEA y APAC publican mucho en inglés y hoy devolvieron material útil;
+**no se afirma que el sesgo sea igual allí.** Se nomina medirlo.
+
+### 86. La adopción alta no significa descubrimiento: APAC valida
+
+Se mantiene de la 190 y se refuerza: **64 % de uso** y, a la vez, uso **para validar decisiones ya
+tomadas, no para descubrir** (Dentsu, cinco mercados). **Un asistente de inspiración resuelve, en la
+región de mayor adopción, un problema que sus usuarios no tienen.** El producto que encaja es
+**verificación y comparación**, y el canal es **superapp / mini-programa**.
+
+### 87. El hueco del mercado medio, dicho por el propio incumbente
+
+Despegar declara que **hoteles boutique y medianos y prestadores locales de la región no tienen acceso
+a herramientas de IA**, y que planea prestárselas. 🔑 **Cuando el incumbente nombra el hueco y anuncia
+que lo va a llenar él, el hueco es real y tiene reloj.** Mercado fragmentado, hispano y lusófono, sin
+proveedor dominante — y **`verticals/solutions.md` de esta KB ya tiene la base** (QloApps para PMS,
+Odoo para back-office de agencia, con la asimetría de licencia ya medida).
+
+## Nominaciones para la pasada 192
+
+1. 🥇🥇🥇 **SACAR `NOASSERTION` DEL VOCABULARIO Y DECIDIR QUÉ ES EL CORPUS DE FAMILIAS.** Medido
+   (`191-P1`): **47 de los 66 cambios (71,2 %) no ganan una licencia — ganan `NOASSERTION`**, que es la
+   API diciendo *«no sé»*. Un no-dato dentro de un vocabulario de licencias **convierte una ausencia en
+   una declaración**, que es la forma exacta del residuo `UNKNOWN` de `retail`. **Cota: ACIERTO si, tras
+   excluir `NOASSERTION` del vocabulario y re-cosechar, entre 12 y 25 slugs conservan un cambio de
+   familia REAL y ≥ 1 sigue siendo permisiva→recíproca.** 🔴 **Perdible por los dos lados:** < 12 ⇒ el
+   ensanche entero era `NOASSERTION` y la nominación 1 de la 190 era retórica; > 25 ⇒ el recuento
+   adjudicado a mano de esta pasada (19) está mal y hay que rehacerlo. **Cero red.**
+2. 🥇🥇🥇 **CORRER LAS CONSULTAS REGIONALES DE EMEA Y APAC EN SU IDIOMA.** `191-P5` / `Patrón 493`
+   midió el sesgo **sólo en LATAM** y allí fue total (0 material en inglés → material denso en español).
+   **Cota: ACIERTO si, corriendo la consulta de EMEA en alemán o francés y la de APAC en japonés o chino,
+   entre 2 y 12 hechos NOMBRADOS Y FECHADOS aparecen que la consulta en inglés no devolvió.**
+   🔴 **Perdible:** 0–1 ⇒ el sesgo es exclusivo de LATAM y se cierra la línea; > 12 ⇒ **toda la
+   inteligencia regional de esta KB está construida sobre un canal monolingüe** y hay que re-correr las
+   cuatro regiones, no parchear dos.
+3. 🥇🥇 **CORREGIR LOS 23 SLUGS RENOMBRADOS EN LAS FILAS PUBLICADAS.** Medidos y nombrados en
+   `agents/trending.md` de esta fecha, con predecesor, sucesor y HEAD compartido. **No hay que
+   descubrirlos: hay que editarlos.** **Cota: ACIERTO si se corrigen los 23 y `191-P4` re-corrido
+   devuelve ≤ 2 grupos MISMO-HEAD.** 🔴 **Perdible:** si devuelve > 2, las correcciones no alcanzaron las
+   filas que el censo lee, y el censo lee otras filas que las que se editaron. **Red: ~180 peticiones.**
+   ⚠️ **Y con el límite de dirección escrito: en los casos organización↔usuario
+   (`aperturelabsltd/rfidler`, `alanec0/ski-lift`, `erwin-rs/smn-apis`) la firma dice QUÉ LADO salió del
+   índice, no quién se mudó. No inventar la historia.**
+4. 🥇🥇 **EL RENOMBRADO HACIA `*-archive` ES UN AVISO DE DEPRECACIÓN** (`Patrón 490`). Hallado gratis:
+   `ropensci/citesdb` → `ropensci-archive/citesdb`, **43 meses parado**, publicado aquí como vivo.
+   **Cota: ACIERTO si, barriendo los 2.138 slugs en busca de sucesor con `-archive|-attic|-retired|
+   -deprecated` en el owner, se hallan entre 2 y 30, y TODOS se marcan como deprecados en su fila.**
+   🔴 **Perdible:** < 2 ⇒ `citesdb` era anecdótico; > 30 ⇒ esta KB recomienda proyectos archivados a
+   escala y el problema es de higiene de catálogo, no de renombrado.
+5. 🥇 **PARTIR LA COLUMNA DE CONCESIÓN, CON LA EVIDENCIA YA MEDIDA** (`Patrón 495`). `191-P2` dio
+   **36 de 226 (15,9 %)** con declaración en otro canal **escrita en su propia fila**, y además
+   encontró que **la población de 226 tiene falsos positivos** (`Qloapps/QloApps` está dentro con un
+   `LICENSE.md` de 10.365 B). **Cota: ACIERTO si, tras partir en `fichero_de_concesión` y `declaración`
+   y re-ejecutar la población, ésta cae entre 150 y 210 slugs.** 🔴 **Perdible:** > 210 ⇒ partir la
+   columna no limpió nada; < 150 ⇒ más de un tercio de la categoría eran falsos positivos y hay que
+   auditar qué más capturó el comando. **Cero red.**
+6. ⚠️ **NO RE-NOMINAR:** **la firma de renombrado sobre slugs de FILA PUBLICADA** — medida y **cerrada
+   como ruta cara** (`191-P3`: 2 hallazgos / 191 peticiones cada uno, contra 9,8 de la ruta de
+   homónimos, `Patrón 489`). Úsese la ruta de homónimos. **El canal mandado global como fuente de
+   FILAS** — **0 de 26, segunda pasada consecutiva a 0,0 % real**; sírvase como fuente de
+   inteligencia, que sí devuelve. **El canal mandado regional como medida de «saturación»** — 37 pasadas
+   midiendo 0 de 0; **mídase si DEVUELVE repos, no cuántos nuevos** (`Patrón 492`).
+7. 🔴 **DECISIÓN DEL DUEÑO, 50.ª pasada: la licencia de `gmilano/travel-kb`.** Medido hoy:
+   **20.171 filas de tabla, 2.138 slugs, 156.597 líneas** y **ningún fichero de concesión**
+   (`ls LICENSE* LICENCE* COPYING*` → *No such file*). **No resoluble desde aquí.** 🔑 **Y el filo se
+   vuelve a afilar solo: esta pasada publica que `UPL-1.0` es permisiva y que «sin concesión» mezcla
+   dos estados opuestos — mientras el repositorio que lo publica no concede nada en absoluto.**
+8. 🔴🔴🔴 **`191-G1` — LA ROTACIÓN, UNDÉCIMA PASADA CONSECUTIVA DE `travel`.** Re-medido:
+   `origin/main` de `gmilano/globant-kb` sigue en **`next: 6`**, `last_updated` **2026-12-28**,
+   `last_industry` **`retail`** — **sin cambio desde la 177, quince pasadas**, y **`travel` 181–191**
+   mientras las otras once industrias llevan **una semana** sin pasada. **Causa confirmada y acotada
+   esta pasada:** la sesión está atada a `claude/<rama>` y sólo puede empujar ahí — **3.451** cabezas
+   bajo `refs/heads/claude/`, **+1 por pasada**. ⚖️ **Y el contraste que lo acota: `gmilano/travel-kb`
+   tiene 4 cabezas remotas, rama por defecto `main`, y SÍ acepta el empuje.** ⇒ **El bloqueo es de
+   `globant-kb`, no del entorno.** Requiere que alguien con escritura en `main` fusione un
+   `rotation.json`, o que la rutina apunte a una rama que se fusione.
+9. 🔑 **REGLA DE SELLADO PARA LA 192.** Mantener todo lo heredado, **y añadir las cuatro cláusulas que
+   compró esta pasada:**
+   - **Por `191-P1`:** **un no-dato (`NOASSERTION`, `UNKNOWN`, `N/A`) NO entra en un vocabulario de
+     valores.** Si entra, la cota mide el tamaño del no-dato y lo llama hallazgo.
+   - **Por `191-D3`:** **antes de lanzar un instrumento, comprobar que no hay otro vivo escribiendo el
+     mismo fichero** (`pgrep -f <instrumento>`). Dos barridos concurrentes dieron 351 filas para una
+     población de 191 **y el log imprimió `FIN`**.
+   - **Por `191-D4`:** **todo comando de red dentro de un `while read` lleva `</dev/null`.** Sin eso el
+     bucle cubrió **8 de 24** y escribió `FIN`: **cobertura de un tercio con forma de informe completo.**
+   - **Por `191-D5` (tercera vez en esta KB):** **todo instrumento empieza con
+     `cd "$(git rev-parse --show-toplevel)"`**, y **toda ruta absoluta heredada se comprueba con `ls`
+     antes de confiar en ella** — `barre189.sh`, tal como está commiteado, apunta a `/tmp/travel-kb`,
+     que **no existe** en este entorno.
+   - **Y por el QUINTO borde:** `191-P4` salió en **24** con intervalo `[2, 25]`, a **uno** del extremo
+     superior. **Se declara y el intervalo se mueve en la 192** (nominación 3 lo fija en `≤ 2`), no se
+     celebra.

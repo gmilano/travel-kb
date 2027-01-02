@@ -14,6 +14,112 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 191: 🥇🥇🥇 **El canal mandado global llega a CERO de 26: tres pasadas de declive terminan en agotamiento, y la ruta de homónimos halla 23 renombrados donde la firma sobre filas publicadas halla 2**
+
+> **Serie de ruido #456.** Cotas `191-P6` 🔴 **REFUTADA** (0 nuevos de 26, pedía `[1,12]`) y
+> `191-P3` 🔴 **REFUTADA** (2 renombrados de 191 slugs, pedía `[3,40]`). `191-P4` ✅ **ACIERTO**
+> (24 de 81 grupos con MISMO HEAD, pedía `[2,25]`).
+> ⚖️ **Comparativa del mismo día y el mismo censo: regional 0 candidatos · global 0 nuevos de 26.**
+
+### 1. 🔴 El canal global está agotado, y esta vez sin consuelo
+
+| Pasada | Candidatos del canal global | Nuevos REALES | % |
+|--------|----------------------------|---------------|---|
+| 188 | 41 | 27 | 65,9 % |
+| 189 | 57 | 31 | 54,4 % |
+| 190 | 26 | 2 → **0 tras auditar** (un alias renombrado + un fork homónimo) | 0,0 % |
+| **191** | **26** | **0** | **0,0 %** |
+
+**Los 26 candidatos de hoy están todos en censo** (`-i`, con control positivo y negativo en la misma
+corrida). **Dos pasadas consecutivas a 0,0 % real.** ⇒ Para filas de agente, el canal está seco.
+
+### 2. 🥇🥇🥇 El hallazgo de método: la firma de renombrado se estaba aplicando por el lado caro
+
+Dos rutas al mismo fenómeno, medidas **el mismo día, sobre el mismo corpus**:
+
+| Ruta | Población | Peticiones | Renombrados hallados | **Peticiones por hallazgo** |
+|------|-----------|-----------|----------------------|------------------------------|
+| **`191-P3` — firma sobre slugs de FILA PUBLICADA** (`raw` 200 + `search` 422), corte ≥ 6 menciones | 191 slugs | ~382 | **2** | **191** |
+| **`191-P4` — grupos de HOMÓNIMOS del censo + identidad de HEAD**, luego firma para adjudicar | 81 grupos (175 slugs) | ~225 | **23** | **9,8** |
+
+🔑 **19,5 veces más eficiente, y el motivo es estructural, no de suerte:** la firma necesita que el
+**predecesor siga estando en la población**. El corte «≥ 6 menciones» contiene sobre todo **nombres
+actuales**, porque un nombre viejo se cita poco. **La ruta de homónimos no necesita buscar al
+predecesor: el censo ya guarda los DOS nombres, uno al lado del otro.**
+⇒ `Patrón 489`. **La 190 nominó la ruta cara (nominación 3) y la barata (nominación 4) como si fueran
+del mismo precio. No lo son.**
+
+Los 2 disparos de la ruta cara, para que conste: `yealexchen/flyai` (`raw` 200, `search` 422,
+HEAD `214bfcc62740`) y `craveup-oss/opensource-loyalty` (`raw` 200, `search` 422, HEAD `b0ef366f3666`).
+
+### 3. Los 23 renombrados confirmados, con la asimetría de índice que los prueba
+
+`PREDECESOR (422) → SUCESOR (indexado)`, todos con **HEAD idéntico** verificado por `git ls-remote`:
+
+| Predecesor publicado | Sucesor real | HEAD |
+|---|---|---|
+| `all-hands-ai/openhands` | `openhands/openhands` | `c9efdf1a65c3` |
+| `geekan/metagpt` | `foundationagents/metagpt` | `11cdf466d042` |
+| `facebook/prophet` | `meta/prophet` | `bc14ac2f7a14` |
+| `amadeus4dev/amadeus-ruby` | `amadeus4dev-examples/amadeus-ruby` | `856cba06d592` |
+| `eurocontrol/pybada` | `eurocontrol-bada/pybada` | `4f34886b4151` |
+| `netex-cen/netex` | `transmodelecosystem/netex` | `2b36de33819f` |
+| `nabeelio/phpvms` | `phpvms/phpvms` | `740ff72252a7` |
+| `ropensci/citesdb` | `ropensci-archive/citesdb` | `8986014eb46f` |
+| `ibm/cap` | `ibm-labs/cap` | `5f5f07c9b075` |
+| `yealexchen/flyai` | `alibaba-flyai/flyai` | `214bfcc62740` |
+| `telivity-otaip/otaip` | `telivityai/otaip` | `1be0d6fe7b58` |
+| `telivity-otaip/haip` | `telivityai/haip` | `467b6d7e0faa` |
+| `aryamantodkar/oneglanse` | `oneglanse/oneglanse` | `fceb458c31e7` |
+| `maicen/bim-guard` | `bim-guard/bim-guard` | `04209cf1eddd` |
+| `osama-ata/awesome-aeco` | `awesome-aeco/awesome-aeco` | `40b2010fac5c` |
+| `adamlaurie/rfidler` *(ver nota)* | `aperturelabsltd/rfidler` | `7206bf9e1ac8` |
+| `aleccaputo/ski-lift` | `alanec0/ski-lift` | `48bbdcbd83ee` |
+| `fedeclavero/smn-apis` | `erwin-rs/smn-apis` | `7ef64ab7d104` |
+| `danatoku/travelcrm-suite` | `djay93/travelcrm-suite` | `d152163d7afd` |
+| `szilrdmate/voyagio` | `0xszilard/voyagio` | `97c3084ddc8b` |
+| `windmar-nav/windmar-demo` | `sl-mar/windmar-demo` | `6464e9782489` |
+| `caiofelipe04/roteiro-de-viagem` | `caiofreitas-lab/roteiro-de-viagem` | `05f028f2f94a` |
+| `anthonyrodrigues443/checkout-auditor` | `manasshete/checkout-auditor` *(el sucesor devuelve `0`, no `1`)* | `b823abae32db` |
+
+🔴 **Nota de dirección, declarada y NO resuelta:** la firma dice **cuál de los dos lados salió del
+índice**, y eso es lo que se publica. **En los casos donde el «sucesor» es un usuario y el
+«predecesor» una organización** (`aperturelabsltd/rfidler`, `alanec0/ski-lift`, `erwin-rs/smn-apis`)
+**la dirección del traslado no está establecida por este instrumento**: un repo puede moverse de
+organización a persona. **Se registra la asimetría medida, no una historia sobre quién se lo llevó.**
+
+### 4. 🥇🥇 Un renombrado que es un AVISO DE RETIRADA, no un cambio de nombre
+
+`ropensci/citesdb` → **`ropensci-archive/citesdb`**. El sufijo `-archive` en la organización de destino
+**no es cosmética: es el ciclo de vida del proyecto**. Medido hoy: **14 ★, último push `2023-05-11`,
+licencia `NOASSERTION`** ⇒ **43 meses parado**. Esta KB lo tiene publicado bajo el nombre vivo.
+🔑 **Un renombrado hacia una organización `*-archive` / `*-attic` / `*-retired` es una NOTICIA DE
+DEPRECACIÓN que la firma de renombrado detecta gratis, y ninguna pasada de esta KB la había leído
+como tal.** ⇒ `Patrón 490`.
+
+### 5. 🔴 Tres defectos de instrumento, todos de la misma familia: el recorrido que parece completo
+
+- **`191-D3` — DOS INSTRUMENTOS CONCURRENTES SOBRE EL MISMO FICHERO DE SALIDA.** El primer lanzamiento
+  del barrido siguió vivo cuando se lanzó el segundo: `firma191.tsv` acabó con **351 filas para una
+  población de 191**, y el log imprimió `FIN` sin error. **Los slugs distintos sí eran 191** (el dato se
+  salvó), **pero el recuento de filas habría inflado la población un 84 % si se hubiera leído como
+  población.** 🔑 **Regalo accidental:** los **160 slugs sondados dos veces devolvieron resultado
+  IDÉNTICO en las dos corridas, 0 discrepancias** ⇒ el **control de repetición de `187-D3` quedó
+  satisfecho gratis**. Se declara como accidente aprovechado, **no como diseño**.
+- **`191-D4` — UN COMANDO DENTRO DE UN `while read` SE COMIÓ EL `stdin` DEL BUCLE.** El barrido de los
+  24 grupos de homónimos cubrió **8** y escribió `FIN`. **No falló: terminó antes, y la salida parecía
+  completa.** Causa: `gh api` dentro del bucle consume la entrada que alimenta al propio `read`.
+  Arreglo: `</dev/null` en cada comando de red. Con el arreglo: **24 de 24 grupos.**
+  🔴 **Un tercio de cobertura con forma de informe terminado** es exactamente la clase de error que esta
+  KB colecciona. ⇒ `Patrón 491`.
+- **`191-D5` — RUTA RELATIVA RESUELTA DESDE EL DIRECTORIO EQUIVOCADO, TRES VECES EN UNA PASADA.**
+  `poblacion191.py` falló con `FileNotFoundError` por leer `agents/top.md` desde el cwd;
+  el log del barrido se escribió fuera del árbol por lo mismo; y **`barre189.sh`, tal como está
+  COMMITEADO, apunta a `CENSO=/tmp/travel-kb/...`, que no existe en este entorno**
+  (`ls -d /tmp/travel-kb` → *No such file or directory*) ⇒ **el instrumento de la 189 es inejecutable
+  aquí tal cual.** Es `89-D2` de `retail` y `184-D1` de esta KB, por tercera vez. **Arreglo aplicado:
+  `cd "$(git rev-parse --show-toplevel)"` en la cabecera de todo instrumento de esta pasada.**
+
 ## 2027-01-02 — pasada 190: 🥇🥇🥇 **La firma de renombrado se salva por los pelos: `facebook/react` devuelve `422` como un repo inexistente, y está RENOMBRADO a `react/react` — casi publico el titular contrario**
 
 > **Serie de ruido #448.** Cotas `190-P4` 🔴 **REFUTADA** (2 nuevos de 26, pedía ≤ 1) y

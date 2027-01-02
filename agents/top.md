@@ -13079,3 +13079,86 @@ devuelve el PREDECESOR. **Una comparación literal de slug es ciega a los renomb
 🔑 **Y se mantiene la regla de la 189, que aquí vuelve a aplicarse:** rellenar con un agente generalista
 que tiene licencia verificada **sigue siendo relleno**. **Cero filas nuevas de agente esta pasada, y se
 dice por qué**, en vez de publicar dos repos que no son de la industria.
+
+---
+
+## 2027-01-02 — pasada 191: 🥇🥇🥇 **Seis repositorios de carga aérea y hospitality llevaban 191 pasadas publicados como «sin familia» porque `UPL-1.0` no estaba en el vocabulario — y son PERMISIVOS**
+
+> **Serie de ruido #455.** Cota `191-P1` 🔴 **REFUTADA** sobre el recuento **adjudicado a mano**
+> (19 de 1.178, fuera de `[60, 450]`) aunque el **crudo** salió en **66**, dentro. Se puntúa como se
+> selló: la cláusula de `190-P1` obliga a puntuar lo adjudicado, no el crudo.
+> 🔑 **Y la refutación vale más que el acierto habría valido**, porque explica *por qué* el crudo
+> mentía: **47 de los 66 cambios (71,2 %) no ganan una licencia — ganan `NOASSERTION`**, que es la API
+> de GitHub diciendo *«no he sabido determinarla»*. **Un no-dato admitido en un vocabulario de
+> licencias convierte una AUSENCIA en una DECLARACIÓN.** Es la lección que `retail` pagó con su residuo
+> `UNKNOWN` (*«es un problema de PERTENENCIA AL CORPUS, no de clasificación»*) llegando a `travel` por
+> otra puerta.
+
+### Lo que SÍ apareció al ensanchar el vocabulario: `UPL-1.0`, y es el hallazgo caro
+
+**`UPL-1.0` (Universal Permissive License)** es **permisiva** — equivalente funcional de MIT/BSD, con
+una concesión de patente explícita. **Globant puede construir encima sin restricción copyleft.** Estaba
+fuera del `VOCAB` de 30 términos de `censo149.py`, así que **191 pasadas de esta KB la han leído como
+«ninguna familia»**. Seis repositorios, **licencia LEÍDA DEL FICHERO** (no del badge, no de la API):
+
+| Repo | Fichero de licencia leído | Licencia | ★ | Último push | Por qué importa |
+|------|---------------------------|----------|---|-------------|-----------------|
+| [`oracle/hospitality-api-docs`](https://github.com/oracle/hospitality-api-docs) | `HEAD/LICENSE.txt` · 1.845 B · `sha256 63c2d94aa25e` | **UPL-1.0** ✅ permisiva | 245 | 2026-12-16 | 🥇 **Documentación y esquemas de las APIs de Oracle Hospitality (OPERA PMS)** — el PMS hotelero más instalado del mundo enterprise. Integrarse con OPERA es el requisito nº 1 de casi todo encargo hotelero grande, y **el material de integración es permisivo** |
+| [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | `HEAD/LICENSE.md` · 1.873 B · `sha256 a217930c3503` | **UPL-1.0** ✅ | 13 | 2026-12-15 | Conversor entre **IATA ONE Record** y Cargo-IMP/CargoXML: el puente entre el estándar nuevo de carga aérea y los mensajes heredados |
+| [`riege/one-record-ontologymodel`](https://github.com/riege/one-record-ontologymodel) | `HEAD/LICENSE.md` · 1.873 B · `sha256 a217930c3503` | **UPL-1.0** ✅ | 5 | 2026-11-25 | Modelo de ontología ONE Record — el vocabulario RDF del estándar |
+| [`riege/one-record-ontologydatamodel`](https://github.com/riege/one-record-ontologydatamodel) | `HEAD/LICENSE.md` · 1.873 B · `sha256 a217930c3503` | **UPL-1.0** ✅ | 2 | 2026-12-30 | Modelo de datos derivado de la ontología, generado |
+| [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | `HEAD/**LICENSE**` · 1.873 B · `sha256 a217930c3503` | **UPL-1.0** ✅ | 2 | 2026-12-15 | Enlaces JAXB para **IATA CargoXML** — el mensaje que la carga aérea usa hoy |
+| [`riege/one-record-jsonutils`](https://github.com/riege/one-record-jsonutils) | `HEAD/LICENSE.md` · 1.873 B · `sha256 a217930c3503` | **UPL-1.0** ✅ | 0 | 2026-12-17 | Utilidades JSON-LD para ONE Record |
+
+⚖️ **Dato de verificación, no de prosa:** **cuatro de los cinco repos de Riege sirven el MISMO fichero
+de concesión byte a byte** (`sha256 a217930c3503`, 1.873 B) — **y el quinto lo sirve bajo OTRO NOMBRE**
+(`LICENSE` en `cargoxml-jaxb`, `LICENSE.md` en los otros cuatro). **Mismo grant, distinta grafía de
+fichero, en el mismo owner.** Una sonda de una sola grafía habría publicado uno de los cinco como sin
+concesión: es `190-P6` / `89-D9` otra vez, dentro de una sola organización.
+
+🔴 **Límite declarado:** los cinco repos de Riege tienen **0–13 ★**. **No son una base fundacional por
+popularidad** — son *material de estándar*, y su valor está en el estándar que implementan (ONE Record,
+CargoXML), no en su comunidad. **Se publican como material de integración, no como plataforma.**
+
+### Cero filas nuevas de AGENTE esta pasada, y se dice por qué
+
+La cota `191-P6` sobre el **canal mandado global** salió en **0** repositorios genuinamente nuevos
+(pedía `[1, 12]`) ⇒ 🔴 **REFUTADA por el lado bajo.** **Los 26 candidatos que devolvieron las cuatro
+consultas globales están TODOS en censo**, comprobado con `-i` (`188-D5`) y con control positivo y
+negativo en la misma corrida (`odoo/odoo` → `EN-CENSO`; `zzz-nope-zzz/zzz-nope-zzz` → `NUEVO`).
+
+Los 26: `yealexchen/flyai`, `Azure-Samples/azure-ai-travel-agents`, `virajmishra1/wander-agent`,
+`nirbar1985/ai-travel-agent`, `tonykipkemboi/trip_planner_agent`, `bjornmelin/openai-agents-travel-graph`,
+`bytewiz3/TravelGPT`, `Shubhamsaboo/awesome-llm-apps`, `luillyfe/travel-agent`, `lohiyah/tripwhisperer`,
+`ezahpizza/travel-agent-backend`, `TelivityAI/otaip`, `philipposk/Travel`, `michaelpersonal/trip-optimizer`,
+`Danceiny/gotry`, `zero-to-mastery/travel-guide`, `angelfire/traveling`, `pydevcasts/travelai`,
+`birajcoder/travel-guide-ai`, `busrarafa/ai-travel-planner`, `imcody/ASP.NET-MVC-Customer-Billing-Management`,
+`espocrm/espocrm`, `frappe/erpnext`, `apache/ofbiz-framework`, `odoo/odoo`, `twentyhq/twenty`.
+
+🔑 **Se mantiene la regla de la 189 y la 190: rellenar con un agente generalista que tiene licencia
+verificada sigue siendo relleno.** Tres pasadas seguidas declarando el declive del canal global
+(188: 65,9 % nuevos → 189: 54,4 % → 190: 2 de 26, **y los 2 se cayeron al auditarlos**) y ahora
+**0 de 26**. ⇒ **El canal mandado global está agotado para filas de agente. La 192 no debe correrlo
+como fuente de filas, sino como fuente de INTELIGENCIA** (que sí devolvió, ver `intel/trends.md`).
+
+### 🔴 Corrección de filas: 23 repositorios están publicados bajo DOS nombres
+
+`191-P4` halló **24 de 81 grupos de homónimos con el MISMO `HEAD`**, y la firma de renombrado adjudicó
+**23 como RENOMBRADO confirmado** (un lado fuera del índice) y **1 como fork sin divergir**. Los que
+tocan filas de agente de este fichero:
+
+| Publicado como (PREDECESOR, `search` 422) | Nombre real hoy (SUCESOR, indexado) | HEAD compartido | ★ hoy | Licencia |
+|---|---|---|---|---|
+| `all-hands-ai/openhands` | [`openhands/openhands`](https://github.com/openhands/openhands) | `c9efdf1a65c3` | **96.854** | MIT |
+| `geekan/metagpt` | [`foundationagents/metagpt`](https://github.com/foundationagents/metagpt) | `11cdf466d042` | **71.909** | MIT |
+| `facebook/prophet` | [`meta/prophet`](https://github.com/meta/prophet) | `bc14ac2f7a14` | **20.575** | MIT |
+| `yealexchen/flyai` | [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | `214bfcc62740` | 16 | 🔴 **la API no devuelve ninguna** (la KB la publica como `MIT` *sólo del README*) |
+| `telivity-otaip/otaip` | [`telivityai/otaip`](https://github.com/telivityai/otaip) | `1be0d6fe7b58` | 50 | Apache-2.0 |
+| `telivity-otaip/haip` | [`telivityai/haip`](https://github.com/telivityai/haip) | `467b6d7e0faa` | — | — |
+
+🔑 **`telivityai/otaip` es el 4.º slug más citado de esta KB (44 menciones) y está almacenado bajo dos
+nombres.** Toda métrica de esta KB que cuente slugs distintos lo cuenta **dos veces**.
+
+⚠️ **`Patrón 475` sigue en pie y se respeta:** HEAD idéntico **no** distingue alias de fork-sin-divergir.
+Lo que lo distingue aquí es la **presencia en el índice**: el predecesor devuelve `422` y el sucesor `1`.
+**Eso es lo que se publica — identidad + asimetría de índice — no una afirmación de causa.**

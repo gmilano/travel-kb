@@ -25684,3 +25684,197 @@ que se añadió y sostuvo.
 falso convierte un resultado bueno en pánico y, al revés, puede validar un instrumento roto; (2)
 **apareció una QUINTA grafía de la familia `COPYING` — `COPYING.LIB`** — que la cota sellada (4 grafías)
 no cubría. Se midió **aparte y declarado**, sin tocar la cota: **0 hallazgos también**.
+
+---
+
+## 2027-01-02 — pasada 191: patrones 489–495
+
+> **Serie de ruido #462.** Siete patrones y tres recetas, todos con el fichero y la línea donde se
+> pagaron, o con el comando que los mide.
+
+### `Patrón 489` — Para hallar renombrados, la ruta barata es el CENSO, no la firma sobre filas publicadas
+
+**Dónde se pagó:** `191-P3` 🔴 REFUTADA (2 hallazgos) frente a `191-P4` ✅ ACIERTO (23 confirmados),
+**medidas el mismo día sobre el mismo corpus**.
+
+| Ruta | Peticiones | Hallazgos | **Peticiones por hallazgo** |
+|------|-----------|-----------|------------------------------|
+| Firma (`raw` 200 + `search` 422) sobre slugs de FILA PUBLICADA, corte ≥ 6 menciones (191 slugs) | ~382 | 2 | **191** |
+| Grupos de HOMÓNIMOS del censo + identidad de HEAD, firma sólo para adjudicar (81 grupos) | ~225 | 23 | **9,8** |
+
+**Mecanismo:** la firma necesita que el **predecesor esté en la población que se barre**. Un nombre
+viejo se cita poco, así que un corte por menciones **contiene sobre todo nombres actuales** — se barre
+justo donde el fenómeno no está. La ruta de homónimos no busca al predecesor: **el censo ya guarda los
+dos nombres, uno al lado del otro**, y basta preguntar cuál de los dos salió del índice.
+
+**Regla:** antes de barrer un corpus en busca de renombrados, **preguntar si el corpus ya contiene los
+dos nombres**. Si los contiene, agrupar por nombre de repo sale **19,5 veces más barato**.
+
+### `Patrón 490` — Un renombrado hacia una organización `*-archive` es un aviso de DEPRECACIÓN
+
+**Dónde se pagó:** `ropensci/citesdb` → **`ropensci-archive/citesdb`**, HEAD compartido `8986014eb46f`,
+**14 ★, último push `2023-05-11` (43 meses)**, publicado en esta KB como base viva.
+
+**Mecanismo:** el sufijo del owner de destino **no es cosmético, es ciclo de vida**. `*-archive`,
+`*-attic`, `*-retired`, `*-deprecated` son convenciones de organización que significan *«esto ya no se
+mantiene»*. La firma de renombrado **ya trae ese dato**: el nombre del sucesor viene en la misma
+respuesta, **sin una petición extra**.
+
+**Regla:** al confirmar un renombrado, **leer el owner del sucesor**. Si encaja
+`-archive|-attic|-retired|-deprecated`, la fila no se corrige: **se marca como deprecada**. Corregir el
+nombre y dejarla recomendada es **empeorarla**, porque ahora apunta correctamente a algo muerto.
+
+### `Patrón 491` — Un comando dentro de un `while read` se come el `stdin` del bucle, y el informe dice `FIN`
+
+**Dónde se pagó:** `compose/code/p191-homonimos/firma_homo191.sh` cubrió **8 de 24 grupos** e imprimió
+`FIN` sin error. Con `</dev/null` en cada comando de red: **24 de 24**.
+
+**Mecanismo:** `gh api` (como `ssh`, `ffmpeg` o cualquier cliente que consulte su entrada) **lee de
+`stdin`**. Dentro de `awk ... | while read -r g slugs; do ... done`, ese `stdin` **es la lista que
+alimenta al `read`**. Cada iteración se traga las líneas siguientes. **No hay error, no hay código de
+salida distinto de cero: el recorrido simplemente termina antes, con forma de recorrido completo.**
+
+**Regla, dos capas:**
+1. `</dev/null` en **todo** comando de red dentro de un `while read`.
+2. **Contar la cobertura contra la población**, no contra el `FIN`:
+   `[ "$(awk 'NR>1{print $1}' $OUT | sort -u | wc -l)" = "$(wc -l < $POB)" ] || echo "COBERTURA INCOMPLETA"`.
+
+### `Patrón 492` — «Saturado» y «el canal no devolvió nada» son estados distintos en el mismo casillero
+
+**Dónde se pagó:** 37 pasadas de esta KB registrando *«saturación del canal regional»* con **0 de 0**.
+
+**Mecanismo:** «saturado» significa **devolvió candidatos y todos ya estaban en censo** — que es lo que
+hace el canal **global** (26 candidatos, 26 en censo, medido hoy). «No devolvió nada» significa que
+**no hay numerador ni denominador**. Una cota redactada como *«≤ 1 repositorio nuevo»* **se cumple
+igual en los dos casos**, y por eso 37 pasadas las contaron como la misma victoria.
+
+**Regla:** para un canal de descubrimiento, **la primera métrica es «¿devuelve objetos del tipo que
+busco?»**, y sólo si la respuesta es sí tiene sentido «¿cuántos son nuevos?». Aplicado aquí: las cuatro
+consultas regionales **no devuelven repositorios y llevan 37 pasadas sin hacerlo** — pero **sí devuelven
+inteligencia de mercado**, que es para lo que están redactadas. **El canal no está roto: la vara lo
+estaba.**
+
+### `Patrón 493` — El idioma de la consulta es un filtro de mercado, y su sesgo PARECE un hueco del mundo
+
+**Dónde se pagó:** `AI travel LATAM 2027 adoption regulation players` → **cero material de travel**.
+La misma pregunta en español, el mismo día → inversión anual de Despegar, su % de FTE agénticos, el
+volumen de su asistente, el agente de LATAM Airlines sobre Gemini/Vertex con países y meta de adopción.
+
+**Mecanismo:** el corpus indexado en inglés **no contiene** la prensa sectorial hispanohablante. Una
+consulta monolingüe sobre una región que publica en otro idioma devuelve **lo que de esa región se
+escribe EN INGLÉS** — que es gobernanza macro y notas de agencia, no operaciones. **El resultado es un
+vacío con forma de dato: «LATAM no tiene señal».**
+
+**Regla:** toda consulta regional se corre **también en la lengua de publicación de la región**. Y si no
+se corre, **se declara que no se corrió** — es la misma regla que `retail` escribió para las familias de
+licencia (`PROPIETARIO`, `TODOS LOS DERECHOS RESERVADOS`, `Licença Pública Geral`), aquí en el canal de
+búsqueda. ⚠️ **Medido sólo en LATAM; para EMEA y APAC está nominado, no afirmado.**
+
+### `Patrón 494` — Ensanchar un vocabulario NO arregla una cosecha que leyó una negación
+
+**Dónde se pagó:** `verticals/solutions.md` — la celda de QloApps dice *«**OSL-3.0** (recíproca, **ni
+MIT ni Apache**)»*. Antes del ensanche, la cosecha daba **`MIT`** (leyendo la negación como
+afirmación, `Patrón 484`). Después del ensanche da **`MIT, OSL`**.
+
+**Mecanismo:** añadir `OSL` al vocabulario hace que la familia correcta **entre**, pero **no hace que la
+equivocada salga**. El resultado es **la unión de la respuesta buena y la mala**, que es peor que
+cualquiera de las dos por separado: ahora la celda parece rica en vez de contradictoria, y **un lector
+no puede saber cuál de las dos familias se midió y cuál se alucinó**.
+
+**Regla:** un defecto de **interpretación** (negación leída como afirmación) y un defecto de
+**cobertura** (término ausente del vocabulario) se arreglan por separado y **en ese orden**. Ensanchar
+primero **enmascara** el de interpretación.
+
+### `Patrón 495` — Una categoría de ausencia mezcla «no hay» con «no busqué ahí», y la celda suele decirlo
+
+**Dónde se pagó:** `191-P2` — **36 de 226 slugs (15,9 %)** publicados como SIN CONCESIÓN llevan **en su
+propia fila** una declaración en otro canal: `agents/top.md:1169` (*«**NINGUNA** — «MIT» sólo en el
+README»*), `agents/top.md:8108` (*«sin concesión \| ✅ **MIT** en `master/pyproject.toml`»*),
+`agents/top.md:7065`, `agents/top.md:10665`, `repos/foundations.md:4590`, `agents/top.md:11230`.
+
+**Mecanismo:** la categoría se llama por el **resultado de la sonda** (*«no encontré fichero de
+licencia»*) y se lee como una **propiedad del repositorio** (*«no concede nada»*). Para un estudio son
+decisiones opuestas: la primera **bloquea**, la segunda **sólo pide leer otro fichero**.
+🔴 **Y está rota por los dos extremos:** la población incluye además falsos positivos —
+`Qloapps/QloApps` está dentro **con un `LICENSE.md` de 10.365 B** — porque el comando captura filas que
+**mencionan** *«sin concesión»* aunque la mención sea de otra cosa.
+
+**Regla:** una columna de ausencia se parte en dos — **`fichero_de_concesión`** (lo que la sonda midió)
+y **`declaración`** (lo que el repositorio dice, en el canal que sea) — y **el nombre de la categoría
+describe la sonda, no el repositorio**.
+
+### `Receta P191-1` — Integración con PMS hotelero enterprise sobre material PERMISIVO
+
+**El problema real:** casi todo encargo hotelero grande termina en *«hay que integrarse con OPERA»*, y
+el equipo asume que el material de integración es propietario y empieza por pedir acceso de partner.
+
+**Lo que existe y está verificado en esta pasada:**
+- [`oracle/hospitality-api-docs`](https://github.com/oracle/hospitality-api-docs) — **UPL-1.0**, leída de
+  `HEAD/LICENSE.txt` (1.845 B, `sha256 63c2d94aa25e`), **245 ★, push 2026-12-16**. Esquemas y
+  documentación de las APIs de Oracle Hospitality.
+
+**Cómo se cablea:**
+1. **Contrato primero:** generar clientes desde los esquemas de `hospitality-api-docs`. **UPL-1.0 es
+   permisiva con concesión de patente explícita** ⇒ el cliente generado puede ser propietario y
+   distribuirse sin obligación de publicar fuente. **No hay que esperar al acuerdo de partner para
+   empezar a construir contra el contrato** (sí para las credenciales de producción).
+2. **Capa de sesión** con [`odoo/odoo`](https://github.com/odoo/odoo) (**LGPL-3.0**, leída del `LICENSE`;
+   GitHub reporta `NOASSERTION`) para el back-office de agencia. **LGPL permite módulos propietarios**,
+   así que la integración va en un módulo, no en un fork del core.
+3. **El agente encima, no en medio:** el agente consulta disponibilidad y precio por las APIs, **y el
+   corte de pago queda fuera del agente** — es el requisito que miden el 40 % que exige aprobación
+   explícita y el 57 % que quiere un humano en la disrupción (`intel/trends.md`, tendencia 82–83).
+4. 🔴 **Lo que esta receta NO resuelve:** las credenciales y el contrato comercial con Oracle. **La
+   licencia permisiva cubre el material, no el acceso al sistema.**
+
+### `Receta P191-2` — Plano de carga aérea: IATA ONE Record sobre una base permisiva completa
+
+**Lo que existe, los cinco con licencia LEÍDA DEL FICHERO (`sha256 a217930c3503`, 1.873 B, **UPL-1.0**):**
+[`riege/one-record-converter`](https://github.com/riege/one-record-converter) (13 ★) ·
+[`riege/one-record-ontologymodel`](https://github.com/riege/one-record-ontologymodel) (5 ★) ·
+[`riege/one-record-ontologydatamodel`](https://github.com/riege/one-record-ontologydatamodel) (2 ★) ·
+[`riege/one-record-jsonutils`](https://github.com/riege/one-record-jsonutils) (0 ★) ·
+[`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) (2 ★, sirve `LICENSE` **sin** `.md`).
+
+**Cómo se cablea:**
+1. **`cargoxml-jaxb`** para hablar con lo que la carga aérea usa HOY (IATA CargoXML / Cargo-IMP).
+2. **`one-record-converter`** como puente al estándar nuevo — **es la pieza que hace migrable el
+   proyecto**, porque permite operar los dos mensajes a la vez durante la transición.
+3. **`one-record-ontologymodel` + `one-record-ontologydatamodel`** como vocabulario RDF: es lo que
+   permite que un agente razone sobre envíos sin un esquema ad-hoc.
+4. **`one-record-jsonutils`** para serializar JSON-LD en el borde HTTP.
+5. **El agente** encima, con las herramientas tipadas desde la ontología, **no desde prosa**.
+
+🔴 **Advertencia que va en la receta, no en una nota al pie:** estos repos tienen **0–13 ★**. **No son
+una base por adopción comunitaria** — valen porque **implementan un estándar IATA**, y el riesgo es de
+mantenimiento (un solo proveedor, Riege), no de licencia. **Los cinco tienen push de noviembre o
+diciembre de 2026**, así que hoy están vivos; **`pushed_at` es la métrica a vigilar** (`89-P3` de
+`retail`), no las estrellas.
+
+### `Receta P191-3` — Cómo verificar una URL en este entorno, ahora que `curl -sI` aprueba todo
+
+**El problema, medido hoy:** el prompt de la rutina manda *«Verify every URL before writing it
+(`curl -sI`)»*. En este entorno **eso ya no funciona y falla en la dirección permisiva**: durante 17
+pasadas `curl -sI` devolvía **403** (fallaba a gritos); **hoy devuelve `HTTP/1.1 200 Connection
+Established`** — la respuesta `CONNECT` del proxy — **como primera línea, idéntica para un 200 y para
+un 404**.
+
+```
+curl -sI .../graphhopper/HEAD/LICENSE.txt        | head -1   # HTTP/1.1 200 Connection Established
+curl -sI .../nonexistent-owner-zzz/...           | head -1   # HTTP/1.1 200 Connection Established  ← la MISMA
+```
+
+**Lo que sí funciona, con control positivo y negativo en la misma corrida (`189-D1`):**
+```bash
+curl -s -o /dev/null -w '%{http_code}' "https://raw.githubusercontent.com/$slug/HEAD/LICENSE"   # 200 / 404
+gh api -X GET search/repositories -f q="repo:$slug" --jq '.total_count'                         # N / HTTP 422
+git ls-remote "https://github.com/$slug" HEAD                                                   # sha / vacío
+```
+🔴 **Y lo que NO es un canal de existencia aquí:** `github.com/<slug>` por `curl` devuelve **`403
+Forbidden` del proxy**, no el estado real del recurso. **La página HTML de GitHub no sirve para
+verificar nada en este entorno.**
+
+**Regla general, que es el valor de la receta:** **un canal que cambia de «fallar a gritos» a «tener
+éxito en falso» es más peligroso que cuando estaba roto**, porque el consumidor no cambia y deja de
+comprobar. **Todo canal de verificación se prueba contra un caso NEGATIVO CONOCIDO en cada pasada**, no
+sólo contra uno positivo — si los dos devuelven lo mismo, el canal no verifica.

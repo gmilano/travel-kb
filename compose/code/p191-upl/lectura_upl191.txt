@@ -1,0 +1,24 @@
+#### riege/cargoxml-jaxb
+   ✅ HEAD/LICENSE  1873B  sha256=a217930c3503
+      primera linea: Copyright (c) 2021 Riege Software International GmbH, https://www.riege.com
+      🔑 contiene «Universal Permissive License» (UPL)
+#### riege/one-record-converter
+   ✅ HEAD/LICENSE.md  1873B  sha256=a217930c3503
+      primera linea: Copyright (c) 2021 Riege Software International GmbH, https://www.riege.com
+      🔑 contiene «Universal Permissive License» (UPL)
+#### riege/one-record-jsonutils
+   ✅ HEAD/LICENSE.md  1873B  sha256=a217930c3503
+      primera linea: Copyright (c) 2021 Riege Software International GmbH, https://www.riege.com
+      🔑 contiene «Universal Permissive License» (UPL)
+#### riege/one-record-ontologydatamodel
+   ✅ HEAD/LICENSE.md  1873B  sha256=a217930c3503
+      primera linea: Copyright (c) 2021 Riege Software International GmbH, https://www.riege.com
+      🔑 contiene «Universal Permissive License» (UPL)
+#### riege/one-record-ontologymodel
+   ✅ HEAD/LICENSE.md  1873B  sha256=a217930c3503
+      primera linea: Copyright (c) 2021 Riege Software International GmbH, https://www.riege.com
+      🔑 contiene «Universal Permissive License» (UPL)
+#### oracle/hospitality-api-docs
+   ✅ HEAD/LICENSE.txt  1845B  sha256=63c2d94aa25e
+      primera linea: Copyright (c) 2021, 2026 Oracle and/or its affiliates.
+      🔑 contiene «Universal Permissive License» (UPL)

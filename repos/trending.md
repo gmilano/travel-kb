@@ -13,6 +13,61 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 191: 🥇🥇 **37.ª vez que el canal mandado regional no devuelve un solo `github.com` — y esta vez se mide el DENOMINADOR y resulta que nunca hubo nada que descartar**
+
+> **Serie de ruido #458.** Cota `191-P5`: **ACIERTO POR LA LETRA** (0 slugs nuevos, pedía ≤ 1) —
+> **pero la comparativa sellada obliga a declarar que no mide saturación.**
+
+### El hallazgo: «saturación» y «silencio» llevaban 37 pasadas en el mismo casillero
+
+La comparativa sellada de esta pasada (`Patrón 482`: **la primera pierna es el DENOMINADOR**) pedía
+medir **cuántos candidatos** devuelven las cuatro consultas regionales, no sólo cuántos son nuevos.
+Medido hoy, consulta por consulta:
+
+| Consulta mandada regional | URLs `github.com` devueltas | Candidatos a descartar | Nuevos |
+|---|---|---|---|
+| `AI travel North America 2027 adoption regulation players` | **0** | 0 | 0 |
+| `AI travel EMEA 2027 adoption regulation players` | **0** | 0 | 0 |
+| `AI travel APAC 2027 adoption regulation players` | **0** | 0 | 0 |
+| `AI travel LATAM 2027 adoption regulation players` | **0** | 0 | 0 |
+
+🔑 **Un 0 de 0 no es saturación. Es que el canal no devolvió nada que clasificar.** «Saturado»
+significaría *«devolvió candidatos y todos ya estaban»* — eso es lo que hace el canal **global**
+(26 candidatos, 26 en censo). **El regional no devuelve repositorios en absoluto, y lleva 37 pasadas
+sin hacerlo.** Las dos cosas se han venido contando como la misma victoria.
+⇒ **La métrica correcta para el canal regional no es «cuántos repos nuevos» sino «devuelve repos».
+La respuesta, 37 veces, es NO** — y eso no es un fallo del canal: **es que esas consultas están
+redactadas para devolver INTELIGENCIA DE MERCADO, y eso sí lo devuelven** (ver `intel/market.md`).
+⇒ `Patrón 492`.
+
+### 🥇🥇🥇 Y la razón por la que LATAM parecía el agujero más grande: la consulta está en inglés
+
+La consulta mandada `AI travel LATAM 2027 adoption regulation players` devolvió **cero material de
+travel**: gobernanza de IA regional, pagos, un informe de iGaming. Nada de aerolíneas ni de reservas.
+**Durante varias pasadas esta KB ha registrado eso como «LATAM no tiene señal».**
+
+Re-consultado el mismo día **en español** (`Despegar LATAM Airlines inteligencia artificial agentes
+2026 2027 turismo América Latina`), el resultado es **denso, nombrado y fechado**: inversión anual de
+Despegar, porcentaje de FTE que ya son agentes, volumen mensual de su asistente, el agente de LATAM
+Airlines construido sobre Gemini/Vertex y sus países de despliegue. **Ver `intel/market.md` para las
+cifras con su fuente.**
+
+🔴 **El agujero no estaba en el mundo: estaba en el idioma de la consulta.** Es exactamente la
+nominación 2 que `retail` dejó escrita (*«añadir español y portugués — todo lo que esta KB mide de
+LATAM está sesgado hacia `UNKNOWN`, y el sesgo PARECE UN FALLO DE RED»*), confirmada aquí en el canal
+de búsqueda en vez de en el de licencias. ⇒ `Patrón 493`.
+⚠️ **Límite honesto: sólo se ha probado en LATAM.** EMEA y APAC publican mucho en inglés y hoy han
+devuelto material útil, así que **no se afirma que el sesgo sea igual de grande allí** — se nomina
+medirlo (nominación 2 de la 192).
+
+### Auditoría de filas publicadas: 23 repositorios bajo dos nombres
+
+Ver `agents/trending.md` de esta misma fecha para la tabla completa de los 23 renombrados confirmados
+(predecesor `422` / sucesor indexado / HEAD compartido). Los de infraestructura:
+`netex-cen/netex` → `transmodelecosystem/netex`, `nabeelio/phpvms` → `phpvms/phpvms`,
+`eurocontrol/pybada` → `eurocontrol-bada/pybada`, `ibm/cap` → `ibm-labs/cap`,
+`ropensci/citesdb` → `ropensci-archive/citesdb` (**archivado, 43 meses parado**).
+
 ## 2027-01-02 — pasada 190: 🥇🥇 **36.ª saturación del canal mandado regional: CERO `github.com` en las cuatro regiones — y el global devuelve 2 «nuevos» que son un alias renombrado y un fork homónimo**
 
 > **Serie de ruido #450.** Cota `190-P5`: ✅ **ACIERTO**, **0 slugs de `github.com`** en las 4

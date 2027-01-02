@@ -13591,3 +13591,54 @@ indexado** (`total_count: 1` en los cuatro). **Y un `total_count: 0` es un estad
 — `anyopensource/awesome-llm-apps` devuelve `0`, existe, y es un fork divergente, no un renombrado.
 **Tres estados, tres significados, y la 189 ya avisó de que el `0` y el `422` no son lo mismo
 (`189-P2`).**
+
+---
+
+## 2027-01-02 — pasada 191: el plano de **carga aérea** tenía una base permisiva y el vocabulario no la veía
+
+> **Serie de ruido #457.** Procede de `191-P1` (🔴 REFUTADA sobre lo adjudicado, 19 de 1.178) —
+> **la cota falló y el hallazgo que dejó es el más accionable de la pasada.**
+
+### `UPL-1.0`: la familia permisiva que faltaba en el vocabulario
+
+`UPL-1.0` (**Universal Permissive License**, la licencia que Oracle usa para su material abierto) es
+**permisiva**, con concesión de patente explícita. **No estaba en el `VOCAB` de 30 términos**, así que
+todo repositorio cuya única declaración es `UPL` se ha leído durante 191 pasadas como *«sin familia»*.
+
+| Repo | Licencia (LEÍDA del fichero) | ★ | Último push | Capa |
+|------|------------------------------|---|-------------|------|
+| [oracle/hospitality-api-docs](https://github.com/oracle/hospitality-api-docs) | **UPL-1.0** (`LICENSE.txt`, 1.845 B, `sha256 63c2d94aa25e`) | 245 | 2026-12-16 | 🥇 **Integración PMS enterprise** — APIs de Oracle Hospitality / OPERA |
+| [riege/one-record-converter](https://github.com/riege/one-record-converter) | **UPL-1.0** (`LICENSE.md`, 1.873 B, `sha256 a217930c3503`) | 13 | 2026-12-15 | Carga aérea — puente ONE Record ↔ CargoXML/Cargo-IMP |
+| [riege/one-record-ontologymodel](https://github.com/riege/one-record-ontologymodel) | **UPL-1.0** (mismo `sha256`) | 5 | 2026-11-25 | Carga aérea — ontología RDF del estándar |
+| [riege/one-record-ontologydatamodel](https://github.com/riege/one-record-ontologydatamodel) | **UPL-1.0** (mismo `sha256`) | 2 | 2026-12-30 | Carga aérea — modelo de datos derivado |
+| [riege/cargoxml-jaxb](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** (`LICENSE`, **otra grafía**, mismo `sha256`) | 2 | 2026-12-15 | Carga aérea — enlaces JAXB de IATA CargoXML |
+| [riege/one-record-jsonutils](https://github.com/riege/one-record-jsonutils) | **UPL-1.0** (mismo `sha256`) | 0 | 2026-12-17 | Carga aérea — utilidades JSON-LD |
+
+⚠️ **Lo que estas filas NO son:** con **0–13 ★**, los cinco de Riege **no son una base fundacional por
+adopción**. Son **material de estándar**: valen por IATA ONE Record y CargoXML, no por su comunidad.
+`oracle/hospitality-api-docs`, con 245 ★ y push de hace dos semanas, **sí** es una base de integración
+real. **Se dice la diferencia en vez de igualarlas en una tabla.**
+
+### 🔴 Nueve filas fundacionales publicadas bajo un nombre que ya no existe
+
+De los 23 renombrados confirmados por `191-P4`, los que afectan a la capa fundacional:
+
+| Publicado (PREDECESOR, `search` 422) | Nombre real hoy (SUCESOR) | ★ hoy | Licencia hoy | Nota |
+|---|---|---|---|---|
+| `amadeus4dev/amadeus-ruby` | [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) | 16 | MIT | 🔑 **Amadeus** — SDK del mayor GDS. **Último push 2022-12-21: 49 meses parado** |
+| `eurocontrol/pybada` | [`eurocontrol-bada/pybada`](https://github.com/eurocontrol-bada/pybada) | 68 | **EUPL-1.2** | **EUROCONTROL** — modelo de prestaciones de aeronave (BADA). Push 2026-12-31, vivo |
+| `netex-cen/netex` | [`transmodelecosystem/netex`](https://github.com/transmodelecosystem/netex) | 147 | GPL-3.0 | Estándar CEN de transporte público europeo. Push 2026-12-29, vivo |
+| `nabeelio/phpvms` | [`phpvms/phpvms`](https://github.com/phpvms/phpvms) | 205 | BSD-3-Clause | Plataforma de aerolínea virtual. Push **2027-01-02**, muy vivo |
+| `ropensci/citesdb` | [`ropensci-archive/citesdb`](https://github.com/ropensci-archive/citesdb) | 14 | NOASSERTION | 🔴 **ARCHIVADO** — push 2023-05-11, **43 meses**. Ver abajo |
+| `ibm/cap` | [`ibm-labs/cap`](https://github.com/ibm-labs/cap) | — | — | Common Alerting Protocol — alertas de emergencia |
+
+🔑 **`ropensci/citesdb` enseña algo que vale para toda la capa:** el renombrado **hacia una
+organización `*-archive`** es un **aviso de deprecación**, no un cambio de nombre. La firma de
+renombrado lo detecta **sin una petición extra**, y ninguna pasada anterior lo había leído así.
+⇒ `Patrón 490`. **Regla para la capa fundacional: antes de recomendar una base, comprobar si su
+SUCESOR vive en una organización de archivo.**
+
+⚖️ **Y un contraste que importa para elegir base:** `amadeus4dev-examples/amadeus-ruby` está **vivo
+como nombre y muerto como código** (49 meses sin push), mientras `phpvms/phpvms` tiene **push de hoy**.
+**El renombrado no dice nada sobre la salud del proyecto; `pushed_at` sí** (`89-P3` de `retail`,
+confirmado aquí).

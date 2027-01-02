@@ -10,6 +10,57 @@ updated: 2027-01-02
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
+## Estado al 2027-01-02 (pasada 191)
+
+**Desfase de este fichero, medido (nominación 8 de la 190): 0 pasadas.** La 190 lo encontró **46
+pasadas caduco** y lo corrigió; esta pasada lo mantiene al día. 🔑 **Un fichero con convención de
+apéndice se queda caduco en silencio, porque nada falla — sólo deja de crecer.**
+
+**Resultado: 2 ACIERTO / 4 REFUTADA**, y **las cuatro refutadas son el entregable**.
+
+| Cota | Qué medía | Resultado |
+|------|-----------|-----------|
+| `191-P1` | Ensanchar el `VOCAB` con 29 familias y re-cosechar: ¿cuántos slugs cambian de familia? | 🔴 **REFUTADA** — crudo **66** ∈ `[60,450]`, pero **adjudicado a mano 19** ∉ `[60,450]`. Se puntúa lo adjudicado (`190-P1`) |
+| `191-P2` | De 226 slugs «sin concesión», ¿cuántos declaran en otro canal? | ✅ **ACIERTO** — **36 de 226 (15,9 %)** ∈ `[15,120]` |
+| `191-P3` | Firma de renombrado sobre 191 slugs de fila publicada | 🔴 **REFUTADA** — **2** ∉ `[3,40]` |
+| `191-P4` | De 81 grupos de homónimos, ¿cuántos comparten HEAD? | ✅ **ACIERTO** — **24** ∈ `[2,25]` (**a uno del borde**; el intervalo se mueve en la 192) |
+| `191-P5` | Canal mandado regional, umbral ≤ 1 nuevo | ✅ por la letra, **pero 0 de 0**: no mide saturación ⇒ `Patrón 492` |
+| `191-P6` | Canal mandado global, nuevos reales tras descontar renombrados y homónimos | 🔴 **REFUTADA** — **0 de 26** ∉ `[1,12]` |
+
+### Lo que esta pasada deja utilizable mañana
+
+- 🥇🥇🥇 **`UPL-1.0` es permisiva y estaba fuera del vocabulario.** Seis repos con licencia **leída del
+  fichero**: [`oracle/hospitality-api-docs`](https://github.com/oracle/hospitality-api-docs) (245 ★) y
+  cinco de **`riege/*`** (IATA ONE Record / CargoXML). **Globant puede construir encima.**
+  ⇒ `Receta P191-1` (integración OPERA) y `Receta P191-2` (carga aérea).
+- 🥇🥇🥇 **23 repositorios están publicados bajo dos nombres** (predecesor fuera del índice, sucesor
+  indexado, HEAD idéntico): `all-hands-ai/openhands`→`openhands/openhands`,
+  `geekan/metagpt`→`foundationagents/metagpt`, `facebook/prophet`→`meta/prophet`,
+  `amadeus4dev/amadeus-ruby`, `eurocontrol/pybada`, `netex-cen/netex`, `nabeelio/phpvms`,
+  `yealexchen/flyai`→`alibaba-flyai/flyai`, `telivity-otaip/otaip`→`telivityai/otaip` (el 4.º slug más
+  citado de esta KB) y 14 más. **Están nombrados: la 192 edita, no descubre.**
+- 🥇🥇🥇 **El idioma de la consulta es un filtro de mercado** (`Patrón 493`). La consulta regional de
+  LATAM en inglés devuelve cero travel; en español devuelve Despegar (>20 % de FTE agénticos, SOFIA con
+  >1M conversaciones/mes) y el agente de LATAM Airlines sobre Gemini/Vertex. **El hueco estaba en la
+  consulta, no en el mundo.**
+- 🥇🥇 **La ruta barata para renombrados es el censo, no la firma** (`Patrón 489`): **9,8 peticiones por
+  hallazgo contra 191.**
+- 🥇🥇 **Un renombrado hacia `*-archive` es un aviso de deprecación** (`Patrón 490`):
+  `ropensci/citesdb` → `ropensci-archive/citesdb`, **43 meses parado**, publicado aquí como vivo.
+- 🔴 **`curl -sI` ha dejado de fallar a gritos para tener éxito en falso** (`191-D2`, `Receta P191-3`).
+  Tras 17 pasadas devolviendo 403, hoy devuelve `HTTP/1.1 200 Connection Established` **igual para un
+  200 que para un 404**. **El prompt de la rutina manda exactamente ese comando para verificar URLs.**
+- **El cuello de botella del mercado se movió:** la adopción ya no es el problema en ninguna región
+  (52 % NA · 50 % EMEA · 64 % APAC); **43 % de demanda contra 20 % de inventario reservable por agente.**
+
+### Deudas abiertas
+
+- 🔴 **La licencia de este repositorio, 50.ª pasada.** 20.171 filas, 2.138 slugs, 156.597 líneas,
+  **ningún fichero de concesión**. Decisión del dueño.
+- 🔴 **La rotación, 11.ª pasada consecutiva de `travel`.** `origin/main` de `globant-kb` sigue en
+  `next: 6` desde 2026-12-28. La sesión sólo puede empujar a `claude/<rama>` (**3.451** cabezas).
+  **El bloqueo es de `globant-kb`: `travel-kb` sí acepta el empuje.**
+
 ## Estado al 2027-01-02 (pasada 190)
 
 > 🔴 **LO PRIMERO, Y ES SOBRE ESTE FICHERO: el bloque de estado más reciente de este `README.md` era el
