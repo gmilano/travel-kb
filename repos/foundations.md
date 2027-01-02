@@ -4431,7 +4431,7 @@ la sonda de 404 + testigo. Enumerar el árbol prueba la ausencia; 404 repetidos 
 | [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | ✅ MIT · 1.085 B · 859 ch · off 5,5% · `eaf9b7a559ea` | **261** | 2025-03-11 | 🔴 **true** |
 | [`amadeus4dev/amadeus-node`](https://github.com/amadeus4dev/amadeus-node) | ✅ MIT · 1.085 B · 859 ch · off 5,5% · `eaf9b7a559ea` | **225** | 2025-02-19 | 🔴 **true** |
 | [`amadeus4dev/amadeus-java`](https://github.com/amadeus4dev/amadeus-java) | ✅ MIT · 1.092 B · 859 ch · off 5,5% · `eaf9b7a559ea` | 111 | 2025-01-13 | 🔴 **true** |
-| [`amadeus4dev/amadeus-ruby`](https://github.com/amadeus4dev/amadeus-ruby) | ✅ MIT · 1.092 B · 859 ch · off 5,5% · `eaf9b7a559ea` | n/d (422) | n/d | 🔴 **true** (vía UI/API) |
+| [`amadeus4dev-examples/amadeus-ruby`](https://github.com/amadeus4dev-examples/amadeus-ruby) ≡ **`amadeus4dev/amadeus-ruby`** (renombrado; MISMO-HEAD `856cba06d592`, re-probado 2027-01-02) | ✅ MIT · 1.092 B · 859 ch · off 5,5% · `eaf9b7a559ea` | **16** | 2022-12-21 | 🔴 **true** (vía UI/API) |
 | [`duffelhq/duffel-api-python`](https://github.com/duffelhq/duffel-api-python) | MIT (badge) | 20 | 2024-09-09 | 🔴 **true** ⇒ **SUSTITUCIÓN DE LENGUAJE, no migración:** [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) (MIT leída, 1.062 B; 61★) es el ÚNICO SDK vivo de los cinco. **Probado `DISTINTO` por HEAD: no es el mismo repositorio renombrado.** |
 | [`duffelhq/duffel-api-ruby`](https://github.com/duffelhq/duffel-api-ruby) | MIT (badge) | 6 | 2024-09-09 | 🔴 **true** |
 | [`duffelhq/duffel-api-javascript`](https://github.com/duffelhq/duffel-api-javascript) | ✅ MIT · **1.062 B** · 859 ch · off 3,6% · `eaf9b7a559ea` | 61 | **2026-12-04** | 🟢 false — **el único vivo** |
@@ -13376,3 +13376,106 @@ tres son listas/apps reales, pero sin concesión no son base para un *engagement
 ⚠️ **`shakguru/otaip` existe (`raw` 200, `git ls-remote` resuelve `c5a71a071dd4`) pero PERSISTE fuera
 del índice de búsqueda tras 3 intentos** ⇒ estrellas y `pushed_at` **no medibles** por este canal.
 Se publica con la concesión leída del cuerpo y **sin cifras inventadas**.
+
+---
+
+## 2027-01-02 — pasada 188: 🥇🥇 **Ocho bases nuevas con la concesión LEÍDA DEL CUERPO, y un `LICENSE` de 42 bytes que no concede nada**
+
+> **Serie de ruido #433.** Canal B (artefacto curado), **12 consultas**; cota `188-P4`: **ACIERTO**
+> con **29 nuevos reales de 44 = 65,9 %**. Todas las filas: existencia por `git ls-remote`,
+> **licencia leída del archivo**, estrellas y `pushed_at` por `search/repositories` **o `n/d` si el
+> repo persiste fuera del índice tras 3 intentos** (`187-D3`).
+
+### Plano ferroviario y horarios — el que esta KB no había abierto
+
+| Repo | Licencia (leída del cuerpo) | Stars | Último push | Por qué importa | ¿Base para AI? |
+|------|------------------------------|-------|-------------|-----------------|----------------|
+| [`pomodoren/awesome-open-transport`](https://github.com/pomodoren/awesome-open-transport) | **MIT** (`LICENSE`, 1.065 B, sha `490a8bbb4036`) | 32 | 2023-12-03 | Catálogo curado de software de transporte público: estándares, motores de ruteo, herramientas de datos. Complementa a `MobilityData/awesome-transit` sin duplicarlo | Como **mapa**, no como código: sirve para descubrir, no para montar |
+| [`neroden/timetable_kit`](https://github.com/neroden/timetable_kit) | 🔴 **AGPL-3.0** (`LICENSE`, 34.522 B, sha `8486a10c4393`, texto literal) | 55 | 2024-08-10 | Generador de horarios ferroviarios IMPRESOS a partir de GTFS (usado con datos de Amtrak). Resuelve el tramo «del feed al documento» que ningún motor de ruteo cubre | Sí como herramienta. ⚠️ **AGPL-3.0: copyleft de red.** Si se expone como servicio, el fuente modificado se publica |
+| [`wensimehrp/paiagram`](https://github.com/wensimehrp/paiagram) | **MPL-2.0** (`LICENSE.md`, 15.549 B, sha `e6b6566f085d`) | 54 | **2026-12-30** | Editor y animador de diagramas de Marey (gráfico espacio-tiempo del horario), importa GTFS y OuDia. Web y escritorio | Sí — **MPL-2.0 es copyleft POR FICHERO**: se puede enlazar desde código propietario siempre que los ficheros MPL modificados se publiquen. Es la licencia más cómoda de las tres de este bloque |
+| [`viliket/live-trains-finland`](https://github.com/viliket/live-trains-finland) | 🔴 **GPL-3.0** (`LICENSE.md`, 896 B, sha `d83f5bf56667`) — la API de GitHub dice **`NOASSERTION`** | 9 | 2026-12-28 | Seguimiento de trenes en tiempo real sobre la API abierta de Digitraffic (Finlandia). Referencia pequeña y viva de «feed en vivo → mapa» | Como **patrón**, no como base: GPL-3.0 y 9★ |
+
+🔴 **La API volvió a fallar en el sentido permisivo, 1 de 16 esta pasada:**
+`viliket/live-trains-finland` da `NOASSERTION` y su cuerpo dice *«This software is available under
+GNU General Public License version 3 (GPLv3)»* más *«either version 3 of the License, or (at your
+option) any later version»*. **Se publica el cuerpo.**
+
+### Plano marítimo — abierto esta pasada, y casi vacío
+
+| Repo | Licencia (leída del cuerpo) | Stars | Último push | Qué es |
+|------|------------------------------|-------|-------------|--------|
+| [`stormdotcom/MarineTrack`](https://github.com/stormdotcom/MarineTrack) | **MIT** (`license` **en minúscula**, 1.088 B, sha `8d73df81574b`) | 2 | 2024-07-09 | Seguimiento de buques sobre GPS + AIS. **2★: se nombra, no es base** |
+| [`knapply/maritime`](https://github.com/knapply/maritime) | 🔴 **NINGUNA — `LICENSE` de 42 bytes que NO concede nada** | 1 | 2020-11-25 | Utilidades C++/R de datos marítimos |
+
+🔴🔴 **`knapply/maritime` envía un fichero llamado `LICENSE` cuyo contenido ÍNTEGRO es:**
+
+```
+YEAR: 2020
+COPYRIGHT HOLDER: Brendan Knapp
+```
+
+**Es el fichero de PARÁMETROS de una plantilla de licencia de GitHub, no una concesión.** No hay
+verbo de permiso en ninguna parte del repositorio. El clasificador de esta KB lo archiva
+`PLANTILLA` —**acierta**, y acierta porque `retail` compró esa clase en su pasada 89 tras encontrar
+**14 casos iguales**. 🔑 **Es la primera confirmación INDEPENDIENTE del hallazgo de `retail` en otra
+industria: «fichero de licencia presente» y «licencia concedida» son dos preguntas distintas, y la
+segunda sólo se responde abriendo el fichero.** **No se publica como licenciado.**
+
+🔴 **Y el hallazgo más caro del plano marítimo es que no hay plano:** ninguna de las dos consultas
+de artefacto curado (cruceros/ferry/marítimo) devolvió **una sola lista `awesome` del dominio**, y el
+único planificador de ferries real (`lemonyte/ferry-planner`) **no tiene concesión tras 27 sondas**
+pese a que el canal lo anunció como MIT. **Para un *engagement* de cruceros esta KB no tiene base
+open source que ofrecer, y eso se escribe en vez de omitirse.**
+
+### Plano de documento de viaje (MRTD) — dos lecturas que corrigen a dos terceros
+
+| Repo | Licencia (leída del cuerpo) | Stars | Último push | Qué es |
+|------|------------------------------|-------|-------------|--------|
+| [`ariadnext/wzmrtd`](https://github.com/ariadnext/wzmrtd) | ⚠️ **BSD-4-Clause** (`LICENSE.txt`, 1.941 B, sha `cb5049dc906b`, **4 condiciones numeradas contadas**) — el brazo F y Gitee dicen `BSD-3-Clause` | 12 | 2012-11-28 | Librería C de lectura de pasaporte electrónico (ICAO Doc 9303) |
+| [`beaujeant/ePassportViewer`](https://github.com/beaujeant/ePassportViewer) | **MIT** (`LICENSE`, 1.065 B, sha `53da33214b2e`) | **n/d** (fuera del índice, PERSISTE 3/3) | n/d | Visor de pasaporte electrónico, compañero gráfico de `pyPassport` |
+
+⚠️ **La cláusula 3 de `wzmrtd` obliga a que la documentación de usuario del producto final incluya
+«This product includes wzMRTD software - www.wzpass.net».** Es una obligación **que viaja al
+entregable**, no sólo al código, y hace la licencia **incompatible con GPL**. **Dos canales de
+terceros la reportan como 3-Clause.**
+
+### Plano geoespacial — los catálogos que faltaban
+
+| Repo | Licencia (leída del cuerpo) | Stars | Último push | Qué es |
+|------|------------------------------|-------|-------------|--------|
+| [`sacridini/Awesome-Geospatial`](https://github.com/sacridini/Awesome-Geospatial) | **CC0-1.0** (`LICENSE`, 6.554 B, sha `36ffd9dc085d`) | **5.441** | **2026-12-31** | El catálogo geoespacial grande: herramientas, fuentes de datos, cheat sheets. **El más citado del espacio y ausente de esta KB hasta hoy** |
+| [`noewe/awesome-gis`](https://github.com/noewe/awesome-gis) | **MIT** (`LICENSE`, 1.063 B, sha `1dc935821d00`) | **n/d** (fuera del índice, PERSISTE 3/3) | n/d | Catálogo GIS: cartografía, geoanálisis, datos, MOOCs |
+| [`wybert/georouting`](https://github.com/wybert/georouting) | **MIT** (`LICENSE`, 1.068 B, sha `595b5687219b`) | 112 | 2025-12-17 | Envoltorio Python de **varios** motores de ruteo (Google, OSRM, Valhalla, GraphHopper) con una sola interfaz y salida a GeoDataFrame |
+
+🔑 **`wybert/georouting` es la pieza que las recetas de esta KB venían escribiendo a mano:** cada
+receta enchufaba un motor concreto; esto da la abstracción sobre los cuatro, MIT, y permite
+**cambiar de motor sin tocar el agente**. ⇒ `Receta P188-4`.
+
+### 🔴 Cuatro de dieciséis candidatos publicables PERSISTEN fuera del índice de búsqueda
+
+`beaujeant/ePassportViewer` (**422**, 3/3), `sash-ko/RevPy` (**total_count 0**, 3/3),
+`noewe/awesome-gis` (**0**, 3/3), `open-ndc/ndc-java-sdk` (**0**, 3/3) — los cuatro con `raw` **200**
+y `git ls-remote` resolviendo. **25,0 % del lote**, contra el 1,9 % del censo que midió la 187.
+🔑 **Y son DOS estados distintos que la firma de la 187 cuenta como uno:** HTTP **422** es *«el
+recurso no existe o no tienes permiso para verlo»* —el repo no es buscable— mientras
+**`total_count: 0`** es *«la consulta es válida y no casa nada»*. **Persisten los dos, y no
+significan lo mismo.** ⇒ `Patrón 478`.
+
+### Corrección de un slug muerto en una fila VIVA (higiene de `188-P1`)
+
+`repos/foundations.md:4434` publicaba `amadeus4dev/amadeus-ruby` con `n/d (422)` en estrellas. Los
+cuatro sucesores de la 187 se **re-probaron hoy** (`186-D3`) y los cuatro dan **MISMO-HEAD**:
+
+| Slug muerto | HEAD | Sucesor | HEAD | Identidad |
+|---|---|---|---|---|
+| `amadeus4dev/amadeus-ruby` | `856cba06d592` | `amadeus4dev-examples/amadeus-ruby` | `856cba06d592` | ✅ MISMO |
+| `all-hands-ai/openhands` | `c9efdf1a65c3` | `OpenHands/OpenHands` | `c9efdf1a65c3` | ✅ MISMO |
+| `aperturelabsltd/rfidler` | `7206bf9e1ac8` | `AdamLaurie/RFIDler` | `7206bf9e1ac8` | ✅ MISMO |
+| `aryamantodkar/oneglanse` | `fceb458c31e7` | `oneglanse/oneglanse` | `fceb458c31e7` | ✅ MISMO |
+
+🔑 **Pero la deuda era CUATRO VECES MENOR de lo que la nominación 1 suponía.** Barridas las citas de
+los cuatro con `grep -rn` sobre `agents/`, `repos/`, `verticals/`, `intel/` y `compose/patterns.md`:
+**sólo UNA es una fila viva publicable** (`repos/foundations.md:4434`). Las demás están en **tablas
+de medición de pasadas anteriores** —que son historia y no se reescriben— o ya citan el sucesor
+(`agents/top.md:11385` ya dice `oneglanse/oneglanse`). **Se escribe esa una y se dice por qué no
+hay cuatro.**

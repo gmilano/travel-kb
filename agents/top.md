@@ -12827,3 +12827,122 @@ aquí y fuera de la tabla.**
 `shakguru/otaip` y `riz007/checkoutkit` comparten `LICENSE` sha `c71d239df917` porque **es el texto
 Apache-2.0 literal, enviado por dos repos distintos** — dos concesiones reales, no una contada dos
 veces.
+
+---
+
+## 2027-01-02 — pasada 188: 🥇🥇🥇 **Una concesión puede llevar la PRIMERA FRASE de MIT y prohibir la redistribución entera — y el clasificador de esta KB devuelve `MIT` para ella**
+
+> **Serie de ruido #431.** Sobre sellado en `46d2834`, antes de la primera `WebSearch`.
+> Cota `188-P2`: **ACIERTO** (2 de 101 marcadas, 0 de 93 `IGUAL`) — **pero su primera corrida
+> salió REFUTADA por un defecto del propio instrumento, y eso es lo que enseña.**
+
+### 🔴 `open-ndc/ndc-java-sdk`: MIT en la primera frase, PROPIETARIA en la segunda
+
+El canal B devolvió el SDK Java de **NDC** (New Distribution Capability, el estándar de
+distribución aérea de IATA). Su `LICENSE.md` (1.224 B, sha `f257c1fb250f`, leído del cuerpo)
+**abre con la frase exacta de MIT** —*«Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software…»*— y acto seguido la vacía:
+
+| Fragmento del cuerpo | Qué hace |
+|---|---|
+| *«…to use the Software **for the purpose of interacting with IATA's NDC API sandboxes**»* | acota el permiso a UN uso |
+| *«…for the **above-stated purpose only**»* | y lo cierra |
+| *«For clarity, **no permission is granted to any person to publish, distribute, sublicense, and/or sell copies** of the Software in any context, without the prior written approval of IATA»* | 🔴 **niega la redistribución entera** |
+
+🔴 **Medido, no supuesto: el brazo F de esta KB —`clasifica185f.clasifica()`— devuelve `MIT`
+para ese cuerpo.** Se corrió sobre los 16 cuerpos descargados esta pasada y es el único falso
+permisivo del lote:
+
+```
+  open-ndc_ndc-java-sdk__LICENSE.md      MIT            1222 B   <-- FALSO PERMISIVO
+  knapply_maritime__LICENSE              PLANTILLA        42 B
+  ariadnext_wzmrtd__LICENSE.txt          BSD-3-Clause   1904 B   <-- tiene CUATRO cláusulas
+  viliket_live-trains-finland__LICENSE.md GPL-3.0        897 B
+  ... (13 más, correctos)
+```
+
+🔑 **La familia no es el permiso.** Todo clasificador de esta KB, y el de cualquiera que la copie,
+casa `Permission is hereby granted, free of charge` y dice MIT. **Para un *engagement* de
+distribución aérea —el escenario exacto en el que alguien buscaría este repo— la respuesta correcta
+es: no se puede redistribuir, ni siquiera dentro de un entregable al cliente, sin permiso escrito
+de IATA.** ⇒ `Patrón 473`, `Receta P188-3`. **No entra en ninguna tabla como permisiva.**
+
+### ⚠️ `ariadnext/wzmrtd`: cuatro cláusulas, no tres
+
+`LICENSE.txt` (1.941 B, sha `cb5049dc906b`). El brazo F dice **`BSD-3-Clause`** y el espejo de
+Gitee publica lo mismo. **El cuerpo tiene CUATRO condiciones numeradas**, contadas con
+`grep -cE '^\s+[0-9]\.'` = **4**, y la tercera es la cláusula de reconocimiento:
+
+> *«The end-user documentation included with the redistribution, if any, must include the following
+> acknowledgment: "This product includes wzMRTD software - www.wzpass.net"»*
+
+Eso es **BSD-4-Clause** (la vieja cláusula publicitaria), **incompatible con GPL** y con una
+obligación que viaja hasta la documentación del producto final. **Dos canales de terceros dicen
+3-Clause; el cuerpo dice 4.**
+
+### La clase `VERSION_NO_EN_EL_CUERPO` — `188-P2`, ACIERTO en la segunda corrida
+
+Población medida **antes de sellar** (`Patrón 443`): **101 celdas** con columna de licencia e
+identificador extraíble — **93 `IGUAL`**, **2 `F_MAS_PRECISO`**, **6 `FAMILIA_DISTINTA`**,
+**0 `F_MAS_BASTO`** (`compose/code/p187-celdas/celdas187f.py` re-corrido hoy, `185-D2`).
+
+`compose/code/p188-celdas/celdas188g.py` añade **una** clase, decidida **leyendo el cuerpo** y no la
+celda: *si el identificador que emite el brazo lleva versión y el cuerpo no la contiene, el brazo la
+ha añadido.*
+
+| | celdas |
+|---|---:|
+| marcadas `VERSION_NO_EN_EL_CUERPO` | **2** |
+| de ellas, hoy `F_MAS_PRECISO` | **2** |
+| de ellas, hoy `IGUAL` (error COMPARTIDO) | **0** |
+| `IGUAL` cuyo identificador lleva versión | **68** |
+| de esas 68, con la versión **en el cuerpo** | **68** |
+
+**Las 2 son las que `187-P1` ya había nombrado:** `HL7/fhir-ips` y `HL7/davinci-pas`, cuerpos
+byte-idénticos de 167 B que dicen `Creative Commons "No Rights Reserved" (CC0)` **y ningún `1.0`**,
+mientras el brazo emite `CC0-1.0`. **Veredicto: ACIERTO.**
+
+### 🔴 `188-D2` — y es el defecto que más enseña de la pasada
+
+**La PRIMERA corrida marcó 4, no 2, y salió REFUTADA.** Las dos de más eran
+`repos/foundations.md:111` y `:5633`, ambas de **`wiedehopf/readsb`**, celda `GPL-3.0` y brazo
+`GPL-3.0`: parecía el *error compartido* que el sobre puso como falsificador.
+
+**No lo era.** El cuerpo de `readsb` (2.155 B) dice:
+
+> *«This version of readsb is licensed under the **GPL, v3** or any later version.»*
+
+**`v3` es una CUARTA grafía de la versión**, y mi regla probaba tres (`X.Y`, `version X`,
+`Version X`). **La regla leyó su propio vocabulario y lo llamó ausencia.** Es `89-D9` por sexta vez
+en esta KB. Arreglada —5 grafías, y se **publica cuál casó en cada celda**— el reparto sobre las 68
+`IGUAL` con versión es:
+
+| Grafía que casó | celdas |
+|---|---:|
+| `X.Y` | 35 |
+| `version X` | 31 |
+| **`vX`** | **2** |
+
+🔑 **Dos grafías cubren 66 de 68 (97,1 %) y dan el veredicto AL REVÉS.** El 2,9 % restante era
+exactamente el que decidía. ⇒ `Patrón 477`. **Se conserva la versión vieja en
+`compose/code/p188-celdas/celdas188g_v1.py` para que el error sea auditable.**
+
+### Fila nueva de esta pasada: 1
+
+| Agente / servidor | Repo | Licencia (leída del cuerpo) | Qué hace | ¿Base para un *engagement*? |
+|---|---|---|---|---|
+| **travel-mcp** | [`forgemeshlabs/travel-mcp`](https://github.com/forgemeshlabs/travel-mcp) | **MIT** (`LICENSE`, 1.065 B, sha `84d623a902a7`) | Servidor MCP de viaje: búsqueda de vuelos y hoteles expuesta como herramientas tipadas a un agente | Sí, como **capa de acceso**; es un envoltorio de API de terceros, así que el coste real está en las credenciales del proveedor, no en el código |
+
+**Y nada más.** Las otras 21 candidaturas leídas esta pasada o son infraestructura (van a
+`repos/foundations.md`), o plataforma (van a `verticals/solutions.md`), o **no tienen concesión tras
+27 sondas**, o **no son travel**. 🔑 **Rellenar con una licencia verificada al lado sigue siendo
+rellenar** (lección de `retail` 89, aplicada por tercera pasada consecutiva).
+
+### 🔴 Sin concesión tras 27 sondas (9 grafías × 3 ramas) — nombrados y NO publicados
+
+`kevit/awesome-trains`, `JWDobken/awesome-train-europe`, `lemonyte/ferry-planner`,
+`alphabit-technology/erpnext-restaurant`, `miladsade96/cabinly`, `privacybydesign/dmrtd`.
+🔑 **Tres de los seis los dio el canal por licenciados:** el resultado de búsqueda afirmaba **MIT**
+para `ferry-planner`, **GPL-3.0** para `erpnext-restaurant` y «librería» para `dmrtd`. **3 de 22
+(13,6 %) fallan en el sentido permisivo, y ninguno por culpa de la API de GitHub: por culpa del
+canal de descubrimiento.**

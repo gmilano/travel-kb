@@ -36885,3 +36885,152 @@ datos, no a un nuevo front de reserva.**
   ser de casa de análisis.
 - **Los ceros regulatorios de North America, APAC y LATAM se escriben explícitamente**, porque el
   silencio se lee igual que la cobertura.
+
+---
+
+## Tamaño de mercado — addendum de la pasada 188: la única cifra de EMEA con fecha de cumplimiento es **agosto de 2027**, y la de LATAM sigue siendo de casa de análisis
+
+> **Serie de ruido #436.** Las 8 consultas mandadas corridas enteras; **año calculado = 2027**.
+> Convención de evidencia de este fichero: **toda cifra lleva su fuente**, y lo que sólo aparece en
+> contenido de proveedor va marcado **[sin verificar]**.
+
+| Cifra | Valor | Fuente | Estado |
+|---|---|---|---|
+| Reservas referidas por AI sobre el volumen de los mayores actores | **< 1–2 %** | Skift, planes 2027 | prensa sectorial, repetida en tres piezas |
+| Viajeros de EE. UU. que usan AI generativa para planificar | **33 %** | TravelPulse | prensa sectorial |
+| Líderes de travel que ya usan AI generativa / agentic | **84 % / 56 %** | encuesta TransPerfect vía Skift | encuesta de proveedor |
+| Viajeros EMEA que han usado AI para planificar | **50 %** (desde 41 % el año anterior) | Marriott Bonvoy vía Skift | encuesta de marca |
+| Viajeros APAC que usan AI para planificar | **64 %** | Booking.com vía Skift | encuesta de marca |
+| Profesionales APAC que ya la usan / planean usarla | **79 % / 97 %** | Expedia Group, *Future of APAC Travel* | informe de proveedor |
+| Mercado AI-en-turismo **LATAM** | **~93,7 M USD (2024) → ~372,6 M USD (2029)** | MarketsandMarkets | **[sin verificar]** — casa de análisis |
+| Empresas de travel que se sienten **plenamente preparadas** para AI agentic | **9 %** | vía Skift | encuesta de proveedor |
+| Multa máxima del Reglamento de IA de la UE | **35 M € o 7 % de la facturación global** | WTM / texto del Reglamento | norma citada por secundaria |
+
+🔑 **La brecha que esta KB lleva midiendo desde la 173 se mantiene y se afila: la AI agentic es la
+prioridad tecnológica nº 1 declarada del sector y sólo el 9 % se declara preparado, mientras las
+reservas referidas por AI siguen por debajo del 2 %.** **Prioridad, preparación y resultado son tres
+números distintos, y un *pitch* que cite sólo el primero está vendiendo la intención del comprador
+como si fuera su capacidad.**
+
+> **Límite del entorno de ingesta, re-declarado (20.ª pasada):** los dominios oficiales de la UE
+> siguen sin ser alcanzables desde este entorno por política de red, y `curl -sI` devuelve la
+> respuesta del CONNECT del proxy (`HTTP/1.1 200 Connection Established`), **no la del recurso**.
+> Todo lo de abajo sobre el Reglamento de IA de la UE es de **fuente secundaria**.
+> **Antes de comprometer una fecha con un cliente hay que confirmarla contra el sitio oficial.**
+
+## Oportunidades por región — pasada 188 (2027-01-02): **EMEA es otra vez la única con una FECHA DE CUMPLIMIENTO (agosto de 2027), y en las otras tres el canal mandado vuelve a dar CERO norma específica de travel**
+
+### North America
+
+- **Adopción:** 33 % de viajeros estadounidenses con AI generativa; **84 % de los líderes del sector
+  declara usar AI generativa y 56 % AI agentic** (encuesta TransPerfect vía Skift). **Reservas
+  referidas por AI: < 1–2 %.**
+- **Actores nombrados por el canal:** **Hyatt** (búsqueda conversacional reconstruida + app de marca
+  en ChatGPT), **IHG** (conversaciones con Meta sobre distribución agentic, **sin conclusión**),
+  **Hilton** (su dirección técnica advierte que los agentes ponen a las OTA *«under real threat»*),
+  **Google** (reserva hotelera agentic dentro de AI Mode).
+- **Predicción fechada del canal:** Skift sostiene que **antes de fin de 2027 al menos una gran
+  compañía o plataforma de travel dejará que el AI del viajero negocie con el suyo**, y sus propias
+  fuentes añaden que serán *«muy pocas reservas al principio»*.
+- 🔴 **REGULACIÓN: CERO norma específica de travel-AI en la región.** Lo único que devuelve el canal
+  es **«tech oversight» en la lista de vigilancia de política de Deloitte** y la observación de
+  Amadeus de que **«la adopción va por delante de la política de AI»** en viaje corporativo. **Es el
+  tercer cero regulatorio consecutivo de North America en esta KB, y sigue siendo un cero MEDIDO: el
+  silencio se lee igual que la cobertura.**
+- 🥇 **Oportunidad para el estudio:** la **contra-reacción** es el encargo. Skift anticipa que en 2027
+  más compañías tratarán la desconfianza pública hacia la AI como algo **que hay que gestionar en
+  cómo se vende, se dota de personal y se comunica**. Eso se traduce en trabajo concreto:
+  *disclosure* del agente, ruta de escalado a humano y trazabilidad de quién respondió qué. **Es
+  diseño de servicio con respaldo técnico, no un modelo más grande.**
+
+### EMEA
+
+- **Adopción:** **50 %** de viajeros EMEA han usado AI para planificar (desde 41 %). Barreras
+  declaradas por hoteleros: **privacidad y seguridad del dato 46 %, coste 42 %, integración con
+  sistemas heredados 40 %**.
+- 🥇 **REGULACIÓN, y es la única región con una fecha:** el **Reglamento de IA de la UE** alcanza a
+  las empresas turísticas en todos sus niveles de riesgo; los chatbots y los recomendadores de OTA
+  cargan **deberes de transparencia**, y los **gemelos digitales de destino a escala de ciudad entran
+  en régimen formal de cumplimiento en AGOSTO DE 2027** (fuente secundaria: WTM). Multas de hasta
+  **35 M € o el 7 % de la facturación global**. **El Reino Unido apuesta por un régimen más ligero,
+  así que las reglas difieren por mercado dentro de la misma región.**
+- **Actores nombrados:** **Finnair** (*Native Order* sobre Nevio), **Accor** (revenue management con
+  IDeaS), y el aviso de Skift sobre **hoteles independientes europeos en riesgo de ser invisibles**
+  en las respuestas de AI.
+- 🥇 **Oportunidad:** **cumplimiento como producto.** Agosto de 2027 es una fecha con la que se
+  planifica: inventario de sistemas de AI por nivel de riesgo, registro de decisiones del agente, y
+  el aviso de transparencia en el punto de contacto. 🔑 **Y el segundo encargo es la visibilidad del
+  independiente: el hotel que no aparece en la respuesta del agente no pierde posición, desaparece
+  del conjunto de candidatos.**
+
+### APAC
+
+- **Adopción, la más alta de las cuatro:** **64 %** de viajeros usan AI al planificar o durante el
+  viaje; APAC es **2.ª del mundo** en entusiasmo y familiaridad (95 %, Booking.com). Del lado de la
+  oferta, **79 % de los profesionales ya la usa y 97 % planea hacerlo** (Expedia Group).
+- **Barreras medidas, que son de DATO y no de modelo:** **35 %** sistemas heredados e integración,
+  **34 %** descubribilidad en buscadores y plataformas de AI, **33 %** falta de contenido localizado.
+- **Actores:** **Trip.com** (señalada como de las plataformas más avanzadas del mundo en
+  experimentación con AI), **Booking.com**, **Expedia**, **HBX Group** (plataforma de ecosistema para
+  actores regionales) y las **superapps**: **Fliggy** publicó una *skill* enchufable que permite
+  incrustar reserva de viaje dentro de un agente.
+- 🔴 **REGULACIÓN: CERO norma específica de travel-AI devuelta por el canal.** Sólo la observación de
+  HBX de que **«la diversidad regulatoria, la infraestructura desigual y la adopción digital rápida
+  crean un entorno de alta presión»**. **Cero medido, no ausencia de norma:** una búsqueda por
+  jurisdicción (China, Singapur, Japón, India, Australia) es la siguiente, y esta pasada **no** la
+  corrió. **Queda escrito como hueco del método, no del territorio** — la 173 ya demostró que un
+  «hueco regulatorio» puede ser de la consulta.
+- 🥇 **Oportunidad:** el **33 % de contenido no localizado** y el **34 % de descubribilidad** son el
+  mismo encargo visto dos veces, y es de **datos**: catálogo multilingüe, entidades resueltas y
+  *feeds* que un agente pueda leer. **La superapp es el canal, y la `skill` de Fliggy es la prueba de
+  que el canal ya acepta enchufes.**
+
+### LATAM
+
+- **Adopción:** la región muestra **adopción avanzada de herramientas basadas en AI que afectan
+  directamente a cómo el viajero busca, compara, paga y prioriza experiencias** (travel2latam), con
+  una dependencia del buscador que acelera el descubrimiento por AI (Skift).
+- **Mercado:** **~93,7 M USD (2024) → ~372,6 M USD (2029)**, MarketsandMarkets — **[sin verificar]**,
+  por ser de casa de análisis.
+- 🥇 **Actores, y éste es el dato diferencial de la región: los GOBIERNOS van por delante.** **Perú**
+  afirma tener **el primer asistente conversacional de viaje oficial integrado en una plataforma
+  nacional de turismo de Sudamérica**; **Chile** ha incorporado asistencia AI a la *Chile Travel App*.
+  Del lado privado: **Rappi** (superapp con juego de travel: fidelización, personalización y AI) y
+  **Accor** (revenue management con AI en 5.800 propiedades).
+- 🔴 **REGULACIÓN: CERO.** El canal devuelve **únicamente material general o centrado en la UE**.
+  Nada sobre derecho de AI o de protección de datos latinoamericano con horizonte 2027 — **ni el
+  proyecto de ley de AI de Brasil ni la normativa mexicana de datos aparecen**. **Es el cero
+  regulatorio más claro de las cuatro regiones y se escribe como tal.**
+- 🥇 **Oportunidad:** **el sector público es el comprador.** Es la única región donde el canal nombra
+  asistentes oficiales ya desplegados, y un asistente de turismo nacional es exactamente el
+  encargo que combina dato abierto, multilingüismo y trazabilidad. 🔑 **Y nótese la asimetría con el
+  plano de código: toda la nominación 2 de la 187 —añadir español y portugués al reconocedor de
+  familias de licencia— sigue abierta, así que cualquier medición de licencias de repositorios
+  latinoamericanos de esta KB sigue sesgada hacia `UNKNOWN`.**
+
+## Pasada 188 (2027-01-02) — lectura cruzada de las cuatro regiones
+
+1. **Una sola región tiene una FECHA.** EMEA: agosto de 2027. Las otras tres devuelven cero norma
+   específica por **cuarta, tercera y tercera** vez respectivamente. **Para un *engagement*
+   multirregional eso significa que el diseño de cumplimiento se dimensiona por EMEA y se replica,
+   no al revés.**
+2. **La adopción va en sentido inverso a la regulación.** APAC 64 % y LATAM «avanzada» son las dos
+   con menos norma; EMEA 50 % es la más regulada; North America 33 % está en medio de las dos cosas.
+   **El riesgo regulatorio no está donde está el uso.**
+3. **Las tres barreras que declaran los operadores son de DATO, no de modelo** (sistemas heredados,
+   descubribilidad, contenido localizado; 35/34/33 % en APAC y 46/42/40 % en EMEA). **El encargo que
+   este mapa sostiene es de integración y de catálogo, no de un nuevo front de reserva** — que es lo
+   mismo que la 187 concluyó, **con la diferencia de que ahora hay dos regiones con los porcentajes
+   al lado**.
+4. 🔴 **Las 4 consultas regionales devolvieron prensa y CERO repositorios por 34.ª vez.** **Sirven
+   para este fichero y no para descubrir código** — lo que descubre código es el canal de artefacto
+   curado, medido esta pasada en **65,9 %** contra **0,0 %** del mandado.
+
+### 🔧 Higiene de esta pasada
+
+- **Cuatro `###` regionales** bajo un solo `## Oportunidades por región`, **`### Global` = 0**
+  (`grep -c '^### Global' intel/market.md`), **ninguna sección LATAM-only**.
+- **Toda cifra lleva su fuente**; la proyección de LATAM va marcada **[sin verificar]**.
+- **Los tres ceros regulatorios (North America, APAC, LATAM) se escriben explícitamente**, y el de
+  APAC se marca además como **hueco del MÉTODO** —falta la consulta por jurisdicción— y no del
+  territorio, porque la 173 ya demostró esa distinción.

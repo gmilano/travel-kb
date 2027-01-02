@@ -1,0 +1,102 @@
+fichero	linea	slug	publicado_ident	brazo_F	clase	celda	clase188	version_en_cuerpo
+agents/top.md	38	LetsFG/LetsFG	MIT	MIT	IGUAL	MIT + addendum comercial	IGUAL	None	
+agents/top.md	517	contentauth/c2pa-rs	MIT	MIT	IGUAL	MIT *o* Apache-2.0 (LICENSE-MIT 1083B + LICENSE-APACHE) — GitHub dice 	IGUAL	None	
+agents/top.md	815	BrasilNFe/brasilnfe-mcp	MIT	MIT	IGUAL	MIT (master/LICENSE)	IGUAL	None	
+agents/top.md	1032	openstr-protocol/protocol	Apache-2.0	Apache-2.0	IGUAL	⚠️ Apache-2.0 MODIFICADO (LICENSE, 9.761 B) — ver la trampa abajo	IGUAL	True	X.Y
+agents/top.md	3154	YONHKAN11/child-abduction-family-law-research	CC0-1.0	CC0-1.0	IGUAL	CC0 1.0 en 7 bytes (sin texto de cesión)	IGUAL	True	X.Y
+agents/top.md	4482	MikkoParkkola/trvl	PolyForm-NC	PolyForm-NC	IGUAL	⛔ PolyForm Noncommercial 1.0.0 · 4.623 B · sin ancla OSI · + COMMERCIA	IGUAL	None	
+agents/top.md	4588	tsegers/opendeco	MIT-0	MIT-0	IGUAL	✅ MIT-0 (*MIT No Attribution*) · 939 B · 772 ch · 744958847158 — la AP	IGUAL	None	
+agents/top.md	4764	0lucamarangon-qhse/green-claims-it	MIT	DOS-LICENCIAS	FAMILIA_DISTINTA	🔴 DOBLE: MIT (scripts/) + CC BY 4.0 (todo lo demás) — badge NOASSERTIO	FAMILIA_DISTINTA	None	
+agents/top.md	4886	gadec-uk/departures-board	CC-BY-NC-SA-4.0	CC-BY-NC-SA-4.0	IGUAL	🔴 CC BY-NC-SA 4.0 — LICENSE de 225 B, que es una referencia, no el tex	IGUAL	True	X.Y
+agents/top.md	5117	rmickel81/SES-Hospedajes-API	MIT	MULTI	FAMILIA_DISTINTA	MIT (LICENSE, 1.073 B, 5293204ef7ec) — insignia NOASSERTION	FAMILIA_DISTINTA	None	
+agents/top.md	5154	sfomuseum/go-bcbp	BSD	BSD	IGUAL	⚠️ BSD-3 con preámbulo propio, 1.689 B fb6682fc96ae — la API la badgea	IGUAL	None	
+agents/top.md	5235	LetsFG/LetsFG	MIT	MIT	IGUAL	MIT (blob, 2.173 B 529dd5bf343f); badge NOASSERTION	IGUAL	None	
+agents/top.md	5341	MikkoParkkola/trvl	PolyForm-NC	PolyForm-NC	IGUAL	🔴 PolyForm Noncommercial 1.0.0 (4.623 B, sha256₂₄ 26d46f7a8acabe04f413	IGUAL	None	
+agents/top.md	5486	LetsFG/LetsFG	MIT	MIT	IGUAL	⚠️ insignia NOASSERTION; blob 2.173 B / 529dd5bf343f = MIT + «COMMERCI	IGUAL	None	
+agents/top.md	5498	MikkoParkkola/trvl	PolyForm-NC	PolyForm-NC	IGUAL	🔴 insignia NOASSERTION; blob 4.623 B / 26d46f7a8aca = PolyForm Noncomm	IGUAL	None	
+agents/top.md	5671	aixm/browser	BSD	BSD	IGUAL	BSD-3-Clause ⚠️ insignia dice NOASSERTION	IGUAL	None	
+agents/top.md	5757	schwehr/libais	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (LICENSE 9.732 B) ⚠️ la API dice NOASSERTION	IGUAL	True	X.Y
+agents/top.md	5766	ibelinp/libaisdemod	MIT	MIT	IGUAL	MIT (1.072 B → 1.032 B / 7c9b48b52dec)	IGUAL	None	
+agents/top.md	5770	EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer	GPL-3.0	GPL-3.0	IGUAL	GPL-3.0-only (LICENSE 35.188 B) ⚠️ API dice NOASSERTION	IGUAL	True	X.Y
+agents/top.md	6023	LetsFG/LetsFG	MIT	MIT	IGUAL	MIT + addendum NO operativo (2.173 B / 328 pal.)	IGUAL	None	
+agents/top.md	7479	apljacob/travel-agent	CC-BY-NC-4.0	CC-BY-NC-4.0	IGUAL	⛔ CC-BY-NC-4.0 — NO COMERCIAL · 1.607 B · e21da67392f1 · main/LICENSE	IGUAL	True	X.Y
+agents/top.md	8950	LetsFG/LetsFG	MIT	MIT	IGUAL	MIT · LICENSE 2.173 B — 🔴 y 1.095 B de ellos NO son la MIT	IGUAL	None	
+agents/top.md	9303	LetsFG/LetsFG	MIT	MIT	IGUAL	MIT (los 3 canales de acuerdo)	IGUAL	None	
+agents/top.md	11094	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0	IGUAL	True	X.Y
+repos/foundations.md	20	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0	IGUAL	True	version X
+repos/foundations.md	109	wiedehopf/tar1090	GPL-2.0	GPL-2.0	IGUAL	GPL-2.0-or-later (18339B)	IGUAL	True	version X
+repos/foundations.md	111	wiedehopf/readsb	GPL-3.0	GPL-3.0	IGUAL	GPL-3.0-or-later (2155B, remite a COPYING)	IGUAL	True	vX
+repos/foundations.md	328	MobilityData/gbfs	CC-BY-3.0	CC-BY-3.0	IGUAL	CC BY 3.0 (LICENSE, 19467B)	IGUAL	True	X.Y
+repos/foundations.md	424	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (LICENSE, 11327B)	IGUAL	True	X.Y
+repos/foundations.md	427	OneBusAway/onebusaway-gtfs-modules	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 por referencia (LICENSE.txt, 547B)	IGUAL	True	X.Y
+repos/foundations.md	653	majidkabir/Sootcase	PolyForm-NC	PolyForm-NC	IGUAL	PolyForm Noncommercial 1.0.0	IGUAL	None	
+repos/foundations.md	654	majidkabir/Carbonara	PolyForm-NC	PolyForm-NC	IGUAL	PolyForm Noncommercial 1.0.0	IGUAL	None	
+repos/foundations.md	743	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0-or-later	IGUAL	True	version X
+repos/foundations.md	744	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0	IGUAL	True	X.Y
+repos/foundations.md	746	TaskarCenterAtUW/AccessMap	GPL-3.0	GPL-3.0	IGUAL	GPL-3.0-or-later (archivo; GitHub: NOASSERTION)	IGUAL	True	version X
+repos/foundations.md	841	contentauth/c2pa-rs	MIT	MIT	IGUAL	MIT *o* Apache-2.0 (LICENSE-MIT 1083B + LICENSE-APACHE)	IGUAL	None	
+repos/foundations.md	1302	phax/phive-rules	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (master/LICENSE)	IGUAL	True	X.Y
+repos/foundations.md	1304	TadaSoftware/PyNFe	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0	IGUAL	True	version X
+repos/foundations.md	1494	openstr-protocol/protocol	Apache-2.0	Apache-2.0	IGUAL	⚠️ Apache-2.0 modificado (9.761 B, 12 bloques difieren, sin APPENDIX, 	IGUAL	True	X.Y
+repos/foundations.md	1500	backmarket-oss/dac7	Apache-2.0	DOS-LICENCIAS	FAMILIA_DISTINTA	Apache-2.0 (CLI) + Etalab-2.0 (esquemas y ejemplos)	FAMILIA_DISTINTA	None	
+repos/foundations.md	1670	ledgersmb/LedgerSMB	GPL-2.0	GPL-2.0	IGUAL	GPL-2.0-or-later (12337 B, «Version 2, June 1991») — la API decía NOAS	IGUAL	True	version X
+repos/foundations.md	1678	ledger/ledger	BSD	BSD	IGUAL	BSD-3-Clause (1491 B; tercera cláusula de no-endoso presente) — la API	IGUAL	None	
+repos/foundations.md	2014	sansastra/Anomaly-Detection	MIT	MIT	IGUAL	MIT	IGUAL	None	
+repos/foundations.md	3202	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 — GitHub dice NOASSERTION; el archivo (43 529 B) dice literal	IGUAL	True	version X
+repos/foundations.md	3204	medusajs/medusa	MIT	MIT	IGUAL	MIT real, 1075 B, f792b19e548b — GitHub dice NOASSERTION	IGUAL	None	
+repos/foundations.md	3662	HL7/fhir-ips	CC0	CC0-1.0	F_MAS_PRECISO	CC0 nombrado EN PROSA — 167 B, sha 4bbeba0e466d. Re-medido a ciegas es	VERSION_NO_EN_EL_CUERPO	False	NINGUNA
+repos/foundations.md	3878	HL7/davinci-pas	CC0	CC0-1.0	F_MAS_PRECISO	CC0 — «Creative Commons *No Rights Reserved*» (167 B, 4bbeba0e466d). G	VERSION_NO_EN_EL_CUERPO	False	NINGUNA
+repos/foundations.md	4085	legalize-dev/legalize-eu	MIT	MIT	IGUAL	NOASSERTION en el badge; el LICENSE reparte en tres: pipeline MIT, tex	IGUAL	None	
+repos/foundations.md	4495	tsegers/opendeco	MIT-0	MIT-0	IGUAL	✅ MIT-0 · 939 B · 772 ch · 744958847158	IGUAL	None	
+repos/foundations.md	4589	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0-or-later — dev-2.x/LICENSE 2.195 B, badge NOASSERTION	IGUAL	True	version X
+repos/foundations.md	4849	swlines/CIFReader	CC-BY-SA-3.0	POR-FICHERO	FAMILIA_DISTINTA	🥇 DOBLE, EN UN SOLO FICHERO: LICENCE de 32.607 B cuyas 4 primeras líne	FAMILIA_DISTINTA	None	
+repos/foundations.md	4853	realtimetrains/nr-reference-data	CC-BY-4.0	CC-BY-4.0	IGUAL	CC BY 4.0 — LICENSE 14.526 B, texto íntegro y fiel (badge: NOASSERTION	IGUAL	True	X.Y
+repos/foundations.md	5168	sfomuseum/go-bcbp	BSD	BSD	IGUAL	BSD-3 con preámbulo, 1.689 B fb6682fc96ae	IGUAL	None	
+repos/foundations.md	5261	MobilityData/gbfs	CC-BY-3.0	CC-BY-3.0	IGUAL	CC BY 3.0, 19.467 B e6bc9e9c4747	IGUAL	True	X.Y
+repos/foundations.md	5552	MobilityData/gbfs	CC-BY-3.0	CC-BY-3.0	IGUAL	CC-BY-3.0 leída por bytes (19.467 B / e6bc9e9c4747)	IGUAL	True	X.Y
+repos/foundations.md	5617	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0	IGUAL	True	X.Y
+repos/foundations.md	5633	wiedehopf/readsb	GPL-3.0	GPL-3.0	IGUAL	GPL-3.0 — COPYING 35.149 B / 3972dc9744f6	IGUAL	True	vX
+repos/foundations.md	5676	hsdn/metar-taf	GPL-3.0	GPL-3.0	IGUAL	🔴 GPL-3.0-or-later (aviso corto, 731 B / 1d16945d2826) — insignia NOAS	IGUAL	True	version X
+repos/foundations.md	5687	mgoberfield/GIFTs	GPL-3.0	GPL-3.0	IGUAL	🔴 GPL-3.0 texto completo (32.473 B / 1b3782ccad7b) — insignia NOASSERT	IGUAL	True	version X
+repos/foundations.md	5688	moryakovdv/iwxxmConverter	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (9.158 B / 7406c86c7a8e, sin apéndice)	IGUAL	True	X.Y
+repos/foundations.md	6747	nick-knowles/NeTEx-XML	GPL-3.0	GPL-3.0	IGUAL	GPL-3.0 de CEN (32.557 B, e6291d7c4a87)	IGUAL	True	X.Y
+repos/foundations.md	6957	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (11.327 B vía master:LICENSE)	IGUAL	True	X.Y
+repos/foundations.md	7165	MobilityData/gbfs	CC-BY-3.0	CC-BY-3.0	IGUAL	🥇 CC-BY-3.0 — *corregido desde «fichero sin concesión legible»*	IGUAL	True	X.Y
+repos/foundations.md	7168	mgoberfield/GIFTs	GPL-3.0	GPL-3.0	IGUAL	🥇 GPL-3.0-or-later (LICENSE.md, AVISO) + GPL-3.0 (COPYING) — *corregid	IGUAL	True	version X
+repos/foundations.md	8296	OneBusAway/onebusaway-gtfs-realtime-from-siri-cli	Apache-2.0	Apache-2.0	IGUAL	✅ Apache-2.0 🔴 *(API: NOASSERTION)*	IGUAL	True	X.Y
+repos/foundations.md	8335	SebAlbert/osm2railML	GPL-3.0	GPL-3.0	IGUAL	🔴 GPL-3.0 *(la API dice NOASSERTION)*	IGUAL	True	X.Y
+repos/foundations.md	11564	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (11.327 B, 4ca8bf86d222, medido 2026-12-31)	IGUAL	True	X.Y
+repos/foundations.md	11997	entur/osm-to-netex	EUPL-1.2	EUPL-1.2	IGUAL	EUPL-1.2 (leída)	IGUAL	True	X.Y
+repos/foundations.md	13012	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 — *«Odoo is published under the GNU LESSER GENERAL PUBLIC LIC	IGUAL	True	version X
+repos/foundations.md	13013	entur/osm-to-netex	EUPL-1.2	EUPL-1.2	IGUAL	EUPL-1.2 — *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»*, 13.793 B	IGUAL	True	X.Y
+repos/foundations.md	13014	OpenTripPlanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	MULTI: LGPL-3.0 + Apache-2.0 + LGPL-2.1, un solo fichero de 2.195 B	IGUAL	True	version X
+repos/foundations.md	13361	Abrechen2/TravStats	AGPL-3.0	AGPL-3.0	IGUAL	AGPL-3.0	IGUAL	True	version X
+verticals/solutions.md	20	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 (leído del LICENSE; GitHub reporta NOASSERTION)	IGUAL	True	version X
+verticals/solutions.md	174	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0	IGUAL	True	version X
+verticals/solutions.md	256	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0-or-later	IGUAL	True	version X
+verticals/solutions.md	666	ledgersmb/LedgerSMB	GPL-2.0	GPL-2.0	IGUAL	GPL-2.0-or-later	IGUAL	True	version X
+verticals/solutions.md	1351	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 (no MIT)	IGUAL	True	version X
+verticals/solutions.md	2009	openmrs/openmrs-core	MPL-2.0	MPL-2.0	IGUAL	MPL-2.0 (no NOASSERTION: ver modo 45.º)	IGUAL	True	X.Y
+verticals/solutions.md	2029	openmrs/openmrs-core	MPL-2.0	MPL-2.0	IGUAL	⚠️ MPL-2.0 + APÉNDICE DE RESPONSABILIDAD CLÍNICA — 18.199 B, sha cdac4	IGUAL	True	X.Y
+verticals/solutions.md	2030	Bahmni/openmrs-module-bahmniapps	MPL-2.0	MPL-2.0	IGUAL	⚠️ MPL-2.0 + apéndice — 18.072 B, sha 067a5a52a4f3. API: NOASSERTION	IGUAL	True	X.Y
+verticals/solutions.md	2219	openimis/openimis-dist_dkr	AGPL-3.0	ACUERDO-CLICK	FAMILIA_DISTINTA	⚠️ AGPL-3.0 + CLÁUSULA DE LEY Y FORO AÑADIDA — LICENSE.md, 1.852 B, aa	FAMILIA_DISTINTA	None	
+verticals/solutions.md	2240	openmrs/openmrs-core	MPL-2.0	MPL-2.0	IGUAL	MPL-2.0 (18.199 B, cdac49b80fab)	IGUAL	True	X.Y
+verticals/solutions.md	2241	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 (ya registrado por esta KB)	IGUAL	True	version X
+verticals/solutions.md	2266	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 (ya registrada por esta KB)	IGUAL	True	version X
+verticals/solutions.md	2667	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0-or-later + atribución Apache-2.0 heredada (2.195 B, badge NOA	IGUAL	True	version X
+verticals/solutions.md	3087	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	🔴 LGPL-3.0 leída (insignia NOASSERTION) · 43.529 B · abc09dad5f84	IGUAL	True	version X
+verticals/solutions.md	3088	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	🔴 LGPL-3.0 leída (insignia NOASSERTION) · 2.195 B · c06d1c949652	IGUAL	True	version X
+verticals/solutions.md	3186	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 (núcleo)	IGUAL	True	version X
+verticals/solutions.md	3222	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 (núcleo)	IGUAL	True	version X
+verticals/solutions.md	3224	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	🔴 LGPL-3.0 leída por bytes (insignia: NOASSERTION)	IGUAL	True	version X
+verticals/solutions.md	3316	mgoberfield/GIFTs	GPL-3.0	GPL-3.0	IGUAL	🔴 GPL-3.0 (32.473 B / 1b3782ccad7b)	IGUAL	True	version X
+verticals/solutions.md	3317	moryakovdv/iwxxmConverter	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (9.158 B / 7406c86c7a8e)	IGUAL	True	X.Y
+verticals/solutions.md	3394	opentripplanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	LGPL-3.0 ⚠️ insignia NOASSERTION	IGUAL	True	version X
+verticals/solutions.md	4167	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0	IGUAL	True	X.Y
+verticals/solutions.md	5919	medusajs/medusa	MIT	MIT	IGUAL	MIT	IGUAL	None	
+verticals/solutions.md	6904	MobilityData/gtfs-validator	Apache-2.0	Apache-2.0	IGUAL	Apache-2.0 (11.327 B, 4ca8bf86d222, medido 2026-12-31)	IGUAL	True	X.Y
+verticals/solutions.md	7916	odoo/odoo	LGPL-3.0	LGPL-3.0	IGUAL	✅ LGPL-3.0 (cabecera explícita)	IGUAL	True	version X
+verticals/solutions.md	7917	OpenTripPlanner/OpenTripPlanner	LGPL-3.0	LGPL-3.0	IGUAL	⚠️ MULTI: LGPL-3.0 + Apache-2.0 + LGPL-2.1 en el mismo fichero	IGUAL	True	version X
+verticals/solutions.md	7918	openmrs/openmrs-core	MPL-2.0	MPL-2.0	IGUAL	✅ MPL-2.0 (confirmada en cabecera)	IGUAL	True	X.Y
+verticals/solutions.md	7919	entur/osm-to-netex	EUPL-1.2	EUPL-1.2	IGUAL	✅ EUPL-1.2 (confirmada)	IGUAL	True	X.Y
+verticals/solutions.md	7921	swlines/CIFReader	GPL-3.0	POR-FICHERO	FAMILIA_DISTINTA	⚠️ GPL-3.0 salvo ficheros listados; las excepciones (locations/allStat	FAMILIA_DISTINTA	None	

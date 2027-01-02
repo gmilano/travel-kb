@@ -25199,3 +25199,218 @@ sirviendo ficheros por `raw`, así que nada falla de forma visible.
 
 **Piezas:** `compose/code/p187-canales/candidatos_A187.txt`, `candidatos_B187.txt`, `nuevos_B187.txt`,
 `descuentos_B187.txt`, `audita_B187.tsv`, `concesiones187.tsv`.
+
+---
+
+> **Serie de ruido #438.** Pasada 188 (2027-01-02). Sobre sellado en `46d2834`.
+
+## Patrón 473 — Una concesión puede llevar la PRIMERA FRASE de MIT y negar la redistribución entera: la FAMILIA no es el PERMISO
+
+**El caso, medido:** `open-ndc/ndc-java-sdk` (SDK Java del estándar NDC de IATA). `LICENSE.md`,
+1.224 B, sha `f257c1fb250f`. Abre con *«Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software…»* —**la frase con la que todo clasificador del mundo reconoce
+MIT**— y sigue con *«to use the Software **for the purpose of interacting with IATA's NDC API
+sandboxes** … for the **above-stated purpose only**»* y *«no permission is granted to any person to
+**publish, distribute, sublicense, and/or sell** copies of the Software in any context, without the
+prior written approval of IATA»*.
+
+**Medido sobre el clasificador de esta KB:** `clasifica185f.clasifica()` devuelve **`MIT`**.
+
+1. **Un clasificador de familia casa el PREÁMBULO.** Todos los de esta KB, y el de GitHub, y el de
+   cualquiera que los copie.
+2. **El permiso vive en el PREDICADO, no en el preámbulo.** Los verbos que importan son
+   `use / copy / modify / merge / publish / distribute / sublicense / sell`, y lo que importa es
+   **cuáles faltan y qué los acota**.
+3. **Por eso la prueba no es «¿qué familia?» sino «¿qué verbos concede y bajo qué condición?»**
+   ⇒ `Receta P188-3`.
+4. 🔴 **Y el riesgo es asimétrico:** un falso PERMISIVO se publica, se compone y llega al entregable
+   del cliente; un falso RESTRICTIVO sólo cuesta una consulta a legales. **Este patrón existe para el
+   primero.**
+
+## Patrón 474 — Un número publicado como «la población» se midió sobre el árbol ANTERIOR al commit que lo publica
+
+**El caso, medido tres veces hoy con el MISMO instrumento** (`censo_cc187.py`, sin tocar una línea,
+sobre tres árboles materializados con `git archive`):
+
+| Árbol | Patrón 184 | Patrón 186 | **Patrón 187** |
+|---|---:|---:|---:|
+| `ec79e5f^` — **antes** del contenido de la 187 | 172 | 198 | **191** |
+| `ec79e5f` — **con** el contenido de la 187 | 179 | 206 | **198** |
+| `HEAD` (`96f67b1`, + el cuaderno) | 179 | 206 | **198** |
+
+**El cuaderno de la 187 publicó 191.** Es **exacto para el árbol que midió** —`ec79e5f^`— y **está
+7 celdas por debajo del árbol que la propia pasada dejó**. Las 7 son **4 en `agents/top.md` y 3 en
+`repos/foundations.md`**, todas `CC0`/`CC0-1.0`, todas escritas por esa misma pasada.
+**Y el cuaderno no añadió ninguna: la deriva es del CONTENIDO, no de la puntuación.**
+
+1. **Todo instrumento que barre el repositorio se corre ANTES de escribir**, porque para escribir hay
+   que haber medido. **Luego el número publicado es siempre el de ANTES.**
+2. **La serie `172 → 174 → 190 → 191` no era un anidamiento de errores del patrón.** Al menos el
+   último número era correcto. **Lo que faltaba era el ÁRBOL al lado del número.**
+3. **Regla:** un recuento sobre el propio repositorio **se publica con el commit sobre el que se
+   midió**, o no se publica. `censo CC = 191 @ ec79e5f^` es un dato; `censo CC = 191` es una
+   afirmación que caduca en el mismo commit que la enuncia.
+4. 🔑 **Y el corolario incómodo: ninguna pasada puede publicar la población que deja.** Sólo puede
+   publicar la que heredó, más una predicción de cuántas va a añadir. **La 188 añade 2 celdas `CC0`
+   citando a `HL7/fhir-ips` y `HL7/davinci-pas` en `agents/top.md`, y lo dice aquí.**
+
+## Patrón 475 — La identidad de HEAD prueba MISMO CONTENIDO, no MISMO REPOSITORIO
+
+`Receta P187-3` descuenta alias por identidad de HEAD y distingue forks por HEAD **distinto**. Lo
+segundo es válido; lo primero tiene un punto ciego: **un fork que nunca ha divergido tiene el mismo
+HEAD que su origen.**
+
+**El caso:** `open-ndc/ndc-java-sdk` y `xurde/ndc-java-sdk` comparten HEAD `f983d444986d`.
+`xurde` tiene **3★, 14 forks, último push 2015-10-18**; `open-ndc` **persiste fuera del índice de
+búsqueda (3/3 intentos)** y no tiene cifras comparables. **El resultado de búsqueda que trajo el par
+llamaba a `xurde` «un fork».**
+
+1. **HEAD igual ⇒ mismo árbol de commits. No ⇒ mismo repositorio.**
+2. **El test que lo resolvería es `parent`/`fork` de `gh api repos/{slug}`, y es HTTP 403 en este
+   entorno** (21.ª pasada). **Un test inalcanzable se declara; no se sustituye por el que sí corre.**
+3. **Mientras no se pueda distinguir, DESCUENTA** — es la opción conservadora para un recuento de
+   «nuevos» — **y NOMBRA la ambigüedad en la misma línea.** Un descuento silencioso y un descuento
+   explicado producen el mismo número y distinta KB.
+
+## Patrón 476 — Un censo con clave SENSIBLE A MAYÚSCULAS re-descubre lo que ya tiene
+
+**El caso:** el canal devolvió `Njoguu/loyalty-program-api`. `grep -rl` sensible: **0 ficheros**.
+`grep -ril`: **4 citas** en `agents/top.md` y `repos/foundations.md`, escritas como
+`njoguu/loyalty-program-api`.
+
+1. **Los propietarios de GitHub son insensibles a mayúsculas para RESOLVER y sensibles para
+   MOSTRAR.** La URL publicada funciona; la cadena no casa.
+2. **Toda comprobación de pertenencia al censo va con `-i`.** Sin eso, el canal «descubre»
+   periódicamente repositorios que la KB lleva pasadas citando, **y el falso hallazgo llega con la
+   licencia verificada al lado, que es lo que lo hace creíble**.
+3. **Y al revés:** una celda publicada con el propietario mal capitalizado **no es un error de enlace
+   pero sí de dato** — cualquiera que cruce esta KB con otra por el slug pierde esas filas.
+
+## Patrón 477 — Dos grafías cubren el 97 % y dan el veredicto AL REVÉS
+
+Medido sobre las **68** celdas `IGUAL` cuyo identificador lleva versión:
+
+| Grafía de la versión en el cuerpo | celdas |
+|---|---:|
+| `X.Y` (*«Version 2.0»*, *«3.0»*) | 35 |
+| `version X` (*«either version 3 of the License»*) | 31 |
+| **`vX`** (*«the GPL, v3 or any later version»*) | **2** |
+
+1. **35 + 31 = 66 de 68 = 97,1 %.** Una regla con esas dos grafías **parece** completa.
+2. **Las 2 que faltan eran exactamente las que decidían el veredicto de `188-P2`:** con tres grafías
+   la clase marcó 4 celdas y la cota salió **REFUTADA**; con cinco marcó 2 y salió **ACIERTO**.
+3. 🔑 **La cobertura de una sonda y su utilidad no son la misma magnitud.** Un 97 % de cobertura puede
+   contener el 100 % de los casos en disputa, porque **los casos raros son raros precisamente por
+   estar escritos de forma rara.**
+4. **Regla operativa:** cuando una sonda de grafías alimenta un veredicto, **se publica el reparto por
+   grafía**. Si la grafía minoritaria tiene ≤ 3 casos, **ésos son el hallazgo**, no el resto.
+
+## Patrón 478 — HTTP 422 y `total_count: 0` son DOS estados del índice, y la firma de renombrado los cuenta como uno
+
+La firma de la 187 es *«`raw` 200 **Y** `search/repositories` con `repo:<slug>` = HTTP 422 **o**
+`total_count` 0»*. **Son dos respuestas distintas:**
+
+| Respuesta | Qué dice literalmente |
+|---|---|
+| **HTTP 422** | *«the listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them»* — **el repositorio no es buscable** |
+| **`total_count: 0`** | la consulta es sintácticamente válida y **no casa nada** |
+
+Medido sobre los 4 candidatos publicables que disparan, **3 intentos cada uno** (`187-D3`):
+`beaujeant/ePassportViewer` **422/422/422**; `sash-ko/RevPy`, `noewe/awesome-gis` y
+`open-ndc/ndc-java-sdk` **0/0/0**. **Los dos estados PERSISTEN y no significan lo mismo.**
+**Mientras la firma los sume, «no indexado» tapa dos causas y el recuento de renombrados arrastra
+las dos.** ⇒ la 189 debería separarlos antes de volver a contar sucesores.
+
+## Receta P188-1 — Adjudicar IDENTIFICADOR contra PROSA por regla escrita, no caso a caso
+
+**Problema:** cuatro pasadas adjudicaron a mano las celdas frontera del censo CC y cada una publicó
+un número distinto como «la población».
+
+1. **Escribe el vocabulario CERRADO antes de mirar ninguna celda:** familia `{CC0, CC BY}` +
+   elementos `{NC, SA, ND}` + versión + jurisdicción o nombre largo `{IGO, Unported, Universal}`.
+2. **La regla:** es IDENTIFICADOR si el contenido ENTERO de la celda está en ese vocabulario, en
+   cualquiera de sus grafías **oficiales**; es PROSA si arrastra **un solo** token de fuera — una
+   anotación (`anotada`), un recuento de bytes, un sha, un fichero, una conjunción o preposición.
+3. **Aplícala a las celdas ya adjudicadas a mano y cuenta los desacuerdos.** Medido
+   (`compose/code/p188-censo/regla188.py`): **9 de 9 reproducidas**, y **los dos desacuerdos con el
+   juicio humano caen del lado del patrón**:
+   - `CC0 1.0 Universal` — la 186 lo llamó prosa *«declarándolo caso frontera»*. **Es el nombre
+     OFICIAL de CC0-1.0** ⇒ identificador. El patrón 187 lo **ACEPTA**: tenía razón.
+   - `CC-BY-SA-3.0 anotada` — la 187 lo llamó *«rechazada que NO es prosa (fallo opuesto)»*.
+     **Arrastra `anotada`** ⇒ prosa. El patrón 187 lo **RECHAZA**: tenía razón.
+4. 🔑 **Conclusión que dos pasadas publicaron al revés: el patrón acertaba en las nueve, y era el
+   conjunto de prueba adjudicado a mano el que estaba mal, dos veces.** **Un conjunto de prueba
+   hecho a mano es un instrumento más, y hay que auditarlo como tal.**
+
+## Receta P188-2 — Sondar la existencia de un wiki por su TRANSPORTE, no por grafías de página
+
+**Problema:** `187-P5` barrió 62 slugs por 4 grafías de página de inicio vía `raw` y encontró 4 wikis.
+
+1. **Pregunta al transporte:** `git ls-remote https://github.com/<slug>.wiki.git HEAD`. Si resuelve,
+   el wiki existe, **sin saber cómo se llama su página de inicio**.
+2. **Si existe, CLÓNALO** (`git clone --depth 1 …wiki.git`) y **lee sus páginas por su nombre REAL**
+   con `git ls-files`. Es lo único que elimina el supuesto sobre la grafía.
+3. **Pon los controles POSITIVOS en la misma corrida** (`89-D2`): `odoo/odoo` ✅ y
+   `dcm4che/dcm4chee-arc-light` ✅ devolvieron wiki; **`Kamra-PMS/kamra-pms`, el caso que fundó la
+   nominación, no tiene wiki por NINGUNO de los dos transportes** — confirmado por tercera vez.
+4. **Medido: 5 wikis de 62 por transporte contra 4 por grafías.** El sub-conteo existe y **es de UNO**
+   (25 % relativo). El que faltaba es **`edifabric/edifabric-examples-edifact`**, cuyo wiki contiene
+   `Home.md` y **cuyo `raw.githubusercontent.com/wiki/<slug>/Home.md` devuelve 404**.
+   🔑 **La misma página, presente en el repositorio del wiki, es 404 por `raw` y 200 por git: el
+   espejo `raw` no sirve todos los wikis.**
+5. **Y el filtro de declaración necesita CONTEXTO, no sólo frontera de palabra** (`187-D4` en traje
+   nuevo): el único positivo del barrido fue la palabra `proprietary` en el wiki de
+   `dcm4chee-arc-light`, **usada como TEXTO DE UN ENLACE a una issue de GitHub** dentro de una tabla
+   de coerción de atributos DICOM. **Frontera de palabra perfecta; declaración de licencia, ninguna.**
+   ⇒ **0 de 5 declaran licencia ausente del repositorio. Canal CERRADO con número.**
+
+## Receta P188-3 — Leer el ALCANCE del permiso, no la familia
+
+1. **Extrae los verbos concedidos** del cuerpo: `use`, `copy`, `modify`, `merge`, `publish`,
+   `distribute`, `sublicense`, `sell`. **MIT los concede los ocho.**
+2. **Busca acotaciones del OBJETO:** `for the purpose of …`, `for the above-stated purpose only`,
+   `solely`, `internal use`, `evaluation`. **Una sola de ellas convierte la licencia en otra cosa.**
+3. **Busca negaciones explícitas:** `no permission is granted`, `may not`, `without the prior
+   written approval`. En `open-ndc/ndc-java-sdk` la negación alcanza a **publish, distribute,
+   sublicense y sell** — **cuatro de los ocho verbos de MIT**.
+4. **Cuenta las CLÁUSULAS NUMERADAS cuando la familia es BSD:** `grep -cE '^\s+[0-9]\.'`.
+   `ariadnext/wzmrtd` devuelve **4**, y la tercera es la cláusula de reconocimiento
+   (*«must include the following acknowledgment: "This product includes wzMRTD software"»*) ⇒
+   **BSD-4-Clause, incompatible con GPL y con una obligación que viaja a la documentación del
+   producto final**. El brazo F y el espejo de Gitee dicen **3-Clause**.
+5. **Y comprueba que el fichero CONCEDE algo:** `knapply/maritime` envía un `LICENSE` de **42 bytes**
+   cuyo contenido íntegro es `YEAR: 2020` / `COPYRIGHT HOLDER: Brendan Knapp` — **el fichero de
+   parámetros de una plantilla de GitHub**. **Sin verbo de permiso no hay licencia**, por mucho que el
+   fichero se llame `LICENSE`. **Primera confirmación independiente en `travel` del hallazgo de
+   `retail` 89.**
+
+**Piezas:** `compose/code/p188-canales/cuerpos/` (16 cuerpos), `concesiones188.tsv`,
+`metricas188.tsv`, `reprueba_pub188.tsv`.
+
+## Receta P188-4 — Cambiar de motor de ruteo sin tocar el agente
+
+**Problema:** cada receta de esta KB enchufa un motor concreto (`valhalla`, `graphhopper`,
+`openrouteservice`, `OpenTripPlanner`) y el agente queda atado a su API.
+
+```
+[Agente / MCP server]
+        ↓  una sola interfaz
+[wybert/georouting]            MIT (LICENSE 1.068 B, sha 595b5687219b, 112★)
+        ↓  backends intercambiables
+[OSRM · Valhalla · GraphHopper · Google]   BSD-2 · MIT · Apache-2.0 · comercial
+        ↓
+salida a GeoDataFrame  ->  directo a la capa geoespacial de la receta
+```
+
+1. **Envuelve una vez.** `georouting` expone matriz de tiempos y rutas con una firma única sobre los
+   cuatro *backends*, y devuelve `GeoDataFrame`, que es lo que consume el resto del stack.
+2. **Elige el *backend* por LICENCIA y por DATO, no por API**, porque la API ya es la misma: Valhalla
+   (**MIT**) y OSRM (**BSD-2**) son los permisivos; `openrouteservice` es **LGPL-3.0**; Google es
+   comercial. ⚖️ **Y la obligación de ODbL de OpenStreetMap viaja con el DATO en los tres primeros,
+   no con el código** — atribución en el producto y publicación de la base derivada si se
+   redistribuye.
+3. **El punto exacto donde se enchufa:** el *tool* de ruteo del MCP server llama a `georouting`, no al
+   motor. Cambiar de motor en un *engagement* pasa a ser un parámetro de configuración.
+4. 🔴 **Límite declarado: `georouting` persiste fuera del índice de búsqueda** y su último push es
+   **2025-12-17**; la licencia está **leída del cuerpo**, no del badge. **112★ y un año sin tocar: se
+   recomienda envolverlo o vendorizarlo, no depender de su mantenimiento.**

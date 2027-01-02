@@ -8139,3 +8139,39 @@ Respaldo: el cuerpo dice *«GNU Lesser General Public License … either version
 **Es 1 de las 9 celdas discrepantes; las otras 8 se dejaron como estaban** y el porqué está en
 `agents/top.md` de esta pasada. 🔑 **Una pasada que mide «no escribir 8» y escribe 1 ha hecho el
 trabajo; una que escribe 9 habría destruido información con dos controles verdes al lado.**
+
+---
+
+## 2027-01-02 — pasada 188: 🥇 **Tres plataformas nuevas, y la de revenue management que el vertical no tiene**
+
+> **Serie de ruido #435.** Canal B, 12 consultas. Licencias **leídas del cuerpo**; estrellas y
+> `pushed_at` por `search/repositories`, o **`n/d`** si el repo persiste fuera del índice (`187-D3`).
+
+| Plataforma | Repo | Licencia (verificada) | Stars | Stack | Caso de uso |
+|------------|------|----------------------|-------|-------|-------------|
+| **POS2** | [`satisfecho/pos`](https://github.com/satisfecho/pos) | 🔴 **AGPL-3.0** (`LICENSE`, 34.522 B, sha `8486a10c4393`, texto literal) | **78** | multi-tenant, tiempo real | POS de restauración **con reservas**: gestión de reservas por el personal, página pública de reserva y lista de espera. **Es lo más cercano a un «PMS de F&B» open source que ha encontrado esta KB.** ⚠️ **AGPL-3.0: si se ofrece como servicio al cliente, el fuente modificado se publica.** Push **2027-01-02** — vivo hoy |
+| **RevPy** | [`sash-ko/RevPy`](https://github.com/sash-ko/RevPy) | **MIT** (`LICENSE`, 1.070 B, sha `4f24e39fee70`) | **n/d** (fuera del índice, PERSISTE 3/3) | Python | Caja de herramientas de **revenue management**: EMSR-a/b, estimación de demanda, control de cupos. Viene del mundo aéreo, se aplica igual al inventario hotelero. **MIT: se puede incorporar a un producto cerrado sin obligación** |
+| **Hotel Management Platform** | [`harrievincent-dev/hotel-management-platform`](https://github.com/harrievincent-dev/hotel-management-platform) | **MIT** (`LICENSE`, 1.077 B, sha `7543f0ed2b3c`) | **0** | multi-tenant | Se describe como PMS multi-tenant con motor de precios dinámicos. 🔴 **0★ y su README afirma «+18 % de ingresos» sin un solo dato.** **Se nombra y NO se recomienda:** la licencia es correcta y la evidencia de producto no existe |
+
+🔑 **El hueco medido, que es el hallazgo del fichero:** la consulta *«open source hotel revenue
+management pricing engine github»* devolvió **cuatro productos comerciales y ningún sistema open
+source de revenue management hotelero**. `RevPy` (aéreo, MIT) es lo único incorporable, y lleva
+**sin push desde antes de que existiera esta KB**. **Para un *engagement* de revenue management
+hotelero hay que construir sobre `RevPy` o desde cero: no hay `Odoo` de este plano, y conviene
+decirlo antes de que un cliente lo pregunte.**
+
+### 🔴 Lo que el canal prometió y el cuerpo negó, en este plano
+
+- **`alphabit-technology/erpnext-restaurant`** — el canal lo dio por **GPL-3.0** con ~106★. **No
+  tiene fichero de concesión tras 27 sondas (9 grafías × 3 ramas).** El módulo de restauración de
+  ERPNext hereda de su *host*, pero **la herencia no es una concesión escrita** y un *engagement* no
+  se apoya en una herencia sin fichero. **Nombrado y fuera de la tabla.**
+- **`miladsade96/cabinly`** (gestión de alquiler de cabañas) — **sin concesión tras 27 sondas.**
+- **`lemonyte/ferry-planner`** — el canal lo dio por **MIT**; **sin concesión tras 27 sondas.**
+
+### Padding rechazado por escrito, 3.ª pasada consecutiva
+
+`bittricky/rentals` (*work in progress* declarado por su propio índice), `abkux/restr` (*«pushed the
+code till schema. Not completed yet»*, textual), `vladbrok/donut-pos` (POS sin reservas: no es del
+vertical), `juhani-o/stationtimetable`, `mre/trips` y `tg12/phantomtide` (ya censado).
+🔑 **Seis repos que existen, resuelven y algunos llevan licencia. Siguen siendo relleno.**

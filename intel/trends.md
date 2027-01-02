@@ -35949,3 +35949,234 @@ consecuencia de producto de esta pasada.**
    **Y por `187-D3`: toda sonda de red que alimente un recuento se REPITE antes de contar.**
    **Y por `187-D1`: para cambiar una variable de un instrumento, se EDITA el instrumento, no se
    reescribe su recorrido.**
+
+---
+
+## Añadido 2027-01-02 (pasada 188) — **El 87 % de «ruido de red» de la 187 no era red: era el instrumento contando sus propios errores de API como disparos. Con 600 slugs y la distinción error/422, los disparos bajan a 9 y PERSISTEN los nueve.**
+
+> **Serie de ruido #437.** Sobre sellado en `46d2834` antes de la primera `WebSearch`.
+> **Resultado: 4 ACIERTO / 2 REFUTADA.** Las dos refutadas son las que enseñan.
+
+### 1. 🔴🔴🔴 `188-D4` — el hallazgo más caro, y acusa al instrumento de la pasada anterior
+
+`barre187.sh` resolvía la pata de búsqueda así:
+
+```bash
+t=$(gh api -X GET search/repositories -f q="repo:$s" --jq '.total_count' 2>/dev/null)
+if [ -z "$t" ]; then t=422; fi          # <-- AQUI
+```
+
+**Un `gh api` cortado por el límite de tasa devuelve la cadena VACÍA**, exactamente igual que un 422
+real. `search/repositories` son **30 peticiones por minuto** (`gh api rate_limit`), y `barre187.sh`
+no pausaba: **cada ráfaga por encima de 30 se convertía en un disparo de la firma.** Re-probarlos
+más tarde, con el límite ya repuesto, los hacía parecer **TRANSITORIOS**.
+
+`barre188.sh` es el mismo recorrido con **una función cambiada** (`187-D1`): distingue **HTTP 422
+real** de **403/429 de límite** —reintenta estos últimos con pausa de 25 s— y pausa 2 s por slug.
+El resultado, sobre **el doble de slugs**:
+
+| | pasada 187 | **pasada 188** |
+|---|---:|---:|
+| slugs barridos | 320 | **600** |
+| disparos de la firma | **47** | **9** |
+| disparos por 100 slugs | 14,7 | **1,50** |
+| TRANSITORIOS tras 3 intentos | 41 (**87,2 %**) | **0 (0,0 %)** |
+| PERSISTEN | 6 | **9 (100 %)** |
+
+🔑 **«87 % de ruido de red» era un diagnóstico equivocado con la forma de un hallazgo.** No había
+ruido: había un instrumento que contaba sus propios 403 como señal. **Arreglada la causa en el
+origen, el control de repetición de `187-D3` no descarta ni uno:** los 9 disparos son reales, y eso
+hace la firma **diez veces más precisa** de lo que la 187 podía saber. **`retail` pagó esto mismo en
+su `89-D8` y `travel` en su `187-D2`: un test de canal que cuenta sus errores como aciertos.**
+
+### 2. `188-P1` — ACIERTO en el borde inferior: 4 sucesores ciegos, 6 con el candidato puesto por la KB
+
+**Métrica declarada en el sobre: sucesores probados por identidad de HEAD por cada 100 slugs
+barridos.** Referencia 187: **1,25 por 100**. Intervalo sellado: **[0,60 , 2,50]**, o sea **entre 4 y
+15 sucesores sobre 600**.
+
+| Sucesor probado por identidad de HEAD | HEAD compartido | Cómo llegó el candidato |
+|---|---|---|
+| `danatoku/travelcrm-suite` → **`djay93/travelcrm-suite`** | `d152163d7afd` | instrumento (`<nombre> in:name`) |
+| `eurocontrol/pybada` → **`eurocontrol-bada/pybada`** | `4f34886b4151` | instrumento |
+| `facebook/prophet` → **`meta/prophet`** | `bc14ac2f7a14` | instrumento — **el renombrado Facebook→Meta** |
+| `fedeclavero/smn-apis` → **`erwin-rs/smn-apis`** | `7ef64ab7d104` | instrumento |
+| `google/transit` → **`MobilityData/gtfs`** | `68a4380eff47` | 🔴 **tablas de ESTA KB** |
+| `ibm/cap` → **`IBM-Labs/cap`** | `5f5f07c9b075` | 🔴 **tablas de ESTA KB** |
+
+**Veredicto: ACIERTO. 4 ciegos = 0,67 por 100; 6 con ayuda = 1,00 por 100.** Las dos cifras caen
+dentro del intervalo. 🔴 **Pero 4 es el MÍNIMO EXACTO del intervalo sellado, igual que `187-P6` salió
+en su límite exacto. Dos pasadas seguidas salvadas por el borde no son dos aciertos: son un aviso de
+que los intervalos están puestos donde ya se sabía la respuesta.**
+
+### 3. 🔴 `188-D6` — `in:name` encuentra renombrados de DUEÑO, no de NOMBRE
+
+`Receta P187-2` busca al sucesor con `<nombre-del-repo> in:name`. **Eso sólo puede encontrar un
+renombrado en el que el NOMBRE se conserva.** Los dos sucesores que el instrumento no vio
+—`google/transit` → `MobilityData/gtfs` e `ibm/cap` → `IBM-Labs/cap`— **cambian el nombre del
+repositorio**, y por tanto son invisibles a esa consulta. **Estaban ya escritos en
+`repos/foundations.md:12583-12585` desde una pasada anterior.**
+🔑 **El instrumento recupera 4 de 6 (66,7 %) y la KB suple los otros 2: la memoria de la KB es parte
+del instrumento, y no estaba declarada como tal.**
+
+### 4. 🔴 `188-D5` — el censo está EN MINÚSCULA, y una «firma de renombrado» resultó ser sólo la caja
+
+`censo_total.txt` guarda `ibm/cap`, `facebook/prophet`, `flightaware/dump1090`,
+`caiofelipe04/roteiro-de-viagem`. Los nombres reales llevan mayúsculas.
+**`caiofelipe04/roteiro-de-viagem` y `caiofelipe04/Roteiro-de-Viagem` resuelven al MISMO HEAD
+(`05f028f2f94a`): no hay renombrado, hay una diferencia de caja.** Lo mismo con
+`craveup-oss/opensource-loyalty` ↔ `craveup/opensource-loyalty` (`b0ef366f3666`), **cuya dirección
+no es determinable porque `git ls-remote` sigue la redirección en silencio** (`Patrón 475`).
+⇒ **De los 9 disparos: 6 sucesores reales, 2 que no son renombrados, 1 sin sucesor
+(`flightaware/dump1090`, cuatro homónimos y los cuatro con HEAD distinto).**
+
+### 5. 🔴 `188-D7` — una hipótesis propia, REFUTADA por medición directa y publicada igual
+
+Al ver el censo en minúscula, la hipótesis obvia era que **`repo:` del índice de búsqueda es
+sensible a mayúsculas** y que la firma entera fuera un artefacto de caja. **Se probó directamente**
+en seis pares `minúscula` / `nombre real`: **las doce consultas devuelven lo mismo** (422 o 0 en
+ambas). **La hipótesis es falsa.** 🔑 **Se escribe porque una hipótesis elegante y refutada en tres
+minutos vale más publicada que callada: la siguiente pasada no la volverá a pagar.**
+
+### 6. 🔴🔴 `188-P3` — REFUTADA en las dos piernas, y el motivo es peor y más útil que la cota
+
+El sobre pedía **(a)** que el patrón de la 187, corrido sobre el árbol congelado en `ec79e5f`,
+devolviera **191 exacto**, y **(b)** que **≥ 5 de las 7 celdas** de diferencia contra HEAD estuvieran
+en ficheros `compose/predictions_*`. Medido con `git archive` sobre tres árboles y **el mismo
+instrumento sin tocar**:
+
+| Árbol | patrón 184 | patrón 186 | **patrón 187** |
+|---|---:|---:|---:|
+| `ec79e5f^` (**antes** del contenido de la 187) | 172 | 198 | **191** |
+| `ec79e5f` (**con** el contenido de la 187) | 179 | 206 | **198** |
+| `HEAD` (`96f67b1`, + cuaderno) | 179 | 206 | **198** |
+
+**(a) REFUTADA: 198, no 191.** **(b) REFUTADA: la diferencia `ec79e5f`→HEAD es CERO celdas**, así
+que no hay 7 que repartir y el cuaderno no añadió ninguna.
+
+🔑 **Y la verdad que sale de perder las dos: el 191 de la 187 es EXACTO para `ec79e5f^`, el árbol
+ANTERIOR a su propio commit de contenido.** El instrumento corrió antes de escribir —como debe—, y
+las **7 celdas de deriva son las que la propia pasada escribió después**: **4 en `agents/top.md` y 3
+en `repos/foundations.md`**, todas `CC0`/`CC0-1.0`.
+🔴 **Luego la serie `172 → 174 → 190 → 191` nunca fue un anidamiento de errores del patrón: al menos
+el último número era correcto. Lo que faltaba no era precisión, era EL ÁRBOL AL LADO DEL NÚMERO.**
+⇒ `Patrón 474`. **Corolario: ninguna pasada puede publicar la población que deja, sólo la que
+heredó. La 188 añade 2 celdas `CC0` y lo declara.**
+
+**Y el entregable que la nominación 4 pedía —la REGLA ESCRITA— se escribió y reproduce 9 de 9**
+(`compose/code/p188-censo/regla188.py`, `Receta P188-1`): `CC0 1.0 Universal` es el **nombre oficial**
+de CC0-1.0 ⇒ identificador; `CC-BY-SA-3.0 anotada` arrastra `anotada` ⇒ prosa.
+🔑 **Los dos desacuerdos con el juicio humano caen del lado del PATRÓN: la 186 y la 187 publicaron
+como «fallo del patrón» dos casos en los que el patrón tenía razón y el conjunto de prueba
+adjudicado a mano estaba mal.** **Un conjunto de prueba hecho a mano es un instrumento más.**
+
+### 7. `188-P2` — ACIERTO en la segunda corrida, y la primera es el hallazgo
+
+2 celdas marcadas `VERSION_NO_EN_EL_CUERPO` de 101, **0 de las 93 `IGUAL`**. Las 2 son
+`HL7/fhir-ips` y `HL7/davinci-pas`. **La primera corrida marcó 4 y salió REFUTADA** porque la regla
+probaba tres grafías de versión y el cuerpo de `wiedehopf/readsb` dice **`GPL, v3`**. Reparto sobre
+las 68 `IGUAL` con versión: **`X.Y` 35, `version X` 31, `vX` 2**. ⇒ `Patrón 477`:
+**dos grafías cubren el 97,1 % y dan el veredicto al revés.**
+
+### 8. 🔴 `188-P5` — REFUTADA en el número, y el canal wiki queda CERRADO igualmente
+
+Sondados los **mismos 62** slugs por `git ls-remote …​.wiki.git`: **5 wikis**, no los ≥ 6 sellados.
+**La sonda por grafías de la 187 encontró 4** ⇒ el sub-conteo de `187-D5c` **existe y es de UNO**
+(25 % relativo), no mayor. El que faltaba es **`edifabric/edifabric-examples-edifact`**: su wiki
+contiene `Home.md` y **`raw.githubusercontent.com/wiki/<slug>/Home.md` devuelve 404** — **la misma
+página es 404 por `raw` y 200 por git**.
+**Controles positivos en la misma corrida** (`89-D2`): `odoo/odoo` ✅ y `dcm4che/dcm4chee-arc-light`
+✅; **`Kamra-PMS/kamra-pms`, el caso fundador, sigue sin wiki por ninguno de los dos transportes**
+(tercera confirmación).
+**Segunda pierna: 0 de 5 declaran licencia ausente del repositorio.** El único positivo del filtro
+era la palabra `proprietary` **como texto de un enlace a una issue** en una tabla DICOM del wiki de
+`dcm4chee-arc-light` — **frontera de palabra perfecta, declaración ninguna** (`187-D4` en traje
+nuevo). ⇒ **CANAL CERRADO CON NÚMERO. No re-nominar.**
+
+### 9. `188-P4` / `188-P6` — la comparativa, y un cociente que no existe
+
+**Canal B, 12 consultas de artefacto curado: 29 repositorios nuevos REALES de 44 = 65,9 %**
+(serie 42,9 % → 61,0 % → **65,9 %**; el ascenso se aplana: +18,1 y luego +4,9 puntos).
+**Canal mandado, 8 consultas, el mismo día y el mismo censo: 0 de 23 = 0,0 %, 34.ª saturación.**
+🔑 **En la 187 el factor fue ≈ 14×. En la 188 el denominador es cero y el cociente no existe — y un
+cociente que no existe dice más que uno grande.**
+
+### 10. 🔴🔴🔴 `188-G1` — LA ROTACIÓN, 34.ª pasada, 12 sin que `main` se mueva
+
+`git show origin/main:rotation.json` de `gmilano/globant-kb`: **`next: 6`, `last_industry: retail`,
+`last_updated: 2026-12-28`**, sin cambio desde la 177. `git ls-remote --heads origin`: **3.449**
+cabezas, **3.447** bajo `refs/heads/claude/` (187: 3.448 / 3.446; 186: 3.447 / 3.445) ⇒ **+1 / +1 por
+pasada, tercera medición consecutiva del mismo incremento.** Esta sesión publica en
+**`claude/ecstatic-mccarthy-kgwdp1`**; la 187 en `claude/ecstatic-mccarthy-jswgqx`. **Una rama por
+pasada, ninguna fusionada, así que `rotation.json` no llega a `main`, la rutina relee `next: 6` y
+vuelve a caer en `travel` por octava vez consecutiva (pasadas 181-188).** **Las otras once industrias
+llevan 5 días sin pasada.** **No resoluble desde esta sesión: el contrato de rama prohíbe empujar a
+`main`.**
+
+## Nominaciones para la pasada 189
+
+1. 🥇🥇🥇 **RE-BARRER LOS 320 SLUGS DE LA 187 CON `barre188.sh`, que es la única forma de saber
+   cuántos renombrados se perdieron.** `188-D4` probó que los 47 disparos de la 187 eran en su mayoría
+   errores de tasa contados como señal; **lo que NADIE ha medido es el fallo en la otra dirección**:
+   un 403 donde el repo SÍ estaba indexado se cuenta como disparo (falso positivo, ya medido), pero
+   un `total_count` leído de una respuesta parcial **puede haber tapado disparos reales**.
+   **Cota: ACIERTO si el re-barrido de los 320 primeros devuelve entre 2 y 8 disparos que PERSISTEN y
+   al menos 1 sucesor que la 187 no nombró.** 🔴 **Perdible: si devuelve 0 sucesores nuevos, la 187 no
+   perdió nada y este trabajo se cierra.** **Red: ~640 peticiones, ~25 min.**
+2. 🥇🥇🥇 **SEPARAR `422` DE `total_count: 0` EN LA FIRMA** (`Patrón 478`). Son dos estados del índice
+   con significados opuestos y la firma los suma. **Cota: ACIERTO si, sobre los 609 slugs ya barridos
+   (600 + los 9 re-probados) más los 4 candidatos publicables que disparan, la proporción de
+   sucesores probados por HEAD difiere entre los dos estados en ≥ 20 puntos porcentuales.**
+   🔴 **Perdible, y si sale plano la firma puede seguir sumándolos con la conciencia tranquila.**
+   **Cero red nueva si se reutilizan los TSV; ~30 peticiones si se re-prueba.**
+3. 🥇🥇 **NORMALIZAR LA CAJA DEL CENSO Y MEDIR EL DAÑO** (`Patrón 476`, `188-D5`). `censo_total.txt`
+   está en minúscula y las tablas publican al menos un propietario mal capitalizado
+   (`njoguu/loyalty-program-api`). **Cota: ACIERTO si se resuelve el nombre REAL de ≥ 200 slugs del
+   censo por un canal que lo devuelva (el `full_name` de `search/repositories`, no `ls-remote`, que
+   no lo dice) y se publica cuántos difieren de lo censado.** 🔴 **Perdible por arriba: si difieren
+   más de 40, la normalización es un proyecto y no una pasada, y hay que decirlo antes de empezarla.**
+   **Red: ~200 peticiones de búsqueda, ~8 min.**
+4. 🥇🥇 **EL CANAL B, CUARTA PASADA: LA DERIVADA, NO EL NIVEL.** 42,9 % → 61,0 % → 65,9 %, con
+   incrementos **+18,1** y **+4,9**. **Cota: ACIERTO si con ≥ 16 consultas el incremento respecto de
+   las 12 es ≤ +3,0 puntos** — es decir, **que el pozo SÍ se está secando y el nivel alto es inercia**.
+   🔴 **Perdible en los dos sentidos, y es la pregunta que queda: un salto grande refutaría que el
+   ascenso se aplana.** **Red: 16 consultas + sondas.**
+5. 🥇 **AUDITAR EL ALCANCE DEL PERMISO EN LAS CELDAS YA PUBLICADAS** (`Patrón 473`, `Receta P188-3`).
+   `open-ndc/ndc-java-sdk` devuelve `MIT` en el brazo F y prohíbe redistribuir. **Cota: ACIERTO si,
+   sobre los ≥ 60 cuerpos que esta KB tiene guardados en `compose/code/*/cuerpos/`, un detector de
+   ACOTACIÓN (`for the purpose of`, `above-stated purpose only`, `no permission is granted`, `solely`,
+   `internal use`) marca entre 1 y 5, y CERO de los que son MIT/Apache literales por sha.**
+   🔴 **Perdible: si marca 0, el caso de NDC es único y el detector no se justifica; si marca más de
+   5, esta KB tiene un problema de licencias mayor del que cree.** **Cero red.**
+6. ⚠️ **NO RE-NOMINAR:** **canal wiki — CERRADO con número** (5 de 62 por transporte, 0 declaran,
+   controles positivos OK, caso fundador sin wiki por tercera vez). **Canal mandado global** — 0 de 23,
+   34.ª saturación; **sellarlo como umbral (≤ 1), nunca como cero**. **Canal regional de repos** — 34.ª
+   saturación, 0 repositorios; sirve para `intel/market.md`. **Modo gramatical del README
+   (`Patrón 463`)** — cerrado en 0 de 129. **Propagar el brazo a las tablas** — cerrado por `187-P1`.
+   **La clase `VERSION_NO_EN_EL_CUERPO`** — cerrada en 2 de 101 con 68/68 de control.
+7. 🔴 **DECISIÓN DEL DUEÑO, 47.ª pasada: la licencia de `gmilano/travel-kb`.** ~23.000 filas y 2.157
+   slugs censados bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y esta pasada afila el filo
+   una vez más: se ha publicado que `knapply/maritime` envía un `LICENSE` de 42 bytes que no concede
+   nada y que seis repositorios no tienen concesión tras 27 sondas. Esta KB es, para cualquiera que la
+   barra, uno de esos siete.**
+8. 🔴🔴🔴 **`188-G1` — LA ROTACIÓN.** Requiere que alguien con escritura en `main` fusione un
+   `rotation.json`, o que la rutina apunte a una rama que sí se fusione. **34 pasadas, 12 sin
+   movimiento, +1 rama por pasada sobre 3.449 cabezas remotas.**
+9. 🔑 **REGLA DE SELLADO PARA LA 189.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población
+   medida antes de sellar** (`Patrón 443`), **oro adjudicado a mano** (`182-D2`), **el comando al lado
+   de toda convención re-medida** (`183-D6`), **tachar las clases casi-universales** (`184-D6`),
+   **auditar todo extremo antes del titular** (`184-D3`), **declarar la métrica y comprobar que no
+   esté jubilada** (`185-D3`), **comprobar que la columna significa lo mismo** (`185-D1`), **leer toda
+   cifra de control corriendo el instrumento viejo** (`185-D2`), **comprobar que la cota PASA POR el
+   componente que declara limitante** (`186-D1`), **re-correr todo instrumento que cite
+   `fichero:linea`** (`186-D3`), **publicar el conjunto de prueba al ensanchar un patrón** (`186-D6`),
+   **una cota nombra un NÚMERO que puede salir del lado malo** (`187-D7`), **toda sonda de red que
+   alimente un recuento se REPITE antes de contar** (`187-D3`), **para cambiar una variable se EDITA
+   el instrumento** (`187-D1`).
+   **AÑADIR, por `188-P3`: todo recuento sobre el propio repositorio se publica CON EL COMMIT sobre el
+   que se midió.** *«censo CC = 191»* no es un dato; *«191 @ `ec79e5f^`»* sí.
+   **Y por `188-D4`: un test de canal que no distingue su propio ERROR de la señal mide el límite de
+   tasa, no el mundo. Antes de contar, probar qué devuelve el canal cuando FALLA.**
+   **Y por `188-D2`/`Patrón 477`: cuando una sonda de grafías alimenta un veredicto, publicar el
+   reparto POR GRAFÍA; si la minoritaria tiene ≤ 3 casos, ésos son el hallazgo.**
+   **Y por `188-D5`: toda comprobación de pertenencia al censo va con `-i`.**

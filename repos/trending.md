@@ -13,6 +13,74 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 188: 🥇🥇 **El canal mandado devuelve CERO repositorios nuevos de 23 (34.ª saturación) — la cota se salva porque estaba sellada como UMBRAL (≤ 1) y no como número, y las 4 consultas REGIONALES vuelven a devolver cero**
+
+> **Serie de ruido #434.** Cota `188-P6`: **ACIERTO**, **0 nuevos de 23** (pedía ≤ 1).
+> 🔑 **Y aquí está la lección de la 185 cobrada al revés: sellar `= 0` habría salido ACIERTO esta vez
+> por casualidad. El umbral es correcto porque soporta las dos, no porque acierte hoy.**
+
+Las **8 consultas mandadas por la rutina** se corrieron enteras (4 globales + 4 regionales), con el
+año **CALCULADO** (`date -u` ⇒ **2027**, nunca escrito a mano), y su resultado se escribe aquí,
+**los ceros incluidos**.
+
+### Las 4 consultas globales
+
+| Consulta (literal) | Candidatos de repositorio | Nuevos para el censo |
+|---|---:|---:|
+| `top open source AI agents travel 2027 github MIT` | 9 | **0** |
+| `github trending travel AI 2027` | 9 | **0** |
+| `open source platform travel ERP CRM MIT Apache` | 3 (+4 no-GitHub) | **0** |
+| `AI travel industry trends 2027` | 0 (prensa) | **0** |
+| **Total único** | **23** | **0** |
+
+**Los 23 candidatos se comprobaron uno a uno contra el censo y los 23 tienen cita real en
+`agents/top.md`** — auditados con `grep -rioh` fichero a fichero, no con un recuento agregado, que
+es la precaución que `188-D1` obliga a tomar (ver abajo). Entre ellos: `yealexchen/flyai`,
+`Azure-Samples/azure-ai-travel-agents`, `nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`,
+`tonykipkemboi/trip_planner_agent`, `zero-to-mastery/travel-guide`, `Danceiny/gotry`,
+`RajveerSingh-24/ai_travel_agent`, `apache/ofbiz` y `frappe/erpnext`.
+
+🔴 **Y el canal sigue devolviendo lo mismo por una razón estructural, no por mala suerte:** 11 de
+los 23 llegaron a través de **agregadores** (`sourcepulse.org`, `awesome.ecosyste.ms`,
+`trendshift.io`), que es exactamente lo que la 176 diagnosticó. **El superlativo («top», «trending»)
+devuelve el catálogo del agregador, y el catálogo no cambia de semana en semana.**
+
+### Las 4 consultas regionales — **34.ª saturación, cero repositorios**
+
+| Consulta (literal) | Repositorios | Qué devolvió |
+|---|---:|---|
+| `AI travel North America 2027 adoption regulation players` | **0** | Skift, TravelPulse, Deloitte, eMarketer: prensa y outlooks |
+| `AI travel EMEA 2027 adoption regulation players` | **0** | Skift Data+AI Summit Europe, WTM, transition-pathways.europa.eu |
+| `AI travel APAC 2027 adoption regulation players` | **0** | Skift, Expedia Group, PhocusWire, dentsu |
+| `AI travel LATAM 2027 adoption regulation players` | **0** | travel2latam, MarketsandMarkets, Skift, PhocusWire |
+
+🔑 **Sirven para `intel/market.md` y no para descubrir código, y esta pasada lo cuantifica contra el
+canal B corrido el mismo día y sobre el mismo censo: 29 repositorios nuevos reales contra 0.**
+**En la 187 el factor fue ≈ 14×; en la 188 el canal mandado no produjo NADA, así que el cociente no
+existe — y un cociente que no existe es un dato más fuerte que un cociente grande.**
+
+### 🔴 `188-D1` — `[óo]` en una expresión de corchetes NO es «ó u o»
+
+Midiendo la convención de numeración de patrones, el comando
+`grep -rIohE 'Patr[óo]n[[:space:]]+[0-9]+'` devolvió **31 apariciones con máximo 421**, mientras la
+secuencia real estaba **cerrada en 472**. **En UTF-8 `ó` son DOS bytes, y una expresión de corchetes
+POSIX casa BYTES: `[óo]` casa «uno de los tres bytes», no «una de las dos letras».** Es el primo
+hermano de `89-D6` de `retail` (`[^\n]` como «cualquier carácter menos salto de línea»).
+🔑 **El número malo, 421, era PLAUSIBLE: un contador que devuelve 31 resultados y un máximo
+verosímil no se parece a un fallo.** Con `Patrón[[:space:]]+` la cuenta es correcta y los patrones de
+esta pasada arrancan en **473**. **La regla: al contar una secuencia, comprobar el máximo contra el
+ÚLTIMO ESCRITO, no sólo contra sí mismo.**
+
+### 🔴 `188-D3` — `187-D2` repetido, por reutilizar su forma
+
+`gh api ... --jq '.total_count'` **vuelca el JSON del error 422 en el campo** cuando la consulta
+falla, y la guarda `[ -z "$out" ]` no salta porque la salida no está vacía: la fila de
+`beaujeant/ePassportViewer` en `metricas188.tsv` salió con un objeto de error entero dentro de la
+columna de estrellas. **La 187 ya pagó exactamente esto (`187-D2`) y lo volví a pagar por copiar la
+forma del comando en vez de la lección.** Arreglado pasando la salida por un `json.load` que
+distingue error de dato, y la fila re-medida.
+
+
 ## 2027-01-02 — pasada 187: 🥇🥇 **El canal mandado devuelve EXACTAMENTE 1 repo nuevo de 23 (33.ª saturación) — la cota se salva por el UMBRAL que la 185 perdió sellando un cero, y las 4 consultas REGIONALES vuelven a devolver cero repositorios**
 
 > **Serie de ruido #426.** Cota `187-P6`: **ACIERTO**, 1 nuevo (pedía ≤ 1). **Se salva en el límite.**

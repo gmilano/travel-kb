@@ -14,6 +14,97 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 188: 🥇🥇🥇 **El canal B NO se agota al ampliar: 12 consultas dan 65,9 % de repos nuevos REALES contra el 0,0 % del canal mandado corrido el mismo día — y el mejor hallazgo del canal es una licencia que dice MIT y prohíbe redistribuir**
+
+> **Serie de ruido #432.** Cota `188-P4`: **ACIERTO**, **29 nuevos reales de 44** (pedía ≥ 40 %).
+> Comparativa sellada contra `188-P6`: **65,9 % contra 0,0 %.**
+
+La serie del canal de artefacto curado, **tres pasadas medidas con la misma métrica** (*% de
+candidatos que no están en el censo, existen por `git ls-remote` y no son alias por identidad de
+HEAD*):
+
+| Pasada | Consultas | Candidatos | Nuevos REALES | Rendimiento |
+|---|---:|---:|---:|---:|
+| 186 | 4 | 21 | 9 | 42,9 % |
+| 187 | 8 | 41 | 25 | 61,0 % |
+| **188** | **12** | **44** | **29** | **65,9 %** |
+
+🔴 **La cota era perdible por la razón correcta y no se perdió:** el sobre dijo que *«el rendimiento
+ha SUBIDO al ampliar, lo que sugiere que las 4 primeras consultas eran las malas, no que el pozo sea
+profundo»*. **Con 12 sigue subiendo, 4,9 puntos.** El pozo **no** está seco. 🔑 **Pero el ascenso se
+está aplanando: +18,1 puntos de 4→8 y +4,9 de 8→12. La 189 debe sellar una cota sobre la DERIVADA,
+no sobre el nivel.**
+
+**Las 12 consultas de artefacto curado, todas nuevas respecto de las 8 de la 187:** ferroviario y
+horarios, crucero/ferry/marítimo, catálogo de servidores MCP de viaje, alquiler vacacional y
+hostales, reserva de restaurante y POS, NDC/IATA de oferta y orden, geocoding/mapas/ruteo,
+revenue management hotelero, tour operador/DMC, documento de viaje biométrico, fidelización y
+millas, y carsharing/alquiler de coche.
+
+### El descuento, publicado en bruto y en neto (`Receta P187-3`)
+
+| | repos |
+|---|---:|
+| candidatos devueltos por las 12 consultas | **44** |
+| ya en el censo (búsqueda **insensible a mayúsculas**) | **11** |
+| nuevos en bruto | **33** = 75,0 % |
+| − NO EXISTEN (`raw` 404 **y** `ls-remote` sin HEAD) | **−2** |
+| − ALIAS por identidad de HEAD | **−2** |
+| **nuevos REALES** | **29 = 65,9 %** |
+
+**Los 2 inexistentes:** `geoglify/geoglify` y `gitayam/short_term_land_lord` — los dos con `raw`
+404 **y** `ls-remote` sin HEAD, **las dos cosas** (`187-D8`: una sola no basta; tres candidatos más
+dieron `raw` 404 **con** HEAD y están perfectamente vivos — `neroden/timetable_kit`,
+`lemonyte/ferry-planner` y `ariadnext/wzmrtd`, este último con 12★ desde 2012).
+
+**Los 2 alias:**
+- `luqmaan/awesome-transit` → HEAD `5a983e319c44`, **idéntico a `MobilityData/awesome-transit`**
+  (1.891★, CC0-1.0) y a `CUTR-at-USF/awesome-transit`. **Es el TERCER nombre del mismo repositorio**
+  y cierra la cadena que la 187 abrió: `luqmaan` → `CUTR-at-USF` → `MobilityData`.
+- `open-ndc/ndc-java-sdk` → HEAD `f983d444986d`, **idéntico a `xurde/ndc-java-sdk`**, que ya estaba
+  censado. **Y aquí la regla de la 187 se rompe.**
+
+### 🔴🔴 `Patrón 475` — la identidad de HEAD prueba MISMO CONTENIDO, no MISMO REPOSITORIO
+
+`Receta P187-3` paso 3 dice: *«descuenta los ALIAS por identidad de HEAD, y no confundas alias con
+fork: tres `awesome-transit` con tres HEAD distintos son forks divergentes»*. **Probar un fork por
+HEAD DISTINTO es correcto. Deducir un alias de HEAD IGUAL no lo es: un fork que nunca ha divergido
+tiene exactamente el mismo HEAD que su origen.**
+
+Medido en el caso: `xurde/ndc-java-sdk` tiene **3★, 14 forks y último push 2015-10-18**;
+`open-ndc/ndc-java-sdk` **persiste fuera del índice de búsqueda (3/3)** y por tanto no tiene cifras
+comparables. **La evidencia disponible no distingue «alias» de «fork sin divergir», y el resultado
+de búsqueda que lo trajo llamaba a `xurde` «un fork».** ⇒ **Se descuenta igualmente**, porque el
+descuento es la opción conservadora, **y se nombra la ambigüedad en vez de resolverla por
+conveniencia.** El test que sí la resolvería —`parent`/`fork` de `gh api repos/{slug}`— **es HTTP 403
+en esta sesión, 21.ª pasada.**
+
+### 🔴 `Patrón 476` — un censo con clave SENSIBLE A MAYÚSCULAS re-descubre lo que ya tiene
+
+`Njoguu/loyalty-program-api` salió del canal como candidato. `grep -rl` **sensible a mayúsculas** no
+lo encuentra en ningún fichero; `grep -ril` lo encuentra **4 veces** en `agents/top.md` y
+`repos/foundations.md`. **Esta KB lo publica como `njoguu/loyalty-program-api`, en minúscula, y el
+propietario real es `Njoguu`.** Los dueños de GitHub son **insensibles a mayúsculas para resolver** y
+**sensibles para mostrar**: la URL publicada funciona y la cadena no casa. 🔑 **Una comprobación de
+censo hecha en sensible habría re-publicado como hallazgo un repo que esta KB lleva cuatro celdas
+citando. El control fue usar `-i`, y por eso este párrafo existe en vez de una fila duplicada.**
+
+### Lo que el canal devolvió y NO se publica
+
+**22 candidatos se sondaron a fondo (9 grafías × 3 ramas = 27 sondas cada uno) y 6 no tienen
+concesión:** `kevit/awesome-trains`, `JWDobken/awesome-train-europe`, `lemonyte/ferry-planner`,
+`alphabit-technology/erpnext-restaurant`, `miladsade96/cabinly`, `privacybydesign/dmrtd`.
+🔴 **Tres de esos seis los dio el canal por licenciados** (MIT, GPL-3.0 y «librería»): **3 de 22 =
+13,6 % de afirmaciones de licencia falsas en el sentido permisivo, y el emisor no es la API de
+GitHub sino el canal de descubrimiento.**
+
+⚠️ **Coincidencia de sha declarada, que NO es doble conteo** (`89-D4` de `retail`):
+`neroden/timetable_kit` y `satisfecho/pos` comparten `LICENSE` sha `8486a10c4393` (34.522 B) porque
+**es el texto AGPL-3.0 literal enviado por dos repositorios distintos** — dos concesiones reales.
+Los cuatro `LICENSE` de MIT del lote tienen **cuatro shas distintos**, porque MIT lleva el titular
+en el cuerpo.
+
+
 ## 2027-01-02 — pasada 187: 🥇🥇 **El canal B se sostiene como PROCEDIMIENTO: 8 consultas de artefacto curado dan 61,0 % de repos nuevos — pero el recuento en bruto (70,7 %) escondía 2 repos inexistentes y 2 ALIAS de miembros del censo**
 
 > **Serie de ruido #424.** Cota `187-P2`: **ACIERTO**, 25 nuevos reales de 41 candidatos (pedía ≥ 25 %).
