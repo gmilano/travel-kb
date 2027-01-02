@@ -1,0 +1,36 @@
+
+=== APENDA: 271 citas rotas con el token localizable en el fichero  (+ 34 sin localizar) ===
+  desfase     n       %
+       +3   101   37.3%
+       +1    54   19.9%
+       +2    14    5.2%
+     +249     4    1.5%
+       +4     4    1.5%
+      +29     4    1.5%
+    +4643     3    1.1%
+    +5602     3    1.1%
+       -2     2    0.7%
+    +8560     2    0.7%
+  MODA = +3  con 101 de 271 (37.3 %)
+    ej: agents/top.md:2093 -> agents/top.md:1099 (real 1102)
+    ej: agents/top.md:7521 -> agents/top.md:7476 (real 7479)
+    ej: agents/top.md:9600 -> agents/top.md:3480 (real 3483)
+
+=== PREPENDE: 65 citas rotas con el token localizable en el fichero  (+ 7 sin localizar) ===
+  desfase     n       %
+    +3318     6    9.2%
+    +3322     4    6.2%
+    +1677     2    3.1%
+    +1745     2    3.1%
+    +1744     2    3.1%
+    +1182     2    3.1%
+     +715     2    3.1%
+     -756     2    3.1%
+     -607     2    3.1%
+    +1152     2    3.1%
+  MODA = +3318  con 6 de 65 (9.2 %)
+    ej: repos/foundations.md:9731 -> agents/trending.md:3757 (real 7075)
+    ej: repos/foundations.md:9733 -> agents/trending.md:4653 (real 7971)
+    ej: repos/foundations.md:9734 -> agents/trending.md:4774 (real 8092)
+
+FIN

@@ -26490,3 +26490,173 @@ exacta basta y es excelente: los **11 de 11** repositorios del canal mandado se 
 slug **tiene clave canónica**. Para **afirmaciones en prosa** no la hay, y el mismo `grep` falló **1 de
 20**. ⇒ **La regla operativa no es «sonda más»: es «sonda por el nombre propio cuando lo haya, y por
 ≥ 3 redacciones cuando lo que busques sea una afirmación».**
+
+## Patrón 521 — «Append-only» se viola UNA vez arriba del fichero, y entonces el desfase es CONSTANTE: barato de arreglar e indistinguible a simple vista del desfase acumulado, que no lo es
+
+> **Serie de ruido #510.** Medido en la pasada 197 sobre **936 citas `fichero:línea` escritas a mano**
+> en los ocho ficheros de contenido de esta KB.
+
+**El patrón.** Un fichero declarado *append-only* promete que un número de línea no caduca: lo nuevo va
+al final y nada se mueve. **Basta UNA inserción arriba —tres líneas de bloque de cita— para invalidar
+en silencio todas las citas escritas antes de ella, y ninguna falla a gritos: siguen apuntando a una
+línea que existe y que habla de otra cosa.**
+
+**La medida que lo separa de su gemelo.** En la misma corrida, dos grupos:
+
+| Grupo | Citas rotas | Moda del desfase | Forma de la distribución |
+|---|---|---|---|
+| 6 ficheros que **APENDAN** | 305 de 537 (56,8 %) | **+3** (101 de 271, 37,3 %) | **concentrada: 63,8 % dentro de ±4** |
+| 2 ficheros que **PREPENDEN** | 72 de 73 (98,6 %) | +3318 (6 de 65, 9,2 %) | **dispersa en miles** |
+
+🔑 **El porcentaje de rotura NO distingue las dos averías; la FORMA de la distribución sí.** Un 56,8 %
+y un 98,6 % parecen la misma enfermedad en grados distintos, y son enfermedades distintas: una es **una
+inserción puntual** y la otra es **una convención que desplaza en cada pasada**.
+
+**Por qué importa: el remedio es OPUESTO en coste.** Un desfase constante se repara buscando el token en
+una ventana de ±5 líneas. Un desfase acumulado no se repara con ninguna constante, porque cada cita
+arrastra la suma de todos los prepends posteriores a ella: **sólo sirve un ancla de texto**
+(`Patrón 518`, y la medida de `197-P1`: el número resuelve **0 de 723**, el ancla **723 de 723**).
+
+🔴 **Frontera derecha.** Esto **no** dice que apendar sea inseguro: dice que *«este fichero apenda»* es
+una afirmación sobre el PASADO que nadie comprueba. El patrón sólo aplica donde hay **citas escritas a
+mano**; un índice de máquina se reconstruye y el problema desaparece. **Y no es atribuible sin historia:**
+la pasada 197 midió el mecanismo con un clon `--depth 1` y **publicó el desfase y la ubicación, no el
+commit**, porque no tenía con qué.
+
+**La receta.** (1) No confíes en la etiqueta *append-only*: **mide la distribución del desfase**. (2) Si
+tiene **moda pequeña**, repara por ventana local. (3) Si es **dispersa**, ancla por texto y deja de citar
+por número. (4) Emite **siempre las dos cosas** —número y ancla— y resuelve **número primero, ancla como
+respaldo, eligiendo el candidato que CONTIENE la entidad**: medido, `4.371 → 5.094 de 5.094 (100,0 %)`.
+
+## Patrón 522 — Una métrica al 100 % de su población está SATURADA: no puede empeorar, así que una cota que la use sólo puede medir reparación
+
+> Medido en la pasada 197 (`197-G1`), antes de sellar, cero red.
+
+**El patrón.** La 196 publicó *«722 de 5.081 loci no contienen su entidad (14,2 %)»*. El 14,2 % invita a
+leerlo como una magnitud que puede subir o bajar. **No puede subir.** El reparto por fichero, que la 196
+no publicó con denominador:
+
+| Ficheros | loci | rotos | % |
+|---|---|---|---|
+| los 6 que **APENDAN** | 4.359 | **0** | **0,0 %** |
+| los 2 que **PREPENDEN** | 722 | **722** | 🔴 **100,0 %** |
+
+⇒ **Los 722 son TODOS los loci de esos dos ficheros.** Prueba: `integridad197.py` —copia LITERAL, `diff`
+vacío— devuelve **exactamente 722** hoy, después de que la 196 prependiera ~73 líneas más en cada uno.
+**Un locus roto no se rompe más.**
+
+🔑 **La consecuencia operativa: una línea base saturada no es una línea base.** Una cota que la use como
+«antes» sólo puede detectar que algo se arregló, nunca que empeoró — **y si el arreglo se hace
+reconstruyendo, el «después» es 0 por construcción y la cota no mide nada** (que es exactamente lo que
+le pasó a `197-P1`, ✅ ACIERTO y vacío).
+
+🔴 **Frontera derecha.** Saturación **no** es lo mismo que error: el 722 era correcto. Y no toda métrica
+al 100 % está saturada — **lo está cuando el 100 % se alcanza sobre la SUB-POBLACIÓN a la que la causa
+puede afectar**, aquí los dos ficheros que prependen. El 14,2 % global escondía esa frontera **porque
+mezclaba dos poblaciones con causas distintas en un solo denominador.**
+
+**La receta.** Antes de usar una cifra heredada como línea base: **¿qué fracción de su población
+representa, desglosada por la sub-población donde la causa actúa?** Si es 100 %, **di que está saturada
+y elige otra cota**, o diseña el «después» para que no sea cierto por construcción (la 197 lo hizo con un
+**prepend simulado de K = 80**).
+
+## Patrón 523 — Un detector que busca una PALABRA no mide un USO, y cada afinado suele partir el número por la mitad
+
+> Medido **dos veces en la misma pasada 197**, en dos costuras independientes.
+
+**El patrón.** Un detector sintáctico —`grep` de una palabra, un regex sobre el fuente— encuentra
+**menciones**, y casi siempre se publica como si encontrara **hechos**. La distancia entre las dos cosas
+es grande y **sólo se conoce adjudicando a mano**.
+
+**Caso A — controles positivos (`197-P4`).** El detector marcó **6** instrumentos por usar `next()`,
+`[0]` o un bucle con `break` al fijar su control. Adjudicados a mano: **3 reales, 3 falsos positivos.
+Precisión 50,0 %.** 🔑 **Y la causa es el hallazgo, no el ruido:** *«verificar un literal contra la
+población»* (`Patrón 488`, **obligatorio**) y *«elegir un miembro por predicado»* (`196-D1`,
+**prohibido**) **se escriben con la misma sintaxis**. Lo único que los separa es **de dónde sale la
+IDENTIDAD**, y eso no está en la llamada. ⚖️ **Dos cláusulas de esta KB mandan cosas opuestas sobre
+código idéntico.**
+
+**Caso B — sondas de `ls-remote` (`197-D4`).** Tres afinados sucesivos del mismo detector:
+
+| Versión | Condición | Resultado |
+|---|---|---|
+| v1 | el fichero **menciona** `ls-remote` | **38 de 44** |
+| v2 | la línea **ejecuta** y canaliza | **37**, 32 sin guarda |
+| v3 | **captura** un hash en variable **y** extrae campo | 🥇 **19**, **17 sin guarda** |
+
+**De 38 a 19 sin que cambiara ni un fichero del árbol.** v1 contaba comentarios (`caja189.sh:5`), cadenas
+de regex (`construye195.py:39`) y `echo`s de cabecera; v2 contaba además **dos filas de tabla markdown**
+con URLs de GitHub y un `|` (`parte145.py:20,30`) **y las dos líneas del propio detector.**
+
+🔴 **Frontera derecha, y es la que lo hace utilizable:** el número final **no es más verdadero por ser
+más pequeño**. v3 **excluye** `p191-homonimos/pares191.sh:9`, que envuelve la sonda en una función y no
+captura en la misma línea — **y está sin guarda.** ⇒ **19 es un SUELO declarado, no un censo**, y decirlo
+es parte del resultado.
+
+**La receta.** (1) Todo detector sintáctico **adjudica a mano una muestra y publica su precisión ANTES
+del número**. (2) Exige que la línea **haga** lo que te importa, no que lo nombre. (3) **Excluye el
+propio detector** de su población. (4) Cuando afines, **publica la serie de números** (38 → 37 → 19): la
+caída es la medida de cuánto mentía la versión anterior. (5) Di si el número es **suelo o censo**.
+
+## Patrón 524 — Una columna de veredicto no es un campo de polaridad: la estructura recupera la CELDA, no el SIGNO
+
+> Medido en la pasada 197 (`197-P2`) sobre los **4.337 `SLUG`** del índice de entidades.
+
+**El patrón.** Una tabla con columna `Veredicto`/`Causa` parece un campo tipado y se trata como tal:
+*«leo la celda y tengo la polaridad»*. Medido, la vía estructural recupera **606 de 4.337 = 14,0 %**, y
+las dos causas del resto son estructurales de verdad: **1.937 filas viven en tablas SIN columna de
+veredicto** y **1.800 citas no están en ninguna tabla.**
+
+🔑 **Y el dato que remata está dentro del 14 % que sí se extrajo: 517 valores distintos sobre 606 celdas
+(85,3 % únicos), y el más frecuente aporta el 2,0 %.** `✅ MISMO_REPO` (12), `⚠️ ARTEFACTO` (4),
+`ABIERTO` (3), `UN repo, tres slugs` (3), `(a) no es un nombre de repositorio` (3), `⛔ SIN CONCESIÓN
+LEGIBLE EN 16 SONDAS` (2)… ⇒ **La celda es PROSA LIBRE dentro de una columna.** Recuperarla no da
+polaridad: da **otro texto que habría que clasificar**, y eso es el problema original con un paso más.
+
+🔴 **Frontera derecha.** Esto **no** dice que la celda sea inútil: para las 606 **localiza dónde está el
+juicio**, que es más de lo que había. Dice que **la columna no es un campo**, y que **cualquier recuento
+de «slugs con polaridad» de esta KB describe la forma de sus tablas, no el estado de sus repositorios.**
+Y **no** dice que la polaridad sea irrecuperable: dice que **no lo es por ESTRUCTURA**, después de que
+`196-D2` ya midiera que tampoco lo es por **co-ocurrencia de línea** (precisión 1 de 18, 5,6 %). **Dos
+vías baratas, las dos cerradas con número.**
+
+**Por qué se paga.** El índice tiene **306 citas de `yealexchen/flyai`**, un repositorio que esta KB
+midió como inexistente, **y no puede distinguir las que lo refutan de las que lo afirmarían.** El canal
+mandado lo devolvió **en posición 1** en la 196 y otra vez en la 197. ⇒ **Mientras no haya polaridad, el
+`grep` previo (`Patrón 508`) es el único control que impide re-publicar la fila**, y es manual.
+
+**La receta.** Si necesitas polaridad: **no la derives de la posición ni de la vecindad.** Escríbela
+**en el momento de escribir la fila**, con vocabulario cerrado y corto, en una columna propia. Una
+polaridad que hay que reconstruir después **ya se perdió**: lo que queda es clasificar prosa, que es el
+trabajo que la columna pretendía evitar.
+
+## Patrón 525 — Un control de monotonía sólo vale a DENOMINADOR FIJO: ensanchar el dato puede sacar miembros de «no evaluable» y subir el recuento sin que nada empeore
+
+> Medido en la pasada 197 (`197-D1`). **El control disparó y tenía razón.**
+
+**El patrón.** `Patrón 517` manda acompañar todo filtro de un control de monotonía: *«ensanchar lo que
+cuenta como dato sólo puede mover el número en un sentido»*. **La trampa es que ensanchar mueve DOS
+cosas a la vez** — lo que se mide **y quién entra en la medida.**
+
+`197-P6` clasificaba cada cita en `SOPORTADA`, `NO_SOPORTADA` o `NO_EVALUABLE` (sin token extraíble). Al
+ensanchar el extractor, **citas que estaban en `NO_EVALUABLE` pasaron a evaluables**, y **casi todas
+entraron como `NO_SOPORTADA`**:
+
+| Medida | Estrecho | Ensanchado | Veredicto del control |
+|---|---|---|---|
+| `NO_SOPORTADA`, denominador **móvil** | 72 | **88** | 🔴 **MONOTONÍA ROTA — el instrumento abortó** |
+| `NO_SOPORTADA`, denominador **fijo al estrecho** | 72 | **71** | ✅ OK |
+| ídem, grupo APENDA | 305 | **275** | ✅ OK |
+
+🔑 **Nada había empeorado: el denominador había crecido.** El eje que se movió es **EXCLUSIONES**, que es
+justo uno de los cuatro que `Patrón 509` obliga a declarar al comparar dos contadores — **y aquí los dos
+contadores eran el mismo instrumento consigo mismo, que es donde menos se sospecha.**
+
+🔴 **Frontera derecha.** El control **no** estaba de más ni fue un falso positivo: **hizo exactamente su
+trabajo**, que es parar antes de publicar. Lo que estaba mal era **la aserción**, no el instrumento. Y
+fijar el denominador **no** es relajar el control: es **enunciarlo sobre la población correcta**.
+
+**La receta.** Enuncia la monotonía así: *«sobre **los miembros evaluables con la versión ESTRECHA**,
+ensanchar sólo puede bajar las no-soportadas»*, y **comprueba en la misma corrida que la clase
+`no evaluable` no ha cambiado de tamaño**. Si ha cambiado, **tienes dos medidas, no una**, y hay que
+publicar las dos.

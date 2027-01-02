@@ -1,0 +1,43 @@
+== controles escritos a mano, en la MISMA corrida (189-D1) ==
+  CTL+ (token SI esta en la linea citada) -> SOPORTADA   (debe SOPORTADA)
+  CTL- (token NO esta en la linea citada) -> NO_SOPORTADA (debe NO_SOPORTADA)
+  los dos controles escritos a mano PASAN
+
+grupo       SOPORTADA  NO_SOPORTADA  NO_EVALUABLE  evaluables  % rotas
+PREPENDE            1            72            43          73    98.6%
+APENDA            232           305           283         537    56.8%
+  monotonia PREPENDE (denominador FIJO al estrecho): estrecho=72 ensanchado=71 -> OK
+  monotonia APENDA (denominador FIJO al estrecho): estrecho=305 ensanchado=275 -> OK
+
+por fichero CITANTE, de las NO_SOPORTADA hacia los que PREPENDEN:
+  repos/foundations.md       32
+  repos/trending.md          9
+  intel/trends.md            8
+  agents/top.md              7
+  agents/trending.md         7
+  compose/patterns.md        6
+  intel/market.md            2
+  verticals/solutions.md     1
+
+por fichero CITADO:
+  repos/trending.md          42
+  agents/trending.md         30
+
+5 ejemplos (PREPENDE):
+  agents/top.md:8221 cita repos/trending.md:227
+      tokens=['CatoLynx/pyIBISv2', 'ArduinoIBIS']
+      linea citada HOY = «| [Matdata-eu/raillML-to-ERA](https://github.com/Matdat»
+  agents/top.md:9446 cita agents/trending.md:66
+      tokens=['noi-techpark_transmodel-api__{main,master}__README.md', 'AGPL-3.0']
+      linea citada HOY = «desplazados**. **Y se desplazan otras ~73 líneas por pa»
+  agents/top.md:10564 cita repos/trending.md:9502
+      tokens=['AGPL-3.0']
+      linea citada HOY = «> FRAMEWORK PHP VENDORIZADO dentro del repo, no una con»
+  agents/top.md:11355 cita agents/trending.md:9331
+      tokens=['atlasforcn/startup-luggage-guardian']
+      linea citada HOY = «> `camarero` 0, `mozo` 0, `wage` 0, `convenio colectivo»
+  agents/top.md:11355 cita repos/trending.md:10080
+      tokens=['atlasforcn/startup-luggage-guardian']
+      linea citada HOY = «»
+
+FIN

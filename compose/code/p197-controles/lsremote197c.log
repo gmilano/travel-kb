@@ -1,0 +1,23 @@
+  🔴 compose/code/p162-renombre/prueba_renombre.sh:6 a=$(git ls-remote "https://github.com/$viejo" HEAD 2
+  🔴 compose/code/p162-renombre/prueba_renombre.sh:7 b=$(git ls-remote "https://github.com/$nuevo" HEAD 2
+  🔴 compose/code/p163-nocanon/canoniza163.sh:26  ha=$(git ls-remote "https://github.com/$viejo" HEAD 
+  🔴 compose/code/p163-nocanon/canoniza163.sh:42  hb=$(git ls-remote "https://github.com/$cand" HEAD 2
+  🔴 compose/code/p164-renombre/canon164.sh:22    ch=$(timeout 45 git ls-remote "https://github.com/$c
+  🔴 compose/code/p172-422/clasifica422.sh:11     h=$(GIT_TERMINAL_PROMPT=0 git ls-remote "https://git
+  🔴 compose/code/p172-422/clasifica422.sh:19     full=$(GIT_TERMINAL_PROMPT=0 git ls-remote "https://
+  🔴 compose/code/p187-renombrado/barre187.sh:15  h=$(timeout 25 git ls-remote "https://github.com/$s"
+  🔴 compose/code/p188-renombrado/barre188.sh:37  h=$(timeout 25 git ls-remote "https://github.com/$s"
+  🔴 compose/code/p188-renombrado/sucesor188.sh:12 hk=$(timeout 30 git ls-remote "https://github.com/$c
+  🔴 compose/code/p188-renombrado/sucesor188.sh:7 hc=$(timeout 30 git ls-remote "https://github.com/$s
+  🔴 compose/code/p188-wiki/wiki188.sh:13         h=$(timeout 30 git ls-remote "https://github.com/$s.
+  ✅ compose/code/p189-canales/censa189.sh:17     h=$(timeout 25 git ls-remote "https://github.com/$s"
+  ✅ compose/code/p189-canales/censa189A.sh:17    h=$(timeout 25 git ls-remote "https://github.com/$s"
+  🔴 compose/code/p189-renombrado/barre189.sh:37  h=$(timeout 25 git ls-remote "https://github.com/$s"
+  🔴 compose/code/p189-renombrado/sucesor189.sh:12 hk=$(timeout 30 git ls-remote "https://github.com/$c
+  🔴 compose/code/p189-renombrado/sucesor189.sh:7 hc=$(timeout 30 git ls-remote "https://github.com/$s
+  🔴 compose/code/p191-renombrado/barre191.sh:42  h=$(timeout 25 git ls-remote "https://github.com/$s"
+  🔴 compose/code/p192-archivados/barre192.sh:8   h=$(timeout 25 git ls-remote "https://github.com/$1"
+
+sondas que CAPTURAN un hash para compararlo : 19
+de esas, SIN recorte a la primera linea     : 17
+FIN

@@ -1,0 +1,21 @@
+== controles escritos a mano, en la MISMA corrida (189-D1) ==
+  CTL+ entidad='odoo/odoo' en linea escrita a mano -> OK  (debe OK)
+  CTL- entidad='odoo/odoo' en linea escrita a mano -> NO_CONTIENE  (debe NO_CONTIENE)
+  CTL+ resolvedor: ancla re-encontrada en linea [81]  (debe ser [81])
+  los tres controles escritos a mano PASAN
+
+(A) indice NUEVO tal cual: 5094 entidades, loci que NO contienen su entidad = 0
+     CIFRA  OK           719
+     NORMA  OK           32
+     SLUG   OK           4343
+
+(B) tras PREPEND simulado de K=80 lineas en los dos ficheros que PREPENDEN:
+     entidades cuyo primer_locus cae en un fichero que PREPENDE : 723
+       resueltas por NUMERO de linea (canal de la 195) :     0  (0.0 %)
+       resueltas por ANCLA DE TEXTO  (canal de la 197) :   723  (100.0 %)
+     entidades en los seis que APENDAN : 4371
+       por NUMERO 4371   por ANCLA 4362
+
+     irrecuperables por ancla en los que prependen: 0
+
+FIN

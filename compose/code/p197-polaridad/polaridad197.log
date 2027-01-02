@@ -1,0 +1,31 @@
+== controles escritos a mano, misma corrida ==
+  CTL+ cabecera con Veredicto -> columna 2, celda «🔴 RESTRICTIVA»  (debe no vacia)
+  CTL- cabecera SIN columna de veredicto -> sin polaridad  (correcto)
+  los dos controles PASAN
+
+denominador SLUG del indice reconstruido: 4343
+
+  CON polaridad no vacia :   606  (14.0 %)
+  SIN polaridad          :  3737  (86.0 %)
+
+  causas del SIN:
+    tabla sin columna de veredicto     1937
+    la cita no esta en tabla           1800
+
+  valores de polaridad distintos: 517   (193-D6: distribucion)
+       12  «✅ MISMO_REPO»
+        4  «⚠️ ARTEFACTO»
+        3  «App real de ritual, 52 ficheros: Backend/mai»
+        3  «0»
+        3  «✅ master»
+        3  «Sistema digital de gestión de franjas del AI»
+        3  «ABIERTO»
+        3  «UN repo, tres slugs»
+        3  «(a) no es un nombre de repositorio»
+        3  «✅ vivo»
+        2  «⛔ SIN CONCESIÓN LEGIBLE EN 16 SONDAS»
+        2  «🔴 REFUTADA»
+
+  el valor mas frecuente aporta 2.0 % del numerador  (<50 %)
+
+FIN

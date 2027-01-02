@@ -14,6 +14,73 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 197: 🔴🔴🔴 **De 936 citas `fichero:línea` escritas a mano, 72 de 73 hacia los ficheros que PREPENDEN están rotas — pero también 305 de 537 hacia los que APENDAN, y ésas tienen desfase CONSTANTE +3: «append-only» se violó una vez arriba del fichero**
+
+> **Serie de ruido #504.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, contador de `retail`, **ni desde el campo `travel` (23)**,
+> que está **479 ids por debajo**. **Duodécima pasada que la trampa se evita por no leer el campo a
+> secas** (`144-D6`).
+> **Cota `197-P6` 🔴 REFUTADA en 72 de 73** (pedía `[30,70]`) — **por la pierna ALTA, y su lectura
+> sellada se cumple al pie de la letra.**
+
+**`Patrón 518` se midió sobre el ÍNDICE, que lo escribe una máquina. Esta cota lo midió sobre la PROSA
+PUBLICADA, que la escribe el curador a mano, y nadie lo había preguntado en 197 pasadas.**
+
+| Grupo del fichero CITADO | Evaluables | `NO_SOPORTADA` | % | No evaluables |
+|---|---|---|---|---|
+| **los 2 que PREPENDEN** | **73** | **72** | 🔴 **98,6 %** | 43 |
+| los 6 que APENDAN | **537** | **305** | 🔴 **56,8 %** | 283 |
+
+**La pierna alta decía:** *«> 70 ⇒ el canal de prosa está tan saturado como el índice, y ninguna de las
+116 citas hacia `agents/trending.md` o `repos/trending.md` vale como referencia, incluidas las que esta
+misma pasada está a punto de escribir»*. **Se cumple.** Casos leídos: `agents/top.md:11355` cita
+`repos/trending.md:10080` por `atlasforcn/startup-luggage-guardian` y **esa línea hoy está VACÍA**;
+`agents/top.md:9446` cita `agents/trending.md:66` y esa línea habla hoy de *«…se desplazan otras ~73
+líneas por pasada»* — **la línea que describe el defecto ocupando el sitio de la que lo sufre.**
+
+### 🔑 Lo que convierte una cota refutada en el hallazgo de la pasada: el 56,8 % no podía ser el prepend
+
+Apendar no desplaza líneas, así que el 56,8 % del otro grupo **exigía otra causa**. La tiene, y las dos
+distribuciones **no se parecen**:
+
+| Grupo | Moda | Peso de la moda | Forma |
+|---|---|---|---|
+| los 6 que **APENDAN** | **+3** | **101 de 271 (37,3 %)** | **concentrada: +1 (54), +2 (14), +3 (101), +4 (4) ⇒ 63,8 % dentro de ±4** |
+| los 2 que **PREPENDEN** | +3318 | 6 de 65 (9,2 %) | **dispersa: 3322, 1745, 1744, 1677, 1182, 715, −607, −756…** |
+
+**Cinco adjudicados a mano, los cinco a +3 EXACTO:** `agents/top.md:1099`→**1102** (Kamra),
+`:6415`→**6418** ([`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk)), `:3481`→**3484**
+([`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli)), `:9468`→**9471**
+([`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api)), `:7913`→**7916**
+([`marcplouhinec/opentravelmate`](https://github.com/marcplouhinec/opentravelmate)).
+
+⇒ **En un fichero que apenda, una línea sólo se mueve si alguien INSERTÓ arriba.** Arriba está el bloque
+de cita introductorio —hoy las líneas 9–12 de `agents/top.md`, con la frase sobre verificar *«licencia
+leyendo el archivo de licencia, no el badge de GitHub»*, **disciplina posterior a muchas de las citas
+rotas**. ⚠️ **No se atribuye el commit: el clon de esta sesión es `--depth 1` y no hay historia. Se
+publica el mecanismo medido y la ubicación, no el culpable.** ⇒ `Patrón 521`.
+
+⚖️ **Y la asimetría es lo accionable: el desfase constante es la avería BARATA** (una ventana de ±5
+líneas lo arregla) **y afecta a 101 citas**; el acumulado **no se arregla con ninguna constante** y sólo
+cede ante un ancla de texto. **Dos averías con la misma cara y remedios de coste opuesto.**
+
+### 🔴 `197-D1` — el control de monotonía disparó y tenía razón, y la aserción era mía
+
+La v1 comparaba `NO_SOPORTADA` estrecho contra ensanchado **sin fijar el denominador**: `72 → 88`,
+**monotonía ROTA, instrumento abortado.** Nada había empeorado — **ensanchar el extractor sacó citas de
+`NO_EVALUABLE` y casi todas entraron como `NO_SOPORTADA`.** El eje que se movió es **EXCLUSIONES**, uno
+de los cuatro de `Patrón 509`, **y aquí los dos contadores eran el mismo instrumento consigo mismo, que
+es donde menos se sospecha.** Fijado el denominador: **72→71** y **305→275**, monotonía OK.
+⇒ `Patrón 525`. 🔑 **El control no sobraba: hizo su trabajo, que es parar antes de publicar.**
+
+### Filas de agente nuevas: 0 — OCTAVA pasada, y el cero se escribe
+
+**15 de 15 repositorios** devueltos por las ocho consultas mandadas **ya estaban en el catálogo
+(100,0 %)**. Desglose y citas en `agents/top.md` de esta pasada. 🔴 **El canal sigue contaminado: la
+primera consulta devuelve en posición 1 a `yealexchen/flyai` como *«fully open source under the MIT
+license»*, con 306 citas en esta KB que lo tienen por inexistente.**
+
+
 ## 2027-01-02 — pasada 196: 🔴🔴🔴 **722 de los 5.081 loci del índice de entidades no contienen su entidad, los 722 están en los dos ficheros que PREPENDEN, y el desfase es EXACTAMENTE lo que la pasada anterior antepuso**
 
 > **Serie de ruido #496.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.

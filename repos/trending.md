@@ -13,6 +13,91 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 197: 🥇 **El ancla de texto resuelve 723 de 723 donde el número de línea resuelve 0, y los «722 loci rotos» de la 196 eran un TECHO, no un desfase**
+
+> **Serie de ruido #506.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
+> **Cota `197-P1` ✅ ACIERTO en 0 de 5.094** (pedía `[0,20]`) — 🔴 **y es cierto POR CONSTRUCCIÓN: el
+> número sellado no medía nada, y eso se dice antes que el veredicto** (`Patrón 516`).
+> **Cota `197-P3` ✅ ACIERTO en 564** (pedía `[560,564]`) — **en el borde EXACTO de la pierna alta.**
+
+### `197-G1`, medido antes de sellar: el reparto por fichero con DENOMINADOR cambia lo que significa el 722
+
+| Fichero | loci del índice | rotos | % | Veredicto |
+|---|---|---|---|---|
+| `agents/top.md` | 1.661 | 0 | 0,0 % | limpio |
+| `repos/foundations.md` | 1.002 | 0 | 0,0 % | limpio |
+| `intel/market.md` | 867 | 0 | 0,0 % | limpio |
+| `intel/trends.md` | 453 | 0 | 0,0 % | limpio |
+| **`agents/trending.md`** | **400** | **400** | 🔴 **100,0 %** | **SATURADO** |
+| **`repos/trending.md`** | **322** | **322** | 🔴 **100,0 %** | **SATURADO** |
+| `compose/patterns.md` | 204 | 0 | 0,0 % | limpio |
+| `verticals/solutions.md` | 172 | 0 | 0,0 % | limpio |
+
+🔑 **Los 722 son TODOS los loci de los dos ficheros que prependen, y el 0 % de los otros 4.359.** Prueba:
+`integridad197.py` —**copia LITERAL de `integridad196.py`, `diff` VACÍO** (`193-D7`), **`FIN` en el log**
+(`193-D8`)— devuelve **exactamente 722** hoy, **después de que la 196 prependiera ~73 líneas más en cada
+uno.** **Un locus roto no se rompe más.** ⇒ **La métrica de la 196 está saturada: no puede detectar que
+el problema empeore, sólo que se repara.** ⇒ `Patrón 522`.
+
+### La prueba que sí mide algo: un prepend simulado de K = 80 líneas
+
+| Canal | Entidades de los 2 que PREPENDEN (723) | Las 5.094 |
+|---|---|---|
+| **NÚMERO de línea** (el de la 195) | **0 (0,0 %)** | 4.371 (85,8 %) |
+| **ANCLA DE TEXTO** (lo nuevo) | **723 (100,0 %)** | 5.085 (99,8 %) |
+| 🥇 **COMBINADO** número → ancla-que-CONTIENE | — | **5.094 (100,0 %)** |
+
+**Control de monotonía:** `5.094 ≥ max(4.371, 5.085)` OK. **Tres controles ESCRITOS A MANO** (`196-D1`:
+jamás tomados del dato) **pasan**, incluido uno del propio resolvedor sobre un fichero sintético.
+
+🔴 **El extremo auditado aunque el veredicto salió a favor: el ancla SOLA es peor que el número en 9
+casos de los seis ficheros que apendan.** Causa única: **el ancla se trunca a 90 caracteres y colisiona
+entre filas de una misma tabla** (7 candidatos para
+[`MobilityData/mobility-database-catalogs`](https://github.com/MobilityData/mobility-database-catalogs),
+4 para [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner)), y el
+resolvedor tomaba `cand[0]`. 🔑 **Y 8 de las 9 «entidades» no son repositorios** — `1.034/2.650` (una
+razón), `data/schema.ttl`, `dev-2.x/license`, `main/license.template`, `mdb-csv/sources.csv`,
+`src/model.py`, `src/model_zoo.py`, `src/boot_rule5.py`: **la familia de `89-D7` y `Patrón 519` otra vez,
+en una medida completamente distinta.** ⇒ **Arreglar la PERTENENCIA del índice quita 8 de 9; elegir el
+candidato que CONTIENE la entidad quita las 9, y eso es lo que da el 100,0 %.**
+
+### `197-P3`: el andamiaje sale limpio y el borde descubre una SEGUNDA causa
+
+**651 miembros → 644; des-duplicado 571 → 564, caída de exactamente 7** (5 por prefijo `CTRL_`/`ARB_`,
+2 sin separador). **Ninguno colapsaba contra una clave existente.** Los 5 controles escritos a mano
+pasan, y el par que los hace valer es `odoo_odoo__20.0__LICENSE` (**sobrevive**) contra
+`CTRL_odoo_odoo__20.0__LICENSE` (**excluido**).
+
+🔴 **564 es el extremo ALTO: un miembro más y la cota cae.** Auditado (`Patrón 516`), **sigue inflado por
+otra causa**: `repo()` sólo recorta `__main__`/`__master__`, así que **28 claves conservan un sufijo de
+rama y 5 tienen hermana sin sufijo — el mismo repositorio contado DOS veces**:
+[`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) (`__dev-2.x`),
+[`hcengineering/platform`](https://github.com/hcengineering/platform) (`__develop`),
+[`itinero/GTFS`](https://github.com/itinero/GTFS) (`__develop`),
+[`odoo/odoo`](https://github.com/odoo/odoo) (`__20.0`) y
+[`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) (`__dev`).
+⇒ **El valor defendible es 559, que cae POR DEBAJO de la pierna baja (560).** 🔑 **Y la pierna baja decía
+*«hay más andamiaje del hallado»*: no lo hay — la lista de 7 estaba completa. Lo que hay es un SEGUNDO
+des-duplicador roto.** **El numerador NO se mueve: mover la portería tras ver el dato es peor que fallar.**
+
+### 🔴 `197-D4` — `git ls-remote URL HEAD` devuelve MÁS DE UNA LÍNEA, y es el canal del que depende el mapa de renombres
+
+`git ls-remote` casa **cualquier ref que TERMINE en `HEAD`**. Medido hoy:
+
+| Repositorio | Líneas | Refs devueltas |
+|---|---|---|
+| `valhalla/valhalla` (**CTL+**) | **1** | `HEAD` |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | 🔴 **3** | `HEAD` (`1a8b729f0a4d`), `refs/remotes/dev/HEAD` y `refs/remotes/odoo-dev/HEAD` (**ambas `6855f3909d5d`**) |
+
+**De 19 sondas de esta KB que capturan un hash para COMPARARLO, 17 no recortan a la primera línea**, y
+**las 17 están en los instrumentos de renombrado, homónimos y 422** — justo donde un hash concatenado se
+lee como **«HEAD distinto ⇒ homónimo, no sucesor»**, que es un **falso negativo en la dirección exacta
+que a esta KB le importa**. ⚠️ **19 es un SUELO declarado, no un censo:** `p191-homonimos/pares191.sh:9`
+envuelve la sonda en una función, no cumple las cuatro condiciones del detector **y está sin guarda.**
+🔑 **Y el detector se afinó tres veces — 38 → 37 → 19 — sin que cambiara un solo fichero del árbol**, lo
+que es el segundo caso de `Patrón 523` en esta misma pasada.
+
+
 ## 2027-01-02 — pasada 196: ✅ **La franja *source-available* es de 12 filas y el 75 % es PolyForm; y el des-duplicado de 571 «repositorios» de la 195 cuenta a `odoo/odoo` CUATRO veces porque los prefijos de control de un instrumento entraron al corpus como nombres de repositorio**
 
 > **Serie de ruido #498.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.

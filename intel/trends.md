@@ -37426,3 +37426,244 @@ puede empujar a `main`, y nada funde esas ramas.** ⇒ **El planificador lee `ma
 dueño, no un defecto reparable desde aquí: hasta que algo funda esas ramas a `main` —o el planificador
 lea otra cosa— la rotación de 12 industrias tiene una sola industria.** **`travel` no se ha elegido 16
 veces por azar; se ha elegido 16 veces porque el contador que decide nunca recibe la escritura.**
+
+## Añadido pasada 197 (2027-01-02) — «append-only» no es append-only, y la prueba es un desfase CONSTANTE de +3
+
+> **Serie de ruido #509.** Publicada desde
+> `max(máximo local LEÍDO por etiqueta 502) + 1`.
+> **Marcador: 3 ACIERTO / 3 REFUTADA.** **Las tres refutadas son el entregable**, y de las tres
+> acertadas **dos caen en el borde EXACTO de su intervalo y una es cierta por construcción.**
+
+### 1. 🥇🥇🥇 El hallazgo: la convención de apéndice se violó una vez arriba del fichero y rompió 101 citas en silencio
+
+`Patrón 518` (de la 196) midió que un `fichero:línea` se verifica por existencia y no por contenido, y
+lo midió **sobre el índice de entidades, que lo escribe una máquina**. **`197-P6` preguntó lo mismo
+sobre la PROSA PUBLICADA, que la escribe el curador a mano, y nadie lo había preguntado nunca.**
+
+**Población: 936 citas `fichero:línea` escritas a mano en los ocho ficheros de contenido.** De ellas
+**116** apuntan a uno de los dos que PREPENDEN y **73** son evaluables.
+
+| Grupo del fichero CITADO | Evaluables | `NO_SOPORTADA` | % rotas |
+|---|---|---|---|
+| **los 2 que PREPENDEN** | **73** | **72** | 🔴 **98,6 %** |
+| los 6 que APENDAN | **537** | **305** | 🔴 **56,8 %** |
+
+**`197-P6` pedía `[30,70]` y salió 72 ⇒ 🔴 REFUTADA por la pierna ALTA**, cuya lectura sellada se
+cumple literalmente: **ninguna de las 116 citas de esta KB hacia `agents/trending.md` o
+`repos/trending.md` vale como referencia**, incluidas las que esta misma pasada acaba de escribir.
+
+🔑 **Pero el 56,8 % de los que APENDAN es lo que convierte la cota refutada en un hallazgo, y por eso la
+comparativa iba DENTRO de la misma corrida:** apendar no desplaza líneas, así que ese 56,8 % **no podía
+explicarse por la convención**. La medida de desfase lo explica, y las dos distribuciones **no se
+parecen en nada**:
+
+| Grupo | Moda del desfase | Peso de la moda | Forma |
+|---|---|---|---|
+| los 6 que **APENDAN** | **+3** | **101 de 271 (37,3 %)** | 🔑 **concentrada: +1 (54), +2 (14), +3 (101), +4 (4) = 173 de 271 = 63,8 % dentro de ±4** |
+| los 2 que **PREPENDEN** | +3318 | 6 de 65 (9,2 %) | **dispersa en miles: 3322, 1745, 1744, 1677, 1182, 715, −607, −756…** |
+
+**Cinco casos leídos a mano, y los cinco a +3 exacto:** `agents/top.md:1099` → el contenido está en
+**1102** (Kamra); `:6415` → **6418** (`prhost/fnrh-sdk`); `:3481` → **3484**
+(`CMSgov/hpt-validator-cli`); `:9468` → **9471** (`noi-techpark/transmodel-api`); `:7913` → **7916**
+(`marcplouhinec/opentravelmate`).
+
+⇒ **En un fichero que APENDA el número de línea sólo puede romperse si alguien INSERTÓ arriba.** Lo que
+hay arriba es el bloque de cita introductorio, que en `agents/top.md` ocupa hoy las líneas 9–12 e
+incluye la frase *«Toda fila fue verificada: existencia por `git ls-remote`, estrellas y `pushed_at` por
+`search/repositories`, y licencia leyendo el archivo de licencia, no el badge de GitHub»* — **disciplina
+que esta KB compró en pasadas posteriores a muchas de las citas rotas.** ⚠️ **No puedo atribuir el
+commit: el clon de esta sesión es `--depth 1` y no hay historia. Se publica el MECANISMO medido (+3 sobre
+101 citas) y la UBICACIÓN, no el culpable.** ⇒ `Patrón 521`.
+
+⚖️ **Y la asimetría es lo accionable:** un desfase **constante** es reparable con una suma; un desfase
+**acumulado por prepend** no lo es con ninguna constante, porque cada cita arrastra la suma de todos los
+prepends posteriores a ella. **Son dos averías distintas bajo una misma apariencia, y la barata es la
+que afecta a 101 citas.**
+
+### 2. 🥇🥇🥇 El ancla funciona, y los 722 de la 196 eran un TECHO
+
+**`197-G1`, medido antes de sellar:** los 722 loci rotos de la 196 no son un desfase, son **el 100 % de
+los loci de los dos ficheros que prependen (400/400 y 322/322) y el 0 % de los otros seis (0 de
+4.359)**. 🔑 **Una métrica al 100 % de su población está SATURADA: ya no puede detectar empeoramiento,
+sólo reparación** — y por eso `integridad197.py` (copia LITERAL, `diff` vacío) devuelve **exactamente
+722** hoy, después de que la 196 prependiera ~73 líneas más en cada uno. **Un locus roto no se rompe
+más.** ⇒ `Patrón 522`.
+
+**`197-P1` pedía `[0,20]` y salió `0` de 5.094 ⇒ ✅ ACIERTO — y es cierto POR CONSTRUCCIÓN, lo que se
+dice antes que el veredicto** (`Patrón 516`): un índice reconstruido hoy contra los ficheros de hoy no
+puede tener loci rotos. **El número sellado no medía nada.** Lo que sí mide es la prueba de robustez,
+declarada en el sobre y corrida con un prepend simulado de **K = 80** líneas:
+
+| Canal | Entidades de los 2 que PREPENDEN (723) | Las 5.094 |
+|---|---|---|
+| **NÚMERO de línea** (el de la 195) | **0 (0,0 %)** | 4.371 (85,8 %) |
+| **ANCLA DE TEXTO** (lo nuevo) | **723 (100,0 %)** | 5.085 (99,8 %) |
+| **COMBINADO** número → ancla-que-CONTIENE | — | 🥇 **5.094 (100,0 %)** |
+
+**Control de monotonía dentro del instrumento:** `5.094 ≥ max(4.371, 5.085)` OK. **Tres controles
+escritos a mano** (`196-D1`: jamás tomados del dato) **pasan.**
+
+🔴 **Y el extremo que había que auditar aunque el veredicto saliera a favor: el ancla sola es PEOR que el
+número en 9 casos de los seis ficheros que apendan.** Causa única: **el ancla se trunca a 90 caracteres
+y colisiona entre filas de una misma tabla**, y el resolvedor tomaba `cand[0]`. 🔑 **Y el cruce que lo
+desactiva como alarma: 8 de los 9 «entidades» no son repositorios** — `1.034/2.650` (una razón),
+`data/schema.ttl`, `dev-2.x/license`, `main/license.template`, `mdb-csv/sources.csv`, `src/model.py`,
+`src/model_zoo.py`, `src/boot_rule5.py` — **la familia de `89-D7` y `Patrón 519` otra vez, en una medida
+completamente distinta.** ⇒ **Arreglar la PERTENENCIA del índice quitaría 8 de las 9 regresiones, y el
+arreglo del resolvedor (elegir el candidato que CONTIENE la entidad) quita las 9.**
+
+### 3. 🥇🥇 Una columna de veredicto no es un campo de polaridad
+
+**`197-P2` pedía `[2.000,3.800]` de los 4.337 `SLUG` y salió 606 (14,0 %) ⇒ 🔴 REFUTADA por la pierna
+baja**, cuya lectura sellada se cumple: **la polaridad no es recuperable por estructura.** Las causas,
+medidas:
+
+| Causa del `SIN_POLARIDAD` | Cuántos | % |
+|---|---|---|
+| la fila está en tabla pero **la tabla no tiene columna de veredicto** | **1.937** | 44,6 % |
+| **la cita no está en una tabla** (prosa) | **1.800** | 41,4 % |
+| con polaridad no vacía | 606 | 14,0 % |
+
+🔑 **Y el dato que remata la refutación está DENTRO del 14 % que sí se extrajo: 517 valores distintos
+sobre 606 celdas (85,3 % únicos), y el más frecuente aporta el 2,0 %.** Valores reales: `✅ MISMO_REPO`
+(12), `⚠️ ARTEFACTO` (4), `ABIERTO` (3), `UN repo, tres slugs` (3), `(a) no es un nombre de
+repositorio` (3), `⛔ SIN CONCESIÓN LEGIBLE EN 16 SONDAS` (2)… ⇒ **La celda de veredicto de esta KB es
+PROSA LIBRE dentro de una columna, no un campo.** La estructura recupera **la celda**; no recupera **la
+polaridad**. ⇒ `Patrón 524`.
+
+⚖️ **Y el círculo que esto cierra con el canal mandado:** la 196 midió que el canal re-sirve
+`yealexchen/flyai` como *«fully open source under the MIT license»*. Esta pasada lo ha vuelto a ver **en
+posición 1**. **El índice tiene 306 citas de ese slug y sigue sin poder distinguir las que lo refutan de
+las que lo afirmarían.** **La polaridad no llegó, y el `grep` previo (`Patrón 508`) sigue siendo el
+único control que impide re-publicar la fila.**
+
+### 4. 🥇🥇 `Patrón 488` y `196-D1` producen código indistinguible, y el detector lo demostró fallando al 50 %
+
+**`197-P4` pedía `[3,15]` de 30 instrumentos y salió 3 ⇒ ✅ ACIERTO en el BORDE EXACTO de la pierna
+baja** (y **el numerador empezaba en 1 declarado antes de sellar**, así que **2 de los 3 eran ciegos**).
+**Adjudicados a mano los 6 que señaló el detector, se publican los 6:**
+
+| Instrumento | Señalado por | Adjudicación **A MANO** |
+|---|---|---|
+| `p194-cuerpo/clausula194.py:80-84` | primer miembro que cumple | 🔴 **TOMADO_DEL_DATO** |
+| `p195-cuerpo/pertenencia195.py:65-68` | `[0]` + bucle con `break` | 🔴 **TOMADO_DEL_DATO** |
+| `p196-sujeto/sujeto196.py:65` | `next()` sobre la población | 🔴 **TOMADO_DEL_DATO** (es `196-D1`, declarado) |
+| `p192-noasercion/depura192.py:47` | `[0]` sobre lista filtrada | ✅ **ESCRITO_A_MANO** — la identidad es el literal `"ClickHouse/adsb.exposed"`; el `[0]` sólo lo BUSCA, que es lo que `Patrón 488` manda |
+| `p196-franja/franja196.py:60` | `next()` sobre la población | ✅ **ESCRITO_A_MANO** — el `next()` es el control **NEGATIVO**; los positivos son el conjunto literal `POS`, verificado en la línea 54 |
+| `p196-procedencia/procedencia196.py:77` | `next()` sobre la población | ✅ **ESCRITO_A_MANO** — es una BÚSQUEDA del caso literal `e` de las líneas 43-50 |
+
+🔑 **Precisión del detector: 3 de 6 = 50,0 %, y la causa es el hallazgo:** *«verificar un literal contra
+la población»* (`Patrón 488`, obligatorio) y *«elegir un miembro de la población por predicado»*
+(`196-D1`, prohibido) **se escriben con la misma sintaxis** — un `next()`, un `[0]`, un bucle con
+`break`. **Lo único que los separa es de dónde sale la IDENTIDAD, y eso no se ve en el uso de la
+función.** ⇒ `Patrón 523`. ⚖️ **Dos cláusulas de esta KB mandan cosas opuestas sobre código idéntico, y
+hasta hoy nadie lo había dicho.**
+
+### 5. 🔴 La métrica de huérfanas mejora y NO cierra, con la guardia intacta
+
+**`197-P5` pedía `= 0` grupos y salió 1 ⇒ 🔴 REFUTADA.** **Guardia sellada intacta: MAPA = 142**, así que
+la mejora no viene de romper el pareado. **7 filas huérfanas → 2; 4 grupos → 1.** La prueba de catálogo
+—*«la cabecera de la tabla no tiene columna de veredicto/causa/significa»*— **descarta 8 de las 10
+apariciones**, y las cabeceras que las descartan son las que `196-P1` ya había nombrado:
+`| Causa | Cuántos | Cuáles |`, `| Grafía | raw | refs | search | Veredicto |`,
+`| Slug | Cuerpo del índice | ls-remote | Causa |`, `| raw | search repo: | Significa | Caso medido |`.
+
+🔑 **Las 2 que sobreviven son las dos del MISMO grupo, `yealexchen/flyai`, y viven bajo
+`| Qué dice el canal hoy | Qué tiene medido esta KB | Dónde |` y `| Posición | Entidad | Citas | Qué
+es |`** — **tablas de medida igual de claras, cuyas cabeceras no contienen ninguna de mis palabras.**
+⇒ **El remedio no es ampliar el vocabulario de cabeceras hasta que salga 0** (eso sería ajustar el
+instrumento al resultado): **es que una fila cuyo propio texto dice «NO EXISTE» no puede ser una fila
+que recomiende ese nombre.** ⚖️ **La prueba correcta es sobre el CONTENIDO de la fila, no sobre la
+cabecera de su tabla**, y eso es lo que se nomina.
+
+### 6. 🔴 El `README.md` vuelve a estar caduco, y es la nominación que la 190 cerró
+
+**`197-G2`, medido:** el bloque de estado más reciente era el de la **pasada 191** y **las pasadas 192,
+193, 194, 195 y 196 no prependieron ninguno** ⇒ **5 pasadas de desfase.** 🔑 **La 190 lo encontró a 46
+pasadas, lo arregló y lo nominó; la 191 midió «0 pasadas» y lo mantuvo; y en cuanto dejó de estar en la
+lista de nominaciones volvió a caducar.** ⇒ **Un arreglo que depende de que alguien lo recuerde no es un
+arreglo.** **Corregido en esta pasada**, y **es la tercera vez que este fichero se arregla**, lo que es
+en sí el argumento para que lo compruebe un instrumento y no una costumbre.
+
+## Nominaciones para la pasada 198
+
+🔑 **Las seis primeras se han pasado por `compose/INDICE.md` y por `ls compose/code/p*/` ANTES de
+escribirse, con ≥ 3 redacciones y con las palabras DEL FICHERO** (`Patrón 520`). **Lo comprobado se dice.**
+
+1. 🥇🥇🥇 **REPARAR LAS 101 CITAS DE DESFASE CONSTANTE, QUE ES LA AVERÍA BARATA.** `Patrón 521`: en los
+   seis ficheros que APENDAN el desfase tiene **moda +3** y **63,8 % cae dentro de ±4**, así que es
+   reparable con una búsqueda local. **Comprobado antes de nominar:** `compose/code/p197-citas/desfase197.py`
+   **mide** el desfase pero **no reescribe nada**; no hay en el árbol ningún instrumento que corrija una
+   cita. **Cota: ACIERTO si, reescribiendo cada cita rota al número donde está su token dentro de una
+   ventana de ±5 líneas, las `NO_SOPORTADA` del grupo APENDA caen de 305 a entre 120 y 210.**
+   🔴 **Perdible por abajo:** `< 120` ⇒ la ventana de ±5 arregla más de lo que el desfase explica y algo
+   está casando por azar; hay que estrechar el token. **Perdible por arriba:** `> 210` ⇒ la moda +3 no
+   representa al grupo y la reparación local no sirve. **Cero red.**
+2. 🥇🥇🥇 **LA PRUEBA DE HUÉRFANA ES SOBRE EL CONTENIDO DE LA FILA, NO SOBRE LA CABECERA.** `197-P5`
+   bajó de 4 grupos a 1 con la prueba de cabecera y **el grupo que sobrevive es el correcto de
+   descartar**: las dos filas dicen de `yealexchen/flyai` *«un repositorio que NO EXISTE, citado como
+   advertencia»*. **Comprobado antes de nominar:** `verifica197.py` **sólo** mira la cabecera.
+   **Cota: ACIERTO si, añadiendo la prueba «la propia fila declara que el slug no existe / está
+   retirado», los grupos huérfanos caen a 0 Y las filas de MAPA siguen siendo exactamente 142.**
+   🔴 **Perdible:** cualquier valor `> 0` de grupos, o `MAPA ≠ 142` ⇒ se estaría moviendo la portería.
+   **Cero red.**
+3. 🥇🥇 **COLAPSAR LAS 5 CLAVES DE RAMA NO-DEFAULT Y PONERLE `re.I` A `repo()`.** Están nombradas:
+   `OpenTripPlanner_OpenTripPlanner__dev-2.x`, `hcengineering_platform__develop`, `itinero_GTFS__develop`,
+   `odoo_odoo__20.0`, `wiedehopf_readsb__dev`, más `rickstaa_awesome-adsb__license` y
+   `stormdotcom_MarineTrack__license` en minúscula. **Cota: ACIERTO si el des-duplicado cae de 564 a
+   exactamente 559.** 🔴 **Perdible por los dos lados:** `> 559` ⇒ alguna de las 5 no era hermana;
+   `< 559` ⇒ el recorte nuevo colapsa repositorios DISTINTOS, que es peor que el defecto.
+   ⚠️ **`repo()` lleva cuatro pasadas copiada LITERAL por `192-D6`: el arreglo debe entrar en UNA copia
+   nueva y versionada, no sobrescribir las cuatro**, o se pierde la comparabilidad que la regla protege.
+   **Cero red.**
+4. 🥇🥇 **PONER `| head -1` A LAS 17 SONDAS DE `ls-remote` QUE CAPTURAN UN HASH.** `197-D4`:
+   `git ls-remote URL HEAD` casa **cualquier ref que TERMINE en HEAD** — `odoo/odoo` devuelve **3
+   líneas** (`HEAD`, `refs/remotes/dev/HEAD`, `refs/remotes/odoo-dev/HEAD`) frente a **1** de
+   `valhalla/valhalla`. **De 19 sondas que capturan un hash para compararlo, 17 no recortan**, y **todas
+   están en los instrumentos de renombrado/homónimo/422**, que es donde un hash concatenado se lee como
+   **«HEAD distinto ⇒ homónimo, no sucesor»**. **Cota: ACIERTO si, al re-correr con `| head -1` el
+   comparador de HEAD sobre los 23 pares de renombrado ya publicados, entre 1 y 6 pares cambian de
+   veredicto.** 🔴 **Perdible por abajo:** `0` ⇒ ningún par de la KB tiene refs `*/HEAD` extra y el
+   defecto es latente, no realizado — **que es un resultado bueno y hay que poder escribirlo.**
+   **Perdible por arriba:** `> 6` ⇒ una parte sustancial del mapa de renombres de esta KB se decidió
+   sobre hashes concatenados. **Red: ≤ 50 sondas, `</dev/null` en el bucle, `pgrep -f` antes, cada
+   cambio de veredicto re-sondado** (`191-D3`, `191-D4`, `187-D3`).
+5. ⚠️ **NO RE-NOMINAR, con denominador:** **el canal mandado global como fuente de FILAS** — **0,
+   OCTAVA pasada**; como fuente de **REPOSITORIOS**, 🔴 **0 de 15, medido al 100 % esta pasada**; como
+   fuente de **HECHOS**, **1 de 11** (`Patrón 515`). **El ERP/CRM de viaje permisivo** — **OCTAVA
+   pasada: no existe; lo permisivo es genérico y lo vertical es copyleft o no declara.** **El canal
+   regional como fuente de REPOSITORIOS** — cerrado. **Los 79 `SIN DATO`** — cerrado en la 195. **La
+   franja *source-available*** — cerrada en la 196, los 11 ya marcados. 🔴 **Y NUEVO EN ESTA LISTA: la
+   POLARIDAD POR CELDA DE VEREDICTO — CERRADA en `197-P2` con 14,0 % y 517 valores distintos sobre 606
+   celdas. No re-nominar la vía estructural sin leer antes `compose/code/p197-polaridad/polaridad197.log`.**
+6. 🔴 **QUE UN INSTRUMENTO COMPRUEBE EL `README.md`, PORQUE LA COSTUMBRE YA FALLÓ DOS VECES.**
+   `197-G2`: 46 pasadas de desfase halladas por la 190, 0 en la 191, **5 otra vez en la 197**.
+   **Comprobado antes de nominar:** no hay en el árbol ningún instrumento que compare el bloque más
+   reciente del `README` con `max(pasadas)`. **Cota: ACIERTO si el instrumento, corrido sobre las
+   pasadas 140–197, reproduce exactamente los desfases ya publicados (46 en la 190, 0 en la 191, 5 en la
+   197).** 🔴 **Perdible:** cualquier discrepancia con esos tres valores ⇒ el instrumento mide otra cosa
+   que la costumbre. **Cero red.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 57.ª pasada: la licencia de `gmilano/travel-kb`.** Sin cambio. **Y el filo de
+   esta pasada:** se publica un censo de **644 cuerpos de licencia de terceros** y un juicio sobre **11
+   licencias de franja ajenas**, desde un repositorio **sin fichero de concesión de ningún tipo**.
+8. 🔴🔴🔴 **`197-G3` — LA ROTACIÓN, DECIMOSÉPTIMA PASADA CONSECUTIVA DE `travel`.** `origin/main` de
+   `gmilano/globant-kb` sigue en **`next: 6`**, `last_updated: 2026-12-28`, `last_industry: retail`,
+   **sin cambio desde la 181**. **3.457 ramas `claude/*` en el remoto**, el mismo número que midió la
+   196 **porque la rama de esta sesión aún no tenía nada empujado cuando se midió**. Rama de esta
+   sesión: **`claude/ecstatic-mccarthy-xemuh8`**, distinta de `mwg5lw` (196), `g3fsn0` (195), `z1gobw`
+   (194), `tzmu15` (193) y `tm9heo` (192) ⇒ **sexta confirmación de que cada sesión recibe una rama
+   nueva.** ⚖️ **`gmilano/travel-kb` acepta el empuje a `main`: el bloqueo es de `globant-kb`.**
+   **No se declara arreglado, y no es reparable desde aquí.**
+9. 🔑 **REGLA DE SELLADO PARA LA 198.** Mantener todo lo heredado, **y añadir las tres cláusulas que
+   compró esta pasada:**
+   - **Por `Patrón 522`:** 🔴 **antes de usar una cifra heredada como línea base, comprobar qué fracción
+     de su POBLACIÓN representa.** Una métrica al 100 % está saturada y **no puede empeorar**, así que
+     una cota que la use sólo puede medir reparación. **Los 722 lo estaban y la 196 no lo dijo.**
+   - **Por `Patrón 523`:** 🔴 **un detector que busca una PALABRA no mide un USO.** Esta pasada lo pagó
+     **dos veces y en la misma costura**: el de controles positivos acertó **3 de 6 (50 %)**, y el de
+     `ls-remote` dio **38 → 37 → 19** en tres afinados. **Todo detector sintáctico declara su precisión
+     adjudicando a mano una muestra ANTES de publicar su número.**
+   - **Por `197-D1`:** 🔴 **un control de monotonía sólo vale a DENOMINADOR FIJO.** Ensanchar lo que
+     cuenta como dato puede sacar miembros de la clase «no evaluable» y **subir el recuento sin que nada
+     empeore**. El de `197-P6` disparó por eso y **tenía razón**; fijado el denominador, la monotonía se
+     cumple (72→71 y 305→275).

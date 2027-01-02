@@ -1,0 +1,40 @@
+claves tras excluir andamiaje: 564
+claves con sufijo __<rama-no-default> sin colapsar: 28
+    Abrechen2__TravStats
+    Dolibarr_dolibarr__develop
+    Felix-au__SyncZen-Local
+    Hazrat-Ali9__Hotel-Management-Backend
+    Kamra-PMS_kamra-pms__develop__license.txt
+    MiladJoodi__Tripix
+    OpenTripPlanner_OpenTripPlanner__dev-2.x
+    Trustroots__trustroots
+    a-sit-plus_wallet-relying-party__develop
+    apache_ofbiz-framework__trunk
+    aveao_passauf__android
+    bgyuds72__haji-umroh
+    ec-europa_europa-component-library__v5-dev
+    evangelosvlachos96-dotcom__booking-microservices
+    hcengineering_platform__develop
+    iUltimateLP__ArduinoIBIS
+    ianTPE__tetra-unfold
+    itinero_GTFS__develop
+    jinahya_iata-ndc-bind-2133-javax__develop
+    krasch__trans-europe-planner
+    lakshman-chaudhary__stay-booker-hotel-booking-react-frontend
+    odoo_odoo__20.0
+    opentripplanner__otp-ui
+    oracle__hospitality-api-docs
+    rickstaa_awesome-adsb__license
+    stormdotcom_MarineTrack__license
+    tejoesperanto__pasportaservo
+    wiedehopf_readsb__dev
+
+de esas, las que TIENEN hermana sin sufijo (= el mismo repo contado DOS veces): 5
+    OpenTripPlanner_OpenTripPlanner__dev-2.x  ==  OpenTripPlanner_OpenTripPlanner
+    hcengineering_platform__develop  ==  hcengineering_platform
+    itinero_GTFS__develop  ==  itinero_GTFS
+    odoo_odoo__20.0  ==  odoo_odoo
+    wiedehopf_readsb__dev  ==  wiedehopf_readsb
+
+valor defendible tras colapsar esas 5: 559
+FIN

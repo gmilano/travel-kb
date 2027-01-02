@@ -1,0 +1,147 @@
+######## compose/code/p190-canales/censa190.sh
+5:#  (iii) control POSITIVO y NEGATIVO en la MISMA corrida (189-D1)
+28:# --- CONTROLES en la MISMA corrida (189-D1) ---
+######## compose/code/p190-copying/copia190.sh
+2:# pasada 190 -- 190-P6: COPYING* como grafia de primer nivel (nominacion 4 de la 189).
+3:# 4 grafias sobre HEAD. 189-D1: control POSITIVO y NEGATIVO en la MISMA corrida.
+24:      fam=$(printf '%s' "$txt" | grep -oiE 'GNU LESSER GENERAL PUBLIC LICENSE|GNU AFFERO GENERAL PUBLIC LICENSE|GNU GENERAL PUBLIC LICENSE|MIT License|Apache License[, ]*Version 2\.0|Mozilla Public License|Eclipse Public License|Permission is hereby granted, free of charge|Redistribution and use in source and binary forms|CC0 1\.0|Creative Commons|European Union Public Licence|DO WHAT THE FUCK YOU WANT' | head -1)
+######## compose/code/p191-canales/membresia191.sh
+6:# CONTROL POSITIVO: un slug que SI esta en censo debe dar EN-CENSO
+7:# CONTROL NEGATIVO: un slug inventado debe dar NUEVO
+######## compose/code/p191-concesion/otrocanal191.py
+28:assert len(filas)>1000, f"CONTROL POSITIVO FALLA: {len(filas)} slugs indexados"
+######## compose/code/p191-homonimos/firma_homo191.sh
+16:{ echo "== CONTROLES =="
+######## compose/code/p191-homonimos/firma_homo191b.sh
+16:{ echo "== CONTROLES =="
+######## compose/code/p191-homonimos/pares191.sh
+5:# Patron 488: el control positivo se VERIFICA antes de usarlo.
+10:{ echo "== CONTROLES (189-D1) =="
+######## compose/code/p191-renombrado/barre191.sh
+31:{ echo "== CONTROLES (189-D1) =="
+######## compose/code/p191-urls/verifica191.sh
+4:# NO se usa. Canal: `git ls-remote`, con control positivo y negativo en la misma
+9:h(){ timeout 25 git ls-remote "https://github.com/$1" HEAD 2>/dev/null </dev/null | head -1 | awk '{print substr($1,1,8)}'; }
+10:{ echo "== CONTROLES =="
+######## compose/code/p191-vocabulario/censo191_base.py
+16:        m=re.search(r"github\.com/([A-Za-z0-9._-]+/[A-Za-z0-9._-]+)",cells[0])
+20:        # family cell = first following cell that names a vocabulary family with word boundary
+27:assert rows>500, f"CONTROL POSITIVO FALLA: {rows} filas"
+######## compose/code/p191-vocabulario/censo191_ext.py
+48:            m=re.search(r"github\.com/([A-Za-z0-9._-]+/[A-Za-z0-9._-]+)",cells[0])
+51:            # MISMO recorrido que censo149.py: celdas 1..2, primera que nombre familia
+63:assert filas_b>500 and filas_b==filas_e, f"CONTROL POSITIVO FALLA: {filas_b} vs {filas_e}"
+######## compose/code/p191-vocabulario/poblacion191.py
+23:assert lineas>50000, f"CONTROL POSITIVO FALLA: solo {lineas} lineas leidas"
+######## compose/code/p192-archivados/barre192.sh
+13:{ echo "== CONTROLES =="
+######## compose/code/p192-noasercion/depura192.py
+46:# 189-D1: control positivo y negativo EN LA MISMA CORRIDA
+47:pos = [r for r in conservan if r[0] == "ClickHouse/adsb.exposed"]
+48:neg = [r for r in pierden   if r[0] == "Abrechen2/TravStats"]
+49:print(f"\nCONTROL POSITIVO ClickHouse/adsb.exposed conserva: {'SI -- OK' if pos else 'NO -- INSTRUMENTO ROTO'}")
+50:print(f"CONTROL NEGATIVO Abrechen2/TravStats pierde:     {'SI -- OK' if neg else 'NO -- INSTRUMENTO ROTO'}")
+######## compose/code/p193-archivados/barre193.sh
+15:# CONTROLES EN LA MISMA CORRIDA (189-D1): positivo + negativo, antes de los datos
+17:  a=$(gh api -X GET search/repositories -f q="repo:$ctl" --jq '.items[0].archived' 2>/dev/null </dev/null)
+33:    printf '%s' "$j" | jq -r --arg s "$slug" '.items[0] | "DATO\t\($s)\t\(.archived)\t\(.pushed_at)\t\(.license.spdx_id // "-")"' >> "$OUT/archived193.tsv"
+######## compose/code/p193-concesion/grafias193.sh
+11:# CONTROLES EN LA MISMA CORRIDA (189-D1)
+12:echo -e "CTL+\tvalhalla/valhalla\tLICENSE.md\t$(est https://raw.githubusercontent.com/valhalla/valhalla/HEAD/LICENSE.md)" > "$OUT/grafias193.tsv"
+13:echo -e "CTL-\tvalhalla/valhalla\tNO_SUCH_xyz.md\t$(est https://raw.githubusercontent.com/valhalla/valhalla/HEAD/NO_SUCH_xyz.md)" >> "$OUT/grafias193.tsv"
+######## compose/code/p194-archivados/barre194.sh
+18:# CONTROLES EN LA MISMA CORRIDA (189-D1), antes de los datos. Positivo verificado (Patron 488).
+20:  a=$(gh api -X GET search/repositories -f q="repo:$ctl" --jq '.items[0].archived' 2>/dev/null </dev/null)
+35:    printf '%s' "$j" | jq -r --arg s "$slug" '.items[0] | "DATO\t\($s)\t\(.archived)\t\(.pushed_at)\t\(.license.spdx_id // "-")"' >> "$OUT/archived194.tsv"
+######## compose/code/p194-archivados/marca194c.py
+11:Aqui: vocabulario ANCHO **y** `re.I`, con CONTROLES de las tres grafias en la misma corrida.
+22:# --- CONTROLES EN LA MISMA CORRIDA (189-D1): 3 positivos de grafias DISTINTAS + 1 negativo ---
+27:print("== CONTROLES ==")
+30:    assert got == esp, f"CONTROL ROTO: {nota} -> {got}, esperaba {esp}"
+37:    if c[0]=='DATO' and len(c)>2 and c[2]=='true':
+45:        (slug, push, lic, filas[0][0] if filas else 0, len(filas)))
+51:for s,p,lic,ln,n in sorted(nuevos, key=lambda x:(-x[4], x[0])):
+######## compose/code/p194-cuerpo/clausula194.py
+77:# ---- CONTROLES EN LA MISMA CORRIDA (189-D1). El positivo se VERIFICA antes (Patron 488). ----
+85:print("== CONTROLES (misma corrida) ==")
+86:assert ctl_pos, "CONTROL POSITIVO NO ENCONTRADO -- abortado"
+87:print(f"positivo  {ctl_pos[0]:45s} -> {ctl_pos[2]} por {ctl_pos[3]}  (debe ser CABECERA, NO CLAUSULA)")
+94:assert ctl_pos[3] == 'CABECERA' and fn == 'NO_RESUELVE', "CONTROL ROTO -- abortado"
+######## compose/code/p194-cuerpo/dedup194.py
+4:`194-D1`: el primer des-duplicador aplicaba las sustituciones en el ORDEN EQUIVOCADO y devolvia
+18:# CONTROL del propio des-duplicador (189-D1), con POSITIVO y NEGATIVO en la misma corrida
+19:casos = [("BernardLeclerc_ARINC-424__master__LICENSE", "BernardLeclerc_ARINC-424"),
+25:    assert got == esperado, f"CONTROL ROTO: {entrada} -> {got}, esperaba {esperado}"
+31:for r in cl: g[repo(r[0])].append(r)
+41:fam = collections.Counter(v[0][1] for v in g.values())
+45:den = set(repo(r[0]) for r in rows)
+50:    for k, v in sorted(g.items()): out.write(f"{k}\t{v[0][1]}\tCLAUSULA\n")
+######## compose/code/p195-alias/verifica22_195.sh
+8:h(){ git ls-remote "https://github.com/$1" HEAD </dev/null 2>/dev/null | awk '{print $1}' | head -1; }
+11:# CONTROLES EN LA MISMA CORRIDA (189-D1), el positivo re-verificado (Patron 488)
+14:{ echo -e "CTL+\tpytorch/torchrec\tmeta-pytorch/torchrec\t$cp1\t$cp2\t$([ -n "$cp1" ] && [ "$cp1" = "$cp2" ] && echo IGUAL || echo DISTINTO)"
+15:  echo -e "CTL-\tvalhalla/valhalla\tgraphhopper/graphhopper\t$cn1\t$cn2\t$([ "$cn1" = "$cn2" ] && echo IGUAL || echo DISTINTO)"
+17:[ -n "$cp1" ] && [ "$cp1" = "$cp2" ] || { echo "CONTROL POSITIVO ROTO: $cp1 vs $cp2"; exit 1; }
+18:[ "$cn1" = "$cn2" ] && { echo "CONTROL NEGATIVO ROTO: iguales"; exit 1; }
+######## compose/code/p195-cuerpo/dedup651_195.py
+5:`194-D1`: control positivo Y negativo en la misma corrida, casos a mano.
+24:nombres = [l.split('\t')[0] for l in open('compose/code/p195-cuerpo/poblacion195.tsv')]
+27:# ---- CONTROLES EN LA MISMA CORRIDA (189-D1 / 194-D1), casos a mano ----
+29:casos = [("BernardLeclerc_ARINC-424__master__LICENSE",            "BernardLeclerc_ARINC-424"),
+36:    g = repo(e); assert g == esp, f"CONTROL ROTO: {e} -> {g}, esperaba {esp}"
+39:    assert e in nombres, f"CONTROL NO VERIFICADO: {e} no esta en poblacion195.tsv"
+47:# ---- CONTROL DE MONOTONIA (194-D4) ----
+63:mx = len(top[0][1]) - 1 if top else 0
+######## compose/code/p195-cuerpo/pertenencia195.py
+5:CERO RED.  189-D1: control positivo Y negativo en la misma corrida.
+18:# `195-D1`: el CONTROL POSITIVO cazo que la regla sellada ("otorga permisos a un tercero")
+35:# Arreglo, el mismo que compro `89-D3`: resolver primero la FAMILIA NOMBRADA.
+52:    for rx, cl in FAMILIA:          # FAMILIA NOMBRADA primero (`195-D2`, leccion de `89-D3`)
+64:# ---- CONTROLES EN LA MISMA CORRIDA (189-D1), el positivo VERIFICADO antes (Patron 488) ----
+67:    if r[2] == 'CLAUSULA' and r[0] in rutas:
+68:        pos = r[0]; break
+69:assert pos, "CONTROL ROTO: no hay cuerpo CLAUSULA con ruta"
+######## compose/code/p195-grafias/grafias195.sh
+11:# CONTROLES EN LA MISMA CORRIDA (189-D1)
+12:echo -e "CTL+\tvalhalla/valhalla\tLICENSE.md\t$(est https://raw.githubusercontent.com/valhalla/valhalla/HEAD/LICENSE.md)" > "$OUT/grafias195.tsv"
+13:echo -e "CTL-\tvalhalla/valhalla\tNO_SUCH_xyz.md\t$(est https://raw.githubusercontent.com/valhalla/valhalla/HEAD/NO_SUCH_xyz.md)" >> "$OUT/grafias195.tsv"
+######## compose/code/p196-franja/franja196.py
+27:repos_totales = len({repo(f[0]) for f in filas})
+49:# CONTROLES en la misma corrida (189-D1), positivos verificados (Patron 488)
+53:nombres = {f[0] for f in filas}
+54:for k in POS: assert k in nombres, f"CONTROL NO VERIFICADO (Patron 488): {k}"
+57:    assert esp in got, f"CTL+ ROTO: {k} -> {got}, esperaba {esp}"
+58:print(f"CTL+ OK: los 3 positivos casan su marca ({', '.join(POS)})")
+60:neg = next(f[0] for f in filas if repo(f[0]) not in porrepo)
+61:print(f"CTL- : «{neg}» no casa ninguna marca -> {repo(neg) not in porrepo}")
+######## compose/code/p196-polaridad/top50_196.py
+9:slugs=sorted([f for f in filas if f[0]=='SLUG'], key=lambda f:-int(f[2]))[:50]
+13:     ('ALUCINA',r'alucinad|inventad|no lo devuelve ninguna'),('CONTROL_NEG',r'control negativo')]
+15:for clase,ent,ap,primero,ultimo in slugs:
+######## compose/code/p196-procedencia/esri196.sh
+4:# 20 grafias x 2 ramas, corte al primer 200. 187-D3: cada 200 se RE-SONDA.
+10:# CONTROLES EN LA MISMA CORRIDA (189-D1), el positivo re-verificado (Patron 488)
+11:{ echo -e "CTL+\tvalhalla/valhalla\tLICENSE.md\t$(est https://raw.githubusercontent.com/valhalla/valhalla/HEAD/LICENSE.md)"
+12:  echo -e "CTL-\tvalhalla/valhalla\tNO_SUCH_xyz.md\t$(est https://raw.githubusercontent.com/valhalla/valhalla/HEAD/NO_SUCH_xyz.md)"; } > "$OUT/esri196.tsv"
+21:      echo "FIN sondas=$n primer_200=$RAMA/$G resonda=$C2" >> "$OUT/esri196.log"; exit 0
+26:echo "FIN sondas=$n primer_200=NINGUNO" >> "$OUT/esri196.log"
+######## compose/code/p196-procedencia/procedencia196.py
+21:nombres = [l.split('\t')[0] for l in open('compose/code/p196-procedencia/poblacion196.tsv')]
+29:# 196-D2: la CO-OCURRENCIA de linea NO es una declaracion de inexistencia. El control POSITIVO
+43:# ---- CONTROLES EN LA MISMA CORRIDA (189-D1), casos escritos A MANO (194-D1)
+50:    assert e in nombres, f"CONTROL NO VERIFICADO (Patron 488): {e} no esta en la poblacion"
+77:    got = next(r['clase'] for r in res if r['nombre'] == e)
+78:    assert got == esp, f"CONTROL ROTO: {e} -> {got}, esperaba {esp}"
+93:print(f"\n--- AMBIGUOS publicados para auditoria (89-D7), primeros 12 de {t['AMBIGUO']} ---")
+######## compose/code/p196-sujeto/cabeceras196.py
+2:# pasada 196 -- 196-D?: auditoria del CTL+ de 196-P2 (Patron 516).
+######## compose/code/p196-sujeto/sujeto196.py
+4:Por cada fila CIFRA de entidades195.tsv va a su primer_locus y extrae el SUJETO:
+16:cifras = [f for f in filas if f[0] == 'CIFRA']
+34:for clase, ent, ap, primero, ultimo in cifras:
+35:    f, n = primero.rsplit(':',1); n = int(n)
+37:    assert 1 <= n <= len(L), f"184-D1: {primero} NO EXISTE"      # aborta
+42:        sujeto = limpia(celdas[0]) if celdas else ''
+49:    res.append(dict(entidad=ent, locus=primero, canal=canal, sujeto=sujeto,
+60:# --- CONTROL DE MONOTONIA (Patron 517): ensanchar solo puede SUBIR
+FIN

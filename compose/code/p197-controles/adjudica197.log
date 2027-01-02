@@ -1,0 +1,48 @@
+== controles escritos a mano del adjudicador, misma corrida ==
+  CTL+ literal escrito a mano  -> NO senalado  (correcto)
+  CTL- next() sobre poblacion  -> senalado     (correcto)
+  los dos controles del adjudicador PASAN
+
+instrumentos en la poblacion : 30
+SENALADOS por el detector    : 6
+
+  🔴 compose/code/p192-noasercion/depura192.py
+       [0] sobre lista filtrada
+  🔴 compose/code/p194-cuerpo/clausula194.py
+       primer miembro que cumple (bucle + break)
+  🔴 compose/code/p195-cuerpo/pertenencia195.py
+       [0] sobre lista filtrada; primer miembro que cumple (bucle + break)
+  🔴 compose/code/p196-franja/franja196.py
+       next() sobre la poblacion
+  🔴 compose/code/p196-procedencia/procedencia196.py
+       next() sobre la poblacion
+  🔴 compose/code/p196-sujeto/sujeto196.py
+       next() sobre la poblacion
+
+limpios (no senalados): 24
+  ✅ compose/code/p190-canales/censa190.sh
+  ✅ compose/code/p190-copying/copia190.sh
+  ✅ compose/code/p191-canales/membresia191.sh
+  ✅ compose/code/p191-concesion/otrocanal191.py
+  ✅ compose/code/p191-homonimos/firma_homo191.sh
+  ✅ compose/code/p191-homonimos/firma_homo191b.sh
+  ✅ compose/code/p191-homonimos/pares191.sh
+  ✅ compose/code/p191-renombrado/barre191.sh
+  ✅ compose/code/p191-urls/verifica191.sh
+  ✅ compose/code/p191-vocabulario/censo191_base.py
+  ✅ compose/code/p191-vocabulario/censo191_ext.py
+  ✅ compose/code/p191-vocabulario/poblacion191.py
+  ✅ compose/code/p192-archivados/barre192.sh
+  ✅ compose/code/p193-archivados/barre193.sh
+  ✅ compose/code/p193-concesion/grafias193.sh
+  ✅ compose/code/p194-archivados/barre194.sh
+  ✅ compose/code/p194-archivados/marca194c.py
+  ✅ compose/code/p194-cuerpo/dedup194.py
+  ✅ compose/code/p195-alias/verifica22_195.sh
+  ✅ compose/code/p195-cuerpo/dedup651_195.py
+  ✅ compose/code/p195-grafias/grafias195.sh
+  ✅ compose/code/p196-polaridad/top50_196.py
+  ✅ compose/code/p196-procedencia/esri196.sh
+  ✅ compose/code/p196-sujeto/cabeceras196.py
+
+FIN

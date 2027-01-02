@@ -1,0 +1,87 @@
+instrumentos que usan git ls-remote:
+  🔴 SIN GUARDA compose/code/p142-reuse/rama142.sh
+        4:# 🔴 `git ls-remote` SIN TUBERÍA para el código de salida (141: una tubería lo descarta).
+  🔴 SIN GUARDA compose/code/p142-reuse/sonda142.sh
+        71:    rama=$(git ls-remote --symref "https://github.com/$slug" HEAD 2>/dev/null | sed -n 's#^ref: refs/heads/\(
+  🔴 SIN GUARDA compose/code/p145-denominador/parte145.py
+        6:x 2 ramas, y la rama por defecto resuelta por `git ls-remote --symref` — `workspaces-frontend`
+  🔴 SIN GUARDA compose/code/p145-denominador/sonda145.sh
+        21:  # 1) EXISTENCIA — ls-remote, no la API
+  🔴 SIN GUARDA compose/code/p146-tasas/sonda146.sh
+        3:# Nominacion 6 de la 145 APLICADA: la rama por defecto se resuelve con `git ls-remote --symref`
+  🔴 SIN GUARDA compose/code/p147-lusofona/rama147.sh
+        6:  r=$(git ls-remote --symref "https://github.com/$slug" HEAD 2>/dev/null \
+  🔴 SIN GUARDA compose/code/p157-ausencia/sonda157.sh
+        7:#  (2) La rama NO se adivina: se resuelve con `git ls-remote --symref` (control: una rama
+  🔴 SIN GUARDA compose/code/p159-huella/corrige_huella.py
+        5:`git ls-remote --symref`.  Ninguno de los cuatro repositorios mide 11.041 B.
+  ✅ GUARDADO   compose/code/p159-huella/mide_huella.sh
+  🔴 SIN GUARDA compose/code/p162-renombre/prueba_renombre.sh
+        4:# VEREDICTO MISMO_REPO sólo si ls-remote HEAD coincide byte a byte en ambos nombres.
+  🔴 SIN GUARDA compose/code/p162-renombre/resuelve_invisibles.sh
+        4:#   NO_CANON -> 422: el nombre no es canónico (renombrado); `ls-remote` sí resuelve por redirección
+  🔴 SIN GUARDA compose/code/p163-nocanon/canoniza163.sh
+        10:#   1. ls-remote al nombre VIEJO  -> HEAD_viejo   (si falla: AUSENTE, y se acabó)
+  🔴 SIN GUARDA compose/code/p163-nocanon/reclasifica163.sh
+        10:#   2. Una respuesta sin `items` NO cae directamente a la rama de `ls-remote`: primero se
+  🔴 SIN GUARDA compose/code/p164-candidatos/verifica164.sh
+        2:# Verifica candidatos: existencia (git ls-remote, SIN tuberia), metadatos (search/repositories)
+  🔴 SIN GUARDA compose/code/p164-renombre/canon164.sh
+        5:# Prueba: identidad de HEAD. `git ls-remote` sobre el nombre VIEJO ya sigue la redireccion.
+  🔴 SIN GUARDA compose/code/p164-renombre/resto164.sh
+        6:  if timeout 45 git ls-remote "https://github.com/$slug" HEAD >/tmp/r.$$ 2>/dev/null; then
+  🔴 SIN GUARDA compose/code/p167-sinfila/sonda_por_slug167.sh
+        4:# El sondeo NO puede ser la consulta por lotes que los omitio: aqui es git ls-remote, por slug.
+  🔴 SIN GUARDA compose/code/p168-segundocanal/canal2_168.sh
+        3:# no separa nada. Para escribir "no existe" hacen falta DOS canales y solo habia uno (ls-remote).
+  🔴 SIN GUARDA compose/code/p170-inexistencia/dos_canales170.sh
+        5:# FORBIDDEN as existence channels: git ls-remote, HTTP code of github.com/{slug}  (167-D4)
+  🔴 SIN GUARDA compose/code/p172-422/clasifica422.sh
+        11:  h=$(GIT_TERMINAL_PROMPT=0 git ls-remote "https://github.com/$slug" HEAD 2>/dev/null | awk '{print substr($1
+  🔴 SIN GUARDA compose/code/p175-hash/audita_flechas.sh
+        2:# pasada 175 -- 175-P5. Tres canales por par: ls-remote en los dos extremos,
+  🔴 SIN GUARDA compose/code/p176-flechas/pertenencia176.sh
+        3:# "¿el lado derecho es siquiera un REPOSITORIO?". Canal: git ls-remote (independiente
+  🔴 SIN GUARDA compose/code/p177-caja/resuelve_caja177.sh
+        3:# 🔴 DEFECTO DE LA NOMINACION, registrado: `ls-remote` NO devuelve un nombre, devuelve REFS.
+  🔴 SIN GUARDA compose/code/p177-flechas/existencia177.sh
+        3:# de los DOS extremos, NO por forma. Canal: git ls-remote (independiente del indice).
+  🔴 SIN GUARDA compose/code/p178-flechas/existe178.sh
+        3:# de DEF B. Canal: git ls-remote (independiente del indice de busqueda, que da 422 en
+  🔴 SIN GUARDA compose/code/p187-renombrado/barre187.sh
+        15:    h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 2>/dev/null | awk '{print substr($1,1,12)}')
+  🔴 SIN GUARDA compose/code/p188-renombrado/barre188.sh
+        37:    h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 2>/dev/null | awk '{print substr($1,1,12)}')
+  🔴 SIN GUARDA compose/code/p188-renombrado/sucesor188.sh
+        7:  hc=$(timeout 30 git ls-remote "https://github.com/$s" HEAD 2>/dev/null | awk '{print substr($1,1,12)}')
+  🔴 SIN GUARDA compose/code/p188-wiki/wiki188.sh
+        4:# `raw .../wiki/<slug>/<grafia>` a `git ls-remote https://github.com/<slug>.wiki.git`,
+  🔴 SIN GUARDA compose/code/p189-caja/caja189.sh
+        5:#   - `git ls-remote` NO sirve: no devuelve el nombre (nominacion 3).
+  ✅ GUARDADO   compose/code/p189-canales/censa189.sh
+  ✅ GUARDADO   compose/code/p189-canales/censa189A.sh
+  🔴 SIN GUARDA compose/code/p189-renombrado/barre189.sh
+        37:    h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 2>/dev/null | awk '{print substr($1,1,12)}')
+  🔴 SIN GUARDA compose/code/p189-renombrado/sucesor189.sh
+        7:  hc=$(timeout 30 git ls-remote "https://github.com/$s" HEAD 2>/dev/null | awk '{print substr($1,1,12)}')
+  🔴 SIN GUARDA compose/code/p191-homonimos/pares191.sh
+        9:h(){ timeout 30 git ls-remote "https://github.com/$1" HEAD 2>/dev/null | awk '{print substr($1,1,12)}'; }
+  🔴 SIN GUARDA compose/code/p191-renombrado/barre191.sh
+        42:    h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 2>/dev/null | awk '{print substr($1,1,12)}')
+  ✅ GUARDADO   compose/code/p191-urls/verifica191.sh
+  🔴 SIN GUARDA compose/code/p192-archivados/barre192.sh
+        8:  h=$(timeout 25 git ls-remote "https://github.com/$1" HEAD 2>/dev/null </dev/null | awk '{print substr($1,1,1
+  ✅ GUARDADO   compose/code/p195-alias/verifica22_195.sh
+  🔴 SIN GUARDA compose/code/p195-indice/construye195.py
+        39:  r'ls-remote',
+  🔴 SIN GUARDA compose/code/p195-indice/recupera195.sh
+        25:echo "### C7  git ls-remote como canal de existencia";          cap "si un repo existe"
+  ✅ GUARDADO   compose/code/p197-controles/lsremote197.sh
+  🔴 SIN GUARDA compose/code/p81-parte-usuaria/audit.sh
+        128:echo "== C8 toda URL de github añadida esta pasada, VIVA por git ls-remote =="
+  🔴 SIN GUARDA compose/code/p82-intermediario/audit.sh
+        157:echo "== G8. Toda URL de GitHub NUEVA esta VIVA (git ls-remote, nunca curl -sI) =="
+
+total instrumentos con ls-remote : 44
+SIN guarda de primera linea      : 38
+FIN

@@ -1,0 +1,8 @@
+sobre 5094 entidades, tras PREPEND simulado de K=80:
+  canal NUMERO solo                      :  4371  (85.8 %)
+  canal ANCLA solo, primer candidato     :  5085  (99.8 %)
+  COMBINADO numero -> ancla-que-contiene :  5094  (100.0 %)
+  control de monotonia: 5094 >= max(4371,5085) OK
+  irresolubles por el combinado: 0
+
+FIN

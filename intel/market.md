@@ -38305,3 +38305,131 @@ se permitan, el calendario y la sanción europeos de esta KB no pueden pasar de 
   árbol ya cita como descarte.**
 - 🔴 **Ninguna cifra de esta pasada se apoya en una fuente que yo haya podido abrir:** las dos
   institucionales están fuera de los dominios de red permitidos a la sesión (`ENOTFOUND`).
+
+## Market size — addendum de la pasada 197 (2027-01-02): el cuello no se ha movido, y en LATAM ahora tiene MECANISMO
+
+> **Serie de ruido #508.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
+
+**Las ocho consultas mandadas se corrieron enteras, año CALCULADO (2027).** De **11 hechos candidatos**,
+**10 ya estaban en la KB** (descartes publicados con `fichero:línea` en `repos/foundations.md` de esta
+pasada) y **1 es nuevo**. **El nuevo es de LATAM y no es una cifra de mercado: es un BLOQUEO de riel.**
+
+| Medida | Valor | Estado |
+|---|---|---|
+| Consultas mandadas corridas | **8 de 8**, año calculado | ✅ |
+| Repositorios devueltos ya en el índice | 🔴 **15 de 15 (100,0 %)** | octava pasada de 0 filas |
+| Hechos candidatos | **11** | — |
+| Ya presentes (descartados con `fichero:línea`) | **10 (90,9 %)** | `Patrón 515` |
+| **Hechos nuevos** | **1** | ⬇️ abajo |
+| Fuente primaria europea abierta desde la sesión | **0**, **cuarta pasada** | `ENOTFOUND` |
+
+## Oportunidades por región
+
+### North America
+
+- **Adopción del viajero 33 %** de uso de IA generativa para planificar (ChatGPT/Gemini), contra
+  **reservas referidas por IA < 1–2 % del volumen** en los mayores actores. **Ya registrado**; esta
+  pasada lo confirma sin moverlo.
+- 🔴 **Normativa: CERO específica de IA en viaje, BUSCADA Y ESCRITA.** La consulta regional devuelve
+  una lista de vigilancia de política (*viaje internacional, supervisión tecnológica, regulación
+  climática*) y una mención al AI Act europeo, **ninguna norma estadounidense o canadiense de IA
+  aplicada a viaje.** **Es un hueco informado, no silencio** — y es el mismo resultado que las pasadas
+  anteriores, así que **la ausencia ya es una serie, no una anécdota.**
+- 🔑 **Lo que esto significa para una venta en NA:** no hay fecha de cumplimiento que fuerce el
+  calendario del cliente. **El argumento es de escepticismo del viajero, no de norma** — el canal
+  informa de marcas que en 2027 tratarán la desconfianza pública en la IA como algo a gestionar en cómo
+  venden, dotan y comunican.
+- **Oportunidad:** el hueco sigue siendo **de reserva y pago**, no de planificador. Con 33 % de
+  planificación y < 2 % de reserva referida, **lo que falta es inventario reservable por agente**.
+
+### EMEA
+
+- **Única región con FECHA de cumplimiento, y ya estaba:** **2 de agosto de 2027**, con techo
+  sancionador **35 M€ / 7 %** del volumen global. 🔴 **Cuarta pasada sin fuente primaria:** el canal lo
+  sirve hoy desde prensa sectorial y material de marketing; `transition-pathways.europa.eu` y
+  `www.wtm.com` **siguen fuera de los dominios de red permitidos a la sesión (`ENOTFOUND`)**, que es un
+  límite de entorno, no un 403 del proxy. **Una tercera secundaria no asciende a primaria.**
+- **Adopción 50 %** de viajeros que han usado IA para planificar, **desde 41 % el año anterior**
+  (Marriott Bonvoy). **Ya registrado.**
+- **Barreras de los hoteleros, con cifras nuevas sobre un hecho ya escrito** (`intel/trends.md:36909`
+  nombra *«privacidad de datos, coste e integración con sistemas»*): **privacidad y seguridad del dato
+  46 %**, **coste 42 %**. ⚠️ **Se escriben como precisión de un hecho registrado, no como hallazgo.**
+- **El Reino Unido va por el otro lado** — *«lighter touch»* — lo que convierte a EMEA en **dos mercados
+  regulatorios dentro de una región**, y eso sí es accionable: el mismo producto necesita dos posturas
+  de cumplimiento.
+- **Oportunidad:** Finnair (*Native Order* sobre Nevio) y Accor (revenue management con IDeaS) **ya
+  están en catálogo**; lo que el canal añade es **presión sobre los hoteles independientes**, que
+  arriesgan ser invisibles en las respuestas de IA antes de competir por una reserva. **Visibilidad
+  en respuesta agéntica es un encargo EMEA concreto.**
+
+### APAC
+
+- **La región lidera en los DOS lados y sigue sin normativa informada.** Viajero **64 %**; lado empresa
+  **79 % de los negocios de viaje ya usa IA** y **97 % prevé usarla** (Expedia). **Los tres ya
+  registrados** (`intel/market.md:10161`, `repos/foundations.md:14007`).
+- 🔴 **Normativa: CERO específica informada, BUSCADA Y ESCRITA.** Lo único que devuelve el canal es
+  **fragmentación** — *«diversidad regulatoria, infraestructura desigual y adopción digital rápida»*— y
+  un titular sobre el AI Act europeo cuyo cuerpo no se pudo abrir. **No hay norma de China, Singapur o
+  India aplicada a viaje en estos resultados.**
+- 🔑 **Y la inversión del argumento de venta sigue en pie, que es lo que hace a APAC difícil justo donde
+  parece fácil:** la región usa la IA **para validar lo ya conocido**, no para descubrir. **Adopción
+  alta + uso confirmatorio = poco margen para un producto de descubrimiento.**
+- **Oportunidad:** el freno que el propio canal nombra es **sistemas heredados e integración**, no
+  adopción. **Es trabajo de integración, que es exactamente lo que un estudio vende.**
+
+### LATAM
+
+- 🥇🥇🥇 **EL HECHO NUEVO DE ESTA PASADA, Y ES UN BLOQUEO DE RIEL DE PAGO, NO UNA CIFRA.** Para operar
+  agentes abiertos sobre la oferta global **todavía se exige una TARJETA EMITIDA EN EE.UU. O CANADÁ**, y
+  la **certificación de adquirentes y comercios** para esos ecosistemas se estima **entre 2027 y 2028
+  para aterrizar país por país**.
+  **Comprobado que es nuevo con 10 redacciones** (`Patrón 520`, palabras del fichero): la combinación
+  `tarjeta` + `EE.UU./Canadá` da **0**; `certificación de comercios` **0**; `riel de pago` **0**;
+  `no puede pagar` **0**. 🔑 **Y encaja en un hueco que esta KB ya se había medido a sí misma:**
+  `agents/top.md:1231` registra `acquirer` **0** y `IATA accreditation` **0** en todo el corpus. **El
+  plano de pago agentic existe aquí como concepto desde la tercera pasada (23 citas); la CAPA DE
+  ADQUIRENCIA no existía en absoluto.**
+  ⚖️ **Por qué importa más que un tamaño de mercado:** la KB lleva siete pasadas escribiendo que *«el
+  cuello no está en el planificador: está en la reserva y el pago»*. **Esto es la primera vez que el
+  cuello tiene MECANISMO y CALENDARIO en una región concreta.** Un piloto agéntico LATAM con pago real
+  **no depende del modelo: depende del emisor de la tarjeta**, y eso cambia qué se promete en una
+  propuesta.
+- **Ya registrado y confirmado:** mercado LATAM de IA en turismo **93,7 M$ (2024) → 372,6 M$ (2029)**
+  (cifra de proveedor), **paridad online-offline** alcanzada (Phocuswright), **Rappi**, los asistentes
+  oficiales de **Perú** y **Chile**, y **LATAM Airlines** sobre Gemini/Vertex.
+- 🔴 **Normativa: CERO latinoamericana específica, BUSCADA EN DOS IDIOMAS Y ESCRITA.** Ni Brasil ni
+  México ni ningún otro país aparece con norma de IA aplicada a viaje. La única referencia regulatoria
+  que devuelve la consulta en español es **de Malta**, sobre cajas de arena regulatorias —
+  **geográficamente fuera de la región, y se dice.**
+- 🔑 **`Patrón 493` confirmado por segunda vez y con el signo INVERTIDO respecto a la 196:** esta pasada
+  la consulta de LATAM **en inglés SÍ devolvió travel** (Perú, Chile, Rappi, Phocuswright), al revés que
+  en la 196. **Lo que no devolvió en inglés es el bloqueo de riel: ése sólo sale en español.** ⇒ **El
+  idioma de la consulta no es un interruptor de «hay/no hay»: es un filtro sobre QUÉ CLASE de hecho
+  vuelve.** El inglés devuelve el mercado y los anuncios; **el español devuelve la fricción operativa.**
+
+## Pasada 197 (2027-01-02) — lectura entre regiones
+
+1. **El cuello de botella es el mismo en las cuatro y ahora está desglosado por CAUSA, no sólo por
+   tamaño.** NA: escepticismo del viajero. EMEA: cumplimiento con fecha, y partido en dos por el Reino
+   Unido. APAC: sistemas heredados e integración. **LATAM: el emisor de la tarjeta.** 🔑 **Son cuatro
+   cuellos distintos bajo una misma frase, y hasta esta pasada la KB tenía uno solo («reserva y pago»)
+   para las cuatro.**
+2. 🔴 **Tres de cuatro regiones dan CERO normativo informado, por cuarta pasada.** Sólo EMEA tiene
+   fecha. **Eso no es cobertura desigual del canal: es el estado del mundo**, y se escribe como tal
+   porque un hueco informado es información y el silencio se parece demasiado a la cobertura.
+3. ⚖️ **Ninguna cifra de esta pasada se apoya en una fuente que yo haya podido abrir.** Las dos
+   institucionales europeas siguen fuera de los dominios permitidos a la sesión. **Cuarta pasada que se
+   declara, y sigue siendo un ajuste de red que alguien tiene que autorizar**, no un fallo del método.
+
+### 🔧 Higiene de esta pasada
+
+- **Vocabulario de región CERRADO:** cuatro `###`, **sin `### Global`** (`grep -c '^### Global$'` → `0`,
+  **y sale con código 1 al contar 0**, `89-D1`). **Contador ANCLADO: 69 por región, las cuatro iguales.**
+  ⚠️ **La forma laxa cuenta otra unidad porque admite la convención vieja `### Añadido pasada NN —
+  <región>:`; se declara que aquí se usa la ANCLADA** (`Patrón 509`).
+- **`curl -sI` sigue inservible: decimoctava pasada.** Sobre una 404 conocida devuelve
+  **`HTTP/1.1 200 Connection Established`**, idéntico a un 200. 🔴 **Y la rutina manda exactamente ese
+  comando para «verificar cada URL».** Se usó `curl -s -o /dev/null -w '%{http_code}'` y `git ls-remote`.
+- **Toda URL nueva verificada con control positivo y negativo en la misma corrida** (`189-D1`) y
+  **re-sondada** (`187-D3`): las re-sondas dan el mismo hash.
+- **Cero filas de ejemplo, cero relleno, y el cero de filas nuevas escrito** en vez de rellenado.

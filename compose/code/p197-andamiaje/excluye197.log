@@ -1,0 +1,27 @@
+== controles escritos a mano, misma corrida ==
+  SOBREVIVE odoo_odoo__20.0__LICENSE                       debe SOBREVIVIR
+  EXCLUIDO  CTRL_odoo_odoo__20.0__LICENSE                  debe ser EXCLUIDO
+  EXCLUIDO  ARB_nvaccess_nvda__master__readme.md           debe ser EXCLUIDO
+  EXCLUIDO  t2                                             debe ser EXCLUIDO
+  SOBREVIVE 0chu0_Triply-travel-planner__master__pyproject.toml debe SOBREVIVIR
+  los 5 controles PASAN y los 5 estan verificados en la poblacion
+
+miembros del corpus            : 651
+excluidos por la regla         : 7
+    prefijo de control     5
+    sin separador          2
+      - ARB_nvaccess_nvda__master__readme.md   [prefijo de control]
+      - ARB_odoo_odoo__master__README.md   [prefijo de control]
+      - CTRL_OpenCPN_OpenCPN__master__data_license.txt   [prefijo de control]
+      - CTRL_odoo_odoo__20.0__LICENSE   [prefijo de control]
+      - CTRL_valhalla_valhalla__master__LICENSE.md   [prefijo de control]
+      - t2   [sin separador]
+      - tmp   [sin separador]
+miembros que entran            : 644
+
+repositorios des-duplicados ANTES (linea base 195) : 571
+repositorios des-duplicados DESPUES de excluir     : 564
+caida                                             : 7
+control de monotonia: 564 <= 571 OK
+
+FIN

@@ -1,0 +1,42 @@
+instrumento:linea                              guarda    sonda
+compose/code/p142-reuse/sonda142.sh:71         🔴 NO   rama=$(git ls-remote --symref "https://github.com/$slug" H
+compose/code/p145-denominador/parte145.py:20   🔴 NO   "| [AccessMap/accessmap](https://github.com/AccessMap/acce
+compose/code/p145-denominador/parte145.py:30   🔴 NO   "| [`TaskarCenterAtUW/workspaces-frontend`](https://github
+compose/code/p159-huella/mide_huella.sh:15     🔴 NO   refs=$(git ls-remote "https://github.com/$s" 2>/dev/null |
+compose/code/p159-huella/mide_huella.sh:30     🔴 NO   echo "refs: $(git ls-remote https://github.com/apache/ofbi
+compose/code/p159-huella/mide_huella.sh:33     ✅ SI    git ls-remote https://github.com/qqzzyx-no-existe-159/nada
+compose/code/p162-renombre/prueba_renombre.sh:6 🔴 NO   a=$(git ls-remote "https://github.com/$viejo" HEAD 2>/dev/
+compose/code/p162-renombre/prueba_renombre.sh:7 🔴 NO   b=$(git ls-remote "https://github.com/$nuevo" HEAD 2>/dev/
+compose/code/p163-nocanon/canoniza163.sh:26    🔴 NO   ha=$(git ls-remote "https://github.com/$viejo" HEAD 2>/dev
+compose/code/p163-nocanon/canoniza163.sh:42    🔴 NO   hb=$(git ls-remote "https://github.com/$cand" HEAD 2>/dev/
+compose/code/p164-renombre/canon164.sh:22      🔴 NO   ch=$(timeout 45 git ls-remote "https://github.com/$c" HEAD
+compose/code/p172-422/clasifica422.sh:11       🔴 NO   h=$(GIT_TERMINAL_PROMPT=0 git ls-remote "https://github.co
+compose/code/p172-422/clasifica422.sh:19       🔴 NO   full=$(GIT_TERMINAL_PROMPT=0 git ls-remote "https://github
+compose/code/p175-hash/audita_flechas.sh:6     🔴 NO   rama() { git ls-remote --symref "https://github.com/$1" HE
+compose/code/p175-hash/audita_flechas.sh:7     🔴 NO   vivo() { git ls-remote "https://github.com/$1" HEAD >/dev/
+compose/code/p187-renombrado/barre187.sh:15    🔴 NO   h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 
+compose/code/p188-renombrado/barre188.sh:37    🔴 NO   h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 
+compose/code/p188-renombrado/sucesor188.sh:12  🔴 NO   hk=$(timeout 30 git ls-remote "https://github.com/$c" HEAD
+compose/code/p188-renombrado/sucesor188.sh:7   🔴 NO   hc=$(timeout 30 git ls-remote "https://github.com/$s" HEAD
+compose/code/p188-wiki/wiki188.sh:13           🔴 NO   h=$(timeout 30 git ls-remote "https://github.com/$s.wiki.g
+compose/code/p189-canales/censa189.sh:17       ✅ SI    h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 
+compose/code/p189-canales/censa189A.sh:17      ✅ SI    h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 
+compose/code/p189-renombrado/barre189.sh:37    🔴 NO   h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 
+compose/code/p189-renombrado/sucesor189.sh:12  🔴 NO   hk=$(timeout 30 git ls-remote "https://github.com/$c" HEAD
+compose/code/p189-renombrado/sucesor189.sh:7   🔴 NO   hc=$(timeout 30 git ls-remote "https://github.com/$s" HEAD
+compose/code/p191-homonimos/pares191.sh:9      🔴 NO   h(){ timeout 30 git ls-remote "https://github.com/$1" HEAD
+compose/code/p191-renombrado/barre191.sh:42    🔴 NO   h=$(timeout 25 git ls-remote "https://github.com/$s" HEAD 
+compose/code/p191-urls/verifica191.sh:9        ✅ SI    h(){ timeout 25 git ls-remote "https://github.com/$1" HEAD
+compose/code/p192-archivados/barre192.sh:14    🔴 NO   echo -n "  ctrl+ ropensci-archive/citesdb -> "; timeout 25
+compose/code/p192-archivados/barre192.sh:15    🔴 NO   echo -n "  ctrl- zzz-nope-zzz/zzz-archive -> '"; timeout 2
+compose/code/p192-archivados/barre192.sh:8     🔴 NO   h=$(timeout 25 git ls-remote "https://github.com/$1" HEAD 
+compose/code/p195-alias/verifica22_195.sh:8    ✅ SI    h(){ git ls-remote "https://github.com/$1" HEAD </dev/null
+compose/code/p197-controles/lsremote197b.sh:16 🔴 NO   printf '%s' "$line" | grep -qE "git ls-remote" || continue
+compose/code/p197-controles/lsremote197b.sh:21 🔴 NO   done < <(grep -rn 'git ls-remote' compose/code/ --include=
+compose/code/p81-parte-usuaria/audit.sh:132    🔴 NO   while read -r r; do git ls-remote --exit-code -h "https://
+compose/code/p81-parte-usuaria/audit.sh:139    🔴 NO   git ls-remote --exit-code -h "https://github.com/$r" >/dev
+compose/code/p82-intermediario/audit.sh:171    🔴 NO   git ls-remote --exit-code "https://github.com/$r" HEAD >/d
+
+sondas REALES (ejecutan y canalizan) : 37
+sin guarda de primera linea          : 32
+FIN

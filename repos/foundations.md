@@ -14040,3 +14040,83 @@ afirmación en prosa, no.** Por eso el mismo `grep` acierta 11 de 11 en un eje y
 - ⚠️ **Por eso el techo sancionador de `35 M€ / 7 %` y la fecha del `2 de agosto de 2027` SIGUEN
   marcados [sin verificar]**, aunque hoy aparezcan también en una segunda fuente secundaria
   (el portal de WTM). **Una segunda secundaria no es una primaria y no se asciende el hecho.**
+
+## Añadido pasada 197 (2027-01-02) — los 11 hechos candidatos, con los 10 descartes publicados con `fichero:línea`
+
+> **Serie de ruido #505.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
+> **Cota `197-P3` ✅ ACIERTO en 564** (pedía `[560,564]` repositorios tras excluir el andamiaje) —
+> 🔴 **en el BORDE EXACTO de la pierna ALTA, y la auditoría del borde da 559, que cae FUERA por abajo.**
+> Eso se dice antes que el veredicto (`Patrón 516`).
+
+**Hechos candidatos: 11. Ya presentes en la KB: 10 (90,9 %). Nuevos: 1.** Cada descarte se buscó con
+**≥ 3 redacciones y con las palabras DEL FICHERO, no con las mías** (`Patrón 520` / `196-D3`).
+
+| # | Hecho candidato | Veredicto | Dónde estaba ya |
+|---|---|---|---|
+| H1 | Agentic AI es la prioridad nº 1 y sólo el **9 %** se siente plenamente preparado (PhocusWire) | 🔴 **YA ESTABA** | `intel/market.md:33790`, `:33969` |
+| H2 | Perú: asistente de viaje oficial conversacional | 🔴 **YA ESTABA** | `PROMPERU` 2 citas, `asistente conversacional` 59 |
+| H3 | Chile: IA en la app nacional de viaje | 🔴 **YA ESTABA** | `Sernatur` 31 citas |
+| H4 | **LATAM: el agente abierto aún exige TARJETA EMITIDA EN EE.UU. O CANADÁ; certificación de adquirentes y comercios estimada 2027–2028 por país** | 🥇 **NUEVO** | `tarjeta`+`EE.UU./Canadá` → **0**; `certificación de comercios` → **0**; `riel de pago` → **0** |
+| H5 | Expedia: **79 %** de los negocios de viaje de APAC usa IA, **97 %** lo hará | 🔴 **YA ESTABA** | `repos/foundations.md:14007`, `intel/market.md:10161` |
+| H6 | Finnair, primera aerolínea con *Native Order* sobre Nevio | 🔴 **YA ESTABA** | `verticals/solutions.md:4732`, `repos/foundations.md:14004` |
+| H7 | Accor despliega revenue management con IDeaS | 🔴 **YA ESTABA** | `Accor` 157 citas, `IDeaS` en `repos/foundations.md:1274` |
+| H8 | Mercado LATAM de IA en turismo **93,7 M$ (2024) → 372,6 M$ (2029)** | 🔴 **YA ESTABA** | `agents/trending.md:8184`, `repos/foundations.md:13970` |
+| H9 | **2 de agosto de 2027**: gemelos digitales de destino entran en alto riesgo | 🔴 **YA ESTABA** | `repos/foundations.md:13999`, `intel/market.md:33197` |
+| H10 | Barreras de los hoteleros EMEA: privacidad **46 %**, coste **42 %** | 🔴 **YA ESTABA como HECHO** | `intel/trends.md:36909` nombra *«privacidad de datos, coste e integración»*. **Las CIFRAS son nuevas; el hecho no.** Se escriben como addendum, no como hallazgo |
+| H11 | LATAM alcanzó la **paridad online-offline** (Phocuswright) | 🔴 **YA ESTABA** | `intel/market.md:33248`, `repos/foundations.md:14010` |
+
+🔑 **H10 es el caso que conviene mirar y no es un descarte limpio ni un hallazgo:** el hecho está
+escrito, las dos cifras no. **La regla de esta KB —*«una segunda secundaria no es una primaria»*— se
+aplica igual a un número que a una fecha**, así que **46 %/42 % entran como precisión de un hecho ya
+registrado**, no como hecho nuevo. ⚠️ **Y `197-D6`, declarado aquí: `grep '46 %'` devolvió primero una
+tabla de esta misma KB sobre servidores MCP** (`agents/top.md:5022`) **que no tiene nada que ver.** Una
+cifra suelta es la peor sonda posible: casa con cualquier tabla. **Se resolvió buscando la FRASE
+(`privacidad de datos`, 1 cita), no el número.**
+
+## Añadido pasada 197 — `197-P3`: el andamiaje sale, y el borde descubre una SEGUNDA causa
+
+La regla de pertenencia sellada (prefijo `CTRL_`/`ARB_` anclado a la izquierda, o sin separador que
+produzca dos componentes) excluye **exactamente los 7 miembros que la 196 nombró**, ni uno más:
+
+| Causa | Cuántos | Cuáles |
+|---|---|---|
+| prefijo de control | **5** | `CTRL_odoo_odoo__20.0__LICENSE`, `CTRL_valhalla_valhalla__master__LICENSE.md`, `CTRL_OpenCPN_OpenCPN__master__data_license.txt`, `ARB_odoo_odoo__master__README.md`, `ARB_nvaccess_nvda__master__readme.md` |
+| sin separador | **2** | `t2`, `tmp` |
+
+**651 miembros → 644. Des-duplicado 571 → 564.** **Caída de exactamente 7**, lo que significa que
+**ninguno de los 7 colapsaba contra una clave existente: cada uno era su propia clave.**
+**Control de monotonía:** `564 <= 571` OK. **Los 5 controles escritos a mano pasan**, y el par que los
+hace valer es `odoo_odoo__20.0__LICENSE` (**debe SOBREVIVIR**) contra `CTRL_odoo_odoo__20.0__LICENSE`
+(**debe ser EXCLUIDO**): **es el mismo repositorio con y sin prefijo, y es lo único que distingue
+«excluir andamiaje» de «excluir `odoo`»** (`195-D1`, `196-D1`, `Patrón 488`).
+
+### 🔴 La auditoría del borde, obligada por `Patrón 516`, y paga
+
+564 cae en el **extremo alto** del intervalo: **un miembro más y la cota se cae.** Antes de leerlo como
+limpio se auditó si quedaba inflado por otra causa. **Queda.**
+
+**`repo()` sólo recorta `__main__`/`__master__`.** Un cuerpo guardado bajo **otra rama** conserva el
+sufijo y se queda como clave propia: **28 claves** lo hacen, y **5 de ellas tienen hermana sin sufijo,
+es decir, son el MISMO repositorio contado DOS veces:**
+
+| Clave con rama | Clave hermana | Repositorio |
+|---|---|---|
+| `OpenTripPlanner_OpenTripPlanner__dev-2.x` | `OpenTripPlanner_OpenTripPlanner` | [`opentripplanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) |
+| `hcengineering_platform__develop` | `hcengineering_platform` | [`hcengineering/platform`](https://github.com/hcengineering/platform) |
+| `itinero_GTFS__develop` | `itinero_GTFS` | [`itinero/GTFS`](https://github.com/itinero/GTFS) |
+| `odoo_odoo__20.0` | `odoo_odoo` | [`odoo/odoo`](https://github.com/odoo/odoo) |
+| `wiedehopf_readsb__dev` | `wiedehopf_readsb` | [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) |
+
+⇒ **El valor defendible es 559, que cae POR DEBAJO de la pierna baja del intervalo (`560`).**
+🔑 **Y la pierna baja decía otra cosa: *«< 560 ⇒ hay más andamiaje del hallado»*. No lo hay — la lista
+de 7 estaba completa. Lo que hay es un SEGUNDO des-duplicador roto.** ⚖️ **La cota acierta con el
+número que el sobre eligió y la auditoría demuestra que ése no era el número a contar** — exactamente
+lo que le pasó a `196-P1`, y por eso el desglose va entero y **no se mueve el numerador** (mover la
+portería después de ver el dato es peor que fallar).
+
+🔴 **`197-D5`, de la misma familia:** `re.sub(r'__LICEN[CS]E.*$', '', n)` **no lleva `re.I`**, así que
+**`rickstaa_awesome-adsb__license` y `stormdotcom_MarineTrack__license` conservan el sufijo en
+minúscula.** Ninguna de las dos tiene hermana, así que **no infla el recuento hoy** — pero `repo()`
+lleva **cuatro pasadas copiada LITERAL** (`dedup194.py` → `dedup651_195.py` → `franja196.py` → aquí) por
+disciplina de `192-D6`, **y la disciplina ha propagado el defecto con la misma fidelidad que la
+función.** 🔑 **Copiar literal protege la comparabilidad y conserva los errores: las dos cosas a la vez.**

@@ -10,6 +10,81 @@ updated: 2027-01-02
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
+## Estado al 2027-01-02 (pasada 197)
+
+🔴 **LO PRIMERO, Y OTRA VEZ ES SOBRE ESTE FICHERO: el bloque más reciente era el de la pasada 191 y las
+pasadas 192–196 no prependieron ninguno — 5 pasadas de desfase.** La 190 lo encontró a **46** pasadas, lo
+arregló y lo nominó; la 191 midió **0** y lo mantuvo; **en cuanto dejó de estar en la lista de
+nominaciones, volvió a caducar.** 🔑 **Un arreglo que depende de que alguien lo recuerde no es un
+arreglo.** Es la tercera vez que se repara a mano ⇒ **nominación 6 de la 198: que lo compruebe un
+instrumento.**
+
+**Resultado: 3 ACIERTO / 3 REFUTADA**, y **las tres refutadas son el entregable**. De las tres acertadas,
+**dos caen en el borde EXACTO de su intervalo y una es cierta por construcción.**
+
+| Cota | Qué medía | Resultado |
+|------|-----------|-----------|
+| `197-P1` | Reconstruido el índice con ANCLA DE TEXTO, ¿cuántos loci no contienen su entidad? | ✅ **ACIERTO** — **0** de 5.094 ∈ `[0,20]`, 🔴 **cierto POR CONSTRUCCIÓN** |
+| `197-P2` | De 4.337 `SLUG`, ¿cuántos reciben polaridad por la celda de veredicto? | 🔴 **REFUTADA** — **606 (14,0 %)** ∉ `[2.000,3.800]` |
+| `197-P3` | Excluido el andamiaje, ¿cuántos repositorios quedan? | ✅ **ACIERTO** — **564** ∈ `[560,564]`, **borde exacto**; auditado da **559** |
+| `197-P4` | De 30 instrumentos, ¿cuántos toman el control positivo DEL DATO? | ✅ **ACIERTO** — **3** ∈ `[3,15]`, **borde exacto**; detector al **50 %** |
+| `197-P5` | Con la prueba de catálogo, ¿cuántos grupos huérfanos quedan? | 🔴 **REFUTADA** — **1** ≠ 0 (de 4; filas 7→2; guardia MAPA=142 intacta) |
+| `197-P6` | De 73 citas de prosa hacia los ficheros que PREPENDEN, ¿cuántas están rotas? | 🔴 **REFUTADA** — **72 (98,6 %)** ∉ `[30,70]`, **por la pierna ALTA** |
+
+### Lo que esta pasada deja utilizable mañana
+
+- 🥇🥇🥇 **«Append-only» no es append-only, y la prueba es un desfase CONSTANTE de +3.** De **936** citas
+  `fichero:línea` escritas a mano, **305 de 537 hacia los seis ficheros que APENDAN están rotas (56,8 %)**
+  — y apendar no desplaza líneas. La distribución lo explica: **moda +3, 101 de 271, y 63,8 % dentro de
+  ±4**, frente a los que prependen, **dispersos en miles** (moda +3318, 9,2 %). **Una inserción de tres
+  líneas arriba del fichero invalidó 101 citas en silencio.** ⇒ `Patrón 521`. **El remedio es de coste
+  OPUESTO en cada grupo, y el del grupo grande es barato.**
+- 🥇🥇🥇 **El ancla de texto funciona y está medida contra su alternativa:** tras un prepend simulado,
+  el número de línea resuelve **0 de 723** y el ancla **723 de 723**; el resolvedor combinado llega a
+  **5.094 de 5.094 (100,0 %)** frente al **85,8 %** del número. **Los «722 loci rotos» de la 196 eran un
+  TECHO** —el 100 % de los loci de esos dos ficheros, el 0 % de los otros 4.359— **y una métrica saturada
+  no puede detectar empeoramiento.** ⇒ `Patrón 522`.
+- 🥇🥇 **Una columna de veredicto no es un campo de polaridad:** 606 de 4.337 (14,0 %), y dentro de ese
+  14 % hay **517 valores distintos sobre 606 celdas (85,3 % únicos)**, el mayor al 2,0 %. **Es prosa libre
+  dentro de una columna.** Con `196-D2` (co-ocurrencia, precisión 5,6 %) ya son **dos vías baratas
+  cerradas con número.** ⇒ `Patrón 524`.
+- 🥇🥇 **`Patrón 488` y `196-D1` producen código indistinguible:** verificar un literal contra la
+  población (obligatorio) y elegir un miembro por predicado (prohibido) **se escriben igual**; sólo las
+  separa de dónde sale la IDENTIDAD. El detector acertó **3 de 6 (50 %)**, y el de `ls-remote` dio
+  **38 → 37 → 19** en tres afinados sin que cambiara un fichero. ⇒ `Patrón 523`.
+- 🔴 **`git ls-remote URL HEAD` devuelve MÁS DE UNA LÍNEA** — `odoo/odoo` da **3** (publica
+  `refs/remotes/dev/HEAD` y `refs/remotes/odoo-dev/HEAD`) contra **1** de `valhalla/valhalla`. **17 de 19
+  sondas que capturan un hash para compararlo no recortan**, y **todas están en los instrumentos de
+  renombrado/homónimo**, donde un hash concatenado se lee como *«HEAD distinto ⇒ homónimo»*.
+- 🥇 **Inteligencia: 1 hecho nuevo de 11, y es un BLOQUEO DE RIEL en LATAM.** Para operar agentes
+  abiertos sobre la oferta global **aún se exige tarjeta emitida en EE.UU. o Canadá**, y la
+  **certificación de adquirentes y comercios se estima 2027–2028 país por país**. Llena un hueco que esta
+  KB se había medido a sí misma (`acquirer` 0 en todo el corpus). 🔑 **Siete pasadas escribiendo que «el
+  cuello está en la reserva y el pago»; ésta es la primera con MECANISMO y CALENDARIO.**
+- 🔑 **`Patrón 493` confirmado y con el signo invertido:** esta vez la consulta de LATAM **en inglés sí
+  devolvió travel**; lo que sólo sale en español es **la fricción operativa**. ⇒ **El idioma no es un
+  interruptor de «hay/no hay»: filtra QUÉ CLASE de hecho vuelve.**
+- 🔴 **El canal mandado: 15 de 15 repositorios ya estaban en el catálogo (100,0 %), octava pasada con 0
+  filas nuevas, y el cero se escribe.** Sigue **contaminado**: posición 1 de la primera consulta es
+  `yealexchen/flyai` como *«fully open source under the MIT license»* — **306 citas aquí, y esta KB lo
+  tiene por inexistente.**
+- 🔴 **Tres de las cuatro regiones dan CERO normativo informado, cuarta pasada.** Sólo **EMEA** tiene
+  fecha (**2 de agosto de 2027**, techo **35 M€ / 7 %**), y **el Reino Unido va por el otro lado**: EMEA
+  son dos mercados regulatorios dentro de una región.
+
+### Deudas abiertas
+
+- 🔴 **La licencia de este repositorio, 57.ª pasada.** Se publica un censo de **644 cuerpos de licencia
+  de terceros** y un juicio sobre 11 licencias de franja ajenas, **desde un repositorio sin fichero de
+  concesión de ningún tipo.** Decisión del dueño.
+- 🔴 **La rotación, 17.ª pasada consecutiva de `travel`.** `origin/main` de `globant-kb` sigue en
+  `next: 6` desde 2026-12-28; **3.457 ramas `claude/*`**; esta sesión sólo puede empujar a
+  `claude/ecstatic-mccarthy-xemuh8`. **`travel-kb` sí acepta el empuje a `main`: el bloqueo es de
+  `globant-kb` y no es reparable desde aquí.**
+- 🔴 **Fuente primaria europea, cuarta pasada sin abrir ninguna.** `transition-pathways.europa.eu` y
+  `www.wtm.com` siguen **fuera de los dominios de red permitidos a la sesión (`ENOTFOUND`)**: es un
+  ajuste de red que alguien tiene que autorizar.
+
 ## Estado al 2027-01-02 (pasada 191)
 
 **Desfase de este fichero, medido (nominación 8 de la 190): 0 pasadas.** La 190 lo encontró **46

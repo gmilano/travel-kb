@@ -1,0 +1,25 @@
+casos en que el NUMERO acierta y el ANCLA falla (ficheros que APENDAN): 9
+
+  SLUG  «1.034/2.650                       » repos/foundations.md:6832  candidatos=7
+        ancla=«| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mo»
+  SLUG  «cargoxml/cargo-imp                » repos/foundations.md:13611 candidatos=2
+        ancla=«| [riege/one-record-converter](https://github.com/riege/one-record-converter) »
+  SLUG  «data/schema.ttl                   » repos/foundations.md:767   candidatos=2
+        ancla=«| [schemaorg/schemaorg](https://github.com/schemaorg/schemaorg) | Apache-2.0 |»
+  SLUG  «dev-2.x/license                   » repos/foundations.md:4589  candidatos=4
+        ancla=«| [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTri»
+  SLUG  «main/license.template             » repos/foundations.md:10567 candidatos=2
+        ancla=«| [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/»
+  SLUG  «mdb-csv/sources.csv               » repos/foundations.md:7086  candidatos=7
+        ancla=«| [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mo»
+  SLUG  «src/boot_rule5.py                 » compose/patterns.md:4130   candidatos=2
+        ancla=«| `wildlife-import-triage` | https://github.com/liaobin665/wildlife-import-tri»
+  SLUG  «src/model.py                      » compose/patterns.md:4130   candidatos=2
+        ancla=«| `wildlife-import-triage` | https://github.com/liaobin665/wildlife-import-tri»
+  SLUG  «src/model_zoo.py                  » compose/patterns.md:4130   candidatos=2
+        ancla=«| `wildlife-import-triage` | https://github.com/liaobin665/wildlife-import-tri»
+
+causa:
+  ancla duplicada (>1 linea): 9
+
+FIN

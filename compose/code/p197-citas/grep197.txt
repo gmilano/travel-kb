@@ -1,0 +1,151 @@
+
+### H1 9% preparadas para agentic
+   [9 %] 
+       ./agents/top.md:2665:Ámsterdam 12,5 % sin IVA, subida del 9 % al 21 % el 2026-01-01). El IVA como **DEVOLUCIÓN sobre
+
+       ./agents/top.md:5146:| [adamfisher/IATA.BarCodedBoardingPass](https://github.com/adamfisher/IATA.BarCodedBoardingPass) | C# | ⚠️ **MIT SÓLO EN EL `.csproj`** — **no hay fichero `LICENSE`** | 2 | Cubre **hasta la versión 8**, ítems condicionales y datos de seguridad; `PackageId` + `Version 2026.10.12` | **16/18 = 89 %** |
+
+   [plenamente preparad] 
+       ./intel/market.md:33790:| Preparación declarada | **45 %** escalando o ya escalado agentic AI · **9 %** se considera **plenamente preparado** | misma fuente | 🟡 proveedor |
+
+       ./intel/market.md:33969:  sólo el 9 % se siente plenamente preparada**. **La brecha entre prioridad y preparación es el encargo.**
+
+   [fully prepared] 
+   [no se siente preparad] 
+
+### H2 Peru asistente oficial conversacional
+   [Per[uú]] 
+       ./agents/top.md:3906:períodos consecutivos de 24 h. La propia Comisión declara que el 561/2006 modificado **NO DEFINE** «single
+
+       ./agents/top.md:5523:| `aviation-mcp` — METAR decodificado para agentes | [Perufitlife/aviation-mcp](https://github.com/Perufitlife/aviation-mcp) | **MIT** (1.070 B / `ec0700e64d38`) | 3 | no medido en código esta pasada | ✅ (blob) |
+
+   [asistente de viaje oficial] 
+   [South America.s first] 
+
+### H3 Chile app nacional con IA
+   [Chile] 
+       ./agents/top.md:1375:- `SENAPRED Chile alerta` → 3, **los tres de 0★**
+
+       ./agents/top.md:3153:| Familia Internacional (Chile) | https://github.com/familiainternacional/Familiainternacional | MIT (`LICENSE` 1 078 B `dd2f6455c7e6`) | 0* | 2026-09-24 | Sitio Next.js de un estudio chileno «especializado en Derecho Internacional de Familia». Único activo LATAM del plano; es captación, no herramienta de caso |
+
+
+### H4 tarjeta emitida en EE.UU. o Canada
+   [tarjeta emitida] 
+   [US or Canada] 
+   [emitida en EE] 
+   [certificacion de adquirentes] 
+   [adquirentes] 
+
+### H5 Expedia 79% negocios APAC usan IA
+   [79 %] 
+       ./agents/top.md:5986:| Certificado europeo de pago | `qwac` | **114** | 225★ *y es un pato* | ~20 % en plano; **79 % sin licencia** |
+
+       ./repos/foundations.md:14007:| H14 | Expedia APAC: **79 %** de los negocios ya usa IA, **97 %** lo hará | `intel/market.md:10161` |
+
+   [97 %] 
+       ./repos/foundations.md:6406:| `rabies` | 571 | 455 | 1,3 | **97 %** | ✅ cota utilizable |
+
+       ./repos/foundations.md:6410:(1,3 y 3,1) tienen precisión 97 % y 70 %. El ratio no predice la precisión: son ejes independientes.**
+
+   [negocios de viaje de APAC] 
+       ./compose/pasada129_bloques/market_APAC.md:6:**el lado empresa**: según Expedia, **el 79 % de los negocios de viaje de APAC ya usa IA y el 97 %
+
+       ./compose/code/p151-ambito/bloques/intel_trends.md:16:**79 % de los negocios de viaje de APAC ya usan AI y 97 % prevé usarla** (Expedia, *Future of APAC
+
+
+### H6 Finnair Nevio Native Order
+   [Finnair] 
+       ./repos/foundations.md:14004:| H11 | **Finnair** primer *Native Order* sobre **Nevio** | `verticals/solutions.md:4732`, `intel/market.md:1262` |
+
+       ./verticals/solutions.md:4732:| **Finnair × Amadeus Nevio (*Native Order*)** | **EMEA** | 🥇 **Primera aerolínea del mundo con un *Native Order*** — el modelo de pedido que sustituye al PNR/billete | 🔴 **Propietario**, y es exactamente el plano de `IATA ONE Order` |
+
+   [Nevio] 
+       ./agents/trending.md:2202:  esto: **Mindtrip, Spotnana, Nevio, RouteStack.ai, TripGenie, IDeaS G3, Despegar, Decolar,
+
+       ./repos/foundations.md:14004:| H11 | **Finnair** primer *Native Order* sobre **Nevio** | `verticals/solutions.md:4732`, `intel/market.md:1262` |
+
+   [Native Order] 
+       ./repos/foundations.md:14004:| H11 | **Finnair** primer *Native Order* sobre **Nevio** | `verticals/solutions.md:4732`, `intel/market.md:1262` |
+
+       ./verticals/solutions.md:4732:| **Finnair × Amadeus Nevio (*Native Order*)** | **EMEA** | 🥇 **Primera aerolínea del mundo con un *Native Order*** — el modelo de pedido que sustituye al PNR/billete | 🔴 **Propietario**, y es exactamente el plano de `IATA ONE Order` |
+
+
+### H7 Accor IDeaS revenue management
+   [Accor] 
+       ./agents/top.md:600:| `luggage stars:>=10` | — | [`danderfer/Comp_Sci_Sem_2`](https://github.com/danderfer/Comp_Sci_Sem_2) 229★ | El guion de *Bee Movie* ("According to all known laws of aviation…"). Entra por la palabra *aviation* |
+
+       ./agents/top.md:1447:   licencia, último push 2023-04-03. Su descripción es *«According to all known laws of aviation,
+
+   [IDeaS] 
+       ./agents/trending.md:2202:  esto: **Mindtrip, Spotnana, Nevio, RouteStack.ai, TripGenie, IDeaS G3, Despegar, Decolar,
+
+       ./repos/foundations.md:1274:| No hay plataforma vertical de RM open source | Ver `verticals/solutions.md` | El motor se compra (IDeaS, Duetto, Fetcherr, Atomize) o se arma con `revmng` + horizontal. |
+
+
+### H8 mercado IA turismo LATAM 93,7M
+   [93,7] 
+       ./agents/trending.md:8184:  LATAM de IA en turismo en **~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9% CAGR** — cifra de proveedor,
+
+       ./repos/foundations.md:13970:- **Mercado LATAM de IA en turismo `93,7 M$ (2024) → 372,6 M$ (2029)`, MarketsandMarkets** — ya en
+
+   [93.7] 
+       ./agents/top.md:1713:  `COPYING` de 36.092 B `0a4eb9f09317`), [`mgdx/Sceau`](https://github.com/mgdx/Sceau) (10★,
+
+       ./agents/trending.md:8184:  LATAM de IA en turismo en **~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9% CAGR** — cifra de proveedor,
+
+   [372,6] 
+       ./agents/trending.md:159:| **`195-D4`** | `grep --include` escrito **DESPUÉS** de los directorios: GNU grep lo trata como fichero inexistente, **avisa y barre el árbol entero** | **Infló TODOS los recuentos de novedad**: `372,6` leyó **228** donde son **47 ficheros**; `Perú`, **515**. **Y esos recuentos se usaban para juzgar si un hecho era nuevo.** Cazado por **mirar un número inverosímil**, no por un control |
+
+       ./agents/trending.md:8184:  LATAM de IA en turismo en **~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9% CAGR** — cifra de proveedor,
+
+   [372.6] 
+       ./agents/trending.md:159:| **`195-D4`** | `grep --include` escrito **DESPUÉS** de los directorios: GNU grep lo trata como fichero inexistente, **avisa y barre el árbol entero** | **Infló TODOS los recuentos de novedad**: `372,6` leyó **228** donde son **47 ficheros**; `Perú`, **515**. **Y esos recuentos se usaban para juzgar si un hecho era nuevo.** Cazado por **mirar un número inverosímil**, no por un control |
+
+       ./agents/trending.md:8184:  LATAM de IA en turismo en **~93,7 M$ (2024) → ~372,6 M$ (2029), 25,9% CAGR** — cifra de proveedor,
+
+
+### H9 gemelos digitales de destino 2/8/2027
+   [gemelo] 
+       ./agents/top.md:2921:| [`awesome-aeco/awesome-aeco`](https://github.com/awesome-aeco/awesome-aeco) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d | n/d | Lista curada AECO (BIM, IFC, gemelos digitales). **Vivo por `ls-remote`, 422 en `search/repositories`.** CC0 es dedicación al dominio público: la lista es dato reutilizable, no código. |
+
+       ./agents/top.md:5646:## Añadido pasada 74 (2026-12-16) — el plano FIXM: el gemelo de AIXM que NO tiene brazo oficial
+
+   [digital twin] 
+       ./intel/market.md:35824:`digital twin` dan 0 apariciones en esta KB.** 🔴 **Pero la propia búsqueda advierte que la fecha
+
+   [2 de agosto de 2027] 
+       ./repos/foundations.md:13999:| H6 | **2 de agosto de 2027**: gemelos digitales de destino entran en alto riesgo | `intel/market.md:33197`, `repos/trending.md:346` |
+
+       ./repos/foundations.md:14040:- ⚠️ **Por eso el techo sancionador de `35 M€ / 7 %` y la fecha del `2 de agosto de 2027` SIGUEN
+
+
+### H10 privacidad 46% / coste 42% hoteles
+   [46 %] 
+       ./agents/top.md:5022:| **S — destinatario = otro programa** (servidor MCP) | 13 | **6 (46 %)** | 42 %..50 % | **12 (92 %)** |
+
+       ./agents/trending.md:7578:| **S — destinatario = otro programa** | 13 | **6 (46 %)** | 42 %..50 % | 92 % |
+
+   [42 %] 
+       ./agents/top.md:5022:| **S — destinatario = otro programa** (servidor MCP) | 13 | **6 (46 %)** | 42 %..50 % | **12 (92 %)** |
+
+       ./agents/top.md:5025:**Sube**: 31 % → 52 %, y **controlado por añada** (sólo repos con último *push* en 2026) **42 % → 58 %**,
+
+
+### H11 paridad online-offline LATAM 2025
+   [paridad] 
+       ./agents/top.md:677:| travel-agent-skills | [mtnrabi/travel-agent-skills](https://github.com/mtnrabi/travel-agent-skills) | MIT (`main/LICENSE`) | 4 | 2026-10-23 | Ocho skills de precio en vivo de vuelo y hotel, **incluida monitorización de paridad tarifaria**. Cada tarifa trae el veredicto `low \| typical \| high` de Google y un link reservable. **Ver la trampa de llave abajo.** |
+
+       ./agents/top.md:702:el repo es cliente de una red— y acá además la monitorización de paridad tarifaria, que en China es
+
+   [online-offline] 
+       ./repos/foundations.md:14010:| H17 | LATAM alcanzó la **paridad online-offline** | `intel/market.md:33248` |
+
+       ./intel/market.md:33248:- **Lo que sí es específico y útil:** Phocuswright mide que **LATAM alcanzó la paridad online-offline en
+
+   [Phocuswright] 
+       ./agents/trending.md:5794:| **4 consultas REGIONALES** | 🔴 **SATURADAS, decimoquinta pasada consecutiva** | Skift · Phocuswright · Deloitte · Expedia · Marriott Bonvoy · MarketsandMarkets · PhocusWire. **Prensa, no código.** ⇒ `98-P3(a)` **ACIERTO** |
+
+       ./agents/trending.md:6094:sectorial —Skift, Phocuswright, Deloitte, Expedia, Booking.com, Marriott—, útil para `intel/`, inútil para
+
+
+FIN 2027

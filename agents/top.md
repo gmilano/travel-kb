@@ -13536,3 +13536,56 @@ De los **50 SLUG más citados**, **12 no son entidades de dominio** (regla sella
 apariciones) y **40 no**. **Archivado, renombrado, homónimo o sin licencia NO cuentan** como
 no-dominio: eso son entidades de dominio con un defecto, que es lo que esta KB existe para registrar
 — `ropensci-archive/citesdb` (archivado) y `alibaba-flyai/flyai` (sin concesión) se adjudican **DOMINIO**.
+
+## Añadido pasada 197 (2027-01-02) — el canal mandado devuelve 15 de 15 repositorios que esta KB ya tiene, y el primero es el que tiene escrito como inexistente
+
+> **Serie de ruido #503.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, que es el contador de `retail`, **ni desde el campo
+> `travel` (23)**, que está **479 ids por debajo**. **Duodécima pasada que la trampa se evita por no
+> leer el campo a secas** (`144-D6`).
+
+**Filas de agente nuevas: 0. Octava pasada consecutiva, y el cero se escribe en vez de rellenar hasta
+el mínimo de 5 que pide la rutina.** Lo que se publica en su lugar es **el denominador**, que es lo que
+hace falta para decidir si el canal merece seguir corriéndose.
+
+| Medida | Valor |
+|---|---|
+| Consultas mandadas corridas | **8 de 8**, año **calculado** (2027) |
+| Repositorios devueltos por el canal | **15** |
+| **Ya presentes en el catálogo** | 🔴 **15 de 15 (100,0 %)** |
+| Filas nuevas | **0** |
+
+Los 15, con su número de apariciones en la KB medido hoy (`grep -rn --include='*.md' -iF`):
+`yealexchen/flyai` **306** · `apache/ofbiz` **290** · `telivityai/otaip` **162** · `pydevcasts/travelai`
+**135** · `michaelpersonal/trip-optimizer` **125** · `virajmishra1/wander-agent` **91** ·
+`mater1996/travel-planning` **66** · `liketrek/TREK` **63** · `Azure-Samples/azure-ai-travel-agents`
+**62** · `krayin/laravel-crm` **50** · `nirbar1985/ai-travel-agent` **46** · `hcengineering/platform`
+**46** · `bytewiz3/TravelGPT` **23** · `tonykipkemboi/trip_planner_agent` **21** · `philipposk/Travel`
+**10**.
+
+### 🔴🔴 El canal no está sólo saturado: sigue CONTAMINADO, y es la segunda pasada que se ve en vivo
+
+La **primera** consulta mandada (`top open source AI agents travel 2027 github MIT`) devuelve en
+**posición 1** a [`yealexchen/flyai`](https://github.com/yealexchen/flyai) descrito como *«fully open
+source under the MIT license»*. **Esta KB lo tiene escrito como INEXISTENTE y lo conserva como control
+negativo** (`agents/top.md:3405` *«NO EXISTE»*, `:3406` el `422`, `:4635` el control declarado), y lo
+cita **306 veces**. La **segunda** devuelve `pydevcasts/travelai`, **135 citas, también desmentido**.
+
+🔑 **Y el cruce con `197-P2` de esta misma pasada cierra el círculo por donde la 196 lo dejó abierto:**
+la 196 midió que el índice de entidades **no tiene polaridad** y nominó recuperarla por la celda de
+veredicto. **`197-P2` la midió y salió 14,0 %** — o sea que **el índice sigue sin poder distinguir las
+306 citas que REFUTAN `yealexchen/flyai` de las que lo afirmarían**, y el canal sigue re-sirviéndolo.
+⇒ **El `grep` previo (`Patrón 508`) no es higiene: es el único control que impide re-publicar la fila**,
+y esta pasada es la segunda vez que se le ve trabajar sobre un caso real.
+
+### Lo que esta pasada NO escribe, y por qué
+
+- **`usestrix/strix` y compañía**: no aplica aquí, pero la regla de `retail` vale igual — **rellenar con
+  una licencia verificada sigue siendo rellenar.** Ninguno de los 15 es nuevo, así que no hay nada que
+  decidir.
+- **El ERP/CRM de viaje permisivo: OCTAVA pasada y sigue sin existir.** La consulta mandada de
+  plataformas devuelve **Krayin (MIT)**, **Huly (Apache-2.0)** y **Apache OFBiz (Apache-2.0)** —los tres
+  genéricos y los tres ya en catálogo— y, del lado vertical, **Icaro (GPLv2, copyleft)**, **Travilo** y
+  **TravelCRM** **sin licencia declarada en la fuente**. **No se escriben filas sin leer el fichero de
+  concesión**, y esta pasada no gastó red en leerlos porque la pregunta lleva siete pasadas cerrada:
+  **el camino es ERP genérico permisivo + módulos.**

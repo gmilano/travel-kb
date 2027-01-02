@@ -8583,3 +8583,45 @@ filas cada uno.** ⇒ 🔴 **La nominación 5 de la 195 estaba contestada DOS VE
 **y el catálogo ya estaba marcado**— y aun así pedía *«entre 3 y 20 repositorios en la franja»*.
 ⚖️ **El borrador de esta sección afirmaba lo contrario y el `grep` previo lo corrigió.** **Es la
 tercera vez en esta pasada que el hábito de consultar antes de escribir cambia una frase ya redactada.**
+
+## Añadido pasada 197 (2027-01-02) — el ERP/CRM de viaje permisivo, OCTAVA pasada sin existir, y un nombre de plataforma que el canal da mal
+
+> **Serie de ruido #507.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
+
+La consulta mandada de plataformas (`open source platform travel ERP CRM MIT Apache`) se corrió entera.
+**Resultado: la misma respuesta que las siete pasadas anteriores, y ahora con el desglose por licencia
+del propio canal.**
+
+| Plataforma | Qué es | Licencia según el canal | Vertical de viaje | Veredicto para el estudio |
+|---|---|---|---|---|
+| [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm) | CRM Laravel | **MIT** | 🔴 no | ✅ **Permisivo y genérico.** `ls-remote` HOY → `36318ab46581`. Ya en catálogo (50 citas) |
+| [`hcengineering/platform`](https://github.com/hcengineering/platform) | Huly — suite todo-en-uno | **Apache-2.0** | 🔴 no | ✅ Permisivo y genérico. `ls-remote` HOY → `a1dd19d4f769`. Ya en catálogo (46 citas) |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | Marco ERP | **Apache-2.0** | 🔴 no | ✅ Permisivo y genérico. `ls-remote` HOY → `3f276d51e233`. Ya en catálogo (290 citas) |
+| **Icaro** | Agencia de viajes y tour operador: reservas, pagos, documentación, perfiles, proveedores | 🔴 **GPLv2** | ✅ **sí** | 🔴 **Copyleft recíproco.** Es el único VERTICAL de verdad del lote, y es el que no se puede usar como base cerrada |
+| **Travilo** | Booking, ticketing, finanzas, B2B, visados, CRM, analítica | ⚠️ **no declarada en la fuente** | ✅ sí | ⛔ **No se escribe fila sin leer el fichero de concesión** |
+| **TravelCRM** | CRM Pyramid/Python para agencias | ⚠️ **no declarada en la fuente** | ✅ sí | ⛔ ídem |
+| **PHPTravels** | «open source travel management software» | ⚠️ producto comercial con fuente incluida | ✅ sí | ⛔ ídem |
+
+🔑 **La forma del hueco, octava pasada consecutiva y sin una sola excepción: lo permisivo es GENÉRICO y
+lo VERTICAL es copyleft o no declara.** El camino sigue siendo **ERP genérico permisivo + módulos de
+dominio**, y esta pasada no gastó red en leer las tres concesiones no declaradas porque la pregunta
+lleva siete pasadas cerrada por nominación (`nominación 5 de la 196`, respetada).
+
+### 🔴 `197-D7` — el canal nombra «Huly» y el nombre que se deduce de él NO EXISTE
+
+El canal devuelve *«**Huly Platform** is fully open-source under the Apache License 2.0»*. El slug que
+cualquiera deduciría de esa frase es `hcengineering/huly`. **Medido hoy, con control positivo y
+negativo en la misma corrida** (`189-D1`):
+
+| Slug probado | `git ls-remote … HEAD` | Veredicto |
+|---|---|---|
+| `hcengineering/huly` | **vacío** | 🔴 **NO EXISTE** |
+| `huly-io/huly` | **vacío** | 🔴 **NO EXISTE** |
+| `hcengineering/platform` | `a1dd19d4f769` | ✅ **es éste, y ya estaba en catálogo** |
+| `valhalla/valhalla` (**CTL+**) | `1a1a072e38e8` | ✅ el canal funciona |
+| `zzz-nope-zzz/zzz` (**CTL-**) | vacío | ✅ el canal distingue |
+
+🔑 **El producto es real, permisivo y está bien descrito; lo que no existe es el nombre que el canal
+invita a escribir.** **Es la familia de `yealexchen/flyai` por la puerta suave:** allí el canal inventa
+un repositorio entero, aquí sólo el slug de uno real. ⚖️ **Y el coste habría sido el mismo: una fila de
+catálogo con una URL 404.** ⇒ **Se verifica el slug, nunca se deduce del nombre comercial.**
