@@ -187,8 +187,13 @@ el campo no se puede corregir en `main`.**
   `.reuse/dep5`**. De 23 sondeados, **17 tienen fichero, 1 lo tiene sólo bajo `LICENSES/`
   (`KDE/kitinerary`, y es una PLANTILLA SIN RELLENAR), 1 sólo en `.reuse/dep5` (`pka/transitous`) y 4
   no tienen nada tras 92 sondas.**
-- **Existencia de las 23 URLs publicadas verificada con `git ls-remote`, 3 intentos** (`187-D3`):
-  **23 de 23 resuelven.**
+- **Existencia de las URLs publicadas verificada con `git ls-remote`, 3 intentos** (`187-D3`):
+  **16 de 16 resuelven.** 🔴 **Corregido tras publicar el cuaderno: la primera redaccion decia *«las 23
+  URLs publicadas»*, y 23 era el tamano de la LISTA DE CANDIDATOS A PUBLICAR (`publicables190.txt`), no
+  el de las URLs que acabaron en fila. Las distintas realmente publicadas, extraidas del diff
+  `c5f4589..8970e32`, son 16.** 🔑 **Es exactamente el defecto que esta pasada mide — una cifra tomada
+  de una columna que significa otra cosa (`185-D1`) — cometido en el propio cuaderno que lo denuncia, y
+  cazado al verificar la afirmacion en vez de al escribirla.**
 - **Control de cabeceras con un PARSER sobre el diff, no a ojo: 11 cabeceras nuevas, 11 con fila
   separadora inmediata, 0 filas huérfanas.** **Ninguna compilaría como dato.**
 - **Vocabulario de región:** `grep -c '^### Global' intel/market.md` = **0**; cuatro `###` bajo un solo
