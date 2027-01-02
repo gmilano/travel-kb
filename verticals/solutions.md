@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 🏭 Verticales de partida — Travel & Hospitality
@@ -7957,3 +7957,37 @@ renglón seguido admite que su licencia no es pública** ⇒ `Patrón 277` sigue
 **sin ámbito** es una afirmación sobre el núcleo presentada como afirmación sobre el producto. Es el
 mismo defecto que `Patrón 449` encontró en las filas de agentes, **y aquí sale más caro**, porque lo
 que un cliente despliega es el producto con sus módulos, no el núcleo pelado.
+
+## Pasada 184 (2027-01-02) — **11.ª pasada sin plataforma vertical nueva, y las dos plataformas que SÍ se mueven lo hacen en direcciones opuestas: `openmrs` se confirma y `osm-to-netex` pierde su ✅**
+
+> **Serie de ruido #403.** Sobre sellado en `e80ad9c` antes de la primera consulta.
+> La consulta mandada del vertical (`open source platform travel ERP CRM MIT Apache`) devolvió, por
+> **tercera pasada consecutiva**, **páginas de marketing de `phptravels.com`** — el dominio que vende
+> la versión comercial del **404** que la 180 midió (`phptravels/phptravels` **no resuelve**). **Se
+> escribe el cero.** Lo demás que devolvió (Odoo, ERPNext, iCaro) **ya está en esta KB** o es
+> **copyleft GPL**, no la lista MIT/Apache que la consulta pedía.
+
+### Lo que cambia, leído de `pom.xml` (`184-P5`)
+
+| Plataforma | Cómo estaba | **Cómo queda** | Qué cambia para un entregable |
+|---|---|---|---|
+| [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) | ⚠️ `MPL-2.0` + apéndice de responsabilidad clínica (hallado por **diferencia de bytes**: 18.199 vs 16.726 canónicos) | ✅ **`MPL-2.0 with Healthcare Disclaimer`, CONFIRMADO en palabras por el manifiesto** | 🟢 **Sube la confianza, no cambia la obligación.** Copyleft por fichero + descargo clínico explícito. **El descargo no es una restricción de licencia: es una limitación de responsabilidad.** Usable |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | ✅ `EUPL-1.2` *(confirmada, pasada 182)* | ⚠️ **`EUPL-1.2 WITH MODIFICATIONS`** según su propio `pom.xml` | 🔴 **Baja de ✅ a ⚠️.** Una EUPL modificada **no es la EUPL**: su cláusula de compatibilidad es lo que permite combinarla, y modificarla puede romper eso. **No prometer esta pieza hasta diffear el cuerpo** |
+
+🔑 **Las dos se midieron con el MISMO comando, en la MISMA tanda, y una sube y la otra baja.** Es el
+resultado que más veces ha dado esta KB y el que menos se espera: **una auditoría honesta no produce
+buenas noticias de forma sistemática, y tampoco malas.**
+
+### Lo que NO se toca, y por qué importa para el vertical
+
+`184-P1` medía si las celdas de este fichero debían re-escribirse con el brazo E. **Para
+`verticals/solutions.md` la respuesta es NO en 13 celdas de 14:** el brazo emite `LGPL` donde este
+fichero publica `LGPL-3.0` para **`odoo/odoo`** (8 celdas) y **`opentripplanner/OpenTripPlanner`**
+(5 celdas). 🔴 **Y aquí la degradación no sería cosmética: `LGPL` sin versión no dice si se puede
+ENLAZAR un módulo propietario, que es la única pregunta que un estudio le hace a Odoo.** La versión
+es la parte facturable del dato.
+
+**Se anota, en cambio, el ámbito de tres filas** (`openimis/openimis-dist_dkr` → `ACUERDO-CLICK` por
+la cláusula de ley y foro; `w3c/baggage` → `MULTI`, W3C-SDL para *reports* y BSD-3 para tests;
+`swlines/CIFReader` → `POR-FICHERO`, GPL-3.0 salvo dos CSV en CC BY-SA 3.0). **Ninguna cambia de
+familia: las tres ganan la cardinalidad que les faltaba.**

@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 📡 Tendencias — Travel & Hospitality
@@ -35293,3 +35293,189 @@ ya publicaron sobre «88».
     «re-medida» es justamente lo que hace que nadie la vuelva a comprobar. **Y `183-D1` añade la
     suya: comparar la lista de CAMBIOS contra la lista de INTENCIONES, porque un marcador de
     «0 regresiones» no dice si el arreglo llegó a dispararse.**
+
+## Añadido 2027-01-02 (pasada 184) — 🥇🥇🥇 **Una KB puede tener razón y su propio clasificador estar mejor puntuado que ella: el brazo E saca 87,5 % sobre el patrón de oro y aun así DEGRADARÍA 24 de las 32 celdas que tocaría**
+
+> **Serie de ruido #405.** Sobre sellado en `e80ad9c` **antes de la primera `WebSearch`**; no anotado.
+> **Cero red** en este hallazgo (`184-P1`, `184-P2`, `184-P3`, `184-P4`); la red se gastó entera en
+> `184-P5`.
+
+### 1. El hallazgo que da la vuelta a la nominación nº 1 de esta KB
+
+La 183 dejó como 🥇🥇🥇 *«aplicar el brazo E a las tablas y RE-ESCRIBIR las celdas»*, con los 88
+cuerpos ya versionados y presupuesto cero. **Se hizo la medición y el veredicto es NO.**
+
+De **100** celdas comparables (slug del oro + columna de licencia + identificador extraíble):
+**68 iguales, 2 donde el brazo es más preciso, 6 de familia distinta y 🔴 24 donde el brazo es MÁS
+BASTO.** El brazo E **no tiene versión en su vocabulario para las familias GNU ni para la EUPL**:
+emite `LGPL` donde esta KB publica `LGPL-3.0`, y `EUPL` donde publica `EUPL-1.2`.
+
+🔑 **La lección general, que no es sobre travel:** *un clasificador puntuado contra un patrón de oro
+de FAMILIA no puede decidir si debe sobrescribir una celda que además lleva VERSIÓN y ÁMBITO.* El
+oro no puntúa lo que la celda tiene de más, así que **el 87,5 % mide el acierto del brazo, no su
+aptitud para escribir.** Una métrica alta es permiso para confiar en el brazo **donde la celda está
+vacía**, nunca para sustituir una celda más rica. 🔴 **Y la consecuencia concreta para un estudio:
+`LGPL` sin versión no dice si se puede ENLAZAR un módulo propietario, que es la única pregunta que se
+le hace a Odoo. La versión es la parte facturable del dato.**
+
+### 2. El defecto dominante del corpus es la VERSIÓN, medido por dos caminos que no comparten ascendencia
+
+- **Censo de celdas** (`184-P2`): de **172** celdas `CC-*` del corpus entero, **79 (45,9 %) no llevan
+  versión**. `CC-*NC*` sin `SA` = **10**; `CC-*BY*` sin versión = **25** ⇒ **la predicción que la 183
+  selló para esta pasada sale REFUTADA, 2,5× al revés.**
+- **Re-escritura** (`184-P1`): de las 32 celdas que cambiarían, **24 cambian quitando la versión**.
+
+🔑 **La 183 enseñó que el acuerdo entre instrumentos no es evidencia cuando comparten mecanismo.
+Aquí no lo comparten** — uno cuenta celdas de tabla con `grep`, el otro compara contra adjudicación a
+mano — **y por eso esta coincidencia sí cuenta.** Lo que señalan: **el trabajo pendiente de esta KB no
+es cambiar familias, es completar versiones.**
+
+### 3. Las dos filas `HL7`: gana el cuerpo, pierde el oro de la 183
+
+`184-P3` (comparativa, **ACIERTO**). Cuerpo de **167 B idéntico** en los dos repos
+(`sha1 4a0aaf03b00b`), que nombra **`CC0`** como licencia *del documento entero* tras remitir a
+`hl7.org/fhir/license.html`. ⇒ **el oro `HL7-FHIR` era la etiqueta equivocada; el brazo E acertaba.**
+**No hizo falta tocar el brazo, y el suelo de regresión (71 de 88 exactas) se mantiene intacto.**
+🔑 **Y el hallazgo lateral que más vale: el cuerpo dice `CC0`, SIN VERSIÓN, y el brazo emite
+`CC0-1.0`.** Así que las dos `HL7` son **refinamientos**, exactamente igual que las «4 regresiones»
+que la 183 le achacaba a E ⇒ **son 6, todas del mismo tipo, y ninguna es un fallo.**
+⚠️ **Límite declarado:** el cuerpo es un **puntero** y la URL **no se leyó**. La celda se apoya en la
+caracterización que HL7 hace de su propia licencia.
+
+### 4. La métrica nueva explica, pero no decide: `184-P4` REFUTADA por su segunda cláusula
+
+Se definió **una** métrica con jerarquía de especificidad sobre la **estructura** del identificador
+—`(familia, elementos, versión)`— y no sobre la cadena: `v` refina a `g` si misma familia, **mismos
+elementos** y `g` sin versión con `v` con versión. **Añadir o quitar `NC`/`SA`/`ND` nunca es refinar:
+es otra licencia.** Nueve controles, los nueve pasan.
+
+| Brazo | igualdad exacta | **jerárquica** |
+|---|---:|---:|
+| A | 47/88 53,4 % | 47/88 53,4 % |
+| B | 50/88 56,8 % | 50/88 56,8 % |
+| C | 58/88 65,9 % | 58/88 65,9 % |
+| D | 68/88 77,3 % | 68/88 77,3 % |
+| **E** | 71/88 **80,7 %** | **75/88 85,2 %** → **77/88 87,5 %** con el oro `HL7` corregido |
+
+✅ **Reproduce la métrica 2 de la 183 al decimal** (65,9 / 77,3 / 85,2) y **sustituye a las dos**, que
+era el encargo. 🔴 **Pero la cota pedía además que CAMBIARA EL ORDEN de al menos un par de brazos, y
+no cambia ninguno: `E > D > C > B > A` bajo las dos.** ⇒ **REFUTADA, y bien refutada:** la métrica
+jerárquica compra **interpretación** (explica por qué las 6 «regresiones» no lo son) y **no compra
+nada para ELEGIR brazo** en este corpus. **Valía definirla; no vale presentarla como si hubiera
+cambiado una decisión.**
+
+### 5. Un quinto canal de declaración: `pom.xml`
+
+`184-P5` (**ACIERTO**, cota ≥ 3): **10 de 146** slugs declaran por `pom.xml`, canal que
+`barre179.sh`/`barre180.sh` **nunca barrieron** (medido leyendo los dos guiones antes de sellar).
+**`build.gradle`, `pubspec.yaml` y `go.mod`: cero.** Lo que compra:
+**`entur/osm-to-netex` declara `EUPL-1.2 WITH MODIFICATIONS`** (esta KB publicaba `EUPL-1.2`
+✅ *«confirmada»* ⇒ **baja a ⚠️**), y **`openmrs/openmrs-core` declara `MPL-2.0 with Healthcare
+Disclaimer`**, que **confirma en palabras** el apéndice que esta KB había encontrado **por diferencia
+de bytes**. 🔑 **Primera confirmación independiente de un ámbito descubierto por bytes.**
+⚠️ **El `<name>` de un `pom.xml` es prosa libre** (`Apache 2`, `The Apache Software License, Version
+2.0`): **canal de corroboración, no de sustitución.**
+
+## Defectos de la pasada 184 — seis, y dos los imprimió un control antes de tocar dato
+
+- **`184-D1`** — **el sobre nombró mal los dos ficheros que decía haber medido.** Su § 6 escribió
+  `HL7_davinci-pas__master__LICENSE.md`; el fichero real es **`HL7_davinci-pas__LICENSE`** (sin rama y
+  sin `.md`). El directorio `cuerpos/` **no usa la grafía de `compose/pasada133_cuerpos/`**. El sobre
+  **no se anota**, así que queda aquí. 🔑 **Una línea de «población medida antes de sellar» puede
+  llevar una ruta no verificada, y es la clase de línea que nadie vuelve a comprobar porque dice
+  «medida».** Se salvó porque el indexador resuelve por prefijo, no porque la ruta fuera buena.
+- **`184-D2`** — 🥇 **la tabla de `LEEME.md` de la 183 publica `D = 67/88` donde su propio instrumento
+  imprimió `68/88`**, y **el porcentaje de la propia tabla (77,3 %) demuestra que 68 es el bueno**
+  (67/88 = 76,1 %). **Lo detectó el control de fidelidad**, que exigía reproducir las cinco cifras
+  antes de usar el instrumento. **A/B/C/E reprodujeron exactas; D no, y el que estaba mal era lo
+  publicado.** 🔑 **Un error de transcripción entre el instrumento y la tabla no lo encuentra ninguna
+  re-ejecución del instrumento: sólo lo encuentra comparar la tabla con la salida.**
+- **`184-D3`** — 🥇🥇 **el primer instrumento de celdas imprimió `MEJORA: 138 de 138` y era un
+  artefacto, no un hallazgo.** Comparaba el **token pelado** del brazo (`MIT`) contra la **celda
+  anotada** de la KB (`MIT *o* Apache-2.0 (LICENSE-MIT 1083B + LICENSE-APACHE) — GitHub dice
+  NOASSERTION`) por **igualdad de cadena**: dos clases de valor distintas, así que *todo* cambiaba.
+  🔴 **Y el agravante: su taxonomía no tenía casilla para «el brazo es PEOR», así que las 24
+  degradaciones se presentaron como MEJORAS.** Un 100 % debería disparar una revisión del
+  instrumento, no un titular. **Es `182-D2` otra vez —un recuento de diferencias mete mejora y
+  regresión en el mismo saco— en una grafía nueva.**
+- **`184-D4`** — 🔴 **localizar la columna por el ENCABEZADO tampoco basta: hace falta su PAPEL.**
+  De **1.116** tablas, **9** tienen dos columnas cuyo encabezado casa con `licenc?ia|license`, y la
+  primera suele ser **el valor histórico** (`Licencia publicada antes`), **el badge de la API**
+  (`license de la API`), **un NOMBRE DE FICHERO** (`Fichero de licencia`) o **prosa**
+  (`Nota de licencia`). Comparar el brazo contra cualquiera de ésas no mide nada: así apareció el
+  falso positivo `odoo/odoo: GPL-3.0 → LGPL`, que era la columna «antes» de una corrección que **la
+  182 ya había hecho**, y la celda `'LICENSE' → 'LGPL'`, que era **un nombre de fichero**. Arreglado
+  con lista de exclusión por papel; el recuento pasó de 104 a 100 comparables y **apareció un
+  `POR-FICHERO` legítimo que la versión anterior tapaba**. 🔑 **Tercera pasada seguida en que el
+  defecto es «identificar la columna» (`87-D1` por forma, `89-D7` por forma, `182` por lista negra de
+  nombres, y ahora por encabezado sin papel).**
+- **`184-D5`** — **el primer control del canal de red devolvió `404` y `404`**
+  (`medusajs/medusa@main/package.json`, `odoo/odoo@main/package.json`) porque **sus ramas por defecto
+  son `develop` y `20.0`**. Dos negativos seguidos **parecen** un canal roto y **no prueban nada**:
+  es `183-D2` literal. Se rehízo con **positivo real** (`200` en `n8n-io/n8n@master/package.json` y
+  `HL7/fhir-ig-publisher@master/pom.xml`) **y negativo real** (`404` en un fichero inexistente del
+  mismo repo y rama). **Sólo entonces se leyó el resultado.**
+- **`184-D6`** — 🔴🔴 **`184-P2` se selló con una cota de concentración sobre una taxonomía con clase
+  residual, que es EXACTAMENTE la lección que `retail` publicó en su `89-P1`** y que estaba escrita
+  en el `last_status` que esta pasada leyó antes de sellar. *«La clase de ausencia más grande será la
+  versión»* no podía ganar contra **`ND` ausente = 100,0 %**, porque la mayoría de las licencias CC no
+  llevan `ND`. 🔑 **Una lección heredada que se LEE y no se APLICA es una lección no comprada.** Y es
+  peor que no tenerla: la pasada escribió el aviso sobre clases casi-universales **dentro del propio
+  instrumento** y aun así puntuó la cota como estaba sellada.
+
+## Nominaciones para la pasada 185
+
+1. 🥇🥇🥇 **COMPLETAR VERSIONES, QUE ES LO QUE DOS INSTRUMENTOS INDEPENDIENTES SEÑALAN.** **79 de 172**
+   celdas `CC-*` no llevan versión y **25** son `CC-*BY*` sin versión; el fichero peor es
+   `repos/foundations.md` (**23**). Los cuerpos están en `compose/code/p183-oro/cuerpos/` y
+   `censo_cc184.tsv` trae **fichero, línea y valor** de las 172. **Cota: ACIERTO si se resuelve la
+   versión LEYENDO EL CUERPO para ≥ 20 de las 79 y se publican las celdas con fichero:línea, separando
+   «versión hallada» de «el cuerpo no la dice».** 🔴 **Falsable: puede que la mayoría de los cuerpos
+   no declaren versión, y entonces la celda está bien como está y el defecto es del corpus, no de la
+   KB.** **Cero red.**
+2. 🥇🥇🥇 **DARLE VERSIÓN AL BRAZO E PARA LAS FAMILIAS GNU Y LA EUPL, que es la causa raíz de las 24
+   degradaciones.** El brazo emite `LGPL`/`GPL-3.0`/`EUPL`/`BSD` sin leer la línea de versión, igual
+   que hacía con MPL antes de la regla `E4`. **Cota: ACIERTO si se añade la extracción de versión para
+   LGPL/GPL/EUPL/BSD, se re-puntúa con la métrica jerárquica de `184-P4` Y las degradaciones bajan de
+   24 a ≤ 5 sin romper ninguno de los 71 aciertos exactos.** 🔴 **Falsable: puede que los cuerpos no
+   lleven versión legible y el brazo tenga razón al callarse.** **Cero red.**
+3. 🥇🥇 **DIFFEAR `entur/osm-to-netex` CONTRA LA EUPL-1.2 CANÓNICA.** Su `pom.xml` dice **`EUPL-1.2
+   with modifications`** y esta KB la publicaba como ✅ *«confirmada»*. **Cota: ACIERTO si se publica
+   QUÉ bloques difieren y si la cláusula de compatibilidad sigue en pie**, que es lo único que decide
+   si la pieza se puede combinar. **Red: 1 petición** (el cuerpo ya debería estar en `cuerpos/`;
+   comprobarlo primero).
+4. 🥇🥇 **LAS 4 CELDAS `CCBY` QUE NINGÚN FILTRO ENCUENTRA.** No llevan separador, así que `CC-BY` no
+   las casa. **Cota: ACIERTO si se normalizan las 4 y se publica un barrido de grafías rotas del
+   corpus** (`CCBY`, `CC-BYNC`, `CC-BY-`) **con su recuento.** **Cero red.**
+5. 🥇 **EL CANAL `pom.xml` SOBRE EL CENSO ENTERO, no sobre 146.** Devolvió **10 de 146** y **2 de los
+   10 traían ámbito que el fichero de licencia no tenía**. El censo tiene **2.450** slugs. **Cota:
+   ACIERTO si se barre `pom.xml` sobre ≥ 500 slugs y se publica cuántos declaran Y cuántos traen una
+   SALVEDAD (`with modifications`, `with ... Disclaimer`) ausente del fichero.** 🔴 **Falsable: la tasa
+   fue 6,8 % y puede caer.** **Red: ~500–1.000 peticiones.**
+6. ⚠️ **NO RE-NOMINAR, los tres con cifra actualizada:** canal **global** (**13.ª** saturación,
+   **20 de 20** ya en censo — **el 100,0 % más ancho medido, con el cuádruple de muestra que la 183**),
+   **regional de repos** (**30.ª**, **0 slugs**) y **regulatorio por región** (**5.ª**; North America,
+   APAC y LATAM **cero norma propia nombrable**, sólo EMEA con instrumento). 🔑 **Y una propuesta que
+   va a la RUTINA, no a la pasada: para regulación hay que consultar por PAÍS e INSTRUMENTO
+   («EU AI Act high-risk 2027», «Brasil PL 2338 turismo»), no por región. La consulta mandada
+   `AI {industria} {región} {año} adoption regulation players` devuelve prensa sectorial, y cinco
+   pasadas de cero no son cinco casualidades: son la consulta.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 43.ª pasada: la licencia de `gmilano/travel-kb`.** **2.450 repositorios**
+   en el censo (la cifra publicada decía 2.173: **277 corta**) y ~23.000 filas bajo **ninguna
+   concesión**. No resoluble desde aquí. 🔑 **El filo de esta pasada: la KB acaba de publicar que su
+   propio clasificador, con 87,5 % de acierto, DEGRADARÍA 24 de sus celdas — y sigue emitiendo
+   juicios de licencia sobre terceros sin declarar la suya.**
+8. 🔴🔴🔴 **`184-G1` — LA ROTACIÓN, 30.ª pasada y NOVENA confirmación del contador.** `origin/main`
+   sigue en `next: 6`, `last_industry: retail`, `last_updated: 2026-12-28`. `git ls-remote --heads`
+   da **3.445** cabezas, **3.443** bajo `refs/heads/claude/` (la 183 midió 3.444 / 3.442) ⇒ **+1 / +1
+   por ejecución.** **Las otras once industrias llevan 5 días sin pasada.** **Arreglo: fusionar una
+   rama a `main`, o apuntar esta rutina a `main` como ya hace la de feeds** (su último commit en
+   `main` es `8f251eb`, 2026-12-31). **No la paga `travel`: la pagan las otras once.**
+9. 🔑 **REGLA DE SELLADO PARA LA 185.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población
+   medida antes de sellar** (`Patrón 443`), **patrón de oro adjudicado a mano** (`182-D2`) y **el
+   comando al lado de toda convención «re-medida»** (`183-D6`). **AÑADIR, por `184-D6`: antes de
+   sellar una cota de concentración, ENUMERAR las clases de la taxonomía y tachar las que sean
+   casi-universales por construcción; si la clase mayor puede conocerse sin medir, la cota no es una
+   cota.** **Y por `184-D3`: todo instrumento que devuelva 100 % o 0 % se audita ANTES de escribir el
+   titular — en esta KB un extremo ha sido artefacto más veces que hallazgo.** **Y por `184-D1`: toda
+   ruta que el sobre declare medida se comprueba con `ls`, no de memoria.**

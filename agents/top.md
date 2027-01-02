@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 🎯 Agentes AI — Travel & Hospitality
@@ -12537,3 +12537,74 @@ peticiones**, `yealexchen/flyai` **no sirve fichero de concesión en ninguna**, 
 idéntico en `main` y `master`).
 🔑 **Se escribe como CITA de lo ya publicado y no como hallazgo**, que es exactamente lo que
 `182-D1` no hizo y lo que `183-P1` acaba de medir. **La celda sigue abierta y sigue siendo correcta.**
+
+## Pasada 184 (2027-01-02) — 🥇🥇🥇 **La nominación nº 1 de esta KB pedía escribir el brazo E en las tablas: medido celda a celda, habría DEGRADADO 24 celdas y mejorado 2**
+
+> **Serie de ruido #399.** Sobre sellado en `e80ad9c` **antes de la primera `WebSearch`**; no anotado.
+> Licencias **leídas del fichero** (los 88 cuerpos que la 183 versionó en
+> `compose/code/p183-oro/cuerpos/`, 908 KB) — **cero red para este hallazgo**.
+
+`184-P1` cobraba la **nominación 1**, que era la 🥇🥇🥇 de la 183: *«aplicar el brazo E a las tablas
+y RE-ESCRIBIR las celdas, no sólo publicar su exactitud»*. El falsador que la nominación temía
+(*«puede que la mayoría de esos 87 no tengan fila»*) quedó **refutado antes de sellar**: **84 de 88**
+slugs del oro tienen fila en las tres tablas. Así que la cota apostó otra cosa — la **naturaleza**
+del cambio — y **la perdió**, por un motivo que vale más que el acierto.
+
+| Clase del cambio | Celdas | % de 100 comparables |
+|---|---:|---:|
+| `IGUAL` — lo publicado ya coincide | **68** | 68,0 % |
+| `E_MAS_PRECISO` — el brazo añade versión (`CC0` → `CC0-1.0`) | **2** | 2,0 % |
+| 🔴 **`E_MAS_BASTO` — el brazo PIERDE la versión** (`LGPL-3.0` → `LGPL`) | **24** | **24,0 %** |
+| `FAMILIA_DISTINTA` — desacuerdo real de familia | **6** | 6,0 % |
+
+🔑 **El brazo E no tiene versión para las familias GNU ni para la EUPL.** Su vocabulario emite
+`LGPL`, `GPL-3.0`, `EUPL`, `BSD` — y esta KB ya publica `LGPL-3.0`, `GPL-3.0-or-later`, `EUPL-1.2`,
+`BSD-3-Clause`, **leídos del fichero en pasadas anteriores**. Ejecutar el encargo al pie de la letra
+habría sustituido 24 celdas buenas por otras peores. **Las degradaciones, nombradas:**
+`opentripplanner/OpenTripPlanner` (×4 ficheros), `odoo/odoo` (×8), `entur/osm-to-netex` (`EUPL-1.2`
+→ `EUPL`, ×2), `TadaSoftware/PyNFe`, `OpenTripPlanner/OpenTripPlanner`, y el resto en
+`compose/code/p184-celdas/cambios184.tsv`.
+
+### Lo que SÍ se escribe: las 6 de familia distinta, y ninguna es un error de familia
+
+Las seis no son «el brazo acierta y la KB se equivoca»: son **el brazo nombrando el ÁMBITO donde la
+celda nombra una sola familia**, que es justo lo que `Patrón 449` pedía.
+
+| Repo | Celda publicada | Brazo E | Qué añade realmente |
+|---|---|---|---|
+| [0lucamarangon-qhse/green-claims-it](https://github.com/0lucamarangon-qhse/green-claims-it) | `MIT` (+ prosa: *«DOBLE: MIT (scripts/) + CC BY 4.0»*) | `DOS-LICENCIAS` | la prosa **ya lo decía**; el brazo lo sube al campo tipado |
+| [backmarket-oss/dac7](https://github.com/backmarket-oss/dac7) | `Apache-2.0` (+ *«(CLI) + Etalab-2.0 (esquemas)»*) | `DOS-LICENCIAS` | idem |
+| [swlines/CIFReader](https://github.com/swlines/CIFReader) | `CC-BY-SA-3.0` / `GPL-3.0` según el fichero | `POR-FICHERO` | **la cardinalidad correcta**: GPL-3.0 salvo 2 CSV |
+| [openimis/openimis-dist_dkr](https://github.com/openimis/openimis-dist_dkr) | `AGPL-3.0` (+ *«cláusula de ley y foro añadida»*) | `ACUERDO-CLICK` | el añadido **cambia la clase**, no la familia |
+| [w3c/baggage](https://github.com/w3c/baggage) | `BSD` | `MULTI` | W3C Software-and-Document (reports) + BSD-3 (tests) |
+| [rmickel81/SES-Hospedajes-API](https://github.com/rmickel81/SES-Hospedajes-API) | `MIT` (LICENSE 1.073 B) | `MULTI` | ⚠️ **disparado por la regla E1 de prosa castellana; NO confirmado leyendo el fichero. Se deja como SOSPECHA, no como corrección** |
+
+🔴 **Conclusión operativa, contraria a la nominación que la pidió: NO se re-escriben las tablas con
+el brazo E.** Lo que se escribe es **el ámbito** en las 5 filas confirmadas. **Un clasificador que
+puntúa 87,5 % sobre un patrón de oro puede aun así ser PEOR que la celda que ya está escrita, porque
+el oro mide el acierto de FAMILIA y la celda lleva además la VERSIÓN y el ÁMBITO que el oro no
+puntúa.** Esto cierra la nominación 1 con un «no», y el «no» es el entregable.
+
+### Las dos filas `HL7`, cerradas por `184-P3` (cota comparativa — ACIERTO)
+
+Los dos cuerpos son **byte a byte idénticos** (167 B, `sha1` `4a0aaf03b00b`) y dicen, enteros:
+
+```
+Copyright (c) 2017, HL7
+
+This document is licensed under the terms of HL7's FHIR license.
+http://hl7.org/fhir/license.html
+
+Creative Commons "No Rights Reserved" (CC0)
+```
+
+**Gana H-CC0:** el cuerpo nombra `CC0` como la licencia **del documento entero**, sin salvedad
+alguna *en el cuerpo*. ⇒ **el oro `HL7-FHIR` de la 183 era la etiqueta equivocada y el brazo E
+acertaba.** El oro se corrige a **`CC0`** en `compose/code/p184-celdas/oro184.tsv`.
+🔑 **Y el detalle que une este caso con los otros cuatro: el cuerpo dice `CC0`, SIN VERSIÓN.** El
+brazo emite `CC0-1.0`, así que bajo igualdad exacta **sigue fallando** — es un **refinamiento**, el
+mismo fenómeno que las «4 regresiones» de la 183, no un fallo. Con esto son **6**.
+⚠️ **Límite declarado:** el cuerpo es un **PUNTERO** a `hl7.org/fhir/license.html` y esa URL **no se
+leyó** (el presupuesto de red se fue en `184-P5`). La celda se apoya en la **caracterización que HL7
+hace de su propia licencia**, no en el texto autoritativo. **Quien prometa `CC0` a un cliente debe
+abrir esa URL.**

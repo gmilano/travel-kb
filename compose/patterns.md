@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 🧩 Patrones de composición — Travel & Hospitality
@@ -24669,3 +24669,117 @@ el ámbito**.
 4. **Modelar la jerarquía de la etiqueta o publicar dos métricas** (`Patrón 456`).
 5. **Cruzar cambios contra intenciones.** *«0 regresiones»* es compatible con *«el arreglo no disparó»*
    (`Patrón 457`).
+
+> **Serie de ruido #406.** Patrones y recetas de la **pasada 184**. Fichero que **APILA AL FINAL**.
+> `## Patrón NNN` es **secuencia GLOBAL** (cerrada en **457** por la 183 ⇒ éstos arrancan en **458**);
+> `## Receta P184-n` es **por pasada**. Sobre sellado en `e80ad9c` antes de la primera consulta.
+
+## Patrón 458 — Un clasificador puntuado contra un oro de FAMILIA no autoriza a sobrescribir una celda que además lleva VERSIÓN y ÁMBITO
+
+Medido en la 184: el brazo E saca **87,5 %** sobre el patrón de oro de 88 y, aplicado a las tablas,
+**degradaría 24 de las 32 celdas que cambiaría** (`LGPL-3.0` → `LGPL`, `EUPL-1.2` → `EUPL`).
+**El oro puntúa el acierto de familia y no puntúa lo que la celda tiene de más**, así que una
+exactitud alta **no mide aptitud para escribir**. Regla: **un brazo puede rellenar una celda VACÍA a
+su nivel de exactitud; para SUSTITUIR una celda hay que comparar especificidad, no exactitud.**
+🔴 Y el coste no es cosmético: `LGPL` sin versión **no dice si se puede enlazar un módulo
+propietario**, que es la única pregunta que un estudio le hace a Odoo.
+
+## Patrón 459 — Localizar una columna por su ENCABEZADO no basta: hace falta su PAPEL
+
+`87-D1` y `89-D7` enseñaron a no detectar una columna **por la forma de su contenido**. La 184
+enseña que **por el nombre del encabezado tampoco**: de **1.116** tablas, **9** tienen dos columnas
+cuyo encabezado casa con `licenc?ia|license`, y la primera es a veces **el valor histórico**
+(`Licencia publicada antes`), **el badge de la API** (`license de la API`), **un NOMBRE DE FICHERO**
+(`Fichero de licencia`) o **prosa** (`Nota de licencia`). Comparar un veredicto contra cualquiera de
+ésas **no mide nada** y produce falsos positivos que parecen correcciones.
+**Regla: resolver el papel con lista de exclusión (`antes`, `de la API`, `fichero de`, `badge`,
+`nota de`) y lista de preferencia (`leída`, `verificada`), y PRINTAR las ambiguas para auditoría.**
+
+## Patrón 460 — Comparar un token pelado contra una celda anotada da 100 % de cambio, y una taxonomía sin casilla para «peor» lo llama mejora
+
+La primera versión del instrumento de la 184 imprimió **`MEJORA: 138 de 138`**. No era un hallazgo:
+comparaba `MIT` (token del brazo) contra
+`MIT *o* Apache-2.0 (LICENSE-MIT 1083B + LICENSE-APACHE) — GitHub dice NOASSERTION` (celda anotada)
+**por igualdad de cadena**. **Dos clases de valor distintas ⇒ todo difiere.** Agravante: la taxonomía
+sólo tenía `MEJORA` / `REFINAMIENTO` / `OTRO`, **sin casilla para «el brazo es PEOR»**, así que las
+24 degradaciones salieron contadas como mejoras.
+**Regla doble: (a) extraer el IDENTIFICADOR PRINCIPAL de la celda antes de comparar; (b) toda
+taxonomía de cambio debe poder expresar que el cambio EMPEORA, o no puede detectar una regresión.**
+
+## Patrón 461 — Antes de sellar una cota de concentración, tachar las clases casi-universales por construcción
+
+`retail` lo compró en su `89-P1` (una taxonomía con clase residual garantiza la concentración y el
+falsador no puede dispararse). La 184 **lo tenía escrito en el `last_status` que leyó y lo repitió**:
+selló *«la clase de ausencia más grande será LA VERSIÓN»* contra una taxonomía que incluía
+**`ND` ausente = 100,0 %**, porque la mayoría de las licencias CC **realmente** no llevan `ND`.
+**Regla: enumerar las clases ANTES de sellar y tachar las que se puedan conocer sin medir. Si la
+clase mayor es deducible a priori, la cota no es una cota.** 🔑 **Corolario amargo: una lección
+heredada que se LEE y no se APLICA es peor que no tenerla, porque la palabra «heredada» hace que
+nadie la vuelva a comprobar.**
+
+## Patrón 462 — Un error de transcripción entre el instrumento y la tabla sólo lo encuentra comparar la tabla con la salida
+
+La 184 reprodujo A/B/C/E exactas y **D no**: su `LEEME.md` publicaba `67/88` donde su propio
+instrumento había impreso `68/88`, y **el porcentaje de la propia tabla (77,3 %) demostraba cuál era
+el bueno** (67/88 = 76,1 %). **Ninguna re-ejecución del instrumento encuentra esto**, porque el
+instrumento siempre dice lo mismo.
+**Regla: un control de fidelidad se corre contra las CIFRAS PUBLICADAS, no contra una nueva ejecución;
+y cuando una tabla trae recuento y porcentaje, son dos testigos — cruzarlos es gratis.**
+
+## Receta P184-1 — Decidir si un clasificador debe ESCRIBIR en una tabla de esta KB
+
+No basta con su exactitud. Procedimiento medido en la 184, reutilizable tal cual:
+
+```
+1. Localizar la columna por PAPEL, no por forma ni por nombre        (Patrón 459)
+      excluir: antes | de la API | fichero de | badge | nota de
+      preferir: leída | verificada
+2. Extraer de la celda su IDENTIFICADOR PRINCIPAL                    (Patrón 460)
+      regex de vocabulario de licencias, no la celda entera
+3. Clasificar el cambio en CUATRO clases, una de ellas «peor»:
+      IGUAL | BRAZO_MAS_PRECISO | BRAZO_MAS_BASTO | FAMILIA_DISTINTA
+4. Escribir SOLO donde:  celda vacía  o  BRAZO_MAS_PRECISO  o  FAMILIA_DISTINTA confirmada leyendo
+5. NO escribir nunca donde BRAZO_MAS_BASTO, y PUBLICAR cuántas son
+```
+
+Piezas: `compose/code/p184-celdas/celdas184c.py` (pasos 1–3),
+`metrica184.py` (`refina`, `parse`), `brazos184.py` (los cinco brazos bajo una interfaz).
+**Resultado en esta KB: 68 iguales · 2 más preciso · 24 MÁS BASTO · 6 familia distinta ⇒ no escribir.**
+
+## Receta P184-2 — Corroborar una licencia por el manifiesto Maven, sin creerle la versión
+
+```
+[slugs del censo]
+     ↓  barre184.sh  (xargs -P 8, raw.githubusercontent.com, main y master)
+[pom.xml 200]  ──→  lee_lic184.py  ──→  <licenses><license><name>
+     ↓
+CORROBORA la FAMILIA            ✅  usar
+DECLARA una SALVEDAD            🥇  «with modifications» / «with ... Disclaimer»  ← el premio
+APORTA una VERSIÓN              🔴  NO usar: <name> es prosa libre («Apache 2»)
+```
+
+**Controles obligatorios antes de leer el resultado** (`183-D2`, `184-D5`): **un 200 real y un 404
+real**, en el mismo repo y rama. Dos 404 seguidos **no** son un canal roto: probablemente la rama por
+defecto no es `main` (`medusajs/medusa` → `develop`, `odoo/odoo` → `20.0`).
+**Rendimiento medido: 10 de 146 (6,8 %), todos por `pom.xml`; `build.gradle`, `pubspec.yaml` y
+`go.mod` dieron cero.** **Lo que compró: `entur/osm-to-netex` = `EUPL-1.2 with modifications` (baja
+de ✅ a ⚠️) y `openmrs/openmrs-core` = `MPL-2.0 with Healthcare Disclaimer` (confirma en palabras un
+ámbito que esta KB había hallado por diferencia de bytes).**
+
+## Receta P184-3 — La métrica de especificidad, para reutilizar en cualquier clasificador de licencias
+
+```python
+# (familia, elementos, version) sobre la ESTRUCTURA del identificador, no sobre la cadena
+v refina a g  <=>  familia(v) == familia(g)
+               AND elementos(v) == elementos(g)   # anadir NC/SA/ND NO es refinar: es otra licencia
+               AND version(g) is None AND version(v) is not None
+acierta(v, g) = (v == g) or refina(v, g)
+```
+
+Sustituye a las **dos** métricas que la 183 tuvo que publicar y **reproduce su métrica 2 al decimal**
+(C 65,9 · D 77,3 · E 85,2). Mejora sobre aquel parche: **no se limita a `CC-*`** (sirve para `CC0`,
+`MPL`, `GPL`) y **no usa `startswith`**, que admitía `CC-BY` → `CC-BY-NC` como si fuera más preciso
+**siendo otra licencia**. Nueve controles en `metrica184.py`, los nueve pasan.
+⚠️ **Límite medido, que hay que decir al usarla: NO cambia el orden de ningún brazo** (`E > D > C > B
+> A` bajo las dos métricas). **Compra interpretación, no decisión.** Úsese para explicar por qué un
+«fallo» no lo es; **no** para justificar la elección de brazo.

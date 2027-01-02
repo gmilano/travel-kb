@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 📈 Repos trending — Travel & Hospitality
@@ -12,6 +12,71 @@ updated: 2027-01-01
 > ciclo tienen contenido distinto.
 
 
+
+## 2027-01-02 — pasada 184: 🥇🥇🥇 **Las 1.290 apariciones de `CC-*` que esta KB parecía tener son 172 CELDAS: el 86,7 % del recuento era PROSA, y la predicción que la 183 selló sobre ese recuento sale REFUTADA**
+
+> **Serie de ruido #402.** Sobre sellado en `e80ad9c` antes de la primera consulta.
+> Infraestructura y plataforma: **cero repos nuevos** (30.ª saturación del canal regional de repos).
+> **Cero red** para este hallazgo: es `grep` sobre los ficheros.
+
+`184-P2` cobraba la **nominación 2** (*«medir la composición sobre el CORPUS ENTERO, no sobre 88»*).
+Lo primero que cambia es el **denominador**, y cambia 7,5 veces:
+
+| Qué se cuenta | Cómo | Cuántas |
+|---|---|---:|
+| **Tokens** `CC-*` en los 8 ficheros de contenido | `grep -ohE 'CC-?(BY\|0)[A-Za-z0-9.-]*'` | **1.290** |
+| **Celdas** `CC-*` en **todo** el corpus `*.md` | campo entre barras de una fila de tabla, limpio de adornos | **172** |
+
+🔑 **Una aparición en prosa no es una celda de licencia.** El sobre de esta pasada declaró en su § 5
+que había contado **tokens** antes de sellar, justamente para que ese vistazo **no contara como cota
+ciega** — y ha resultado ser la decisión que salva la medición: **quien hubiera publicado «1.290
+celdas CC» habría publicado un número 7,5 veces demasiado grande**, y lo habría hecho con un `grep`
+que parece el mismo.
+
+### El censo de las 172, por clase de ausencia
+
+| Clase | Celdas | % | Comparable |
+|---|---:|---:|---|
+| **versión ausente** (`CC-BY`, `CC0`) | **79** | **45,9 %** | ✅ **sí — es un defecto del identificador** |
+| `SA` ausente | 160 | 93,0 % | 🔴 no: casi universal por construcción |
+| `NC` ausente | 158 | 91,9 % | 🔴 no: casi universal por construcción |
+| `ND` ausente | **172** | **100,0 %** | 🔴 no: **clase residual** |
+
+🔴 **`184-P2` sale REFUTADA, y se refuta sola contra la lección que `retail` compró en su `89-P1`.**
+La cota sellada decía *«la clase de ausencia más grande será LA VERSIÓN»*. **La más grande es `ND`,
+al 100,0 %** — porque la mayoría de las licencias CC **realmente no llevan `ND`**, así que «`ND`
+ausente» es una **clase residual que no puede perder**. La segunda mitad de la cota (*«≥ 30 %»*) **sí
+se cumple, al 45,9 %**, pero una cota con dos cláusulas de las que una es infalsable **no es una
+cota**. 🔑 **`retail` publicó esta misma lección el 2026-12-28 (*«no sellar una cota de concentración
+sobre una taxonomía con clase residual»*), está escrita en el `last_status` que esta pasada leyó, y
+aun así se selló.** Una lección heredada que se lee y no se aplica es una lección no comprada.
+
+### La predicción que la 183 selló para que la 184 la refutara: REFUTADA
+
+La 183 escribió: *«las celdas `CC-BY-NC` sin `SA` serán MÁS que las `CC-BY` sin versión»*.
+
+| | Celdas |
+|---|---:|
+| `CC-*NC*` **sin** `SA` | **10** |
+| `CC-*BY*` **sin** versión | **25** |
+
+**2,5 veces al revés.** ⇒ **el defecto dominante del corpus no es que el clasificador suelte un
+ELEMENTO: es que suelte la VERSIÓN.** Y eso **concuerda exactamente** con lo que `184-P1` encontró
+por el otro lado: el brazo E **degradaría 24 celdas quitándoles la versión**. **Dos instrumentos
+independientes, el censo y la re-escritura, apuntan al mismo sitio** — y conviene decir que *eso*
+tampoco es prueba, porque la 183 ya enseñó que **el acuerdo entre instrumentos no es evidencia**
+cuando comparten ascendencia. Aquí no la comparten: uno cuenta celdas del corpus, el otro compara
+contra un patrón de oro adjudicado a mano.
+
+### Las formas que el censo encuentra
+
+`CC0` **50** · `CC-BY-4.0` **40** · `CC0-1.0` **24** · `CC-BY` **19** · `CC-BY-3.0` **10** ·
+`CC-BY-SA-4.0` 7 · `CC-BY-NC` 5 · `CC-BY-NC-4.0` 4 · `CC-BY-NC-SA-4.0` 4 · **`CCBY` 4** ·
+`CC-BY-3.0-IGO` 1 · `CC-BY-NC-3.0` 1 · y 3 formas más.
+
+🔴 **La forma más frecuente del corpus es `CC0` SIN VERSIÓN (50 celdas), por delante de `CC0-1.0`
+(24).** Y **`CCBY` (4 celdas) no es un identificador**: le falta el separador, así que **ningún
+filtro por `CC-BY` las encuentra**. Fichero con más celdas sin versión: **`repos/foundations.md`, 23**.
 
 ## 2027-01-01 — pasada 183: 🥇🥇 **Los 88 cuerpos que la 182 dio por descargados NO estaban en el repositorio, y la nominación que prometía «cero red» era incumplible por construcción**
 

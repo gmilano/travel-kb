@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 🏗️ Repos fundacionales — Travel & Hospitality
@@ -13088,3 +13088,59 @@ regulation players`) devolvieron **inteligencia de mercado y de norma, y CERO re
 **Es la 29.ª pasada consecutiva.** Se escribe el cero porque **el silencio se parece demasiado a la
 cobertura**: no es que no se buscara, es que **este canal no devuelve código y lleva 29 pasadas sin
 devolverlo.**
+
+## Pasada 184 (2027-01-02) — **un canal de declaración nº 5: `pom.xml`, que esta KB nunca barrió, resuelve 10 fundacionales — y dos de ellos traen una SALVEDAD que el fichero de licencia no tenía**
+
+> **Serie de ruido #401.** Sobre sellado en `e80ad9c` antes de la primera consulta.
+> **Cero fundacionales NUEVOS por 11.ª pasada** — lo que entra es **concesión leída de un canal
+> nuevo**, no repositorio nuevo.
+
+`184-P5` (**ACIERTO**, cota ≥ 3) gastó el único presupuesto de red de la pasada en la **nominación 5**,
+intacta desde la 182: la lista blanca `pom.xml` / `build.gradle` / `pubspec.yaml` / `go.mod` sobre los
+**146** slugs de `slugs_limpios.txt`. **Medido antes de sellar:** `barre179.sh` y `barre180.sh` ya
+habían barrido esos 146 con `DESCRIPTION pyproject.toml package.json composer.json Cargo.toml
+setup.cfg` ⇒ **el canal nuevo era genuinamente no barrido.**
+
+**Resultado: 10 de 146 declaran, y los 10 por `pom.xml`. `build.gradle`, `pubspec.yaml` y `go.mod`
+devolvieron CERO.**
+
+| Repo | Rama | `pom.xml` | Valor declarado en el manifiesto |
+|---|---|---:|---|
+| [HL7/fhir-ig-publisher](https://github.com/HL7/fhir-ig-publisher) | `master` | 30.560 B | `The Apache License, Version 2.0` |
+| [OneBusAway/onebusaway-gtfs-modules](https://github.com/OneBusAway/onebusaway-gtfs-modules) | `main` | 10.736 B | `Apache License, Version 2.0` |
+| [OpenTripPlanner/OpenTripPlanner](https://github.com/OpenTripPlanner/OpenTripPlanner) | `master` | 41.973 B | `GNU Lesser General Public License` |
+| [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) | `master` | 41.973 B | `GNU Lesser General Public License` |
+| [SebAlbert/osm2railML](https://github.com/SebAlbert/osm2railML) | `master` | 6.508 B | `GNU General Public License 3` |
+| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | `master` | 7.530 B | 🔴 **`EUPL-1.2 with modifications`** |
+| [ghosthack/turismo](https://github.com/ghosthack/turismo) | `master` | 5.191 B | `The Apache Software License, Version 2.0` |
+| [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) | `master` | 23.943 B | 🔴 **`Mozilla Public License 2.0 with Healthcare Disclaimer`** |
+| [phax/phive-rules](https://github.com/phax/phive-rules) | `master` | 12.869 B | `Apache 2` |
+| [tbsalling/aismessages](https://github.com/tbsalling/aismessages) | `master` | 8.516 B | `Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)` |
+
+**Controles corridos ANTES de leer el resultado** (`183-D2`: *un control negativo sólo es control si
+algo POSITIVO pasa a su lado*): positivo **200** en `n8n-io/n8n@master/package.json` y en
+`HL7/fhir-ig-publisher@master/pom.xml`; negativo **404** en `n8n-io/n8n@master/no-existe-184.xml`.
+**Los dos sostienen.**
+
+### Las tres cosas que este canal compra y el fichero de licencia no daba
+
+1. 🔴 **`entur/osm-to-netex` declara `EUPL-1.2 WITH MODIFICATIONS`.** Esta KB publica
+   `EUPL-1.2 (leída)` y ✅ *«confirmada»* (pasada 182, `repos/foundations.md:11997` y `:13013`).
+   **El manifiesto dice que la concesión está MODIFICADA y el fichero no lo decía.** Es la misma
+   clase que `openstr-protocol/protocol` («Apache-2.0 modificado, 12 bloques difieren»): **una
+   familia reconocible con el texto alterado.** ⇒ **la celda pasa de ✅ a ⚠️ hasta que se diffee el
+   cuerpo contra la EUPL-1.2 canónica.** Hueco declarado, no cerrado.
+2. ✅ **`openmrs/openmrs-core` declara `MPL-2.0 with Healthcare Disclaimer`** — que es **exactamente**
+   lo que esta KB registró leyendo bytes (*«MPL-2.0 + APÉNDICE DE RESPONSABILIDAD CLÍNICA, 18.199 B
+   vs 16.726 B canónicos»*, modo 46.º). 🔑 **Primera vez en esta KB que un ámbito descubierto por
+   diferencia de bytes se CONFIRMA por un canal independiente que lo dice en palabras.** El método
+   de los bytes quedó validado.
+3. ✅ **`OpenTripPlanner/` y `opentripplanner/` devuelven un `pom.xml` de bytes IDÉNTICOS (41.973) y
+   el mismo valor** ⇒ tercera confirmación independiente de que son **el mismo repositorio** (la 183
+   lo cerró con `git ls-remote`). **La nominación 6 no necesita re-abrir este par.**
+
+⚠️ **Y lo que el canal NO es:** `phax/phive-rules` dice `Apache 2` y `ghosthack/turismo` dice
+`The Apache Software License, Version 2.0` — **ninguno es un identificador SPDX**. Un `pom.xml` lleva
+prosa libre en `<name>`, así que este canal **nombra la familia pero no la versión fiable**: es un
+canal de **corroboración**, no de sustitución. Tratarlo como autoritativo repetiría `89-D*` en una
+grafía nueva.

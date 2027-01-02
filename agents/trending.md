@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 📈 Agentes trending — Travel & Hospitality
@@ -13,6 +13,46 @@ updated: 2027-01-01
 > (hasta hoy los dos archivos eran copias idénticas; desde este ciclo son distintos).
 
 
+
+## 2027-01-02 — pasada 184: 🥇🥇 **13.ª saturación del canal global, y esta vez con 20 candidatos: `20 de 20` ya estaban en el censo — el 100,0 % más ancho que ha medido esta KB**
+
+> **Serie de ruido #400.** Sobre sellado en `e80ad9c` **antes de la primera `WebSearch`**; no anotado.
+> Agentes y skills: **cero filas nuevas**. Las **8 consultas mandadas se corrieron igual** y el
+> resultado, **incluido el cero**, se escribe — pero **no puntuó ninguna cota** (nominación 7 de la
+> 183, respetada por **cuarta pasada**).
+
+Las dos consultas de descubrimiento de agentes (`top open source AI agents travel 2027 github MIT` y
+`github trending travel AI 2027`) devolvieron **20 slugs distintos**. **Cruzados contra los 2.450
+slugs del censo con `grep -qixF`: 20 de 20 ya estaban.** La 183 midió **8 de 8**; ésta **cuadruplica
+la muestra y el resultado no se mueve**.
+
+| Candidato devuelto | ¿En censo? |
+|---|---|
+| `yealexchen/flyai`, `Azure-Samples/azure-ai-travel-agents`, `nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT` | ✅ los 4 |
+| `tonykipkemboi/trip_planner_agent`, `virajmishra1/wander-agent`, `michaelpersonal/trip-optimizer` | ✅ los 3 |
+| `JourniOne-ai/JourniOne-Planning-Skills`, `RajveerSingh-24/ai_travel_agent`, `Danceiny/gotry` | ✅ los 3 |
+| `zero-to-mastery/travel-guide`, `philipposk/Travel`, `pydevcasts/travelai`, `birajcoder/travel-guide-ai` | ✅ los 4 |
+| `busrarafa/ai-travel-planner`, `luillyfe/travel-agent`, `lohiyah/tripwhisperer`, `ezahpizza/travel-agent-backend`, `bjornmelin/openai-agents-travel-graph` | ✅ los 5 |
+| `phptravels/phptravels` | ✅ en censo **como 404 medido por la 180** |
+
+🔑 **Lo que esto ya no es.** Doce pasadas seguidas se podía argumentar que la muestra era pequeña.
+**Con 20 candidatos y 100,0 %, el canal de descubrimiento de agentes de travel por `WebSearch` está
+agotado para esta KB**, y seguir gastando turnos en él es gasto, no búsqueda. 🔴 **Lo que NO se sigue
+de esto es que no existan agentes nuevos: se sigue que ESTE CANAL no los encuentra.** Las dos
+consultas devuelven agregadores (`sourcepulse.org`, `awesome.ecosyste.ms`, `trendshift.io`) que
+reciclan los mismos repos; **un canal distinto —el `pom.xml` de `184-P5`— sí devolvió información
+nueva sobre repos que ya teníamos.** La lección es **cambiar de canal, no de consulta**.
+
+### Lo que sí se mueve en agentes, y viene de leer, no de buscar
+
+- **Las dos filas `HL7` dejan de ser un desacuerdo entre brazos** (`184-P3`, ACIERTO): el cuerpo de
+  167 B, idéntico en los dos repos, **nombra `CC0` para el documento entero** ⇒ el oro `HL7-FHIR` de
+  la 183 era la etiqueta equivocada. Detalle que importa: **el cuerpo dice `CC0`, sin versión**, y el
+  brazo emite `CC0-1.0` ⇒ es un **refinamiento**, no un fallo, y con él ya son **6**.
+- 🔴 **`rmickel81/SES-Hospedajes-API` queda marcado como SOSPECHA, no como corrección.** El brazo E
+  dice `MULTI` por su regla de **prosa castellana** (E1), y esta KB arrastra el aviso de que toda
+  medición de familia en LATAM está sesgada hacia `UNKNOWN`. **Un disparo de E1 sin leer el fichero
+  no es un hallazgo.**
 
 ## 2027-01-01 — pasada 183: 🥇🥇🥇 **El acuerdo de tres clasificadores NO es evidencia de acierto: coinciden en 42 filas y la adjudicación a mano sólo confirma 35, con 6 de los 7 fallos en UN mecanismo compartido — la COMPOSICIÓN**
 
