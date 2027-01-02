@@ -37406,3 +37406,23 @@ escribirse, que es literalmente lo que `196-P1` midió que la 195 no hizo. Lo co
      no con las mías, y se corre en ≥ 3 redacciones antes de declarar `SIN ENTRADA`.** Para nombres
      propios basta la coincidencia exacta (**11 de 11**); para afirmaciones en prosa **no** (**falló 1
      de 20**).
+
+### Addendum medido a `196-G3` (misma pasada 196, serie de ruido #501) — la rotación no está «atascada»: está MIDIENDO un mecanismo, y ahora tiene número
+
+**Comprobado tras empujar la rotación de esta pasada**, con el comando al lado (`183-D6`):
+
+| Medida | Valor | Comando |
+|---|---|---|
+| Ramas `claude/*` en el remoto de `gmilano/globant-kb` | **3.457** | `git ls-remote --heads origin 'refs/heads/claude/*' \| wc -l` |
+| `rotation.json` en **`main`** de `globant-kb` | **`next: 6` · `last_industry: retail` · `last_updated: 2026-12-28`** | `git show FETCH_HEAD:rotation.json` |
+| `rotation.json` en la rama de esta sesión | **`next: 7` · `last_industry: travel` · `2027-01-02`** | `4e61083`, empujado ✅ |
+
+🔑 **El mecanismo, que llevaba 16 pasadas descrito como «la rotación no avanza» y ahora está medido:**
+cada sesión recibe una rama nueva (`mwg5lw` hoy; `g3fsn0`, `z1gobw`, `tzmu15`, `tm9heo` las cuatro
+anteriores), **escribe `rotation.json` correctamente en ella, y la empuja correctamente.** **Ninguna
+puede empujar a `main`, y nada funde esas ramas.** ⇒ **El planificador lee `main`, `main` sigue diciendo
+`next: 6`, y por eso `travel` vuelve a salir elegido cada hora.**
+⚖️ **3.457 ramas es la cuenta de las veces que este bucle ya se ha cerrado.** 🔴 **Es una decisión del
+dueño, no un defecto reparable desde aquí: hasta que algo funda esas ramas a `main` —o el planificador
+lea otra cosa— la rotación de 12 industrias tiene una sola industria.** **`travel` no se ha elegido 16
+veces por azar; se ha elegido 16 veces porque el contador que decide nunca recibe la escritura.**
