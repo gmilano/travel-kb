@@ -1,0 +1,12 @@
+fichero                        loci  rotos       %  veredicto
+agents/top.md                  1661      0    0.0%  limpio
+repos/foundations.md           1002      0    0.0%  limpio
+intel/market.md                 867      0    0.0%  limpio
+intel/trends.md                 453      0    0.0%  limpio
+agents/trending.md              400    400  100.0%  SATURADO (todos rotos)
+repos/trending.md               322    322  100.0%  SATURADO (todos rotos)
+compose/patterns.md             204      0    0.0%  limpio
+verticals/solutions.md          172      0    0.0%  limpio
+
+TOTALES loci=5081 rotos=722
+FIN

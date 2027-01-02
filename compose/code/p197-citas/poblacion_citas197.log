@@ -1,0 +1,26 @@
+TOTAL citas fichero:linea escritas en prosa = 937
+
+por FICHERO CITADO (destino):
+  agents/top.md                  263
+  repos/foundations.md           207
+  intel/market.md                129
+  verticals/solutions.md         112
+  repos/trending.md               71  <-- PREPENDE
+  compose/patterns.md             55
+  intel/trends.md                 54
+  agents/trending.md              45  <-- PREPENDE
+  compose/predictions_pasada147_scored.md     1
+
+citas que apuntan a un fichero que PREPENDE = 116
+
+por fichero que CITA (origen):
+  repos/foundations.md           255
+  intel/trends.md                173
+  agents/top.md                  159
+  agents/trending.md              84
+  intel/market.md                 83
+  compose/patterns.md             83
+  repos/trending.md               58
+  verticals/solutions.md          42
+
+FIN

@@ -1,0 +1,33 @@
+clase x veredicto del primer_locus:
+  CIFRA  NO_CONTIENE            61
+  CIFRA  OK                     651
+  NORMA  NO_CONTIENE            4
+  NORMA  OK                     28
+  SLUG   NO_CONTIENE            657
+  SLUG   OK                     3680
+
+TOTAL entidades: 5081   loci que NO contienen su entidad: 722  (14.2 %)
+
+--- CIFRA: 61 malos, primeros 6 ---
+  agents/trending.md:7278 ent=«0 %»  linea=«| TREK | [liketrek/TREK](https://github.com/liketrek/TREK) | AGPL-3.0 »
+  agents/trending.md:7294 ent=«0 % a 95 %»  linea=«y preámbulo tipo BSD. **Ésta es permisiva íntegra + declaración defens»
+  agents/trending.md:145 ent=«0,0 %»  linea=«| `cotletdev/omio-api-mcp-server` | **Elastic License 2.0** (3.860 B) »
+  repos/trending.md:5328 ent=«0,00 %»  linea=«🔑 **La 97 escribió la receta (`Patrón 125`) y midió «7 de 12»; impleme»
+  agents/trending.md:5730 ent=«0,92 %»  linea=«|---|---|---|---|»
+  agents/trending.md:9752 ent=«1,5 % o 2 %»  linea=«afirma que sea «viejo», sino que **su contenido es anterior en sustanc»
+
+--- NORMA: 4 malos, primeros 6 ---
+  agents/trending.md:4099 ent=«ai act»  linea=«🔑 **`Patrón 240` no tenía hermanos: era un caso, no una clase** (`Patr»
+  agents/trending.md:1085 ent=«aida»  linea=«|---|---|---|---|---|---|»
+  agents/trending.md:3790 ent=«reglamento (ue) 2026/1744»  linea=«»
+  repos/trending.md:10107 ent=«reglamento 2024/1028»  linea=«| --- | --- | --- | --- | --- |»
+
+--- SLUG: 657 malos, primeros 6 ---
+  agents/trending.md:7587 ent=«01shane89-jpg/axiom-apsap»  linea=«un widget de mapa** y no cumple ninguno de los dos; un transformador *»
+  repos/trending.md:10035 ent=«10.733/10.786»  linea=«**inverso exacto** del modo 10.º que registró retail (la licencia que »
+  agents/trending.md:3569 ent=«100yenadmin/hermes-personal-assistant»  linea=«> sigue viva: el máximo CRUDO de un `grep` da `#241`, de la banda **AB»
+  agents/trending.md:6254 ent=«13jvv/bangapkkori-overview»  linea=«»
+  repos/trending.md:10561 ent=«2scocx/touristtaxvenice»  linea=«(4) el incumbente a honorario de éxito (retail), éste es **el esquema »
+  agents/trending.md:3583 ent=«3fon3fonov/exostriker»  linea=«| [`MissiaL/travel-search-ru-mcp`](https://github.com/MissiaL/travel-s»
+
+FIN
