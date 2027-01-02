@@ -1,0 +1,18 @@
+filas de MAPA (muerto + sucesor en la misma fila): 142
+filas HUERFANAS (muerto SIN sucesor):               7
+  🔴 compose/patterns.md:25641 (geekan/metagpt) | 200 | **HTTP 422** | **renombrado**: el nombre viejo no está indexado, el sucesor sí | `facebook/react`, `geekan/MetaGPT`, `All-Hands-AI/OpenHands`,
+  🔴 repos/foundations.md:12712 (all-hands-ai/openhands) | `all-hands-ai/openhands` | `Validation Failed` | EXISTE | No indexado / firma de renombre |
+  🔴 compose/patterns.md:25641 (all-hands-ai/openhands) | 200 | **HTTP 422** | **renombrado**: el nombre viejo no está indexado, el sucesor sí | `facebook/react`, `geekan/MetaGPT`, `All-Hands-AI/OpenHands`,
+  🔴 agents/top.md:10897 (telivity-otaip/otaip) | `telivity-otaip/otaip` | 200 · 11.357 B · `c71d239df917` | **202** | 🔴 422 | **Alias de renombre** — mismas 202 refs |
+  🔴 compose/patterns.md:23848 (telivity-otaip/otaip) | `telivity-otaip/otaip` | **idéntico** | **idéntico** | **idénticos** | — | **RENOMBRE** |
+  🔴 repos/foundations.md:12711 (aleccaputo/ski-lift) | `aleccaputo/ski-lift` | `Validation Failed` | EXISTE | No indexado / firma de renombre |
+  🔴 repos/foundations.md:13336 (aleccaputo/ski-lift) | `aleccaputo/ski-lift` | `48bbdcbd83ee` | `turingschool-examples/ski-lift` | `407f4fdcde52` | 🔴 HEAD distinto ⇒ **homónimo, no sucesor** |
+
+=== 192-P4: grupos con fila huerfana = 4  (cota: <= 2) -> REFUTADA
+  ⚠️ posible X->X agents/top.md:6492: | **FlyAI** (personal) | [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) *(publicado aqui 191 pasadas como `yealex
+  ⚠️ posible X->X agents/top.md:13069: | [`geekan/MetaGPT`](https://github.com/geekan/MetaGPT) | 🔴 **ALIAS RENOMBRADO de un miembro del censo.** El censo ya trae **`foun
+  ⚠️ posible X->X agents/top.md:13200: | `facebook/prophet` | **`meta/prophet`** | `bc14ac2f7a14` | 🥇 HTML de la URL vieja titula **`meta/prophet`** |
+  ⚠️ posible X->X agents/top.md:13201: | `yealexchen/flyai` | **`alibaba-flyai/flyai`** | `214bfcc62740` | 🥇 HTML de la URL vieja titula **`alibaba-flyai/flyai`** |
+  ⚠️ posible X->X repos/foundations.md:12014: | [`0xszilard/voyagio`](https://github.com/0xszilard/voyagio) | Su única cita es una **fila del mapa de renombres** (`szilrdmate/v
+filas con el MISMO slug a ambos lados (corrupcion tipo 192-D5): 5
+FIN
