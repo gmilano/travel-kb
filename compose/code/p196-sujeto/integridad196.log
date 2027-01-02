@@ -1,0 +1,33 @@
+clase x veredicto del primer_locus:
+  CIFRA  NO_CONTIENE            61
+  CIFRA  OK                     651
+  NORMA  NO_CONTIENE            4
+  NORMA  OK                     28
+  SLUG   NO_CONTIENE            657
+  SLUG   OK                     3680
+
+TOTAL entidades: 5081   loci que NO contienen su entidad: 722  (14.2 %)
+
+--- CIFRA: 61 malos, primeros 6 ---
+  agents/trending.md:7278 ent=«0 %»  linea=«barras de la tarjeta de embarque lo da con la puerta **constante por c»
+  agents/trending.md:7294 ent=«0 % a 95 %»  linea=«🥇🥇🥇 **Pero el hallazgo no es la brecha: es el PERFIL DE FALLO.** La bi»
+  agents/trending.md:145 ent=«0,0 %»  linea=«> candidatos devueltos ya estaban en el censo (comprobado con `-i`, `1»
+  repos/trending.md:5328 ent=«0,00 %»  linea=«| Repo | mapa leído | API dice | veredicto |»
+  agents/trending.md:5730 ent=«0,92 %»  linea=«devolverte tu propio trabajo.** Esta pasada añade el método que lo hac»
+  agents/trending.md:9752 ent=«1,5 % o 2 %»  linea=«»
+
+--- NORMA: 4 malos, primeros 6 ---
+  agents/trending.md:4099 ent=«ai act»  linea=«🔑 **Y la pasada no se quedó vacía por eso, que es lo que vale registra»
+  agents/trending.md:1085 ent=«aida»  linea=«> **vigesimoprimera** del **regional**. `175-P6` **ACIERTO**, y es el »
+  agents/trending.md:3790 ent=«reglamento (ue) 2026/1744»  linea=«🔴 **Y el segundo eje, que ninguna pasada había mirado: `BSD-2-Clause`,»
+  repos/trending.md:10107 ent=«reglamento 2024/1028»  linea=«concesión completa), 953 B (genuinamente acotado ⇒ no concede nada), 1»
+
+--- SLUG: 657 malos, primeros 6 ---
+  agents/trending.md:7587 ent=«01shane89-jpg/axiom-apsap»  linea=«| Pata | Dato fuente y su permiso | Repos leídos | Licencia de **códig»
+  repos/trending.md:10035 ent=«10.733/10.786»  linea=«| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `l»
+  agents/trending.md:3569 ent=«100yenadmin/hermes-personal-assistant»  linea=«Redistribution and use in source and binary forms, with or without»
+  agents/trending.md:6254 ent=«13jvv/bangapkkori-overview»  linea=«»
+  repos/trending.md:10561 ent=«2scocx/touristtaxvenice»  linea=«el registro y la talla **sigue sin separar nada**: hay que leer por do»
+  agents/trending.md:3583 ent=«3fon3fonov/exostriker»  linea=«| corpus | ¿casa SIN la bandera? | ¿casa CON la bandera? |»
+
+FIN

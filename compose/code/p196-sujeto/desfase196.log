@@ -1,0 +1,12 @@
+loci MALOS por fichero:
+    400  agents/trending.md
+    322  repos/trending.md
+
+desfase (linea real - linea citada), por fichero:
+  agents/trending.md: n=400  moda=[(73, 390), (-13, 2), (8, 1)]  min=-13 max=73
+  repos/trending.md: n=322  moda=[(72, 314), (69, 2), (63, 1)]  min=42 max=72
+
+=== lineas que la pasada 195 PREPUSO a cada trending ===
+  git diff --numstat 64644a3 94ef431 -- agents/trending.md  ->  73	0	agents/trending.md
+  git diff --numstat 64644a3 94ef431 -- repos/trending.md  ->  72	0	repos/trending.md
+FIN

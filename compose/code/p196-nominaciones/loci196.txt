@@ -1,0 +1,37 @@
+### repos/foundations.md:12711
+  seccion : ### Las 5 filas de `FORMA_MALA`, separadas en causas (`176-D6`: un fallo de fetch no es un diagnóstico)
+  cabecera: | Slug | Cuerpo del índice | `ls-remote` | Causa |
+  fechada/patron: False
+  CLASE   : revisar cabecera a mano
+
+### repos/foundations.md:12712
+  seccion : ### Las 5 filas de `FORMA_MALA`, separadas en causas (`176-D6`: un fallo de fetch no es un diagnóstico)
+  cabecera: | Slug | Cuerpo del índice | `ls-remote` | Causa |
+  fechada/patron: False
+  CLASE   : revisar cabecera a mano
+
+### repos/foundations.md:13336
+  seccion : ### Los 6 que persisten, resueltos por IDENTIDAD DE HEAD
+  cabecera: | slug del censo | HEAD | sucesor hallado | HEAD | veredicto |
+  fechada/patron: False
+  CLASE   : revisar cabecera a mano
+
+### agents/top.md:10897
+  seccion : ### 🔴 `OTAIP`: tres grafías, UNA canónica, y la contradicción que esta KB se atribuía NO EXISTÍA
+  cabecera: | Grafía | `raw main/LICENSE` | refs | `search/repositories` | Veredicto |
+  fechada/patron: False
+  CLASE   : revisar cabecera a mano
+
+### compose/patterns.md:23848
+  seccion : ## Patrón 429 — Renombre, fork y copia re-subida dan la MISMA firma en el índice; el grafo de objetos los sepa
+  cabecera: | Caso | `HEAD` | Juego de ramas | Bytes del cuerpo | `fork` de la API | Veredicto |
+  fechada/patron: True
+  CLASE   : DOCUMENTACION
+
+### compose/patterns.md:25641
+  seccion : ### `Patrón 486` — `raw` 200 + `search repo:` 422 + sucesor indexado = RENOMBRADO (y «eso no puede estar renom
+  cabecera: | `raw` | `search repo:` | Significa | Caso medido |
+  fechada/patron: True
+  CLASE   : DOCUMENTACION
+
+FIN 6 loci

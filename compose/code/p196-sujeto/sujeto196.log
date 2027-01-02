@@ -1,0 +1,33 @@
+denominador (filas CIFRA)      : 712
+canal TABLA / PROSA            : 210 / 502
+sujeto vacio (anclado ^\s*$)   : 105
+sujeto == la propia cifra      : 4
+NUMERADOR ESTRICTO (no vacio y no degenerado): 603
+numerador LAXO     (solo no vacio)           : 607
+monotonia: laxo 607 >= estricto 603  OK
+
+CTL+ (tabla, celda util) : repos/trending.md:5328 -> «Repo»
+CTL- (prosa, linea que EMPIEZA por la cifra) : agents/trending.md:7278 -> vacio=True
+
+--- 5 VACIOS (extremo bajo) ---
+  agents/trending.md:7278 [PROSA] cifra=«0 %»
+  agents/trending.md:7294 [PROSA] cifra=«0 % a 95 %»
+  intel/trends.md:11430 [PROSA] cifra=«0 % plano»
+  intel/trends.md:36222 [PROSA] cifra=«0 % transitorios»
+  agents/top.md:12976 [PROSA] cifra=«0 % transitorios, 0 `err`»
+--- 5 DEGENERADOS (el sujeto ES la cifra) ---
+  intel/market.md:21605 [TABLA] cifra=«2.500.000 usd/año» sujeto=«2.500.000 USD/año»
+  intel/market.md:27088 [TABLA] cifra=«52 % planifica / 2 % reserva» sujeto=«52 % planifica / 2 % reserva»
+  intel/market.md:21607 [TABLA] cifra=«7.500.000 usd» sujeto=«7.500.000 USD»
+  intel/market.md:10734 [TABLA] cifra=«91 %» sujeto=«91 %»
+--- 5 SUJETOS MAS LARGOS (extremo alto) ---
+  intel/market.md:30920 [TABLA] len=106 «43 % de los turistas llegados a República Dominicana usó IA para reser»
+  intel/market.md:30916 [TABLA] len=96 «50 % de viajeros EE. UU. planifica con IA / 2 % reserva con IA / 35 % »
+  compose/patterns.md:8566 [TABLA] len=91 «¿Existe una capa de acceso al dato escrita por el equipo (geocode., no»
+  intel/market.md:16937 [TABLA] len=75 «Demora >5 h, sobreventa sin acuerdo, o cancelación imputable a la aero»
+  intel/market.md:26058 [TABLA] len=75 «de ellas, familias que no pueden tener versión (MIT, ISC, Unlicense, W»
+
+dominancia (193-D6): cifra mas frecuente del numerador = [('0 % limpio', 1), ('0% del pasado', 1), ('0,00 %', 1)]
+  aporta 0.2 % del numerador
+
+FIN n=712

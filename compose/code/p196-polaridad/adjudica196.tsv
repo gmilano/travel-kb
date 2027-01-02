@@ -1,0 +1,51 @@
+#	slug	apariciones	clase	causa	evidencia
+1	search/repositories	662	NO_ENTIDAD	a	endpoint del API de GitHub, capturado por la forma algo/algo
+2	main/license	273	NO_ENTIDAD	a	fragmento de URL raw (raw.githubusercontent.com/<slug>/main/LICENSE)
+3	yealexchen/flyai	259	NO_ENTIDAD	b	agents/top.md:3405 «NO EXISTE»; 422 en search/repositories; control negativo declarado en :4635
+4	alibaba-flyai/flyai-skill	175	DOMINIO	-	repo real, MIT 1.070 B, 1.317 estrellas
+5	apache/ofbiz	166	DOMINIO	-	repo real; la KB midio que es ESCISION, no renombre
+6	qloapps/qloapps	162	DOMINIO	-	PMS hotelero real, OSL-3.0
+7	odoo/odoo	156	DOMINIO	-	CTL+ : plataforma vertical real catalogada por esta KB
+8	telivityai/otaip	149	DOMINIO	-	repo real, tres grafias, una canonica
+9	master/license	141	NO_ENTIDAD	a	fragmento de URL raw, rama master
+10	gmilano/travel-kb	139	NO_ENTIDAD	d	el propio repositorio de esta KB
+11	kamra-pms/kamra-pms	117	DOMINIO	-	PMS real
+12	opentripplanner/opentripplanner	117	DOMINIO	-	planificador multimodal real, LGPL
+13	pydevcasts/travelai	116	NO_ENTIDAD	b	agents/top.md «Y pydevcasts/travelai, que un agregador sirve como proyecto vivo de travel-AI, NO EXISTE»
+14	apache/ofbiz-framework	114	DOMINIO	-	repo real, la mitad viva de la escision
+15	michaelpersonal/trip-optimizer	113	DOMINIO	-	repo real; MIT solo en master/package.json
+16	alibaba-flyai/flyai	97	DOMINIO	-	repo real, vivo por ls-remote, sin fichero de concesion
+17	letsfg/letsfg	94	DOMINIO	-	repo real
+18	virajmishra1/wander-agent	90	DOMINIO	-	repo real, MCP de viaje, MIT 1.069 B
+19	search/code	86	NO_ENTIDAD	a	endpoint del API de GitHub
+20	trunks820/yuntu	86	DOMINIO	-	repo real
+21	telivityai/haip	85	DOMINIO	-	repo real, Apache-2.0, 60 estrellas
+22	public-transport/transitous	83	DOMINIO	-	servicio de transporte publico real
+23	mobilitydata/gbfs	78	DOMINIO	-	especificacion GBFS real
+24	zero-to-mastery/travel-guide	69	DOMINIO	-	repo real
+25	owner/repo	68	NO_ENTIDAD	a	METAVARIABLE: el marcador de posicion que la propia KB escribe en sus ejemplos
+26	p161/p162	60	NO_ENTIDAD	a	referencia a las pasadas 161 y 162 escrita con barra
+27	mater1996/travel-planning	59	DOMINIO	-	repo real, PolyForm-NC (franja fuente-disponible)
+28	motis-project/motis	57	DOMINIO	-	motor de rutas real
+29	azure-samples/azure-ai-travel-agents	53	DOMINIO	-	repo real de Microsoft
+30	erp/crm	53	NO_ENTIDAD	a	la expresion «ERP/CRM» en prosa, capturada por la forma
+31	giscience/openrouteservice	53	DOMINIO	-	motor de rutas real
+32	gmilano/globant-kb	51	NO_ENTIDAD	d	el repositorio de la rutina que publica esta KB
+33	liketrek/trek	50	DOMINIO	-	repo real, con NOTICE en el corpus de cuerpos
+34	mikkoparkkola/trvl	50	DOMINIO	-	repo real, PolyForm-NC (franja fuente-disponible)
+35	all-hands-ai/openhands	49	DOMINIO	-	repo real
+36	origin/main	49	NO_ENTIDAD	a	referencia de git, capturada por la forma
+37	mobilitydata/gtfs-validator	48	DOMINIO	-	validador GTFS real
+38	rajveersingh-24/ai_travel_agent	48	DOMINIO	-	repo real
+39	ropensci-archive/citesdb	47	DOMINIO	-	repo real, archivado (archivado NO es no-existente)
+40	google/transit	46	DOMINIO	-	especificacion GTFS real
+41	project-osrm/osrm-backend	46	DOMINIO	-	motor de rutas real
+42	openhands/openhands	44	DOMINIO	-	la KB lo da VIVO por ls-remote pese al 422
+43	valhalla/valhalla	44	DOMINIO	-	motor de rutas real (control de red de esta KB)
+44	mgoberfield/gifts	43	DOMINIO	-	repo real de meteorologia aeronautica
+45	mobilitydata/mobility-database-catalogs	43	DOMINIO	-	catalogo real
+46	nirbar1985/ai-travel-agent	42	DOMINIO	-	repo real
+47	jxck-s/plane-notify	41	DOMINIO	-	repo real, licencia fuente-disponible propia
+48	1sdv/tripstar	40	DOMINIO	-	repo real, GPL-2.0, 2.669 estrellas
+49	hcengineering/platform	40	DOMINIO	-	Huly, plataforma real
+50	wiedehopf/readsb	40	DOMINIO	-	decodificador ADS-B real

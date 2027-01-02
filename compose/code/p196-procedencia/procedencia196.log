@@ -1,0 +1,32 @@
+denominador: 651 miembros del corpus
+pares citados en una linea con marca de inexistencia: 212 (CANDIDATOS)
+de ellos, adjudicados A MANO como realmente inexistentes: 1
+controles OK (2 positivos + 2 negativos, misma corrida, casos a mano)
+
+=== 196-P4 ===
+REPOSITORIO     : 617
+AMBIGUO (fuera) : 31
+NO_REPOSITORIO  : 3   <-- NUMERADOR QUE PUNTUA
+   causa sin_separador                  2  (66.7 % del numerador)
+   causa par_declarado_inexistente      1  (33.3 % del numerador)
+
+--- los NO_REPOSITORIO, uno a uno ---
+   t2                                                         sin_separador  par=«»
+   tmp                                                        sin_separador  par=«»
+   yealexchen_flyai                                           par_declarado_inexistente  par=«yealexchen/flyai»
+
+--- AMBIGUOS publicados para auditoria (89-D7), primeros 12 de 31 ---
+   ARB_nvaccess_nvda__master__readme.md
+   ARB_odoo_odoo__master__README.md
+   CDOT-CV_Work_Zone
+   CTRL_OpenCPN_OpenCPN__master__data_license.txt
+   CTRL_valhalla_valhalla__master__LICENSE.md
+   MidnightBlueLabs_TETRA_burst
+   RajveerSingh-24_ai_travel_agent
+   aclong_transx_to_linebyline
+   aixm_Donlon_2025__main__LICENSE
+   astepe_sds_parser__master__LICENSE.txt
+   department-for-transport-public_Open_NaPTAN__master__LICENCE.md
+   foxanna_mrz_parser
+
+FIN n=651

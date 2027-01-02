@@ -38167,3 +38167,141 @@ material ya medido en español.**
   inalcanzables **y hoy se añade `artificialintelligenceact.eu`, que no es institucional**. **El
   calendario y la sanción europeos de esta pasada vienen de un blog de feria.** **Es la peor fuente
   europea de las tres últimas pasadas.**
+
+## Market size — addendum de la pasada 196 (2027-01-02): el único hecho nuevo del canal mandado es una cuota de canal, y también viene de fuente secundaria
+
+> **Serie de ruido #500.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.
+
+| Medida | Valor | Fuente | Estado |
+|---|---|---|---|
+| Viajes reservados **en línea** para 2027 | **66 %** | resumen de prensa sectorial | ⚠️ **[sin verificar]** — **sin metodología**; es el **único** de 20 hechos candidatos que no estaba ya en la KB |
+| Techo sancionador del Reglamento (UE) 2024/1689 | **35 M€ / 7 %** del volumen global | 2.ª fuente **secundaria** (portal WTM) | ⚠️ **[sin verificar]** — **sigue sin primaria; no se asciende** |
+| `2 de agosto de 2027`: gemelos digitales de destino → alto riesgo | fecha | 2.ª fuente **secundaria** | ⚠️ **[sin verificar]**, ídem |
+
+🔴 **El modo de fallo de la fuente europea ha CAMBIADO y conviene registrarlo:** la 195 recibía **403 del
+proxy**; esta pasada `www.wtm.com` y **`transition-pathways.europa.eu`** —que es institucional— fallan
+con **`ENOTFOUND`, es decir, están fuera de los dominios de red permitidos a la sesión.** **Mientras no
+se permitan, el calendario y la sanción europeos de esta KB no pueden pasar de secundarios.**
+
+## Oportunidades por región
+
+### North America
+
+- **Adopción medida, ya en la KB:** **33 %** de viajeros estadounidenses usando IA generativa;
+  **84 %** de líderes con IA generativa y **56 %** con IA agéntica (TransPerfect, ⚠️ [sin verificar]);
+  **reservas referidas por IA < 1–2 %** en los mayores actores.
+- **Actores con movimiento nombrado:** **Hyatt** (búsqueda de sitio reconstruida para intención
+  conversacional + **app propia en ChatGPT**) e **IHG** (**conversaciones con Meta** sobre distribución
+  agéntica, **sin conclusiones**) — ambos ya en `intel/market.md:33182`. **Hilton** y **Google** en la
+  misma cobertura de reserva agéntica.
+- 🔴 **HUECO DECLARADO, segunda pasada consecutiva: no hay regulación de IA específica de viaje en
+  EE. UU. ni en Canadá que la consulta devuelva.** Lo único que aparece es una **lista de vigilancia**
+  de Deloitte (viaje internacional, supervisión tecnológica, regulación climática) **sin reglas
+  concretas para 2027**. ⚖️ **Es un límite de la CONSULTA tanto como del mundo, y se escribe: el silencio
+  no se distingue de la cobertura si no se anota.**
+- **Oportunidad para el estudio:** el **embudo roto** sigue siendo el encargo más defendible —
+  **33 % de adopción contra < 2 % de conversión**. El trabajo no es añadir un planificador más
+  (el canal demuestra que hay cientos); es **instrumentar la conversión** sobre el stack que la marca
+  ya tiene.
+
+### EMEA
+
+- **El único bloque con regulación nombrada, y es la restricción que manda.** Reglamento (UE) 2024/1689:
+  cuatro niveles de riesgo, **chatbots y recomendadores de OTA con deberes de transparencia**;
+  **2 de agosto de 2027** como entrada de los **gemelos digitales de destino** en el régimen de alto
+  riesgo; techo **35 M€ / 7 %**. ⚠️ **Los tres, [sin verificar] por fuente secundaria.** **Reino Unido
+  con enfoque deliberadamente más ligero.**
+- **Adopción:** **50 %** de viajeros EMEA han usado IA para planificar, **desde 41 % y 26 %** en los dos
+  años anteriores (Marriott Bonvoy) — **la trayectoria ya estaba medida en esta KB y se confirma**.
+- **Barreras del lado hotelero, que son de INGENIERÍA y no de modelo:** privacidad y seguridad del dato
+  **46 %**, coste **42 %**, integración con sistemas heredados **40 %**.
+- **Despliegues nombrados:** **Accor × IDeaS (G3 RMS)** a escala de cartera; **Finnair × Amadeus Nevio**
+  (*Native Order*). **Amadeus** sitúa **2032** como «año horizonte» y describe la adopción como
+  «desigual y vacilante»; **Sabre (Andréen)** apunta a **2027** para el servicio postventa.
+- **Riesgo de visibilidad:** los **hoteles independientes europeos** arriesgan ser invisibles en las
+  respuestas de IA antes siquiera de competir por una reserva; **Google AI Overviews** intercepta la
+  consulta que antes llegaba al OTA.
+- **Oportunidad para el estudio:** **cumplimiento como producto.** El back-office que EMEA va a
+  necesitar el **2 de agosto de 2027** —inventario de sistemas, clasificación por nivel de riesgo,
+  trazas de transparencia del recomendador— **no tiene hoy vertical abierto que lo cubra**, y el ERP
+  permisivo tampoco existe (séptima pasada). 🥇 **Es el hueco mejor fechado de todo el mapa.**
+
+### APAC
+
+- **La adopción más alta del mapa, y por los dos lados:** **79 %** de los negocios de viaje de APAC ya
+  usa IA y **97 %** prevé hacerlo (Expedia); **64 %** de los viajeros la usa al planificar o durante el
+  viaje (Skift/Booking.com); **dentsu** mide que la región **lidera la adopción global pero la usa para
+  VALIDAR elecciones conocidas, no para descubrir**.
+- **Actores:** **Trip.com** entre las plataformas más adelantadas del mundo en experimentación;
+  **Booking.com** y **Expedia** invirtiendo fuerte; **Fliggy** con una *skill* enchufable que incrusta
+  reserva de viaje en flujos de agente (`alibaba-flyai/flyai-skill`, **MIT, 1.317★** — el agente de
+  viaje abierto más estrellado que esta KB ha medido); **superapps** capitalizando frecuencia de uso;
+  **HBX Group** posicionándose como plataforma de ecosistema para que los regionales no queden fuera.
+- 🔴 **HUECO DECLARADO, segunda pasada consecutiva: ninguna consulta devuelve un panorama regulatorio
+  de APAC para 2027.** Lo más cercano es la observación de HBX sobre *«diversidad regulatoria,
+  infraestructura desigual y adopción digital rápida»*. ⚖️ **La 195 ya escribió que éste es el único
+  «no sabemos» del mapa y que es un límite de la consulta; esta pasada lo confirma y lo deja escrito
+  otra vez en vez de dejar el hueco en blanco.**
+- 🔴 **Y el dato incómodo que esta pasada añade al actor más visible de APAC:** el repositorio que la
+  primera consulta mandada recomienda como *«MIT, fully open source»* es **`yealexchen/flyai`, que NO
+  EXISTE**; el real, `alibaba-flyai/flyai`, **no tiene fichero de concesión en 14 grafías**. **Un
+  encargo que arranque del actor más visible de la región arranca de un nombre inventado o de un
+  repositorio sin licencia.**
+
+### LATAM
+
+- **Adopción y estructura:** **paridad online-offline** alcanzada (Phocuswright); el viaje de
+  planificación regional es **más abierto y menos dominado por plataforma** que en otros bloques, lo que
+  **favorece el descubrimiento guiado por IA**. Hoteles, agencias y turoperadores usando chatbots,
+  recomendadores y reserva automatizada **desde una base pequeña** (MarketsandMarkets).
+- **Sector público primero, otra vez:** **Perú** (ministerio de turismo + PromPerú) con el **primer
+  asistente conversacional oficial de un Estado sudamericano** sobre plataforma nacional de turismo —
+  **en esta KB desde la pasada 119**, y el canal lo vuelve a servir como novedad.
+- **Actores privados:** **Rappi** construyendo oferta de viaje con fidelidad, personalización e IA
+  (⚠️ [sin verificar]); **Accor** desplegando RM por IA también aquí.
+- 🔴 **HUECO DECLARADO: no hay regulación de IA específica de viaje en América Latina que la consulta
+  devuelva.** Lo más cercano es genérico (el AI Act europeo como referencia y la observación de que el
+  turismo es sector pararrayos por su manejo de datos personales y biometría). **Ni LGPD ni ninguna
+  norma nacional aparece aplicada a IA de viaje.**
+- **Oportunidad para el estudio:** **la capa humana.** Phocuswire sostiene que en LATAM el valor
+  temprano de la IA está ahí, y la estructura lo respalda: con paridad recién alcanzada y planificación
+  poco plataformizada, **el agente de viajes sigue siendo el canal**, y asistirlo rinde antes que
+  sustituirlo. 🔴 **Y sigue en pie la colisión de mil que esta KB midió: `372,6 M$` de IA en turismo
+  contra `372.000 M$` de turismo entero. No se citan juntas sin decir cuál es cuál.**
+
+## Pasada 196 (2027-01-02) — lectura entre regiones
+
+1. 🔑 **Tres de las cuatro regiones no tienen regulación de viaje que la consulta encuentre, y sólo una
+   de las tres es ignorancia del mundo.** EMEA tiene norma fechada y sancionada; **North America, APAC y
+   LATAM vuelven vacías por segunda pasada consecutiva.** ⚖️ **Escribirlo es el trabajo: un hueco anotado
+   es información, y un hueco en blanco es indistinguible de cobertura.**
+2. **El embudo roto cumple SIETE pasadas sin que ninguna fuente lo explique mejor.** Adopción
+   **33 % (EE. UU.) / 50 % (EMEA) / 64–79 % (APAC) / paridad (LATAM)** contra **reservas referidas por
+   IA < 1–2 %**. **Y el dato nuevo que lo agrava es del lado de la oferta: sólo el 9 % de las empresas
+   se declara «totalmente preparada».** **La adopción del viajero corre; la de la empresa no.**
+3. 🔴 **La regulación europea es el único eje con FECHA, y esta KB no puede citarla desde fuente
+   primaria** — tercera pasada. **Para un encargo EMEA eso es un riesgo de entregable, no una nota al
+   pie**: el hito del **2 de agosto de 2027** se apoya en prensa sectorial.
+4. 🔑 **Y el cruce que esta pasada compra con `196-P3`: el mapa de actores de esta KB está mal ordenado
+   por dentro.** El «slug» más citado del catálogo es `search/repositories` —una llamada al API— y el
+   tercero es un repositorio inexistente con **259** citas. **Cualquier lectura del mapa por volumen de
+   citas empieza por tres entidades que no son actores.**
+
+### 🔧 Higiene de esta pasada
+
+- **Vocabulario de región cerrado**, respetado: `North America | EMEA | APAC | LATAM`. **Cuatro `###`,
+  sin `### Global`** (`grep -c '^### Global$' intel/market.md` → `0`, **y ese comando sale con código 1
+  al contar 0**, `89-D1`). **Contador ANCLADO, no laxo** (`Patrón 509`): `grep -c '^### North America$'`
+  → **68** tras esta pasada, **y las cuatro regiones iguales**. La forma laxa `^### .*<región>` da
+  88/89/89/89 porque admite la convención vieja `### Añadido pasada NN — <región>:`: **son dos unidades
+  de conteo y se declara cuál se usa.**
+- **Toda cifra con su fuente**; lo que sólo aparece en blog de sector, encuesta sin metodología o ficha
+  de agregador va **marcado [sin verificar]**. **Marcadas esta pasada: cinco** (66 % en línea,
+  35 M€/7 %, el 2 de agosto de 2027, TransPerfect 84/56 % y Rappi).
+- ⚠️ **Los 20 hechos candidatos pasaron por el `grep` del índice ANTES de escribirse** (`194-P1`,
+  `Patrón 508`). **19 descartes publicados con `fichero:línea`** en `repos/foundations.md` de esta
+  pasada. 🔴 **Y uno de los 19 estuvo a punto de escaparse porque mi sonda usaba MI redacción y no la
+  del fichero** (`196-D3` / `Patrón 520`): **tres sondas dieron `SIN ENTRADA` sobre un hecho que el
+  árbol ya cita como descarte.**
+- 🔴 **Ninguna cifra de esta pasada se apoya en una fuente que yo haya podido abrir:** las dos
+  institucionales están fuera de los dominios de red permitidos a la sesión (`ENOTFOUND`).

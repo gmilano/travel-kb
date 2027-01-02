@@ -13462,3 +13462,77 @@ de error de una descarga fallida.**
 ⚖️ **Para el plano de pago agentic que esta KB abrió en la tercera pasada, `visa/trusted-agent-protocol`
 es pieza de referencia — y su concesión no es legible desde el repositorio.** **Eso se declara en la
 fila, no se resuelve.**
+
+## Pasada 196 (2027-01-02) — cero filas nuevas, SÉPTIMA vez, y ahora el canal no sólo está saturado: devuelve lo que esta KB ya desmintió
+
+> **Serie de ruido #495.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, contador de `retail`, **ni desde el campo `travel` de
+> `rotation.json` (23)**, que va **471 ids por debajo** del máximo real. **Undécima pasada que la
+> trampa se evita por no leer el campo a secas** (`144-D6`).
+> Cota `196-P3` ✅ **ACIERTO en 12 de 50** (pedía `[8,28]` entidades que NO son de dominio).
+
+### 🔴🔴🔴 El primer resultado de la primera consulta mandada es el repositorio que esta KB conserva como CONTROL NEGATIVO
+
+La consulta `top open source AI agents travel 2027 github MIT`, corrida hoy con el año **calculado**,
+devuelve en **posición 1** `github.com/yealexchen/flyai`, descrito como *«fully open source under the
+MIT license»*.
+
+| Qué dice el canal hoy | Qué tiene medido esta KB | Dónde |
+|---|---|---|
+| `yealexchen/flyai`, MIT, «fully open source» | 🔴 **NO EXISTE.** `search/repositories` → `422`; ninguna rama resuelve | `agents/top.md:3405`, `:3406` |
+| — | **Se conservó como CONTROL NEGATIVO declarado** | `agents/top.md:4635` |
+| — | El repositorio **real** de esa familia es `alibaba-flyai/flyai`, **sin fichero de concesión** en 14 grafías | `agents/top.md:4490` |
+
+Y la segunda consulta (`github trending travel AI 2027`) devuelve **`pydevcasts/travelai`**, que esta KB
+también tiene escrito como inexistente (*«que un agregador sirve como proyecto vivo de travel-AI, NO
+EXISTE»*).
+
+🔑 **Dos de los desmentidos más caros de esta KB vuelven por el mismo canal que los trajo.** ⚖️ **La
+consecuencia operativa es concreta: una pasada que NO consulte su propia KB antes de escribir vuelve a
+publicar la fila.** **Eso es exactamente para lo que existe `compose/INDICE.md` y `Patrón 508`, y es la
+primera vez que esta KB lo ve demostrado en vivo y no deducido.**
+
+### El canal mandado, con denominador en los DOS ejes
+
+| Eje | Medida de esta pasada | Pasada anterior |
+|---|---|---|
+| **Repositorios devueltos que ya estaban en el índice** | **11 de 11 (100 %)** | 17 de 17 (194) |
+| **Hechos candidatos ya presentes en la KB** | **19 de 20 (95 %)** | 13 de 14 (195) |
+| **Filas de agente NUEVAS** | **0 — séptima pasada, y se escribe el cero** | 0 |
+
+Los 11 comprobados uno a uno contra `entidades195.tsv`: `busrarafa/ai-travel-planner`,
+`Danceiny/gotry`, `bjornmelin/openai-agents-travel-graph`, `luillyfe/travel-agent`,
+`ezahpizza/travel-agent-backend`, `lohiyah/tripwhisperer`, `bytewiz3/TravelGPT`, `philipposk/Travel`,
+`tonykipkemboi/trip_planner_agent`, `birajcoder/travel-guide-ai`, `angelfire/traveling`.
+**Ninguno se escribe como fila: ya tienen la suya.** 🔴 **No se rellena hasta el mínimo de 5.**
+
+### `196-P3` — El índice de entidades NO TIENE POLARIDAD, y eso ordena mal la cabeza del catálogo
+
+De los **50 SLUG más citados**, **12 no son entidades de dominio** (regla sellada en
+`compose/predictions_pasada196.md`; adjudicación íntegra en
+`compose/code/p196-polaridad/adjudica196.tsv`, los 50 con su clase y su evidencia).
+
+| Causa | Cuántos | Cuáles |
+|---|---|---|
+| **(a) no es un nombre de repositorio** | **8 — el 66,7 %, y por eso va en el titular** | `search/repositories` (662), `main/license` (273), `master/license` (141), `search/code` (86), `owner/repo` (68), `p161/p162` (60), `erp/crm` (53), `origin/main` (49) |
+| **(b) la KB lo declara inexistente** | 2 | `yealexchen/flyai` (259), `pydevcasts/travelai` (116) |
+| **(d) es el propio repositorio de la KB** | 2 | `gmilano/travel-kb` (139), `gmilano/globant-kb` (51) |
+| **(c) fuera del dominio** | **0** | `Quittio/quittio` no entra en el top-50 |
+
+**Controles en la misma corrida** (`189-D1`): **positivo** `odoo/odoo` → ENTIDAD DE DOMINIO ✅;
+**negativo** `search/repositories` → `NO_ENTIDAD`, causa (a) ✅.
+
+🔑 **Los dos hallazgos, y el segundo importa más que el recuento:**
+1. **Dos tercios de la basura son endpoints y fragmentos de URL capturados POR LA FORMA `algo/algo`** —
+   la familia de `89-D7` de `retail` (*«`owner/repo` y `dir/fichero.tsv` son LA MISMA FORMA»*), aquí
+   sobre **rutas de red**. `search/repositories` es **el «slug» más citado de esta KB** y es el nombre
+   de una llamada al API.
+2. 🔴 **El tercer slug más citado, con 259 apariciones, es un repositorio que no existe** — y el real
+   de su familia se cita **97** veces. **El índice cuenta igual la cita que afirma y la que refuta.**
+   Un lector que ordene por apariciones lee *«lo más importante de esta KB es `yealexchen/flyai`»*.
+   ⇒ `Patrón 519`.
+
+⚠️ **Declarado en el sobre:** de los 50, **10 se habían leído antes de sellar** (el top-10 por
+apariciones) y **40 no**. **Archivado, renombrado, homónimo o sin licencia NO cuentan** como
+no-dominio: eso son entidades de dominio con un defecto, que es lo que esta KB existe para registrar
+— `ropensci-archive/citesdb` (archivado) y `alibaba-flyai/flyai` (sin concesión) se adjudican **DOMINIO**.

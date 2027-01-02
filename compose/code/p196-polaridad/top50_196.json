@@ -1,0 +1,375 @@
+[
+ {
+  "slug": "search/repositories",
+  "apariciones": 662,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "main/license",
+  "apariciones": 273,
+  "senyales": []
+ },
+ {
+  "slug": "yealexchen/flyai",
+  "apariciones": 259,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "alibaba-flyai/flyai-skill",
+  "apariciones": 175,
+  "senyales": [
+   "422"
+  ]
+ },
+ {
+  "slug": "apache/ofbiz",
+  "apariciones": 166,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "qloapps/qloapps",
+  "apariciones": 162,
+  "senyales": [
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "odoo/odoo",
+  "apariciones": 156,
+  "senyales": [
+   "NO_EXISTE",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "telivityai/otaip",
+  "apariciones": 149,
+  "senyales": [
+   "422"
+  ]
+ },
+ {
+  "slug": "master/license",
+  "apariciones": 141,
+  "senyales": []
+ },
+ {
+  "slug": "gmilano/travel-kb",
+  "apariciones": 139,
+  "senyales": [
+   "NO_EXISTE",
+   "422"
+  ]
+ },
+ {
+  "slug": "kamra-pms/kamra-pms",
+  "apariciones": 117,
+  "senyales": [
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "opentripplanner/opentripplanner",
+  "apariciones": 117,
+  "senyales": []
+ },
+ {
+  "slug": "pydevcasts/travelai",
+  "apariciones": 116,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "ALUCINA",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "apache/ofbiz-framework",
+  "apariciones": 114,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "michaelpersonal/trip-optimizer",
+  "apariciones": 113,
+  "senyales": [
+   "NO_EXISTE",
+   "422"
+  ]
+ },
+ {
+  "slug": "alibaba-flyai/flyai",
+  "apariciones": 97,
+  "senyales": [
+   "NO_EXISTE",
+   "422"
+  ]
+ },
+ {
+  "slug": "letsfg/letsfg",
+  "apariciones": 94,
+  "senyales": [
+   "422"
+  ]
+ },
+ {
+  "slug": "virajmishra1/wander-agent",
+  "apariciones": 90,
+  "senyales": [
+   "NO_EXISTE"
+  ]
+ },
+ {
+  "slug": "search/code",
+  "apariciones": 86,
+  "senyales": [
+   "422"
+  ]
+ },
+ {
+  "slug": "trunks820/yuntu",
+  "apariciones": 86,
+  "senyales": []
+ },
+ {
+  "slug": "telivityai/haip",
+  "apariciones": 85,
+  "senyales": [
+   "NO_EXISTE",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "public-transport/transitous",
+  "apariciones": 83,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "mobilitydata/gbfs",
+  "apariciones": 78,
+  "senyales": [
+   "NO_EXISTE",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "zero-to-mastery/travel-guide",
+  "apariciones": 69,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "owner/repo",
+  "apariciones": 68,
+  "senyales": [
+   "422",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "p161/p162",
+  "apariciones": 60,
+  "senyales": [
+   "NO_EXISTE"
+  ]
+ },
+ {
+  "slug": "mater1996/travel-planning",
+  "apariciones": 59,
+  "senyales": [
+   "NO_EXISTE",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "motis-project/motis",
+  "apariciones": 57,
+  "senyales": [
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "azure-samples/azure-ai-travel-agents",
+  "apariciones": 53,
+  "senyales": [
+   "NO_EXISTE",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "erp/crm",
+  "apariciones": 53,
+  "senyales": [
+   "NO_EXISTE"
+  ]
+ },
+ {
+  "slug": "giscience/openrouteservice",
+  "apariciones": 53,
+  "senyales": []
+ },
+ {
+  "slug": "gmilano/globant-kb",
+  "apariciones": 51,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "liketrek/trek",
+  "apariciones": 50,
+  "senyales": [
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "mikkoparkkola/trvl",
+  "apariciones": 50,
+  "senyales": [
+   "NO_EXISTE",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "all-hands-ai/openhands",
+  "apariciones": 49,
+  "senyales": [
+   "422",
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "origin/main",
+  "apariciones": 49,
+  "senyales": [
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "mobilitydata/gtfs-validator",
+  "apariciones": 48,
+  "senyales": []
+ },
+ {
+  "slug": "rajveersingh-24/ai_travel_agent",
+  "apariciones": 48,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "ropensci-archive/citesdb",
+  "apariciones": 47,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "google/transit",
+  "apariciones": 46,
+  "senyales": [
+   "422",
+   "ALUCINA",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "project-osrm/osrm-backend",
+  "apariciones": 46,
+  "senyales": [
+   "ALUCINA",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "openhands/openhands",
+  "apariciones": 44,
+  "senyales": [
+   "NO_EXISTE",
+   "422"
+  ]
+ },
+ {
+  "slug": "valhalla/valhalla",
+  "apariciones": 44,
+  "senyales": []
+ },
+ {
+  "slug": "mgoberfield/gifts",
+  "apariciones": 43,
+  "senyales": [
+   "NO_EXISTE"
+  ]
+ },
+ {
+  "slug": "mobilitydata/mobility-database-catalogs",
+  "apariciones": 43,
+  "senyales": []
+ },
+ {
+  "slug": "nirbar1985/ai-travel-agent",
+  "apariciones": 42,
+  "senyales": [
+   "NO_EXISTE",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "jxck-s/plane-notify",
+  "apariciones": 41,
+  "senyales": [
+   "ALUCINA"
+  ]
+ },
+ {
+  "slug": "1sdv/tripstar",
+  "apariciones": 40,
+  "senyales": [
+   "NO_EXISTE",
+   "422",
+   "CONTROL_NEG"
+  ]
+ },
+ {
+  "slug": "hcengineering/platform",
+  "apariciones": 40,
+  "senyales": [
+   "NO_EXISTE"
+  ]
+ },
+ {
+  "slug": "wiedehopf/readsb",
+  "apariciones": 40,
+  "senyales": [
+   "ALUCINA"
+  ]
+ }
+]

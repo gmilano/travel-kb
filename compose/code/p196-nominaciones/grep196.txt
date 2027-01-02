@@ -1,0 +1,166 @@
+
+### H1  agente-a-agente cierra venta 2027
+   «su propia IA» -> SIN ENTRADA
+   «agente del viajero negocie» -> SIN ENTRADA
+   «agent-to-agent» -> SIN ENTRADA
+
+### H2  9 % totalmente preparadas
+   «9 %» -> 
+      agents/top.md:2665:Ámsterdam 12,5 % sin IVA, subida del 9 % al 21 % el 2026-01-01). El IVA como **DEVOLUCIÓN sobre
+      agents/top.md:5146:| [adamfisher/IATA.BarCodedBoardingPass](https://github.com/adamfisher/IATA.BarCodedBoardingPass) | C# | ⚠️ **MIT SÓLO E
+   «fully prepared» -> SIN ENTRADA
+   «totalmente preparad» -> 
+      intel/market.md:33612:| Empresas de viaje que se declaran **totalmente preparadas** para AI | **9 %** (45 % escalando o ya escalado) | Phocuswri
+      intel/market.md:34921:| Empresas de viajes que se sienten **«totalmente preparadas»** | **9 %** | ídem | secundaria |
+
+### H3  66 % de los viajes reservados en linea
+   «66 %» -> 
+      repos/foundations.md:6199:sobre 100 leídos de 285: **`Organization` 80 %**, **66 % permisivas**, 56 Apache-2.0 ⇒ **`80-P2` CONFIRMADA en
+      repos/foundations.md:6842:| **APAC** | 3/88 = 3,41 % | **20/158 = 12,66 %** | ✅ **+9,25 pp — el único movimiento real** |
+   «66%» -> SIN ENTRADA
+
+### H4  Amadeus 2032 ano horizonte
+   «2032» -> 
+      intel/market.md:201:| GII Research | USD **31,25** mil millones | USD 53,66 mm a 2032 (CAGR 9,35%) |
+      intel/market.md:17258:- Calendario fiscal de fondo: **CBS desde 2027**, IBS escalonado **2029-2032**, pleno en **2033**;
+   «horizon year» -> 
+      intel/trends.md:37031:| Horizonte largo | **2032** como *horizon year* de la transformación | Amadeus | **predicción** |
+   «año horizonte» -> 
+      intel/market.md:33159:| **2032 como «año horizonte»** en que la AI transformará el viaje | Amadeus (`tailored-horizons-report.pdf`) | ⚠️
+      intel/market.md:33971:  mantiene **2032** como «año horizonte» y describe la adopción como **«desigual y vacilante»**.
+
+### H5  Sabre Andreen 2027 servicing
+   «Andréen» -> 
+      repos/foundations.md:13966:- **Sabre (Niklas Andréen), *«en 2027 el servicio postventa será donde…»*** — ya en `intel/market.md:34364`,
+      intel/market.md:34364:  catálogo a agentes por MCP**. Sabre (Niklas Andréen): *«En 2027, el servicio postventa será donde
+   «Andreen» -> SIN ENTRADA
+   «Sabre» -> 
+      agents/top.md:115:| paypal/agent-toolkit | [paypal/agent-toolkit](https://github.com/paypal/agent-toolkit) | Apache-2.0 (`LICENSE`, 10753B) | 19
+      agents/top.md:2750:| [`anhanga-tech/simulador-sabre`](https://github.com/anhanga-tech/simulador-sabre) | MIT | 0 | 2026-10-03 | **El único arte
+
+### H6  AI Act 2 ago 2027 gemelos digitales
+   «2 de agosto de 2027» -> 
+      repos/trending.md:346:| EMEA | ✅ **No hay hueco**: el AI Act es la restricción, con **2 de agosto de 2027** como fecha de entrada del régime
+      intel/market.md:33197:  **el 2 de agosto de 2027 los sistemas de «destino inteligente» de alto riesgo entran en el régimen de
+   «gemelos digitales» -> 
+      agents/top.md:2921:| [`awesome-aeco/awesome-aeco`](https://github.com/awesome-aeco/awesome-aeco) | **CC0-1.0** (7 048 B, `a2010f343487`) | n/d |
+      intel/market.md:34002:sistemas de alto riesgo** (por ejemplo, gemelos digitales de destinos inteligentes), con multas de
+   «digital twins» -> SIN ENTRADA
+
+### H7  AI Act 35 M EUR / 7 %
+   «35 M€» -> 
+      intel/market.md:8958:voz son IA.** ⚠️ **Las fuentes DISCREPAN sobre el techo de sanción —**35 M€ / 7 %** del volumen mundial en una,
+      intel/market.md:34355:  completo de gobernanza de alto riesgo del **EU AI Act**. Multas de hasta **35 M€ o el 7 % del
+   «35 millones» -> SIN ENTRADA
+   «7 % del volumen» -> 
+      intel/market.md:37211:**35 M€ o el 7 % del volumen global**. 🔴 **[Fuente secundaria]:** esa fecha viene de **prensa sectorial
+      intel/market.md:37555:  ciudad), con multas de hasta **35 M € o el 7 % del volumen global**. 🔴 **Las dos no son la misma
+
+### H8  Marriott Bonvoy EMEA 50/41/26
+   «Marriott Bonvoy» -> 
+      agents/trending.md:5713:| **4 consultas REGIONALES** | 🔴 **SATURADAS, decimoquinta pasada consecutiva** | Skift · Phocuswright · Deloitte �
+      agents/trending.md:5767:| **4 consultas REGIONALES** | 🔴 **SATURADAS, decimocuarta pasada consecutiva** | Skift, Phocuswire, Deloitte, Expedi
+   «26 → 41 → 50» -> 
+      intel/market.md:38144:   nivel: 26 → 41 → 50 % en EMEA en tres años.** **La adopción se aplana antes de que la conversión
+   «41 %» -> 
+      agents/top.md:9950:**Sobre la población entera el defecto es de un tercio, no de un 41 % de 17.** Las tasas de las
+      repos/foundations.md:5926:problema es **jurídico-arquitectónico**: el 41 % es GPL y los dos activos mejor mantenidos —el del ANSP croata
+
+### H9  barreras hoteleras 46/42/40
+   «46 %» -> 
+      agents/top.md:5022:| **S — destinatario = otro programa** (servidor MCP) | 13 | **6 (46 %)** | 42 %..50 % | **12 (92 %)** |
+      agents/trending.md:7497:| **S — destinatario = otro programa** | 13 | **6 (46 %)** | 42 %..50 % | 92 % |
+   «privacidad y seguridad» -> 
+      intel/market.md:1291:travel: aplica derecho de consumidor, privacidad y seguridad de datos. **Canadá** no tiene
+      intel/market.md:4856:propietarios hoteleros: **privacidad y seguridad del dato 46 %**, **coste 42 %** e **integración con
+   «sistemas heredados» -> 
+      intel/market.md:4857:sistemas heredados 40 %**. 🔑 **Las tres son de ingeniería, no de modelo — y las tres son
+      intel/market.md:4927:integración con sistemas heredados 40 %** — 🔑 **ninguna de las tres es el modelo.**
+
+### H10 Accor + IDeaS G3 RMS
+   «Accor» -> 
+      agents/top.md:600:| `luggage stars:>=10` | — | [`danderfer/Comp_Sci_Sem_2`](https://github.com/danderfer/Comp_Sci_Sem_2) 229★ | El guion de 
+      agents/top.md:1447:   licencia, último push 2023-04-03. Su descripción es *«According to all known laws of aviation,
+   «IDeaS» -> 
+      agents/trending.md:2121:  esto: **Mindtrip, Spotnana, Nevio, RouteStack.ai, TripGenie, IDeaS G3, Despegar, Decolar,
+      repos/foundations.md:1274:| No hay plataforma vertical de RM open source | Ver `verticals/solutions.md` | El motor se compra (IDeaS, Duetto, Fet
+   «G3 Revenue» -> 
+      intel/market.md:5006:- **Despliegues con nombre:** **Accor** desplegando el **G3 Revenue Management System** con
+      intel/market.md:5040:  **Native Order** sobre **Nevio** · **Accor** desplegando el **G3 Revenue Management System** de
+
+### H11 Finnair Nevio
+   «Finnair» -> 
+      verticals/solutions.md:4732:| **Finnair × Amadeus Nevio (*Native Order*)** | **EMEA** | 🥇 **Primera aerolínea del mundo con un *Native Orde
+      intel/market.md:1262:**Actores:** Finnair (primer *Native Order* con Nevio), Frontier (módulos AVIATAR), Accor (*revenue
+   «Nevio» -> 
+      agents/trending.md:2121:  esto: **Mindtrip, Spotnana, Nevio, RouteStack.ai, TripGenie, IDeaS G3, Despegar, Decolar,
+      verticals/solutions.md:4732:| **Finnair × Amadeus Nevio (*Native Order*)** | **EMEA** | 🥇 **Primera aerolínea del mundo con un *Native Orde
+
+### H12 Hyatt app ChatGPT de marca
+   «Hyatt» -> 
+      intel/market.md:2380:| Texas vs **Hyatt** | **1,25 M USD** | **2026-02** | No mostrar todos los cargos por adelantado al buscar tarifas en líne
+      intel/market.md:2382:El acuerdo con Hyatt es **el sexto** de la fiscalía de Texas en materia de precios; los anteriores
+   «ChatGPT de marca» -> SIN ENTRADA
+
+### H13 IHG-Meta distribucion agentica
+   «IHG» -> 
+      intel/market.md:75:| Google | Buscador / distribución | AI Mode con reserva de hotel y vuelo; socios Booking.com, Expedia, Marriott, IHG, Wyndh
+      intel/market.md:33182:  conversacional y lanzó **app propia en ChatGPT**; **IHG** está en conversaciones con **Meta** sobre
+   «Meta» -> 
+      agents/top.md:3719:159 ★, el analizador estático de Meta para Lazy Imports**. Ninguno de los ocho primeros es del plano.
+      agents/top.md:4300:Licencia **leída en bytes**, no del badge. Existencia por `git ls-remote -h`. Metadatos por
+
+### H14 Expedia APAC 79 % / 97 %
+   «79 %» -> 
+      agents/top.md:5986:| Certificado europeo de pago | `qwac` | **114** | 225★ *y es un pato* | ~20 % en plano; **79 % sin licencia** |
+      intel/market.md:10161:**el lado empresa**: según Expedia, **el 79 % de los negocios de viaje de APAC ya usa IA y el 97 %
+   «97 %» -> 
+      repos/foundations.md:6406:| `rabies` | 571 | 455 | 1,3 | **97 %** | ✅ cota utilizable |
+      repos/foundations.md:6410:(1,3 y 3,1) tienen precisión 97 % y 70 %. El ratio no predice la precisión: son ejes independientes.**
+
+### H15 HBX Group
+   «HBX» -> 
+      intel/market.md:10226:declara MIT en prosa y NO TIENE FICHERO DE CONCESIÓN** (ver `agents/top.md`). HBX Group sostiene que
+      intel/market.md:10275:extienden a viaje apalancando frecuencia de uso. HBX Group se posiciona como hub de ecosistema
+
+### H16 Peru primer asistente oficial
+   «Perú» -> 
+      agents/trending.md:78:| **`195-D4`** | `grep --include` escrito **DESPUÉS** de los directorios: GNU grep lo trata como fichero inexistente, **a
+      agents/trending.md:859:exactamente lo que la 179 concluyó de la sección de Perú. ⇒ **El objeto auditable de esta KB no es la
+   «Peru» -> 
+      agents/top.md:5523:| `aviation-mcp` — METAR decodificado para agentes | [Perufitlife/aviation-mcp](https://github.com/Perufitlife/aviation-mcp
+      agents/trending.md:6833:[Perufitlife/aviation-mcp](https://github.com/Perufitlife/aviation-mcp) MIT 3★ ·
+
+### H17 LATAM paridad en linea 2025
+   «paridad» -> 
+      agents/top.md:677:| travel-agent-skills | [mtnrabi/travel-agent-skills](https://github.com/mtnrabi/travel-agent-skills) | MIT (`main/LICENSE`) |
+      agents/top.md:702:el repo es cliente de una red— y acá además la monitorización de paridad tarifaria, que en China es
+   «online-offline» -> 
+      intel/market.md:33248:- **Lo que sí es específico y útil:** Phocuswright mide que **LATAM alcanzó la paridad online-offline en
+      intel/market.md:33552:  **consolidación** (Phocuswright), que además alcanzó **paridad online-offline en 2025**.
+
+### H18 Reino Unido toque ligero
+   «Reino Unido» -> 
+      agents/top.md:206:| mcp-national-rail | [lucygoodchild/mcp-national-rail](https://github.com/lucygoodchild/mcp-national-rail) | **NINGUNA** (dec
+      agents/top.md:1261:| `ATOL certificate` (Reino Unido) | **0** | — |
+   «toque ligero» -> 
+      intel/market.md:36680:  por la vía contraria, de toque ligero.**
+   «lighter touch» -> SIN ENTRADA
+
+### H19 hoteles independientes invisibles
+   «invisibles» -> 
+      agents/trending.md:1613:## 2026-12-31 — pasada 162: 🥇🥇🥇 **El canal que cuenta los repositorios de esta KB EXCLUYE LOS FORKS, y por es
+      agents/trending.md:1623:slugs que la 161 archivó como «invisibles»: **9 son FORKS vivos y canónicos**, entre ellos
+   «independientes» -> 
+      agents/top.md:1025:Ninguna de las doce pasadas anteriores había mirado esta capa. Son **dos intentos independientes**
+      agents/top.md:1625:**No se revende como nuevo:** lo único nuevo es que son **tres consultas independientes en tres
+
+### H20 Google AI Overviews intercepta OTA
+   «AI Overviews» -> 
+      agents/top.md:146:| elmo | [elmohq/elmo](https://github.com/elmohq/elmo) | MIT | 713 | 2026-11-19 | Plataforma AEO/GEO open source: mide cómo C
+      agents/top.md:8393:| Citation Intelligence | [`AutomateLab-tech/citation-intelligence`](https://github.com/AutomateLab-tech/citation-intelligenc
+   «Overviews» -> 
+      agents/top.md:146:| elmo | [elmohq/elmo](https://github.com/elmohq/elmo) | MIT | 713 | 2026-11-19 | Plataforma AEO/GEO open source: mide cómo C
+      agents/top.md:8393:| Citation Intelligence | [`AutomateLab-tech/citation-intelligence`](https://github.com/AutomateLab-tech/citation-intelligenc
+
+FIN 20 hechos candidatos consultados

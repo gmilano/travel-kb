@@ -14,6 +14,87 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 196: 🔴🔴🔴 **722 de los 5.081 loci del índice de entidades no contienen su entidad, los 722 están en los dos ficheros que PREPENDEN, y el desfase es EXACTAMENTE lo que la pasada anterior antepuso**
+
+> **Serie de ruido #496.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)**, contador de `retail`, **ni desde el campo `travel` (23)**.
+> Cota `196-P2` ✅ **ACIERTO en 603 de 712** (pedía `[400,700]` cifras con sujeto no vacío).
+> 🔑 **El hallazgo de esta pasada NO lo cubría ninguna cota: salió de auditar el CONTROL POSITIVO de una
+> cota que ya estaba en ACIERTO** (`Patrón 516`, cláusula que compró la 195 y que aquí se ha pagado).
+
+### Cómo se encontró, que es la mitad del hallazgo
+
+`196-P2` pedía el **sujeto** de cada una de las 712 cifras. Salió **603**, dentro del intervalo. El
+control positivo devolvió el sujeto **«Repo»** sobre `repos/trending.md:5328`. **«Repo» es el nombre de
+una columna, no un sujeto.** Auditar ese extremo —obligatorio desde `Patrón 516` **también cuando el
+veredicto sale a favor**— dio primero 2 filas de cabecera de 603, que parecía una anécdota de muestreo.
+🔑 **Pero la línea 5328 no contiene ninguna cifra.** Esa pregunta —*«¿el `primer_locus` de una entidad
+CONTIENE esa entidad?»*— nunca se había hecho.
+
+### La medida
+
+`compose/code/p196-sujeto/integridad196.py`, **cero red**, sobre las **5.081** entradas de
+`entidades195.tsv`:
+
+| Clase | Loci OK | Loci que **NO contienen** su entidad |
+|---|---|---|
+| `SLUG` | 3.680 | **657** |
+| `CIFRA` | 651 | **61** |
+| `NORMA` | 28 | **4** |
+| **Total** | **4.359** | **722 (14,2 %)** |
+
+🔴 **El reparto por fichero no es un reparto: es una frontera.**
+
+| Fichero | Loci malos | Convención del fichero |
+|---|---|---|
+| `agents/trending.md` | **400** | 🔴 **PREPENDE** |
+| `repos/trending.md` | **322** | 🔴 **PREPENDE** |
+| los otros **seis** | **0** | APENDAN al final |
+
+### La causa, medida y no deducida
+
+`compose/code/p196-sujeto/desfase196.py` busca, para cada locus malo, la línea donde el texto **sí**
+está, y mide el desfase:
+
+| Fichero | Desfase modal | Sobre cuántos | `git diff --numstat 64644a3 94ef431` (sello → contenido de la 195) |
+|---|---|---|---|
+| `agents/trending.md` | **+73** | 390 de 400 | **`73  0  agents/trending.md`** |
+| `repos/trending.md` | **+72** | 314 de 322 | **`72  0  repos/trending.md`** |
+
+⇒ **El desfase es, línea por línea, lo que la pasada 195 antepuso a cada fichero.** El índice se
+construyó **antes** del commit de contenido, y **todos sus loci sobre los dos `trending` nacieron
+desplazados**. **Y se desplazan otras ~73 líneas por pasada, para siempre.**
+
+**Caso verificado con `sed -n`:** `195-P1` publicó en su tabla de resultados
+`C9 → agents/trending.md:1085`. Esa línea dice *«vigesimoprimera del regional. `175-P6` ACIERTO…»* —
+**no contiene AIDA**. La línea **1158** (= 1085 + 73) dice **`### Segundo control negativo que pasó: AIDA`**.
+Y el `C10` de la misma tabla, `intel/trends.md:36997`, **es correcto**: ese fichero apenda.
+
+### Por qué ninguna cota lo vio, y es lo único que hay que llevarse
+
+`184-D1` manda **comprobar con `ls` toda ruta declarada**, y el constructor de la 195 **aborta si falta
+una línea**. Las dos cosas se cumplieron. **Ninguna de las dos comprueba que la línea CONTENGA lo que
+dice contener** — y en un fichero que prepende, **la existencia de la línea siempre es cierta mientras
+su contenido siempre está mal**. ⇒ `Patrón 518`.
+⚖️ **`195-P1` cerró en 10 de 10 con un locus roto dentro de su propia tabla de evidencia.** La 195
+escribió que *«un defecto que no mueve el veredicto es el que ningún marcador puede cazar»* y nominó
+auditar los extremos por eso. **Esta pasada es la factura de esa cláusula, cobrada a la pasada que la
+escribió.**
+
+### El veredicto de `196-P2` es robusto, y se dice con los tres números al lado
+
+| Lectura | Número | ¿Dentro de `[400,700]`? |
+|---|---|---|
+| **Estricta** (no vacío y el sujeto no es la propia cifra) — **la que puntúa** | **603** | ✅ |
+| Neta de los 7 loci rotos del numerador | **596** | ✅ |
+| Laxa (sólo no vacío) | **607** | ✅ |
+
+**Monotonía comprobada dentro del instrumento** (`Patrón 517`): laxo ≥ estricto. **Canal TABLA 210 /
+PROSA 502.** Vacíos **105**; sujeto idéntico a la cifra **4**. **Ninguna cifra domina el numerador**
+(la mayor aporta el **0,2 %**): el miembro es un texto de cifra distinto y cuenta 1 por construcción,
+así que el guardia de dominancia de `193-D6` **estaba puesto antes de medir y no podía disparar** —
+igual que en `195-P3`.
+
 ## 2027-01-02 — pasada 195: 🔴🔴🔴 **La nominación 2 llevaba DOS pasadas contestada por la pasada que la escribió, y su fichero de salida está en el mismo directorio que la evidencia que citaba**
 
 > **Serie de ruido #488.** Publicada desde `max(máximo local LEÍDO por etiqueta 486) + 1`.

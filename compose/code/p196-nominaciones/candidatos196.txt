@@ -1,0 +1,253 @@
+================ NOMINACION 1
+---- termino: «nominacion»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p144-pertenencia/pertenencia144.py
+    compose/code/p144-pertenencia/vocab144.py
+    compose/code/p144-pertenencia/obligacion144.py
+    compose/code/p144-pertenencia/retira144.py
+    compose/code/p167-sinfila/sonda_por_slug167.sh
+    compose/code/p182-entrada/brazos182.py
+    compose/code/p182-entrada/clasifica182.py
+    compose/code/p194-archivados/barre194.sh
+---- termino: «audita»
+  [INDICE.md]
+    116:que **el marcador no habría delatado el defecto**: lo delató auditar los dos extremos antes de leer el
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p163-superlativos/superlativos163.txt
+    compose/code/p190-nombre/nombre190.py
+    compose/code/p193-curl/invocaciones193.txt
+    compose/code/p174-huecos/huecos_crudos.txt
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p186-modo/readmes/sidneybissoli_ibge-br-mcp
+    compose/code/p181-citas/citas181.json
+---- termino: «auditar la lista»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/patterns.md
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+================ NOMINACION 2
+---- termino: «sujeto»
+  [INDICE.md]
+    91:mientras que **el SUJETO de la cifra vive en otra celda de la misma fila**. `C10` se indexa como
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p144-pertenencia/pertenencia144.py
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p169-sujeto/sujeto169.py
+    compose/code/p169-sujeto/sujeto169.json
+    compose/code/p194-alias/prosa194_union32.py
+    compose/code/p194-alias/prosa194_base22.py
+    compose/code/p193-archivados/marca193.py
+---- termino: «primera celda»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p144-pertenencia/retira144.py
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p166-concesion/contradice166b.py
+    compose/code/p166-concesion/contradice166.py
+    compose/code/p162-superlativos/superlativos162.tsv
+    compose/patterns.md
+    compose/pasada71_puerta.py
+---- termino: «celda vecina»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+---- termino: «8 palabras»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/pasada112_insercion_trends.py
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/predictions_pasada196.md
+================ NOMINACION 3
+---- termino: «huerfana»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-huerfanas/baseline196.log
+    compose/code/p196-huerfanas/verifica196.py
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p192-renombrados/verifica192.py
+    compose/pasada106_puerta.json
+    compose/pasada133_puerta.py
+    compose/pasada105_puerta.py
+---- termino: «verifica192»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/patterns.md
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/predictions_pasada196.md
+    compose/predictions_pasada195.md
+---- termino: «editar la fila»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+================ NOMINACION 4
+---- termino: «nombre vivo»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p195-alias/deriva195.py
+    compose/patterns.md
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p195-alias/deriva195.py
+    compose/predictions_pasada196.md
+---- termino: «404_ALMACENADO»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p195-cuerpo/pertenencia195.py
+    compose/code/p195-cuerpo/pertenencia195.json
+    compose/code/p195-indice/construye195.py
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p195-cuerpo/pertenencia195.py
+---- termino: «public-transit»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p189-caja/caja189.tsv
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p191-vocabulario/pares191_base.tsv
+    compose/code/p191-vocabulario/pob191_slugs.tsv
+    compose/code/p186-modo/readmes/esri_public-transit-tools
+    compose/code/p186-modo/modo186.tsv
+    compose/code/p186-modo/barrido186.log
+================ NOMINACION 5
+---- termino: «Elastic License»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p182-entrada/adjudica182.py
+    compose/code/p182-entrada/adjudica182.tsv
+    compose/code/p150-concesion/familias149.tsv
+    compose/code/p150-concesion/lector_v3_150.py
+    compose/code/p150-concesion/cuerpos/cotletdev_omio-api-mcp-server
+    compose/code/p150-concesion/v3_150_antes_de_D4.tsv
+    compose/code/p150-concesion/v3_150.tsv
+    compose/code/p150-concesion/comparacion150.tsv
+---- termino: «Sustainable Use»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p144-pertenencia/vocab144.py
+    compose/code/p144-pertenencia/vocab144.json
+    compose/code/p182-entrada/clasifica182.py
+    compose/code/p182-entrada/adjudica182.py
+    compose/code/p182-entrada/adjudica182.tsv
+    compose/code/p182-entrada/brazos182.tsv
+    compose/code/p150-concesion/lector_v3_150.py
+    compose/code/p143-caducidad/vocab143.py
+---- termino: «Business Source»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p150-concesion/lector_v3_150.py
+    compose/code/p142-reuse/formas142.json
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p149-matriz/sonda149.sh
+    compose/code/p149-matriz/matriz149.py
+    compose/code/p166-concesion/contradice166b.py
+    compose/code/p166-concesion/contradice166.py
+---- termino: «Commons Clause»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p191-vocabulario/censo191_ext.py
+    compose/code/p190-negacion/vocab190.py
+    compose/patterns.md
+    compose/lector_concesion_v8.py
+    compose/pasada117_p2a_como_estan_escritos.py
+    compose/pasada105_lector_nc.json
+---- termino: «PolyForm»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p182-entrada/clasifica182.py
+    compose/code/p182-entrada/adjudica182.py
+    compose/code/p182-entrada/adjudica182.tsv
+    compose/code/p182-entrada/brazos182.tsv
+    compose/code/p150-concesion/auditoria150.py
+    compose/code/p150-concesion/lector_v3_150.py
+    compose/code/p150-concesion/pares149.tsv
+    compose/code/p163-superlativos/superlativos163.txt
+================ NOMINACION 6
+---- termino: «NO RE-NOMINAR»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p194-alias/prosa194_base22.json
+    compose/code/p194-alias/prosa194_union32.json
+    compose/code/p193-prosa/prosa193.json
+    compose/predictions_pasada181.md
+    compose/pasada137_bloques/intel_trends.md
+    compose/pasada98_insercion_eof.py
+---- termino: «erp permisivo»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p162-superlativos/superlativos162.tsv
+    compose/code/p146-tasas/contraste146.json
+    compose/patterns.md
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p162-superlativos/superlativos162.tsv
+================ NOMINACION 7
+---- termino: «licencia de gmilano»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+---- termino: «LICENSE de la KB»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+================ NOMINACION 8
+---- termino: «rotation.json»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p174-huecos/huecos_crudos.txt
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p145-denominador/bloques/intel_trends.md
+    compose/code/p177-huecos/huecos_crudos.txt
+    compose/code/p146-tasas/bloques/intel_trends.md
+    compose/code/p147-lusofona/bloques/agents_trending.md
+    compose/code/p147-lusofona/bloques/agents_top.md
+---- termino: «rotacion»
+  [INDICE.md]
+  [instrumentos compose/code/p*/ y compose/*.py]
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+    compose/code/p183-oro/censo_redescubrimiento183.tsv
+    compose/code/p195-indice/indice195.json
+    compose/denominadores.py
+    compose/predictions_pasada138.md
+    compose/code/p196-nominaciones/candidatos196.txt
+    compose/code/p196-nominaciones/audita196.sh
+FIN 8 nominaciones consultadas

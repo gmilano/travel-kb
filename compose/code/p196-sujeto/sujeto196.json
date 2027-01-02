@@ -1,0 +1,5698 @@
+[
+ {
+  "entidad": "0 %",
+  "locus": "agents/trending.md:7278",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "0 % a 95 %",
+  "locus": "agents/trending.md:7294",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "0 % limpio",
+  "locus": "intel/trends.md:13954",
+  "canal": "PROSA",
+  "sujeto": "13 de 14 limpios) e iwxxm (34, 10",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0 % plano",
+  "locus": "intel/trends.md:11430",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "0 % transitorios",
+  "locus": "intel/trends.md:36222",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "0 % transitorios, 0 `err`",
+  "locus": "agents/top.md:12976",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "0% del pasado",
+  "locus": "intel/trends.md:7940",
+  "canal": "PROSA",
+  "sujeto": "— y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,0 %",
+  "locus": "agents/trending.md:145",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,00 %",
+  "locus": "repos/trending.md:5328",
+  "canal": "TABLA",
+  "sujeto": "Repo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,25 %",
+  "locus": "intel/trends.md:1400",
+  "canal": "PROSA",
+  "sujeto": "alemán bajó su aporte del 0,5 % al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,47 %",
+  "locus": "intel/trends.md:32561",
+  "canal": "PROSA",
+  "sujeto": "(ls-remote); 4 no resuelven (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,5 %",
+  "locus": "intel/trends.md:15123",
+  "canal": "TABLA",
+  "sujeto": "(C1) regulado / regulador",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,5 % a 0,25 %",
+  "locus": "intel/market.md:6375",
+  "canal": "TABLA",
+  "sujeto": "Aporte anual",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,7 %",
+  "locus": "intel/trends.md:33057",
+  "canal": "PROSA",
+  "sujeto": "podredumbre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,72 %",
+  "locus": "intel/market.md:4444",
+  "canal": "TABLA",
+  "sujeto": "North America",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,9 % cbs y 0,1 % ibs",
+  "locus": "intel/market.md:17259",
+  "canal": "PROSA",
+  "sujeto": "en 2026 corren tasas de prueba de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "0,92 %",
+  "locus": "agents/trending.md:5730",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "1 % del valor de la reserva (mínimo 1 usd)",
+  "locus": "agents/top.md:6001",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "1 %–9 %",
+  "locus": "intel/market.md:6378",
+  "canal": "TABLA",
+  "sujeto": "Rango de garantía exigible",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1 m usd arr",
+  "locus": "agents/top.md:1099",
+  "canal": "TABLA",
+  "sujeto": "ivannikolovbg/repull-channel-manager 6★, commit 2026-11-10",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1 m usd de arr",
+  "locus": "agents/top.md:9665",
+  "canal": "PROSA",
+  "sujeto": "(2) pasas de 100 anuncios activos o de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,19 %",
+  "locus": "intel/market.md:19837",
+  "canal": "PROSA",
+  "sujeto": "URL descargable de un D1 de 6.958 —",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,25 % mensual",
+  "locus": "intel/market.md:1995",
+  "canal": "PROSA",
+  "sujeto": "sobre el MAT, y la mora corre al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,25 m usd",
+  "locus": "intel/market.md:2380",
+  "canal": "TABLA",
+  "sujeto": "Texas vs Hyatt",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,5 % o 2 %",
+  "locus": "agents/trending.md:9752",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,5 % sobre las 67 filas reales",
+  "locus": "compose/patterns.md:15526",
+  "canal": "TABLA",
+  "sujeto": "«el 30 % de los \"sin licencia\" puede estar mal por la rama»",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,6 %",
+  "locus": "intel/market.md:6707",
+  "canal": "PROSA",
+  "sujeto": "devueltas de 290.677, es decir",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,66 %",
+  "locus": "intel/market.md:25542",
+  "canal": "TABLA",
+  "sujeto": "LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,8 %",
+  "locus": "intel/trends.md:30988",
+  "canal": "PROSA",
+  "sujeto": "(19 invisibles,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,85 %",
+  "locus": "repos/foundations.md:8973",
+  "canal": "TABLA",
+  "sujeto": "fuera de main/master",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "1,94 millones",
+  "locus": "repos/foundations.md:1856",
+  "canal": "PROSA",
+  "sujeto": "de liquidación de IATA en conjunto: más de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "10 %",
+  "locus": "intel/market.md:6662",
+  "canal": "TABLA",
+  "sujeto": "España (IVA, no tributo turístico)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "10 % de service charge",
+  "locus": "intel/market.md:12405",
+  "canal": "PROSA",
+  "sujeto": "habitualmente un",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "10 millones de pasajeros/año",
+  "locus": "intel/market.md:11205",
+  "canal": "TABLA",
+  "sujeto": "Mandato CAAC (China)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "10 usd",
+  "locus": "intel/market.md:16574",
+  "canal": "TABLA",
+  "sujeto": "desde 2026-08-01",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "10 usd desde el 2026-08-01",
+  "locus": "compose/patterns.md:2409",
+  "canal": "PROSA",
+  "sujeto": "2025-07-01,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "10,0 %",
+  "locus": "repos/foundations.md:9610",
+  "canal": "TABLA",
+  "sujeto": "inflación del denominador",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "10,13%",
+  "locus": "repos/foundations.md:252",
+  "canal": "PROSA",
+  "sujeto": "Ranking, sobre 300.000 dominios, mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 %",
+  "locus": "agents/top.md:9940",
+  "canal": "TABLA",
+  "sujeto": "suma",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % ajeno, contra el ≥80 % sellado.",
+  "locus": "intel/trends.md:17824",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % al 200 %",
+  "locus": "compose/patterns.md:2959",
+  "canal": "PROSA",
+  "sujeto": "de 2022, con sanción del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % de 1",
+  "locus": "compose/patterns.md:20380",
+  "canal": "PROSA",
+  "sujeto": "fallaron) —",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % de acuerdo",
+  "locus": "intel/trends.md:27527",
+  "canal": "PROSA",
+  "sujeto": "sonda: 70 de 70, 0 sin resolver,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % de conformidad",
+  "locus": "agents/top.md:5149",
+  "canal": "TABLA",
+  "sujeto": "invliD/BoardingPassKit",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % en minúsculas",
+  "locus": "agents/trending.md:1097",
+  "canal": "TABLA",
+  "sujeto": "Ya en el censo (grep -ril sobre todos los .md)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % las dos",
+  "locus": "intel/trends.md:21178",
+  "canal": "TABLA",
+  "sujeto": "99-P1c las de sin-ruta reproducen MENOS",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 % ruido",
+  "locus": "intel/trends.md:14925",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 m usd/año",
+  "locus": "intel/market.md:19965",
+  "canal": "TABLA",
+  "sujeto": "inversión anual declarada en AI, personalización y automatización",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100 usd",
+  "locus": "intel/market.md:2464",
+  "canal": "PROSA",
+  "sujeto": "150 USD por tramo; Southwest",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100%",
+  "locus": "repos/trending.md:7510",
+  "canal": "TABLA",
+  "sujeto": "swlines/CIFReader",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100% de los campos",
+  "locus": "intel/trends.md:7939",
+  "canal": "PROSA",
+  "sujeto": "HISTORIA. Lo publicado por la FAA es el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100% del billete sencillo a los 60",
+  "locus": "intel/market.md:8117",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "100% del de ida y vuelta",
+  "locus": "compose/patterns.md:7783",
+  "canal": "TABLA",
+  "sujeto": "Reino Unido — Delay Repay",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100% del de ida y vuelta a las 2 horas",
+  "locus": "intel/market.md:8117",
+  "canal": "PROSA",
+  "sujeto": "100% del billete sencillo a los 60 y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100% del sencillo a los 60",
+  "locus": "intel/trends.md:7436",
+  "canal": "PROSA",
+  "sujeto": "operadores ofrecen DR15), 50% a los 30–59,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100% en 2026",
+  "locus": "intel/market.md:6483",
+  "canal": "PROSA",
+  "sujeto": "entrega de allowances, con la gradualidad llegando al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "100,0 %",
+  "locus": "agents/top.md:12082",
+  "canal": "PROSA",
+  "sujeto": "consecutiva del canal y la primera que da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "11 %",
+  "locus": "compose/patterns.md:2983",
+  "canal": "PROSA",
+  "sujeto": "periodo —Hawái pasó del 10,25 % al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "11,05 % (115/1.041)",
+  "locus": "compose/patterns.md:11148",
+  "canal": "PROSA",
+  "sujeto": "a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "11,62%",
+  "locus": "intel/market.md:211",
+  "canal": "PROSA",
+  "sujeto": "(2023) → 49,45% (2025), y doméstico cerca del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "11.800 m$",
+  "locus": "intel/market.md:22111",
+  "canal": "TABLA",
+  "sujeto": "Future Market Insights",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "115 usd",
+  "locus": "intel/market.md:2718",
+  "canal": "PROSA",
+  "sujeto": "parte para disputas iniciadas desde el 2026-06-11, desde",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "12,3 %",
+  "locus": "agents/trending.md:4386",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "12,5 %",
+  "locus": "intel/market.md:6665",
+  "canal": "TABLA",
+  "sujeto": "Ámsterdam",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "12,5 % y 16,7 % son la misma respuesta",
+  "locus": "agents/trending.md:2183",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "12,66 %",
+  "locus": "intel/market.md:4446",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "13 %",
+  "locus": "compose/patterns.md:18989",
+  "canal": "PROSA",
+  "sujeto": "El dato de partida, medido:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "13 % de invención",
+  "locus": "repos/trending.md:8546",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "13,0 %",
+  "locus": "agents/top.md:12399",
+  "canal": "TABLA",
+  "sujeto": "Lo PUBLICADO por la 181 (familia181.tsv)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "13,1 %",
+  "locus": "intel/trends.md:23721",
+  "canal": "PROSA",
+  "sujeto": "falsa. La cifra publicable es",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "13,92 % (70/503)",
+  "locus": "compose/patterns.md:11147",
+  "canal": "PROSA",
+  "sujeto": "ESCONDE EL MOVIMIENTO QUE IMPORTA. EMEA pasó de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "135 usd pa",
+  "locus": "compose/patterns.md:4823",
+  "canal": "TABLA",
+  "sujeto": "EE. UU.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "135 usd/mes de pensilvania",
+  "locus": "intel/market.md:2549",
+  "canal": "PROSA",
+  "sujeto": "30 USD/mes de propinas frente a los",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "144 % del bar",
+  "locus": "intel/trends.md:21129",
+  "canal": "PROSA",
+  "sujeto": "aprendida de retail 89-P1: 99-P1a se cumplió a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "15 % – 50 %",
+  "locus": "intel/market.md:27211",
+  "canal": "TABLA",
+  "sujeto": "Billetes aéreos que reservarían agentes en 2 años",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "15 %–50 %",
+  "locus": "intel/market.md:23639",
+  "canal": "TABLA",
+  "sujeto": "Billetes aéreos que podrían reservar agentes en 2 años",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "15 %–50 % en dos años",
+  "locus": "intel/market.md:23213",
+  "canal": "TABLA",
+  "sujeto": "Reserva aérea por agentes",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "15 m€ / 3 %",
+  "locus": "intel/market.md:8959",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "15 usd desde el 2026-06-11",
+  "locus": "intel/trends.md:4854",
+  "canal": "PROSA",
+  "sujeto": "(a) la tasa del IDR federal de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "15 usd por parte",
+  "locus": "intel/market.md:2718",
+  "canal": "PROSA",
+  "sujeto": "a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "15% y el 50%",
+  "locus": "intel/market.md:3125",
+  "canal": "PROSA",
+  "sujeto": "proyecta que los agentes podrían reservar entre el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "150 usd",
+  "locus": "intel/market.md:2464",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "150,5 %",
+  "locus": "intel/trends.md:29468",
+  "canal": "PROSA",
+  "sujeto": "La aritmética imprimió 805 % y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "158 %",
+  "locus": "intel/trends.md:21339",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "158 m usd",
+  "locus": "intel/market.md:5546",
+  "canal": "PROSA",
+  "sujeto": "- Capital, sin cambios y por tanto confirmado:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "158 m usd en los tres primeros trimestres de 2026",
+  "locus": "intel/market.md:4861",
+  "canal": "PROSA",
+  "sujeto": "levantaron",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "158 m$",
+  "locus": "intel/market.md:22047",
+  "canal": "TABLA",
+  "sujeto": "158 M$ levantados por startups europeas de IA de viaje (9M 2026)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "158 m$ en 9m-2026",
+  "locus": "intel/market.md:9733",
+  "canal": "PROSA",
+  "sujeto": "de 2024; las startups europeas del vertical levantaron",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "158 m$ en los tres primeros trimestres de 2026",
+  "locus": "intel/market.md:4994",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "16 %",
+  "locus": "intel/market.md:26721",
+  "canal": "TABLA",
+  "sujeto": "30 % Francia · 19 % RU · 19 % EE. UU. · 16 % Alemania",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "16,5 %",
+  "locus": "intel/market.md:18701",
+  "canal": "PROSA",
+  "sujeto": "la adopción empresarial de IA en LAC con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "16,7 %",
+  "locus": "intel/market.md:35682",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "17 %",
+  "locus": "intel/trends.md:9798",
+  "canal": "PROSA",
+  "sujeto": "caracteres. El",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "17,8 %",
+  "locus": "intel/market.md:35684",
+  "canal": "TABLA",
+  "sujeto": "TOTAL",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 %",
+  "locus": "intel/market.md:9856",
+  "canal": "TABLA",
+  "sujeto": "de 55–64 años",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 % (2024) a 29 %",
+  "locus": "intel/market.md:9344",
+  "canal": "PROSA",
+  "sujeto": "años; en la franja 55–64 sube de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 % (2024) al 29 %",
+  "locus": "intel/market.md:7736",
+  "canal": "PROSA",
+  "sujeto": "los de 55–64 años el uso subió del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 % (2024) → 29 % (2026)",
+  "locus": "intel/market.md:27011",
+  "canal": "TABLA",
+  "sujeto": "Adopción cohorte 55–64, EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 % de 2024",
+  "locus": "intel/market.md:9045",
+  "canal": "PROSA",
+  "sujeto": "29 % desde el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 % en 2024",
+  "locus": "intel/market.md:10044",
+  "canal": "TABLA",
+  "sujeto": "🆕 franja 55–64 que usa AI este año",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 % en 2024 al 29 %",
+  "locus": "intel/market.md:8670",
+  "canal": "PROSA",
+  "sujeto": "del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 % → 29 % en los 55–64",
+  "locus": "intel/market.md:10053",
+  "canal": "PROSA",
+  "sujeto": "ahora hay un corte por edad,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18 %→29 %",
+  "locus": "intel/market.md:22726",
+  "canal": "TABLA",
+  "sujeto": "EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "18,2 %",
+  "locus": "intel/market.md:35839",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "19 %",
+  "locus": "intel/market.md:26721",
+  "canal": "TABLA",
+  "sujeto": "30 % Francia · 19 % RU · 19 % EE. UU. · 16 % Alemania",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2 %",
+  "locus": "intel/market.md:3504",
+  "canal": "PROSA",
+  "sujeto": "de viaje conocida, y Skift Research mide en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2 % de los directivos de viaje",
+  "locus": "intel/market.md:32629",
+  "canal": "PROSA",
+  "sujeto": "de la oferta, que va MUY por detrás:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2 % de uso generalizado",
+  "locus": "intel/market.md:32936",
+  "canal": "PROSA",
+  "sujeto": "La distancia entre 50 % de clientes y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2 % reserva",
+  "locus": "intel/market.md:33803",
+  "canal": "PROSA",
+  "sujeto": "(dic-2026) · y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2%",
+  "locus": "intel/market.md:5955",
+  "canal": "PROSA",
+  "sujeto": "es 2030; en 2026 la obligación sigue siendo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2% desde 2025",
+  "locus": "intel/market.md:5951",
+  "canal": "TABLA",
+  "sujeto": "ReFuelEU Aviation",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2,13 usd",
+  "locus": "intel/market.md:2548",
+  "canal": "PROSA",
+  "sujeto": "federal de mínimo,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2,2 %",
+  "locus": "intel/trends.md:30987",
+  "canal": "PROSA",
+  "sujeto": "pasa de 2.036 a 2.082 (46 invisibles,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2,6 %",
+  "locus": "intel/market.md:26056",
+  "canal": "TABLA",
+  "sujeto": "celdas que el lector heredado leía mal",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2.500.000 usd",
+  "locus": "intel/trends.md:5736",
+  "canal": "PROSA",
+  "sujeto": "conformidad);",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "2.500.000 usd/año",
+  "locus": "intel/market.md:21605",
+  "canal": "TABLA",
+  "sujeto": "2.500.000 USD/año",
+  "vacio": false,
+  "degenerado": true
+ },
+ {
+  "entidad": "20 %",
+  "locus": "intel/market.md:33614",
+  "canal": "TABLA",
+  "sujeto": "Empresas de viaje que están construyendo inventario reservable por AI",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20 % simples / 33 % otros",
+  "locus": "compose/patterns.md:4825",
+  "canal": "TABLA",
+  "sujeto": "Brasil",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20 % vs 69 %",
+  "locus": "intel/market.md:13375",
+  "canal": "PROSA",
+  "sujeto": "(",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20 eur",
+  "locus": "intel/market.md:28374",
+  "canal": "TABLA",
+  "sujeto": "ETIAS",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20 millones",
+  "locus": "intel/market.md:9372",
+  "canal": "PROSA",
+  "sujeto": "1.674. Clase 10³ EXACTA. Contexto del mismo emisor:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20%",
+  "locus": "intel/market.md:5958",
+  "canal": "PROSA",
+  "sujeto": "los tres primeros trimestres de 2026, más del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20,2 %",
+  "locus": "intel/market.md:6937",
+  "canal": "PROSA",
+  "sujeto": "en empresas encuestadas en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20,5 %",
+  "locus": "intel/market.md:35841",
+  "canal": "TABLA",
+  "sujeto": "TOTAL",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "20,9 %",
+  "locus": "agents/trending.md:4539",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "200 %",
+  "locus": "intel/market.md:2149",
+  "canal": "TABLA",
+  "sujeto": "Denegación de embarque involuntaria",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "200 % / 400 % de la tarifa",
+  "locus": "agents/top.md:2140",
+  "canal": "PROSA",
+  "sujeto": "de embarque: 14 CFR 250.5 obliga a pagar",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "21 %",
+  "locus": "intel/market.md:6662",
+  "canal": "TABLA",
+  "sujeto": "España (IVA, no tributo turístico)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "21 % del corpus",
+  "locus": "compose/patterns.md:20659",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "21 usd desde el 2028-08-01",
+  "locus": "compose/patterns.md:2410",
+  "canal": "PROSA",
+  "sujeto": "el 2027-07-01 y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "21,0 %",
+  "locus": "agents/top.md:11687",
+  "canal": "PROSA",
+  "sujeto": "%, airline al 39,0 % y travel al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "21,37 %",
+  "locus": "intel/trends.md:23204",
+  "canal": "PROSA",
+  "sujeto": "de cotas): CERRADA PARTIDA. 109-P2a REFUTADA —sólo el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "21,6 %",
+  "locus": "intel/trends.md:34820",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "22 %",
+  "locus": "intel/market.md:3617",
+  "canal": "PROSA",
+  "sujeto": "pública: sólo el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "22 millones/año",
+  "locus": "intel/market.md:17525",
+  "canal": "TABLA",
+  "sujeto": "Cablebús",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "22,08 %",
+  "locus": "agents/trending.md:5725",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "22,2 %",
+  "locus": "agents/top.md:12230",
+  "canal": "PROSA",
+  "sujeto": "uso comercial (PolyForm-Noncommercial-1.0.0 y CC BY-NC 4.0) —",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "22,2 % no comerciales sobre 9",
+  "locus": "compose/patterns.md:24098",
+  "canal": "PROSA",
+  "sujeto": "extrapolar de una n chica: la 179 midió",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "24 %",
+  "locus": "compose/patterns.md:20566",
+  "canal": "TABLA",
+  "sujeto": "North America",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "24 millones de piezas",
+  "locus": "intel/market.md:122",
+  "canal": "TABLA",
+  "sujeto": "Volumen total",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "24,0 %",
+  "locus": "agents/top.md:12557",
+  "canal": "TABLA",
+  "sujeto": "🔴 EMASBASTO — el brazo PIERDE la versión (LGPL-3.0 → LGPL)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "24,5 %",
+  "locus": "repos/foundations.md:12608",
+  "canal": "TABLA",
+  "sujeto": "p medida",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25 %",
+  "locus": "intel/market.md:31708",
+  "canal": "TABLA",
+  "sujeto": "NA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25 % en 2026 frente a 15 % en 2025",
+  "locus": "intel/market.md:3941",
+  "canal": "PROSA",
+  "sujeto": "uso de IA generativa para planificar viajes en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25%",
+  "locus": "intel/market.md:1539",
+  "canal": "PROSA",
+  "sujeto": "Adopción y players (2026): Deloitte mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25% a los 15–29 minutos",
+  "locus": "intel/market.md:8115",
+  "canal": "PROSA",
+  "sujeto": "LOS MISMOS PORCENTAJES EN OTROS UMBRALES. Delay Repay:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25% del billete entre 60 y 119 minutos",
+  "locus": "intel/trends.md:7433",
+  "canal": "PROSA",
+  "sujeto": "El Reglamento (UE) 2021/782, art. 19, fija",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25,0 %",
+  "locus": "intel/market.md:35681",
+  "canal": "TABLA",
+  "sujeto": "EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25,0 % del lote",
+  "locus": "repos/foundations.md:13458",
+  "canal": "PROSA",
+  "sujeto": "y git ls-remote resolviendo.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25,9 %",
+  "locus": "intel/market.md:15218",
+  "canal": "PROSA",
+  "sujeto": "(2029), CAGR",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25,9 % anual",
+  "locus": "intel/market.md:18564",
+  "canal": "PROSA",
+  "sujeto": "al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25,9 % cagr",
+  "locus": "intel/market.md:15057",
+  "canal": "PROSA",
+  "sujeto": "de IA en turismo de LATAM creciendo al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "25,9 % de cagr",
+  "locus": "intel/market.md:19259",
+  "canal": "PROSA",
+  "sujeto": "M USD (2024) a 372,6 M USD (2029),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26 %",
+  "locus": "intel/market.md:5124",
+  "canal": "PROSA",
+  "sujeto": "los viajeros EMEA usa AI para planificar, desde",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26 % hace dos años",
+  "locus": "intel/market.md:9994",
+  "canal": "TABLA",
+  "sujeto": "viajeros EMEA que han usado AI para planificar o investigar",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26 % → 41 % → 50 %",
+  "locus": "intel/market.md:9078",
+  "canal": "PROSA",
+  "sujeto": "que han usado IA para planificar, con serie",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26,7 %",
+  "locus": "repos/trending.md:2240",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "26,7 % del residuo",
+  "locus": "repos/foundations.md:10850",
+  "canal": "TABLA",
+  "sujeto": "... de esos, falsas ausencias de la poda",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26,7%",
+  "locus": "repos/foundations.md:4707",
+  "canal": "PROSA",
+  "sujeto": "su plano de enjambre y esta KB midió",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26,9 %",
+  "locus": "repos/foundations.md:12689",
+  "canal": "PROSA",
+  "sujeto": "al 95 %: [24,5 %, 35,0 %]. El",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26,9 % entra",
+  "locus": "intel/trends.md:34119",
+  "canal": "PROSA",
+  "sujeto": "%, 35,0 %], semiamplitud 5,265 pp, y el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "26,9 % sí entra",
+  "locus": "repos/foundations.md:12665",
+  "canal": "PROSA",
+  "sujeto": ">",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "27 %",
+  "locus": "repos/trending.md:4091",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "27 %, el doble que antes",
+  "locus": "intel/market.md:29488",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "27 %..33 %",
+  "locus": "intel/trends.md:9178",
+  "canal": "TABLA",
+  "sujeto": "V — entrega VERBATIM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "27% general, 54% en mega aeropuertos",
+  "locus": "intel/market.md:11228",
+  "canal": "PROSA",
+  "sujeto": "- Adopción de RFID específicamente:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "27,5 %",
+  "locus": "repos/foundations.md:12690",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "27,50 %",
+  "locus": "repos/foundations.md:12608",
+  "canal": "TABLA",
+  "sujeto": "p medida",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "27.500 usd por infracción",
+  "locus": "intel/market.md:21787",
+  "canal": "TABLA",
+  "sujeto": "Multa máxima citada en EE. UU.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "28 %",
+  "locus": "intel/market.md:34452",
+  "canal": "PROSA",
+  "sujeto": "encuestadas escalan o ya escalaron IA agentic (desde",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "28 % de cagr",
+  "locus": "intel/market.md:23288",
+  "canal": "PROSA",
+  "sujeto": "2026 con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "28,7 %",
+  "locus": "intel/market.md:24064",
+  "canal": "PROSA",
+  "sujeto": "repositorios, 1.048★ en la clase que lo sostiene,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29 %",
+  "locus": "intel/market.md:5125",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "29 % (2026) vs 18 % (2024)",
+  "locus": "intel/market.md:27283",
+  "canal": "TABLA",
+  "sujeto": "Uso de AI en tramo 55–64, EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29 % de los de 55-64 años",
+  "locus": "intel/market.md:28427",
+  "canal": "PROSA",
+  "sujeto": "La adopción sube en los tramos mayores:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29 % de los de 55–64 años",
+  "locus": "intel/market.md:31436",
+  "canal": "PROSA",
+  "sujeto": "futuro. El crecimiento está en la cohorte mayor:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29 % de los viajeros de 55–64 años",
+  "locus": "intel/market.md:5027",
+  "canal": "PROSA",
+  "sujeto": "Y la adopción ya no es sólo joven:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29 % entre los 55–64, frente a 18 % en 2024",
+  "locus": "intel/market.md:5506",
+  "canal": "PROSA",
+  "sujeto": "18–24 usándola «todo el tiempo» y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29%",
+  "locus": "intel/market.md:6089",
+  "canal": "PROSA",
+  "sujeto": "55-64 años pasó de 18% (2024) a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29% en 2026 desde 18% en 2024",
+  "locus": "intel/market.md:6136",
+  "canal": "PROSA",
+  "sujeto": "y el tramo de 55–64 años subió a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "29,2 %",
+  "locus": "agents/trending.md:3722",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "29,5 %, ic [24,5 %, 35,0 %]",
+  "locus": "repos/trending.md:930",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "3 %",
+  "locus": "repos/foundations.md:6404",
+  "canal": "TABLA",
+  "sujeto": "changi",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3 % de facturación global",
+  "locus": "intel/market.md:35726",
+  "canal": "PROSA",
+  "sujeto": "aplica desde agosto de 2026. Sanción: hasta el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3 % de la facturación global",
+  "locus": "intel/market.md:23647",
+  "canal": "TABLA",
+  "sujeto": "Multa máxima del Reglamento de IA de la UE",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3 % del volumen de negocio global",
+  "locus": "intel/market.md:28767",
+  "canal": "PROSA",
+  "sujeto": "- Sanciones de hasta el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3 % del volumen global",
+  "locus": "intel/market.md:9280",
+  "canal": "PROSA",
+  "sujeto": "vigor desde agosto de 2026, multas de hasta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3%",
+  "locus": "intel/market.md:1858",
+  "canal": "PROSA",
+  "sujeto": "Caribbean Princess alcanzó el umbral de reporte del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3% de la facturación global",
+  "locus": "intel/market.md:6172",
+  "canal": "PROSA",
+  "sujeto": "multas de hasta el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3,18 %",
+  "locus": "agents/trending.md:4866",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "3,3 %",
+  "locus": "agents/trending.md:2264",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "3,5 %",
+  "locus": "intel/market.md:16688",
+  "canal": "TABLA",
+  "sujeto": "Ciudad de México",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "3,6 %",
+  "locus": "repos/trending.md:1676",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "3,9 %",
+  "locus": "agents/trending.md:1229",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "30 %",
+  "locus": "intel/market.md:17497",
+  "canal": "TABLA",
+  "sujeto": "Tasa de restitución",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "30 % del valor del trayecto",
+  "locus": "intel/market.md:16937",
+  "canal": "TABLA",
+  "sujeto": "Demora >5 h, sobreventa sin acuerdo, o cancelación imputable a la aerolínea",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "30 usd/mes",
+  "locus": "intel/market.md:2549",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "30 usd/mes por propiedad",
+  "locus": "verticals/solutions.md:7720",
+  "canal": "PROSA",
+  "sujeto": "- El channel manager del que depende:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "30,0 %",
+  "locus": "intel/market.md:35680",
+  "canal": "TABLA",
+  "sujeto": "North America",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "30,0 % en north america y 0,0 % en latam",
+  "locus": "intel/trends.md:34746",
+  "canal": "PROSA",
+  "sujeto": "es",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "30,0%",
+  "locus": "repos/trending.md:7525",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "31 %",
+  "locus": "intel/market.md:21973",
+  "canal": "PROSA",
+  "sujeto": "entre sí): IATA Global Passenger Survey 2026 da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "31 % de viajeros usando ia",
+  "locus": "intel/market.md:20837",
+  "canal": "PROSA",
+  "sujeto": "esta pasada): IATA Global Passenger Survey 2026 da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "32 % de desconfianza",
+  "locus": "intel/market.md:30671",
+  "canal": "PROSA",
+  "sujeto": "mundo, con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "32 % de empresas sin ia",
+  "locus": "intel/market.md:37805",
+  "canal": "PROSA",
+  "sujeto": "acompaña de un dato nuevo:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 %",
+  "locus": "agents/trending.md:7277",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % a 53 %",
+  "locus": "intel/market.md:12944",
+  "canal": "PROSA",
+  "sujeto": "durante el viaje; Agoda midió el salto de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % a 89 %",
+  "locus": "intel/market.md:8483",
+  "canal": "PROSA",
+  "sujeto": "biblioteca desde menepet (EMEA) y pasó de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % a principios de 2025",
+  "locus": "intel/market.md:34106",
+  "canal": "TABLA",
+  "sujeto": "Viajeros de EE.UU. que usaron AI para viajar en el último año",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % de contenido no localizado",
+  "locus": "intel/market.md:36983",
+  "canal": "PROSA",
+  "sujeto": "- 🥇 Oportunidad: el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % de los viajeros estadounidenses",
+  "locus": "intel/market.md:36231",
+  "canal": "PROSA",
+  "sujeto": "- Adopción medida:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % de los viajeros indios",
+  "locus": "intel/market.md:13601",
+  "canal": "PROSA",
+  "sujeto": "región usa IA para descubrir destinos. Agoda 2026:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % de viajeros en north america",
+  "locus": "intel/trends.md:36361",
+  "canal": "PROSA",
+  "sujeto": "Las cuatro regiones convergen en la misma forma:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % falta de contenido localizado",
+  "locus": "intel/market.md:34529",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % para traducción",
+  "locus": "intel/market.md:8635",
+  "canal": "PROSA",
+  "sujeto": "(global, 2026) da 42 % para itinerarios y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % planifica / <2 % reserva",
+  "locus": "intel/market.md:36379",
+  "canal": "PROSA",
+  "sujeto": "- Oportunidad para el estudio: la brecha",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % que usa",
+  "locus": "intel/market.md:35113",
+  "canal": "PROSA",
+  "sujeto": "- Oportunidad de estudio: la brecha entre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 % usa ai generativa para planificar;",
+  "locus": "intel/market.md:34822",
+  "canal": "PROSA",
+  "sujeto": "- Adopción:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33 usd",
+  "locus": "intel/market.md:2402",
+  "canal": "TABLA",
+  "sujeto": "Resort fee media por noche",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33%",
+  "locus": "repos/foundations.md:4707",
+  "canal": "PROSA",
+  "sujeto": "midió",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33,0%",
+  "locus": "repos/trending.md:7525",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "33,2 %",
+  "locus": "intel/market.md:30275",
+  "canal": "TABLA",
+  "sujeto": "AI en turismo APAC: CAGR 33,2 % (2024-2029)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33,3 %",
+  "locus": "intel/market.md:35837",
+  "canal": "TABLA",
+  "sujeto": "North America",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "33,8 %",
+  "locus": "compose/patterns.md:16643",
+  "canal": "PROSA",
+  "sujeto": "realidad conceden (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "34 %",
+  "locus": "intel/market.md:27171",
+  "canal": "PROSA",
+  "sujeto": "(",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "34 % (ago-2023) → 41 % (mar-2024)",
+  "locus": "intel/market.md:36659",
+  "canal": "PROSA",
+  "sujeto": "viaje de ocio en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "34 % de descubribilidad",
+  "locus": "intel/market.md:36983",
+  "canal": "PROSA",
+  "sujeto": "33 % de contenido no localizado y el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "34 % dificultad de descubrimiento",
+  "locus": "intel/market.md:34529",
+  "canal": "PROSA",
+  "sujeto": "33 % falta de contenido localizado y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "34 % en agosto de 2023",
+  "locus": "intel/market.md:37679",
+  "canal": "PROSA",
+  "sujeto": "para planificar en marzo de 2024, frente al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "34,8 %",
+  "locus": "intel/market.md:33617",
+  "canal": "TABLA",
+  "sujeto": "Cuota de ingresos de Norteamérica",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 %",
+  "locus": "intel/market.md:8518",
+  "canal": "PROSA",
+  "sujeto": "Mastercard mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 % confiaría credenciales",
+  "locus": "compose/patterns.md:19192",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 % confiaría credenciales de pago",
+  "locus": "intel/market.md:31082",
+  "canal": "PROSA",
+  "sujeto": "de uso declarado, y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 m€ / 7 %",
+  "locus": "intel/market.md:8958",
+  "canal": "PROSA",
+  "sujeto": "fuentes DISCREPAN sobre el techo de sanción —",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 m€ o 7 %",
+  "locus": "intel/trends.md:36506",
+  "canal": "PROSA",
+  "sujeto": "riesgo desde 2 de agosto de 2027; hasta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 m€ o el 7 % de la facturación global",
+  "locus": "intel/market.md:37376",
+  "canal": "PROSA",
+  "sujeto": "de agosto de 2027, con multas máximas de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 m€ o el 7 % del volumen de negocio mundial",
+  "locus": "intel/market.md:37715",
+  "canal": "PROSA",
+  "sujeto": "- Sanciones: hasta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 m€ o el 7 % del volumen global",
+  "locus": "intel/market.md:37211",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "35 usd",
+  "locus": "intel/market.md:2464",
+  "canal": "PROSA",
+  "sujeto": "150 USD por tramo; Southwest 100 USD (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "35,3 % ⇒ refutada",
+  "locus": "agents/trending.md:4477",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "36 % mayor",
+  "locus": "intel/trends.md:28296",
+  "canal": "PROSA",
+  "sujeto": "construcción CAEN 9 REPOSITORIOS. Patrón 287 era un",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "36,3% sin dato estructurado",
+  "locus": "intel/market.md:1367",
+  "canal": "PROSA",
+  "sujeto": "121.425 home pages de hotel en 7 países,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "36,7%",
+  "locus": "intel/market.md:22485",
+  "canal": "PROSA",
+  "sujeto": "30 y su reparto de licencias 19/9/1/1; el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "37 %",
+  "locus": "repos/foundations.md:6405",
+  "canal": "TABLA",
+  "sujeto": "capq",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "37 % permisivas",
+  "locus": "intel/market.md:19289",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "372 m usd (2029)",
+  "locus": "intel/market.md:37871",
+  "canal": "TABLA",
+  "sujeto": "IA en turismo LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "372,6 m usd",
+  "locus": "intel/market.md:22447",
+  "canal": "PROSA",
+  "sujeto": "(≈93,7 M USD en 2024 → ≈",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "372,6 m usd (2029)",
+  "locus": "intel/market.md:17561",
+  "canal": "PROSA",
+  "sujeto": "turismo latinoamericano: ≈93,7 M USD (2024) → ≈",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "372,6 m usd en 2029",
+  "locus": "intel/market.md:16599",
+  "canal": "PROSA",
+  "sujeto": "estima en 93,7 M USD en 2024 hacia",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "372,6 m$ (2029)",
+  "locus": "intel/market.md:20188",
+  "canal": "PROSA",
+  "sujeto": "Latina pasaría de ≈ 93,7 M$ (2024) a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "372.000 m usd",
+  "locus": "intel/market.md:18954",
+  "canal": "PROSA",
+  "sujeto": "Contexto de mercado: el WTTC cifra en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "372.000 m usd (2025)",
+  "locus": "intel/market.md:37870",
+  "canal": "TABLA",
+  "sujeto": "Turismo LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "373 m usd (2029)",
+  "locus": "intel/market.md:37045",
+  "canal": "PROSA",
+  "sujeto": "94 M USD (2024) con proyección a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "38 %",
+  "locus": "compose/patterns.md:8567",
+  "canal": "TABLA",
+  "sujeto": "¿Se fija un User-Agent propio?",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "38 % · 81 % · 92 %",
+  "locus": "intel/market.md:22868",
+  "canal": "PROSA",
+  "sujeto": "% · 50 %). El segundo deber (User-Agent:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "38,3 millones",
+  "locus": "intel/market.md:334",
+  "canal": "PROSA",
+  "sujeto": "con su conflicto declarado. CLIA proyecta para 2026",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "38,42 %",
+  "locus": "intel/market.md:20832",
+  "canal": "TABLA",
+  "sujeto": "Viajero familiar / ocio",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "38,9 %",
+  "locus": "agents/trending.md:7216",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "39 %",
+  "locus": "intel/market.md:3616",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "39,0 %",
+  "locus": "agents/top.md:11687",
+  "canal": "PROSA",
+  "sujeto": "que transit contamina al 73,0 %, airline al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "39,02 %",
+  "locus": "repos/trending.md:5657",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "39,1 millones",
+  "locus": "intel/market.md:336",
+  "canal": "PROSA",
+  "sujeto": "varias coberturas— pero el CEO de CLIA presentó",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "39,9 %",
+  "locus": "intel/trends.md:12010",
+  "canal": "PROSA",
+  "sujeto": "identidad del aeropuerto. En aerolíneas manda validityto (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "390.000 millones cop",
+  "locus": "intel/market.md:17526",
+  "canal": "TABLA",
+  "sujeto": "TransMiCable San Cristóbal",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "4 eur",
+  "locus": "intel/trends.md:7475",
+  "canal": "TABLA",
+  "sujeto": "53-P8",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "4,00 % de `97-m4`",
+  "locus": "intel/trends.md:20688",
+  "canal": "PROSA",
+  "sujeto": "· 97-M4 50 resolvieron · 97-M5 2, el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "4,3 %",
+  "locus": "repos/foundations.md:7578",
+  "canal": "PROSA",
+  "sujeto": "conoce, 22 lo tienen y 1 no (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "4,86 %",
+  "locus": "repos/foundations.md:13798",
+  "canal": "TABLA",
+  "sujeto": "Tasa",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "4,91 %",
+  "locus": "repos/trending.md:32",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "4,99 %",
+  "locus": "intel/market.md:25541",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "4.800 m$",
+  "locus": "intel/market.md:22114",
+  "canal": "TABLA",
+  "sujeto": "MarkWide Research",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40 %",
+  "locus": "intel/market.md:5128",
+  "canal": "PROSA",
+  "sujeto": "integración con sistemas legados",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40 % adoptable.",
+  "locus": "agents/top.md:5890",
+  "canal": "PROSA",
+  "sujeto": "⇒",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40 % de europeos",
+  "locus": "intel/market.md:8583",
+  "canal": "PROSA",
+  "sujeto": "Adopción (secundario). La European Travel Commission da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40 % vs 69 % contando ficheros.",
+  "locus": "intel/trends.md:9052",
+  "canal": "TABLA",
+  "sujeto": "58-P2",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40 %, sistemas heredados.",
+  "locus": "intel/market.md:28518",
+  "canal": "PROSA",
+  "sujeto": "las empresas de EMEA ya dijeron cuál es:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40%",
+  "locus": "intel/market.md:5936",
+  "canal": "PROSA",
+  "sujeto": "integración con sistemas legacy",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40% más",
+  "locus": "intel/market.md:6039",
+  "canal": "PROSA",
+  "sujeto": "USD 210 en APAC. El mismo problema cuesta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40% y 72%",
+  "locus": "intel/market.md:22119",
+  "canal": "PROSA",
+  "sujeto": "la escafandra sobre el total se publica entre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "40% ± 12 pp",
+  "locus": "intel/trends.md:7751",
+  "canal": "PROSA",
+  "sujeto": "🟢 54-P3 ACIERTO. Predije",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "400 %",
+  "locus": "intel/market.md:2149",
+  "canal": "TABLA",
+  "sujeto": "Denegación de embarque involuntaria",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "400 % interanual",
+  "locus": "intel/market.md:5009",
+  "canal": "PROSA",
+  "sujeto": "AI de TripGenie creció",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "41 %",
+  "locus": "intel/market.md:4198",
+  "canal": "PROSA",
+  "sujeto": "IA en su recorrido de reserva navideño y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "41 % de ~2.100 viajeros norteamericanos",
+  "locus": "intel/market.md:33978",
+  "canal": "PROSA",
+  "sujeto": "midió",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "41%",
+  "locus": "intel/market.md:11227",
+  "canal": "PROSA",
+  "sujeto": "aerolíneas lo tenían plenamente implementado y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "41,39 %",
+  "locus": "intel/market.md:25540",
+  "canal": "TABLA",
+  "sujeto": "EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "413,24 m€",
+  "locus": "intel/market.md:4920",
+  "canal": "PROSA",
+  "sujeto": "fueran NO son del AI Act: los",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "415 %",
+  "locus": "intel/trends.md:21339",
+  "canal": "PROSA",
+  "sujeto": "158 % y al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "42 %",
+  "locus": "intel/market.md:5127",
+  "canal": "PROSA",
+  "sujeto": "privacidad y seguridad de datos 46 %, coste",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "42 % india",
+  "locus": "intel/market.md:14229",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "42 % para itinerarios",
+  "locus": "intel/market.md:8635",
+  "canal": "PROSA",
+  "sujeto": "Simon-Kucher (global, 2026) da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "42 % · 58 % · 50 %",
+  "locus": "intel/market.md:22868",
+  "canal": "PROSA",
+  "sujeto": "control de añada (2026:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "42 % → 58 %",
+  "locus": "agents/top.md:5025",
+  "canal": "PROSA",
+  "sujeto": "añada (sólo repos con último push en 2026)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "42 %..50 %",
+  "locus": "intel/trends.md:9180",
+  "canal": "TABLA",
+  "sujeto": "S — destinatario = otro programa",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "42%",
+  "locus": "intel/market.md:5935",
+  "canal": "PROSA",
+  "sujeto": "son privacidad y seguridad del dato 46%, costo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "43 %",
+  "locus": "intel/market.md:30920",
+  "canal": "TABLA",
+  "sujeto": "43 % de los turistas llegados a República Dominicana usó IA para reservar vuelo y alojamiento en noviembre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "43 % (o 27 %, el medio se contradice)",
+  "locus": "compose/patterns.md:19051",
+  "canal": "PROSA",
+  "sujeto": "LATAM el dato propio es de República Dominicana:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "43 % entre enero y agosto de 2026",
+  "locus": "intel/market.md:11755",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "43 % «estaría cómodo reservando»",
+  "locus": "intel/market.md:33641",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "43 usd",
+  "locus": "intel/market.md:2402",
+  "canal": "TABLA",
+  "sujeto": "Resort fee media por noche",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "43,3 %",
+  "locus": "intel/trends.md:14990",
+  "canal": "TABLA",
+  "sujeto": "asterix",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "43,3 % fuera / 56,7 % dentro",
+  "locus": "intel/trends.md:14949",
+  "canal": "TABLA",
+  "sujeto": "75-P1",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "43,9 %",
+  "locus": "repos/trending.md:214",
+  "canal": "TABLA",
+  "sujeto": "Consulta mandada regional",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "44 %",
+  "locus": "intel/market.md:8965",
+  "canal": "PROSA",
+  "sujeto": "y el aumento de uso de GDS en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "44 % (22 de 50)",
+  "locus": "intel/trends.md:9343",
+  "canal": "TABLA",
+  "sujeto": "59-P7",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "44 % china",
+  "locus": "intel/market.md:14228",
+  "canal": "PROSA",
+  "sujeto": "su emisor, SIN promediar, obligación 8): Booking.com 2026,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "44 % china / 42 % india",
+  "locus": "intel/market.md:24442",
+  "canal": "PROSA",
+  "sujeto": "(⚠️ un solo proveedor); adopción APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "44%",
+  "locus": "intel/market.md:11226",
+  "canal": "PROSA",
+  "sujeto": "de IATA citada por un proveedor dice que",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "45 %",
+  "locus": "intel/market.md:14230",
+  "canal": "PROSA",
+  "sujeto": "destino y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "45 % escalando o ya escalado",
+  "locus": "intel/market.md:34105",
+  "canal": "TABLA",
+  "sujeto": "AI agentic como prioridad nº 1 de inversión tecnológica",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "45,6 %",
+  "locus": "compose/patterns.md:25554",
+  "canal": "PROSA",
+  "sujeto": "neto 54,4 %, y con la prueba (iv)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "45,9 %",
+  "locus": "repos/trending.md:568",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "46 %",
+  "locus": "intel/market.md:5127",
+  "canal": "PROSA",
+  "sujeto": "declaradas por hoteleros: privacidad y seguridad de datos",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "46%",
+  "locus": "intel/market.md:5935",
+  "canal": "PROSA",
+  "sujeto": "declaradas son privacidad y seguridad del dato",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "47 %",
+  "locus": "intel/market.md:33663",
+  "canal": "PROSA",
+  "sujeto": "Barrera declarada: privacidad —",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "47,0 b usd",
+  "locus": "intel/market.md:35208",
+  "canal": "TABLA",
+  "sujeto": "Mercado «AI en travel» 2027",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "47,1 %",
+  "locus": "repos/trending.md:5732",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "48 %",
+  "locus": "intel/market.md:14229",
+  "canal": "PROSA",
+  "sujeto": "de IA para inspiración; Criteo (julio 2026), Japón",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "48 % / 45 %",
+  "locus": "intel/market.md:24442",
+  "canal": "PROSA",
+  "sujeto": "44 % China / 42 % India (Booking.com),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "48,96 %",
+  "locus": "intel/trends.md:18990",
+  "canal": "TABLA",
+  "sujeto": "URL (un puntero a una página de términos)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "49 %",
+  "locus": "intel/market.md:10947",
+  "canal": "PROSA",
+  "sujeto": "planificar parte del viaje (cifra asociada a Booking.com);",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "49 % de pasajeros aéreos en el mundo",
+  "locus": "intel/market.md:34254",
+  "canal": "PROSA",
+  "sujeto": "independiente: IATA mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 %",
+  "locus": "agents/top.md:2681",
+  "canal": "TABLA",
+  "sujeto": "Reclaim (adelanto del reintegro)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 % a plataformas",
+  "locus": "intel/trends.md:1956",
+  "canal": "PROSA",
+  "sujeto": "Baja California y Guerrero",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 % a plataformas frente a 3,5 % a hoteles",
+  "locus": "intel/trends.md:1955",
+  "canal": "PROSA",
+  "sujeto": "según una guía fiscal sectorial, CDMX aplica",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 % a plataformas vs 3,5 % a hoteles",
+  "locus": "agents/top.md:1784",
+  "canal": "TABLA",
+  "sujeto": "Tarifa distinta según el canal de venta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 % al 7,5 %",
+  "locus": "intel/market.md:6622",
+  "canal": "PROSA",
+  "sujeto": "(2,50 €). Las tarifas van en general del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 % del pib regional para 2030",
+  "locus": "intel/trends.md:36997",
+  "canal": "TABLA",
+  "sujeto": "C10",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 % para 2030",
+  "locus": "intel/market.md:19968",
+  "canal": "TABLA",
+  "sujeto": "aportación prevista de la AI al PIB regional",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5 usd",
+  "locus": "intel/market.md:16573",
+  "canal": "TABLA",
+  "sujeto": "desde 2025-07-01",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5,05 %",
+  "locus": "repos/foundations.md:13798",
+  "canal": "TABLA",
+  "sujeto": "Tasa",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5,2% a 10,4%",
+  "locus": "intel/market.md:543",
+  "canal": "PROSA",
+  "sujeto": "de su propia publicación. Las CAGR van de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5,6 millones de contenidos retirados",
+  "locus": "intel/market.md:29000",
+  "canal": "PROSA",
+  "sujeto": "campaña contra el uso indebido de IA con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5,7 %",
+  "locus": "compose/patterns.md:6700",
+  "canal": "PROSA",
+  "sujeto": "POR ICVP O POR yellow fever. Precisión del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5.000 m$",
+  "locus": "intel/market.md:22112",
+  "canal": "TABLA",
+  "sujeto": "The Business Research Company",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "5.520 m$",
+  "locus": "intel/market.md:22113",
+  "canal": "TABLA",
+  "sujeto": "Research and Markets",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 %",
+  "locus": "repos/foundations.md:6124",
+  "canal": "PROSA",
+  "sujeto": "(×3), master (×5), v5-dev (×1) —",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % a 79 %",
+  "locus": "intel/market.md:32465",
+  "canal": "PROSA",
+  "sujeto": "pasada 159 (2026-12-31): la adopción declarada va de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % abierto a reservar alojamiento con ella",
+  "locus": "intel/market.md:4968",
+  "canal": "PROSA",
+  "sujeto": "para planificar o investigar;",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % abiertos a reservar alojamiento",
+  "locus": "intel/market.md:31605",
+  "canal": "PROSA",
+  "sujeto": "usando AI para planificar o investigar, y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de clientes",
+  "locus": "intel/market.md:32936",
+  "canal": "PROSA",
+  "sujeto": "Oportunidad para el estudio. La distancia entre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de los viajeros de emea",
+  "locus": "intel/market.md:37367",
+  "canal": "PROSA",
+  "sujeto": "- Adopción.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de los viajeros emea",
+  "locus": "intel/market.md:37558",
+  "canal": "PROSA",
+  "sujeto": "- Adopción:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de los viajeros han usado ia",
+  "locus": "intel/market.md:37072",
+  "canal": "PROSA",
+  "sujeto": "- Adopción:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de más de 22.000 viajeros emea",
+  "locus": "intel/market.md:36250",
+  "canal": "PROSA",
+  "sujeto": "- Adopción medida:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de precisión",
+  "locus": "repos/foundations.md:12193",
+  "canal": "PROSA",
+  "sujeto": "(",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de viajeros",
+  "locus": "intel/market.md:34359",
+  "canal": "PROSA",
+  "sujeto": "- Adopción:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % de viajeros que ya han usado ia",
+  "locus": "intel/market.md:36681",
+  "canal": "PROSA",
+  "sujeto": "- Adopción: Marriott Bonvoy mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % dispuesto a reservar",
+  "locus": "intel/market.md:27667",
+  "canal": "TABLA",
+  "sujeto": "EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % en emea",
+  "locus": "intel/trends.md:36361",
+  "canal": "PROSA",
+  "sujeto": "forma: 33 % de viajeros en North America,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % más propensos",
+  "locus": "intel/market.md:13952",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 % se declara abierto",
+  "locus": "intel/market.md:4925",
+  "canal": "PROSA",
+  "sujeto": "para planificar y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 %..55 %",
+  "locus": "intel/trends.md:9179",
+  "canal": "TABLA",
+  "sujeto": "T — entrega TRANSFORMADA por un modelo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50 usd",
+  "locus": "intel/market.md:2464",
+  "canal": "PROSA",
+  "sujeto": "1",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50%",
+  "locus": "agents/trending.md:8019",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "50% a los 30–59",
+  "locus": "intel/market.md:8116",
+  "canal": "PROSA",
+  "sujeto": "ofrecen DR15; los 30 minutos sí son universales),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50% de viajeros de emea planificando con ai",
+  "locus": "intel/market.md:6437",
+  "canal": "PROSA",
+  "sujeto": "viajeros da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50,0 %",
+  "locus": "agents/top.md:12402",
+  "canal": "TABLA",
+  "sujeto": "Clasificador arreglado + cuerpo íntegro (brazo C)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "50,9 %",
+  "locus": "repos/trending.md:216",
+  "canal": "TABLA",
+  "sujeto": "AI travel North America 2027 adoption regulation players",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "51,04 %",
+  "locus": "intel/trends.md:18989",
+  "canal": "TABLA",
+  "sujeto": "AUSENTE (la clave no está)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "51,96 %",
+  "locus": "intel/market.md:25539",
+  "canal": "TABLA",
+  "sujeto": "North America",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "52 %",
+  "locus": "intel/market.md:33628",
+  "canal": "TABLA",
+  "sujeto": "Viajeros de EE. UU. que usaron AI para viajar en los últimos 12 meses",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "52 % / 46 %",
+  "locus": "compose/patterns.md:8566",
+  "canal": "TABLA",
+  "sujeto": "¿Existe una capa de acceso al dato escrita por el equipo (geocode., nominatim., overpass.)?",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "52 % desde 33 %",
+  "locus": "intel/market.md:33802",
+  "canal": "PROSA",
+  "sujeto": "una más:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "52 % planifica / 2 % reserva",
+  "locus": "intel/market.md:27088",
+  "canal": "TABLA",
+  "sujeto": "52 % planifica / 2 % reserva",
+  "vacio": false,
+  "degenerado": true
+ },
+ {
+  "entidad": "52 % planifica y 2 % reserva",
+  "locus": "intel/trends.md:26507",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "52,0 %",
+  "locus": "agents/trending.md:1296",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "52,9 %, contestada",
+  "locus": "intel/trends.md:24510",
+  "canal": "PROSA",
+  "sujeto": "API haría descartar:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "53 %",
+  "locus": "intel/market.md:6935",
+  "canal": "PROSA",
+  "sujeto": "encuesta de Expedia de marzo de 2026 da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "53 % / 60 % / 64 % / 67 %",
+  "locus": "intel/market.md:27017",
+  "canal": "TABLA",
+  "sujeto": "Adopción APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "53 % planifica con ai",
+  "locus": "intel/market.md:30345",
+  "canal": "PROSA",
+  "sujeto": "64 %; Agoda (2027 Asia Travel Pulse) mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "53 % planificando con ai",
+  "locus": "intel/market.md:30522",
+  "canal": "PROSA",
+  "sujeto": "67 %; otra fuente 60 %; Agoda mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "53 % · 60 % · 64 % · 79 %",
+  "locus": "intel/market.md:31710",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "54 %",
+  "locus": "intel/market.md:3616",
+  "canal": "PROSA",
+  "sujeto": "39 % (Phocuswright 2S25) y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "54,4 %",
+  "locus": "agents/trending.md:300",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "55 %",
+  "locus": "intel/market.md:27892",
+  "canal": "TABLA",
+  "sujeto": "North America",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "56 %",
+  "locus": "intel/market.md:33629",
+  "canal": "TABLA",
+  "sujeto": "Lo mismo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "56 % desde 43 %",
+  "locus": "intel/market.md:33802",
+  "canal": "PROSA",
+  "sujeto": "52 % desde 33 % (early 2025) ·",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "56 % entre los 18-34",
+  "locus": "intel/market.md:8584",
+  "canal": "PROSA",
+  "sujeto": "planificación o reserva de viajes en 2026, y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "56 % que usan ai agentic",
+  "locus": "intel/market.md:37178",
+  "canal": "PROSA",
+  "sujeto": "de viaje que ya usan AI generativa y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "56%",
+  "locus": "intel/market.md:1279",
+  "canal": "PROSA",
+  "sujeto": "y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "56,7 % en plano",
+  "locus": "repos/trending.md:6394",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "560 millones de eur",
+  "locus": "intel/market.md:6377",
+  "canal": "TABLA",
+  "sujeto": "Liberación de garantías, por única vez",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "562,9 %",
+  "locus": "intel/trends.md:29509",
+  "canal": "PROSA",
+  "sujeto": "Imprimió 805 %,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "57 %",
+  "locus": "intel/market.md:26852",
+  "canal": "PROSA",
+  "sujeto": "de empresas ya usando AI; LATAM declara",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "57,1 %",
+  "locus": "compose/patterns.md:13334",
+  "canal": "PROSA",
+  "sujeto": "que SÍ pagan: mrz 96,3 % y visa",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "58 %",
+  "locus": "intel/market.md:10168",
+  "canal": "PROSA",
+  "sujeto": "y una medición de finales de 2025 daba",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "58 % de viajeros activos",
+  "locus": "intel/market.md:13693",
+  "canal": "PROSA",
+  "sujeto": "Web in Travel da una cifra más baja,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "58,7 %",
+  "locus": "intel/market.md:23417",
+  "canal": "TABLA",
+  "sujeto": "Fracción del catálogo que cambió en ese plazo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "59 %",
+  "locus": "intel/market.md:33663",
+  "canal": "PROSA",
+  "sujeto": "% de los compradores la cita como freno;",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "6 %",
+  "locus": "intel/market.md:33630",
+  "canal": "TABLA",
+  "sujeto": "Empresas de viaje escalando agentic AI en producción",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "6% en 2030",
+  "locus": "intel/market.md:5951",
+  "canal": "TABLA",
+  "sujeto": "ReFuelEU Aviation",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "6% es 2030",
+  "locus": "intel/market.md:5955",
+  "canal": "PROSA",
+  "sujeto": "El escalón de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "6,64% y 10,5%",
+  "locus": "intel/market.md:287",
+  "canal": "PROSA",
+  "sujeto": "con CAGR entre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "6.250 m$",
+  "locus": "intel/market.md:22110",
+  "canal": "TABLA",
+  "sujeto": "Fortune Business Insights",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "60 %",
+  "locus": "intel/market.md:3501",
+  "canal": "PROSA",
+  "sujeto": "- Y el freno medido: PwC sitúa en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "60 % de consumidores",
+  "locus": "intel/market.md:3988",
+  "canal": "PROSA",
+  "sujeto": "(Holiday Outlook 2026) da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "60 % de ruido",
+  "locus": "intel/trends.md:14665",
+  "canal": "PROSA",
+  "sujeto": "leídas), datex (301,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "60%",
+  "locus": "intel/market.md:13297",
+  "canal": "PROSA",
+  "sujeto": "en otra lectura de la misma fuente, y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "60% y 67%",
+  "locus": "intel/market.md:11239",
+  "canal": "PROSA",
+  "sujeto": "Booking.com mide entre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "60%+",
+  "locus": "intel/trends.md:1780",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "60,0 %",
+  "locus": "compose/patterns.md:13646",
+  "canal": "TABLA",
+  "sujeto": "VDV",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "61 %",
+  "locus": "intel/market.md:4199",
+  "canal": "PROSA",
+  "sujeto": "Phocuswright,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "61 %+",
+  "locus": "intel/market.md:9924",
+  "canal": "TABLA",
+  "sujeto": "🆕 ejecutivos que declaran uso agéntico generalizado",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "61 %+ experimenta o escala",
+  "locus": "intel/market.md:34816",
+  "canal": "PROSA",
+  "sujeto": "EMEA,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "61 %+ experimenta o escala agentic ai",
+  "locus": "intel/market.md:30154",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "61,0 %",
+  "locus": "repos/trending.md:395",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "62 %",
+  "locus": "intel/trends.md:10066",
+  "canal": "TABLA",
+  "sujeto": "BIBLIOTECA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "62 % de intención contra 38 % de confianza",
+  "locus": "intel/market.md:28135",
+  "canal": "PROSA",
+  "sujeto": "da el caso más nítido:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "63 %",
+  "locus": "intel/market.md:2278",
+  "canal": "PROSA",
+  "sujeto": "la región de mayor uso de biometría (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "63%",
+  "locus": "intel/market.md:11117",
+  "canal": "PROSA",
+  "sujeto": "planeando hacerlo. Agoda ubica cerca del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 %",
+  "locus": "intel/market.md:3006",
+  "canal": "PROSA",
+  "sujeto": "una encuesta de marzo de 2026 da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % (apac)",
+  "locus": "intel/market.md:29413",
+  "canal": "PROSA",
+  "sujeto": "más propuestas desalinea: adopción de viajero del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % / 58 % / 79 %",
+  "locus": "intel/market.md:24368",
+  "canal": "PROSA",
+  "sujeto": "(⚠️ investigación de proveedor); adopción APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % / 67 % / 60 %",
+  "locus": "intel/market.md:24304",
+  "canal": "PROSA",
+  "sujeto": "adopción APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de adopción",
+  "locus": "intel/market.md:3361",
+  "canal": "PROSA",
+  "sujeto": "2025; una encuesta de marzo de 2026 da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de adopción entre quienes ya usan ia",
+  "locus": "intel/market.md:3589",
+  "canal": "PROSA",
+  "sujeto": "autónomas en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de adopción y sin deber de etiquetado",
+  "locus": "intel/market.md:13434",
+  "canal": "PROSA",
+  "sujeto": "🔧 Oportunidad: con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de los viajeros",
+  "locus": "intel/market.md:13761",
+  "canal": "PROSA",
+  "sujeto": "- Adopción, dos fuentes y dos sujetos distintos:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de los viajeros apac",
+  "locus": "intel/market.md:13457",
+  "canal": "PROSA",
+  "sujeto": "(vendedor y encuesta propia, y se dice). Booking.com:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de los viajeros apac usa ia",
+  "locus": "intel/market.md:14469",
+  "canal": "PROSA",
+  "sujeto": "alta del mundo, y con los programas nombrados:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de los viajeros apac usan ai",
+  "locus": "intel/market.md:12851",
+  "canal": "PROSA",
+  "sujeto": "del mundo del lado del viajero:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de los viajeros de apac",
+  "locus": "intel/market.md:10564",
+  "canal": "PROSA",
+  "sujeto": "con sus fuentes y sus metodologías distintas, declaradas:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de los viajeros de apac usan ai",
+  "locus": "intel/market.md:37229",
+  "canal": "PROSA",
+  "sujeto": "más alta de las cuatro, y con matiz.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de uso",
+  "locus": "intel/trends.md:36526",
+  "canal": "PROSA",
+  "sujeto": "Se mantiene de la 190 y se refuerza:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de uso de plataformas de ia autónomas",
+  "locus": "intel/market.md:3905",
+  "canal": "PROSA",
+  "sujeto": "planificar; una encuesta de marzo de 2026 da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de uso declarado",
+  "locus": "intel/trends.md:35002",
+  "canal": "PROSA",
+  "sujeto": "conocían. Con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de viajeros",
+  "locus": "intel/market.md:13486",
+  "canal": "PROSA",
+  "sujeto": "y Booking.com",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de viajeros apac",
+  "locus": "intel/market.md:13022",
+  "canal": "PROSA",
+  "sujeto": "los más altos de la flota): Booking.com reporta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de viajeros de apac",
+  "locus": "intel/market.md:10328",
+  "canal": "PROSA",
+  "sujeto": "Booking.com mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % de viajeros de apac usando ia",
+  "locus": "intel/market.md:13840",
+  "canal": "PROSA",
+  "sujeto": "va primera y no por poco. Booking.com reporta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % en apac",
+  "locus": "intel/trends.md:36362",
+  "canal": "PROSA",
+  "sujeto": "y 26 % en los dos años previos),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64 % viajeros, 79 % de empresas",
+  "locus": "intel/market.md:25055",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64%",
+  "locus": "intel/market.md:1542",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "64% de adopción entre quienes usan ia",
+  "locus": "intel/market.md:1421",
+  "canal": "PROSA",
+  "sujeto": "autónomas como las más usadas, con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64% de viajeros apac usando ai",
+  "locus": "intel/market.md:11566",
+  "canal": "PROSA",
+  "sujeto": "- Contexto de adopción: Booking.com da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64% y 67%",
+  "locus": "agents/trending.md:8022",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "64% y el 67%",
+  "locus": "intel/market.md:13100",
+  "canal": "PROSA",
+  "sujeto": "es la más alta del mundo: entre el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "64,0 % de la definición laxa es basura:",
+  "locus": "repos/trending.md:869",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "65 %",
+  "locus": "intel/trends.md:4407",
+  "canal": "PROSA",
+  "sujeto": "DECLARADO: un artículo de la ABA da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "65,0 %",
+  "locus": "agents/trending.md:1297",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "65,9 %",
+  "locus": "agents/trending.md:385",
+  "canal": "TABLA",
+  "sujeto": "= fuera del censo (BRUTO)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "65,9 % contra 0,0 %.",
+  "locus": "agents/trending.md:375",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "66 %",
+  "locus": "intel/market.md:6936",
+  "canal": "PROSA",
+  "sujeto": "sugiera opciones y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "66 % permisivas",
+  "locus": "repos/foundations.md:6199",
+  "canal": "PROSA",
+  "sujeto": "sobre 100 leídos de 285: Organization 80 %,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "66,35% (2021) → 41,59% (2023) → 49,45% (2025)",
+  "locus": "intel/market.md:11362",
+  "canal": "PROSA",
+  "sujeto": "viaje al exterior en India",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "66,87 %",
+  "locus": "repos/trending.md:5321",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "66.010 m usd",
+  "locus": "verticals/solutions.md:786",
+  "canal": "TABLA",
+  "sujeto": "ICH (IATA Clearing House)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "66.010 millones de usd",
+  "locus": "repos/foundations.md:1859",
+  "canal": "PROSA",
+  "sujeto": "- Sólo la ICH (IATA Clearing House):",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "67 %",
+  "locus": "intel/market.md:10946",
+  "canal": "PROSA",
+  "sujeto": "Adopción (encuestas de proveedor, no comparables entre sí):",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "67 % de falsos positivos",
+  "locus": "intel/trends.md:11725",
+  "canal": "TABLA",
+  "sujeto": "66-P10",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "67%",
+  "locus": "intel/market.md:13297",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "69 %",
+  "locus": "intel/market.md:19964",
+  "canal": "TABLA",
+  "sujeto": "viajeros que ya usaron AI en alguna parte del viaje",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "69,1 %",
+  "locus": "intel/trends.md:21151",
+  "canal": "TABLA",
+  "sujeto": "legible (resuelto + ausencia)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "7 %",
+  "locus": "agents/trending.md:9737",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "7%",
+  "locus": "intel/trends.md:1778",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "7,0%",
+  "locus": "repos/trending.md:7553",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "7,25 usd",
+  "locus": "intel/market.md:2547",
+  "canal": "PROSA",
+  "sujeto": "Y el mínimo con tip credit sigue fragmentado:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "7,6 %",
+  "locus": "intel/market.md:18955",
+  "canal": "PROSA",
+  "sujeto": "2025,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "7,6 % cagr",
+  "locus": "intel/market.md:20467",
+  "canal": "TABLA",
+  "sujeto": "The Business Research Company",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "7,7 %",
+  "locus": "intel/trends.md:34627",
+  "canal": "TABLA",
+  "sujeto": "Contradicciones",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "7,9 %",
+  "locus": "intel/market.md:16540",
+  "canal": "PROSA",
+  "sujeto": "toneladas de carga aérea en 2025, con el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "7.500.000 usd",
+  "locus": "intel/market.md:21607",
+  "canal": "TABLA",
+  "sujeto": "7.500.000 USD",
+  "vacio": false,
+  "degenerado": true
+ },
+ {
+  "entidad": "70 %",
+  "locus": "repos/foundations.md:6407",
+  "canal": "TABLA",
+  "sujeto": "quarantine",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "70 % de cuota de ota",
+  "locus": "intel/market.md:8612",
+  "canal": "PROSA",
+  "sujeto": "ligera. Booking Holdings supera el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "70 % de cuota ota",
+  "locus": "intel/market.md:5697",
+  "canal": "PROSA",
+  "sujeto": "respuestas de IA; Booking Holdings supera el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "70 % homógrafo",
+  "locus": "intel/trends.md:11430",
+  "canal": "PROSA",
+  "sujeto": "0 % plano), amadeus (3.623, cabeza leída,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "70 % ruido",
+  "locus": "intel/trends.md:15418",
+  "canal": "PROSA",
+  "sujeto": "del nombre: los heredados, y nuevos: tetra (6.510,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "70 millones de eur/año",
+  "locus": "intel/market.md:6376",
+  "canal": "TABLA",
+  "sujeto": "Ahorro sectorial declarado",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "70%",
+  "locus": "intel/market.md:6084",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "70% de cuota ota",
+  "locus": "agents/trending.md:8017",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "70,4 %",
+  "locus": "compose/patterns.md:22099",
+  "canal": "TABLA",
+  "sujeto": "es",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "72 %",
+  "locus": "intel/market.md:3556",
+  "canal": "PROSA",
+  "sujeto": "quienes usan IA, con 74 % en millennials,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "72%",
+  "locus": "intel/market.md:22110",
+  "canal": "TABLA",
+  "sujeto": "Fortune Business Insights",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "73,0 %",
+  "locus": "agents/top.md:11687",
+  "canal": "PROSA",
+  "sujeto": "La 169 midió que transit contamina al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "74 %",
+  "locus": "intel/market.md:3007",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "74,7 %",
+  "locus": "intel/trends.md:23635",
+  "canal": "TABLA",
+  "sujeto": "Nombre del OBJETO/FORMATO (mrz visa bcbp pkpass emrtd)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "75 %",
+  "locus": "intel/market.md:3616",
+  "canal": "PROSA",
+  "sujeto": "(Phocuswright 2S25) y 54 % (encuesta Mindtrip), con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "75 % de dispersión en el mismo año",
+  "locus": "intel/market.md:21733",
+  "canal": "PROSA",
+  "sujeto": "midieron con un",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "75 usd",
+  "locus": "intel/market.md:2465",
+  "canal": "PROSA",
+  "sujeto": "directo y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "75,3 % en top-5",
+  "locus": "intel/trends.md:12162",
+  "canal": "TABLA",
+  "sujeto": "67-P5",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "76,7 %",
+  "locus": "compose/patterns.md:22101",
+  "canal": "TABLA",
+  "sujeto": "fr",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m usd",
+  "locus": "intel/market.md:10372",
+  "canal": "PROSA",
+  "sujeto": "ley antimonopolio, con sanción de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m usd (julio de 2026)",
+  "locus": "intel/market.md:13699",
+  "canal": "PROSA",
+  "sujeto": "reportada de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m usd a trip.com group",
+  "locus": "intel/market.md:14782",
+  "canal": "TABLA",
+  "sujeto": "🔴 sanción antimonopolio",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m usd en julio de 2026",
+  "locus": "intel/market.md:14057",
+  "canal": "PROSA",
+  "sujeto": "por infracción antimonopolio, con una multa reportada de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m usd reportados",
+  "locus": "compose/patterns.md:24182",
+  "canal": "PROSA",
+  "sujeto": "ley antimonopolio,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m$",
+  "locus": "intel/market.md:32820",
+  "canal": "PROSA",
+  "sujeto": "(",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m$ a trip.com",
+  "locus": "intel/market.md:27654",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 m$ a trip.com group",
+  "locus": "intel/market.md:10610",
+  "canal": "PROSA",
+  "sujeto": "de COMPETENCIA, no de modelo: la multa de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "763 millones de usd",
+  "locus": "intel/market.md:10839",
+  "canal": "PROSA",
+  "sujeto": "con una penalización reportada de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "77 %",
+  "locus": "repos/trending.md:4088",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "77,3 %",
+  "locus": "agents/trending.md:661",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "78 %",
+  "locus": "intel/market.md:21802",
+  "canal": "PROSA",
+  "sujeto": "una IA reserve por él y la de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "78.740 m usd (2026)",
+  "locus": "intel/market.md:106",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 %",
+  "locus": "intel/market.md:10457",
+  "canal": "TABLA",
+  "sujeto": "Empresas de viaje de la región que YA usan AI",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % / 97 %",
+  "locus": "intel/market.md:33082",
+  "canal": "TABLA",
+  "sujeto": "Expedia Group, informe APAC 2026",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de empresas",
+  "locus": "intel/market.md:24443",
+  "canal": "PROSA",
+  "sujeto": "Japón (Criteo),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de empresas / 97 % planea",
+  "locus": "intel/market.md:27121",
+  "canal": "TABLA",
+  "sujeto": "Adopción declarada",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de empresas de viaje que ya la usan",
+  "locus": "intel/market.md:37231",
+  "canal": "PROSA",
+  "sujeto": "da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de las empresas",
+  "locus": "intel/market.md:13763",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de las empresas de viaje ya usan ia",
+  "locus": "intel/market.md:13600",
+  "canal": "PROSA",
+  "sujeto": "2026:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de las empresas ya usan ia, 97 % planea",
+  "locus": "intel/market.md:27795",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de las empresas, 97 % planea",
+  "locus": "intel/market.md:27862",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de los negocios",
+  "locus": "intel/market.md:25834",
+  "canal": "TABLA",
+  "sujeto": "adopción (OFERTA)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de los negocios de viaje ya usándola",
+  "locus": "intel/market.md:29531",
+  "canal": "PROSA",
+  "sujeto": "probable para el próximo viaje (Agoda),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de los profesionales",
+  "locus": "intel/market.md:34379",
+  "canal": "PROSA",
+  "sujeto": "durante el viaje (Booking.com vía Skift);",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de los profesionales ya usan ia",
+  "locus": "intel/market.md:37567",
+  "canal": "PROSA",
+  "sujeto": "- La región de mayor adopción declarada:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % de oferta",
+  "locus": "intel/market.md:25838",
+  "canal": "TABLA",
+  "sujeto": "🆕 lo que la pasada aporta a la región",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % empresas · 64 % viajeros",
+  "locus": "intel/market.md:36315",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % hoy · 97 % prevén usarla",
+  "locus": "intel/market.md:29455",
+  "canal": "TABLA",
+  "sujeto": "Negocios de viaje que ya usan IA, APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % hoy, 97 % con planes",
+  "locus": "intel/market.md:27666",
+  "canal": "TABLA",
+  "sujeto": "APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % sin licencia",
+  "locus": "agents/top.md:5986",
+  "canal": "TABLA",
+  "sujeto": "Certificado europeo de pago",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % usa ai hoy · 97 % planea",
+  "locus": "intel/market.md:26474",
+  "canal": "TABLA",
+  "sujeto": "Oferta (empresas)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % vs 64 %",
+  "locus": "intel/market.md:35586",
+  "canal": "PROSA",
+  "sujeto": "adopción EMPRESARIAL supera a la de consumidor» (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 % ya la usa y 97 % planea usarla",
+  "locus": "intel/market.md:36414",
+  "canal": "PROSA",
+  "sujeto": "el viaje (Skift); entre profesionales,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79 %/97 %",
+  "locus": "intel/trends.md:30571",
+  "canal": "PROSA",
+  "sujeto": "% de viajeros APAC usando AI (Booking.com) y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "79% con 97% que planea usarla",
+  "locus": "intel/market.md:11632",
+  "canal": "PROSA",
+  "sujeto": "(investigación de Booking.com), la adopción empresarial llega al",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "8,0 %",
+  "locus": "intel/market.md:35789",
+  "canal": "PROSA",
+  "sujeto": "cumple: 7,7 % (3 de 39) contra el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "8,3%",
+  "locus": "repos/foundations.md:251",
+  "canal": "PROSA",
+  "sujeto": "dominios con llms.txt o llms-full.txt confirmado, y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "8,5 % del 2025-06-01 al 2026-07-31",
+  "locus": "intel/market.md:1993",
+  "canal": "PROSA",
+  "sujeto": "- Toronto: el MAT subió temporalmente a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "8,6 %",
+  "locus": "compose/patterns.md:24099",
+  "canal": "PROSA",
+  "sujeto": "la tasa es",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "80 %",
+  "locus": "agents/top.md:2681",
+  "canal": "TABLA",
+  "sujeto": "Reclaim (adelanto del reintegro)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "80 % organization",
+  "locus": "intel/trends.md:16103",
+  "canal": "TABLA",
+  "sujeto": "80-P2",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "80% del cupo provincial",
+  "locus": "intel/market.md:12564",
+  "canal": "PROSA",
+  "sujeto": "2026, fijada en el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "80,7 %",
+  "locus": "intel/trends.md:35358",
+  "canal": "TABLA",
+  "sujeto": "E",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "80,7 % a 85,2 %",
+  "locus": "compose/patterns.md:24559",
+  "canal": "PROSA",
+  "sujeto": "cuenta el refinamiento como acierto, E pasa de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "805 %",
+  "locus": "intel/trends.md:29468",
+  "canal": "PROSA",
+  "sujeto": "La aritmética imprimió",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "81 %",
+  "locus": "intel/market.md:3362",
+  "canal": "PROSA",
+  "sujeto": "de IA entre quienes ya usan IA y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "81,1 %",
+  "locus": "intel/trends.md:21517",
+  "canal": "TABLA",
+  "sujeto": "FALSO DESNUDO (la celda ya dice su versión)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "81,2 %",
+  "locus": "agents/trending.md:1165",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "81,4 %",
+  "locus": "agents/trending.md:7219",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "81,8 %",
+  "locus": "intel/market.md:23557",
+  "canal": "TABLA",
+  "sujeto": "EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "82 %",
+  "locus": "repos/trending.md:4089",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "82,7 %",
+  "locus": "intel/trends.md:21151",
+  "canal": "TABLA",
+  "sujeto": "legible (resuelto + ausencia)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "83 %",
+  "locus": "intel/market.md:2278",
+  "canal": "PROSA",
+  "sujeto": "mayor uso de biometría (63 %) y reporta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "83,1 %",
+  "locus": "agents/top.md:8174",
+  "canal": "TABLA",
+  "sujeto": "64 de 77 agentes con test que los nombra",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "84 %",
+  "locus": "intel/market.md:35207",
+  "canal": "TABLA",
+  "sujeto": "Organizaciones de travel que ya usan AI generativa",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "84 % / 56 %",
+  "locus": "intel/market.md:36901",
+  "canal": "TABLA",
+  "sujeto": "Líderes de travel que ya usan AI generativa / agentic",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "84 % de los líderes de viaje",
+  "locus": "intel/market.md:37523",
+  "canal": "PROSA",
+  "sujeto": "conclusión.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "84 % de líderes de viajes",
+  "locus": "intel/market.md:34342",
+  "canal": "PROSA",
+  "sujeto": "estadounidenses usando IA generativa (TravelPulse);",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "84 % generativa y 56 % agentic",
+  "locus": "intel/market.md:33377",
+  "canal": "PROSA",
+  "sujeto": "Expedia; 97 % planea usarla) ·",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "84 % ia generativa / 56 % ia agéntica",
+  "locus": "intel/trends.md:34994",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "84 % usa ia generativa y 56 % ia agéntica",
+  "locus": "intel/market.md:36026",
+  "canal": "PROSA",
+  "sujeto": "- Uso declarado por las propias empresas:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "84,6 %",
+  "locus": "intel/trends.md:34819",
+  "canal": "PROSA",
+  "sujeto": "así que las 11 de NA son el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "85 %",
+  "locus": "intel/market.md:11850",
+  "canal": "PROSA",
+  "sujeto": "Adopción del e-AWB, con su cautela:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "85 % `user`",
+  "locus": "agents/top.md:5985",
+  "canal": "TABLA",
+  "sujeto": "Certificado brasileño",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "85 % de uso de ai para investigación",
+  "locus": "intel/market.md:32272",
+  "canal": "PROSA",
+  "sujeto": "sectoriales existentes; Google reporta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "85 % empleados / 15 % dirección",
+  "locus": "intel/market.md:12366",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "85 % user",
+  "locus": "intel/trends.md:16103",
+  "canal": "TABLA",
+  "sujeto": "80-P2",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "86,3 %",
+  "locus": "agents/trending.md:7215",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "86,3 % de los «sin declaración» sí declaraban",
+  "locus": "repos/foundations.md:12903",
+  "canal": "PROSA",
+  "sujeto": "🥇🥇🥇 Lo que esta pasada compra de verdad:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "86,7 %",
+  "locus": "agents/top.md:7193",
+  "canal": "PROSA",
+  "sujeto": "que heredar el 26 habría medido el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "87,2 %",
+  "locus": "repos/foundations.md:13320",
+  "canal": "TABLA",
+  "sujeto": "TRANSITORIO (el 422 desaparece al repetir)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "87,5 %",
+  "locus": "compose/patterns.md:24679",
+  "canal": "PROSA",
+  "sujeto": "Medido en la 184: el brazo E saca",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "875 m usd",
+  "locus": "intel/market.md:30921",
+  "canal": "TABLA",
+  "sujeto": "contrato de la FAA de 875 M USD para predicción de congestión (junio 2026)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "88 %",
+  "locus": "intel/market.md:27212",
+  "canal": "TABLA",
+  "sujeto": "Negocios de viaje que usan IA generativa",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 %",
+  "locus": "repos/foundations.md:12405",
+  "canal": "PROSA",
+  "sujeto": "nombre tiene un suelo de falsos positivos del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad",
+  "locus": "intel/market.md:25735",
+  "canal": "TABLA",
+  "sujeto": "LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad con ai",
+  "locus": "intel/market.md:15161",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad con ia",
+  "locus": "intel/market.md:19611",
+  "canal": "PROSA",
+  "sujeto": "CAGR (MarketsandMarkets, pronóstico de proveedor) y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad con la ai",
+  "locus": "intel/market.md:30033",
+  "canal": "PROSA",
+  "sujeto": "por Booking.com (fuente de parte interesada, marcada) da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad con la ia",
+  "locus": "intel/market.md:18423",
+  "canal": "PROSA",
+  "sujeto": "patrocinado por Booking.com da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad declarada con ai",
+  "locus": "intel/market.md:15562",
+  "canal": "PROSA",
+  "sujeto": "-",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad — la más alta del mundo",
+  "locus": "intel/market.md:27796",
+  "canal": "TABLA",
+  "sujeto": "LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de familiaridad, la más alta del mundo",
+  "locus": "intel/market.md:27863",
+  "canal": "TABLA",
+  "sujeto": "LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % de reserva de la última palabra",
+  "locus": "intel/market.md:26325",
+  "canal": "PROSA",
+  "sujeto": "la adopción más alta y a la vez",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % que quiere la última palabra",
+  "locus": "intel/market.md:31769",
+  "canal": "PROSA",
+  "sujeto": "- Oportunidad concreta: el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89 % quiere la última palabra",
+  "locus": "intel/market.md:14746",
+  "canal": "TABLA",
+  "sujeto": "lectura alternativa, otra metodología",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89%",
+  "locus": "intel/market.md:16026",
+  "canal": "PROSA",
+  "sujeto": "liderando globalmente en familiaridad con la IA, con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89,3 %",
+  "locus": "intel/trends.md:10086",
+  "canal": "PROSA",
+  "sujeto": "en su contra. Excluyéndolas, la biblioteca sube a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89,48 %",
+  "locus": "intel/trends.md:17688",
+  "canal": "PROSA",
+  "sujeto": "11.173 posiciones en verificación administrativa, a 2026-01-14 (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89,48 % de cobertura",
+  "locus": "intel/market.md:9435",
+  "canal": "PROSA",
+  "sujeto": "actualización del 2026-01-14, es decir",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89,9 %",
+  "locus": "intel/trends.md:34312",
+  "canal": "PROSA",
+  "sujeto": "priorizar son 30 de 297 (10,1 %); el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "89.000 millones de dólares al año",
+  "locus": "repos/foundations.md:1850",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "89.000 millones de usd",
+  "locus": "repos/foundations.md:1858",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "9 %",
+  "locus": "intel/market.md:33612",
+  "canal": "TABLA",
+  "sujeto": "Empresas de viaje que se declaran totalmente preparadas para AI",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "9 % que se dice plenamente preparado",
+  "locus": "intel/market.md:34105",
+  "canal": "TABLA",
+  "sujeto": "AI agentic como prioridad nº 1 de inversión tecnológica",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "9 % se declara preparado",
+  "locus": "intel/market.md:35212",
+  "canal": "PROSA",
+  "sujeto": "generativa y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "9 % se siente plenamente preparada",
+  "locus": "intel/market.md:36761",
+  "canal": "PROSA",
+  "sujeto": "prioridad tecnológica nº 1, y sólo un",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "9,3%",
+  "locus": "repos/foundations.md:250",
+  "canal": "PROSA",
+  "sujeto": "Adopción 9-10%. Rankability (scan de septiembre 2026) mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "9,5 m usd",
+  "locus": "intel/market.md:2379",
+  "canal": "TABLA",
+  "sujeto": "Texas vs Booking Holdings",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "9,8%",
+  "locus": "repos/trending.md:7553",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "90 %",
+  "locus": "intel/trends.md:9756",
+  "canal": "TABLA",
+  "sujeto": "correo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "90 % de completitud",
+  "locus": "intel/market.md:17864",
+  "canal": "PROSA",
+  "sujeto": "de marzo de 2026 fija una meta de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "90,0 %",
+  "locus": "repos/foundations.md:8124",
+  "canal": "PROSA",
+  "sujeto": "Precisión",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "91 %",
+  "locus": "intel/market.md:10734",
+  "canal": "TABLA",
+  "sujeto": "91 %",
+  "vacio": false,
+  "degenerado": true
+ },
+ {
+  "entidad": "91 % planifica con ia",
+  "locus": "compose/patterns.md:17062",
+  "canal": "PROSA",
+  "sujeto": "brecha es de dos órdenes de magnitud (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "91 % planifica con ia,",
+  "locus": "intel/market.md:29066",
+  "canal": "PROSA",
+  "sujeto": "no es el dato: el pago lo es.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "91 % usando ai para planificar",
+  "locus": "intel/market.md:10639",
+  "canal": "PROSA",
+  "sujeto": "Klook a 11 000 viajeros da",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "91%",
+  "locus": "intel/trends.md:1771",
+  "canal": "PROSA",
+  "sujeto": "tales: Klook reporta",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "91,2 %",
+  "locus": "intel/trends.md:19315",
+  "canal": "PROSA",
+  "sujeto": "las cuales 985 con spdx-identifier (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "92 %",
+  "locus": "compose/patterns.md:8567",
+  "canal": "TABLA",
+  "sujeto": "¿Se fija un User-Agent propio?",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "92,9 %",
+  "locus": "intel/market.md:26058",
+  "canal": "TABLA",
+  "sujeto": "de ellas, familias que no pueden tener versión (MIT, ISC, Unlicense, WTFPL)",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93 %",
+  "locus": "intel/market.md:12524",
+  "canal": "PROSA",
+  "sujeto": "del",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93 % que quiere usar ia",
+  "locus": "intel/market.md:36698",
+  "canal": "PROSA",
+  "sujeto": "Booking.com mide",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,0 % «contaminado»",
+  "locus": "agents/trending.md:1321",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m usd",
+  "locus": "intel/market.md:22447",
+  "canal": "PROSA",
+  "sujeto": "(≈",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m usd (2024)",
+  "locus": "intel/market.md:17561",
+  "canal": "PROSA",
+  "sujeto": "en turismo latinoamericano: ≈",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m usd (2024) a 372,6 m usd (2029)",
+  "locus": "intel/market.md:15058",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m usd (2024) → 372,6 m usd (2029)",
+  "locus": "intel/market.md:15686",
+  "canal": "PROSA",
+  "sujeto": "Tamaño de mercado, marcado como lo que es:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m usd (2024) → 372,6 m usd (2029), 25,9% cagr",
+  "locus": "intel/market.md:18282",
+  "canal": "PROSA",
+  "sujeto": "estima en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m usd de mercado",
+  "locus": "intel/market.md:25735",
+  "canal": "TABLA",
+  "sujeto": "LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m usd en 2024",
+  "locus": "intel/market.md:16599",
+  "canal": "PROSA",
+  "sujeto": "estima en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m$ (2024) a 372,6 m$ (2029), cagr 25,9 %",
+  "locus": "intel/market.md:29391",
+  "canal": "PROSA",
+  "sujeto": "LATAM de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m$ (2024) → 372,6 m$ (2029)",
+  "locus": "intel/market.md:27021",
+  "canal": "TABLA",
+  "sujeto": "LATAM, AI en turismo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m$ (2024) → 372,6 m$ (2029), 25,9 % cagr",
+  "locus": "intel/market.md:18925",
+  "canal": "PROSA",
+  "sujeto": "turismo de la región se estima en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m$ (2024) → 372,6 m$ (2029), cagr 25,9 %",
+  "locus": "intel/market.md:18912",
+  "canal": "PROSA",
+  "sujeto": "- ⚠️ Mercado: proyección de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 m$ en 2024 → 372,6 m$ en 2029, 25,9 % cagr",
+  "locus": "intel/market.md:32559",
+  "canal": "PROSA",
+  "sujeto": "dentro de la superapp. Mercado:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "93,7 millones usd (2024) a 372,6 millones (2029)",
+  "locus": "intel/market.md:17841",
+  "canal": "PROSA",
+  "sujeto": "de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "94 %",
+  "locus": "intel/market.md:17526",
+  "canal": "TABLA",
+  "sujeto": "TransMiCable San Cristóbal",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "94 m usd (2024)",
+  "locus": "intel/market.md:37045",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "94,1 %",
+  "locus": "verticals/solutions.md:4634",
+  "canal": "PROSA",
+  "sujeto": "barrido» caza el",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "94,12 %",
+  "locus": "agents/trending.md:5726",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "95 %",
+  "locus": "intel/market.md:33513",
+  "canal": "PROSA",
+  "sujeto": "planea usarla) ·",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "95 % de familiaridad, 2.º del mundo",
+  "locus": "intel/market.md:36070",
+  "canal": "PROSA",
+  "sujeto": "viaje (Skift/Booking.com) ⚠️;",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "95,7 % (json→par) y 92,2 % (yaml→par)",
+  "locus": "intel/trends.md:11481",
+  "canal": "PROSA",
+  "sujeto": "tocan un .yaml, 154 tocan LOS DOS ⇒",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "95,7 % / 92,2 %",
+  "locus": "intel/trends.md:11717",
+  "canal": "TABLA",
+  "sujeto": "66-P2",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "96 %",
+  "locus": "intel/trends.md:33831",
+  "canal": "PROSA",
+  "sujeto": "y la tasa de resolución medida es",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "96,3 %",
+  "locus": "compose/patterns.md:13334",
+  "canal": "PROSA",
+  "sujeto": "Y los que SÍ pagan: mrz",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97 %",
+  "locus": "repos/foundations.md:6406",
+  "canal": "TABLA",
+  "sujeto": "rabies",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97 % con planes de usarla",
+  "locus": "intel/market.md:10330",
+  "canal": "PROSA",
+  "sujeto": "EMPRESAS de viaje usando AI hoy y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97 % piensa usarla",
+  "locus": "intel/market.md:10879",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "97 % planea usarla",
+  "locus": "intel/market.md:13763",
+  "canal": "PROSA",
+  "sujeto": "de viaje de APAC ya usan IA y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97 % prevé usarla",
+  "locus": "intel/market.md:13600",
+  "canal": "PROSA",
+  "sujeto": "las empresas de viaje ya usan IA y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97 % que piensan usarla",
+  "locus": "intel/market.md:37231",
+  "canal": "PROSA",
+  "sujeto": "empresas de viaje que ya la usan y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97%",
+  "locus": "intel/trends.md:367",
+  "canal": "TABLA",
+  "sujeto": "Dominios con llms.txt válido que no recibieron ni una petición en mayo-2026",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97,73 %",
+  "locus": "repos/trending.md:5319",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "97,8 %",
+  "locus": "intel/trends.md:37032",
+  "canal": "TABLA",
+  "sujeto": "Contra-dato coreano",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97,87 %",
+  "locus": "repos/trending.md:5331",
+  "canal": "TABLA",
+  "sujeto": "gtfs-zone/gtfs-zone-feed-list",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "97,9 % a partir de 3200",
+  "locus": "repos/trending.md:5317",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "98 % entusiasmo",
+  "locus": "intel/market.md:36316",
+  "canal": "TABLA",
+  "sujeto": "LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "98 % no medía nada.",
+  "locus": "intel/trends.md:34307",
+  "canal": "PROSA",
+  "sujeto": "afirmativo.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "98,3 %",
+  "locus": "repos/foundations.md:12678",
+  "canal": "TABLA",
+  "sujeto": "Tasa de resolución medida",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "98,9 % de falsos positivos",
+  "locus": "intel/trends.md:12641",
+  "canal": "TABLA",
+  "sujeto": "68-P10",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "99,9999 %",
+  "locus": "repos/foundations.md:1860",
+  "canal": "PROSA",
+  "sujeto": "millones de 2024. Tasa de éxito de liquidación",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "< 2 % de reserva",
+  "locus": "intel/trends.md:30649",
+  "canal": "PROSA",
+  "sujeto": "(Statista/Booking.com) contra",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "< 2 % que reserva",
+  "locus": "intel/market.md:35113",
+  "canal": "PROSA",
+  "sujeto": "la brecha entre 33 % que usa y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "< 90 %",
+  "locus": "intel/trends.md:20175",
+  "canal": "TABLA",
+  "sujeto": "95-P4 solape entre los dos censos < 90 % del menor",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "< 90 % del censo menor",
+  "locus": "repos/foundations.md:7000",
+  "canal": "PROSA",
+  "sujeto": "que el solape entre los dos censos sería",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "> 20 %",
+  "locus": "intel/market.md:9858",
+  "canal": "TABLA",
+  "sujeto": "financiación de startups de AI de viaje en Europa, 9M 2026",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "> 20 % del capital europeo revelado del año",
+  "locus": "intel/market.md:30828",
+  "canal": "PROSA",
+  "sujeto": "(",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "> 50 %",
+  "locus": "intel/market.md:9854",
+  "canal": "TABLA",
+  "sujeto": "viajeros EMEA que ya usaron AI para planificar o investigar",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "> 50 % de viajeros ya usan ai",
+  "locus": "intel/market.md:25695",
+  "canal": "TABLA",
+  "sujeto": "EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "> 50 % de viajeros · 158 m usd en 9m",
+  "locus": "intel/market.md:25733",
+  "canal": "TABLA",
+  "sujeto": "EMEA",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "> 70 %",
+  "locus": "intel/market.md:9855",
+  "canal": "TABLA",
+  "sujeto": "de 18–24 años que la usan «todo el tiempo»",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">1.200 m usd en 2026",
+  "locus": "intel/market.md:19967",
+  "canal": "TABLA",
+  "sujeto": "mercado de AI en turismo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">20 %",
+  "locus": "intel/market.md:5695",
+  "canal": "PROSA",
+  "sujeto": "USD en los tres primeros trimestres de 2026,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">20%",
+  "locus": "agents/trending.md:8021",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": ">50 %",
+  "locus": "intel/market.md:9952",
+  "canal": "TABLA",
+  "sujeto": "viajeros EMEA que han usado AI para planificar o investigar",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">50 % (emea)",
+  "locus": "intel/market.md:29413",
+  "canal": "PROSA",
+  "sujeto": "desalinea: adopción de viajero del 64 % (APAC),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">50 % hoy, desde 26 % hace dos años",
+  "locus": "intel/market.md:9920",
+  "canal": "TABLA",
+  "sujeto": "viajeros EMEA que usan AI para planificar — serie de dos puntos",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">70 %",
+  "locus": "intel/market.md:9732",
+  "canal": "PROSA",
+  "sujeto": "que ya han usado IA para planificar y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">70 % de cuota ota",
+  "locus": "intel/market.md:8417",
+  "canal": "PROSA",
+  "sujeto": "(secundario, y patrocinado donde se dice). Booking Holdings:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">70 % la usa «todo el tiempo»",
+  "locus": "intel/market.md:9921",
+  "canal": "TABLA",
+  "sujeto": "🆕 franja 18–24",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">80 %",
+  "locus": "intel/market.md:21500",
+  "canal": "PROSA",
+  "sujeto": "para planificar (26 % hace dos años); EY,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": ">90 %",
+  "locus": "intel/market.md:20894",
+  "canal": "PROSA",
+  "sujeto": "reclasificación a 다중이용업소), denominador medido (",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~ 93,7 m usd (2024) a ~ 372,6 m usd (2029)",
+  "locus": "intel/market.md:15736",
+  "canal": "PROSA",
+  "sujeto": "de mercado, ahora con su tasa explícita: de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~1% no parsea",
+  "locus": "intel/trends.md:1868",
+  "canal": "PROSA",
+  "sujeto": "581 certificados de 112 países de los que",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~1,25 millones",
+  "locus": "verticals/solutions.md:904",
+  "canal": "PROSA",
+  "sujeto": "baterías de litio, sobre un orden de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~10,6%",
+  "locus": "verticals/solutions.md:130",
+  "canal": "PROSA",
+  "sujeto": "dato estructurado; sólo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~100% de las entidades",
+  "locus": "intel/trends.md:7939",
+  "canal": "PROSA",
+  "sujeto": "FAA es el 100% de los campos y",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~13 %",
+  "locus": "agents/top.md:10289",
+  "canal": "PROSA",
+  "sujeto": "— La fracción edificable de lo iberoamericano es",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~13 % de lo iberoamericano es edificable",
+  "locus": "agents/top.md:10298",
+  "canal": "PROSA",
+  "sujeto": "da 5 de 30 = 16,7 % (148-P2).",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~13 % de lo iberoamericano es edificable.",
+  "locus": "agents/trending.md:2184",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~18%",
+  "locus": "intel/market.md:6048",
+  "canal": "TABLA",
+  "sujeto": "Límite anterior",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~18,7 %",
+  "locus": "intel/market.md:1989",
+  "canal": "PROSA",
+  "sujeto": "4,712 % de general excise, el visitante paga",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~2 %",
+  "locus": "intel/market.md:30916",
+  "canal": "TABLA",
+  "sujeto": "50 % de viajeros EE. UU. planifica con IA / 2 % reserva con IA / 35 % daría credenciales de pago",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~2 % reserva vía ai",
+  "locus": "compose/patterns.md:19191",
+  "canal": "PROSA",
+  "sujeto": "la v1, y a propósito. En North America",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~2 % reservando",
+  "locus": "intel/market.md:31207",
+  "canal": "PROSA",
+  "sujeto": "de AI en viajes en 50 %, con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~20 %",
+  "locus": "intel/market.md:24973",
+  "canal": "PROSA",
+  "sujeto": "-",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~25 %",
+  "locus": "intel/market.md:1113",
+  "canal": "PROSA",
+  "sujeto": "-",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~25 % de uso (na)",
+  "locus": "intel/market.md:29414",
+  "canal": "PROSA",
+  "sujeto": "familiaridad (LATAM),",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~25 % y 33 %",
+  "locus": "intel/market.md:29461",
+  "canal": "PROSA",
+  "sujeto": "entre",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~3.000 m usd",
+  "locus": "intel/market.md:2399",
+  "canal": "TABLA",
+  "sujeto": "Ingresos anuales por resort fees en hoteles de EE.UU.",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~30 % más interanual",
+  "locus": "intel/market.md:31107",
+  "canal": "PROSA",
+  "sujeto": "que llegan por asistente de voz. Adopción:",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~372,6 m usd (2029)",
+  "locus": "intel/market.md:15166",
+  "canal": "PROSA",
+  "sujeto": "Latina de 93,7 M USD (2024) a",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~372,6 m usd en 2029",
+  "locus": "intel/market.md:15191",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~372,6 m$ (2029)",
+  "locus": "intel/market.md:15381",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~372,6 m$ en 2029",
+  "locus": "intel/market.md:15125",
+  "canal": "PROSA",
+  "sujeto": "93,7 M$ en 2024 →",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~4 %",
+  "locus": "intel/market.md:11789",
+  "canal": "TABLA",
+  "sujeto": "Tope a aviación de negocios",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~400 %",
+  "locus": "intel/market.md:12441",
+  "canal": "PROSA",
+  "sujeto": "hacerlo; Trip.com reporta pedidos asistidos por IA creciendo",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~400 % interanual",
+  "locus": "intel/market.md:978",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~400%",
+  "locus": "intel/trends.md:1775",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~400% en volumen de órdenes asistidas por ia",
+  "locus": "intel/market.md:11123",
+  "canal": "PROSA",
+  "sujeto": "de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~400% interanual",
+  "locus": "intel/market.md:11633",
+  "canal": "PROSA",
+  "sujeto": "de Expedia) y Trip.com reportó un crecimiento de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~5,26 % de participación global (2025)",
+  "locus": "intel/market.md:11890",
+  "canal": "PROSA",
+  "sujeto": "(2033); Japón",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~50 %",
+  "locus": "intel/market.md:9383",
+  "canal": "PROSA",
+  "sujeto": "dinero (cada cifra con su emisor, ninguna promediada):",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~50 % hoy, desde 26 % hace dos años",
+  "locus": "intel/market.md:9886",
+  "canal": "TABLA",
+  "sujeto": "🥇 viajeros EMEA que usan AI para planificar — DOS PUNTOS",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~50.000 m usd/año",
+  "locus": "intel/market.md:1473",
+  "canal": "PROSA",
+  "sujeto": "de EE.UU. gastan",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~60 %",
+  "locus": "intel/market.md:14110",
+  "canal": "PROSA",
+  "sujeto": "citando una encuesta de Booking.com del año anterior);",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~60 % en plano",
+  "locus": "intel/market.md:23220",
+  "canal": "PROSA",
+  "sujeto": "tiene 1.288 repositorios bajo gbfs (de los cuales",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~63 %",
+  "locus": "intel/market.md:10217",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~63 % probable en el próximo viaje",
+  "locus": "intel/market.md:32818",
+  "canal": "PROSA",
+  "sujeto": "97 % con intención; Agoda",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~63 % probable para el próximo viaje",
+  "locus": "intel/market.md:30176",
+  "canal": "PROSA",
+  "sujeto": "Agoda,",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~64 %",
+  "locus": "intel/market.md:10359",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~70 %",
+  "locus": "intel/market.md:30110",
+  "canal": "TABLA",
+  "sujeto": "70 % en LATAM y APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~763 m usd",
+  "locus": "intel/market.md:12854",
+  "canal": "PROSA",
+  "sujeto": "el regulador chino multó a Trip.com Group con",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~79 %",
+  "locus": "intel/market.md:23714",
+  "canal": "TABLA",
+  "sujeto": "Adopción empresarial APAC",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~80 % de la cabeza fuera de plano",
+  "locus": "intel/trends.md:16023",
+  "canal": "TABLA",
+  "sujeto": "Certificado europeo de pago",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m usd",
+  "locus": "intel/market.md:19433",
+  "canal": "PROSA",
+  "sujeto": "-",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m usd (2024)",
+  "locus": "intel/market.md:15166",
+  "canal": "PROSA",
+  "sujeto": "Latina de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m usd (2024) a ~372,6 m usd (2029)",
+  "locus": "intel/market.md:15765",
+  "canal": "PROSA",
+  "sujeto": "de la 106, sin cifra nueva: proyeccion de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m usd (2024) → ~372,6 m usd (2029)",
+  "locus": "intel/market.md:18854",
+  "canal": "TABLA",
+  "sujeto": "Mercado de IA en turismo en LATAM",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m usd en 2024",
+  "locus": "intel/market.md:15190",
+  "canal": "PROSA",
+  "sujeto": "de AI in tourism de América Latina en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m usd → ~372,6 m usd",
+  "locus": "intel/market.md:22915",
+  "canal": "TABLA",
+  "sujeto": "IA en turismo, LATAM 2024 → 2029",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m$ (2024)",
+  "locus": "intel/market.md:15380",
+  "canal": "PROSA",
+  "sujeto": "en turismo de la región se estima en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m$ (2024) a ~372,6 m$ (2029), 25,9% cagr",
+  "locus": "intel/market.md:18341",
+  "canal": "PROSA",
+  "sujeto": "en turismo se proyecta de",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m$ (2024) hacia ~372,6 m$ (2029)",
+  "locus": "intel/market.md:19709",
+  "canal": "PROSA",
+  "sujeto": "América Latina en",
+  "vacio": false,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m$ (2024) → ~372,6 m$ (2029), 25,9% cagr",
+  "locus": "agents/trending.md:8030",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m$ en 2024",
+  "locus": "intel/market.md:15125",
+  "canal": "PROSA",
+  "sujeto": "",
+  "vacio": true,
+  "degenerado": false
+ },
+ {
+  "entidad": "~93,7 m$ → ~372,6 m$ (2024→2029)",
+  "locus": "intel/market.md:19747",
+  "canal": "PROSA",
+  "sujeto": "Mercado, con su salvedad declarada:",
+  "vacio": false,
+  "degenerado": false
+ }
+]

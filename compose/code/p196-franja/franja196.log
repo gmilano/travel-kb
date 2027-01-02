@@ -1,0 +1,30 @@
+cuerpos a leer: 651   repositorios tras repo(): 571
+ficheros LEIDOS: 651  == 651  OK (195-D4 evitado: sin grep --include)
+CTL+ OK: los 3 positivos casan su marca (SauloCruz_TipPool__LICENSE, cotletdev_omio-api-mcp-server, n8n-io_n8n__LICENSE.md)
+CTL- : «0chu0_Triply-travel-planner__master__pyproject.toml» no casa ninguna marca -> True
+
+=== 196-P5 ===
+REPOSITORIOS EN LA FRANJA: 12   <-- NUMERADOR QUE PUNTUA  (denominador 571)
+
+reparto por marca (193-D6):
+   Elastic License      3 repositorios  ( 25.0 % de la franja)   [4 cuerpos]
+   Sustainable Use      1 repositorios  (  8.3 % de la franja)   [1 cuerpos]
+   Business Source      0 repositorios  (  0.0 % de la franja)   [0 cuerpos]
+   Commons Clause       0 repositorios  (  0.0 % de la franja)   [0 cuerpos]
+   PolyForm             9 repositorios  ( 75.0 % de la franja)   [11 cuerpos]
+
+--- la franja, uno a uno ---
+   CarregaErvilhas_nap-dashboard                            PolyForm
+   Jxck-S_plane-notify                                      Elastic License,PolyForm
+   MikkoParkkola_trvl                                       PolyForm
+   SauloCruz_TipPool                                        Elastic License
+   cotletdev_omio-api-mcp-server                            Elastic License
+   ianTPE__tetra-unfold                                     PolyForm
+   ianTPE_tetra-unfold                                      PolyForm
+   jeangnc_us-visa-bot                                      PolyForm
+   majidkabir_Carbonara                                     PolyForm
+   majidkabir_Sootcase                                      PolyForm
+   mater1996_travel-planning                                PolyForm
+   n8n-io_n8n                                               Sustainable Use
+
+FIN n=651

@@ -13,6 +13,84 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 196: ✅ **La franja *source-available* es de 12 filas y el 75 % es PolyForm; y el des-duplicado de 571 «repositorios» de la 195 cuenta a `odoo/odoo` CUATRO veces porque los prefijos de control de un instrumento entraron al corpus como nombres de repositorio**
+
+> **Serie de ruido #498.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.
+> Cota `196-P4` ✅ **ACIERTO en 3 de 651** (pedía `[3,30]` miembros que no son repositorios) — **en el
+> borde EXACTO de la pierna baja, y eso se dice antes que el veredicto.**
+> Cota `196-P5` ✅ **ACIERTO en 12** (pedía `[3,20]` repositorios en la franja).
+
+### `196-P5` — La franja, con su reparto por marca
+
+Barrido de los **651 cuerpos** (denominador **571 repositorios** tras `repo()`) por cinco marcas.
+**Sin `grep --include` detrás de directorios** (`195-D4` evitado por diseño): se itera sobre las rutas
+que `poblacion196.tsv` ya resolvió y **el recuento de ficheros leídos se comprueba contra 651 antes de
+leer el veredicto** (`Patrón 516`).
+
+| Marca | Repositorios | % de la franja | Cuerpos |
+|---|---|---|---|
+| **PolyForm** | **9** | **75,0 % — pasa del 50 %, y por eso va en el titular** | 11 |
+| **Elastic License** | 3 | 25,0 % | 4 |
+| **Sustainable Use** | 1 | 8,3 % | 1 |
+| **Business Source** | **0** | 0,0 % | 0 |
+| **Commons Clause** | **0** | 0,0 % | 0 |
+
+**La franja, uno a uno:** `CarregaErvilhas/nap-dashboard`, `Jxck-S/plane-notify` (ELv2 **y** PolyForm),
+`MikkoParkkola/trvl`, `SauloCruz/TipPool`, `cotletdev/omio-api-mcp-server`, `ianTPE/tetra-unfold`,
+`jeangnc/us-visa-bot`, `majidkabir/Carbonara`, `majidkabir/Sootcase`, `mater1996/travel-planning`,
+`n8n-io/n8n`.
+
+🔴 **Los dos ceros están auditados antes de publicarse, como manda `Patrón 516`:** los dos regex casan
+un positivo **escrito a mano** (`Business Source License 1.1`, `"Commons Clause" License Condition v1.0`)
+y **rechazan** un MIT en la misma corrida; y **ningún cuerpo del corpus menciona esas dos marcas** bajo
+`grep -i` directo. ⇒ **El cero es del CORPUS, no del instrumento.**
+🔴 **Y una corrección a mi propio recuento:** `ianTPE__tetra-unfold` y `ianTPE_tetra-unfold` son **el
+mismo repositorio** bajo las dos convenciones de nombre del corpus (familia de `89-D4` de `retail`)
+⇒ **11 repositorios distintos, no 12.** **El veredicto no se mueve: 11 y 12 caen dentro de `[3,20]`.**
+
+### 🔴🔴 `196-P4` y lo que destapó: el corpus contiene el ANDAMIAJE de sus propios instrumentos
+
+El número que puntúa es **3 de 651**: `t2`, `tmp` (sin separador ⇒ no son pares `owner/repo`) y
+`yealexchen_flyai` (par declarado inexistente). **Salió en el borde exacto de la pierna baja**, que
+decía *«= 2 ⇒ los ficheros de scratch son un accidente aislado, no una clase»*. **Con 3, la cota acierta
+por un miembro.** ⚖️ **Honestamente: el intervalo casi falla por abajo, y la clase real no la delimita
+la regla sellada.**
+
+**Porque al auditar los 31 AMBIGUOS que la regla dejó fuera** (`89-D7`: la ambigüedad de forma no se
+decide por forma, se publica) **aparece lo que la regla no podía ver:**
+
+| Miembro del corpus | Qué es | De dónde salió |
+|---|---|---|
+| `CTRL_odoo_odoo__20.0__LICENSE` | **control positivo** de un instrumento | `p155-caja-y-cabecera/cuerpos155` |
+| `CTRL_valhalla_valhalla__master__LICENSE.md` | **control positivo** | ídem |
+| `CTRL_OpenCPN_OpenCPN__master__data_license.txt` | **control positivo** | ídem |
+| `ARB_odoo_odoo__master__README.md` | **caso de arbitraje** | ídem |
+| `ARB_nvaccess_nvda__master__readme.md` | **caso de arbitraje** | ídem |
+| `t2`, `tmp` | **ficheros temporales** | `p187-canales/cuerpos` |
+
+⇒ **7 miembros del corpus no son cuerpos de terceros: son el andamiaje de los instrumentos**, recogidos
+porque el enumerador toma todo lo que vive en un directorio `cuerpos*`. 🔑 **Esto NO es el número que
+puntúa y se dice: el sellado mide `NO_REPOSITORIO` por la forma del nombre, y `CTRL_odoo_odoo` SÍ tiene
+forma de par.** **Se publica aparte para no mover la portería.**
+
+### La factura sobre un número que la 195 publicó
+
+`195-P5` midió **571 repositorios distintos** tras des-duplicar los 651. Los prefijos de control **no
+los colapsa `repo()`**, así que en `dedup651_195.tsv` conviven:
+
+| Filas de `dedup651_195.tsv` | Repositorio real |
+|---|---|
+| `odoo_odoo`, `odoo_odoo__20.0`, `ARB_odoo_odoo`, `CTRL_odoo_odoo__20.0` | **`odoo/odoo` — contado 4 veces** |
+| `valhalla_valhalla`, `CTRL_valhalla_valhalla` | `valhalla/valhalla` — 2 veces |
+| `OpenCPN_OpenCPN`, `CTRL_OpenCPN_OpenCPN` | `OpenCPN/OpenCPN` — 2 veces |
+| `nvaccess_nvda`, `ARB_nvaccess_nvda` | `nvaccess/nvda` — 2 veces |
+| `t2`, `tmp` | ningún repositorio |
+
+⇒ **571 está inflado en al menos 8: el valor defendible es ≤ 563.** **Mismo alcance, misma unidad y
+mismas exclusiones que `195-P5`** (`Patrón 509`), **así que esto SÍ es una corrección del mismo número
+y no una serie temporal distinta** — al revés que la comparativa con las 4 filas `404_ALMACENADO` de
+`195-P3`, **que mide CONTENIDO donde ésta mide PROCEDENCIA y por eso no se comparan.**
+
 ## 2027-01-02 — pasada 195: ✅ **Los 22 pares heredados son renombrados los 22 — y un filtro anti-ruido que rechaza por PREFIJO estuvo a punto de publicar un cero sobre un nombre citado 14 veces**
 
 > **Serie de ruido #490.** Cota `195-P4` ✅ **ACIERTO en 0** (pedía `[0,3]` NO renombrados).

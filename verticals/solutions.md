@@ -8534,3 +8534,52 @@ resultado como servicio.** **ELv2 y SUL conceden para construir y niegan exactam
 las tres estaba marcada como tal en este catálogo antes de hoy** — **la ODbL sí, pero sólo como
 obligación sobre el DATO de OpenStreetMap** (`repos/foundations.md`, celda de `graphhopper`), **no como
 familia de licencia de un repositorio.** ⇒ `Patrón 514`.
+
+## Pasada 196 (2027-01-02) — el ERP/CRM de viaje permisivo, SÉPTIMA pasada: sigue sin existir, y la franja *source-available* ya tiene tamaño medido
+
+> **Serie de ruido #499.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.
+> **No hay cota sobre el vertical: la consulta mandada es categórica, no numérica** (`192-D3`).
+
+### La consulta mandada, corrida entera, y lo que devuelve
+
+`open source platform travel ERP CRM MIT Apache`, año **calculado** (2027):
+
+| Candidato devuelto | Licencia | Veredicto para un estudio |
+|---|---|---|
+| **Icaro** (SourceForge) — gestión para agencias y turoperadores | **GPLv2** | 🔴 copyleft: no sirve de base propietaria |
+| **ERPNext** | **GPL-3.0** | 🔴 copyleft; genérico, no de viaje |
+| **Travilo** (SourceForge) — reservas, ticketing, finanzas, B2B, visados, CRM | **no declarada en la ficha** | ⚠️ sin concesión legible ⇒ no se cataloga |
+| **travelcrm** (PyPI) — CRM para agencias | **no declarada en la ficha** | ⚠️ ídem |
+| **PHPTravels** — «scripts open source» de gestión y CRM de viaje | MIT/GPL/Apache **según su propia página de marketing** | 🔴 **página de VENDEDOR con nivel comercial de pago al lado**; no es una concesión verificable |
+
+⇒ **Séptima pasada consecutiva con el mismo resultado: no existe un ERP/CRM vertical de viaje bajo
+licencia permisiva.** **El camino sigue siendo ERP genérico permisivo + módulos**, y **el cero se
+escribe en vez de rellenar el mínimo de 5** (nominación 6 de la 195, respetada).
+
+### Lo que esta pasada SÍ añade al vertical: la franja *source-available*, con tamaño
+
+`Patrón 514` decía que *«concede»* y *«es open source»* son preguntas distintas. Hasta hoy tenía **tres**
+ejemplos. `196-P5` barrió los **651 cuerpos** (571 repositorios) y la franja resulta ser de
+**11 repositorios distintos** (12 filas antes de corregir un doble de convención de nombre):
+
+| Marca | Repositorios | Qué le niega al cliente |
+|---|---|---|
+| **PolyForm** (`-Noncommercial`) | **9** | **el uso comercial**: el caso más común de la franja, con diferencia |
+| **Elastic License 2.0** | 3 | **ofrecer el software como servicio gestionado** |
+| **Sustainable Use License** (n8n) | 1 | ídem, con alcance por directorio |
+| Business Source · Commons Clause | **0** | — (cero auditado: ningún cuerpo del corpus las menciona) |
+
+⚖️ **La lectura de estudio, que es el motivo por el que esto vive en `verticals/` y no sólo en
+`repos/`:** **la franja no se elige, se hereda.** Si un encargo arranca de `n8n-io/n8n` como orquestador
+—que es una elección razonable y frecuente— **el entregable no se puede operar como servicio gestionado
+para el cliente final sin licencia comercial**, y eso no aparece en ninguna insignia del README. **Y
+`PolyForm-Noncommercial` al 75 % de la franja significa que lo típico aquí no es «copyleft molesto»:
+es «no puedes cobrar por ello».**
+🔑 **Y lo que hay que decir, porque contradice lo que esta misma pasada iba a escribir:** se comprobó
+**antes de publicar** (`Patrón 508`) si los 11 tenían fila de catálogo sin marcar, para dejarlo como
+deuda nombrada. **No la tienen: los 11 YA llevan la marca de franja en filas de catálogo, entre 2 y 8
+filas cada uno.** ⇒ 🔴 **La nominación 5 de la 195 estaba contestada DOS VECES** —
+`compose/code/p182-entrada/adjudica182.tsv` ya adjudicó **9 repositorios a mano** en la pasada 182,
+**y el catálogo ya estaba marcado**— y aun así pedía *«entre 3 y 20 repositorios en la franja»*.
+⚖️ **El borrador de esta sección afirmaba lo contrario y el `grep` previo lo corrigió.** **Es la
+tercera vez en esta pasada que el hábito de consultar antes de escribir cambia una frase ya redactada.**

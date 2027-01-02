@@ -26402,3 +26402,91 @@ que más se mira.
 y no lo son (693 cadenas así en el contenido). **Lo que no vale es rechazar por PREFIJO lo que sólo es
 ruido cuando es el TOKEN ENTERO.** **Es `89-D6` (`[^\n]` leído como «cualquier char menos salto») en otra
 costura: una clase de caracteres sin anclar dice algo distinto de lo que uno lee.**
+
+## Patrón 518 — Un `fichero:línea` se verifica por EXISTENCIA y no por CONTENIDO; en un fichero que PREPENDE la existencia siempre es cierta y el contenido siempre está mal
+
+> **Pasada 196.** **Serie de ruido #502.** Medido sobre las 5.081 entradas de `entidades195.tsv`:
+> **722 loci (14,2 %) no contienen la entidad que citan.**
+
+**El enunciado.** Una referencia `fichero:línea` se da por buena cuando la ruta existe y la línea está
+dentro del rango. **Las dos comprobaciones son ciegas a lo único que importa: que esa línea CONTENGA lo
+que la referencia dice.** En un fichero que crece por el final, las dos cosas coinciden casi siempre.
+**En un fichero que crece por ARRIBA, divergen de golpe y para siempre.**
+
+**La evidencia.**
+
+| Fichero | Loci rotos | Convención | Desfase modal | Líneas que antepuso la 195 |
+|---|---|---|---|---|
+| `agents/trending.md` | **400** | PREPENDE | **+73** (390 de 400) | **73** |
+| `repos/trending.md` | **322** | PREPENDE | **+72** (314 de 322) | **72** |
+| los otros seis | **0** | apendan | — | — |
+
+**El desfase es, línea a línea, lo que la pasada anterior antepuso.** Caso cerrado con `sed -n`:
+`195-P1` publicó `C9 → agents/trending.md:1085`; esa línea habla de otra cosa y **AIDA está en la 1158**
+(= 1085 + 73). **El `C10` de la misma tabla, sobre `intel/trends.md`, es correcto.**
+
+**Por qué ninguna regla de esta KB lo impedía.** `184-D1` manda comprobar con `ls` toda ruta declarada.
+El constructor de la 195 **abortaba si una línea faltaba**. **Se cumplieron las dos.** Y `195-P1` cerró
+**10 de 10** con un locus roto dentro de su propia tabla de evidencia.
+
+🔴 **Frontera derecha.** **El número de línea no es inútil y no hay que quitarlo:** en los **seis**
+ficheros que apendan es exacto (0 rotos de 4.359), y **en los dos que prependen el error es
+RECUPERABLE** porque el desfase es una constante conocida —las líneas antepuestas, que `git diff
+--numstat` da—, de modo que los 722 se pueden arreglar sumando, no re-enumerando. **Lo que no vale es
+tratar «la línea existe» como «la cita es correcta»**: para eso hace falta **un ancla de texto**, que es
+lo único que no caduca cuando el fichero crece por arriba.
+
+## Patrón 519 — Un índice de entidades sin POLARIDAD cuenta igual la cita que afirma y la que refuta, y entonces lo más citado puede ser lo que ya desmentiste
+
+> **Pasada 196, `196-P3`.** **12 de los 50 SLUG más citados no son entidades de dominio.**
+
+**El enunciado.** Un índice construido contando apariciones ordena por **volumen de mención**, no por
+**valor**. Una KB que hace bien su trabajo **escribe mucho sobre lo que refuta**: un desmentido caro
+deja más rastro que un acierto barato. **El resultado es que el índice pone arriba justo lo que la KB
+pasó más esfuerzo en desmentir.**
+
+**La evidencia.**
+
+| Posición | Entidad | Citas | Qué es |
+|---|---|---|---|
+| 1 | `search/repositories` | **662** | un **endpoint del API**, capturado por la forma `algo/algo` |
+| 2 | `main/license` | 273 | un **fragmento de URL** `raw` |
+| **3** | **`yealexchen/flyai`** | **259** | 🔴 **un repositorio que NO EXISTE**, citado como advertencia |
+| 16 | `alibaba-flyai/flyai` | **97** | el repositorio **real** de esa familia |
+
+**Ocho de los doce (66,7 %) ni siquiera son nombres de repositorio** — familia de `89-D7` de `retail`
+(*«`owner/repo` y `dir/fichero.tsv` son LA MISMA FORMA»*), aquí sobre rutas de red y metavariables
+(`owner/repo`, `erp/crm`, `origin/main`, `p161/p162`).
+
+🔴 **Frontera derecha.** **El recuento sin polaridad sigue sirviendo para LOCALIZAR** —encontró los 10 de
+10 de `195-P1` y cazó **11 de 11** repositorios del canal mandado— **y no hay que sustituirlo.** Lo que
+**no** puede hacer es **ordenar por importancia ni alimentar un superlativo**: *«el slug más citado del
+catálogo»* es una frase sin contenido hasta que la polaridad exista. **Y el remedio no es el canal
+obvio: marcar por co-ocurrencia de línea con «NO EXISTE» tiene precisión medida de 1 de 18** (`196-D2`).
+
+## Patrón 520 — `SIN ENTRADA` no es ausencia: es desacuerdo de redacción, y por eso fabrica NOVEDAD igual que un filtro mal anclado fabrica CEROS
+
+> **Pasada 196, `196-D3`.** **19 de 20 hechos candidatos ya estaban en la KB; el que casi se declara
+> nuevo lo era sólo para mis palabras.**
+
+**El enunciado.** El hábito de `Patrón 508` —consultar el índice antes de escribir— **sólo es tan bueno
+como la redacción de la consulta**. Una sonda escrita con las palabras de quien busca, y no con las del
+fichero, devuelve `SIN ENTRADA` sobre algo que está escrito. **Y `SIN ENTRADA` se lee como «esto es
+nuevo», que es la conclusión más cara que puede sacar una pasada.**
+
+**La evidencia.** La predicción agente-a-agente de Skift se sondeó con **tres** redacciones —*«su propia
+IA»*, *«agente del viajero negocie»*, *«agent-to-agent»*— y **las tres dieron `SIN ENTRADA`**. Está en
+`intel/market.md:34346` como *«la IA del viajero **negocie con la suya**»* **y `repos/foundations.md:13972`
+ya la cita explícitamente como descarte de una pasada anterior.** La encontró una cuarta sonda por la
+palabra suelta **`negocie`**.
+
+**Es `195-D5` por la puerta contraria.** Allí `re.match(r'\d+')` sin anclar descartaba owners que
+empiezan por dígito **y el descarte era indistinguible de «ese nombre no se cita nunca»**. Aquí la sonda
+es demasiado específica **y el fallo es indistinguible de «ese hecho es nuevo»**. **En los dos casos el
+artefacto del instrumento tiene exactamente la forma del dato que se buscaba.**
+
+🔴 **Frontera derecha, y es una frontera de TIPO, no de grado.** Para **nombres propios** la coincidencia
+exacta basta y es excelente: los **11 de 11** repositorios del canal mandado se cazaron así, porque un
+slug **tiene clave canónica**. Para **afirmaciones en prosa** no la hay, y el mismo `grep` falló **1 de
+20**. ⇒ **La regla operativa no es «sonda más»: es «sonda por el nombre propio cuando lo haya, y por
+≥ 3 redacciones cuando lo que busques sea una afirmación».**

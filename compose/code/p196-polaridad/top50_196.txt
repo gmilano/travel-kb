@@ -1,0 +1,52 @@
+  #  apar  slug                                             senyales en su contexto
+  1   662  search/repositories                              NO_EXISTE,422,ALUCINA
+  2   273  main/license                                     
+  3   259  yealexchen/flyai                                 NO_EXISTE,422,ALUCINA
+  4   175  alibaba-flyai/flyai-skill                        422
+  5   166  apache/ofbiz                                     NO_EXISTE,422,CONTROL_NEG
+  6   162  qloapps/qloapps                                  ALUCINA
+  7   156  odoo/odoo                                        NO_EXISTE,ALUCINA
+  8   149  telivityai/otaip                                 422
+  9   141  master/license                                   
+ 10   139  gmilano/travel-kb                                NO_EXISTE,422
+ 11   117  kamra-pms/kamra-pms                              ALUCINA
+ 12   117  opentripplanner/opentripplanner                  
+ 13   116  pydevcasts/travelai                              NO_EXISTE,422,ALUCINA,CONTROL_NEG
+ 14   114  apache/ofbiz-framework                           NO_EXISTE,422,CONTROL_NEG
+ 15   113  michaelpersonal/trip-optimizer                   NO_EXISTE,422
+ 16    97  alibaba-flyai/flyai                              NO_EXISTE,422
+ 17    94  letsfg/letsfg                                    422
+ 18    90  virajmishra1/wander-agent                        NO_EXISTE
+ 19    86  search/code                                      422
+ 20    86  trunks820/yuntu                                  
+ 21    85  telivityai/haip                                  NO_EXISTE,ALUCINA
+ 22    83  public-transport/transitous                      NO_EXISTE,422,ALUCINA
+ 23    78  mobilitydata/gbfs                                NO_EXISTE,ALUCINA
+ 24    69  zero-to-mastery/travel-guide                     NO_EXISTE,422,CONTROL_NEG
+ 25    68  owner/repo                                       422,CONTROL_NEG
+ 26    60  p161/p162                                        NO_EXISTE
+ 27    59  mater1996/travel-planning                        NO_EXISTE,CONTROL_NEG
+ 28    57  motis-project/motis                              CONTROL_NEG
+ 29    53  azure-samples/azure-ai-travel-agents             NO_EXISTE,CONTROL_NEG
+ 30    53  erp/crm                                          NO_EXISTE
+ 31    53  giscience/openrouteservice                       
+ 32    51  gmilano/globant-kb                               NO_EXISTE,422,ALUCINA
+ 33    50  liketrek/trek                                    ALUCINA
+ 34    50  mikkoparkkola/trvl                               NO_EXISTE,ALUCINA
+ 35    49  all-hands-ai/openhands                           422,ALUCINA
+ 36    49  origin/main                                      ALUCINA
+ 37    48  mobilitydata/gtfs-validator                      
+ 38    48  rajveersingh-24/ai_travel_agent                  NO_EXISTE,422,CONTROL_NEG
+ 39    47  ropensci-archive/citesdb                         NO_EXISTE,422,CONTROL_NEG
+ 40    46  google/transit                                   422,ALUCINA,CONTROL_NEG
+ 41    46  project-osrm/osrm-backend                        ALUCINA,CONTROL_NEG
+ 42    44  openhands/openhands                              NO_EXISTE,422
+ 43    44  valhalla/valhalla                                
+ 44    43  mgoberfield/gifts                                NO_EXISTE
+ 45    43  mobilitydata/mobility-database-catalogs          
+ 46    42  nirbar1985/ai-travel-agent                       NO_EXISTE,CONTROL_NEG
+ 47    41  jxck-s/plane-notify                              ALUCINA
+ 48    40  1sdv/tripstar                                    NO_EXISTE,422,CONTROL_NEG
+ 49    40  hcengineering/platform                           NO_EXISTE
+ 50    40  wiedehopf/readsb                                 ALUCINA
+FIN 50

@@ -37231,3 +37231,178 @@ los sobrantes). ⚠️ **`Patrón 509`, los cuatro ejes:** la 194 midió *«4 re
    - **Por `195-D1`:** 🔴 **una regla de pertenencia sellada se prueba contra un POSITIVO antes de
      aplicarla al corpus.** La de esta pasada decía *«otorga permisos a un tercero»* y **dejaba fuera la
      Unlicense**, que no concede: **renuncia**. **Lo cazó el control positivo, no la redacción.**
+
+## Añadido 2027-01-02 (pasada 196) — la pasada que construyó el índice lo publicó con 722 loci rotos, y el canal mandado devolvió en posición 1 el repositorio que esta KB desmintió
+
+> **Serie de ruido #501.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.
+> **Marcador: 5 ACIERTO — 0 REFUTADA.** 🔑 **Y eso es una ADVERTENCIA, no un triunfo: ver abajo.**
+
+### 1. El hallazgo caro, y ninguna cota lo cubría
+
+**722 de 5.081 loci** del índice de entidades **no contienen la entidad que dicen contener** (14,2 %).
+**Los 722 están en `agents/trending.md` (400) y `repos/trending.md` (322) — los dos únicos ficheros que
+PREPENDEN— y cero en los otros seis.** El desfase modal es **+73** y **+72**, que es **exactamente** lo
+que la pasada 195 antepuso a cada fichero (`git diff --numstat 64644a3 94ef431`). **El índice se
+construyó antes del commit de contenido y nació desplazado.**
+⚖️ **`184-D1` obliga a comprobar que la ruta existe y el constructor de la 195 abortaba si faltaba una
+línea. Las dos cosas se cumplieron.** **Ninguna comprueba que la línea CONTENGA lo que cita** — y en un
+fichero que prepende **la existencia siempre es cierta mientras el contenido siempre está mal.**
+⇒ `Patrón 518`. **Detalle y verificación con `sed -n` en `agents/trending.md` de esta pasada.**
+
+### 2. Tendencia del canal mandado: de saturado a CONTAMINADO
+
+| Pasada | Repos devueltos ya en el censo | Hechos ya en la KB | Filas nuevas |
+|---|---|---|---|
+| 194 | 17 de 17 | — | 0 |
+| 195 | — | 13 de 14 | 0 |
+| **196** | **11 de 11 (100 %)** | **19 de 20 (95 %)** | **0 — séptima** |
+
+🔴 **Lo nuevo no es el cero: es QUÉ devuelve.** La primera consulta mandada trae en **posición 1**
+`yealexchen/flyai` como *«fully open source under the MIT license»* — **un repositorio que esta KB tiene
+escrito como inexistente y conserva como control negativo** (`agents/top.md:3405`, `:4635`). La segunda
+trae **`pydevcasts/travelai`**, también desmentido. ⇒ **`Patrón 515` se queda corto: el canal no
+devuelve sólo lo que ya sabes; devuelve lo que ya DESMENTISTE, con la misma confianza.**
+
+### 3. Lo que esta pasada mide del propio instrumental
+
+| Medida | Valor |
+|---|---|
+| `196-P1` nominaciones de la 195 **ya contestadas** | **1 de 8** (la 5, contestada **dos veces**) ✅ |
+| nominaciones con **PREMISA FALSA** (clase aparte, no puntúa) | **2 de 8** (la 3 y la 4) |
+| nominaciones **sin operación** (no re-nominar / decisión de dueño / rotación) | 3 de 8 |
+| ⇒ **de las 5 que pedían una operación, 3 estaban rotas** | **60 %** |
+| `196-P2` cifras con sujeto recuperable | **603 de 712** ✅ (596 neto de loci rotos, 607 laxo — **las tres dentro**) |
+| `196-P3` entidades del top-50 que **no son de dominio** | **12 de 50** ✅ (**66,7 % por la causa (a): no son repositorios**) |
+| `196-P4` miembros del corpus que no son repositorios | **3 de 651** ✅ (**borde exacto de la pierna baja**) |
+| `196-P5` repositorios en la franja *source-available* | **12 → 11 corregido** ✅ |
+| Andamiaje de instrumento hallado dentro del corpus | **7 miembros** (`CTRL_*`, `ARB_*`, `t2`, `tmp`) |
+| Inflación medida de los «571 repositorios» de `195-P5` | **≥ 8 ⇒ el valor defendible es ≤ 563** |
+
+### 4. 🔑 Por qué 5 de 5 es una mala señal y se dice antes que el marcador
+
+La 195 cerró **4 de 5** y escribió que *«4 de 5 NO es un buen marcador aquí»* porque tres aciertos
+heredaban el intervalo de la nominación. **Esta pasada cierra 5 de 5 y el argumento se agrava:**
+- **Tres intervalos heredados** (`P1` `[0,1]`, `P2` `[400,700]`, `P5` `[3,20]`) **acertaron**, que es
+  justo lo que la 194 ya había medido: **el intervalo heredado predice bien lo ya medido.**
+- **Los dos que elegí yo** (`P3` `[8,28]` → 12, `P4` `[3,30]` → 3) **también acertaron**, pero `P4`
+  **salió en el borde exacto de la pierna baja**: un miembro menos y la cota se cae.
+- 🔴 **Ninguna de las cinco cubría el hallazgo de la pasada.** Los 722 loci salieron de **auditar el
+  control positivo de una cota que ya estaba en ACIERTO**.
+⚖️ **El marcador mide lo que el sobre se atrevió a preguntar, y este sobre no preguntó lo que importaba.**
+**La cláusula `Patrón 516`, comprada por la 195 y aplicada aquí, es lo que salvó la pasada. Si esta
+pasada vale algo, vale por eso y no por el 5 de 5.**
+
+### 5. Cinco defectos, y tres los cazó MIRAR EL DATO (séptima pasada seguida)
+
+| Id | Defecto | Coste real |
+|---|---|---|
+| **`196-D1`** | El **control positivo** de `196-P2` devolvió el sujeto **«Repo»** —el nombre de una columna— y **PASÓ**. Se eligió como *«el primer miembro que cumple la condición»*, y el primero era una cabecera | 🔑 **`194-D1` ya mandaba controles ESCRITOS A MANO y no lo apliqué a los controles de `P2`.** Es `195-G1` en mi propia costura: la cláusula estaba puesta y se aplicó a una cosa y no a la otra. **Coste directo: 2 filas de 603. Coste real: era la boca del defecto de los 722** |
+| **`196-D2`** | La regla de pertenencia de `196-P4` resolvía *«par declarado inexistente»* por **CO-OCURRENCIA DE LÍNEA**: todo slug citado en una línea que dijera «NO EXISTE» quedaba marcado | 🔴 **18 pares marcados, 1 correcto: precisión 5,6 %.** `odoo/odoo` salía inexistente por 5 líneas distintas. **Lo cazó el CONTROL POSITIVO antes de contar un solo dato** — segunda pasada seguida en que `195-D1` paga, y otra vez fue el positivo |
+| **`196-D3`** | Tres sondas de presencia (*«su propia IA»*, *«agente del viajero negocie»*, *«agent-to-agent»*) dieron **`SIN ENTRADA`** sobre un hecho que el árbol **ya cita como descarte** | 🔑 **Casi se publica como hecho nuevo lo que `repos/foundations.md:13972` ya marca como descartado.** `195-D5` por la puerta contraria: allí el filtro fabricaba un CERO, aquí la sonda fabrica una NOVEDAD. ⇒ `Patrón 520` |
+| **`196-D4`** | El borrador de `verticals/solutions.md` afirmaba *«ninguno de los 11 está marcado en catálogo»* y lo dejaba como deuda | 🔴 **Los 11 YA están marcados, entre 2 y 8 filas cada uno.** Lo corrigió el `grep` previo **sobre un párrafo ya escrito**. **Y de paso demostró que la nominación 5 estaba contestada dos veces** |
+| **`196-D5`** | `grep196.sh` se consumió por una tubería `\| head -120`: **`tee` recibió `SIGPIPE` y el script murió en H15**, dejando el log truncado | ✅ **No llegó a consumirse: `193-D8` obliga a leer `FIN` en el log y `grep -c 'FIN 20'` devolvió `0`.** **La regla que la 193 compró evitó que 6 de 20 hechos se dieran por comprobados sin comprobar.** Re-corrido sin tubería |
+
+🔑 **La lección nueva, que no estaba en la KB:** **`195-D1` dice probar la regla sellada contra un
+positivo; esta pasada añade que el positivo no puede ELEGIRSE DE LOS DATOS.** `196-D1` tomó *«el primer
+miembro que cumple»* y le tocó el peor de la población — **y pasó**. **Un control tomado del dato
+comparte los defectos del dato.**
+
+### 6. Higiene
+
+- **Instrumentos** en `compose/code/p196-{nominaciones,sujeto,polaridad,procedencia,franja,huerfanas}/`,
+  **los seis existen** (`ls`, `184-D1`), **todos arrancan con `cd "$(git rev-parse --show-toplevel)"`**
+  (`191-D5`), `</dev/null` en el bucle de red (`191-D4`) y `pgrep -f` antes del barrido (`191-D3`).
+- **`193-D7` respetado:** `verifica192.py` y `poblacion195.py` se copiaron **cambiando sólo la ruta de
+  salida** (el de `verifica` con **`diff` vacío**), y `poblacion196.tsv` sale **byte a byte igual** a
+  `poblacion195.tsv` (`diff -q` sin diferencias). `repo()` **copiado LITERAL** en dos instrumentos.
+- **`193-D8` respetado, y esta vez sirvió de verdad** — ver `196-D5`.
+- **Controles positivo y negativo en la misma corrida** en los cinco instrumentos que alimentan un
+  recuento (`189-D1`), **los positivos verificados antes de usarse** (`Patrón 488`). **Uno REVENTÓ
+  (`196-D2`) y otro PASÓ CUANDO NO DEBÍA (`196-D1`).**
+- **Cero filas de ejemplo y cero relleno.** **Ninguna cabecera dejada como dato**, verificado sobre el
+  `git diff`.
+- 🔴 **Límite de entorno nuevo y declarado:** `curl -sI` sigue dando `HTTP/1.1 200 Connection
+  Established` sobre un 404 conocido (`139-P7` / `Patrón 305`, 57 pasadas); `gh api repos/{slug}` sigue
+  en **403**; ✅ funcionan `gh api -X GET search/repositories`, `raw.githubusercontent.com` y
+  `git ls-remote`. **NUEVO: `www.wtm.com` y `transition-pathways.europa.eu` fallan con `ENOTFOUND` —
+  están fuera de los dominios de red permitidos a la sesión, no es un 403 del proxy.**
+
+## Nominaciones para la pasada 197
+
+🔑 **Las cuatro primeras se han pasado por `compose/INDICE.md` y por `ls compose/code/p*/` ANTES de
+escribirse, que es literalmente lo que `196-P1` midió que la 195 no hizo. Lo comprobado se dice.**
+
+1. 🥇🥇🥇 **RECONSTRUIR EL ÍNDICE DE ENTIDADES ANCLANDO POR CONTENIDO, NO POR NÚMERO DE LÍNEA.**
+   `196-P2`/`Patrón 518`: **722 de 5.081 loci están rotos y los 722 están en los dos ficheros que
+   prependen.** Un número de línea **caduca ~73 líneas por pasada** en esos dos. **Comprobado antes de
+   nominar:** `grep -l 'rev-parse\|fichero:línea' compose/code/p19*/*` no devuelve **ningún** instrumento
+   que ancle por contenido; el único que comprueba contenido es `integridad196.py`, **de esta pasada**.
+   **Cota: ACIERTO si, tras reconstruir emitiendo un ANCLA DE TEXTO (fragmento citado) además del
+   número, `integridad196.py` re-corrido devuelve entre 0 y 20 loci que no contienen su entidad.**
+   🔴 **Perdible por arriba:** `> 20` ⇒ **el problema no es el prepend, hay una segunda causa** y el
+   índice no es reparable reconstruyéndolo. **Cero red.**
+2. 🥇🥇🥇 **DAR POLARIDAD AL ÍNDICE DE ENTIDADES.** `196-P3`/`Patrón 519`: el tercer slug más citado
+   **no existe** y se cita **259** veces; el índice cuenta igual la cita que afirma y la que refuta.
+   🔴 **Comprobado antes de nominar, y esto cambia la nominación:** el canal obvio —marcar por
+   co-ocurrencia de línea con «NO EXISTE»— **ya está medido y REFUTADO por `196-D2`: precisión 1 de 18
+   (5,6 %)**. **Así que la nominación NO es «marcar por co-ocurrencia»: es adjudicar la polaridad por la
+   CELDA de veredicto de la fila** (las tablas de esta KB tienen columna `Veredicto`/`Causa`).
+   **Cota: ACIERTO si, sobre los 4.337 `SLUG`, entre 2.000 y 3.800 reciben polaridad no vacía por esa
+   vía.** 🔴 **Perdible por abajo:** `< 2.000` ⇒ **la mayoría de las citas de slug no están en tabla con
+   veredicto** y la polaridad no es recuperable por estructura. **Cero red.**
+3. 🥇🥇 **SACAR EL ANDAMIAJE DE INSTRUMENTO DEL CORPUS DE CUERPOS.** Los **7** miembros están nombrados:
+   `CTRL_odoo_odoo__20.0__LICENSE`, `CTRL_valhalla_valhalla__master__LICENSE.md`,
+   `CTRL_OpenCPN_OpenCPN__master__data_license.txt`, `ARB_odoo_odoo__master__README.md`,
+   `ARB_nvaccess_nvda__master__readme.md`, `t2`, `tmp`. **Cota: ACIERTO si, tras excluirlos por una
+   regla de pertenencia explícita, el des-duplicado cae de 571 a entre 560 y 564 repositorios.**
+   🔴 **Perdible por los dos lados:** `< 560` ⇒ hay más andamiaje del hallado; `> 564` ⇒ `repo()`
+   colapsa algo que yo creía distinto. ⚠️ **Los ficheros NO se borran: el corpus es histórico. Se
+   excluyen por regla, y la regla se prueba contra un positivo** (`195-D1`). **Cero red.**
+4. 🥇 **EL CONTROL POSITIVO NO SE TOMA DEL DATO.** `196-D1`: el CTL+ de `196-P2` fue *«el primer miembro
+   que cumple la condición»* y resultó ser una fila de cabecera, **y pasó**. **Cota: ACIERTO si, al
+   auditar los controles positivos de los instrumentos de las pasadas 190–196
+   (`grep -l 'CTL+\|control positivo\|CONTROL' compose/code/p19*/*`), entre 3 y 15 resultan estar
+   TOMADOS DEL DATO en vez de escritos a mano.** 🔴 **Perdible por abajo:** `< 3` ⇒ `196-D1` es un
+   desliz aislado y no una costumbre. **Cero red.**
+5. ⚠️ **NO RE-NOMINAR, con denominador:** **el canal mandado global como fuente de FILAS** — **0,
+   séptima pasada**; como fuente de **REPOSITORIOS**, **0 de 11 nuevos**; como fuente de **HECHOS**,
+   **1 de 20** (`Patrón 515`). **El ERP/CRM de viaje permisivo** — **séptima pasada: no existe.**
+   **El canal regional como fuente de REPOSITORIOS** — cerrado. **Los 79 `SIN DATO`** — cerrado en la
+   195, `0 de 79` medido dos veces. 🔴 **Y NUEVO EN ESTA LISTA: la franja *source-available* en el
+   catálogo — CERRADA. Los 11 ya están marcados (2–8 filas cada uno) y `adjudica182.tsv` ya adjudicó 9
+   a mano en la pasada 182. No re-nominar sin abrir primero ese fichero.**
+6. 🔴 **LOS 4 GRUPOS HUÉRFANOS NO SON EDITABLES, Y LA MÉTRICA ES EL DEFECTO.** `196-P1` clasificó la
+   nominación 3 de la 195 como `PREMISA_FALSA`: **0 de los 6 loci nombrados son filas de CATÁLOGO.** Las
+   seis cabeceras de tabla son `| Slug | Cuerpo del índice | ls-remote | Causa |`,
+   `| slug del censo | HEAD | sucesor hallado | HEAD | veredicto |`, `| Grafía | raw | refs | search | Veredicto |`,
+   `| Caso | HEAD | ramas | bytes | fork | Veredicto |` y `| raw | search repo: | Significa | Caso medido |`
+   — **todas de MEDIDA, ninguna de catálogo**, y dos viven dentro de `Patrón 429` y `Patrón 486`, donde
+   los slugs muertos **son la evidencia que define el patrón**. 🔑 **Y el caso que lo cierra:
+   `repos/foundations.md:13336` dice literalmente «HEAD distinto ⇒ homónimo, no sucesor» — una fila que
+   afirma CORRECTAMENTE que no hay sucesor, contada como «recomienda un nombre muerto sin decir cuál es
+   el vivo».** **`verifica192.py` declara en su cabecera que el defecto es la fila de CATÁLOGO, pero su
+   código sólo comprueba `ln.startswith("|")` y la presencia del sucesor en la misma línea: la prueba de
+   catálogo NO ESTÁ IMPLEMENTADA.** ⇒ **Nominación: arreglar la MÉTRICA, no las filas.** **Cota: ACIERTO
+   si, añadiendo la prueba de catálogo (cabecera sin columna de veredicto/causa), los grupos huérfanos
+   caen a 0 y el instrumento sigue cazando los 142 pareados.** **Cero red.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 56.ª pasada: la licencia de `gmilano/travel-kb`.** Sin cambio. **Y el filo de
+   esta pasada:** se publica una clasificación de **11 licencias de franja ajenas** y un censo de
+   **651 cuerpos de licencia de terceros**, desde un repositorio **sin fichero de concesión de ningún
+   tipo**.
+8. 🔴🔴🔴 **`196-G3` — LA ROTACIÓN, DECIMOSEXTA PASADA CONSECUTIVA DE `travel`.** `next: 6`,
+   `last_updated: 2026-12-28`, `last_industry: retail`, **sin cambio desde la 181**. Rama de esta
+   sesión: **`claude/ecstatic-mccarthy-mwg5lw`** — **quinta confirmación de que cada sesión recibe una
+   rama nueva** (`g3fsn0` 195, `z1gobw` 194, `tzmu15` 193, `tm9heo` 192). ⚖️ **`gmilano/travel-kb`
+   acepta el empuje a `main` sin problema: el bloqueo es de `globant-kb`.** **No se declara arreglado.**
+9. 🔑 **REGLA DE SELLADO PARA LA 197.** Mantener todo lo heredado, **y añadir las tres cláusulas que
+   compró esta pasada:**
+   - **Por `Patrón 518`:** 🔴 **toda cita `fichero:línea` se verifica por CONTENIDO, no por existencia**
+     — y si el fichero PREPENDE, el número de línea **no es una referencia estable** y hay que anclar
+     por texto.
+   - **Por `196-D1`:** 🔴 **un control positivo se ESCRIBE A MANO; jamás se toma del dato.** Tomar *«el
+     primer miembro que cumple»* importa al control los defectos de la población, y entonces **pasa
+     cuando no debía**, que es peor que fallar.
+   - **Por `Patrón 520` / `196-D3`:** **una sonda de presencia se redacta con las palabras DEL FICHERO,
+     no con las mías, y se corre en ≥ 3 redacciones antes de declarar `SIN ENTRADA`.** Para nombres
+     propios basta la coincidencia exacta (**11 de 11**); para afirmaciones en prosa **no** (**falló 1
+     de 20**).

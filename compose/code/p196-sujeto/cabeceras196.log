@@ -1,0 +1,11 @@
+numerador estricto de 196-P2            : 603
+  de ellos, sujeto de una fila CABECERA : 2
+  de ellos, el locus ES un SEPARADOR    : 0
+  numerador con cabeceras descontadas   : 601
+
+cabeceras distintas usadas como sujeto: [('Repo', 1), ('Consulta mandada regional', 1)]
+
+--- ejemplos ---
+  repos/trending.md:5328 cifra=«0,00 %» sujeto=«Repo»
+  repos/trending.md:214 cifra=«43,9 %» sujeto=«Consulta mandada regional»
+FIN

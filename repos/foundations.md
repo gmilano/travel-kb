@@ -13976,3 +13976,67 @@ hechos candidatos** del canal mandado. Los más caros:
 🔑 **Un hecho y sólo uno sobrevivió al `grep`: el techo sancionador del Reglamento (UE) 2024/1689.**
 Ver `intel/market.md` de esta pasada. **1 de 14 es el rendimiento real del canal mandado como fuente de
 INTELIGENCIA, medido por primera vez a nivel de HECHO y no de FILA.**
+
+## Pasada 196 (2027-01-02) — los 20 hechos candidatos pasados por el `grep` del índice: 19 ya estaban, y el que casi se declara nuevo lo era sólo para MI redacción
+
+> **Serie de ruido #497.** Publicada desde `max(máximo local LEÍDO por etiqueta 494) + 1`.
+> 🔴 **NO desde `noise_series_next` (515)** ni desde el campo `travel` (23).
+> Cota `196-P1` ✅ **ACIERTO en 1 de 8** (pedía `[0,1]` nominaciones ya contestadas) — **y el
+> desglose que va al lado dice algo peor que el veredicto.**
+
+### Los descartes, con `fichero:línea`, como manda `193-D3`
+
+**20 hechos candidatos** salidos de las 8 consultas mandadas. **19 ya estaban escritos.** Salida íntegra
+en `compose/code/p196-nominaciones/grep196.txt` (**`FIN 20` leído en el log antes de consumirlo**,
+`193-D8`).
+
+| # | Hecho candidato | Ya estaba en |
+|---|---|---|
+| H1 | Skift: a finales de 2027 una gran compañía dejará que la IA del viajero negocie con la suya | `intel/market.md:34346` · citado ya como descarte en `repos/foundations.md:13972` |
+| H2 | Sólo el **9 %** de las empresas se declara «totalmente preparada» | `intel/market.md:33612`, `:34921` |
+| H4 | Amadeus: **2032** como «año horizonte» | `intel/market.md:33159`, `intel/trends.md:37031` |
+| H5 | Sabre (Niklas Andréen): 2027 es el año del servicio postventa | `intel/market.md:34364` |
+| H6 | **2 de agosto de 2027**: gemelos digitales de destino entran en alto riesgo | `intel/market.md:33197`, `repos/trending.md:346` |
+| H7 | Techo sancionador **35 M€ / 7 %** del volumen global | `intel/market.md:34355`, `:37211` |
+| H8 | EMEA **26 → 41 → 50 %** de viajeros que planifican con IA | `intel/market.md:38144` |
+| H9 | Barreras hoteleras: privacidad **46 %**, coste **42 %**, sistemas heredados **40 %** | `intel/market.md:4856`, `:4927` |
+| H10 | **Accor** despliega el **G3 RMS** de IDeaS | `intel/market.md:5006`, `:5040` |
+| H11 | **Finnair** primer *Native Order* sobre **Nevio** | `verticals/solutions.md:4732`, `intel/market.md:1262` |
+| H12 | **Hyatt**: búsqueda conversacional y app propia en ChatGPT | `intel/market.md:33182` |
+| H13 | **IHG** en conversaciones con **Meta** sobre distribución agéntica | `intel/market.md:33182` |
+| H14 | Expedia APAC: **79 %** de los negocios ya usa IA, **97 %** lo hará | `intel/market.md:10161` |
+| H15 | **HBX Group** como plataforma de ecosistema regional | `intel/market.md:10226` |
+| H16 | **Perú**: primer asistente conversacional oficial de un Estado sudamericano | `repos/foundations.md:13968` (*«ya desde la pasada 119»*), `intel/market.md:15094`, `:29385` |
+| H17 | LATAM alcanzó la **paridad online-offline** | `intel/market.md:33248` |
+| H18/H19/H20 | Reino Unido de toque ligero · hoteles independientes invisibles en las respuestas · Google AI Overviews interceptando al OTA | ya en el fichero, sin fila nueva |
+
+🔑 **El único que sobrevive al `grep`: H3 — *«para 2027, el 66 % de los viajes se reservará en línea»*.**
+**Y se escribe marcado ⚠️ [sin verificar]:** viene de un resumen de prensa sectorial **sin metodología**.
+**1 de 20 es el rendimiento del canal mandado como fuente de INTELIGENCIA esta pasada**, frente a
+**1 de 14** en la 195 (`Patrón 515`).
+
+### 🔴 `196-D3` — El descarte que casi no ocurre: `SIN ENTRADA` no es ausencia, es desacuerdo de redacción
+
+H1 se sondeó con **tres** redacciones —*«su propia IA»*, *«agente del viajero negocie»*,
+*«agent-to-agent»*— y **las tres dieron `SIN ENTRADA`**. El hecho lleva pasadas en el árbol, escrito
+*«la IA del viajero **negocie con la suya**»*, y **hay una línea que ya lo cita como descarte**
+(`repos/foundations.md:13972`). **Lo encontró una cuarta sonda por la palabra suelta `negocie`.**
+⚖️ **Si se publica, esta pasada habría re-anunciado como nuevo un hecho que su propio fichero ya marca
+como descartado** — el fallo exacto que `Patrón 508` existe para evitar, **cometido por el instrumento
+construido para evitarlo**. ⇒ `Patrón 520`. **Es `195-D5` por la puerta contraria:** allí un filtro
+fabricaba un cero sobre un nombre citado 14 veces; aquí una sonda fabrica una NOVEDAD sobre un hecho ya
+escrito. **En los dos casos el artefacto es indistinguible del dato.**
+🔑 **Y la frontera, que explica por qué el otro eje salió limpio:** los **11 de 11** repositorios se
+cazaron con coincidencia **exacta** sobre el nombre propio. **Un slug tiene clave canónica; una
+afirmación en prosa, no.** Por eso el mismo `grep` acierta 11 de 11 en un eje y falla 1 de 20 en el otro.
+
+### Los límites de fuente de esta pasada, declarados
+
+- 🔴 **La fuente primaria europea sigue inalcanzable, y el MODO de fallo ha cambiado:** la 195 recibía
+  **403 del proxy** en `eur-lex.europa.eu`, `digital-strategy.ec.europa.eu` y
+  `artificialintelligenceact.eu`. Esta pasada, `www.wtm.com` y **`transition-pathways.europa.eu`** (que
+  es institucional) fallan con **`ENOTFOUND`: están fuera de los dominios de red permitidos a la
+  sesión**. **Hay que permitirlos en los ajustes de red de la sesión para poder citarlos.**
+- ⚠️ **Por eso el techo sancionador de `35 M€ / 7 %` y la fecha del `2 de agosto de 2027` SIGUEN
+  marcados [sin verificar]**, aunque hoy aparezcan también en una segunda fuente secundaria
+  (el portal de WTM). **Una segunda secundaria no es una primaria y no se asciende el hecho.**

@@ -1,0 +1,3908 @@
+[
+ {
+  "nombre": "0chu0_Triply-travel-planner__master__pyproject.toml",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "0chu0/Triply-travel-planner"
+ },
+ {
+  "nombre": "0lucamarangon-qhse_green-claims-it",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "0lucamarangon-qhse/green-claims-it"
+ },
+ {
+  "nombre": "0lucamarangon-qhse_green-claims-it__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "0lucamarangon-qhse/green-claims-it"
+ },
+ {
+  "nombre": "0lucamarangon-qhse_green-claims-it__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "0lucamarangon-qhse/green-claims-it"
+ },
+ {
+  "nombre": "1sdv_TripStar__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "1sdv/TripStar"
+ },
+ {
+  "nombre": "1sdv_TripStar__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "1sdv/TripStar"
+ },
+ {
+  "nombre": "4Lexsss_mrz-parser-js",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "4Lexsss/mrz-parser-js"
+ },
+ {
+  "nombre": "AK-Homberger_NMEA2000-AIS-Gateway__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "AK-Homberger/NMEA2000-AIS-Gateway"
+ },
+ {
+  "nombre": "ARB_nvaccess_nvda__master__readme.md",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "ARB_nvaccess_nvda"
+ },
+ {
+  "nombre": "ARB_odoo_odoo__master__README.md",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "ARB_odoo_odoo"
+ },
+ {
+  "nombre": "Abrechen2_TravStats__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Abrechen2/TravStats"
+ },
+ {
+  "nombre": "Abrechen2__TravStats__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "Abrechen2/TravStats"
+ },
+ {
+  "nombre": "Aircraft-Turnaround-Operations-Manager_aircraft-turnaround-docs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Aircraft-Turnaround-Operations-Manager/aircraft-turnaround-docs"
+ },
+ {
+  "nombre": "AlanMFortunaR_PNRGOVParser__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "AlanMFortunaR/PNRGOVParser"
+ },
+ {
+  "nombre": "Alevsk_respondent-community__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Alevsk/respondent-community"
+ },
+ {
+  "nombre": "AmadeusITGroup_amadeus-travel-toolkit",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "AmadeusITGroup/amadeus-travel-toolkit"
+ },
+ {
+  "nombre": "AndyQ_NFCPassportReader",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "AndyQ/NFCPassportReader"
+ },
+ {
+  "nombre": "AnswerDotAI_llms-txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "AnswerDotAI/llms-txt"
+ },
+ {
+  "nombre": "Arg0s1080_mrz",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Arg0s1080/mrz"
+ },
+ {
+  "nombre": "AwardTravelFinder_mcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "AwardTravelFinder/mcp"
+ },
+ {
+  "nombre": "BB-Computerteknikk-AS_BCBPSharp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "BB-Computerteknikk-AS/BCBPSharp"
+ },
+ {
+  "nombre": "Bahmni_openmrs-module-bahmniapps__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Bahmni/openmrs-module-bahmniapps"
+ },
+ {
+  "nombre": "BernardLeclerc_ARINC-424",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "BernardLeclerc/ARINC-424"
+ },
+ {
+  "nombre": "BernardLeclerc_ARINC-424__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "BernardLeclerc/ARINC-424"
+ },
+ {
+  "nombre": "BlinkTagInc_node-gtfs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "BlinkTagInc/node-gtfs"
+ },
+ {
+  "nombre": "Boosted-Chat_LFG__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Boosted-Chat/LFG"
+ },
+ {
+  "nombre": "BrasilNFe_brasilnfe-mcp__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "BrasilNFe/brasilnfe-mcp"
+ },
+ {
+  "nombre": "CDOT-CV_Work_Zone",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "CDOT-CV_Work_Zone"
+ },
+ {
+  "nombre": "CIA-Oceanix_GeoTrackNet__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CIA-Oceanix/GeoTrackNet"
+ },
+ {
+  "nombre": "CPLX_flighty-mcp-server",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CPLX/flighty-mcp-server"
+ },
+ {
+  "nombre": "CPLX_flighty-mcp-server__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CPLX/flighty-mcp-server"
+ },
+ {
+  "nombre": "CTRL_OpenCPN_OpenCPN__master__data_license.txt",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "CTRL_OpenCPN_OpenCPN"
+ },
+ {
+  "nombre": "CTRL_odoo_odoo__20.0__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "CTRL_odoo_odoo/20.0"
+ },
+ {
+  "nombre": "CTRL_valhalla_valhalla__master__LICENSE.md",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "CTRL_valhalla_valhalla"
+ },
+ {
+  "nombre": "CUTR-at-USF_GTFS-OSM-Sync__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CUTR-at-USF/GTFS-OSM-Sync"
+ },
+ {
+  "nombre": "CUTR-at-USF_awesome-transit__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CUTR-at-USF/awesome-transit"
+ },
+ {
+  "nombre": "CUTR-at-USF_gtfs-realtime-validator__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CUTR-at-USF/gtfs-realtime-validator"
+ },
+ {
+  "nombre": "CarregaErvilhas_nap-dashboard__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CarregaErvilhas/nap-dashboard"
+ },
+ {
+  "nombre": "Chaim-Gluck_SkiWays",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Chaim-Gluck/SkiWays"
+ },
+ {
+  "nombre": "ClickHouse_adsb.exposed__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ClickHouse/adsb.exposed"
+ },
+ {
+  "nombre": "CodeByYuxuan_japan-travel-planner-ai",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "CodeByYuxuan/japan-travel-planner-ai"
+ },
+ {
+  "nombre": "Codestian_ha-lta",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Codestian/ha-lta"
+ },
+ {
+  "nombre": "DECRUX9812_hermes-plugin-delayclaim",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "DECRUX9812/hermes-plugin-delayclaim"
+ },
+ {
+  "nombre": "Danceiny_gotry",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Danceiny/gotry"
+ },
+ {
+  "nombre": "Distant-Signal_distant-signal__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Distant-Signal/distant-signal"
+ },
+ {
+  "nombre": "Dolibarr_dolibarr__develop__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "Dolibarr_dolibarr/develop"
+ },
+ {
+  "nombre": "DoubleH10_zatca-mcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "DoubleH10/zatca-mcp"
+ },
+ {
+  "nombre": "EMSTrack_EMS-Simulator",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "EMSTrack/EMS-Simulator"
+ },
+ {
+  "nombre": "EUDIPLO_eudiplo__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "EUDIPLO/eudiplo"
+ },
+ {
+  "nombre": "Eginn-33_csca-masterlist-tools",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Eginn-33/csca-masterlist-tools"
+ },
+ {
+  "nombre": "Esri_public-transit-tools",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Esri/public-transit-tools"
+ },
+ {
+  "nombre": "EyeVisionsNL_AIS-catcher-VTS-rijnmond-blok-layer__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer"
+ },
+ {
+  "nombre": "Fankekeke_EVA-2",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Fankekeke/EVA-2"
+ },
+ {
+  "nombre": "Felix-au__SyncZen-Local__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "Felix-au/SyncZen-Local"
+ },
+ {
+  "nombre": "GIScience_openrouteservice",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "GIScience/openrouteservice"
+ },
+ {
+  "nombre": "Graphmasters_nap-roadworks-viewer",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Graphmasters/nap-roadworks-viewer"
+ },
+ {
+  "nombre": "Gustor1_ultimate-travel-agent",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Gustor1/ultimate-travel-agent"
+ },
+ {
+  "nombre": "HL7_davinci-pas__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "HL7/davinci-pas"
+ },
+ {
+  "nombre": "HL7_fhir-ig-publisher__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "HL7/fhir-ig-publisher"
+ },
+ {
+  "nombre": "HL7_fhir-ips__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "HL7/fhir-ips"
+ },
+ {
+  "nombre": "HSLCY_ABSA-BERT-pair",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "HSLCY/ABSA-BERT-pair"
+ },
+ {
+  "nombre": "HSLCY_ABSA-BERT-pair__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "HSLCY/ABSA-BERT-pair"
+ },
+ {
+  "nombre": "Hazrat-Ali9__Hotel-Management-Backend__main__LICENCE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "Hazrat-Ali9/Hotel-Management-Backend"
+ },
+ {
+  "nombre": "Heinkhantphyoe_Trip-Genie",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Heinkhantphyoe/Trip-Genie"
+ },
+ {
+  "nombre": "HemmaBo-se_hemmabo-mcp-server",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "HemmaBo-se/hemmabo-mcp-server"
+ },
+ {
+  "nombre": "HemmaBo-se_hemmabo-mcp-server__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "HemmaBo-se/hemmabo-mcp-server"
+ },
+ {
+  "nombre": "IATA-Cargo_ONE-Record__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "IATA-Cargo/ONE-Record"
+ },
+ {
+  "nombre": "IATA-Cargo_one-record-security-java",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "IATA-Cargo/one-record-security-java"
+ },
+ {
+  "nombre": "IBMa_equal-access",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "IBMa/equal-access"
+ },
+ {
+  "nombre": "IamWarlock_opentravel-crm",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "IamWarlock/opentravel-crm"
+ },
+ {
+  "nombre": "IdentityPython_pyMDOC-CBOR",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "IdentityPython/pyMDOC-CBOR"
+ },
+ {
+  "nombre": "IfcOpenShell_IfcOpenShell__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "IfcOpenShell/IfcOpenShell"
+ },
+ {
+  "nombre": "IfcOpenShell_IfcOpenShell__COPYING.LESSER",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "IfcOpenShell/IfcOpenShell"
+ },
+ {
+  "nombre": "J0ANMM_carbon-calculator",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "J0ANMM/carbon-calculator"
+ },
+ {
+  "nombre": "JeanExtreme002_FlightRadarAPI",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "JeanExtreme002/FlightRadarAPI"
+ },
+ {
+  "nombre": "JonasJoKuJonas_homeassistant-trias",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "JonasJoKuJonas/homeassistant-trias"
+ },
+ {
+  "nombre": "Jxck-S_plane-notify__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Jxck-S/plane-notify"
+ },
+ {
+  "nombre": "Jxck-S_plane-notify__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Jxck-S/plane-notify"
+ },
+ {
+  "nombre": "KG32_dive-deco",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "KG32/dive-deco"
+ },
+ {
+  "nombre": "Kamra-PMS_kamra-pms__develop__license.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "Kamra-PMS_kamra-pms/develop"
+ },
+ {
+  "nombre": "KhanbalaRashidov_ai-travel-platform__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "KhanbalaRashidov/ai-travel-platform"
+ },
+ {
+  "nombre": "Leandro-Juan_paladio",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Leandro-Juan/paladio"
+ },
+ {
+  "nombre": "LetsFG_LetsFG",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "LetsFG/LetsFG"
+ },
+ {
+  "nombre": "LetsFG_LetsFG__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "LetsFG/LetsFG"
+ },
+ {
+  "nombre": "LinuxForHealth_FHIR__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "LinuxForHealth/FHIR"
+ },
+ {
+  "nombre": "M0r13n_pyais__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "M0r13n/pyais"
+ },
+ {
+  "nombre": "MRJonam91_eu261-claim",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MRJonam91/eu261-claim"
+ },
+ {
+  "nombre": "Matdata-eu_raillML-to-ERA",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Matdata-eu/raillML-to-ERA"
+ },
+ {
+  "nombre": "Matdata-eu_slides-telematics-xsd-source-issues__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Matdata-eu/slides-telematics-xsd-source-issues"
+ },
+ {
+  "nombre": "Mcurly17_greenclaim-bond",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Mcurly17/greenclaim-bond"
+ },
+ {
+  "nombre": "MidnightBlueLabs_TETRA_burst",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "MidnightBlueLabs_TETRA_burst"
+ },
+ {
+  "nombre": "MikkoParkkola_trvl__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MikkoParkkola/trvl"
+ },
+ {
+  "nombre": "MiladJoodi__Tripix__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "MiladJoodi/Tripix"
+ },
+ {
+  "nombre": "MiniCodeTeam_askais-mcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MiniCodeTeam/askais-mcp"
+ },
+ {
+  "nombre": "MobilityData_awesome-transit__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/awesome-transit"
+ },
+ {
+  "nombre": "MobilityData_gbfs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gbfs"
+ },
+ {
+  "nombre": "MobilityData_gbfs__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gbfs"
+ },
+ {
+  "nombre": "MobilityData_gtfs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gtfs"
+ },
+ {
+  "nombre": "MobilityData_gtfs-realtime-bindings",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gtfs-realtime-bindings"
+ },
+ {
+  "nombre": "MobilityData_gtfs-realtime-validator__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gtfs-realtime-validator"
+ },
+ {
+  "nombre": "MobilityData_gtfs-validator__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gtfs-validator"
+ },
+ {
+  "nombre": "MobilityData_gtfs-validator__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gtfs-validator"
+ },
+ {
+  "nombre": "MobilityData_gtfs__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/gtfs"
+ },
+ {
+  "nombre": "MobilityData_mobility-feed-api",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "MobilityData/mobility-feed-api"
+ },
+ {
+  "nombre": "NOAA-EMC_NCEPLIBS-bufr",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "NOAA-EMC/NCEPLIBS-bufr"
+ },
+ {
+  "nombre": "NOAA-EMC_NCEPLIBS-bufr__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "NOAA-EMC/NCEPLIBS-bufr"
+ },
+ {
+  "nombre": "NOAA-MDL_iwxxm-us-modelling__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "NOAA-MDL/iwxxm-us-modelling"
+ },
+ {
+  "nombre": "Naresh1401_hotel-revenue-management__main__pyproject.toml",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Naresh1401/hotel-revenue-management"
+ },
+ {
+  "nombre": "NeTEx-CEN_NeTEx__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "NeTEx-CEN/NeTEx"
+ },
+ {
+  "nombre": "NemonInvocash_verifactu-php",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "NemonInvocash/verifactu-php"
+ },
+ {
+  "nombre": "Nixtla_statsforecast__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Nixtla/statsforecast"
+ },
+ {
+  "nombre": "OCA_l10n-brazil",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OCA/l10n-brazil"
+ },
+ {
+  "nombre": "OCA_l10n-mexico__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OCA/l10n-mexico"
+ },
+ {
+  "nombre": "OPENER-next_osm2vdv462",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OPENER-next/osm2vdv462"
+ },
+ {
+  "nombre": "OSU-NLP-Group_TravelPlanner",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OSU-NLP-Group/TravelPlanner"
+ },
+ {
+  "nombre": "OneBusAway_onebusaway-gtfs-modules",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OneBusAway/onebusaway-gtfs-modules"
+ },
+ {
+  "nombre": "OneBusAway_onebusaway-gtfs-modules__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OneBusAway/onebusaway-gtfs-modules"
+ },
+ {
+  "nombre": "OneBusAway_onebusaway-gtfs-realtime-from-siri-cli__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli"
+ },
+ {
+  "nombre": "OpenATSGmbH_jASTERIX",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OpenATSGmbH/jASTERIX"
+ },
+ {
+  "nombre": "OpenCPN_OpenCPN__master__data_license.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OpenCPN/OpenCPN"
+ },
+ {
+  "nombre": "OpenDataVBB_gtfs-rt-feed__main__license.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OpenDataVBB/gtfs-rt-feed"
+ },
+ {
+  "nombre": "OpenSidewalks_OpenSidewalks-Schema",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OpenSidewalks/OpenSidewalks-Schema"
+ },
+ {
+  "nombre": "OpenTripPlanner_OpenTripPlanner__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OpenTripPlanner/OpenTripPlanner"
+ },
+ {
+  "nombre": "OpenTripPlanner_OpenTripPlanner__dev-2.x__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "OpenTripPlanner_OpenTripPlanner/dev-2.x"
+ },
+ {
+  "nombre": "OpenTripPlanner_OpenTripPlanner__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OpenTripPlanner/OpenTripPlanner"
+ },
+ {
+  "nombre": "OvertureMaps_schema",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "OvertureMaps/schema"
+ },
+ {
+  "nombre": "Pennyw0rth_NetExec__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Pennyw0rth/NetExec"
+ },
+ {
+  "nombre": "Programou-io_OurTrip",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Programou-io/OurTrip"
+ },
+ {
+  "nombre": "Project-OSRM_osrm-backend__master__LICENSE.TXT",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Project-OSRM/osrm-backend"
+ },
+ {
+  "nombre": "Qloapps_QloApps",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Qloapps/QloApps"
+ },
+ {
+  "nombre": "Qloapps_QloApps__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Qloapps/QloApps"
+ },
+ {
+  "nombre": "RCushmaniii_expat-driver-license-prep__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "RCushmaniii/expat-driver-license-prep"
+ },
+ {
+  "nombre": "RajveerSingh-24_ai_travel_agent",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "RajveerSingh-24_ai_travel_agent"
+ },
+ {
+  "nombre": "RiccardoDominici_IsItSafeToTravel",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "RiccardoDominici/IsItSafeToTravel"
+ },
+ {
+  "nombre": "SEMICeu_sdep__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SEMICeu/sdep"
+ },
+ {
+  "nombre": "SauloCruz_TipPool__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SauloCruz/TipPool"
+ },
+ {
+  "nombre": "SeanChangX_THSR-Sniper",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SeanChangX/THSR-Sniper"
+ },
+ {
+  "nombre": "SebAlbert_osm2railML__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SebAlbert/osm2railML"
+ },
+ {
+  "nombre": "Shayanthn_smoke-spark-fire-detection-ai",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Shayanthn/smoke-spark-fire-detection-ai"
+ },
+ {
+  "nombre": "SignalK_SensESP",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SignalK/SensESP"
+ },
+ {
+  "nombre": "SignalK_freeboard-sk__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SignalK/freeboard-sk"
+ },
+ {
+  "nombre": "SignalK_specification__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SignalK/specification"
+ },
+ {
+  "nombre": "Someshog_greenwashing-detection-app",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Someshog/greenwashing-detection-app"
+ },
+ {
+  "nombre": "Sundhedsdatastyrelsen_ehdsi",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Sundhedsdatastyrelsen/ehdsi"
+ },
+ {
+  "nombre": "SuperQuentin_UnitSportSwitzerland__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "SuperQuentin/UnitSportSwitzerland"
+ },
+ {
+  "nombre": "TLeconte_acarsserv",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TLeconte/acarsserv"
+ },
+ {
+  "nombre": "TadaSoftware_PyNFe__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TadaSoftware/PyNFe"
+ },
+ {
+  "nombre": "TadaSoftware_PyNFe__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TadaSoftware/PyNFe"
+ },
+ {
+  "nombre": "TaskarCenterAtUW_AccessMap__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TaskarCenterAtUW/AccessMap"
+ },
+ {
+  "nombre": "TelivityAI_haip__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TelivityAI/haip"
+ },
+ {
+  "nombre": "TelivityAI_haip__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TelivityAI/haip"
+ },
+ {
+  "nombre": "TelivityAI_otaip__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TelivityAI/otaip"
+ },
+ {
+  "nombre": "TelivityAI_otaip__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TelivityAI/otaip"
+ },
+ {
+  "nombre": "ThatDesert_bcbp__main__LICENCE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ThatDesert/bcbp"
+ },
+ {
+  "nombre": "TimefoldAI_timefold-solver",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TimefoldAI/timefold-solver"
+ },
+ {
+  "nombre": "ToufiqQureshi_open-channel-manager__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ToufiqQureshi/open-channel-manager"
+ },
+ {
+  "nombre": "Traewelling_traewelling__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Traewelling/traewelling"
+ },
+ {
+  "nombre": "Traewelling_traewelling__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Traewelling/traewelling"
+ },
+ {
+  "nombre": "Traewelling_transitous-wikidata-operator-matching__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Traewelling/transitous-wikidata-operator-matching"
+ },
+ {
+  "nombre": "TransmodelEcosystem_NeTEx",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "TransmodelEcosystem/NeTEx"
+ },
+ {
+  "nombre": "Transporter-Project_transxchange-to-gtfs__master__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Transporter-Project/transxchange-to-gtfs"
+ },
+ {
+  "nombre": "Trunks820_Yuntu",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Trunks820/Yuntu"
+ },
+ {
+  "nombre": "Trunks820_Yuntu__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Trunks820/Yuntu"
+ },
+ {
+  "nombre": "Trustroots__trustroots__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "Trustroots/trustroots"
+ },
+ {
+  "nombre": "UnionInternationalCheminsdeFer_OSDM",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "UnionInternationalCheminsdeFer/OSDM"
+ },
+ {
+  "nombre": "UnionInternationalCheminsdeFer_OSDM-Converter",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "UnionInternationalCheminsdeFer/OSDM-Converter"
+ },
+ {
+  "nombre": "Universal-Commerce-Protocol_ucp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Universal-Commerce-Protocol/ucp"
+ },
+ {
+  "nombre": "Universite-Gustave-Eiffel_NoiseModelling",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Universite-Gustave-Eiffel/NoiseModelling"
+ },
+ {
+  "nombre": "VirajMishra1_wander-agent__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "VirajMishra1/wander-agent"
+ },
+ {
+  "nombre": "WireCatLabs_linkedin-cli",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "WireCatLabs/linkedin-cli"
+ },
+ {
+  "nombre": "WoollyinWalesIT_jomres__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "WoollyinWalesIT/jomres"
+ },
+ {
+  "nombre": "Wyulng_shelfcheck",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Wyulng/shelfcheck"
+ },
+ {
+  "nombre": "YONHKAN11_child-abduction-family-law-research__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "YONHKAN11/child-abduction-family-law-research"
+ },
+ {
+  "nombre": "Zenine_china-family-insurance",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Zenine/china-family-insurance"
+ },
+ {
+  "nombre": "ZhenyuanPAN822_medbill-remedy-workbench__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ZhenyuanPAN822/medbill-remedy-workbench"
+ },
+ {
+  "nombre": "Zubia12_aidx-xml-to-json-converter",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "Zubia12/aidx-xml-to-json-converter"
+ },
+ {
+  "nombre": "a-sit-plus_wallet-relying-party__develop__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "a-sit-plus_wallet-relying-party/develop"
+ },
+ {
+  "nombre": "abahgat_timcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "abahgat/timcp"
+ },
+ {
+  "nombre": "aclong_transx_to_linebyline",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "aclong_transx_to_linebyline"
+ },
+ {
+  "nombre": "ad-freiburg_pfaedle__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ad-freiburg/pfaedle"
+ },
+ {
+  "nombre": "adorsys_open-banking-gateway__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "adorsys/open-banking-gateway"
+ },
+ {
+  "nombre": "aelassas_bookcars",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "aelassas/bookcars"
+ },
+ {
+  "nombre": "agentic-commerce-protocol_agentic-commerce-protocol",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "agentic-commerce-protocol/agentic-commerce-protocol"
+ },
+ {
+  "nombre": "agentic-commerce-protocol_agentic-commerce-protocol__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "agentic-commerce-protocol/agentic-commerce-protocol"
+ },
+ {
+  "nombre": "ai4mobility_WZDx-Tools",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ai4mobility/WZDx-Tools"
+ },
+ {
+  "nombre": "airheartdev_duffel__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "airheartdev/duffel"
+ },
+ {
+  "nombre": "airsim_airrac",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "airsim/airrac"
+ },
+ {
+  "nombre": "ais-dotnet_Ais.Net__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ais-dotnet/Ais.Net"
+ },
+ {
+  "nombre": "aitooling9_mrz-ocr-cleanup-tool",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "aitooling9/mrz-ocr-cleanup-tool"
+ },
+ {
+  "nombre": "aixm_Donlon_2025__main__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "aixm_Donlon_2025"
+ },
+ {
+  "nombre": "aixm_browser__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "aixm/browser"
+ },
+ {
+  "nombre": "aixm_symbols__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "aixm/symbols"
+ },
+ {
+  "nombre": "aks129_HealthClawGuardrails",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "aks129/HealthClawGuardrails"
+ },
+ {
+  "nombre": "alexgoldhoorn_legal-eta",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "alexgoldhoorn/legal-eta"
+ },
+ {
+  "nombre": "aliaksei135_FlightDutyTracker",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "aliaksei135/FlightDutyTracker"
+ },
+ {
+  "nombre": "alibaba-flyai_flyai-skill__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "alibaba-flyai/flyai-skill"
+ },
+ {
+  "nombre": "alsenet-labs_mrz-scanner",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "alsenet-labs/mrz-scanner"
+ },
+ {
+  "nombre": "alus-it_AirspaceConverter__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "alus-it/AirspaceConverter"
+ },
+ {
+  "nombre": "amadeus4dev_amadeus-node",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "amadeus4dev/amadeus-node"
+ },
+ {
+  "nombre": "amadeus4dev_amadeus-open-api-specification__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "amadeus4dev/amadeus-open-api-specification"
+ },
+ {
+  "nombre": "amadeus4dev_amadeus-open-api-specification__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "amadeus4dev/amadeus-open-api-specification"
+ },
+ {
+  "nombre": "amadeus4dev_amadeus-python",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "amadeus4dev/amadeus-python"
+ },
+ {
+  "nombre": "amadeus4dev_amadeus-python__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "amadeus4dev/amadeus-python"
+ },
+ {
+  "nombre": "amandeep-oss_BoardingPassScanner",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "amandeep-oss/BoardingPassScanner"
+ },
+ {
+  "nombre": "andaryjo_trias-client",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "andaryjo/trias-client"
+ },
+ {
+  "nombre": "anhanga-tech_simulador-sabre",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "anhanga-tech/simulador-sabre"
+ },
+ {
+  "nombre": "anomaddev_BoardingPassKit",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "anomaddev/BoardingPassKit"
+ },
+ {
+  "nombre": "apache_ofbiz",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "apache/ofbiz"
+ },
+ {
+  "nombre": "apache_ofbiz-framework__trunk__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "apache_ofbiz-framework/trunk"
+ },
+ {
+  "nombre": "api-platform_schema-generator",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "api-platform/schema-generator"
+ },
+ {
+  "nombre": "apljacob_travel-agent__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "apljacob/travel-agent"
+ },
+ {
+  "nombre": "ariadnext_wzmrtd__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ariadnext/wzmrtd"
+ },
+ {
+  "nombre": "arielff3_br-health-kit",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "arielff3/br-health-kit"
+ },
+ {
+  "nombre": "arrobalytics_django-ledger",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "arrobalytics/django-ledger"
+ },
+ {
+  "nombre": "asousa-dev_roteirize",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "asousa-dev/roteirize"
+ },
+ {
+  "nombre": "assettrackhq_dddparser__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "assettrackhq/dddparser"
+ },
+ {
+  "nombre": "astepe_sds_parser__master__LICENSE.txt",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "astepe_sds_parser"
+ },
+ {
+  "nombre": "atilli_RailMLViewer",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "atilli/RailMLViewer"
+ },
+ {
+  "nombre": "auth0-lab_mdl",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "auth0-lab/mdl"
+ },
+ {
+  "nombre": "aveao_passauf__android__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "aveao_passauf/android"
+ },
+ {
+  "nombre": "backmarket-oss_dac7",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "backmarket-oss/dac7"
+ },
+ {
+  "nombre": "backmarket-oss_dac7__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "backmarket-oss/dac7"
+ },
+ {
+  "nombre": "backoffice-plus_e-invoice-validator__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "backoffice-plus/e-invoice-validator"
+ },
+ {
+  "nombre": "beaujeant_ePassportViewer__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "beaujeant/ePassportViewer"
+ },
+ {
+  "nombre": "beaujeant_pypassport",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "beaujeant/pypassport"
+ },
+ {
+  "nombre": "benjaminxie1_sentinel-app",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "benjaminxie1/sentinel-app"
+ },
+ {
+  "nombre": "bex-co_beancount-io",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "bex-co/beancount-io"
+ },
+ {
+  "nombre": "bgyuds72__haji-umroh__main__license.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "bgyuds72/haji-umroh"
+ },
+ {
+  "nombre": "bgyuds72_haji-umroh__main__license.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "bgyuds72/haji-umroh"
+ },
+ {
+  "nombre": "billmallard_xplane-fpl-bridge",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "billmallard/xplane-fpl-bridge"
+ },
+ {
+  "nombre": "blnkfinance_blnk__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "blnkfinance/blnk"
+ },
+ {
+  "nombre": "bonnflow-53_empco-check",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "bonnflow-53/empco-check"
+ },
+ {
+  "nombre": "bqhorsfall_PESTCAST",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "bqhorsfall/PESTCAST"
+ },
+ {
+  "nombre": "bruno-portfolio_agrobr-mcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "bruno-portfolio/agrobr-mcp"
+ },
+ {
+  "nombre": "bustimes_bustimes.org__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "bustimes/bustimes.org"
+ },
+ {
+  "nombre": "bustimes_bustimes.org__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "bustimes/bustimes.org"
+ },
+ {
+  "nombre": "c2pa-org_specifications__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "c2pa-org/specifications"
+ },
+ {
+  "nombre": "cablate_mcp-google-map",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cablate/mcp-google-map"
+ },
+ {
+  "nombre": "carlyrichmond_context-engineering-ai-agent",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "carlyrichmond/context-engineering-ai-agent"
+ },
+ {
+  "nombre": "carlyrichmond_context-engineering-ai-agent__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "carlyrichmond/context-engineering-ai-agent"
+ },
+ {
+  "nombre": "carlyrichmond_context-engineering-ai-agent__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "carlyrichmond/context-engineering-ai-agent"
+ },
+ {
+  "nombre": "cdvcz_datex2",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cdvcz/datex2"
+ },
+ {
+  "nombre": "chairemobilite_transition",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "chairemobilite/transition"
+ },
+ {
+  "nombre": "chokonaira_eudi-trust",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "chokonaira/eudi-trust"
+ },
+ {
+  "nombre": "ciaranmccormick_transidate__main__pyproject.toml",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ciaranmccormick/transidate"
+ },
+ {
+  "nombre": "ckd6020-eng_directhost-finder",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ckd6020-eng/directhost-finder"
+ },
+ {
+  "nombre": "cmdalbem_ciclomapa__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cmdalbem/ciclomapa"
+ },
+ {
+  "nombre": "cmendezs_mcp-einvoicing-ae",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cmendezs/mcp-einvoicing-ae"
+ },
+ {
+  "nombre": "cmendezs_mcp-einvoicing-in",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cmendezs/mcp-einvoicing-in"
+ },
+ {
+  "nombre": "cmendezs_mcp-invoicenow-sg",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cmendezs/mcp-invoicenow-sg"
+ },
+ {
+  "nombre": "contactvaibhavi_Online-Hotel-Management-System",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "contactvaibhavi/Online-Hotel-Management-System"
+ },
+ {
+  "nombre": "contentauth_c2pa-cpp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "contentauth/c2pa-cpp"
+ },
+ {
+  "nombre": "contentauth_c2pa-rs__LICENSE-MIT",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "contentauth/c2pa-rs"
+ },
+ {
+  "nombre": "contentauth_c2pa-swift",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "contentauth/c2pa-swift"
+ },
+ {
+  "nombre": "contentauth_c2patool__main__LICENSE-MIT",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "contentauth/c2patool"
+ },
+ {
+  "nombre": "cotletdev_omio-api-mcp-server",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cotletdev/omio-api-mcp-server"
+ },
+ {
+  "nombre": "cre8_eudi-pcaf__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cre8/eudi-pcaf"
+ },
+ {
+  "nombre": "cropinghigh_sdrpp-tetra-demodulator",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cropinghigh/sdrpp-tetra-demodulator"
+ },
+ {
+  "nombre": "cyanheads_eurostat-mcp-server",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "cyanheads/eurostat-mcp-server"
+ },
+ {
+  "nombre": "dalencar_ans-tiss",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "dalencar/ans-tiss"
+ },
+ {
+  "nombre": "danielbuitragoh_registro-viajeros",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "danielbuitragoh/registro-viajeros"
+ },
+ {
+  "nombre": "danielbuitragoh_registro-viajeros__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "danielbuitragoh/registro-viajeros"
+ },
+ {
+  "nombre": "dataforgoodfr_exotic-trade-monitor",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "dataforgoodfr/exotic-trade-monitor"
+ },
+ {
+  "nombre": "davidmegginson_ourairports-data",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "davidmegginson/ourairports-data"
+ },
+ {
+  "nombre": "davidupdesign_eu261-delay-checker__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "davidupdesign/eu261-delay-checker"
+ },
+ {
+  "nombre": "davispeixoto_PHP-OTA",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "davispeixoto/PHP-OTA"
+ },
+ {
+  "nombre": "ddoeppner_awesome-one-record__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ddoeppner/awesome-one-record"
+ },
+ {
+  "nombre": "ddoeppner_one-record-python",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ddoeppner/one-record-python"
+ },
+ {
+  "nombre": "decrazyo_fdxb__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "decrazyo/fdxb"
+ },
+ {
+  "nombre": "department-for-transport-public_Open_NaPTAN__master__LICENCE.md",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "department-for-transport-public_Open_NaPTAN"
+ },
+ {
+  "nombre": "derf_travelynx__main__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "derf/travelynx"
+ },
+ {
+  "nombre": "derf_travelynx__master__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "derf/travelynx"
+ },
+ {
+  "nombre": "devladpopov_aixm-parser",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "devladpopov/aixm-parser"
+ },
+ {
+  "nombre": "digital-cargo_good-practice-shipment-record",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "digital-cargo/good-practice-shipment-record"
+ },
+ {
+  "nombre": "digital-cargo_good-practice-shipment-record__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "digital-cargo/good-practice-shipment-record"
+ },
+ {
+  "nombre": "digital-cargo_good-practice-shipment-tracking__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "digital-cargo/good-practice-shipment-tracking"
+ },
+ {
+  "nombre": "digital-cargo_good-practice-truck-preadvice__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "digital-cargo/good-practice-truck-preadvice"
+ },
+ {
+  "nombre": "digital-druid_hoteldruid__master__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "digital-druid/hoteldruid"
+ },
+ {
+  "nombre": "digitalbazaar_jsonld.js",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "digitalbazaar/jsonld.js"
+ },
+ {
+  "nombre": "dirkhh_adsb-feeder-image",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "dirkhh/adsb-feeder-image"
+ },
+ {
+  "nombre": "documenso_documenso",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "documenso/documenso"
+ },
+ {
+  "nombre": "docusealco_docuseal__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "docusealco/docuseal"
+ },
+ {
+  "nombre": "duffelhq_duffel-api-javascript__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "duffelhq/duffel-api-javascript"
+ },
+ {
+  "nombre": "duffelhq_duffel-api-python",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "duffelhq/duffel-api-python"
+ },
+ {
+  "nombre": "duuba_xades",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "duuba/xades"
+ },
+ {
+  "nombre": "eamag_openski",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eamag/openski"
+ },
+ {
+  "nombre": "ec-europa_europa-component-library__v5-dev__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "ec-europa_europa-component-library/v5-dev"
+ },
+ {
+  "nombre": "ecmwf_eccodes-python",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ecmwf/eccodes-python"
+ },
+ {
+  "nombre": "efphe_ZaK__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "efphe/ZaK"
+ },
+ {
+  "nombre": "eianlei_pydplan__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eianlei/pydplan"
+ },
+ {
+  "nombre": "elisbragaa_otimizacao-roteiros",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "elisbragaa/otimizacao-roteiros"
+ },
+ {
+  "nombre": "entur_kishar__master__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "entur/kishar"
+ },
+ {
+  "nombre": "entur_netex-gtfs-converter-java",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "entur/netex-gtfs-converter-java"
+ },
+ {
+  "nombre": "entur_netex-java-model__master__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "entur/netex-java-model"
+ },
+ {
+  "nombre": "entur_osm-to-netex__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "entur/osm-to-netex"
+ },
+ {
+  "nombre": "entur_osm-to-netex__master__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "entur/osm-to-netex"
+ },
+ {
+  "nombre": "estevaocm_AssinadorPdf",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "estevaocm/AssinadorPdf"
+ },
+ {
+  "nombre": "estevaocm_AssinadorPdf__master__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "estevaocm/AssinadorPdf"
+ },
+ {
+  "nombre": "eu-digital-green-certificates_dgc-gateway__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-green-certificates/dgc-gateway"
+ },
+ {
+  "nombre": "eu-digital-green-certificates_dgca-issuance-web",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-green-certificates/dgca-issuance-web"
+ },
+ {
+  "nombre": "eu-digital-green-certificates_dgca-issuance-web__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-green-certificates/dgca-issuance-web"
+ },
+ {
+  "nombre": "eu-digital-identity-wallet_eudi-doc-architecture-and-reference-framework__LICENCE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework"
+ },
+ {
+  "nombre": "eu-digital-identity-wallet_eudi-lib-android-wallet-core__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-identity-wallet/eudi-lib-android-wallet-core"
+ },
+ {
+  "nombre": "eu-digital-identity-wallet_eudi-lib-jvm-openid4vci-kt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt"
+ },
+ {
+  "nombre": "eu-digital-identity-wallet_eudi-lib-jvm-openid4vci-kt__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-identity-wallet/eudi-lib-jvm-openid4vci-kt"
+ },
+ {
+  "nombre": "eu-digital-identity-wallet_eudi-srv-verifier-endpoint",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eu-digital-identity-wallet/eudi-srv-verifier-endpoint"
+ },
+ {
+  "nombre": "eurocontrol_eurocontrolpy",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eurocontrol/eurocontrolpy"
+ },
+ {
+  "nombre": "evangelosvlachos96-dotcom__booking-microservices__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "evangelosvlachos96-dotcom/booking-microservices"
+ },
+ {
+  "nombre": "eveskew_lemis",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "eveskew/lemis"
+ },
+ {
+  "nombre": "exxamalte_python-aio-georss-gdacs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "exxamalte/python-aio-georss-gdacs"
+ },
+ {
+  "nombre": "exxamalte_python-georss-ign-sismologia-client",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "exxamalte/python-georss-ign-sismologia-client"
+ },
+ {
+  "nombre": "exxamalte_python-georss-qld-bushfire-alert-client__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "exxamalte/python-georss-qld-bushfire-alert-client"
+ },
+ {
+  "nombre": "exxamalte_python-georss-tfs-incidents-client",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "exxamalte/python-georss-tfs-incidents-client"
+ },
+ {
+  "nombre": "faa-swim_fns-client",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "faa-swim/fns-client"
+ },
+ {
+  "nombre": "felixsastre_typeb-reader",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "felixsastre/typeb-reader"
+ },
+ {
+  "nombre": "felixsastre_typeb-reader__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "felixsastre/typeb-reader"
+ },
+ {
+  "nombre": "filipsedivy_emrtd-flipperzero",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "filipsedivy/emrtd-flipperzero"
+ },
+ {
+  "nombre": "finnishtransportagency_infra2railml__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "finnishtransportagency/infra2railml"
+ },
+ {
+  "nombre": "fleetbase_fleetbase",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "fleetbase/fleetbase"
+ },
+ {
+  "nombre": "flomp_wanderer__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "flomp/wanderer"
+ },
+ {
+  "nombre": "fmidev_fmi-avi-messageconverter-iwxxm",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "fmidev/fmi-avi-messageconverter-iwxxm"
+ },
+ {
+  "nombre": "forgemeshlabs_travel-mcp__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "forgemeshlabs/travel-mcp"
+ },
+ {
+  "nombre": "forter_trusted-agentic-commerce-protocol",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "forter/trusted-agentic-commerce-protocol"
+ },
+ {
+  "nombre": "foxanna_mrz_parser",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "foxanna_mrz_parser"
+ },
+ {
+  "nombre": "foxanna_mrz_parser__master__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "foxanna_mrz_parser"
+ },
+ {
+  "nombre": "frankmorgner_openpace__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "frankmorgner/openpace"
+ },
+ {
+  "nombre": "fxlrnrpt_uk-global-talent-visa-guide",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "fxlrnrpt/uk-global-talent-visa-guide"
+ },
+ {
+  "nombre": "gadec-uk_departures-board__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gadec-uk/departures-board"
+ },
+ {
+  "nombre": "gboeing_osmnx",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gboeing/osmnx"
+ },
+ {
+  "nombre": "georgesmith46_bcbp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "georgesmith46/bcbp"
+ },
+ {
+  "nombre": "georgesmith46_bcbp__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "georgesmith46/bcbp"
+ },
+ {
+  "nombre": "ghosthack_turismo__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ghosthack/turismo"
+ },
+ {
+  "nombre": "gmrtd_gmrtd",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gmrtd/gmrtd"
+ },
+ {
+  "nombre": "gondola-ai_gondola-mcp__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gondola-ai/gondola-mcp"
+ },
+ {
+  "nombre": "google-agentic-commerce_AP2",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "google-agentic-commerce/AP2"
+ },
+ {
+  "nombre": "google-agentic-commerce_ap2__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "google-agentic-commerce/ap2"
+ },
+ {
+  "nombre": "google_cap-library",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "google/cap-library"
+ },
+ {
+  "nombre": "google_schema-dts",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "google/schema-dts"
+ },
+ {
+  "nombre": "google_travel-impact-model",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "google/travel-impact-model"
+ },
+ {
+  "nombre": "gotify_server__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gotify/server"
+ },
+ {
+  "nombre": "gpgoodman_ridb-normalizer__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gpgoodman/ridb-normalizer"
+ },
+ {
+  "nombre": "graphhopper_graphhopper",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "graphhopper/graphhopper"
+ },
+ {
+  "nombre": "grote_osm2gtfs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "grote/osm2gtfs"
+ },
+ {
+  "nombre": "gtfs-zone_gtfs-zone-feed-list__main__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gtfs-zone/gtfs-zone-feed-list"
+ },
+ {
+  "nombre": "gtfs-zone_gtfs-zone-feed-list__master__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "gtfs-zone/gtfs-zone-feed-list"
+ },
+ {
+  "nombre": "hanlulong_openecon-data",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hanlulong/openecon-data"
+ },
+ {
+  "nombre": "harrievincent-dev_hotel-management-platform__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "harrievincent-dev/hotel-management-platform"
+ },
+ {
+  "nombre": "hcengineering_platform",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hcengineering/platform"
+ },
+ {
+  "nombre": "hcengineering_platform__develop__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "hcengineering_platform/develop"
+ },
+ {
+  "nombre": "hcengineering_platform__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hcengineering/platform"
+ },
+ {
+  "nombre": "hdykiel_emissions__master__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hdykiel/emissions"
+ },
+ {
+  "nombre": "headwaymaps_headway",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "headwaymaps/headway"
+ },
+ {
+  "nombre": "headwaymaps_headway__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "headwaymaps/headway"
+ },
+ {
+  "nombre": "healthymind-tech_Taiwan-Health-MCP",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "healthymind-tech/Taiwan-Health-MCP"
+ },
+ {
+  "nombre": "hledgerorg_hledger",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hledgerorg/hledger"
+ },
+ {
+  "nombre": "hledgerorg_hledger__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hledgerorg/hledger"
+ },
+ {
+  "nombre": "hordruma_elaws_scraper__main__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "hordruma_elaws_scraper"
+ },
+ {
+  "nombre": "hove-io_transit_model",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "hove-io_transit_model"
+ },
+ {
+  "nombre": "howardhsu_BERT-for-RRC-ABSA__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "howardhsu/BERT-for-RRC-ABSA"
+ },
+ {
+  "nombre": "hsdn_metar-taf",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hsdn/metar-taf"
+ },
+ {
+  "nombre": "hsdn_metar-taf__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hsdn/metar-taf"
+ },
+ {
+  "nombre": "humanfactors_FIPS__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "humanfactors/FIPS"
+ },
+ {
+  "nombre": "hybridgroup_go-haystack",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hybridgroup/go-haystack"
+ },
+ {
+  "nombre": "hyperknot_openfreemap__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "hyperknot/openfreemap"
+ },
+ {
+  "nombre": "iUltimateLP__ArduinoIBIS__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "iUltimateLP/ArduinoIBIS"
+ },
+ {
+  "nombre": "iaac-maai_structure_compliance_check",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "iaac-maai_structure_compliance_check"
+ },
+ {
+  "nombre": "ianTPE__tetra-unfold__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "ianTPE/tetra-unfold"
+ },
+ {
+  "nombre": "ianTPE_tetra-unfold__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ianTPE/tetra-unfold"
+ },
+ {
+  "nombre": "ibelinp_libaisdemod__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ibelinp/libaisdemod"
+ },
+ {
+  "nombre": "ibi-group_datatools-ui",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ibi-group/datatools-ui"
+ },
+ {
+  "nombre": "ika-rwth-aachen_etsi_its_messages",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "ika-rwth-aachen_etsi_its_messages"
+ },
+ {
+  "nombre": "ilyankou_passport-index-dataset",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ilyankou/passport-index-dataset"
+ },
+ {
+  "nombre": "imorte_passport-index-data",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "imorte/passport-index-data"
+ },
+ {
+  "nombre": "imrdwi_smart-hajj",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "imrdwi/smart-hajj"
+ },
+ {
+  "nombre": "intUnderflow_rewardflights__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "intUnderflow/rewardflights"
+ },
+ {
+  "nombre": "interline-io_transitland-lib__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "interline-io/transitland-lib"
+ },
+ {
+  "nombre": "invander_go-opensky-api__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "invander/go-opensky-api"
+ },
+ {
+  "nombre": "invopop_gobl",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "invopop/gobl"
+ },
+ {
+  "nombre": "ipeaGIT_flightsbr__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ipeaGIT/flightsbr"
+ },
+ {
+  "nombre": "ipeaGIT_flightsbr__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ipeaGIT/flightsbr"
+ },
+ {
+  "nombre": "itinero_GTFS",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "itinero/GTFS"
+ },
+ {
+  "nombre": "itinero_GTFS__develop__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "itinero_GTFS/develop"
+ },
+ {
+  "nombre": "itskovacs_trip",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "itskovacs/trip"
+ },
+ {
+  "nombre": "itsleeds_UK2GTFS__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "itsleeds/UK2GTFS"
+ },
+ {
+  "nombre": "itsleeds_openraildata__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "itsleeds/openraildata"
+ },
+ {
+  "nombre": "jalbertbowden_usda-aphis-data__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jalbertbowden/usda-aphis-data"
+ },
+ {
+  "nombre": "jandauz_boarding-pass",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jandauz/boarding-pass"
+ },
+ {
+  "nombre": "jasperro_dris_rs__main__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "jasperro_dris_rs"
+ },
+ {
+  "nombre": "jeangnc_us-visa-bot__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jeangnc/us-visa-bot"
+ },
+ {
+  "nombre": "jf-tech_omniparser",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jf-tech/omniparser"
+ },
+ {
+  "nombre": "jinahya_iata-ndc-bind-2133-javax__develop__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "jinahya_iata-ndc-bind-2133-javax/develop"
+ },
+ {
+  "nombre": "jinzo_esm-parser",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jinzo/esm-parser"
+ },
+ {
+  "nombre": "joeyates_metar-parser",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "joeyates/metar-parser"
+ },
+ {
+  "nombre": "joeyates_metar-parser__main__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "joeyates/metar-parser"
+ },
+ {
+  "nombre": "jpatokal_openflights",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jpatokal/openflights"
+ },
+ {
+  "nombre": "jpatokal_openflights__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jpatokal/openflights"
+ },
+ {
+  "nombre": "jprochazka_adsb-receiver",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jprochazka/adsb-receiver"
+ },
+ {
+  "nombre": "juherr_datex4j",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "juherr/datex4j"
+ },
+ {
+  "nombre": "junzis_pyModeS",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "junzis/pyModeS"
+ },
+ {
+  "nombre": "justingarrick_htng-property-2009b-guestselfservice",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "justingarrick/htng-property-2009b-guestselfservice"
+ },
+ {
+  "nombre": "jvde-github_AIS-catcher-for-Android__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "jvde-github/AIS-catcher-for-Android"
+ },
+ {
+  "nombre": "kaihendry_ltabus",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "kaihendry/ltabus"
+ },
+ {
+  "nombre": "kelvinn_capparselib__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "kelvinn/capparselib"
+ },
+ {
+  "nombre": "kevit_awesome-flights__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "kevit/awesome-flights"
+ },
+ {
+  "nombre": "kiliankoe_Trias",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "kiliankoe/Trias"
+ },
+ {
+  "nombre": "kish210_airload__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "kish210/airload"
+ },
+ {
+  "nombre": "kleag_otripy__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "kleag/otripy"
+ },
+ {
+  "nombre": "knapply_maritime__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "knapply/maritime"
+ },
+ {
+  "nombre": "komoot_photon",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "komoot/photon"
+ },
+ {
+  "nombre": "konstantint_PassportEye",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "konstantint/PassportEye"
+ },
+ {
+  "nombre": "konstantint_PassportEye__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "konstantint/PassportEye"
+ },
+ {
+  "nombre": "krasch__trans-europe-planner__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "krasch/trans-europe-planner"
+ },
+ {
+  "nombre": "ksharma-xyz_KRAIL",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ksharma-xyz/KRAIL"
+ },
+ {
+  "nombre": "lakshman-chaudhary__stay-booker-hotel-booking-react-frontend__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "lakshman-chaudhary/stay-booker-hotel-booking-react-frontend"
+ },
+ {
+  "nombre": "lbiedma_shift-scheduling",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "lbiedma/shift-scheduling"
+ },
+ {
+  "nombre": "lbiedma_shift-scheduling__master__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "lbiedma/shift-scheduling"
+ },
+ {
+  "nombre": "ledger_ledger__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ledger/ledger"
+ },
+ {
+  "nombre": "ledgersmb_LedgerSMB__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ledgersmb/LedgerSMB"
+ },
+ {
+  "nombre": "legalize-dev_legalize-eu__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "legalize-dev/legalize-eu"
+ },
+ {
+  "nombre": "leticiamgusmao_observa_turismo__main__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "leticiamgusmao_observa_turismo"
+ },
+ {
+  "nombre": "lexifina_european-union-law__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "lexifina/european-union-law"
+ },
+ {
+  "nombre": "li0ard_icaopkd",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "li0ard/icaopkd"
+ },
+ {
+  "nombre": "libdivecomputer_libdivecomputer",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "libdivecomputer/libdivecomputer"
+ },
+ {
+  "nombre": "liketrek_TREK__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "liketrek/TREK"
+ },
+ {
+  "nombre": "liu-dongfang_flight-deal-finder-showcase",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "liu-dongfang/flight-deal-finder-showcase"
+ },
+ {
+  "nombre": "lucasbstn_aerodatabox__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "lucasbstn/aerodatabox"
+ },
+ {
+  "nombre": "lucianosrp_open-source-aviation__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "lucianosrp/open-source-aviation"
+ },
+ {
+  "nombre": "mahesh7199_fnol-ai-agent",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mahesh7199/fnol-ai-agent"
+ },
+ {
+  "nombre": "majidkabir_Carbonara__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "majidkabir/Carbonara"
+ },
+ {
+  "nombre": "majidkabir_Sootcase__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "majidkabir/Sootcase"
+ },
+ {
+  "nombre": "mak4lab_aphis-pet-travel-data",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mak4lab/aphis-pet-travel-data"
+ },
+ {
+  "nombre": "mak4lab_aphis-pet-travel-data__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mak4lab/aphis-pet-travel-data"
+ },
+ {
+  "nombre": "marcuson_alloggiatiweb-helpers",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "marcuson/alloggiatiweb-helpers"
+ },
+ {
+  "nombre": "masadchattha_IDVKit__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "masadchattha/IDVKit"
+ },
+ {
+  "nombre": "massimosbarbaro_unaccompanied-minors-monitoring-db",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "massimosbarbaro/unaccompanied-minors-monitoring-db"
+ },
+ {
+  "nombre": "mater1996_travel-planning__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mater1996/travel-planning"
+ },
+ {
+  "nombre": "mater1996_travel-planning__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mater1996/travel-planning"
+ },
+ {
+  "nombre": "matsim-org_pt2matsim__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "matsim-org/pt2matsim"
+ },
+ {
+  "nombre": "mauriceboe_TREK__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mauriceboe/TREK"
+ },
+ {
+  "nombre": "maxaeo_ai-referral-rules",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "maxaeo/ai-referral-rules"
+ },
+ {
+  "nombre": "mazvv_travelcrm",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mazvv/travelcrm"
+ },
+ {
+  "nombre": "mborsetti_airportsdata",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mborsetti/airportsdata"
+ },
+ {
+  "nombre": "medplum_medplum",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "medplum/medplum"
+ },
+ {
+  "nombre": "medusajs_medusa__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "medusajs/medusa"
+ },
+ {
+  "nombre": "meleknurb_agentic-trip-planner__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "meleknurb/agentic-trip-planner"
+ },
+ {
+  "nombre": "mengps_AsterixParser",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mengps/AsterixParser"
+ },
+ {
+  "nombre": "mengps_AsterixParser__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mengps/AsterixParser"
+ },
+ {
+  "nombre": "mgoberfield_GIFTs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mgoberfield/GIFTs"
+ },
+ {
+  "nombre": "mgoberfield_GIFTs__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mgoberfield/GIFTs"
+ },
+ {
+  "nombre": "mihira_opentravel-xml-api",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mihira/opentravel-xml-api"
+ },
+ {
+  "nombre": "mivek_python-metar-taf-parser__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mivek/python-metar-taf-parser"
+ },
+ {
+  "nombre": "modalityone_modality",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "modalityone/modality"
+ },
+ {
+  "nombre": "mojahidhasan_fullstack-nextjs-golobe-travel-agency",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mojahidhasan/fullstack-nextjs-golobe-travel-agency"
+ },
+ {
+  "nombre": "moryakovdv_iwxxmConverter__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "moryakovdv/iwxxmConverter"
+ },
+ {
+  "nombre": "mosip_esignet",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mosip/esignet"
+ },
+ {
+  "nombre": "motis-project_motis",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "motis-project/motis"
+ },
+ {
+  "nombre": "motis-project_motis__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "motis-project/motis"
+ },
+ {
+  "nombre": "mtnrabi_travel-agent-skills",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mtnrabi/travel-agent-skills"
+ },
+ {
+  "nombre": "mwgg_Airports",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "mwgg/Airports"
+ },
+ {
+  "nombre": "n8n-io_n8n__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "n8n-io/n8n"
+ },
+ {
+  "nombre": "nefethael_python-eaiptokml",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "nefethael/python-eaiptokml"
+ },
+ {
+  "nombre": "neroden_timetable_kit__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "neroden_timetable_kit"
+ },
+ {
+  "nombre": "nibzard_llm-answer-watcher",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "nibzard/llm-answer-watcher"
+ },
+ {
+  "nombre": "nick-knowles_NeTEx-XML__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "nick-knowles/NeTEx-XML"
+ },
+ {
+  "nombre": "niebert_wtf_parse",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "niebert_wtf_parse"
+ },
+ {
+  "nombre": "nightingaleproject_vrdr-dotnet",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "nightingaleproject/vrdr-dotnet"
+ },
+ {
+  "nombre": "nightingaleproject_vrdr-dotnet__master__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "nightingaleproject/vrdr-dotnet"
+ },
+ {
+  "nombre": "nocomp_scribe",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "nocomp/scribe"
+ },
+ {
+  "nombre": "noewe_awesome-gis__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "noewe/awesome-gis"
+ },
+ {
+  "nombre": "novuhq_novu",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "novuhq/novu"
+ },
+ {
+  "nombre": "novuhq_novu__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "novuhq/novu"
+ },
+ {
+  "nombre": "nvaccess_nvda__master__copying.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "nvaccess/nvda"
+ },
+ {
+  "nombre": "odileeds_OTP4GB__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "odileeds/OTP4GB"
+ },
+ {
+  "nombre": "odoo_odoo__20.0__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "odoo_odoo/20.0"
+ },
+ {
+  "nombre": "odoo_odoo__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "odoo/odoo"
+ },
+ {
+  "nombre": "odoo_odoo__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "odoo/odoo"
+ },
+ {
+  "nombre": "olexale_flutter_mrz_scanner",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "olexale_flutter_mrz_scanner"
+ },
+ {
+  "nombre": "open-condo-software_condo",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "open-condo-software/condo"
+ },
+ {
+  "nombre": "open-meteo_open-meteo__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "open-meteo/open-meteo"
+ },
+ {
+  "nombre": "open-ndc_ndc-java-sdk__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "open-ndc/ndc-java-sdk"
+ },
+ {
+  "nombre": "open-ndc_ndc-validator__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "open-ndc/ndc-validator"
+ },
+ {
+  "nombre": "openTdataCH_ojp-demo-app-src",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openTdataCH/ojp-demo-app-src"
+ },
+ {
+  "nombre": "openTdataCH_siri-sx-map",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openTdataCH/siri-sx-map"
+ },
+ {
+  "nombre": "openTdataCH_siri-sx-map__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openTdataCH/siri-sx-map"
+ },
+ {
+  "nombre": "opendiving_opendiving-ios",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "opendiving/opendiving-ios"
+ },
+ {
+  "nombre": "openimis_openimis-be_py__LICENSE.md",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "openimis_openimis-be_py"
+ },
+ {
+  "nombre": "openimis_openimis-dist_dkr__LICENSE.md",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "openimis_openimis-dist_dkr"
+ },
+ {
+  "nombre": "openimis_openimis-fe_js",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "openimis_openimis-fe_js"
+ },
+ {
+  "nombre": "openmobilityfoundation_mobility-data-specification__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openmobilityfoundation/mobility-data-specification"
+ },
+ {
+  "nombre": "openmrs_openmrs-core__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openmrs/openmrs-core"
+ },
+ {
+  "nombre": "openmymed_open-fleetr",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openmymed/open-fleetr"
+ },
+ {
+  "nombre": "openskynetwork_opensky-api",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openskynetwork/opensky-api"
+ },
+ {
+  "nombre": "opensourceBIM_BIMserver",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "opensourceBIM/BIMserver"
+ },
+ {
+  "nombre": "openstr-protocol_protocol__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "openstr-protocol/protocol"
+ },
+ {
+  "nombre": "opentripplanner_OpenTripPlanner",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "opentripplanner/OpenTripPlanner"
+ },
+ {
+  "nombre": "opentripplanner_OpenTripPlanner__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "opentripplanner/OpenTripPlanner"
+ },
+ {
+  "nombre": "opentripplanner__otp-ui__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "opentripplanner/otp-ui"
+ },
+ {
+  "nombre": "opentripplanner_otp-react-redux",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "opentripplanner/otp-react-redux"
+ },
+ {
+  "nombre": "oracle__hospitality-api-docs__main__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "oracle/hospitality-api-docs"
+ },
+ {
+  "nombre": "oriongroh-groh_oriongroh-groh.github.io__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "oriongroh-groh/oriongroh-groh.github.io"
+ },
+ {
+  "nombre": "osm-search_Nominatim",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "osm-search/Nominatim"
+ },
+ {
+  "nombre": "osmocom_osmo-tetra__master__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "osmocom/osmo-tetra"
+ },
+ {
+  "nombre": "oxygenxml_S1000D__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "oxygenxml/S1000D"
+ },
+ {
+  "nombre": "pa11y_pa11y",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "pa11y/pa11y"
+ },
+ {
+  "nombre": "pa11y_pa11y__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "pa11y/pa11y"
+ },
+ {
+  "nombre": "paypal_agent-toolkit",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "paypal/agent-toolkit"
+ },
+ {
+  "nombre": "petoc_gbfs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "petoc/gbfs"
+ },
+ {
+  "nombre": "pgr0ss_pgledger__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "pgr0ss/pgledger"
+ },
+ {
+  "nombre": "phax_phive-rules__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "phax/phive-rules"
+ },
+ {
+  "nombre": "php-edifact_edifact",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "php-edifact/edifact"
+ },
+ {
+  "nombre": "php-edifact_edifact__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "php-edifact/edifact"
+ },
+ {
+  "nombre": "phpvms_phpvms__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "phpvms/phpvms"
+ },
+ {
+  "nombre": "pipeworx-io_mcp-recreation-gov__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "pipeworx-io/mcp-recreation-gov"
+ },
+ {
+  "nombre": "polachok_atpco-types__master__Cargo.toml",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "polachok/atpco-types"
+ },
+ {
+  "nombre": "pomodoren_awesome-open-transport__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "pomodoren/awesome-open-transport"
+ },
+ {
+  "nombre": "punitarani_fli",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "punitarani/fli"
+ },
+ {
+  "nombre": "python-metar_python-metar",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "python-metar/python-metar"
+ },
+ {
+  "nombre": "raildatamarketplace_rdm-darwin-kafka-client",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "raildatamarketplace/rdm-darwin-kafka-client"
+ },
+ {
+  "nombre": "ramoneirao_guIA-viagens",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ramoneirao/guIA-viagens"
+ },
+ {
+  "nombre": "rarimo_passport-zk-circuits",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "rarimo/passport-zk-circuits"
+ },
+ {
+  "nombre": "realtimetrains_nr-reference-data__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "realtimetrains/nr-reference-data"
+ },
+ {
+  "nombre": "red-room-marketing_detector-greenwashing",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "red-room-marketing/detector-greenwashing"
+ },
+ {
+  "nombre": "resolvists_pfa_gl_minor_travel_authorization_letter__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "resolvists_pfa_gl_minor_travel_authorization_letter"
+ },
+ {
+  "nombre": "response200_etsi-ts-119-475-wrprc-schemas__main__LICENCE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "response200/etsi-ts-119-475-wrprc-schemas"
+ },
+ {
+  "nombre": "rickstaa_awesome-adsb__license",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "rickstaa_awesome-adsb/license"
+ },
+ {
+  "nombre": "rikgale_VRSOperatorFlags__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "rikgale/VRSOperatorFlags"
+ },
+ {
+  "nombre": "riz007_checkoutkit__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "riz007/checkoutkit"
+ },
+ {
+  "nombre": "rmickel81_SES-Hospedajes-API__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "rmickel81/SES-Hospedajes-API"
+ },
+ {
+  "nombre": "rmjacobson_recgov_daemon__main__LICENSE",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "rmjacobson_recgov_daemon"
+ },
+ {
+  "nombre": "robertjkeller_PyARINC424",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "robertjkeller/PyARINC424"
+ },
+ {
+  "nombre": "robertjkeller_PyARINC424__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "robertjkeller/PyARINC424"
+ },
+ {
+  "nombre": "rohitkumbhar_surmai",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "rohitkumbhar/surmai"
+ },
+ {
+  "nombre": "romebkkk_vuelo-reclama",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "romebkkk/vuelo-reclama"
+ },
+ {
+  "nombre": "rsadsb_adsb_deku",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "rsadsb_adsb_deku"
+ },
+ {
+  "nombre": "rucinpk_driver-hours",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "rucinpk/driver-hours"
+ },
+ {
+  "nombre": "rucinpk_driver-hours__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "rucinpk/driver-hours"
+ },
+ {
+  "nombre": "ryersondmp_sa11y",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ryersondmp/sa11y"
+ },
+ {
+  "nombre": "sacridini_Awesome-Geospatial__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sacridini/Awesome-Geospatial"
+ },
+ {
+  "nombre": "sandraschi_travelprep-mcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sandraschi/travelprep-mcp"
+ },
+ {
+  "nombre": "sansastra_Anomaly-Detection__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sansastra/Anomaly-Detection"
+ },
+ {
+  "nombre": "sargunv_mobility-data-kt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sargunv/mobility-data-kt"
+ },
+ {
+  "nombre": "sash-ko_RevPy__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sash-ko/RevPy"
+ },
+ {
+  "nombre": "satendra03_Journey-Jolt__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "satendra03/Journey-Jolt"
+ },
+ {
+  "nombre": "satisfecho_pos__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "satisfecho/pos"
+ },
+ {
+  "nombre": "schaerfo_dtakt-fahrplan__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "schaerfo/dtakt-fahrplan"
+ },
+ {
+  "nombre": "schaerfo_dtakt-fahrplan__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "schaerfo/dtakt-fahrplan"
+ },
+ {
+  "nombre": "schemaorg_schemaorg",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "schemaorg/schemaorg"
+ },
+ {
+  "nombre": "schemaorg_schemaorg__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "schemaorg/schemaorg"
+ },
+ {
+  "nombre": "schildbach_public-transport-enabler",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "schildbach/public-transport-enabler"
+ },
+ {
+  "nombre": "schwehr_libais__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "schwehr/libais"
+ },
+ {
+  "nombre": "schwehr_libais__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "schwehr/libais"
+ },
+ {
+  "nombre": "scrapinghub_extruct",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "scrapinghub/extruct"
+ },
+ {
+  "nombre": "sdr-enthusiasts_docker-adsb-ultrafeeder",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sdr-enthusiasts/docker-adsb-ultrafeeder"
+ },
+ {
+  "nombre": "seanbabalala_hotelrate-crawl",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "seanbabalala/hotelrate-crawl"
+ },
+ {
+  "nombre": "seanmorley15_AdventureLog",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "seanmorley15/AdventureLog"
+ },
+ {
+  "nombre": "sensepraxis_fangmanle-ai-native-pms",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sensepraxis/fangmanle-ai-native-pms"
+ },
+ {
+  "nombre": "sesam-community_railml-elements__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sesam-community/railml-elements"
+ },
+ {
+  "nombre": "sfomuseum_go-bcbp-wasm__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sfomuseum/go-bcbp-wasm"
+ },
+ {
+  "nombre": "sfomuseum_go-bcbp__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sfomuseum/go-bcbp"
+ },
+ {
+  "nombre": "sfomuseum_go-bcbp__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sfomuseum/go-bcbp"
+ },
+ {
+  "nombre": "shaikhspeare_wanderlog-mcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "shaikhspeare/wanderlog-mcp"
+ },
+ {
+  "nombre": "shakguru_otaip__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "shakguru/otaip"
+ },
+ {
+  "nombre": "simovilab_databus-admin__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "simovilab/databus-admin"
+ },
+ {
+  "nombre": "simovilab_infobus",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "simovilab/infobus"
+ },
+ {
+  "nombre": "sivakumar-mahalingam_fastmrz",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sivakumar-mahalingam/fastmrz"
+ },
+ {
+  "nombre": "skarlekar_mcp_travelassistant",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "skarlekar_mcp_travelassistant"
+ },
+ {
+  "nombre": "slasert_DarkPatternGuard",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "slasert/DarkPatternGuard"
+ },
+ {
+  "nombre": "smamidipaka6_flights-mcp-server__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "smamidipaka6/flights-mcp-server"
+ },
+ {
+  "nombre": "songyouwei_ABSA-PyTorch",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "songyouwei/ABSA-PyTorch"
+ },
+ {
+  "nombre": "spadrona_airport_ground_handling_dataset",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "spadrona_airport_ground_handling_dataset"
+ },
+ {
+  "nombre": "stefan-mcf_shopify-revenue-leak-auditor",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "stefan-mcf/shopify-revenue-leak-auditor"
+ },
+ {
+  "nombre": "stefan-panescu_py-qt-railml-cad__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "stefan-panescu/py-qt-railml-cad"
+ },
+ {
+  "nombre": "stev-0_TransXChange2GTFS__master__NOTICE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "stev-0/TransXChange2GTFS"
+ },
+ {
+  "nombre": "sthonnard_ssimparser",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sthonnard/ssimparser"
+ },
+ {
+  "nombre": "stiles_flight-tracer__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "stiles/flight-tracer"
+ },
+ {
+  "nombre": "stormdotcom_MarineTrack__license",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "stormdotcom_MarineTrack/license"
+ },
+ {
+  "nombre": "streetcomplete_StreetComplete__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "streetcomplete/StreetComplete"
+ },
+ {
+  "nombre": "stufently_aviasales-mcp__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "stufently/aviasales-mcp"
+ },
+ {
+  "nombre": "subsurface_subsurface",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "subsurface/subsurface"
+ },
+ {
+  "nombre": "sumup_acp__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "sumup/acp"
+ },
+ {
+  "nombre": "svangsgaard_ha-poolcopilot__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "svangsgaard/ha-poolcopilot"
+ },
+ {
+  "nombre": "svoop_notam",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "svoop/notam"
+ },
+ {
+  "nombre": "swlines_CIFReader__LICENCE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "swlines/CIFReader"
+ },
+ {
+  "nombre": "swlines_CIFReader__master__LICENCE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "swlines/CIFReader"
+ },
+ {
+  "nombre": "synthetichealth_synthea",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "synthetichealth/synthea"
+ },
+ {
+  "nombre": "szpajder_dumpvdl2__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "szpajder/dumpvdl2"
+ },
+ {
+  "nombre": "t2",
+  "clase": "NO_REPOSITORIO",
+  "causa": "sin_separador",
+  "par": ""
+ },
+ {
+  "nombre": "tbsalling_aismessages",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tbsalling/aismessages"
+ },
+ {
+  "nombre": "tbsalling_aismessages__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tbsalling/aismessages"
+ },
+ {
+  "nombre": "tejoesperanto__pasportaservo__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "tejoesperanto/pasportaservo"
+ },
+ {
+  "nombre": "tejoesperanto_pasportaservo__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tejoesperanto/pasportaservo"
+ },
+ {
+  "nombre": "the-momentum_fhir-mcp-server",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "the-momentum/fhir-mcp-server"
+ },
+ {
+  "nombre": "thekampany_tripproject",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "thekampany/tripproject"
+ },
+ {
+  "nombre": "theoomoregbee_US-visa-appointment-notifier__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "theoomoregbee/US-visa-appointment-notifier"
+ },
+ {
+  "nombre": "tigerbeetle_tigerbeetle",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tigerbeetle/tigerbeetle"
+ },
+ {
+  "nombre": "titancamp_travely__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "titancamp/travely"
+ },
+ {
+  "nombre": "tmillan123_SES-hospedajes-assistant",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tmillan123/SES-hospedajes-assistant"
+ },
+ {
+  "nombre": "tmp",
+  "clase": "NO_REPOSITORIO",
+  "causa": "sin_separador",
+  "par": ""
+ },
+ {
+  "nombre": "tomjamesis_RailML__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tomjamesis/RailML"
+ },
+ {
+  "nombre": "tomtom-international_openlr",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tomtom-international/openlr"
+ },
+ {
+  "nombre": "trainline-eu_stations__LICENCE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "trainline-eu/stations"
+ },
+ {
+  "nombre": "transitland_transitland-atlas",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "transitland/transitland-atlas"
+ },
+ {
+  "nombre": "transitland_transitland-atlas__main__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "transitland/transitland-atlas"
+ },
+ {
+  "nombre": "tripledownab_tessio-verifier",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tripledownab/tessio-verifier"
+ },
+ {
+  "nombre": "tsegers_opendeco__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tsegers/opendeco"
+ },
+ {
+  "nombre": "tutu-wallet_passes-android",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tutu-wallet/passes-android"
+ },
+ {
+  "nombre": "tyandersen_Arinc42418Proto__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "tyandersen/Arinc42418Proto"
+ },
+ {
+  "nombre": "unicef-drp_unicefData",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "unicef-drp/unicefData"
+ },
+ {
+  "nombre": "universal-commerce-protocol_ucp__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "universal-commerce-protocol/ucp"
+ },
+ {
+  "nombre": "unseen1980_awesome-travel__LICENCE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "unseen1980/awesome-travel"
+ },
+ {
+  "nombre": "uscensusbureau_us-census-bureau-data-api-mcp__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "uscensusbureau/us-census-bureau-data-api-mcp"
+ },
+ {
+  "nombre": "uwolfer_mrz-scanner",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "uwolfer/mrz-scanner"
+ },
+ {
+  "nombre": "valhalla_valhalla",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "valhalla/valhalla"
+ },
+ {
+  "nombre": "valhalla_valhalla__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "valhalla/valhalla"
+ },
+ {
+  "nombre": "valhalla_valhalla__master__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "valhalla/valhalla"
+ },
+ {
+  "nombre": "vas3k_home-assistant-berlin-transport",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "vas3k/home-assistant-berlin-transport"
+ },
+ {
+  "nombre": "vicks1981_DVC-App",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "vicks1981/DVC-App"
+ },
+ {
+  "nombre": "viliket_live-trains-finland__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "viliket/live-trains-finland"
+ },
+ {
+  "nombre": "visa_trusted-agent-protocol",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "visa/trusted-agent-protocol"
+ },
+ {
+  "nombre": "visa_trusted-agent-protocol__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "visa/trusted-agent-protocol"
+ },
+ {
+  "nombre": "visa_trusted-agent-protocol__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "visa/trusted-agent-protocol"
+ },
+ {
+  "nombre": "vradarserver_standing-data__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "vradarserver/standing-data"
+ },
+ {
+  "nombre": "w3c_baggage__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "w3c/baggage"
+ },
+ {
+  "nombre": "w3c_baggage__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "w3c/baggage"
+ },
+ {
+  "nombre": "wayzid_nusuk-business-os",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wayzid/nusuk-business-os"
+ },
+ {
+  "nombre": "wcampbell0x2a_asterix-rs__master__LICENSE-MIT",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wcampbell0x2a/asterix-rs"
+ },
+ {
+  "nombre": "webmachinelearning_webmcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "webmachinelearning/webmcp"
+ },
+ {
+  "nombre": "wensimehrp_paiagram__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wensimehrp/paiagram"
+ },
+ {
+  "nombre": "whoisnjoguu_loyalty-program-api",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "whoisnjoguu/loyalty-program-api"
+ },
+ {
+  "nombre": "whoisnjoguu_loyalty-program-api__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "whoisnjoguu/loyalty-program-api"
+ },
+ {
+  "nombre": "wiedehopf_readsb",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wiedehopf/readsb"
+ },
+ {
+  "nombre": "wiedehopf_readsb__COPYING",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wiedehopf/readsb"
+ },
+ {
+  "nombre": "wiedehopf_readsb__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wiedehopf/readsb"
+ },
+ {
+  "nombre": "wiedehopf_readsb__dev__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_doble_guion",
+  "par": "wiedehopf_readsb/dev"
+ },
+ {
+  "nombre": "wiedehopf_tar1090",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wiedehopf/tar1090"
+ },
+ {
+  "nombre": "wiedehopf_tar1090__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wiedehopf/tar1090"
+ },
+ {
+  "nombre": "windingtree_glider-aggregator__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "windingtree/glider-aggregator"
+ },
+ {
+  "nombre": "wmixvideo_nfe",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wmixvideo/nfe"
+ },
+ {
+  "nombre": "wybert_georouting__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "wybert/georouting"
+ },
+ {
+  "nombre": "x402-foundation_x402",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "x402-foundation/x402"
+ },
+ {
+  "nombre": "yashish_NetSettlr__main__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "yashish/NetSettlr"
+ },
+ {
+  "nombre": "ydmitrunets_timeshare",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "ydmitrunets/timeshare"
+ },
+ {
+  "nombre": "yealexchen_flyai",
+  "clase": "NO_REPOSITORIO",
+  "causa": "par_declarado_inexistente",
+  "par": "yealexchen/flyai"
+ },
+ {
+  "nombre": "yenbuilds_flightfabric-desktop__main__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "yenbuilds/flightfabric-desktop"
+ },
+ {
+  "nombre": "yenbuilds_flightfabric-desktop__master__LICENSE.md",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "yenbuilds/flightfabric-desktop"
+ },
+ {
+  "nombre": "yourlabpt_pwa_gorjetas",
+  "clase": "AMBIGUO",
+  "causa": "varios_guiones_bajos",
+  "par": "yourlabpt_pwa_gorjetas"
+ },
+ {
+  "nombre": "zayneio_open-flights__master__LICENSE.txt",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "zayneio/open-flights"
+ },
+ {
+  "nombre": "zealoushacker_aviation-weather-mcp",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "zealoushacker/aviation-weather-mcp"
+ },
+ {
+  "nombre": "zero-to-mastery_travel-guide__master__LICENSE",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "zero-to-mastery/travel-guide"
+ },
+ {
+  "nombre": "zkpassport_circuits",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "zkpassport/circuits"
+ },
+ {
+  "nombre": "zoranbosnjak_asterix-specs",
+  "clase": "REPOSITORIO",
+  "causa": "par_por_guion_bajo",
+  "par": "zoranbosnjak/asterix-specs"
+ }
+]
