@@ -1,0 +1,118 @@
+### 0lucamarangon-qhse/green-claims-it  [MITx9 vs CC-BY-4.0x2]
+   agents/top.md:10456  | [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | MIT | `Creative Commons` | **CC-BY-4.0** @265 (2.082 B) | ⚠️ **defecto de v3** (`150-D3`): el cuerpo concede **las dos** |
+   verticals/solutions.md:6618  | [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | `CC-BY-4.0` (v2) o media licencia | **2 entradas:** `MIT`@`green-claims-it/scripts/` · `CC-BY-4.0`@*«Tutto il resto (SKILL.md, references/, as
+### benct/iata-utils  [MITx2 vs CC-BY-4.0x1]
+   agents/top.md:5323  | iata-utils | [benct/iata-utils](https://github.com/benct/iata-utils) | **MIT** | 24 | Mapeos y utilidades IATA. ⚠️ **Vendoriza `optd_por_public.csv` de OpenTravelData, que es CC-BY-4.0: la atribución viaja con el CSV, no con el MIT** ⚖️ O
+### benct/iata-utils  [MITx2 vs CC-BYx1]
+   intel/trends.md:12061  | [`benct/iata-utils`](https://github.com/benct/iata-utils) | MIT | sí | ✅ **SÍ — «governed by the CC-BY license» + enlace** | 🔴 **2 años 177 días de retraso** |
+### bustimes/bustimes  [MPL-2.0x4 vs GPL-3.0x2]
+   agents/top.md:7647  | [`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) | `GPL-3.0` | **MPL-2.0** (16.725 B, `1f256ecad192`) | la MPL-2.0 nombra la GNU GPL en su cláusula de licencias secundarias |
+   agents/top.md:10546  | [`bustimes/bustimes.org`](https://github.com/bustimes/bustimes.org) | **MPL-2.0** | `LICENSE`, 16.725 B | **2026-12-31** | `GPL-3.0` / `MPL-2.0` |
+### contentauth/c2pa-cpp  [Apache-2.0x3 vs MITx1]
+   repos/foundations.md:10827  | [`contentauth/c2pa-cpp`](https://github.com/contentauth/c2pa-cpp) | `main/`**`LICENSE-MIT`** | 1.083 B | **MIT** |
+### contentauth/c2pa-swift  [Apache-2.0x3 vs MITx1]
+   repos/foundations.md:10828  | [`contentauth/c2pa-swift`](https://github.com/contentauth/c2pa-swift) | `main/`**`LICENSE-MIT`** | 1.072 B | **MIT** |
+### cortezaproject/corteza  [Apache-2.0x1 vs LGPL-3.0x1]
+   verticals/solutions.md:6807  | **Corteza** | [`cortezaproject/corteza`](https://github.com/cortezaproject/corteza) | ✅ **Apache-2.0** · `LICENSE` **11.358 B** · `sha256 cfc7749b96f6` · título *«Apache License»* | **`2026.9.x`** | Plataforma low-code con CRM y modelador
+### ddoeppner/awesome-one-record  [CC0-1.0x3 vs CC-BYx1]
+   repos/foundations.md:11211  | [`ddoeppner/awesome-one-record`](https://github.com/ddoeppner/awesome-one-record) | CC-BY | **CC0** | corpus ONE Record (carga aérea) |
+### earthobservations/wetterdienst  [MITx2 vs CC-BY-4.0x1]
+   repos/foundations.md:12849  | [`earthobservations/wetterdienst`](https://github.com/earthobservations/wetterdienst) | `pyproject.toml` (33.921 B) | **MIT AND CC-BY-4.0** | ⚠️ **licencia COMPUESTA**: código MIT, datos CC-BY ⇒ la atribución es obligatoria aunque el códi
+### entur/osm-to-netex  [EUPL-1.2x13 vs AGPL-3.0x1]
+   repos/foundations.md:13013  | [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | **EUPL-1.2** — *«EUROPEAN UNION PUBLIC LICENCE v. 1.2»*, 13.793 B | ❌ `AGPL-3.0` | El **apéndice de compatibilidad de la EUPL LISTA la AGPL-3.0** como licencia compatible |
+### gematik/api-ncpeh  [EUPL-1.2x3 vs Apache-2.0x1]
+   repos/foundations.md:3630  | [`gematik/api-ncpeh`](https://github.com/gematik/api-ncpeh) | ⚠️ **EUPL-1.2 (RECÍPROCA)** — 13.828 B, sha `44905a5dff88` | 0 / 0 | 6.094 KB · 2026-12-04 | La **especificación de la API** del NCPeH alemán. ★ **La MISMA agencia regala el si
+### giscience/openrouteservice  [LGPL-3.0x8 vs GPL-3.0x3]
+   repos/foundations.md:9466  | [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | **GPL-3.0** ✅ (35.150 B) | el barrido de su día simplemente no lo encontró |
+   repos/trending.md:3132  | [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | **GPL-3.0** (35.150 B) | motor de ruteo sobre OSM |
+### globcomqatar/hospitality_pms  [MITx2 vs GPL-3.0x1]
+   verticals/solutions.md:1218  | ERP debajo del PMS | [globcomqatar/hospitality_pms](https://github.com/globcomqatar/hospitality_pms) sobre Frappe v16 / ERPNext v16 | MIT (el módulo) | Ruta permisiva si hace falta contabilidad y CRM de verdad. **Ojo: ERPNext es GPL-3.0**
+### gtfs-zone/gtfs-zone-feed-list  [AGPL-3.0x13 vs CC-BY-4.0x1]
+   agents/top.md:7031  | **(2) licencia declarada y SIN RUTA** | [gtfs-zone/gtfs-zone-feed-list](https://github.com/gtfs-zone/gtfs-zone-feed-list) | `LICENSES/CC-BY-4.0.txt` existe y **ninguna anotación apunta a él** ⚖️ Obligación de producto: **atribuir en la in
+### guille1996/analisis-registro-nacional-turismo-rnt  [GPL-3.0x2 vs AGPL-3.0x1]
+   agents/trending.md:5861  | [`Guille1996/analisis-registro-nacional-turismo-rnt`](https://github.com/Guille1996/analisis-registro-nacional-turismo-rnt) | 🔴 **GPL-3.0** (cuerpo 34.760 B) | 0 | ✅ vivo, push 2026-05-02 | **Mi lector dijo AGPL-3.0 y se equivocó — `86-D2
+### hcengineering/platform  [EPL-2.0x4 vs Apache-2.0x4]
+   verticals/solutions.md:5159  | Huly | [`hcengineering/platform`](https://github.com/hcengineering/platform) | `Apache-2.0` | 🔴 **`EPL-2.0`** — `main:LICENSE`, 14.197 B, línea 1 *«Eclipse Public License - v 2.0»* | ❌ **MAL, y en dirección permisiva** |
+   verticals/solutions.md:5626  | **Huly** | [`hcengineering/platform`](https://github.com/hcengineering/platform) | 🔴 **EPL-2.0** (`LICENSE` **14.197 B**, `sha12 8c349f80764d`) — **NO Apache-2.0** | **28.413** | TypeScript, Node | Suite de gestión (proyectos, CRM, RRHH) 
+### hcengineering/platform  [EPL-2.0x4 vs AGPL-3.0x1]
+   verticals/solutions.md:6585  | **Huly Platform** | [`hcengineering/platform`](https://github.com/hcengineering/platform) | 🔴 **EPL** (`LICENSE`, 14.197 B leídos el 2026-12-31) — **NO Apache-2.0**, que es lo que reporta la consulta obligada del prompt | TypeScript, Node
+### headwaymaps/headway  [Apache-2.0x4 vs AGPL-3.0x2]
+   verticals/solutions.md:5923  | [`headwaymaps/headway`](https://github.com/headwaymaps/headway) | stack de mapas autoalojado | 🥇 **`Apache-2.0` el servidor y la web app** · **`AGPL-3.0` sólo la app iOS** (`clients/ios/LICENSE`) | ✅ **SÍ el servidor y la web** · ⚠️ sólo 
+   intel/trends.md:27506  | **por DIRECTORIO / componente** | [`headwaymaps/headway`](https://github.com/headwaymaps/headway) | `LICENSE` raíz **Apache-2.0** (servidor y web app); `clients/ios/LICENSE` **AGPL-3.0** (sólo la app iOS) |
+### interline-io/transitland-lib  [AGPL-3.0x1 vs GPL-3.0x1]
+   agents/trending.md:459  | [`interline-io/transitland-lib`](https://github.com/interline-io/transitland-lib) | 3 | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+### itsleeds/openraildata  [CC0-1.0x3 vs CC-BYx1]
+   repos/foundations.md:11208  | [`itsleeds/openraildata`](https://github.com/itsleeds/openraildata) | CC-BY | **CC0** | datos ferroviarios UK |
+### itsleeds/uk2gtfs  [GPL-3.0x4 vs AGPL-3.0x2]
+   agents/top.md:7649  | [`itsleeds/UK2GTFS`](https://github.com/itsleeds/UK2GTFS) | `AGPL-3.0` | **GPL-3.0** (35.147 B, `8ceb4b9ee5ad`) | **el §13 de la GPL-3.0 se titula «Use with the GNU Affero General Public License»** |
+   agents/top.md:10548  | [`itsleeds/UK2GTFS`](https://github.com/itsleeds/UK2GTFS) | **GPL-3.0** | `master/LICENSE`, 35.147 B | **2026-12-31** | `AGPL-3.0` / `GPL-3.0` |
+### junzis/pymodes  [GPL-3.0x8 vs AGPL-3.0x2]
+   agents/top.md:9863  | [`junzis/pyModeS`](https://github.com/junzis/pyModeS) | `AGPL-3.0` · `GPL-3.0` · `OTRA` |
+### kamra-pms/kamra-pms  [Apache-2.0x27 vs AGPL-3.0x8]
+   agents/top.md:1102  | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) 116★ | El README **de esta propia KB** afirmaba «Kamra **AGPL-3.0**» | `license.txt` (**11.358 B**) es **Apache-2.0** íntegro, y `pyproject.toml` declara `Apache-2.0`. Hay ad
+   agents/top.md:9866  | [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
+### mak4lab/aphis-pet-travel-data  [CC-BYx4 vs CC0-1.0x2]
+   verticals/solutions.md:5591  | [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | Requisitos de **viaje con animales** por país | **CC0-1.0** (7.048 B) |
+   intel/market.md:4222  | [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | 0 | ⛔ ~~**CC-BY (Creative Commons)**~~ → **CC0-1.0**, **7.048 B**, `sha12 a2010f343487` — **corregido en la pasada 129 (`129-P1`): esos bytes con esa hu
+### maplibre/maplibre-native  [Apache-2.0x2 vs BSD-2-Clausex2]
+   verticals/solutions.md:7013  | Vista de mapa (sustituto) | [`maplibre/maplibre-native`](https://github.com/maplibre/maplibre-native) | **BSD-2-Clause** (`LICENSE.md`, 1.374 B) | 2.385 | 2026-12-30 | ✅ `platform/android/` (200) |
+### matdata-eu/slides-telematics-xsd-source-issues  [CC-BY-4.0x4 vs MITx2]
+   repos/foundations.md:9727  | `agents/top.md:8011` | [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+   repos/foundations.md:12419  | [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | `MIT` en **2 celdas** | `MIT` sólo en `components/`, `lib/`, `global-*.vue`, `style.css`, config Slidev y workflows; *
+### mazvv/travelcrm  [GPL-3.0x1 vs LGPL-3.0x1]
+   verticals/solutions.md:6634  | **travelcrm** | [`mazvv/travelcrm`](https://github.com/mazvv/travelcrm) | **GPL-3.0** (`master/LICENSE.txt`, 35.147 B) | 33★ / **2020-04-02** | CRM de agencia de viajes en Python/Pyramid. **80 meses sin push.** Sirve como **modelo de domi
+### mobilitydata/mobility-database-catalogs  [Apache-2.0x22 vs CC0-1.0x1]
+   compose/patterns.md:11465  | Catálogo + **espejo descargable** | [MobilityData/mobility-database-catalogs](https://github.com/MobilityData/mobility-database-catalogs) | **CC0-1.0** | `urls.latest` + `urls.license` |
+### moizkamran/excursiox  [MITx6 vs LGPL-3.0x1]
+   verticals/solutions.md:35  | [moizkamran/ExcursioX](https://github.com/moizkamran/ExcursioX) | Es **el único resultado travel-específico** al buscar "travel CRM open source", y una fuente secundaria lo describe explícitamente como **MIT**: CRM de viajes con ticketing
+### mrwwwwwwww/petwaymark  [Apache-2.0x3 vs CC-BY-4.0x1]
+   repos/trending.md:2329  | `agents/top.md:2387` | [`Mrwwwwwwww/PetWaymark`](https://github.com/Mrwwwwwwww/PetWaymark) | **CC-BY-4.0** en los datos (989 B) |
+### nick-knowles/netex-xml  [GPL-3.0x4 vs AGPL-3.0x1]
+   agents/top.md:12338  | [`nick-knowles/NeTEx-XML`](https://github.com/nick-knowles/NeTEx-XML) | AGPL-3.0 | **2** | *«free software: you can redistribute it … under the terms of the GNU General Public License … version 3»* | 🔴 **GPL-3.0** |
+### noi-techpark/transmodel-api  [AGPL-3.0x10 vs CC0-1.0x1]
+   compose/patterns.md:17979  | [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | `.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**` | **CC0-1.0** | `REUSE.toml` | ⚠️ **es la hojarasca: CI y configuración, no e
+### odoo/odoo  [LGPL-3.0x32 vs AGPL-3.0x3]
+   agents/top.md:9876  | [`odoo/odoo`](https://github.com/odoo/odoo) | par `AGPL-3.0` / `LGPL-3.0` en 27 celdas | **27 celdas, todas `LGPL-3.0`** (una publica `AGPL+LGPL` juntas = asimetría legítima) | **pasada 141** |
+   agents/trending.md:2497  | [`odoo/odoo`](https://github.com/odoo/odoo) | 27 | `LGPL-3.0` ↔ `AGPL-3.0` | ✅ **LGPL-3.0** — celda corregida |
+### opentripplanner/opentripplanner  [LGPL-3.0x19 vs Apache-2.0x2]
+   agents/top.md:12476  | [`OpenTripPlanner/OpenTripPlanner`](https://github.com/OpenTripPlanner/OpenTripPlanner) | **LGPL** (propia) + **Apache-2.0** (ajena) | **obra propia vs OBRA INCORPORADA** | `LICENSE` 2.195 B: líneas 1–12 conceden LGPL *«this program»*; la
+   repos/foundations.md:9988  | [`OpenTripPlanner/OpenTripPlanner`](https://github.com/opentripplanner/OpenTripPlanner) | `dev-2.x` | `Apache-2.0` | `Apache-2.0` | ✅ confirma |
+### oriongroh-groh/oriongroh-groh  [CC-BYx1 vs MITx1]
+   agents/trending.md:1956  | [`oriongroh-groh/oriongroh-groh.github.io`](https://github.com/oriongroh-groh/oriongroh-groh.github.io) | **Creative Commons Attribution 3.0 Unported** (`LICENSE.txt`, 17.128 B) | **MIT** | 🔴 **PERMISIVA** |
+### project-osrm/osrm-backend  [BSD-2-Clausex4 vs GPL-3.0x2]
+   agents/top.md:9840  | [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `repos/foundations.md:5003` **BSD-2-Clause + GPL-3.0** | `repos/foundations.md:9467` **SIN CONCESIÓN** | ausencia vs familia |
+   repos/foundations.md:5004  | [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) | BSD-2-Clause | 8.291 | Motor de ruteo en C++. **La salida permisiva** frente a Nominatim (GPL-3.0) |
+### public-transport/transitous  [AGPL-3.0x17 vs CC0-1.0x3]
+   verticals/solutions.md:6255  | [`public-transport/transitous`](https://github.com/public-transport/transitous) — **catálogo de *feeds*** | `feeds/**.json`, `website/data/*.json` | **CC0-1.0** | `REUSE.toml`, bloque `[[annotations]]` con su `path` | ✅ **SÍ, entero y sin
+   compose/patterns.md:17977  | [`public-transport/transitous`](https://github.com/public-transport/transitous) | `feeds/**.json`, `website/data/*.json` | **CC0-1.0** | `REUSE.toml`, bloque `[[annotations]]` | ✅ **el catálogo de *feeds* GTFS se toma ENTERO y sin atribuc
+### public-transport/transitous  [AGPL-3.0x17 vs CC-BYx1]
+   agents/trending.md:2498  | [`public-transport/transitous`](https://github.com/public-transport/transitous) | 18 | `MIT`+`AGPL`+`CC-BY-SA` vía REUSE ↔ **`SIN CONCESIÓN` (40 sondas)** | ✅ **la concesión EXISTE** — ver `Patrón 296` |
+### public-transport/transitous  [AGPL-3.0x17 vs MITx1]
+   verticals/solutions.md:3920  | [`public-transport/transitous`](https://github.com/public-transport/transitous) | servicio de ruteo público, federado, operando | 🔴 **SIN CONCESIÓN** | 794 | ⚠️ **no adoptable hasta que concedan** 🔴 **CORREGIDO EN SU SITIO por la 141: «SI
+### rmickel81/ses-hospedajes-api  [CC-BY-4.0x3 vs MITx2]
+   agents/top.md:5117  | [rmickel81/SES-Hospedajes-API](https://github.com/rmickel81/SES-Hospedajes-API) | MIT (`LICENSE`, 1.073 B, `5293204ef7ec`) — insignia `NOASSERTION` | API REST de intermediación, **documentación pública v1.2.0** | nivel 1 | nivel 1 |
+   agents/top.md:12580  | [rmickel81/SES-Hospedajes-API](https://github.com/rmickel81/SES-Hospedajes-API) | `MIT` (LICENSE 1.073 B) | `MULTI` | ⚠️ **disparado por la regla E1 de prosa castellana; NO confirmado leyendo el fichero. Se deja como SOSPECHA, no como cor
+### sebalbert/osm2railml  [GPL-3.0x4 vs AGPL-3.0x1]
+   agents/top.md:12335  | [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | AGPL-3.0 | **3** | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+### sebastienrousseau/camt053  [Apache-2.0x9 vs MITx1]
+   repos/foundations.md:9755  | `repos/foundations.md:1912` | [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) | `NOASSERTION` | **MIT** | `LICENSE-MIT@main` |
+### sivakumar-mahalingam/fastmrz  [Apache-2.0x4 vs GPL-3.0x1]
+   agents/trending.md:10515  | fastmrz | [sivakumar-mahalingam/fastmrz](https://github.com/sivakumar-mahalingam/fastmrz) | Apache-2.0 | 174 | — | 2026-11-23 | Push **hoy**. Extracción de MRZ desde imagen bajo Apache-2.0: la salida permisiva frente a `Arg0s1080/mrz` (GP
+### swlines/cifreader  [GPL-3.0x5 vs AGPL-3.0x1]
+   agents/top.md:12337  | [`swlines/CIFReader`](https://github.com/swlines/CIFReader) | AGPL-3.0 | **3** | `GNU GENERAL PUBLIC LICENSE · Version 3` | 🔴 **GPL-3.0** |
+### tomtom-international/openlr  [Apache-2.0x4 vs AGPL-3.0x2]
+   agents/top.md:9864  | [`tomtom-international/openlr`](https://github.com/tomtom-international/openlr) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
+### traewelling/transitous-wikidata-operator-matching  [CC0-1.0x2 vs CC-BYx1]
+   repos/foundations.md:11210  | [`Traewelling/transitous-wikidata-operator-matching`](https://github.com/Traewelling/transitous-wikidata-operator-matching) | CC-BY | **CC0** | operadores de transporte ↔ Wikidata |
+### trainline-eu/stations  [MITx1 vs LGPL-3.0x1]
+   verticals/solutions.md:6775  | **Trainline Stations** | [`trainline-eu/stations`](https://github.com/trainline-eu/stations) | ⚠️ **ODbL-1.0 — acotada a `stations.csv`** (`LICENCE.txt`, 25.317 B) | **Resolución de identidad de estación en Europa**: ids de Trainline ↔ **
+### uscensusbureau/us-census-bureau-data-api-mcp  [CC0-1.0x4 vs CC-BYx1]
+   repos/foundations.md:11212  | [`uscensusbureau/us-census-bureau-data-api-mcp`](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp) | CC-BY | **CC0** | MCP del censo de EE.UU. |
+### vradarserver/standing-data  [CC0-1.0x6 vs CC-BYx1]
+   repos/foundations.md:11207  | [`vradarserver/standing-data`](https://github.com/vradarserver/standing-data) | CC-BY | **CC0** | datos de aeronaves y rutas: **sin deber de atribución** |
+### wmixvideo/nfe  [Apache-2.0x6 vs AGPL-3.0x2]
+   agents/top.md:9865  | [`wmixvideo/nfe`](https://github.com/wmixvideo/nfe) | `AGPL-3.0` · `Apache-2.0` · `OTRA` |
+### yenbuilds/flightfabric-desktop  [AGPL-3.0x7 vs Unlicensex1]
+   intel/trends.md:12480  | [`yenbuilds/flightfabric-desktop`](https://github.com/yenbuilds/flightfabric-desktop) | ✅ **sí, en fichero propio** `OURAIRPORTS-DATA-LICENSE.txt` (1.116 B, `sha256₂₄ 79d89d9a2b95fd717b1d9512`) | **Unlicense**, con **enlace al blob del em
+### zeropass/dmrtd  [LGPL-3.0x2 vs MITx1]
+   agents/top.md:323  | [ZeroPass/dmrtd](https://github.com/ZeroPass/dmrtd) | Librería Dart/Flutter para pasaporte biométrico, 98★; GitHub la muestra como `NOASSERTION` | **SIN ARCHIVO DE LICENCIA.** Aquí `NOASSERTION` sí significaba ausencia — al revés que en `

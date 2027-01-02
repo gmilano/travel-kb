@@ -1,0 +1,65 @@
+slug	clase	familia_cosechada_ERRONEA	familia_REAL	veredicto	direccion
+all-hands-ai/openhands	CO-OCURRENCIA	Apache-2.0	MIT	DEFECTO-REAL	lateral
+andyq/nfcpassportreader	CO-OCURRENCIA	Apache-2.0	MIT	DEFECTO-REAL	lateral
+apache/ofbiz-framework	CO-OCURRENCIA	LGPL-3.0	Apache-2.0	DEFECTO-REAL	restrictiva
+apache/ofbiz-plugins	CO-OCURRENCIA	LGPL-3.0	Apache-2.0	DEFECTO-REAL	restrictiva
+browser-use/browser-use	CO-OCURRENCIA	Apache-2.0	MIT	DEFECTO-REAL	lateral
+entur/netex-gtfs-converter-java	CO-OCURRENCIA	AGPL-3.0	EUPL-1.2	DEFECTO-REAL	restrictiva
+geops/vdv2pg	CO-OCURRENCIA	ISC	MIT	DEFECTO-REAL	lateral
+konstantint/passporteye	CO-OCURRENCIA	Apache-2.0	MIT	DEFECTO-REAL	lateral
+osmdroid/osmdroid	CO-OCURRENCIA	BSD-2-Clause	Apache-2.0	DEFECTO-REAL	lateral
+rarimo/passport-zk-circuits	CO-OCURRENCIA	Apache-2.0	MIT	DEFECTO-REAL	lateral
+valhalla/valhalla	CO-OCURRENCIA	Apache-2.0	MIT	DEFECTO-REAL	lateral
+hcengineering/platform	CORRECCION-RELEIDA	Apache-2.0	EPL-2.0	DEFECTO-REAL	PERMISIVA
+giscience/openrouteservice	CORRECCION-RELEIDA	LGPL-3.0	GPL-3.0	DEFECTO-REAL	PERMISIVA
+oriongroh-groh/oriongroh-groh	CORRECCION-RELEIDA	MIT	CC-BY-3.0	DEFECTO-REAL	PERMISIVA
+gematik/api-ncpeh	CORRECCION-RELEIDA	Apache-2.0	EUPL-1.2	DEFECTO-REAL	PERMISIVA
+zeropass/dmrtd	CORRECCION-RELEIDA	MIT	NINGUNA	DEFECTO-REAL	PERMISIVA
+cortezaproject/corteza	CORRECCION-RELEIDA	LGPL-3.0	Apache-2.0	DEFECTO-REAL	restrictiva
+moizkamran/excursiox	CORRECCION-RELEIDA	LGPL-3.0	MIT	DEFECTO-REAL	restrictiva
+sivakumar-mahalingam/fastmrz	CORRECCION-RELEIDA	GPL-3.0	Apache-2.0	DEFECTO-REAL	restrictiva
+project-osrm/osrm-backend	CORRECCION-RELEIDA	GPL-3.0	BSD-2-Clause	DEFECTO-REAL	restrictiva
+bustimes/bustimes	CORRECCION-RELEIDA	GPL-3.0	MPL-2.0	DEFECTO-REAL	restrictiva
+tomtom-international/openlr	CORRECCION-RELEIDA	AGPL-3.0	Apache-2.0	DEFECTO-REAL	restrictiva
+wmixvideo/nfe	CORRECCION-RELEIDA	AGPL-3.0	Apache-2.0	DEFECTO-REAL	restrictiva
+maplibre/maplibre-native	CORRECCION-RELEIDA	Apache-2.0	BSD-2-Clause	DEFECTO-REAL	lateral
+trainline-eu/stations	CORRECCION-RELEIDA	MIT|LGPL-3.0	ODbL-1.0	DEFECTO-REAL	PERMISIVA
+odoo/odoo	CORRECCION-RELEIDA	AGPL-3.0	LGPL-3.0	DEFECTO-REAL	restrictiva
+nick-knowles/netex-xml	CORRECCION-RELEIDA	AGPL-3.0	GPL-3.0	DEFECTO-REAL	restrictiva
+sebalbert/osm2railml	CORRECCION-RELEIDA	AGPL-3.0	GPL-3.0	DEFECTO-REAL	restrictiva
+swlines/cifreader	CORRECCION-RELEIDA	AGPL-3.0	GPL-3.0	DEFECTO-REAL	restrictiva
+guille1996/analisis-registro-nacional-turismo-rnt	CORRECCION-RELEIDA	AGPL-3.0	GPL-3.0	DEFECTO-REAL	restrictiva
+interline-io/transitland-lib	CORRECCION-RELEIDA	AGPL-3.0	GPL-3.0	DEFECTO-REAL	restrictiva
+itsleeds/uk2gtfs	CORRECCION-RELEIDA	AGPL-3.0	GPL-3.0	DEFECTO-REAL	restrictiva
+junzis/pymodes	CORRECCION-RELEIDA	AGPL-3.0	GPL-3.0	DEFECTO-REAL	restrictiva
+mazvv/travelcrm	CORRECCION-RELEIDA	LGPL-3.0	GPL-3.0	DEFECTO-REAL	PERMISIVA
+mak4lab/aphis-pet-travel-data	CORRECCION-RELEIDA	CC-BY	CC0-1.0	DEFECTO-REAL	restrictiva
+ddoeppner/awesome-one-record	CORRECCION-RELEIDA	CC-BY	CC0-1.0	DEFECTO-REAL	restrictiva
+itsleeds/openraildata	CORRECCION-RELEIDA	CC-BY	CC0-1.0	DEFECTO-REAL	restrictiva
+traewelling/transitous-wikidata-operator-matching	CORRECCION-RELEIDA	CC-BY	CC0-1.0	DEFECTO-REAL	restrictiva
+uscensusbureau/us-census-bureau-data-api-mcp	CORRECCION-RELEIDA	CC-BY	CC0-1.0	DEFECTO-REAL	restrictiva
+vradarserver/standing-data	CORRECCION-RELEIDA	CC-BY	CC0-1.0	DEFECTO-REAL	restrictiva
+rmickel81/ses-hospedajes-api	CORRECCION-RELEIDA	CC-BY-4.0	MIT	DEFECTO-REAL	restrictiva
+entur/osm-to-netex	MENCION-DE-COMPATIBILIDAD	AGPL-3.0	EUPL-1.2	DEFECTO-REAL	restrictiva
+nvaccess/nvda	VERSION-MISMA-FAMILIA	GPL-3.0	GPL-2.0	NO-ES-DEFECTO	-
+open-ndc/ndc-validator	VERSION-MISMA-FAMILIA	GPL-2.0	GPL-3.0	NO-ES-DEFECTO	-
+vmavromatis/hotel-api-sdk-python	VERSION-MISMA-FAMILIA	LGPL-2.1	LGPL-3.0	NO-ES-DEFECTO	-
+wiedehopf/tar1090	VERSION-MISMA-FAMILIA	GPL-2.0	GPL-3.0	NO-ES-DEFECTO	-
+mobilitydata/gbfs	VERSION-MISMA-FAMILIA	CC-BY	CC-BY-4.0	NO-ES-DEFECTO	-
+benct/iata-utils	CONCESION-COMPUESTA	CC-BY/CC-BY-4.0	MIT codigo + CC-BY-4.0 dato	NO-ES-DEFECTO	-
+0lucamarangon-qhse/green-claims-it	CONCESION-COMPUESTA	CC-BY-4.0	MIT scripts + CC-BY-4.0 resto	NO-ES-DEFECTO	-
+contentauth/c2pa-cpp	CONCESION-DUAL	MIT	Apache-2.0 + LICENSE-MIT	NO-ES-DEFECTO	-
+contentauth/c2pa-swift	CONCESION-DUAL	MIT	Apache-2.0 + LICENSE-MIT	NO-ES-DEFECTO	-
+earthobservations/wetterdienst	CONCESION-COMPUESTA	CC-BY-4.0	MIT AND CC-BY-4.0	NO-ES-DEFECTO	-
+headwaymaps/headway	CONCESION-POR-DIRECTORIO	AGPL-3.0	Apache-2.0 raiz + AGPL-3.0 iOS	NO-ES-DEFECTO	-
+noi-techpark/transmodel-api	CONCESION-POR-DIRECTORIO	CC0-1.0	AGPL-3.0 + CC0-1.0 (REUSE)	NO-ES-DEFECTO	-
+public-transport/transitous	CONCESION-POR-DIRECTORIO	CC0-1.0|MIT|CC-BY	AGPL-3.0 + CC0-1.0 + MIT + CC-BY-SA (REUSE)	NO-ES-DEFECTO	-
+opentripplanner/opentripplanner	OBRA-INCORPORADA	Apache-2.0	LGPL-3.0 propia + Apache-2.0 ajena	NO-ES-DEFECTO	-
+globcomqatar/hospitality_pms	SUJETO-DISTINTO	GPL-3.0	MIT el modulo, GPL-3.0 ERPNext debajo	NO-ES-DEFECTO	-
+gtfs-zone/gtfs-zone-feed-list	CONCESION-COMPUESTA	CC-BY-4.0	AGPL-3.0 + CC-BY-4.0 (fichero existe)	NO-ES-DEFECTO	-
+kamra-pms/kamra-pms	CAMBIO-TEMPORAL	AGPL-3.0	Apache-2.0 (cambio en 48 h, 189)	NO-ES-DEFECTO	-
+mrwwwwwwww/petwaymark	CONCESION-COMPUESTA	CC-BY-4.0	Apache-2.0 codigo + CC-BY-4.0 dato	NO-ES-DEFECTO	-
+sebastienrousseau/camt053	CONCESION-DUAL	MIT	Apache-2.0 + LICENSE-MIT@main	NO-ES-DEFECTO	-
+mobilitydata/mobility-database-catalogs	CONCESION-COMPUESTA	CC0-1.0	Apache-2.0 codigo + CC0-1.0 catalogo	NO-ES-DEFECTO	-
+matdata-eu/slides-telematics-xsd-source-issues	CONCESION-ACOTADA	MIT	CC-BY-4.0 + MIT acotado a components/lib	NO-ES-DEFECTO	-
+yenbuilds/flightfabric-desktop	CONCESION-COMPUESTA	Unlicense	AGPL-3.0 codigo + Unlicense dato OurAirports	NO-ES-DEFECTO	-

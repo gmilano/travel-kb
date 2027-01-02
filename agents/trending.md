@@ -14,6 +14,92 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 190: 🔴 **El canal B SUBE a 71,7 % y la cota sale REFUTADA — pero el número mide la DISTANCIA DE LA CONSULTA AL CENSO, no la salud del canal: 16 consultas a verticales sin censar dan 66 repos nuevos y sólo 13 filas publicables**
+
+> **Serie de ruido #448.** Cota `190-P5`: 🔴 **REFUTADA**, **71,7 %** (66 nuevos reales de 92);
+> pedía **≤ 54,4 %**, o sea que la caída de la 189 continuara. **Subió 17,3 puntos.**
+> ⚖️ **Comparativa sellada contra `190-P4`, corrida el mismo día y contra el mismo censo (2.455
+> slugs): 71,7 % contra 0,0 %.**
+
+La serie del canal de artefacto curado, **cinco pasadas con la MISMA métrica** (*% de candidatos que
+no están en el censo ni en una fila, existen por `git ls-remote` y no son alias por identidad de HEAD*):
+
+| Pasada | Consultas | Candidatos | Nuevos REALES | Rendimiento | Δ |
+|---|---:|---:|---:|---:|---:|
+| 186 | 4 | 21 | 9 | 42,9 % | — |
+| 187 | 8 | 41 | 25 | 61,0 % | +18,1 |
+| 188 | 12 | 44 | 29 | 65,9 % | +4,9 |
+| 189 | 16 | 57 | 31 | 54,4 % | −11,5 |
+| **190** | **16** | **92** | **66** | **71,7 %** | **+17,3** |
+
+### 🔑🔑 Por qué la refutación es más útil que el acierto habría sido
+
+**Las 16 consultas de esta pasada no son las de la 189 con otras palabras: apuntan a verticales que el
+censo apenas toca** — aparcamiento, campings, museos, fidelización, restauración, micromovilidad,
+*ground handling* aeroportuario. **Un censo de 2.455 slugs construido sobre ruteo, GTFS, PMS, NDC e
+identidad del viajero no contiene aparcamientos, así que cualquier consulta sobre aparcamientos
+devuelve «nuevos».**
+
+⇒ 🔴 **El «rendimiento del canal B» NO es una propiedad del canal. Es una propiedad de la DISTANCIA
+entre la consulta y el censo, y las cinco pasadas de esta tabla la han estado leyendo como si fuera
+salud del pozo.** La 189 concluyó *«el pozo se está secando»* con un −11,5; esta pasada sube +17,3 sin
+tocar el pozo, **sólo cambiando a qué vertical se pregunta.** ⇒ **`Patrón 486`.**
+🔑 **La prueba está en la propia tabla: 92 candidatos (el máximo de las cinco) y 13 filas publicadas
+(menos que la 188 con 44 candidatos).** **Rendimiento alto y cosecha baja a la vez ⇒ la métrica no
+mide valor, mide novedad de la consulta.**
+
+### El descuento, en bruto y en neto, con las CUATRO pruebas (`Receta P189-2`)
+
+| | |
+|---|---:|
+| candidatos devueltos por las 16 consultas | **92** |
+| − ya en el censo o en una fila (dos canales, con `-i`) | **−15** |
+| = fuera del censo (BRUTO) | **77** (83,7 %) |
+| − NO EXISTEN (`raw` 404 **y** `ls-remote` sin HEAD, las DOS) | **−8** |
+| − par con HEAD idéntico entre sí | **−1** |
+| − HEAD idéntico a un MIEMBRO del censo | **−1** |
+| − *fork* divergente confirmado por METADATO, no por nombre | **−1** |
+| = **NUEVOS REALES (NETO)** | **66** (71,7 %) |
+
+**Los 8 inexistentes**, los 8 con **las dos** condiciones (`187-D8`): `edujbarrios/aiportflightmanager`,
+`gamell/campsite-checker`, `perdian/flightsearchcentral`, `klleroy/ParkSmart`,
+`metiamdev/Parking-Management`, `gpproton/parking-space`, `Hermeskhach/travely`, `deakee/loyalty`.
+🔴 **`187-D8` vuelve a pagarse: 5 repositorios dan `raw` 404 CON HEAD vivo** — `pretix/pretix`,
+`igor-baiborodine/campsite-booking`, `martinweigert/minimal_flight_search`, `macpanama/macpanama.github.io`
+y `JohannesBuchner/flight-reservation-emails`. **Con la condición `raw` sola habrían salido 13
+inexistentes en vez de 8**, y `pretix` (2.604★) es el hallazgo más sólido de la pasada. **`pretix`
+sirve `README.rst`, no `README.md`: el 404 era de la RUTA, no del repositorio.**
+
+### 🥇 Un detector de *fork* que no depende del nombre: el METADATO REUSE nombra su upstream
+
+`pka/transitous` pasa los tres descuentos por HEAD (`15d6f3e2ee6f` contra `4d84760d7c84` del miembro
+del censo). La prueba de nombre lo marca. **Y `.reuse/dep5` lo CONFIRMA por sí solo:**
+
+```
+Upstream-Name: Transitous
+Source: https://github.com/public-transport/transitous/
+```
+
+⇒ **El propio repositorio declara su upstream, y el upstream está en el censo.** 🔑 **Eso es una
+prueba de procedencia, no una heurística de nombre:** `Patrón 481` necesitaba dos señales débiles
+(nombre + HEAD distinto) y aquí hay una fuerte. ⇒ **`Patrón 487`.**
+
+### 🔴 Y el mismo día, la prueba de NOMBRE enseña su modo de fallo
+
+`miem-refugees/travel-agent` comparte nombre con un miembro del censo y tiene HEAD distinto — la firma
+exacta de `Patrón 481`. **No se descuenta.** Motivo, medido: **`travel-agent` lo llevan SEIS owners
+distintos ya censados** (`apljacob`, `harperreed`, `luillyfe`, `nbellocam`, `prism-shadow`,
+`yichunfu5-prog`). **Un nombre genérico compartido no es evidencia de *fork* de nadie.**
+**Reparto medido: 102 de 2.338 nombres del censo (4,4 %) los lleva más de un owner** — y son
+exactamente los nombres donde la prueba se equivoca. ⇒ **La prueba de nombre necesita una PUERTA DE
+DISTINTIVIDAD**, y con ella `transitous` (2 owners) y `chouette-core` (1) pasan, y `travel-agent` (6) no.
+
+### 🥇 El tercer descuento, ampliado: HEAD idéntico a un MIEMBRO del censo es un RENOMBRADO
+
+`af83/chouette-core` y `enroute-mobi/chouette-core` devuelven **el mismo HEAD `047322202a53`**.
+El descuento 3 de las pasadas 186–189 comparaba los candidatos **entre sí**; éste no lo habría cazado.
+⇒ **`af83/chouette-core` es el slug muerto de `enroute-mobi/chouette-core`** (AGPL-3.0, 18★,
+push 2026-12-04), y la fila se publica bajo el slug vivo en `repos/foundations.md`.
 ## 2027-01-02 — pasada 189: 🥇🥇🥇 **El canal B CAE por primera vez: 16 consultas dan 54,4 % de repos nuevos REALES contra el 65,9 % de las 12, −11,5 puntos — el pozo se está secando y la cota lo pedía como ≤ +3,0, no como una subida**
 
 > **Serie de ruido #440.** Cota `189-P4`: ✅ **ACIERTO**, **31 nuevos reales de 57** (pedía que el

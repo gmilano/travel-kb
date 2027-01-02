@@ -25585,3 +25585,229 @@ ramas = 92 sondas**, ni mención en el README **con `grep -w`**.
 > ausencia declarada en la propia celda, nunca con la celda vacía.** Y una ausencia sólo se afirma tras
 > un barrido ancho: **4 grafías no prueban nada** (`89-D9`, séptima vez pagado en la 189 con los cuatro
 > `COPYING` de `airsim`).
+
+## Patrón 484 — `LICENSES/<X>.txt` guarda los TEXTOS, no la concesión: bajo REUSE la familia está en la cabecera del fuente
+
+> **Serie de ruido #454.** Medido en `KDE/kitinerary` (54★, push 2027-01-01), pasada 190.
+
+El estándar **REUSE** deposita en `LICENSES/` **el texto íntegro de toda licencia usada en ALGÚN punto
+del árbol** — incluida la de un solo fichero auxiliar — y pone la concesión que obliga en la cabecera
+`SPDX-License-Identifier` de cada fichero.
+
+```bash
+# MAL: deducir la familia del arbol LICENSES/
+curl -s .../LICENSES/BSD-2-Clause.txt        # 1.266 B  => "es BSD-2-Clause"
+# ...y su cuerpo empieza por:  Copyright (c) <year> <owner>   <- PLANTILLA SIN RELLENAR
+
+# BIEN: leer la cabecera del fuente
+curl -s .../src/lib/jsonlddocument.cpp | head -5
+#   SPDX-License-Identifier: LGPL-2.0-or-later      <- la concesion que obliga
+```
+
+🔴 **El error va siempre en dirección PERMISIVA**, porque `LICENSES/` suele contener la licencia más
+permisiva del árbol. **Convierte una librería copyleft en una base permisiva, que es el único sentido
+en que un estudio puede equivocarse caro.**
+⚖️ **Es la INVERSA del `Patrón 296`**: allí REUSE resolvía una ausencia aparente; aquí la fabrica.
+**Regla: si existe `LICENSES/` o `.reuse/dep5`, la familia NO se lee de ahí — se lee de la cabecera del
+fichero que vas a usar.**
+
+## Patrón 485 — La proximidad no atribuye: una familia citada CERCA de un repositorio no es una familia CONCEDIDA por él
+
+> Medido el mismo día en **TRES canales independientes**, pasada 190.
+
+| Canal | Qué se leyó como concesión | Qué era | Magnitud |
+|---|---|---|---|
+| Fila de tabla | la familia que aparece en la fila del slug | familia de OTRO repo de la fila, o valor CORREGIDO-FUERA | **42 de 64** slugs contradictorios |
+| Población por `grep` | todo slug de una fila que contiene «sin concesión» | sólo UNO de esos slugs carecía de concesión | **4 de 5** auditados |
+| Prosa de README | `grep -woi MIT` sobre el README | licencia de una DEPENDENCIA o de un DATASET de tercero | **3 de 4** |
+
+```bash
+# MAL: el token esta en la fila/el README, luego es del repo
+grep -woiE 'MIT|Apache-2\.0' README.md        # -w corrige 'committed', NO corrige el sujeto
+
+# BIEN: exigir SUJETO antes de atribuir
+#  (a) el slug es el UNICO de su fila, y
+#  (b) la fila no lleva marca de correccion ni de comparacion:
+grep -vE '⛔|~~|NO es|↔|se equivoc|defecto|corregid' 
+#  (c) en prosa: la mencion esta bajo el encabezado "## License" DEL PROPIO repo,
+#      no en "Acknowledgements", "Third-party" ni "Data sources"
+```
+
+🔑 **`Patrón 480` (poner `-w`) y este patrón son capas distintas: `-w` dice DÓNDE está el token; éste
+dice DE QUIÉN es.** Un instrumento puede tener el primero y fallar el segundo, y los dos parecen el
+mismo acierto desde fuera.
+
+## Patrón 486 — El «rendimiento» de un canal de descubrimiento mide la DISTANCIA de la consulta al censo, no la salud del canal
+
+> Medido al refutarse `190-P5`: **+17,3 puntos sin tocar el pozo**, pasada 190.
+
+Cinco pasadas leyeron *% de candidatos nuevos* como agotamiento del canal B. La 189 concluyó *«el pozo
+se está secando»* (−11,5). La 190 corrió **el mismo número de consultas (16)** apuntando a **verticales
+que el censo no cubre** (aparcamiento, campings, museos, fidelización) y el rendimiento **subió a
+71,7 %** — con **92 candidatos (máximo de la serie) y 13 filas publicadas (menos que la 188 con 44
+candidatos)**.
+
+🔑 **Rendimiento alto y cosecha baja a la vez es la firma de la trampa: la métrica mide novedad de la
+consulta, no valor del hallazgo.** Un censo construido sobre ruteo, GTFS, PMS y NDC **no contiene
+aparcamientos**, así que preguntar por aparcamientos garantiza «nuevos».
+**Regla: toda serie temporal de rendimiento de un canal exige que el DOMINIO de la consulta se declare
+y se mantenga constante, o que el rendimiento se normalice por la distancia al censo.**
+
+## Patrón 487 — El metadato REUSE nombra su propio upstream: una prueba de procedencia, no una heurística
+
+```bash
+curl -s https://raw.githubusercontent.com/pka/transitous/HEAD/.reuse/dep5
+#   Upstream-Name: Transitous
+#   Source: https://github.com/public-transport/transitous/     <- miembro del censo
+```
+
+**`Patrón 481` detectaba *forks* con dos señales débiles (mismo nombre + HEAD distinto) y tiene un modo
+de fallo medido: 102 de 2.338 nombres del censo (4,4 %) los lleva más de un owner** — `travel-agent` los
+lleva **seis**, así que compartirlo no prueba nada. **`.reuse/dep5` y `REUSE.toml` declaran el upstream
+en texto: cuando existen, sustituyen a la heurística.**
+
+## Patrón 488 — Los «términos adicionales» del §7 de la (A)GPL pueden QUITAR permisos, y el caso que quitan suele ser justo el del estudio
+
+> Medido en `pretix/pretix` (2.604★), pasada 190. GitHub reporta **`NOASSERTION`**.
+
+> *«You are permitted to use pretix … without respecting GNU AGPL section 13 (Remote Network
+> Interaction) as long as you … do NOT use pretix for any of the following purposes: a) Making the
+> functionality of pretix available to third parties as a service (SaaS), b) Offering a service the
+> value of which entirely or primarily derives from the value of pretix …»*
+
+**Léase en las dos direcciones:**
+- **Despliegue interno del cliente:** más permisivo que la AGPL pelada (te exime del §13).
+- **SaaS del estudio:** **más restrictivo que la AGPL.** La AGPL te deja ofrecerlo como servicio
+  publicando el fuente modificado; **esto no te deja ofrecerlo, publiques o no.**
+
+🔴 **La cláusula b) describe literalmente un encargo de estudio.** ⇒ **Regla: cuando la primera línea
+diga AGPL y el cuerpo diga «additional terms» o «special exceptions», el fichero se lee ENTERO y va a
+legales antes de proponerse.** Continúa la línea de *un MIT que prohíbe redistribuir* (pasada 188) y de
+los módulos *Enterprise Module License* bajo core MIT (`retail`-89): **la familia de la primera línea no
+es la concesión.**
+
+## Patrón 489 — Si el TITULAR del copyright no es el owner del slug, el slug es casi siempre un fork
+
+> Medido en `ellaisys/TastyIgniter` contra `tastyigniter/TastyIgniter` (4.014★), pasada 190.
+
+```bash
+# El LICENSE del slug devuelto por la consulta:
+#   "The MIT License (MIT) Copyright (c) Samuel Adepoyigi <sam@sampoyigi.com>"
+# ...y el owner del slug es `ellaisys`.  No coinciden => fork.
+```
+
+🔑 **Es la única de las cuatro pruebas de fork de esta KB que funciona cuando NI el fork NI el upstream
+están censados** — situación en la que el nombre no separa (los dos son «nuevos») y el HEAD tampoco
+(no hay con qué compararlos).
+🔴 **Modo de fallo conocido, que hay que descontar antes de acusar: la organización cuyo titular legal
+no es su handle.** `KDE` ↔ *Volker Krause*; `NordicMuseum/Nordic-Museum-Audio-Guide` ↔ *Carnegie
+Museums of Pittsburgh*. **Sin un padrón de equivalencias, la prueba acusa a proyectos legítimos.**
+
+## Patrón 490 — Una cota no valida su población: el acierto sobre una población mal construida se lee igual que el acierto
+
+> Medido en `190-P3`, pasada 190: **ACIERTO a 5 de 255, y 4 de los 5 eran artefacto de la población.**
+
+La cota pedía *«entre 1 y 12 de los 255 publicados como SIN CONCESIÓN tienen concesión bajo `COPYING*`»*.
+Salieron **5** ⇒ dentro del intervalo ⇒ **ACIERTO**. Abiertos los cinco, **sólo `mgoberfield/GIFTs` era
+un repositorio que esta KB publicase como carente de concesión**; los otros cuatro estaban en la
+población porque **aparecían en una fila cuyo texto contenía «NINGUNA»**, junto a un repositorio que sí
+carecía de ella.
+
+```bash
+# MAL: poblacion por co-ocurrencia de fila
+grep -iE 'NINGUNA|sin concesi' *.md | grep -oE 'github\.com/[^ )]*'     # 255, y ~4/5 no lo son
+
+# BIEN: poblacion por CELDA propia
+#   el slug esta en la fila Y su propia celda de licencia dice NINGUNA
+```
+
+🔑 **Es `89-P1` de `retail` otra vez** (*una cota cumplida al doble que no midió nada*), y la forma de
+cazarlo es la misma: **auditar la población ANTES de escribir el titular, no después de leer el
+veredicto.** **Regla de sellado: si la cota cae dentro del intervalo, el siguiente paso obligatorio es
+abrir los casos que la hicieron caer dentro.**
+
+## Receta P190-1 — Leer la concesión de un repositorio, con las seis capas en orden
+
+**Para un encargo donde la licencia decide si se puede construir. En este orden, y parando en la
+primera que obligue:**
+
+1. **`LICENSE` y sus 9 grafías × 3 ramas.** Cubre la mayoría.
+2. **`COPYING` y `COPYING.LESSER` como PRIMER nivel, no como rescate** (`89-D9`, pagado 8 veces: los
+   cinco `airsim` de esta KB son LGPL-2.1 y sólo sirven `COPYING`).
+3. **Barrido ancho, 23 grafías × 4 ramas**, incluidas `LICENCE` británica y `license.txt`.
+4. **El árbol `LICENSES/` y `.reuse/dep5`** — **pero sólo para saber QUÉ licencias hay en el árbol.**
+   La familia se lee de la **cabecera `SPDX-License-Identifier`** del fichero que vas a usar
+   (`Patrón 484`).
+5. **El cuerpo ENTERO cuando haya «additional terms» o «special exceptions»** (`Patrón 488`).
+6. **La prosa del README, con `-w` Y con prueba de sujeto** (`Patrón 485`): la mención bajo
+   `## License`, no bajo `Third-party` ni `Data sources`.
+
+🔴 **Lo que NUNCA decide: el campo `license` de la API de GitHub.** Esta pasada volvió a fallar donde
+importa: `NOASSERTION` para **`KDE/kitinerary`** (LGPL-2.0-or-later), **`pretix/pretix`** (AGPL-3.0 +
+§7) y **`bparmentier/OpenBikeSharing`** (GPL-3.0-or-later), y campo **vacío** para `justmarks/itinly`,
+que declara MIT en su README.
+
+## Receta P190-2 — Descuento de canal con las CINCO pruebas, y la quinta es la que salva
+
+Sobre los candidatos de una consulta de descubrimiento, en orden de coste creciente:
+
+1. **Pertenencia al censo**, por **dos** canales (slug extraído de URL **y** `grep -ril` con `-i`,
+   `188-D5`): esta pasada los dos discreparon **en las dos direcciones** — 4 candidatos citados por
+   nombre **sin** URL, y 1 presente en un `.md` que no es de contenido.
+2. **Existencia con las DOS condiciones** (`raw` 404 **y** `ls-remote` sin HEAD, `187-D8`): con `raw`
+   sola esta pasada habría declarado muertos **13** en vez de **8**, y habría perdido `pretix` (2.604★),
+   que sirve `README.rst`.
+3. **HEAD idéntico entre candidatos.**
+4. **HEAD idéntico a un MIEMBRO del censo** — descuento que las pasadas 186–189 no hacían, y que aquí
+   resolvió `af83/chouette-core` ≡ `enroute-mobi/chouette-core` (`047322202a53`): **un renombrado.**
+5. 🥇 **Titular del copyright ≠ owner del slug** (`Patrón 489`). **La única que funciona cuando ni el
+   fork ni el upstream están censados**, y la que evitó publicar `ellaisys/TastyIgniter` en lugar de
+   `tastyigniter/TastyIgniter` (4.014★).
+
+⚠️ **La prueba de NOMBRE sola (`Patrón 481`) va con puerta de distintividad:** 102 de 2.338 nombres del
+censo (4,4 %) los lleva más de un owner. Con la puerta, `transitous` (2) y `chouette-core` (1) pasan y
+`travel-agent` (**6 owners**) no.
+
+## Receta P190-3 — Ticketing de atracción y museo, montado sobre lo único maduro que existe
+
+**El plano estaba vacío en esta KB hasta esta pasada. Hoy tiene exactamente una pieza seria, y viene
+con un corte legal que decide la arquitectura.**
+
+```
+  pretix/pretix  (AGPL-3.0 + §7 que EXCLUYE el SaaS, 2.604*)
+        |  venta, aforo, control de acceso, visitas guiadas
+        |  >>> DESPLEGADO EN LA INFRAESTRUCTURA DEL CLIENTE, nunca como servicio del estudio
+        v
+  smartcompanion-app/audioguide-app  (BSD-2-Clause, 54*)   <- la capa permisiva
+        |  audioguia PWA: sin tienda de apps, sin restriccion copyleft
+        |  + narracion generada y multilingue ENCIMA (aqui va el trabajo de AI)
+        v
+  KDE/kitinerary  (LGPL-2.0-or-later, 54*)
+           entrada -> itinerario estructurado (PDF, codigo de barras, correo, .ics)
+           ENLAZAR como libreria; no derivar
+```
+
+🔑 **El corte está en la licencia, y por eso la arquitectura es ésta y no otra:** lo AGPL-con-§7 se
+despliega en casa del cliente; **la capa que el estudio personaliza y revende es la BSD-2-Clause**;
+y la librería copyleft se **enlaza** desde un proceso aparte.
+🔴 **Lo que NO se puede hacer: ofrecer `pretix` como servicio multi-cliente del estudio.** La cláusula
+b) del §7 lo nombra. **Eso se decide antes de la primera línea de código, no en la revisión legal del
+final.**
+
+## Receta P190-4 — Auditar la población de una cota ANTES de escribir el titular
+
+**Gatillo: la cota ha caído DENTRO de su intervalo.** Ese es el momento de mayor riesgo, no el de menor
+(`Patrón 490`, `89-P1` de `retail`).
+
+```bash
+# 1. Listar los casos que hicieron caer la cota dentro del intervalo.
+# 2. Para CADA UNO, preguntar: ¿pertenece de verdad a la poblacion que la cota nombra?
+#    No "¿existe?" ni "¿es correcto el dato?" -- PERTENENCIA.
+# 3. Publicar el reparto  pertenecen / no pertenecen  AL LADO del veredicto.
+# 4. Si los que no pertenecen son mayoria, el veredicto se publica con esa frase al lado
+#    y la poblacion entra como nominacion, no como dato.
+```
+
+**Aplicado esta pasada:** `190-P3` **ACIERTO a 5**, y el reparto publicado junto al veredicto es
+**1 pertenece / 4 no pertenecen**. **Sin el paso 2, el titular habría sido *«`COPYING` rescata 5
+concesiones que esta KB daba por ausentes»* — y cuatro de esas cinco nunca estuvieron ausentes.**

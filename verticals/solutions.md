@@ -8221,3 +8221,58 @@ declarar MIT porque su README dice *«committed»*).
 🔑 **Para un estudio esto es peor que una licencia restrictiva: una plataforma sin concesión no se
 puede ni desplegar ni envolver, porque el titular no ha concedido nada.** Se nombran aquí para que la
 próxima pasada no las vuelva a proponer.
+
+## 2027-01-02 — pasada 190: entran el vertical de **ticketing de museo y evento** y el de **restauración** (por su slug CANÓNICO, no por el fork que devolvió la consulta); **channel manager** y **ground handling** salen en CERO y se escriben como cero
+
+> **Serie de ruido #451.** Dos verticales nuevos, dos ceros escritos, y **un fork publicado como
+> canónico evitado por un pelo**.
+
+### Plataformas nuevas
+
+| Plataforma | Repo | Licencia (verificada) | ★ | Stack | Caso de uso |
+|---|---|---|---:|---|---|
+| **pretix** | [`pretix/pretix`](https://github.com/pretix/pretix) | 🔴 **AGPL-3.0 + términos adicionales §7 que EXCLUYEN el SaaS** (51.853 B; GitHub: `NOASSERTION`) | 2604 | Python/Django, PostgreSQL | Venta de entradas y control de acceso: museos, parques, eventos, visitas guiadas. **Cubre el hueco que esta KB midió vacío**: no existía plataforma abierta de ticketing de atracción. ⛔ **El §7 prohíbe ofrecerlo como servicio a terceros: sirve para desplegar EN el cliente, no para montar un SaaS del estudio** |
+| **TastyIgniter** | [`tastyigniter/TastyIgniter`](https://github.com/tastyigniter/TastyIgniter) | 🥇 **MIT** (`LICENSE.md`, 1.097 B, *«The MIT License (MIT) Copyright (c) Samuel Adepoyigi»*) | **4014** | PHP/Laravel, MySQL | Pedido en línea, **reserva de mesa** y gestión de restaurante. **El «Odoo del restaurante»: lo más maduro y permisivo del plano de restauración**, y el complemento natural de un PMS hotelero |
+| **KitchenAsty** | [`mighty840/kitchenasty`](https://github.com/mighty840/kitchenasty) | **MIT** (`LICENSE`, 1.080 B) | 64 | TypeScript monorepo, Docker | Pedido, reservas y gestión de restaurante, moderno y fácil de autoalojar. **Alternativa joven a TastyIgniter**, con mucha menos historia de comunidad |
+| **Chouette Core** | [`enroute-mobi/chouette-core`](https://github.com/enroute-mobi/chouette-core) | **AGPL-3.0** (`LICENSE`, 34.519 B) | 18 | Ruby on Rails, PostgreSQL | Back-office de datos de transporte público para una autoridad: importación, validación y publicación GTFS/NeTEx. **Vertical de AUTORIDAD DE TRANSPORTE, que esta KB no tenía** |
+| **SmartCompanion Audioguide** | [`smartcompanion-app/audioguide-app`](https://github.com/smartcompanion-app/audioguide-app) | 🥇 **BSD-2-Clause** (1.302 B) | 54 | Stencil/Ionic PWA + plugin Capacitor | Audioguía de museo y sitio patrimonial, instalable como PWA sin tienda de apps |
+
+### 🔴🔴 El fork que casi entra como canónico, y cómo se cazó
+
+La consulta de hostales/hoteles devolvió **`ellaisys/TastyIgniter`**, no el upstream. Medido:
+
+| Slug | HEAD | ★ | En el censo |
+|---|---|---:|---|
+| `ellaisys/TastyIgniter` (lo que devolvió la consulta) | `aecd8c43918b` | **`SIN-ITEMS`** | no |
+| `tastyigniter/TastyIgniter` (**el canónico**) | `4c88a566e619` | **4.014** | **no** |
+
+🔑 **Los dos estaban fuera del censo, así que la prueba de nombre de `Patrón 481` NO los separa: el
+fork es «nuevo» y el upstream también.** Lo que lo separó fue **leer el titular de la concesión**: el
+`LICENSE.md` del fork nombra a `Samuel Adepoyigi <sam@sampoyigi.com>`, que no es `ellaisys`.
+⇒ **`Patrón 489`: cuando el TITULAR del copyright no es el owner del slug, el slug es casi siempre un
+fork — y es la única de las cuatro pruebas de esta KB que funciona cuando el upstream tampoco está
+censado.** **Publicar el fork habría metido 4.014★ de un proyecto bajo un slug con 0 de índice.**
+
+### 🔴 Los dos verticales que devuelven CERO, escritos como cero
+
+**Channel manager hotelero: 0 plataformas abiertas.** La consulta devolvió **Channex** (comercial,
+*«complete channel manager API»*), **Mews** (API de un PMS comercial), **Cloudbeds** (especificación
+del lado OTA), **Oracle Hospitality** (especificaciones en GitHub, no implementación) y `api-evangelist/channex`,
+que **es un catálogo de APIs, no el producto**. **Lo más cercano sigue siendo QloApps, cuya
+conectividad de canal está reconocida como limitada.** 🔑 **«API abierta» no es «código abierto», y es
+la cuarta vez que esta KB mide esa trampa en este plano.**
+
+**Ground handling aeroportuario: 0 repositorios utilizables.** GroundStar, AirTOP, INPUT SOFT,
+AeroCloud y Sabre Airport Management son **propietarios**. Las dos listas curadas de aviación que sí
+existen — `lucianosrp/open-source-aviation` (que tiene sección *airport ground access*) y
+`bauidch/awesome-flying` — **ya están citadas en esta KB y ninguna cubre handling**. Lo demás que
+devolvió GitHub son **ocho apps de gestión de aeropuerto de ejercicio de clase**, una de ellas
+(`edujbarrios/aiportflightmanager`) **inexistente**. ⇒ **Para un encargo de handling esta KB no tiene
+punto de partida abierto, y eso es una respuesta.**
+
+**Camping / campground: sin plataforma abierta viva.** Open Campground y Lets Camp no exponen
+repositorio sondeable; `HomerCampground` es GPLv2 de un ejercicio de clase; `CampSite Manager` está
+**declarado abandonado** por su propia ficha; `igor-baiborodine/campsite-booking` (17★) es una API
+REST de ejemplo en Spring Boot **sin concesión en 92 sondas y sin README en 12 rutas × ramas**; y
+`gamell/campsite-checker` **no existe**. Lo único vivo y con licencia es `juftin/camply`, **que ya
+está en el censo** y sólo consulta disponibilidad: no reserva.

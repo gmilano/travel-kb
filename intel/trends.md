@@ -36349,3 +36349,180 @@ compañía deje que la IA del viajero hable con la suya **antes de que acabe 202
    **Y por `189-D6`/`Patrón 480`: toda sonda de familia de licencia por PROSA lleva `-w`.**
    **Y por el tercer borde consecutivo: si una cota sale en el extremo exacto de su intervalo, decirlo
    en el cuaderno y ensanchar o mover el intervalo en la siguiente, no celebrarlo.**
+
+## Añadido 2027-01-02 (pasada 190) — 🥇🥇🥇 **UNA MENCIÓN CERCA NO ES UNA CONCESIÓN: el mismo error estructural, medido el mismo día en TRES canales independientes, explica 42 de 64 contradicciones del censo, 4 de 5 aciertos de una cota y 3 de 4 lecturas de README**
+
+> **Serie de ruido #453.**
+
+### 1. El error, enunciado una sola vez
+
+**Un nombre de familia de licencia que aparece CERCA de un repositorio no es una familia CONCEDIDA por
+ese repositorio.** «Cerca» puede ser: en la misma fila de tabla, en la misma población construida por
+`grep`, o en el mismo README. **Los tres se leen igual y los tres son falsos por la misma razón: la
+proximidad no atribuye.** ⇒ **`Patrón 485`.**
+
+### 2. Canal A — la cosecha por fila: **42 defectos reales de 64** (`190-P1`, REFUTADA por arriba)
+
+`cosecha190.py` extrae (slug → familia declarada en su fila) de los 8 ficheros de contenido: **4.279
+filas, 1.580 slugs distintos, 283 filas (6,6 %) nombrando MÁS DE UNA familia.** **64 slugs reciben
+familias CONTRADICTORIAS entre filas.** Adjudicados **a mano los 64** (`182-D2`):
+
+| Clase | Slugs | ¿Defecto? |
+|---|---:|---|
+| **CO-OCURRENCIA** — la familia minoritaria es de OTRO repo nombrado en la misma fila | **11** | 🔴 sí |
+| **CORRECCIÓN RELEÍDA** — la fila registra que una celda anterior estaba MAL, y la cosecha recoge el valor corregido-fuera | **30** | 🔴 sí |
+| **MENCIÓN DE COMPATIBILIDAD** — la fila cita una familia compatible, no concedida | **1** | 🔴 sí |
+| **VERSIÓN DE LA MISMA FAMILIA** (`GPL-2.0`/`GPL-3.0`, `LGPL-2.1`/`LGPL-3.0`, `CC-BY`/`CC-BY-4.0`) | **6** | no |
+| **CONCESIÓN DUAL / COMPUESTA / POR DIRECTORIO / OBRA INCORPORADA / CAMBIO TEMPORAL** | **16** | no |
+
+⇒ **42 defectos reales**, la cota pedía **entre 6 y 34** ⇒ **REFUTADA por arriba**, y el sobre ya había
+escrito qué significa pasarse: ***«≥ 35 dice que la cosecha por fila es un instrumento inservible y hay
+que reemplazarlo, no parchearlo»***.
+🔑 **La clase más numerosa (30) es la más incómoda: son filas donde esta KB estaba TRABAJANDO BIEN.**
+`agents/trending.md:2497` dice *«`odoo/odoo` | `LGPL-3.0` ↔ `AGPL-3.0` | ✅ LGPL-3.0 — celda
+corregida»*; `intel/market.md:4222` dice *«⛔ ~~CC-BY~~ → CC0-1.0 … corregido en la pasada 129»*.
+**Un cosechador por fila lee el valor TACHADO igual que el bueno.** ⇒ **Una KB que documenta sus
+correcciones EN PROSA se las re-inyecta en cuanto un cosechador lee prosa** — que es
+**`Patrón 189` de esta misma KB, re-encontrado desde el otro lado cincuenta pasadas después.**
+**7 de los 42 van en dirección PERMISIVA**, entre ellos `hcengineering/platform` cosechado `Apache-2.0`
+cuando su cuerpo dice `EPL-2.0`, y `zeropass/dmrtd` cosechado `MIT` cuando **no tiene fichero de
+licencia ninguno**.
+
+### 3. Canal B — la población «sin concesión»: **la cota ACIERTA a 5 y sólo 1 de los 5 es real** (`190-P3`)
+
+Re-sondeados con `COPYING*` × 3 ramas los **255 slugs que esta KB publica hoy como SIN CONCESIÓN**:
+**5 tienen concesión bajo `COPYING`** ⇒ dentro del intervalo sellado `[1,12]` ⇒ **ACIERTO**.
+**Y abiertos los 5, sólo UNO lo era:**
+
+| Slug | `COPYING` dice | Lo que la KB publica | ¿Era «sin concesión»? |
+|---|---|---|---|
+| `mgoberfield/GIFTs` | **GPL-3.0** | *«sin concesión»* en 1 fila **y `GPL-3.0` en 33 celdas** | ✅ **sí — el único, y la KB se contradecía a sí misma** |
+| `valhalla/valhalla` | MIT | **MIT en 26 celdas** | ❌ no |
+| `Dolibarr/dolibarr` | GPL-3.0 | **GPL-3.0 en 4 celdas** | ❌ no |
+| `digital-druid/hoteldruid` | AGPL-3.0 | **AGPL-3.0 en 9 celdas** | ❌ no |
+| `wiedehopf/readsb` | GPL-3.0 | **`GPL-3.0-or-later`, y la celda YA decía «remite a `COPYING`»** | ❌ no |
+
+🔴 **La población de 255 se construyó tomando TODO slug de cualquier fila cuyo texto contuviera
+«NINGUNA» o «sin concesión».** Esas filas nombran varios repositorios y **sólo uno carece de
+concesión**. ⇒ **Un predicado de FILA atribuido a cada slug DE la fila: el mismo error que el canal A,
+en la construcción de la población en vez de en la lectura de la celda.**
+🔑 **Y aquí está la lección cara: la cota se cumplió.** 5 ∈ [1,12]. **Un acierto sobre una población
+mal construida es exactamente `89-P1` de `retail`** (*una cota cumplida al doble que no midió nada*).
+⇒ **`Patrón 490`: una cota no valida su población; la población se audita APARTE, y antes.**
+
+### 4. Canal C — la prosa del README: **3 de 4 menciones son de otro** (`Patrón 480` ampliado)
+
+De los 4 repositorios sin fichero de concesión en **92 sondas**, tres nombran una familia en su README
+y **en tres de esos casos la familia no es suya**:
+
+- `Akshat125/conversational-trs` → *«[llm-convrec](…) (MIT License) — see THIRD-PARTY-LICENSES.txt»*:
+  **el MIT es de su DEPENDENCIA.**
+- `simonbs/WoBike` → *«Call-a-Bike has historic datasets … under CC-BY License»*: **el CC-BY es de
+  Deutsche Bahn.**
+- `justmarks/itinly` → `## License` / `MIT`: **éste SÍ es suyo** — cuarto canal de declaración,
+  confirmado por segunda pasada consecutiva.
+- `igor-baiborodine/campsite-booking` → **no tiene README en 12 combinaciones ruta × rama.**
+
+🔑 **`Patrón 480` mandó poner `-w` para que `MIT` no casara `committed`. Se puso, y funcionó. Pero la
+frontera de palabra dice DÓNDE está el token, no DE QUIÉN es la licencia.** ⇒ **Toda sonda de familia
+por prosa necesita, además de `-w`, una prueba de SUJETO.**
+
+### 5. Y un canal de declaración nuevo, el sexto, que falla en la misma dirección permisiva
+
+**El árbol `LICENSES/` del estándar REUSE.** `KDE/kitinerary` no da nada a 27 sondas; a 92 aparece
+**`LICENSES/BSD-2-Clause.txt`**, cuyo cuerpo es **una plantilla sin rellenar** (`Copyright (c) <year>
+<owner>`). **La concesión que obliga está en la cabecera del fuente y dice `LGPL-2.0-or-later`.**
+⇒ **`LICENSES/<X>.txt` guarda los TEXTOS de toda licencia usada en algún punto del árbol, no la
+concesión del proyecto.** **Leerlo como familia convierte una librería copyleft en una base
+permisiva.** ⇒ **`Patrón 484`.** 🔴 **Es la INVERSA del `Patrón 296`**, donde REUSE resolvía una
+ausencia aparente: aquí REUSE fabrica una permisividad falsa.
+
+## Nominaciones para la pasada 191
+
+1. 🥇🥇🥇 **REEMPLAZAR LA COSECHA POR FILA POR UNA COSECHA CON SUJETO** (`190-P1`, `Patrón 485`). La
+   refutación ya dictó la acción: **no parchear.** El sustituto concreto: cosechar **(slug → familia)
+   sólo cuando el slug sea el ÚNICO de su fila y la fila no contenga marca de corrección ni de
+   comparación** (`⛔`, `~~`, `NO es`, `↔`, `se equivocó`, `defecto`, `corregid`).
+   **Cota: ACIERTO si la cosecha con sujeto deja entre 0 y 8 slugs contradictorios** (hoy **64**) **y
+   si al re-adjudicar a mano los que queden, AL MENOS LA MITAD son defecto real.** 🔴 **Perdible por
+   los dos lados: 0 contradictorios con 0 defectos reales significa que el filtro se comió también la
+   señal y hay que medir cuántas filas LEGÍTIMAS descarta; más de 8 significa que el sujeto no era el
+   problema.** **Cero red.** ⚠️ **Publicar el número de filas que el filtro DESCARTA, no sólo las que
+   conserva** (`186-D6`).
+2. 🥇🥇🥇 **RE-ENUMERAR LA POBLACIÓN «SIN CONCESIÓN» CON ATRIBUCIÓN, NO CON CO-OCURRENCIA**
+   (`190-P3`, `Patrón 490`). Hoy son **255 por co-ocurrencia de fila** y **sólo 1 de los 5 auditados
+   lo era**. Regla de pertenencia propuesta: **el slug está en la CELDA de licencia de su propia fila
+   y esa celda dice `NINGUNA` / `sin concesión`.**
+   **Cota: ACIERTO si la población re-enumerada cae entre 20 y 140 slugs** (de 255) **y si al
+   re-sondear los que salgan con las 23 grafías × 4 ramas, entre 0 y 6 resultan tener concesión.**
+   🔴 **Perdible: > 140 dice que la co-ocurrencia apenas inflaba y el problema era otro; < 20 dice que
+   esta KB casi no publica ausencias y las 255 eran casi todas ruido.** **Red: ~92 sondas por slug
+   superviviente.**
+3. 🥇🥇 **LA PRUEBA DE TITULAR DEL COPYRIGHT COMO DETECTOR DE FORK** (`Patrón 489`). Es la única de
+   las cuatro pruebas que funcionó cuando **ni el fork ni el upstream estaban censados**
+   (`ellaisys/TastyIgniter` contra `tastyigniter/TastyIgniter`, 4.014★).
+   **Cota: ACIERTO si, aplicada a los 66 «nuevos reales» de esta pasada, la prueba (titular del
+   copyright ≠ owner del slug, con normalización de mayúsculas y guiones) marca entre 3 y 20, y al
+   resolver cada marcado a mano AL MENOS LA MITAD son forks reales.** 🔴 **Perdible: el modo de fallo
+   conocido es la organización cuyo titular legal no es su handle** (`KDE` ↔ `Volker Krause`,
+   `NordicMuseum` ↔ `Carnegie Museums of Pittsburgh`) — **si la mayoría de los marcados son eso, la
+   prueba no sirve sin un padrón de equivalencias y hay que decirlo.** **Red: 1 sonda por slug (ya
+   leída esta pasada para 23 de los 66).**
+4. 🥇 **EL CANAL `LICENSES/` Y LA CABECERA SPDX, COMO PAR** (`Patrón 484`). `KDE/kitinerary` salió
+   `BSD-2-Clause` por el árbol y `LGPL-2.0-or-later` por la cabecera.
+   **Cota: ACIERTO si, sondeando `LICENSES/` en los slugs que esta KB publica hoy con familia
+   permisiva, entre 1 y 10 tienen un árbol `LICENSES/` cuyo contenido NO coincide con la celda
+   publicada.** 🔴 **Perdible: 0 significa que REUSE es raro en este corpus y el hallazgo es
+   anecdótico.** **Red: ~6 sondas por slug.**
+5. 🔑 **LA MÉTRICA DEL CANAL B NO MIDE EL CANAL** (`Patrón 486`, medido al refutarse `190-P5`). Cinco
+   pasadas leyeron «rendimiento» como salud del pozo; esta subió **+17,3 puntos** sin tocar el pozo,
+   sólo preguntando a verticales sin censar. **Nominación: normalizar el rendimiento por la DISTANCIA
+   de la consulta al censo** — p. ej. *% de candidatos nuevos* dividido por *% de términos de la
+   consulta ausentes del censo*. **Cota: ACIERTO si, re-normalizando las pasadas 186–190, la serie
+   deja de tener saltos de más de 10 puntos entre consecutivas.** 🔴 **Perdible: si los saltos
+   persisten, la distancia no era la variable.** **Cero red.**
+6. ⚠️ **NO RE-NOMINAR:** la **firma de renombrado sobre los 320** (cerrada en 0 por `189-P1`); la
+   separación **`422`/`total_count: 0`** (cerrada en 4 de 920 por `189-P2`); el **canal wiki** (cerrado
+   por la 188); el **detector de acotación** (cerrado en 5 de 659 por `189-P5`). **El canal mandado
+   global** — 0 de 27, **36.ª saturación; sellarlo como UMBRAL (≤ 1), nunca como cero.** **El canal
+   regional de repositorios** — **36.ª saturación; sirve para `intel/market.md` y no para repos.**
+   ✅ **La prueba de nombre de `Patrón 481`: NO re-nominar tal cual** — esta pasada midió su modo de
+   fallo (**102 de 2.338 nombres del censo, 4,4 %, los lleva más de un owner**; `travel-agent` los
+   lleva **seis**) y su sustituto mejor (`Patrón 487`, el metadato REUSE que nombra su upstream, y
+   `Patrón 489`, el titular del copyright). **`190-P2` quedó NO MEDIBLE: ver el cuaderno.**
+7. 🔴 **EL HUECO DE MÉTODO DE LATAM, DECLARADO Y NO CERRADO.** North America y APAC tienen **cero
+   regulatorio PROBADO por jurisdicción**; **LATAM no**: la legislación brasileña de IA y los
+   regímenes de protección de dato **no se han consultado**. **Cota: ACIERTO si, consultando Brasil,
+   México, Chile y Colombia por PAÍS + INSTRUMENTO, aparece al menos 1 norma nombrable con fecha, o
+   los cuatro salen cero y el cero pasa de método a probado.** **Es la única de las cuatro regiones
+   cuyo cero sigue siendo del método.**
+8. 🔴🔴🔴 **`190-G1` — LA ROTACIÓN, 36.ª pasada.** `origin/main` de `gmilano/globant-kb` sigue en
+   **`next: 6`**, **sin cambio desde la 177** (trece pasadas). **3.451 cabezas remotas, 3.449 bajo
+   `refs/heads/claude/`, +1 por pasada, QUINTA medición consecutiva del mismo incremento.** **`travel`
+   por décima vez consecutiva (181–190) y las otras once industrias llevan 10 días sin pasada.**
+   Requiere que alguien con escritura en `main` fusione un `rotation.json`, o que la rutina apunte a
+   una rama que sí se fusione. **No resoluble desde dentro de una pasada.**
+9. 🔴 **DECISIÓN DEL DUEÑO, 49.ª pasada: la licencia de `gmilano/travel-kb`.** ~23.000 filas y 2.455
+   slugs censados bajo **ninguna concesión**. 🔑 **Y esta pasada vuelve a afilar el filo desde el otro
+   lado: se ha publicado que `Akshat125/conversational-trs`, `simonbs/WoBike` e
+   `igor-baiborodine/campsite-booking` no conceden nada tras 92 sondas y que por eso no sirven como
+   punto de partida. Esta KB es, para cualquiera que la barra, uno de esos tres.**
+10. 🔑 **REGLA DE SELLADO PARA LA 191.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población
+    medida antes de sellar** (`Patrón 443`), **oro adjudicado a mano** (`182-D2`), **el comando al lado
+    de toda convención re-medida** (`183-D6`), **auditar todo extremo antes del titular** (`184-D3`),
+    **comprobar que la columna significa lo mismo** (`185-D1`), **re-correr todo instrumento que cite
+    `fichero:linea`** (`186-D3`), **una cota nombra un NÚMERO que puede salir del lado malo**
+    (`187-D7`), **toda sonda de red que alimente un recuento se REPITE** (`187-D3`), **para cambiar una
+    variable se EDITA el instrumento** (`187-D1`), **todo recuento sobre el propio repositorio se
+    publica CON EL COMMIT** (`Patrón 474`), **probar qué devuelve el canal cuando FALLA antes de
+    contar** (`188-D4`), **control negativo SIEMPRE con uno positivo en la misma corrida** (`189-D1`),
+    **la población sellada se reproduce con SU COMANDO** (`189-D2`), **`-w` en toda sonda de familia
+    por prosa** (`189-D6`).
+    **AÑADIR, por `190-P3`/`Patrón 490`: una cota NO valida su población. Si la cota cae dentro del
+    intervalo, hay que auditar la población ANTES de escribir el titular — porque un acierto sobre una
+    población mal construida se lee exactamente igual que un acierto.**
+    **Y por `Patrón 485`: toda atribución de propiedad (licencia, autoría, pertenencia) exige una
+    prueba de SUJETO, no de proximidad. `-w` dice dónde está el token; no dice de quién es.**
+    **Y por `190-D4`: toda sonda `curl` que alimente un recuento comprueba el CÓDIGO DE ESTADO, porque
+    el cuerpo de un 404 de `raw.githubusercontent.com` es un README de 14 bytes perfectamente
+    verosímil.**

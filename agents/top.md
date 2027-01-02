@@ -13036,3 +13036,76 @@ Rechazados además por no ser travel o por ser ejercicio: `hollali/hotel-managem
 `coder-acjhp/hotel-properties-management-system` (**archivado**, declarado por el propio repositorio),
 `awesomelistsio/awesome-flight-controller-software` (drones), `codenitros/boatbookingsystem`,
 `GalkaKG/Destinations_Catalogue`, `manmeetsinghjohal/rentwheels`.
+
+## 2027-01-02 — pasada 190: 🥇🥇🥇 **`LICENSES/BSD-2-Clause.txt` NO quiere decir BSD-2-Clause: bajo REUSE ese árbol guarda los TEXTOS, y la concesión de `KDE/kitinerary` está en la cabecera del fuente y dice `LGPL-2.0-or-later`**
+
+> **Serie de ruido #447.** Cota `190-P1`: 🔴 **REFUTADA** por arriba — **42 defectos reales de 64**,
+> pedía entre 6 y 34. El propio sobre escribió qué significa pasarse: *«≥ 35 dice que la cosecha por
+> fila es un instrumento inservible y hay que reemplazarlo, no parchearlo»*.
+
+### 🔴🔴 El canal de declaración nº 6: el árbol `LICENSES/` del estándar REUSE, leído al revés
+
+`KDE/kitinerary` **no tiene fichero de concesión en 27 sondas** (9 grafías × 3 ramas). El barrido
+ancho (23 × 4 = **92 sondas**) sí encuentra uno: **`LICENSES/BSD-2-Clause.txt`, 1.266 B** — y su cuerpo
+empieza por **`Copyright (c) <year> <owner>`**, es decir **una plantilla SIN RELLENAR**.
+
+🔑 **Bajo REUSE, `LICENSES/<X>.txt` guarda el TEXTO de toda licencia usada en ALGÚN sitio del árbol;
+la concesión que obliga está en la cabecera `SPDX-License-Identifier` de cada fichero.** Leída ahí:
+
+```
+src/lib/jsonlddocument.cpp
+   SPDX-FileCopyrightText: 2017 Volker Krause <vkrause@kde.org>
+   SPDX-License-Identifier: LGPL-2.0-or-later
+```
+
+⇒ **La familia de `kitinerary` es `LGPL-2.0-or-later`, no `BSD-2-Clause`.** El agregador que lo devolvió
+(`awesome.ecosyste.ms`) publica *«BSD-2-Clause per its repository metadata»*, y **la API de GitHub dice
+`NOASSERTION`**. **Tres fuentes, tres respuestas, y la única que obliga es la cuarta.**
+🔴 **Esto INVIERTE el `Patrón 296` de esta KB:** allí REUSE *resolvía* una ausencia aparente; aquí
+REUSE *fabrica* una familia permisiva que el código no concede. ⇒ **`Patrón 484`.**
+
+### Filas nuevas, con la concesión LEÍDA DEL CUERPO
+
+| Agente / herramienta | Repo | Licencia (leída del cuerpo) | ★ | Último push | Qué hace |
+|---|---|---|---:|---|---|
+| **KiTinerary** | [`KDE/kitinerary`](https://github.com/KDE/kitinerary) | 🔴 **LGPL-2.0-or-later** (cabecera SPDX del fuente; `LICENSES/BSD-2-Clause.txt` es **plantilla sin rellenar**; GitHub dice `NOASSERTION`) | 54 | 2027-01-01 | Motor de extracción de datos de viaje: PDF, códigos de barras de billete, correos y eventos de calendario → estructura legible por máquina. **Es el motor que hay debajo de KDE Itinerary.** Copyleft de librería: **enlazar sí, derivar no** |
+| **Flight Finder** | [`affromero/flight-finder`](https://github.com/affromero/flight-finder) | **MIT** (`LICENSE`, 1.069 B, *«MIT License Copyright (c) 2026 Andres Romero»*) | 204 | 2027-01-01 | Seguimiento de precio de vuelo autoalojable, TypeScript/Next.js, puede correr contra un LLM local. **No es metabuscador: vigila precio en el tiempo** |
+| **pnr.sh** | [`iangcarroll/pnrsh`](https://github.com/iangcarroll/pnrsh) | **MIT** (`LICENSE.md`, 1.045 B, **sin título**: el cuerpo abre con *«Copyright 2022 pnr.sh»* y sigue con la cláusula MIT) | 136 | **2023-09-26** | Lee los metadatos ocultos de una reserva aérea consultando las API de la aerolínea. 🔴 **40 meses sin push** y soporta pocas compañías |
+| **Vaiage** | [`Binwen6/Vaiage`](https://github.com/Binwen6/Vaiage) | **MIT** (`LICENSE`, 1.066 B) | 17 | 2026-12-15 | Agente de planificación de viaje publicado junto a un artículo; es el código que el paper enlaza |
+
+**Las 4 existen por `git ls-remote` con 3 intentos y las 4 tienen la familia leída del fichero o de la
+cabecera, nunca del badge.**
+
+### 🔴 El caso que funda la pasada: una MENCIÓN de MIT que es de una DEPENDENCIA
+
+`Akshat125/conversational-trs` (recomendador conversacional RAG de viajes de ciudad, TUM) **no tiene
+concesión en 92 sondas**. Su README sí dice «MIT» — y con `grep -w` (`Patrón 480`) sigue diciéndolo.
+**Pero la línea es ésta:**
+
+> `- [llm-convrec](https://github.com/D3Mlab/llm-convrec) (MIT License) - see THIRD-PARTY-LICENSES.txt`
+
+🔑 **El MIT es de su dependencia, no suyo.** `Patrón 480` mandó poner frontera de palabra y la puso;
+**la frontera de palabra no dice de QUIÉN es la licencia.** Lo mismo, idéntico, en
+`simonbs/WoBike`: su README nombra **CC-BY**, y es la licencia de **los datasets OpenData de Deutsche
+Bahn**, no la del repositorio. ⇒ **`Patrón 485`: una familia mencionada cerca de un repositorio no es
+una familia CONCEDIDA por ese repositorio — ni en una fila, ni en un README, ni en una población.**
+**Medido en TRES canales el mismo día**: la cosecha por fila (`190-P1`), la población «sin concesión»
+(`190-P3`) y la prosa del README (aquí).
+
+### 🔴 Lo que NO se publica como fila, y por qué (5.ª pasada consecutiva rechazando relleno)
+
+**Sin concesión alguna tras 92 sondas NI declaración propia en el README:**
+`Akshat125/conversational-trs` (3★, el MIT es de su dependencia), `simonbs/WoBike` (el CC-BY es de
+Deutsche Bahn), `igor-baiborodine/campsite-booking` (17★, **y no tiene README en 12 combinaciones
+ruta × rama**).
+**Declara MIT SÓLO en el README, sin fichero en 92 sondas:** `justmarks/itinly` (**1★**) — se escribe
+aquí como **cuarto canal de declaración** y **no entra en fila: 1★ no es un punto de partida.**
+**Rechazados por no ser travel o por ser ejercicio:** los 13 proyectos de aparcamiento
+(`Codehackerone/parkify`, `mfratczak88/sps`, `sachinl0har/parkme`, `quocanh189/parkinglot_fe`,
+`abhixsh/parkmate-frontend`, `AGGIB/BOSpark`, `jjonescz/unit-abra`,
+`quddnr153/CMU_Sure-Park-System_LocalServer`, `rkubik/paypark`, `nash87/parkhub-site`,
+`singhalpranav22/parking_management_system` y los dos caídos), los 8 de gestión de hostal/hotel como
+ejercicio de clase, y los 5 de fidelización genérica (`apoorvanand/OpenLoyalty`, `kwarambatendai/openloyalty`,
+`TDFS-Dom/open-loyalty-work`, `dataworksbi/open-loyalty`, `deakee/loyalty`, este último **inexistente**).
+🔑 **66 repositorios salieron «nuevos reales» del canal B y se publican 13 filas en toda la pasada.
+La diferencia no es pudor: un aparcamiento con 1★ no es un punto de partida para un estudio.**

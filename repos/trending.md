@@ -13,6 +13,70 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 190: 🥇🥇 **El canal mandado global da CERO repositorios nuevos de 27 (36.ª saturación) y las 4 consultas REGIONALES vuelven a no devolver un solo `github.com` — pero esta vez los 27 candidatos estaban TODOS auditados fila a fila**
+
+> **Serie de ruido #450.** Cota `190-P4`: ✅ **ACIERTO**, **0 nuevos de 27** (pedía ≤ 1).
+> Cota `190-P6`: ✅ **ACIERTO**, **0 slugs de `github.com` en las 4 regionales**.
+> ⚖️ **Comparativa con `190-P5`, el mismo día y el mismo censo: 0,0 % contra 71,7 %.**
+
+### Las 4 consultas globales mandadas, corridas enteras, con el año CALCULADO
+
+Año resuelto con `date -u +%Y` ⇒ **2027** (nunca escrito a mano). Consultas textuales de la rutina:
+`top open source AI agents travel 2027 github MIT` · `github trending travel AI 2027` ·
+`open source platform travel ERP CRM MIT Apache` · `AI travel industry trends 2027`.
+
+| | |
+|---|---:|
+| candidatos `github.com` devueltos por las 4 | **27** |
+| − ya en el censo (2.455 slugs, con `-i`) | **−27** |
+| = **NUEVOS** | **0** |
+
+**36.ª saturación consecutiva del canal mandado global.** 🔑 **Sellada como UMBRAL (≤ 1) y no como
+cero, por `189-P6`: sellar `= 0` habría acertado por casualidad.**
+
+### 🔴 Lo que la auditoría añade esta vez: los 27 no son «coincidencias de censo», son FILAS
+
+`189-D3` obliga a abrir las menciones antes del titular, porque una columna que cuenta menciones en
+fichero no dice que el repositorio esté *publicado*. Abiertos los 5 candidatos menos obvios:
+
+| Candidato | Dónde está realmente |
+|---|---|
+| `imcody/ASP.NET-MVC-Customer-Billing-Management` | citado en `agents/top.md`, `agents/trending.md` y `verticals/solutions.md` (**6 menciones**) |
+| `Trunks820/Yuntu` | **fila publicada**: `| Yuntu | … | 54 | MIT | APAC (CN) | planificación con ruta…` |
+| `alibaba-flyai/flyai-skill` | **fila publicada**, 1.315★ |
+| `zero-to-mastery/travel-guide` | **fila publicada**: `✅ MIT · 1.072 B · 859 ch · off 4,3%` |
+| `RajveerSingh-24/ai_travel_agent` | **fila publicada**: `MIT | 7★ / 0f | 2026-09-01` |
+
+⇒ **Los 27 son censo real, no ruido de `grep`.** **La saturación es de verdad.**
+
+### 🔴 Las 4 consultas regionales: cero repositorios, por 36.ª vez, y escrito región a región
+
+`AI travel {North America|EMEA|APAC|LATAM} 2027 adoption regulation players`:
+
+| Región | Slugs de `github.com` devueltos | Qué devolvió en su lugar |
+|---|---:|---|
+| North America | **0** | Skift, TravelPulse, Deloitte, eMarketer, Phocuswire — prensa sectorial |
+| EMEA | **0** | Skift Data+AI Summit Europe, WTM, Comisión Europea (*transition-pathways*), Amadeus |
+| APAC | **0** | Expedia Group APAC 2026, Skift, Dentsu, PhocusWire, e27 |
+| LATAM | **0** | Travel2Latam, MarketsandMarkets, Skift, PhocusWire |
+
+🔑 **Cuatro ceros, escritos los cuatro.** El canal regional **sirve para `intel/market.md` y no para
+repositorios**, y esa decisión se apoya en esta medición repetida 36 veces. **Un cero regional escrito
+es información; el silencio se lee como cobertura.**
+
+### Los 16 del canal B que SÍ devolvieron repositorios (ver `agents/trending.md` para el recuento)
+
+Verticales consultados, **todos nuevos respecto de las pasadas 186–189**: *ground handling*
+aeroportuario · campings · micromovilidad y bici compartida · hostales · metabuscador de vuelo ·
+ticketing de museo · huella de carbono de viaje · *channel manager* hotelero · audioguía de patrimonio ·
+parseo de itinerario y PNR · tarifa y ticketing MaaS · reserva de mesa · aparcamiento · recomendador
+turístico RAG · back-office de agencia · fidelización.
+🔴 **Dos de los dieciséis devolvieron CERO open source utilizable y se escriben como cero:**
+**channel manager hotelero** (todo lo devuelto es comercial: Channex, Mews, Cloudbeds, Oracle — *«API
+abierta» no es código abierto*) y **ground handling aeroportuario** (GroundStar, AirTOP, INPUT SOFT,
+AeroCloud, todos propietarios; las dos listas curadas de aviación que existen,
+`lucianosrp/open-source-aviation` y `bauidch/awesome-flying`, **ya están citadas en esta KB y ninguna
+cubre handling**).
 ## 2027-01-02 — pasada 189: 🥇🥇 **El canal mandado vuelve a devolver CERO repositorios nuevos, 24 candidatos y 24 ya publicados (35.ª saturación) — y las 4 consultas REGIONALES siguen sin devolver un solo `github.com`**
 
 > **Serie de ruido #442.** Cota `189-P6`: ✅ **ACIERTO**, **0 nuevos de 24** (pedía ≤ 1).

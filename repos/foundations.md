@@ -13558,3 +13558,62 @@ que **declara `CC-BY 4.0` en el README y no tiene fichero de concesión en 27 so
 como fila nueva:** es el mismo proyecto con el árbol divergido (`Patrón 481`), y **publicarlo sería
 duplicar el plano de datos de OPTD bajo dos slugs.** Se deja escrito aquí para que la próxima pasada
 no lo «descubra» por tercera vez.
+
+## 2027-01-02 — pasada 190: 🥇🥇🥇 **`pretix` concede AGPL-3.0 y en el §7 PROHÍBE el SaaS — la excepción adicional no relaja el copyleft, lo convierte en una licencia de uso no comercial para el caso que un estudio querría**
+
+> **Serie de ruido #449.** Ocho bases nuevas o corregidas, **la concesión leída del cuerpo en las ocho**.
+
+### 🔴🔴 El hallazgo caro: una AGPL con «excepciones adicionales» que QUITAN, no que dan
+
+`pretix/pretix` (**2.604★**, push **2027-01-01**) es la plataforma de venta de entradas abierta más
+madura del espacio, y tiene página propia para museos. **GitHub reporta `NOASSERTION`.** Su `LICENSE`
+(51.853 B) abre así:
+
+> *«pretix is licensed under the GNU Affero General Public License, version 3.0 … As special exceptions
+> the Additional Terms on the work licensed herein, pursuant to Section 7 of Affero General Public
+> License are as follows: 1. You are permitted to use pretix … without respecting GNU AGPL section 13
+> (Remote Network Interaction) as long as you follow all of the additional terms in this document and
+> do NOT use pretix for any of the following purposes: a) Making the functionality of pretix available
+> to third parties as a service (SaaS), b) Offering a service the value of which entirely or primarily
+> derives from the value of pretix …»*
+
+🔑 **Léase al derecho: la excepción del §7 te exime del §13 (publicar el fuente del servicio) SÓLO si
+NO ofreces pretix como servicio.** Para el uso interno de un museo es más permisiva que la AGPL pelada.
+**Para un estudio que quiera montar ticketing como servicio para un cliente, es más restrictiva que la
+AGPL: la AGPL te deja hacerlo publicando el fuente; esto no te deja hacerlo.**
+🔴 **Y la ruta a) «offering a service the value of which primarily derives from pretix» describe
+exactamente un encargo de estudio.** ⇒ **Antes de proponer `pretix` a un cliente hay que leer el §7
+entero con legales.** Continúa la línea de la 188 (*un MIT que prohíbe redistribuir*) y de
+`retail`-89 (*módulos «Enterprise Module License» bajo un core MIT*): **la familia de la primera línea
+no es la concesión.** ⇒ **`Patrón 488`.**
+
+### Bases nuevas, concesión leída del cuerpo (9 grafías × 3 ramas; las que no dieron nada, 23 × 4)
+
+| Repo | Licencia (leída) | ★ | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---:|---|---|---|
+| [`pretix/pretix`](https://github.com/pretix/pretix) | 🔴 **AGPL-3.0 + términos adicionales §7 que EXCLUYEN el SaaS** (`LICENSE`, 51.853 B; GitHub dice `NOASSERTION`) | 2604 | 2027-01-01 | Venta de entradas y control de acceso de grado producción: museos, parques, eventos. **El único proyecto serio del plano de ticketing abierto** | Sí para despliegue propio del cliente; ⛔ **NO como servicio del estudio** sin acuerdo con el titular |
+| [`enroute-mobi/chouette-core`](https://github.com/enroute-mobi/chouette-core) | **AGPL-3.0** (`LICENSE`, 34.519 B) | 18 | 2026-12-04 | Gestión y validación de datos de transporte público (GTFS/NeTEx), usada por autoridades francesas. ✅ **Slug vivo de `af83/chouette-core`** (mismo HEAD `047322202a53`) | Sí, como back-end de dato; copyleft de red |
+| [`smartcompanion-app/audioguide-app`](https://github.com/smartcompanion-app/audioguide-app) | 🥇 **BSD-2-Clause** (`LICENSE`, 1.302 B, *«BSD 2-Clause License Copyright (c) 2025, SmartCompanion»*) | 54 | 2027-01-01 | Audioguía PWA para museos e instituciones culturales, Stencil/Ionic, con plugin Capacitor de audio nativo. **La licencia más permisiva del plano de patrimonio** | Sí — narración generada y multilingüe encima, sin restricción copyleft |
+| [`bparmentier/OpenBikeSharing`](https://github.com/bparmentier/OpenBikeSharing) | **GPL-3.0-or-later** (`LICENSE`, **754 B**: es la FRASE de concesión, no el texto de la licencia; GitHub dice `NOASSERTION`) | 66 | **2023-12-18** | Cliente Android de disponibilidad de bicis compartidas sobre CityBikes | Con cuidado — copyleft fuerte y **37 meses sin push** |
+| [`yuzawa-san/thin-gbfs`](https://github.com/yuzawa-san/thin-gbfs) | **MIT** (`LICENSE`, 1.081 B, **sin título**: abre por el copyright) | 8 | **2023-04-19** | App web de bajo consumo de red para sistemas GBFS de bici compartida | Sí, pero es pequeño y está parado |
+| [`MobilityData/gbfs-tools-and-resources`](https://github.com/MobilityData/gbfs-tools-and-resources) | **CC0-1.0** (`LICENSE.md`, 6.973 B) | — | — | Lista comunitaria de APIs, apps, datasets e investigación de micromovilidad compartida, **del mismo mantenedor que `awesome-transit` y la GBFS** | Como corpus de descubrimiento, no como código. 🔴 **Persiste FUERA del índice de búsqueda** (`SIN-ITEMS`, `total_count: 0`) mientras `raw` 200 y `ls-remote` resuelven |
+| [`alpha912/universal-transit-platform`](https://github.com/alpha912/universal-transit-platform) | **MIT** (`LICENSE`, 1.069 B) | 1 | **2024-09-14** | API de cálculo de tarifa, recomendación de billete y simulación de compra. **Se publica porque el plano TARIFARIO abierto está vacío y éste es el único código localizable**, no por su tamaño | Marginal — **1★ y 28 meses parado**; vale como especificación, no como base |
+| [`graphcon/multicycles`](https://github.com/graphcon/multicycles) | **MIT** (`LICENSE.md`, 1.098 B, *«Copyright (c) 2017 Pierrick PAUL … MIT License»*) | — | — | API y apps que agregan operadores de bici/patinete compartido | Sí; `SIN-ITEMS` en el índice de búsqueda, existencia por `ls-remote` |
+
+### 🔴 El plano TARIFARIO sigue sin base utilizable, y se escribe como cero
+
+La consulta de motor tarifario / ticketing MaaS devolvió: **Eclipse Keyple** (sin repositorio
+sondeable desde aquí, y Eclipse no publica bajo Apache), **Masabi Justride** (propietario),
+**Digitransit** (planificador, no tarifa), **Transitous** (ruteo, no tarifa) y
+`alpha912/universal-transit-platform` (**1★**). ⇒ **Para un encargo de tarificación e inspección de
+billete esta KB no tiene hoy un punto de partida abierto de grado producción, y eso es una respuesta,
+no un hueco de búsqueda.** **Cuarta vez que este plano se mide vacío.**
+
+### 🔴 Tres que no conceden nada, y el que sí declara pero sólo en el README
+
+`Akshat125/conversational-trs` (3★), `simonbs/WoBike` y `igor-baiborodine/campsite-booking` (17★)
+**no tienen fichero de concesión en 92 sondas**; los dos primeros nombran una familia en su README que
+pertenece a **otro** (una dependencia y un dataset de Deutsche Bahn respectivamente, ver
+`agents/top.md` de esta pasada), y el tercero **no tiene README en 12 combinaciones ruta × rama**.
+`justmarks/itinly` declara **MIT sólo en el README** (`## License` / `MIT`, línea 359) y **no tiene
+fichero en 92 sondas** — **cuarto canal de declaración, confirmado por segunda pasada consecutiva**.
