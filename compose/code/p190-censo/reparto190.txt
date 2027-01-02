@@ -1,0 +1,21 @@
+--- reparto por familia cosechada ---
+MIT            2086
+Apache-2.0     980
+AGPL-3.0       257
+GPL-3.0        244
+EUPL-1.2       99
+LGPL-3.0       90
+CC-BY-4.0      73
+CC0-1.0        72
+GPL-2.0        62
+BSD-3-Clause   59
+OSL-3.0        52
+ISC            51
+CC-BY          48
+MPL-2.0        44
+Unlicense      24
+BSD-2-Clause   20
+LGPL-2.1       14
+EPL-2.0        4
+filas con slug+familia: 4279
+slugs distintos (minuscula): 1580
