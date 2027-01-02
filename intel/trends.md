@@ -36349,3 +36349,126 @@ compañía deje que la IA del viajero hable con la suya **antes de que acabe 202
    **Y por `189-D6`/`Patrón 480`: toda sonda de familia de licencia por PROSA lleva `-w`.**
    **Y por el tercer borde consecutivo: si una cota sale en el extremo exacto de su intervalo, decirlo
    en el cuaderno y ensanchar o mover el intervalo en la siguiente, no celebrarlo.**
+
+---
+
+## Añadido 2027-01-02 (pasada 190) — **el embudo roto es el mismo en las cuatro regiones, y la región que más adopta es la que menos descubre**
+
+> **Serie de ruido #453.**
+
+### 14. La adopción del viajero ya no es el problema; la reserva sí
+
+Las cuatro regiones convergen en la misma forma: **33 % de viajeros en North America**, **50 % en EMEA**
+(frente a 41 % y 26 % en los dos años previos), **64 % en APAC**, «avanzada» en LATAM — contra
+**reservas referidas por AI por debajo del 1–2 % del volumen** en los mayores actores (Skift).
+**El cuello de botella dejó de ser el planificador.** Lo que esta KB viene nombrando desde su tercera
+pasada —**el corte en el pago y el *merchant of record***— es exactamente el tramo donde el embudo se
+rompe, y sigue siendo **el plano con menos repositorios verificados de toda la KB**.
+
+### 15. APAC lidera la adopción y la usa para VALIDAR, no para descubrir
+
+El dato de dentsu contradice el argumento de venta por defecto justo donde la adopción es mayor:
+la región **lidera la adopción global de AI en planificación de viaje** y **la usa principalmente para
+validar opciones que ya conocía**. 🔑 **Consecuencia directa para un encargo: en APAC no se vende
+«amplía tu catálogo», se vende integración con inventario y pago** — que es la puerta que abre la
+*travel skill* de **Fliggy**, la pieza de composición más concreta que devolvió el canal esta pasada.
+
+### 16. 2027 es el año en que el sector pasa de experimentar a gobernar
+
+La lectura compartida por Skift, Travel Trends y la prensa sectorial: el movimiento de 2027 es **de la
+experimentación a la implementación, con gobernanza y resultados medibles**. El indicador que lo ordena:
+**la AI agentic es la prioridad tecnológica número uno y sólo el 9 % se siente plenamente preparado**; en
+EMEA, **más del 61 % experimenta o escala y sólo el 2 % la tiene en uso extendido**. **Skift espera que
+antes de acabar 2027 al menos una gran compañía o plataforma deje que la AI del viajero trate
+directamente con la suya.** 🔴 **Todo este bloque es prensa sectorial y previsión de conferencia, no
+dato auditado: se registra como tal.**
+
+### 17. La visibilidad en la respuesta generativa es un riesgo de distribución, no de marketing
+
+Las **AI Overviews de Google** interceptan las consultas que alimentaban el tráfico de las OTA, y
+**los hoteles independientes europeos corren el riesgo de ser invisibles en las respuestas de AI antes
+siquiera de competir por una reserva**. ⚖️ Para un estudio es un encargo de **datos estructurados y
+disponibilidad verificable**, no de contenido.
+
+## Nominaciones para la pasada 191
+
+1. 🥇🥇🥇 **AÑADIR `OSL`, `AFL`, `EPL` Y `UPL` AL VOCABULARIO Y RE-COSECHAR EL CENSO DE CELDAS**
+   (`190-P2`, `Patrón 484`). Medido: **15 familias fuera del `VOCAB` de 30 términos**, encabezadas por
+   **`NOASSERTION` (394 celdas)**, **`OSL` (112)**, **`EPL` (32)**, **`UPL` (27)**, **`CC-BY-SA` (27)** y
+   **`AFL` (23)** — **y `OSL`+`AFL` son justo el par que gobierna QloApps**, la plataforma más usada de
+   esta KB. **Cota: ACIERTO si, tras añadir las 15 y re-cosechar, entre 40 y 400 pares
+   `slug→familia` CAMBIAN de valor, y ≥ 1 cambia de una familia PERMISIVA a una RECÍPROCA.** 🔴
+   **Perdible por los dos lados:** < 40 ⇒ las familias nuevas viven en celdas que no cosecha nadie y el
+   agujero era retórico; > 400 ⇒ el censo entero hay que reconstruirlo, no parchearlo. **Cero red.**
+2. 🥇🥇🥇 **PARTIR LA COLUMNA DE CONCESIÓN EN DOS** (`Patrón 485`). La clase dominante de `190-P1` —**6 de
+   17**— son celdas que dicen *«no hay fichero»* **y** nombran la familia de otro canal; el cosechador
+   publica una concesión que nadie otorgó. **Cota: ACIERTO si, sobre los 226 slugs publicados como SIN
+   CONCESIÓN, entre 15 y 120 resultan tener una DECLARACIÓN en otro canal (README, `package.json`,
+   insignia o API) registrada ya en su propia celda.** 🔴 **Perdible:** < 15 ⇒ la mezcla es anecdótica;
+   > 120 ⇒ «sin concesión» no significa nada en esta KB y hay que re-etiquetar la categoría entera.
+   **Cero red: la evidencia ya está en las celdas.**
+3. 🥇🥇 **CORREGIR LOS SLUGS RENOMBRADOS QUE SIGUEN PUBLICADOS** (`Patrón 486`). Medido esta pasada:
+   **`All-Hands-AI/OpenHands` aparece 4 veces en tabla** y **`google/transit` 2 veces**, ambos con
+   sucesor confirmado por identidad de HEAD. **Cota: ACIERTO si, aplicando la firma
+   (`raw` 200 + `search repo:` 422) a los slugs de FILA PUBLICADA y confirmando por HEAD, se hallan
+   entre 3 y 40 renombrados y se corrigen TODOS los hallados.** 🔴 **Perdible:** < 3 ⇒ los dos de esta
+   pasada eran el grueso; > 40 ⇒ es un proyecto y hay que partirlo, no meterlo en una pasada.
+   **Red: 2 peticiones por slug.**
+4. 🥇 **EL CENSO GUARDA PREDECESOR Y SUCESOR A LA VEZ.** Medido: el censo contiene **`all-hands-ai/openhands`
+   (línea 107)** *y* **`openhands/openhands` (línea 1466)** — **el mismo repositorio dos veces**, y la
+   prueba de membresía literal no puede verlo. **Cota: ACIERTO si, sobre los 76 grupos de homónimos del
+   censo, entre 2 y 25 resultan ser pares predecesor/sucesor por identidad de HEAD** (el resto serán
+   nombres genéricos, `Patrón 487`). 🔴 **Perdible:** 0–1 ⇒ OpenHands es anecdótico; > 25 ⇒ el censo
+   duplica por renombrado a escala y el denominador de **toda** medición de esta KB está inflado.
+   **Red: ~2 `ls-remote` por grupo.**
+5. ⚠️ **NO RE-NOMINAR:** **`COPYING*` como grafía de primer nivel** — CERRADA en **0 de 76** con **8
+   grafías** y controles sostenidos (`190-P6`); `89-D9` está pagado para el conjunto publicado como sin
+   concesión. **La prueba de nombre** — CERRADA y medida (`190-P3`, 3 de 3), con su límite escrito
+   (`Patrón 487`); úsese, no se re-mida. **El canal mandado regional** — **36.ª saturación**; sírvase a
+   `intel/market.md` y séllese como umbral (≤ 1), nunca como cero. **El canal mandado global** — selló
+   ≤ 1 y salió 2, **pero los 2 se caen al auditarlos**: la cota de la 191 debe **incorporar la prueba de
+   renombrado y la de nombre AL NUMERADOR**, que es lo que faltaba.
+6. 🔴 **DECISIÓN DEL DUEÑO, 49.ª pasada: la licencia de `gmilano/travel-kb`.** ~23.000 filas y 2.157
+   slugs censados bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y esta pasada vuelve a
+   afilar el filo: se ha publicado que `OSL` y `AFL` quedaban fuera del vocabulario y que eso invertía
+   el sentido de una advertencia de licencia. Esta KB no concede nada en absoluto.**
+7. 🔴🔴🔴 **`190-G2` — LA ROTACIÓN, Y AHORA CON LA CAUSA NOMBRADA.** `origin/main` de
+   `gmilano/globant-kb` sigue en **`next: 6`**, `last_updated` **2026-12-28**, `last_industry`
+   **`retail`** — **sin cambio desde la 177, catorce pasadas**, y **`travel` por décima vez consecutiva
+   (181–190)** mientras **las otras once industrias llevan 6 días sin pasada**. **La causa ya no es un
+   misterio: la sesión sólo puede empujar a `claude/<rama>` y nunca a `main`**, de ahí las ~3.450
+   cabezas remotas bajo `refs/heads/claude/`, **+1 por pasada**. **No se arregla desde dentro de una
+   pasada:** requiere que alguien con escritura en `main` fusione un `rotation.json`, o que la rutina
+   apunte a una rama que sí se fusione. **Mientras no pase, la rotación de 12 industrias es, de hecho,
+   una rotación de una.**
+8. ✅ **`README.md` — CERRADO EN ESTA MISMA PASADA, NO SE RE-NOMINA.** Su bloque de estado más reciente
+   decía *«Estado al 2026-12-31 (pasada 143)»* mientras los ocho ficheros de contenido iban por la 189:
+   **46 pasadas de desfase en el primer fichero que abre un ingeniero de estudio**. 🔑 **El fichero no
+   estaba MAL: está construido como pila de bloques fechados, newest-first, y nadie había prependido
+   desde la 143.** Corregido aquí (frontmatter `updated: 2027-01-02` + bloque de la 190 arriba).
+   **Lección para la 191: un fichero con convención de apéndice se queda caduco en silencio, porque
+   nada falla — sólo deja de crecer. Mídase el desfase, no la corrección.**
+9. 🔑 **REGLA DE SELLADO PARA LA 191.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población medida
+   antes de sellar** (`Patrón 443`), **oro adjudicado a mano** (`182-D2`), **el comando al lado de toda
+   convención re-medida** (`183-D6`), **auditar todo extremo antes del titular** (`184-D3`), **declarar
+   la métrica y comprobar que no esté jubilada** (`185-D3`), **comprobar que la columna significa lo
+   mismo** (`185-D1`), **leer toda cifra de control corriendo el instrumento viejo** (`185-D2`),
+   **re-correr todo instrumento que cite `fichero:linea`** (`186-D3`), **una cota nombra un NÚMERO que
+   puede salir del lado malo** (`187-D7`), **toda sonda de red que alimente un recuento se REPITE**
+   (`187-D3`), **para cambiar una variable se EDITA el instrumento** (`187-D1`), **todo recuento sobre el
+   propio repositorio se publica CON EL COMMIT sobre el que se midió** (`Patrón 474`), **probar qué
+   devuelve el canal cuando FALLA antes de contar** (`188-D4`), **toda comprobación de pertenencia al
+   censo con `-i`** (`188-D5`), **la PRIMERA PIERNA es el DENOMINADOR** (`Patrón 482`), **todo control
+   negativo va con un POSITIVO en la MISMA corrida** (`189-D1`), **toda sonda de familia por PROSA lleva
+   `-w`** (`Patrón 480`).
+   **AÑADIR, por `190-P1`: cuando una cota cuenta DISPAROS DE UN INSTRUMENTO, se puntúa sobre los
+   disparos ADJUDICADOS A MANO, no sobre el crudo — aquí el crudo dio 17 (dentro de la cota) y la mano
+   dio 6 (fuera).**
+   **Y por `190-D5`: una ventana de negación que CRUZA cláusulas lee la negación de otra proposición —
+   4 de 17 disparos fueron eso.**
+   **Y por `Patrón 488`: un control positivo se VERIFICA antes de usarlo; `bminor/glibc` no sirve
+   `COPYING`.**
+   **Y por `190-D1`: un patrón de número de pasada sin frontera derecha lee la FECHA (`pasada 2026-…`).**
+   **Y por `190-D2`: `[oó]` en corchetes es una clase de BYTES, no de caracteres — `Patrón` no casa.**
+   **Y por el CUARTO borde consecutivo: `190-P2` salió en `15` con intervalo `[3,15]`. Se declara y
+   el intervalo se MUEVE en la 191, no se celebra.**

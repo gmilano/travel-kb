@@ -13558,3 +13558,36 @@ que **declara `CC-BY 4.0` en el README y no tiene fichero de concesión en 27 so
 como fila nueva:** es el mismo proyecto con el árbol divergido (`Patrón 481`), y **publicarlo sería
 duplicar el plano de datos de OPTD bajo dos slugs.** Se deja escrito aquí para que la próxima pasada
 no lo «descubra» por tercera vez.
+
+---
+
+## 2027-01-02 — pasada 190: **`google/transit` tiene sucesor indexado y esta KB sigue citando el nombre viejo en dos filas — corregido con la licencia LEÍDA**
+
+> **Serie de ruido #449.** Medido sobre `d23b833^`.
+
+La 188 ya había probado que `google/transit` estaba renombrado. Esta pasada se **cierra la fila**: se
+resuelve el sucesor, se le lee la concesión del fichero y se da el dato que un estudio necesita.
+
+| Predecesor (lo que publican 2 filas) | Sucesor, verificado hoy | Licencia **leída del fichero** | Stars | Último push |
+|---|---|---|---|---|
+| [`google/transit`](https://github.com/google/transit) | **[`MobilityData/gtfs`](https://github.com/MobilityData/gtfs)** — mismo HEAD `68a4380eff47` | ✅ **Apache-2.0** — `LICENSE`@`HEAD`, **11.327 B**, sha256 `4ca8bf86d222`, título literal *«Apache License, Version 2.0»* | **1.120** | 2026-12-22 |
+
+⚖️ **Por qué importa para el plano fundacional de travel:** **GTFS es el suelo del transporte público**
+y su especificación ya **no la gobierna Google sino MobilityData**. Una integración que apunte al repo
+viejo sigue resolviendo por redirección, pero **el issue tracker, las propuestas de cambio y las
+extensiones viven en el sucesor**: quien cite el nombre viejo en una arquitectura está apuntando al
+sitio donde ya no se decide nada.
+
+🔎 **Detalle medido, no interpretado:** `repos/foundations.md:10673` registró el `LICENSE` de
+`google/transit` en **11.328 B** y el del sucesor mide hoy **11.327 B**. **Un byte de diferencia.**
+No se afirma causa (salto de línea final, o una edición real): se deja el sha256 de hoy
+(`4ca8bf86d222`) para que la próxima pasada compare contra algo y no contra un recuerdo.
+
+### Lo que el canal `search/repositories` significa, re-medido
+
+🔴 **Un `HTTP 422` de `search/repositories` con el calificador `repo:` NO es «no existe» ni
+«no indexado a secas»: en los 4 casos de esta pasada era UN RENOMBRADO**, y **el sucesor sí está
+indexado** (`total_count: 1` en los cuatro). **Y un `total_count: 0` es un estado DISTINTO del `422`**
+— `anyopensource/awesome-llm-apps` devuelve `0`, existe, y es un fork divergente, no un renombrado.
+**Tres estados, tres significados, y la 189 ya avisó de que el `0` y el `422` no son lo mismo
+(`189-P2`).**

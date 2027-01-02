@@ -25585,3 +25585,102 @@ ramas = 92 sondas**, ni mención en el README **con `grep -w`**.
 > ausencia declarada en la propia celda, nunca con la celda vacía.** Y una ausencia sólo se afirma tras
 > un barrido ancho: **4 grafías no prueban nada** (`89-D9`, séptima vez pagado en la 189 con los cuatro
 > `COPYING` de `airsim`).
+
+---
+
+## 2027-01-02 — pasada 190: patrones 484–488
+
+> **Serie de ruido #454.** Cinco patrones, los cinco con el fichero y la línea donde se pagaron.
+
+### `Patrón 484` — Una celda que NIEGA una familia de licencia se cosecha como si la AFIRMARA
+
+**Dónde se pagó:** `verticals/solutions.md:2995` — *«**OSL-3.0** (recíproca, **ni MIT ni Apache**)»* se
+cosecha como **`MIT`** en `compose/code/p149-matriz/pares149.tsv:201`.
+
+**Mecanismo, y son dos fallos que se multiplican:**
+1. La familia verdadera (**`OSL-3.0`**) **no está en el vocabulario**, así que no puede ganar.
+2. No hay detección de negación, así que **el primer término del vocabulario que aparece en la celda
+   gana — aunque aparezca dentro de la frase que lo niega**.
+
+**Receta (cero red):**
+```
+1. resolver primero TODA familia NOMBRADA que esté fuera del vocabulario  (OSL, AFL, EPL, UPL, BSL-1.1…)
+2. sólo si no hay ninguna, buscar el vocabulario
+3. antes de aceptar un término, comprobar que NO viene precedido de negación EN SU MISMA CLÁUSULA
+4. si la celda niega la familia y no nombra otra  =>  SIN-FAMILIA, nunca la familia negada
+```
+🔑 **Regla:** **una celda escrita para ADVERTIR de una licencia restrictiva no puede terminar afirmando
+que es permisiva.** Es el único error de esta familia cuyo signo es el contrario del que se quería.
+
+### `Patrón 485` — «No hay FICHERO de concesión» no es «no hay DECLARACIÓN», y mezclarlas inventa licencias
+
+**Dónde se pagó:** es la **clase DOMINANTE** de los 17 disparos de `190-P1` — **6 de 17**, más que la
+negación real. `agents/top.md:1168` (*«**NINGUNA** — «MIT» sólo en el README»*),
+`repos/trending.md:11135` (*«**NO HAY ARCHIVO** — GitHub declara `MIT`»*),
+`agents/trending.md:2211` (*«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»*).
+
+**Esas celdas son CORRECTAS.** Dicen dos cosas a la vez: *no hay fichero* **y** *otro canal declara X*.
+El cosechador se queda con la segunda y tira la primera, y **publica una concesión que nadie otorgó**.
+
+**Receta:** separar las dos columnas en origen — `fichero_de_concesion` (sí/no + grafía + bytes + sha) y
+`declaracion_en_otro_canal` (README / `package.json` / insignia / API + cuál). **Son hechos distintos
+sobre hechos distintos, y un estudio necesita los dos por separado: el primero decide si puedes
+redistribuir, el segundo sólo dice qué cree el autor.**
+
+### `Patrón 486` — `raw` 200 + `search repo:` 422 + sucesor indexado = RENOMBRADO (y «eso no puede estar renombrado» no es evidencia)
+
+**Dónde se pagó:** esta pasada, **casi en el titular**. Se iba a publicar que el `422` **no** es firma de
+renombrado porque `facebook/react` lo devuelve — hasta que la búsqueda global por nombre dio
+**`react/react` (251.836★)** y `git ls-remote` dio **el mismo HEAD `599f5cd016e1`**.
+
+**Los tres estados del canal, que NO son sinónimos:**
+
+| `raw` | `search repo:` | Significa | Caso medido |
+|---|---|---|---|
+| 200 | `total_count: 1` | repo normal, indexado bajo ese nombre | `graphhopper/graphhopper` |
+| 200 | **HTTP 422** | **renombrado**: el nombre viejo no está indexado, el sucesor sí | `facebook/react`, `geekan/MetaGPT`, `All-Hands-AI/OpenHands`, `google/transit` |
+| 200 | **`total_count: 0`** | existe y **no** es renombrado — p. ej. fork divergente | `anyopensource/awesome-llm-apps` |
+
+**Receta para resolver el sucesor, con lo que funciona en este entorno:**
+```
+1. search/repositories  q="<nombre> in:name user:<duenyo>"   -> hermanos del mismo duenyo
+2. si no aparece:  q="<nombre> in:name stars:><umbral>"      -> el sucesor, con otro duenyo
+3. CONFIRMAR con identidad de HEAD:  git ls-remote <viejo> HEAD == git ls-remote <nuevo> HEAD
+```
+🔴 **`https://github.com/<slug>` es 403 desde este entorno: el canal de redirección HTML NO existe
+aquí y un renombrado no se confirma por `Location:`.** La identidad de HEAD sí funciona.
+🔑 **Y la regla de método: una creencia de fondo («todo el mundo sabe dónde está React») entró en el
+razonamiento como dato. `184-D3` — auditar el extremo antes del titular — es lo único que lo paró.**
+
+### `Patrón 487` — La prueba de NOMBRE descuenta rendimiento, pero no prueba que dos slugs sean el mismo repo
+
+**Dónde se midió:** `190-P3`, ✅ **3 de 3**. Re-puntuadas 187/188/189 descontando homónimos de otro
+dueño: **−26,8 / −9,1 / −10,5 puntos**. Caza sola a **`benct/opentraveldata`**, que la 189 tuvo que
+cazar a mano.
+
+🔴 **El límite, medido (`190-G1`):** en el censo hay **76 nombres con ≥ 2 dueños = 89 entradas en exceso
+(4,1 % de 2.157)**, y **los grupos grandes son NOMBRES GENÉRICOS**: `travel-agent` (**6 dueños**), `mcp`
+(**5**), `travel-mcp-server` (**4**), `bcbp` (3). **Seis repos llamados `travel-agent` no son un repo
+repetido seis veces: son seis proyectos distintos, y casi todos malos.**
+
+**Receta — usar cada prueba para lo que mide:**
+```
+rendimiento del canal  -> prueba de NOMBRE (barata, cero red, descuenta lo que el canal re-trae)
+identidad de repo      -> identidad de HEAD (git ls-remote); NUNCA el nombre
+familia de licencia    -> el FICHERO leído; nunca la insignia, nunca la API
+```
+
+### `Patrón 488` — Un control positivo construido sobre un recuerdo no es un control
+
+**Dónde se pagó:** en `190-P6`. Como control positivo de la sonda `COPYING*` se puso **`bminor/glibc`,
+«que obviamente trae `COPYING`»**. Devolvió **404** y por un momento pareció que el instrumento no leía
+nada — el escenario exacto que `189-D1` existe para detectar.
+
+**No era el instrumento: era el recuerdo.** `bminor/glibc` **no sirve `COPYING`**; sirve
+**`COPYING.LIB` (200)** y un `LICENSES` (200). El control correcto era **`git/git`** (`COPYING` = 200),
+que se añadió y sostuvo.
+
+🔑 **Dos cosas que deja:** (1) **un control se VERIFICA antes de usarlo como control**, porque un control
+falso convierte un resultado bueno en pánico y, al revés, puede validar un instrumento roto; (2)
+**apareció una QUINTA grafía de la familia `COPYING` — `COPYING.LIB`** — que la cota sellada (4 grafías)
+no cubría. Se midió **aparte y declarado**, sin tocar la cota: **0 hallazgos también**.

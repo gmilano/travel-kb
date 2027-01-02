@@ -8221,3 +8221,74 @@ declarar MIT porque su README dice *«committed»*).
 🔑 **Para un estudio esto es peor que una licencia restrictiva: una plataforma sin concesión no se
 puede ni desplegar ni envolver, porque el titular no ha concedido nada.** Se nombran aquí para que la
 próxima pasada no las vuelva a proponer.
+
+---
+
+## 2027-01-02 — pasada 190: 🥇🥇🥇 **«OSL-3.0, ni MIT ni Apache» se cosecha como `MIT`: la celda que AVISA de una licencia restrictiva se convierte en la afirmación contraria**
+
+> **Serie de ruido #451.** Cota `190-P1` (**oro**): 🔴 **REFUTADA** — el instrumento dio **17** y la
+> **adjudicación a mano dio 6**, por debajo del suelo de `[8,120]`. Medido sobre `d23b833^`.
+
+### El caso, y por qué le importa a quien elige plataforma
+
+`verticals/solutions.md:2995` publica, correctamente, la licencia de la plataforma hotelera más madura
+del vertical:
+
+> `| [Qloapps/QloApps](...) | **OSL-3.0** (recíproca, **ni MIT ni Apache**) | ... |`
+
+El cosechador de familias de esta KB (`compose/code/p149-matriz/censo149.py`) lee esa celda y registra
+**`MIT`**. Dos causas, y las dos son de diseño:
+
+1. 🔴 **`OSL-3.0` NO ESTÁ en su `VOCAB` de 30 términos** — no puede ver la familia verdadera.
+2. 🔴 **El primer término del `VOCAB` que aparece en la celda es `MIT`… dentro de la frase que lo
+   NIEGA.** No hay detección de negación, así que **«ni MIT» se archiva como «MIT»**.
+
+🔑 **El efecto es el peor posible para un estudio: la celda escrita para ADVERTIR de que la plataforma
+es copyleft recíproco se convierte, aguas abajo, en la afirmación de que es permisiva.** Una
+advertencia que se invierte es peor que una celda vacía. ⇒ `Patrón 484`.
+
+### La cota se REFUTÓ, y la refutación es mejor hallazgo que el acierto
+
+El instrumento marcó **17 slugs** (dentro de `[8,120]`, con el denominador en **1.177 ≥ 1.100** ⇒ la
+primera pierna se sostuvo, `Patrón 482`). **Leídos los 17 a mano** (`182-D2`), el reparto real es:
+
+| Clase adjudicada a mano | N | Qué es |
+|---|---|---|
+| **NEGACIÓN REAL** | **6** | la celda niega la familia y el cosechador la afirma |
+| **SIN FICHERO, pero DECLARADA en otro canal** | **6** | la celda dice *«NINGUNA»*/*«NO HAY ARCHIVO»* y nombra la familia que declara el README, el `package.json` o la API |
+| **FALSO POSITIVO DE MI PROPIO INSTRUMENTO** | **4** | el negador estaba en **otra cláusula** de la misma celda |
+| **CONCESIÓN ACOTADA** (no es negación) | **1** | `camunda/camunda`: *«Camunda License 1.0 (no open source) **excepto partes bajo Apache-2.0**»* |
+
+**6 de 1.177 = 0,51 %.** 🔑 **La negación es real, está confirmada con nombre y línea, y es PEQUEÑA:**
+`Qloapps/QloApps` (MIT↔**OSL-3.0**), `hcengineering/platform` (Apache-2.0 y GPL ↔ **EPL-2.0**),
+`eianlei/pydplan` (AGPL↔GPL-3.0), `Jxck-S/plane-notify` y `sepehr071/snapptrip-mcp` (PolyForm),
+`CMSgov/hospital-price-transparency` (CC0 cosechado de una frase que dice que el README **no** dice CC0).
+
+🔑 **Y la clase DOMINANTE no es la negación: son las 6 celdas que dicen «no hay fichero» y nombran la
+familia de OTRO canal.** Esas celdas **son correctas**; lo que falla es que el cosechador las convierte
+en una concesión. **`Patrón 485`: «ausencia de FICHERO de concesión» y «ausencia de DECLARACIÓN» son
+cosas distintas, y una tabla que las mezcla produce licencias que nadie concedió.**
+
+### Las 15 familias que esta KB publica y su propio cosechador no puede ver (`190-P2`, ✅ ACIERTO **en el borde exacto**)
+
+| Familia | Celdas | Familia | Celdas |
+|---|---|---|---|
+| `NOASSERTION` | **394** | `WTFPL` | 9 |
+| **`OSL`** | **112** | `CC-BY-NC` | 9 |
+| `EPL` | 32 | `0BSD` | 5 |
+| `UPL` | 27 | `Camunda License 1.0` | 2 |
+| `CC-BY-SA` | 27 | `CDDL` | 1 |
+| **`AFL`** | 23 | `BSD-4-Clause` | 1 |
+| `BSL-1.1` | 16 | `Enterprise Module License` | 1 |
+| | | `Commons Clause` | 1 |
+
+**15 familias, y la cota pedía `[3,15]` ⇒ ACIERTO justo en el EXTREMO SUPERIOR.** Por la regla que la
+189 dejó escrita, **eso se declara y el intervalo se mueve, no se celebra**: es el **cuarto borde
+consecutivo** de esta KB. (Si se exige además ≥ 1 celda AFIRMATIVA, `CDDL` sale — su única celda es
+*«cero CDDL»* — y quedan **14**; dentro del intervalo igualmente.)
+
+⚖️ **Para el vertical esto no es trivia de vocabulario:** **`OSL` y `AFL` son exactamente el par que
+gobierna QloApps** (core OSL-3.0, módulos AFL-3.0), **la plataforma hotelera más usada de esta KB**, y
+**`EPL-2.0` gobierna `hcengineering/platform`**. **Las dos decisiones de licencia más consecuentes del
+vertical están fuera del vocabulario que mide las licencias.** La propia KB ya lo había anotado a mano
+en `agents/top.md:10403` (*«`EPL` NO ESTÁ en el vocabulario sellado»*) — **y nadie lo había contado.**

@@ -1,0 +1,164 @@
+{
+ "187": {
+  "den": 41,
+  "num": 29,
+  "rend": 70.7,
+  "desc": 11,
+  "num2": 18,
+  "rend2": 43.9,
+  "caida_pp": 26.8,
+  "descontados": [
+   [
+    "vkrause/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ],
+   [
+    "markjd84/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ],
+   [
+    "austinhuang0131/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ],
+   [
+    "CUTR-at-USF/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ],
+   [
+    "derhuerst/awesome-gtfs",
+    [
+     "andredarcie"
+    ]
+   ],
+   [
+    "code0era/Hotel-Management-System",
+    [
+     "liamvitor"
+    ]
+   ],
+   [
+    "ki11e6/Hotel-Management-System",
+    [
+     "liamvitor"
+    ]
+   ],
+   [
+    "samrand96/hotel-management-system",
+    [
+     "liamvitor"
+    ]
+   ],
+   [
+    "diecatiamonteiro/trip-planner",
+    [
+     "notetuwu",
+     "omkarkd"
+    ]
+   ],
+   [
+    "mauriceboe/TREK",
+    [
+     "liketrek"
+    ]
+   ],
+   [
+    "shakguru/otaip",
+    [
+     "telivity-otaip",
+     "telivityai"
+    ]
+   ]
+  ]
+ },
+ "188": {
+  "den": 44,
+  "num": 33,
+  "rend": 75.0,
+  "desc": 4,
+  "num2": 29,
+  "rend2": 65.9,
+  "caida_pp": 9.1,
+  "descontados": [
+   [
+    "luqmaan/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ],
+   [
+    "forgemeshlabs/travel-mcp",
+    [
+     "stevenmichiels"
+    ]
+   ],
+   [
+    "luu176/passy",
+    [
+     "bettse"
+    ]
+   ],
+   [
+    "privacybydesign/dmrtd",
+    [
+     "zeropass"
+    ]
+   ]
+  ]
+ },
+ "189": {
+  "den": 57,
+  "num": 35,
+  "rend": 61.4,
+  "desc": 6,
+  "num2": 29,
+  "rend2": 50.9,
+  "caida_pp": 10.5,
+  "descontados": [
+   [
+    "shreesh-webkul/hotelcommerce",
+    [
+     "webkul"
+    ]
+   ],
+   [
+    "snstac/AIS-catcher",
+    [
+     "jvde-github"
+    ]
+   ],
+   [
+    "benct/opentraveldata",
+    [
+     "opentravel-data",
+     "opentraveldata"
+    ]
+   ],
+   [
+    "vkrause/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ],
+   [
+    "markjd84/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ],
+   [
+    "austinhuang0131/awesome-transit",
+    [
+     "mobilitydata"
+    ]
+   ]
+  ]
+ }
+}

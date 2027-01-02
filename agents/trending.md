@@ -14,6 +14,53 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 190: 🥇🥇🥇 **La firma de renombrado se salva por los pelos: `facebook/react` devuelve `422` como un repo inexistente, y está RENOMBRADO a `react/react` — casi publico el titular contrario**
+
+> **Serie de ruido #448.** Cotas `190-P4` 🔴 **REFUTADA** (2 nuevos de 26, pedía ≤ 1) y
+> `190-P5` ✅ **ACIERTO** (0 slugs de las 4 regionales, pedía ≤ 1, **36.ª saturación**).
+
+### El defecto más caro de esta pasada, y no publicó ni una cifra falsa porque `184-D3` lo paró
+
+Las pasadas 188 y 189 tratan el estado **`raw` 200 + `search/repositories` con `repo:` → HTTP 422**
+como **firma de renombrado**. Al auditar el canal esta pasada aparecieron **cuatro** repos en ese
+estado, y uno era **`facebook/react`**. Di por sentado que React no puede estar renombrado —*todo el
+mundo sabe dónde está React*— y escribí el titular **«el `422` NO es una firma de renombrado, porque
+`facebook/react` existe, no está renombrado y devuelve `422`»**.
+
+🔴 **Era falso.** La búsqueda global por nombre devuelve **`react/react` con 251.836★**, y
+`git ls-remote` de los dos da **el mismo HEAD `599f5cd016e1`** ⇒ **`facebook/react` ESTÁ renombrado a
+`react/react`**. La firma **se sostiene**, y los cuatro casos son renombrados de verdad:
+
+| Slug consultado | `raw` | `search repo:` | Sucesor resuelto | HEAD compartido | ¿Sucesor indexado? |
+|---|---|---|---|---|---|
+| [`facebook/react`](https://github.com/facebook/react) | 200 | **422** | **`react/react`** (251.836★) | `599f5cd016e1` | ✅ sí |
+| [`geekan/MetaGPT`](https://github.com/geekan/MetaGPT) | 200 | **422** | **`FoundationAgents/MetaGPT`** | `11cdf466d042` | ✅ sí |
+| [`All-Hands-AI/OpenHands`](https://github.com/All-Hands-AI/OpenHands) | 200 | **422** | **`OpenHands/OpenHands`** (96.852★, MIT leída) | `c9efdf1a65c3` | ✅ sí |
+| [`google/transit`](https://github.com/google/transit) | 200 | **422** | **`MobilityData/gtfs`** (1.120★, Apache-2.0 leída) | `68a4380eff47` | ✅ sí |
+| [`graphhopper/graphhopper`](https://github.com/graphhopper/graphhopper) (control −) | 200 | **1** | — | — | no aplica |
+
+🔑 **La lección no es sobre GitHub, es sobre la evidencia:** *«esto no puede estar renombrado»* es una
+**creencia de fondo**, no una medición, y entró en el razonamiento como si fuera un dato.
+**`184-D3` — auditar todo extremo antes del titular — se pagó solo en esta pasada.** ⇒ `Patrón 486`.
+
+🔴 **Límite de canal nuevo y declarado:** `https://github.com/<slug>` devuelve **403 desde este
+entorno** (proxy), así que **el canal de REDIRECCIÓN HTML no existe aquí** y un renombrado **no se
+puede confirmar por `Location:`**. Lo que sí funciona es **identidad de HEAD por `git ls-remote`**, y
+es el que hay que usar.
+
+### El canal mandado, las dos mitades
+
+- **Global (4 consultas):** 26 candidatos, **24 en censo**, **2 «nuevos»** que no son nuevos
+  (`geekan/MetaGPT` alias renombrado; `anyopensource/awesome-llm-apps` fork homónimo) y **ninguno de
+  travel** ⇒ **0 filas**. Controles en la misma corrida (`189-D1`): `Qloapps/QloApps` censo=9/raw 200 ✅,
+  `nonexistent-owner-zzz/nope-zzz` censo=0/raw 404 ✅.
+- **Regional (4 consultas, una por región):** **CERO slugs de `github.com`**, ni uno.
+  **36.ª saturación consecutiva.** Las 4 devuelven prensa sectorial (Skift, PhocusWire, TravelPulse,
+  WTM, Expedia, Amadeus) y **sirven para `intel/market.md`, no para una tabla de repos** — que es
+  exactamente donde se han usado.
+
+---
+
 ## 2027-01-02 — pasada 189: 🥇🥇🥇 **El canal B CAE por primera vez: 16 consultas dan 54,4 % de repos nuevos REALES contra el 65,9 % de las 12, −11,5 puntos — el pozo se está secando y la cota lo pedía como ≤ +3,0, no como una subida**
 
 > **Serie de ruido #440.** Cota `189-P4`: ✅ **ACIERTO**, **31 nuevos reales de 57** (pedía que el

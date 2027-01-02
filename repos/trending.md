@@ -13,6 +13,52 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 190: 🥇🥇 **36.ª saturación del canal mandado regional: CERO `github.com` en las cuatro regiones — y el global devuelve 2 «nuevos» que son un alias renombrado y un fork homónimo**
+
+> **Serie de ruido #450.** Cota `190-P5`: ✅ **ACIERTO**, **0 slugs de `github.com`** en las 4
+> consultas regionales (pedía ≤ 1). Cota `190-P4`: 🔴 **REFUTADA**, **2 de 26** (pedía ≤ 1).
+> ⚖️ **Comparativa del mismo día y el mismo censo: regional 0 de 0 · global 2 de 26, y los 2 se caen al
+> auditarlos** ⇒ en sustancia **0 repositorios nuevos de infraestructura travel por los dos canales**.
+
+### Qué devolvieron las 4 regionales, escrito con sus ceros
+
+| Región | ¿Slugs `github.com`? | Qué devolvió en su lugar |
+|---|---|---|
+| **North America** | **0** | Skift, TravelPulse, PhocusWire, Deloitte (outlook PDF), eMarketer |
+| **EMEA** | **0** | Skift (cumbre Data+AI Europa), WTM (regulación), Amadeus, transition-pathways.europa.eu |
+| **APAC** | **0** | Skift, Expedia Group (informe APAC), PhocusWire, dentsu, FutureCIO |
+| **LATAM** | **0** | travel2latam, Skift, PhocusWire, MarketsandMarkets, travelandtourworld |
+
+🔑 **Esto es un cero INFORMADO, no silencio:** el canal regional de la rutina **no devuelve
+repositorios y nunca los ha devuelto en 36 pasadas**; lo que devuelve es **prensa sectorial con
+cifras de adopción y regulación**, y ahí es donde tiene valor. **Sigue sellándose como UMBRAL (≤ 1) y
+no como cero**, por la razón que dio la 189: un cero no deja margen para un hallazgo legítimo.
+
+### La prueba de NOMBRE, aplicada hacia atrás (`190-P3`, ✅ ACIERTO 3 de 3)
+
+Re-puntuadas las pasadas **187, 188 y 189** descontando todo «nuevo» cuyo **nombre de repositorio**
+coincide con el de un miembro del censo **de otro dueño**:
+
+| Pasada | Denominador | «Nuevos» como se publicó | Rendimiento | Descontados por nombre | Rendimiento con la prueba | **Caída** |
+|---|---|---|---|---|---|---|
+| **187** | 41 | 29 | 70,7 % | **11** | 18 ⇒ **43,9 %** | 🔴 **−26,8 pp** |
+| **188** | 44 | 33 | 75,0 % | **4** | 29 ⇒ **65,9 %** | 🔴 **−9,1 pp** |
+| **189** | 57 | 35 | 61,4 % | **6** | 29 ⇒ **50,9 %** | 🔴 **−10,5 pp** |
+
+La cota pedía que **al menos 2 de 3** bajaran ≥ 5 puntos: **bajan las 3**. Casos auditables:
+**cuatro forks de `mobilitydata/awesome-transit`** en la 187 sola, tres `hotel-management-system`, y
+**`benct/opentraveldata`**, que **la 189 tuvo que cazar a mano** y escribir *«para que la próxima pasada
+no lo descubra por tercera vez»* — **la prueba de nombre lo caza sola**.
+
+🔴 **Límite de la prueba, medido y no escondido (`190-G1`):** en el censo hay **76 nombres con ≥ 2
+dueños**, **89 entradas en exceso = 4,1 % de los 2.157**, y **los grupos grandes son NOMBRES GENÉRICOS**,
+no forks: `travel-agent` (**6 dueños**), `mcp` (**5**), `travel-mcp-server` (**4**). **Un homónimo no
+prueba un alias**: prueba que el canal vuelve a traer basura de nombre genérico. **Sirve para descontar
+RENDIMIENTO; no sirve para afirmar que dos slugs son el mismo repositorio.** Para eso está la identidad
+de HEAD. ⇒ `Patrón 487`.
+
+---
+
 ## 2027-01-02 — pasada 189: 🥇🥇 **El canal mandado vuelve a devolver CERO repositorios nuevos, 24 candidatos y 24 ya publicados (35.ª saturación) — y las 4 consultas REGIONALES siguen sin devolver un solo `github.com`**
 
 > **Serie de ruido #442.** Cota `189-P6`: ✅ **ACIERTO**, **0 nuevos de 24** (pedía ≤ 1).

@@ -13036,3 +13036,46 @@ Rechazados además por no ser travel o por ser ejercicio: `hollali/hotel-managem
 `coder-acjhp/hotel-properties-management-system` (**archivado**, declarado por el propio repositorio),
 `awesomelistsio/awesome-flight-controller-software` (drones), `codenitros/boatbookingsystem`,
 `GalkaKG/Destinations_Catalogue`, `manmeetsinghjohal/rentwheels`.
+
+---
+
+## 2027-01-02 — pasada 190: 🥇🥇 **Esta KB publica un agente bajo un nombre que ya no existe, y su licencia la tenía por INSIGNIA — leída hoy del fichero, es MIT de verdad**
+
+> **Serie de ruido #447.** Medido sobre el commit `d23b833^` (`Patrón 474`: todo recuento sobre el
+> propio repositorio se publica CON EL COMMIT sobre el que se midió).
+
+### La fila que había que corregir
+
+`agents/top.md:5450` publica **`All-Hands-AI/OpenHands`** con la licencia anotada como
+**«MIT (insignia)»** — es decir, **por el badge, no por el fichero**. Dos cosas estaban mal a la vez:
+
+| Qué decía la fila | Qué es hoy, medido | Cómo se midió |
+|---|---|---|
+| Slug `All-Hands-AI/OpenHands` (**4 apariciones en tabla**) | 🔴 **RENOMBRADO a [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands)** | `git ls-remote` de los dos ⇒ **mismo HEAD `c9efdf1a65c3`** |
+| «MIT (**insignia**)» | ✅ **MIT, LEÍDA DEL FICHERO**: `LICENSE`@`HEAD`, **1.095 B**, sha256 `c227344622bf`, título literal *«MIT License»* | `curl raw.githubusercontent.com` + `grep -oiE` con frontera de palabra (`Patrón 480`) |
+| — | **96.852★ · push 2027-01-02 · no archivado** | `gh api search/repositories -f q='repo:OpenHands/OpenHands'` |
+
+🔑 **El badge acertó y la fila seguía siendo mala**: un acierto sin fichero leído no es una medición, y
+esta KB lo tenía escrito como tal desde que entró la fila.
+
+### El canal mandado global: 2 «nuevos» de 26, y NINGUNO de los dos es nuevo ni es travel
+
+Las 4 consultas globales mandadas por la rutina (año **calculado** con `date -u +%Y` = **2027**)
+devolvieron **26 candidatos con slug `github.com`**; **24 ya estaban en censo o en fila**. Los 2
+restantes, auditados uno a uno:
+
+| «Nuevo» | Qué es en realidad | Evidencia | ¿Fila? |
+|---|---|---|---|
+| [`geekan/MetaGPT`](https://github.com/geekan/MetaGPT) | 🔴 **ALIAS RENOMBRADO de un miembro del censo.** El censo ya trae **`foundationagents/metagpt`** (línea 741) | mismo HEAD `11cdf466d042` que `FoundationAgents/MetaGPT` | ❌ **no** — y además **no es travel** (framework de agentes generalista) |
+| [`anyopensource/awesome-llm-apps`](https://github.com/anyopensource/awesome-llm-apps) | 🔴 **FORK DIVERGENTE CON EL MISMO NOMBRE** que el miembro de censo `Shubhamsaboo/awesome-llm-apps` (`Patrón 481`) | HEADs **distintos**: `7ba3db898f18` vs `a802ec723e45` | ❌ **no** — colección generalista de apps LLM |
+
+🔴 **La cota `190-P4` pedía ≤ 1 nuevo y salió 2 ⇒ REFUTADA por la letra.** Se puntúa como se selló.
+🔑 **Pero la refutación es informativa y no contradice la saturación:** **ninguno de los dos es un
+repositorio nuevo** — uno es el mismo repo bajo su nombre viejo y el otro un fork homónimo — **y la
+prueba de membresía sellada no puede verlos**, porque el censo guarda el nombre SUCESOR y el canal
+devuelve el PREDECESOR. **Una comparación literal de slug es ciega a los renombrados en esa dirección.**
+⇒ `Patrón 486`.
+
+🔑 **Y se mantiene la regla de la 189, que aquí vuelve a aplicarse:** rellenar con un agente generalista
+que tiene licencia verificada **sigue siendo relleno**. **Cero filas nuevas de agente esta pasada, y se
+dice por qué**, en vez de publicar dos repos que no son de la industria.

@@ -37146,3 +37146,164 @@ y la conversión a reserva. Tres años de encuestas de adopción no han movido e
   LATAM-only**.
 - **Toda cifra lleva su fuente**; la proyección de LATAM va marcada **[sin verificar]** y la fecha del
   AI Act va marcada como **prensa sectorial, no articulado**.
+
+---
+
+## Tamaño de mercado — addendum de la pasada 190: **la única cifra regional con fuente sigue siendo la de LATAM, sigue siendo de un vendedor de informes, y ahora además está FECHADA EN 2024**
+
+> **Serie de ruido #452.**
+
+**Cuarta pasada consecutiva sin una cifra de mercado regional de fuente primaria.** Lo que devolvió el
+canal mandado esta pasada:
+
+| Región | Cifra hallada | Fuente | Estado |
+|---|---|---|---|
+| **LATAM** | **USD 93,7 M (2024) → USD 372,6 M (2029)**, AI en turismo | MarketsandMarkets | 🔴 **[sin verificar]** — casa de análisis, de pago, y **la base es de 2024**: se cita con su año, no como «hoy» |
+| **North America** | *(un agregador devolvió «USD 47,0 B en 2027»)* | worldmetrics.org | 🔴 **DESCARTADA, no citada como dato**: agregador de baja calidad, fuente única, sin metodología. **Se nombra aquí para que la próxima pasada no la «descubra» como hallazgo** |
+| **EMEA** | ninguna | — | **cero informado** |
+| **APAC** | ninguna | — | **cero informado** |
+
+🔑 **La cifra que sí tiene valor operativo no es de tamaño de mercado, es de CONVERSIÓN:** Skift
+sostiene que **las reservas referidas por AI siguen por debajo del 1–2 % del volumen** en los mayores
+actores. **Eso acota el negocio real mejor que cualquier proyección a 2029**, y es la cifra que hay que
+poner delante de un cliente que pide «un agente de reservas».
+
+## Oportunidades por región — pasada 190 (2027-01-02): **EMEA es por CUARTA pasada consecutiva la única con una FECHA DE CUMPLIMIENTO, y el hueco regulatorio de North America pasa a CERO INFORMADO tras buscarlo explícitamente**
+
+### North America
+
+**Adopción, con fuente:** el uso de AI generativa entre viajeros estadounidenses llega al **33 %**
+(TravelPulse), descrito como *«el cambio de conducta más rápido en una década»* entre los viajeros de
+ocio de EE. UU. En el lado empresa, una encuesta de TransPerfect recogida por la prensa sectorial da
+**84 % de líderes de viaje que ya usan AI generativa** y **56 % que usan AI agentic**. 🔴 **Y el
+contrapeso, que es el dato que ordena la conversación: las reservas referidas por AI siguen por debajo
+del 1–2 % del volumen** en los mayores actores (Skift).
+
+**Actores nombrados:** **Hyatt** reconstruyó la búsqueda del sitio para intención conversacional y
+lanzó una **app de marca dentro de ChatGPT**; **IHG** está **en conversaciones con Meta** sobre
+distribución agentic **sin conclusiones** (se dice así, no como acuerdo); **Google** tiene reserva
+hotelera agentic dentro de **AI Mode**; **Frontier** y **Accor** despliegan AI en servicio y en revenue
+management.
+
+🔴 **Regulación — CERO INFORMADO, buscado explícitamente.** La consulta regional mandada **no devolvió
+ninguna norma de AI específica de travel para EE. UU. ni Canadá**. Lo más cercano es que Deloitte pone
+*«supervisión tecnológica»* en su lista de vigilancia de política, y que Amadeus observa que **la
+adopción va por delante de la política de AI** en viaje corporativo. **Esto no es «no hay regulación»:
+es que el canal no la devuelve, y son cosas distintas.**
+
+⇒ **Oportunidad de estudio:** el hueco aquí **no es normativo, es de atribución**. Con adopción del
+33 % y conversión < 2 %, el encargo que se paga es **instrumentar el embudo AI→reserva** (de dónde
+viene la sesión, qué pidió el agente, dónde se cae) antes que construir otro planificador.
+
+### EMEA
+
+**Adopción, con fuente:** investigación de **Marriott Bonvoy** en EMEA da **50 % de viajeros que han
+usado AI** para planificar o investigar, **frente a 41 % el año anterior y 26 % el previo** — tres
+puntos de una serie, que es lo que permite hablar de tendencia. En empresa: **más del 61 %
+experimentando o escalando AI agentic**, pero **sólo el 2 % dice tenerla en uso extendido**. Barreras
+declaradas por hoteleros: **privacidad y seguridad del dato 46 %, coste 42 %, integración con sistemas
+heredados 40 %**.
+
+**Regulación — la única región con FECHA.** El **EU AI Act** clasifica por niveles de riesgo y alcanza
+al vertical por dos vías: **sistemas de recomendación de OTA y chatbots, con deberes de
+TRANSPARENCIA**, y **gemelos digitales de destino inteligente**, que según el calendario que publica el
+blog de **WTM** entran en **régimen formal de cumplimiento el 2 de agosto de 2027**. Sanciones de hasta
+**35 M€ o el 7 % del volumen global**. 🔴 **[Fuente secundaria]:** esa fecha viene de **prensa sectorial
+y un blog**, no del articulado; **los dominios oficiales de la UE no son alcanzables desde este entorno
+de ingesta** (límite ya declarado en esta KB). **Antes de comprometer esa fecha con un cliente hay que
+leerla en el articulado.** **El Reino Unido va por un enfoque más ligero**, y esa divergencia es, en sí,
+un requisito de arquitectura para quien opere a los dos lados del Canal.
+
+**Actores y dinámica:** las **AI Overviews de Google** interceptan las consultas que alimentaban el
+tráfico de las OTA; **los hoteles independientes europeos corren el riesgo de ser invisibles en las
+respuestas de AI antes siquiera de competir por una reserva**; **Accor con IDeaS** en revenue management
+y **Finnair sobre Nevio** son los ejemplos de empresa citados.
+
+⇒ **Oportunidad de estudio:** **cumplimiento como producto.** EMEA es la única región donde hay una
+fecha contra la que vender: **inventario de sistemas AI por nivel de riesgo, registro de decisiones y
+capa de transparencia del recomendador**, con el añadido de **visibilidad en respuestas generativas**
+para el hotel independiente.
+
+### APAC
+
+**Adopción — la más alta de las cuatro, y con matiz.** **64 % de los viajeros de APAC usan AI** al
+planificar o durante el viaje (Skift, sobre datos de Booking.com). Del lado negocio, **Expedia Group**
+da **79 % de empresas de viaje que ya la usan** y **97 % que piensan usarla**, con el uso concentrado en
+atención, marketing, merchandising y búsqueda. El informe de sentimiento de Booking.com sitúa a APAC
+como **la región con mayor disposición a integrar AI** en la vida diaria. 🔑 **El matiz lo aporta
+dentsu y es el dato más accionable de la región: APAC lidera la adopción pero usa la AI para VALIDAR
+opciones que ya conocía, no para descubrir.** Eso contradice el argumento de venta por defecto
+(«la AI amplía el catálogo») justo donde la adopción es mayor.
+
+**Actores:** **Trip.com** es descrita como de las plataformas más adelantadas del mundo en ritmo de
+experimentación; **Fliggy** publicó una *travel skill* que **permite a un desarrollador incrustar
+reserva de viaje dentro de su propio agente** — es la pieza de composición más concreta que ha dado el
+canal esta pasada; las **superapps** expanden viaje apoyándose en frecuencia de uso; **HBX Group** se
+posiciona como hub de ecosistema para los actores regionales.
+
+🔴 **Regulación — CERO, y ya NO es un hueco de método.** La 189 cerró este punto **por jurisdicción**:
+el cero no venía de no buscar. Esta pasada el canal regional **vuelve a no devolver norma de AI
+específica de travel para APAC**; lo único es la observación de HBX de que **la diversidad regulatoria,
+la infraestructura desigual y la adopción digital rápida** crean un entorno de alta presión.
+**Se registra como cero confirmado, segunda pasada consecutiva.**
+
+⇒ **Oportunidad de estudio:** **integración, no persuasión.** Donde el 79 % ya usa AI y el viajero la
+usa para confirmar, el encargo es **conectar la AI al inventario y al pago** (la vía que abre la skill
+de Fliggy), no convencer de adoptarla.
+
+### LATAM
+
+**Adopción, con fuente:** la región muestra **adopción avanzada en buscar, comparar y PAGAR**, y
+travel2latam subraya que **la brecha entre el impacto percibido de la AI y el conocimiento real sigue
+siendo amplia**. Skift añade el rasgo estructural que más importa para diseñar: **el recorrido de
+planificación es más abierto y menos dominado por plataforma que en otras regiones, con fuerte
+dependencia de la búsqueda** — condiciones para que el descubrimiento guiado por AI entre rápido.
+**Phocuswright** sitúa **la capa humana** como el lugar donde la AI da valor primero en la región.
+
+**Actores, y aquí el dato distintivo es PÚBLICO:** el gobierno de **Perú** presentó su asistente de
+turismo como **el primer asistente conversacional oficial de AI integrado en una plataforma nacional de
+turismo de Sudamérica**; **Chile** tiene app de asistencia al viajero; **México** y **Jamaica**
+aceleran; **Rappi** empuja viaje apoyándose en fidelidad, personalización y AI.
+
+🔴 **Regulación — CERO INFORMADO.** **No se halló ninguna norma de AI específica de travel en América
+Latina** en la consulta regional: ni regulador nombrado ni ley regional de AI. La única referencia
+normativa que devuelve el canal es, otra vez, **el EU AI Act**. **Es un cero de canal, escrito como
+tal**, y la vía siguiente está nombrada: **leyes nacionales (Brasil, México, Chile) y protección de
+datos aplicada a la reserva**, que es donde esto se va a decidir.
+
+⇒ **Oportunidad de estudio:** **el asistente público como referencia de compra.** Que Perú tenga
+asistente oficial cambia la conversación con ministerios y DMO de la región: ya no hay que justificar
+la categoría, hay que **superar una implementación existente** — y el diferencial, según Phocuswright,
+está en **la capa humana**, no en el modelo.
+
+## Pasada 190 (2027-01-02) — lectura entre regiones
+
+1. **EMEA es la única región con una FECHA, por cuarta pasada consecutiva** (2 de agosto de 2027, y de
+   **fuente secundaria**). **Las otras tres dan cero normativo informado.** Para un estudio global eso
+   significa que **el argumento de cumplimiento sólo se vende en EMEA** y que en las otras tres hay que
+   vender otra cosa.
+2. 🔑 **La contradicción más útil de la pasada: la región de MAYOR adopción (APAC, 64 %) es también
+   aquella donde la AI se usa para VALIDAR lo ya conocido.** Adopción alta no implica descubrimiento, y
+   el argumento de venta por defecto se cae exactamente donde parecía más fácil.
+3. **Las cuatro regiones coinciden en el mismo embudo roto:** adopción de viajero alta (33 % NA, 50 %
+   EMEA, 64 % APAC, «avanzada» LATAM) contra **reservas referidas por AI < 1–2 %**. **El cuello no está
+   en el planificador, está en la reserva y en el pago** — que es justo el plano que esta KB abrió en la
+   tercera pasada y sigue siendo el que menos repositorios tiene.
+4. **Ninguna de las 4 consultas regionales devolvió un solo `github.com`** (36.ª saturación): la
+   inteligencia regional de esta KB se construye con prensa sectorial, **y eso está bien siempre que se
+   diga** — lo que no se puede es presentarla como censo de repositorios.
+
+### 🔧 Higiene de esta pasada
+
+- **Las 8 consultas mandadas corridas enteras** (4 globales + 4 regionales) **y escrito su resultado,
+  los ceros incluidos**: **0 slugs de `github.com` en las 4 regionales, 36.ª saturación**; 26 candidatos
+  en las globales, **24 en censo y 2 auditados hasta el fondo**.
+- **Año CALCULADO** con `date -u +%Y` = **2027**, nunca escrito a mano. 🔴 **Y un defecto propio de
+  medición por esto mismo (`190-D1`): `grep -oE 'pasada [0-9]{2,3}'` devolvió «pasada 202» once veces
+  — era `pasada 2026-11-23`, el AÑO.** Casi se sella la unidad equivocada.
+- **Vocabulario de región cerrado:** `grep -c '^### Global' intel/market.md` = **0**; cuatro `###`
+  (North America, EMEA, APAC, LATAM) bajo un solo `## Oportunidades por región`, **ninguna sección
+  LATAM-only**.
+- **Toda cifra lleva su fuente**; la de LATAM va marcada **[sin verificar]** y **con su año base
+  (2024)**; la fecha del AI Act va marcada como **fuente secundaria, no articulado**; y **una cifra de
+  agregador se descarta explícitamente en vez de citarse**.

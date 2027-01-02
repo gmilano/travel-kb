@@ -1,0 +1,18 @@
+slug	clase_adjudicada_A_MANO	cosechada	familia_verdadera_en_la_celda
+eianlei/pydplan	NEGACION-REAL	AGPL	GPL-3.0 (en VOCAB)
+Qloapps/QloApps	NEGACION-REAL	MIT	OSL-3.0 (FUERA de VOCAB)
+Jxck-S/plane-notify	NEGACION-REAL	PolyForm	-
+sepehr071/snapptrip-mcp	NEGACION-REAL	PolyForm	-
+hcengineering/platform	NEGACION-REAL	Apache-2.0;GPL	EPL-2.0 (FUERA de VOCAB)
+CMSgov/hospital-price-transparency	NEGACION-REAL	CC0	ninguna (README no dice CC0)
+tomasslakotko/easa-ftl-checker	SIN-FICHERO-PERO-DECLARADA-EN-OTRO-CANAL	MIT	README
+777EICAS/UK-FTL-Calc	SIN-FICHERO-PERO-DECLARADA-EN-OTRO-CANAL	MIT	README
+lucygoodchild/mcp-national-rail	SIN-FICHERO-PERO-DECLARADA-EN-OTRO-CANAL	MIT	package.json
+songyouwei/ABSA-PyTorch	SIN-FICHERO-PERO-DECLARADA-EN-OTRO-CANAL	MIT	API de GitHub
+Badfishdivers/dchq-core	SIN-FICHERO-PERO-DECLARADA-EN-OTRO-CANAL	MIT	API de GitHub
+damadov/iata-ndc-java-api	SIN-FICHERO-PERO-DECLARADA-EN-OTRO-CANAL	GPL-3.0	API de GitHub
+camunda/camunda	CONCESION-ACOTADA (no negacion)	Apache-2.0	Camunda License 1.0 + partes Apache-2.0
+digital-druid/hoteldruid	FALSO-POSITIVO-DE-MI-INSTRUMENTO	AGPL-3.0	AGPL-3.0 (la celda la AFIRMA)
+Kamra-PMS/kamra-pms	FALSO-POSITIVO-DE-MI-INSTRUMENTO	Apache-2.0	Apache-2.0 (la celda la AFIRMA)
+opentraveldata/opentraveldata	FALSO-POSITIVO-DE-MI-INSTRUMENTO	CC-BY-4.0	CC-BY-4.0 (la celda la AFIRMA)
+michaelpersonal/trip-optimizer	FALSO-POSITIVO-DE-MI-INSTRUMENTO	MIT	MIT (la celda la AFIRMA, corrigiendo a la 118)

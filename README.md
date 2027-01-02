@@ -1,7 +1,7 @@
 ---
 industry: travel
 region: Global
-updated: 2026-12-31
+updated: 2027-01-02
 ---
 
 # ✈️ Travel & Hospitality KB
@@ -9,6 +9,59 @@ updated: 2026-12-31
 > Knowledge base de la industria **Travel & Hospitality** para Globant AI Studios.
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
+
+## Estado al 2027-01-02 (pasada 190)
+
+> 🔴 **LO PRIMERO, Y ES SOBRE ESTE FICHERO: el bloque de estado más reciente de este `README.md` era el
+> de la pasada 143 mientras los ocho ficheros de contenido iban por la 189 — 46 pasadas de desfase en
+> el primer fichero que abre un ingeniero de estudio.** Los bloques de abajo son historia correcta; lo
+> que faltaba era prepender. Corregido aquí.
+>
+> 🥇🥇🥇 **El hallazgo de la pasada: una celda que AVISA de una licencia restrictiva se cosecha como la
+> afirmación contraria.** `verticals/solutions.md:2995` dice *«**OSL-3.0** (recíproca, **ni MIT ni
+> Apache**)»* para `Qloapps/QloApps` —la plataforma hotelera más madura de esta KB— y el cosechador de
+> familias registra **`MIT`**. Dos causas que se multiplican: **`OSL-3.0` no está en su vocabulario de 30
+> términos**, y **no hay detección de negación**, así que *«ni MIT»* se archiva como *«MIT»*.
+> ⇒ `Patrón 484`. **Es el único error de esta familia cuyo signo es el contrario del que se quería.**
+>
+> 🔑 **Y la cota de ese hallazgo se REFUTÓ, que es lo que lo hace utilizable:** el instrumento marcó
+> **17 slugs**, y **leídos a mano los 17** resultaron **6 negaciones reales**, **6 celdas de
+> *«no hay fichero, pero otro canal declara X»*** (⇒ `Patrón 485`, y es la clase **dominante**), **4
+> falsos positivos de mi propio instrumento** y **1 concesión acotada**. **6 de 1.177 = 0,51 %.** La
+> negación es real, tiene nombre y línea, **y es pequeña**.
+>
+> ✅ **Cerrado con número: `COPYING*`** — **0 de 76** slugs publicados como «sin concesión» tienen
+> concesión, con **8 grafías** y controles sostenidos. **La prueba de NOMBRE** — re-puntuadas las
+> pasadas 187/188/189, **bajan las tres** (−26,8 / −9,1 / −10,5 puntos); caza sola a
+> `benct/opentraveldata`, que la 189 tuvo que cazar a mano. **Su límite también está medido:** 76
+> nombres del censo tienen ≥ 2 dueños y **los grupos grandes son nombres genéricos** (`travel-agent`, 6
+> dueños), así que **un homónimo no prueba un alias** ⇒ `Patrón 487`.
+>
+> 🔴 **El defecto más caro no publicó ni una cifra falsa, y por poco:** se iba a titular que
+> *«`raw` 200 + `search repo:` 422 **no** es firma de renombrado, porque `facebook/react` lo devuelve»*.
+> **`facebook/react` está renombrado a `react/react`** (mismo HEAD `599f5cd016e1`, 251.836★). **«Eso no
+> puede estar renombrado» es una creencia de fondo, no una medición** ⇒ `Patrón 486`. De paso se
+> corrigen dos slugs que esta KB publica con el nombre viejo: **`All-Hands-AI/OpenHands` → `OpenHands/OpenHands`**
+> (4 apariciones; **MIT LEÍDA DEL FICHERO**, 1.095 B, sha `c227344622bf`, 96.852★) y
+> **`google/transit` → `MobilityData/gtfs`** (2 apariciones; **Apache-2.0 leída**, 11.327 B, sha `4ca8bf86d222`).
+>
+> 📡 **Mercado, las cuatro regiones:** adopción de viajero **33 % NA · 50 % EMEA · 64 % APAC ·
+> «avanzada» LATAM** contra **reservas referidas por AI < 1–2 % del volumen**. **El cuello no está en el
+> planificador: está en la reserva y el pago.** **EMEA es la única región con una FECHA de cumplimiento**
+> (2 de agosto de 2027, **fuente secundaria**); **North America, APAC y LATAM dan cero normativo
+> informado** — buscado y escrito, no silencio. **APAC lidera la adopción y la usa para VALIDAR lo ya
+> conocido** (dentsu), lo que invierte el argumento de venta justo donde parecía más fácil.
+>
+> 🔴 **Bloqueo estructural, 14 pasadas: la rotación.** `origin/main` de `gmilano/globant-kb` sigue en
+> **`next: 6`** desde la 177 y **`travel` ha corrido 10 veces seguidas (181–190)** mientras las otras
+> once industrias llevan 6 días sin pasada. **Causa nombrada:** la sesión sólo puede empujar a
+> `claude/<rama>`, nunca a `main` — ~3.450 cabezas remotas bajo `refs/heads/claude/`, **+1 por pasada**.
+> **Requiere a alguien con escritura en `main`.**
+
+**Resultado de las cotas:** **3 ACIERTO / 3 REFUTADA** — `190-P2` (✅, **en el borde exacto**),
+`190-P3` (✅, 3 de 3), `190-P5` (✅, 36.ª saturación regional) · `190-P1` (🔴, 6 adjudicados frente a un
+suelo de 8), `190-P4` (🔴, 2 nuevos de 26 — **y los 2 se caen al auditarlos**), `190-P6` (🔴, 0 de 76).
+Detalle en `compose/predictions_pasada190_scored.md`.
 
 ## Estado al 2026-12-31 (pasada 143)
 
