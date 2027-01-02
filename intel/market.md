@@ -37850,3 +37850,164 @@ segunda lengua** y deja de ser anécdota.)
 - ⚠️ **Los hechos en idioma local se adjudicaron A MANO** (`190-P1`), exigiendo **nombre propio Y
   fecha**. Con un criterio laxo el recuento habría sido **~17**; con el estricto, **12**. **Se puntúa el
   estricto.**
+
+## Market size — addendum de la pasada 194 (2027-01-02): la cifra grande de LATAM y la pequeña de LATAM se diferencian en MIL, y esta KB ya tenía la pequeña
+
+> **Serie de ruido #484.** Cota `194-P5` ✅ **ACIERTO en 6** (total estricto **8**, dominante excluido,
+> pedía `[3,18]`). Adjudicación **a mano** exigiendo **nombre propio Y fecha** (`190-P1`), **y con el
+> paso de `grep` de `194-P1` descartando todo hecho que la KB ya tuviera.**
+
+🔴 **La colisión que hay que marcar antes de que alguien la cite mal.** El canal español devolvió, vía
+**Decolar** citando al **WTTC**, el mercado turístico latinoamericano en **372 mil millones de USD en
+2025**. Esta KB ya tenía, de pasadas anteriores, **«372 M$ en 2029 para TODA la región»**
+(`intel/market.md:20205` y `:32044`) — que es el mercado de **IA aplicada al turismo**, no el de
+turismo. **Mismo número, distinta unidad, distinto año y distinto universo: factor 1.000.**
+🔑 **Las dos son legítimas y juntas dan la proporción útil: la IA en turismo de LATAM vale ~0,1 % del
+turismo de LATAM.** **Se publica la proporción, no la cifra suelta.**
+
+| Cifra | Valor | Universo | Fuente | Estado |
+|---|---|---|---|---|
+| Turismo LATAM | **372.000 M USD (2025)** | todo el turismo | WTTC vía Decolar | **nueva en esta KB** |
+| IA en turismo LATAM | **372 M USD (2029)** | sólo IA | marketsandmarkets | **ya estaba** (`:20205`) |
+| Aportación de la IA al PIB regional | **5 % para 2030** | toda la economía | ONU Turismo (Natalia Bayona) | 🔴 **ya estaba DOS veces** (`:19968`, `:37799`) ⇒ disparo `C10` de `194-P1` |
+
+## Oportunidades por región
+
+> Vocabulario cerrado: `North America | EMEA | APAC | LATAM`. **Cuatro `###`, sin `### Global`.**
+> Cada región se consultó **en inglés Y en una lengua local no usada antes para esa región**:
+> **francés (Canadá), italiano, coreano y español** respectivamente.
+
+### North America
+
+**El inglés volvió a decir que no hay nada, y el francés devolvió una ausencia NOMBRADA más dos
+programas con fecha.**
+
+- 🔴 **Regulación: sigue sin marco federal, y ahora con la fuente que lo dice.** Osler (**marzo de
+  2026**): Canadá *«no dispone todavía de un marco global de regulación de la IA»* y se apoya en
+  **leyes sectoriales y de aplicación general**. ⚠️ **El proyecto AIDA y su muerte en el Order Paper YA
+  ESTABAN en esta KB** (`intel/market.md:34638`, y `agents/trending.md:1035` lo usó como control
+  negativo) ⇒ **disparo `C9` de `194-P1`, no se re-publica.**
+- ✅ **Programa, nuevo:** **Destination Canada** lanzó **Aurora AI**, descrito en **junio de 2026** como
+  *en desarrollo*, con **nuevos agentes** para las necesidades cambiantes del sector; y un segundo
+  proyecto del organismo **agrega datos turísticos fragmentados con IA de Google**.
+- ✅ **Cifra, nueva:** el mismo organismo estima que el sector podría generar **hasta 160.000 millones de
+  dólares de ingresos anuales para 2030**.
+- **Oportunidad para un estudio:** el encargo aquí **no es cumplimiento, es integración de datos
+  fragmentados** — exactamente lo que Destination Canada declara estar comprando. **Y el argumento de
+  venta no puede ser «la regulación obliga», porque no obliga.**
+
+### EMEA
+
+**Es la única región con fechas exigibles, y el italiano añadió el calendario SECTORIAL que faltaba al
+calendario REGULATORIO que la KB ya tenía.**
+
+- ⚠️ **Regulación: las fechas escalonadas del Reglamento 2024/1689 YA ESTABAN** (21 citas en el árbol;
+  la 193 las resolvió en francés) ⇒ **disparo `C11` de `194-P1`.** El italiano las confirma
+  (*«in modo scaglionato ed entro il 2 agosto 2027»*) y añade que **un «Omnibus digitale» está
+  simplificando su aplicación** — lo que ya explicaba, en la 193, por qué circulan fechas distintas.
+- ✅ **Calendario sectorial, nuevo:** la **estrategia europea de turismo** sitúa entre sus prioridades
+  **overtourism, desestacionalización, IA, formación, movilidad y simplificación fiscal**, con las
+  **primeras medidas esperadas en 2027**, y un **Observatorio Europeo del Turismo que debería nacer en
+  2027**.
+- ✅ **Competencia, nuevo y decisivo para el alcance de un contrato:** **el turismo es competencia
+  nacional o regional, no de la UE** — en Italia, **de las Regiones**. El **Piano Strategico del
+  Turismo** cubre **2023–2027**. 🔑 **Un encargo de IA turística en EMEA tiene el cumplimiento de IA en
+  Bruselas y el cliente en una región: son dos interlocutores, no uno.**
+- **Actores nombrados por el canal local:** **Turismi.AI** (asociación que promueve la adopción,
+  presidida por **Edoardo Colombo**), **Roberta Garibaldi** (ex-ENIT, pide que el sistema turístico
+  italiano dialogue con las grandes plataformas de IA como **intermediarios de elección de destino**),
+  y del lado del producto **Penny** de Booking (con funciones agénticas) y **Ask Bonvoy** de Marriott.
+  ⚠️ **Sin fecha en el resultado ⇒ NO cuentan para `194-P5`, se publican marcados.**
+
+### APAC
+
+**El inglés escribió que no había «casi nada sustantivo» sobre regulación; el coreano devolvió dos
+programas de gobierno con fecha — y la lección es que el canal local devuelve PROGRAMA, no norma.**
+
+- ✅ **Programa nacional, nuevo:** el **문화체육관광부 (Ministerio de Cultura, Deportes y Turismo)**
+  selecciona, **desde 2026**, **10 regiones** de todo el país para resolver **transporte, información y
+  seguridad** con tecnología de IA.
+- ✅ **Organismo y fecha, nuevo:** la **한국관광공사 (KTO)**, con su presidente **Park Sung-hyeuck**,
+  presentó su **estrategia de negocio para 2027** y sus objetivos turísticos de medio y largo plazo; el
+  **«secretario de viaje con IA» se lanza en febrero** (*The Korea Times*, **2026-12-24**).
+- **Plataforma pública:** **«대한민국 구석구석»** ofrece **«AI콕콕 플래너»**, que recomienda rutas según el
+  gusto del usuario. **Sin fecha ⇒ no cuenta.**
+- **Actores privados:** **야놀자 (Yanolja)** — señalado como el único local capaz de plantar cara a las
+  globales — **trabaja con el «Operator» de OpenAI** y con **Google Cloud** en un vertical de IA para la
+  industria del viaje; **하나투어** y **모두투어** también. **Sin fecha ⇒ no cuentan.**
+- 🔴 **Y el contra-dato que vale más que las cifras de adopción:** *«el 97,8 % restante, la inmensa
+  mayoría de pequeñas y medianas empresas turísticas, carece incluso de los datos básicos con los que
+  entrenar una IA.»* 🔑 **Es la segunda cifra de NO-adopción que esta KB consigue, después del 32 %
+  brasileño de la 193 — y es peor: no dice «no usan IA», dice «no PUEDEN».** ⚠️ **Análisis de prensa sin
+  organismo ni fecha ⇒ marcado y fuera del recuento, pero es el dato que cambia el diseño de un
+  encargo: el primer entregable es el dato, no el modelo.**
+
+### LATAM
+
+**Sigue sin regulación, y ahora la ausencia está confirmada en la lengua de la región — que es lo que
+la 193 predijo que pasaría.**
+
+- 🔴 **Regulación: NADA.** El canal español **no devolvió ni un marco nacional vigente** sobre IA
+  aplicada al turismo. Lo único regulatorio fue la posición de **Silvio Schembri** (ministro de Malta,
+  **que es EMEA**) en un panel del WTTC: *«la regulación de IA no puede intentar seguir el ritmo de cada
+  avance tecnológico»*. 🔑 **Tercera pasada consecutiva que LATAM sale sin norma sectorial, y la
+  segunda en que se comprueba EN ESPAÑOL, no sólo en inglés. La ausencia ya es un dato medido, no un
+  hueco de consulta.**
+- ✅ **Mercado, nuevo:** **372.000 M USD (2025)** para el turismo latinoamericano, **WTTC vía Decolar**
+  — con la advertencia de colisión del addendum de arriba.
+- ✅ **Adopción, nuevo:** **8 de cada 10 empresas turísticas mexicanas usan IA** (*Expansión*, **2025**).
+- **El freno, nombrado por dos fuentes distintas:** *Expansión* (**octubre de 2026**) dice que los
+  viajeros ya usan IA pero **«muchas empresas siguen con sistemas antiguos que frenan la integración»**;
+  y **BID Invest** señala que **la fragmentación entre pequeños negocios y grandes cadenas dificulta la
+  adopción tecnológica.** 🔑 **Junto al 97,8 % coreano, es el mismo diagnóstico en dos regiones: el
+  cuello de botella es el sistema heredado y el dato, no el modelo.**
+- ⚠️ **Globant aparece nombrada** por el canal español entre los actores de IA en turismo de la región,
+  junto a Google, Microsoft, ONU Turismo, CAF y BID Invest. **Se registra como dato de mercado.**
+
+## Pasada 194 (2027-01-02) — lectura entre regiones
+
+1. 🥇🥇🥇 **El sesgo del canal monolingüe se REFINA, y la corrección importa más que la confirmación.**
+   La 193 concluyó que preguntar en una sola lengua *«no sesga hacia menos información, sesga hacia
+   no hay regulación»*. Esta pasada lo prueba en **cuatro lenguas nuevas** y encuentra algo más
+   preciso: **en 2 de 4 regiones el canal local no devuelve regulación escondida, devuelve
+   PROGRAMA DE GOBIERNO CON FECHA** (Corea: ministerio + 10 regiones + KTO; Canadá: Destination Canada +
+   Aurora AI), **y en las otras 2 devuelve la AUSENCIA, nombrada y fechada** (Canadá sin marco federal,
+   LATAM sin norma sectorial). ⇒ **Lo que el inglés oculta no es la norma: es el programa y el nombre
+   de quien lo firma.** ⚖️ **Para un estudio eso es mejor noticia que una norma: un programa tiene
+   presupuesto y calendario; una norma sólo tiene obligaciones.** ⇒ `Patrón 512`.
+2. ⚖️ **La asimetría regulatoria no se movió, pero el ALCANCE del contrato sí.** EMEA sigue siendo la
+   única con fechas exigibles — y el italiano añade que **el turismo es competencia regional**. **Un
+   encargo en EMEA tiene dos interlocutores (Bruselas para la IA, la Región para el turismo); uno en
+   APAC tiene un ministerio con programa; uno en North America o LATAM no tiene ninguno.**
+3. 🔴 **Dos cifras de NO-adopción en dos regiones, y ambas dicen lo mismo.** **97,8 % de las pymes
+   turísticas coreanas sin datos con los que entrenar** y **empresas latinoamericanas con sistemas
+   heredados que frenan la integración** (*Expansión*, BID Invest). 🔑 **Con el 32 % brasileño de la 193
+   son tres. El primer entregable de un encargo no es el modelo: es el dato.**
+4. ⚠️ **El embudo roto, quinta pasada, sin cambio:** adopción del **33 % (EE. UU.) / 50 % (EMEA) /
+   64–79 % (APAC) / 8 de 10 (México)** frente a **reservas referidas por IA < 1–2 %**. **Y el único
+   mecanismo causal que esta KB tiene sigue siendo el de dentsu en la 193** (la IA se usa para
+   **validar** lo ya elegido). **Ninguna fuente de esta pasada lo contradice ni lo amplía.**
+5. 🔴 **Y la cifra de preparación que conviene citar junto a la de adopción:** PhocusWire — las empresas
+   de viaje sitúan la **IA agéntica como su primera prioridad tecnológica** y **sólo el 9 % se siente
+   plenamente preparada.** ⚠️ **Sin fecha ni metodología clara en el resultado ⇒ marcada.**
+
+### 🔧 Higiene de esta pasada
+
+- **Vocabulario de región cerrado**, respetado: `North America | EMEA | APAC | LATAM`. **Cuatro `###`,
+  sin `### Global`** (`grep -c '^### Global' intel/market.md` → `0`, y ese comando **sale con código 1
+  al contar 0**, `89-D1`).
+- **Toda cifra con su fuente**; lo que sólo aparece en agregador, panel de feria o columna va
+  **marcado** y **no cuenta para la cota** (se marcaron siete esta pasada: Turismi.AI, Garibaldi, Penny,
+  Ask Bonvoy, 구석구석, Yanolja y el 97,8 %).
+- ⚠️ **Los hechos en lengua local se adjudicaron A MANO** (`190-P1`), exigiendo **nombre propio Y
+  fecha**, **y pasando antes por el `grep` de `194-P1`**: **tres hechos fueron descartados por estar ya
+  en la KB** (AIDA, el 5 % del PIB de Bayona, las fechas del Reglamento). **Sin ese paso el recuento
+  habría sido 11 en vez de 8.**
+- **Distribución por región del recuento estricto: 2 / 2 / 2 / 2.** 🔑 **Perfectamente plana: ninguna
+  región domina, así que la exclusión del dominante que `194-P5` selló por construcción baja el número
+  de 8 a 6 pero NO PUEDE cambiar el veredicto.** **Se declara porque es el caso en que la cláusula
+  `193-D6` no cuesta nada — y eso también es un dato sobre la cláusula.**
+- 🔴 **Límite de entorno sin cambios:** `gh api repos/{slug}` **403**, `api.github.com` por `curl`
+  **403**, cuota de `search` **30/min**. Dominios oficiales de la UE **inalcanzables**: el calendario
+  sectorial europeo viene de **prensa italiana de sector**, no del texto. **Peor fuente que la 193**,
+  que al menos tuvo oficiales francesas. **Se declara.**

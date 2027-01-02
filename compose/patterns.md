@@ -26141,3 +26141,134 @@ explica por qué el nombre cambió.**
 
 🔑 **«Propagar» no es una operación única: en una tabla es una corrección y en un registro fechado es una
 falsificación.**
+
+## 2027-01-02 — pasada 194: patrones 508–512
+
+> **Serie de ruido #486.** Cinco patrones, los cinco con **frontera derecha** (`190-D1`): cada uno dice
+> dónde DEJA de aplicar.
+
+### Patrón 508 — Antes de nominar una capacidad, comprobar si ya está IMPLEMENTADA, no sólo si el hallazgo está escrito
+
+**Qué pasó.** La nominación 5 de la 193 pidió *«clasificar por el cuerpo, no por el título»* como si
+fuera una capacidad ausente. Un `grep` devolvió **tres implementaciones en el árbol**:
+`compose/pasada77_licencia_por_bytes.py:12` (**`grant_clause_gate_v1`**, *«se prueba la CLÁUSULA
+OPERATIVA DE CONCESIÓN POR SU NOMBRE»*, **117 pasadas**), `compose/code/p169-cabecera/
+lector_cabecera169_v2.py:60` (canal **`CLAUSULA`**, 25 pasadas) y `compose/code/p182-entrada/
+clasifica182.py:115` (12 pasadas). **Lo que faltaba era CORRERLO:** la única corrida de la 169 fue sobre
+**50 filas**.
+
+**La receta.**
+```bash
+# antes de escribir una nominacion que pida una CAPACIDAD:
+grep -rn "<la operacion, en palabras del dominio>" --include='*.py' --include='*.sh' .
+grep -rn "<el nombre que tendria la funcion>" --include='*.py' .
+# y despues, la pregunta que casi nadie hace:
+wc -l <el fichero de entrada del instrumento que ya existe>   # ¿sobre cuantos corrio?
+```
+⇒ **Si el instrumento existe, la nominación no es «constrúyelo»: es «córrelo sobre N», y N va en la
+nominación.**
+
+🔴 **El mismo patrón, en datos:** `Quittio/quittio` tenía **licencia, estrellas y fecha de push** en tres
+sitios de esta KB y **ninguna línea de función**. **Con los metadatos bastaba para publicarlo como
+agente de viaje; leerlo lo descartó del dominio** (es facturación EN 16931 para PHP).
+
+**Frontera derecha.** **No aplica cuando lo nominado es un DATO, no una capacidad** (un recuento nuevo,
+una región sin medir): ahí el `grep` responde *«no está»* y la nominación es correcta tal cual.
+**Tampoco aplica a una capacidad que existe pero está DEMOSTRADA ROTA**: re-implementarla es legítimo y
+el `grep` sólo dice dónde mirar primero.
+
+### Patrón 509 — Un contador nuevo se compara con el de la línea base en sus CUATRO ejes antes de publicar una tendencia
+
+**Qué pasó.** Para comparar con las **244** menciones en prosa de `193-P4`, esta pasada escribió un
+contador propio y obtuvo **639**. Casi se publicó como *«la propagación casi se ha duplicado»*.
+**No había cambiado nada: el contador era más ancho en cuatro ejes a la vez.**
+
+| Eje | Línea base (`p193-prosa/prosa193.py`) | Mi contador | Efecto |
+|---|---|---|---|
+| **Alcance de ficheros** | **6** (excluye los dos `trending.md`) | 8 | infla |
+| **Unidad de conteo** | **una por LÍNEA** que casa | una por OCURRENCIA | infla |
+| **Exclusiones** | descarta la prosa que cita el muerto **a propósito** (`MARCAS`) | ninguna | infla |
+| **Fronteras** | sólo **derecha** | derecha **e izquierda** | desinfla |
+
+**Reproducción correcta:** copiar el instrumento de la línea base cambiando **sólo la ruta de salida**
+(`193-D7`: nunca sobre el `OUT` de su dueño) y `diff`-arlo:
+```bash
+sed -e "s|<OUT del dueno>|<OUT propio>|" p193-prosa/prosa193.py > p194-alias/prosa194_base22.py
+diff p193-prosa/prosa193.py p194-alias/prosa194_base22.py     # debe salir SOLO la ruta
+python3 -I p194-alias/prosa194_base22.py                      # -> 249
+```
+**249 hoy contra 244 en la 193: +5, y los 5 son las líneas que la propia 193 escribió sobre los
+renombrados.** 🔑 **Una reproducción que sale «casi igual» con la diferencia EXPLICADA vale más que una
+medición nueva que sale distinta.**
+
+**Frontera derecha.** **No aplica cuando la línea base está demostradamente mal** — entonces se sustituye
+y se dice por qué, y la serie se corta declarándolo. **Ni cuando no hay línea base**: la primera medición
+de algo no se compara con nada, y debe decir que es la primera.
+
+### Patrón 510 — La identidad de HEAD distingue renombrado de sucesor; un slug truncado no es un par
+
+**Qué pasó.** El reconstructor de alias de `194-P2` devolvió **32 pares**, de los que **10 no estaban en
+el mapa de la 192**. Probados los dos lados con `git ls-remote`:
+
+| Resultado | Cuántos | Lectura |
+|---|---|---|
+| **HEAD idéntico en los dos lados** | **4** | **renombrado real** (`checkout-auditor`, `openregulars`, `gtfstools`, `torchrec`) |
+| **HEAD distinto** | **3** | **sucesor o proyecto distinto, NO renombre** (`golang/example`, `ofbiz-framework`, `huxley2`) |
+| **Lado nuevo inalcanzable** | **2** | **slug TRUNCADO por salto de línea** — artefacto del instrumento |
+| No sondado | **1** | **`data/mobie_stations.json` → `data/mobie_tarifas.csv`: es una RUTA DE FICHERO**, no un slug |
+
+```bash
+ho=$(git ls-remote "https://github.com/$viejo" HEAD </dev/null | cut -c1-12)
+hn=$(git ls-remote "https://github.com/$nuevo" HEAD </dev/null | cut -c1-12)
+[ -n "$ho" ] && [ "$ho" = "$hn" ] && echo RENOMBRADO || echo "NO (o inalcanzable)"
+```
+🔑 **`apache/ofbiz` → `apache/ofbiz-framework` salió «NO renombre», y la KB ya lo decía desde la pasada
+174** (*«no es renombre sino escisión»*, `verticals/solutions.md:7566`). **El canal independiente
+confirmó la prosa vieja en vez de contradecirla, que es el resultado que uno quiere y nunca celebra.**
+
+**Frontera derecha.** **HEAD idéntico NO prueba renombrado cuando los dos lados están en 0 commits o el
+repo es un fork recién hecho** (`89-D4` de `retail`: las estrellas se heredan en un renombre y se
+reinician en un fork; el HEAD no distingue). **Y HEAD distinto no prueba que NO hubo renombrado** si
+alguien empujó a uno de los dos después: prueba que **hoy** son árboles distintos.
+
+### Patrón 511 — Una cota sellada con el dominante excluido POR CONSTRUCCIÓN no puede elegir lectura después
+
+**Qué pasó.** `193-D6` mandó que toda cota de recuento declarase su distribución por miembro antes de
+sellar, porque `193-P4` salió REFUTADA sobre el total y ACIERTO sin su miembro dominante. `194-P5` se
+selló **con el dominante excluido por construcción**: *«hechos estrictos nuevos, EXCLUIDA la región que
+más aporta»*. Medido: **2 / 2 / 2 / 2 — distribución perfectamente plana**, total **8**, con dominante
+excluido **6**, y **ACIERTO en las dos lecturas**.
+
+🔑 **El valor del patrón no es que salvara la cota: es que en este caso NO HIZO FALTA, y eso sólo se
+sabe porque se selló antes.** **Una cláusula que no cuesta nada cuando los datos salen planos es
+exactamente la que hay que sellar, porque el día que los datos salgan sesgados ya estará puesta.**
+⚖️ **Contraste con `194-P2` y `194-P3`, selladas SOBRE EL TOTAL:** las dos salieron REFUTADAS y en las
+dos hubo una segunda lectura más favorable (**26 pares** adjudicados a mano frente a 32 medidos;
+**35 repositorios** frente a 39 filas). **Se puntuó el número sellado en las dos** (`89-D5`, `193-P4`).
+
+**Frontera derecha.** **No aplica cuando el total ES la magnitud de interés** — si la pregunta es
+*«cuánta prosa hay que arreglar»*, el dominante cuenta porque hay que arreglarlo también. Aplica cuando
+la pregunta es *«es general este fenómeno»*.
+
+### Patrón 512 — El canal en lengua local devuelve PROGRAMA DE GOBIERNO o AUSENCIA NOMBRADA, no regulación escondida
+
+**Qué pasó.** La 193 concluyó que preguntar en una sola lengua *«sesga hacia no hay regulación»*.
+Reproducido en **cuatro lenguas nuevas** (francés-Canadá, italiano, coreano, español-LATAM), el
+resultado es más preciso:
+
+| Región | El inglés dijo | La lengua local devolvió |
+|---|---|---|
+| **North America** | *«nada sobre reglas de EE. UU. o Canadá»* | **ausencia NOMBRADA** (Osler, marzo 2026: sin marco global) **+ programa**: Destination Canada / **Aurora AI** (junio 2026) |
+| **EMEA** | las fechas del Reglamento | **calendario SECTORIAL**: primeras medidas 2027, Observatorio Europeo 2027, **y que el turismo es competencia REGIONAL** |
+| **APAC** | *«casi nada sustantivo sobre regulación»* | **dos programas de gobierno con fecha**: 문화체육관광부 (10 regiones desde 2026) y KTO (estrategia 2027, asistente en febrero) |
+| **LATAM** | *«sin marco regulatorio concreto»* | **la ausencia, CONFIRMADA en español** + mercado y adopción |
+
+⇒ **Lo que el inglés oculta no es la norma: es el PROGRAMA y el nombre de quien lo firma.**
+⚖️ **Y para un estudio eso es mejor que una norma: un programa tiene presupuesto y calendario; una norma
+sólo tiene obligaciones.**
+
+**Frontera derecha.** **No aplica a EMEA**, donde la norma existe y es lo dominante; ahí la lengua local
+aporta **calendario sectorial y reparto de competencias**, no la norma. **Y no aplica cuando la lengua
+local ya se usó para esa región**: el español en LATAM devolvió **dos hechos nuevos y un
+re-descubrimiento** (el 5 % del PIB de Bayona, ya en la KB dos veces) — **el rendimiento de una lengua
+cae en su segunda pasada sobre la misma región, y el `grep` previo es lo que lo hace visible.**

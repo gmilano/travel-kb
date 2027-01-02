@@ -1,0 +1,75 @@
+### C1 -- El canal CLAUSULA (concesion sin titulo) ya implementado
+--- patron: CLAUSULA
+./compose/patterns.md:7987:    LAS CUATRO CLAUSULAS SON OBLIGATORIAS Y EL ORDEN IMPORTA.
+./compose/patterns.md:22278:paso 2  CLAUSULA    la concesion SIN TITULO solo se resuelve por su clausula operativa
+./compose/pasada96_puerta.py:187:# 🔴 CLAUSULA RETIRADA, Y SE DECLARA POR QUE. La anyadi YO en esta pasada
+./compose/pasada93_bimodalidad.py:162:print("`93-P4` -- LAS DOS CLAUSULAS, POR SEPARADO (obligacion 107)")
+./compose/pasada77_licencia_por_bytes.py:12:CLAUSULA OPERATIVA DE CONCESION POR SU NOMBRE. El suelo de longitud de
+./compose/pasada77_licencia_por_bytes.py:40:    """Clasifica por CLAUSULA OPERATIVA, nunca por el titulo.
+--- patron: concesion SIN TITULO|sin titulo, resuelto por clausula
+./compose/patterns.md:22278:paso 2  CLAUSULA    la concesion SIN TITULO solo se resuelve por su clausula operativa
+./compose/code/p194-grep/grep194.sh:19:   'CLAUSULA' "concesion SIN TITULO|sin titulo, resuelto por clausula"
+./compose/code/p169-cabecera/lector_cabecera169.py:64:        return f'BSD-{n}-Clause', 'CUERPO', 'sin titulo, resuelto por clausulas'
+./compose/code/p169-cabecera/lector_cabecera169_v2.py:5:#   2. CLAUSULA    la concesion SIN TITULO solo se resuelve por su clausula operativa
+./compose/code/p169-cabecera/lector_cabecera169_v2.py:60:    # 2. CLAUSULA (concesion SIN TITULO)
+./compose/code/p194-cuerpo/clausula194.py:66:    # 2. CLAUSULA (concesion SIN TITULO)
+
+### C2 -- curl -sI devuelve 200 Connection Established sobre un 404
+--- patron: 200 Connection Established
+./agents/top.md:9765:(`Patrón 279`). `curl -sI` NO se usó: devuelve `200 Connection Established` para toda URL, incluidas
+./repos/foundations.md:11887:`curl -sI` además devuelve el `200 Connection Established` del proxy para cualquier cosa (`164-D0`).
+./repos/trending.md:2602:| `curl -sI … \| head -1` | **`HTTP/1.1 200 Connection Established`** 🔴 |
+./repos/trending.md:6128:**`HTTP/1.1 200 Connection Established`**, exactamente igual que para un repo vivo. Es la respuesta del **túnel
+./compose/predictions_pasada140.md:211:   `HTTP/1.1 200 Connection Established`, mientras `curl -s -o /dev/null -w '%{http_code}'` sobre la
+./compose/predictions_pasada142.md:69:| `curl -sI` sobre una URL **404** | `HTTP/1.1 200 Connection Established` — 🔴 **CUARTA pasada consecutiva que lo mide: el comando que manda el prompt de ingesta sigue roto para las doce industrias** |
+--- patron: Patr[oó]n 305
+./compose/code/p181-concesion/barre181.sh:5:# Patron 305: curl -s -o FICHERO -w '%{http_code}', NUNCA curl -sI (devuelve el 200 del proxy).
+./compose/code/p155-caja-y-cabecera/empaque155.sh:4:# `curl -sI` da 403 en este entorno (`Patron 305`): se usa -o/-w. RED: 19 x 6 = 114 sondas.
+./compose/code/p153-grafias/barrido153.sh:7:# curl con -o/-w, nunca -sI (Patron 305). Ningun '&&' cuelga de un grep -c (89-D1 / 152-D9).
+./compose/code/p145-denominador/sonda145.sh:5:# `Patron 305`: `curl -sI` detras de este proxy devuelve la respuesta CONNECT del tunel.
+./compose/code/p152-fecha/dos_canales152.sh:5:# curl con %{http_code} y NO -sI  (Patron 305: la 1a linea de -sI es el 200 del proxy).
+./compose/code/p152-fecha/cachea152.sh:6:# curl con %{http_code}, NUNCA -sI (Patron 305).
+
+### C3 -- wcampbell0x2a/asterix-rs clasificado como MIT sin titulo
+--- patron: asterix-rs
+./agents/top.md:6913:  PAQUETE»**, con `asterix-rs` de ejemplo y la frase *«éste SÍ es vinculante y SÍ es
+./agents/top.md:6922:- Y **cuatro filas ya publicadas** que sólo ese locus resuelve: `asterix-rs`, `kamra-pms`,
+./agents/top.md:13280:| [`wcampbell0x2a/asterix-rs`](https://github.com/wcampbell0x2a/asterix-rs) | **`LICENSE-MIT`** | **MIT sin línea de título** | 15 | 2025-04-27 | `MIT` ✅ coincide |
+./agents/top.md:13289:⚠️ **`wcampbell0x2a/asterix-rs` es una concesión MIT SIN LÍNEA DE TÍTULO**: el cuerpo empieza
+./agents/trending.md:33:| [`wcampbell0x2a/asterix-rs`](https://github.com/wcampbell0x2a/asterix-rs) | sin fichero de concesión | **MIT sin línea de título**, en `LICENSE-MIT` | 15 |
+./repos/foundations.md:5902:| [wcampbell0x2a/asterix-rs](https://github.com/wcampbell0x2a/asterix-rs) | ⚠️ **MIT declarado SÓLO en `Cargo.toml`** — **sin fichero** (6 nombres × 2 ramas) | 15 | comunidad | Rust; ver el hallazgo del tercer locus más abajo |
+
+### C4 -- Dos convenciones de nombre de fichero de cuerpo en el mismo corpus
+--- patron: owner_repo|dos convenciones|convenciones de nombre|__main__|__master__
+./agents/top.md:9433:| `TelivityAI_haip__main__THIRD_PARTY_LICENSES` | `MIT` | licencias de sus **dependencias** |
+./agents/top.md:9435:| `liketrek_TREK__main__NOTICE.md` | `ODbL` | **ODbL es la licencia de los DATOS de OSM**, no del código de TREK |
+./agents/top.md:9445:| `komoot_photon__master__README.md` | `Apache-2.0` | 🔴 **SÍ — `repos/foundations.md:29` y `compose/patterns.md:302`** |
+./agents/top.md:9447:| `Y-66_Traveler__master__README.md` | `MIT` | sí, pero por el **canal de MANIFIESTO** (`pyproject.toml`), declarado aparte |
+./agents/top.md:9449:| `ZeroPass_dmrtd__master__README.md` | `LGPL` | citada en prosa |
+./agents/top.md:9450:| `andya901_generic-ota-hotel-api-service__master__README.md` | `MIT` | citada en prosa |
+
+### C5 -- La tasa de cuerpos que no resuelven por titulo
+--- patron: no resuelve.*t[ií]tulo|NO_RESUELVE
+./agents/top.md:11224:(`DISTINTO` entre dos repos vivos; `NUEVO_NO_RESUELVE` contra un destino imposible).
+./agents/trending.md:1542:(`NUEVO_NO_RESUELVE`). **`yealexchen/flyai` es el slug más citado del catálogo: 153 ficheros.**
+./agents/trending.md:1796:  `LICENCE.txt` 25.317 B; slug inventado → `NO_RESUELVE`. 🔑 **El canal de GRAFÍAS ESTÁ AGOTADO: la
+./repos/foundations.md:8559:**Los 56 resolvieron (`NO_RESUELVE` = 0).** Controles antes de usar el recuento: un repo vivo
+./repos/trending.md:1254:> (11 de 12 recuperadas), los **4 `NO_RESUELVE`** (los 4 clasificados) y los **tres estados** de
+./repos/trending.md:1284:dictaminado «185 de 185 muertos». Los 4 `NO_RESUELVE` quedan clasificados con **dos canales que no
+--- patron: sin t[ií]tulo
+./compose/pasada98_lector_mapa.py:230:          "sin titulo): 8 VERDES")
+./compose/code/p182-entrada/clasifica182.py:49:# --- 3. cuerpo, solo para familias sin titulo propio ------------------------------------
+./compose/code/p182-entrada/clasifica182.py:115:    # 5. cuerpo, solo familias sin titulo propio
+./compose/code/p182-entrada/clasifica182.py:124:        return version_gpl(t), 'aviso GNU GPL sin titulo canonico'
+./compose/code/p194-grep/grep194.sh:18:q C1 "El canal CLAUSULA (concesion sin titulo) ya implementado" \
+./compose/code/p194-grep/grep194.sh:19:   'CLAUSULA' "concesion SIN TITULO|sin titulo, resuelto por clausula"
+
+### C6 -- Quittio/quittio sin clasificar
+--- patron: Quittio|quittio
+./agents/top.md:837:| `Quittio/quittio` | `NOASSERTION` | MIT (`master/LICENSE` — **404 en `main`**) |
+./agents/top.md:12215:| [`Quittio/quittio`](https://github.com/Quittio/quittio) | `composer.json` | 6.913 B | cadena SPDX | **MIT** | 53 | 2026-12-24 |
+./agents/top.md:13278:| [`Quittio/quittio`](https://github.com/Quittio/quittio) | **`LICENSE`** | **MIT** | 53 | 2026-12-24 | 🔴 `NOASSERTION` **discrepa** |
+./agents/top.md:13284:`Quittio/quittio` (**53★, empujado hace nueve días**) llevaba catalogado como repositorio sin fichero de
+./agents/trending.md:31:| [`Quittio/quittio`](https://github.com/Quittio/quittio) | sin fichero de concesión | **MIT** en **`LICENSE`** | 53 |
+./agents/trending.md:36:🔑 **Dos de las cinco estaban en la grafía por defecto.** `Quittio/quittio` — **53★, empujado el
+

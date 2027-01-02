@@ -14,6 +14,56 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 194: 🔴 **La capacidad que la 193 nominó ya estaba construida TRES veces en este repositorio, y la más antigua tiene 117 pasadas**
+
+> **Serie de ruido #480.** Cota `194-P1` 🔴 **REFUTADA por la pierna ALTA** (**10 de 20**, pedía `[1,6]`):
+> la pierna alta decía *«el problema no es de disciplina sino de que la KB no es recuperable por `grep`
+> y necesita un índice»* — **y eso es justo lo que salió.**
+> 🔴 **Cero agentes nuevos esta semana por el canal mandado: QUINTA pasada consecutiva**, y con el
+> denominador triplicado (**17 candidatos, 17 ya en el censo**).
+> Esta sección es el **registro fechado** de lo que cambió de estado, no un catálogo nuevo.
+
+**El hallazgo que reencuadra la nominación.** La nominación 5 de la 193 pedía *«clasificar por el
+cuerpo, no por el título»* como si fuera una capacidad que faltaba. Un `grep` antes de medir
+—el paso que la nominación 1 de la misma 193 mandaba dar— devuelve **tres implementaciones ya en el
+árbol**:
+
+| Dónde | Qué implementa | Antigüedad |
+|---|---|---|
+| `compose/pasada77_licencia_por_bytes.py:12` | **`grant_clause_gate_v1`** — *«se prueba la CLÁUSULA OPERATIVA DE CONCESIÓN POR SU NOMBRE»*, y en `:40` *«Clasifica por CLÁUSULA OPERATIVA, nunca por el título»* | **117 pasadas** |
+| `compose/code/p169-cabecera/lector_cabecera169_v2.py:5,60` | canal **`CLAUSULA`**: *«la concesión SIN TÍTULO sólo se resuelve por su cláusula operativa»* | **25 pasadas** |
+| `compose/code/p182-entrada/clasifica182.py:49,115` | *«cuerpo, sólo para familias sin título propio»* | **12 pasadas** |
+| `compose/patterns.md:22278` | el paso 2 del lector, ya documentado como patrón | — |
+
+🔑 **Lo que faltaba no era el instrumento: era CORRERLO.** La única corrida de `lector_cabecera169_v2.py`
+fue sobre **`filas50.txt` — 50 filas** (`wc -l`, verificado). Esta pasada lo corre sobre los **651
+cuerpos locales** sin tocar una línea del clasificador (`diff` contra el original en
+`compose/code/p194-cuerpo/`). ⇒ **`Patrón 508`: antes de nominar una capacidad, comprobar si ya está
+IMPLEMENTADA, no sólo si el hallazgo está escrito.** **Una nominación puede re-descubrir tanto como un
+hallazgo.**
+
+### Lo que cambió de estado en los agentes
+
+| Agente / librería | Estado anterior en esta KB | Estado hoy | Cómo se midió |
+|---|---|---|---|
+| [`wcampbell0x2a/asterix-rs`](https://github.com/wcampbell0x2a/asterix-rs) | ya publicado como **MIT sin línea de título** (`agents/top.md:13280`) | **sin cambio — se cita, no se re-descubre** | `grep`, cero red |
+| [`Quittio/quittio`](https://github.com/Quittio/quittio) | **MIT, 53★, push 2026-12-24, función DESCONOCIDA** | 🔴 **DESCARTADO del dominio**: facturación electrónica **EN 16931** para PHP/Laravel | lectura de `master/README.md` (**200**) |
+| [`pytorch/torchrec`](https://github.com/meta-pytorch/torchrec) | citado por el slug viejo en `compose/patterns.md:15348` | **renombrado a `meta-pytorch/torchrec`**, verificado por **HEAD idéntico** (`f5d9cbfb3370`) | `git ls-remote`, los dos lados |
+| [`anthonyrodrigues443/checkout-auditor`](https://github.com/manasshete/checkout-auditor) | sin marca | **renombrado a `manasshete/checkout-auditor`** (HEAD `b823abae32db` en los dos) | `git ls-remote` |
+| [`craveup-oss/opensource-loyalty`](https://github.com/craveup-oss/openregulars) | sin marca | **renombrado a `craveup-oss/openregulars`** (HEAD `b0ef366f3666`) | `git ls-remote` |
+| [`ipeagit/gtfstools`](https://github.com/ipea/gtfstools) | sin marca | **renombrado a `ipea/gtfstools`** (HEAD `94ddaeead82b`) | `git ls-remote` |
+
+**Cuatro renombrados nuevos verificados, y tres NO-renombrados descartados** por el mismo canal:
+`aisstream/example` → `golang/example`, `apache/ofbiz` → `apache/ofbiz-framework` y
+`jpsingleton/huxley` → `jpsingleton/huxley2` **tienen HEAD distinto en cada lado ⇒ son proyectos
+distintos o sucesores, no renombres.** 🔑 **`apache/ofbiz` ya estaba así en el árbol desde la pasada
+174** (*«no es renombre sino escisión»*, `verticals/solutions.md:7566`): **el canal independiente
+confirmó lo que la KB ya había escrito.** Disparo `C8` de `194-P1`.
+
+⚠️ **`git ls-remote` sobre repositorios ajenos NO es un canal nuevo:** es el método de existencia
+estándar de esta KB desde hace decenas de pasadas (`agents/top.md:10`, `:151`, `:190`, `:415`).
+**Se citó en vez de anunciarse.** Disparo `C7` de `194-P1`.
+
 ## 2027-01-02 — pasada 193: 🥇🥇 **Cinco agentes y librerías que esta KB tenía como «sin concesión» SÍ conceden — y dos están en `LICENSE` a secas**
 
 > **Serie de ruido #472.** Cota `193-P6` ✅ **ACIERTO en el borde exacto de la pierna baja** (**5 de 84**,

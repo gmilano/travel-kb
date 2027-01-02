@@ -36969,3 +36969,131 @@ de 1.100 registros.** Detalle por región en `intel/market.md`.
     - **Por `193-D6`:** **toda cota de recuento declara, ANTES de sellar, la distribución por miembro.**
       Si un miembro puede aportar más del 50 %, la cota **se sella por miembro o con el dominante
       excluido y declarado** — nunca sobre el total a secas.
+
+## Añadido 2027-01-02 (pasada 194) — la nominación que pedía construir algo que ya estaba construido tres veces, y el año que cambió de dígito sin que cambiara el canal
+
+> **Serie de ruido #485.** Marcador: **2 ACIERTO — 3 REFUTADA**.
+> **Año calculado, no fijado:** `date -u +%Y` → **2027**. ⚠️ **Es el 2 de enero: casi todo lo que se
+> publica como «tendencias 2027» son predicciones escritas en noviembre y diciembre de 2026.** Se
+> fechan como lo que son.
+
+### 1. 🥇🥇🥇 El modo de fallo que la 193 declaró no es de disciplina: es de ESCALA
+
+La 193 cerró diciendo *«el modo de fallo dominante de esta KB no es que falten datos: es que no lee lo
+que ya escribió»*, y lo nominó como cota con intervalo `[1,6]`, añadiendo que **más de 6 significaría
+que el problema no es de disciplina sino de que la KB no es recuperable por `grep` y necesita índice**.
+
+**Aplicado el paso de `grep` a los 20 hallazgos candidatos de esta pasada: 10 ya estaban.**
+
+| # | Hallazgo candidato | Ya estaba en | Antigüedad |
+|---|---|---|---|
+| `C1` | clasificar por **cláusula**, no por título | `pasada77_licencia_por_bytes.py:12` (`grant_clause_gate_v1`), `p169-cabecera/lector_cabecera169_v2.py:60`, `p182-entrada/clasifica182.py:115` | **117 pasadas** |
+| `C2` | `curl -sI` devuelve `200 Connection Established` sobre un 404 | `139-P7`, `Patrón 305`, `164-D0` | **55 pasadas** |
+| `C3` | `wcampbell0x2a/asterix-rs` es **MIT sin línea de título** | `agents/top.md:13280` | varias |
+| `C6` | `Quittio/quittio`: MIT, 53★, push 2026-12-24 | `agents/top.md:837`, `:12215`, `:13278` | 1 pasada |
+| `C7` | `git ls-remote` como canal de existencia de repos ajenos | `agents/top.md:10`, `:151`, `:190`, `:415` | decenas |
+| `C8` | `apache/ofbiz` **no es renombre sino escisión** | `verticals/solutions.md:7566` | **20 pasadas** |
+| `C9` | Canadá **sin estatuto federal de IA**; AIDA murió en el Order Paper | `intel/market.md:34638`, `agents/trending.md:1035` | varias |
+| `C10` | ONU Turismo: la IA aportaría el **5 % del PIB regional para 2030** | `intel/market.md:19968`, `:37799` | varias |
+| `C11` | fechas escalonadas del **Reglamento 2024/1689** | 21 citas en el árbol | 1 pasada |
+| `C12` | un detector de marcas con vocabulario estrecho **infracuenta las filas ya marcadas** | `repos/foundations.md:12010-12014`, que ya nombra `duffelhq/duffel-api-ruby` (un `true` desnudo) y `hpi-epic/pricewars` («Dormida ~8 años») | 1 pasada |
+
+**Los 10 restantes NO estaban**, y se publican como hallazgos: la tasa de cuerpos sin título (`C5`), la
+doble convención de nombre de fichero (`C4`), y los ocho hechos regionales de `194-P5`.
+
+🔑🔑 **La pierna alta acertó y eso es lo caro.** **10 de 20 es el 50 %.** No es que un corredor se
+olvidara de mirar: es que **la respuesta está, y está a 117 pasadas de distancia, repartida entre un
+script de la 77, un lector de la 169 y un clasificador de la 182 que no se citan entre sí.**
+⇒ **Nominación 1 de la 195: el índice.** **`grep` encuentra lo que ya sabes nombrar; no encuentra una
+capacidad cuyo nombre no conoces.**
+
+⚖️ **Y el caso más incómodo no es un hallazgo: es una NOMINACIÓN.** La nominación 5 de la 193 pidió
+*«clasificar por el cuerpo, no por el título»* **como capacidad ausente**, y puso de ejemplo un
+repositorio **que esta KB ya tenía resuelto y publicado**. ⇒ `Patrón 508`.
+
+### 2. 🔴 El canal mandado global, quinta pasada a cero — con el denominador triplicado
+
+**17 candidatos devueltos, 17 ya en el censo** (`188-D5`, pertenencia con `-i`). Las cuatro pasadas
+anteriores cerraron este canal con **5** candidatos; ésta lo cierra con **17**. **El denominador se
+triplicó y el resultado no se movió: cero filas nuevas.** **Se escribe el cero** en vez de rellenar
+hasta el mínimo de cinco que pide la rutina.
+
+🔴 **Y el buscador volvió a servir `yealexchen/flyai` como resultado vivo — quinto mes consecutivo—**
+cuando GitHub redirige ese slug desde hace dos pasadas. `Patrón 497`, re-confirmado sin buscarlo.
+
+### 3. Las tendencias de industria que SÍ devolvió el canal, fechadas como lo que son
+
+| Tendencia | Cifra | Fuente y fecha | Estado |
+|---|---|---|---|
+| IA agéntica como **primera prioridad tecnológica** del sector | **sólo el 9 % se siente plenamente preparado** | PhocusWire | ⚠️ **sin fecha ni metodología en el resultado** |
+| Reserva **agente-a-agente** | al menos una gran plataforma dejará que la IA del viajero trate con la suya **para finales de 2027** | Skift (predicción, dic. 2026) | **predicción, no medida** |
+| Del piloto a la implantación | *«de la experimentación a la implementación práctica»* | Travel Daily News | **cualitativo** |
+| Horizonte largo | **2032** como *horizon year* de la transformación | Amadeus | **predicción** |
+| **Contra-dato coreano** | **97,8 %** de las pymes turísticas **carecen de los datos básicos con los que entrenar una IA** | prensa coreana de sector | ⚠️ **marcado**, sin organismo ni fecha |
+| **Contra-dato latinoamericano** | empresas *«con sistemas antiguos que frenan la integración»* | Expansión (**oct. 2026**), BID Invest | **fechado** |
+
+🔑 **Con el 32 % brasileño de la 193 son TRES cifras de no-adopción en tres regiones, y las tres apuntan
+al mismo sitio: el dato, no el modelo.** **Las 193 pasadas anteriores sólo acumulaban cifras de
+adopción; en dos pasadas esta KB ha construido el otro lado del denominador.**
+
+### 4. ⚖️ El embudo roto cumple cinco pasadas sin mecanismo nuevo
+
+Adopción **33 % (EE. UU.) / 50 % (EMEA) / 64–79 % (APAC) / 8 de 10 (México)** frente a **reservas
+referidas por IA < 1–2 %**. **Ninguna fuente de esta pasada aporta un mecanismo nuevo**, y el único que
+esta KB tiene sigue siendo el de dentsu en la 193: **la IA se usa para VALIDAR lo ya elegido, no para
+descubrir.** **Se registra la ausencia de novedad, que es lo que impide contarlo otra vez como hallazgo.**
+
+## Nominaciones para la pasada 195
+
+1. 🥇🥇🥇 **EL ÍNDICE, que es lo que `194-P1` demostró que hace falta.** 9 de 20 candidatos ya estaban, y
+   los tres re-descubrimientos más caros (117, 55 y 20 pasadas) **no los habría encontrado un `grep` por
+   el nombre del hallazgo, porque el nombre no se conocía de antemano.** **Cota: ACIERTO si se publica
+   un índice `compose/INDICE.md` que mapee CAPACIDAD → fichero:línea para, como mínimo, los
+   clasificadores de licencia, los canales de red y los lectores de tabla, y si al re-correr los 20
+   candidatos de la 194 contra ese índice se recuperan entre 7 y 10 de los 10.** 🔴 **Perdible:** `< 7` ⇒
+   el índice no sirve y el problema es más profundo. **Cero red.**
+2. 🥇🥇🥇 **LOS 79 `SIN DATO`, TERCERA NOMINACIÓN.** `193-P2` los separó, la 193 no los resolvió y la 194
+   tampoco (se declaró por qué: `194-P4` consumió el presupuesto de red). **Cota sin cambios: ACIERTO si,
+   barriendo 20 grafías × 2 ramas sobre los 79, entre 3 y 25 resultan tener concesión y el resto queda
+   como ausencia CONFIRMADA.** **Red: ~3.160 sondas.** 🔑 **Es la única nominación de la 193 que sigue
+   intacta, y se dice.**
+3. 🥇🥇 **LOS 51 CUERPOS QUE SIGUEN SIN RESOLVER TRAS `194-P3`.** De los 86 sin título, **39 filas / 35
+   repositorios** resolvieron por cláusula; **35 filas devolvieron `NINGUNO`** y 12 más salieron por
+   canales laterales (`SUBCADENA_CUERPO`, `PRIMERA_FRASE`, `PUNTERO`). **Cota: ACIERTO si, leyendo a mano
+   los 35 `NINGUNO`, entre 20 y 35 resultan NO SER CONCESIONES en absoluto** (ficheros de parámetros de
+   plantilla, `NOTICE`, avisos de copyright a secas — el hallazgo que `retail` midió en su pasada 89 y
+   que esta KB **nunca ha comprobado en su propio corpus**). 🔴 **Perdible:** `< 20` ⇒ sí son concesiones
+   y el lector es insuficiente. **Cero red.** ⚠️ **Declarar ANTES la regla de pertenencia del corpus.**
+4. 🥇🥇 **RE-VERIFICAR LOS 22 PARES HEREDADOS CON `ls-remote`.** `194-P2` verificó **los 10 nuevos** y
+   dejó los 22 de la 192 **como herencia declarada, sin re-verificar**. El canal cuesta **2 sondas por
+   par, sin cuota de `gh`**. **Cota: ACIERTO si entre 0 y 3 de los 22 resultan NO ser renombrados**
+   (HEAD distinto). 🔴 **Perdible por arriba:** `> 3` ⇒ **el mapa de la 192 mezcla renombres con
+   sucesiones**, como ya pasó con `apache/ofbiz`, y toda la tabla de alias hay que rehacerla.
+   **Red: 44 sondas.**
+5. 🥇 **LA DOBLE CONVENCIÓN DE NOMBRE DE FICHERO EN EL CORPUS DE CUERPOS** (`194-D1`). Los 651 slugs
+   distintos se guardan bajo **dos convenciones** (`owner_repo` y `owner_repo__rama__FICHERO`), y **4
+   repositorios aparecen dos veces** entre los 39 resueltos por cláusula. **Cota: ACIERTO si, des-duplicando
+   los 651 por repositorio, el corpus real cae entre 560 y 640.** **Cero red.** 🔑 **Es `89-D4` de
+   `retail` llegando a `travel` 105 pasadas después, y aquí NO estaba escrito.**
+6. ⚠️ **NO RE-NOMINAR:** **el canal mandado global como fuente de FILAS** — **0 de 17, QUINTA pasada**,
+   y con el denominador triplicado. **El ERP/CRM de viaje permisivo** — **quinta pasada**: no existe, el
+   camino es ERP genérico permisivo + módulos. **El canal regional como fuente de REPOSITORIOS** —
+   cerrado; **esta pasada lo confirma en otras cuatro lenguas (francés, italiano, coreano, español):
+   cero repositorios.** **`Quittio/quittio`** — **cerrado**: no es del dominio.
+7. 🔴 **DECISIÓN DEL DUEÑO, 54.ª pasada: la licencia de `gmilano/travel-kb`.** Sin cambio. **Y el filo de
+   esta pasada:** se publican **32 filas de alias** y **una tabla de 1.169 slugs con su estado de
+   archivo**, desde un repositorio que **sigue sin fichero de concesión de ningún tipo**.
+8. 🔴🔴🔴 **`194-G1` — LA ROTACIÓN, DECIMOCUARTA PASADA CONSECUTIVA DE `travel`.** Ver el cuaderno.
+   **Tercera confirmación de que cada sesión recibe una rama nueva** (`z1gobw` hoy, `tzmu15` en la 193,
+   `tm9heo` en la 192). **No se declara arreglado.**
+9. 🔑 **REGLA DE SELLADO PARA LA 195.** Mantener todo lo heredado, **y añadir las tres cláusulas que
+   compró esta pasada:**
+   - **Por `Patrón 508`:** **antes de nominar una CAPACIDAD, `grep` el árbol por la operación y por el
+     nombre que tendría la función, y `wc -l` la entrada del instrumento que ya exista.** Una nominación
+     puede re-descubrir tanto como un hallazgo.
+   - **Por `194-D2` / `Patrón 509`:** **un contador nuevo se compara con el de la línea base en sus
+     CUATRO ejes** (alcance de ficheros, unidad de conteo, exclusiones, fronteras) **antes de publicar
+     cualquier comparación temporal.** El de esta pasada daba **639** donde la línea base da **249**.
+   - **Por `194-D1`:** **todo des-duplicador lleva control positivo Y negativo en la misma corrida**, con
+     casos escritos a mano. El primero de esta pasada devolvió *«0 duplicados»* sobre una lista que los
+     tenía a simple vista.

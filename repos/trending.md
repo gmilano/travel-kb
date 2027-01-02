@@ -13,6 +13,50 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 194: ✅ **El barrido de `.archived` completo sobre los 1.169: 56 archivados, la extrapolación de la 193 acertó — y 33 de los 41 nuevos ya estaban marcados**
+
+> **Serie de ruido #482.** Cota `194-P4` ✅ **ACIERTO en 56** (pedía `[35,75]`; la 193 predijo **≈ 59**).
+> Barrido cerrado con **`FIN n=869`** en su log (`193-D8`), **controles positivo y negativo en la misma
+> corrida** (`189-D1`), `OUT` **propio de la 194** y nunca sobre el de la 193 (`193-D7`).
+> 🔴 **Cero repos de infraestructura nuevos por el canal mandado: QUINTA pasada consecutiva**, y esta vez
+> con **17 candidatos** en vez de 5 — **el denominador se triplicó y el resultado no se movió.**
+> **Cero repositorios por el canal regional en cuatro lenguas nuevas** (francés, italiano, coreano,
+> español), igual que en inglés, alemán, japonés, chino y portugués.
+
+**La comparativa, que es lo que compra esta cota:**
+
+| Población | Sondas con dato | Archivados | Tasa |
+|---|---|---|---|
+| Subconjunto de 300 (pasada 193) | 297 | 15 | **5,05 %** |
+| **Resto de 869 (pasada 194)** | **843** | **41** | **4,86 %** |
+| **Total 1.169** | **1.140** | **56** | **4,91 %** |
+
+**Diferencia entre tasas: 0,19 puntos** (umbral sellado: 3) ⇒ 🔑 **el `head -300` de la 193 era un
+muestreo neutral y su extrapolación acertó: predijo ≈ 59 y salieron 56.** **Primera vez que esta KB
+valida una extrapolación propia contra la población completa**, después de muchas pasadas de
+extrapolar y declararlo.
+
+🔴 **Y el dato que reencuadra el veredicto, igual que en la 193: 33 de los 41 (80,5 %) YA estaban
+marcados.** Los descubrimientos honestos son **8**, y **cuatro de ellos se archivaron con un push de
+2026**: `riege/one-record-ontologymodel` (**UPL-1.0**, ontología RDF de ONE Record, push **2026-11-25**),
+`i2y/rulec` (**Apache-2.0**, **2026-10-14**), `planarnetwork/transxchange2gtfs` (**2026-10-01**) y
+`auth0-lab/mdl` (**Apache-2.0**, mDL / ISO 18013-5, **2026-05-21**).
+🔑 **Dos de esos cuatro son tooling de ESTÁNDAR que este catálogo recomienda** — el mismo patrón que la
+193 vio con `raillML-to-ERA` y `NeTEx-Profile-EPIP`, ahora sobre la población entera.
+⚠️ **`i2y/rulec` no tiene fila de tabla que marcar:** está citado en prosa y **nunca se catalogó**. **Se
+registra el hueco en vez de inventarle una fila.**
+
+### 🔴 Dos defectos propios del detector de marcas, y el segundo lo produjo el arreglo del primero
+
+| Id | Qué pasó | Coste |
+|---|---|---|
+| **`194-D3`** | El primer detector buscaba **sólo `archivad`**. La KB **ya nombraba** en `repos/foundations.md:12010-12014` los dos casos que se escapan: `duffelhq/duffel-api-ruby` (última celda `🔴 **true**`) y `hpi-epic/pricewars` (*«Dormida ~8 años»*) | **2 falsos «nuevos»**, sobre un fallo que la KB ya había diagnosticado (`192-D1`) |
+| **`194-D4`** | 🔑 **Al ENSANCHAR el vocabulario se perdió `re.I`**, y `**Archivado.**` (mayúscula inicial, `repos/foundations.md:863`) dejó de casar ⇒ `songyouwei/ABSA-PyTorch` salió como NUEVO **estando marcado** | **Arreglar un eje rompió otro EN SILENCIO.** 10 → 9 → **8**. Sólo se cazó porque **dos corridas dieron listas distintas y una de ellas movía una fila en la dirección imposible** (ensanchar no puede convertir «marcado» en «nuevo») |
+
+⚖️ **La medida final lleva controles de las TRES grafías en la misma corrida** (`Archivado.` mayúscula,
+`🔴 **true**` desnudo, `Dormida`) **más un negativo**, y los cuatro se verifican antes de leer el
+reparto (`189-D1`, `Patrón 488`). **Sin esos controles el número publicado habría sido 10 y no 8.**
+
 ## 2027-01-02 — pasada 193: 🥇🥇🥇 **15 repositorios archivados donde la 192 halló 0 con 1.444 sondas — y 11 de los 15 ya estaban marcados en su propia fila**
 
 > **Serie de ruido #474.** Cota `193-P3` ✅ **ACIERTO en el borde exacto de la pierna alta** (**15 de

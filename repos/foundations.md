@@ -2154,7 +2154,7 @@ repos, **383★**, todos permisivos, cuatro pusheados en las últimas tres seman
 | Repo | Licencia (leída por bytes) | ★ | Forks | Push |
 |---|---|---|---|---|
 | [procivis/one-core](https://github.com/procivis/one-core) | Apache-2.0 (11.340 B, `d3685c06c1d8`) | 164 | 16 | 2026-11-25 |
-| [auth0-lab/mdl](https://github.com/auth0-lab/mdl) | Apache-2.0 (10.176 B recortada, `1c46d7b2bed9`) | 91 | 19 | 2026-05-21 |
+| [auth0-lab/mdl](https://github.com/auth0-lab/mdl) | Apache-2.0 (10.176 B recortada, `1c46d7b2bed9`) | 91 | 19 | 2026-05-21 🔴 **ARCHIVADO** (`.archived=true`, verificado 2027-01-02, pasada 194; último push 2026-05-21) |
 | [a-sit-plus/vck](https://github.com/a-sit-plus/vck) | Apache-2.0 (11.358 B, `cfc7749b96f6`) | 79 | 13 | 2026-12-01 |
 | [IdentityPython/pyMDOC-CBOR](https://github.com/IdentityPython/pyMDOC-CBOR) | Apache-2.0 (11.357 B, `c71d239df917`) | 23 | 21 | 2026-12-01 |
 | [spruceid/isomdl](https://github.com/spruceid/isomdl) | MIT *o* Apache (`LICENSE-MIT`, 1.077 B, `676754eca7ae`) | 18 | 20 | 2026-10-26 |
@@ -2354,7 +2354,7 @@ no código**. Lo que **no** está en la capa fundacional es el servidor de refer
 |---|---|---|---|---|---|
 | [`IATA-Cargo/ONE-Record`](https://github.com/IATA-Cargo/ONE-Record) | **MIT** 1.067 B `ab47bc573d9e` | **147** | 63 | 2026-11-23 | El estándar. Versiona por carpeta: `2021-06-standard`, `2022-05`, `2022-12`, `2023-12`, `working_draft` |
 | [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | **UPL-1.0** 1.873 B `a217930c3503` | 13 | 5 | 2026-11-30 | 35 ficheros; commit real **2026-11-27** |
-| [`riege/one-record-ontologymodel`](https://github.com/riege/one-record-ontologymodel) | **UPL-1.0** | 5 | 0 | 2026-11-25 | Clases de la ontología hasta datamodel 2.0 |
+| [`riege/one-record-ontologymodel`](https://github.com/riege/one-record-ontologymodel) | **UPL-1.0** | 5 | 0 | 2026-11-25 | Clases de la ontología hasta datamodel 2.0 🔴 **ARCHIVADO** (`.archived=true`, verificado 2027-01-02, pasada 194; último push 2026-11-25) |
 | [`riege/one-record-ontologydatamodel`](https://github.com/riege/one-record-ontologydatamodel) | **UPL-1.0** | 2 | 0 | 2026-11-30 | Desde datamodel 2.1; **es quien fija la versión de ontología** |
 | [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** 1.873 B `a217930c3503` | 2 | 2 | 2026-11-24 | 17 ficheros, commit **2026-11-24**, **0 `.xsd`** |
 | [`riege/one-record-jsonutils`](https://github.com/riege/one-record-jsonutils) | **UPL-1.0** | 0 | 0 | 2026-11-30 | Utilidades JSON-LD |
@@ -4845,7 +4845,7 @@ puede tocar.
 
 | Repo | Licencia (por bytes salvo nota) | ★ | Push | ¿Qué republica? | Región |
 |---|---|---|---|---|---|
-| [openraildata/network-rail-gis](https://github.com/openraildata/network-rail-gis) | 🔴 **NINGUNA en el código** — la raíz no tiene fichero de licencia; **el DATO sí la declara: OGL v3, citada literal en el `README`** | **73** | 2024-08-15 | 🥇 **ESPEJO DE DATO.** *Shapefiles* del modelo de red y de las fronteras organizativas de Network Rail | EMEA |
+| [openraildata/network-rail-gis](https://github.com/openraildata/network-rail-gis) | 🔴 **NINGUNA en el código** — la raíz no tiene fichero de licencia; **el DATO sí la declara: OGL v3, citada literal en el `README`** | **73** | 2024-08-15 | 🥇 **ESPEJO DE DATO.** *Shapefiles* del modelo de red y de las fronteras organizativas de Network Rail | EMEA 🔴 **ARCHIVADO** (`.archived=true`, verificado 2027-01-02, pasada 194; último push 2024-08-15) |
 | [swlines/CIFReader](https://github.com/swlines/CIFReader) | 🥇 **DOBLE, EN UN SOLO FICHERO:** `LICENCE` de **32.607 B** cuyas 4 primeras líneas dicen *«All files with exception of those listed below are under GPL v3»* y excluyen **`locations/allStations.csv` y `locations/associations.csv` → CC BY-SA 3.0** (badge: `NOASSERTION`) | **37** | 2012-04-05 | **CÓDIGO + DATO.** *Parser* de CIF de Network Rail y ATOC, con dos CSV de estaciones | EMEA ⚖️ Obligación de producto: **atribuir en la interfaz del producto Y publicar la base derivada bajo la misma licencia** (*share-alike* de datos: alcanza al DATO, no al código que lo lee). |
 | [openraildata/openldbws-example-python](https://github.com/openraildata/openldbws-example-python) | **NINGUNA** (badge `NONE`) | **26** | 2024-02-12 | Sólo código. Ejemplo oficial de OpenLDBWS con Zeep | EMEA |
 | [openraildata/td-trust-example-python3](https://github.com/openraildata/td-trust-example-python3) | **MIT-0** — `LICENCE.txt` **908 B** / cuerpo `105602ceb41d`, 1.ª línea *«MIT No Attribution (SPDX: MIT-0)»* | **19** | 2025-12-14 | Sólo código. Ejemplo oficial de los *feeds* TD y TRUST con `stomp.py` | EMEA |
@@ -5570,7 +5570,7 @@ mismo plano, el mismo valor de insignia tapó cosas opuestas:
 
 | Repo | Insignia | Blob real | Dirección del fallo | Consecuencia |
 | --- | --- | --- | --- | --- |
-| `cascadiacollections/citibike.php` | `NOASSERTION` | **MIT íntegra**, 1.093 B / `7fe9bfc4de53` | **permisiva** | usable, y la insignia lo esconde |
+| `cascadiacollections/citibike.php` | `NOASSERTION` | **MIT íntegra**, 1.093 B / `7fe9bfc4de53` | **permisiva** | usable, y la insignia lo esconde 🔴 **ARCHIVADO** (`.archived=true`, verificado 2027-01-02, pasada 194; último push 2014-03-26) |
 | `opentripplanner/OpenTripPlanner` | `NOASSERTION` | **LGPL-3.0**, 2.195 B / `c06d1c949652` | **restrictiva** | copyleft en un entregable, y la insignia no avisa |
 
 **La causa en el caso permisivo es una sola línea:** el fichero empieza `The MIT License (MIT)` y luego
@@ -7795,7 +7795,7 @@ día, y por eso el canal de agujas deja de ser un control de higiene y pasa a se
 
 | Repo | ★ | `license` de la API | Lo que hay realmente |
 |---|---|---|---|
-| [`planarnetwork/transxchange2gtfs`](https://github.com/planarnetwork/transxchange2gtfs) | 30 | `null` | **ningún fichero** |
+| [`planarnetwork/transxchange2gtfs`](https://github.com/planarnetwork/transxchange2gtfs) | 30 | `null` | **ningún fichero** 🔴 **ARCHIVADO** (`.archived=true`, verificado 2027-01-02, pasada 194; último push 2026-10-01) |
 | [`danbillingsley/TransXChange2GTFS`](https://github.com/danbillingsley/TransXChange2GTFS) | 21 | `null` | **ningún fichero** |
 | [`ciaranmccormick/pytxc`](https://github.com/ciaranmccormick/pytxc) | 4 | `null` | **ningún fichero** |
 | [`damadov/iata-ndc-java-api`](https://github.com/damadov/iata-ndc-java-api) | 5 | 🔴 **`GPL-3.0`** | **ningún fichero**. 🔑 **El caso INVERSO de `107-D5`: aquí la API AFIRMA una familia que ningún fichero sostiene** |
@@ -9638,7 +9638,7 @@ las bases que pasan a tener nombre, **cada una por su cláusula leída**:
 | [openimis/openimis-be_py](https://github.com/openimis/openimis-be_py) | **AGPL-3.0** | abreviatura «AGPL v3» |
 | [openimis/openimis-dist_dkr](https://github.com/openimis/openimis-dist_dkr) | **AGPL-3.0** | abreviatura «AGPL v3» |
 | [openimis/openimis-fe_js](https://github.com/openimis/openimis-fe_js) | **AGPL-3.0** | abreviatura «AGPL v3» |
-| [judsonmitchell/ClinicCases](https://github.com/judsonmitchell/ClinicCases) | **MIT** | aviso «shall be included» |
+| [judsonmitchell/ClinicCases](https://github.com/judsonmitchell/ClinicCases) | **MIT** | aviso «shall be included» 🔴 **ARCHIVADO** (`.archived=true`, verificado 2027-01-02, pasada 194; último push 2023-09-30) |
 | `spdx/license-list-data` (BSD-3 canónico) | **BSD-3** | cláusula de NO ENDOSO — *es el control, no una base* |
 
 🔑 **Seis BSD que el canal del título no podía nombrar jamás**, porque —como midió la 134— el texto
@@ -13431,7 +13431,7 @@ open source que ofrecer, y eso se escribe en vez de omitirse.**
 
 | Repo | Licencia (leída del cuerpo) | Stars | Último push | Qué es |
 |------|------------------------------|-------|-------------|--------|
-| [`ariadnext/wzmrtd`](https://github.com/ariadnext/wzmrtd) | ⚠️ **BSD-4-Clause** (`LICENSE.txt`, 1.941 B, sha `cb5049dc906b`, **4 condiciones numeradas contadas**) — el brazo F y Gitee dicen `BSD-3-Clause` | 12 | 2012-11-28 | Librería C de lectura de pasaporte electrónico (ICAO Doc 9303) |
+| [`ariadnext/wzmrtd`](https://github.com/ariadnext/wzmrtd) | ⚠️ **BSD-4-Clause** (`LICENSE.txt`, 1.941 B, sha `cb5049dc906b`, **4 condiciones numeradas contadas**) — el brazo F y Gitee dicen `BSD-3-Clause` | 12 | 2012-11-28 | Librería C de lectura de pasaporte electrónico (ICAO Doc 9303) 🔴 **ARCHIVADO** (`.archived=true`, verificado 2027-01-02, pasada 194; último push 2012-11-28) |
 | [`beaujeant/ePassportViewer`](https://github.com/beaujeant/ePassportViewer) | **MIT** (`LICENSE`, 1.065 B, sha `53da33214b2e`) | **n/d** (fuera del índice, PERSISTE 3/3) | n/d | Visor de pasaporte electrónico, compañero gráfico de `pyPassport` |
 
 ⚠️ **La cláusula 3 de `wzmrtd` obliga a que la documentación de usuario del producto final incluya
@@ -13781,3 +13781,120 @@ resultaron ser tres cosas diferentes:
 
 🔑 **Un `ERR` contado como error habría perdido el único renombrado del barrido.** La diferencia entre
 *«no existe»* y *«ya no se llama así»* **la dan tres canales, no uno.** ⇒ `Patrón 503`.
+
+## Añadido 2027-01-02 (pasada 194) — **La tabla de alias canónicos, y el barrido de `.archived` completo sobre los 1.169: 56 archivados, de los que sólo 8 son descubrimientos**
+
+> **Serie de ruido #481.** Cota `194-P4` ✅ **ACIERTO en 56** (pedía `[35,75]`; la extrapolación de la
+> 193 predijo **≈ 59**). Cota `194-P2` 🔴 **REFUTADA en 32** (pedía `[22,30]`).
+> **Barrido cerrado con `FIN n=869` en su log** (`193-D8`), **controles sanos en la misma corrida**
+> (`ropensci-archive/citesdb` → `true`, `valhalla/valhalla` → `false`).
+
+### ✅ `194-P4` — El barrido completo, y la comparativa que valida la extrapolación de la 193
+
+| Medida | Subconjunto de 300 (pasada 193) | Resto de 869 (pasada 194) |
+|---|---|---|
+| Sondas con dato | **297** | **843** |
+| Archivados | **15** | **41** |
+| Tasa | **5,05 %** | **4,86 %** |
+| `AUSENTE` / `ERR` | 3 | **10 / 16** |
+
+**Diferencia entre tasas: 0,19 puntos**, muy por debajo del umbral de 3 que el sobre selló ⇒
+🔑 **el `head -300` de la 193 ERA un muestreo neutral, y su extrapolación (≈ 59) acertó con 56.**
+**Es la primera vez que esta KB valida una extrapolación propia midiendo la población entera.**
+
+🔴 **Pero el número honesto no es 41: es 8.** **33 de los 41 (80,5 %) ya estaban marcados en su propia
+fila** — peor que el 73 % que midió la 193 sobre los 300. **Los descubrimientos de verdad son ocho:**
+
+| Repositorio | Licencia (según `search`) | Último push | Dónde quedó marcado |
+|---|---|---|---|
+| [`riege/one-record-ontologymodel`](https://github.com/riege/one-record-ontologymodel) | **UPL-1.0** | **2026-11-25** | `repos/foundations.md:2357` |
+| [`i2y/rulec`](https://github.com/i2y/rulec) | **Apache-2.0** | **2026-10-14** | 🔴 **sin fila de tabla** — citado en prosa, nunca catalogado |
+| [`planarnetwork/transxchange2gtfs`](https://github.com/planarnetwork/transxchange2gtfs) | `-` | **2026-10-01** | `repos/foundations.md:7798` |
+| [`auth0-lab/mdl`](https://github.com/auth0-lab/mdl) | **Apache-2.0** | **2026-05-21** | `repos/foundations.md:2157` |
+| [`openraildata/network-rail-gis`](https://github.com/openraildata/network-rail-gis) | `-` | 2024-08-15 | `repos/foundations.md:4848` |
+| [`judsonmitchell/ClinicCases`](https://github.com/judsonmitchell/ClinicCases) | `NOASSERTION` | 2023-09-30 | `repos/foundations.md:9641` |
+| [`cascadiacollections/citibike.php`](https://github.com/cascadiacollections/citibike.php) | `NOASSERTION` | 2014-03-26 | `repos/foundations.md:5573` |
+| [`ariadnext/wzmrtd`](https://github.com/ariadnext/wzmrtd) | `NOASSERTION` | 2012-11-28 | `repos/foundations.md:13434` |
+
+🔑 **Los cuatro primeros se archivaron con un push de 2026: no son fósiles, son abandonos RECIENTES** —
+y **`riege/one-record-ontologymodel` (UPL-1.0, ontología RDF del estándar ONE Record de carga aérea) y
+`auth0-lab/mdl` (Apache-2.0, mDL / ISO 18013-5) son piezas de estándar que este catálogo recomienda.**
+**Es exactamente el patrón que la 193 encontró con `raillML-to-ERA` y `NeTEx-Profile-EPIP`, reproducido
+sobre la población entera: lo que se archiva no es la basura, es el tooling de estándar.**
+
+**7 filas marcadas apendando a la última celda** (`192-D5` / `Patrón 507`): **0 sustituciones, 0 filas
+corrompidas, recuento de celdas verificado antes y después de cada escritura.** La octava (`i2y/rulec`)
+**no tiene fila que marcar**, y eso se registra en vez de inventarle una.
+
+### 🔴 `194-P2` — La tabla de alias canónicos: REFUTADA en 32, y la refutación tiene razón de fondo
+
+El sobre pedía `[22,30]` pares y el reconstructor devolvió **32** ⇒ **REFUTADA por la pierna alta**, que
+decía *«el mapa de la 192 estaba incompleto y hay renombrados sin mapear»*. **Lo está: hay cuatro.**
+
+⚠️ **Adjudicado a mano, el número es 26, y NO se puntúa el 26** (`89-D5`, `192-P3`, `193-P4`: se puntúa
+el número SELLADO y no se elige la lectura que gana). El desglose:
+
+| Veredicto | Cuántos | |
+|---|---|---|
+| **Renombrados** | **26** | 22 heredados de la 192 + **4 nuevos verificados por HEAD idéntico** |
+| **NO son renombres** | **3** | HEAD distinto en cada lado ⇒ sucesor o proyecto aparte |
+| **Artefactos del instrumento** | **3** | 2 slugs **truncados por salto de línea** + 1 **ruta de fichero** con forma de slug (`89-D7`) |
+
+| Alias (viejo) | Canónico (nuevo) | Ocurrencias en prosa † | En tabla † | Veredicto | Cómo se sabe |
+|---|---|---|---|---|---|
+| `yealexchen/flyai` | `alibaba-flyai/flyai` | **274** | 35 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `apache/ofbiz` | `apache/ofbiz-framework` | **146** | 53 | 🔴 **NO ES RENOMBRE** | HEAD distinto — **escisión**, ya dicho en `verticals/solutions.md:7566` (pasada 174) |
+| `all-hands-ai/openhands` | `openhands/openhands` | **42** | 20 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `facebook/prophet` | `meta/prophet` | **30** | 10 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `ropensci/citesdb` | `ropensci-archive/citesdb` | **29** | 8 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `ibm/cap` | `ibm-labs/cap` | **27** | 16 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `telivity-otaip/otaip` | `telivityai/otaip` | **27** | 15 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `caiofelipe04/roteiro-de-viagem` | `caiofreitas-lab/roteiro-de-viagem` | **23** | 12 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `eurocontrol/pybada` | `eurocontrol-bada/pybada` | **23** | 13 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `amadeus4dev/amadeus-ruby` | `amadeus4dev-examples/amadeus-ruby` | **19** | 14 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `anthonyrodrigues443/checkout-auditor` | `manasshete/checkout-auditor` | **19** | 11 | ✅ **RENOMBRADO** | HEAD `b823abae32db` en los dos lados |
+| `aperturelabsltd/rfidler` | `adamlaurie/rfidler` | **14** | 10 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `craveup-oss/opensource-loyalty` | `craveup-oss/openregulars` | **13** | 14 | ✅ **RENOMBRADO** | HEAD `b0ef366f3666` en los dos lados |
+| `danatoku/travelcrm-suite` | `djay93/travelcrm-suite` | **13** | 9 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `aisstream/example` | `golang/example` | **12** | 5 | 🔴 **NO ES RENOMBRE** | HEAD distinto (`a342e6434302` vs `7f05d217867b`) — repos distintos |
+| `nabeelio/phpvms` | `phpvms/phpvms` | **12** | 8 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `aleccaputo/ski-lift` | `alanec0/ski-lift` | **11** | 10 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `telivity-otaip/haip` | `telivityai/haip` | **9** | 8 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `0chu0/triply-travel-planner` | `0chu0/triply-` | **8** | 7 | ⚠️ **ARTEFACTO** | slug **truncado por salto de línea**; el lado nuevo no existe |
+| `travelswitch/farelens` | `travelswitch/amadeus-fare-rules-...` | **8** | 8 | ⚠️ **ARTEFACTO** | slug **truncado**; el lado nuevo no existe |
+| `aryamantodkar/oneglanse` | `oneglanse/oneglanse` | **7** | 7 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `jpsingleton/huxley` | `jpsingleton/huxley2` | **6** | 4 | 🔴 **NO ES RENOMBRE** | HEAD distinto — `huxley2` es **sucesor**, no renombre |
+| `maicen/bim-guard` | `bim-guard/bim-guard` | **6** | 5 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `pytorch/torchrec` | `meta-pytorch/torchrec` | **6** | 3 | ✅ **RENOMBRADO** | HEAD `f5d9cbfb3370` en los dos lados |
+| `netex-cen/netex` | `transmodelecosystem/netex` | **5** | 5 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `szilrdmate/voyagio` | `0xszilard/voyagio` | **5** | 5 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `ipeagit/gtfstools` | `ipea/gtfstools` | **4** | 3 | ✅ **RENOMBRADO** | HEAD `94ddaeead82b` en los dos lados |
+| `fedeclavero/smn-apis` | `erwin-rs/smn-apis` | **3** | 6 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `geekan/metagpt` | `foundationagents/metagpt` | **3** | 7 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `osama-ata/awesome-aeco` | `awesome-aeco/awesome-aeco` | **2** | 5 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `windmar-nav/windmar-demo` | `sl-mar/windmar-demo` | **1** | 3 | ✅ **RENOMBRADO** | heredado y verificado por la **pasada 192**; no re-verificado aquí |
+| `data/mobie_stations.json` | `data/mobie_tarifas.csv` | **0** | 1 | ⚠️ **ARTEFACTO** | **es una RUTA DE FICHERO**, no un slug (`89-D7` de `retail`) |
+
+<!-- renombrados=26 no_renombre=3 artefactos=3 total=32 -->
+
+† **El contador de esta columna es el ANCHO de esta pasada** (ocurrencias, 8 ficheros, sin excluir la
+prosa que cita el alias a propósito). **La línea base de `193-P4`** (líneas, 6 ficheros, excluyendo la
+cita deliberada) **da 249 hoy sobre los mismos 22 pares, frente a las 244 que midió la 193 — y los +5
+son las líneas que la propia 193 escribió sobre los renombrados.** ⇒ `Patrón 509`. **Las dos cifras son
+correctas y miden cosas distintas; publicar 639 como «casi se ha duplicado» habría sido una tendencia
+fabricada.**
+
+🔴 **NO se sustituyó ni una línea de prosa fechada** (`Patrón 507`): esta tabla es un **ALIAS**, y las
+274 ocurrencias de `yealexchen/flyai` siguen donde están porque viven en secciones fechadas que narran
+el propio hallazgo. **Sustituirlas falsificaría el registro.**
+
+### ⚠️ Lo que el `grep` previo evitó publicar
+
+- **`apache/ofbiz` → `apache/ofbiz-framework` no es un renombre**, y **esta KB ya lo decía desde la
+  pasada 174**: *«no es renombre sino escisión»* (`verticals/solutions.md:7566`). **El `ls-remote` de hoy
+  confirmó la prosa vieja.**
+- **`git ls-remote` sobre repositorios ajenos no es un canal nuevo**: es el método de existencia estándar
+  de esta KB (`agents/top.md:10`, `:151`, `:190`, `:415`).
+- **El detector de marcas que infracuenta ya estaba medido** en `repos/foundations.md:12010-12014`, con
+  `duffelhq/duffel-api-ruby` (un **`true` desnudo**) y `hpi-epic/pricewars` (**«Dormida ~8 años»**)
+  nombrados uno por uno. **Mi primer detector volvió a caer en los dos.** ⇒ `194-D3`.

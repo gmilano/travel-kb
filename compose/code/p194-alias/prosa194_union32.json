@@ -1,0 +1,2459 @@
+[
+ {
+  "fichero": "intel/market.md",
+  "linea": 5120,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "- 🔴 **Y una grafía británica más, en una agencia europea:** `eurocontrol/pybada` publica"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 7216,
+  "viejo": "maicen/bim-guard",
+  "nuevo": "bim-guard/bim-guard",
+  "texto": "son permisivos y **no son de incendios**; `maicen/bim-guard` (ISO 19650, anexo nacional UK) y"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 8020,
+  "viejo": "travelswitch/farelens",
+  "nuevo": "travelswitch/amadeus-fare-rules-...",
+  "texto": "[`travelswitch/farelens`](https://github.com/travelswitch/farelens) (**MIT**, 1.069 B, 859 ch,"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 9936,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "🔴 **`eurocontrol/pybada` —EUROCONTROL, una agencia europea— publica `LICENCE.txt`, no `LICENSE`.** Un"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 9940,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "la EUPL como GPL** (`99-D7`, medido sobre `eurocontrol/pybada`). **Hay que leer el TÍTULO, no el cuerpo** —"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 10225,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(PhocusWire, mar 2026) — 🔴 **y el repositorio `yealexchen/flyai` que aparece primero al buscarla"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 10348,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "su repositorio**; el slug (`yealexchen/flyai`, `alibaba-flyai/flyai-skill`) salió del canal"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 10366,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai`, fila MIT que este corpus ya tiene publicada.** **El plano comercial y el plano"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 10604,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "[`yealexchen/flyai`](https://github.com/yealexchen/flyai) distinto, también sobre Fliggy MCP, que"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 13645,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "es el ejemplo concreto. ⚠️ **Nota de canal: `yealexchen/flyai` existe —`git ls-remote` devuelve su `HEAD`—"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14006,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "S1000D, **sin fichero de licencia**) y [`yealexchen/flyai`](https://github.com/yealexchen/flyai), asistente"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14090,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "viaje abierto construido sobre una superficie de plataforma**: [`yealexchen/flyai`](https://github.com/yealexchen/flyai)"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14362,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "encima de ese MCP es precisamente `yealexchen/flyai`, el repositorio que declara MIT en su README y NO"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14447,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "búsqueda sirven **`yealexchen/flyai`** como *«fully open source under the MIT license»*. **Leído el cuerpo:"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14464,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "sobre su familia:** `yealexchen/flyai` —que un agregador describe como *«fully open source under the MIT"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14703,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "[yealexchen/flyai](https://github.com/yealexchen/flyai), **medido hoy, decimoctava vez: no se encontró"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14732,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`flyai`, y [yealexchen/flyai](https://github.com/yealexchen/flyai) **no resolvió licencia en 34 rutas,"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 14930,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "repositorio MIT `yealexchen/flyai` que la búsqueda global devolvió.**"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 22230,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` y `OrbisAPI/travel-mcp` (5 nombres × 2 ramas, y `flyai` **vivo** por"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 23630,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "**HTTP 422** sobre `repo:All-Hands-AI/OpenHands` mientras `ls-remote` lo da vivo. **Marcadas, no"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 24154,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- **`G77-3`** — **`yealexchen/flyai` y `minical/minical` devuelven HTTP 422 ⇒ `NO RESUELTO`, jamás"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 27594,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**la base sobre la que corre `yealexchen/flyai`**, fila **MIT** que este corpus ya publica."
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 29536,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "publica como capacidad del agente.** `yealexchen/flyai` se construye sobre ese backend MCP — y"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30016,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "lo midió por fichero: [`yealexchen/flyai`](https://github.com/yealexchen/flyai) —que esta KB cita en"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30164,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "(`eurocontrol/pybada` la trae, con su `AMENDMENT_TO_EUPL_license.md`). **Un encargo EMEA sobre"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30361,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "publica —`yealexchen/flyai` (sobre Fliggy MCP), `Trunks820/Yuntu`, `jianhao-travel-planner`— son **MIT"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30530,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`alibaba-flyai/flyai-skill` **MIT, 1.070 B leídos esta pasada**, frente a `yealexchen/flyai`, **0 de 32"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30677,
+  "viejo": "nabeelio/phpvms",
+  "nuevo": "phpvms/phpvms",
+  "texto": "11.328 B leídos esta pasada) para el suelo de datos y `nabeelio/phpvms` (**BSD-3-Clause**, leído esta"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 30712,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "publicado en sus dos mitades (`yealexchen/flyai` sin concesión, `alibaba-flyai/flyai-skill` MIT leída)."
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 32711,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "dieron 12 slugs y los 12 ya estaban en fila** (mínimo 2/8). Control positivo `apache/ofbiz` 7/8; control"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 34037,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔧 **Nota de esta pasada:** el repositorio `yealexchen/flyai` que los *roundups* asocian a esa *skill*"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 34535,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Fliggy que esta KB citaba en **248 líneas** como `yealexchen/flyai` («declarada MIT, no"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 35306,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(es el backend de `yealexchen/flyai`, ya en el censo); **superapps** entrando al vertical;"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 36198,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- 🔴 **`gh api search/repositories` devolvió HTTP 422 para `repo:yealexchen/flyai`** mientras"
+ },
+ {
+  "fichero": "intel/market.md",
+  "linea": 37835,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "servir **`github.com/yealexchen/flyai`** como resultado vivo, y **Fliggy aparece en el canal inglés"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 2061,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`rok/ssim`, `yealexchen/flyai` y `Aadya2007/AI-Airport-Gate-Optimization-Simulator` devuelven"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 7295,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "explicar**; la **ausencia de fichero de licencia** en `yealexchen/flyai` (vivo por `ls-remote`) y"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 9895,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**Aquí 422 lo devuelve `yealexchen/flyai`, un repositorio VIVO**: `git ls-remote --symref` resuelve su"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 9898,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- 🔴 **Y la trampa de licencia de la semana, que es la misma lección por sexta vía:** `yealexchen/flyai`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 11780,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` da 422 y sin embargo `ls-remote` devuelve su `HEAD` (`214bfcc62740`)."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 11875,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` responde `Validation Failed (HTTP 422)` al calificador `repo:` y sin embargo"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 13000,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "4. ⚠️ **`search/repositories` devolvió HTTP 422** sobre `repo:All-Hands-AI/OpenHands` mientras `ls-remote`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 13667,
+  "viejo": "fedeclavero/smn-apis",
+  "nuevo": "erwin-rs/smn-apis",
+  "texto": "[`fedeclavero/smn-apis`](https://github.com/fedeclavero/smn-apis) (MIT) hacen lo propio con INMET (Brasil) y el"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 14782,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🥇🥇 **`repo:yealexchen/flyai` devuelve HTTP 422** (*«the listed users and repositories cannot be searched"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 14784,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`git ls-remote https://github.com/yealexchen/flyai` lo resuelve sin error.** El repositorio **existe** y la API"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 15807,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "1. La puerta de existencia marcó `yealexchen/flyai` como **no encontrado** (HTTP **422** en `search/repositories`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 15937,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "distingue «sin licencia, rama VIVA» —8 casos— de «rama inalcanzable» —0 casos—; y `yealexchen/flyai`, que"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 16005,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- ✅ **DEUDA SALDADA: `G77-3` RESUELTO tras dos pasadas abierta.** `yealexchen/flyai` **existe** (raw **200** en"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 16533,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai`, presentado por el buscador como «the clearest match… fully open source under the MIT"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 16638,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`webkul/hotelcommerce` = `Qloapps/QloApps`**, **la no-licencia de `yealexchen/flyai`**."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 17205,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` —asistente de viaje open source sobre el MCP de Fliggy y **primer resultado de la"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 17273,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Comprobado aparte: `README.md` da **404** en el inventado y **200** en `yealexchen/flyai`. ⇒ **Un control"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 17750,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- **`yealexchen/flyai` EXISTE** — `git ls-remote` devuelve `refs/heads/main` y un SHA, y"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 17752,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- **Y `gh api search/repositories -f q=\"repo:yealexchen/flyai\"` devuelve HTTP 422.**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 17766,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔴 **Consecuencia práctica, ya cobrada esta pasada:** la fuente que anunció `yealexchen/flyai` lo daba por"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 18118,
+  "viejo": "telivity-otaip/haip",
+  "nuevo": "telivityai/haip",
+  "texto": "`telivity-otaip/otaip` y `telivity-otaip/haip` devuelven **HTTP 422** —*«the listed users and repositories"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 18118,
+  "viejo": "telivity-otaip/otaip",
+  "nuevo": "telivityai/otaip",
+  "texto": "`telivity-otaip/otaip` y `telivity-otaip/haip` devuelven **HTTP 422** —*«the listed users and repositories"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 18323,
+  "viejo": "telivity-otaip/haip",
+  "nuevo": "telivityai/haip",
+  "texto": "concesión**, **`TelivityAI/otaip` y `telivity-otaip/haip` (Apache-2.0, huellas `6fd8d5f09ee1` y"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 18534,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "artículo de agregador describe `yealexchen/flyai` como *«fully open source under the MIT license»*."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 18613,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**cumplida y pagada otra vez**: `yealexchen/flyai` da **422 en el índice y VIVO en `ls-remote`**)."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 19214,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`entur/nordic-netex-ontology`, `entur/entur-netex-ontology`, `yealexchen/flyai`,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 19990,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "lo que un día existió.** **Las otras dos (`yealexchen/flyai` 80 menciones, `virajmishra1/wander-agent` 22) ya"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 20601,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "por defecto de `apache/ofbiz` y **`develop`** en `Qloapps/QloApps` —**suponer `main`/`master`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 21233,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "compatibilidad de la EUPL-1.2 lista GPL/AGPL/LGPL/MPL/EPL, así que `eurocontrol/pybada` salía **GPL**."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 21564,
+  "viejo": "0chu0/triply-travel-planner",
+  "nuevo": "0chu0/triply-",
+  "texto": "**2 APAC** (`yichunfu5-prog/travel-agent` **113★** y `0chu0/Triply-travel-planner`, **los dos ⛔ sin concesión"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 22663,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**Huecos, escritos como huecos:** `yealexchen/flyai` y `pydevcasts/travelai` **no devuelven items** (una"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 22864,
+  "viejo": "aperturelabsltd/rfidler",
+  "nuevo": "adamlaurie/rfidler",
+  "texto": "`ApertureLabsLtd/RFIDler` (`COPYING` 776 B = tabla de ruteo a 3 licencias), `legalize-dev/legalize-eu`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 24635,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "repositorios que `ls-remote` y `raw` dan por VIVOS** (`yealexchen/flyai`, `danatoku/travelcrm-suite`)"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 24635,
+  "viejo": "danatoku/travelcrm-suite",
+  "nuevo": "djay93/travelcrm-suite",
+  "texto": "repositorios que `ls-remote` y `raw` dan por VIVOS** (`yealexchen/flyai`, `danatoku/travelcrm-suite`)"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 24800,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "enchufe.** 📌 **Y una continuación: la 117 archivó `yealexchen/flyai` como vivo y SIN concesión en 52"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 24869,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "3. 🥇🥇 **RE-SONDEAR LOS «SIN CONCESIÓN» MÁS CONSECUENTES.** `yealexchen/flyai` pasó de *sin concesión en"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 24955,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "entre ellos `yealexchen/flyai`, `1012ayush/hospitality-cms`, `esakrissa/hotels_mcp_server` y"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 24981,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(`yealexchen/flyai` → `alibaba-flyai/flyai-skill`) era una relación REAL, pero **el operador que la"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 24998,
+  "viejo": "aryamantodkar/oneglanse",
+  "nuevo": "oneglanse/oneglanse",
+  "texto": "buscador daba `aryamantodkar/oneglanse` (raw **200**, búsqueda **422**) y el canónico es"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 25123,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "[`yealexchen/flyai`](https://github.com/yealexchen/flyai): `search/repositories` devuelve **422**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 26422,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**`128-D4`** **prosa de README como concesión**: `yealexchen/flyai` declara MIT **dos veces** y no"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 26455,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai`) · `raw.githubusercontent.com` (**único canal para LEER la concesión**;"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 26855,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**y la salida de arriba NO estaba vacía** — `yealexchen/flyai` **sí** está en la KB, con 171"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 27744,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Lo demás que devolvieron las consultas **ya estaba publicado** (`yealexchen/flyai`,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 27944,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "(124.711★, MIT leída) y `All-Hands-AI/OpenHands` (MIT leída) se nombran en prosa y **no entran en"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28066,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "con concesión leída.** Los candidatos de los agregadores —`yealexchen/flyai`, `Trunks820/Yuntu`,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28068,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`hcengineering/platform`, `apache/ofbiz`— **ya estaban todos aquí** (flyai con **184** menciones)."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28317,
+  "viejo": "telivity-otaip/otaip",
+  "nuevo": "telivityai/otaip",
+  "texto": "que no son repositorios nuevos**: `telivity-otaip/otaip` comparte **`HEAD` y las 202 refs** con"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28659,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- **4 dan la razón a la ausencia, y las 4 por la misma causa:** `yealexchen/flyai` (**15 celdas MIT**),"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28799,
+  "viejo": "maicen/bim-guard",
+  "nuevo": "bim-guard/bim-guard",
+  "texto": "🔴 **Y la única caducidad real va en la dirección cara.** `maicen/bim-guard`, celda"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28845,
+  "viejo": "0chu0/triply-travel-planner",
+  "nuevo": "0chu0/triply-",
+  "texto": "`t`, y el lote partió los campos **por la letra `t`** (`0chu0/Triply-travel-planner` →"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28887,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "regionales.** Canal global: **16 slugs, los 16 ya en fila**, de **4 a 169 celdas** (`yealexchen/flyai`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28889,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`Trunks820/Yuntu` 67, `pydevcasts/travelai` 58, `apache/ofbiz` 36, `virajmishra1/wander-agent` 29)."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 28914,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`agents/top.md:8090` afirma la ausencia de `yealexchen/flyai` y nombra también a"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29251,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "citadas con fichero y línea** e incluyen `apache/ofbiz`, `krayin/laravel-crm`, `camunda/camunda`,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29376,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz`, `krayin/laravel-crm`, `camunda/camunda` y `cquest/aixmParser`. *Bar: de las 32,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29459,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`trunk` (`apache/ofbiz`), **`2.2`** (`krayin/laravel-crm` — **una VERSIÓN como rama por defecto**),"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29515,
+  "viejo": "nabeelio/phpvms",
+  "nuevo": "phpvms/phpvms",
+  "texto": "familia devolvió `??? REVISAR` para `nabeelio/phpvms`, cuyo cuerpo de 1.508 B es BSD-3-Clause canónico"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29617,
+  "viejo": "caiofelipe04/roteiro-de-viagem",
+  "nuevo": "caiofreitas-lab/roteiro-de-viagem",
+  "texto": "- **3 MIT leídas en bytes**: `caiofelipe04/Roteiro-de-Viagem` (1.082 B), `C12V/roteiro-viagem` (1.063 B),"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29674,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "candidatos devueltos ya estaban publicados en esta KB (`grep -rilF`, recuento al lado): `yealexchen/flyai`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29675,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "(39), `alibaba-flyai/flyai-skill` (26), `OTAIP` (27), `apache/ofbiz` (25), `michaelpersonal/trip-optimizer`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29750,
+  "viejo": "caiofelipe04/roteiro-de-viagem",
+  "nuevo": "caiofreitas-lab/roteiro-de-viagem",
+  "texto": "(positivo `caiofelipe04/Roteiro-de-Viagem`; negativo `inventado/no-existe-9999` **404 en 10 de 10"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29874,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "por un agregador → **HTTP 422**. `apache/ofbiz` como *«el candidato Apache más claro»* → **último push"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 29911,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "### 11. Un quinto desacuerdo de canal de existencia: `yealexchen/flyai`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 30031,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`Apache License`. [`apache/ofbiz`](https://github.com/apache/ofbiz) sirve un `master/LICENSE` de 13.759"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31022,
+  "viejo": "0chu0/triply-travel-planner",
+  "nuevo": "0chu0/triply-",
+  "texto": "`AccessMap/accessmap` (19★), `0chu0/Triply-travel-planner` (23★) y `antoncuranz/kompass` no conceden"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31213,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "algo se le añadió. **Cero red, 468 cuerpos ya descargados.** Encuentra **`apache/ofbiz`** (+2.402 B:"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31323,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "excluye el dato; `agents/top.md:10448` publica `apache/ofbiz` como **Apache-2.0 plana** habiendo"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31414,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz` —239 refs, vivo— devuelve **403**. También el fantasma `pydevcasts/travelai`. **El código"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31608,
+  "viejo": "telivity-otaip/haip",
+  "nuevo": "telivityai/haip",
+  "texto": "`dbinfrago/openstation-docs`, `telivity-otaip/haip`). **De quién es ese número sigue sin establecerse.**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31613,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz`»*. Leído hoy: **`archived: true`**, último push **2020-04-27**, y la descripción del propio"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31733,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "`cre8/eudi-hub-monitor` (2026-12-25) y `aisstream/example` (2026-12-03). Un repositorio puede estar"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31765,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "`All-Hands-AI/OpenHands` → **`OpenHands/OpenHands`** (96.790★, MIT) y `facebook/prophet` →"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31767,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`agents/top.md:1858` registra de `yealexchen/flyai` *«no obtenible (422)»* — **archivado pasadas enteras"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31818,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Prioridad por citas: **`yealexchen/flyai` (153 ficheros)**, **`google/transit` (39)**,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31819,
+  "viejo": "telivity-otaip/haip",
+  "nuevo": "telivityai/haip",
+  "texto": "**`telivity-otaip/haip` (23)**, `webkul/hotelcommerce` (18). Bar: nombre nuevo **probado**, no"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31868,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "`facebook/prophet`."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31916,
+  "viejo": "jpsingleton/huxley",
+  "nuevo": "jpsingleton/huxley2",
+  "texto": "🔴 **Y el caso contrario, dicho:** `jpsingleton/Huxley` → `Huxley2` **también archivado**. **Migrar por"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31994,
+  "viejo": "telivity-otaip/haip",
+  "nuevo": "telivityai/haip",
+  "texto": "Prioridad por citas: **`telivity-otaip/haip` (23)**, **`webkul/hotelcommerce` (18)**,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31996,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "✅ **`yealexchen/flyai` y `google/transit` quedan CERRADOS: no re-nominar.**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 31997,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "3. 🥇 **REPUNTAR LAS 153 CITAS DE `yealexchen/flyai` Y LAS 39 DE `google/transit`.** El destino está"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32120,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "`IBM/cap`, `jakehadar/gbfs-client`."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32174,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "segura. `IBM/cap` → `IBM-Labs/cap` **archivado desde 2019** y `ropensci/citesdb` →"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32217,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "**Prioridad: `IBM/cap` (16 citas, destino ARCHIVADO desde 2019), `craveup-oss/opensource-loyalty` (15),"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32217,
+  "viejo": "craveup-oss/opensource-loyalty",
+  "nuevo": "craveup-oss/openregulars",
+  "texto": "**Prioridad: `IBM/cap` (16 citas, destino ARCHIVADO desde 2019), `craveup-oss/opensource-loyalty` (15),"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32218,
+  "viejo": "caiofelipe04/roteiro-de-viagem",
+  "nuevo": "caiofreitas-lab/roteiro-de-viagem",
+  "texto": "`jakehadar/gbfs-client` (11), `caiofelipe04/Roteiro-de-Viagem` (8), `travelswitch/farelens` (8),"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32218,
+  "viejo": "travelswitch/farelens",
+  "nuevo": "travelswitch/amadeus-fare-rules-...",
+  "texto": "`jakehadar/gbfs-client` (11), `caiofelipe04/Roteiro-de-Viagem` (8), `travelswitch/farelens` (8),"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32219,
+  "viejo": "aleccaputo/ski-lift",
+  "nuevo": "alanec0/ski-lift",
+  "texto": "`aleccaputo/ski-lift` (3, sin licencia y parado desde 2018)** — estos 6 se citan **sólo** por el nombre"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32337,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz` es el primer caso probado y se encontró por casualidad. **Cota: de los ~2.098"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32341,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "aprueban `apache/ofbiz`.**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32430,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "ramas, incluida `LICENCE` británica y `license.txt` en minúscula): **`yealexchen/flyai`**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32435,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔑 **Y un dato que coincide con lo que esta KB ya sabía:** `yealexchen/flyai` comparte `HEAD`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32474,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "medir nada**: la KB ya marca `apache/ofbiz`, los SDK de Amadeus y `optaplanner`. **Cota: de los"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32564,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "incluidos **`facebook/prophet`** y **`google/transit`**. 🔴 **El mecanismo queda probado:"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32565,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "`repo:facebook/prophet` devuelve HTTP 422, y un solo 422 tumba un lote de 10 entero.**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32709,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "`eurocontrol/pybada` como GPL en una pasada anterior.** **La lección se compró, no se aplicó al"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 32999,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "archivados. Para uno (`ropensci/citesdb`) la API devolvió **`422 Validation Failed`**. El instrumento"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33100,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "de 400 B (`ropensci/citesdb`: 356 B, disparo al 81,2 % del documento). **Cota: re-aplicar"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33109,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "`craveup-oss/openregulars` ≡ `opensource-loyalty`) **y otra cosa** (`ropensci/citesdb`: mismo slug,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33207,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "ventana (`ropensci/citesdb`: 356 B, disparo al 81,2 % del documento). La nominación 3 propuso el"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33282,
+  "viejo": "amadeus4dev/amadeus-ruby",
+  "nuevo": "amadeus4dev-examples/amadeus-ruby",
+  "texto": "resuelto y vivo (`yealexchen/flyai` → **`alibaba-flyai/flyai`**; `amadeus4dev/amadeus-ruby` →"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33284,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "`craveup-oss/opensource-loyalty` → `craveup-oss/openregulars`; **`ropensci/citesdb` →"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33286,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "🔴 **`ropensci/citesdb` era el único ejemplo de la supuesta «otra causa» de `171-G3`. No lo era: fue"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33330,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "releer `USDA/RIDB` (196 B) y `ropensci/citesdb` (356 B) como los dos casos ya conocidos."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33404,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz` devolvió **234** citas por subcadena y **148** con frontera de palabra: **86"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33415,
+  "viejo": "telivity-otaip/otaip",
+  "nuevo": "telivityai/otaip",
+  "texto": "Apache-2.0 leída) y `telivity-otaip/otaip` (**422**) devuelven **el mismo sha256**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33471,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "2. 🥇🥇🥇 **ARREGLAR LAS 148 CITAS A `apache/ofbiz` (tendencia 51).** El destino vivo está"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33540,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "La nominación 2 de la 173 pedía repuntar **≥ 120 de 148** citas a `apache/ofbiz`. El recuento por"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33550,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "ver con `apache/ofbiz`, y la nominación 2 de la 173 lo olvidó otra vez. 🔴 **La lección no se pierde"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33555,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "La 173 publicó *«`apache/ofbiz` devolvió **234** citas por subcadena y **148** con frontera de palabra:"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33718,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "hay slug de destino**. Las **223 líneas** que citan `apache/ofbiz` en los 8 ficheros **no están"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33838,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "(`acme/repo`, `owner/repo`, `aisstream/example`) vienen de ejemplos dentro de bloques cercados."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33850,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "170); y **«repuntar las N citas a `apache/ofbiz`»** — **cerrada por la tendencia 73: no hubo"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33919,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "`aisstream/example`) *«vienen de ejemplos dentro de bloques cercados»*. Medido:"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33933,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "2. 🥇🥇🥇 **`aisstream/example` fue clasificado como marcador por la FORMA DE SU NOMBRE.** Es un"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 33947,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "que quedan se resuelven **por lista nominal de 2, no por regla**, y `aisstream/example` **se"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 34360,
+  "viejo": "telivity-otaip/otaip",
+  "nuevo": "telivityai/otaip",
+  "texto": "`telivity-otaip/otaip` y `shakguru/otaip`, y `agents/top.md:6550` ya registra **422 + mismo hash**"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 35889,
+  "viejo": "amadeus4dev/amadeus-ruby",
+  "nuevo": "amadeus4dev-examples/amadeus-ruby",
+  "texto": "restantes.** `all-hands-ai/openhands` → **`OpenHands/OpenHands`** (96.842★), `amadeus4dev/amadeus-ruby`"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36024,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "`censo_total.txt` guarda `ibm/cap`, `facebook/prophet`, `flightaware/dump1090`,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36024,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "`censo_total.txt` guarda `ibm/cap`, `facebook/prophet`, `flightaware/dump1090`,"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36025,
+  "viejo": "caiofelipe04/roteiro-de-viagem",
+  "nuevo": "caiofreitas-lab/roteiro-de-viagem",
+  "texto": "`caiofelipe04/roteiro-de-viagem`. Los nombres reales llevan mayúsculas."
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36028,
+  "viejo": "craveup-oss/opensource-loyalty",
+  "nuevo": "craveup-oss/openregulars",
+  "texto": "`craveup-oss/opensource-loyalty` ↔ `craveup/opensource-loyalty` (`b0ef366f3666`), **cuya dirección"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36411,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "**`All-Hands-AI/OpenHands` aparece 4 veces en tabla** y **`google/transit` 2 veces**, ambos con"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36562,
+  "viejo": "aperturelabsltd/rfidler",
+  "nuevo": "adamlaurie/rfidler",
+  "texto": "(`aperturelabsltd/rfidler`, `alanec0/ski-lift`, `erwin-rs/smn-apis`) la firma dice QUÉ LADO salió del"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36690,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Y `192-D7`, de la misma familia: **`yealexchen/flyai` es PREFIJO de `yealexchen/flyai-skill`**, que es"
+ },
+ {
+  "fichero": "intel/trends.md",
+  "linea": 36866,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "⚠️ **Y el defecto de la cota, declarado:** **152 de las 244 (62,3 %) son `yealexchen/flyai`**, el slug"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 1331,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "[`IBM/cap`](https://github.com/IBM/cap) (21★, Apache-2.0, **ARCHIVADA**). La única con"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 2273,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "`eurocontrol/pybada` devuelve **HTTP 422** en `search/repositories` («cannot be searched») y está"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 2367,
+  "viejo": "craveup-oss/opensource-loyalty",
+  "nuevo": "craveup-oss/openregulars",
+  "texto": "`craveup-oss/opensource-loyalty` mide **10.786 B** — exactamente una de las cuatro clases de tamaño"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 2646,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Un resumen afirmó que `yealexchen/flyai` (asistente de viaje sobre Fliggy MCP) es «fully open source"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 3404,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**Controles negativos de esta pasada, declarados:** `yealexchen/flyai` apareció en resultados de"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 3406,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "con `repo:yealexchen/flyai` devuelve **HTTP 422**. **No se escribió la fila. Un 404 no es un"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 4635,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- 🔴 **`yealexchen/flyai` — un buscador secundario afirmó «FlyAI is fully open source under the MIT"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 5454,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "`repo:All-Hands-AI/OpenHands` devuelve **HTTP 422 «resources do not exist or you do not have permission»**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 5661,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`repo:yealexchen/flyai` devuelve **422** en `search/repositories` **y sin embargo `git ls-remote` lo"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 5699,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(`yealexchen/flyai`) — **obligación 5 cobrada por segunda pasada seguida**. Quedan **9 filas reales**; no se rellena."
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 5797,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "⚠️ **`yealexchen/flyai` NO SE PUBLICA.** Una fuente secundaria lo da como MIT; `repo:` devuelve **HTTP 422**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 5954,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "La pasada 77 dejó `yealexchen/flyai` como **`NO RESUELTO`** por un HTTP **422** y anotó que *«una fuente"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 6190,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` fue **la recomendación nº 1** del buscador («the clearest match… fully open source"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 6392,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "[`yealexchen/flyai`](https://github.com/yealexchen/flyai), asistente de viaje sobre el MCP de Fliggy, fue"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 6499,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔴 **Y una corrección que vale para cualquier encargo: la fuente que anunció `yealexchen/flyai` lo daba"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 6542,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔴 **`yealexchen/flyai` NO TIENE CONCESIÓN, y un agregador lo sirve como «fully open source under the MIT"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 6550,
+  "viejo": "telivity-otaip/otaip",
+  "nuevo": "telivityai/otaip",
+  "texto": "`telivity-otaip/otaip` devuelve **HTTP 422** en `search/repositories` —*«the listed users and repositories"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 6591,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔴 **`yealexchen/flyai` NO entra en ninguna tabla de esta KB**, y el motivo se deja escrito porque se"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7082,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "[datasets/airport-codes](https://github.com/datasets/airport-codes) · 🔴 [opentraveldata/opentraveldata](https://github.com/opentraveldata/opentraveldata) · [DAT"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7088,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "### ⚠️ `yealexchen/flyai`, decimoctava medición: la web vuelve a decir MIT y el repositorio sigue sin conceder"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7137,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "### ⚠️ `yealexchen/flyai`, decimonovena medición — y ahora con los dos estados a la vez"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7180,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "⚠️ **`yealexchen/flyai` vuelve por vigésima vez** con el mismo *«MIT»* de README: **38 sondas, 0 concesiones.**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7208,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "`8b1ba204bb69`, GPL-3.0) y [`eurocontrol/pybada`](https://github.com/eurocontrol/pybada) (13.826 B,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7249,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "travel ya estaban publicados aquí** y se comprobó **con `grep` antes de escribir nada**: `yealexchen/flyai`"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7254,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "⚠️ **`yealexchen/flyai` vuelve por vigesimoprimera vez** con el mismo *«MIT»* de README: **sigue sin concesión"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7405,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(`yealexchen/flyai`, `virajmishra1/wander-agent`, `Trunks820/Yuntu`, `michaelpersonal/trip-optimizer`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7761,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "La 109 pagó la lección de `yealexchen/flyai` (*un roundup lo daba como MIT; `search/repositories` lo da"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 7783,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "La 109 no publicó `yealexchen/flyai` porque `raw` no hallaba concesión en 20 nombres × 2 ramas y la API lo"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 8339,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "### 🔴 `120-D2` y el QUINTO canal de declaración, los dos sobre la misma fila: `yealexchen/flyai`"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 8341,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`search/repositories` devuelve **HTTP 422** para `repo:yealexchen/flyai`"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 8462,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "ESTÁN en este corpus**: `yealexchen/flyai`, `virajmishra1/wander-agent`, `Trunks820/Yuntu`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 8683,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "corpus**: `yealexchen/flyai`, `virajmishra1/wander-agent`, `alibaba-flyai/flyai-skill`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 8861,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔴 **`yealexchen/flyai` NO se escribe como fila, y el motivo es el hallazgo `128-D4`.** Fue el"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 9283,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔴 **Y `yealexchen/flyai` por TERCERA pasada consecutiva:** una búsqueda volvió a afirmar hoy que"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 9350,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "— los 15 candidatos verificados (`yealexchen/flyai`, `Trunks820/Yuntu`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 9612,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- **`yealexchen/flyai` sigue sin fichero de concesión — re-medido a 20 grafías sobre `main`, no a"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 9797,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Las cuatro consultas globales devolvieron **13 slugs** y **los 13 están ya en fila**: `yealexchen/flyai`"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 9800,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "`JourniOne-ai/JourniOne-Planning-Skills` (12), `frappe/erpnext` (10), `All-Hands-AI/OpenHands` (9),"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 9910,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "entra) y dos negativos (`agents/top.md:8090` **sale por R2** — la línea lleva `yealexchen/flyai` **y**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 9964,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`agents/top.md:8090` (`yealexchen/flyai` + `alibaba-flyai/flyai-skill`),"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10119,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "[`apache/ofbiz`](https://github.com/apache/ofbiz), [`krayin/laravel-crm`](https://github.com/krayin/laravel-crm),"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10147,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "([`yealexchen/flyai`](https://github.com/yealexchen/flyai)) y su segundo slug es una **referencia"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10155,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` → **0 de 32 rutas, vivo** (confirma las «52 rutas» publicadas);"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10213,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "**`trunk`** (`apache/ofbiz`) · **`2.2`** (`krayin/laravel-crm`) · **`develop`** (`openscope/openscope`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10922,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai`. **Leído, no concede nada.**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10942,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "habría dicho que `yealexchen/flyai` es el nombre viejo de otro repositorio. **No lo es:** su propio"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10965,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz`** (que existe y tiene 239 refs). **El código HTTP no es un canal de existencia aquí.**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 10968,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "(**0 refs**, confirmando `144-D10`) de `apache/ofbiz` (**239 refs**). ⇒ `158-D4`."
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11036,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "(medido por `grep` sobre los ocho, control positivo `apache/ofbiz` = 7/8, control negativo"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11037,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`qqzzyx/no-existe-159` = 0/8): `yealexchen/flyai` **8/8**, `mater1996/travel-planning` **8/8**,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11040,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`zero-to-mastery/travel-guide` **7/8**, `apache/ofbiz` **7/8**, `pydevcasts/travelai` **6/8**,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11106,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(`yealexchen/flyai` 8/8, `alibaba-flyai/flyai-skill` 8/8, `1sdv/TripStar` 8/8,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11110,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`luffy666code/meituan-travel-mcp` 2/8). **Control positivo `apache/ofbiz` 7/8; control negativo"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11127,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` 153, `alibaba-flyai/flyai-skill` 133, `Azure-Samples/azure-ai-travel-agents` 34,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11170,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "`cre8/eudi-hub-monitor` 2026-12-25, `aisstream/example` 2026-12-03). **`archived` y `pushed_at` miden"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11184,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai`, *«no obtenible (422)»* y *«vive (`ls-remote`), metadatos no»*. **El 422 llevaba"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11186,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` **está citado en 153 ficheros de esta KB.**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11213,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**153 ficheros de este corpus citan `yealexchen/flyai`**, el slug más citado del catálogo. La 161 avisó"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11268,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "Entre ellos estaban `facebook/prophet`, `All-Hands-AI/OpenHands`, `IBM/cap` y `webkul/hotelcommerce`."
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11268,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "Entre ellos estaban `facebook/prophet`, `All-Hands-AI/OpenHands`, `IBM/cap` y `webkul/hotelcommerce`."
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11268,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "Entre ellos estaban `facebook/prophet`, `All-Hands-AI/OpenHands`, `IBM/cap` y `webkul/hotelcommerce`."
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11306,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔑 **`yealexchen/flyai` reproduce EXACTAMENTE el HEAD `214bfcc6…` que publicó la 162, y `google/transit`"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11514,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` (presentado en japonés como *«MITライセンスで完全にオープンソース»*),"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11792,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "### 🥇🥇🥇 `yealexchen/flyai`: el `422` era un TRASLADO, el repositorio está vivo, y el `MIT` no existe"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11794,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Esta KB cita `yealexchen/flyai` en **248 líneas** a lo largo de muchas pasadas, casi siempre como"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11874,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "### 🔴 `173-D1` — contar citas por SUBCADENA infló los recuentos, y `apache/ofbiz` es el caso caro"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 11876,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "El primer recuento usó `grep -Fic \"<slug>\"`. **`apache/ofbiz` es prefijo de"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12012,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- `yealexchen/flyai` **→** [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill)"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12017,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` tenía **15 celdas `MIT` en esta KB y ningún fichero de concesión en 5 grafías**."
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12086,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai`, `nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12443,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Las consultas obligadas devolvieron `yealexchen/flyai`, `Azure-Samples/azure-ai-travel-agents`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12452,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`search/repositories repo:yealexchen/flyai` devuelve **HTTP 422** (*«the resources do not exist or"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12525,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(apariciones medidas con `grep -o`): `yealexchen/flyai` **323**, `TelivityAI/otaip` **195**,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12532,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "que `yealexchen/flyai` *«is fully open source under the MIT license»*. **Esta KB ya resolvió eso**"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 12535,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "peticiones**, `yealexchen/flyai` **no sirve fichero de concesión en ninguna**, y el *«MIT»* vive"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 13049,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "`agents/top.md:5450` publica **`All-Hands-AI/OpenHands`** con la licencia anotada como"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 13130,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Los 26: `yealexchen/flyai`, `Azure-Samples/azure-ai-travel-agents`, `virajmishra1/wander-agent`,"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 13241,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "la consulta global sirvió `github.com/yealexchen/flyai` como resultado vivo, cuando GitHub ya redirige"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 13254,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Y en la misma familia, `192-D7`: **`yealexchen/flyai` es PREFIJO de `yealexchen/flyai-skill`**. Sin"
+ },
+ {
+  "fichero": "agents/top.md",
+  "linea": 13265,
+  "viejo": "telivity-otaip/otaip",
+  "nuevo": "telivityai/otaip",
+  "texto": "> `tonykipkemboi/trip_planner_agent`, `telivity-otaip/otaip`) **ya estaban en el censo**; se escribe el"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 1195,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "> a byte (MIT). Pero `search/repositories` con `q=repo:facebook/prophet` devolvió **cero hits** en"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 2623,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "`eurocontrol/pybada`. Dos defectos superpuestos:"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 2842,
+  "viejo": "aperturelabsltd/rfidler",
+  "nuevo": "adamlaurie/rfidler",
+  "texto": "`ApertureLabsLtd/RFIDler`: su `COPYING` de raíz (776 B `bc0eeaa9b602`) **no concede nada**. Dice"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 2893,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "Y la cadena se propaga: el README de `WildlifeTradeNetworks/pycites` remite a «[citesdb](https://github.com/ropensci/citesdb) exists for R users». Ese enlace **"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 5151,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "viaje open source MIT 2026»* es `yealexchen/flyai`, descrito como MIT. **Clonado y leído: no hay fichero de"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 7106,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "4. **README / web** — 🔴 no vinculante. `yealexchen/flyai` sigue siendo el caso: una fuente lo"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 7126,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "[apache/ofbiz](https://github.com/apache/ofbiz) (805★, **Apache-2.0**, `trunk:LICENSE`,"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 7179,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "[yealexchen/flyai](https://github.com/yealexchen/flyai) ·"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 7400,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`Danceiny/gotry` (31 menciones), `apache/ofbiz` (18), `unseen1980/awesome-travel` (13), `Trunks820/Yuntu` (36),"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 8464,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🥇 **Y una continuación que vale un párrafo:** la 117 publicó `yealexchen/flyai` **vivo y sin concesión"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 10452,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`agents/top.md:8090` afirma la ausencia de `yealexchen/flyai` y nombra en la misma celda a"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 10684,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "🔴 **Y el `NOTICE` de `apache/ofbiz` NO es una concesión**: 166 B que dicen *«Apache OFBiz, Copyright"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11172,
+  "viejo": "0chu0/triply-travel-planner",
+  "nuevo": "0chu0/triply-",
+  "texto": "`danbillingsley/TransXChange2GTFS`, `antoncuranz/kompass`, `0chu0/Triply-travel-planner`,"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11479,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "**`apache/ofbiz`** en `agents/top.md:10448`, que dice *«Apache-2.0 @33 (13.759 B) ✅ la KB tenía razón»*"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11485,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz` es **Apache-2.0** y sigue siendo recomendable como back-office genérico — **pero empaqueta"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11511,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "la rama por defecto de `apache/ofbiz` es **`trunk`**, no `main`, resuelta con `ls-remote --symref`."
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11577,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "El único permisivo real del estrato sigue siendo **`apache/ofbiz`** (Apache-2.0), que **no es de"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11635,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "La 160 migró la base permisiva de back-office del espejo archivado `apache/ofbiz` al repo vivo"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11667,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "de Eclipse). El monorepo `apache/ofbiz` empaqueta además **MIT** (Date Format 1.2.3, jQuery, Webhelp for"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11732,
+  "viejo": "amadeus4dev/amadeus-ruby",
+  "nuevo": "amadeus4dev-examples/amadeus-ruby",
+  "texto": "⚠️ **`amadeus4dev/amadeus-ruby` vive según `ls-remote` pero da 422**, así que el recuento `18` es"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11925,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "distinto e historias divergentes**. No hay redirección que seguir: `apache/ofbiz` **no es un"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11931,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "🔴 **Y esta KB lo tiene en la proporción equivocada: `apache/ofbiz` aparece 421 veces y"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11957,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "**no permisiva**, y es el destino de `eurocontrol/pybada`, citado 19 veces aquí."
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 11964,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "> catálogo. El campo no se pedía hasta la 165, y es el que `apache/ofbiz` —6,7 años archivado,"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12139,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "la EUPL-1.2 lista GPL/AGPL/LGPL/MPL/EPL, así que `eurocontrol/pybada` salía GPL»*. **La lección se"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12375,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "`agents/trending.md` de esta fecha: `ropensci/citesdb` tiene un README de **356 B** entero."
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12377,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "`craveup-oss/openregulars` ≡ `craveup-oss/opensource-loyalty`, y **refutado** por `ropensci/citesdb`,"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12481,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "📌 **Consecuencia práctica para una implantación:** `apache/ofbiz` es el repositorio de código"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12498,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "La nominación 2 de la 173 mandaba *«arreglar las 148 citas a `apache/ofbiz`»*, con cota **≥ 120 de"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12522,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`verticals/solutions.md:6860` y `verticals/solutions.md:7526` presentaban `apache/ofbiz` **como base"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12571,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`174-P2` se selló para *«repuntar las citas a `apache/ofbiz` al slug vivo con marca de traslado»* y"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12575,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "`apache/ofbiz` en los 8 ficheros de contenido **no están enfermas**; citan un repositorio que existe,"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 12798,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`JourniOne-ai/JourniOne-Planning-Skills` (**25**), `yealexchen/flyai`, `TelivityAI/otaip`,"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 13466,
+  "viejo": "amadeus4dev/amadeus-ruby",
+  "nuevo": "amadeus4dev-examples/amadeus-ruby",
+  "texto": "`repos/foundations.md:4434` publicaba `amadeus4dev/amadeus-ruby` con `n/d (422)` en estrellas. Los"
+ },
+ {
+  "fichero": "repos/foundations.md",
+  "linea": 13759,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "**`IBM/cap` es el caso límite**: `repos/foundations.md:1770`, escrito por la **pasada 165**, ya dice"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 4443,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "La fuente de esta pasada nombra **[`apache/ofbiz`](https://github.com/apache/ofbiz)** como *el* candidato"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 5001,
+  "viejo": "danatoku/travelcrm-suite",
+  "nuevo": "djay93/travelcrm-suite",
+  "texto": "[`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite) —CRM de viaje, **VIVO** por"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 5037,
+  "viejo": "danatoku/travelcrm-suite",
+  "nuevo": "djay93/travelcrm-suite",
+  "texto": "- 🔴 [`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite), publicada por la 117"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 5663,
+  "viejo": "danatoku/travelcrm-suite",
+  "nuevo": "djay93/travelcrm-suite",
+  "texto": "[`danatoku/travelcrm-suite`](https://github.com/danatoku/travelcrm-suite) se anuncia como *«travel CRM"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 5668,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔑 **Segunda pasada seguida con el mismo patrón** (`yealexchen/flyai` en la 128, `MikkoParkkola/trvl`"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 6118,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "- 🔴 **`apache/ofbiz` tiene `push` el 2026-04-27 en `trunk`** y 805★. El ERP Apache-2.0 que los"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 6794,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "## Pasada 157 (2026-12-31) — ✅ **Dos plataformas genéricas verificadas en bytes, y una de ellas desmiente a la fuente que la recomendó — más la acotación que `a"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 6816,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "### 🥇🥇 `apache/ofbiz`: Apache-2.0 **y** componentes EPL-1.0 empaquetados"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 6851,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "> **Ruido #250.** **Cero red** salvo la re-lectura de `apache/ofbiz`. Sobre sellado en `0c31527`."
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 6921,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "[`apache/ofbiz`](https://github.com/apache/ofbiz) tiene **`archived: true`**, último push **2020-04-27** y"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 7027,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "asumido por quien lo tome (`apache/ofbiz` ya migrado a `ofbiz-framework`; `osmdroid` → MapLibre)."
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 7039,
+  "viejo": "nabeelio/phpvms",
+  "nuevo": "phpvms/phpvms",
+  "texto": "### 1. 🥇🥇 `phpVMS` — BSD-3-Clause, leída de los bytes, y la KB la citaba como `nabeelio/phpvms`"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 7141,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "[`apache/ofbiz`](https://github.com/apache/ofbiz): **805★, archivado, último push 2020-04-27 —"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 7166,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "> salud**. Hasta la 165 el piso era estrellas + `pushed_at`; **`apache/ofbiz` demostró que eso deja"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 7290,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "### 🔴 Tercera corroboración independiente: `apache/ofbiz` sigue siendo lo que el buscador ofrece"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 7568,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "Esta KB cita **`apache/ofbiz` 148 veces** (recuento con frontera de palabra) y"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 7637,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": ">   y `apache/ofbiz` (Apache-2.0). **Ninguno es de travel; la capa de reserva y proveedores hay que"
+ },
+ {
+  "fichero": "verticals/solutions.md",
+  "linea": 8068,
+  "viejo": "netex-cen/netex",
+  "nuevo": "transmodelecosystem/netex",
+  "texto": "[`NeTEx-CEN/NeTEx`](https://github.com/NeTEx-CEN/NeTEx), son **GPL-3.0** (cuerpo leído, 35.147 B)."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 2092,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "- **`google/cap-library` (88★) e `IBM/cap` (21★)** — **ARCHIVADAS** (2019). No se hereda una"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 4301,
+  "viejo": "anthonyrodrigues443/checkout-auditor",
+  "nuevo": "manasshete/checkout-auditor",
+  "texto": "vendedor (`anthonyrodrigues443/checkout-auditor`) y el mejor diseñado del conjunto"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 7709,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "⇒ `yealexchen/flyai` y `OrbisAPI/travel-mcp`: **sin fichero**, aunque un buscador afirmara MIT."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 7726,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "- 🔴 **Escribir una fila de agente porque un buscador dijo la licencia.** `yealexchen/flyai` fue"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 9698,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "— obligación 5, cobrada dos pasadas seguidas: `yealexchen/flyai` dio 422 y **está vivo**. Confirmar con"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 14744,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "rechazadas** — y lo que rechaza es exactamente lo que había que rechazar: `aisstream/example`"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 16033,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "cuando es **PolyForm Noncommercial**; `apache/ofbiz` como *«el ERP de la ASF»* cuando lleva"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 16044,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "4. **`pushed_at` de `search/repositories`** → ¿está vivo? **`apache/ofbiz`: `2020-04-27`.**"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 17942,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` (**15 celdas MIT**, README lo dice, **ningún fichero**),"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 18498,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "([`yealexchen/flyai`](https://github.com/yealexchen/flyai)) y su segundo slug es una **referencia"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 18626,
+  "viejo": "nabeelio/phpvms",
+  "nuevo": "phpvms/phpvms",
+  "texto": "(`*BSD*`, `*MIT*`, `*Apache*`…) devolvió `??? REVISAR` para `nabeelio/phpvms`, cuyo cuerpo de **1.508 B**"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 18823,
+  "viejo": "caiofelipe04/roteiro-de-viagem",
+  "nuevo": "caiofreitas-lab/roteiro-de-viagem",
+  "texto": "20 primeros, **3 traen concesión** (`caiofelipe04/Roteiro-de-Viagem`, `C12V/roteiro-viagem`,"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 18834,
+  "viejo": "caiofelipe04/roteiro-de-viagem",
+  "nuevo": "caiofreitas-lab/roteiro-de-viagem",
+  "texto": "2. **`caiofelipe04/Roteiro-de-Viagem`** (MIT) aporta **seguimiento de progreso del viaje** y recuperación"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 18939,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "422**: no existe o no es visible) y recomendó `apache/ofbiz` —**último push el 2020-04-27**, con su"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 19850,
+  "viejo": "aperturelabsltd/rfidler",
+  "nuevo": "adamlaurie/rfidler",
+  "texto": "`ipeaGIT/flightsbr`, `pydevcasts/travelai`, `beans69584/around-nippon`, `ApertureLabsLtd/RFIDler` e"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 19851,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "`IBM/cap` dan **`422` en 3 de 3** (estable). ⇒ **Una sola lectura de `422` no es evidencia de nada.**"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 19856,
+  "viejo": "0chu0/triply-travel-planner",
+  "nuevo": "0chu0/triply-",
+  "texto": "`0chu0/Triply-travel-planner` a `JSOS-SA/jedco-smart-ops`: **la `p` de `pydevcasts/travelai` —el único"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 19930,
+  "viejo": "ibm/cap",
+  "nuevo": "ibm-labs/cap",
+  "texto": "IBM/cap]     flightsbr]  .io]        around-nippon]"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 20608,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "reales (`apache/ofbiz`, `LetsFG/LetsFG`, `green-claims-it`, `arielff3/br-health-kit`)."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 20789,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**El caso:** `yealexchen/flyai` sirve `README.md` y `package.json` con **200** por `raw`, tiene **4 refs**"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 20864,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "6. **Separar del homónimo**: `yealexchen/flyai` **no es** lo mismo y **no concede nada** (`Patrón 381`)."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 20875,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "1. **Leer el `LICENSE` de los bytes**, en la rama por defecto **resuelta** (ojo: `apache/ofbiz` es"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 20880,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "- `apache/ofbiz`: **13.759 − 11.357 = 2.402 B** → apéndice con componentes **EPL-1.0 y MIT**."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 20893,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`yealexchen/flyai` llegó como *«fully open source under the MIT license»* y **no concede nada**."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 20906,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "La existencia se prueba con **`git ls-remote`** (239 refs vs 0 refs separó `apache/ofbiz` del fantasma"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21015,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "**Controles obligatorios en la MISMA corrida:** uno **positivo** (`apache/ofbiz` → 239 refs) y uno"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21022,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "`alibaba-flyai/flyai-skill` → **MIT real, 1.070 B, `f55627ee87d8`** (`main`); `yealexchen/flyai` →"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21038,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "apache/ofbiz                 Apache-2.0 (13.759 B, @trunk)   ← pedido, catalogo, contabilidad"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21045,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "🔴 **Lo que NO se promete:** `yealexchen/flyai` —el repo que los *roundups* globales llaman «el agente de"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21119,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "[`apache/ofbiz`](https://github.com/apache/ofbiz) — **la única base permisiva que esta KB recomendaba**,"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21181,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "↓   (NO usar apache/ofbiz: archived=true, push 2020-04-27)"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21232,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "ninguna de las dos direcciones. Medido: `apache/ofbiz` (archivado, monorepo) empaqueta Apache-2.0,"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21254,
+  "viejo": "all-hands-ai/openhands",
+  "nuevo": "openhands/openhands",
+  "texto": "silencio** y la consulta devuelve `total=7` sin señal de nada. Medido sobre `All-Hands-AI/OpenHands`:"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21390,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "desde hace años; `search` solo diría «no existe» de `facebook/prophet`. **Medido: `facebook/prophet` da"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21506,
+  "viejo": "facebook/prophet",
+  "nuevo": "meta/prophet",
+  "texto": "**El síntoma.** `gh api search/repositories -f q='repo:facebook/prophet'` devuelve **HTTP 422**"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21522,
+  "viejo": "pytorch/torchrec",
+  "nuevo": "meta-pytorch/torchrec",
+  "texto": "comparte HEAD con `pytorch/torchrec`."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21708,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "Medido con dos instancias positivas (`yealexchen/flyai`, `hiborn4/travel-bot`): devuelven `422` **y"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21763,
+  "viejo": "telivity-otaip/otaip",
+  "nuevo": "telivityai/otaip",
+  "texto": "⚠️ NO escribir `telivity-otaip/otaip`: el censo lo tenía a la vez VIVO y AUSENTE bajo sus dos nombres"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 21886,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "🔴 **Usar ESTE slug. `apache/ofbiz` (805★) está ARCHIVADO desde 2020-04-27** y es lo que"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 22321,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "de la 168) · `manasshete/checkout-auditor` **EXISTE por A, cero por B** · `yealexchen/flyai` **igual**."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 22638,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "3. **El cuerpo es el canal de desempate**, y en `ropensci/citesdb` bastó: *«This package has been"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 22781,
+  "viejo": "ropensci/citesdb",
+  "nuevo": "ropensci-archive/citesdb",
+  "texto": "SLUG=ropensci/citesdb"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 22863,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "comercial para el Pro, ERPNext GPL-3.0, Twenty **BSL-1.1** que no es OSI, y `apache/ofbiz` Apache-2.0"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 22902,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "S='apache/ofbiz'"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 22913,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "**Por qué hacen falta los dos pasos:** `apache/ofbiz` (805★, push **2020-04-27**) y"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 23083,
+  "viejo": "jpsingleton/huxley",
+  "nuevo": "jpsingleton/huxley2",
+  "texto": "vivo, README 20.509 B vs 35.374 B). `jpsingleton/Huxley → Huxley2` = **sucesión** (dos HEAD vivos,"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 23084,
+  "viejo": "eurocontrol/pybada",
+  "nuevo": "eurocontrol-bada/pybada",
+  "texto": "111 B vs 3.399 B). `All-Hands-AI/OpenHands → OpenHands/OpenHands`, `eurocontrol/pybada →"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 23198,
+  "viejo": "apache/ofbiz",
+  "nuevo": "apache/ofbiz-framework",
+  "texto": "- **`200` en los dos + hash distinto** ⇒ **dos repositorios vivos** (`apache/ofbiz` vs"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 23283,
+  "viejo": "anthonyrodrigues443/checkout-auditor",
+  "nuevo": "manasshete/checkout-auditor",
+  "texto": "**Y comprobar si hay CADENA:** agrupar por hash de cuerpo — `anthonyrodrigues443/checkout-auditor`,"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 23413,
+  "viejo": "aisstream/example",
+  "nuevo": "golang/example",
+  "texto": "Y antes de llamar «marcador» a un slug, **preguntarle al registro**: `aisstream/example` parecía"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 24621,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(`yealexchen/flyai`: *«fully open source under the MIT license»* en el README y **cero ficheros de"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 25092,
+  "viejo": "netex-cen/netex",
+  "nuevo": "transmodelecosystem/netex",
+  "texto": "misma pasada `NeTEx-CEN/NeTEx` y `kevit/awesome-flights` comparten los 35.147 B de la GPL-3.0 sin"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 25171,
+  "viejo": "aleccaputo/ski-lift",
+  "nuevo": "alanec0/ski-lift",
+  "texto": "⇒ homónimo**, y los homónimos son frecuentes (`aleccaputo/ski-lift` vs"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 25909,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "#    sin ella, 'yealexchen/flyai' se come 'yealexchen/flyai-skill' (otro repo, 1.324*, otra licencia)"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 25924,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "**Medido:** la consulta global mandada de esta pasada devolvió `github.com/yealexchen/flyai` **como"
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 25930,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "publicando `yealexchen/flyai` en 35 filas de `agents/top.md`."
+ },
+ {
+  "fichero": "compose/patterns.md",
+  "linea": 26110,
+  "viejo": "yealexchen/flyai",
+  "nuevo": "alibaba-flyai/flyai",
+  "texto": "(`yealexchen/flyai`, objeto de varias pasadas de investigación). **Con el dominante: REFUTADA."
+ }
+]

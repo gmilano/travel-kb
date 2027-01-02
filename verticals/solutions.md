@@ -8443,3 +8443,47 @@ agentes:
 ⚠️ **`Quittio/quittio` (MIT, 53★, empujado el 2026-12-24) queda SIN clasificar como vertical**: la
 concesión está verificada, pero **no se ha comprobado qué hace**, y **una fila de plataforma exige saber
 qué opera**. Se nomina para la 194 en vez de publicarse con una descripción inventada.
+
+## Añadido 2027-01-02 (pasada 194) — **El hueco del ERP de viaje permisivo cumple cinco pasadas, y la pieza nueva no es un vertical: es el cumplimiento que el back-office va a necesitar en EMEA**
+
+> **Serie de ruido #483.** Nominación 7 de la 193 respetada: **el ERP/CRM de viaje permisivo NO se
+> vuelve a nominar.** Quinta pasada con el mismo resultado.
+
+### 🔴 El hueco, quinta pasada: sigue sin existir y el camino sigue siendo el mismo
+
+El canal mandado `open source platform travel ERP CRM MIT Apache` devolvió hoy, una vez más,
+**ninguna plataforma de viaje permisiva**. Lo que devolvió, y lo que ya estaba en esta tabla:
+
+| Devuelto hoy | Licencia | ¿Es vertical de viaje? | ¿Ya en esta KB? |
+|---|---|---|---|
+| **Apache OFBiz** | Apache-2.0 | ❌ ERP **genérico** | **sí** — y con la corrección de slug desde la pasada 174 |
+| **Odoo** | LGPL-3.0 (leída del fichero; GitHub dice `NOASSERTION`) | ❌ ERP genérico | **sí**, con la nota de que **LGPL-3.0 permite módulos propietarios** |
+| **Krayin CRM** | MIT | ❌ CRM genérico | no como fila |
+| **Huly Platform** | Apache-2.0 | ❌ colaboración/gestión | no como fila |
+| **travelcrm** (PyPI) | no declarada en el resultado | ✅ CRM de agencia | licencia **no confirmada ⇒ no se publica fila** |
+| **Travilo** (SourceForge) | no declarada en el resultado | ✅ suite de agencia | licencia **no confirmada ⇒ no se publica fila** |
+| **iCaro** | GPL-2.0 | ✅ agencia | **copyleft fuerte ⇒ fuera del criterio permisivo** |
+
+🔑 **La recomendación no cambia y se repite con su número de línea para que no haya que re-medirla:**
+**ERP genérico permisivo + módulos de viaje encima**, y si se elige OFBiz, **el slug vivo es
+`apache/ofbiz-framework`, no `apache/ofbiz`** (`verticals/solutions.md:7566`, pasada 174: *«no es
+renombre sino escisión»*; **re-confirmado hoy por HEAD distinto en cada lado con `git ls-remote`**).
+
+### ✅ La pieza nueva, y por qué va aquí y no en `agents/top.md`
+
+[`Quittio/quittio`](https://github.com/Quittio/quittio) — **MIT leída del fichero**, **53★**, push
+**2026-12-24** — **no es un agente ni un vertical de viaje**: es **facturación electrónica EN 16931**
+(ZUGFeRD/Factur-X, XRechnung, UBL, Peppol BIS) para **PHP/Laravel**, que corre **dentro** de la
+aplicación, **sin cuenta ni servicio alojado**.
+
+| Por qué importa a un estudio, aunque no sea de viaje | Detalle |
+|---|---|
+| **Dónde encaja** | Back-office de **agencia / tour operador en EMEA** sujeta a mandato de facturación electrónica |
+| **Por qué encaja con la recomendación de esta tabla** | Es exactamente un **módulo permisivo** para montar sobre el ERP genérico: el patrón que esta KB recomienda desde hace cinco pasadas |
+| **Por qué NO es fila de agente** | No planifica, no reserva, no atiende: **emite y valida facturas** |
+| **Límite declarado** | La **norma** es europea (EN 16931). **Fuera de EMEA no aporta cumplimiento**, sólo un modelo de datos de factura |
+
+🔴 **Y la advertencia de método que se lleva esta fila:** la KB tenía **licencia, estrellas y fecha de
+push** de este repositorio en **tres sitios** y **ni una línea de qué hace**. **Con esos metadatos
+bastaba para publicarlo como agente de viaje.** **Lo único que lo impidió fue leer el README.**
+⇒ `Patrón 508`.

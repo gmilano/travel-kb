@@ -13313,3 +13313,79 @@ fuente, en ninguna dirección.** Se publica la discrepancia, nunca el campo.
 había acotado en *84 de 226 (37,2 %)*; con la regla explícita **la proporción es mayor, no menor**.
 **`SIN DATO` y `NO CONCEDE` son respuestas opuestas para un estudio y llevaban 192 pasadas en el mismo
 cajón.** ⇒ `Patrón 504`.
+
+## Añadido 2027-01-02 (pasada 194) — **El canal global devolvió 17 candidatos y los 17 ya estaban en el censo; y `Quittio/quittio`, que llevaba dos pasadas sin clasificar, NO es de este dominio**
+
+> **Serie de ruido #479.** Cota `194-P1` 🔴 **REFUTADA por la pierna ALTA** (**10 de 20** hallazgos
+> candidatos ya estaban en la KB, pedía `[1,6]`). Cota `194-P3` 🔴 **REFUTADA por la pierna ALTA**
+> (**39 filas / 35 repositorios**, pedía `[2,20]`). Cota `194-P5` ✅ **ACIERTO** (**6** con el dominante
+> excluido, pedía `[3,18]`).
+> **Cero agentes nuevos por el canal mandado: QUINTA pasada consecutiva**, y esta vez con el
+> denominador más grande que se ha medido.
+
+### 🔴 El canal mandado global, quinta pasada a cero — pero ahora con 17 candidatos, no 5
+
+`188-D5`: pertenencia comprobada con `-i` sobre todo el árbol, slug literal.
+
+| Candidato devuelto por el canal global | ¿ya en el censo? |
+|---|---|
+| `Azure-Samples/azure-ai-travel-agents` | sí (61 citas) |
+| `nirbar1985/ai-travel-agent` | sí (43) |
+| `tonykipkemboi/trip_planner_agent` | sí (17) |
+| `virajmishra1/wander-agent` | sí (91) |
+| `zero-to-mastery/travel-guide` | sí (78) |
+| `michaelpersonal/trip-optimizer` | sí (131) |
+| `JourniOne-ai/JourniOne-Planning-Skills` | sí (35) |
+| `RajveerSingh-24/ai_travel_agent` | sí (52) |
+| `philipposk/Travel` | sí (9) |
+| `bjornmelin/openai-agents-travel-graph` | sí (5) |
+| `lohiyah/tripwhisperer` | sí (13) |
+| `ezahpizza/travel-agent-backend` | sí (8) |
+| `busrarafa/ai-travel-planner` | sí (13) |
+| `luillyfe/travel-agent` | sí (6) |
+| `bytewiz3/TravelGPT` | sí (20) |
+| `pydevcasts/travelai` | sí (147) |
+| `birajcoder/travel-guide-ai` | sí (10) |
+
+**17 de 17 ya estaban. CERO filas nuevas, y se escribe el cero** en vez de rellenar hasta el mínimo de
+cinco que pide la rutina. 🔑 **Las cuatro pasadas anteriores cerraron este canal con 5 candidatos; ésta
+lo cierra con 17. El denominador se triplicó y el resultado no se movió.**
+
+🔴 **Y el canal global volvió a servir `github.com/yealexchen/flyai` como resultado vivo** —
+**quinto mes consecutivo**— cuando GitHub ya redirige ese slug a `alibaba-flyai/flyai`
+(`Patrón 497`, y la tabla de alias de esta pasada en `repos/foundations.md`).
+
+### ✅ Nominación 6 de la 193, RESPONDIDA: `Quittio/quittio` no pertenece a este dominio
+
+La 193 lo dejó sin publicar como fila *porque no se comprobó qué hace*, y lo nominó en vez de
+describirlo a ojo. **Leído hoy** (`master/README.md`, **200**; `main/README.md`, **404** — coincide con
+lo que ya decía `agents/top.md:837`):
+
+> *«E-invoicing for PHP and Laravel. Quittio creates, validates, reads and renders electronic invoices
+> based on the European standard EN 16931: ZUGFeRD/Factur-X, XRechnung, UBL and Peppol BIS from one
+> data model. It is open source (MIT) and runs inside your application, without an account or a hosted
+> service.»*
+
+| Medida | Valor |
+|---|---|
+| Qué es | **Facturación electrónica EN 16931** (ZUGFeRD/Factur-X, XRechnung, UBL, Peppol BIS) para PHP/Laravel |
+| Licencia | **MIT**, leída del fichero (`master/LICENSE`) |
+| Estrellas / último push | **53★** / **2026-12-24** |
+| Clasificación | 🔴 **DESCARTADO del dominio travel** — es infraestructura horizontal de cumplimiento, no un agente ni un vertical de viaje |
+
+🔑 **El valor de haberlo leído no es la fila que no se escribe, es la que se evita:** la KB tenía su
+**licencia, estrellas y fecha de push** catalogadas en tres sitios (`agents/top.md:837`, `:12215`,
+`:13278`) **y ninguna línea sobre su función.** **Con los metadatos bastaba para publicarlo como agente
+de viaje, y habría sido falso.** ⇒ `Patrón 508`.
+⚖️ **Dónde sí sirve:** como **pieza componible** del back-office de una agencia o tour operador en EMEA
+sujeta a mandato de facturación electrónica — ver `verticals/solutions.md` de esta pasada. **No como
+fila de agente.**
+
+### ⚠️ `wcampbell0x2a/asterix-rs` ya estaba resuelto, y la nominación que lo citaba no lo comprobó
+
+La nominación 5 de la 193 lo puso de ejemplo de *«MIT sin línea de título»* a re-clasificar.
+**`agents/top.md:13280` ya publica exactamente eso**, con fichero, familia, estrellas y fecha:
+
+> `| wcampbell0x2a/asterix-rs | LICENSE-MIT | MIT sin línea de título | 15 | 2025-04-27 | MIT ✅ coincide |`
+
+**Se cita, no se re-publica** (`193-D3`, ahora `Patrón 505`). Es el disparo `C3` de `194-P1`.
