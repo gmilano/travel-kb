@@ -13255,3 +13255,61 @@ Y en la misma familia, `192-D7`: **`yealexchen/flyai` es PREFIJO de `yealexchen/
 frontera derecha `(?![A-Za-z0-9._-])` la sustitución habría reescrito también el `-skill`, que es
 **otro repositorio, con otra concesión y 1.324★**. Es `190-D1` (*todo patrón necesita frontera
 derecha*) en un campo nuevo.
+
+## 2027-01-02 — pasada 193: cinco repos que esta KB tenía como «sin fichero de concesión» SÍ conceden, y dos de ellos en la grafía más común de todas
+
+> **Serie de ruido #471.** Cota `193-P6` ✅ **ACIERTO, y al borde exacto de la pierna baja**
+> (**5**, pedía `[5,40]`). Cota `193-P2` ✅ **ACIERTO** (**72**, pedía `[60,85]`).
+> **Cero agentes nuevos por el canal mandado global: cuarta pasada consecutiva.** Los candidatos
+> devueltos (`nirbar1985/ai-travel-agent`, `bytewiz3/TravelGPT`, `Azure-Samples/azure-ai-travel-agents`,
+> `tonykipkemboi/trip_planner_agent`, `telivity-otaip/otaip`) **ya estaban en el censo**; se escribe el
+> cero en vez de rellenar hasta el mínimo de 5 (`nominación 6` de la 192, respetada).
+
+### Las cinco concesiones recuperadas, leídas del fichero
+
+Barrido **ancho** de `193-P6`: **20 grafías × 2 ramas** sobre los **84** slugs que `192-P3` dejó en
+«sin concesión» **sólo por faltarles el fichero**. Controles en la misma corrida: positivo
+`valhalla/valhalla → LICENSE.md 200`, negativo `valhalla/valhalla → NO_SUCH_xyz.md 404`.
+**Toda sonda repetida antes de escribirse** (`187-D3`).
+
+| Repo | Grafía que SÍ existe | Familia **leída del cuerpo** | ★ | Último push | `license` del API |
+|---|---|---|---|---|---|
+| [`supercoderz/pyflightdata`](https://github.com/supercoderz/pyflightdata) | **`LICENCE.txt`** 🇬🇧 | **MIT** | 85 | 2026-09-25 | `MIT` ✅ coincide |
+| [`Quittio/quittio`](https://github.com/Quittio/quittio) | **`LICENSE`** | **MIT** | 53 | 2026-12-24 | 🔴 `NOASSERTION` **discrepa** |
+| [`Esri/nautical-chart-symbols`](https://github.com/Esri/nautical-chart-symbols) | **`license.txt`** (minúsculas) | **Apache-2.0** | 22 | 2025-01-30 | `Apache-2.0` ✅ coincide |
+| [`wcampbell0x2a/asterix-rs`](https://github.com/wcampbell0x2a/asterix-rs) | **`LICENSE-MIT`** | **MIT sin línea de título** | 15 | 2025-04-27 | `MIT` ✅ coincide |
+| [`y8y-hq/llms-txt-for-hotels`](https://github.com/y8y-hq/llms-txt-for-hotels) | **`LICENSE`** | **CC0-1.0** (dominio público) | 0 | 2026-09-13 | 🔴 `NOASSERTION` **discrepa** |
+
+🔑 **Lo que más duele: dos de las cinco están en `LICENSE` a secas**, la grafía más común que existe.
+`Quittio/quittio` (**53★, empujado hace nueve días**) llevaba catalogado como repositorio sin fichero de
+concesión teniendo un **MIT** en la ruta por defecto. **No es un problema de grafías exóticas: es que no
+se miró.** Las otras tres sí lo son — `LICENCE.txt` británico (`89-D9` de `retail`, **por segunda vez en
+esta KB**), `license.txt` en minúsculas y `LICENSE-MIT`.
+
+⚠️ **`wcampbell0x2a/asterix-rs` es una concesión MIT SIN LÍNEA DE TÍTULO**: el cuerpo empieza
+directamente en *«Permission is hereby granted, free of charge…»*. Un clasificador que busque
+`MIT License` en las primeras líneas **lo lee como desconocido** — es la familia de defecto del
+`classify7` de `retail` (`89-P1`: la regla de título `<= 80`). **Se clasifica por el CUERPO, no por el
+título.** Y es un repo útil de verdad: decodificador **ASTERIX** (el formato de vigilancia de tráfico
+aéreo de EUROCONTROL) en Rust.
+
+🔴 **El campo `license` del API discrepó en 2 de 5, y las dos veces OCULTANDO una concesión permisiva
+real** (`NOASSERTION` sobre un MIT y sobre un CC0). **En `retail` el sesgo de este mismo campo fue el
+contrario** — 2 de 11 hacia lo permisivo de más. ⇒ **El campo no tiene un sesgo estable: no es una
+fuente, en ninguna dirección.** Se publica la discrepancia, nunca el campo.
+
+### Lo que la regla de pertenencia le hace al catálogo
+
+`193-P2` aplicó una **regla escrita antes de medir** (`compose/code/p193-concesion/REGLA.md`) a la
+**unión de 156**. Resultado, con el **mismo clasificador que la línea base** (`192-D6`):
+
+| Categoría | Slugs | Qué significa para un estudio |
+|---|---|---|
+| **`NO CONCEDE`** (declaración localizable) | **72** | No se puede construir encima. Decidido. |
+| **`SIN DATO`** (`R2`/`R3`: sólo ausencia o no-dato) | **79** | 🔑 **Se resuelve preguntando.** No es lo mismo. |
+| **`CONCEDE`** (`R4`: fichero bajo otra grafía) | **5** | Estaba mal etiquetado. |
+
+🔑 **79 de 156 (50,6 %) estaban archivados como «sin concesión» sin haber negado jamás nada.** La 192 lo
+había acotado en *84 de 226 (37,2 %)*; con la regla explícita **la proporción es mayor, no menor**.
+**`SIN DATO` y `NO CONCEDE` son respuestas opuestas para un estudio y llevaban 192 pasadas en el mismo
+cajón.** ⇒ `Patrón 504`.

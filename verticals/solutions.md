@@ -8402,3 +8402,44 @@ PHPTravels, **edición «open source» sin licencia nombrada y tier Pro comercia
 como fila**: una plataforma cuya licencia la fuente no nombra no es un punto de partida verificado.
 🔑 **Es el mismo resultado que la 188 y la 190: el vertical de travel no tiene ERP/CRM permisivo
 propio, y el camino sigue siendo ERP permisivo genérico + módulos de viaje encima.**
+
+## 2027-01-02 — pasada 193: cuarta confirmación consecutiva de que el vertical de viaje no tiene ERP/CRM permisivo propio, y ahora con el mecanismo nombrado
+
+> **Serie de ruido #475.** Consulta mandada `open source platform travel ERP CRM MIT Apache`, corrida
+> íntegra. **Cero filas nuevas.** Se escribe el cero (`nominación 6` de la 192).
+
+Lo que devolvió el canal, re-verificado contra lo que esta KB ya tenía en las pasadas **188, 190 y 192**:
+
+| Candidato | Lo que dice la fuente | Veredicto de fila |
+|---|---|---|
+| **Icaro** (SourceForge) | Gestión de agencias y turoperadores, **GPL-2.0** | 🔴 **No entra**: copyleft fuerte, ya registrado |
+| **PHPTravels** | *«edición gratuita open source»* + tier Pro comercial, **sin licencia nombrada** | 🔴 **No entra**: la fuente no nombra la concesión |
+| **Travilo** (SourceForge) | Booking, ticketing, B2B, visados, CRM — **licencia no mostrada** | 🔴 **No entra** |
+| **Apache OFBiz** | **Apache-2.0**, ERP genérico | ✅ **Ya es fila**: sigue siendo el camino |
+| **ERPNext** | **GPL-3.0** | ⚠️ Ya registrado, copyleft |
+| **Twenty** | **BSL 1.1 — no es una licencia OSI** | 🔴 Ya registrado como no-open-source |
+
+🔑 **El resultado es idéntico al de las pasadas 188, 190 y 192, y esta vez el canal nombra el
+mecanismo**: lo que existe en travel es **o bien copyleft** (Icaro, ERPNext), **o bien de licencia no
+declarada** (PHPTravels, Travilo), **o bien fuente-disponible pero no abierta** (Twenty, BSL 1.1).
+**No hay un ERP/CRM de viaje permisivo, y el camino sigue siendo ERP permisivo genérico + módulos de
+viaje encima.** ⚖️ **Cuatro pasadas con el mismo resultado por el mismo canal: la línea está saturada
+y se declara como tal, no se vuelve a nominar como fuente de filas.**
+
+### Lo que esta pasada SÍ añade al vertical: dos piezas de estándar, recuperadas de la papelera
+
+Del barrido `193-P6`, **dos de las cinco concesiones recuperadas son infraestructura de vertical**, no
+agentes:
+
+- [`Esri/nautical-chart-symbols`](https://github.com/Esri/nautical-chart-symbols) — **Apache-2.0**
+  (leído en `license.txt`, **minúsculas**), 22★. Simbología de **carta náutica S-52/S-57**: la capa de
+  representación para cualquier producto marítimo o de crucero. **Esta KB lo tenía como «sin fichero».**
+- [`y8y-hq/llms-txt-for-hotels`](https://github.com/y8y-hq/llms-txt-for-hotels) — **CC0-1.0**, dominio
+  público. Convención `llms.txt` **para hoteles**: cómo un hotel se declara ante un agente.
+  ⚠️ **0★ — no es una plataforma y no entra como fila de plataforma**; se registra porque la
+  **convención** es la pieza que falta en el plano de visibilidad agentic de esta KB, y su concesión
+  (CC0) **no pone ninguna fricción**.
+
+⚠️ **`Quittio/quittio` (MIT, 53★, empujado el 2026-12-24) queda SIN clasificar como vertical**: la
+concesión está verificada, pero **no se ha comprobado qué hace**, y **una fila de plataforma exige saber
+qué opera**. Se nomina para la 194 en vez de publicarse con una descripción inventada.

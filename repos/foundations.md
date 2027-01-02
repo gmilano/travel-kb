@@ -3472,7 +3472,7 @@ desde el principio; la regulación de seguridad europea está apenas ahora redac
 | https://github.com/ad-freiburg/pfaedle | 302★ / 41f | GPL-3.0 | *map-matching* de shapes GTFS sobre geometría OSM |
 | https://github.com/andredarcie/awesome-gtfs | 104★ / 15f | sin licencia | colección de librerías y recursos GTFS |
 | https://github.com/grote/osm2gtfs | 103★ / 31f | GPL-3.0 | OSM (Overpass) + horarios → GTFS; *pushed* 2024-04-04 |
-| https://github.com/CUTR-at-USF/GTFS-OSM-Sync | 97★ / 19f | NOASSERTION ⚠️ | sincroniza GTFS con OSM; *pushed* 2023-08-06 |
+| https://github.com/CUTR-at-USF/GTFS-OSM-Sync | 97★ / 19f | NOASSERTION ⚠️ | sincroniza GTFS con OSM; *pushed* 2023-08-06 · 🔴 **ARCHIVADO** (`archived:true`, último push 2023-08-06, pasada 193) |
 | https://github.com/hiposfer/o2g | 13★ / 2f | MIT (1.064 B, `6aee6d5e8875`) | **extrae GTFS de OSM y contiene el mapeo góndola→6 verificado** |
 
 ⚠️ **`o2g` es la pieza correcta y está detenida:** último commit 2019-08-13, siete años y cuatro
@@ -3678,7 +3678,7 @@ hace la pieza que un estudio debe entender primero.
 
 | Pieza | Repo / endpoint | Licencia (leída por bytes) | Qué aporta | ★ |
 |---|---|---|---|---|
-| **RIDB** (*Recreation Information Database*) | [USDA/RIDB](https://github.com/USDA/RIDB) · API en `ridb.recreation.gov/api/v1` (docs en `ridb.recreation.gov/docs`) | ⛔ **SIN FICHERO** en 11 variantes (rama `gh-pages`) **y sin mención en el README** | **La fuente canónica de instalaciones, áreas recreativas, campamentos y tours de EE. UU.** La API está documentada y tiene clave. **El repo está muerto desde 2018-10-13** | 40 |
+| **RIDB** (*Recreation Information Database*) | [USDA/RIDB](https://github.com/USDA/RIDB) · API en `ridb.recreation.gov/api/v1` (docs en `ridb.recreation.gov/docs`) | ⛔ **SIN FICHERO** en 11 variantes (rama `gh-pages`) **y sin mención en el README** | **La fuente canónica de instalaciones, áreas recreativas, campamentos y tours de EE. UU.** La API está documentada y tiene clave. **El repo está muerto desde 2018-10-13** | 40 · 🔴 **ARCHIVADO** (`archived:true`, último push 2018-10-13, pasada 193) |
 | node-ridb | [mheadd/node-ridb](https://github.com/mheadd/node-ridb) | **BSD-3-Clause** (1.516 B → 1.456 B / `88368f65694a`) | Cliente Node. **La licencia más limpia del substrato**; el código es de 2015 | 11 |
 | recdotgov-client | [juftin/recdotgov-client](https://github.com/juftin/recdotgov-client) | **MIT** (1.072 B → 1.020 B / `fe2a9817987f`) | Cliente **autogenerado** de RIDB: sirve como **tipado y contrato**, no como producto | 3 |
 | ridb (cliente) | [ships/ridb](https://github.com/ships/ridb) | **AGPL-3.0** (34.523 B → 33.690 B / `2cd0fb7883a3`) | Cliente generado alternativo. ⚠️ **Copyleft de red: descartado para SaaS** | 3 |
@@ -11698,15 +11698,15 @@ los solapes son repos citados en varios). Los de más consecuencia, **con su suc
 | [osmdroid/osmdroid](https://github.com/osmdroid/osmdroid) | **3081** | 2024-11-20 | ❌ ninguno localizado — **hueco `161-G1`** |
 | [songyouwei/ABSA-PyTorch](https://github.com/songyouwei/ABSA-PyTorch) | **2112** | 2023-06-12 | ❌ ninguno localizado |
 | [google/transitfeed](https://github.com/google/transitfeed) | 684 | 2022-09-28 | 🥇 **[MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator)** — 440★, **Apache-2.0**, push 2026-12-29 |
-| [TLeconte/acarsdec](https://github.com/TLeconte/acarsdec) | 384 | 2025-07-31 | ❌ ninguno localizado |
+| [TLeconte/acarsdec](https://github.com/TLeconte/acarsdec) | 384 | 2025-07-31 | ❌ ninguno localizado · 🔴 **ARCHIVADO** (`archived:true`, último push 2025-07-31, pasada 193) |
 | [amadeus4dev/amadeus-python](https://github.com/amadeus4dev/amadeus-python) | 261 | 2025-03-11 | 🔴 **ninguno: ver el bloque de Amadeus** |
 | [amadeus4dev/amadeus-node](https://github.com/amadeus4dev/amadeus-node) | 225 | 2025-02-19 | 🔴 ninguno |
 | [amadeus4dev/amadeus-java](https://github.com/amadeus4dev/amadeus-java) | 111 | 2025-01-13 | 🔴 ninguno |
-| [DoubangoTelecom/tesseractMRZ](https://github.com/DoubangoTelecom/tesseractMRZ) | 103 | 2020-01-05 | ❌ ninguno — **capa de documento de viaje** |
+| [DoubangoTelecom/tesseractMRZ](https://github.com/DoubangoTelecom/tesseractMRZ) | 103 | 2020-01-05 | ❌ ninguno — **capa de documento de viaje** · 🔴 **ARCHIVADO** (`archived:true`, último push 2020-01-05, pasada 193) |
 | [auth0-lab/mdl](https://github.com/auth0-lab/mdl) | 91 | 2026-05-21 | ❌ ninguno — mDL / ISO 18013-5 |
 | [google/cap-library](https://github.com/google/cap-library) | 88 | 2019-09-23 | ❌ ninguno — alertas CAP |
 | [ryantenney/passkit4j](https://github.com/ryantenney/passkit4j) | 81 | 2022-01-15 | ❌ ninguno — Apple Wallet |
-| [Maluuba/frames](https://github.com/Maluuba/frames) | 76 | 2019-09-04 | ❌ ninguno — corpus de diálogo de reserva |
+| [Maluuba/frames](https://github.com/Maluuba/frames) | 76 | 2019-09-04 | ❌ ninguno — corpus de diálogo de reserva · 🔴 **ARCHIVADO** (`archived:true`, último push 2019-09-04, pasada 193) |
 | [openraildata/network-rail-gis](https://github.com/openraildata/network-rail-gis) | 73 | 2024-08-15 | ❌ ninguno |
 | [eclipse-tractusx/digital-product-pass](https://github.com/eclipse-tractusx/digital-product-pass) | 51 | 2025-09-18 | ❌ ninguno |
 | [duffelhq/duffel-api-python](https://github.com/duffelhq/duffel-api-python) | 20 | 2024-09-09 | 🥇 **[duffelhq/duffel-api-javascript](https://github.com/duffelhq/duffel-api-javascript)** — 61★, **MIT**, push **2026-12-31** |
@@ -11991,8 +11991,8 @@ de la población sellada**, y las conclusiones de abajo valen **para ese 35,6 %*
 | [`apache/ofbiz`](https://github.com/apache/ofbiz) | 805 | **2020-04-27** | Apache-2.0 | ✅ sí — 45 citas, hallado en la 165 |
 | [`google/transitfeed`](https://github.com/google/transitfeed) | 684 | 2022-09-28 | Apache-2.0 | ✅ sí |
 | [`amadeus4dev/amadeus-python`](https://github.com/amadeus4dev/amadeus-python) | 261 | 2025-03-11 | MIT | ✅ sí — **toda la línea de SDK de Amadeus está archivada** (`-node` 225★, `-java` 111★, `-open-api-specification` 43★, `amadeus-ruby` 16★), tal como midió la 163 |
-| [`DoubangoTelecom/tesseractMRZ`](https://github.com/DoubangoTelecom/tesseractMRZ) | 103 | 2020-01-05 | BSD-3-Clause | ✅ sí |
-| [`GongRzhe/TRAVEL-PLANNER-MCP-Server`](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | 97 | 2025-03-12 | MIT | ✅ sí |
+| [`DoubangoTelecom/tesseractMRZ`](https://github.com/DoubangoTelecom/tesseractMRZ) | 103 | 2020-01-05 | BSD-3-Clause | ✅ sí · 🔴 **ARCHIVADO** (`archived:true`, último push 2020-01-05, pasada 193) |
+| [`GongRzhe/TRAVEL-PLANNER-MCP-Server`](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | 97 | 2025-03-12 | MIT | ✅ sí · 🔴 **ARCHIVADO** (`archived:true`, último push 2025-03-12, pasada 193) |
 | [`eclipse-tractusx/digital-product-pass`](https://github.com/eclipse-tractusx/digital-product-pass) | 51 | 2025-09-18 | Apache-2.0 | ✅ sí |
 | 🔴 [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | 2 | 2025-12-23 | EUPL-1.2 (leída) | ❌ **NO — y se cita «en tres entregables»** |
 
@@ -12643,7 +12643,7 @@ aun así falló**, porque usó la `p` esperada como si fuera exacta. ⇒ `Patró
 | [akaniklaus/channelmanager](https://github.com/akaniklaus/channelmanager) | 116,1 |
 | [polachok/atpco-types](https://github.com/polachok/atpco-types) | 106,1 |
 | [mlfunston/node-red-contrib-iata-bcbp](https://github.com/mlfunston/node-red-contrib-iata-bcbp) | 96,8 |
-| [TLeconte/acarsserv](https://github.com/TLeconte/acarsserv) | 96,4 |
+| [TLeconte/acarsserv](https://github.com/TLeconte/acarsserv) | 96,4 · 🔴 **ARCHIVADO** (`archived:true`, último push 2018-12-19, pasada 193) |
 
 ### 🥇🥇 `FORMA_MALA` escondía TRES causas bajo una sola etiqueta
 
@@ -13630,7 +13630,7 @@ De los 23 renombrados confirmados por `191-P4`, los que afectan a la capa fundac
 | `netex-cen/netex` | [`transmodelecosystem/netex`](https://github.com/transmodelecosystem/netex) | 147 | GPL-3.0 | Estándar CEN de transporte público europeo. Push 2026-12-29, vivo |
 | `nabeelio/phpvms` | [`phpvms/phpvms`](https://github.com/phpvms/phpvms) | 205 | BSD-3-Clause | Plataforma de aerolínea virtual. Push **2027-01-02**, muy vivo |
 | `ropensci/citesdb` | [`ropensci-archive/citesdb`](https://github.com/ropensci-archive/citesdb) | 14 | NOASSERTION | 🔴 **ARCHIVADO** — push 2023-05-11, **43 meses**. Ver abajo |
-| `ibm/cap` | [`ibm-labs/cap`](https://github.com/ibm-labs/cap) | — | — | Common Alerting Protocol — alertas de emergencia |
+| `ibm/cap` | [`ibm-labs/cap`](https://github.com/ibm-labs/cap) | — | — | Common Alerting Protocol — alertas de emergencia · 🔴 **ARCHIVADO** (`archived:true`, último push 2019-04-29, pasada 193) |
 
 🔑 **`ropensci/citesdb` enseña algo que vale para toda la capa:** el renombrado **hacia una
 organización `*-archive`** es un **aviso de deprecación**, no un cambio de nombre. La firma de
@@ -13693,3 +13693,91 @@ La diferencia entre *«no encontré»* y *«no busqué»* queda, por una vez, me
 ⚠️ **Alcance declarado:** la nominación 4 pedía los **2.138** slugs del censo; el censo son hoy
 **2.485** (el denominador de la nominación ya había caducado, `Patrón 174`) y se barrió el
 subconjunto de **361**, el 14,5 %. **Un 0 aquí no refuta la nominación sobre el censo entero.**
+
+## 2027-01-02 — pasada 193: `archived` es un campo de PRIMERA PARTE, y el «0 de 1.444» de la 192 era del instrumento
+
+> **Serie de ruido #473.** Cota `193-P3` ✅ **ACIERTO, y al borde exacto de la pierna alta**
+> (**15**, pedía `[1,15]`: **un repositorio archivado más y salía REFUTADA**). Se declara el borde.
+> **Controles en la misma corrida** (`189-D1`): positivo `ropensci-archive/citesdb → archived:true`
+> (verificado **antes** de usarlo, `Patrón 488`), negativo `valhalla/valhalla → archived:false`.
+
+### La comparativa, que es el hallazgo
+
+`192-P5` barrió **1.444 sondas** (361 slugs × 4 grafías de *owner* de archivo) buscando deprecación y
+halló **0**, con controles sanos, y concluyó que *«el owner de archivo no es un canal de detección de
+deprecación en este vertical»*. **La conclusión era correcta sobre el canal medido y falsa sobre el
+fenómeno.**
+
+| Canal | Sondas | Hallazgos |
+|---|---|---|
+| *Owner* de archivo, 4 grafías (`192-P5`) | **1.444** | **0** |
+| **`.archived` de `search/repositories`** (esta pasada) | **300** | **15** |
+
+🔑 **El mismo fenómeno, una quinta parte de las sondas, y quince hallazgos contra cero. El cero de la
+192 medía el instrumento, no el mundo** — y el campo que lo resuelve **venía en la misma respuesta JSON
+que esta KB ya pedía para `pushed_at` y `stargazers_count`**, sin una llamada de más. ⇒ `Patrón 502`.
+
+**Tasa: 15 de 297 = 5,05 %.** Extrapolado a los **1.169** slugs de este fichero, **≈ 59 repositorios
+archivados**. ⚠️ **Alcance declarado: 300 de 1.169 (25,7 %)**; la extrapolación es aritmética, no
+medida.
+
+### Los quince, con fecha y concesión
+
+| Repo | Último push | Concesión (campo API) | Qué era |
+|---|---|---|---|
+| [`USDA/RIDB`](https://github.com/USDA/RIDB) | 2018-10-13 | — | API de reservas de recreación del Gobierno de EE.UU. |
+| [`TLeconte/acarsserv`](https://github.com/TLeconte/acarsserv) | 2018-12-19 | GPL-2.0 | Almacenamiento de mensajes ACARS |
+| [`IBM-Labs/cap`](https://github.com/IBM-Labs/cap) | 2019-04-29 | Apache-2.0 | Common Alerting Protocol |
+| [`Maluuba/frames`](https://github.com/Maluuba/frames) | 2019-09-04 | `NOASSERTION` | Corpus de diálogo de reserva de viaje |
+| [`DoubangoTelecom/tesseractMRZ`](https://github.com/DoubangoTelecom/tesseractMRZ) | 2020-01-05 | BSD-3-Clause | OCR de la zona legible de pasaportes |
+| [`CUTR-at-USF/GTFS-OSM-Sync`](https://github.com/CUTR-at-USF/GTFS-OSM-Sync) | 2023-08-06 | `NOASSERTION` | Sincroniza GTFS con OpenStreetMap |
+| [`IATA-Cargo/one-record-server-java`](https://github.com/IATA-Cargo/one-record-server-java) | 2024-05-17 | MIT | Servidor de referencia **IATA ONE Record** |
+| [`GongRzhe/TRAVEL-PLANNER-MCP-Server`](https://github.com/GongRzhe/TRAVEL-PLANNER-MCP-Server) | 2025-03-12 | MIT | Servidor MCP de planificación |
+| [`TransitApp/gtfs-fares-v2-validator`](https://github.com/TransitApp/gtfs-fares-v2-validator) | 2025-03-31 | MIT | Validador de GTFS-Fares v2 |
+| [`0xszilard/voyagio`](https://github.com/0xszilard/voyagio) | 2025-07-15 | `NOASSERTION` | Planificador |
+| [`TLeconte/acarsdec`](https://github.com/TLeconte/acarsdec) | 2025-07-31 | — | Decodificador ACARS |
+| [`TrueStarHQ/browser-extension`](https://github.com/TrueStarHQ/browser-extension) | 2025-09-03 | MIT | Detección de reseñas falsas de hotel |
+| [`Matdata-eu/raillML-to-ERA`](https://github.com/Matdata-eu/raillML-to-ERA) | 2026-03-06 | Apache-2.0 | railML 3 → registro de infraestructura ERA |
+| [`TransmodelEcosystem/NeTEx-Profile-EPIP`](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 2026-05-03 | — | Perfil europeo NeTEx |
+| [`SL-Mar/windmar-demo`](https://github.com/SL-Mar/windmar-demo) | 2026-07-10 | Apache-2.0 | Ruteo marítimo meteorológico |
+
+⚠️ **Tres de ellos se archivaron en 2026** — `raillML-to-ERA`, `NeTEx-Profile-EPIP` y `windmar-demo`:
+**no son fósiles, son abandonos recientes de piezas de estándar europeo** que este catálogo recomienda.
+
+### 🔑 Y la parte que reencuadra la cota: **once de los quince YA estaban marcados**
+
+Medido sobre este mismo fichero **antes** de escribir nada:
+
+| Medida | Valor |
+|---|---|
+| Los 15 tienen fila aquí | **15 de 15** |
+| **Ya decían «archivado/deprecado» en su propia fila** | **11** |
+| **Sin marcar, accionables** | **4** |
+| Filas totales de esos 15 repos | **20** |
+| Filas que citaban un repo archivado **sin decirlo** | **9** |
+
+**`IBM/cap` es el caso límite**: `repos/foundations.md:1770`, escrito por la **pasada 165**, ya dice
+*«🔄 hoy `IBM-Labs/cap` — 🔴 TAMBIÉN ARCHIVADO (2019-04-29, 21★)»*. **Esta pasada lo «descubrió» por la
+firma de renombrado** (`ls-remote` con HEAD `5f5f07c9b075` idéntico en los dos nombres, `raw` **200**,
+`search` **422**) **y lo que hizo fue re-descubrir lo que la 165 ya había escrito, 28 pasadas antes, en
+el fichero que estaba barriendo.**
+
+🔑 **Por eso la cota sigue siendo ACIERTO leída de cualquiera de las dos formas** — 15 hallados, o
+**4 nuevos**, ambos dentro de `[1,15]` — pero **el número honesto de descubrimientos es 4, no 15.**
+**Marcadas esta pasada: 9 filas** (las 4 nuevas más las filas duplicadas de repos ya marcados en otra
+fila). **Cero sustituciones: el marcador se APENDA a la última celda**, así que no puede corromper la
+fila (`192-D5`). Control de corrupción: `0` filas con el marcador duplicado.
+
+### Tres `ERR` que no eran ruido, sino tres estados distintos
+
+El barrido separó la **forma** de la respuesta antes de contarla (`188-D4`, `89-D8`), y los 3 `ERR`
+resultaron ser tres cosas diferentes:
+
+| Slug | `ls-remote` | `raw` | `search` | Lectura |
+|---|---|---|---|---|
+| `Gribadan/RentTools` | **vacío** | 404 | 422 | 🔴 **Desaparecido** |
+| `VIMS-Coder/Sootcase` | **vacío** | 404 | 422 | 🔴 **Desaparecido** |
+| `IBM/cap` | **`5f5f07c9b075`** | **200** | 422 | 🔄 **Renombrado** a `IBM-Labs/cap`, **y el sucesor archivado** |
+
+🔑 **Un `ERR` contado como error habría perdido el único renombrado del barrido.** La diferencia entre
+*«no existe»* y *«ya no se llama así»* **la dan tres canales, no uno.** ⇒ `Patrón 503`.

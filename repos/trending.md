@@ -13,6 +13,41 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 193: 🥇🥇🥇 **15 repositorios archivados donde la 192 halló 0 con 1.444 sondas — y 11 de los 15 ya estaban marcados en su propia fila**
+
+> **Serie de ruido #474.** Cota `193-P3` ✅ **ACIERTO en el borde exacto de la pierna alta** (**15 de
+> 297**, pedía `[1,15]`: **uno más y salía REFUTADA**). Controles sanos en la misma corrida.
+> 🔴 **Cero repos de infraestructura nuevos: cuarta pasada consecutiva a cero por el canal global.**
+> **Cero repositorios por el canal regional en las tres lenguas nuevas** (francés, chino, portugués),
+> igual que en inglés, alemán y japonés ⇒ **el canal regional queda cerrado como fuente de filas.**
+
+**La comparativa, que es el hallazgo:** `192-P5` barrió **1.444 sondas** de *owner* de archivo → **0**.
+Esta pasada consulta **`.archived`**, campo de **primera parte** que **ya venía en la misma respuesta
+JSON** que esta KB pedía para `pushed_at` → **15 de 297 (5,05 %)**, ≈ **59** extrapolado a los 1.169
+slugs del catálogo. ⇒ **El cero de la 192 era del instrumento.** `Patrón 502`.
+
+**Archivados en 2026 — abandonos recientes de piezas de estándar europeo que este catálogo recomienda:**
+
+| Repo | Archivado, último push | Concesión | Qué era |
+|------|-----------------|-------------------|---------|
+| [Matdata-eu/raillML-to-ERA](https://github.com/Matdata-eu/raillML-to-ERA) | 2026-03-06 | Apache-2.0 | railML 3 → registro de infraestructura de la ERA |
+| [TransmodelEcosystem/NeTEx-Profile-EPIP](https://github.com/TransmodelEcosystem/NeTEx-Profile-EPIP) | 2026-05-03 | — | Perfil europeo NeTEx (EPIP) |
+| [SL-Mar/windmar-demo](https://github.com/SL-Mar/windmar-demo) | 2026-07-10 | Apache-2.0 | Ruteo marítimo meteorológico |
+| [IATA-Cargo/one-record-server-java](https://github.com/IATA-Cargo/one-record-server-java) | 2024-05-17 | MIT | Servidor de referencia **IATA ONE Record** |
+| [TransitApp/gtfs-fares-v2-validator](https://github.com/TransitApp/gtfs-fares-v2-validator) | 2025-03-31 | MIT | Validador de GTFS-Fares v2 |
+
+(Los otros diez, con fecha y concesión, en `repos/foundations.md` de esta pasada.)
+
+🔑 **Y la parte que reencuadra la cifra: de los 15, ONCE ya decían «archivado» en su propia fila.**
+**Cuatro son nuevos.** **9 filas quedan marcadas esta pasada** (las nuevas más las filas duplicadas de
+repos ya marcados en otra fila), **apendando el marcador a la última celda: cero sustituciones, cero
+filas corrompidas** (`192-D5`). ⇒ **El número honesto de descubrimientos es 4, no 15**, y el veredicto
+de la cota **no cambia leído de ninguna de las dos formas.**
+
+**Tres `ERR` que eran tres estados distintos, no ruido:** `Gribadan/RentTools` y `VIMS-Coder/Sootcase`
+**desaparecidos** (`ls-remote` vacío + `raw` 404); **`IBM/cap` RENOMBRADO** a `IBM-Labs/cap`
+(`raw` 200 + `search` 422 + **HEAD idéntico**), **con el sucesor archivado**. `Patrón 503`.
+
 ## 2027-01-02 — pasada 192: 🥇🥇 **38.ª pasada del canal mandado regional, y por primera vez el cero va con un denominador: 4 consultas, 0 URLs de `github.com`, en inglés Y en idioma local**
 
 > **Serie de ruido #466.** Cota `192-P6` 🔴 **REFUTADA** (0 URLs de `github.com` en las cuatro

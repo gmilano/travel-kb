@@ -18996,7 +18996,7 @@ meteorológicos, cero operadores, cero registros regionales — frente al regist
 | --- | --- | --- | --- |
 | **`redemet`** — red de meteorología aeronáutica del DECEA (Brasil) | **27** | [josuehfa/pyredemet](https://github.com/josuehfa/pyredemet) (**MIT**) · [rodrigodsluz/redemet-api](https://github.com/rodrigodsluz/redemet-api) · [lucascantos/redemet-crawler](https://github.com/lucascantos/redemet-crawler) | 🥇 **la API JSON/REST de la agencia** |
 | **INMET** (Brasil) | 5 | [Quantilica/inmet-fetcher](https://github.com/Quantilica/inmet-fetcher) (**MIT**) | la API de la agencia |
-| **SMN** (Argentina) | 1 | [fedeclavero/smn-apis](https://github.com/fedeclavero/smn-apis) (**MIT**) | la API de la agencia |
+| **SMN** (Argentina) | 1 | [erwin-rs/smn-apis](https://github.com/erwin-rs/smn-apis) (🔄 antes `fedeclavero/smn-apis`, mismo HEAD `7ef64ab7d104`, pasada 193) (**MIT**) | la API de la agencia |
 
 🥇🥇 **La región SÍ construye lectores de meteorología aeronáutica —27 sólo alrededor de REDEMET— y los
 construye contra la proyección JSON de su propia agencia, exactamente igual que Norteamérica contra
@@ -37643,3 +37643,210 @@ regional, se lee como si fuera de esa región.** Queda marcada **[sin verificar]
   Art. 50 / EES / ETIAS sigue siendo **fuente secundaria**.
 - ⚠️ **Contradicción de fechas NO resuelta** (diciembre 2026 vs agosto 2027 para obligaciones
   distintas del Art. 50). **Se publica la contradicción, no una de las dos fechas.**
+
+## Market size — addendum de la pasada 193 (2027-01-02): North America deja de ser «cero informado» tras cuatro pasadas, y la cifra que lo rompe es otra vez de un vendedor de informes
+
+> **Serie de ruido #476.**
+
+| Región | Cifra hallada | Fuente | Veredicto |
+|---|---|---|---|
+| **North America** | **CAGR 23,2 % hasta 2029** | MarketsandMarkets, *AI in Tourism — North America* | ⚠️ **vendedor de informes**, y **sin valor absoluto**: sólo la tasa |
+| LATAM | **~USD 93,7 M (2024) → ~USD 372,6 M (2029)**, CAGR **25,9 %** | MarketsandMarkets, *AI in Tourism — Latin America* | ⚠️ **vendedor de informes**, año base **2024** |
+| EMEA | — | — | 🔴 **CERO INFORMADO** (buscado explícitamente, 5.ª pasada) |
+| APAC | — | — | 🔴 **CERO INFORMADO** (5.ª pasada) |
+
+🔑 **Lo nuevo:** North America llevaba **cuatro pasadas** como *cero informado* y esta vez aparece una
+cifra — **pero es del mismo vendedor que la de LATAM, y es sólo una tasa sin magnitud.** ⚖️ **Dos de
+cuatro regiones tienen cifra, las dos del mismo proveedor de informes, y ninguna tiene fuente primaria
+alcanzable desde este entorno.** No se promueve a dato: se registra con su etiqueta.
+
+⚠️ **Y se mantiene el aviso de la 192:** la cifra global de `worldmetrics.org` (USD 47,0 B para 2027)
+sigue **[sin verificar]** y **fuera de uso** — agregador sin fuente primaria.
+
+## Oportunidades por región
+
+> Medido el **2027-01-02**, pasada 193. 🥇 **Esta pasada cierra la nominación 1 de la 192: las cuatro
+> regiones corridas EN IDIOMA LOCAL**, no dos. Cota `193-P1` ✅ **ACIERTO** (**12 hechos nombrados y
+> fechados** adjudicados a mano, intervalo pedido `[4,20]`).
+> **Lenguas nuevas de esta pasada: francés (EMEA), chino (APAC), portugués (LATAM).**
+> ⚠️ **El español NO cuenta para la cota**: la 191 ya lo midió, así que por el sello es «lengua ya
+> probada». Lo que devolvió se publica abajo **marcado y fuera del recuento** — no se cuela en el
+> número para engordarlo.
+
+### North America
+
+- **Adopción que sigue sin convertir:** **41 % de ~2.100 viajeros norteamericanos** ya había usado IA
+  generativa para planificar en **marzo de 2024**, frente al **34 % en agosto de 2023** (Oliver Wyman);
+  **33 %** (TravelPulse) y **58 %** (Phocuswright) en las medidas más recientes. L.E.K. describe la
+  adopción de **IA específica de viaje** como **naciente**, dominada por herramientas generalistas.
+  🔑 **El embudo roto de las pasadas 190–192 sigue roto: reservas referidas por IA por debajo del
+  1–2 %** (Skift).
+- **Regulación — el cero se matiza, no se cierra:** no hay marco federal ni canadiense específico de IA
+  en viaje. Lo que sí está nombrado: el **NIST AI RMF**, **voluntario**; una **orientación de
+  aplicación** hacia la **discriminación en precios, asignación de asientos y priorización de
+  atención** (Skift, mayo 2026); y un empuje federal que, según AltexSoft, **podría unificar la
+  regulación en un estándar nacional** mientras **crecen los litigios de precios**. ⚠️ **Lo último es
+  una nota de una sola fuente secundaria: [sin verificar].**
+- **Movimientos nombrados:** **Hyatt** (búsqueda conversacional + app de marca en ChatGPT), **IHG**
+  (distribución agentic con **Meta**, sin conclusión), **Finnair** y **Frontier** en aerolíneas,
+  **IDeaS** en revenue management hotelero.
+- **Oportunidad para el estudio:** la brecha *adopción 33–58 % / conversión < 2 %* **sigue siendo un
+  encargo de atribución y de último tramo de reserva.** Y lo que añade esta pasada: **la orientación de
+  aplicación apunta a precios y asientos**, así que **un encargo de explicabilidad de pricing es
+  defendible ante un regulador que ya dijo dónde va a mirar.**
+
+### EMEA
+
+🥇 **La región donde el idioma local cambió el dato, y el hallazgo es una CONTRADICCIÓN RESUELTA.**
+
+- 🔑 **La contradicción de fechas que la 192 publicó sin resolver, QUEDA RESUELTA, y no era un error de
+  nadie: el Reglamento de IA se aplica POR ETAPAS.** Lo que el **francés** devolvió y el inglés no:
+  1. **El Senado francés** (`senat.fr`): *«todas las reglas entran en aplicación a más tardar el
+     **2 de agosto de 2027**»*.
+  2. **`vie-publique.fr`**: el aplazamiento queda en **2 de diciembre de 2027** para los sistemas de IA
+     **fuera de productos regulados** y **2 de agosto de 2028** para los de **alto riesgo integrados en
+     productos regulados**.
+  3. **Un «omnibus digital»** en trámite en el **Consejo de la UE** para simplificar la aplicación —
+     **que es exactamente lo que explica que circulen fechas distintas.**
+  4. **El artículo 4 (alfabetización en IA) es aplicable desde el 2 de febrero de 2025** — **ya en
+     vigor**, y es el único que obliga hoy a una agencia o un hotel.
+  ⇒ **Art. 50 (transparencia) desde 2026-08-02; alto riesgo 2027-08-02; resto 2027-12-02; integrados en
+  producto regulado 2028-08-02.** **Cuatro fechas, cuatro clases de obligación, ninguna en conflicto.**
+- **Sanciones:** hasta **35 M€ o el 7 % del volumen de negocio mundial** (explicación sectorial de WTM;
+  ⚠️ blog de feria, **[sin verificar]** contra el texto oficial, que **sigue inalcanzable desde este
+  entorno**).
+- **Adopción:** **50 % de los viajeros EMEA** han usado IA para planificar, frente al **41 %** del año
+  anterior (Marriott Bonvoy). En Francia, un estudio de **OPCO Mobilités sobre 2025** describe usos que
+  se difunden rápido con **madurez muy heterogénea**, y **TourMaG (febrero de 2026)** registra un alza
+  clara de perfiles pioneros. La **CCI Paris Île-de-France** publicó en **enero de 2026** una síntesis
+  de recomendaciones que pide *«gestión ética, sostenible y regulada de la IA en el turismo»*.
+- **Jurídico sectorial, nombrado:** un taller jurídico francés para profesionales del turismo sitúa los
+  tres frentes en **derecho social, protección de datos y responsabilidad** — **no en el Reglamento de
+  IA**, que es donde mira todo el sector.
+- **Movimientos nombrados:** **Accor** con revenue management por IA en toda su cartera; presión de
+  **Google AI Overviews** sobre las OTA; y el riesgo, nombrado por Skift, de que **los hoteles
+  independientes europeos queden invisibles** en las respuestas de los agentes.
+- **Oportunidad para el estudio:** **EMEA sigue siendo la única región con fecha exigible**, y ahora con
+  **cuatro fechas y cuatro clases**. 🔑 **El encargo ya no es «cumplir el Art. 50»: es clasificar cada
+  sistema del cliente en su clase de obligación y ponerle la fecha que le toca.** Y el canal francés
+  dice que **los abogados del sector están avisando de otra cosa** (datos y responsabilidad), lo que
+  **abre un segundo frente que el inglés no muestra.**
+
+### APAC
+
+🥇 **El inglés afirmó que no existe regulación APAC concreta. El chino devolvió un ministerio, un
+programa fechado y un censo.** (La 192 vio lo mismo en japonés con Filipinas; **se reproduce en una
+segunda lengua** y deja de ser anécdota.)
+
+- **Lo que devolvió el chino y el inglés no:**
+  1. **Octubre de 2026: el 文化和旅游部 (Ministerio de Cultura y Turismo) publica la lista de pilotos
+     «IA + cultura y turismo»** — **14 pilotos** en **seis direcciones** (creación artística, servicio
+     cultural público, conservación del patrimonio, entre otras). **El compromiso público fechado más
+     concreto de la región.**
+  2. **Pekín publica un plan de acción a tres años** con **cinco clases de escenario**: servicio
+     público, creación artística, mejora industrial, promoción global y **gobernanza de mercado**.
+  3. **Más de 1.100 servicios de IA generativa** han completado el **备案 (registro obligatorio)** a
+     escala nacional. **Es la única cifra de cumplimiento regulatorio real que esta KB tiene en
+     cualquier región.**
+  4. **El libro blanco de la 智慧旅游分会 de la Asociación China de Turismo** sostiene que **el
+     «智能体» (agente) es la forma principal en que aterrizan los grandes modelos**, y nombra dos
+     barreras: **«重建设、轻运营»** (mucha construcción, poca operación) y **«重生成、轻校验»**
+     (mucha generación, poca verificación). 🔑 **La segunda es exactamente el problema de verificación
+     que esta KB lleva 193 pasadas midiendo en sus propias tablas.**
+  5. **La administración usa IA para cribar quejas y reseñas** y **generar indicios de infracción** en
+     la inspección de mercado — **el regulador como usuario de IA, no sólo como autor de normas.**
+- **Adopción (canal inglés, consistente):** **64 % de los viajeros APAC** usan IA al planificar o
+  durante el viaje (Skift/Booking.com); **79 % de los profesionales** ya la usan y **97 %** prevé
+  hacerlo (Expedia Group, 2026); APAC es la región con **mayor disposición** a integrar IA
+  (Booking.com). ⚠️ **Y el matiz de dentsu** (Australia, China, India, Malasia, Vietnam): se usa
+  **para validar elecciones ya hechas, no para descubrir** — **lo que vuelve a explicar el embudo.**
+- **Movimientos nombrados:** **Trip.com** como la plataforma más avanzada en experimentación;
+  **Fliggy** publicó una **skill «flyai»** para empotrar reserva en agentes de terceros (véase el aviso
+  de renombrado más abajo); superapps capitalizando frecuencia de uso; **HBX Group** como coordinador
+  regional.
+- **Oportunidad para el estudio:** 🔑 **El plan de Pekín incluye «gobernanza de mercado» como escenario
+  de IA y el regulador ya criba con IA. Eso convierte el cumplimiento en un producto, no en un coste**,
+  y el libro blanco **nombra la verificación como la barrera**. **Un encargo de capa de verificación
+  sobre salida de agente tiene, en APAC, un comprador nombrado.**
+
+### LATAM
+
+- **Lo que devolvió el PORTUGUÉS y no el inglés** (lengua nueva, cuenta para la cota):
+  1. **Panrotas, 23 de diciembre de 2026**: el compendio del **Travel Tech Hub** proyecta para 2027 el
+     paso de la IA **de automatizar tareas a funciones estratégicas** en ventas, atención y gestión.
+  2. **`Loupit`** — actor brasileño nombrado, ya operando **comparación de tarifas y verificación de
+     conformidad con la política de viaje corporativa**.
+  3. **Phocuswright: ~32 % de las empresas del sector todavía NO usan IA** en sus operaciones.
+     **Es el único dato de NO-adopción que esta KB tiene en cualquier región.**
+  4. **SAP Concur: 94 % de los viajeros corporativos brasileños** ya usan herramientas corporativas de
+     reserva.
+  5. **Visit Travel Show 2026**: el panel sectorial concluye que los efectos fuertes **tardarán años** y
+     recomienda a los agentes **especializarse en nichos**.
+  6. 🔴 **Y una ausencia, confirmada EN LA LENGUA LOCAL:** no aparece marco regulatorio brasileño de IA
+     **específico de turismo**. **Una ausencia confirmada en portugués vale más que la misma ausencia en
+     inglés**, y es lo que permite escribirla como cero informado en vez de como hueco de método.
+- **Lo que devolvió el ESPAÑOL** ⚠️ **(lengua ya probada por la 191: FUERA del recuento de `193-P1`,
+  se publica porque es nuevo para esta KB, no porque puntúe):**
+  - 🥇 **Universidad de los Andes + Fundación Konrad Adenauer, agosto de 2026**: la base *Sistemas de
+    Algoritmos Públicos* registra **716 instrumentos regulatorios de IA en 23 países y territorios** de
+    América Latina y el Caribe; **cinco países concentran ~85 %**, con **Brasil (212)** y **México
+    (126)** a la cabeza. 🔑 **El inglés había respondido textualmente que no encontraba reglas de IA
+    específicas de la región.**
+  - **Brasil: el `PL 2338/2023`** es el eje del debate (⚠️ **estado de tramitación no confirmado**;
+    no se afirma que esté aprobado).
+  - **México: 80 % de las empresas de turismo** ya usarían IA para la experiencia del turista
+    (Monitor Mercantil) — ⚠️ **sin fecha ni metodología declarada: [sin verificar]**.
+  - **ONU Turismo (Natalia Bayona): la IA aportaría el 5 % del PIB regional para 2030** — ⚠️ **columna
+    de opinión, [sin verificar]**, no se usa.
+- **Movimientos nombrados:** **Perú** presenta lo que describe como el **primer asistente oficial de
+  viaje conversacional de Sudamérica** integrado en su plataforma nacional de turismo; **Chile** con
+  app asistida por IA; **Rappi** con apuesta de viaje, fidelidad y personalización.
+- **Oportunidad para el estudio:** el tapón regional **sigue siendo pago y fraude**, y esta pasada lo
+  acompaña de un dato nuevo: **32 % de empresas sin IA** y **716 instrumentos regulatorios** en la
+  región. 🔑 **La oportunidad no es el planificador: es la capa de conformidad multi-jurisdicción para
+  un vertical que todavía tiene a un tercio del sector sin empezar.**
+
+## Pasada 193 (2027-01-02) — lectura entre regiones
+
+1. 🥇🥇🥇 **El idioma de la consulta queda medido en las CUATRO regiones, y el sesgo no era parejo.**
+   La 191 lo midió en LATAM (español), la 192 en EMEA (alemán) y APAC (japonés), y la 193 cierra con
+   **francés, chino y portugués**: **12 hechos nombrados y fechados** que el inglés no devolvió.
+   🔑 **Pero lo importante es DÓNDE pesa:** en **EMEA** el idioma local **resolvió una contradicción**
+   que dos pasadas publicaron sin resolver; en **APAC** devolvió **un ministerio y un censo de 1.100
+   registros** donde el inglés afirmó que no había nada; en **LATAM** devolvió sobre todo
+   **actores y cifras de adopción**, y **confirmó una ausencia regulatoria en la lengua local**.
+   ⇒ **El canal monolingüe no sesga «menos información»: sesga hacia «no hay regulación», que es la
+   conclusión más cara de equivocar para un estudio.**
+2. ⚖️ **La asimetría regulatoria se invierte parcialmente.** EMEA sigue teniendo **cuatro fechas
+   exigibles**; pero **APAC pasa de «una norma nacional concreta» (Filipinas, 192) a un ministerio con
+   programa fechado, un plan municipal a tres años y 1.100 registros**. **North America matiza su cero**
+   (orientación de aplicación nombrada, marco no). **LATAM pasa de cero a 716 instrumentos
+   registrados** — aunque **ninguno específico de turismo**. 🔑 **Ninguna región está ya en cero
+   absoluto, y eso sólo se ve preguntando en la lengua de cada una.**
+3. **El embudo roto se confirma por cuarta pasada y ahora tiene su contra-dato:** adopción del
+   **33–79 %** frente a reservas referidas por IA **< 1–2 %**; y **dentsu** explica el mecanismo en
+   APAC — **la IA se usa para VALIDAR lo ya elegido, no para descubrir.** ⇒ **Si el uso dominante es
+   validación, la conversión baja no es un fallo del producto: es el uso real.** **Es la primera
+   explicación causal que esta KB tiene del embudo, y llegó por una encuesta regional, no global.**
+4. **Una cifra de NO-adopción, por primera vez:** **32 % de las empresas del sector en Brasil todavía no
+   usan IA** (Phocuswright, vía portugués). **Todas las cifras que esta KB acumuló en 193 pasadas eran
+   de adopción.** 🔑 **El denominador del mercado de un estudio es el 32 %, no el 68 %.**
+5. 🔴 **Y la advertencia de catálogo que cruza con la inteligencia:** el canal mandado global volvió a
+   servir **`github.com/yealexchen/flyai`** como resultado vivo, y **Fliggy aparece en el canal inglés
+   de APAC anunciando su skill «flyai»**. **GitHub ya redirige ese slug a `alibaba-flyai/flyai`.**
+   ⇒ **El buscador y la nota de prensa coinciden en el nombre viejo**, y **esta KB lo cita 152 veces en
+   prosa** (`193-P4`). `Patrón 497` **re-confirmado en vivo, un mes después de escribirse.**
+
+### 🔧 Higiene de esta pasada
+
+- **Vocabulario de región cerrado**, respetado: `North America | EMEA | APAC | LATAM`. **Cuatro `###`,
+  sin `### Global`** (`grep -c '^### Global' intel/market.md` → `0`, y ese comando **sale con código 1
+  al contar 0**, `89-D1`).
+- **Toda cifra con su fuente**; lo que sólo aparece en agregador, blog de feria o columna de opinión va
+  **[sin verificar]** y **no se usa** (se marcaron cuatro esta pasada).
+- 🔴 **Límite de entorno sin cambios:** dominios oficiales de la UE **inalcanzables**; las cuatro fechas
+  del Reglamento de IA vienen de **`senat.fr` y `vie-publique.fr`**, que son **fuentes oficiales
+  francesas** — **mejor que un blog de feria, y aun así secundarias respecto del texto del Reglamento.**
+- ⚠️ **Los hechos en idioma local se adjudicaron A MANO** (`190-P1`), exigiendo **nombre propio Y
+  fecha**. Con un criterio laxo el recuento habría sido **~17**; con el estricto, **12**. **Se puntúa el
+  estricto.**

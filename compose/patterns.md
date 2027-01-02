@@ -26022,3 +26022,122 @@ en recomendadores de OTA**. Piezas: el propio orquestador emite la etiqueta por 
 `gflohr/e-invoice-eu` (**WTFPL**, permisiva) cubre la factura electrónica UE del lado documental;
 `oracle/hospitality-api-docs` (**UPL**, permisiva, confirmada esta pasada) da el contrato de API de
 hospitality sin fricción de licencia.
+
+## 2027-01-02 — pasada 193: patrones 502–507
+
+> **Serie de ruido #478.** Secuencia GLOBAL continuada desde **501** (no es por pasada).
+
+### Patrón 502 — La deprecación se pregunta al campo `archived`, no se infiere del *owner*
+
+**Medido (`192-P5` contra `193-P3`):** **1.444 sondas** de *owner* de archivo → **0 hallazgos**;
+**300 consultas** a `.archived` → **15**. El campo **ya venía** en la respuesta que esta KB pedía para
+`pushed_at` y `stargazers_count`: **cero llamadas de más.**
+
+```bash
+# el canal, con control positivo y negativo EN LA MISMA CORRIDA (189-D1)
+gh api -X GET search/repositories -f q="repo:ropensci-archive/citesdb" --jq '.items[0].archived'  # true
+gh api -X GET search/repositories -f q="repo:valhalla/valhalla"        --jq '.items[0].archived'  # false
+# y los tres campos en UNA llamada:
+gh api -X GET search/repositories -f q="repo:$SLUG" \
+  --jq '.items[0] | [.full_name,.archived,.pushed_at,.license.spdx_id // "-"] | @tsv' </dev/null
+```
+
+🔴 **`gh api repos/{slug}` es 403 en este entorno** (*«sessions are bound to their configured
+repositories»*), así que `search/repositories` es el único canal — **y su cuota es 30/min**: presupueste
+`N/30` minutos y **mida la cuota antes de prometer N** (`gh api rate_limit --jq '.resources.search'`).
+**`repo:A repo:B` NO agrupa** (`total_count` = 1) y **`OR` sobre cualificadores es HTTP 422**.
+
+**Regla:** *un cero sobre un canal indirecto no es un cero sobre el fenómeno.* Antes de publicar
+«no es un canal de detección», **pregúntese si existe un campo de primera parte que lo diga.**
+
+### Patrón 503 — Un error del API no es ruido: sus formas se separan con tres canales
+
+**Medido:** 3 `ERR` de 300. Contados como error, se pierde el único renombrado del barrido.
+
+| `ls-remote` | `raw` | `search` | Lectura |
+|---|---|---|---|
+| vacío | 404 | 422 | **Desaparecido** (borrado o privado) |
+| **hash** | **200** | 422 | **Renombrado** — `search` no sigue el renombrado, `raw` sí |
+| hash | 200 | 200 | Vivo y con el nombre correcto |
+
+```bash
+lsr=$(git ls-remote https://github.com/$S HEAD | awk '{print substr($1,1,12)}')
+raw=$(curl -s -o /dev/null -w '%{http_code}' https://raw.githubusercontent.com/$S/HEAD/README.md)
+sea=$(gh api -X GET search/repositories -f q="repo:$S" --jq '.total_count' 2>/dev/null || echo 422)
+# confirmacion de renombrado: MISMO HEAD en los dos nombres
+[ "$(git ls-remote https://github.com/$VIEJO HEAD|cut -c1-12)" = "$(git ls-remote https://github.com/$NUEVO HEAD|cut -c1-12)" ]
+```
+
+**Y la forma se comprueba ANTES de contar** (`188-D4`, `89-D8`): `total_count // "ERR"` con `jq`, nunca
+`grep` sobre el JSON.
+
+### Patrón 504 — Ausencia de FICHERO y negativa de CONCESIÓN son categorías opuestas, no la misma
+
+**Medido (`193-P2`):** de una unión de **156**, **72 `NO CONCEDE`**, **79 `SIN DATO` (50,6 %)**,
+**5 `CONCEDE`**. La 192 lo estimó en 37,2 %; **con regla explícita es mayor.**
+
+**Tres categorías, y la regla escrita ANTES de aplicarla** (`compose/code/p193-concesion/REGLA.md`):
+
+- **`NO CONCEDE`** ⇐ hay **declaración localizable**: cuerpo propietario, badge `License: Proprietary`,
+  o cláusula en la prosa del repositorio.
+- **`SIN DATO`** ⇐ la única evidencia es **ausencia de fichero** (`192-D2`: una ausencia no es un valor)
+  o un **no-dato** del API (`191-P1`; y el campo `license` es **afirmación de tercero**).
+- **`CONCEDE`** ⇐ el fichero **existe bajo otra grafía** (`89-D9`).
+
+🔑 **Para un estudio son respuestas opuestas: `SIN DATO` se resuelve preguntando; `NO CONCEDE` cierra la
+puerta.** Tenerlas en el mismo cajón **convierte 79 oportunidades en 79 descartes.**
+
+### Patrón 505 — Antes de declarar un hallazgo, `grep` la propia KB
+
+**Medido (`193-D3`), tres veces en una sola pasada:** `curl -sI` → ya era **`139-P7`** + **`Patrón 305`**
+(**54 pasadas**); 11 de 15 archivados **ya marcados en su fila**; `IBM/cap → IBM-Labs/cap` **ya escrito
+por la pasada 165** (**28 pasadas**), *en el fichero que se estaba barriendo*.
+
+```bash
+# paso OBLIGATORIO antes de escribir un hallazgo en el sobre o en el contenido:
+grep -rn "<el slug, el comando o el termino del hallazgo>" --include='*.md' --include='*.sh' --include='*.py' .
+grep -rhoE '^#+ *Patrón [0-9]+.*<tema>' --include='*.md' .     # ¿ya es patrón cerrado?
+```
+
+🔑 **Ningún control cazó los tres: salieron de mirar el árbol DESPUÉS de medir.** Un control sólo prueba
+que el instrumento funciona; **no prueba que la pregunta sea nueva.** **Y el coste es acumulativo: tres
+pasadas (139, 192, 193) escribieron tres valores distintos del mismo canal mientras la respuesta cerrada
+estaba en `compose/patterns.md:18092`.**
+
+### Patrón 506 — Una cota de recuento declara su distribución por miembro antes de sellarse
+
+**Medido (`193-P4`/`193-D6`):** **244** menciones, de las que **152 (62,3 %) son un solo slug**
+(`yealexchen/flyai`, objeto de varias pasadas de investigación). **Con el dominante: REFUTADA.
+Sin él: 92, ACIERTO.**
+
+```python
+import collections
+c = collections.Counter(x['viejo'] for x in hallazgos)
+dom, n = c.most_common(1)[0]
+if n / len(hallazgos) > 0.5:
+    raise SystemExit(f"NO SELLAR sobre el total: '{dom}' aporta {n}/{len(hallazgos)}")
+```
+
+**Regla:** si un miembro puede aportar **> 50 %**, la cota se sella **por miembro** o **con el dominante
+excluido y declarado**. Y cuando ya está sellada sobre el total, **se puntúa el total** — no se elige la
+lectura que gana (`89-D5`, `192-P3`). **Es `89-P1` de `retail` en otra forma: un recuento que concentra
+en un miembro no mide lo que su enunciado dice.**
+
+### Patrón 507 — Un renombrado se propaga a las TABLAS; a la prosa fechada se le pone ALIAS, no sustitución
+
+**Medido (`193-P4`):** las **244** menciones en prosa viven en **secciones fechadas append-only** que
+**narran el propio hallazgo del renombrado**. Sustituirlas **borra el registro** — `192-D5` ya corrompió
+**10 filas de mapa** haciendo exactamente eso en tablas, y en prosa el daño es mayor porque **el texto
+explica por qué el nombre cambió.**
+
+**Receta:**
+
+1. **Tablas de catálogo** → sustituir, con la guarda de `Patrón 496` (no tocar la fila cuyo **sujeto** es
+   el renombre) y **frontera derecha** `(?![A-Za-z0-9._-])` (`flyai` ≠ `flyai-skill`, `192-D7`).
+2. **Prosa fechada y los dos `trending.md`** → **NO tocar**. Publicar una **tabla de alias canónicos**
+   (`viejo → nuevo`, con el recuento de menciones) y **citarla en el punto de uso**.
+3. **Medir las dos poblaciones por separado** y publicar ambas: esta pasada, **6 filas de catálogo**
+   (1 real tras adjudicar a mano) frente a **244 de prosa**.
+
+🔑 **«Propagar» no es una operación única: en una tabla es una corrección y en un registro fechado es una
+falsificación.**

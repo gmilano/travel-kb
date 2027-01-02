@@ -14,6 +14,41 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 193: 🥇🥇 **Cinco agentes y librerías que esta KB tenía como «sin concesión» SÍ conceden — y dos están en `LICENSE` a secas**
+
+> **Serie de ruido #472.** Cota `193-P6` ✅ **ACIERTO en el borde exacto de la pierna baja** (**5 de 84**,
+> pedía `[5,40]`). Cota `193-P2` ✅ **ACIERTO** (**72**, pedía `[60,85]`).
+> 🔴 **Cero agentes nuevos esta semana por el canal mandado: CUARTA pasada consecutiva.** Los 5
+> candidatos devueltos ya estaban en el censo (comprobado con `-i`, `188-D5`).
+> Esta sección es el **registro fechado** de lo que cambió de estado, no un catálogo nuevo.
+
+**Lo que cambió de estado** (barrido de **20 grafías × 2 ramas**, concesión **leída del cuerpo**, toda
+sonda repetida antes de escribirse, `187-D3`):
+
+| Repo | Antes en esta KB | Ahora, verificado | ★ |
+|---|---|---|---|
+| [`supercoderz/pyflightdata`](https://github.com/supercoderz/pyflightdata) | sin fichero de concesión | **MIT** en **`LICENCE.txt`** 🇬🇧 | 85 |
+| [`Quittio/quittio`](https://github.com/Quittio/quittio) | sin fichero de concesión | **MIT** en **`LICENSE`** | 53 |
+| [`Esri/nautical-chart-symbols`](https://github.com/Esri/nautical-chart-symbols) | sin fichero de concesión | **Apache-2.0** en **`license.txt`** | 22 |
+| [`wcampbell0x2a/asterix-rs`](https://github.com/wcampbell0x2a/asterix-rs) | sin fichero de concesión | **MIT sin línea de título**, en `LICENSE-MIT` | 15 |
+| [`y8y-hq/llms-txt-for-hotels`](https://github.com/y8y-hq/llms-txt-for-hotels) | sin fichero de concesión | **CC0-1.0** en **`LICENSE`** | 0 |
+
+🔑 **Dos de las cinco estaban en la grafía por defecto.** `Quittio/quittio` — **53★, empujado el
+2026-12-24** — llevaba catalogado como repositorio sin concesión con un **MIT en `LICENSE`**.
+**No es un problema de grafías exóticas: es que no se miró.**
+
+🔴 **El campo `license` del API discrepó en 2 de 5, las dos OCULTANDO una concesión permisiva real**
+(`NOASSERTION` sobre un MIT y sobre un CC0). **En `retail` el sesgo del mismo campo fue el contrario.**
+⇒ **no tiene sesgo estable y no es una fuente.**
+
+🔄 **Renombrado confirmado esta pasada:** **`IBM/cap` → `IBM-Labs/cap`** (HEAD `5f5f07c9b075` idéntico,
+`raw` 200, `search` 422) **y el sucesor está ARCHIVADO desde 2019-04-29**. ⚠️ **Y ya lo había escrito la
+pasada 165 en `repos/foundations.md:1770`: esto es una CONFIRMACIÓN, no un descubrimiento** (`193-D3`).
+
+⚠️ **`yealexchen/flyai` vuelve a aparecer como resultado vivo** en el canal mandado global **y Fliggy lo
+nombra en su propia comunicación** — GitHub redirige ese slug a **`alibaba-flyai/flyai`** desde la 192.
+**`Patrón 497` re-confirmado en vivo.** **Esta KB lo cita 152 veces en prosa** (`193-P4`).
+
 ## 2027-01-02 — pasada 192: 🥇🥇 **Los 22 renombrados de la 191 quedan APLICADOS en 65 filas de catálogo — y el buscador web sigue sirviendo el nombre que GitHub ya retiró**
 
 > **Serie de ruido #464.** Cota `192-P4` ✅ **ACIERTO** (1 grupo huérfano a mano, pedía ≤ 2).

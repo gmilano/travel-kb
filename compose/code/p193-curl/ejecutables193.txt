@@ -1,0 +1,64 @@
+compose/pasada100_rstrip.py:16:🔴 `curl -sI` es 403 en este entorno (vigesimosegunda pasada): se usa
+compose/pasada108_lector_concesion.py:9: `retail` `curl -sI` es 403 en este entorno: se usa `-o /dev/null -w '%{http_code}'`.
+compose/pasada98_lector_mapa.py:69:    """🔴 `curl -sI` es 403 desde hace 18 pasadas: se usa `-o -` con `-w`."""
+compose/pasada115_lector_concesion.py:8:🔴 curl -sI es 403 en este entorno (16.o pase): -s -o /dev/null -w '%{http_code}'.
+compose/pasada114_lector_concesion.py:10:🔴 `curl -sI` es 403 en este entorno: -s -o /dev/null -w '%{http_code}'.
+compose/pasada121_resondeo.py:9: - `curl -s -o /dev/null -w '%{http_code}'` para el codigo, NUNCA `curl -sI`
+compose/pasada118_p2_titular.py:13:`curl -sI` es 403 en este entorno (16 pasadas medido en retail): se usa
+compose/pasada98_insercion_eof.py:111:🔴 **NO FUNCIONA:** `curl -sI` (**403, vigésima pasada**) · `gh api repos/{slug}` y `.../contents/...` (**403**
+compose/pasada98_insercion_eof.py:326:🔴 **NO FUNCIONA:** `curl -sI` (**403, vigésima pasada**) · `gh api repos/{slug}` y `.../contents/` (**403**
+compose/pasada96_censo_adopcion.py:73:    """🔴 `curl -sI` es 403 (17a pasada). Se usa -o - con -w. Y `--max-filesize`
+compose/pasada84_lector_concesion.py:62:    """devuelve (codigo, cuerpo). `curl -sI` es 403 en esta flota (16 pasadas):
+compose/pasada107_dos_ficheros.py:11:🔴 `retail` 16 pasadas: `curl -sI` es 403 en este entorno. Se usa `-o /dev/null -w '%{http_code}'`
+compose/pasada112_concesiones.py:9:🔴 `curl -sI` es 403 en este entorno desde hace 20 pasadas: se usa -s -o /dev/null -w '%{http_code}'.
+compose/pasada126_cuerpos.sh:9:# curl -sI es 403 en este entorno (16.ª pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/code/p164-candidatos/verifica164.sh:3:# y CONCESION LEIDA DEL FICHERO (raw). Nunca usa curl -sI: 164-D0.
+compose/code/p82-intermediario/audit.sh:157:echo "== G8. Toda URL de GitHub NUEVA esta VIVA (git ls-remote, nunca curl -sI) =="
+compose/code/p143-caducidad/sonda143.sh:4:# NUNCA con `curl -sI` -- `143-P6` mide por que, con los dos comandos uno al lado del otro.
+compose/code/p143-caducidad/sonda143.sh:28:echo "--- \`curl -sI\` (el que manda el prompt) -- PRIMERA LINEA ---"
+compose/code/p143-caducidad/sonda143.sh:29:si_out=$(curl -sI --max-time 25 "$URL404" 2>&1 | head -1)
+compose/code/p143-caducidad/sonda143.sh:31:echo "--- \`curl -sI\` codigo que reporta curl mismo ---"
+compose/code/p143-caducidad/sonda143.sh:32:si_code=$(curl -sI -o /dev/null -w '%{http_code}' --max-time 25 "$URL404" 2>&1)
+compose/code/p143-caducidad/yapublicado143.sh:16:mide "C5 primera linea de curl -sI = respuesta del PROXY"    'Connection Established|CONNECT|proxy'
+compose/code/p167-canal/lee_concesion167.sh:4:# (retail 89-D9: LICENCE britanico y COPYING@master). curl -sI es 403 aqui: se usa -o /dev/null -w.
+compose/code/p181-concesion/barre181.sh:5:# Patron 305: curl -s -o FICHERO -w '%{http_code}', NUNCA curl -sI (devuelve el 200 del proxy).
+compose/code/p142-reuse/sonda142.sh:4:# El codigo real se lee con `curl -s -o /dev/null -w '%{http_code}'`, NUNCA con `curl -sI`
+compose/code/p142-reuse/sonda142.sh:5:# (medido hoy: `curl -sI` devuelve 200 sobre un 404).
+compose/code/p169-cabecera/sonda169.sh:3:# curl -sI es 403 en este entorno (17 pasadas): se usa -o ... -w '%{http_code}'.
+compose/code/p165-canal/lee_concesion165.sh:2:# Lee la concesion DEL FICHERO. No usa curl -sI (164-D0: devuelve el 200 del CONNECT del proxy).
+compose/code/p186-canal/sonda_concesion186.sh:3:# curl -sI es 403 en esta sesion (18.a pasada) => se usa -s -o fichero -w '%{http_code}'.
+compose/code/p155-caja-y-cabecera/empaque155.sh:4:# `curl -sI` da 403 en este entorno (`Patron 305`): se usa -o/-w. RED: 19 x 6 = 114 sondas.
+compose/code/p141-contradiccion/sonda141.sh:4:# `curl -sI` NO se usa: devuelve 200 para toda URL (medido 3 pasadas seguidas).
+compose/code/p172-spdx/sonda_lic172.sh:3:# Channel: raw.githubusercontent (200 in this environment). curl -sI is 403 here -> never used.
+compose/code/p140-formas/sonda_concesion.sh:4:# 🔴 `curl -sI` NO se usa: `139-P7` midio que su primera linea es la del CONNECT del proxy.
+compose/code/p166-candidatos/lee_concesion166.sh:3:# `curl -sI` es 403 en este entorno (17.a pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/code/p176-poblacion/sonda_concesion.sh:4:# curl -sI es 403 en este entorno (17.a pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/code/p191-urls/verifica191.sh:3:# 191-D2: `curl -sI` aqui devuelve 200 para un 404 (linea CONNECT del proxy) =>
+compose/code/p145-denominador/sonda145.sh:5:# `Patron 305`: `curl -sI` detras de este proxy devuelve la respuesta CONNECT del tunel.
+compose/code/p178-concesion/sonda178.sh:5:# `curl -sI` es 403 en este entorno (16 pasadas): se usa -o /dev/null -w '%{http_code}'.
+compose/code/p146-tasas/sonda146.sh:5:# `Patron 305`: NUNCA `curl -sI` detras de este proxy; se pide %{http_code}.
+compose/code/p147-lusofona/quinto147.sh:3:# Grafias SELLADAS, 9 por repo. Patron 305: %{http_code}, nunca `curl -sI`.
+compose/code/p147-lusofona/sonda147.sh:5:# Patron 305: NUNCA `curl -sI` detras de este proxy. Se pide %{http_code}.
+compose/code/p168-cabecera/lee_cabecera168.sh:5:# evidencia de ausencia). curl -sI es 403 aqui: se usa -o fichero -w '%{http_code}'.
+compose/code/p159-huella/mide_huella.sh:6:#   - `curl -sI` es 403 desde hace 17 pasadas  => `-s -o /dev/null -w '%{http_code}'`
+compose/pasada96_lector_concesion.py:49:es 403 ("sessions are bound to their configured repositories"). 🔴 `curl -sI` es
+compose/pasada119_resondeo.py:10:`curl -sI` es 403 en este entorno (17.a pasada): se usa -o /dev/null -w '%{http_code}'
+compose/pasada95_lector_concesion.py:17:`pushed_at`. `curl -sI` es 403 desde hace 16 pasadas: se usa -o/-w.
+compose/pasada99_insercion_eof2.py:36:   🔴 `curl -sI` es 403 en este entorno (21 pasadas). Y NUNCA `r.stdout` de texto:
+compose/pasada95_canal_espejo.py:108:    """`curl -sI` es 403 en este entorno desde hace 16 pasadas: -o/-w, nunca -I."""
+compose/pasada108_puerta.py:102:print("\n=== 6. URLs NUEVAS de github.com: existencia por codigo HTTP (curl -sI es 403 aqui)")
+compose/pasada122_sondeo.py:11:121/89: `curl -sI` da 403 en este entorno -> se usa `-s -w '\n%{http_code}'`.
+compose/pasada101_lector_concesion.py:10:🔴 `curl -sI` es 403 (vigesimotercera pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/pasada101_lector_concesion.py:63:    # existencia por ls-remote (no por curl -sI, que es 403)
+compose/pasada102_lector_concesion.py:9:🔴 `curl -sI` es 403 (vigesimocuarta pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/pasada95_censo_adopcion.py:201:    """Devuelve (codigo, cuerpo, total_declarado). `curl -sI` es 403 en este
+compose/pasada99_insercion_eof.py:99:🔴 **NO FUNCIONA:** `curl -sI` (**403, vigesimoprimera pasada** — se usa `curl -s -o … -w '%{http_code}'`) ·
+compose/pasada99_recomprobar_huellas.py:12:🔴 `curl -sI` es 403 en este entorno (vigesima pasada): se usa
+compose/pasada113_concesiones.py:9:🔴 `curl -sI` es 403 en este entorno desde hace 21 pasadas: -s -o /dev/null -w '%{http_code}'.
+compose/pasada109_lector_concesion.py:7:🔴 `curl -sI` es 403 (18.a pasada): se usa `-s -o /dev/null -w '%{http_code}'`.
+compose/pasada104_puerta.py:11:  accidental. `retail` ya lo habia medido para `curl -sI`; se extiende a los GET de HTML.
+compose/pasada88_lector_concesion.py:13:   `curl -sI`" y lleva 18 pasadas cumpliendose; lo que no decia es que su modo
+compose/pasada97_lector_mapa.py:84:    """🔴 `curl -sI` es 403 desde hace 18 pasadas: se usa `-o -` con `-w`."""
+compose/pasada100_version.py:19:🔴 `curl -sI` es 403 (vigesimosegunda pasada).
+compose/pasada135_fetch.sh:10:# 🔴 `curl -sI` es 403 en esta flota: se mide con `-o /dev/null -w '%{http_code}'`.
+compose/pasada110_lector_concesion.py:9:🔴 `retail 16a pasada`: `curl -sI` es 403. Se usa `-s -o /dev/null -w '%{http_code}'`.

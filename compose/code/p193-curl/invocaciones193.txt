@@ -1,0 +1,255 @@
+compose/pasada100_rstrip.py:16:🔴 `curl -sI` es 403 en este entorno (vigesimosegunda pasada): se usa
+compose/pasada108_lector_concesion.py:9: `retail` `curl -sI` es 403 en este entorno: se usa `-o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada181.md:134:repos/{slug}` es HTTP 403** en este entorno y **`curl -sI` devuelve el `200` del proxy, no el del
+compose/pasada98_lector_mapa.py:69:    """🔴 `curl -sI` es 403 desde hace 18 pasadas: se usa `-o -` con `-w`."""
+compose/predictions_pasada154_scored.md:107:- `curl -sI` **no está roto** (`Patrón 305`); se usó `-o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada176_scored.md:63:- **`curl -sI` sigue siendo 403** en este entorno (17.ª pasada): se usó
+compose/predictions_pasada140.md:208:1. **`curl -sI` NO se usa.** `139-P7` midió que su primera línea es `HTTP/1.1 200 Connection
+compose/predictions_pasada140.md:210:   Re-verificado hoy, antes de sellar: `curl -sI .../NO_SUCH_FILE_XYZ | head -1` →
+compose/pasada115_lector_concesion.py:8:🔴 curl -sI es 403 en este entorno (16.o pase): -s -o /dev/null -w '%{http_code}'.
+compose/predictions_pasada142.md:69:| `curl -sI` sobre una URL **404** | `HTTP/1.1 200 Connection Established` — 🔴 **CUARTA pasada consecutiva que lo mide: el comando que manda el prompt de ingesta sigue roto para las doce industrias** |
+compose/predictions_pasada142.md:207:1. **`curl -sI` NO se usa.** Re-medido hoy antes de sellar: devuelve `200 Connection Established`
+compose/predictions_pasada170.md:68:4. **Límites del entorno, heredados y NO re-medidos antes de sellar:** `curl -sI` → **403**
+compose/patterns.md:6422:1. **Existencia:** `git ls-remote --exit-code <url> HEAD` **sin `-h`**. ⛔ **Nunca `curl -sI` sobre
+compose/patterns.md:6724:- ⚠️ **`curl -sI` SIGUE SIENDO CANAL MUERTO — quinta pasada consecutiva.** El prompt programado lo sigue
+compose/patterns.md:6959:  `exit=0`, **2 controles bogus a `exit=128`**. `curl -sI` sigue muerto: **sexta pasada consecutiva**
+compose/patterns.md:7321:- 🔴 **Usar `curl -sI https://github.com/<slug>` como prueba de vivacidad.** Séptima pasada
+compose/patterns.md:8073:  `git ls-remote --exit-code` **sin `-h`** es el único verificador de existencia fiable (`curl -sI`
+compose/patterns.md:10177:# 1) EXISTENCIA — nunca con curl -sI (devuelve 200 para repos inexistentes, T256)
+compose/patterns.md:11944:   🔴 `curl -sI` es 403 en este entorno (21 pasadas). Y NUNCA `r.stdout` de texto:
+compose/patterns.md:15357:🔴 `curl -sI` es **403** en esta sesión (**decimoséptima pasada**): úsese
+compose/patterns.md:16954:         "https://raw.githubusercontent.com/$slug/$branch/$f")   # `curl -sI` es 403 en esta flota
+compose/patterns.md:17353:🔴 **Nunca con `curl -sI`**: a través del proxy de este entorno **su primera línea es la respuesta
+compose/patterns.md:17748:   `curl -sI`**: devuelve `200 Connection Established` para toda URL, incluidas las 404.
+compose/patterns.md:17929:2. curl -s -o /dev/null -w '%{http_code}'  …/RAMA/LICENSE        # NUNCA curl -sI (devuelve 200 sobre un 404)
+compose/patterns.md:18092:## Patrón 305 — La primera línea de `curl -sI` detrás de un proxy es la respuesta CONNECT del túnel, no el estado del recurso
+compose/patterns.md:18095:Las pasadas 139, 140, 141 y 142 declararon *«`curl -sI` devuelve 200 en su primera línea para toda
+compose/patterns.md:18096:URL, incluidas las 404»*; `retail` declaró en su 89 *«`curl -sI` es 403»*. Sobre **la misma URL, que
+compose/patterns.md:18102:| `curl -sI … \| head -1` | **`HTTP/1.1 200 Connection Established`** 🔴 |
+compose/patterns.md:18103:| `curl -sI -o /dev/null -w '%{http_code}'` | **`404`** ✅ |
+compose/patterns.md:18108:🔑 **`curl -sI` no está roto. Lo que está roto es leer su PRIMERA LÍNEA detrás de un proxy.**
+compose/patterns.md:18113:⇒ **Lo que hay que corregir en el prompt de las doce industrias no es «no uses `curl -sI`», sino
+compose/patterns.md:18754:🔴 **La instrucción del prompt de ingesta —*«Verify every URL before writing it (`curl -sI`)»*— está rota
+compose/patterns.md:20138:🔴 **`curl -sI` no está roto (`Patrón 305`), pero se usa `-o /dev/null -w '%{http_code}'`.**
+compose/patterns.md:20998:`curl -sI` es **403** (17 pasadas); **`curl` a `github.com` es 403 para TODO**, control positivo incluido
+compose/patterns.md:21839:   exit 0 / 128. Nunca `curl -sI`: devuelve el `200` del CONNECT del proxy (`164-D0`).
+compose/patterns.md:22002:**Orden importa:** 2 antes que 3. **`curl -sI` es 403 en este entorno (17.ª pasada): usar
+compose/patterns.md:22772:guardó el código. **`curl -sI` sigue dando 403 aquí (18.ª pasada): usar
+compose/patterns.md:23079:⚠️ **`curl -sI` devuelve 403 en este entorno (17.ª pasada).** Usa
+compose/patterns.md:23700:`curl -sI` también, **17.ª pasada** — úsese `curl -s -o /dev/null -w '%{http_code}'`).
+compose/patterns.md:23903:re-subida**. 🔴 **No usar `curl -sI`** (`Patrón 305`) ni la página HTML del repositorio (**403** en
+compose/patterns.md:24096:4. `curl -s -o FICHERO -w '%{http_code}'` — **nunca `curl -sI`**, que devuelve el 200 del proxy y no el
+compose/patterns.md:24217:3. `curl -s -o FICHERO -w '%{http_code}'`, **nunca `curl -sI`** (`Patrón 305`: devuelve el 200 del proxy).
+compose/patterns.md:24345:1. **Descargar el fichero, no el prefijo.** `curl -s -o CUERPO -w '%{http_code}'` (nunca `curl -sI`:
+compose/patterns.md:24603:   `https://raw.githubusercontent.com/<slug>/<rama>/<grafía>` — **y `curl -sI` no está roto**: su
+compose/patterns.md:25055:**Piezas:** `censo_total.txt` · `curl -s -o f -w '%{http_code}'` (**`curl -sI` es 403, 18.ª pasada**) ·
+compose/patterns.md:25555:nunca `curl -sI`** — 21.ª pasada que esta KB lo anota: a través del proxy `-sI` devuelve el
+compose/patterns.md:25854:### `Receta P191-3` — Cómo verificar una URL en este entorno, ahora que `curl -sI` aprueba todo
+compose/patterns.md:25857:(`curl -sI`)»*. En este entorno **eso ya no funciona y falla en la dirección permisiva**: durante 17
+compose/patterns.md:25858:pasadas `curl -sI` devolvía **403** (fallaba a gritos); **hoy devuelve `HTTP/1.1 200 Connection
+compose/patterns.md:25863:curl -sI .../graphhopper/HEAD/LICENSE.txt        | head -1   # HTTP/1.1 200 Connection Established
+compose/patterns.md:25864:curl -sI .../nonexistent-owner-zzz/...           | head -1   # HTTP/1.1 200 Connection Established  ← la MISMA
+compose/predictions_pasada133_scored.md:154:- 🔴 **`curl -sI`: 403, vigésima pasada** — usar `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada175_scored.md:78:- 🔴 **`curl -sI` sigue devolviendo 403 — 18.ª pasada.** Usar `curl -s -o /dev/null -w '%{http_code}'`.
+compose/pasada114_lector_concesion.py:10:🔴 `curl -sI` es 403 en este entorno: -s -o /dev/null -w '%{http_code}'.
+compose/predictions_pasada78.md:111:- **`78-P10`** — **`curl -sI https://github.com/<slug>` devolverá 403 UNIFORME** (rechazo del proxy, no repos
+compose/pasada121_resondeo.py:9: - `curl -s -o /dev/null -w '%{http_code}'` para el codigo, NUNCA `curl -sI`
+compose/predictions_pasada126_scored.md:56:- 🔴 **`curl` contra `github.com` devuelve 403** por el proxy del entorno — **no sólo `curl -sI`,
+compose/pasada118_p2_titular.py:13:`curl -sI` es 403 en este entorno (16 pasadas medido en retail): se usa
+compose/predictions_pasada131.md:153:3. Toda URL se verifica con `curl -s -o /dev/null -w '%{http_code}'` — **`curl -sI` da 403 en esta
+compose/predictions_pasada111_scored.md:135:🔴 **NO FUNCIONA:** `gh api repos/{slug}` (403) · `curl -sI` (403, **20.ª pasada** — úsese
+compose/pasada137_bloques/intel_market.md:176:  **`curl -sI` → 403 (decimonovena pasada)**; `gh api repos/{slug}` → 403;
+compose/predictions_pasada165_scored.md:82:| `curl -sI` | 🔴 **INSERVIBLE** (no usado) | Devuelve el 200 del CONNECT del proxy (`164-D0`) |
+compose/predictions_pasada168.md:51:4. **Límites del entorno, heredados y NO re-medidos antes de sellar:** `curl -sI` → **403**
+compose/predictions_pasada113_scored.md:140:🔴 **`curl -sI` sigue siendo 403: vigésima primera pasada** — se usa `-s -w '%{http_code}'`.
+compose/pasada131_bloques/trends.md:95:- 🔴 **`curl` a `github.com/<slug>`: `403` universal** (`131-D2`). **`curl -sI`: 403, decimoséptima
+compose/predictions_pasada174_scored.md:54:- 🔴 **`curl -sI` sigue devolviendo 403 — 17.ª pasada.** Usar `curl -s -o /dev/null -w '%{http_code}'`.
+compose/pasada98_insercion_eof.py:111:🔴 **NO FUNCIONA:** `curl -sI` (**403, vigésima pasada**) · `gh api repos/{slug}` y `.../contents/...` (**403**
+compose/pasada98_insercion_eof.py:326:🔴 **NO FUNCIONA:** `curl -sI` (**403, vigésima pasada**) · `gh api repos/{slug}` y `.../contents/` (**403**
+compose/pasada96_censo_adopcion.py:73:    """🔴 `curl -sI` es 403 (17a pasada). Se usa -o - con -w. Y `--max-filesize`
+compose/predictions_pasada136.md:140:4. `curl -sI` es **403** en esta flota: se mide con `curl -s -o /dev/null -w '%{http_code}'`.
+compose/pasada133_cuerpos/MikkoParkkola_trvl__main__README.md:89:TRVL_VERSION="$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/MikkoParkkola/trvl/releases/latest | sed 's#.*/v##')"
+compose/pasada84_lector_concesion.py:62:    """devuelve (codigo, cuerpo). `curl -sI` es 403 en esta flota (16 pasadas):
+compose/pasada107_dos_ficheros.py:11:🔴 `retail` 16 pasadas: `curl -sI` es 403 en este entorno. Se usa `-o /dev/null -w '%{http_code}'`
+compose/predictions_pasada193.md:52:2. 🔴 **`193-D1`, medido ANTES de tocar un dato: `curl -sI` ya no falla — tiene ÉXITO EN FALSO.**
+compose/predictions_pasada193.md:57:   curl -sI .../NO_SUCH_FILE_xyz.md | head -2   →  HTTP/1.1 200 Connection Established
+compose/predictions_pasada193.md:60:   🔑 **Quien lea la primera línea de `curl -sI` lee 200 sobre un 404.** El estado real está en la
+compose/predictions_pasada193.md:160:**Operación:** auditar todo fichero commiteado bajo `compose/` que invoque `curl -sI` y clasificar si su
+compose/predictions_pasada193.md:162:**Número que puntúa (UNO): invocaciones de `curl -sI` cuya lectura del estado es HOY incorrecta.**
+compose/predictions_pasada193.md:164:- 🔴 **Perdible por abajo:** `0` ⇒ esta KB nunca dependió de `curl -sI` para un estado y `193-D1` es
+compose/predictions_pasada156_scored.md:98:- **NO FUNCIONA:** `gh api repos/{slug}` → **403**. `curl -sI` → **403, decimoséptima pasada**; se usó
+compose/predictions_pasada153_scored.md:101:- **`curl -sI` no está roto** (`Patrón 305`), pero se usa `-o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada138.md:48:Esta KB lleva varias pasadas escribiendo *«`curl -sI` da 403, usar
+compose/predictions_pasada138.md:49:`curl -s -o /dev/null -w '%{http_code}'`»*. **Hoy `curl -sI` NO da 403: da `200`.**
+compose/predictions_pasada138.md:52:$ curl -sI https://raw.githubusercontent.com/valhalla/valhalla/master/NO_SUCH_FILE_XYZ | head -1
+compose/predictions_pasada138.md:58:🔑 **La primera línea de `curl -sI` a través de este proxy es la respuesta del CONNECT, y vale
+compose/predictions_pasada138.md:59:`200` para un recurso que es `404`.** Un `curl -sI | head -1` **no falla: miente, y miente en la
+compose/predictions_pasada138.md:89:- **`138-P1`, `138-P2` y `138-P3` NO usan `curl -sI`** por `138-D1`: usan
+compose/pasada136_bloques/intel_market.md:202:- **`gh api repos/{slug}` sigue en 403**; `curl -sI` **403** (decimoctava pasada);
+compose/predictions_pasada54.md:81:  `git ls-remote --exit-code`, nunca por `curl -sI`.
+compose/predictions_pasada132_scored.md:134:  **reconfirmado, y por eso no se usó como prueba de existencia**. 🔴 **`curl -sI`: 403,
+compose/predictions_pasada123_scored.md:53:| `curl -sI` / `curl` | 🔑 **DEPENDE DEL HOST, medido en los dos:** `raw.githubusercontent.com` ⇒ **200** · `github.com` (HTML) ⇒ **403**. 🔴 **`retail` registró «`curl -sI` es 403» durante 16 pasadas SIN decir contra qué host. Heredar esa línea habría descartado un canal que funciona; un límite de entorno sin su host anotado es inservible** |
+compose/predictions_pasada123_scored.md:67:- **un límite de entorno heredado de otra industria sin re-medirlo** (`curl -sI`);
+compose/predictions_pasada151.md:129:- **`curl -sI` da 403 en esta sesión** — re-medido en la 150 y en las 15 pasadas anteriores de la flota.
+compose/predictions_pasada80.md:77:- **`curl -sI` no discrimina; `git ls-remote` sí** (obligación heredada de `financial` `T256`).
+compose/pasada112_concesiones.py:9:🔴 `curl -sI` es 403 en este entorno desde hace 20 pasadas: se usa -s -o /dev/null -w '%{http_code}'.
+compose/predictions_pasada147.md:102:🔴 **`Patrón 305` desde el minuto cero: `curl -sI` detrás de este proxy devuelve la respuesta CONNECT del
+compose/predictions_pasada147.md:104:corrección del prompt de ingesta, que sigue mandando `curl -sI`: se desobedece a propósito.**
+compose/predictions_pasada165.md:56:`curl -sI` (devuelve el 200 del CONNECT del proxy, `164-D0`) · `gh api repos/{slug}` (403) ·
+compose/predictions_pasada182.md:117:**`gh api repos/{slug}` devuelve HTTP 403** y que **`curl -sI` devuelve el 200 del proxy, no el del
+compose/predictions_pasada112_scored.md:114:🔴 **NO FUNCIONA:** `gh api repos/{slug}` (403) · `curl -sI` (403, **21.ª pasada**) ·
+compose/predictions_pasada169.md:48:4. **Límites del entorno, heredados y NO re-medidos antes de sellar:** `curl -sI` → **403**
+compose/predictions_pasada143.md:118:El prompt de ingesta manda **verificar cada URL con `curl -sI`**. Esta KB lleva **cuatro pasadas**
+compose/predictions_pasada143.md:120:incluidas las 404**. `retail`, en su pasada 89, declaró lo contrario: que `curl -sI` **es 403** en
+compose/predictions_pasada143.md:124:- **Cota sellada: `curl -sI` sobre una URL de `raw.githubusercontent.com` que es un `404`
+compose/pasada126_cuerpos.sh:9:# curl -sI es 403 en este entorno (16.ª pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/predictions_pasada161_scored.md:63:  '%{http_code}'` en vez de `curl -sI`— **no discrimina en github.com**: **403 para el repo real y 403
+compose/predictions_pasada161_scored.md:64:  para el imposible**. Y `curl -sI` da `HTTP/1.1 200 Connection Established` como **primera línea** (el
+compose/code/p164-candidatos/verifica164.sh:3:# y CONCESION LEIDA DEL FICHERO (raw). Nunca usa curl -sI: 164-D0.
+compose/code/p82-intermediario/audit.sh:157:echo "== G8. Toda URL de GitHub NUEVA esta VIVA (git ls-remote, nunca curl -sI) =="
+compose/code/p143-caducidad/sonda143.sh:4:# NUNCA con `curl -sI` -- `143-P6` mide por que, con los dos comandos uno al lado del otro.
+compose/code/p143-caducidad/sonda143.sh:28:echo "--- \`curl -sI\` (el que manda el prompt) -- PRIMERA LINEA ---"
+compose/code/p143-caducidad/sonda143.sh:29:si_out=$(curl -sI --max-time 25 "$URL404" 2>&1 | head -1)
+compose/code/p143-caducidad/sonda143.sh:31:echo "--- \`curl -sI\` codigo que reporta curl mismo ---"
+compose/code/p143-caducidad/sonda143.sh:32:si_code=$(curl -sI -o /dev/null -w '%{http_code}' --max-time 25 "$URL404" 2>&1)
+compose/code/p143-caducidad/yapublicado143.sh:16:mide "C5 primera linea de curl -sI = respuesta del PROXY"    'Connection Established|CONNECT|proxy'
+compose/code/p167-canal/lee_concesion167.sh:4:# (retail 89-D9: LICENCE britanico y COPYING@master). curl -sI es 403 aqui: se usa -o /dev/null -w.
+compose/code/p181-concesion/barre181.sh:5:# Patron 305: curl -s -o FICHERO -w '%{http_code}', NUNCA curl -sI (devuelve el 200 del proxy).
+compose/code/p142-reuse/sonda142.sh:4:# El codigo real se lee con `curl -s -o /dev/null -w '%{http_code}'`, NUNCA con `curl -sI`
+compose/code/p142-reuse/sonda142.sh:5:# (medido hoy: `curl -sI` devuelve 200 sobre un 404).
+compose/code/p169-cabecera/sonda169.sh:3:# curl -sI es 403 en este entorno (17 pasadas): se usa -o ... -w '%{http_code}'.
+compose/code/p165-canal/lee_concesion165.sh:2:# Lee la concesion DEL FICHERO. No usa curl -sI (164-D0: devuelve el 200 del CONNECT del proxy).
+compose/code/p186-canal/sonda_concesion186.sh:3:# curl -sI es 403 en esta sesion (18.a pasada) => se usa -s -o fichero -w '%{http_code}'.
+compose/code/p155-caja-y-cabecera/empaque155.sh:4:# `curl -sI` da 403 en este entorno (`Patron 305`): se usa -o/-w. RED: 19 x 6 = 114 sondas.
+compose/code/p141-contradiccion/sonda141.sh:4:# `curl -sI` NO se usa: devuelve 200 para toda URL (medido 3 pasadas seguidas).
+compose/code/p172-spdx/sonda_lic172.sh:3:# Channel: raw.githubusercontent (200 in this environment). curl -sI is 403 here -> never used.
+compose/code/p140-formas/sonda_concesion.sh:4:# 🔴 `curl -sI` NO se usa: `139-P7` midio que su primera linea es la del CONNECT del proxy.
+compose/code/p166-candidatos/lee_concesion166.sh:3:# `curl -sI` es 403 en este entorno (17.a pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/code/p176-poblacion/sonda_concesion.sh:4:# curl -sI es 403 en este entorno (17.a pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/code/p191-urls/verifica191.sh:3:# 191-D2: `curl -sI` aqui devuelve 200 para un 404 (linea CONNECT del proxy) =>
+compose/code/p145-denominador/sonda145.sh:5:# `Patron 305`: `curl -sI` detras de este proxy devuelve la respuesta CONNECT del tunel.
+compose/code/p145-denominador/bloques/intel_trends.md:172:- 🔴 **`curl -sI` sigue devolviendo la respuesta CONNECT del túnel** (`Patrón 305`, **tercera pasada
+compose/code/p145-denominador/bloques/intel_trends.md:208:   `curl -sI`»*, es **«no leas la primera línea de `-I` detrás de un proxy; pide `%{http_code}`»**.
+compose/code/p178-concesion/sonda178.sh:5:# `curl -sI` es 403 en este entorno (16 pasadas): se usa -o /dev/null -w '%{http_code}'.
+compose/code/p146-tasas/sonda146.sh:5:# `Patron 305`: NUNCA `curl -sI` detras de este proxy; se pide %{http_code}.
+compose/code/p146-tasas/bloques/intel_trends.md:109:- 🔴 **`curl -sI` sigue devolviendo la respuesta CONNECT del túnel** (`Patrón 305`, **cuarta pasada
+compose/code/p146-tasas/bloques/intel_trends.md:152:   `curl -sI`»*, es **«no leas la primera línea de `-I` detrás de un proxy; pide `%{http_code}`»**.
+compose/code/p147-lusofona/quinto147.sh:3:# Grafias SELLADAS, 9 por repo. Patron 305: %{http_code}, nunca `curl -sI`.
+compose/code/p147-lusofona/sonda147.sh:5:# Patron 305: NUNCA `curl -sI` detras de este proxy. Se pide %{http_code}.
+compose/code/p147-lusofona/bloques/intel_trends.md:104:🔴 **La instrucción del prompt de ingesta —*«verify every URL before writing it (`curl -sI`)»*— está rota
+compose/code/p147-lusofona/bloques/intel_trends.md:133:7. 🔴 **CORREGIR EL PROMPT DE INGESTA, quinta pasada pidiéndolo.** No es *«no uses `curl -sI`»*: es
+compose/code/p147-lusofona/bloques/compose_patterns.md:66:🔴 **La instrucción del prompt de ingesta —*«Verify every URL before writing it (`curl -sI`)»*— está rota
+compose/code/p147-lusofona/bloques/repos_trending.md:22:—*«verify every URL before writing it (`curl -sI`)»*— está rota por DOS motivos a la vez: la bandera y
+compose/code/p168-cabecera/lee_cabecera168.sh:5:# evidencia de ausencia). curl -sI es 403 aqui: se usa -o fichero -w '%{http_code}'.
+compose/code/p159-huella/mide_huella.sh:6:#   - `curl -sI` es 403 desde hace 17 pasadas  => `-s -o /dev/null -w '%{http_code}'`
+compose/predictions_pasada169_scored.md:121:**NO FUNCIONA:** `curl -sI` → **403, 18.ª pasada** (usar `-o /dev/null -w '%{http_code}'`);
+compose/predictions_pasada109_scored.md:94:🔴 **NO FUNCIONA:** `gh api repos/{slug}` (403) · `curl -sI` (403, **18.ª pasada**) ·
+compose/predictions_pasada139.md:99:## `139-P7` — `curl -sI` a través de este proxy: lo que 16 pasadas archivaron como «403»
+compose/predictions_pasada139.md:101:Las pasadas anteriores escribieron *«`curl -sI` es 403»* y lo evitaron. **Predigo que el diagnóstico
+compose/predictions_pasada139.md:102:archivado es FALSO y que el comportamiento real es peor que un 403: `curl -sI` devuelve DOS líneas
+compose/predictions_pasada139.md:104:recurso que es `404`.** El prompt de ingesta **manda `curl -sI` para verificar cada URL**.
+compose/predictions_pasada139.md:106:- **Bar: `curl -sI` sobre una URL 404 conocida emite `HTTP/1.1 200 Connection Established` como
+compose/predictions_pasada168_scored.md:97:**NO FUNCIONA:** `curl -sI` → **403, 17.ª pasada** (usar `-o /dev/null -w '%{http_code}'`);
+compose/predictions_pasada158.md:88:   **nunca `curl -sI`**, cuya primera línea es el `200 Connection Established` del proxy (`Patrón 305`).
+compose/predictions_pasada183.md:78:     `curl -s -o /dev/null -w '%{http_code}'`. Y **`curl -sI` sigue sin estar roto**: su primera
+compose/predictions_pasada187.md:109:   🔴 **`curl -sI` sigue siendo 403 — 19.ª pasada**; se usa `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada164.md:45:   - 🔴 **`164-D0`, impreso por un control ANTES de tocar un dato: `curl -sI https://github.com` devuelve
+compose/predictions_pasada164.md:47:     del recurso. El `curl -sI` que el prompt de ingesta manda para «verificar cada URL» **devuelve 200
+compose/predictions_pasada144.md:35:de la 143): `curl -sI` detrás de este proxy devuelve la respuesta CONNECT del túnel, no el estado
+compose/predictions_pasada144.md:37:El prompt de ingesta sigue pidiendo `curl -sI`; se desobedece a propósito y se deja dicho.
+compose/predictions_pasada147_scored.md:133:- 🔴 **`curl -sI` sigue devolviendo el CONNECT del túnel — QUINTA pasada** (`Patrón 305`). Se usa
+compose/predictions_pasada143_scored.md:16:| `143-P6` | `curl -sI` sobre una URL `404` comprobada imprime **`200`** en su primera línea; REFUTADA si `404`, `403` u otro · obligación: el mismo URL con `%{http_code}` | **`HTTP/1.1 200 Connection Established`** · obligación cumplida: `-o /dev/null -w '%{http_code}'` → **`404`** · **y `curl -sI -w '%{http_code}'` → `404`** | **ACIERTO, y con la CAUSA nombrada** |
+compose/predictions_pasada143_scored.md:73:El `200` de `curl -sI | head -1` es el **`CONNECT` del proxy**, no el estado del recurso; con
+compose/predictions_pasada143_scored.md:74:`%{http_code}`, **`-I` devuelve el `404` correcto**. **`curl -sI` no está roto: está roto leer su
+compose/predictions_pasada189.md:108:   🔴 **`curl -sI` sigue inservible — 21.ª pasada**: a través del proxy devuelve
+compose/pasada96_lector_concesion.py:49:es 403 ("sessions are bound to their configured repositories"). 🔴 `curl -sI` es
+compose/predictions_pasada157_scored.md:77:- **`gh api repos/{slug}`** sigue dando **403**; **`gh api search/repositories`** funciona. **`curl -sI`
+compose/predictions_pasada191.md:75:   - 🔴🔴🔴 **`curl -sI` HA CAMBIADO DE COMPORTAMIENTO Y EL CAMBIO ES EN LA DIRECCIÓN PERMISIVA.**
+compose/predictions_pasada191.md:76:     Durante 17 pasadas esta KB registró `curl -sI` como **403**: fallaba a gritos. **Hoy devuelve
+compose/predictions_pasada191.md:79:     `curl -sI .../graphhopper/HEAD/LICENSE.txt | head -1` ⇒ `HTTP/1.1 200 Connection Established`;
+compose/predictions_pasada191.md:80:     `curl -sI .../nonexistent-owner-zzz/... | head -1` ⇒ **la misma línea exacta**. El estado real está
+compose/predictions_pasada191.md:82:     🔑 **El prompt de la rutina manda literalmente «Verify every URL before writing it (`curl -sI`)».
+compose/predictions_pasada141_scored.md:87:| entorno (antes de sellar) | 8 | `curl -sI`→200 sobre un 404 **(3ª pasada)**; `%{http_code}`→404; `ls-remote --symref` ok; `gh api repos/`→403; `ls-remote \| head`→`rc=0` **(trampa NO pisada en esta KB)** |
+compose/predictions_pasada150.md:51:| C6b | `curl -I https://github.com/...` | **403** | 🔴 **`149-D6` re-medido: el gate de URL del prompt de ingesta NO se puede correr contra `github.com` en esta sesión.** Toda verificación de URL va contra `raw`. |
+compose/pasada119_resondeo.py:10:`curl -sI` es 403 en este entorno (17.a pasada): se usa -o /dev/null -w '%{http_code}'
+compose/predictions_pasada131_scored.md:86:- 🔴 **`curl` a `github.com/<slug>`: 403 universal** (`131-D2`) · **`curl -sI`: 403, decimoséptima
+compose/predictions_pasada81.md:75:- **`81-E2` — `git ls-remote` para TODA existencia** (obligación 6: `curl -sI` devolvió 200 para un repo
+compose/predictions_pasada132.md:211:3. Toda URL se verifica con `curl -s -o /dev/null -w '%{http_code}'` — **`curl -sI` da 403 en esta
+compose/predictions_pasada166_scored.md:142:- **`curl -sI` es 403 — 18.ª pasada.** Se usa `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada164_scored.md:45:- **`164-D0` (PRE-SELLO).** `curl -sI https://github.com` devuelve **`HTTP/1.1 200 Connection Established`**
+compose/predictions_pasada164_scored.md:46:  — la respuesta del **proxy al CONNECT**, no el estado del recurso. 🔴 **El `curl -sI` que el prompt de
+compose/predictions_pasada164_scored.md:87:| `curl -sI` | 🔴 **INSERVIBLE** | Devuelve el 200 del proxy (`164-D0`) |
+compose/predictions_pasada164_scored.md:93:`curl -sI` como verificación de URL; un `422` como prueba de ausencia; `[aá]` como «a o á»; un **0**
+compose/predictions_pasada146.md:67:🔴 **`Patrón 305` desde el minuto cero: `curl -sI` detrás de este proxy devuelve la respuesta CONNECT del
+compose/predictions_pasada146.md:69:corrección del prompt de ingesta, que sigue mandando `curl -sI`: se desobedece a propósito.**
+compose/pasada95_lector_concesion.py:17:`pushed_at`. `curl -sI` es 403 desde hace 16 pasadas: se usa -o/-w.
+compose/predictions_pasada186_scored.md:131:  y el control lo señaló para poder afirmarlo. **`curl -sI` sigue siendo 403 — 18.ª pasada**; se usa
+compose/predictions_pasada185_scored.md:109:  enlace. **`curl -sI` sigue siendo 403 — 17.ª pasada.**
+compose/pasada99_insercion_eof2.py:36:   🔴 `curl -sI` es 403 en este entorno (21 pasadas). Y NUNCA `r.stdout` de texto:
+compose/predictions_pasada139_scored.md:26:| `139-P7` | `curl -sI` sobre una 404 conocida emite `HTTP/1.1 200 Connection Established` como primera línea ⇒ ACIERTO; `403` ⇒ REFUTADA y las 16 pasadas tenían razón | **primera línea `200 Connection Established`, recurso `404`** | **ACIERTO** | §8 |
+compose/predictions_pasada139_scored.md:56:| 5 · el `curl -sI` del prompt | **RE-NOMINADA** (2.ª vez): es decisión del dueño del prompt, afecta a las 12 industrias |
+compose/predictions_pasada156.md:161:- 🔴 **`curl -sI` es 403 en este entorno** (medido 16 pasadas seguidas): usar
+compose/predictions_pasada137_scored.md:101:- `curl -sI` → **403** (**decimonovena** pasada). Se mide con `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada189_scored.md:175:  configured repositories»*) — **22.ª pasada**. **`curl -sI` inservible — 21.ª pasada**: devuelve el
+compose/predictions_pasada187_scored.md:129:  resuelven.** **`curl -sI` sigue siendo 403 — 19.ª pasada**; se usa `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada155_scored.md:65:- **NO FUNCIONA:** `gh api repos/{slug}` → **403**. `curl -sI` → se usó `-o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada79.md:128:- **`79-P10`** — **`curl -sI https://github.com/<slug>` devolverá 403 UNIFORME** (rechazo del proxy, no repos
+compose/predictions_pasada135.md:123:3. `curl -sI` es **403** en esta flota: se mide con `curl -s -o /dev/null -w '%{http_code}'`.
+compose/pasada95_canal_espejo.py:108:    """`curl -sI` es 403 en este entorno desde hace 16 pasadas: -o/-w, nunca -I."""
+compose/pasada108_puerta.py:102:print("\n=== 6. URLs NUEVAS de github.com: existencia por codigo HTTP (curl -sI es 403 aqui)")
+compose/predictions_pasada152_scored.md:105:- **`curl -sI` no está roto** (`Patrón 305`), pero se usa `-o /dev/null -w '%{http_code}'`.
+compose/pasada122_sondeo.py:11:121/89: `curl -sI` da 403 en este entorno -> se usa `-s -w '\n%{http_code}'`.
+compose/predictions_pasada188.md:88:   🔴 **`curl -sI` sigue inservible — 20.ª pasada**: a través del proxy devuelve
+compose/predictions_pasada134_scored.md:99:permitidos de la sesión); `curl -sI` sobre `github.com` devuelve **403** incluso para repos vivos
+compose/predictions_pasada167_scored.md:78:🔴 **NO FUNCIONA:** `curl -sI` → **403, 18.ª pasada**; `gh api repos/{slug}` → **403**;
+compose/predictions_pasada161.md:46:   por 16.ª pasada, sustituir `curl -sI` por `curl -s -o /dev/null -w '%{http_code}'`. **Medido en esta
+compose/predictions_pasada161.md:48:   (`apache/ofbiz-framework`) y 403 para uno imposible (`qqzzyx/no-existe-161-abcdef`)**. Y `curl -sI`
+compose/predictions_pasada181_scored.md:57:🔴 **No funcionan:** `gh api repos/{slug}` (**HTTP 403**); **`curl -sI`** (devuelve el **200 del
+compose/pasada101_lector_concesion.py:10:🔴 `curl -sI` es 403 (vigesimotercera pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/pasada101_lector_concesion.py:63:    # existencia por ls-remote (no por curl -sI, que es 403)
+compose/pasada102_lector_concesion.py:9:🔴 `curl -sI` es 403 (vigesimocuarta pasada): se usa -o /dev/null -w '%{http_code}'.
+compose/predictions_pasada154.md:174:- `curl -sI` **no está roto** (`Patrón 305`) pero se usa `-o /dev/null -w '%{http_code}'`.
+compose/pasada95_censo_adopcion.py:201:    """Devuelve (codigo, cuerpo, total_declarado). `curl -sI` es 403 en este
+compose/predictions_pasada138_scored.md:84:| **`138-D1`** | **`curl -sI` ya no da 403 por este proxy: su primera línea es el CONNECT y vale `200` para un recurso 404** | 🔴 **permisiva** — no falla, miente |
+compose/predictions_pasada110_scored.md:140:🔴 **NO FUNCIONA:** `gh api repos/{slug}` (403) · `curl -sI` (403, **19.ª pasada**) ·
+compose/predictions_pasada171_scored.md:63:- `curl -sI` sigue dando **403** — **17.ª pasada**; usar `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada191_scored.md:86:- **`191-D2` 🔴🔴🔴 — `curl -sI` ha cambiado de «fallar a gritos» a «tener éxito en falso».** 17 pasadas
+compose/predictions_pasada191_scored.md:90:  *«Verify every URL before writing it (`curl -sI`)»*, y hoy ese comando aprueba cualquier URL.**
+compose/predictions_pasada191_scored.md:147:- 🔴 **`curl -sI`: ya NO es 403. Devuelve `200 Connection Established` para todo** ⇒ **inutilizable como
+compose/predictions_pasada191_scored.md:165:- **`curl -sI` como verificación de existencia** — y, en general, **un canal de verificación probado
+compose/pasada99_insercion_eof.py:99:🔴 **NO FUNCIONA:** `curl -sI` (**403, vigesimoprimera pasada** — se usa `curl -s -o … -w '%{http_code}'`) ·
+compose/pasada99_recomprobar_huellas.py:12:🔴 `curl -sI` es 403 en este entorno (vigesima pasada): se usa
+compose/predictions_pasada192.md:84:   `curl -sI` → **403** (`Patrón 305`: la primera línea es el CONNECT del túnel) ⇒ toda sonda usa
+compose/predictions_pasada145.md:39:🔴 **`Patrón 305` se aplica desde el minuto cero: `curl -sI` detrás de este proxy devuelve la respuesta
+compose/predictions_pasada145.md:41:`curl -s -o /dev/null -w '%{http_code}'`.** El prompt de ingesta sigue pidiendo `curl -sI`; se desobedece
+compose/predictions_pasada142_scored.md:108:| entorno (antes de sellar) | 7 | `curl -sI` → `200` sobre un **404** **(4ª pasada consecutiva)**; `%{http_code}` → 404; positivo → 200; `ls-remote --symref` ok; `ls-remote` sin tubería → `rc=128`; `gh api repos/` → **403**; `search/repositories` ok **con `license.spdx_id` = `NOASSERTION` sobre el LGPL de `odoo/odoo`** |
+compose/predictions_pasada180.md:124:**`gh api repos/{slug}` es HTTP 403** en este entorno y **`curl -sI` devuelve el `200` del proxy,
+compose/predictions_pasada133.md:110:`curl -sI` → 403 (decimonovena) · `gh api repos/{slug}` → 403 · `curl github.com/<slug>` → 403 para
+compose/pasada113_concesiones.py:9:🔴 `curl -sI` es 403 en este entorno desde hace 21 pasadas: -s -o /dev/null -w '%{http_code}'.
+compose/predictions_pasada170_scored.md:135:**NO FUNCIONA:** `curl -sI` → **403, 19.ª pasada** (usar `-o /dev/null -w '%{http_code}'`);
+compose/predictions_pasada136_scored.md:88:- `curl -sI` → **403** (decimoctava pasada). Se mide con `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada135_scored.md:79:- `curl -sI` → **403** (decimoséptima pasada). Se mide con `curl -s -o /dev/null -w '%{http_code}'`.
+compose/pasada109_lector_concesion.py:7:🔴 `curl -sI` es 403 (18.a pasada): se usa `-s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada119.md:193:- **`curl -sI` es 403 en este entorno (17.ª pasada consecutiva):** se usa
+compose/predictions_pasada108_scored.md:90:`curl -sI` (403, **17.ª pasada**) · **`curl` sobre `https://github.com/<slug>` → 403 UNIVERSAL, medido con
+compose/predictions_pasada150_scored.md:94:· **`150-D6`** **`curl -I` contra `github.com` vuelve a dar 403** (`149-D6` re-medido): el gate de URL del
+compose/pasada104_puerta.py:11:  accidental. `retail` ya lo habia medido para `curl -sI`; se extiende a los GET de HTML.
+compose/pasada88_lector_concesion.py:13:   `curl -sI`" y lleva 18 pasadas cumpliendose; lo que no decia es que su modo
+compose/pasada97_lector_mapa.py:84:    """🔴 `curl -sI` es 403 desde hace 18 pasadas: se usa `-o -` con `-w`."""
+compose/predictions_pasada176.md:120:- **`curl -sI` es 403 en este entorno** (17.ª pasada): usar
+compose/pasada100_version.py:19:🔴 `curl -sI` es 403 (vigesimosegunda pasada).
+compose/pasada135_fetch.sh:10:# 🔴 `curl -sI` es 403 en esta flota: se mide con `-o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada178.md:87:frágiles — **`gh api repos/{slug}` es HTTP 403** en este entorno y **`curl -sI` es 403** (16.ª
+compose/predictions_pasada172_scored.md:90:- `curl -sI` sigue dando **403** — **18.ª pasada** — usar `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada120.md:203:- **`curl -sI` es 403 en este entorno (18.ª pasada consecutiva):** se usa
+compose/predictions_pasada151_scored.md:145:- **`curl -sI` → 403**, decimoséptima pasada de la flota. Se usa
+compose/predictions_pasada173.md:83:- `curl -sI` es **403** en este entorno (17.ª pasada): usar `curl -s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada192_scored.md:94:| **`192-D4`** | `curl -sI` devuelve **HTTP 400**, no el **403** que esta KB lleva **16 pasadas** escribiendo | Quien comprobara por `= 403` leería un canal roto como sano |
+compose/pasada110_lector_concesion.py:9:🔴 `retail 16a pasada`: `curl -sI` es 403. Se usa `-s -o /dev/null -w '%{http_code}'`.
+compose/predictions_pasada188_scored.md:186:  **`curl -sI` inservible — 20.ª pasada:** a través del proxy devuelve
+compose/predictions_pasada179.md:94:frágiles — **`gh api repos/{slug}` es HTTP 403** en este entorno y **`curl -sI` devuelve el `200`
+compose/predictions_pasada144_scored.md:67:- ✅ **`curl -sI` desobedecido a propósito** (`Patrón 305`): las tres sondas usaron `%{http_code}`.
+compose/predictions_pasada141.md:51:| `curl -sI` sobre una URL **404** | `HTTP/1.1 200 Connection Established` — **el comando que manda el prompt de ingesta sigue roto, TERCERA pasada que lo mide** |
+compose/predictions_pasada141.md:147:- El código real se lee con `curl -s -o /dev/null -w '%{http_code}'`, **nunca con `curl -sI`**.
+compose/predictions_pasada141.md:199:1. **`curl -sI` NO se usa.** Re-medido hoy antes de sellar (tabla de controles): devuelve
+compose/predictions_pasada159.md:119:   **nunca `curl -sI`** (403 desde hace 17 pasadas). 🔴 **Y `curl` a `github.com` es 403 para TODO,

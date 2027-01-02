@@ -36825,3 +36825,147 @@ inteligencia, y en el idioma correcto rinde.** `Patrón 498`.
    - **Y por el borde:** `192-P1` salió en **21** con intervalo `[18,25]` —
      **cómodo, no al borde, por primera vez en seis pasadas.** Se declara y **el intervalo no se mueve
      por costumbre**: se movió antes de sellar, por una pierna muerta, y eso es lo que hay que repetir.
+
+## Añadido 2027-01-02 (pasada 193) — la KB no tiene un problema de datos que falten, tiene un problema de no leer lo que ya escribió
+
+> **Serie de ruido #477.** Marcador: **4 ACIERTO / 2 REFUTADA**, y **dos de los cuatro aciertos salieron
+> en el borde exacto del intervalo**. Las dos refutadas valen más que esos dos aciertos.
+
+### 1. 🥇🥇🥇 Tres re-descubrimientos independientes en una sola pasada
+
+Lo que esta pasada creyó descubrir y **ya estaba escrito en este mismo repositorio**:
+
+| Lo «descubierto» | Dónde ya estaba | Antigüedad |
+|---|---|---|
+| `curl -sI` devuelve `200 Connection Established` sobre un 404 | **`139-P7`**, puntuado ACIERTO, y **`Patrón 305`** lo cerró en la 143 | **54 pasadas** |
+| 15 repositorios archivados en `repos/foundations.md` | **11 de los 15 ya decían «archivado» en su propia fila** | varias pasadas |
+| `IBM/cap` → `IBM-Labs/cap`, **y el sucesor archivado** | **`repos/foundations.md:1770`**, escrito por la **pasada 165** | **28 pasadas** |
+
+🔑 **El sobre de esta pasada declaró `193-D1` como «medido ANTES de tocar un dato», con su comando y su
+control — y era un hallazgo de hace 54 pasadas que esta KB ya había convertido en patrón.** El error no
+fue de medición: **fue no hacer `grep` antes de declarar.** **Y la 192 cometió el mismo error en sentido
+contrario** (`192-D4`: *«`curl -sI` devuelve HTTP 400, no el 403 que esta KB lleva 16 pasadas
+escribiendo»*), **sin citar tampoco `139-P7`.**
+
+⚖️ **Tres pasadas seguidas midiendo el mismo canal y escribiendo tres valores distintos (403 / 400 /
+200-CONNECT) mientras la respuesta correcta lleva desde la 139 en `compose/patterns.md:18092`.**
+⇒ **El coste de la memoria no leída es mayor que el de los datos que faltan**, y es medible:
+**255 menciones de `curl -*I`** en el árbol, **64 en ficheros ejecutables**, y **la respuesta cerrada en
+una sola línea que nadie consultó.** ⇒ `Patrón 505`.
+
+### 2. 🔴 La propagación es peor en la prosa que en las tablas — y el recuento lo domina UN slug
+
+`193-P4` **REFUTADA por la pierna alta: 244 menciones en prosa** citan un slug muerto (pedía `[10,120]`).
+
+| Dónde | Menciones de un slug muerto |
+|---|---|
+| **Prosa** (líneas que no son fila) | **244** |
+| Filas de mapa / documentación (correctas) | 121 |
+| **Filas de catálogo que aún citan el muerto** | **6** (→ **1** real tras adjudicar a mano) |
+
+⚠️ **Y el defecto de la cota, declarado:** **152 de las 244 (62,3 %) son `yealexchen/flyai`**, el slug
+que esta KB investigó durante varias pasadas — es decir, **buena parte de esa prosa HABLA del renombrado,
+no lo propaga mal**. **Excluyendo ese slug quedan 92, que está DENTRO de `[10,120]` y daría ACIERTO.**
+🔑 **El veredicto depende de si el miembro dominante cuenta, que es el defecto exacto que `192-D3`
+mandó no repetir. Se puntúa el número SELLADO (244) y por tanto REFUTADA**, y **no se elige la lectura
+que gana** (`89-D5`, `192-P3`). ⇒ `Patrón 506`.
+
+🔑 **La consecuencia de diseño, que es lo que pedía la pierna alta:** **propagar un renombrado a la prosa
+por sustitución DESTRUIRÍA el registro**, porque la prosa vive en **secciones fechadas append-only** que
+narran el hallazgo. ⇒ **No se sustituye prosa: se publica una tabla de alias canónicos y se cita en el
+punto de uso.** **Esta pasada NO tocó ni una línea de prosa**, y corrigió **1** fila de catálogo real.
+⇒ `Patrón 507`.
+
+### 3. El canal de archivado: un cero que era del instrumento
+
+`192-P5`: **1.444 sondas de *owner* de archivo → 0**. `193-P3`: **300 consultas a `.archived` → 15**
+(5,05 %; ≈ **59** extrapolado a los 1.169 slugs). **El campo venía en la misma respuesta JSON que esta
+KB ya pedía para `pushed_at`.** ⇒ `Patrón 502`. ⚠️ **ACIERTO en el borde exacto de la pierna alta
+(`[1,15]`): un archivado más y sale REFUTADA.** Y **leído honestamente son 4 descubrimientos, no 15.**
+
+### 4. «Sin concesión» eran dos cosas opuestas en el mismo cajón
+
+`193-P2` **ACIERTO en 72** (`[60,85]`), **0 supervivientes por ausencia de fichero**. La unión de 156 se
+parte en **72 `NO CONCEDE` / 79 `SIN DATO` / 5 `CONCEDE`**. 🔑 **79 de 156 (50,6 %) nunca negaron nada**
+— la 192 lo estimó en 37,2 % y **la proporción real es mayor**. ⇒ `Patrón 504`.
+
+### 5. El idioma de la consulta sesga hacia «no hay regulación»
+
+`193-P1` **ACIERTO en 12** (`[4,20]`, adjudicado a mano exigiendo nombre **y** fecha). Cerradas las
+cuatro regiones en lengua local. 🔑 **El sesgo no es de volumen sino de signo: el canal monolingüe
+devuelve «no existe regulación» donde la lengua local devuelve un ministerio, un plan fechado y un censo
+de 1.100 registros.** Detalle por región en `intel/market.md`.
+
+### 6. Lo que el mercado dice este trimestre (canal mandado global, servido como inteligencia)
+
+- **Prioridad declarada contra preparación real:** las empresas de viaje sitúan la **IA agentic como su
+  primera prioridad tecnológica**, y **sólo el 9 % se siente plenamente preparada** (PhocusWire).
+  🔑 **Es la brecha preparación/intención mejor cuantificada que esta KB tiene.**
+- **Skift** prevé que **al menos una gran empresa o plataforma de viaje permita en 2027 que la IA del
+  viajero trate directamente con la suya** — *agente a agente*. ⚠️ **Predicción de medio sectorial.**
+- **Sabre** sitúa en **2027** el año en que el **servicing** mostrará el impacto de la IA al viajero.
+- **Amadeus** desplaza su «año horizonte» a **2032**. ⚖️ **Dos vendedores, dos horizontes separados por
+  cinco años: se publican los dos, no se promedia.**
+- **Barreras nombradas por los hoteleros:** privacidad de datos, coste e **integración con sistemas
+  heredados** — **las mismas tres de las pasadas 188–192.**
+
+## Nominaciones para la pasada 194
+
+1. 🥇🥇🥇 **ANTES DE DECLARAR CUALQUIER HALLAZGO, `grep` EL PROPIO REPOSITORIO.** Esta pasada hizo
+   **tres** re-descubrimientos (54, 28 y varias pasadas de antigüedad) y **ninguno lo cazó un control**:
+   los tres salieron de mirar el árbol *después* de medir. **Cota: ACIERTO si, aplicando un paso de
+   `grep` previo a cada hallazgo candidato de la 194, entre 1 y 6 resultan ya presentes en la KB y se
+   citan en vez de re-publicarse.** 🔴 **Perdible:** `0` ⇒ la 193 fue una anomalía y la línea se cierra;
+   `> 6` ⇒ **el problema no es de disciplina sino de que la KB es irrecuperable por `grep` y necesita
+   índice.** **Cero red.**
+2. 🥇🥇🥇 **LA TABLA DE ALIAS CANÓNICOS, Y NINGUNA SUSTITUCIÓN EN PROSA.** `193-P4` midió **244**
+   menciones en prosa, **152 de ellas de un solo slug**, todas en secciones fechadas append-only.
+   **Cota: ACIERTO si se publica una tabla de alias `viejo → nuevo` con los 22 pares verificados y el
+   número de menciones en prosa de cada uno, y el recuento por slug dominante queda declarado.**
+   🔴 **Perdible:** si al construirla aparecen **más de 30 pares** (hay renombrados sin mapear) ⇒ el mapa
+   de la 192 estaba incompleto y hay que re-barrer. **Cero red.** ⚠️ **NO sustituir prosa fechada.**
+3. 🥇🥇 **COMPLETAR EL BARRIDO DE `.archived` SOBRE LOS 869 SLUGS RESTANTES** de `repos/foundations.md`
+   (1.169 − 300 ya barridos). **Cota: ACIERTO si el total de archivados cae entre 35 y 75** (la tasa
+   medida, 5,05 %, predice ≈ 59) **y cada uno queda marcado en su fila.** 🔴 **Perdible por abajo:**
+   `< 35` ⇒ el subconjunto de 300 no era representativo y la extrapolación de esta pasada era mala;
+   **por arriba:** `> 75` ⇒ higiene de catálogo a escala mayor de la estimada.
+   **Red: ~870 consultas ≈ 29 min a 30/min.** 🔑 **Y contar por separado cuántos YA estaban marcados:
+   el número honesto es el de NUEVOS.**
+4. 🥇🥇 **RESOLVER LOS 79 `SIN DATO`, QUE ES LA CATEGORÍA QUE ESTA PASADA CREÓ.** `193-P2` los separó
+   pero no los resolvió. **Cota: ACIERTO si, barriendo las 20 grafías × 2 ramas sobre los 79, entre 3 y
+   25 resultan tener concesión y el resto queda como ausencia CONFIRMADA (no supuesta).**
+   🔴 **Perdible:** `0–2` ⇒ la ausencia de fichero es real y la categoría `SIN DATO` se colapsa contra
+   `NO CONCEDE`; `> 25` ⇒ **un tercio del catálogo estaba mal etiquetado.** **Red: ~3.160 sondas.**
+   ⚠️ **Tasa de referencia de esta pasada: 5 de 84 (6,0 %)** ⇒ predice ≈ 5 sobre 79. **La cota es
+   exigente a propósito.**
+5. 🥇 **CLASIFICAR POR EL CUERPO, NO POR EL TÍTULO.** `wcampbell0x2a/asterix-rs` es **MIT sin línea de
+   título**. **Cota: ACIERTO si, re-clasificando los cuerpos locales por la cláusula de concesión
+   (*«Permission is hereby granted»*, *«Licensed under the Apache License»*) en vez de por el título,
+   entre 2 y 20 cuerpos hoy sin familia resuelven a una.** 🔴 **Perdible:** `0–1` ⇒ el título basta en
+   este corpus; `> 20` ⇒ toda medida de familia de esta KB está sesgada. **Cero red.**
+6. ⚠️ **QUÉ HACE `Quittio/quittio`.** MIT verificado, **53★**, empujado el **2026-12-24**, y esta KB
+   **no sabe qué es**. **No se publicó como fila por eso.** **Cota: ACIERTO si queda clasificado como
+   vertical / agente / infraestructura, o descartado por no pertenecer al dominio.** **Red: 1 lectura.**
+7. ⚠️ **NO RE-NOMINAR:** **el canal mandado global como fuente de FILAS** — **0 de 5 candidatos,
+   CUARTA pasada consecutiva**, todos ya en el censo. **El ERP/CRM de viaje permisivo** — **cuarta
+   pasada con el mismo resultado**: no existe, el camino es ERP genérico permisivo + módulos.
+   **El canal regional como fuente de REPOSITORIOS** — cerrado en la 192 en dos lenguas, **y esta pasada
+   lo confirma en otras tres: 0 repositorios en francés, chino y portugués.**
+8. 🔴 **DECISIÓN DEL DUEÑO, 53.ª pasada: la licencia de `gmilano/travel-kb`.** Sin cambio.
+   **Y el filo de esta pasada, peor que el de la 192:** se publica que **82 repositorios están mal
+   clasificados por confundir ausencia de fichero con negativa de concesión**, desde un repositorio
+   que **no tiene fichero de concesión** y que, por su propia regla `R2`, **debería figurar como
+   `SIN DATO` y no como nada.**
+9. 🔴🔴🔴 **`193-G2` — LA ROTACIÓN, DECIMOTERCERA PASADA CONSECUTIVA DE `travel`.** Ver el cuaderno.
+   **No se declara arreglado.**
+10. 🔑 **REGLA DE SELLADO PARA LA 194.** Mantener todo lo heredado, **y añadir las tres cláusulas que
+    compró esta pasada:**
+    - **Por `193-D3`:** **antes de escribir un defecto o un hallazgo en el sobre, `grep` la KB.**
+      Un hallazgo que ya es patrón **se cita, no se re-descubre**. **Tres veces en una pasada.**
+    - **Por `193-D5`:** **el clasificador de la medida final se compara LÍNEA A LÍNEA con el de la línea
+      base antes de leer el veredicto.** El primero de esta pasada era más ancho (buscaba el patrón en
+      cualquier celda) y daba **87 → REFUTADA**; el de la línea base da **72 → ACIERTO**. **La cláusula
+      heredada de `192-D6` es lo único que impidió publicar el número que ganaba.**
+    - **Por `193-D6`:** **toda cota de recuento declara, ANTES de sellar, la distribución por miembro.**
+      Si un miembro puede aportar más del 50 %, la cota **se sella por miembro o con el dominante
+      excluido y declarado** — nunca sobre el total a secas.
