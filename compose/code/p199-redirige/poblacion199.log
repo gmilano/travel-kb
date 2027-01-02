@@ -1,0 +1,26 @@
+slugs con negacion de NOMBRE (R1/R2/R3), tras guarda : 103
+  de ellos, controles INVENTADOS por pasadas previas  : 5  -> ['acme/repo', 'qqzzyx/no-existe-161', 'szabadkaiadam/zzz-no-such-repo-8812', 'thisrepo/doesnotexist-control-xyz', 'zzz-noexiste/control-inventado-88']
+POBLACION SELLADA (>=2 loci, sin inventados)          : 18
+  loci que cubre                                      : 83
+
+== la poblacion, en orden ==
+   31  pydevcasts/travelai                                        R1_no_existe,R3_no_resuelve
+   12  phptravels/phptravels                                      R1_no_existe,R3_no_resuelve
+    5  yealexchen/flyai                                           R1_no_existe,R2_ninguna_rama
+    3  nirholas/x402-campsites                                    R1_no_existe,R3_no_resuelve
+    3  gribadan/renttools                                         R1_no_existe,R3_no_resuelve
+    3  apache/ofbiz-framework                                     R1_no_existe
+    3  odoo/odoo                                                  R1_no_existe
+    3  recreation-gov/allocation-engine                           R1_no_existe
+    2  hellosafe/travel-insurance-mcp                             R1_no_existe
+    2  animadurkar/machine-learning-for-global-wildlife-trafficking R1_no_existe
+    2  gaku1205/hakata-lost-found-auction                         R1_no_existe
+    2  alibaba-flyai/flyai                                        R1_no_existe,R3_no_resuelve
+    2  mapnificent/mapnificent                                    R3_no_resuelve
+    2  mainmatter/restations                                      R1_no_existe
+    2  desarrollador011/registronacionaldeturismo                 R1_no_existe
+    2  vims-coder/sootcase                                        R1_no_existe
+    2  imorte/passport-index-dataset                              R1_no_existe
+    2  apache/ofbiz                                               R1_no_existe
+
+FIN

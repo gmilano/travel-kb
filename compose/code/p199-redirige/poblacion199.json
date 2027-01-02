@@ -1,0 +1,212 @@
+{
+ "poblacion": [
+  "pydevcasts/travelai",
+  "phptravels/phptravels",
+  "yealexchen/flyai",
+  "nirholas/x402-campsites",
+  "gribadan/renttools",
+  "apache/ofbiz-framework",
+  "odoo/odoo",
+  "recreation-gov/allocation-engine",
+  "hellosafe/travel-insurance-mcp",
+  "animadurkar/machine-learning-for-global-wildlife-trafficking",
+  "gaku1205/hakata-lost-found-auction",
+  "alibaba-flyai/flyai",
+  "mapnificent/mapnificent",
+  "mainmatter/restations",
+  "desarrollador011/registronacionaldeturismo",
+  "vims-coder/sootcase",
+  "imorte/passport-index-dataset",
+  "apache/ofbiz"
+ ],
+ "loci": {
+  "pydevcasts/travelai": [
+   "agents/top.md:10784",
+   "agents/top.md:11247",
+   "agents/top.md:13628",
+   "agents/top.md:6510",
+   "agents/top.md:6712",
+   "agents/top.md:6791",
+   "agents/top.md:6793",
+   "agents/top.md:7730",
+   "agents/trending.md:1886",
+   "agents/trending.md:3279",
+   "agents/trending.md:4106",
+   "agents/trending.md:4388",
+   "agents/trending.md:4707",
+   "agents/trending.md:5968",
+   "agents/trending.md:6140",
+   "agents/trending.md:6221",
+   "agents/trending.md:6377",
+   "compose/patterns.md:14319",
+   "compose/patterns.md:21950",
+   "compose/patterns.md:25493",
+   "intel/trends.md:24636",
+   "intel/trends.md:27939",
+   "intel/trends.md:31981",
+   "intel/trends.md:32000",
+   "intel/trends.md:32413",
+   "repos/foundations.md:8415",
+   "repos/foundations.md:8458",
+   "repos/trending.md:2558",
+   "repos/trending.md:3116",
+   "repos/trending.md:6133",
+   "verticals/solutions.md:7031"
+  ],
+  "phptravels/phptravels": [
+   "agents/top.md:12264",
+   "agents/top.md:12292",
+   "agents/top.md:12295",
+   "agents/top.md:12378",
+   "agents/top.md:13640",
+   "agents/trending.md:1055",
+   "compose/patterns.md:24002",
+   "intel/trends.md:34690",
+   "repos/foundations.md:12831",
+   "verticals/solutions.md:7827",
+   "verticals/solutions.md:7966",
+   "verticals/solutions.md:8643"
+  ],
+  "yealexchen/flyai": [
+   "agents/top.md:11792",
+   "agents/top.md:13482",
+   "compose/patterns.md:26454",
+   "intel/trends.md:37604",
+   "intel/trends.md:37811"
+  ],
+  "nirholas/x402-campsites": [
+   "agents/top.md:3573",
+   "repos/foundations.md:11134",
+   "repos/foundations.md:3707"
+  ],
+  "gribadan/renttools": [
+   "agents/top.md:12124",
+   "agents/top.md:12126",
+   "repos/foundations.md:8918"
+  ],
+  "apache/ofbiz-framework": [
+   "agents/trending.md:1901",
+   "repos/foundations.md:6958",
+   "verticals/solutions.md:5817"
+  ],
+  "odoo/odoo": [
+   "intel/trends.md:37300",
+   "verticals/solutions.md:20",
+   "verticals/solutions.md:6802"
+  ],
+  "recreation-gov/allocation-engine": [
+   "compose/patterns.md:5824",
+   "intel/market.md:21252",
+   "intel/market.md:2813"
+  ],
+  "hellosafe/travel-insurance-mcp": [
+   "agents/top.md:913",
+   "verticals/solutions.md:531"
+  ],
+  "animadurkar/machine-learning-for-global-wildlife-trafficking": [
+   "agents/top.md:2520",
+   "repos/trending.md:10398"
+  ],
+  "gaku1205/hakata-lost-found-auction": [
+   "agents/top.md:3621",
+   "repos/trending.md:9170"
+  ],
+  "alibaba-flyai/flyai": [
+   "agents/top.md:11653",
+   "agents/top.md:6849"
+  ],
+  "mapnificent/mapnificent": [
+   "agents/top.md:8033",
+   "agents/trending.md:4778"
+  ],
+  "mainmatter/restations": [
+   "agents/top.md:11786",
+   "repos/foundations.md:537"
+  ],
+  "desarrollador011/registronacionaldeturismo": [
+   "agents/trending.md:6395",
+   "repos/trending.md:6172"
+  ],
+  "vims-coder/sootcase": [
+   "repos/foundations.md:660",
+   "verticals/solutions.md:233"
+  ],
+  "imorte/passport-index-dataset": [
+   "repos/foundations.md:12252",
+   "repos/trending.md:1548"
+  ],
+  "apache/ofbiz": [
+   "compose/patterns.md:18939",
+   "repos/trending.md:5701"
+  ]
+ },
+ "inventados": [
+  "acme/repo",
+  "qqzzyx/no-existe-161",
+  "szabadkaiadam/zzz-no-such-repo-8812",
+  "thisrepo/doesnotexist-control-xyz",
+  "zzz-noexiste/control-inventado-88"
+ ],
+ "redacciones": {
+  "pydevcasts/travelai": [
+   "R1_no_existe",
+   "R3_no_resuelve"
+  ],
+  "phptravels/phptravels": [
+   "R1_no_existe",
+   "R3_no_resuelve"
+  ],
+  "yealexchen/flyai": [
+   "R1_no_existe",
+   "R2_ninguna_rama"
+  ],
+  "nirholas/x402-campsites": [
+   "R1_no_existe",
+   "R3_no_resuelve"
+  ],
+  "gribadan/renttools": [
+   "R1_no_existe",
+   "R3_no_resuelve"
+  ],
+  "apache/ofbiz-framework": [
+   "R1_no_existe"
+  ],
+  "odoo/odoo": [
+   "R1_no_existe"
+  ],
+  "recreation-gov/allocation-engine": [
+   "R1_no_existe"
+  ],
+  "hellosafe/travel-insurance-mcp": [
+   "R1_no_existe"
+  ],
+  "animadurkar/machine-learning-for-global-wildlife-trafficking": [
+   "R1_no_existe"
+  ],
+  "gaku1205/hakata-lost-found-auction": [
+   "R1_no_existe"
+  ],
+  "alibaba-flyai/flyai": [
+   "R1_no_existe",
+   "R3_no_resuelve"
+  ],
+  "mapnificent/mapnificent": [
+   "R3_no_resuelve"
+  ],
+  "mainmatter/restations": [
+   "R1_no_existe"
+  ],
+  "desarrollador011/registronacionaldeturismo": [
+   "R1_no_existe"
+  ],
+  "vims-coder/sootcase": [
+   "R1_no_existe"
+  ],
+  "imorte/passport-index-dataset": [
+   "R1_no_existe"
+  ],
+  "apache/ofbiz": [
+   "R1_no_existe"
+  ]
+ }
+}

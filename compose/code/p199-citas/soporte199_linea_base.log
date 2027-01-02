@@ -1,0 +1,107 @@
+== controles escritos a mano, en la MISMA corrida (189-D1) ==
+  CTL+ (token SI esta en la linea citada) -> SOPORTADA   (debe SOPORTADA)
+  CTL- (token NO esta en la linea citada) -> NO_SOPORTADA (debe NO_SOPORTADA)
+  los dos controles escritos a mano PASAN
+
+grupo       SOPORTADA  NO_SOPORTADA  NO_EVALUABLE  evaluables  % rotas
+PREPENDE            0            74            45          74   100.0%
+APENDA            439           112           309         551    20.3%
+  monotonia PREPENDE (denominador FIJO al estrecho): estrecho=74 ensanchado=73 -> OK
+  monotonia APENDA (denominador FIJO al estrecho): estrecho=112 ensanchado=102 -> OK
+
+por fichero CITANTE, de las NO_SOPORTADA hacia los que PREPENDEN:
+  repos/foundations.md       33
+  repos/trending.md          9
+  agents/trending.md         8
+  intel/trends.md            8
+  agents/top.md              7
+  compose/patterns.md        6
+  intel/market.md            2
+  verticals/solutions.md     1
+
+por fichero CITADO:
+  repos/trending.md          44
+  agents/trending.md         30
+
+5 ejemplos (PREPENDE):
+  agents/top.md:8221 cita repos/trending.md:227
+      tokens=['CatoLynx/pyIBISv2', 'ArduinoIBIS']
+      linea citada HOY = «`NO_RESUELVE`, cero `INESTABLE`.**»
+  agents/top.md:9446 cita agents/trending.md:66
+      tokens=['noi-techpark_transmodel-api__{main,master}__README.md', 'AGPL-3.0']
+      linea citada HOY = «»
+  agents/top.md:10564 cita repos/trending.md:9502
+      tokens=['AGPL-3.0']
+      linea citada HOY = «cuando una forja es inalcanzable, PRUEBA SU CONTENIDO D»
+  agents/top.md:11355 cita agents/trending.md:9331
+      tokens=['atlasforcn/startup-luggage-guardian']
+      linea citada HOY = «| `Hague` / `six week` / `central authority` / `ICACU` »
+  agents/top.md:11355 cita repos/trending.md:10080
+      tokens=['atlasforcn/startup-luggage-guardian']
+      linea citada HOY = «|---|---|---|---|---|»
+
+FIN
+
+== muestra para adjudicar a mano: 12 de 112 NO_SOPORTADA hacia los que APENDAN ==
+
+  CITANTE agents/top.md:2577
+    cita      intel/market.md:2367
+    tokens    ['insolvencia del paquete turístico']
+    linea HOY «halló que el DOT **omitió el trámite de comentarios sob»
+
+  CITANTE agents/top.md:11024
+    cita      repos/foundations.md:6636
+    tokens    [':6604', ':6685']
+    linea HOY «| [`TelivityAI/otaip`](https://github.com/TelivityAI/ot»
+
+  CITANTE agents/trending.md:326
+    cita      agents/top.md:10
+    tokens    [':151', ':190']
+    linea HOY «> **Toda fila fue verificada**: existencia por `git ls-»
+
+  CITANTE repos/foundations.md:9559
+    cita      agents/top.md:329
+    tokens    ['mborsetti/airportsdata', 'LICENSE@main']
+    linea HOY «| [openskynetwork/opensky-api](https://github.com/opens»
+
+  CITANTE repos/foundations.md:12764
+    cita      compose/patterns.md:21814
+    tokens    [':33725']
+    linea HOY «`anthonyrodrigues443/checkout-auditor` → `manasshete/ch»
+
+  CITANTE repos/foundations.md:13971
+    cita      intel/market.md:14957
+    tokens    [':15006', ':15058']
+    linea HOY «**Tamaño de mercado.** La IA en turismo de América Lati»
+
+  CITANTE repos/trending.md:1026
+    cita      intel/market.md:35098
+    tokens    ['la 176 **afirma ser** «la única región donde adopción alta y norma …']
+    linea HOY «> la 176 (`intel/market.md:35150`) afirma ser *«la únic»
+
+  CITANTE intel/market.md:5170
+    cita      verticals/solutions.md:4944
+    tokens    ['hcengineering/platform']
+    linea HOY «| `null` (sin concesión) | 6 | **`EDIFACT_to_GTFS_with_»
+
+  CITANTE intel/trends.md:16447
+    cita      intel/trends.md:2826
+    tokens    ['** (']
+    linea HOY «## 136. Quinto tipo de barrera de entrada: el intermedi»
+
+  CITANTE intel/trends.md:28408
+    cita      repos/foundations.md:9988
+    tokens    ['odoo/odoo | 20.0 | AGPL-3.0 | AGPL-3.0 | ✅ confirma']
+    linea HOY «| [`OpenTripPlanner/OpenTripPlanner`](https://github.co»
+
+  CITANTE intel/trends.md:34302
+    cita      intel/market.md:20165
+    tokens    ['\\x94\\x91']
+    linea HOY «»
+
+  CITANTE intel/trends.md:37195
+    cita      agents/top.md:10897
+    tokens    [':12712', ':13336']
+    linea HOY «| `telivity-otaip/otaip` | 200 · 11.357 B · `c71d239df9»
+
+FIN MUESTRA

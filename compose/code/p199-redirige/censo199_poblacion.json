@@ -1,0 +1,702 @@
+{
+ "openskynetwork/opensky-api": [
+  "agents/top.md:329"
+ ],
+ "noodleseed-com/nuitee-travel-mcp-app-starter": [
+  "agents/top.md:350"
+ ],
+ "sayamalt/fake-reviews-detection": [
+  "agents/top.md:487"
+ ],
+ "karlomanson/tour-invoices": [
+  "agents/top.md:851"
+ ],
+ "hellosafe/travel-insurance-mcp": [
+  "agents/top.md:913",
+  "verticals/solutions.md:531"
+ ],
+ "rohinis0926-lab/crewflow-ai": [
+  "agents/top.md:1154"
+ ],
+ "rok/ssim": [
+  "agents/top.md:1819",
+  "intel/trends.md:2051",
+  "repos/foundations.md:12710",
+  "repos/foundations.md:2263"
+ ],
+ "alibaba-flyai/flyai": [
+  "agents/top.md:10761",
+  "agents/top.md:10959",
+  "agents/top.md:11653",
+  "agents/top.md:1861",
+  "agents/top.md:4259",
+  "agents/top.md:6492",
+  "agents/top.md:6682",
+  "agents/top.md:6849",
+  "agents/top.md:8093",
+  "compose/patterns.md:14317",
+  "intel/market.md:34536",
+  "repos/foundations.md:8413",
+  "repos/foundations.md:8459",
+  "repos/trending.md:1280"
+ ],
+ "aadya2007/ai-airport-gate-optimization-simulator": [
+  "agents/top.md:1880"
+ ],
+ "eurocontrol/pybada": [
+  "agents/top.md:2273",
+  "repos/foundations.md:12656",
+  "repos/trending.md:10505",
+  "repos/trending.md:10521"
+ ],
+ "craveup-oss/opensource-loyalty": [
+  "agents/top.md:2295",
+  "agents/trending.md:1442",
+  "agents/trending.md:429",
+  "repos/foundations.md:2722",
+  "repos/trending.md:10478"
+ ],
+ "craveup-oss/openregulars": [
+  "agents/top.md:2295",
+  "repos/foundations.md:2722"
+ ],
+ "openloyalty/loyalty-blockchain": [
+  "agents/top.md:2357"
+ ],
+ "animadurkar/machine-learning-for-global-wildlife-trafficking": [
+  "agents/top.md:2520",
+  "repos/trending.md:10398"
+ ],
+ "ibartomeus/citesr": [
+  "agents/top.md:2546"
+ ],
+ "ecohealthalliance/citesdb": [
+  "agents/top.md:2546"
+ ],
+ "slasert/darkpatternguard": [
+  "agents/top.md:2600",
+  "repos/foundations.md:2948"
+ ],
+ "cyb3rlinx/reclaim": [
+  "agents/top.md:2681"
+ ],
+ "awesome-aeco/awesome-aeco": [
+  "agents/top.md:2921",
+  "repos/foundations.md:3154"
+ ],
+ "charlescnorton/hagueservice-verified": [
+  "agents/top.md:3156"
+ ],
+ "blip456/openskimap-planner": [
+  "agents/top.md:3267"
+ ],
+ "nirholas/x402-campsites": [
+  "agents/top.md:3573",
+  "repos/foundations.md:11134",
+  "repos/foundations.md:3707"
+ ],
+ "gaku1205/hakata-lost-found-auction": [
+  "agents/top.md:3621",
+  "repos/trending.md:9170"
+ ],
+ "randhana/drowning-detection-": [
+  "agents/top.md:3702"
+ ],
+ "nico31415/drowning-detector": [
+  "agents/top.md:3709"
+ ],
+ "travel-code-inc/mcp-travelcode": [
+  "agents/top.md:4501"
+ ],
+ "openhands/openhands": [
+  "agents/top.md:12980",
+  "agents/top.md:5450",
+  "agents/trending.md:520"
+ ],
+ "carlyrichmond/context-engineering-travel-planner": [
+  "agents/top.md:5697"
+ ],
+ "minical/minical": [
+  "agents/top.md:5698",
+  "agents/trending.md:9911",
+  "intel/market.md:24154",
+  "intel/trends.md:2062",
+  "verticals/solutions.md:3520"
+ ],
+ "yealexchen/flyai": [
+  "agents/top.md:10959",
+  "agents/top.md:11184",
+  "agents/top.md:11792",
+  "agents/top.md:13482",
+  "agents/top.md:5797",
+  "agents/top.md:5954",
+  "agents/top.md:6492",
+  "agents/trending.md:1935",
+  "agents/trending.md:428",
+  "agents/trending.md:4705",
+  "agents/trending.md:6265",
+  "agents/trending.md:6375",
+  "agents/trending.md:6805",
+  "compose/patterns.md:21708",
+  "compose/patterns.md:26454",
+  "compose/patterns.md:9698",
+  "intel/market.md:24154",
+  "intel/trends.md:11780",
+  "intel/trends.md:11875",
+  "intel/trends.md:15807",
+  "intel/trends.md:15858",
+  "intel/trends.md:18613",
+  "intel/trends.md:25123",
+  "intel/trends.md:31767",
+  "intel/trends.md:37604",
+  "intel/trends.md:37811",
+  "intel/trends.md:9895",
+  "repos/trending.md:10369",
+  "repos/trending.md:1279",
+  "repos/trending.md:1280",
+  "repos/trending.md:7220"
+ ],
+ "pydevcasts/travelai": [
+  "agents/top.md:10784",
+  "agents/top.md:11247",
+  "agents/top.md:13628",
+  "agents/top.md:6510",
+  "agents/top.md:6712",
+  "agents/top.md:6791",
+  "agents/top.md:6793",
+  "agents/top.md:7628",
+  "agents/top.md:7730",
+  "agents/trending.md:1886",
+  "agents/trending.md:2336",
+  "agents/trending.md:3279",
+  "agents/trending.md:4106",
+  "agents/trending.md:4388",
+  "agents/trending.md:4707",
+  "agents/trending.md:5426",
+  "agents/trending.md:5968",
+  "agents/trending.md:6140",
+  "agents/trending.md:6221",
+  "agents/trending.md:6377",
+  "compose/patterns.md:14319",
+  "compose/patterns.md:21950",
+  "compose/patterns.md:25493",
+  "intel/trends.md:24636",
+  "intel/trends.md:26426",
+  "intel/trends.md:27939",
+  "intel/trends.md:30508",
+  "intel/trends.md:31981",
+  "intel/trends.md:32000",
+  "intel/trends.md:32413",
+  "repos/foundations.md:8415",
+  "repos/foundations.md:8458",
+  "repos/trending.md:2558",
+  "repos/trending.md:3116",
+  "repos/trending.md:6133",
+  "verticals/solutions.md:7031"
+ ],
+ "telivity-otaip/otaip": [
+  "agents/top.md:10897",
+  "agents/top.md:11902",
+  "agents/top.md:6550",
+  "intel/trends.md:18118",
+  "intel/trends.md:33415",
+  "intel/trends.md:34360",
+  "repos/trending.md:1339",
+  "repos/trending.md:3124"
+ ],
+ "zzz-noexiste/control-inventado-88": [
+  "agents/top.md:6557",
+  "intel/trends.md:18122",
+  "repos/trending.md:1491"
+ ],
+ "yichunfu5-prog/travel-agent": [
+  "agents/top.md:7339"
+ ],
+ "arjunprabhulal/adk-python-mcp-client": [
+  "agents/top.md:7548"
+ ],
+ "ipea/r5r": [
+  "agents/top.md:8033"
+ ],
+ "mapnificent/mapnificent": [
+  "agents/top.md:8033",
+  "agents/trending.md:4778"
+ ],
+ "alibaba-flyai/flyai-skill": [
+  "agents/top.md:8093",
+  "repos/trending.md:1279"
+ ],
+ "ipeagit/gtfstools": [
+  "agents/top.md:10640",
+  "agents/trending.md:1195",
+  "intel/market.md:31789"
+ ],
+ "junzis/pyopensky": [
+  "agents/top.md:10643",
+  "repos/foundations.md:11134"
+ ],
+ "opspawn/google-flights-mcp-server": [
+  "agents/top.md:10643",
+  "repos/foundations.md:11134"
+ ],
+ "ben4mn/amadeus-mcp": [
+  "agents/top.md:10643",
+  "repos/foundations.md:11134"
+ ],
+ "telivityai/otaip": [
+  "agents/top.md:10794",
+  "agents/top.md:11902",
+  "agents/trending.md:6080",
+  "intel/trends.md:28318",
+  "repos/trending.md:1339"
+ ],
+ "shakguru/otaip": [
+  "agents/top.md:10795",
+  "intel/trends.md:34360"
+ ],
+ "qqzzyx/no-existe-161": [
+  "agents/top.md:11129",
+  "agents/trending.md:1901"
+ ],
+ "hiborn4/travel-bot": [
+  "agents/top.md:11408",
+  "agents/top.md:12629",
+  "agents/trending.md:830",
+  "compose/patterns.md:21708"
+ ],
+ "microsoft/ai-travel-agents": [
+  "agents/top.md:11621"
+ ],
+ "azure-samples/azure-ai-travel-agents": [
+  "agents/top.md:11621"
+ ],
+ "tuniucorp/aigc-agents": [
+  "agents/top.md:11736"
+ ],
+ "mainmatter/restations": [
+  "agents/top.md:11786",
+  "repos/foundations.md:537"
+ ],
+ "gribadan/renttools": [
+  "agents/top.md:12124",
+  "agents/top.md:12126",
+  "compose/patterns.md:15349",
+  "compose/patterns.md:19869",
+  "repos/foundations.md:13778",
+  "repos/foundations.md:8884",
+  "repos/foundations.md:8918",
+  "repos/trending.md:2400",
+  "repos/trending.md:4133"
+ ],
+ "phptravels/phptravels": [
+  "agents/top.md:12264",
+  "agents/top.md:12292",
+  "agents/top.md:12295",
+  "agents/top.md:12378",
+  "agents/top.md:13640",
+  "agents/trending.md:1055",
+  "compose/patterns.md:24002",
+  "intel/trends.md:34690",
+  "repos/foundations.md:12831",
+  "verticals/solutions.md:7827",
+  "verticals/solutions.md:7966",
+  "verticals/solutions.md:8643"
+ ],
+ "all-hands-ai/openhands": [
+  "agents/top.md:12980",
+  "agents/trending.md:520",
+  "compose/patterns.md:25641",
+  "repos/foundations.md:12656"
+ ],
+ "amadeus4dev/amadeus-ruby": [
+  "agents/top.md:12981",
+  "repos/foundations.md:11732",
+  "repos/foundations.md:13466"
+ ],
+ "amadeus4dev-examples/amadeus-ruby": [
+  "agents/top.md:12981"
+ ],
+ "aperturelabsltd/rfidler": [
+  "agents/top.md:12982",
+  "repos/trending.md:10432",
+  "repos/trending.md:2420"
+ ],
+ "adamlaurie/rfidler": [
+  "agents/top.md:12982",
+  "compose/patterns.md:4045",
+  "repos/foundations.md:2789",
+  "repos/trending.md:2420"
+ ],
+ "aryamantodkar/oneglanse": [
+  "agents/top.md:12983",
+  "intel/trends.md:24998"
+ ],
+ "oneglanse/oneglanse": [
+  "agents/top.md:12983"
+ ],
+ "alanec0/ski-lift": [
+  "agents/top.md:12984"
+ ],
+ "anthonyrodrigues443/checkout-auditor": [
+  "agents/top.md:12985",
+  "repos/trending.md:1506"
+ ],
+ "facebook/react": [
+  "agents/trending.md:499",
+  "agents/trending.md:510",
+  "agents/trending.md:518",
+  "compose/patterns.md:25641"
+ ],
+ "react/react": [
+  "agents/trending.md:499",
+  "agents/trending.md:518"
+ ],
+ "geekan/metagpt": [
+  "agents/trending.md:519",
+  "compose/patterns.md:25641"
+ ],
+ "foundationagents/metagpt": [
+  "agents/trending.md:519"
+ ],
+ "google/transit": [
+  "agents/trending.md:521",
+  "compose/patterns.md:25641"
+ ],
+ "mobilitydata/gtfs": [
+  "agents/trending.md:521"
+ ],
+ "boosted-chat/lfg": [
+  "agents/trending.md:1194"
+ ],
+ "letsfg/letsfg": [
+  "agents/trending.md:1194"
+ ],
+ "ipea/gtfstools": [
+  "agents/trending.md:1195",
+  "intel/market.md:31789"
+ ],
+ "pytorch/torchrec": [
+  "agents/trending.md:1196",
+  "compose/patterns.md:15348",
+  "intel/trends.md:25701"
+ ],
+ "meta-pytorch/torchrec": [
+  "agents/trending.md:1196",
+  "compose/patterns.md:15348"
+ ],
+ "ropensci/citesdb": [
+  "agents/trending.md:1398",
+  "intel/trends.md:32999"
+ ],
+ "apache/ofbiz-framework": [
+  "agents/trending.md:1901",
+  "repos/foundations.md:6958",
+  "verticals/solutions.md:5817"
+ ],
+ "colombiatransit/colombia-mbtiles": [
+  "agents/trending.md:2255"
+ ],
+ "moizkamran/excursiox": [
+  "agents/trending.md:3580"
+ ],
+ "danatoku/travelcrm-suite": [
+  "agents/trending.md:4706",
+  "repos/trending.md:4440"
+ ],
+ "telivity-otaip/haip": [
+  "agents/trending.md:6343",
+  "intel/trends.md:18118"
+ ],
+ "desarrollador011/registronacionaldeturismo": [
+  "agents/trending.md:6395",
+  "repos/trending.md:6172"
+ ],
+ "soplinger/catenary": [
+  "agents/trending.md:9286"
+ ],
+ "majidkabir/carbonara": [
+  "compose/patterns.md:20048",
+  "repos/foundations.md:654"
+ ],
+ "majidkabir/sootcase": [
+  "repos/foundations.md:654"
+ ],
+ "vims-coder/sootcase": [
+  "repos/foundations.md:13779",
+  "repos/foundations.md:660",
+  "verticals/solutions.md:233"
+ ],
+ "floreant/floreantpos": [
+  "repos/foundations.md:3212"
+ ],
+ "hl7/fhir-ig-publisher": [
+  "repos/foundations.md:3598"
+ ],
+ "aeromedical-fhir/ig-easa": [
+  "repos/foundations.md:3598"
+ ],
+ "eu-digital-green-certificates/dgc-testdata": [
+  "repos/foundations.md:4027"
+ ],
+ "travelswitch/farelens": [
+  "repos/foundations.md:13864",
+  "repos/foundations.md:4459"
+ ],
+ "travelswitch/amadeus-fare-rules-amenities-ai-switch": [
+  "repos/foundations.md:4459"
+ ],
+ "traveltime-dev/traveltime-openapi-specification": [
+  "repos/foundations.md:5329"
+ ],
+ "djay93/travelcrm-suite": [
+  "compose/patterns.md:14318",
+  "repos/foundations.md:8414"
+ ],
+ "aiconec/garp-hotel": [
+  "repos/foundations.md:8769"
+ ],
+ "gribadan/renttools.io": [
+  "compose/patterns.md:19869",
+  "repos/foundations.md:8884",
+  "repos/trending.md:2400"
+ ],
+ "cmdalbem/ciclomapa": [
+  "repos/foundations.md:11058"
+ ],
+ "beans69584/around-nippon": [
+  "intel/market.md:31639",
+  "repos/foundations.md:11076",
+  "repos/foundations.md:11134"
+ ],
+ "imorte/passport-index-dataset": [
+  "repos/foundations.md:12252",
+  "repos/trending.md:1548"
+ ],
+ "jakehadar/gbfs-client": [
+  "repos/foundations.md:12656"
+ ],
+ "silasutk/siam-on-cloud": [
+  "repos/foundations.md:12657"
+ ],
+ "jonaspoelmans/crew_rostering_open_source": [
+  "repos/foundations.md:13275"
+ ],
+ "jonaspoelmans/crewrosteringopensource": [
+  "repos/foundations.md:13275"
+ ],
+ "mileswwatkins/lookout_hunter": [
+  "repos/foundations.md:13276"
+ ],
+ "mileswwatkins/lookouthunter": [
+  "repos/foundations.md:13276"
+ ],
+ "rmjacobson/recgov_daemon": [
+  "repos/foundations.md:13277"
+ ],
+ "rmjacobson/recgovdaemon": [
+  "repos/foundations.md:13277"
+ ],
+ "cutr-at-usf/awesome-transit": [
+  "repos/foundations.md:13297",
+  "repos/trending.md:724"
+ ],
+ "amadeus4dev/amadeus-java": [
+  "intel/trends.md:35859",
+  "repos/foundations.md:13314"
+ ],
+ "andaryjo/trias-client": [
+  "intel/trends.md:35859",
+  "repos/foundations.md:13314"
+ ],
+ "beaujeant/epassportviewer": [
+  "compose/patterns.md:25319",
+  "repos/foundations.md:13456"
+ ],
+ "sash-ko/revpy": [
+  "compose/patterns.md:25319",
+  "repos/foundations.md:13456"
+ ],
+ "ibm/cap": [
+  "compose/patterns.md:19851",
+  "repos/foundations.md:13780",
+  "repos/trending.md:2421"
+ ],
+ "ibm-labs/cap": [
+  "repos/foundations.md:13780"
+ ],
+ "0chu0/triply-travel-planner": [
+  "repos/foundations.md:13863"
+ ],
+ "0chu0/triply-": [
+  "repos/foundations.md:13863"
+ ],
+ "travelswitch/amadeus-fare-rules-...": [
+  "repos/foundations.md:13864"
+ ],
+ "netex-cen/netex": [
+  "repos/trending.md:708"
+ ],
+ "szabadkaiadam/gdhcn_hungary": [
+  "repos/trending.md:788"
+ ],
+ "swlines/cifreader": [
+  "repos/trending.md:932"
+ ],
+ "ipea/flightsbr": [
+  "compose/patterns.md:19868",
+  "repos/trending.md:2399"
+ ],
+ "ipeagit/flightsbr": [
+  "compose/patterns.md:19868",
+  "repos/trending.md:2399"
+ ],
+ "eblondel/rsdmx": [
+  "repos/trending.md:5355"
+ ],
+ "eurostat/restatapi": [
+  "repos/trending.md:5355"
+ ],
+ "apache/ofbiz": [
+  "compose/patterns.md:18939",
+  "intel/trends.md:29874",
+  "repos/trending.md:5701"
+ ],
+ "bvisible/kamra": [
+  "compose/patterns.md:6926",
+  "repos/trending.md:8514"
+ ],
+ "szabadkaiadam/zzz-no-such-repo-8812": [
+  "repos/trending.md:8659"
+ ],
+ "thisrepo/doesnotexist-control-xyz": [
+  "repos/trending.md:8660"
+ ],
+ "ec-europa/esspass-schema": [
+  "repos/trending.md:8892"
+ ],
+ "hl7/davinci-gop": [
+  "repos/trending.md:8892"
+ ],
+ "travel-assistance/gop-schema": [
+  "repos/trending.md:8892"
+ ],
+ "osama-ata/awesome-aeco": [
+  "repos/trending.md:10102"
+ ],
+ "aivisual-cyber/sentinel-app": [
+  "repos/trending.md:10105"
+ ],
+ "odoo/odoo": [
+  "intel/trends.md:37300",
+  "verticals/solutions.md:20",
+  "verticals/solutions.md:6802"
+ ],
+ "arikanatakan/revmng": [
+  "verticals/solutions.md:369"
+ ],
+ "10life/10life-travel-mcp": [
+  "verticals/solutions.md:531"
+ ],
+ "qloapps/hotelcommerce": [
+  "verticals/solutions.md:2382"
+ ],
+ "openbankinguk/conformance-suite": [
+  "verticals/solutions.md:3582"
+ ],
+ "1012ayush/hospitality-cms": [
+  "verticals/solutions.md:4600"
+ ],
+ "iamwarlock/opentravel-crm": [
+  "verticals/solutions.md:4838"
+ ],
+ "webkul/hotelcommerce": [
+  "compose/patterns.md:21773",
+  "verticals/solutions.md:7651"
+ ],
+ "qloapps/qloapps": [
+  "verticals/solutions.md:7651"
+ ],
+ "harrievincent-dev/hotel-management-platform": [
+  "verticals/solutions.md:8154"
+ ],
+ "hcengineering/huly": [
+  "verticals/solutions.md:8618"
+ ],
+ "huly-io/huly": [
+  "verticals/solutions.md:8619"
+ ],
+ "recreation-gov/allocation-engine": [
+  "compose/patterns.md:5824",
+  "intel/market.md:21252",
+  "intel/market.md:2813"
+ ],
+ "nicolas-raoul/transvoyage": [
+  "intel/market.md:13402"
+ ],
+ "matama17/petpass": [
+  "intel/market.md:14300"
+ ],
+ "juanjoseaguilarte/propinas": [
+  "intel/market.md:17433"
+ ],
+ "ivanaguirre171017-prog/tippool": [
+  "intel/market.md:17433"
+ ],
+ "synthetichealth/synthea": [
+  "intel/market.md:17693"
+ ],
+ "mkfsn/flyjapan": [
+  "intel/market.md:31639"
+ ],
+ "datasets/airport-codes": [
+  "intel/trends.md:11640"
+ ],
+ "ip2location/ip2location-iata-icao": [
+  "intel/trends.md:11641"
+ ],
+ "opentraveldata/opentraveldata": [
+  "intel/trends.md:11642"
+ ],
+ "jbrooksuk/json-airports": [
+  "intel/trends.md:11643"
+ ],
+ "wmo-im/iwxxm": [
+  "intel/trends.md:13626"
+ ],
+ "wmo-im/iwxxm-translation": [
+  "intel/trends.md:13626"
+ ],
+ "zzz-noexiste/control-inventado-87": [
+  "intel/trends.md:17753"
+ ],
+ "opentravelai/otaip": [
+  "intel/trends.md:20291"
+ ],
+ "russellporter/openskimap": [
+  "intel/trends.md:21257"
+ ],
+ "mem48/transxchangeexamples": [
+  "intel/trends.md:22968"
+ ],
+ "iron26/eu-str-registration": [
+  "intel/trends.md:28348"
+ ],
+ "gmilano/globant-kb": [
+  "intel/trends.md:31000"
+ ],
+ "acme/repo": [
+  "intel/trends.md:33923"
+ ],
+ "jinzo/esm-parser": [
+  "compose/patterns.md:6426"
+ ],
+ "nicolarigolli/affitti-brevi-italia": [
+  "compose/patterns.md:10783"
+ ],
+ "facebook/prophet": [
+  "compose/patterns.md:21390"
+ ],
+ "noewe/awesome-gis": [
+  "compose/patterns.md:25319"
+ ]
+}
