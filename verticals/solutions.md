@@ -3391,7 +3391,7 @@ cliente quiere cerrar.
 | Plataforma | Repo | Licencia (**por bytes**) | ★ | Último push | Qué es y cómo se le pone IA encima |
 | --- | --- | --- | --- | --- | --- |
 | **QloApps** | https://github.com/Qloapps/QloApps | **OSL-3.0** | 14.643 | 2026-12-15 | PMS + motor de reserva hotelera completo. Es el **«Odoo del hotel»**: el único turnkey de este dominio con masa real |
-| **OpenTripPlanner** | https://github.com/opentripplanner/OpenTripPlanner | **LGPL** ⚠️ insignia `NOASSERTION` | 2.803 | 2026-12-16 | planificador multimodal de viaje (GTFS + NeTEx) |
+| **OpenTripPlanner** | https://github.com/opentripplanner/OpenTripPlanner | **LGPL-3.0** ⚠️ insignia `NOASSERTION` | 2.803 | 2026-12-16 | planificador multimodal de viaje (GTFS + NeTEx) |
 | **OpenFlights** | https://github.com/jpatokal/openflights | **AGPL-3.0** | 1.687 | 2026-12-03 | base de aeropuertos/rutas + app de seguimiento de vuelos |
 | **Valhalla** | https://github.com/valhalla/valhalla | **MIT** (en `COPYING`) | 6.566 | 2026-12-14 | motor de ruta embebible — la pieza que SÍ entra en producto cerrado |
 | **OSRM** | https://github.com/Project-OSRM/osrm-backend | **BSD-2-Clause** | 8.300 | 2026-12-16 | idem, con el perfil de licencia más limpio de la lista |
@@ -8068,3 +8068,74 @@ plataformas quedan con identificador **más específico**, leído del cuerpo:
 [`NeTEx-CEN/NeTEx`](https://github.com/NeTEx-CEN/NeTEx), son **GPL-3.0** (cuerpo leído, 35.147 B).
 **Consumir el formato es libre; incorporar los esquemas arrastra copyleft fuerte.** Ninguna tabla de
 esta KB lo decía.
+
+## 2027-01-02 — pasada 187 (#427): el canal WIKI sale VACÍO en 62 repos, y el control positivo demuestra que **el caso que lo fundó no tiene wiki**
+
+> **Serie de ruido #427.** Cota `187-P5`: **62 slugs barridos** (pedía ≥ 60) y **recuento publicado: 0
+> declaran licencia sólo en el wiki.**
+
+### Lo que se barrió
+
+Universo: slugs de `censo_total.txt` **sin fichero de concesión tras 6 grafías**
+(`LICENSE`, `LICENSE.md`, `LICENCE`, `LICENSE.txt`, `COPYING`, `license`). De ahí, **62** slugs, y de
+cada uno el wiki en **4 grafías** (`Home.md`, `Home.mediawiki`, `Home.rst`, `Home.textile`) —
+**no una sola, porque `89-D9` ya se pagó tres veces en esta KB.**
+
+| | slugs | % |
+|---|---:|---:|
+| **sin wiki** (4 grafías) | 58 | 93,5 % |
+| con wiki (`Home.md`) | 4 | 6,5 % |
+| **declaran una licencia sólo en el wiki** | **0** | **0,0 %** |
+
+Los 4 con wiki: `connectis/ricestat`, `dcm4che/dcm4chee-arc-light`, `demoiselle/signer`,
+`eblondel/rsdmx`. **Ninguno declara licencia en él.**
+
+### 🔴 Dos controles que corrigen el resultado, y uno de ellos corrige a la pasada anterior
+
+**(a) El regex sin frontera de palabra fabricó los dos únicos «hallazgos».** La primera lectura dio
+**2 de 62 declarando `ISC`** (`dcm4chee-arc-light` y `rsdmx`). Con `\b`: **cero**. El `isc` salía de
+**`Discussions`** y de **`discovering`/`discuss`**. 🔑 **El 100 % de los positivos del canal eran
+subcadenas de palabras corrientes** — y sin el control habrían entrado como dos declaraciones de
+licencia. ⇒ `Patrón 472`.
+
+**(b) EL CONTROL POSITIVO FALLA, y eso reabre el caso fundador.** `89-D2` exige que un cero sólo
+cuente si algo positivo pasa al lado. El caso que fundó la nominación es
+**`Kamra-PMS/kamra-pms`**, del que la 186 escribió que *«su wiki declara `AGPL-3.0`»*. Medido hoy:
+
+| transporte | `Kamra-PMS/kamra-pms` | control `odoo/odoo` |
+|---|---|---|
+| `raw…/wiki/<slug>/Home.md` + 6 grafías más | **404 en las 7** | **200** (1.304 B) |
+| `git ls-remote <slug>.wiki.git` | **SIN WIKI** | **HEAD `b14da5e4a7b3`** |
+
+🔑 **El transporte funciona —`odoo` y `dcm4che` devuelven wiki por los dos caminos— y aun así el caso
+fundador no tiene wiki por ninguno.** ⇒ **la afirmación de la 186 descansa en una instantánea de
+buscador, no en una lectura del wiki.** **El canal no tiene un caso: tiene cero casos verificados.**
+Queda **CERRADO**, como `Patrón 463`.
+
+**(c) Y el transporte importa: `.wiki.git` encuentra 5 donde `Home.md` encuentra 4.**
+`edifabric/edifabric-examples-edifact` tiene wiki (`HEAD c190bc5e719c`) y **su página de inicio no se
+llama `Home.md`** ⇒ la sonda por grafía **sub-cuenta un 20 % (1 de 5)**. **Para existencia de wiki, la
+sonda correcta es `git ls-remote <slug>.wiki.git`, no una lista de grafías.**
+
+### Plataformas: lo que cambia en este fichero
+
+- **`Qloapps/QloApps`** sigue siendo el PMS hotelero de referencia del canal curado (**OSL-3.0**,
+  ~4.680★, PHP, con *booking engine* y web de hotel). **Sin cambio de concesión respecto de la 186.**
+- **`Kamra-PMS/kamra-pms`**: el canal curado lo vuelve a servir describiendo *front desk*, folios,
+  *housekeeping*, POS **y una capa de herramientas MCP para que los agentes operen la propiedad** —
+  que es exactamente el perfil que esta KB quiere. 🔴 **Pero sigue SIN fichero de concesión (32 sondas
+  en la 186, 6 grafías más hoy) y ahora además sin wiki verificable.** **No se promueve a la tabla:
+  una plataforma sin concesión legible no es un punto de partida, por bien que encaje.**
+- **Nuevo en el plano self-hosted, con concesión leída:** **`liketrek/TREK`** (AGPL-3.0, `LICENSE`
+  34.523 B, **16.751★**, push 2026-12-29) — planificador de viaje self-hosted con colaboración en
+  tiempo real, mapas, presupuesto, lista de equipaje, PWA y SSO. ⚠️ **AGPL-3.0: utilizable como
+  producto, NO como base de un derivado cerrado.** Es la advertencia que decide si entra o no en un
+  *engagement*, y va en la misma línea que la fila.
+
+### La única celda de licencia escrita esta pasada
+
+`verticals/solutions.md:3394` — `opentripplanner/OpenTripPlanner`: **`LGPL` → `LGPL-3.0`**.
+Respaldo: el cuerpo dice *«GNU Lesser General Public License … either version 3 of the License»*.
+**Es 1 de las 9 celdas discrepantes; las otras 8 se dejaron como estaban** y el porqué está en
+`agents/top.md` de esta pasada. 🔑 **Una pasada que mide «no escribir 8» y escribe 1 ha hecho el
+trabajo; una que escribe 9 habría destruido información con dos controles verdes al lado.**

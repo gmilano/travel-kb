@@ -1,0 +1,30 @@
+slug                                             raw    search   HEAD
+vkrause/awesome-transit                          200    0        d10001971f98
+markjd84/awesome-transit                         200    0        98257c95e09c
+austinhuang0131/awesome-transit                  200    0        4747155f2c72
+CUTR-at-USF/awesome-transit                      200    {"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"} 5a983e319c44
+derhuerst/awesome-gtfs                           200    0        ac6edf6bbf3a
+code0era/Hotel-Management-System                 200    1        1548dd241420
+Just-Moh-it/HotinGo                              200    1        7a44fffea5be
+ki11e6/Hotel-Management-System                   200    1        3b5d482c7169
+samrand96/hotel-management-system                404    {"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"} SIN-HEAD
+Api-neema/HotelManagmentSystem                   200    0        520956837662
+bauidch/awesome-flying                           200    1        0b39dca6ca86
+rickstaa/awesome-adsb                            404    1        b646ba795c16
+lucianosrp/open-source-aviation                  200    1        e09a9210526e
+kevit/awesome-flights                            200    1        62aaee198bf1
+stiles/flight-tracer                             200    1        967a2e80749e
+cltxvz/tripplanner                               200    1        55a5f65ddd5c
+alirmemon37/trip-architect                       200    1        778038c712bb
+satendra03/trip-planner-by-satendra              200    {"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"} 44c76d9cadb5
+diecatiamonteiro/trip-planner                    200    1        7b969849273f
+mahmud-kandawala/travel-planner-app              200    1        6c8dee3230fe
+mauriceboe/TREK                                  200    {"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"} 3b5ff5b8261f
+Abrechen2/TravStats                              200    1        1a8d08346564
+flomp/wanderer                                   200    {"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"} 1b8e45bf1ee9
+shakguru/otaip                                   200    0        c5a71a071dd4
+windingtree/glider-aggregator                    200    1        60487e963ee0
+damoahdominic/awesome-agentic-commerce           200    1        a188c9a991b1
+sumup/acp                                        200    1        0a1d16246e3a
+riz007/checkoutkit                               200    1        a5716bc98446
+locus-technologies/agentic-commerce-protocol-demo 404    {"message":"Validation Failed","errors":[{"message":"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.","resource":"Search","field":"q","code":"invalid"}],"documentation_url":"https://docs.github.com/v3/search/","status":"422"} SIN-HEAD

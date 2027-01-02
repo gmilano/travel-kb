@@ -13,6 +13,44 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 187: 🥇🥇 **El canal mandado devuelve EXACTAMENTE 1 repo nuevo de 23 (33.ª saturación) — la cota se salva por el UMBRAL que la 185 perdió sellando un cero, y las 4 consultas REGIONALES vuelven a devolver cero repositorios**
+
+> **Serie de ruido #426.** Cota `187-P6`: **ACIERTO**, 1 nuevo (pedía ≤ 1). **Se salva en el límite.**
+
+Las **8 consultas mandadas por la rutina** se corrieron enteras (4 globales + 4 regionales) y su
+resultado se escribe aquí, **el cero incluido**.
+
+| canal | candidatos con URL `github.com` | ya en `censo_total.txt` | nuevos |
+|---|---:|---:|---:|
+| 4 consultas **globales** mandadas | 23 | 22 | **1** |
+| 4 consultas **regionales** mandadas | **0** | — | **0** |
+| **total canal mandado** | **23** | **22** | **1 (4,3 %)** |
+
+🔑 **La cota se selló `≤ 1` y midió exactamente `1`.** Sellada como `= 0` —que es como `185-P4` se
+perdió— **habría salido REFUTADA por un solo repositorio.** Es la segunda pasada seguida en que el
+umbral decide el veredicto, y la nominación 7 de la 186 lo había pedido por escrito.
+
+**El único nuevo:** `quantumcoderrr/raahi`. **Los 22 ya censados** incluyen
+`Azure-Samples/azure-ai-travel-agents`, `nirbar1985/ai-travel-agent`, `yealexchen/flyai`,
+`alibaba-flyai/flyai-skill`, `1sdv/TripStar`, `Trunks820/Yuntu`, `bytewiz3/TravelGPT` y
+`tonykipkemboi/trip_planner_agent` — **el canal mandado vuelve a devolver el mismo inventario.**
+
+🔴 **Las 4 consultas regionales (`AI travel {región} 2027 adoption regulation players`) devuelven
+prensa de mercado y CERO repositorios, ni nuevos ni conocidos. 33.ª saturación consecutiva.** Eso no
+las hace inútiles: **sirven para `intel/market.md`, no para descubrir código.** Lo que está agotado
+es su uso como canal de repositorios, y queda dicho **en vez de callado**.
+
+### La comparativa del descubrimiento, segunda pasada consecutiva
+
+| canal | consultas | candidatos | nuevos reales | rendimiento |
+|---|---:|---:|---:|---:|
+| **A — mandado** (literal) | 8 | 23 | **1** | **4,3 %** |
+| **B — artefacto curado** | 8 | 41 | **25** | **61,0 %** |
+
+**Factor ≈ 14×.** El canal B se midió con `184-D3` aplicado antes del titular: el bruto era 70,7 % y
+bajó a 61,0 % al descontar **2 repos inexistentes y 2 alias de miembros del censo** (ver
+`agents/trending.md` de esta pasada). **Los dos canales se corrieron el mismo día, sobre el mismo
+censo y con la misma prueba de novedad.**
 ## 2027-01-02 — pasada 186: 🥇🥇🥇 **El agotamiento del canal global era de la CONSULTA: las 4 consultas mandadas dan 0 de 26 repos nuevos (100,0 %, la 15.ª saturación) y preguntar por ARTEFACTO CURADO da 9 de 21 en las mismas 4 intenciones**
 
 > **Serie de ruido #418.** Sobre sellado en `1a1ab34` antes de la primera consulta.

@@ -35806,3 +35806,146 @@ el artefacto curado (`awesome`, catálogos MCP, `topics`) devuelve **el catálog
    leer números de línea caducos. Si una resta no cierra, la resta tiene razón.**
    **Y por `186-D6`: al ensanchar un patrón para tapar un punto ciego, publicar el conjunto de prueba
    que demuestra que no abrió otro.**
+
+## Añadido 2027-01-02 (pasada 187) — 🥇🥇🥇 **El plano de pago agentic dejó de ser una frase: tres protocolos Apache-2.0 con 8.525★ entre ellos, y el corte sigue donde esta KB lo puso — 64 % planifica, <2 % reserva**
+
+> **Serie de ruido #429.**
+
+### 14. El pago por agente ya tiene estándares, y son tres compitiendo
+
+Esta KB venía nombrando *«el corte en el pago»* y *«merchant of record»* en cada receta sin una sola
+fila de código. Esta pasada hay tres, **con la concesión leída del cuerpo**:
+
+| protocolo | repo | licencia | ★ | empuje |
+|---|---|---|---:|---|
+| **UCP** — Universal Commerce Protocol | `Universal-Commerce-Protocol/ucp` | Apache-2.0 | 3.584 | 2027-01-01 |
+| **AP2** — Agent Payments Protocol (Google) | `google-agentic-commerce/AP2` | Apache-2.0 | 3.316 | 2026-06-17 |
+| **ACP** — Agentic Commerce Protocol (Stripe/OpenAI) | `agentic-commerce-protocol/agentic-commerce-protocol` | Apache-2.0 | 1.625 | 2026-07-18 |
+
+🔑 **Los tres son Apache-2.0 y los tres se solapan**: AP2 se declara extensión de A2A **y de UCP**;
+ACP trae *checkout* y carrito con OpenAPI + JSON Schema. **Para un estudio esto no es una elección de
+licencia —las tres permiten construir— sino una apuesta de interoperabilidad**, y la señal útil es
+que **UCP fue empujado ayer y AP2 lleva 6 meses quieto.**
+
+### 15. La adopción es de planificación, y el techo de reserva es el mismo en las cuatro regiones
+
+Uso de AI por el viajero: **33 %** North America, **50 %** EMEA, **64 %** APAC. Reservas referidas por
+AI: **<1–2 % del volumen** en los mayores actores, **en todas**. Y del lado empresa, **79 %** de las
+compañías de viaje de APAC ya usan AI pero sólo un **9 %** del sector se siente plenamente preparado.
+🔑 **Cinco cifras que cuentan una sola historia: el embudo está roto en el tramo de reserva, no en el
+de recomendación.**
+
+### 16. APAC usa la AI para VALIDAR, no para DESCUBRIR — y eso invalida el producto por defecto
+
+Dentsu mide que la región con mayor adopción del mundo la emplea **para confirmar opciones ya
+conocidas**. ⇒ **un motor de descubrimiento resuelve allí un problema que el mercado no tiene**; lo
+que pide es **verificación** (precio, disponibilidad, condiciones). **Es el hallazgo regional con más
+consecuencia de producto de esta pasada.**
+
+## Defectos de la pasada 187 — ocho, y seis los imprimió un control antes de tocar dato
+
+- **`187-D1`** **Re-implementé el recorrido de celdas en vez de reutilizarlo, y la población salió
+  inflada un 51 %.** Mi versión elegía la cabecera en la primera fila con la palabra «licencia»;
+  `celdas184c.py` **exige que la línea SIGUIENTE sea la fila separadora**. Sin esa guarda: **151
+  celdas**; con ella: **100**. ⇒ **reutilizar el instrumento y cambiar UNA variable**, que es lo que
+  acabó siendo `celdas187f.py`. **Familia `89-D7`: detectar una columna por su forma.**
+- **`187-D2`** **`gh api --jq` escribe el cuerpo JSON del error 422 en la salida, y en varias líneas.**
+  El TSV del barrido salió con **475 líneas para 320 slugs**, y la columna `search` contenía
+  fragmentos de JSON. Peor: la condición de la firma comparaba `$t = "422"` contra ese JSON, **así que
+  nunca se disparó el `ls-remote`** para los 47 — la pata de identidad de HEAD **no llegó a correr** y
+  el fichero parecía completo. **Familia `89-D8`.**
+- **`187-D3`** 🔑 **EL MÁS CARO, Y EL QUE CAMBIA EL VEREDICTO: una sonda de API de un solo intento no
+  es una medición.** **41 de 47** disparos de la firma de renombrado **desaparecen al repetir la
+  consulta** (87,2 %). `amadeus4dev/amadeus-java` y `andaryjo/trias-client` salieron 422 en el barrido
+  y devuelven 1 al re-consultarlos. **Sin el control, esta pasada publica 47 renombrados de los que
+  como mucho 4 lo son.** ⇒ **toda sonda de red que alimente un recuento se repite.**
+- **`187-D4`** **El regex del canal wiki no llevaba frontera de palabra, y el 100 % de sus positivos
+  eran falsos:** `ISC` casaba dentro de **`Discussions`** y de **`discovering`/`discuss`**. 2 de 2
+  «hallazgos» eliminados con `\b`. **Es la lección de `retail` 89 —`[^\n]`, los límites de palabra—
+  pagada otra vez en otro disfraz.**
+- **`187-D5`** 🔴 **EL CONTROL POSITIVO DEL CANAL WIKI FALLÓ, y al fallar corrigió a la pasada
+  anterior.** `Kamra-PMS/kamra-pms` —el caso que FUNDÓ la nominación— **no tiene wiki por ninguno de
+  los dos transportes** (7 grafías vía `raw`, y `git ls-remote …​.wiki.git` = SIN WIKI), mientras
+  `odoo/odoo` y `dcm4che/dcm4chee-arc-light` **sí** devuelven wiki por ambos. ⇒ **la afirmación de la
+  186 («su wiki declara AGPL-3.0») descansa en una instantánea de buscador, no en una lectura.**
+  **Un canal fundado sobre un caso no verificado está fundado sobre cero casos.**
+- **`187-D6`** **El brazo F fabrica una versión y el instrumento lo llama refinamiento.** Cuerpo de
+  `HL7/fhir-ips` y `HL7/davinci-pas` (byte-idénticos, 167 B, sha `4bbeba0e466d`): dicen
+  `Creative Commons "No Rights Reserved" (CC0)` **y ningún `1.0` en ninguna parte**. F emite `CC0-1.0`;
+  `celdas184c.py` lo archiva `F_MAS_PRECISO`. ⇒ **la taxonomía no distingue «añadió una versión que
+  está en el cuerpo» de «se inventó una que no está»**, y archiva las dos como mejora.
+- **`187-D7`** 🔴 **DEFECTO DE MI PROPIO SELLADO, y hay que decirlo:** `187-P3` y `187-P5` se sellaron
+  como *«barrer ≥ N y PUBLICAR EL RECUENTO»*. **Una cota así no puede fallar mientras el barrido
+  corra**, y las dos salieron ACIERTO mientras su sustancia era negativa (la firma es 87 % ruido; el
+  canal wiki está vacío). **El valor vino de los controles de dentro, no del veredicto.**
+  ⇒ **una cota debe nombrar un NÚMERO que pueda salir del lado malo, no un ENTREGABLE.**
+- **`187-D8`** **`raw` 404 sobre `README.md` no es ausencia de repositorio.** `rickstaa/awesome-adsb`
+  (409★, vivo) envía **`readme.md` y `license` en minúscula**: la sonda lo habría dado por inalcanzable
+  **y por no licenciado**. **Cuarta vez que esta KB paga `89-D9`.**
+
+## Nominaciones para la pasada 188
+
+1. 🥇🥇🥇 **ARREGLAR LOS 4 SLUGS RENOMBRADOS EN EL CENSO Y EN LAS TABLAS, y barrer los 1.837
+   restantes.** `all-hands-ai/openhands` → **`OpenHands/OpenHands`** (96.842★), `amadeus4dev/amadeus-ruby`
+   → `amadeus4dev-examples/amadeus-ruby`, `aperturelabsltd/rfidler` → `AdamLaurie/RFIDler`,
+   `aryamantodkar/oneglanse` → `oneglanse/oneglanse`. **Cota: ACIERTO si se escriben los 4 sucesores
+   donde el censo y las tablas citan el slug muerto Y se barren ≥ 600 slugs más CON EL CONTROL DE
+   REPETICIÓN de `187-D3`, publicando cuántos disparan tras 3 intentos.** 🔴 **Perdible: el ritmo de
+   renombrado puede ser ~1 %, y entonces 600 slugs dan ~6 casos y el barrido completo no se
+   justifica.** **Red: ~1.800 peticiones.** Artefactos: `compose/code/p187-renombrado/`.
+2. 🥇🥇🥇 **LA TAXONOMÍA DE `celdas184c.py` NO PUEDE EXPRESAR «EL BRAZO SE INVENTÓ LA VERSIÓN»**
+   (`187-D6`). Hoy tiene 4 clases y las dos patologías caen en la de MEJORA. **Cota: ACIERTO si se
+   añade una clase `VERSION_NO_EN_EL_CUERPO` que se decida LEYENDO el cuerpo, y un re-censo de las 100
+   celdas la asigna a ≥ 2 celdas (las dos `CC0`) Y a ninguna de las 91 `IGUAL`.** **Cero red.**
+   🔑 **Y mide de paso lo que `187-P1` dejó abierto: cuántas de las 91 `IGUAL` coinciden porque el
+   brazo acertó y cuántas porque celda y brazo comparten el mismo error.**
+3. 🥇🥇 **EL CANAL B, TERCERA PASADA: ¿SE AGOTA O NO?** 4 consultas → 42,9 %; 8 consultas → **61,0 %**.
+   **Cota: ACIERTO si con ≥ 12 consultas de artefacto curado el rendimiento de nuevos REALES (tras
+   descontar inexistentes y alias por HEAD) se mantiene ≥ 40 %.** 🔴 **Perdible, y es la pregunta: el
+   rendimiento ha SUBIDO al ampliar, lo que sugiere que las primeras 4 consultas eran las malas, no
+   que el pozo sea profundo.** **Red: ~12 consultas + sondas.**
+4. 🥇🥇 **CERRAR LA POBLACIÓN CC DECIDIENDO SI `CC0 1.0 Universal` ES IDENTIFICADOR O PROSA.**
+   `187-P4` salió **REFUTADA en 191** y el conjunto de prueba nombra **una sola** discrepancia: esa.
+   **Es el nombre OFICIAL de la licencia**, y la 186 la contó prosa declarándolo caso frontera.
+   **Cota: ACIERTO si se adjudica por REGLA ESCRITA (no caso a caso) y el censo devuelve 190 o 191 con
+   las 26 celdas nuevas publicadas una a una.** **Cero red.** 🔴 **Cuarto anidamiento del mismo error:
+   172 → 174 → 190 → 191, y cada número se publicó como «la población».**
+5. 🥇 **SONDAR EXISTENCIA DE WIKI CON `.wiki.git`, NO CON GRAFÍAS** (`187-D5c`): `Home.md` encontró 4
+   donde `ls-remote …​.wiki.git` encuentra **5** (sub-conteo del 20 %). **Cota: ACIERTO si se re-barren
+   los 62 y se publica cuántos wikis existen de verdad Y cuántos declaran licencia, leyendo la página
+   de inicio por su nombre REAL.** 🔴 **Perdible: el canal ya salió vacío y puede seguir vacío** — en
+   cuyo caso **ciérrese por escrito y no se vuelva a nominar.** **Red: ~130 peticiones.**
+6. ⚠️ **NO RE-NOMINAR:** **canal mandado global** — 1 de 23, **33.ª saturación**; **sellarlo como
+   umbral (≤ 1), nunca como cero**, que es lo que salvó a `187-P6` en el límite exacto. **Canal
+   regional de repos: 33.ª saturación, 0 repositorios** — sirve para `intel/market.md`, no para
+   código. **Modo gramatical del README (`Patrón 463`): CERRADO en 0 de 129.** **Canal wiki: CERRADO
+   en 0 de 62, y su caso fundador no existe** (salvo la nominación 5, que es una sonda mejor, no un
+   canal nuevo). **Propagar el brazo a las tablas: CERRADO por `187-P1` — 8 de 9 celdas perderían
+   información.**
+7. 🔴 **DECISIÓN DEL DUEÑO, 46.ª pasada: la licencia de `gmilano/travel-kb`.** ~23.000 filas y 2.410
+   slugs bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y esta pasada afila el filo otra
+   vez: se ha publicado que `Abrechen2/TravStats` declara AGPL-3.0 en el cuerpo mientras la API dice
+   `NOASSERTION`, y que tres repos reales no tienen concesión tras 27 sondas. Esta KB es, para
+   cualquiera que la barra, uno de esos tres.**
+8. 🔴🔴🔴 **`187-G1` — LA ROTACIÓN. 33.ª pasada, 12.ª confirmación del contador, 11 pasadas sin que
+   `main` se mueva.** `origin/main` sigue en `next: 6`, `last_industry: retail`,
+   `last_updated: 2026-12-28`; **3.448 cabezas remotas, 3.446 bajo `refs/heads/claude/`** (la 186
+   midió 3.447 / 3.445 ⇒ **+1 / +1**). **Y la causa queda probada por comparación directa de ramas:**
+   esta sesión publica en **`claude/ecstatic-mccarthy-jswgqx`** y la 186 publicó en
+   **`claude/ecstatic-mccarthy-yhw5aj`** — **ramas distintas, una por pasada**, así que
+   `rotation.json` nunca llega a `main` y la rotación relee `next: 6` y vuelve a caer en `travel`.
+   **Las otras once industrias llevan 5 días sin pasada.** **Requiere que alguien con escritura en
+   `main` fusione un `rotation.json`, o que la rutina apunte a una rama que sí se fusione.**
+9. 🔑 **REGLA DE SELLADO PARA LA 188.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población
+   medida antes de sellar** (`Patrón 443`), **oro adjudicado a mano** (`182-D2`), **el comando al lado
+   de toda convención re-medida** (`183-D6`), **tachar las clases casi-universales** (`184-D6`),
+   **auditar todo extremo antes del titular** (`184-D3`), **declarar la métrica y comprobar que no
+   esté jubilada** (`185-D3`), **comprobar que la columna significa lo mismo** (`185-D1`), **leer toda
+   cifra de control corriendo el instrumento viejo** (`185-D2`), **comprobar que la cota PASA POR el
+   componente que declara limitante** (`186-D1`), **re-correr todo instrumento que cite
+   `fichero:linea`** (`186-D3`), **publicar el conjunto de prueba al ensanchar un patrón** (`186-D6`).
+   **AÑADIR, por `187-D7`: una cota debe nombrar un NÚMERO que pueda salir del lado malo, no un
+   ENTREGABLE. «Barrer N y publicar el recuento» no es una cota: es una tarea.**
+   **Y por `187-D3`: toda sonda de red que alimente un recuento se REPITE antes de contar.**
+   **Y por `187-D1`: para cambiar una variable de un instrumento, se EDITA el instrumento, no se
+   reescribe su recorrido.**

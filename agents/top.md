@@ -12731,3 +12731,99 @@ concesión **tras 16 grafías × 2 ramas = 32 sondas**, y el campo `license` de 
 `null`: **dos canales independientes de acuerdo en que no hay concesión**.
 `walker76-school/hotel-management-system` (**0★, push 2022-04-18**) igual, y además lleva **56 meses
 parado**. **Padding con licencia verificada sigue siendo padding; padding sin licencia es peor.**
+
+## 2027-01-02 — pasada 187: 🥇🥇🥇 **El brazo que esta KB llevaba dos pasadas promoviendo FABRICA una versión que el cuerpo no tiene: escribe `CC0-1.0` donde el fichero dice `CC0` a secas, y el instrumento lo archiva como REFINAMIENTO**
+
+> **Serie de ruido #423.** Sobre sellado en `bdbab78`, antes de la primera `WebSearch`.
+> Cota `187-P1`: **ACIERTO, 8 de 9** (pedía ≥ 5). Cota `187-P2`: **ACIERTO, 61,0 %** (pedía ≥ 25 %).
+
+### Lo que la nominación 1 pedía, y por qué no se selló tal cual
+
+La 186 nominó *«propagar `oro186` a las tablas»* con la cota **«≥ 68 celdas con identificador
+completo SIN degradar ninguna»**. Medido **antes** de sellar, con `celdas187f.py` —que es
+`celdas184c.py` con **UNA** variable cambiada, brazo E → F y oro 184 → 186—:
+
+| | con brazo E (la 184) | con brazo F + `oro186` |
+|---|---:|---:|
+| celdas con columna de licencia e identificador | 100 | **100** |
+| `IGUAL` | 68 | **91** |
+| `*_MAS_PRECISO` | 2 | **3** |
+| `*_MAS_BASTO` (degradación) | 24 | **0** |
+| `FAMILIA_DISTINTA` | 6 | **6** |
+
+🔴 **La cota se cumplía HOY, con CERO escrituras: 91 ≥ 68 y 0 degradaciones.** Las **28 de 29**
+celdas que la 184 contó como degradación **ya llevan el identificador completo en la tabla**
+(`LGPL-3.0`, `EUPL-1.2`): escribir el brazo F en ellas no cambia un carácter. ⇒ sellarla tal cual
+habría repetido `89-P1` de `retail`, **una cota cumplida al doble que no mide nada**. Por eso
+`187-P1` se selló como su **autopsia**: adjudicar A MANO, leyendo el cuerpo, las **9** celdas que sí
+cambiarían.
+
+### Las 9, adjudicadas a mano contra el CUERPO
+
+| # | celda | publicado | brazo F | veredicto |
+|---|---|---|---|---|
+| 1 | `repos/foundations.md:3662` `HL7/fhir-ips` | `CC0` | `CC0-1.0` | 🔴 **NO ESCRIBIR** |
+| 2 | `repos/foundations.md:3878` `HL7/davinci-pas` | `CC0` | `CC0-1.0` | 🔴 **NO ESCRIBIR** |
+| 3 | `verticals/solutions.md:3394` `opentripplanner/OpenTripPlanner` | `LGPL` | `LGPL-3.0` | ✅ **ESCRIBIR** |
+| 4 | `agents/top.md:4764` `0lucamarangon-qhse/green-claims-it` | `MIT (scripts/) + CC BY 4.0` | `DOS-LICENCIAS` | 🔴 **NO ESCRIBIR** |
+| 5 | `agents/top.md:5117` `rmickel81/SES-Hospedajes-API` | `MIT (LICENSE, 1.073 B)` | `MULTI` | 🔴 **NO ESCRIBIR** |
+| 6 | `repos/foundations.md:1500` `backmarket-oss/dac7` | `Apache-2.0 (CLI) + Etalab-2.0` | `DOS-LICENCIAS` | 🔴 **NO ESCRIBIR** |
+| 7 | `repos/foundations.md:4849` `swlines/CIFReader` | `CC-BY-SA-3.0` anotada | `POR-FICHERO` | 🔴 **NO ESCRIBIR** |
+| 8 | `verticals/solutions.md:2219` `openimis/openimis-dist_dkr` | `AGPL-3.0 + cláusula de foro` | `ACUERDO-CLICK` | 🔴 **NO ESCRIBIR** |
+| 9 | `verticals/solutions.md:7921` `swlines/CIFReader` | `GPL-3.0 salvo ficheros listados` | `POR-FICHERO` | 🔴 **NO ESCRIBIR** |
+
+**VEREDICTO: 8 NO ESCRIBIR / 1 ESCRIBIR.** La escritura que la nominación 1 prescribía **habría
+perdido información en 8 de las 9 celdas que toca.**
+
+### 🔑 El hallazgo que no esperaba: dos clases de error, y las dos las archiva el instrumento como mejora
+
+**(a) El brazo FABRICA una versión.** Los cuerpos de `HL7/fhir-ips` y `HL7/davinci-pas` son
+**byte-idénticos** (167 B, sha `4bbeba0e466d`) y dicen, enteros:
+
+```
+Copyright (c) 2017, HL7
+
+This document is licensed under the terms of HL7's FHIR license.
+http://hl7.org/fhir/license.html
+
+Creative Commons "No Rights Reserved" (CC0)
+```
+
+**No hay ningún `1.0` en el cuerpo.** El brazo F emite `CC0-1.0` y `celdas184c.py` lo clasifica
+`F_MAS_PRECISO`, **es decir, como refinamiento.** 🔴 **El instrumento no puede distinguir «añadió una
+versión que está en el cuerpo» de «se inventó una que no está».** Y el propio sobre de la 186 ya
+había escrito que *«`CC0` ha tenido UNA sola versión en su historia»* ⇒ **`CC0` a secas no era un
+defecto, y la celda publicada tenía razón.** ⇒ `Patrón 469`, `Receta P187-1`.
+
+**(b) Las 6 `FAMILIA_DISTINTA` no son desacuerdos de familia: son el brazo NEGÁNDOSE A NOMBRAR una
+licencia.** `DOS-LICENCIAS`, `MULTI`, `POR-FICHERO` y `ACUERDO-CLICK` **no son identificadores de
+licencia: son etiquetas de CARDINALIDAD.** Compararlas con una celda de licencia como si lo fueran es
+el error `185-D1` —la columna no significa lo mismo— y el instrumento las cuenta como **MEJORA**.
+⇒ **6 de las 9 «mejoras» son no-respuestas.** ⇒ `Patrón 470`.
+
+### Agentes publicados esta pasada — el plano de pago agentic, con la concesión LEÍDA DEL CUERPO
+
+Canal B (artefacto curado), **8 consultas**. Toda fila: existencia por `git ls-remote`, concesión
+**leída del fichero** (9 grafías × 3 ramas = 27 sondas), estrellas y `pushed_at` por
+`search/repositories`.
+
+| Agente / SDK | Repo | Licencia (leída del cuerpo) | Evidencia | Stars | Último push | Por qué importa en travel |
+|---|---|---|---|---:|---|---|
+| Agent Payments Protocol (AP2) | https://github.com/google-agentic-commerce/AP2 | **Apache-2.0** | `LICENSE` 11.359 B, sha `b1d2870f1a00` | 3.316 | 2026-06-17 | define los 5 roles del pago por agente (incl. *shopping agent* y *credential provider*); es el plano que esta KB venía nombrando sin fila |
+| Agentic Commerce Protocol (ACP) | https://github.com/agentic-commerce-protocol/agentic-commerce-protocol | **Apache-2.0** | `LICENSE` 10.947 B, sha `4458503dd48e` | 1.625 | 2026-07-18 | *checkout* y carrito agentic con OpenAPI + JSON Schema; es el que Stripe/OpenAI empujan |
+| Universal Commerce Protocol (UCP) | https://github.com/Universal-Commerce-Protocol/ucp | **Apache-2.0** | `LICENSE` 11.358 B, sha `cfc7749b96f6` | 3.584 | 2027-01-01 | interoperabilidad plataforma↔PSP↔*credential provider*; **empujado ayer** |
+| ACP Go SDK | https://github.com/sumup/acp | **Apache-2.0** | `LICENSE` 10.832 B, sha `4f1f4f450760` | 3 | 2026-12-19 | única implementación de ACP en Go hallada; **3★: se publica como implementación de referencia, no como dependencia** |
+
+🔴 **Lo que NO se publica, y por qué:** `riz007/checkoutkit` (Apache-2.0 verificado, `LICENSE`
+11.357 B sha `c71d239df917`) tiene **0★** y `damoahdominic/awesome-agentic-commerce` (83★) **no tiene
+fichero de concesión tras 18 sondas**. **Rellenar con una licencia verificada al lado sigue siendo
+rellenar** (lección de `retail` 89). Los 9 proyectos de planificador de itinerario que el canal
+devolvió (`cltxvz/tripplanner`, `alirmemon37/trip-architect`, `satendra03/…`, `diecatiamonteiro/…`,
+`mahmud-kandawala/…`, `code0era/…`, `ki11e6/…`, `Api-neema/…`, `Just-Moh-it/HotinGo`) son **proyectos
+de aprendizaje**: existen y resuelven, pero no son base para un *engagement*. **Se dejan nombrados
+aquí y fuera de la tabla.**
+
+⚠️ **Coincidencia de sha declarada, que NO es un doble conteo** (`89-D4` de `retail`):
+`shakguru/otaip` y `riz007/checkoutkit` comparten `LICENSE` sha `c71d239df917` porque **es el texto
+Apache-2.0 literal, enviado por dos repos distintos** — dos concesiones reales, no una contada dos
+veces.

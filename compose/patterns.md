@@ -25094,3 +25094,108 @@ ya está censado **bajo otro nombre**. Medido en `186-D5`: `186-P5` contó 10 nu
 5. **Sin sucesor que nombrar, registrar `UNCONFIRMED`** y no descontar del recuento.
    **Y las estrellas no sirven de desempate:** se conservan en un renombrado y se reinician en un
    fork, así que a 0★ el test no distingue (`89-P3`).
+
+## Patrón 469 — Un clasificador que AÑADE una versión puede estar inventándola, y «más preciso» no es lo mismo que «más correcto»
+
+> **Serie de ruido #430.**
+
+Cuando un brazo emite `CC0-1.0` y la celda publicada dice `CC0`, la lectura cómoda es *«el brazo
+refina»*. Medido sobre el cuerpo: `HL7/fhir-ips` y `HL7/davinci-pas` (167 B, sha `4bbeba0e466d`,
+byte-idénticos) dicen `Creative Commons "No Rights Reserved" (CC0)` **y no contienen ningún `1.0`**.
+El brazo no refinó: **completó de memoria**. **Regla: antes de aceptar un refinamiento, comprobar que
+el elemento añadido ESTÁ EN EL CUERPO.** Y el corolario caro: **una taxonomía de comparación con las
+clases {igual, más preciso, más basto, familia distinta} no puede expresar «se lo inventó», así que lo
+archiva como mejora.**
+
+## Patrón 470 — Una etiqueta de CARDINALIDAD no es un identificador de licencia, y compararlas cuenta desacuerdos que no existen
+
+`DOS-LICENCIAS`, `MULTI`, `POR-FICHERO` y `ACUERDO-CLICK` son respuestas sobre **cuántas** concesiones
+hay o **cómo** están repartidas — **no sobre cuál es**. Compararlas con una celda que dice
+`Apache-2.0 (CLI) + Etalab-2.0 (esquemas y ejemplos)` produce `FAMILIA_DISTINTA`, que el instrumento
+cuenta como **MEJORA**, cuando lo que ocurre es que **el brazo se negó a nombrar la licencia**.
+**6 de las 9 «mejoras» medidas en la pasada 187 eran no-respuestas.** Familia `185-D1`: *una etiqueta
+no es una cita, y dos columnas con el mismo nombre pueden no significar lo mismo.*
+
+## Patrón 471 — Una sonda de API de un solo intento no mide ausencia: mide una lectura
+
+Un `422` / `total_count 0` de `search/repositories` puede significar: **renombrado**, **fork**
+(GitHub excluye los forks del índice), **privado o borrado**, o **fallo transitorio**. Medido sobre 47
+disparos: **41 (87,2 %) desaparecen al repetir la consulta hasta 3 veces.** El fallo transitorio
+**tiene exactamente la misma forma que el hallazgo**, y es más frecuente que él. **Regla: toda sonda de
+red que alimente un recuento se repite antes de contar; y si la firma sobrevive, se confirma por un
+canal independiente** — aquí, **identidad de `HEAD` vía `git ls-remote`**, que es lo único que
+distingue un sucesor de un homónimo.
+
+## Patrón 472 — Un término de licencia corto sin frontera de palabra casa dentro de palabras corrientes
+
+`ISC` casa dentro de **`Discussions`**, `discovering` y `discuss`. En el barrido de wikis de la pasada
+187, **los 2 únicos positivos del canal eran subcadenas**, es decir **el 100 % de falsos**. Afecta a
+todo identificador corto: `ISC`, `MIT` (*`permit`*, *`submit`*, *`transmit`*), `OFL`, `GPL` dentro de
+`LGPL`/`AGPL`. **Regla: `\b…\b` siempre, y para las familias anidadas, resolver la más específica
+primera** (`AGPL` antes que `GPL`, `LGPL` antes que `GPL`).
+
+## Receta P187-1 — Decidir si escribir el veredicto de un clasificador en una tabla publicada
+
+**Problema:** un clasificador nuevo parece mejor que las celdas publicadas y la tentación es volcarlo.
+
+1. **Mide primero cuántas celdas CAMBIARÍAN.** Reutiliza el recorrido existente y cambia **una**
+   variable (`celdas187f.py` = `celdas184c.py` con brazo E→F y oro 184→186). **Si el grueso sale
+   `IGUAL`, la escritura no es una mejora: es un no-op, y cualquier cota sobre el total se cumple
+   sola.** Medido: **91 de 100 `IGUAL`, 0 degradaciones, sólo 9 cambian.**
+2. **Adjudica a mano SÓLO las que cambian, leyendo el cuerpo**, y clasifícalas en `ESCRIBIR` /
+   `NO ESCRIBIR` según si el brazo **aporta** o **pierde** información frente a la celda.
+3. **Cuenta las dos patologías por separado:** versión fabricada (`Patrón 469`) y etiqueta de
+   cardinalidad (`Patrón 470`). **Las dos llegan disfrazadas de mejora.**
+4. **Escribe sólo las `ESCRIBIR`.** Medido: **1 de 9** (`opentripplanner/OpenTripPlanner`
+   `LGPL`→`LGPL-3.0`, respaldada por *«either version 3 of the License»* en el cuerpo).
+
+**Piezas:** `compose/code/p184-celdas/celdas184c.py` + `brazos184.py`,
+`compose/code/p185-versiones/clasifica185f.py`, `compose/code/p186-oro/oro186.tsv`,
+`compose/code/p187-celdas/celdas187f.py`.
+
+## Receta P187-2 — Detectar un slug muerto y NOMBRAR a su sucesor, sin confundirlo con un homónimo
+
+**Problema:** un censo guarda `owner/repo` y GitHub renueva nombres sin avisar; el slug viejo sigue
+sirviendo ficheros por `raw`, así que nada falla de forma visible.
+
+1. **Criba barata:** `curl -s -o /dev/null -w '%{http_code}' https://raw.githubusercontent.com/$s/HEAD/README.md`
+   y `gh api -X GET search/repositories -f q="repo:$s" --jq .total_count`. Quédate con
+   **`raw` 200 + `search` 422/0**. Sobre 320 slugs: **49 disparos**.
+   🔴 **`gh api` imprime el JSON del error 422 en varias líneas: normalízalo a un token
+   (`case "$t" in ''|*[!0-9]*) t=422;; esac`) o te contamina el TSV** (`187-D2`).
+2. **REPITE hasta 3 veces con espera.** De 47 disparos, **41 eran transitorios** y **6 persisten**
+   (`Patrón 471`). **Este paso no es opcional: es el 87 % del resultado.**
+3. **Confirma por identidad de HEAD**, que es lo único que prueba sucesión:
+   `git ls-remote https://github.com/$viejo HEAD` contra el candidato hallado por
+   `gh api -X GET search/repositories -f q="<nombre> in:name"`. **Mismo HEAD ⇒ sucesor. HEAD distinto
+   ⇒ homónimo**, y los homónimos son frecuentes (`aleccaputo/ski-lift` vs
+   `turingschool-examples/ski-lift`).
+4. **Resultado medido:** 4 sucesores nombrados —`all-hands-ai/openhands` → **`OpenHands/OpenHands`**
+   (96.842★), `amadeus4dev/amadeus-ruby` → `amadeus4dev-examples/amadeus-ruby`,
+   `aperturelabsltd/rfidler` → `AdamLaurie/RFIDler`, `aryamantodkar/oneglanse` → `oneglanse/oneglanse`—
+   y 2 homónimos descartados.
+
+**Piezas:** `compose/code/p187-renombrado/barre187.sh`, `firma187_limpia.tsv`, `reprueba187.tsv`,
+`sucesor187.tsv`.
+
+## Receta P187-3 — Contar repositorios NUEVOS de un canal de descubrimiento sin contar alias ni fantasmas
+
+**Problema:** el rendimiento de un canal se infla solo si «nuevo» se define como «no está en el censo».
+
+1. **Busca el slug literal en el censo.** Canal B de la pasada 187: **29 de 41 «nuevos» = 70,7 %**.
+2. **Descuenta los que NO EXISTEN:** `raw` 404 **y** `search` 422 **y** `git ls-remote` sin HEAD, las
+   tres cosas. **Una sola no basta** — `rickstaa/awesome-adsb` da `raw` 404 sobre `README.md` y está
+   vivo con 409★, porque envía `readme.md` en minúscula (`187-D8`). **Medido: −2.**
+3. **Descuenta los ALIAS de miembros del censo por identidad de HEAD**, no por parecido de nombre.
+   Medido: **−2** (`CUTR-at-USF/awesome-transit` = `MobilityData/awesome-transit`, HEAD `5a983e319c44`;
+   `mauriceboe/TREK` = `liketrek/TREK`, HEAD `3b5ff5b8261f`).
+   🔑 **Y no confundas alias con fork:** `vkrause`, `markjd84` y `austinhuang0131` también se llaman
+   `awesome-transit` y tienen **tres HEAD distintos** ⇒ son forks divergentes, repos de pleno derecho.
+4. **Publica el bruto y el neto.** Medido: **25 de 41 = 61,0 %**, contra **4,3 %** del canal mandado
+   corrido el mismo día sobre el mismo censo.
+5. **Y aun siendo nuevos y con licencia verificada, no todos se publican:** 9 planificadores de
+   itinerario del canal eran proyectos de aprendizaje y 1 tenía 0★. **Rellenar con una licencia
+   verificada al lado sigue siendo rellenar.**
+
+**Piezas:** `compose/code/p187-canales/candidatos_A187.txt`, `candidatos_B187.txt`, `nuevos_B187.txt`,
+`descuentos_B187.txt`, `audita_B187.tsv`, `concesiones187.tsv`.

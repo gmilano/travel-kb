@@ -14,6 +14,47 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 187: 🥇🥇 **El canal B se sostiene como PROCEDIMIENTO: 8 consultas de artefacto curado dan 61,0 % de repos nuevos — pero el recuento en bruto (70,7 %) escondía 2 repos inexistentes y 2 ALIAS de miembros del censo**
+
+> **Serie de ruido #424.** Cota `187-P2`: **ACIERTO**, 25 nuevos reales de 41 candidatos (pedía ≥ 25 %).
+
+La 186 ascendió el canal B de hallazgo a nominación con **9 de 21 (42,9 %)** sobre 4 consultas. La
+pregunta sellada era si **las 4 primeras lo habían agotado**, como el superlativo agotó el canal
+mandado. **No lo agotaron:** con 8 consultas el rendimiento *sube*.
+
+**Las 8 consultas de artefacto curado corridas:** listas `awesome` por subdominio (transit/GTFS,
+aviación, self-hosted travel), páginas `github/topics/*` (`hotel-management-system`,
+`itinerary-planner`/`trip-planner`, `airline-reservation`/GDS/NDC, `agentic-commerce`) y catálogos MCP.
+
+🔴 **`184-D3` aplicado ANTES del titular — y recortó el hallazgo de 29 a 25:**
+
+| | repos |
+|---|---:|
+| candidatos devueltos por las 8 consultas | 41 |
+| «nuevos» por búsqueda literal en `censo_total.txt` | **29 (70,7 %)** |
+| — no existen (`raw` 404 + `search` 422 + `git ls-remote` sin HEAD) | −2 |
+| — **ALIAS de un repo que YA está en el censo**, por identidad de HEAD | −2 |
+| **nuevos REALES** | **25 (61,0 %)** |
+
+**Los dos inexistentes:** `samrand96/hotel-management-system` y
+`locus-technologies/agentic-commerce-protocol-demo`. **Un 404 no es un hallazgo.**
+
+**Los dos alias, probados al nivel del commit** (la prueba que `186-D5` dejó escrita):
+
+| slug devuelto | HEAD | el del censo | HEAD | veredicto |
+|---|---|---|---|---|
+| `CUTR-at-USF/awesome-transit` | `5a983e319c44` | `MobilityData/awesome-transit` | `5a983e319c44` | 🔴 **MISMO HEAD ⇒ alias** |
+| `mauriceboe/TREK` | `3b5ff5b8261f` | `liketrek/TREK` (16.751★) | `3b5ff5b8261f` | 🔴 **MISMO HEAD ⇒ alias** |
+
+🔑 **El alias de `TREK` es nuevo y vale por sí mismo:** `liketrek/TREK` tiene **16.751★** y es
+**AGPL-3.0** (cuerpo `LICENSE` 34.523 B) — es el planificador de viaje self-hosted más estrellado que
+ha tocado esta KB, y el canal lo devolvió **bajo un slug que no es el suyo.** Si el recuento se
+hubiera publicado en bruto, habría entrado como «repo nuevo» un segundo ejemplar del mismo.
+
+🔴 **Y tres `awesome-transit` más NO son alias:** `vkrause` (`d10001971f98`), `markjd84`
+(`98257c95e09c`) y `austinhuang0131` (`4747155f2c72`) tienen **HEAD distinto entre sí y del de
+MobilityData** ⇒ son **forks divergentes**, no copias. **La identidad de HEAD separa las dos cosas;
+el nombre no.** ⇒ `Receta P187-3`.
 ## 2027-01-02 — pasada 186: 🔴 **El detector de modo gramatical barre 129 READMEs del censo y encuentra CERO menciones propositivas — `Patrón 463` descansaba sobre 1 caso y sigue descansando sobre 1 caso**
 
 > **Serie de ruido #416.** Sobre sellado en `1a1ab34` antes de la primera consulta.

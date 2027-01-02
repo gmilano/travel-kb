@@ -13285,3 +13285,94 @@ EQUIVOCADO.** El guion bajo borrado no daña el extractor de flechas —que casi
 daña **el censo y toda prueba de existencia construida sobre él**, porque convierte un repositorio
 vivo en un slug que no resuelve. **Arreglar `LIMPIA` sigue siendo correcto; esperar que mueva el
 contador de flechas no lo era.** `Patrón 468`.
+
+## 2027-01-02 — pasada 187: 🥇🥇🥇 **La «firma de renombrado» que esta KB nominó es 87 % RUIDO DE RED: de 47 disparos, 41 desaparecen al repetir la consulta — y los 6 que quedan nombran 4 sucesores reales, uno de ellos un repo de 96.842★ que esta KB tiene bajo un slug muerto**
+
+> **Serie de ruido #425.** Cota `187-P3`: **ACIERTO** — 320 slugs barridos (pedía ≥ 300), recuento
+> publicado, y **4 sucesores nombrados por identidad de HEAD**.
+
+### La firma, tal cual se selló, y lo que midió
+
+Firma sellada: **`raw` = 200 Y `search/repositories` con `repo:<slug>` = HTTP 422 o `total_count` 0.**
+Control positivo corrido **antes** de sellar: `CUTR-at-USF/awesome-transit` ⇒ raw 200 + search 422,
+su sucesor `MobilityData/awesome-transit` ⇒ raw 200 + search 1. **Discriminaba sobre el único caso
+probado.**
+
+Barrido de **320** slugs de `censo_total.txt`:
+
+| `raw` × `search` | slugs |
+|---|---:|
+| 200 × indexado | 239 |
+| **200 × 422** | **47** |
+| 404 × indexado | 21 |
+| 404 × 422 | 11 |
+| **200 × 0** | **2** |
+| **disparan la firma (200 + 422/0)** | **49** |
+
+### 🔑 El control que lo cambia todo: repetir la consulta
+
+`amadeus4dev/amadeus-java` y `andaryjo/trias-client` salieron **422 en el barrido** y devuelven
+**`total_count` 1** al re-consultarlos. Son repos vivos, indexados y sin renombrar. ⇒ se re-probaron
+**los 47, hasta 3 intentos con espera**:
+
+| | slugs | % |
+|---|---:|---:|
+| **TRANSITORIO** (el 422 desaparece al repetir) | **41** | **87,2 %** |
+| **PERSISTE** en 422 tras 3 intentos | 6 | 12,8 % |
+
+🔴 **Sin el control de repetición, esta pasada habría publicado 47 «renombrados» de los que como
+mucho 4 lo son.** Una sonda de API de un solo intento **no es una medición**: el fallo transitorio y
+la ausencia real del índice **son indistinguibles en una sola lectura**, y el fallo se parece
+exactamente a un hallazgo. ⇒ `Patrón 471`, `Receta P187-2`.
+
+### Los 6 que persisten, resueltos por IDENTIDAD DE HEAD
+
+| slug del censo | HEAD | sucesor hallado | HEAD | veredicto |
+|---|---|---|---|---|
+| `all-hands-ai/openhands` | `c9efdf1a65c3` | **`OpenHands/OpenHands`** | `c9efdf1a65c3` | ✅ **RENOMBRADO** |
+| `amadeus4dev/amadeus-ruby` | `856cba06d592` | **`amadeus4dev-examples/amadeus-ruby`** | `856cba06d592` | ✅ **RENOMBRADO** |
+| `aperturelabsltd/rfidler` | `7206bf9e1ac8` | **`AdamLaurie/RFIDler`** | `7206bf9e1ac8` | ✅ **RENOMBRADO** |
+| `aryamantodkar/oneglanse` | `fceb458c31e7` | **`oneglanse/oneglanse`** | `fceb458c31e7` | ✅ **RENOMBRADO** |
+| `aleccaputo/ski-lift` | `48bbdcbd83ee` | `turingschool-examples/ski-lift` | `407f4fdcde52` | 🔴 HEAD distinto ⇒ **homónimo, no sucesor** |
+| `anthonyrodrigues443/checkout-auditor` | `b823abae32db` | `mrinmoydbn/checkout-auditor` | `2ab3dac33d0b` | 🔴 HEAD distinto ⇒ **homónimo, no sucesor** |
+
+🔑 **`all-hands-ai/openhands` → `OpenHands/OpenHands` es el hallazgo caro:** **96.842★, empujado hoy
+mismo (2027-01-02)**, y **esta KB lo tiene censado bajo un slug que ya no es el suyo**.
+**La identidad de HEAD lo prueba al nivel del commit; el nombre no prueba nada** — y los dos
+homónimos de la tabla lo demuestran al revés.
+
+🔴 **Límite declarado de la firma, que es la vía por la que se podía perder y por la que casi se
+pierde:** la firma **no detecta renombrados**. Detecta **ausencia del índice de búsqueda**, que tiene
+al menos cuatro causas distintas — renombrado, **fork** (GitHub excluye los forks del índice: los 2
+casos `200 × 0` son exactamente eso), repo privado/borrado, y **fallo transitorio (el 87 %)**.
+**Sigue siendo útil como CRIBA** —reduce 320 slugs a 6 que merecen `ls-remote`— **pero llamarla
+«firma de renombrado» es nombrarla por su caso mejor.**
+
+### Repos fundacionales publicados esta pasada (concesión LEÍDA DEL CUERPO)
+
+| Repo | Licencia (leída) | Evidencia | Stars | Último push | Por qué importa | ¿Base para AI? |
+|---|---|---|---|---:|---|---|
+| https://github.com/shakguru/otaip | **Apache-2.0** | `LICENSE` 11.357 B, sha `c71d239df917` | — | — | capa de distribución aérea con **ruteo NDC + GDS** dirigido por registro de capacidades; es la pieza que esta KB lleva pasadas buscando en el plano de vuelo | **sí** |
+| https://github.com/lucianosrp/open-source-aviation | **CC0-1.0** | `LICENSE` 7.048 B, sha `a2010f343487` | 152 | 2027-01-01 | lista curada de proyectos y **datos** de aviación (ADS-B, meteo, simulación de tráfico aéreo) | base de datos |
+| https://github.com/rickstaa/awesome-adsb | **CC0-1.0** | **`license`** (minúscula) 7.048 B, sha `a2010f343487` | 409 | 2026-11-01 | catálogo ADS-B: agregadores, datasets y **horarios de vuelo abiertos** derivados de ADS-B | base de datos |
+| https://github.com/stiles/flight-tracer | **CC0-1.0** | `LICENSE` 7.048 B, sha `a2010f343487` | 22 | 2026-11-26 | rastreo de aeronaves concretas sobre datos ADS-B Exchange | **sí** |
+| https://github.com/liketrek/TREK | **AGPL-3.0** | `LICENSE` 34.523 B, sha `0d96a4ff68ad` | **16.751** | 2026-12-29 | planificador de viaje self-hosted con colaboración en tiempo real, mapas, presupuesto y PWA/SSO | **sí**, pero ⚠️ AGPL |
+| https://github.com/flomp/wanderer | **AGPL-3.0** | `LICENSE` 34.522 B, sha `20b067f86de3` | — | — | base de datos de rutas/senderos self-hosted | **sí**, pero ⚠️ AGPL |
+| https://github.com/Abrechen2/TravStats | **AGPL-3.0** | `LICENSE` 35.323 B, sha `5d6ff3be25fb` | 55 | 2027-01-01 | cuaderno de bitácora de vuelo para grupos pequeños (1–10 usuarios) | parcial |
+| https://github.com/windingtree/glider-aggregator | **GPL-3.0** | `LICENSE` 35.149 B, sha `3972dc9744f6` | 7 | 2023-01-24 | agregador de distribución de Winding Tree; ⚠️ **4 años sin push: se publica como referencia histórica, no como base** | no |
+
+🔴 **`Abrechen2/TravStats`: la API dice `NOASSERTION` y el CUERPO dice `GNU AFFERO GENERAL PUBLIC
+LICENSE Version 3`.** Se publica el cuerpo. **El campo `license` de la API es una afirmación de
+tercero, y vuelve a fallar en el sentido permisivo.**
+
+🔴 **`rickstaa/awesome-adsb` envía `license` EN MINÚSCULA y su README es `readme.md`**: la sonda
+`README.md` devolvió **404** sobre un repo perfectamente vivo (409★). **`raw` 404 NO es ausencia de
+repo — es ausencia de ESA grafía.** Cuarta vez que esta KB paga la trampa `89-D9`.
+
+🔴 **Sin fichero de concesión tras 27 sondas (9 grafías × 3 ramas):** `derhuerst/awesome-gtfs`,
+`bauidch/awesome-flying`, `itskovacs/trip`. **Se nombran y NO se publican como fundacionales**; las
+tres son listas/apps reales, pero sin concesión no son base para un *engagement*.
+
+⚠️ **`shakguru/otaip` existe (`raw` 200, `git ls-remote` resuelve `c5a71a071dd4`) pero PERSISTE fuera
+del índice de búsqueda tras 3 intentos** ⇒ estrellas y `pushed_at` **no medibles** por este canal.
+Se publica con la concesión leída del cuerpo y **sin cifras inventadas**.
