@@ -17717,7 +17717,7 @@ fuerte posible: no es que dos poblaciones parecidas den resultados parecidos, es
 
 🔑 ***!!! **Y lo que más dice de esta KB: los dos números llevaban pasadas aquí dentro.** `alloggiati` = 28
 está medido desde hace varias pasadas en `intel/market.md:6377` y en `intel/trends.md:9806`;
-`codice identificativo nazionale CIN affitti` = 0 está en `agents/top.md:1119`. **Estaban en ficheros
+`codice identificativo nazionale CIN affitti` = 0 está en `agents/top.md:1122`. **Estaban en ficheros
 distintos, bajo planos distintos —uno como «tributo de pernoctación / registro de viajeros», otro como
 «padrón de inmueble»— y nadie los había puesto en la misma tabla.** ⇒ **El hallazgo no necesitaba una
 búsqueda: necesitaba una JUNTURA. Vale la pena preguntarse cuántas más hay.*** !!!***
@@ -21016,7 +21016,7 @@ mundo:**
   es el que sobrevivió a una auditoría manual, no el que devolvió la sonda**, y los cinco falsos están ahora
   como fixtura NEGATIVA en el normalizador.
 - **`98-D7`** 🔴 **UNA HUELLA PUBLICADA QUE NO REPRODUCE — Y ES LA PRIMERA VEZ QUE SE RE-COMPRUEBA UNA.**
-  `agents/top.md:1944-1945` publica los dos ficheros de `riege` como **1.873 B / sha256 `a217930c3503`**,
+  `agents/top.md:1947-1945` publica los dos ficheros de `riege` como **1.873 B / sha256 `a217930c3503`**,
   diciendo expresamente *«los mismos bytes»*. **Medido hoy: 1.871 B / `d4a5559ce0ab`.** Siguen siendo idénticos
   **entre sí** y **no a lo publicado**. 🔑 **No se puede decidir desde aquí si el fichero cambió o si la medida
   anterior estaba mal, y se declara así en vez de elegir la explicación cómoda.** 🔴 **Lo accionable es otro: una
@@ -21631,7 +21631,7 @@ desnudas»**.
   pasada hizo las dos cosas sin notar que son opuestas.**
 - **`101-D7`** ⬜ **Declarado porque casi se publica como hallazgo:** leí el `PolyForm` de `snapptrip-mcp` y
   escribí *«pattern nuevo: el `Required Notice` empuja el título fuera de la línea 1»*. **Falso: esta KB ya lo
-  tenía medido** (`agents/top.md:947`, mismo autor, `iran-insurance-mcp`), y **`PolyForm` aparece 62 veces** en el
+  tenía medido** (`agents/top.md:948`, mismo autor, `iran-insurance-mcp`), y **`PolyForm` aparece 62 veces** en el
   corpus. 🔑 **Lo nuevo era una frase más abajo, no la forma del fichero** — y sólo se vio **grepeando el corpus
   antes de celebrar.** **El hallazgo sobrevivió; mi primera versión de por qué era un hallazgo, no.**
 - **`101-D8`** 🔴 **Mi chequeo de «cabecera como dato» acusó 53 CABECERAS LEGÍTIMAS, y el arreglo acusó otras 47
@@ -22420,7 +22420,7 @@ de muestra exactamente cero**, confirmando `104-P2a`. ⚠️ **Las dos mitades i
 
 `105-P3b` selló **0** filas cambiando a familia no comercial al re-leerlas. **Midió 1.**
 
-`agents/top.md:7476` publicaba [`apljacob/travel-agent`](https://github.com/apljacob/travel-agent) (18★) como
+`agents/top.md:7479` publicaba [`apljacob/travel-agent`](https://github.com/apljacob/travel-agent) (18★) como
 **`CC-BY`**, huella `e21da67392f1`, **1.607 B**. Los bytes abren con
 `Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)`.
 
@@ -22461,7 +22461,7 @@ alojado: el dato que decide si se puede vender, no sólo si se puede usar.**
   0,0626 cuando es ACIERTO 0,0048.** 🔑 **Un corpus escrito a mano durante 105 pasadas tiene más de una
   convención tipográfica; asumir una sola es una suposición, no una lectura.**
 - **`105-D3`** 🥇🔴 — **Ligué `bs[0]` con `hs[0]`: eso es ligar POR POSICIÓN y no es una ligadura.** Tres falsos
-  positivos, los tres míos (`agents/top.md:5122` dice *«142 B de `README.md` y 1.070 B de `LICENSE`»*; `:6295`
+  positivos, los tres míos (`agents/top.md:5125` dice *«142 B de `README.md` y 1.070 B de `LICENSE`»*; `:6295`
   separa el aviso de tercero del cuerpo). **Y el arreglo por adyacencia perdió el único verdadero positivo.**
   ⇒ **Tres ligaduras, tres resultados, ninguna fiable como entrada. No iteré una cuarta vez: fui a los bytes.**
   **Causa estructural: UNA FILA DE ESTA KB NO ES UN REGISTRO.** ⇒ **`Patrón 155`.** Familia de `89-D7` (retail),
@@ -27301,7 +27301,7 @@ el corpus de `travel` con otra causa y otro canal.
 
 ### 2. 🔴 La prosa de esta KB acierta donde su instrumento falla, y eso es peor de lo que suena
 
-`verticals/solutions.md:4557` publica *«🔴 PolyForm Noncommercial 1.0.0»* de `erp-agencia-viajes`:
+`verticals/solutions.md:4559` publica *«🔴 PolyForm Noncommercial 1.0.0»* de `erp-agencia-viajes`:
 **correcto, escrito a mano**. Ninguno de los nueve está entre las 102 celdas contradichas.
 ⇒ **El defecto es exclusivamente del aparato de medida.** Pero **toda** medición automática de esta
 KB —residuos, denominadores, la auditoría de las 102 celdas, cada cota de familia de nueve
@@ -28003,8 +28003,8 @@ KB tenía archivadas como bloqueos duros:
 
 | Celda publicada | Lo que dice | Lo que el repositorio ofrece |
 |---|---|---|
-| `agents/top.md:3933` | `alexgoldhoorn/legal-eta`: **«AGPL ⇒ fuera del entregable»** | `COMMERCIAL-LICENSE.md` (239 B): *«without the AGPL's obligations (for example, inside a closed SaaS), commercial licences are available»* |
-| `repos/foundations.md:4173` | `MRJonam91/eu261-claim`: **«el §13 es la cláusula que decide, y lo decide en contra»** | `COMMERCIAL-LICENSE.md` (1.457 B): comercial / OEM / white-label / **cesión total de la IP** |
+| `agents/top.md:3936` | `alexgoldhoorn/legal-eta`: **«AGPL ⇒ fuera del entregable»** | `COMMERCIAL-LICENSE.md` (239 B): *«without the AGPL's obligations (for example, inside a closed SaaS), commercial licences are available»* |
+| `repos/foundations.md:4174` | `MRJonam91/eu261-claim`: **«el §13 es la cláusula que decide, y lo decide en contra»** | `COMMERCIAL-LICENSE.md` (1.457 B): comercial / OEM / white-label / **cesión total de la IP** |
 
 🔴 **La cláusula por la que esta KB los echó es exactamente la que el titular se ofrece a no
 invocar.** Ninguna de las dos celdas es falsa en los hechos; **las dos publican una consecuencia
@@ -28013,7 +28013,7 @@ de compras. ⇒ `Patrón 286`, con la tabla de las seis formas.
 
 ### 3. 🥇🥇 El PMS que tres celdas publican como `✅ Apache-2.0` y cuyo `ai_core/` es BUSL-1.1 hasta 2030
 
-`sensepraxis/fangmanle-ai-native-pms` aparece en `repos/foundations.md:4219`,
+`sensepraxis/fangmanle-ai-native-pms` aparece en `repos/foundations.md:4220`,
 `verticals/solutions.md:2441` y `repos/trending.md:5196` como **`✅ Apache-2.0`**, y en la segunda con
 **«¿Base para AI? Sí, por diseño»**. Su `LICENSING.md` parte el árbol: **Apache-2.0 fuera de
 `src/commercial/`**, **BUSL-1.1 dentro** (`ai_core/` + domain LLM scenes), con
@@ -28279,7 +28279,7 @@ abrir el cuerpo NO se pisó: `aks129/HealthClawGuardrails` sigue `MIT`.**
 |---|---|---|
 | `agents/top.md:3933` | *«AGPL ⇒ fuera del entregable»* → **RELICENCIABLE** | 2 |
 | `repos/foundations.md:4173` | *«el §13 … lo decide en contra»* → **RELICENCIABLE, con *full IP buyout*** | 2 |
-| `repos/foundations.md:4223` | *«✅ Apache-2.0»* → **Apache-2.0 el código · `CC BY-SA 4.0` la documentación** | 6 |
+| `repos/foundations.md:4224` | *«✅ Apache-2.0»* → **Apache-2.0 el código · `CC BY-SA 4.0` la documentación** | 6 |
 | `agents/top.md:1096` | *«No es open source utilizable»* → **no es open source y SÍ es usable; el veto es la INSIGNIA** | 5 |
 
 🔴 **El hallazgo estructural: la 139 ya había medido bien lo de `legal-eta` y escribió «La celda se
@@ -28707,8 +28707,8 @@ seguida, y se dice en vez de rellenar.** `OTAIP` (*«open core, Apache-2.0, oper
   `satou-aaaaa/otoshimono-kimari`). 🔴 **Y los 19 de `141-P1` se midieron con esa misma regex: pueden
   contener el mismo artefacto y nadie lo ha comprobado.**
 - **`142-D5`** — **la KB sabe la respuesta en un fichero y publica lo contrario en otro:**
-  `agents/top.md:9468` (pasada **138**) confirma el REUSE de `noi-techpark/transmodel-api`, y
-  `repos/foundations.md:6707` seguía publicando *«SIN CONCESIÓN (40 sondas)»*. **Cuatro pasadas de
+  `agents/top.md:9471` (pasada **138**) confirma el REUSE de `noi-techpark/transmodel-api`, y
+  `repos/foundations.md:6708` seguía publicando *«SIN CONCESIÓN (40 sondas)»*. **Cuatro pasadas de
   distancia, dos ficheros, veredictos opuestos.** Corregido en su sitio hoy.
 - **`142-D6`** — el `REUSE.toml` de `transmodel-api` **anota `LICENSE.md` en su lista de rutas y ese
   fichero devuelve `404`**: el manifiesto describe un fichero que el repositorio no sirve. **Un
@@ -28797,7 +28797,7 @@ una celda. ⇒ **`Patrón 301`**, y la regla operativa que deja: **escribir bar 
 líneas y subrayar el sustantivo de cada una antes de sellar.**
 
 🔴 **Y la única caducidad real va en la dirección cara.** `maicen/bim-guard`, celda
-`agents/top.md:2907` *«Sin licencia»* del **2026-12-03 (pasada 25)**, sirve hoy `LICENSE@main` de
+`agents/top.md:2910` *«Sin licencia»* del **2026-12-03 (pasada 25)**, sirve hoy `LICENSE@main` de
 **34.522 B** que es **`AGPL-3.0`** (*«GNU AFFERO GENERAL PUBLIC LICENSE»*, 16 verbos de concesión).
 **28 días, y el movimiento es de «desconocido» a copyleft fuerte: un «no» más duro, no uno más
 blando.** ⇒ **`Patrón 306`**. **Barrer ausencias no es una operación optimista y el bar no debe
@@ -29087,7 +29087,7 @@ escribieron en el entregable.** Padding con licencia verificada sigue siendo pad
   afirmación sobre el **alcance** de una `CC-BY-3.0` publicada y leída. **Familia de `143-D5` dentro
   de la regex que la 143 escribió para arreglar `143-D5`.** ⇒ `Patrón 308`.
 - **`144-D2`** 🥇 **R2 cuenta sujetos por URL y es ciega a un repositorio nombrado en prosa.**
-  `verticals/solutions.md:3481` publica `GPL-3.0` de `AIS-catcher` y la ausencia que afirma es de
+  `verticals/solutions.md:3483` publica `GPL-3.0` de `AIS-catcher` y la ausencia que afirma es de
   `AIS-Catcher-PLUGINS`, **sin enlace**. ⇒ `Patrón 309`. **El arreglo de `143-D6` está incompleto.**
 - **`144-D3`** la tabla de clase B de la 143 nombró **un** slug afectado por `143-D6` y hay **dos**:
   `wmo-im/BUFR4` comparte línea con `wmo-im/iwxxm` (`verticals/solutions.md:3318`).
@@ -29280,7 +29280,7 @@ slug es una **referencia cruzada** (*«No confundir con `alibaba-flyai/flyai-ski
 el motivo correcto (es ambigua **para una máquina**) y la receta prescribió el arreglo equivocado.
 ⇒ `145-D7`, `Receta P145-2`.
 
-**Y las dos cosas que la partición hizo visibles:** el `MIT (1.083 B)` que `verticals/solutions.md:3318`
+**Y las dos cosas que la partición hizo visibles:** el `MIT (1.083 B)` que `verticals/solutions.md:3319`
 publicaba para el par IWXXM+BUFR4 **es de `BUFR4`**, y la ausencia es de **`iwxxm`, que es el que la
 norma OBLIGA a usar** (`144-D3` cerrado con los dos blobs y el byte-count coincidente); y el par de
 `TaskarCenterAtUW` es **asimétrico**: backend MIT, **frontend 0 de 41 rutas**, es decir **la mitad que
@@ -30712,7 +30712,7 @@ entregable de cumplimiento no se traslada entre las dos.**
    la lógica vieja.** *Bar: ¿cuántas celdas publicadas cambian al re-leer con v4.1? ACIERTO si el
    número se publica y cada cambio se verifica en bytes.* **CERO RED.**
 6. ⬜ **CERRADAS POR MEDICIÓN EN LA 153:** la **nominación 1 de la 152** la cierra `153-P1`
-   **REFUTADA** (el único acierto de `license.txt` ya estaba en `agents/top.md:8108`; lo que faltaba
+   **REFUTADA** (el único acierto de `license.txt` ya estaba en `agents/top.md:8111`; lo que faltaba
    no era la grafía sino **editar el bloque de `Patrón 343`**, hecho esta pasada ⇒ `Patrón 358`); la
    **2** la cierra `153-P2` **REFUTADA** (`default_branch` ≠ `main`/`master` en **10 de 147**, y
    **0** cuerpos viven sólo ahí: es **cosmético** si se sondean las dos ramas); la **3** la cierra
@@ -31320,7 +31320,7 @@ sobre un commit que no existía; ésta escribe «existe, y aun así no basta», 
 
 1. 🥇🥇🥇 **ARREGLAR LAS DOS FILAS QUE ESTA PASADA NOMBRA, QUE SON EDICIONES DE UNA LÍNEA.**
    `repos/foundations.md:3896` publica `arielff3/br-health-kit` como **MIT plana** cuando su `LICENSE`
-   excluye el dato; `agents/top.md:10448` publica `apache/ofbiz` como **Apache-2.0 plana** habiendo
+   excluye el dato; `agents/top.md:10451` publica `apache/ofbiz` como **Apache-2.0 plana** habiendo
    medido los 13.759 B. *Cota: las dos celdas llevan el alcance, y `delta157.py` corrido de nuevo no
    encuentra ninguna otra acotación publicada como plana. ACIERTO si las dos están arregladas y el
    recuento baja a 0.* **CERO RED.** 🔴 **No re-nominar como «clase por medir»: está medida, son dos
@@ -31764,7 +31764,7 @@ individual (*«cannot be searched»* → el nombre ya no existe = **renombrado**
 (nombre válido, repositorio sin indexar). **19 no viven: esos sí están ausentes.** Resueltos:
 `All-Hands-AI/OpenHands` → **`OpenHands/OpenHands`** (96.790★, MIT) y `facebook/prophet` →
 **`meta/prophet`** (20.577★, MIT). ⚠️ **Y esta KB ya tenía la señal sin leerla como tal:**
-`agents/top.md:1858` registra de `yealexchen/flyai` *«no obtenible (422)»* — **archivado pasadas enteras
+`agents/top.md:1861` registra de `yealexchen/flyai` *«no obtenible (422)»* — **archivado pasadas enteras
 como «metadatos no disponibles» cuando significaba «cambió de nombre»**, en un slug citado en **153
 ficheros**.
 
@@ -32344,7 +32344,7 @@ pero no produce repositorios recomendables.** Tercera vez que esta flota paga la
    **Cota: mantener las 4 consultas regionales como canal de REGULACIÓN Y JUGADORES, y añadir 4
    consultas de CÓDIGO EN IDIOMA LOCAL** (zh/ja para APAC, es/pt para LATAM, de/fr para EMEA).
    **APAC acertó a la primera así y ocho pasadas en inglés no lo habían logrado.**
-4. 🔴 **LA CONTRADICCIÓN DE `LetsFG/LetsFG` SIGUE EN EL FICHERO.** `agents/top.md:316` dice «MIT
+4. 🔴 **LA CONTRADICCIÓN DE `LetsFG/LetsFG` SIGUE EN EL FICHERO.** `agents/top.md:317` dice «MIT
    puro»; `agents/top.md:38` dice «MIT + addendum comercial»; lo leído hoy (2.173 B) dice que la
    segunda es la buena. **Cota: una sola afirmación de concesión por repositorio en `agents/top.md`,
    empezando por este. Cero red.** 🔑 **Es el mismo fallo que las 617 citas, en otra columna: la KB
@@ -32415,7 +32415,7 @@ investigación se deshicieron al leer el contexto de lo que ya se había contado
 
 🔑 **Causa única de los cuatro: se midió una OCURRENCIA —una celda, un token, una cita, una
 cadena de fecha— en vez de la AFIRMACIÓN a la que pertenece.** Y la nominación 4 de la 165 cometió
-el mismo error al nacer: citaba `agents/top.md:316` como prueba de que la KB afirma «MIT puro» de
+el mismo error al nacer: citaba `agents/top.md:317` como prueba de que la KB afirma «MIT puro» de
 `LetsFG`, **cuando la cabecera de esa columna es «Lo que parece»** — la celda es la creencia que la
 KB está corrigiendo, no su afirmación. **Un `sed -n '313p'` antes de sellar habría evitado la cota
 entera.**
@@ -33396,7 +33396,7 @@ específica del vertical y con plazo de cumplimiento — los cuatro atributos qu
 criterio de calidad. **No existe en ninguna fuente primaria localizable**; aparece sólo en
 contenido de marketing. 🔑 **Los cuatro atributos de calidad no son prueba de existencia.** Lo que
 lo paró fue que la fuente no era primaria, no que le faltara un atributo. Esta KB ya tenía el
-precedente correcto (`intel/market.md:1291` registra el *«AI AGENT Act»* de Warner como borrador),
+precedente correcto (`intel/market.md:1295` registra el *«AI AGENT Act»* de Warner como borrador),
 pero lo tenía **para instrumentos que cita**, no como filtro de entrada.
 
 ### 51. 🥇🥇 Un slug que es PREFIJO de otro slug no se puede contar con `grep -F` ni usar como identidad
@@ -34406,7 +34406,7 @@ en mayúsculas ⇒ **el sesgo se come preferentemente lo subrayado, que es lo qu
 | `intel/market.md:33060` | **163** (2026-12-31) | 🔴 **28 pasadas después**; y declara **secundaria su propia fuente** dos líneas más abajo |
 | `intel/market.md:18965` | 70 (2026-12-14) | ⚠️ **CADUCÓ** (Perú llegó 16 días después) |
 | `compose/patterns.md:1415` | 10 (2026-11-23) | ⚠️ **CADUCÓ**, la más vieja |
-| `intel/trends.md:3224` | 2026-12-03 | 🔴 *«Luisiana… la única región donde el derecho retrocedió»* **y en la MISMA oración** *«Corea dejó vencer el 2025-12-31»* |
+| `intel/trends.md:3225` | 2026-12-03 | 🔴 *«Luisiana… la única región donde el derecho retrocedió»* **y en la MISMA oración** *«Corea dejó vencer el 2025-12-31»* |
 
 🔑 **La distinción que compra la pasada: CADUCAR y NACER FALSA no son el mismo defecto.** Dos
 caducaron —nadie las revisitó— y **dos nacieron falsas con la refutación ya publicada al lado**.
@@ -34541,7 +34541,7 @@ de la sesión, no los sitios.**
 
 ### 1. 🥇🥇🥇 La sección APAC afirma que no hay norma APAC nombrable, y el mismo fichero nombra cinco más arriba
 
-`intel/market.md:33097`: *«**No hay una sola norma de jurisdicción APAC nombrable con fuente.**»*
+`intel/market.md:33098`: *«**No hay una sola norma de jurisdicción APAC nombrable con fuente.**»*
 `intel/market.md:31121`, **~2.000 líneas ANTES del mismo fichero**: *«Es la región con **más
 obligaciones ya en vigor**»*, y nombra **Corea del Sur** (*AI Basic Act*, **2026-01-22**), **Vietnam**
 (**2026-03-01**), **Taiwán** (**2026-01-14**), **China** (etiquetado **2025-09-01**) e **India**.
@@ -36996,7 +36996,7 @@ que el problema no es de disciplina sino de que la KB no es recuperable por `gre
 | `C9` | Canadá **sin estatuto federal de IA**; AIDA murió en el Order Paper | `intel/market.md:34638`, `agents/trending.md:1035` | varias |
 | `C10` | ONU Turismo: la IA aportaría el **5 % del PIB regional para 2030** | `intel/market.md:19968`, `:37799` | varias |
 | `C11` | fechas escalonadas del **Reglamento 2024/1689** | 21 citas en el árbol | 1 pasada |
-| `C12` | un detector de marcas con vocabulario estrecho **infracuenta las filas ya marcadas** | `repos/foundations.md:12010-12014`, que ya nombra `duffelhq/duffel-api-ruby` (un `true` desnudo) y `hpi-epic/pricewars` («Dormida ~8 años») | 1 pasada |
+| `C12` | un detector de marcas con vocabulario estrecho **infracuenta las filas ya marcadas** | `repos/foundations.md:12012-12014`, que ya nombra `duffelhq/duffel-api-ruby` (un `true` desnudo) y `hpi-epic/pricewars` («Dormida ~8 años») | 1 pasada |
 
 **Los 10 restantes NO estaban**, y se publican como hallazgos: la tasa de cuerpos sin título (`C5`), la
 doble convención de nombre de fichero (`C4`), y los ocho hechos regionales de `194-P5`.
@@ -37667,3 +37667,194 @@ escribirse, con ≥ 3 redacciones y con las palabras DEL FICHERO** (`Patrón 520
      cuenta como dato puede sacar miembros de la clase «no evaluable» y **subir el recuento sin que nada
      empeore**. El de `197-P6` disparó por eso y **tenía razón**; fijado el denominador, la monotonía se
      cumple (72→71 y 305→275).
+
+## Añadido pasada 198 (2027-01-02) — 196 citas reparadas y el grupo APENDA baja del 56,5 % al 20,3 % de rotura; la cota se refutó contra la aritmética de la cifra que la generó
+
+> **Serie de ruido #517.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+
+**Marcador de la pasada: 4 ACIERTO — 2 REFUTADA.** Y como en la 197, conviene decir por qué el
+marcador no es la medida: **las dos refutadas enseñan más que tres de los cuatro aciertos**, y
+**una de las refutadas es una buena noticia que había que poder escribir.**
+
+### 1. 🥇🥇🥇 La avería barata era barata de verdad: 196 de 306 citas rotas se reparan con una ventana de ±5
+
+`198-P1` (nominación 1 de la 197) pedía que las `NO_SOPORTADA` del grupo **APENDA** cayeran de
+**305** a **[120, 210]**. Medido: **110**. 🔴 **REFUTADA por la pierna baja.**
+
+| Medida | Antes | Después |
+|---|---|---|
+| `NO_SOPORTADA` en APENDA | **306** | **110** |
+| `SOPORTADA` en APENDA | 236 | **432** |
+| % de citas rotas en APENDA | **56,5 %** | **20,3 %** |
+| Citas reescritas | — | **196** |
+
+**Reparto del desfase hallado**, que confirma `Patrón 521` y lo matiza: **+3 → 106 (54,1 %)**,
+**+1 → 65 (33,2 %)**, +2 → 15, +4 → 4, +5 → 1, −1/−2/−3 → 5. **La moda es +3, como la 197
+midió; pero el segundo pico en +1 es un tercio del total y la 197 no lo había separado.**
+
+🔑 **Y la refutación no significa lo que el sobre decía que significaría.** La lectura sellada
+para la pierna baja era *«algo está casando por azar; hay que estrechar el token»*, y **no se
+cumple**: adjudicación a mano de una muestra determinista, **10 de 10 correctas**; longitud
+**mediana** del token que repara, **20 caracteres**; sólo **15 de 196 (7,7 %)** con token de
+≤ 8. La causa real es aritmética y está en `Patrón 526`: `Patrón 521` midió **63,8 % dentro de
+±4**, y `305 × (1 − 0,638) = 110,4` **cae fuera del intervalo que esa misma medida generó.**
+⇒ **El intervalo estaba mal puesto desde que se escribió, y la reparación hizo exactamente lo
+que debía.**
+
+⚠️ **Lo que esta reparación CUESTA y se dice:** es la primera pasada de esta KB **con
+deleciones en los ficheros de contenido** — 196 líneas modificadas en ocho ficheros. No se
+borra contenido: se sustituye un número de línea por otro **dentro de la misma línea**, y el
+instrumento **comprueba en la corrida que ningún fichero cambia de número de líneas** (las ocho
+comprobaciones salen OK). **Pero la métrica «cero deleciones» que siete pasadas venían
+publicando ya no se puede publicar, y sustituirla por silencio sería peor.**
+
+🔴 **El grupo PREPENDE queda intacto y DECLARADO FUERA DE COTA en el sobre** (`Patrón 522`):
+está **saturado al 98,6 %** (73 de 74) y una métrica saturada **sólo puede medir reparación**.
+Sigue en 73 de 74 después de esta pasada, exactamente como estaba.
+
+### 2. 🥇🥇 El `README` no falló dos veces: estuvo caduco en 52 de las últimas 58 pasadas
+
+`198-P5` (nominación 6) pedía que un instrumento nuevo reprodujera los tres desfases ya
+publicados: **46** (pasada 190), **0** (191), **5** (197). Reprodujo **46 / 0 / 5**.
+✅ **ACIERTO**, y es el acierto más limpio de la pasada porque **no había ninguna holgura**.
+
+**El truco de medida, y resuelve un límite que la 197 declaró irresoluble:** el clon es
+`--depth 1` y no hay historia para preguntarle qué decía el `README` en la pasada 190. Pero
+**el `README` PREPENDE y no borra, así que es su propio registro**: existe un bloque
+`## Estado al … (pasada NN)` si y sólo si la pasada NN prepuso. De ahí
+`desfase(N) = N − max{bloque < N} − 1`.
+
+🔴 **Y la auditoría del extremo, con el veredicto ya a favor (`Patrón 516`), da el hallazgo:**
+
+| Medida sobre el tramo 140–197 | Valor |
+|---|---|
+| Pasadas en el tramo | **58** |
+| Pasadas **con** bloque en el `README` | **6** (140, 142, 143, 190, 191, 197) |
+| Pasadas **sin** bloque | 🔴 **52 (89,7 %)** |
+| Rachas sin prepender | **3**: `141` (1), `144–189` (**46**), `192–196` (5) |
+
+🔑 **«La costumbre falló dos veces» es lo que se MIDIÓ dos veces. Lo que el registro dice es que
+prepender es la excepción y no prepender es la norma.** ⇒ El guardia queda en el árbol
+(`compose/code/p198-readme/readme198.py`) y **hoy pasa**: bloque más reciente 197, pasada en
+curso 198, desfase 0.
+
+### 3. 🥇🥇 Tres medidas independientes, en la misma pasada, de que un detector de PALABRAS sobre-cuenta
+
+`Patrón 523` llegó de la 197 como cláusula de sellado. Esta pasada la pagó **tres veces, en tres
+costuras que no se tocan**, y por eso se publica como confirmación y no como anécdota:
+
+| Costura | Señalados por el detector | Reales tras adjudicar | Precisión |
+|---|---|---|---|
+| `198-P6` — «¿la KB desmiente este slug?» | **8** | **3** | **37,5 %** |
+| `198-P2` — «la fila declara que no existe», **fuera de su compuerta** | **104** de 9.288 filas | **3 de 12** adjudicados | **25,0 %** |
+| `198-D1` — rótulo «FUNDE» del des-duplicador | **8** claves | **5** | **62,5 %** |
+
+🔴 **Y en `198-P6` la diferencia cambia el veredicto:** el valor bruto **8** habría salido
+**REFUTADA por la pierna alta**; el valor adjudicado **3** cae en `[1, 4]` y sale **ACIERTO**.
+**Se puntúa sobre disparos adjudicados a mano** (`190-P1`), así que el veredicto es ACIERTO —
+pero **el número que un lector recordaría es el 8, y el 8 es falso.**
+
+La causa raíz de 3 de los 5 falsos positivos está en `Patrón 528`: el vocabulario incluía
+**`422`**, y `search/repositories` devuelve 422 sobre repositorios que **sí existen**
+(`All-Hands-AI/OpenHands`, `TelivityAI/otaip`), **artefacto que esta misma KB tiene
+catalogado**. Los otros dos son de sentido: *«no existe ERP/CRM de travel maduro»* citado en la
+fila de `odoo/odoo`, y un **contrafactual** citado en la de `apache/ofbiz`.
+
+### 4. ✅ La prueba de huérfana sobre el CONTENIDO cierra la métrica, y lo hace apoyándose en una frase falsa
+
+`198-P2` (nominación 2) pedía **0 grupos huérfanos** con **MAPA = 142** intacto. Medido:
+**0 grupos, MAPA = 142.** ✅ **ACIERTO.** Las dos filas que sobrevivían a la prueba de cabecera
+se descartan ahora porque **la propia fila declara la ausencia**, que era exactamente el
+argumento de la nominación.
+
+🔴 **Y aquí está la incomodidad de la pasada:** la fila que permite el descarte,
+`agents/top.md:13482`, dice *«NO EXISTE. `search/repositories` → `422`; **ninguna rama
+resuelve**»* — y **`HEAD` sí resuelve** (`214bfcc62740…`, estable en tres sondeos, con control
+negativo al lado). **La cota se cierra apoyándose en una glosa que esta pasada acaba de
+refutar.** ⇒ nominación 1 de la 199. **No se retira la fila en esta pasada: retirarla sin
+re-medir las 292 citas sería mover la portería en la dirección contraria.**
+
+### 5. ✅ El defecto de `ls-remote` es real y NINGUNO de los 22 pares publicados lo sufre
+
+`198-P4` (nominación 4) pedía que, al poner `| head -1`, **entre 1 y 6** de los pares de
+renombrado cambiaran de veredicto. Medido: **0**. 🔴 **REFUTADA por la pierna baja — y el sobre
+había declarado que eso es el resultado bueno**, así que se escribe como tal: **el defecto es
+LATENTE, no realizado.**
+
+- **El mecanismo es real y está reproducido en la misma corrida:** `odoo/odoo` devuelve **3
+  líneas** (`1a8b729f0a4d 6855f3909d5d 6855f3909d5d` sin recorte) frente a **1** de
+  `valhalla/valhalla`.
+- **Los 44 slugs de los 22 pares devuelven exactamente 1 línea cada uno**, así que las dos
+  lecturas coinciden en los 22.
+- **Economía de red declarada:** con y sin `| head -1` son **dos lecturas de la MISMA salida**,
+  así que se sondeó **una vez por slug**: **49 sondas**, presupuesto sellado ≤ 50.
+
+⚖️ **Lo que compra una refutación así:** las 17 sondas sin recortar **siguen siendo un defecto
+que hay que arreglar**, pero **ya no hay que re-auditar el mapa de renombres publicado**, que
+era el riesgo caro. **Una cota que descarta trabajo vale tanto como una que lo encuentra.**
+
+### 6. El canal: novena saturación, y por primera vez CERO hechos nuevos
+
+**8 de 8 consultas corridas, año calculado.** **23 de 23 slugs (100 %) ya en el índice**,
+**0 filas de agente nuevas (novena pasada)** y —nuevo— **0 de 20 hechos nuevos**, frente a 1 de
+11 en la 197 y 1 de 20 en la 196. Los 20 descartes van con `fichero:línea` en
+`repos/foundations.md`. **Cuarta pasada sin regulación de AI específica de travel fuera de la
+UE, y las búsquedas de LATAM y APAC lo declaran explícitamente: eso es un hueco medido.**
+
+## Nominaciones para la pasada 199
+
+🔑 **Las cinco primeras se han pasado por `compose/INDICE.md` y por `ls compose/code/p*/` ANTES
+de escribirse, con ≥ 3 redacciones y con las palabras DEL FICHERO** (`Patrón 520`).
+
+1. 🥇🥇🥇 **RESOLVER LA CONTRADICCIÓN `flyai`, QUE AFECTA A 292 CITAS.** Esta KB afirma a la vez
+   que `alibaba-flyai/flyai` **existe, está renombrado y no tiene concesión** (`agents/top.md:4490`)
+   y que `yealexchen/flyai` **«no existe; ninguna rama resuelve»** (`agents/top.md:13482`). **`HEAD`
+   resuelve** (medido esta pasada, con control negativo). **Comprobado antes de nominar:** no hay
+   en el árbol instrumento que separe *«el nombre no resuelve»* de *«el nombre redirige a otro»*.
+   **Cota: ACIERTO si, clasificando los slugs desmentidos del censo en REDIRIGE / NO RESUELVE /
+   EXISTE con `ls-remote --symref` y control negativo, entre 1 y 5 de los ya marcados como
+   inexistentes resultan ser REDIRECCIONES.** 🔴 **Perdible por abajo:** `0` ⇒ `flyai` es único y
+   la glosa se corrige en una línea. **Por arriba:** `> 5` ⇒ la clase «no existe» de esta KB está
+   sistemáticamente mal poblada. **Red: ≤ 40 sondas, `</dev/null`, `pgrep` antes.**
+2. 🥇🥇🥇 **REPARAR LAS 110 CITAS QUE QUEDAN, Y EMPEZAR POR SABER QUÉ SON.** `198-P1` dejó **110**
+   `NO_SOPORTADA` en APENDA, y **110 rotas no tenían el token en la ventana de ±5**.
+   **Comprobado antes de nominar:** `repara198.py` las cuenta pero **no las clasifica**.
+   **Cota: ACIERTO si, clasificando esas 110 por causa, entre 60 y 95 caen en ≤ 3 causas Y
+   ninguna causa es un cajón residual.** 🔴 **Explícito por `89-P1` de `retail` y por `197-P1`:
+   una taxonomía con clase residual garantiza la concentración y el falsador no puede disparar.
+   Si hace falta un «otros», se puntúa EXCLUYÉNDOLO.** **Cero red.**
+3. 🥇🥇 **PONER `| head -1` A LAS 17 SONDAS, AUNQUE EL DEFECTO SEA LATENTE.** `198-P4` salió **0**
+   y eso **descarta re-auditar el mapa publicado**, no el arreglo. **Cota: ACIERTO si, tras
+   aplicarlo a las 17, un re-sondeo de los mismos 22 pares devuelve los 22 idénticos al de esta
+   pasada (`compose/code/p198-renombrados/head198.tsv`).** 🔴 **Perdible:** cualquier diferencia
+   ⇒ el arreglo cambió algo que no debía. **Red: ≤ 50 sondas.**
+4. 🔴 **UN GUARDIA QUE CORRA SOLO, PORQUE EL DE LA 198 TAMBIÉN DEPENDE DE QUE ALGUIEN LO LLAME.**
+   `198-P5` dejó `readme198.py` en el árbol y hoy pasa, **pero nada lo ejecuta**: es la misma
+   forma de arreglo que falló en la 190 y en la 197. **Comprobado antes de nominar:** `travel`
+   **no tiene `Makefile`** (`ls` → no existe) ni hook alguno. **Cota: ACIERTO si el guardia queda
+   enganchado a algo que se ejecuta sin acordarse, y una corrida en limpio reproduce desfase 0.**
+   🔴 **Perdible:** si acaba siendo otro fichero que hay que recordar, **la nominación se declara
+   NO CUMPLIDA aunque el fichero exista.** **Cero red.**
+5. ⚠️ **NO RE-NOMINAR, con denominador:** **el canal mandado como fuente de FILAS** — **0, NOVENA
+   pasada**; **como fuente de REPOSITORIOS** — 🔴 **0 de 23, al 100 % esta pasada**; **como fuente
+   de HECHOS** — 🔴 **0 de 20, primera vez que es cero.** **El ERP/CRM de viaje permisivo** —
+   **NOVENA pasada: no existe; lo permisivo es genérico y lo vertical es copyleft o no declara.**
+   **La polaridad por celda de veredicto** — cerrada en `197-P2`. **Las 5 claves de rama** —
+   **cerradas en `198-P3`** (559 exactos); no re-nominar sin fichero y línea.
+6. 🔴 **DECISIÓN DEL DUEÑO, 58.ª pasada: la licencia de `gmilano/travel-kb`.** Sin cambio. **Y el
+   filo de ésta:** se publica un juicio sobre la ausencia de concesión de terceros —
+   `alibaba-flyai/flyai` «sin licencia, 14 grafías probadas», `phptravels/phptravels` «no
+   existe»— desde un repositorio **sin fichero de concesión de ningún tipo**.
+7. 🔴🔴🔴 **`198-G3` — LA ROTACIÓN, DECIMOCTAVA PASADA CONSECUTIVA DE `travel`.** Ver el cierre de
+   la pasada en `compose/predictions_pasada198_scored.md`.
+8. 🔑 **REGLA DE SELLADO PARA LA 199.** Mantener todo lo heredado **y añadir las cuatro cláusulas
+   que compró esta pasada:**
+   - **`Patrón 526`:** 🔴 **toda cota derivada de un porcentaje calcula el COMPLEMENTO antes de
+     escribir las piernas y comprueba que cae dentro.** `198-P1` se refutó contra su propia
+     aritmética.
+   - **`Patrón 527`:** 🔴 **todo rótulo de clasificación se prueba con la pregunta *«¿puede salir
+     FALSO para algún miembro?»*.** Si no puede, no clasifica.
+   - **`Patrón 528`:** 🔴 **el código de error de un canal entra en PROCEDENCIA, jamás en un
+     vocabulario de VEREDICTOS.**
+   - **`Patrón 529`:** 🔴 **todo detector con compuerta publica LAS DOS precisiones**, la de dentro
+     y la de fuera.

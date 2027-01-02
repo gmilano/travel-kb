@@ -5867,7 +5867,7 @@ Apache` devolvió exactamente los mismos candidatos travel-específicos que esta
 
 ### 🔑 El hallazgo de esta pasada es sobre ESTA tabla, y es bueno para ella
 
-`verticals/solutions.md:4557` publica de `cgarza880615/erp-agencia-viajes`:
+`verticals/solutions.md:4559` publica de `cgarza880615/erp-agencia-viajes`:
 *«🔴 PolyForm Noncommercial 1.0.0 · 5.419 B · `main/LICENSE.md`»*. **Es correcto.** Lo escribió
 alguien leyendo el fichero.
 
@@ -6083,7 +6083,7 @@ corrige a **`Apache-2.0 el PMS · BUSL-1.1 el núcleo AI`** y la columna «¿Bas
 
 ### ⚠️ `repull-channel-manager`: la celda acierta en el veredicto y le faltaba el umbral
 
-`agents/top.md:1096` ya establece que su `LICENSE.md` (11.134 B) es una licencia propia —*«Repull
+`agents/top.md:1099` ya establece que su `LICENSE.md` (11.134 B) es una licencia propia —*«Repull
 Channel Manager Community License Agreement»*— que **contiene «All rights reserved»**, y que la
 descripción del repositorio dice «open-source» contradiciendo el fichero. **Eso sigue en pie.** Lo
 que añade esta pasada es el `COMMERCIAL.md` (3.512 B), que fija dónde está la línea:
@@ -6282,8 +6282,8 @@ de las dos está mal. ⇒ **`Receta P142-3`**, que es el formato de entrega: **u
 | Plataforma | Celda que esta tabla publicaba | Medido el 2026-12-31 | Qué hay que hacer con la fila |
 |---|---|---|---|
 | [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) · TPV de centro de buceo | `verticals/solutions.md:2610` — 🔴 *«**SIN LICENCIA** · la API lo etiqueta `MIT` pero **no hay fichero**»* | ✅ **`MIT-LICENSE@master`, 1.052 B, `sha12 0fc34b7d2e58`**, verbo *«Permission is hereby granted»* presente, `Copyright 2016 Beanflow Ltd.` | **La celda estaba mal por GRAFÍA, no por ausencia.** El fichero lleva la familia en el nombre (`MIT-LICENSE`) y ninguna de las 5 grafías canónicas tiene esa forma. **Corregir a `MIT` leído.** ⚠️ **0★ y último push 2016-10-27: la licencia deja de ser el bloqueo y el abandono pasa a serlo.** |
-| [`jvde-github/AIS-catcher`](https://github.com/jvde-github/AIS-catcher) · captación AIS (SDR → AIVDM) | `verticals/solutions.md:3481` ya publica **`GPL-3.0` (35.149 B)** | ✅ **`LICENSE@main` sirve 35.149 B**, idéntico al tamaño publicado | **La fila está BIEN.** Aparece aquí sólo porque el censo de ausencia de la 142 la incluyó: es un **artefacto del censo**, no un defecto de la tabla. Se declara para que la próxima pasada no la vuelva a «corregir». |
-| [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4) · tablas BUFR de la OMM | `verticals/solutions.md:3318` | ✅ **`LICENSE.md@master`, 1.083 B** → **MIT** | Celda de ausencia **caducada por `Patrón 294`**: la familia ya estaba publicada en otra celda del mismo slug. **Retirar la celda de ausencia, no añadir un apéndice más.** |
+| [`jvde-github/AIS-catcher`](https://github.com/jvde-github/AIS-catcher) · captación AIS (SDR → AIVDM) | `verticals/solutions.md:3483` ya publica **`GPL-3.0` (35.149 B)** | ✅ **`LICENSE@main` sirve 35.149 B**, idéntico al tamaño publicado | **La fila está BIEN.** Aparece aquí sólo porque el censo de ausencia de la 142 la incluyó: es un **artefacto del censo**, no un defecto de la tabla. Se declara para que la próxima pasada no la vuelva a «corregir». |
+| [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4) · tablas BUFR de la OMM | `verticals/solutions.md:3319` | ✅ **`LICENSE.md@master`, 1.083 B** → **MIT** | Celda de ausencia **caducada por `Patrón 294`**: la familia ya estaba publicada en otra celda del mismo slug. **Retirar la celda de ausencia, no añadir un apéndice más.** |
 
 ### 🔴 Por qué esta pasada no añade ninguna plataforma vertical nueva
 
@@ -6336,7 +6336,7 @@ antes y después, y el fichero **6.313 líneas** antes y después. Sonda única,
 🔑 **La familia va DELANTE del nombre del fichero**, que es por lo que ninguna de las grafías
 canónicas la encuentra — el mismo modo que `bgyuds72/haji-umroh` con su `license.txt` en minúscula.
 
-🔴 **Y la segunda celda de `dchq-core` NO se tocó, a propósito.** `verticals/solutions.md:6281` cita
+🔴 **Y la segunda celda de `dchq-core` NO se tocó, a propósito.** `verticals/solutions.md:6284` cita
 la primera (*«`verticals/solutions.md:2610` — 🔴 «SIN LICENCIA…»»*): **es el acta, no la afirmación.
 Retirarla habría borrado la prueba de que la corrección se hizo** (`Patrón 307`).
 
@@ -6403,7 +6403,7 @@ celda**.
 | `QloApps` | PMS + booking engine | **ya está en esta KB** (OSL-3.0 core + AFL-3.0 módulos) |
 | `Icaro` (SourceForge) | agencia y turoperador | **GPLv2**: copyleft fuerte, no es base para un entregable propietario |
 | `Travilo` (SourceForge) | booking + ticketing + B2B + CRM | **sin licencia en los resultados, quinta pasada consecutiva** |
-| `tourgeek/tourgeek` | sistema de turoperador open source | **ya está en esta KB** (`verticals/solutions.md:5678`) — el canal lo devuelve como si fuera nuevo |
+| `tourgeek/tourgeek` | sistema de turoperador open source | **ya está en esta KB** (`verticals/solutions.md:5681`) — el canal lo devuelve como si fuera nuevo |
 | `OpenClaw` · `Hermes` · `OpenHands` · `browser-use` · `LangChain` · `CrewAI` | agentes y frameworks generalistas, MIT/Apache | 🔴 **no son de travel.** La obligación sellada de esta pasada: **un repo verificado que no es de travel NO entra, aunque la licencia esté leída** |
 
 🔑 **Séptima pasada con el mismo resultado y la lectura ya no es «el canal mide la consulta».** Esta
@@ -6817,7 +6817,7 @@ Séptima medición de esta clase en esta KB y la primera sobre el canal «result
 
 | Repo | Lo que esta KB publica | Lo que dicen los 13.759 B del `LICENSE` |
 |---|---|---|
-| [`apache/ofbiz`](https://github.com/apache/ofbiz) | *«Apache-2.0 @33 (13.759 B) ✅ la KB tenía razón»* (`agents/top.md:10448`) | Apache-2.0 canónico (**11.357 B**) **+ 2.402 B** de declaraciones de terceros: *«This product bundles "Webhelp for DocBook", which is available under the "MIT" License»*, y **Eclipse Public License v1.0 para `plugins/birt/`** |
+| [`apache/ofbiz`](https://github.com/apache/ofbiz) | *«Apache-2.0 @33 (13.759 B) ✅ la KB tenía razón»* (`agents/top.md:10451`) | Apache-2.0 canónico (**11.357 B**) **+ 2.402 B** de declaraciones de terceros: *«This product bundles "Webhelp for DocBook", which is available under the "MIT" License»*, y **Eclipse Public License v1.0 para `plugins/birt/`** |
 
 **La familia estaba bien y el ALCANCE no.** La KB midió el tamaño correcto y no lo restó del canónico.
 📌 **Para una propuesta:** OFBiz sigue siendo recomendable como back-office genérico Apache-2.0, **pero
@@ -8625,3 +8625,34 @@ negativo en la misma corrida** (`189-D1`):
 invita a escribir.** **Es la familia de `yealexchen/flyai` por la puerta suave:** allí el canal inventa
 un repositorio entero, aquí sólo el slug de uno real. ⚖️ **Y el coste habría sido el mismo: una fila de
 catálogo con una URL 404.** ⇒ **Se verifica el slug, nunca se deduce del nombre comercial.**
+
+## Añadido pasada 198 (2027-01-02) — el ERP/CRM de viaje permisivo, NOVENA pasada sin existir, y el canal vuelve a ofrecer un repositorio que no resuelve
+
+> **Serie de ruido #515.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+
+La consulta mandada `open source platform travel ERP CRM MIT Apache` se corrió entera. **Novena
+pasada consecutiva: no existe un ERP/CRM vertical de viaje con licencia permisiva.** Lo que el
+canal devuelve se reparte, otra vez, en tres clases y ninguna es la buscada:
+
+| Lo que devolvió el canal | Licencia real | Por qué no sirve |
+|---|---|---|
+| [apache/ofbiz](https://github.com/apache/ofbiz) | **Apache-2.0** | **Permisivo pero GENÉRICO**: framework de negocio, no vertical de viaje |
+| [odoo/odoo](https://github.com/odoo/odoo) | **LGPL-3.0** (leída del fichero) | **Genérico y copyleft débil**; la API de GitHub dice `NOASSERTION` |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | **GPL-3.0** | **Copyleft fuerte** |
+| ICARO (tour operators) | **GPL-2.0** | **Vertical de viaje, pero copyleft** |
+| `phptravels/phptravels` | **ninguna** | 🔴 **El repositorio NO RESUELVE** (`ls-remote` → `rc=128`) |
+| Travel CRM (Pyramid/Python), Travilo | **no declarada** | Sin concesión localizable |
+
+🔑 **El reparto lleva nueve pasadas idéntico y ya es una afirmación estructural, no una
+ausencia de búsqueda: lo permisivo es genérico y lo vertical es copyleft o no declara.**
+Para una ingeniería de Globant eso significa que **la capa de back-office de viaje se compone,
+no se adopta**: Odoo/OFBiz como base genérica permisiva-o-LGPL más los módulos de viaje
+propios, y nunca un vertical de viaje permisivo listo para usar, porque no lo hay.
+
+🔴 **`phptravels/phptravels`, tercera confirmación y ahora con el control al lado.**
+`verticals/solutions.md:7827` ya tenía *«`git ls-remote` NO RESUELVE»* y `agents/top.md:12292`
+*«**0** — y no existe»*. Esta pasada lo re-sondea **junto a un control negativo escrito a mano**
+(`gmilano/este-repo-no-existe-198`): **los dos dan `rc=128 «could not read Username»`**, y
+`valhalla/valhalla` da `rc=0` con hash en la misma corrida. ⚖️ **El sitio `phptravels.com`
+sigue anunciando *«MIT, GPL, Apache-2.0 y similares»* sobre un repositorio que no existe: la
+declaración comercial y el árbol de código llevan nueve pasadas sin coincidir.**

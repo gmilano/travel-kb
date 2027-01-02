@@ -1,0 +1,86 @@
+== controles escritos a mano, misma corrida ==
+  CTL+ bloques [(10, 1), (11, 2)] -> desfase(11) = 0  (debe 0)
+  CTL- bloques [(10, 1), (17, 2)] -> desfase(17) = 6  (debe 6)
+  los dos controles PASAN
+
+bloques `## Estado al AAAA-MM-DD (pasada NN)` hallados en README.md: 7
+    pasada  197   README.md:13
+    pasada  191   README.md:88
+    pasada  190   README.md:139
+    pasada  143   README.md:192
+    pasada  142   README.md:241
+    pasada  140   README.md:270
+    pasada  123   README.md:298
+
+== la serie 140-197, reconstruida del propio README ==
+ pasada  bloque previo  desfase   prepuso?
+    140            123       16         SI
+    142            140        1         SI
+    143            142        0         SI
+    145            143        1          -
+    146            143        2          -
+    147            143        3          -
+    148            143        4          -
+    149            143        5          -
+    150            143        6          -
+    151            143        7          -
+    152            143        8          -
+    153            143        9          -
+    154            143       10          -
+    155            143       11          -
+    156            143       12          -
+    157            143       13          -
+    158            143       14          -
+    159            143       15          -
+    160            143       16          -
+    161            143       17          -
+    162            143       18          -
+    163            143       19          -
+    164            143       20          -
+    165            143       21          -
+    166            143       22          -
+    167            143       23          -
+    168            143       24          -
+    169            143       25          -
+    170            143       26          -
+    171            143       27          -
+    172            143       28          -
+    173            143       29          -
+    174            143       30          -
+    175            143       31          -
+    176            143       32          -
+    177            143       33          -
+    178            143       34          -
+    179            143       35          -
+    180            143       36          -
+    181            143       37          -
+    182            143       38          -
+    183            143       39          -
+    184            143       40          -
+    185            143       41          -
+    186            143       42          -
+    187            143       43          -
+    188            143       44          -
+    189            143       45          -
+    190            143       46         SI
+    191            190        0         SI
+    193            191        1          -
+    194            191        2          -
+    195            191        3          -
+    196            191        4          -
+    197            191        5         SI
+
+== 198-P5: reproduccion de los TRES desfases ya publicados ==
+  pasada 190: publicado  46   instrumento   46   OK
+  pasada 191: publicado   0   instrumento    0   OK
+  pasada 197: publicado   5   instrumento    5   OK
+
+=== 198-P5: ACIERTO (cota: los tres valores EXACTOS 46 / 0 / 5)
+
+== estado HOY, antes de que la 198 escriba nada ==
+  bloque mas reciente del README : pasada 197
+  pasada en curso                : 198
+  desfase                        : 0  -> AL DIA
+  veredicto del guardia          : PASA
+
+FIN

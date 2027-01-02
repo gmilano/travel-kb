@@ -10,6 +10,26 @@ updated: 2027-01-02
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
+## Estado al 2027-01-02 (pasada 198)
+
+**Marcador: 4 ACIERTO — 2 REFUTADA** (`198-P2`, `198-P3`, `198-P5`, `198-P6` / `198-P1`, `198-P4`).
+
+- 🥇 **196 citas `fichero:línea` reparadas**: el grupo APENDA baja de **56,5 %** a **20,3 %** de
+  rotura (`NO_SOPORTADA` 306 → 110). Primera pasada que **repara** en vez de sólo medir.
+- 🔴 **`198-P1` refutada por su propia aritmética**: `63,8 %` dentro de ±4 implica `110,4`, que
+  cae fuera del intervalo `[120, 210]` derivado de esa misma medida ⇒ `Patrón 526`.
+- 🔴 **El `README` estuvo caduco en 52 de las últimas 58 pasadas (89,7 %)**, no «dos veces».
+  Guardia nuevo en `compose/code/p198-readme/readme198.py`; **hoy pasa (desfase 0)**.
+- ✅ **Des-duplicado 564 → 559 exactos** con `repo_v2()` y prueba de hermana; 5 funden, 3 sólo
+  renombran.
+- ✅ **Métrica de huérfanas cerrada en 0** con la prueba de contenido de fila, **MAPA = 142**.
+- 🔴 **Canal saturado, noveno recuento**: **23 de 23 repositorios ya en el índice**, **0 filas de
+  agente nuevas (novena pasada)**, **0 de 20 hechos nuevos (primera vez)**.
+- 🔴 **Contradicción abierta y nominada**: la KB dice a la vez que `alibaba-flyai/flyai` existe
+  renombrado y que `yealexchen/flyai` «no existe; ninguna rama resuelve» — **`HEAD` resuelve**.
+- ⚠️ **Primera pasada con deleciones en los ficheros de contenido** (196 líneas reescritas, sin
+  cambio en el número de líneas de ningún fichero).
+- 🔴 **Rotación bloqueada: decimoctava pasada consecutiva de `travel`.**
 ## Estado al 2027-01-02 (pasada 197)
 
 🔴 **LO PRIMERO, Y OTRA VEZ ES SOBRE ESTE FICHERO: el bloque más reciente era el de la pasada 191 y las

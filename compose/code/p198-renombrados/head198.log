@@ -1,0 +1,41 @@
+== controles ESCRITOS A MANO, misma corrida (189-D1) ==
+  CTL+ pytorch/torchrec == meta-pytorch/torchrec : f5d9cbfb3370 / f5d9cbfb3370 -> IGUAL (debe IGUAL)
+  CTL- valhalla == graphhopper                   : 1a1a072e38e8 / 1b07a77fcd5a -> DISTINTO (debe DISTINTO)
+  CTL-multilinea odoo/odoo: 3 lineas; sin recorte = «1a8b729f0a4d 6855f3909d5d 6855f3909d5d»
+  CTL-multilinea odoo/odoo:              con recorte = «1a8b729f0a4d»
+  los controles PASAN
+
+   1/22  RENOMBRADO     -> RENOMBRADO      amadeus4dev/amadeus-ruby
+   2/22  RENOMBRADO     -> RENOMBRADO      osama-ata/awesome-aeco
+   3/22  RENOMBRADO     -> RENOMBRADO      maicen/bim-guard
+   4/22  RENOMBRADO     -> RENOMBRADO      ibm/cap
+   5/22  RENOMBRADO     -> RENOMBRADO      ropensci/citesdb
+   6/22  RENOMBRADO     -> RENOMBRADO      yealexchen/flyai
+   7/22  RENOMBRADO     -> RENOMBRADO      telivity-otaip/haip
+   8/22  RENOMBRADO     -> RENOMBRADO      geekan/metagpt
+   9/22  RENOMBRADO     -> RENOMBRADO      netex-cen/netex
+  10/22  RENOMBRADO     -> RENOMBRADO      aryamantodkar/oneglanse
+  11/22  RENOMBRADO     -> RENOMBRADO      all-hands-ai/openhands
+  12/22  RENOMBRADO     -> RENOMBRADO      telivity-otaip/otaip
+  13/22  RENOMBRADO     -> RENOMBRADO      nabeelio/phpvms
+  14/22  RENOMBRADO     -> RENOMBRADO      facebook/prophet
+  15/22  RENOMBRADO     -> RENOMBRADO      eurocontrol/pybada
+  16/22  RENOMBRADO     -> RENOMBRADO      aperturelabsltd/rfidler
+  17/22  RENOMBRADO     -> RENOMBRADO      caiofelipe04/roteiro-de-viagem
+  18/22  RENOMBRADO     -> RENOMBRADO      aleccaputo/ski-lift
+  19/22  RENOMBRADO     -> RENOMBRADO      fedeclavero/smn-apis
+  20/22  RENOMBRADO     -> RENOMBRADO      danatoku/travelcrm-suite
+  21/22  RENOMBRADO     -> RENOMBRADO      szilrdmate/voyagio
+  22/22  RENOMBRADO     -> RENOMBRADO      windmar-nav/windmar-demo
+
+pares evaluados            : 22
+sondas de red consumidas   : 49  (presupuesto sellado: <= 50)
+pares que CAMBIAN veredicto: 0
+
+== 187-D3: re-sondeo de cada par que cambia ==
+  (ninguno cambia: nada que re-sondear)
+
+=== 198-P4: pares que cambian de veredicto = 0  (cota: [1,6])
+    -> REFUTADA (pierna BAJA): el defecto es LATENTE, no realizado
+sondas totales: 49
+FIN

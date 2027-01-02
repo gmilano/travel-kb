@@ -1,0 +1,9 @@
+slug	detector	adjudicado_a_mano	por_que
+yealexchen/flyai	DESMENTIDO	DESMENTIDO	agents/top.md: "422" + `ls-remote` vacio en varias pasadas; la KB lo tiene por INEXISTENTE y lo cita como advertencia
+pydevcasts/travelai	DESMENTIDO	DESMENTIDO	agents/top.md:6712 "NO EXISTE O ES PRIVADO, en DOS canales"
+phptravels/phptravels	DESMENTIDO	DESMENTIDO	verticals/solutions.md: `git ls-remote` NO RESUELVE; agents/top.md:12292 "0 -- y no existe"
+apache/ofbiz	DESMENTIDO	FALSO POSITIVO	EXISTE (805 estrellas, Apache-2.0, en catalogo). El "no existe" esta en un CONTRAFACTUAL citado: "donde suponer main/master habria dado <<no existe>>"
+odoo/odoo	DESMENTIDO	FALSO POSITIVO	EXISTE (56.757 estrellas, LGPL-3.0 leida del fichero). El "no existe" es una AFIRMACION DE MERCADO citada ("no existe ERP/CRM de travel open source maduro"), no sobre odoo
+TelivityAI/otaip	DESMENTIDO	FALSO POSITIVO	EXISTE: Apache-2.0, LICENSE de 11.357 B leido. Dispara por "daba por inexistente en abierto" (una CAPACIDAD) y por el 422 de `search/repositories`
+Azure-Samples/azure-ai-travel-agents	DESMENTIDO	FALSO POSITIVO	La KB lo AFIRMA: la fila dice que `microsoft/ai-travel-agents` no existe y que "el repositorio real es Azure-Samples/azure-ai-travel-agents"
+All-Hands-AI/OpenHands	DESMENTIDO	FALSO POSITIVO	EXISTE: `ls-remote` resuelve. El 422 es el artefacto conocido de `search/repositories`, que esta misma KB tiene catalogado

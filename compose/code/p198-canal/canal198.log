@@ -1,0 +1,52 @@
+== 198-P6: >>cuanto del canal mandado es material que esta KB ya DESMINTIO?<< ==
+Adjudicacion A MANO contra el indice, con `grep` (Patron 508). Una mencion no basta:
+la fila que la contiene tiene que DECIR que el slug no existe.
+
+slugs distintos devueltos por las 8 consultas: 23
+
+  [PRESENTE y DESMENTIDO  ] yealexchen/flyai                           citas=292   1-agentes-global
+        prueba agents/top.md:3406  «con `repo:yealexchen/flyai` devuelve **HTTP 422**. **No se escribió la fila. Un 404 no es un»
+        prueba agents/top.md:5661  «`repo:yealexchen/flyai` devuelve **422** en `search/repositories` **y sin embargo `git ls-remote` lo»
+  [PRESENTE y DESMENTIDO  ] apache/ofbiz                               citas=169   3-vertical-global
+        prueba repos/foundations.md:12472  «| [apache/ofbiz](https://github.com/apache/ofbiz) | 805 | 2020-04-27 | **≈ 80** | Apache-2.0 | **148** | **Esp»
+        prueba repos/trending.md:5665  «defecto de `apache/ofbiz`**, donde suponer `main`/`master` habría dado «no existe»— ·»
+  [PRESENTE y DESMENTIDO  ] odoo/odoo                                  citas=166   3-vertical-global
+        prueba verticals/solutions.md:20  «| **Odoo** | [odoo/odoo](https://github.com/odoo/odoo) | **LGPL-3.0** (leído del `LICENSE`; GitHub reporta `NO»
+        prueba verticals/solutions.md:6802  «—*«no existe ERP/CRM de travel open source maduro»*— igual que [`odoo/odoo`](https://github.com/odoo/odoo).»
+  [PRESENTE y DESMENTIDO  ] TelivityAI/otaip                           citas=157   1-agentes-global
+        prueba agents/top.md:8090  «| 🥇🥇🥇 **OTAIP — Open Travel AI Platform** | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apac»
+        prueba agents/top.md:10794  «| `telivityai/otaip` | **200** | 🔴 **HTTP 422** | — | — |»
+  [PRESENTE y DESMENTIDO  ] pydevcasts/travelai                        citas=123   2-trending-global
+        prueba agents/top.md:6510  «🔴 **Y `pydevcasts/travelai`, que un agregador sirve como proyecto vivo de travel-AI, NO EXISTE**»
+        prueba agents/top.md:6712  «| `pydevcasts/travelai` | — | — | — | 🔴 **NO EXISTE O ES PRIVADO**, en **DOS canales** (`search/repositories` »
+  [PRESENTE y DESMENTIDO  ] Azure-Samples/azure-ai-travel-agents       citas=60    1-agentes-global
+        prueba agents/top.md:11621  «| `microsoft/ai-travel-agents` | **No existe con ese slug** (`ESTADO_422`). El repositorio real es `Azure-Samp»
+  [PRESENTE y DESMENTIDO  ] All-Hands-AI/OpenHands                     citas=50    1-agentes-global
+        prueba agents/top.md:5454  «`repo:All-Hands-AI/OpenHands` devuelve **HTTP 422 «resources do not exist or you do not have permission»**»
+        prueba agents/top.md:12980  «| [`all-hands-ai/openhands`](https://github.com/all-hands-ai/openhands) | `422` | `c9efdf1a65c3` | ✅ **`OpenHa»
+  [PRESENTE y DESMENTIDO  ] phptravels/phptravels                      citas=14    3-vertical-global
+        prueba agents/top.md:12264  «## 2027-01-01 — pasada 180: **novena saturación consecutiva del canal global, y el único nombre que esta KB no»
+        prueba agents/top.md:12292  «| 🔴 `phptravels/phptravels` | **0** — **y no existe** |»
+  [PRESENTE, sin desmentir] michaelpersonal/trip-optimizer             citas=114   2-trending-global
+  [PRESENTE, sin desmentir] virajmishra1/wander-agent                  citas=84    1-agentes-global
+  [PRESENTE, sin desmentir] nirbar1985/ai-travel-agent                 citas=47    1-agentes-global
+  [PRESENTE, sin desmentir] JourniOne-ai/JourniOne-Planning-Skills     citas=33    2-trending-global
+  [PRESENTE, sin desmentir] frappe/erpnext                             citas=27    3-vertical-global
+  [PRESENTE, sin desmentir] bytewiz3/TravelGPT                         citas=24    1-agentes-global
+  [PRESENTE, sin desmentir] tonykipkemboi/trip_planner_agent           citas=22    1-agentes-global
+  [PRESENTE, sin desmentir] lohiyah/tripwhisperer                      citas=15    1-agentes-global
+  [PRESENTE, sin desmentir] busrarafa/ai-travel-planner                citas=15    2-trending-global
+  [PRESENTE, sin desmentir] birajcoder/travel-guide-ai                 citas=12    2-trending-global
+  [PRESENTE, sin desmentir] philipposk/Travel                          citas=11    2-trending-global
+  [PRESENTE, sin desmentir] ezahpizza/travel-agent-backend             citas=10    1-agentes-global
+  [PRESENTE, sin desmentir] luillyfe/travel-agent                      citas=8     1-agentes-global
+  [PRESENTE, sin desmentir] bjornmelin/openai-agents-travel-graph      citas=7     1-agentes-global
+  [PRESENTE, sin desmentir] angelfire/traveling                        citas=6     2-trending-global
+
+  PRESENTE y DESMENTIDO    :  8 de 23 (34.8 %)
+  PRESENTE, sin desmentir  : 15 de 23 (65.2 %)
+  AUSENTE del indice       :  0 de 23 (0.0 %)
+
+=== 198-P6: slugs DISTINTOS devueltos que la KB ya desmiente = 8  (cota: [1,4]) -> REFUTADA (pierna ALTA)
+
+FIN

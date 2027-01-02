@@ -2987,7 +2987,7 @@ construir encima:
 | Repo | Licencia (bytes + sha256) | ★ | Último commit | Por qué es fundacional aquí |
 | --- | --- | --- | --- | --- |
 | [`akiba-labs/japan-tax-free-refund`](https://github.com/akiba-labs/japan-tax-free-refund) | **MIT** · `LICENSE` 1.066 B · `520f5da03dd2` | 0 | 2026-11-26 | **La única implementación de reglas del plano que se puede tomar y reusar.** `lib/refund.ts` son funciones puras sin I/O con 16 tests; las constantes legales están *nombradas y fechadas* (`RULES_AS_OF="2026-10-09"`). Se adopta como **librería de reglas**, no como app |
-| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** · `license.txt` 11.358 B · `cfc7749b96f6` | **121** (83 forks) | 2026-12-03 | Ya registrado en esta KB (`agents/top.md:1099`). Se re-mide hoy y **confirma**: Apache-2.0 íntegro con APPENDIX. Es el único repo del conjunto con tracción real (121★/83f frente a un máximo de 11★ en todo el plano) |
+| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) | **Apache-2.0** · `license.txt` 11.358 B · `cfc7749b96f6` | **121** (83 forks) | 2026-12-03 | Ya registrado en esta KB (`agents/top.md:1102`). Se re-mide hoy y **confirma**: Apache-2.0 íntegro con APPENDIX. Es el único repo del conjunto con tracción real (121★/83f frente a un máximo de 11★ en todo el plano) |
 | [`Wyulng/shelfcheck`](https://github.com/Wyulng/shelfcheck) | **MIT** · `LICENSE` 1.080 B · `8f4c7d44fc59` | 1 | 2026-11-30 | Pre-chequeo de cumplimiento de SKU transfronterizo sobre Excel/CSV. Fundacional por el **lado aduanero**, no por el fiscal |
 | [`Priyaa286/Zen`](https://github.com/Priyaa286/Zen) | **MIT** · `LICENSE` 1.073 B · `cb9ac2e25b02` | 0 | 2026-11-14 | 358 ficheros de asistente de compra transfronteriza. Base de **descubrimiento**, no de reintegro |
 | [`Cyb3rlinx/reclaim`](https://github.com/Cyb3rlinx/reclaim) | **NINGUNA** — leer el diseño, no importar el código | 0 | 2026-11-26 | **Fundacional por su ARQUITECTURA, no por su licencia.** Es el único repo que modela el reintegro como un **activo con vencimiento** (`departureDeadline` on-chain, bóveda ERC-4626, adelanto del 80 %, comisión del 5 %). Sin licencia no se puede importar; el *patrón* sí se puede reimplementar |
@@ -6705,7 +6705,7 @@ mitades del mismo plano (GTFS y GBFS) se conceden de forma distinta y hay que de
 | [`hove-io/transit_model`](https://github.com/hove-io/transit_model) | **AGPL-3.0** (34.138 B, `f737833d40ed`) | 74 | 2026-12-28 | Rust; ⚠️ **AGPL: contamina un servicio en red** |
 | [`dbinfrago/openstation-docs`](https://github.com/dbinfrago/openstation-docs) | **Apache-2.0** (`21a84bedec7f`, medido 2026-12-31) | 39 | 2026-11-30 | 🥇 **lo publica el gestor de infraestructura del Estado alemán** |
 | [`Spillgebees/Transmodel`](https://github.com/Spillgebees/Transmodel) | **EUPL-1.2** (13.767 B, `09ac4fdb5ce9`) | 3 | 2026-12-03 | bindings C# tipados de NeTEx/SIRI |
-| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 🔴 **CORREGIDA EN SU SITIO POR LA 142: «SIN CONCESIÓN (40 sondas)» es FALSO, y esta misma KB ya lo sabía — `agents/top.md:9468` (pasada 138) confirma su REUSE.** `main/REUSE.toml` **200** + `LICENSES/AGPL-3.0-or-later.txt` **200** + `LICENSES/CC0-1.0.txt` **200**. **El CÓDIGO es `AGPL-3.0-or-later`** (cabecera SPDX de `src/main.go`, leída hoy); el `REUSE.toml` sólo concede **`CC0-1.0` a infraestructura y configuración** (`.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**`), **no al código**. ⇒ `Patrón 297`. | 2 | 2026-11-26 | envoltorio NeTEx/SIRI sobre Open Data Hub |
+| [`noi-techpark/transmodel-api`](https://github.com/noi-techpark/transmodel-api) | 🔴 **CORREGIDA EN SU SITIO POR LA 142: «SIN CONCESIÓN (40 sondas)» es FALSO, y esta misma KB ya lo sabía — `agents/top.md:9471` (pasada 138) confirma su REUSE.** `main/REUSE.toml` **200** + `LICENSES/AGPL-3.0-or-later.txt` **200** + `LICENSES/CC0-1.0.txt` **200**. **El CÓDIGO es `AGPL-3.0-or-later`** (cabecera SPDX de `src/main.go`, leída hoy); el `REUSE.toml` sólo concede **`CC0-1.0` a infraestructura y configuración** (`.github/**`, `infrastructure/**`, `**.properties`, migraciones, `testdata/**`), **no al código**. ⇒ `Patrón 297`. | 2 | 2026-11-26 | envoltorio NeTEx/SIRI sobre Open Data Hub |
 
 🔴 **`public-transport/transitous`: 794 estrellas, empujado hoy, y SIN CONCESIÓN en 40 sondas.** Es el repo
 **más estrellado sin permiso** que esta KB ha censado en 89 pasadas. **Ausencia AFIRMABLE, no fallo de
@@ -7810,7 +7810,7 @@ es un marcador de posición que nadie rellenó.** Se publica como BSD-3-Clause *
 
 ### 🔴 UNA CORRECCIÓN REAL en una fila ya publicada, y la encontró el lector de DOS FICHEROS
 
-`agents/top.md:3260` publica de [`RHerAle/SkiNav`](https://github.com/RHerAle/SkiNav):
+`agents/top.md:3263` publica de [`RHerAle/SkiNav`](https://github.com/RHerAle/SkiNav):
 **«AGPL-3.0 (34.523 B, `0d96a4ff68ad`) + datos CC-BY-SA-4.0 ⚠️»**.
 **El fichero `main/LICENSE-DATA` existe, son 25.278 B, `607680718977`, y es la
 [ODC Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/).**
@@ -9700,32 +9700,32 @@ sin marcador textual identificable **2**.
 | Celda (`fichero:línea`) | Repo | Lo que publica la celda | Familia **leída del fichero** | Dónde se leyó |
 |---|---|---|---|---|
 | `agents/top.md:94` | [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:329` | [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | `NOASSERTION` | **GPL-3.0** | `COPYING@master` |
-| `agents/top.md:1097` | [`openstr-protocol/protocol`](https://github.com/openstr-protocol/protocol) | `NOASSERTION` | **Apache-2.0** | `LICENSE@main` |
-| `agents/top.md:1527` | [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | `NOASSERTION` | **None** | `LICENSE@master` |
-| `agents/top.md:2241` | [`openscope/openscope`](https://github.com/openscope/openscope) | `NOASSERTION` | **MIT** | `LICENSE.md@master` |
-| `agents/top.md:3152` | [`judsonmitchell/ClinicCases`](https://github.com/judsonmitchell/ClinicCases) | `NOASSERTION` | **None** | `README.md@master` |
-| `agents/top.md:3268` | [`SuperQuentin/UnitSportSwitzerland`](https://github.com/SuperQuentin/UnitSportSwitzerland) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:3396` | [`ZhenyuanPAN822/medbill-remedy-workbench`](https://github.com/ZhenyuanPAN822/medbill-remedy-workbench) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:3481` | [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | `NOASSERTION` | **CC0** | `LICENSE.md@main` |
-| `agents/top.md:4585` | [`tsegers/opendeco`](https://github.com/tsegers/opendeco) | `NOASSERTION` | **None** | `LICENSE@main` |
-| `agents/top.md:4761` | [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:5114` | [`rmickel81/SES-Hospedajes-API`](https://github.com/rmickel81/SES-Hospedajes-API) | `NOASSERTION` | **CC-BY-4.0** | `LICENSE@main` ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
-| `agents/top.md:5232` | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:5385` | [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:5468` | [`cascadiacollections/citibike.php`](https://github.com/cascadiacollections/citibike.php) | `NOASSERTION` | **MIT** | `LICENSE@master` |
-| `agents/top.md:5483` | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:5668` | [`aixm/browser`](https://github.com/aixm/browser) | `NOASSERTION` | **BSD-3** | `LICENSE@main` |
-| `agents/top.md:5754` | [`schwehr/libais`](https://github.com/schwehr/libais) | `NOASSERTION` | **Apache-2.0** | `LICENSE@main` |
-| `agents/top.md:5767` | [`EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer`](https://github.com/EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer) | `NOASSERTION` | **GPL-3.0** | `LICENSE@main` |
-| `agents/top.md:6006` | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:6295` | [`muneeb-io/skycargo-oss`](https://github.com/muneeb-io/skycargo-oss) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:6705` | [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | `NOASSERTION` | **EUPL-1.2** | `LICENSE.txt@master` |
-| `agents/top.md:7062` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `SIN CONCESIÓN` | **None** | `LICENSE@master` |
-| `agents/top.md:7063` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `SIN CONCESIÓN` | **GPL-3.0** | `COPYING@master` |
-| `agents/top.md:7438` | [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `NOASSERTION` | **None** | `LICENSE@main` |
-| `agents/top.md:8011` | [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `agents/top.md:8069` | [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | `NOASSERTION` | **GPL** | `LICENSE@master` |
+| `agents/top.md:330` | [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | `NOASSERTION` | **GPL-3.0** | `COPYING@master` |
+| `agents/top.md:1100` | [`openstr-protocol/protocol`](https://github.com/openstr-protocol/protocol) | `NOASSERTION` | **Apache-2.0** | `LICENSE@main` |
+| `agents/top.md:1530` | [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | `NOASSERTION` | **None** | `LICENSE@master` |
+| `agents/top.md:2244` | [`openscope/openscope`](https://github.com/openscope/openscope) | `NOASSERTION` | **MIT** | `LICENSE.md@master` |
+| `agents/top.md:3155` | [`judsonmitchell/ClinicCases`](https://github.com/judsonmitchell/ClinicCases) | `NOASSERTION` | **None** | `README.md@master` |
+| `agents/top.md:3271` | [`SuperQuentin/UnitSportSwitzerland`](https://github.com/SuperQuentin/UnitSportSwitzerland) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:3399` | [`ZhenyuanPAN822/medbill-remedy-workbench`](https://github.com/ZhenyuanPAN822/medbill-remedy-workbench) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:3484` | [`CMSgov/hpt-validator-cli`](https://github.com/CMSgov/hpt-validator-cli) | `NOASSERTION` | **CC0** | `LICENSE.md@main` |
+| `agents/top.md:4588` | [`tsegers/opendeco`](https://github.com/tsegers/opendeco) | `NOASSERTION` | **None** | `LICENSE@main` |
+| `agents/top.md:4764` | [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:5117` | [`rmickel81/SES-Hospedajes-API`](https://github.com/rmickel81/SES-Hospedajes-API) | `NOASSERTION` | **CC-BY-4.0** | `LICENSE@main` ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
+| `agents/top.md:5235` | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:5388` | [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:5471` | [`cascadiacollections/citibike.php`](https://github.com/cascadiacollections/citibike.php) | `NOASSERTION` | **MIT** | `LICENSE@master` |
+| `agents/top.md:5486` | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:5671` | [`aixm/browser`](https://github.com/aixm/browser) | `NOASSERTION` | **BSD-3** | `LICENSE@main` |
+| `agents/top.md:5757` | [`schwehr/libais`](https://github.com/schwehr/libais) | `NOASSERTION` | **Apache-2.0** | `LICENSE@main` |
+| `agents/top.md:5770` | [`EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer`](https://github.com/EyeVisionsNL/AIS-catcher-VTS-rijnmond-blok-layer) | `NOASSERTION` | **GPL-3.0** | `LICENSE@main` |
+| `agents/top.md:6009` | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:6298` | [`muneeb-io/skycargo-oss`](https://github.com/muneeb-io/skycargo-oss) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:6708` | [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | `NOASSERTION` | **EUPL-1.2** | `LICENSE.txt@master` |
+| `agents/top.md:7065` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `SIN CONCESIÓN` | **None** | `LICENSE@master` |
+| `agents/top.md:7066` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `SIN CONCESIÓN` | **GPL-3.0** | `COPYING@master` |
+| `agents/top.md:7441` | [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `NOASSERTION` | **None** | `LICENSE@main` |
+| `agents/top.md:8014` | [`Matdata-eu/slides-telematics-xsd-source-issues`](https://github.com/Matdata-eu/slides-telematics-xsd-source-issues) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `agents/top.md:8072` | [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | `NOASSERTION` | **GPL** | `LICENSE@master` |
 | `agents/top.md:8110` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `sin concesión` | **GPL-3.0** | `COPYING@master` |
 | `agents/top.md:8111` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `sin concesión` | **None** | `LICENSE@master` |
 | `agents/trending.md:3757` ⚠`movida` | [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | `NOASSERTION` | **MIT** | `LICENSE@main` |
@@ -9740,37 +9740,37 @@ sin marcador textual identificable **2**.
 | `agents/trending.md:7594` ⚠`movida` | [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | `NOASSERTION` | **MIT** | `LICENSE@main` |
 | `compose/patterns.md:3881` | [`muneeb-io/skycargo-oss`](https://github.com/muneeb-io/skycargo-oss) | `NOASSERTION` | **MIT** | `LICENSE@main` |
 | `compose/patterns.md:14117` | [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | `NOASSERTION` | **GPL** | `LICENSE@master` |
-| `intel/market.md:9634` | [`nick-knowles/NeTEx-XML`](https://github.com/nick-knowles/NeTEx-XML) | `NOASSERTION` | **GPL** | `LICENSE.md@master` |
+| `intel/market.md:9635` | [`nick-knowles/NeTEx-XML`](https://github.com/nick-knowles/NeTEx-XML) | `NOASSERTION` | **GPL** | `LICENSE.md@master` |
 | `intel/trends.md:13625` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `NOASSERTION` | **GPL-3.0** | `COPYING@master` |
 | `repos/foundations.md:19` | [`valhalla/valhalla`](https://github.com/valhalla/valhalla) | `NOASSERTION` | **MIT** | `COPYING@master` |
 | `repos/foundations.md:95` | [`mborsetti/airportsdata`](https://github.com/mborsetti/airportsdata) | `NOASSERTION` | **MIT** | `LICENSE@main` |
 | `repos/foundations.md:109` | [`wiedehopf/tar1090`](https://github.com/wiedehopf/tar1090) | `NOASSERTION` | **GPL** | `LICENSE@master` |
 | `repos/foundations.md:111` | [`wiedehopf/readsb`](https://github.com/wiedehopf/readsb) | `NOASSERTION` | **GPL-3.0** | `COPYING@master` |
-| `repos/foundations.md:1303` | [`TadaSoftware/PyNFe`](https://github.com/TadaSoftware/PyNFe) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@main` |
-| `repos/foundations.md:1669` | [`ledgersmb/LedgerSMB`](https://github.com/ledgersmb/LedgerSMB) | `NOASSERTION` | **GPL-2.0** | `LICENSE@master` |
-| `repos/foundations.md:1766` | [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) | `NOASSERTION` | **None** | `LICENSE@master` |
-| `repos/foundations.md:1783` | [`novuhq/novu`](https://github.com/novuhq/novu) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `repos/foundations.md:1304` | [`TadaSoftware/PyNFe`](https://github.com/TadaSoftware/PyNFe) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@main` |
+| `repos/foundations.md:1670` | [`ledgersmb/LedgerSMB`](https://github.com/ledgersmb/LedgerSMB) | `NOASSERTION` | **GPL-2.0** | `LICENSE@master` |
+| `repos/foundations.md:1767` | [`kelvinn/capparselib`](https://github.com/kelvinn/capparselib) | `NOASSERTION` | **None** | `LICENSE@master` |
+| `repos/foundations.md:1784` | [`novuhq/novu`](https://github.com/novuhq/novu) | `NOASSERTION` | **MIT** | `LICENSE@main` |
 | `repos/foundations.md:1784` | [`gotify/server`](https://github.com/gotify/server) | `NOASSERTION` | **MIT** | `LICENSE@master` |
-| `repos/foundations.md:1798` | [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | `NOASSERTION` | **None** | `LICENSE.md@master` |
-| `repos/foundations.md:1912` | [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) | `NOASSERTION` | **MIT** | `LICENSE-MIT@main` |
-| `repos/foundations.md:2013` | [`sansastra/Anomaly-Detection`](https://github.com/sansastra/Anomaly-Detection) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `repos/foundations.md:3201` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
-| `repos/foundations.md:3203` | [`medusajs/medusa`](https://github.com/medusajs/medusa) | `NOASSERTION` | **MIT** | `LICENSE@master` |
-| `repos/foundations.md:3600` | [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | `NOASSERTION` | **MPL-2.0** | `LICENSE@master` |
-| `repos/foundations.md:3646` | [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | `NOASSERTION` | **CC0** | `LICENSE.md@main` |
-| `repos/foundations.md:3895` | [`arielff3/br-health-kit`](https://github.com/arielff3/br-health-kit) | `NOASSERTION` | **MIT** | `LICENSE@main` |
-| `repos/foundations.md:4083` | [`lexifina/european-union-law`](https://github.com/lexifina/european-union-law) | `NOASSERTION` | **CC0** | `LICENSE@main` |
-| `repos/foundations.md:4593` | [`interline-io/transitland-lib`](https://github.com/interline-io/transitland-lib) | `NOASSERTION` | **GPL** | `LICENSE@main` |
-| `repos/foundations.md:4848` | [`swlines/CIFReader`](https://github.com/swlines/CIFReader) | `NOASSERTION` | **GPL** | `LICENCE@master` |
-| `repos/foundations.md:4852` | [`realtimetrains/nr-reference-data`](https://github.com/realtimetrains/nr-reference-data) | `NOASSERTION` | **CC-BY-4.0** | `LICENSE@main` ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
-| `repos/foundations.md:5007` | [`hyperknot/openfreemap`](https://github.com/hyperknot/openfreemap) | `NOASSERTION` | **BSD-3** | `LICENSE.md@main` |
-| `repos/foundations.md:5260` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `SIN concesión` | **None** | `LICENSE@master` |
-| `repos/foundations.md:5365` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
-| `repos/foundations.md:5633` | [`wiedehopf/tar1090`](https://github.com/wiedehopf/tar1090) | `NOASSERTION` | **GPL** | `LICENSE@master` |
-| `repos/foundations.md:5640` | [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | `NOASSERTION` | **None** | `LICENSE@main` |
-| `repos/foundations.md:5686` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `NOASSERTION` | **GPL-3.0** | `COPYING@master` |
-| `repos/foundations.md:7164` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `sin concesión` | **None** | `LICENSE@master` |
-| `repos/foundations.md:8334` | [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | `NOASSERTION` | **GPL** | `LICENSE@master` |
+| `repos/foundations.md:1799` | [`chris-dworschak/acled.api`](https://github.com/chris-dworschak/acled.api) | `NOASSERTION` | **None** | `LICENSE.md@master` |
+| `repos/foundations.md:1913` | [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/camt053) | `NOASSERTION` | **MIT** | `LICENSE-MIT@main` |
+| `repos/foundations.md:2014` | [`sansastra/Anomaly-Detection`](https://github.com/sansastra/Anomaly-Detection) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `repos/foundations.md:3202` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
+| `repos/foundations.md:3204` | [`medusajs/medusa`](https://github.com/medusajs/medusa) | `NOASSERTION` | **MIT** | `LICENSE@master` |
+| `repos/foundations.md:3601` | [`openmrs/openmrs-core`](https://github.com/openmrs/openmrs-core) | `NOASSERTION` | **MPL-2.0** | `LICENSE@master` |
+| `repos/foundations.md:3647` | [`CMSgov/hpt-validator`](https://github.com/CMSgov/hpt-validator) | `NOASSERTION` | **CC0** | `LICENSE.md@main` |
+| `repos/foundations.md:3896` | [`arielff3/br-health-kit`](https://github.com/arielff3/br-health-kit) | `NOASSERTION` | **MIT** | `LICENSE@main` |
+| `repos/foundations.md:4084` | [`lexifina/european-union-law`](https://github.com/lexifina/european-union-law) | `NOASSERTION` | **CC0** | `LICENSE@main` |
+| `repos/foundations.md:4594` | [`interline-io/transitland-lib`](https://github.com/interline-io/transitland-lib) | `NOASSERTION` | **GPL** | `LICENSE@main` |
+| `repos/foundations.md:4849` | [`swlines/CIFReader`](https://github.com/swlines/CIFReader) | `NOASSERTION` | **GPL** | `LICENCE@master` |
+| `repos/foundations.md:4853` | [`realtimetrains/nr-reference-data`](https://github.com/realtimetrains/nr-reference-data) | `NOASSERTION` | **CC-BY-4.0** | `LICENSE@main` ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
+| `repos/foundations.md:5008` | [`hyperknot/openfreemap`](https://github.com/hyperknot/openfreemap) | `NOASSERTION` | **BSD-3** | `LICENSE.md@main` |
+| `repos/foundations.md:5261` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `SIN concesión` | **None** | `LICENSE@master` |
+| `repos/foundations.md:5366` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
+| `repos/foundations.md:5634` | [`wiedehopf/tar1090`](https://github.com/wiedehopf/tar1090) | `NOASSERTION` | **GPL** | `LICENSE@master` |
+| `repos/foundations.md:5641` | [`ClickHouse/adsb.exposed`](https://github.com/ClickHouse/adsb.exposed) | `NOASSERTION` | **None** | `LICENSE@main` |
+| `repos/foundations.md:5687` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `NOASSERTION` | **GPL-3.0** | `COPYING@master` |
+| `repos/foundations.md:7165` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `sin concesión` | **None** | `LICENSE@master` |
+| `repos/foundations.md:8335` | [`SebAlbert/osm2railML`](https://github.com/SebAlbert/osm2railML) | `NOASSERTION` | **GPL** | `LICENSE@master` |
 | `repos/trending.md:612` ⚠`movida` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
 | `repos/trending.md:2090` ⚠`movida` | [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `NOASSERTION` | **GPL-3.0** | `COPYING@master` |
 | `repos/trending.md:2139` ⚠`movida` | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `NOASSERTION` | **None** | `LICENSE@master` |
@@ -9800,7 +9800,7 @@ sin marcador textual identificable **2**.
 | `verticals/solutions.md:2899` | [`hyperknot/openfreemap`](https://github.com/hyperknot/openfreemap) | `NOASSERTION` | **BSD-3** | `LICENSE.md@main` |
 | `verticals/solutions.md:3061` | [`openmobilityfoundation/mobility-data-specification`](https://github.com/openmobilityfoundation/mobility-data-specification) | `NOASSERTION` | **CC-BY-4.0** | `LICENSE@main` ⚖️ Obligación de producto: **atribuir en la interfaz del producto del cliente** — el deber viaja al entregable, no se queda en el repositorio. |
 | `verticals/solutions.md:3087` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
-| `verticals/solutions.md:5480` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
+| `verticals/solutions.md:5482` | [`odoo/odoo`](https://github.com/odoo/odoo) | `NOASSERTION` | **LGPL-3.0** | `LICENSE@master` |
 ### 🔴 Errata de esta misma tabla, encontrada por `135-P1` dentro de la misma pasada
 
 La tabla de arriba hereda la familia que midió la 134, y **la 134 medía con el canal del título**.
@@ -9809,8 +9809,8 @@ las 102 filas del propio desmentido**:
 
 | Fila de la tabla | Dice | **Es** | Por qué |
 |---|---|---|---|
-| `agents/top.md:7438` — [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `None` | 🔴 **CC-BY-NC-4.0** | concede *«subject to the following conditions»* y la **condición 2 es NonCommercial**; cierra con *«For commercial licensing inquiries»* ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
-| `repos/foundations.md:5007` — [`hyperknot/openfreemap`](https://github.com/hyperknot/openfreemap) | `BSD-3` | **MIT** | el BSD-3 es de **OpenMapTiles, una dependencia**; la sección propia del fichero dice `## Licence of this repo → MIT` (byte 3083) |
+| `agents/top.md:7441` — [`Hsuant/LifeLens`](https://github.com/Hsuant/LifeLens) | `None` | 🔴 **CC-BY-NC-4.0** | concede *«subject to the following conditions»* y la **condición 2 es NonCommercial**; cierra con *«For commercial licensing inquiries»* ⚖️ Obligación de producto: 🔴 **uso NO COMERCIAL** — para un entregable de cliente esto es un **VETO**, no un deber que se pueda cumplir. |
+| `repos/foundations.md:5008` — [`hyperknot/openfreemap`](https://github.com/hyperknot/openfreemap) | `BSD-3` | **MIT** | el BSD-3 es de **OpenMapTiles, una dependencia**; la sección propia del fichero dice `## Licence of this repo → MIT` (byte 3083) |
 | `verticals/solutions.md:2899` — [`hyperknot/openfreemap`](https://github.com/hyperknot/openfreemap) | `BSD-3` | **MIT** | ídem |
 
 🔑 **El mecanismo de corrección hereda el error que existe para corregir.** La primera fila es la
@@ -10044,7 +10044,7 @@ Lo que esta KB publica hoy, en tres sitios:
 
 | Fichero y línea | Lo publicado |
 |---|---|
-| `repos/foundations.md:4219` | `✅ Apache-2.0 (LICENSE)` · «PMS *AI-native* autoalojado, **núcleo abierto**» |
+| `repos/foundations.md:4220` | `✅ Apache-2.0 (LICENSE)` · «PMS *AI-native* autoalojado, **núcleo abierto**» |
 | `verticals/solutions.md:2441` | `✅ Apache-2.0` · **«¿Base para AI? Sí, por diseño»** |
 | `repos/trending.md:5196` | `✅ Apache-2.0` |
 
@@ -10103,7 +10103,7 @@ contacto**. Lo mismo vale para `repos/trending.md:8210` y `compose/patterns.md:1
 
 ### ⚠️ `MRJonam91/OpenBureaucracy`: no es un error, es un reparto que la celda no dice
 
-`repos/foundations.md:4223` publica `✅ Apache-2.0 (LICENSE)` para un **motor de listas de
+`repos/foundations.md:4220` publica `✅ Apache-2.0 (LICENSE)` para un **motor de listas de
 verificación** cuyo valor, según la propia celda, es *«el esqueleto del clasificador»*. Su
 `LICENSING.md` (1.623 B) reparte por **tipo de artefacto**, no por árbol:
 
@@ -10356,17 +10356,17 @@ fetch roto; este 2 no lo es.**
 **Bar sellado: 6 · ACIERTO `[3,15]` · REFUTADA `0,1,2` y `≥16` ⇒ REFUTADA en 2.**
 🔴 **Y lo que convierte la refutación en el hallazgo: los DOS ya estaban publicados en esta KB con su
 REUSE leído** — `transitous` desde la **pasada 96** (*«el sexto locus … código en AGPL»*,
-`repos/foundations.md:7030`) y `transmodel-api` desde la **138** (`agents/top.md:9468`). **El barrido
+`repos/foundations.md:7030`) y `transmodel-api` desde la **138** (`agents/top.md:9471`). **El barrido
 que la nominación 🥇🥇🥇 pedía no estaba mal corrido: estaba ya corrido.** ⇒ `Patrón 300`.
 
 ### 🔴 Dos celdas de este fichero contradecían a `agents/top.md`, y están corregidas en su sitio
 
-- **`repos/foundations.md:6707`** publicaba `noi-techpark/transmodel-api` como *«SIN CONCESIÓN (40
+- **`repos/foundations.md:6708`** publicaba `noi-techpark/transmodel-api` como *«SIN CONCESIÓN (40
   sondas)»* mientras **`agents/top.md:9468`, de la pasada 138, ya confirmaba su REUSE.** Cuatro pasadas
   de distancia, dos ficheros, veredictos opuestos (`142-D5`).
-- **`repos/foundations.md:5611`** publicaba *«ninguna (insignia `NONE`)»* sobre `transitous` — **y la
+- **`repos/foundations.md:5612`** publicaba *«ninguna (insignia `NONE`)»* sobre `transitous` — **y la
   insignia no es un canal** (`Patrón 279`).
-- **`repos/foundations.md:6700`**, que la 141 ya había corregido, **citaba `LICENSES/MIT.txt` como
+- **`repos/foundations.md:6701`**, que la 141 ya había corregido, **citaba `LICENSES/MIT.txt` como
   prueba del rescate** e inducía la lectura permisiva sobre código `AGPL-3.0-or-later` (`Patrón 297`).
   **Ampliada hoy en su sitio.**
 - ✅ **`verticals/solutions.md:3985` lo tenía bien desde antes** (*«MIT + CC0-1.0 + AGPL-3.0-or-later …
@@ -10516,7 +10516,7 @@ son de este fichero y los dos son pares fundacionales legítimos**, no errores d
 | celda | los dos slugs | por qué están juntos |
 |---|---|---|
 | `repos/foundations.md:797` | [`AccessMap/accessmap`](https://github.com/AccessMap/accessmap) + [`AccessMap/accessmap-webapp`](https://github.com/AccessMap/accessmap-webapp) | router accesible: motor y webapp del **mismo proyecto** |
-| `verticals/solutions.md:5484` | [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/workspaces-backend) + `workspaces-frontend` | *«sigue siendo medio stack»*: backend y frontend |
+| `verticals/solutions.md:5486` | [`TaskarCenterAtUW/workspaces-backend`](https://github.com/TaskarCenterAtUW/workspaces-backend) + `workspaces-frontend` | *«sigue siendo medio stack»*: backend y frontend |
 
 🔑 **La regla R2 es correcta y aun así tira información útil.** Un par backend/frontend o
 motor/webapp **merece una fila por repositorio**, no una fila compartida: así el veredicto tiene un
@@ -10932,7 +10932,7 @@ la verificación, no la acusación:
 | Repo | lo que dice esta KB | lo que dice v4 sobre el cuerpo cacheado | **veredicto tras verificar** |
 |---|---|---|---|
 | [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `CC-BY-3.0` en cinco celdas, **`CC-BY-4.0`** en `repos/foundations.md:9550` | **`CC-BY-3.0`** | 🔴 **ERROR REAL, y es el único de los tres.** El repositorio sirve **un solo** fichero de concesión —`master/LICENSE`, comprobado contra 6 grafías × 2 ramas— y dice *«Creative Commons Legal Code / Attribution 3.0 Unported»*. **`repos/foundations.md:9550` debe decir `CC-BY-3.0`.** |
-| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `LGPL-3.0`, y `agents/top.md:8608` **explica por qué**: la raíz trae `LICENSE` (GPL-3.0) **+** `LICENSE.LESSER` (LGPL-3.0) **+** `NOTICE.md` | `GPL-3.0` | ✅ **LA KB TIENE RAZÓN Y EL LECTOR ESTABA LEYENDO UN FICHERO DE TRES.** Verificado: `main/LICENSE` **200**, `main/LICENSE.LESSER` **200**, `main/NOTICE.md` **200**. **La celda `LGPL-3.0` es correcta y las tres celdas que iba a «corregir» no se tocan.** |
+| [`GIScience/openrouteservice`](https://github.com/GIScience/openrouteservice) | `LGPL-3.0`, y `agents/top.md:8611` **explica por qué**: la raíz trae `LICENSE` (GPL-3.0) **+** `LICENSE.LESSER` (LGPL-3.0) **+** `NOTICE.md` | `GPL-3.0` | ✅ **LA KB TIENE RAZÓN Y EL LECTOR ESTABA LEYENDO UN FICHERO DE TRES.** Verificado: `main/LICENSE` **200**, `main/LICENSE.LESSER` **200**, `main/NOTICE.md` **200**. **La celda `LGPL-3.0` es correcta y las tres celdas que iba a «corregir» no se tocan.** |
 | [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-pet-travel-data) | **`CC0`**, y las dos filas (`:6373` y `:7719`) son **CORRECCIONES ya aplicadas**: *«~~CC-BY~~ → **CC0**, 7.048 B, leída de los bytes en la pasada 106»* | **`CC0`** (tras arreglar `151-D6`) | ✅ **LA KB TIENE RAZÓN DESDE LA PASADA 106**, y v4 **reproduce** su lectura. **No hay nada que corregir. El censo las contó como DATO cuando son CORRECCIÓN** (`151-D8`). |
 
 Y tres que **no son contradicciones sino la misma familia a dos precisiones** — la celda sin
@@ -11084,7 +11084,7 @@ publica **en AGPL-3.0**, y eso lo deja **fuera de un entregable SaaS a cliente**
 [`Gribadan/RentTools.io`](https://github.com/Gribadan/RentTools.io), **MIT** (`master/LICENSE`, 1.065 B),
 **37★**, empujado el **2026-12-31** — gestor de alquiler corto que sincroniza calendarios de
 Airbnb/Booking **y extrae datos de pasaporte del huésped**, o sea el **plano de identidad** de esta KB.
-🔑 **`repos/foundations.md:1508` ya lo publicaba vivo.** **La KB sostenía «muerto» y «vivo» del mismo
+🔑 **`repos/foundations.md:1509` ya lo publicaba vivo.** **La KB sostenía «muerto» y «vivo» del mismo
 repositorio, en el mismo fichero, a 7.376 líneas de distancia.** La celda **se editó en su sitio**.
 
 ## Pasada 153 (2026-12-31) — 🥇🥇🥇 **Un repositorio renombrado y catalogado con sus DOS nombres es UN repositorio contado DOS VECES — y esta KB apoyaba una afirmación de escasez sobre ese doble conteo**
@@ -11240,11 +11240,11 @@ contado DOS VECES**, y las 5 están en **filas de tabla reales**, no en prosa:
 
 | Repositorio | Las dos grafías publicadas | Dónde |
 |---|---|---|
-| LetsFG | `LetsFG/LetsFG` · `letsfg/LetsFG` | `agents/top.md:8947` |
+| LetsFG | `LetsFG/LetsFG` · `letsfg/LetsFG` | `agents/top.md:8950` |
 | QloApps | `Qloapps/QloApps` · `qloapps/QloApps` | `verticals/solutions.md:3221`, `repos/trending.md:4700` |
-| OpenTripPlanner | `OpenTripPlanner/OpenTripPlanner` · `opentripplanner/OpenTripPlanner` | `repos/foundations.md:20`, `agents/top.md:8707` |
-| wander-agent | `VirajMishra1/wander-agent` · `virajmishra1/wander-agent` | `agents/top.md:5701`, `:6487` |
-| OpenTravel Specifications | `OpenTravel/OpenTravel-Specifications` · `OpenTravel/opentravel-specifications` | `agents/top.md:7866`, `repos/foundations.md:6688` |
+| OpenTripPlanner | `OpenTripPlanner/OpenTripPlanner` · `opentripplanner/OpenTripPlanner` | `repos/foundations.md:20`, `agents/top.md:8710` |
+| wander-agent | `VirajMishra1/wander-agent` · `virajmishra1/wander-agent` | `agents/top.md:5704`, `:6487` |
+| OpenTravel Specifications | `OpenTravel/OpenTravel-Specifications` · `OpenTravel/opentravel-specifications` | `agents/top.md:7869`, `repos/foundations.md:6688` |
 
 🔑 **Es `Patrón 359` por el eje de la CAJA en vez del eje del RENOMBRADO, y el error va en la misma
 dirección: infla la oferta.** **4 de las 5 están dentro de los 1.084 fundacionales**, así que la
@@ -11462,7 +11462,7 @@ una igualdad. Para Apache, GPL, AGPL y LGPL el tamaño **sí** es fijo.
 | [`apache/ofbiz`](https://github.com/apache/ofbiz) | Apache-2.0 | 13.759 B | **+2.402 B** | **Declaraciones de licencia de terceros empaquetados**: *«This product bundles "Webhelp for DocBook", which is available under the "MIT" License»*, y **EPL-1.0 para `plugins/birt/`** | ✅ **SÍ — y esta KB la publica PLANA** |
 | [`arielff3/br-health-kit`](https://github.com/arielff3/br-health-kit) | MIT | 1.596 B | **+526 B** | *«The datasets under `packages/*/data/` are public data from Brazilian government bodies… They remain under the terms of their original sources»* — Ministério da Saúde, DATASUS, ANS, RNDS | ✅ **SÍ — y esta KB la publica PLANA (`:3896`)** |
 | [`LetsFG/LetsFG`](https://github.com/LetsFG/LetsFG) | MIT | 2.173 B | **+1.103 B** | **`COMMERCIAL USE ADDENDUM`**: *«Booking fee: 1 % of booking value (minimum $1 USD per booking)»* | ✅ sí — **ya publicada como acotada** (`agents/top.md:38`) |
-| [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | MIT | 2.082 B | **+1.012 B** | *«Questo repository usa due licenze»*: `scripts/` **MIT**, todo lo demás **CC BY 4.0** | ✅ sí — **ya publicada como doble** (`agents/top.md:4761`) |
+| [`0lucamarangon-qhse/green-claims-it`](https://github.com/0lucamarangon-qhse/green-claims-it) | MIT | 2.082 B | **+1.012 B** | *«Questo repository usa due licenze»*: `scripts/` **MIT**, todo lo demás **CC BY 4.0** | ✅ sí — **ya publicada como doble** (`agents/top.md:4764`) |
 | [`odoo/odoo`](https://github.com/odoo/odoo) | LGPL-3.0 | 43.529 B | +35.877 B | GPL-3 **y** LGPL-3 concatenadas | conocido, ya publicado |
 | [`nvaccess/nvda`](https://github.com/nvaccess/nvda) | GPL-3.0 | 53.408 B | +18.259 B | cabecera autoritativa (`Patrón 367`) | conocido |
 | `tomtom-international/openlr` · `SignalK/freeboard-sk` · `apache/ofbiz-framework` | Apache-2.0 | — | +608 / +205 / +549 | 🔴 **apéndice *«How to apply the Apache License»* — FORMATO, no alcance** | ❌ no |
@@ -11476,7 +11476,7 @@ con ocho familias de control negativo, son DOS filas.**
 
 🔴 **Las dos que sí hay que arreglar, nombradas para que la 158 pueda EDITAR FILAS y no narrar:**
 **`repos/foundations.md:3896`** (`br-health-kit`, MIT plana ⇒ el dato queda fuera) y la celda de
-**`apache/ofbiz`** en `agents/top.md:10448`, que dice *«Apache-2.0 @33 (13.759 B) ✅ la KB tenía razón»*
+**`apache/ofbiz`** en `agents/top.md:10451`, que dice *«Apache-2.0 @33 (13.759 B) ✅ la KB tenía razón»*
 —**midió los 13.759 B y aun así llamó plana a la licencia.** 🔑 **Tener el tamaño correcto y no restarlo
 del canónico es el defecto exacto que este canal existe para cazar.**
 
@@ -11502,7 +11502,7 @@ que decían:
 | Celda | Decía | Dice ahora |
 |---|---|---|
 | `repos/foundations.md:3896` `arielff3/br-health-kit` | **MIT** plana (1.596 B) | 🔶 **MIT ACOTADA AL CÓDIGO** — *«no concede NINGÚN derecho sobre el DATO: CID-10, TUSS, SIGTAP, TISS y ANS son catálogos de terceros con sus propios términos»*; columna de entregable: **«Código sí; dato NO»** |
-| `agents/top.md:10448` `apache/ofbiz` | **Apache-2.0** plana @33 (13.759 B) | 🔶 **Apache-2.0 + APÉNDICE DE COMPONENTES** (**13.759 = 11.357 canónicos + 2.402 B**), con los componentes **EPL-1.0 y MIT** nombrados y mandados al anexo de licencias |
+| `agents/top.md:10451` `apache/ofbiz` | **Apache-2.0** plana @33 (13.759 B) | 🔶 **Apache-2.0 + APÉNDICE DE COMPONENTES** (**13.759 = 11.357 canónicos + 2.402 B**), con los componentes **EPL-1.0 y MIT** nombrados y mandados al anexo de licencias |
 
 🔑 **Las dos acotaciones ya estaban MEDIDAS y NARRADAS al pie de este fichero desde la 157; lo que no
 estaban era EN LA CELDA.** Ese es el defecto exacto: *una medición que vive en la prosa y no en la
@@ -11997,7 +11997,7 @@ de la población sellada**, y las conclusiones de abajo valen **para ese 35,6 %*
 | 🔴 [`entur/osm-to-netex`](https://github.com/entur/osm-to-netex) | 2 | 2025-12-23 | EUPL-1.2 (leída) | ❌ **NO — y se cita «en tres entregables»** |
 
 🥇 **Resultado honesto: de 26 archivados, exactamente UNO se presentaba como vivo en todas sus
-citas.** Es `entur/osm-to-netex`, y **se ha marcado en esta misma pasada** (`agents/top.md:11157` y
+citas.** Es `entur/osm-to-netex`, y **se ha marcado en esta misma pasada** (`agents/top.md:11160` y
 `repos/foundations.md:6834`). **Esto confirma y extiende `165-P3`: el catálogo de cabecera de esta
 KB está sano; lo que la narrativa pesimista de las pasadas 160-164 describía es la cola y los
 ficheros de instrumento.**
@@ -14120,3 +14120,80 @@ minúscula.** Ninguna de las dos tiene hermana, así que **no infla el recuento 
 lleva **cuatro pasadas copiada LITERAL** (`dedup194.py` → `dedup651_195.py` → `franja196.py` → aquí) por
 disciplina de `192-D6`, **y la disciplina ha propagado el defecto con la misma fidelidad que la
 función.** 🔑 **Copiar literal protege la comparabilidad y conserva los errores: las dos cosas a la vez.**
+
+## Añadido pasada 198 (2027-01-02) — los 20 hechos candidatos, con los 20 descartes publicados con `fichero:línea`
+
+> **Serie de ruido #513.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+
+**Primera pasada de esta KB con CERO hechos nuevos.** La 196 cerró en 1 de 20, la 197 en 1 de
+11, ésta en **0 de 20**. Cada descarte lleva su locus: un hecho «nuevo» sin `grep` previo es
+una fila duplicada con fecha nueva (`193-D3`, `Patrón 508`).
+
+| # | Hecho candidato del canal | Región | Ya estaba en |
+|---|---|---|---|
+| H1 | Reservas referidas por AI **< 1–2 %** del volumen en los mayores | Global | 99 apariciones; `intel/market.md` |
+| H2 | Agentic AI es la prioridad tecnológica nº 1 pero **sólo 9 %** se siente preparado | Global | 26 apariciones |
+| H3 | **Amadeus sitúa en 2032** la transformación | Global | `repos/foundations.md:13997` (H4 de la 197) |
+| H4 | **60 %** invertirá en AEO/GEO en 2027 | Global | 81 apariciones |
+| H5 | **57 %** prioriza expansión a nuevos mercados geográficos | Global | 36 apariciones |
+| H6 | A2A: la AI del viajero tratará con la AI del vendedor para finales de 2027 | Global | `compose/patterns.md:22374` |
+| H7 | **Gatekeeping**: aerolíneas y hoteleras deciden **qué agente entra** | Global | `intel/market.md:34348` |
+| H8 | La siguiente disrupción empieza **en la parte delantera del avión** | North America | `intel/market.md:944` |
+| H9 | *Backlash*: la prensa abre 2027 preguntando por la reacción contraria | North America | `intel/market.md:33466` |
+| H10 | **33 %** de viajeros de EE.UU. usa plataformas genAI (ChatGPT/Gemini) | North America | precisión de un hecho ya presente (52 % planifica / 2 % reserva, Phocuswright) |
+| H11 | **84 %** de líderes usa genAI y **56 %** agentic (TransPerfect) | North America | 28 apariciones |
+| H12 | **Hyatt** rehízo la búsqueda del sitio y lanzó app de ChatGPT | North America | 32 apariciones |
+| H13 | **IHG** negocia con **Meta** distribución agentic | North America | 25 apariciones |
+| H14 | **50 %** de viajeros EMEA usó AI para planificar (desde 41 %) | EMEA | 214 apariciones |
+| H15 | Techo de **35 M€ / 7 %** y **2 de agosto de 2027** para alto riesgo | EMEA | 78 apariciones; **sigue en fuente SECUNDARIA** |
+| H16 | Barreras hoteleras EMEA: privacidad **46 %**, coste **42 %** | EMEA | `repos/foundations.md:14002` y `:14065` (H9/H10 de la 197) |
+| H17 | **64 %** de viajeros APAC usa AI; **79 %** de profesionales ya lo usa | APAC | 315 y 362 apariciones |
+| H18 | **Trip.com** es de los más adelantados del mundo en AI | APAC | 336 apariciones |
+| H19 | **Perú**: primer asistente oficial conversacional de Sudamérica | LATAM | 141 apariciones |
+| H20 | LATAM AI-en-turismo **93,7 M USD (2024) → 372,6 M (2029)** | LATAM | 257 apariciones; **estimación de proveedor, `[sin verificar]`** |
+
+🔴 **Hueco informado, declarado y no rellenado (la rutina lo exige):** las cuatro consultas
+regionales **devolvieron material**, así que no hay región en silencio — pero **ninguna
+devolvió regulación de AI específica de travel fuera de la UE**. La búsqueda de **LATAM lo
+dice con todas las letras** (*«no encontré reglas de AI para travel específicas de América
+Latina»*) y la de **APAC también** (*«no encontré reglas de AI a nivel de país»*). **Eso es un
+hueco medido, no cobertura**, y es la CUARTA pasada que sale igual.
+
+## Añadido pasada 198 — `198-P3`: el des-duplicado cae a 559 exactos, y 3 de las 8 claves no des-duplican nada
+
+**Cota sellada: `== 559`. Medido: `559`. ✅ ACIERTO.**
+Instrumento: `compose/code/p198-andamiaje/dedup198.py`; log `dedup198.log`; adjudicación en
+`adjudica198.log`. **`repo()` se copió LITERAL y se CORRIÓ** para reproducir 564 en la misma
+corrida; el arreglo vive aparte en **`repo_v2()`**, una copia nueva y versionada, **sin
+sobrescribir las cuatro copias literales** que `192-D6` protege.
+
+**Diseño, y por qué no es una lista de ramas:** ampliar la alternación `(main|master)` con
+`dev|develop|dev-2.x|20.0` habría sido **ajustar el instrumento al resultado** — esas cuatro
+ramas salen del dato. En su lugar, una clave se recorta **sólo si el recorte produce un nombre
+QUE YA EXISTE** en la población (*prueba de hermana*), así que el recorte **no puede inventar un
+nombre ni fundir dos repositorios en uno nuevo**.
+
+| Clave `repo()` | `repo_v2()` | Efecto |
+|---|---|---|
+| `OpenTripPlanner_OpenTripPlanner__dev-2.x` | `OpenTripPlanner_OpenTripPlanner` | **FUNDE (−1)**, destino con 2 miembros |
+| `hcengineering_platform__develop` | `hcengineering_platform` | **FUNDE (−1)**, destino con 2 miembros |
+| `itinero_GTFS__develop` | `itinero_GTFS` | **FUNDE (−1)**, destino con 1 miembro |
+| `odoo_odoo__20.0` | `odoo_odoo` | **FUNDE (−1)**, destino con 2 miembros |
+| `wiedehopf_readsb__dev` | `wiedehopf_readsb` | **FUNDE (−1)**, destino con 3 miembros |
+| `rickstaa_awesome-adsb__license` | `rickstaa_awesome-adsb` | solo **RENOMBRA (0)** |
+| `stormdotcom_MarineTrack__license` | `stormdotcom_MarineTrack` | solo **RENOMBRA (0)** |
+| `Kamra-PMS_kamra-pms__develop__license.txt` | `Kamra-PMS_kamra-pms__develop` | solo **RENOMBRA (0)** — 🔴 **NO estaba en la lista de 7 de la nominación** |
+
+**Conciliación publicada: `564 − 5 = 559`, y la aserción está en el código.** 🔑 **Y la
+nominación acertó el número por la razón correcta:** predijo que las 5 hermanas de rama funden
+y que las 2 claves en minúscula **no**, y eso es exactamente lo que pasó.
+
+🔴 **`198-D1`, y lo cazó la auditoría del extremo con el veredicto YA a favor (`Patrón 516`):**
+el rótulo de la v1 del instrumento era `a in UNIV`, **cierto POR CONSTRUCCIÓN** para toda clave
+cambiada, porque `a = repo(n)`. **Rotuló «FUNDE (−1)» las 8 claves cuando la caída real es 5.**
+El número de la cota era correcto y el reparto que lo explicaba era falso. **Un rótulo cuyo
+predicado no puede salir falso no clasifica nada** ⇒ `Patrón 527`.
+
+🔴 **Frontera derecha declarada:** `Kamra-PMS_kamra-pms__develop` **sigue con sufijo de rama
+después del arreglo**, porque la prueba de hermana no encuentra canónica. **El método no
+canoniza cuando NINGUNA de las dos grafías es la canónica**, y el caso Kamra lo instancia.

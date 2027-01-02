@@ -13,6 +13,42 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 198: 🔴 **El `README` no falló dos veces: estuvo caduco en 52 de las últimas 58 pasadas, y el propio fichero es el registro que lo demuestra**
+
+> **Serie de ruido #514.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+
+**`198-P5` (nominación 6 de la 197) — ACIERTO sin holgura.** El instrumento nuevo
+`compose/code/p198-readme/readme198.py` reprodujo **los tres** desfases ya publicados:
+**46** (pasada 190), **0** (191), **5** (197).
+
+**El truco de medida resuelve un límite que la 197 declaró irresoluble:** el clon es `--depth 1`
+y no hay historia que preguntar. Pero **el `README` PREPENDE y no borra, así que es su propio
+registro**: hay un bloque `## Estado al … (pasada NN)` si y sólo si la pasada NN prepuso. De ahí
+`desfase(N) = N − max{bloque < N} − 1`. **Frontera derecha declarada:** vale porque no se borran
+bloques; si una pasada hubiera borrado el suyo, la serie lo leería como «nunca prepuso».
+
+🔴 **La auditoría del extremo, con el veredicto YA a favor (`Patrón 516`), da el hallazgo:**
+**52 de 58 pasadas (89,7 %) sin bloque**, en **3 rachas** —`141` (1), `144–189` (**46**),
+`192–196` (5)—. **«Falló dos veces» es lo que se MIDIÓ dos veces; prepender es la excepción.**
+
+**`198-P3` — las 5 claves de rama, colapsadas: 564 → 559 exactos.** ✅ ACIERTO. `repo()` se copió
+**LITERAL y se corrió** (564 reproducido en la misma corrida) y el arreglo vive en una copia
+nueva, `repo_v2()`, **sin sobrescribir las cuatro copias** que `192-D6` protege. El colapso
+**no usa una lista de ramas** —eso sería ajustar el instrumento al resultado— sino una **prueba
+de hermana**: se recorta sólo si el recorte produce un nombre **que ya existe**. **5 funden, 3
+sólo renombran**, conciliación `564 − 5 = 559` **aserida en el código**.
+
+🔴 **`198-D1`:** el rótulo de la v1 era `a in UNIV`, **cierto por construcción**, y marcó
+«FUNDE» las **8** claves cuando funden **5**. **El número de la cota era correcto y el reparto
+que lo explicaba, falso** ⇒ `Patrón 527`.
+
+**`198-P4` — el defecto de `ls-remote` es real y ningún par publicado lo sufre.** Pedía entre 1 y
+6 cambios de veredicto al poner `| head -1`; salió **0**, **REFUTADA por la pierna baja, que el
+sobre había declarado el resultado BUENO**: el defecto es **latente, no realizado**. El
+mecanismo queda reproducido al lado — `odoo/odoo` devuelve **3 líneas** frente a **1** de
+`valhalla/valhalla`— y los **44 slugs de los 22 pares devuelven 1 línea cada uno**.
+**49 sondas**, presupuesto ≤ 50, porque las dos lecturas salen de **la misma salida**.
+⚖️ **Descarta re-auditar el mapa de renombres publicado, que era el riesgo caro.**
 ## 2027-01-02 — pasada 197: 🥇 **El ancla de texto resuelve 723 de 723 donde el número de línea resuelve 0, y los «722 loci rotos» de la 196 eran un TECHO, no un desfase**
 
 > **Serie de ruido #506.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
@@ -285,7 +321,7 @@ registra el hueco en vez de inventarle una fila.**
 
 | Id | Qué pasó | Coste |
 |---|---|---|
-| **`194-D3`** | El primer detector buscaba **sólo `archivad`**. La KB **ya nombraba** en `repos/foundations.md:12010-12014` los dos casos que se escapan: `duffelhq/duffel-api-ruby` (última celda `🔴 **true**`) y `hpi-epic/pricewars` (*«Dormida ~8 años»*) | **2 falsos «nuevos»**, sobre un fallo que la KB ya había diagnosticado (`192-D1`) |
+| **`194-D3`** | El primer detector buscaba **sólo `archivad`**. La KB **ya nombraba** en `repos/foundations.md:12012-12014` los dos casos que se escapan: `duffelhq/duffel-api-ruby` (última celda `🔴 **true**`) y `hpi-epic/pricewars` (*«Dormida ~8 años»*) | **2 falsos «nuevos»**, sobre un fallo que la KB ya había diagnosticado (`192-D1`) |
 | **`194-D4`** | 🔑 **Al ENSANCHAR el vocabulario se perdió `re.I`**, y `**Archivado.**` (mayúscula inicial, `repos/foundations.md:863`) dejó de casar ⇒ `songyouwei/ABSA-PyTorch` salió como NUEVO **estando marcado** | **Arreglar un eje rompió otro EN SILENCIO.** 10 → 9 → **8**. Sólo se cazó porque **dos corridas dieron listas distintas y una de ellas movía una fila en la dirección imposible** (ensanchar no puede convertir «marcado» en «nuevo») |
 
 ⚖️ **La medida final lleva controles de las TRES grafías en la misma corrida** (`Archivado.` mayúscula,
@@ -2609,7 +2645,7 @@ denominadores en disputa (`238`, `300`, `161`, `200`, `286`). **Al dividirlas, l
 | con contaminante **NOMBRADO** | **6** — `bytes` 2 · `ciudades` 2 · `escala_de_mapa` 1 · `cubo_de_estrellas` 1 |
 | ✅ **sobreviven como tasa de licencia** | **2 de 24** |
 
-Los contaminantes, con su línea: **`1/200` es la ESCALA DE UN MAPA** (`agents/top.md:2878`);
+Los contaminantes, con su línea: **`1/200` es la ESCALA DE UN MAPA** (`agents/top.md:2881`);
 **`6 de 200–999★` es un CUBO DE ESTRELLAS** (`agents/trending.md:3070`); **`59 de 200 ciudades alemanas`
 es el Steuerzahlerbund** (`agents/trending.md:7364`); **`270/300 = 90 %` es la validación del campo
 `correo`** (`agents/trending.md:4959`). 🔑 **`200`, `238`, `300` y `161` son números redondos pequeños
@@ -2770,14 +2806,14 @@ ourairports, modelos de emisiones— y eso se concede con **CC0, CC-BY y ODbL**,
 |---|---|---|
 | `agents/top.md:91` | [`google/travel-impact-model`](https://github.com/google/travel-impact-model) | **CC-BY-4.0** (18.658 B) |
 | `agents/top.md:93` | [`davidmegginson/ourairports-data`](https://github.com/davidmegginson/ourairports-data) | **Unlicense** — dominio público (1.211 B) |
-| `agents/top.md:516` | [`c2pa-org/specifications`](https://github.com/c2pa-org/specifications) | **CC-BY-4.0** (18.650 B) |
-| `agents/top.md:827` | [`gflohr/e-invoice-eu`](https://github.com/gflohr/e-invoice-eu) | **WTFPL v2** |
-| `agents/top.md:1527` | [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | **CC BY-NC-SA 4.0** |
-| `agents/top.md:1742` | [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B) |
-| `agents/top.md:1944` | [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | **UPL-1.0** (1.873 B) |
-| `agents/top.md:1945` | [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** (los MISMOS 1.873 B) |
-| `agents/top.md:2293` | [`intUnderflow/rewardflights`](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0** (25.289 B) |
-| `agents/top.md:2387` | [`Mrwwwwwwww/PetWaymark`](https://github.com/Mrwwwwwwww/PetWaymark) | **CC-BY-4.0** en los datos (989 B) |
+| `agents/top.md:518` | [`c2pa-org/specifications`](https://github.com/c2pa-org/specifications) | **CC-BY-4.0** (18.650 B) |
+| `agents/top.md:829` | [`gflohr/e-invoice-eu`](https://github.com/gflohr/e-invoice-eu) | **WTFPL v2** |
+| `agents/top.md:1530` | [`tbsalling/aismessages`](https://github.com/tbsalling/aismessages) | **CC BY-NC-SA 4.0** |
+| `agents/top.md:1745` | [`keysethq/kurtaxe-daten`](https://github.com/keysethq/kurtaxe-daten) | **CC-BY-4.0** (18.657 B) |
+| `agents/top.md:1947` | [`riege/one-record-converter`](https://github.com/riege/one-record-converter) | **UPL-1.0** (1.873 B) |
+| `agents/top.md:1948` | [`riege/cargoxml-jaxb`](https://github.com/riege/cargoxml-jaxb) | **UPL-1.0** (los MISMOS 1.873 B) |
+| `agents/top.md:2296` | [`intUnderflow/rewardflights`](https://github.com/intUnderflow/rewardflights) | **ODbL-1.0** (25.289 B) |
+| `agents/top.md:2390` | [`Mrwwwwwwww/PetWaymark`](https://github.com/Mrwwwwwwww/PetWaymark) | **CC-BY-4.0** en los datos (989 B) |
 
 ### El canal REGIONAL, octava saturación consecutiva
 
@@ -2963,7 +2999,7 @@ no existe».
 ### 🥇🥇 El quinto canal de declaración: **REUSE**
 
 `repos/foundations.md:6700` y `verticals/solutions.md:3918` publicaban
-`public-transport/transitous` como 🔴 **«SIN CONCESIÓN (40 sondas)»**, mientras `agents/top.md:7011`
+`public-transport/transitous` como 🔴 **«SIN CONCESIÓN (40 sondas)»**, mientras `agents/top.md:7014`
 publicaba **«7 licencias en 12 rutas»** del mismo repositorio. **Veredictos opuestos sobre el mismo
 slug**, y los encontró `141-P1`. Resuelto hoy, leyendo:
 
@@ -3123,7 +3159,7 @@ ficheros**; negativo repo inexistente → **0**; negativo rama inexistente sobre
 
 🔴 **Huly (`hcengineering/platform`) es `EPL-2.0`, no Apache-2.0.** La fuente secundaria de esta
 pasada volvió a decir *«Huly Platform is Apache 2.0»*; su `LICENSE` de `develop` —**que no es `main`
-ni `master`**— son 14.197 B de Eclipse Public License 2.0. `verticals/solutions.md:5157` **ya
+ni `master`**— son 14.197 B de Eclipse Public License 2.0. `verticals/solutions.md:5160` **ya
 publica el desmentido y sigue siendo correcto**: esto es una **confirmación, no un hallazgo**. Y es
 la quinta vez que la rama por defecto de una pieza de esta KB no es `main`.
 
@@ -4190,7 +4226,7 @@ muerto.** Explica además la línea que esta KB arrastraba sin causa en `repos/f
 3. 🔴 **`Patrón 230` (nuevo): en LGPL el fichero que concede es el PEQUEÑO.**
    `GIScience/openrouteservice` trae `LICENSE` (35.150 B, GPL-3.0) **y** `LICENSE.LESSER` (200,
    LGPL-3.0). Ordenar por tamaño devuelve **GPL-3.0** donde la concesión es **LGPL-3.0**.
-   🔴 **Y `agents/top.md:7913` YA registraba `COPYING.LESSER` para `opentravelmate`: la lección
+   🔴 **Y `agents/top.md:7916` YA registraba `COPYING.LESSER` para `opentravelmate`: la lección
    estaba escrita en una fila y el módulo nunca la recibió.**
 
 4. ⇒ **`compose/lector_concesion_v2.py` publicado**: 37 grafías con variantes de caja, `.LESSER`
@@ -5477,7 +5513,7 @@ y que la puerta lo compruebe.** ⇒ `Patrón 130`.
 
 ### 🔴 `98-D7` — **UNA HUELLA PUBLICADA QUE NO REPRODUCE, Y ES LA PRIMERA VEZ QUE SE RE-COMPRUEBA UNA**
 
-`agents/top.md:1944-1945` publica los dos ficheros de `riege` como **1.873 B, sha256 `a217930c3503`**, y dice
+`agents/top.md:1947-1945` publica los dos ficheros de `riege` como **1.873 B, sha256 `a217930c3503`**, y dice
 expresamente *«los mismos bytes»*. **Medido hoy: 1.871 B, sha256 `d4a5559ce0ab`** — los dos ficheros siguen
 siendo idénticos **entre sí**, pero **no a lo publicado**.
 
@@ -9970,7 +10006,7 @@ todo detector lo marque `NOASSERTION` y la que lo hace *parecer* una licencia ca
 reverso exacto del modo 12 del KB de retail («la licencia como incorporación por referencia», donde
 un archivo corto resultó ser una concesión Apache completa): aquí el archivo es **largo y canónico**
 y lo que engaña es el **encabezado**. Primer ELv2 **textual** de esta KB — el único antecedente,
-`Jxck-S/plane-notify` (`agents/top.md:326`), es una híbrida *derivada* de PolyForm Shield + ELv2 de
+`Jxck-S/plane-notify` (`agents/top.md:327`), es una híbrida *derivada* de PolyForm Shield + ELv2 de
 12 453 B. **Leer el archivo, y leerlo desde la línea 1.**
 
 **28.º modo — la licencia ausente justo donde el modelo de datos es el mejor, con el muro de pago en

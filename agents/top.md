@@ -2090,7 +2090,7 @@ comerciales, medido de forma independiente el mismo día. Dos industrias, dos pl
 los mismos bytes canónicos. **Hash o nada**, validado ahora también *entre* KBs y no sólo dentro de una.
 
 Nota de disciplina: esta pasada **confirmó, no corrigió**, la licencia de Kamra. La KB **ya había
-detectado y corregido** su propio error de «Kamra AGPL-3.0» (ver `agents/top.md:1099`); la medición
+detectado y corregido** su propio error de «Kamra AGPL-3.0» (ver `agents/top.md:1102`); la medición
 de hoy la reproduce por otra vía. **No se volvió a corregir lo ya corregido.**
 
 ## Compensación por disrupción — el plano donde el reclamo es computable, recuperable, y produjo siete herramientas sin una sola estrella (2026-12-03, pasada 25)
@@ -2653,7 +2653,7 @@ construir encima, **no es utilizable hoy**.
 ## Trigesimoprimera pasada (2026-12-03) — el plano de la devolución de impuesto al viajero: el Estado publica el DERECHO y se reserva la CODIFICACIÓN
 
 **Plano elegido por sondeo anclado, y el sondeo heredado hubo que corregirlo.** La pasada 30 nominó
-este terreno en `intel/trends.md:3130` con siete términos «en cero». Al re-sondear hoy, los siete
+este terreno en `intel/trends.md:3135` con siete términos «en cero». Al re-sondear hoy, los siete
 daban **1-2 aciertos cada uno** — y **todos estaban dentro del propio texto de la nominación**
 (`intel/trends.md:3133-3137`). Fuera de esas cinco líneas: **cero**. El plano es virgen, pero lo
 verificó la *atribución de cada acierto*, no el recuento. **Una nominación que escribe sus propios
@@ -3015,7 +3015,7 @@ uno y **todos son ruido**: `defunción` da 9 aciertos y **los 9 son la metáfora
 certificado de defunción»** (instrumento, no plano); `cadáver` da 1 y es *dos cadáveres semejantes
 a panteras negras* en una incautación de marfil en Laos (plano 29); `repatriaci` da 2 y **ambos son
 huecos que este KB ya se había declarado a sí mismo** — `repos/foundations.md:1449`
-(«`travel assistance repatriation` → **0 repos**») y `verticals/solutions.md:500` («la repatriación
+(«`travel assistance repatriation` → **0 repos**») y `verticals/solutions.md:498` («la repatriación
 [es] el corazón operativo del producto y **no tiene una línea** [abierta]»). **Se abre, entonces, un
 plano que el propio KB señaló dos veces como vacío y nunca tomó.** Tercera lección de ruido por
 composición, tras `plugin`/PLU (retail 10) y `multi-tenant`/`tenan` (retail 23): **ahora el ruido es
@@ -3133,7 +3133,7 @@ tienen código. El que trata de niños, no.
 |---|---|---|---|---|
 | **2007** (cobro de alimentos) | Una **suma** transfronteriza | **iSupport** + e-CODEX, gestión de casos para Autoridades Centrales, cofinanciado por el Programa de Justicia Civil de la UE | **EUPL** | Descrito por la HCCH como «customizable & open source»; migrado a MySQL en 2018 |
 | **1965** (notificación de documentos) | Un **documento** entregado | `CharlesCNorton/hagueservice-verified` — enuncia routing de Autoridad Central y causales de rechazo | MIT **sólo en un comentario** | 1 archivo `.v`, 19 líneas, **0 definiciones Coq** |
-| **1961** (apostilla) | Una **legalización** | `apme-api` (ya registrado en este KB, `repos/foundations.md:3129`) | permisiva | Única capa con repo permisivo vivo según la pasada que la midió |
+| **1961** (apostilla) | Una **legalización** | `apme-api` (ya registrado en este KB, `repos/foundations.md:3130`) | permisiva | Única capa con repo permisivo vivo según la pasada que la midió |
 | **1980** (sustracción de menores) | **Un niño** devuelto | **NINGUNO** | — | Dos tableros privados de familias + un sistema estatal **sin licencia** |
 
 **El diferenciador es el que este fleet ya identificó en retail (pasada 23) y en el plano laboral:
@@ -7518,7 +7518,7 @@ esta aguja, 3 de 20 = 0,15**, declarada aquí y no escondida.
 ### ⛔ Lo primero, porque cambia una fila ya publicada: `apljacob/travel-agent` NO es `CC-BY`
 
 `105-P3b` selló que **0** filas publicadas cambiarían a una familia no comercial al re-leerlas. **Midió 1, y es
-la peor posible**: `agents/top.md:7476` publicaba `apljacob/travel-agent` (18★) como **`CC-BY`**, con huella
+la peor posible**: `agents/top.md:7479` publicaba `apljacob/travel-agent` (18★) como **`CC-BY`**, con huella
 `e21da67392f1` y **1.607 B**. Los bytes dicen, literalmente:
 
 ```
@@ -9597,7 +9597,7 @@ licencia por su articulado. **Cero peticiones hicieron falta para arreglarlo** (
 
 ### ✅ Confirmaciones que no mueven una celda, y que por eso hay que escribir
 
-- **`aks129/HealthClawGuardrails` sigue siendo MIT y la celda `agents/top.md:3480` está BIEN.** Su
+- **`aks129/HealthClawGuardrails` sigue siendo MIT y la celda `agents/top.md:3483` está BIEN.** Su
   `LICENSING.md` (1.450 B) **no es un recorte**: dice que *«future releases **may** move to a Fair
   Source license … and/or an open-core model»* y promete que *«any version released under MIT stays
   MIT forever»*. 🔴 **Leerlo como recorte habría publicado una restricción que no existe** — y es la
@@ -9633,7 +9633,7 @@ línea que empieza por `|`).
 
 | ref | veredicto VIEJO | veredicto NUEVO | forma que lo fuerza |
 |---|---|---|---|
-| **`agents/top.md:3933`** | *«**AGPL ⇒ fuera del entregable**; úsese como oráculo de pruebas»* | ⚠️ **RELICENCIABLE — no «fuera del entregable»** | **2 · oferta de salida** |
+| **`agents/top.md:3936`** | *«**AGPL ⇒ fuera del entregable**; úsese como oráculo de pruebas»* | ⚠️ **RELICENCIABLE — no «fuera del entregable»** | **2 · oferta de salida** |
 
 La 139 midió esto bien y lo escribió en `agents/top.md:9549`, con el encabezado literal
 *«La celda se corrige a:»* — **pero lo publicó como una tabla NUEVA al final del fichero y dejó la
@@ -9780,7 +9780,7 @@ y **los 11 las tienen en ficheros DISTINTOS**. Cinco resueltos a mano, con rama 
 
 | agente | lo que esta KB publica | medido el 2026-12-30 | veredicto |
 |---|---|---|---|
-| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | ausencia en `agents/top.md:320` (*«la trampa más grande del vertical»*) **vs** `MIT` en 6 celdas | **`main/LICENSE` → `200`**, cuerpo: `MIT License` · `Copyright (c) 2026 JourniOne` | ✅ **MIT REAL.** La celda de ausencia era **cierta el 2026-11-23** y el proyecto añadió el fichero después. **Corregida en su sitio.** ⇒ `Receta P142-2` |
+| [JourniOne-ai/JourniOne-Planning-Skills](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | ausencia en `agents/top.md:321` (*«la trampa más grande del vertical»*) **vs** `MIT` en 6 celdas | **`main/LICENSE` → `200`**, cuerpo: `MIT License` · `Copyright (c) 2026 JourniOne` | ✅ **MIT REAL.** La celda de ausencia era **cierta el 2026-11-23** y el proyecto añadió el fichero después. **Corregida en su sitio.** ⇒ `Receta P142-2` |
 | [alibaba-flyai/flyai](https://github.com/alibaba-flyai/flyai) | **`MIT` en 15 celdas** (162 menciones en la KB) **vs** ausencia en 2 | **NINGÚN fichero** en `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `COPYING`, `REUSE.toml` sobre `main`. README: *«fully open source under the MIT license»* + `## License → MIT` | 🔴 **DECLARACIÓN DE README, NO CONCESIÓN** (`Patrón 279`). Es la *skill* de enchufe de Fliggy, la pieza más citada de APAC, **y no trae permiso de uso escrito** |
 | [michaelpersonal/trip-optimizer](https://github.com/michaelpersonal/trip-optimizer) | **`MIT` en 25 celdas** — el slug más citado del censo de ausencias | **NINGÚN fichero** en 5 grafías sobre `master`. README: `## License → MIT` | 🔴 **DECLARACIÓN DE README, NO CONCESIÓN** |
 | [tanayshah11/travel-mcp-server](https://github.com/tanayshah11/travel-mcp-server) | `MIT` en 2 celdas **vs** ausencia en 2 | **NINGÚN fichero** en 5 grafías sobre `main`. README: `## License → MIT` | 🔴 **DECLARACIÓN DE README, NO CONCESIÓN** |
@@ -9832,13 +9832,13 @@ casaba un token de ausencia entraba en el par por un artefacto del vocabulario.
 
 | slug | celda A | celda B | lo que de verdad pasa |
 |---|---|---|---|
-| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | `agents/top.md:1855` **MIT** | `agents/top.md:6488` **SIN CONCESIÓN** | ausencia vs familia |
-| [`Y-66/Traveler`](https://github.com/Y-66/Traveler) | `agents/top.md:7477` **SIN CONCESIÓN** | `agents/top.md:8196` **MIT** | ausencia vs familia |
-| [`andya901/generic-ota-hotel-api-service`](https://github.com/andya901/generic-ota-hotel-api-service) | `agents/top.md:8376` **MIT** | `verticals/solutions.md:4837` **SIN CONCESIÓN** | ausencia vs familia |
-| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | `agents/top.md:334` **MIT** | `repos/foundations.md:9984` **SIN CONCESIÓN** | ausencia vs familia |
-| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | `agents/top.md:315` **MIT** | `agents/top.md:4479` **NO USAR** | ausencia vs familia |
-| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `repos/foundations.md:5003` **BSD-2-Clause + GPL-3.0** | `repos/foundations.md:9467` **SIN CONCESIÓN** | ausencia vs familia |
-| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | `agents/top.md:6415` **SIN CONCESIÓN** | `repos/foundations.md:7228` **PROPIETARIO** | 🔑 **las DOS dicen «no se puede usar»** |
+| [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | `agents/top.md:1858` **MIT** | `agents/top.md:6491` **SIN CONCESIÓN** | ausencia vs familia |
+| [`Y-66/Traveler`](https://github.com/Y-66/Traveler) | `agents/top.md:7480` **SIN CONCESIÓN** | `agents/top.md:8199` **MIT** | ausencia vs familia |
+| [`andya901/generic-ota-hotel-api-service`](https://github.com/andya901/generic-ota-hotel-api-service) | `agents/top.md:8379` **MIT** | `verticals/solutions.md:4839` **SIN CONCESIÓN** | ausencia vs familia |
+| [`moizkamran/ExcursioX`](https://github.com/moizkamran/ExcursioX) | `agents/top.md:335` **MIT** | `repos/foundations.md:9985` **SIN CONCESIÓN** | ausencia vs familia |
+| [`MikkoParkkola/trvl`](https://github.com/MikkoParkkola/trvl) | `agents/top.md:316` **MIT** | `agents/top.md:4482` **NO USAR** | ausencia vs familia |
+| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-backend) | `repos/foundations.md:5004` **BSD-2-Clause + GPL-3.0** | `repos/foundations.md:9468` **SIN CONCESIÓN** | ausencia vs familia |
+| [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) | `agents/top.md:6418` **SIN CONCESIÓN** | `repos/foundations.md:7229` **PROPIETARIO** | 🔑 **las DOS dicen «no se puede usar»** |
 
 🔑 **Retirar los tokens no borra 7 problemas: los RECLASIFICA.** Seis de los siete son el par
 **(ausencia, familia)** que `Patrón 299` ya nombró en la 142 — es decir, **no son conflictos de
@@ -9961,10 +9961,10 @@ cuya fila habla de **1.189★ y crecimiento**, no de licencia) y `agents/top.md:
 ([`tananaev/passport-reader`](https://github.com/tananaev/passport-reader), 458★).
 
 **R2 — 11 celdas en 5 líneas con dos slugs cada una**, y el reparto del veredicto es imposible:
-`agents/top.md:8090` (`yealexchen/flyai` + `alibaba-flyai/flyai-skill`),
+`agents/top.md:8093` (`yealexchen/flyai` + `alibaba-flyai/flyai-skill`),
 `repos/foundations.md:797` (`AccessMap/accessmap` + `AccessMap/accessmap-webapp`),
-`verticals/solutions.md:3372` (`DATEX-II-EU/Extensions` + `datexiimodel`),
-`verticals/solutions.md:5484` (`TaskarCenterAtUW/workspaces-backend` + `-frontend`) y
+`verticals/solutions.md:3374` (`DATEX-II-EU/Extensions` + `datexiimodel`),
+`verticals/solutions.md:5486` (`TaskarCenterAtUW/workspaces-backend` + `-frontend`) y
 `verticals/solutions.md:3318` (`wmo-im/iwxxm` + **`wmo-im/BUFR4`**).
 
 🔴 **Ese último es un `143-D6` que la 143 no vio**: su tabla de clase B nombró **un** slug
@@ -10002,12 +10002,12 @@ Y las 6 dicen lo mismo:
 
 | celda | lo que dice |
 |---|---|
-| `agents/top.md:3097` | *«**sin licencia de verdad** = todos los derechos reservados. **No usar**»* |
+| `agents/top.md:3100` | *«**sin licencia de verdad** = todos los derechos reservados. **No usar**»* |
 | `agents/top.md:8932` | *«**Sin concesión = todos los derechos reservados.** No se…»* |
-| `agents/top.md:8985` | *«El roundup dice «distributed under the MIT License». No hay fichero.» Sin conce…* |
-| `agents/top.md:9838` | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) — *«las DOS dicen «no se puede usar»»* |
+| `agents/top.md:8988` | *«El roundup dice «distributed under the MIT License». No hay fichero.» Sin conce…* |
+| `agents/top.md:9841` | [`prhost/fnrh-sdk`](https://github.com/prhost/fnrh-sdk) — *«las DOS dicen «no se puede usar»»* |
 | `repos/foundations.md:655` | *«Sin licencia = todos los derechos reservados. Muerto hace 6 años.»* |
-| `repos/foundations.md:799` | *«**Sin archivo de licencia** → todos los derechos reservados.»* |
+| `repos/foundations.md:800` | *«**Sin archivo de licencia** → todos los derechos reservados.»* |
 
 🔑 **Veredicto, y resuelve la discrepancia con `retail` 89 en vez de elegir bando: las dos lecturas
 son ciertas y hablan de ejes distintos.** **Operativamente son SINÓNIMOS** — las 6 filas de esta KB
@@ -10779,7 +10779,7 @@ cambian algo más**).
 
 | Candidato | Motivo del rechazo |
 |---|---|
-| `amadeus4dev/amadeus-python`, `amadeus4dev/amadeus-open-api-specification` | **Ya publicados** (`agents/top.md:318`, `repos/foundations.md:45`) y la KB **ya registra `archived: true`**. Re-medido hoy: MIT, 1.085 B. **Nada que corregir** |
+| `amadeus4dev/amadeus-python`, `amadeus4dev/amadeus-open-api-specification` | **Ya publicados** (`agents/top.md:319`, `repos/foundations.md:45`) y la KB **ya registra `archived: true`**. Re-medido hoy: MIT, 1.085 B. **Nada que corregir** |
 | `carlyrichmond/context-engineering-ai-agent`, `michaelpersonal/trip-optimizer`, `alibaba-flyai/flyai-skill`, `1sdv/TripStar` | **Ya publicados**, los cuatro. El canal de nombre propio los devolvió otra vez: **repetición, no hallazgo** |
 | `pydevcasts/travelai` | **NO RESUELVE.** `git ls-remote` pide credenciales y `search/repositories` da **422**. Un agregador (`awesome.ecosyste.ms`) lo lista; **el repositorio no está.** 🔴 **Una ficha de agregador no es un repositorio** |
 | OpenClaw, Hermes Agent, LangChain, Browser Use, Krayin, Huly | **No son del vertical.** La consulta global obligada devolvió recopilatorios generales de agentes. **Tener la licencia buena no los hace un hallazgo de viajes** (la 155 rechazó `zero-to-mastery/travel-guide` con MIT limpia por lo mismo) |
@@ -10801,7 +10801,7 @@ TERCERA grafía que esta KB no registra en ninguna parte** — su README **difie
 
 🔴 **Contradicción interna, sin resolver esta pasada:** `repos/trending.md:885` publica que *«el código
 principal está en `github.com/telivity-otaip/otaip`, con un espejo en `TelivityAI/otaip`»*, mientras
-`agents/top.md:6550` concluye que la canónica es `TelivityAI/otaip` por índice y `fork:false`.
+`agents/top.md:6553` concluye que la canónica es `TelivityAI/otaip` por índice y `fork:false`.
 **Son afirmaciones opuestas sobre el mismo repositorio en el mismo entregable.** Se nomina para la 157.
 
 🔴 **Segunda discrepancia, también sin resolver:** el cuerpo de `TelivityAI/otaip:main/LICENSE` está
@@ -10993,7 +10993,7 @@ en **23 celdas repartidas entre CUATRO repositorios**. Releídos hoy, byte a byt
 Apache-2.0 de verdad — la concesión es idéntica y se leyó entera en los cuatro.
 
 🔑 **Lo que lo delata es la propia COMPARTICIÓN.** La KB razonaba *desde* la huella compartida como
-prueba de cuerpo canónico (`agents/top.md:6550`: *«la misma huella `6fd8d5f09ee1` que `TelivityAI/otaip`,
+prueba de cuerpo canónico (`agents/top.md:6553`: *«la misma huella `6fd8d5f09ee1` que `TelivityAI/otaip`,
 que sí está indexado»*). **Cuatro ficheros de licencia independientes que coinciden al byte son la
 excepción, no la regla: medido hoy, los cuatro difieren.** Una huella repetida en cuatro filas no es
 cuatro mediciones, es **una lectura propagada**.
@@ -11342,12 +11342,12 @@ líneas añadidas o borradas**):
 
 | Fichero:línea | Slug |
 |---|---|
-| `intel/market.md:14299` | `Matama17/petpass` |
+| `intel/market.md:14300` | `Matama17/petpass` |
 | `repos/foundations.md:8769` | `aiconec/garp-hotel` |
-| `agents/top.md:3264` | `blip456/openskimap-planner` |
-| `agents/top.md:3570` | `nirholas/x402-campsites` |
+| `agents/top.md:3267` | `blip456/openskimap-planner` |
+| `agents/top.md:3573` | `nirholas/x402-campsites` |
 | `repos/foundations.md:3707` | `nirholas/x402-campsites` |
-| `agents/top.md:1151` | `rohinis0926-lab/crewflow-ai` |
+| `agents/top.md:1154` | `rohinis0926-lab/crewflow-ai` |
 | `repos/foundations.md:5329` | `traveltime-dev/traveltime-openapi-specification` |
 
 🔴 **Las otras 3 viven DENTRO de las secciones históricas de los dos `trending.md`, que son APPEND-ONLY, y
@@ -11540,7 +11540,7 @@ propósito**: leer una como «la afirmación de la KB» **fabrica** una contradi
 desacuerdo correctamente publicado. *(Misma familia que `89-D4` de `retail`: una multiplicidad
 MEDIDA leída como un error.)*
 
-🔴 **Y el caso que la nominación 4 de la 165 citaba como prueba —`agents/top.md:316`, «MIT puro»—
+🔴 **Y el caso que la nominación 4 de la 165 citaba como prueba —`agents/top.md:317`, «MIT puro»—
 no es una afirmación de esta KB.** La cabecera de esa columna, tres líneas más arriba, es
 **«Lo que parece»**: la celda es **la creencia que la KB está corrigiendo**. **Repararla habría
 destruido un aviso correcto.** ⇒ **`166-G1`: hay 5 tablas y 36 filas así en toda la KB, con
@@ -13046,7 +13046,7 @@ Rechazados además por no ser travel o por ser ejercicio: `hollali/hotel-managem
 
 ### La fila que había que corregir
 
-`agents/top.md:5450` publica **`All-Hands-AI/OpenHands`** con la licencia anotada como
+`agents/top.md:5454` publica **`All-Hands-AI/OpenHands`** con la licencia anotada como
 **«MIT (insignia)»** — es decir, **por el badge, no por el fichero**. Dos cosas estaban mal a la vez:
 
 | Qué decía la fila | Qué es hoy, medido | Cómo se midió |
@@ -13589,3 +13589,88 @@ y esta pasada es la segunda vez que se le ve trabajar sobre un caso real.
   **TravelCRM** **sin licencia declarada en la fuente**. **No se escriben filas sin leer el fichero de
   concesión**, y esta pasada no gastó red en leerlos porque la pregunta lleva siete pasadas cerrada:
   **el camino es ERP genérico permisivo + módulos.**
+
+## Añadido pasada 198 (2027-01-02) — cero filas nuevas, NOVENA vez, y el canal devolvió 23 de 23 repositorios que esta KB ya tiene
+
+> **Serie de ruido #511.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+> El campo `travel` de `rotation.json` dice **23**; el máximo real por etiqueta es **#510**,
+> **487 ids por debajo**. Decimotercera pasada que la trampa se evita por no leer el campo a
+> secas (`144-D6`). La regla literal de `retail` daría `#516` e importaría su contador, que
+> `noise_series_semantics` prohíbe.
+
+**Las 8 consultas mandadas se corrieron, con el año CALCULADO (`date -u +%Y` → 2027), nunca
+escrito a mano.** Resultado, con los dos denominadores:
+
+| Medida | Valor |
+|---|---|
+| Consultas mandadas corridas | **8 de 8** (4 globales + 4 regionales) |
+| Slugs distintos devueltos | **23** |
+| **Ya presentes en el índice** | 🔴 **23 de 23 (100,0 %)** |
+| Ausentes del índice | **0** |
+| **Filas de agente nuevas** | **0 — NOVENA pasada, y se escribe el cero** |
+| Hechos candidatos pasados por el `grep` del índice | **20** |
+| **Hechos nuevos** | 🔴 **0 — primera pasada con CERO, frente a 1 de 11 en la 197** |
+
+**No se rellena hasta el mínimo de 5 que pide la rutina.** Cinco filas inventadas serían cinco
+entidades falsas en el grafo; el cero es el dato.
+
+### Los 23 slugs, con su veredicto contra el índice
+
+Salida íntegra en `compose/code/p198-canal/canal198.log`; la tabla de entrada, con la consulta
+que devolvió cada uno, en `compose/code/p198-canal/canal198.tsv`.
+
+| Slug devuelto | Citas en esta KB | Qué tiene medido esta KB |
+|---|---|---|
+| `yealexchen/flyai` | **292** | **posición 1 de la primera consulta, TERCERA pasada seguida**; slug viejo de un renombrado |
+| `apache/ofbiz` | 169 | Apache-2.0, 805★, en catálogo |
+| `odoo/odoo` | 166 | LGPL-3.0 **leída del fichero**, 56.757★ |
+| `TelivityAI/otaip` | 157 | Apache-2.0, `LICENSE` de 11.357 B leído |
+| `pydevcasts/travelai` | 123 | 🔴 **no existe**, en dos canales |
+| `michaelpersonal/trip-optimizer` | 114 | ya censado |
+| `virajmishra1/wander-agent` | 84 | ya censado |
+| `Azure-Samples/azure-ai-travel-agents` | 60 | MIT; la KB **afirma** este slug y desmiente `microsoft/ai-travel-agents` |
+| `All-Hands-AI/OpenHands` | 50 | MIT, **no es de travel** |
+| `nirbar1985/ai-travel-agent` | 47 | ya censado |
+| `JourniOne-ai/JourniOne-Planning-Skills` | 33 | ya censado |
+| `frappe/erpnext` | 27 | GPL-3.0 |
+| `bytewiz3/TravelGPT` | 24 | ya censado |
+| `tonykipkemboi/trip_planner_agent` | 22 | ya censado |
+| `lohiyah/tripwhisperer` | 15 | ya censado |
+| `busrarafa/ai-travel-planner` | 15 | ya censado |
+| `phptravels/phptravels` | 14 | 🔴 **no existe**: `ls-remote` rc=128 |
+| `birajcoder/travel-guide-ai` | 12 | ya censado |
+| `philipposk/Travel` | 11 | ya censado |
+| `ezahpizza/travel-agent-backend` | 10 | ya censado |
+| `luillyfe/travel-agent` | 8 | ya censado |
+| `bjornmelin/openai-agents-travel-graph` | 7 | ya censado |
+| `angelfire/traveling` | 6 | ya censado |
+
+### 🔴 `198-G2` — el titular que NO se publicó, y por qué es el resultado más útil de la pasada
+
+Al auditar `198-P4` se vio que **`git ls-remote https://github.com/yealexchen/flyai HEAD`
+RESUELVE** (`214bfcc62740…`, estable en 3 sondeos), mientras **292 citas de esta KB lo tienen
+por inexistente**. Con el control negativo al lado —`gmilano/este-repo-no-existe-198` da
+`rc=128 «could not read Username»`, igual que `pydevcasts/travelai` y `phptravels/phptravels`—
+la sonda es buena y el hecho es cierto: **el slug resuelve porque es un RENOMBRADO y GitHub
+redirige, y `ls-remote` sigue la redirección.**
+
+**Estaba a punto de escribirse como hallazgo de portada. `Patrón 520` / `193-D3` lo impidió:**
+el `grep` previo devuelve **322 apariciones de `alibaba-flyai/flyai`**, y la KB ya tenía
+publicado **todo** lo que esta pasada volvió a medir:
+
+| Lo medido hoy | Dónde ya estaba |
+|---|---|
+| existe, `package.json` dice `"private": true`, sin fichero de licencia en `main`, `422` en la API | `agents/top.md:4259` |
+| **sin licencia**, 14 grafías probadas, `package.json` de 699 B sin campo `license`, **16★**, `2026-04-01`, **renombrado** | `agents/top.md:4490` |
+| el par `yealexchen/flyai` → `alibaba-flyai/flyai` | `compose/code/p192-renombrados/correcciones192.tsv:7` |
+
+🔑 **Lo que SÍ queda, y es más pequeño y más incómodo:** la KB sostiene a la vez el registro
+correcto (*renombrado, existe, sin concesión*) y una glosa **falsa** — `agents/top.md:13482`
+dice *«NO EXISTE. `search/repositories` → `422`; **ninguna rama resuelve**»*, y **`HEAD` sí
+resuelve**. **Las dos frases conviven en el mismo fichero**, y `198-P2` usó precisamente la
+glosa falsa como la evidencia que le permitió puntuar ACIERTO. ⇒ nominación 1 de la 199.
+
+🔑 **La lección de método, y vale más que el hecho:** *una sonda que contradice 292 citas es,
+casi siempre, una sonda que mide otra cosa que las citas.* Aquí medía la **redirección**, no la
+**existencia del nombre**. **El control negativo demostró que la sonda era buena y el `grep`
+demostró que el hallazgo no era nuevo: hacen falta los dos, y ninguno sustituye al otro.**

@@ -1,0 +1,79 @@
+== 198-P1: ADJUDICACION A MANO antes de publicar el numero (Patron 523) ==
+La pregunta del falsador sellado: >>esta casando algo POR AZAR?<<
+Prueba: la LONGITUD del token que consigue la reparacion.  Un token largo y especifico
+(un slug, una frase) no casa por azar; uno de 3-6 caracteres si.
+
+reparaciones totales                    : 196
+  con token de <= 8 caracteres          : 15 (7.7 %)
+  con token de >= 15 caracteres         : 140
+  longitud mediana del token            : 20
+
+== los tokens CORTOS, que son los sospechosos de azar ==
+  agents/top.md:2656 -> intel/trends.md:3130 => 3135 (+5)  token «en cero» (7 car, 1 candidatos)
+  agents/top.md:3136 -> repos/foundations.md:3129 => 3130 (+1)  token «apme-api» (8 car, 1 candidatos)
+  agents/top.md:11543 -> agents/top.md:316 => 317 (+1)  token «MIT puro» (8 car, 1 candidatos)
+  agents/trending.md:2951 -> repos/foundations.md:9988 => 9989 (+1)  token «AGPL-3.0» (8 car, 3 candidatos)
+  agents/trending.md:2952 -> repos/foundations.md:3201 => 3202 (+1)  token «LGPL-3.0» (8 car, 1 candidatos)
+  agents/trending.md:3995 -> repos/foundations.md:7718 => 7719 (+1)  token «mak4lab» (7 car, 1 candidatos)
+  repos/foundations.md:11087 -> repos/foundations.md:1508 => 1509 (+1)  token «vivo» (4 car, 1 candidatos)
+  repos/trending.md:2612 -> agents/top.md:2878 => 2881 (+3)  token «1/200» (5 car, 1 candidatos)
+  repos/trending.md:3126 -> verticals/solutions.md:5157 => 5160 (+3)  token «master» (6 car, 1 candidatos)
+  intel/market.md:219 -> compose/patterns.md:1570 => 1574 (+4)  token «el único» (8 car, 1 candidatos)
+  intel/market.md:24114 -> intel/trends.md:15258 => 15259 (+1)  token «tetra» (5 car, 1 candidatos)
+  intel/trends.md:32418 -> agents/top.md:316 => 317 (+1)  token «MIT puro» (8 car, 1 candidatos)
+  compose/patterns.md:13594 -> agents/top.md:2261 => 2264 (+3)  token «5 slugs» (7 car, 1 candidatos)
+  compose/patterns.md:13595 -> agents/top.md:1569 => 1572 (+3)  token «7 filas» (7 car, 1 candidatos)
+
+== muestra DETERMINISTA de 10, con la linea DESTINO para leerla ==
+
+  CITANTE agents/top.md:2093
+    cita agents/top.md:1099  ->  1102  (+3)   token «Kamra AGPL-3.0» (1 candidatos en la ventana)
+    destino HOY   agents/top.md:1099 = «| [`ivannikolovbg/repull-channel-manager`](https://github.com/ivanniko»
+    destino NUEVO agents/top.md:1102 = «| [`Kamra-PMS/kamra-pms`](https://github.com/Kamra-PMS/kamra-pms) 116★»
+
+  CITANTE agents/top.md:9840
+    cita repos/foundations.md:9467  ->  9468  (+1)   token «Project-OSRM/osrm-backend» (1 candidatos en la ventana)
+    destino HOY   repos/foundations.md:9467 = «| [`motis-project/motis`](https://github.com/motis-project/motis) | **»
+    destino NUEVO repos/foundations.md:9468 = «| [`Project-OSRM/osrm-backend`](https://github.com/Project-OSRM/osrm-b»
+
+  CITANTE agents/trending.md:1284
+    cita intel/market.md:1291  ->  1294  (+3)   token «no tiene ley general de AI; hay proyectos en trámite» (1 candidatos en la ventana)
+    destino HOY   intel/market.md:1291 = «travel: aplica derecho de consumidor, privacidad y seguridad de datos.»
+    destino NUEVO intel/market.md:1294 = «de identidad del viajero. **México** no tiene ley general de AI; hay p»
+
+  CITANTE agents/trending.md:3995
+    cita repos/foundations.md:7718  ->  7719  (+1)   token «mak4lab» (1 candidatos en la ventana)
+    destino HOY   repos/foundations.md:7718 = «| [MobilityData/mobility-database-catalogs](https://github.com/Mobilit»
+    destino NUEVO repos/foundations.md:7719 = «| [`mak4lab/aphis-pet-travel-data`](https://github.com/mak4lab/aphis-p»
+
+  CITANTE repos/foundations.md:9716
+    cita agents/top.md:5468  ->  5471  (+3)   token «cascadiacollections/citibike.php» (1 candidatos en la ventana)
+    destino HOY   agents/top.md:5468 = «| citibike (Ruby) | [`ejlangev/citibike`](https://github.com/ejlangev/»
+    destino NUEVO agents/top.md:5471 = «| citibike.php | [`cascadiacollections/citibike.php`](https://github.c»
+
+  CITANTE repos/foundations.md:9755
+    cita repos/foundations.md:1912  ->  1913  (+1)   token «sebastienrousseau/camt053» (1 candidatos en la ventana)
+    destino HOY   repos/foundations.md:1912 = «|------|--------------------------|-------|--------|-------------|----»
+    destino NUEVO repos/foundations.md:1913 = «| [`sebastienrousseau/camt053`](https://github.com/sebastienrousseau/c»
+
+  CITANTE repos/foundations.md:9803
+    cita verticals/solutions.md:5480  ->  5482  (+2)   token «NOASSERTION» (2 candidatos en la ventana)
+    destino HOY   verticals/solutions.md:5480 = «|---|---|---|»
+    destino NUEVO verticals/solutions.md:5482 = «| [`odoo/odoo`](https://github.com/odoo/odoo) (56.757★, rama **`20.0`*»
+
+  CITANTE repos/foundations.md:12000
+    cita agents/top.md:11157  ->  11160  (+3)   token «entur/osm-to-netex» (1 candidatos en la ventana)
+    destino HOY   agents/top.md:11157 = «| [riege/one-record-ontologymodel](https://github.com/riege/one-record»
+    destino NUEVO agents/top.md:11160 = «| [entur/osm-to-netex](https://github.com/entur/osm-to-netex) | 2 | 20»
+
+  CITANTE verticals/solutions.md:6286
+    cita verticals/solutions.md:3318  ->  3319  (+1)   token «wmo-im/BUFR4» (1 candidatos en la ventana)
+    destino HOY   verticals/solutions.md:3318 = «| **Esquemas normativos IWXXM** | [wmo-im/iwxxm](https://github.com/wm»
+    destino NUEVO verticals/solutions.md:3319 = «| **Tablas BUFR4** | [wmo-im/BUFR4](https://github.com/wmo-im/BUFR4) |»
+
+  CITANTE intel/trends.md:29090
+    cita verticals/solutions.md:3481  ->  3483  (+2)   token «AIS-catcher» (1 candidatos en la ventana)
+    destino HOY   verticals/solutions.md:3481 = «| **Signal K Server** | [SignalK/signalk-server](https://github.com/Si»
+    destino NUEVO verticals/solutions.md:3483 = «| **AIS-catcher** | [jvde-github/AIS-catcher](https://github.com/jvde-»
+
+FIN

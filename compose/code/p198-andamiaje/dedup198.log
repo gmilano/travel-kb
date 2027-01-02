@@ -1,0 +1,40 @@
+== controles escritos a mano, misma corrida ==
+  CTL+ odoo_odoo__20.0                    -> odoo_odoo                (debe colapsar a la hermana)
+  CTL- itinero_routing                    -> itinero_routing          (NO debe fundirse con itinero_GTFS)
+  los dos controles PASAN y el positivo esta verificado en la poblacion
+
+repositorios des-duplicados con repo()    [linea base 197-P3] : 564
+repositorios des-duplicados con repo_v2()                     : 559
+caida                                                        : 5
+control de monotonia: 559 <= 564 OK
+
+claves cuyo nombre canonico CAMBIA: 8
+  Kamra-PMS_kamra-pms__develop__license.txt      -> Kamra-PMS_kamra-pms__develop       solo RENOMBRA (0), destino sin miembros
+      miembro: Kamra-PMS_kamra-pms__develop__license.txt
+  OpenTripPlanner_OpenTripPlanner__dev-2.x       -> OpenTripPlanner_OpenTripPlanner    FUNDE (-1), destino ya tenia 2 miembros
+      miembro: OpenTripPlanner_OpenTripPlanner__dev-2.x__LICENSE
+  hcengineering_platform__develop                -> hcengineering_platform             FUNDE (-1), destino ya tenia 2 miembros
+      miembro: hcengineering_platform__develop__LICENSE
+  itinero_GTFS__develop                          -> itinero_GTFS                       FUNDE (-1), destino ya tenia 1 miembros
+      miembro: itinero_GTFS__develop__LICENSE
+  odoo_odoo__20.0                                -> odoo_odoo                          FUNDE (-1), destino ya tenia 2 miembros
+      miembro: odoo_odoo__20.0__LICENSE
+  rickstaa_awesome-adsb__license                 -> rickstaa_awesome-adsb              solo RENOMBRA (0), destino sin miembros
+      miembro: rickstaa_awesome-adsb__license
+  stormdotcom_MarineTrack__license               -> stormdotcom_MarineTrack            solo RENOMBRA (0), destino sin miembros
+      miembro: stormdotcom_MarineTrack__license
+  wiedehopf_readsb__dev                          -> wiedehopf_readsb                   FUNDE (-1), destino ya tenia 3 miembros
+      miembro: wiedehopf_readsb__dev__LICENSE
+  reparto: FUNDEN 5  ·  solo RENOMBRAN 3  ·  conciliacion 564 - 5 = 559
+
+== las 7 claves nombradas en la nominacion 3 ==
+  OpenTripPlanner_OpenTripPlanner__dev-2.x     repo_v2 -> OpenTripPlanner_OpenTripPlanner hermana_en_universo=SI  miembros=1
+  hcengineering_platform__develop              repo_v2 -> hcengineering_platform         hermana_en_universo=SI  miembros=1
+  itinero_GTFS__develop                        repo_v2 -> itinero_GTFS                   hermana_en_universo=SI  miembros=1
+  odoo_odoo__20.0                              repo_v2 -> odoo_odoo                      hermana_en_universo=SI  miembros=1
+  wiedehopf_readsb__dev                        repo_v2 -> wiedehopf_readsb               hermana_en_universo=SI  miembros=1
+  rickstaa_awesome-adsb__license               repo_v2 -> rickstaa_awesome-adsb          hermana_en_universo=SI  miembros=1
+  stormdotcom_MarineTrack__license             repo_v2 -> stormdotcom_MarineTrack        hermana_en_universo=SI  miembros=1
+
+=== 198-P3: des-duplicado con repo_v2 = 559  (cota: == 559) -> ACIERTO
+FIN

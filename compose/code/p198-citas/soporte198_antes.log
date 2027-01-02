@@ -1,0 +1,107 @@
+== controles escritos a mano, en la MISMA corrida (189-D1) ==
+  CTL+ (token SI esta en la linea citada) -> SOPORTADA   (debe SOPORTADA)
+  CTL- (token NO esta en la linea citada) -> NO_SOPORTADA (debe NO_SOPORTADA)
+  los dos controles escritos a mano PASAN
+
+grupo       SOPORTADA  NO_SOPORTADA  NO_EVALUABLE  evaluables  % rotas
+PREPENDE            1            73            45          74    98.6%
+APENDA            236           306           300         542    56.5%
+  monotonia PREPENDE (denominador FIJO al estrecho): estrecho=73 ensanchado=69 -> OK
+  monotonia APENDA (denominador FIJO al estrecho): estrecho=306 ensanchado=275 -> OK
+
+por fichero CITANTE, de las NO_SOPORTADA hacia los que PREPENDEN:
+  repos/foundations.md       33
+  repos/trending.md          9
+  intel/trends.md            8
+  agents/top.md              7
+  agents/trending.md         7
+  compose/patterns.md        6
+  intel/market.md            2
+  verticals/solutions.md     1
+
+por fichero CITADO:
+  repos/trending.md          43
+  agents/trending.md         30
+
+5 ejemplos (PREPENDE):
+  agents/top.md:8221 cita repos/trending.md:227
+      tokens=['CatoLynx/pyIBISv2', 'ArduinoIBIS']
+      linea citada HOY = «nuevos del corpus real** (`oracle__hospitality-api-docs»
+  agents/top.md:9446 cita agents/trending.md:66
+      tokens=['noi-techpark_transmodel-api__{main,master}__README.md', 'AGPL-3.0']
+      linea citada HOY = «»
+  agents/top.md:10564 cita repos/trending.md:9502
+      tokens=['AGPL-3.0']
+      linea citada HOY = «»
+  agents/top.md:11355 cita agents/trending.md:9331
+      tokens=['atlasforcn/startup-luggage-guardian']
+      linea citada HOY = «anclado propio: **26 de 27 términos en cero** (`restos »
+  agents/top.md:11355 cita repos/trending.md:10080
+      tokens=['atlasforcn/startup-luggage-guardian']
+      linea citada HOY = «| Endpoint | Estado | Consecuencia |»
+
+FIN
+
+== muestra para adjudicar a mano: 12 de 306 NO_SOPORTADA hacia los que APENDAN ==
+
+  CITANTE agents/top.md:2093
+    cita      agents/top.md:1099
+    tokens    ['Kamra AGPL-3.0']
+    linea HOY «| [`ivannikolovbg/repull-channel-manager`](https://gith»
+
+  CITANTE agents/top.md:9841
+    cita      agents/top.md:6415
+    tokens    ['prhost/fnrh-sdk', 'no se puede usar']
+    linea HOY «| **Análisis reproducible del RNT** | [`Guille1996/anal»
+
+  CITANTE agents/top.md:11979
+    cita      intel/market.md:218
+    tokens    ['la cifra que ordena el plano']
+    linea HOY «> **0 repositorios** de asistencia en viaje open source»
+
+  CITANTE agents/trending.md:2852
+    cita      intel/trends.md:20432
+    tokens    ['datos en CC0-1.0 y **código en AGPL**']
+    linea HOY «»
+
+  CITANTE repos/foundations.md:9710
+    cita      agents/top.md:3481
+    tokens    ['CMSgov/hpt-validator-cli', 'NOASSERTION']
+    linea HOY «| [`wso2/fhir-mcp-server`](https://github.com/wso2/fhir»
+
+  CITANTE repos/foundations.md:9755
+    cita      repos/foundations.md:1912
+    tokens    ['sebastienrousseau/camt053', 'NOASSERTION']
+    linea HOY «|------|--------------------------|-------|--------|---»
+
+  CITANTE repos/foundations.md:10359
+    cita      repos/foundations.md:7030
+    tokens    ['transmodel-api']
+    linea HOY «»
+
+  CITANTE repos/foundations.md:13958
+    cita      agents/top.md:10897
+    tokens    [':12712', ':13336']
+    linea HOY «| `telivity-otaip/otaip` | 200 · 11.357 B · `c71d239df9»
+
+  CITANTE repos/trending.md:3126
+    cita      verticals/solutions.md:5157
+    tokens    ['master']
+    linea HOY «| Producto | Repo | Licencia **publicada por esta KB** »
+
+  CITANTE intel/market.md:38120
+    cita      intel/market.md:14957
+    tokens    [':15006', ':15058']
+    linea HOY «**Tamaño de mercado.** La IA en turismo de América Lati»
+
+  CITANTE intel/trends.md:28639
+    cita      agents/top.md:8870
+    tokens    ['src/fetch.py', '8903']
+    linea HOY «»
+
+  CITANTE intel/trends.md:36995
+    cita      verticals/solutions.md:7566
+    tokens    ['**no es renombre sino escisión** |']
+    linea HOY «### 🔴 La corrección: `apache/ofbiz` → `apache/ofbiz-fra»
+
+FIN MUESTRA

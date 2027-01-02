@@ -1,0 +1,41 @@
+== controles escritos a mano, misma corrida ==
+  CTL+ token a +3 dentro de la ventana -> K = 4            (debe 4)
+  CTL- token AUSENTE                   -> K = None         (debe None)
+  CTL-2 token a 16 lineas (fuera de +-5) -> K = None       (debe None)
+  los tres controles PASAN
+
+citas rotas del grupo APENDA con token localizable en +-5: 196
+  de ellas AMBIGUAS (el token aparece >1 vez en la ventana): 13
+  rotas SIN token en la ventana (no se tocan)              : 110
+
+reparto del desfase hallado (debe concentrarse en +3 si `Patron 521` acierta):
+    +3   106   54.1%
+    +1    65   33.2%
+    +2    15    7.7%
+    +4     4    2.0%
+    -2     2    1.0%
+    -3     2    1.0%
+    +5     1    0.5%
+    -1     1    0.5%
+  reescrito agents/top.md: 38 citas en 31 lineas
+  reescrito agents/trending.md: 22 citas en 22 lineas
+  reescrito repos/foundations.md: 74 citas en 74 lineas
+  reescrito repos/trending.md: 15 citas en 15 lineas
+  reescrito verticals/solutions.md: 7 citas en 7 lineas
+  reescrito intel/market.md: 2 citas en 2 lineas
+  reescrito intel/trends.md: 24 citas en 24 lineas
+  reescrito compose/patterns.md: 14 citas en 14 lineas
+
+control de integridad (el recuento de lineas NO puede cambiar):
+  agents/top.md               13591 ->  13591  OK
+  agents/trending.md          11084 ->  11084  OK
+  repos/foundations.md        14122 ->  14122  OK
+  repos/trending.md           11922 ->  11922  OK
+  verticals/solutions.md       8627 ->   8627  OK
+  intel/market.md             38435 ->  38435  OK
+  intel/trends.md             37669 ->  37669  OK
+  compose/patterns.md         26662 ->  26662  OK
+
+citas reescritas: 196
+
+FIN

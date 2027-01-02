@@ -1,0 +1,27 @@
+== 198-P6: PRECISION DECLARADA del detector de <<desmentido>> (Patron 523) ==
+
+slug                                     detector     a mano          
+yealexchen/flyai                         DESMENTIDO   DESMENTIDO      
+pydevcasts/travelai                      DESMENTIDO   DESMENTIDO      
+phptravels/phptravels                    DESMENTIDO   DESMENTIDO      
+apache/ofbiz                             DESMENTIDO   FALSO POSITIVO  
+odoo/odoo                                DESMENTIDO   FALSO POSITIVO  
+TelivityAI/otaip                         DESMENTIDO   FALSO POSITIVO  
+Azure-Samples/azure-ai-travel-agents     DESMENTIDO   FALSO POSITIVO  
+All-Hands-AI/OpenHands                   DESMENTIDO   FALSO POSITIVO  
+
+senalados por el detector : 8
+reales tras adjudicar     : 3
+falsos positivos          : 5
+PRECISION                 : 3/8 = 37.5 %
+
+=== 198-P6 PUNTUADA SOBRE EL VALOR ADJUDICADO (190-P1: se puntua sobre disparos
+    ADJUDICADOS A MANO, no sobre disparos del detector) = 3  (cota: [1,4]) -> ACIERTO
+    el valor BRUTO del detector era 8 y habria salido REFUTADA por la pierna ALTA.
+
+🔴 198-D2: la causa raiz de 3 de los 5 falsos positivos es que el vocabulario incluia
+   `\b422\b`. `search/repositories` devuelve 422 sobre repositorios que SI EXISTEN y
+   ESTA MISMA KB lo tiene catalogado como artefacto de la API. Meter 422 en un
+   vocabulario de <<no existe>> es IMPORTAR COMO VEREDICTO un defecto conocido de la fuente.
+
+FIN

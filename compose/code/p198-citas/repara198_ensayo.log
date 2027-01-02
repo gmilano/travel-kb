@@ -1,0 +1,23 @@
+== controles escritos a mano, misma corrida ==
+  CTL+ token a +3 dentro de la ventana -> K = 4            (debe 4)
+  CTL- token AUSENTE                   -> K = None         (debe None)
+  CTL-2 token a 16 lineas (fuera de +-5) -> K = None       (debe None)
+  los tres controles PASAN
+
+citas rotas del grupo APENDA con token localizable en +-5: 196
+  de ellas AMBIGUAS (el token aparece >1 vez en la ventana): 13
+  rotas SIN token en la ventana (no se tocan)              : 110
+
+reparto del desfase hallado (debe concentrarse en +3 si `Patron 521` acierta):
+    +3   106   54.1%
+    +1    65   33.2%
+    +2    15    7.7%
+    +4     4    2.0%
+    -2     2    1.0%
+    -3     2    1.0%
+    +5     1    0.5%
+    -1     1    0.5%
+
+(ensayo: NO se ha escrito nada.  Re-correr con --aplicar)
+
+FIN

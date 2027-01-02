@@ -12783,9 +12783,9 @@ Esta KB publica, en una misma fila, **varias cifras de bytes y varias huellas**:
 **3 falsos positivos medidos**:
 
 ```
-agents/top.md:5122  «142 B de README.md y 1.070 B de LICENSE (MIT, 21e72a1444df)»
+agents/top.md:5125  «142 B de README.md y 1.070 B de LICENSE (MIT, 21e72a1444df)»
                      ^^^^^ ligado por posicion a la huella de la LICENCIA  🔴
-agents/top.md:6295  «MIT + AVISO DE TERCERO de 254 B · 1.338 B · huella de cuerpo 82d976a4ba54»
+agents/top.md:6298  «MIT + AVISO DE TERCERO de 254 B · 1.338 B · huella de cuerpo 82d976a4ba54»
                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ el aviso ligado al cuerpo  🔴
 ```
 
@@ -13591,10 +13591,10 @@ la búsqueda sobre los **324 ambiguos** usando la cifra **con su unidad** (`«24
 
 | Fila | Cadena | Commits con numeral desnudo | Con la unidad pegada |
 |---|---|---|---|
-| `agents/top.md:2261` | `5 slugs` | 114 | **1** |
-| `agents/top.md:1569` | `7 filas` | 112 | **2** |
-| `agents/top.md:2013` | `22 slugs` | 75 | **1** |
-| `agents/top.md:3342` | `404 filas` | 28 | **1** |
+| `agents/top.md:2264` | `5 slugs` | 114 | **1** |
+| `agents/top.md:1572` | `7 filas` | 112 | **2** |
+| `agents/top.md:2016` | `22 slugs` | 75 | **1** |
+| `agents/top.md:3345` | `404 filas` | 28 | **1** |
 
 Total del corpus: **49 → 300 de 373 inequívocos (80,4 %)**.
 
@@ -17628,7 +17628,7 @@ precisamente el que cinco pasadas han probado que no es una licencia.**
 ## Patrón 294 — En un fichero APPEND-ONLY que además es una tabla entregable, una corrección publicada como apéndice no corrige: DUPLICA
 
 La 139 midió que `alexgoldhoorn/legal-eta` es **relicenciable** y escribió la corrección con el
-encabezado literal *«La celda se corrige a:»* en **`agents/top.md:9549`**. La celda vieja sigue en
+encabezado literal *«La celda se corrige a:»* en **`agents/top.md:9548`**. La celda vieja sigue en
 **`agents/top.md:3933`** diciendo *«AGPL ⇒ fuera del entregable»*. **5.616 líneas de distancia y el
 fichero afirma las dos cosas.**
 
@@ -18120,7 +18120,7 @@ un fichero, **exactamente uno es una celda caducada de verdad**, y resuelve así
 
 | slug | celda | fecha | fichero hoy | familia leída |
 |---|---|---|---|---|
-| `bim-guard/bim-guard` | `agents/top.md:2907` *«Sin licencia»* | **2026-12-03** (pasada 25) | `LICENSE@main` **34.522 B** `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** |
+| `bim-guard/bim-guard` | `agents/top.md:2910` *«Sin licencia»* | **2026-12-03** (pasada 25) | `LICENSE@main` **34.522 B** `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** |
 
 **28 días entre la celda y su caducidad**, y el movimiento va de **desconocido** a **AGPL-3.0**: para
 un entregable de estudio, **un «no» más duro, no uno más blando**.
@@ -18256,7 +18256,7 @@ La primera es **`CC-BY-3.0` publicada y leída**; la segunda es una ausencia rea
 devuelve lo mismo para las dos.**
 
 **Medida de la 144 (`144-D1`).** La `AUS` de `clase143.py` lleva lookahead sólo para
-`sin concesi[oó]n(?!\s+del\s+autor\s+\(modo)`. **`de patente` pasa**, y `repos/foundations.md:5260`
+`sin concesi[oó]n(?!\s+del\s+autor\s+\(modo)`. **`de patente` pasa**, y `repos/foundations.md:5261`
 entró en la lista de celdas a retirar siendo una celda correcta.
 🔴 **Es la familia de `143-D5` —frontera por la derecha— dentro de la propia regex que la 143
 escribió para arreglar fronteras por la derecha.** El sobre de la 144 mandó copiarla **literal**, que
@@ -18312,11 +18312,11 @@ especificación + su modelo. La regla R2 es correcta y aun así **tira informaci
 
 | línea | par |
 |---|---|
-| `agents/top.md:8090` | `alibaba-flyai/flyai` + `alibaba-flyai/flyai-skill` |
+| `agents/top.md:8093` | `alibaba-flyai/flyai` + `alibaba-flyai/flyai-skill` |
 | `repos/foundations.md:797` | `AccessMap/accessmap` + `AccessMap/accessmap-webapp` |
 | `verticals/solutions.md:3318` | `wmo-im/iwxxm` + `wmo-im/BUFR4` |
-| `verticals/solutions.md:3372` | `DATEX-II-EU/Extensions` + `DATEX-II-EU/datexiimodel` |
-| `verticals/solutions.md:5484` | `TaskarCenterAtUW/workspaces-backend` + `workspaces-frontend` |
+| `verticals/solutions.md:3373` | `DATEX-II-EU/Extensions` + `DATEX-II-EU/datexiimodel` |
+| `verticals/solutions.md:5486` | `TaskarCenterAtUW/workspaces-backend` + `workspaces-frontend` |
 
 **Receta.** Una fila por repositorio, cada una con **su** licencia leída de **su** fichero, y en la
 columna de notas el enlace al hermano. **Comprobación mecánica, la misma que `144-P2`: el número de
@@ -19522,7 +19522,7 @@ License  License.md  license  license.md  LICENSE-MIT  MIT-LICENSE  Licence  NOT
 > La 152 midió que `Kamra-PMS/kamra-pms` concede en **`license.txt`** y lo escribió en
 > `agents/top.md`; la 153 contó **109 menciones** de `license.txt` en minúscula en los `.md` de este
 > repositorio — **incluida una línea que dicta la regla palabra por palabra**
-> (`agents/top.md:1105`: *«La grafía que faltaba es `license.txt`: todo en minúscula y con
+> (`agents/top.md:1102`: *«La grafía que faltaba es `license.txt`: todo en minúscula y con
 > extensión»*) — **y este bloque de código seguía listando 15.** 🔑 **Un caso escrito en PROSA 109
 > veces no es una REGLA hasta que se edita el BLOQUE que los instrumentos copian.** ⇒ `Patrón 358`.
 >
@@ -19703,7 +19703,7 @@ VERIFICARLA antes de llamarla error.** Resultado real de esta pasada: **3 candid
 | Celda | dice | veredicto | evidencia |
 |---|---|---|---|
 | `repos/foundations.md:9550` | `CC-BY-4.0` | 🔴 **ERROR REAL ⇒ `CC-BY-3.0`** | `MobilityData/gbfs` sirve **un solo** fichero (`master/LICENSE`, verificado a 6 grafías × 2 ramas): *«Creative Commons Legal Code / Attribution 3.0 Unported»* |
-| `agents/top.md:8608` · `repos/foundations.md:742` · `verticals/solutions.md:257` | `LGPL-3.0` | ✅ **CORRECTAS, NO SE TOCAN** | `GIScience/openrouteservice` sirve **tres** ficheros: `LICENSE` (GPL-3.0) **+** `LICENSE.LESSER` (LGPL-3.0) **+** `NOTICE.md`, los tres **200**. **El lector leía uno de tres.** |
+| `agents/top.md:8611` · `repos/foundations.md:742` · `verticals/solutions.md:257` | `LGPL-3.0` | ✅ **CORRECTAS, NO SE TOCAN** | `GIScience/openrouteservice` sirve **tres** ficheros: `LICENSE` (GPL-3.0) **+** `LICENSE.LESSER` (LGPL-3.0) **+** `NOTICE.md`, los tres **200**. **El lector leía uno de tres.** |
 | `repos/foundations.md:6373` · `:7719` | `CC0` | ✅ **CORRECTAS, y además son CORRECCIONES ya aplicadas** | `mak4lab/aphis-pet-travel-data`, leído en bytes en la **pasada 106** (7.048 B, `sha12 a2010f343487`). **v4 reproduce su lectura.** |
 
 🔴 **El paso 3 de arriba tiene por tanto un paso 3-bis obligatorio:** **enumerar TODOS los ficheros
@@ -26660,3 +26660,92 @@ fijar el denominador **no** es relajar el control: es **enunciarlo sobre la pobl
 ensanchar sólo puede bajar las no-soportadas»*, y **comprueba en la misma corrida que la clase
 `no evaluable` no ha cambiado de tamaño**. Si ha cambiado, **tienes dos medidas, no una**, y hay que
 publicar las dos.
+
+## Patrón 526 — Un intervalo derivado de un porcentaje DEBE contener el complemento de ese porcentaje
+
+> **Serie de ruido #518.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+
+**Medido en `198-P1`.** La nominación 1 de la 197 selló *«las `NO_SOPORTADA` del grupo APENDA
+caen de 305 a entre **120 y 210**»*, y derivó la cota de su propia medida: `Patrón 521` había
+medido **63,8 % de las citas rotas dentro de ±4**. Pero el complemento de esa medida es
+
+```
+305 × (1 − 0,638) = 110,4
+```
+
+**y 110,4 cae FUERA de [120, 210], por debajo de la pierna baja.** La reparación midió **110**.
+⇒ **La cota se refutó contra la aritmética de la cifra que la generó, no contra el mundo.**
+
+🔑 **La lectura sellada para esa pierna era *«algo está casando por azar»* y NO se cumple:** la
+adjudicación a mano de una muestra determinista dio **10 de 10 reparaciones correctas**, la
+longitud **mediana** del token que consigue la reparación es **20 caracteres**, y sólo **15 de
+196 (7,7 %)** usan un token de ≤ 8. **El instrumento hizo exactamente lo que debía; el
+intervalo estaba mal puesto.**
+
+**Regla.** Cuando una cota se derive de un porcentaje medido, **calcular el complemento ANTES de
+escribir las piernas y comprobar que cae dentro**. Si no cae, una de las dos cosas está mal y
+hay que decir cuál.
+**Frontera derecha:** no aplica a cotas que no se derivan de una medida previa (las de
+exploración), ni cuando el porcentaje y la cota miden poblaciones distintas — pero entonces hay
+que **declarar que son distintas**, que es justo lo que la nominación no hizo.
+
+## Patrón 527 — Un rótulo cuyo predicado es cierto POR CONSTRUCCIÓN no clasifica nada
+
+**Medido en `198-D1`.** `dedup198.py` v1 rotulaba cada clave cambiada con
+`fundida = a in UNIV and a != b`. Pero `a = repo(n)` y `UNIV = {repo(n) …}`, así que **`a in
+UNIV` es cierto para toda clave, siempre**. El rótulo salió **«FUNDE (−1)» en las 8 claves
+cambiadas cuando la caída real era 5**.
+
+🔴 **Lo peligroso no es el rótulo: es que el NÚMERO DE LA COTA era correcto.** 559 estaba bien;
+el reparto publicado para explicarlo estaba mal. **Un lector que comprobara la cota habría
+pasado, y el que comprobara la explicación habría encontrado 8 donde hay 5.**
+
+**La pregunta que lo detecta, y es barata:** *¿puede este predicado salir FALSO para algún
+miembro de la población?* Si no, no es una clasificación. Aquí la correcta era *«¿el DESTINO
+`b` ya era clave de OTRO miembro?»* ⇒ 5 funden, 3 sólo renombran, y la conciliación
+`564 − 5 = 559` entra como aserción en el código.
+**Frontera derecha:** un predicado trivial es inocuo si nada se publica a partir de él; se
+vuelve un defecto en cuanto su salida entra en una tabla.
+
+## Patrón 528 — Meter el CÓDIGO DE ERROR de una fuente en un vocabulario de veredictos importa el defecto de la fuente como dato
+
+**Medido en `198-D2`, y esta KB tenía el antídoto escrito desde hacía pasadas.** El detector de
+`198-P6` buscaba, entre otras redacciones, `\b422\b` para decidir si esta KB «desmiente» un
+slug. **`search/repositories` devuelve `422` sobre repositorios que SÍ EXISTEN** —
+`All-Hands-AI/OpenHands` y `TelivityAI/otaip` son dos, **ambos catalogados aquí como reales y
+con el `LICENSE` leído**— y **el 422 es un artefacto conocido de la API que este mismo
+repositorio documenta.**
+
+Resultado: **8 señalados, 3 reales, precisión 37,5 %**, y **3 de los 5 falsos positivos
+entraron por el 422**.
+
+🔑 **El filo:** el 422 no es un no-dato neutro (`191-P1`, `192-D2`) sino **un no-dato con
+APARIENCIA de veredicto**, y por eso se cuela donde un campo vacío no se colaría.
+**Regla.** El código de error de un canal entra en el registro de **procedencia**, jamás en el
+vocabulario de **veredictos**. Si una fuente tiene un modo de fallo catalogado en la propia KB,
+un detector que lo use como evidencia **hereda el fallo con la autoridad del dato**.
+**Frontera derecha:** sí vale usarlo como veredicto cuando la KB ha establecido que, PARA ESA
+FUENTE Y ESE CÓDIGO, el mapeo es biunívoco — no es el caso de `422` aquí, y la prueba es que
+`ls-remote` resuelve dos de los slugs que lo devuelven.
+
+## Patrón 529 — Un detector es preciso DENTRO de su compuerta e impreciso fuera: se publica la precisión de la compuerta, no la del detector
+
+**Medido en `198-P2` y confirmado en `198-P6`, dos costuras independientes en la misma pasada.**
+
+`198-P2` añadió la prueba *«la propia fila declara que el slug no existe»*. **Dentro de su
+compuerta** —filas que (a) contienen un slug muerto de los 22 pares y (b) han pasado la prueba
+de catálogo— disparó sobre **2 filas y las 2 son correctas**, y la cota salió ACIERTO.
+**Fuera de la compuerta**, corrido sobre las **9.288** filas de tabla del alcance, señala
+**104** y la adjudicación a mano de 12 da **3 correctas: precisión 25,0 %**. Entre los falsos
+positivos: *«no existe fichero de licencia»* (habla del FICHERO, no del repo), *«no existe
+permiso válido»* (un visado), *«No existe implementación open source de NDC»* (un hueco de
+mercado), *«No existe. Es el entregable.»* — y 🔴 **una CABECERA DE TABLA**,
+`repos/foundations.md:13929` = `| Retirado | Citas | Vivo | Citas |`, que es la avería
+«cabecera como dato» de esta KB apareciendo dentro de un detector.
+
+**Regla.** Un número producido por un detector con compuerta se publica **con las dos
+precisiones**: la de dentro (la que sostiene la cota) y la de fuera (la que dice cuánto vale el
+detector si alguien lo reutiliza). **Publicar sólo la primera invita a reutilizarlo sin la
+compuerta, que es donde no funciona.**
+**Frontera derecha:** si la compuerta es parte inseparable del instrumento y queda escrita en
+él, la precisión de fuera es informativa y no descalifica la cota — que es el caso de `198-P2`.

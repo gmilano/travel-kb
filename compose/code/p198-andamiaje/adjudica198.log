@@ -1,0 +1,34 @@
+== 198-D1: el rotulo `FUNDE` de dedup198.py era VACUO ==
+   `a in UNIV` es cierto POR CONSTRUCCION para toda clave cambiada, porque a = repo(n).
+   8 claves cambiaron, las 8 se rotularon «FUNDE (−1)» y la caida real fue 5.
+   La pregunta correcta: el DESTINO `b`, >>ya era clave repo() de OTRO miembro?<<
+
+clave repo()                                   -> repo_v2                          destino ya era clave        efecto
+Kamra-PMS_kamra-pms__develop__license.txt      Kamra-PMS_kamra-pms__develop                          NO  renombra (0)
+OpenTripPlanner_OpenTripPlanner__dev-2.x       OpenTripPlanner_OpenTripPlanner          SI (2 miembros)    FUNDE (-1)
+hcengineering_platform__develop                hcengineering_platform                   SI (2 miembros)    FUNDE (-1)
+itinero_GTFS__develop                          itinero_GTFS                             SI (1 miembros)    FUNDE (-1)
+odoo_odoo__20.0                                odoo_odoo                                SI (2 miembros)    FUNDE (-1)
+rickstaa_awesome-adsb__license                 rickstaa_awesome-adsb                                 NO  renombra (0)
+stormdotcom_MarineTrack__license               stormdotcom_MarineTrack                               NO  renombra (0)
+wiedehopf_readsb__dev                          wiedehopf_readsb                         SI (3 miembros)    FUNDE (-1)
+
+claves cambiadas: 8   FUNDEN: 5   solo RENOMBRAN: 3
+caida explicada por este reparto: 5  =>  564 - 5 = 559   (medido: 559)
+conciliacion: OK
+
+== adjudicacion A MANO de los que solo renombran (Patron 523) ==
+  Kamra-PMS_kamra-pms__develop__license.txt
+     -> Kamra-PMS_kamra-pms__develop: NINGUN otro cuerpo de ese repositorio esta en el corpus;
+        el arreglo CORRIGE LA GRAFIA y NO des-duplica nada.
+  rickstaa_awesome-adsb__license
+     -> rickstaa_awesome-adsb: NINGUN otro cuerpo de ese repositorio esta en el corpus;
+        el arreglo CORRIGE LA GRAFIA y NO des-duplica nada.
+  stormdotcom_MarineTrack__license
+     -> stormdotcom_MarineTrack: NINGUN otro cuerpo de ese repositorio esta en el corpus;
+        el arreglo CORRIGE LA GRAFIA y NO des-duplica nada.
+
+== y la clave que la nominacion 3 NO nombro ==
+  Kamra-PMS_kamra-pms__develop__license.txt -> Kamra-PMS_kamra-pms__develop   (no esta en la lista de 7 de la nominacion)
+
+FIN

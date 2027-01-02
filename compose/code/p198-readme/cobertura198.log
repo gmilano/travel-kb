@@ -1,0 +1,19 @@
+== 198-P5, auditoria del extremo pese al veredicto favorable (Patron 516) ==
+La nominacion habla de «la costumbre fallo DOS veces». El propio README dice mas.
+
+pasadas en el tramo 140-197            : 58
+pasadas CON bloque en el README        : 6  -> [140, 142, 143, 190, 191, 197]
+pasadas SIN bloque                     : 52 (89.7 %)
+
+rachas de pasadas consecutivas sin prepender: 3
+   141-141  (1 pasadas)
+   144-189  (46 pasadas)  <- la que vio la 190
+   192-196  (5 pasadas)  <- la que vio la 197
+
+racha mas larga: 46 pasadas
+
+🔑 El README estuvo CADUCO en 52 de 58 pasadas del tramo (89.7 %).
+   «Fallo dos veces» es lo que se MIDIO dos veces; lo que el registro dice es que
+   prepender es la EXCEPCION y no prepender es la norma.
+
+FIN

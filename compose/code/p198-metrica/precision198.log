@@ -1,0 +1,60 @@
+== 198-P2, PRECISION DECLARADA del detector de contenido (Patron 523) ==
+Un detector que busca una PALABRA no mide un USO: se corre sobre TODA fila de tabla
+del alcance, no solo sobre las 2 que la cota necesitaba.
+
+filas de tabla en el alcance            : 9288
+filas que el detector SENALA            : 104 (1.12 %)
+
+reparto por fichero:
+    repos/foundations.md       33
+    agents/top.md              32
+    compose/patterns.md        20
+    verticals/solutions.md     19
+
+reparto por redaccion que dispara:
+    «no existe»  83
+    «retirado»  8
+    «inexistente»  6
+    «retirada»  3
+    «desmentido»  3
+    «desmentida»  1
+
+== muestra DETERMINISTA para adjudicar a mano: 12 de 104 ==
+
+  agents/top.md:349
+    | langgraph-travel-agent MIT ~850★ → ~950★ → ~1.1k★ | **no existe ningún repo con ese nombre** | inventado |
+
+  agents/top.md:2520
+    | Machine-Learning-for-Global-Wildlife-Trafficking | https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking | **Sin licencia** (verificado: NO existe fichero de lice
+
+  agents/top.md:4399
+    | `vienna-only` | Parte **solo** de Viena 1968 ⇒ **no existe permiso válido** | Rusia, Ucrania, Kazajistán, Vietnam |
+
+  agents/top.md:8090
+    | 🥇🥇🥇 **OTAIP — Open Travel AI Platform** | [TelivityAI/otaip](https://github.com/TelivityAI/otaip) | ✅ **Apache-2.0** (con concesión de patente) | `main/LICENSE` · **11 357 B** | **50** | *
+
+  repos/foundations.md:471
+    | `airline NDC booking stars:>=20` | **0** | No existe implementación open source de NDC con tracción. NDC es XML con esquema licenciado por IATA y acceso contractual — por eso no hay nada e
+
+  repos/foundations.md:3162
+    | **Esquema abierto de certificado de seguridad contra incendios** | **No existe en ninguna de las cuatro regiones.** Ni una AHJ publica formato legible por máquina. El certificado es PDF o 
+
+  repos/foundations.md:8415
+    | `pydevcasts/travelai` | 🔴 **422** | 🔴 **falla** | — | **no existe** |
+
+  repos/foundations.md:10283
+    | `main` | **404** | — | no existe |
+
+  repos/foundations.md:13929
+    | Retirado | Citas | Vivo | Citas |
+
+  verticals/solutions.md:1571
+    | **Odoo** (Community) | **LGPL-3.0** (no MIT) | Posiciones fiscales que aplican 0 % de exportación automáticamente a clientes fuera de la UE. Blogs de partners para EAU describen que el POS
+
+  verticals/solutions.md:7827
+    | 🔴 **PHPTRAVELS** | `phptravels.com` anuncia *«MIT, GPL, Apache-2.0 y similares»* | **`git ls-remote https://github.com/phptravels/phptravels` NO RESUELVE** | ⛔ **No existe el repositorio. 
+
+  compose/patterns.md:2368
+    | Cliente del NSW | — | — | **No existe.** Es el entregable. |
+
+FIN

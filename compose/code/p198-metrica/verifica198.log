@@ -1,0 +1,39 @@
+== controles escritos a mano, misma corrida ==
+  CTL+ cabecera de CATALOGO -> CATALOGO  (debe CATALOGO)
+  CTL- cabecera de MEDIDA   -> MEDIDA    (debe MEDIDA)
+  los dos controles PASAN
+  CTL+ fila que DECLARA ausencia -> detectada     (debe detectada)
+  CTL- fila de catalogo normal   -> no detectada  (debe no detectada)
+  los dos controles del detector nuevo PASAN
+
+filas de MAPA (muerto + sucesor en la misma fila): 142
+  guardia sellada: MAPA == 142 OK (bajar las huerfanas rompiendo el pareado seria mover la porteria)
+
+filas descartadas por la PRUEBA DE CATALOGO (viven en tabla de MEDIDA o fuera de tabla): 10
+    por CABECERA de medida / fuera de tabla: 8
+    por LA FILA declara que el slug no existe: 2
+  ✅ agents/top.md:13482 (yealexchen/flyai)  [LA FILA declara que el slug no existe]
+        cabecera: | Qué dice el canal hoy | Qué tiene medido esta KB | Dónde |
+  ✅ agents/top.md:13518 (yealexchen/flyai)  [CABECERA de medida / fuera de tabla]
+        cabecera: | Causa | Cuántos | Cuáles |
+  ✅ agents/top.md:10897 (telivity-otaip/otaip)  [CABECERA de medida / fuera de tabla]
+        cabecera: | Grafía | `raw main/LICENSE` | refs | `search/repositories` | Veredicto |
+  ✅ repos/foundations.md:12712 (all-hands-ai/openhands)  [CABECERA de medida / fuera de tabla]
+        cabecera: | Slug | Cuerpo del índice | `ls-remote` | Causa |
+  ✅ repos/foundations.md:12711 (aleccaputo/ski-lift)  [CABECERA de medida / fuera de tabla]
+        cabecera: | Slug | Cuerpo del índice | `ls-remote` | Causa |
+  ✅ repos/foundations.md:13336 (aleccaputo/ski-lift)  [CABECERA de medida / fuera de tabla]
+        cabecera: | slug del censo | HEAD | sucesor hallado | HEAD | veredicto |
+  ✅ compose/patterns.md:26454 (yealexchen/flyai)  [LA FILA declara que el slug no existe]
+        cabecera: | Posición | Entidad | Citas | Qué es |
+  ✅ compose/patterns.md:25641 (geekan/metagpt)  [CABECERA de medida / fuera de tabla]
+        cabecera: | `raw` | `search repo:` | Significa | Caso medido |
+  ✅ compose/patterns.md:25641 (all-hands-ai/openhands)  [CABECERA de medida / fuera de tabla]
+        cabecera: | `raw` | `search repo:` | Significa | Caso medido |
+  ✅ compose/patterns.md:23848 (telivity-otaip/otaip)  [CABECERA de medida / fuera de tabla]
+        cabecera: | Caso | `HEAD` | Juego de ramas | Bytes del cuerpo | `fork` de la API | Veredicto |
+
+filas HUERFANAS que SOBREVIVEN a la prueba: 0
+
+=== 198-P2: GRUPOS huerfanos tras anadir la prueba de CONTENIDO DE FILA = 0  (cota: = 0) -> ACIERTO
+FIN

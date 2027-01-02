@@ -216,7 +216,7 @@ de un solo proveedor: India, siniestralidad incurrida de viaje al exterior **66,
 > **38 estados** de EE. UU. con el NAIC Travel Insurance Model Act #632 promulgado (NAIC, abril de
 > 2026) · **4 reguladores** con norma viva aplicable a un agente en las cuatro regiones ·
 > **0 repositorios** de asistencia en viaje open source en todo GitHub.
-> 🔴 **CORREGIDO EN LA PASADA 174 (`174-P1`, tendencia 49): la cifra `0` la contradice esta misma KB.** `phil-cc/voyara-travel-insurance` (**MIT**, leída de `main/LICENSE`, 0★, 2026-11-08) está publicado en **cinco filas**: `agents/top.md:911`, `agents/trending.md:9359`, `repos/foundations.md:1420`, `verticals/solutions.md:511` y `compose/patterns.md:1570` — y `agents/trending.md:9370` lo llama literalmente **«el único repo del vertical»**. **`0` y «el único» son la misma afirmación con dos números distintos.** La cifra correcta es **1 repositorio, MIT, leído**. Se marca, no se borra.
+> 🔴 **CORREGIDO EN LA PASADA 174 (`174-P1`, tendencia 49): la cifra `0` la contradice esta misma KB.** `phil-cc/voyara-travel-insurance` (**MIT**, leída de `main/LICENSE`, 0★, 2026-11-08) está publicado en **cinco filas**: `agents/top.md:911`, `agents/trending.md:9359`, `repos/foundations.md:1420`, `verticals/solutions.md:511` y `compose/patterns.md:1574` — y `agents/trending.md:9370` lo llama literalmente **«el único repo del vertical»**. **`0` y «el único» son la misma afirmación con dos números distintos.** La cifra correcta es **1 repositorio, MIT, leído**. Se marca, no se borra.
 
 Es el primer plano de los doce donde **el presupuesto del cliente lo mueve la licencia y no el
 ahorro**: el riesgo no es pagar de más, es **perder la habilitación para distribuir**.
@@ -24111,7 +24111,7 @@ de Copernicus — y vuelve a ser EMEA quien pone el dato abierto, novena confirm
 - **`77-P1` CUMPLIDA (orden).** Virginidad y adyacencia medidas **antes** que clase y licencia.
   **Rama (a) DISPARADA PARCIALMENTE y declarada:** **(S2) NO es virgen** —`szpajder/libacars` ya estaba en
   `repos/foundations.md` (MIT, `LICENSE.md` 1.076 B)—; **(S1) y (S3) sí lo son**, y el único rastro previo de
-  `tetra` en toda la KB **es la propia línea de nominación de la 76** (`intel/trends.md:15258`).
+  `tetra` en toda la KB **es la propia línea de nominación de la 76** (`intel/trends.md:15259`).
 - **`77-P2` INFRAPOTENTE POR SU PROPIA COTA, y la dirección medida es la CONTRARIA.** Medianas: TETRA **96★**
   (n=9), ACARS **14★** (n=22), AIS satelital **0** (n=0). El sobre exigía **n≥20 por pata**: **TETRA cierra
   con n=9 ⇒ la pata se declara INFRAPOTENTE y NO se fuerza.** 🔴 **Se publica que la dirección observada
@@ -38433,3 +38433,103 @@ pasada) y **1 es nuevo**. **El nuevo es de LATAM y no es una cifra de mercado: e
 - **Toda URL nueva verificada con control positivo y negativo en la misma corrida** (`189-D1`) y
   **re-sondada** (`187-D3`): las re-sondas dan el mismo hash.
 - **Cero filas de ejemplo, cero relleno, y el cero de filas nuevas escrito** en vez de rellenado.
+
+## Market size — addendum de la pasada 198 (2027-01-02): el cuello sigue donde estaba y ahora tiene NOMBRE DE PORTERO
+
+> **Serie de ruido #516.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+> **Convención de evidencia mantenida:** cifra de proveedor → **[sin verificar]**.
+> 🔴 **Fuente primaria europea, QUINTA pasada sin ninguna:** `transition-pathways.europa.eu` y
+> `www.wtm.com` siguen **fuera de los dominios de red permitidos a la sesión**. El techo
+> **35 M€ / 7 %** y la fecha del **2 de agosto de 2027** siguen en **fuente secundaria y NO se
+> ascienden**.
+
+**Las cuatro consultas regionales mandadas se corrieron y las cuatro devolvieron material**, así
+que esta pasada **no tiene ninguna región en silencio**. Lo que no devolvió ninguna, y se
+escribe porque un hueco informado es información: **regulación de AI específica de travel fuera
+de la UE**. Las búsquedas de **LATAM** y **APAC** lo dicen explícitamente; es la **cuarta
+pasada** con el mismo resultado.
+
+El dato de encuadre de la pasada, ya presente en el índice y aquí sólo como addendum: las
+**reservas referidas por AI siguen por debajo del 1–2 % del volumen** en los mayores
+vendedores, mientras **agentic AI es la prioridad tecnológica nº 1** y **sólo el 9 %** de las
+empresas se dice plenamente preparada. ⚖️ **Nueve pasadas diciendo que el cuello está en la
+reserva y el pago; el canal de esta pasada añade quién controla la puerta: las propias
+aerolíneas y hoteleras, decidiendo qué agente entra** (`intel/market.md:34348`).
+
+## Oportunidades por región
+
+> **Contador ANCLADO y declarado** (`Patrón 509`): **3 oportunidades por región, las cuatro
+> iguales.** No se usa el contador laxo. **Vocabulario de región CERRADO: cuatro `###`, sin
+> `### Global`.**
+
+### North America
+
+1. **Capa de admisión de agentes (*agent gateway*) para hoteleras medianas.** Si los grandes
+   deciden qué agente entra, el mediano necesita **estar del lado correcto de esa puerta** sin
+   construir el portero. Base: `hcengineering/platform` (Apache-2.0, en catálogo, clave ya
+   des-duplicada en `198-P3`) como back-office y una capa de credencial de agente por delante.
+2. **Servicing, no búsqueda.** La evidencia de la pasada sitúa el impacto real de 2027 en
+   **atención y post-venta** (cambios, reembolsos, irregularidades), no en el descubrimiento.
+   Es el punto donde el agente puede operar sin tocar el riel de pago, que sigue cerrado.
+3. **Medición de visibilidad en respuestas generativas (AEO/GEO).** **60 %** de los ejecutivos
+   dice que invertirá en ello en 2027; es trabajo de instrumentación, no de modelo, y se entrega
+   con lo que ya hay.
+
+### EMEA
+
+1. **Cumplimiento como producto, con la fecha en la mano.** El régimen de alto riesgo para
+   gemelos digitales de destino se sitúa en el **2 de agosto de 2027** **[fuente secundaria, no
+   ascendida]**: un paquete de trazabilidad y transparencia para recomendadores y chatbots de
+   OTA tiene comprador antes de esa fecha, no después.
+2. **Visibilidad del hotel independiente.** El riesgo declarado es quedar **invisible en las
+   respuestas de AI antes siquiera de competir por la reserva**; es un problema de datos
+   estructurados y distribución, resoluble con piezas abiertas del catálogo.
+3. **Integración con sistemas heredados como la barrera nombrada.** Las barreras medidas de los
+   hoteleros EMEA son **privacidad 46 %** y **coste 42 %** (`repos/foundations.md:14002`), con
+   los heredados detrás: el encargo real es un adaptador, no un modelo.
+
+### APAC
+
+1. **Componer sobre superapps, no competir con ellas.** La adopción es la más alta medida
+   (**64 %** de viajeros, **79 %** de profesionales) y el canal está concentrado en plataformas;
+   el encargo es integrarse en su flujo de agentes.
+2. **El caso Fliggy como advertencia de licencia, no como base.** `alibaba-flyai/flyai` es el
+   skill de viaje más recomendado por el canal y **no tiene concesión de ningún tipo**
+   (`agents/top.md:4490`): se estudia, no se integra.
+3. **Diversidad regulatoria como requisito de diseño.** Sin estatutos de AI para travel por
+   país, lo que se puede prometer es **configurabilidad por jurisdicción**, no cumplimiento.
+
+### LATAM
+
+1. **El bloqueo de riel de pago sigue siendo la oportunidad mejor definida de la región.** La
+   197 estableció mecanismo y calendario (tarjeta emitida en EE.UU./Canadá; certificación de
+   adquirentes **2027–2028** país por país). Mientras dure, **todo agente LATAM termina en una
+   entrega a humano en el pago**, y ese corte es un producto.
+2. **Asistente oficial de destino, con Perú como precedente.** Hay un primer asistente
+   conversacional oficial de Sudamérica integrado en plataforma nacional de turismo: el patrón
+   es replicable por ministerio y por *destination marketing organisation*.
+3. **Fraude de pago como capa obligatoria.** La región está entre las de mayor preocupación
+   medida por fraude en pagos en línea; cualquier flujo agentic que toque reserva necesita esa
+   capa desde el primer día, no como endurecimiento posterior.
+
+## Pasada 198 (2027-01-02) — lectura entre regiones
+
+🔑 **Lo que las cuatro regiones dicen a la vez, y esta pasada lo deja medido: la adopción ya no
+es el eje que las separa.** 64 % (APAC), 50 % (EMEA), 33 % de uso de plataformas genAI (North
+America) y adopción «avanzada» declarada (LATAM) son el mismo fenómeno con distinta encuesta.
+**Lo que sí las separa es QUIÉN CONTROLA LA PUERTA**: en North America y EMEA la controlan los
+vendedores (admisión de agentes, visibilidad en respuestas); en APAC, las plataformas; en LATAM,
+**el riel de pago**, que es la puerta más dura de las tres porque no la abre una negociación
+comercial sino una certificación.
+
+⚖️ **Consecuencia para una ingeniería:** el mismo agente de viaje se entrega **tres veces
+distinto**. En North America/EMEA el trabajo es **ser admitido**; en APAC, **integrarse**; en
+LATAM, **cortar limpio en el pago**. Nueve pasadas de esta KB han escrito «el cuello está en la
+reserva y el pago»; esta es la primera que puede decir **de quién es el cuello en cada región**.
+
+### 🔧 Higiene de esta pasada
+
+- **Cuatro `###` de región, ninguno `### Global`**, verificado con `grep -c` (sale **0** y
+  **termina con código 1 al contar 0**, `89-D1`).
+- **Contador ANCLADO declarado**: 3 por región, las cuatro iguales.
+- **Ninguna cifra nueva asciende de secundaria a primaria**; las dos europeas siguen marcadas.

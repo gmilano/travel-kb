@@ -14,6 +14,47 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 198: 🥇 **196 de 306 citas rotas reparadas con una ventana de ±5 (APENDA: 56,5 % → 20,3 %), y la cota se refutó contra la aritmética de la cifra que la generó**
+
+> **Serie de ruido #512.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
+
+**Marcador: 4 ACIERTO — 2 REFUTADA.** Las dos refutadas son las que compran, y una de ellas es
+una buena noticia.
+
+**`198-P1` — la nominación 1 de la 197, ejecutada.** `desfase197.py` medía el desfase y no
+reescribía nada; `compose/code/p198-citas/repara198.py` lo repara. Resultado: **196 citas
+reescritas**, `NO_SOPORTADA` del grupo APENDA **306 → 110**, `SOPORTADA` **236 → 432**, rotura
+**56,5 % → 20,3 %**. Desfase hallado: **+3 en 106 casos (54,1 %)**, **+1 en 65 (33,2 %)**, +2 en
+15, +4 en 4. 🔑 **La moda +3 se confirma, y aparece un segundo pico en +1 que la 197 no había
+separado.**
+
+🔴 **Salió REFUTADA por la pierna baja (110 < 120) y la lectura sellada NO se cumple.** El sobre
+decía que un valor bajo significaría *«algo casa por azar»*; la adjudicación a mano da **10 de
+10 reparaciones correctas**, token de longitud **mediana 20**, y sólo **7,7 %** con token de
+≤ 8 caracteres. La causa es aritmética: `Patrón 521` midió **63,8 % dentro de ±4** y
+`305 × (1 − 0,638) = 110,4`, **que cae fuera del intervalo que esa medida generó** ⇒
+`Patrón 526`.
+
+⚠️ **El coste, declarado:** es la **primera pasada con deleciones en los ficheros de
+contenido** (196 líneas modificadas). No se borra texto —se sustituye un número dentro de su
+línea— y el instrumento **comprueba que ningún fichero cambia de número de líneas**; las ocho
+comprobaciones salen OK. **Pero la métrica «cero deleciones» de siete pasadas ya no se puede
+publicar.**
+
+🔴 **El grupo PREPENDE sigue en 73 de 74 y estaba DECLARADO FUERA DE COTA en el sobre**
+(`Patrón 522`): al **98,6 %** está saturado y sólo podría medir reparación.
+
+**`198-P6` — el canal, noveno recuento.** **8 de 8 consultas**, año calculado (2027).
+**23 de 23 slugs ya en el índice (100 %)**, **0 filas de agente nuevas (NOVENA pasada)** y
+**0 de 20 hechos nuevos (primera vez que es cero)**. `yealexchen/flyai` vuelve a salir **en
+posición 1**, tercera pasada seguida.
+
+🔑 **Y el detector que medía esa contaminación sobre-contaba:** señaló **8** slugs «desmentidos
+por esta KB»; la adjudicación a mano deja **3** (precisión **37,5 %**). **El valor bruto habría
+salido REFUTADA por arriba; el adjudicado sale ACIERTO.** Tres de los cinco falsos positivos
+entraron porque el vocabulario incluía **`422`**, y `search/repositories` devuelve 422 sobre
+repositorios que **sí existen** — artefacto que **esta misma KB tiene catalogado** ⇒
+`Patrón 528`.
 ## 2027-01-02 — pasada 197: 🔴🔴🔴 **De 936 citas `fichero:línea` escritas a mano, 72 de 73 hacia los ficheros que PREPENDEN están rotas — pero también 305 de 537 hacia los que APENDAN, y ésas tienen desfase CONSTANTE +3: «append-only» se violó una vez arriba del fichero**
 
 > **Serie de ruido #504.** Publicada desde `max(máximo local LEÍDO por etiqueta 502) + 1`.
@@ -1281,7 +1322,7 @@ de reserva y hoteles.
 |---|---|---|
 | NY GBL § 349-a | **`intel/market.md:1561`** | Norma, **en vigor 2025-11-10**, la frase exacta exigida en pantalla, sanción **hasta USD 1.000 por violación**, exentos, estado del litigio (apelación argumentada 2026-10-19 en el 2.º Circuito) y la ley siguiente (*One Fair Price Act*, S.8623B/A.9349B) |
 | Canadá sin estatuto federal, **Ley 25 de Quebec** alcanza | **`intel/market.md:1291`** | Literal, y además **cinco leyes estatales de AI** vinculantes a agosto-2026, la de modelos frontera de California y **TRAIGA** en Texas |
-| México sin ley general de AI | **`intel/market.md:1291`** | *«no tiene ley general de AI; hay proyectos en trámite»* |
+| México sin ley general de AI | **`intel/market.md:1294`** | *«no tiene ley general de AI; hay proyectos en trámite»* |
 
 🔑 **El hueco no era del mundo. Era de la memoria.** La consulta regional devolvió «nada» tres
 pasadas seguidas y cada una lo registró como un vacío **externo**, mientras el fichero al que
@@ -1299,7 +1340,7 @@ cumplimiento a finales de 2026**. Es **nombrada, fechada y específica de travel
 la forma de lo que esta pasada estaba buscando. **No existe en ninguna fuente primaria
 localizable.** Verificado: `grep -rni "Algorithmic Accountability"` sobre esta KB devuelve **0**
 ⇒ **el fantasma no ha contaminado el corpus**. Y la disciplina que lo para ya está escrita en
-`intel/market.md:1291`, donde el *«AI AGENT Act»* del senador Warner está registrado como
+`intel/market.md:1295`, donde el *«AI AGENT Act»* del senador Warner está registrado como
 **borrador de discusión, no ley**, precisamente porque un ciclo anterior lo arrastró sin poder
 verificarlo. **La disciplina existe para los instrumentos; faltaba para los huecos.**
 
@@ -1614,7 +1655,7 @@ esta vía, tercera pasada consecutiva.** 🔑 **El canal de *roundup* está satu
 - 🔴 **`166-P4` REFUTADA a 0.** El detector de «dos licencias contradictorias» contó **33**; tras
   leer la **cabecera** de cada tabla son **0**: las 33 salían de **comparaciones de canal**, donde
   varias celdas llevan familias distintas **a propósito**. **Y la celda que la nominación 4 de la
-  165 citaba como prueba (`agents/top.md:316`, «MIT puro») está bajo la cabecera «Lo que parece»:
+  165 citaba como prueba (`agents/top.md:314`, «MIT puro») está bajo la cabecera «Lo que parece»:
   es la creencia que la KB CORRIGE.** Repararla habría destruido un aviso correcto.
 
 🔑 **Titular de método: una celda no es una afirmación; una cita no es una recomendación.**
@@ -1891,7 +1932,7 @@ de que lo leyéramos.**
 
 ### 🔑 Y una señal que esta KB llevaba pasadas archivando mal
 
-`agents/top.md:1858` registra de `yealexchen/flyai`: *«no obtenible (422)»*, *«vive (`ls-remote`),
+`agents/top.md:1861` registra de `yealexchen/flyai`: *«no obtenible (422)»*, *«vive (`ls-remote`),
 metadatos no»*. **`HTTP 422` + vivo no es «metadatos no disponibles»: es RENOMBRADO.** De los 52 slugs
 que el censo no resolvió, **24 dan 422 y viven** (renombrados), **9 dan `total_count: 0` y viven** (sin
 indexar) y **19 no viven** (ausentes de verdad). Resueltos esta pasada:
@@ -2746,7 +2787,7 @@ Clasificados los 17 (15 de las 5 grafías + 2 que sólo aparecen al ampliar a 16
 
 | slug | celda de la KB | fecha de la celda | fichero HOY | familia LEÍDA |
 |---|---|---|---|---|
-| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | `agents/top.md:2907` — **«Sin licencia»** | **2026-12-03 (pasada 25)** | `LICENSE@main`, **34.522 B**, `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** — *«GNU AFFERO GENERAL PUBLIC LICENSE»*, 16 verbos de concesión |
+| [`maicen/bim-guard`](https://github.com/maicen/bim-guard) | `agents/top.md:2910` — **«Sin licencia»** | **2026-12-03 (pasada 25)** | `LICENSE@main`, **34.522 B**, `sha12 4df3c306ddda` | 🔴 **AGPL-3.0** — *«GNU AFFERO GENERAL PUBLIC LICENSE»*, 16 verbos de concesión |
 
 🔴 **Una celda de ausencia que caduca no se vuelve buena noticia.** La nominación 1 la vendió como
 *«el barrido más barato que queda y el único que mueve celdas de verdad»*, y la celda que movió pasa
@@ -2757,15 +2798,15 @@ más blando. **28 días** entre la celda y su caducidad. ⇒ `Patrón 306`.
 
 | slug | celda que afirma ausencia | familia que la KB YA publica | fichero hoy |
 |---|---|---|---|
-| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `agents/top.md:7063`, `:8110` (+2) | **GPL-3.0** (pasadas 97 y 117) | `COPYING@master` 32.473 B |
-| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `agents/top.md:7062`, `:8111` (+6) | **CC-BY-3.0** (pasadas 97 y 117) | `LICENSE@master` 19.467 B |
-| [`bgyuds72/haji-umroh`](https://github.com/bgyuds72/haji-umroh) | `agents/top.md:8108` | **MIT** (pasada 117, *«grafía en minúscula»*) | `license.txt@main` **y** `@master` 1.114 B |
-| [`iUltimateLP/ArduinoIBIS`](https://github.com/iUltimateLP/ArduinoIBIS) | `agents/top.md:8109` | **MIT** (pasada 117) | `LICENSE@main` 1.073 B |
-| [`jvde-github/AIS-catcher`](https://github.com/jvde-github/AIS-catcher) | `verticals/solutions.md:3481` | **GPL-3.0** (pasada 76) | `LICENSE@main` 35.149 B |
+| [`mgoberfield/GIFTs`](https://github.com/mgoberfield/GIFTs) | `agents/top.md:7066`, `:8110` (+2) | **GPL-3.0** (pasadas 97 y 117) | `COPYING@master` 32.473 B |
+| [`MobilityData/gbfs`](https://github.com/MobilityData/gbfs) | `agents/top.md:7065`, `:8111` (+6) | **CC-BY-3.0** (pasadas 97 y 117) | `LICENSE@master` 19.467 B |
+| [`bgyuds72/haji-umroh`](https://github.com/bgyuds72/haji-umroh) | `agents/top.md:8111` | **MIT** (pasada 117, *«grafía en minúscula»*) | `license.txt@main` **y** `@master` 1.114 B |
+| [`iUltimateLP/ArduinoIBIS`](https://github.com/iUltimateLP/ArduinoIBIS) | `agents/top.md:8112` | **MIT** (pasada 117) | `LICENSE@main` 1.073 B |
+| [`jvde-github/AIS-catcher`](https://github.com/jvde-github/AIS-catcher) | `verticals/solutions.md:3483` | **GPL-3.0** (pasada 76) | `LICENSE@main` 35.149 B |
 | [`Badfishdivers/dchq-core`](https://github.com/Badfishdivers/dchq-core) | `verticals/solutions.md:2610` — *«la API lo etiqueta MIT pero no hay fichero»* | **MIT** | `MIT-LICENSE@master` 1.052 B, `sha12 0fc34b7d2e58` |
-| [`pedrordgs/RailML-Utilities`](https://github.com/pedrordgs/RailML-Utilities) | `agents/top.md:8068` | **MIT** | `LICENSE@master` 1.072 B |
-| [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4) | `verticals/solutions.md:3318` | **MIT** | `LICENSE.md@master` 1.083 B |
-| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | `agents/top.md:8090` | **MIT** | `LICENSE@main` 1.070 B |
+| [`pedrordgs/RailML-Utilities`](https://github.com/pedrordgs/RailML-Utilities) | `agents/top.md:8071` | **MIT** | `LICENSE@master` 1.072 B |
+| [`wmo-im/BUFR4`](https://github.com/wmo-im/BUFR4) | `verticals/solutions.md:3319` | **MIT** | `LICENSE.md@master` 1.083 B |
+| [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) | `agents/top.md:8093` | **MIT** | `LICENSE@main` 1.070 B |
 
 🔴 **`alibaba-flyai/flyai-skill` no debería estar en esta lista y eso es un defecto propio
 (`143-D6`): la celda `agents/top.md:8090` afirma la ausencia de `yealexchen/flyai`, OTRO slug que
@@ -2875,7 +2916,7 @@ Resueltos a mano, leyendo el fichero de concesión en la rama que resuelve `ls-r
 
 | slug | la KB dice | medido hoy | a quién da la razón |
 |---|---|---|---|
-| [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | ausencia (`agents/top.md:320`, *«la trampa más grande del vertical»*) **vs** MIT en 6 celdas | `main/LICENSE` **200** → **`MIT License` · `Copyright (c) 2026 JourniOne`** | **a la familia.** La celda de ausencia era **CIERTA el 2026-11-23**: el proyecto añadió el fichero después |
+| [`JourniOne-ai/JourniOne-Planning-Skills`](https://github.com/JourniOne-ai/JourniOne-Planning-Skills) | ausencia (`agents/top.md:321`, *«la trampa más grande del vertical»*) **vs** MIT en 6 celdas | `main/LICENSE` **200** → **`MIT License` · `Copyright (c) 2026 JourniOne`** | **a la familia.** La celda de ausencia era **CIERTA el 2026-11-23**: el proyecto añadió el fichero después |
 | [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | ausencia en 2 celdas **vs** **MIT en 15** | **NINGÚN fichero de concesión** en 5 grafías; el README dice *«fully open source under the MIT license»* y `## License → MIT` | **a la ausencia.** Es una declaración de README y por `Patrón 279` **no concede nada** |
 | [`michaelpersonal/trip-optimizer`](https://github.com/michaelpersonal/trip-optimizer) | ausencia en 1 celda **vs** **MIT en 25** (el slug más citado del censo) | **NINGÚN fichero** en 5 grafías; README `## License → MIT` | **a la ausencia** |
 | [`tanayshah11/travel-mcp-server`](https://github.com/tanayshah11/travel-mcp-server) | ausencia en 2 **vs** MIT en 2 | **NINGÚN fichero**; README `## License → MIT` | **a la ausencia** |
@@ -2948,8 +2989,8 @@ de todos**: `odoo/odoo`, con **27 celdas**.
 
 | ref | lo que publicaba | lo que dice el cuerpo |
 |---|---|---|
-| `repos/foundations.md:9988` | `20.0` · `AGPL-3.0` · `AGPL-3.0` · ✅ confirma | 🔴 **falso en las dos columnas** |
-| `repos/foundations.md:3201`, `:5365`, `:9548` | `LGPL-3.0` | ✅ correcto |
+| `repos/foundations.md:9989` | `20.0` · `AGPL-3.0` · `AGPL-3.0` · ✅ confirma | 🔴 **falso en las dos columnas** |
+| `repos/foundations.md:3202`, `:5365`, `:9548` | `LGPL-3.0` | ✅ correcto |
 
 **Leído hoy, del cuerpo, en las cuatro ramas vivas:** `20.0` (la rama por defecto **de hoy**), `19.0`,
 `master` y `saas-18.4` devuelven **el mismo fichero, 43.529 bytes**, y dice *«Odoo is published under
@@ -3147,11 +3188,11 @@ que la pasada acabó encontrando, **sólo 2 tienen la forma que la nominación s
 árbol es propietaria, como Medusa). **Dos de las otras cuatro formas AMPLÍAN lo que un estudio puede
 hacer**, y son justo las que esta KB tenía archivadas como bloqueos:
 
-- [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) — `agents/top.md:3933` dice
+- [`alexgoldhoorn/legal-eta`](https://github.com/alexgoldhoorn/legal-eta) — `agents/top.md:3936` dice
   **«AGPL ⇒ fuera del entregable»**. Su `COMMERCIAL-LICENSE.md` (239 B, `main`) dice *«If you want to
   use it in a product **without the AGPL's obligations** (for example, inside a closed SaaS),
   commercial licences are available.»*
-- [`MRJonam91/eu261-claim`](https://github.com/MRJonam91/eu261-claim) — `repos/foundations.md:4173`
+- [`MRJonam91/eu261-claim`](https://github.com/MRJonam91/eu261-claim) — `repos/foundations.md:4174`
   dice **«el §13 es la cláusula que decide, y lo decide en contra»**. Su `COMMERCIAL-LICENSE.md`
   (1.457 B) ofrece licencia comercial, OEM/white-label **y cesión total de la IP**.
 
@@ -3991,8 +4032,8 @@ en 3 slugs** y el bar quedaba cumplido. **La v2 dice 1.** Tres de las cuatro era
 | Fila | v1 decía | Qué era en realidad |
 |---|---|---|
 | `repos/trending.md:1500` | `ddoeppner/awesome-one-record` afirma **MIT** y no CC0 | 🔴 **La fila es de `unseen1980/awesome-travel`.** El slug sólo aparecía en la PROSA de la última celda (*«mismo caso que…»*) ⇒ `129-D2` |
-| `verticals/solutions.md:5585` | `transitous-licenses` dice *«sin fichero»* | 🔴 **La fila cubre DOS slugs** y el *«sin fichero»* era del OTRO (`transitous`) ⇒ `129-D2b` |
-| `repos/foundations.md:7718` | `mak4lab` afirma **CC-BY** y no CC0 | 🔴 **Es una TABLA DE AUDITORÍA**: esa columna es *«celda ANTERIOR»* y la siguiente ya dice CC0. **Citar el valor viejo es su función** ⇒ `129-D3` |
+| `verticals/solutions.md:5588` | `transitous-licenses` dice *«sin fichero»* | 🔴 **La fila cubre DOS slugs** y el *«sin fichero»* era del OTRO (`transitous`) ⇒ `129-D2b` |
+| `repos/foundations.md:7719` | `mak4lab` afirma **CC-BY** y no CC0 | 🔴 **Es una TABLA DE AUDITORÍA**: esa columna es *«celda ANTERIOR»* y la siguiente ya dice CC0. **Citar el valor viejo es su función** ⇒ `129-D3` |
 
 **La única contradicción real, y sí hay que corregirla:** `intel/market.md`, bajo una cabecera que
 dice literalmente **«concesión leída del fichero»**, publica
@@ -5467,7 +5508,7 @@ tachados y no borrados.**
 ### ⛔ `apljacob/travel-agent` no es `CC-BY`: es `CC-BY-NC-4.0`
 
 `105-P3b` selló **0** filas cambiando a una familia no comercial al re-leerlas. **Midió 1**, y es la dirección
-cara. `agents/top.md:7476` publicaba ese repo (18★) como **`CC-BY`** con huella `e21da67392f1` y **1.607 B**.
+cara. `agents/top.md:7479` publicaba ese repo (18★) como **`CC-BY`** con huella `e21da67392f1` y **1.607 B**.
 Los bytes abren con `Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)`.
 
 🔑 **No fue falta de mirar: fue el ORDEN del lector.** `FAMILIAS` prueba `CC-BY` → `Creative Commons
@@ -5769,7 +5810,7 @@ nuevo de las ocho consultas **no es un agente** y está en `verticals/solutions.
 ### 🥇🥇🥇 Lo que esta pasada retira de la KB: **`98-D7` era un defecto del RE-CHEQUEO, no del fichero**
 
 La 98 publicó, como primera re-comprobación de una huella en la historia de esta KB, que
-`agents/top.md:1944-1945` afirmaba **1.873 B / sha256 `a217930c3503`** para los dos ficheros de `riege` y que
+`agents/top.md:1947-1945` afirmaba **1.873 B / sha256 `a217930c3503`** para los dos ficheros de `riege` y que
 «medido hoy» daban **1.871 B / `d4a5559ce0ab`**. Y declaró honestamente que *«no se puede decidir desde aquí si
 el fichero cambió o si la medida anterior estaba mal»*.
 
