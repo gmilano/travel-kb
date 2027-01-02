@@ -13479,3 +13479,82 @@ los cuatro con `grep -rn` sobre `agents/`, `repos/`, `verticals/`, `intel/` y `c
 de medición de pasadas anteriores** —que son historia y no se reescriben— o ya citan el sucesor
 (`agents/top.md:11385` ya dice `oneglanse/oneglanse`). **Se escribe esa una y se dice por qué no
 hay cuatro.**
+
+---
+
+## 2027-01-02 — pasada 189: el plano fundacional del **revenue management aéreo** entra completo, y es LGPL-2.1
+
+> **Serie de ruido #441.** Concesiones **leídas del cuerpo**, nunca del campo `license` de la API.
+> Cota `189-P3`: 🔴 **REFUTADA** — ver abajo, y afecta a **cómo se escriben los slugs de este fichero**.
+
+### La familia `airsim`: cuatro repositorios, un `COPYING` idéntico, cuatro concesiones reales
+
+Esta KB llevaba 188 pasadas sin un plano fundacional de **revenue management** aéreo. El canal B lo
+devolvió entero. **Los cuatro envían el mismo `COPYING` de 26.418 B** — `89-D4`: **eso no es un doble
+conteo, es el texto literal de LGPL-2.1 enviado por cuatro repositorios distintos.**
+
+| Repo | Licencia **del cuerpo** | ★ | Último push | Capa |
+|---|---|---:|---|---|
+| [`airsim/stdair`](https://github.com/airsim/stdair) | **LGPL-2.1** (`COPYING`, 26.418 B) | 13 | 2026-12-14 | Modelo de objetos compartido — **es la base de los otros tres** |
+| [`airsim/airinv`](https://github.com/airsim/airinv) | **LGPL-2.1** (`COPYING`, 26.418 B) | 8 | 2026-12-14 | Inventario aéreo |
+| [`airsim/airtsp`](https://github.com/airsim/airtsp) | **LGPL-2.1** (`COPYING`, 26.418 B) | 5 | 2026-12-14 | Programación y planificación de viaje |
+| [`airsim/tvlsim`](https://github.com/airsim/tvlsim) | **LGPL-2.1** (`COPYING`, 26.418 B) | 11 | 2026-12-15 | Simulador de mercado sobre `stdair` |
+| [`flix-tech/RevPy`](https://github.com/flix-tech/RevPy) | **MIT** (`LICENSE`, 1.070 B) | 51 | 2023-07-06 | **EMSRb** y transformación tarifaria en Python |
+
+🔴 **LGPL-2.1 NO es MIT ni Apache.** Es copyleft débil: **enlazar está permitido, modificar el propio
+`airsim` obliga a publicar la modificación.** Para un estudio esto significa **envolver, no absorber**.
+**El único permisivo del plano es `RevPy` (MIT), y lleva tres años y medio sin un push.**
+⚠️ **Y `COPYING` es la grafía que lo sirve: con las 4 grafías de la 87 estos cuatro repositorios
+habrían salido «sin concesión».** Séptima vez que esta KB paga `89-D9`.
+
+### 🔴🔴🔴 `189-P3` REFUTADA — la caja del censo no es un defecto de 4 celdas, son ~982 slugs
+
+La nominación 3 pedía resolver el nombre real de ≥ 200 slugs y publicar cuántos difieren, con
+**ACIERTO si difieren ≤ 40** y el aviso explícito de que **si difieren más de 40 la normalización es
+un PROYECTO y no una pasada, y hay que decirlo antes de empezarla**.
+
+Medido con `caja189.sh` sobre una **muestra sistemática** (`awk 'NR%10==1'`, **216 slugs**), resolviendo
+`full_name` con `search/repositories` (**`ls-remote` no sirve: no devuelve el nombre**):
+
+| Veredicto | Cuenta |
+|---|---:|
+| `IGUAL` | **116** |
+| **`SOLO-CAJA`** | **97** |
+| `E422` (no indexado o renombrado) | 3 |
+| `OTRO-NOMBRE` | **0** |
+
+**97 de 213 resueltos = 45,5 %.** Extrapolado al censo: **~982 de 2.157 slugs llevan la caja mal.**
+**La cota pedía ≤ 40 y salió a 2,4× de su propio techo.** ⇒ **REFUTADA, y el número es el entregable:
+normalizar la caja del censo es un proyecto, no el trabajo de una pasada. Queda dicho antes de
+empezarlo.**
+
+🔑 **`OTRO-NOMBRE` = 0 es el dato que lo hace barato de arreglar:** el canal **nunca** devolvió un
+nombre distinto, **sólo otra caja**. No hay que re-identificar nada; hay que re-escribir mayúsculas.
+
+**Ejemplos medidos hoy, de los 97:**
+
+| Censado (minúscula) | `full_name` real |
+|---|---|
+| `amadeusitgroup/amadeus-travel-toolkit` | **`AmadeusITGroup/amadeus-travel-toolkit`** |
+| `andyq/nfcpassportreader` | **`AndyQ/NFCPassportReader`** |
+| `adamlaurie/rfidiot` | **`AdamLaurie/RFIDIOt`** |
+| `bahmni/openmrs-module-bahmniapps` | **`Bahmni/openmrs-module-bahmniapps`** |
+| `1sdv/tripstar` | **`1sdv/TripStar`** |
+
+**Y tres confirmaciones más llegaron por el otro lado, sin buscarlas:** las filas nuevas de esta pasada
+resolvieron a `bigbrainlabs/BoatOS` (no `boatos`), `michaelfranzl/SalorHospitality` (no
+`salorhospitality`) y `City-of-Helsinki/vesiliikenne-maas` (no `city-of-helsinki`). **El sesgo es
+sistemático, no anecdótico.**
+
+🔴 **Los 3 `E422` son información aparte:** `google/transit` (que la 188 probó renombrado a
+`MobilityData/gtfs`), `opentravel-data/opentraveldata` y `blip456/openskimap-planner`. **Un `E422` en
+este canal no dice «caja mal», dice «no indexado», y son preguntas distintas.**
+
+### Fila corregida
+
+`repos/foundations.md` publica `opentraveldata/opentraveldata` (**CC-BY**, en el censo, citado en 6
+ficheros). Esta pasada el canal devolvió además **[`benct/opentraveldata`](https://github.com/benct/opentraveldata)**,
+que **declara `CC-BY 4.0` en el README y no tiene fichero de concesión en 27 sondas**. **No se publica
+como fila nueva:** es el mismo proyecto con el árbol divergido (`Patrón 481`), y **publicarlo sería
+duplicar el plano de datos de OPTD bajo dos slugs.** Se deja escrito aquí para que la próxima pasada
+no lo «descubra» por tercera vez.

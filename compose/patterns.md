@@ -25414,3 +25414,174 @@ salida a GeoDataFrame  ->  directo a la capa geoespacial de la receta
 4. 🔴 **Límite declarado: `georouting` persiste fuera del índice de búsqueda** y su último push es
    **2025-12-17**; la licencia está **leída del cuerpo**, no del badge. **112★ y un año sin tocar: se
    recomienda envolverlo o vendorizarlo, no depender de su mantenimiento.**
+
+---
+
+# Pasada 189 (2027-01-02) — cinco patrones y cuatro recetas
+
+> **Serie de ruido #446.** Secuencia global de patrones: la 188 cerró en **478**; ésta abre en **479**
+> (medido con `grep -rIohE 'Patr(ó|o)n[[:space:]]+[0-9]+' --include=*.md . | grep -oE '[0-9]+' | sort -n | tail -1`
+> ⇒ **478** sobre 3.302 apariciones; 🔴 **`188-D1`: el grupo `(ó|o)` es obligatorio, `[óo]` casa BYTES
+> en UTF-8 y devuelve un máximo falso y plausible**).
+
+## Patrón 479 — La población sellada se reproduce con SU COMANDO, no con uno que parece equivalente
+
+**`find -path '*cuerpos*'` es un match de SUBCADENA.** Incluye `cuerpos`, pero también `cuerpos153`,
+`cuerpos154`, `cuerpos155` y `cuerpos157`. El glob que cualquiera escribiría como equivalente,
+`*/cuerpos/*`, devuelve **445**. **El sellado decía 659.** Son **un 32 % menos de corpus**, y la
+diferencia no se parece a un error: 445 cuerpos es una cifra perfectamente verosímil.
+
+**Lo que lo cazó fue `183-D6`: el sobre llevaba el COMANDO escrito al lado del número**, así que el
+`assert len(cuerpos) == 659` pudo existir y disparó en la primera corrida.
+
+> **Regla:** toda población sellada se declara **con el comando que la midió**, y el instrumento que la
+> consume **afirma el número antes de tocar un dato**. Un instrumento que mide una población distinta
+> de la sellada no refuta ni confirma: mide otra cosa.
+
+## Patrón 480 — `MIT` sin frontera de palabra casa `committed`, `transmitted`, `unlimited`
+
+Medido sobre los 4 repositorios sin fichero de concesión de esta pasada. `grep -ciE 'licen[sc]e|GPL|MIT|apache|copyright'`
+devolvió 2 menciones en `marcdacosta/ambient-shipping` y 1 en `osmlab/expedia`. **Ninguna era una
+licencia:**
+
+| «mención» | lo que era |
+|---|---|
+| `marcdacosta/ambient-shipping` | `Unlimited` ×2, `proximity` |
+| `osmlab/expedia` | `committed` (*«Expedia Group is committed to…»*) |
+
+**Con `grep -w`: 0 de 4.** Esta KB tiene un CUARTO canal de declaración reconocido —el README— y este
+es su primer falso positivo medido. **Un detector de familia por prosa sin `-w` emite `MIT` para
+cualquier repositorio que diga «committed», que son casi todos.**
+
+> **Regla:** toda sonda de familia de licencia **por prosa** lleva `-w`. Las siglas cortas (`MIT`,
+> `GPL`, `BSD`, `ISC`, `OSL`, `AFL`) son subcadenas de palabras comunes en inglés.
+
+## Patrón 481 — Un FORK DIVERGENTE de un miembro del censo pasa los tres descuentos por HEAD
+
+`Receta P187-3` descuenta (i) lo censado, (ii) lo inexistente y (iii) los **alias por identidad de
+HEAD**. Un *fork* que ha divergido **tiene otro HEAD**, luego pasa (iii); tiene otro slug, luego pasa
+(i); y existe, luego pasa (ii). **Se cuenta como repositorio nuevo y es el mismo proyecto.**
+
+Caso fundador: `benct/opentraveldata` (HEAD `6c0f2446731b`) contra
+`opentraveldata/opentraveldata`, **que está en el censo y citado en 6 ficheros de esta KB**.
+
+**Medido sobre los 31 nuevos reales de la 189: `5 de 31 (16,1 %)` comparten el NOMBRE de repositorio con
+un miembro del censo y tienen HEAD distinto** (`shreesh-webkul/hotelcommerce`, `benct/opentraveldata`,
+y tres `awesome-transit` de `vkrause`, `markjd84` y `austinhuang0131`).
+
+> **Regla:** añadir una **cuarta prueba al descuento: ¿algún miembro del censo tiene el MISMO nombre de
+> repositorio?** Cuesta **cero peticiones** (es un `awk` sobre el censo) y es la única de las cuatro que
+> ve los *forks* divergentes. **La identidad de HEAD caza alias y es ciega a los forks.**
+
+## Patrón 482 — Cuando una cota compara PROPORCIONES, su primera pierna es el DENOMINADOR
+
+Una diferencia de proporciones no significa nada sin saber cuántas observaciones la sostienen, y **el
+momento de decidir el mínimo es antes de ver el resultado**, no después.
+
+`189-P2` se selló con (a) *el estado raro alcanza n ≥ 5* y (b) *la diferencia es ≥ 20 puntos*. Salió
+**(a) = 4** y **(b) = 57,1 puntos**. Sin la pierna (a), la pasada habría publicado *«la firma distingue
+los dos estados en 57 puntos»* **sostenido por 3 observaciones, con un ACIERTO al lado.**
+
+> **Regla:** si una cota compara proporciones, la **primera pierna fija el denominador mínimo del brazo
+> más pequeño**, y **si esa pierna cae, la segunda no se puntúa aunque el número salga holgado: se
+> declara NO MEDIBLE.** Corolario de `89-D5` de `retail` y de la lección del catch-all de `89-P1`: un
+> veredicto que el instrumento no podía perder no es un veredicto.
+
+## Patrón 483 — Una columna que cuenta MENCIONES EN FICHERO no distingue «recomendado» de «registrado como muerto»
+
+`grep -ril <slug>` sobre los ficheros de contenido devuelve un número que parece medir presencia
+editorial. No lo hace. `pydevcasts/travelai` dio **6 ficheros** y **no existe** (`raw` 404 +
+`ls-remote` sin HEAD, 3 intentos). La lectura inmediata —*«esta KB recomienda un repositorio
+muerto»*— **es falsa**: las 6 menciones son **el registro, desde la pasada 87, de que no existe**.
+
+**Los dos estados son OPUESTOS para un estudio** y la columna los suma.
+
+> **Regla:** antes de publicar un titular basado en un recuento de menciones, **abrir las menciones**
+> (`184-D3`). Y si el recuento va a alimentar una decisión, separar **fila que recomienda** de **prosa
+> que documenta**, que es una distinción de sintaxis (`^|`) y no de conteo.
+
+---
+
+## Receta P189-1 — Plano de revenue management aéreo abierto, montado sobre lo que existe de verdad
+
+**Problema:** un encargo de *revenue management* o de *airline retailing* y ningún punto de partida
+permisivo suficiente.
+
+**Lo que hay, medido esta pasada con la licencia leída del CUERPO:**
+
+1. **Núcleo de modelo** — [`airsim/stdair`](https://github.com/airsim/stdair) (**LGPL-2.1**, `COPYING`
+   26.418 B, 13★, push 2026-12-14). Es la base de los otros tres.
+2. **Inventario** — [`airsim/airinv`](https://github.com/airsim/airinv) (**LGPL-2.1**, 8★).
+3. **Programación de viaje** — [`airsim/airtsp`](https://github.com/airsim/airtsp) (**LGPL-2.1**, 5★).
+4. **Simulación de mercado** — [`airsim/tvlsim`](https://github.com/airsim/tvlsim) (**LGPL-2.1**, 11★,
+   push 2026-12-15 — **es el más vivo de los cuatro**).
+5. **Optimización tarifaria** — [`flix-tech/RevPy`](https://github.com/flix-tech/RevPy) (**MIT**,
+   `LICENSE` 1.070 B, 51★). **EMSRb** y transformación tarifaria para estructuras sin restricciones.
+
+**Cómo se cablea:** `stdair` define el modelo de objetos; `airinv` mantiene el inventario contra ese
+modelo; `airtsp` resuelve la programación; `tvlsim` cierra el bucle simulando demanda. **`RevPy` va
+FUERA del grafo LGPL**, como servicio de optimización invocado por `airinv`, **y es lo único que se
+puede absorber en código propietario**.
+
+🔴 **La consecuencia de licencia, que es la decisión de arquitectura:** los cuatro `airsim` son
+**LGPL-2.1**. Enlazar está permitido; **modificar `airsim` obliga a publicar la modificación**. ⇒
+**Se envuelve tras un servicio, no se vendoriza dentro del producto del cliente.** El único borde
+permisivo es `RevPy`, **y lleva desde 2023-07-06 sin un push: se absorbe y se mantiene, no se
+depende de él.**
+
+⚠️ **Y la grafía importa:** los cuatro se sirven por **`COPYING`**, no por `LICENSE`. Con las 4 grafías
+históricas de esta KB los cuatro habrían salido «sin concesión».
+
+## Receta P189-2 — Descuento de canal con las CUATRO pruebas, no tres
+
+**Problema:** medir cuántos repositorios nuevos de verdad devuelve un canal de descubrimiento, sin
+contar dos veces el mismo proyecto.
+
+```bash
+# (i) pertenencia al censo Y a las filas, INSENSIBLE A CAJA  (188-D5 / Patron 476)
+grep -ril "^$s$" censo_total.txt ; grep -ril -- "$s" agents/*.md repos/*.md verticals/*.md
+
+# (ii) existencia, con LAS DOS condiciones  (187-D8)
+curl -s -o /dev/null -w '%{http_code}' "https://raw.githubusercontent.com/$s/HEAD/README.md"
+git ls-remote "https://github.com/$s" HEAD        # 3 intentos  (187-D3)
+
+# (iii) alias por identidad de HEAD  -- caza ALIAS, NO forks divergentes
+# (iv) NUEVO, Patron 481: mismo NOMBRE de repo que un miembro del censo, HEAD distinto
+awk -F/ '{print tolower($2)}' censo_total.txt | sort -u   # y cruzar con ${s#*/}
+```
+
+**Publicar SIEMPRE en bruto y en neto**, con la lista de cada descuento. Medido en la 189: bruto
+61,4 %, neto **54,4 %**, y con la prueba (iv) **45,6 %**. 🔴 **Usar `curl -s -o /dev/null -w '%{http_code}'`,
+nunca `curl -sI`** — 21.ª pasada que esta KB lo anota: a través del proxy `-sI` devuelve el
+`200 Connection Established` del CONNECT, **no el estado del recurso**.
+
+## Receta P189-3 — Sellar una cota que compara proporciones
+
+1. **Mide la población de los DOS brazos antes de sellar** (`Patrón 443`) y escríbela con el commit
+   sobre el que la mediste (`Patrón 474`).
+2. **Si el brazo pequeño tiene n < 5, no selles la comparación**: sella **el denominador** como primera
+   pierna y la diferencia como segunda (`Patrón 482`).
+3. **Declara por escrito que, si la primera pierna cae, la segunda no se puntúa** aunque salga holgada.
+4. **Tacha los términos casi-universales antes de sellar** (`184-D6`). En la 189 esto quitó `solely`
+   (35,5 % del corpus) y `for the purpose of` (19,6 %) de un detector de 5 términos: **dos de cinco
+   habrían marcado más de un tercio del corpus y la culpa habría parecido del corpus.**
+5. **Publica el reparto POR TÉRMINO / POR GRAFÍA** (`Patrón 477`): si el minoritario tiene ≤ 3 casos,
+   **ésos son el hallazgo**.
+
+## Receta P189-4 — Qué se publica como fila y qué no, cuando el repositorio no concede nada
+
+Medido en la 189: **de 17 repositorios sondeados, 4 no conceden NADA** — ni fichero en **23 grafías × 4
+ramas = 92 sondas**, ni mención en el README **con `grep -w`**.
+
+| Caso | Decisión | Por qué |
+|---|---|---|
+| `marcdacosta/ambient-shipping` (430★, push 2017) | ✅ **fila, con la ausencia escrita como dato** | 430★ en el plano AIS es información aunque no se pueda absorber |
+| `michaelfranzl/SalorHospitality` (54★) | 🔴 **fuera** | TPV de hostelería sin concesión: ni se despliega ni se envuelve |
+| `bagisto/booking-product` (14★) | 🔴 **fuera** | añadido de reservas sin concesión |
+| `osmlab/expedia` (4★) | 🔴 **fuera** | y es el que `grep` sin `-w` hacía parecer MIT |
+
+> **Regla:** un repositorio **sin concesión** no es un punto de partida, **es un bloqueo**. Entra en
+> fila sólo si su señal (estrellas, posición en el plano) es información por sí misma, **y entra con la
+> ausencia declarada en la propia celda, nunca con la celda vacía.** Y una ausencia sólo se afirma tras
+> un barrido ancho: **4 grafías no prueban nada** (`89-D9`, séptima vez pagado en la 189 con los cuatro
+> `COPYING` de `airsim`).

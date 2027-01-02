@@ -8175,3 +8175,49 @@ decirlo antes de que un cliente lo pregunte.**
 code till schema. Not completed yet»*, textual), `vladbrok/donut-pos` (POS sin reservas: no es del
 vertical), `juhani-o/stationtimetable`, `mre/trips` y `tg12/phantomtide` (ya censado).
 🔑 **Seis repos que existen, resuelven y algunos llevan licencia. Siguen siendo relleno.**
+
+---
+
+## 2027-01-02 — pasada 189: el vertical de **TPV de restauración** y el de **revenue management** entran; el de **alquiler vacacional** sale en CERO y se escribe el cero
+
+> **Serie de ruido #443.** Todas las concesiones **leídas del cuerpo** (9 grafías × 3 ramas; las que
+> no devolvieron nada, re-sondeadas con 23 × 4 = **92 sondas**).
+
+### Plataformas nuevas, con su licencia leída y su consecuencia de despliegue
+
+| Plataforma | Repo | Licencia **del cuerpo** | ¿Se absorbe o se despliega? |
+|---|---|---|---|
+| **Nutrix POS** | [`nutrixpos/pos`](https://github.com/nutrixpos/pos) | **GPL-2.0** (`LICENSE`, 18.091 B, *«Version 2, June 1991»*) | 🔴 **Se despliega.** API REST en Go para inventario, ventas y producto. GPL-2.0 obliga a publicar derivados; es el TPV de restauración más vivo del lote (**push 2026-12-31**) |
+| **HotelCommerce** | [`shreesh-webkul/hotelcommerce`](https://github.com/shreesh-webkul/hotelcommerce) | **OSL-3.0** (`LICENSE.md`, 10.364 B) | 🔴 **Se despliega.** Linaje de QloApps. **OSL-3.0 NO es MIT ni Apache**: copyleft con cláusula de red |
+| **TvlSim + StdAir + AirInv + AirTSP** | [`airsim/*`](https://github.com/airsim) | **LGPL-2.1** (`COPYING`, 26.418 B, los cuatro) | ⚠️ **Se envuelve.** Copyleft débil: enlazar está permitido, modificar obliga a publicar. **Es el único plano de revenue management aéreo abierto que existe** |
+| **RevPy** | [`flix-tech/RevPy`](https://github.com/flix-tech/RevPy) | **MIT** (`LICENSE`, 1.070 B) | ✅ **Se absorbe.** El ÚNICO permisivo del plano de revenue management. 🔴 **Pero lleva desde 2023-07-06 sin un push** |
+| **vesiliikenne-maas** | [`City-of-Helsinki/vesiliikenne-maas`](https://github.com/City-of-Helsinki/vesiliikenne-maas) | **MIT** (`LICENSE.txt`, 1.067 B) | ⚠️ **Referencia, no base.** Venta de billetes de transporte acuático vía terceros. 🔴 **El propio repositorio se declara DEPRECATED** |
+| **Maritimo** | [`t-recx/maritimo`](https://github.com/t-recx/maritimo) | **MIT** (`LICENSE`, 1.067 B) | ✅ **Se absorbe.** Recepción y decodificación AIS, Docker Compose |
+| **BoatOS** | [`bigbrainlabs/BoatOS`](https://github.com/bigbrainlabs/BoatOS) | **GPL-3.0** (`LICENSE`, 35.148 B) | 🔴 **Se despliega.** Navegación sin conexión y AIS sobre Raspberry Pi |
+| **Otripy** | [`kleag/otripy`](https://github.com/kleag/otripy) | **AGPL-3.0** (`LICENSE`, 34.522 B) | 🔴🔴 **Ni se absorbe ni se despliega en SaaS sin publicar el fuente.** AGPL tiene cláusula de red |
+
+### 🔴 El vertical que devuelve CERO, escrito como cero
+
+**Alquiler vacacional / *channel manager*: 0 plataformas abiertas utilizables.** La consulta devolvió
+páginas de catálogo comercial (GetApp, SourceForge, Slashdot) **etiquetadas como «open source» sin que
+el software lo sea** — DiBooq, Vacation RentPro, Beds24, Homerez. Lo más cercano es **Hoteldruid**, que
+es hotelero y no de alquiler vacacional. **Un catálogo que se etiqueta «open source» no es una
+concesión**, y es la tercera vez que esta KB mide esa trampa en un directorio de terceros.
+
+**DMO / gestión de destino: 0 repositorios localizables.** OpenDestinations se presenta como plataforma
+de datos de viaje sobre **Drupal 11** y su propia página la marca *Coming Soon*; **no tiene repositorio
+que se pueda sondear**. La alternativa nombrada por el mercado (Granicus, antes Simpleview) es
+**propietaria**. ⇒ **Para un encargo de DMO esta KB no tiene hoy punto de partida abierto, y eso es una
+respuesta, no un hueco de búsqueda.**
+
+### 🔴 Tres plataformas que NO conceden nada, y por eso no entran en la tabla
+
+`michaelfranzl/SalorHospitality` (54★, TPV de hostelería sobre Rails), `bagisto/booking-product` (14★,
+añadido de reservas para Bagisto) y `osmlab/expedia` (4★, trabajo de Expedia Group sobre geografías
+turísticas en OSM) **no tienen fichero de concesión en 23 grafías × 4 ramas = 92 sondas cada uno, y
+0 menciones de licencia en su README con `grep -w`** (`Patrón 480`: sin `-w`, `osmlab/expedia` parecía
+declarar MIT porque su README dice *«committed»*).
+
+🔑 **Para un estudio esto es peor que una licencia restrictiva: una plataforma sin concesión no se
+puede ni desplegar ni envolver, porque el titular no ha concedido nada.** Se nombran aquí para que la
+próxima pasada no las vuelva a proponer.

@@ -13,6 +13,69 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 189: 🥇🥇 **El canal mandado vuelve a devolver CERO repositorios nuevos, 24 candidatos y 24 ya publicados (35.ª saturación) — y las 4 consultas REGIONALES siguen sin devolver un solo `github.com`**
+
+> **Serie de ruido #442.** Cota `189-P6`: ✅ **ACIERTO**, **0 nuevos de 24** (pedía ≤ 1).
+> ⚖️ **Comparativa con `189-P4`, el mismo día y el mismo censo: 0,0 % contra 54,4 %.**
+
+Las **8 consultas mandadas por la rutina** se corrieron **enteras** (4 globales + 4 regionales), con el
+año **CALCULADO** (`date -u +%Y` = **2027**, nunca escrito a mano). **Se escribe el resultado completo,
+los ceros incluidos.**
+
+| Canal | Consultas | Slugs `github.com` devueltos | Nuevos verificados |
+|---|---:|---:|---:|
+| Global | 4 | **24** | **0** |
+| **Regional** | **4** | **0** | **0** |
+
+**Los 24 candidatos globales, auditados uno a uno con `grep -ril` (`188-D5`): los 24 ya están en el
+censo o en una fila de esta KB.** Entre ellos `yealexchen/flyai`, `Azure-Samples/azure-ai-travel-agents`,
+`1sdv/TripStar`, `alibaba-flyai/flyai-skill`, `michaelpersonal/trip-optimizer`, `krayin/laravel-crm`,
+`hcengineering/platform` y `apache/ofbiz`.
+
+🔑 **Sellar `= 0` habría vuelto a salir ACIERTO por casualidad. El umbral (`≤ 1`) es correcto porque
+soporta las dos, no porque acierte hoy** — y ésta es la cuarta pasada que lo confirma.
+
+### 🔴 `189-D3` — una columna que cuenta MENCIONES EN FICHERO casi publica un titular falso
+
+El instrumento marcó `pydevcasts/travelai` con **`en_censo_i = 6`** y a la vez **`raw` 404 + `ls-remote`
+sin HEAD en 3 intentos**. La lectura inmediata —*«esta KB publica en 6 ficheros un repositorio que no
+existe»*— **es falsa**: las 6 menciones **son esta KB registrando, desde la pasada 87, que no existe**
+(`intel/trends.md` lo dice literalmente: *«las 5 citas son la KB registrando que no existe»*).
+
+⇒ `Patrón 483`: **una columna que cuenta menciones en fichero no distingue «publicado como
+recomendación» de «registrado como muerto», y los dos son estados OPUESTOS para un estudio.** El
+control fue **abrir las 6 menciones** antes de escribir el titular (`184-D3`: auditar todo extremo
+antes del titular).
+
+### Huecos regulatorios por región, escritos como huecos
+
+**35.ª saturación consecutiva del canal regional de repositorios: 0 slugs de `github.com` en las 4
+consultas.** Lo que sí devuelven es prensa, y de ahí sale `intel/market.md`. Los huecos:
+
+| Región | Hueco medido |
+|---|---|
+| North America | 🔴 **Ninguna regulación de IA específica de viaje.** Deloitte publica una *watchlist* de política (viaje internacional, supervisión tecnológica, clima); nada vinculante y nada sectorial |
+| EMEA | ✅ **No hay hueco**: el AI Act es la restricción, con **2 de agosto de 2027** como fecha de entrada del régimen completo para sistemas de alto riesgo |
+| APAC | 🔴 **Ninguna regla de IA específica de turismo** — y esta vez el hueco es del **TERRITORIO**, no del método |
+| LATAM | 🔴 **Ninguna regulación de IA de viaje específica de la región** en las fuentes devueltas |
+
+✅ **Y aquí se CIERRA el hueco de MÉTODO que la 188 se dejó abierto en APAC.** La 188 marcó su cero
+regulatorio de APAC como *«hueco del MÉTODO: falta la consulta por jurisdicción»*. Esta pasada se corrió
+esa consulta (Japón, Singapur, Australia, India):
+
+| Jurisdicción | Estado medido | ¿Específica de viaje? |
+|---|---|---|
+| Japón | *Soft law*, con una propuesta legislativa para daños concretos | 🔴 no |
+| Singapur | **Sin ley, norma ni reglamento específicos de IA**; marcos voluntarios y reglas sectoriales existentes | 🔴 no |
+| Australia | Norma voluntaria de seguridad en IA; las salvaguardas obligatorias para alto riesgo siguen en propuesta | 🔴 no |
+| India | Marco **basado en riesgo**, con iniciativas sectoriales en finanzas y salud | 🔴 no |
+
+🔑 **Cuatro jurisdicciones consultadas y ninguna tiene regla de IA específica de turismo, frontera o
+reserva. El cero de APAC es REAL y ahora está probado al nivel de jurisdicción, no supuesto al nivel
+de región.** **Vietnam sí tiene obligaciones con fecha 1 de marzo de 2027**, y queda anotado como el
+único plazo APAC cercano, fuera de las cuatro consultadas.
+
+
 ## 2027-01-02 — pasada 188: 🥇🥇 **El canal mandado devuelve CERO repositorios nuevos de 23 (34.ª saturación) — la cota se salva porque estaba sellada como UMBRAL (≤ 1) y no como número, y las 4 consultas REGIONALES vuelven a devolver cero**
 
 > **Serie de ruido #434.** Cota `188-P6`: **ACIERTO**, **0 nuevos de 23** (pedía ≤ 1).

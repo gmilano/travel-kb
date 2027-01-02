@@ -12946,3 +12946,93 @@ rellenar** (lección de `retail` 89, aplicada por tercera pasada consecutiva).
 para `ferry-planner`, **GPL-3.0** para `erpnext-restaurant` y «librería» para `dmrtd`. **3 de 22
 (13,6 %) fallan en el sentido permisivo, y ninguno por culpa de la API de GitHub: por culpa del
 canal de descubrimiento.**
+
+---
+
+## 2027-01-02 — pasada 189: 🥇🥇🥇 **El re-barrido de los 320 de la 187 da 8 disparos donde su fichero dejaba 2 legibles — y CERO sucesores nuevos: la 187 no perdió ni un renombrado, y la nominación que tres pasadas arrastraban se CIERRA con un número**
+
+> **Serie de ruido #439.** Cota `189-P1`: 🔴 **REFUTADA** — 8 disparos, dentro del intervalo `[2,8]`,
+> pero **0 sucesores probados por HEAD que la 187 no nombrara**; la segunda pierna es la que falla.
+> Sobre sellado en `4372734`, **antes de la primera `WebSearch`**.
+
+### Lo que el re-barrido midió, y por qué el recuento de disparos no era la pregunta
+
+`barre189.sh` es una **EDICIÓN** de `barre188.sh` (`187-D1`): sólo cambian `SKIP=0`, `N=320`, el
+nombre de salida y la ruta del censo. **El reparto de los 320, con el instrumento que distingue el
+ERROR del canal de la señal** (`188-D4`):
+
+| estado de `search` sobre los 320 | 189 | la 187 sobre los MISMOS 320 |
+|---|---:|---|
+| `total_count` = 1 (indexado) | **307** | 260 |
+| `422` (el índice rechaza el calificador) | **11** | 9 enteros + **49 fragmentos `{`** |
+| `total_count` = 0 | **2** | 2 |
+| vacío / ilegible | **0** | **154** |
+
+🔑 **El fichero de la 187 no contenía una medida equivocada: contenía un TSV roto.** El cuerpo de
+error de `gh api` es **JSON multilínea** y partió el fichero en 475 líneas para 320 slugs. Con el
+instrumento arreglado no queda ni un campo vacío.
+
+**Los 8 disparos (`raw` 200 **y** `search` ∈ {422, 0}), los 8 PERSISTEN tras 3 intentos** (`187-D3`),
+**0 % transitorios, 0 `ERR`**:
+
+| Slug del censo | estado | HEAD | ¿sucesor por identidad de HEAD? |
+|---|---|---|---|
+| [`all-hands-ai/openhands`](https://github.com/all-hands-ai/openhands) | `422` | `c9efdf1a65c3` | ✅ **`OpenHands/OpenHands`** — ya nombrado por la 187 |
+| [`amadeus4dev/amadeus-ruby`](https://github.com/amadeus4dev/amadeus-ruby) | `422` | `856cba06d592` | ✅ **`amadeus4dev-examples/amadeus-ruby`** — ya nombrado por la 187 |
+| [`aperturelabsltd/rfidler`](https://github.com/aperturelabsltd/rfidler) | `422` | `7206bf9e1ac8` | ✅ **`AdamLaurie/RFIDler`** — ya nombrado por la 187 |
+| [`aryamantodkar/oneglanse`](https://github.com/aryamantodkar/oneglanse) | `422` | `fceb458c31e7` | ✅ **`oneglanse/oneglanse`** — ya nombrado por la 187 |
+| [`aleccaputo/ski-lift`](https://github.com/aleccaputo/ski-lift) | `422` | `48bbdcbd83ee` | 🔴 **NO** — 4 homónimos, los 4 con HEAD distinto |
+| [`anthonyrodrigues443/checkout-auditor`](https://github.com/anthonyrodrigues443/checkout-auditor) | `422` | `b823abae32db` | 🔴 **NO** — 4 homónimos, los 4 distintos |
+| [`aadya2007/ai-airport-gate-optimization-simulator`](https://github.com/aadya2007/ai-airport-gate-optimization-simulator) | **`0`** | `538de5f15d76` | 🔴 **NO** — `aishwarya0797/AI-Airport-Gate-Optimization-Simulator` tiene **otro HEAD** |
+| [`aivisual-cyber/sentinel-app`](https://github.com/aivisual-cyber/sentinel-app) | **`0`** | `b60ab7b0bfcb` | 🔴 **NO** — 4 homónimos, los 4 distintos |
+
+🔑 **Los 4 sucesores que existen son EXACTAMENTE los 4 de la 187, reproducidos uno a uno. Los 4
+disparos que la 187 no podía ver NO son renombrados: son repositorios que sencillamente no están en
+el índice.** ⇒ **La nominación 1, que pedía saber «cuántos renombrados se perdieron», se responde con
+`0` y se CIERRA.** **No re-nominar.**
+
+⚠️ **Y el aviso que la 188 se dejó escrito se cumple:** 8 es **el extremo superior exacto** del
+intervalo `[2,8]`. **Tres pasadas seguidas salvadas o perdidas por el borde** (`187-P6` en su límite,
+`188-P1` en el suyo, `189-P1` en el suyo) **no son tres medidas: son un aviso de que los intervalos se
+están poniendo donde ya se conoce la respuesta.**
+
+### Filas nuevas: 13 repositorios con la concesión LEÍDA DEL CUERPO
+
+**Los 17 publicables se sondearon con `lee189.sh` (9 grafías × 3 ramas = 27 sondas por slug)**, y los
+que no devolvieron nada se re-sondearon con **23 grafías × 4 ramas = 92 sondas** (`89-D9`: nueve
+grafías no prueban ausencia). **La familia que se publica es la del CUERPO, nunca la del campo
+`license` de la API.**
+
+| Agente / plataforma | Repo | Licencia **leída del cuerpo** | ★ | Último push | Qué hace |
+|---|---|---|---|---|---|
+| RevPy | [`flix-tech/RevPy`](https://github.com/flix-tech/RevPy) | **MIT** (`LICENSE`, 1.070 B) | 51 | 2023-07-06 | Revenue management aéreo en Python: optimizador de tramo único (**EMSRb**) y transformación tarifaria para estructuras sin restricciones |
+| AirInv | [`airsim/airinv`](https://github.com/airsim/airinv) | **LGPL-2.1** (`COPYING`, 26.418 B) | 8 | 2026-12-14 | Biblioteca C++ de gestión de inventario aéreo |
+| StdAir | [`airsim/stdair`](https://github.com/airsim/stdair) | **LGPL-2.1** (`COPYING`, 26.418 B) | 13 | 2026-12-14 | Modelo de objetos de negocio compartido sobre el que se montan los demás `airsim` |
+| AirTSP | [`airsim/airtsp`](https://github.com/airsim/airtsp) | **LGPL-2.1** (`COPYING`, 26.418 B) | 5 | 2026-12-14 | Planificación y programación de viajes aéreos |
+| TvlSim | [`airsim/tvlsim`](https://github.com/airsim/tvlsim) | **LGPL-2.1** (`COPYING`, 26.418 B) | 11 | 2026-12-15 | Simulador de mercado de viaje orientado a revenue management |
+| Maritimo | [`t-recx/maritimo`](https://github.com/t-recx/maritimo) | **MIT** (`LICENSE`, 1.067 B) | 14 | 2026-08-27 | Recepción y decodificación de AIS marítimo, desplegable con Docker Compose |
+| BoatOS | [`bigbrainlabs/BoatOS`](https://github.com/bigbrainlabs/BoatOS) | **GPL-3.0** (`LICENSE`, 35.148 B, *«Version 3, 29 June 2007»*) | 26 | 2026-09-04 | Sistema operativo marino para Raspberry Pi con navegación sin conexión y AIS |
+| Nutrix POS | [`nutrixpos/pos`](https://github.com/nutrixpos/pos) | **GPL-2.0** (`LICENSE`, 18.091 B, *«Version 2, June 1991»*) | 26 | 2026-12-31 | API REST en Go de TPV para restauración: inventario, ventas y producto |
+| Otripy | [`kleag/otripy`](https://github.com/kleag/otripy) | **AGPL-3.0** (`LICENSE`, 34.522 B) | 4 | 2026-10-24 | Planificador de itinerarios sobre OpenStreetMap, instalable desde PyPI |
+| TripWire | [`lewispb/tripwire`](https://github.com/lewispb/tripwire) | **MIT** (`LICENSE`, 1.052 B, **sin título**: el cuerpo empieza por el copyright) | 1 | 2023-03-08 | Planificador de viajes en Ruby on Rails |
+| vesiliikenne-maas | [`City-of-Helsinki/vesiliikenne-maas`](https://github.com/City-of-Helsinki/vesiliikenne-maas) | **MIT** (`LICENSE.txt`, 1.067 B) | 3 | 2023-11-15 | Venta de billetes de transporte acuático a través de terceros. 🔴 **El propio repositorio se declara DEPRECATED** |
+| HotelCommerce | [`shreesh-webkul/hotelcommerce`](https://github.com/shreesh-webkul/hotelcommerce) | **OSL-3.0** (`LICENSE.md`, 10.364 B, *«Open Software License ("OSL") v. 3.0»*) | — | — | Linaje de QloApps. 🔴 **Persiste FUERA del índice de búsqueda** (`SIN-ITEMS` en `search/repositories`, `raw` 200 y `ls-remote` resuelve) |
+| ambient-shipping | [`marcdacosta/ambient-shipping`](https://github.com/marcdacosta/ambient-shipping) | 🔴 **NINGUNA** (23 grafías × 4 ramas = **92 sondas**, y **0 menciones** en el README con `grep -w`) | 430 | 2017-10-02 | Captura de mensajes AIS y cruce con registros de carga. **430★ y nueve años sin tocar** |
+
+🔴 **Los cuatro `COPYING` de `airsim` comparten sha y los 26.418 B exactos.** `89-D4`: **eso NO es un
+doble conteo** — es el **texto literal de LGPL-2.1 enviado por cuatro repositorios distintos**, cuatro
+concesiones reales. Se publican las cuatro.
+
+### 🔴 Lo que NO se publica como fila, y por qué (4.ª pasada consecutiva rechazando relleno)
+
+**4 de los 17 sondeados no conceden NADA en ningún canal:** `michaelfranzl/SalorHospitality` (54★),
+`bagisto/booking-product` (14★), `marcdacosta/ambient-shipping` (430★) y `osmlab/expedia` (4★) —
+**92 sondas de fichero cada uno y 0 menciones de licencia en el README con frontera de palabra**.
+Sólo `ambient-shipping` entra en fila, **y entra con su ausencia escrita como dato**, porque 430★ en
+el plano AIS es información aunque no se pueda absorber. **Los otros tres se quedan fuera: un
+repositorio sin concesión no es un punto de partida para un estudio.**
+
+Rechazados además por no ser travel o por ser ejercicio: `hollali/hotel-management` (1★),
+`coder-acjhp/hotel-properties-management-system` (**archivado**, declarado por el propio repositorio),
+`awesomelistsio/awesome-flight-controller-software` (drones), `codenitros/boatbookingsystem`,
+`GalkaKG/Destinations_Catalogue`, `manmeetsinghjohal/rentwheels`.

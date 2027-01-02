@@ -14,6 +14,94 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 189: 🥇🥇🥇 **El canal B CAE por primera vez: 16 consultas dan 54,4 % de repos nuevos REALES contra el 65,9 % de las 12, −11,5 puntos — el pozo se está secando y la cota lo pedía como ≤ +3,0, no como una subida**
+
+> **Serie de ruido #440.** Cota `189-P4`: ✅ **ACIERTO**, **31 nuevos reales de 57** (pedía que el
+> incremento fuera ≤ +3,0 puntos; salió **−11,5**).
+> ⚖️ **Comparativa sellada contra `189-P6`, corrida el mismo día y contra el mismo censo:
+> 54,4 % contra 0,0 %.**
+
+La serie del canal de artefacto curado, **cuatro pasadas con la MISMA métrica** (*% de candidatos que
+no están en el censo ni en una fila con `grep -ril`, existen por `git ls-remote` y no son alias por
+identidad de HEAD*):
+
+| Pasada | Consultas | Candidatos | Nuevos REALES | Rendimiento | Δ |
+|---|---:|---:|---:|---:|---:|
+| 186 | 4 | 21 | 9 | 42,9 % | — |
+| 187 | 8 | 41 | 25 | 61,0 % | +18,1 |
+| 188 | 12 | 44 | 29 | 65,9 % | +4,9 |
+| **189** | **16** | **57** | **31** | **54,4 %** | **−11,5** |
+
+🔑 **La derivada era la pregunta correcta y la respuesta es que el pozo se seca.** El número absoluto
+de nuevos sube (29 → 31) mientras el rendimiento cae: **cuatro consultas más devolvieron 13
+candidatos más y sólo 2 repositorios nuevos reales.**
+
+### El descuento, publicado en bruto y en neto (`Receta P187-3`)
+
+| | |
+|---|---:|
+| candidatos devueltos por las 16 consultas | **57** |
+| − ya en el censo o en una fila (`grep -ril`, `188-D5`) | **−22** |
+| = fuera del censo (BRUTO) | **35** (61,4 %) |
+| − NO EXISTEN (`raw` 404 **y** `ls-remote` sin HEAD) | **−3** |
+| − par con HEAD idéntico entre sí | **−1** |
+| = **NUEVOS REALES (NETO)** | **31** (54,4 %) |
+
+**Los 3 inexistentes:** `snstac/AIS-catcher`, `wikman/RevPy` y `nikhilmahashabde/inspirations` — los
+tres con **las dos condiciones** (`187-D8`: una sola no basta; `rickstaa/awesome-adsb`,
+`hiramvillarreal/iotpos` y `lemonyte/ferry-planner` dan **`raw` 404 CON HEAD** y están perfectamente
+vivos). **El par con HEAD idéntico:** `flix-tech/RevPy` ≡ `nmarwen/revpy` (`ab15084d1c43`) — y
+`Patrón 475` sigue en pie: **HEAD igual prueba mismo CONTENIDO, no mismo REPOSITORIO**, y aquí lo más
+probable es un *fork* sin divergir.
+
+### 🔴🔴 `Patrón 481` — un FORK DIVERGENTE de un miembro del censo pasa los TRES descuentos
+
+`benct/opentraveldata` salió como «nuevo real»: no está en el censo con ese slug, existe, y su HEAD
+(`6c0f2446731b`) **no coincide con ninguno**. Pero `opentraveldata/opentraveldata` **sí está en el
+censo** y está publicado en **6 ficheros de esta KB**. Es el mismo proyecto con el árbol divergido.
+
+**Medido sobre los 31: `5 de 31 (16,1 %)` comparten el NOMBRE de repositorio con un miembro del censo
+y tienen HEAD distinto.**
+
+| «nuevo real» | HEAD | miembro del censo con el mismo nombre |
+|---|---|---|
+| `shreesh-webkul/hotelcommerce` | `b13ef0a1854f` | `webkul/hotelcommerce` |
+| `benct/opentraveldata` | `6c0f2446731b` | `opentraveldata/opentraveldata`, `opentravel-data/opentraveldata` |
+| `vkrause/awesome-transit` | `d10001971f98` | `mobilitydata/awesome-transit` |
+| `markjd84/awesome-transit` | `98257c95e09c` | `mobilitydata/awesome-transit` |
+| `austinhuang0131/awesome-transit` | `4747155f2c72` | `mobilitydata/awesome-transit` |
+
+🔑 **La identidad de HEAD caza ALIAS y es ciega a los FORKS DIVERGENTES.** Descontando los 5, el
+rendimiento sería **26 de 57 = 45,6 %** (**−20,3 puntos**) y **la cota seguiría ACERTANDO**: el
+hallazgo afila la métrica sin rescatar ni romper el veredicto. ⇒ **Añadir la prueba de NOMBRE al
+descuento**, que cuesta cero peticiones.
+
+### 🔴 `Patrón 480` — `MIT` sin frontera de palabra casa `committed` y `transmitted`
+
+Al comprobar si los cuatro repositorios sin fichero de concesión declaraban algo en el README,
+`grep -ciE 'licen[sc]e|GPL|MIT|apache|copyright'` devolvió **2 menciones** en
+`marcdacosta/ambient-shipping` y **1** en `osmlab/expedia`. **Ninguna era una licencia:**
+
+| «mención» | lo que era de verdad |
+|---|---|
+| `marcdacosta/ambient-shipping` | **`Unlimited`** ×2 (*More&More Unlimited*) y **`proximity`** |
+| `osmlab/expedia` | **`committed`** (*«Expedia Group is committed to…»*) |
+
+**Con `grep -w`: 0 de 4.** 🔑 **Un detector de familia por README que use `MIT` a secas emite MIT para
+cualquier repositorio que diga «committed».** Esta KB publica familias de licencia; el canal README es
+el CUARTO canal de declaración que ya tenía nombre aquí, y acaba de recibir su primer falso positivo
+medido. **Toda sonda de familia por prosa lleva `-w`.**
+
+### Las 16 consultas de artefacto curado, todas nuevas respecto de las 12 de la 188
+
+Hotelería y PMS (4), aviación y ADS-B (2), marítimo y AIS (1), datos abiertos de turismo (1),
+revenue management aéreo (1), TPV de restauración (1), GTFS y transit (1), CRM de agencia (1),
+alquiler de coches (1), crucero y ferry (1), itinerarios (1), DMO (1), alquiler vacacional (1),
+operaciones de aeropuerto (1). **Las de DMO y alquiler vacacional devolvieron CERO repositorios
+utilizables** — OpenDestinations es Drupal sin repositorio localizable y el resto eran catálogos
+comerciales etiquetados como «open source». **Se escribe el cero.**
+
+
 ## 2027-01-02 — pasada 188: 🥇🥇🥇 **El canal B NO se agota al ampliar: 12 consultas dan 65,9 % de repos nuevos REALES contra el 0,0 % del canal mandado corrido el mismo día — y el mejor hallazgo del canal es una licencia que dice MIT y prohíbe redistribuir**
 
 > **Serie de ruido #432.** Cota `188-P4`: **ACIERTO**, **29 nuevos reales de 44** (pedía ≥ 40 %).

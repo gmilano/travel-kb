@@ -37034,3 +37034,115 @@ como si fuera su capacidad.**
 - **Los tres ceros regulatorios (North America, APAC, LATAM) se escriben explícitamente**, y el de
   APAC se marca además como **hueco del MÉTODO** —falta la consulta por jurisdicción— y no del
   territorio, porque la 173 ya demostró esa distinción.
+
+---
+
+## Tamaño de mercado — addendum de la pasada 189: la única cifra regional con fuente sigue siendo la de LATAM, y sigue siendo de un vendedor de informes
+
+> **Serie de ruido #444.**
+
+**Lo único cuantificado por región en las fuentes de hoy:** AI en turismo en **Latinoamérica**,
+~**94 M USD (2024)** con proyección a ~**373 M USD (2029)** (MarketsandMarkets). 🔴 **Marcada
+[sin verificar]: es una casa de informes y el dato no se puede contrastar con una segunda fuente.**
+
+**La cifra que sí se repite en tres fuentes independientes y que importa más que el tamaño:** las
+reservas referidas por IA siguen **por debajo del 1–2 % del volumen** en los mayores actores (Skift).
+🔑 **Hay un orden de magnitud entre la adopción declarada (33 % en EE. UU., 50 % en EMEA, 64 % en APAC)
+y la conversión a reserva. Tres años de encuestas de adopción no han movido ese 1–2 %.**
+
+## Oportunidades por región — pasada 189 (2027-01-02): **EMEA es por tercera pasada consecutiva la única con una FECHA, y el cero regulatorio de APAC pasa de HUECO DE MÉTODO a CERO PROBADO por jurisdicción**
+
+### North America
+
+- **Adopción:** 33 % de viajeros estadounidenses usan IA generativa para planificar; **84 % de los
+  líderes del sector declaran usar IA generativa y 56 % IA agéntica** (encuesta TransPerfect).
+- **Actores:** **Hyatt** reconstruyó la búsqueda del sitio para intención conversacional y lanzó una
+  app de marca en ChatGPT; **IHG** está en conversaciones con **Meta** sobre distribución agéntica
+  **sin conclusión**; Google empuja reserva hotelera agéntica.
+- 🔴 **Regulación: CERO norma de IA específica de viaje.** Deloitte publica una *watchlist* de política
+  (viaje internacional, supervisión tecnológica, clima); **nada vinculante y nada sectorial**.
+- 🔑 **Oportunidad para el estudio: el contra-movimiento.** TravelPulse documenta escepticismo creciente
+  sobre la exactitud de la planificación por IA y Skift espera que en 2027 **más compañías traten la
+  desconfianza pública como algo que gestionar**. ⇒ **El entregable que nadie está vendiendo aquí es la
+  TRAZA: por qué el agente propuso ese vuelo y de qué fuente salió cada precio.** Se monta con
+  `flix-tech/RevPy` (MIT) para la parte tarifaria y una capa de citación sobre el itinerario.
+
+### EMEA
+
+- **Adopción:** **50 % de los viajeros han usado IA** para planificar o investigar un viaje, frente al
+  41 % del año anterior (Marriott Bonvoy). Barreras declaradas por hoteleros: **privacidad y seguridad
+  del dato 46 %, coste 42 %**, integración con sistemas heredados.
+- ✅ **Regulación, y es la única región con una FECHA:** el **AI Act** es la restricción operante, con
+  **2 de agosto de 2027** como entrada del régimen completo de gobernanza para sistemas de alto riesgo,
+  y sanciones de hasta **35 M EUR o el 7 % de la facturación global**. El Reino Unido va por una vía
+  más ligera. ⚠️ **La fecha viene de prensa sectorial (WTM) y no del texto del reglamento: antes de
+  prometer cumplimiento a un cliente, léase el articulado.**
+- **Actores:** **Accor** despliega revenue management con IDeaS en **5.800 propiedades**; **Finnair**
+  con Nevio. Los hoteles independientes europeos **arriesgan ser invisibles en las respuestas de IA
+  antes de competir por la reserva**.
+- 🔑 **Oportunidad: el cumplimiento como producto.** Obligaciones de riesgo limitado (divulgación de
+  chatbot, transparencia del recomendador) aplican ya a cualquier OTA. ⇒ **Sobre `airsim/stdair`
+  (LGPL-2.1) se envuelve un motor de inventario auditable; la capa de divulgación es el entregable.**
+
+### APAC
+
+- **Adopción, la más alta del mundo:** **64 % de los viajeros APAC** usan IA al planificar o durante el
+  viaje (Skift/Booking.com); **79 % de los profesionales del sector ya la usan y 97 % planea usarla**
+  (Expedia Group, 2026). Matiz de dentsu sobre Australia, China, India, Malasia y Vietnam: **se usa
+  para CONFIRMAR decisiones ya tomadas, no para descubrir**.
+- **Actores:** **Trip.com** es de las plataformas más avanzadas del mundo en despliegue; **Fliggy**
+  lanzó una *skill* que deja incrustar reserva en agentes de terceros (y su
+  [`alibaba-flyai/flyai-skill`](https://github.com/alibaba-flyai/flyai-skill) ya está en fila aquí);
+  **HBX Group** se posiciona como hub para que los regionales compitan con los globales.
+- 🔴 **Regulación: CERO norma de IA específica de turismo — y esta pasada lo PRUEBA por jurisdicción.**
+  La 188 dejó este cero marcado como **hueco del MÉTODO** (*«falta la consulta por jurisdicción»*).
+  Corrida esa consulta: **Japón** *soft law* con propuesta para daños concretos; **Singapur** **sin ley
+  ni reglamento específicos de IA**; **Australia** norma voluntaria, salvaguardas obligatorias aún en
+  propuesta; **India** marco por riesgo con iniciativas en finanzas y salud. **Ninguna de las cuatro
+  tiene regla de turismo, frontera o reserva.** ✅ **El hueco de método queda CERRADO y el cero es del
+  territorio.** **Vietnam, fuera de las cuatro, tiene obligaciones con fecha 1 de marzo de 2027.**
+- 🔑 **Oportunidad: la brecha confirmar/descubrir.** Si la región usa IA para confirmar, el valor no
+  está en otro planificador sino en **verificación**: precio, disponibilidad y condición de cambio
+  comprobados contra la fuente. **Máxima adopción y mínima regulación: es donde más rápido se puede
+  desplegar y donde menos cubre la norma al cliente.**
+
+### LATAM
+
+- **Adopción:** los viajeros latinoamericanos ya usan IA para buscar, comparar, pagar y elegir
+  experiencias (informe vía WTM sobre la temporada 2025). **Phocuswright sitúa la paridad
+  online-offline de la región en 2025** y sostiene que **la capa humana es donde la IA añade valor
+  antes** en este mercado.
+- **Actores:** el gobierno de **Perú** lanzó lo que presenta como el primer asistente oficial de viaje
+  conversacional de Sudamérica, integrado en una plataforma nacional de turismo; **Chile** tiene app de
+  viaje con asistencia IA; **Rappi** empuja una jugada de viaje sobre fidelidad y personalización.
+- 🔴 **Regulación: CERO norma de IA de viaje específica de la región** en las fuentes devueltas. Lo más
+  cercano es material sobre turismo como sector sensible en dato y biometría (WTM), **que no es
+  latinoamericano**. **Brasil y México no aparecen con norma sectorial en este canal.**
+- 🔑 **Oportunidad: el asistente oficial de destino como patrón replicable.** Perú ya demostró que un
+  Estado compra esto. ⇒ **Se monta sobre datos abiertos de transporte (GTFS) y
+  `opentraveldata/opentraveldata` (CC-BY), que es el único plano de datos de viaje del vertical con
+  concesión permisiva de verdad.** 🔴 **Y el aviso de la 143 sigue vigente: el plano fundacional de
+  travel no es código, son FEEDS, y van bajo `CC0`/`CC-BY`/`ODbL`, no bajo MIT.**
+
+## Pasada 189 (2027-01-02) — lectura entre regiones
+
+1. 🔑 **La asimetría norma/adopción es el hecho estable de tres pasadas:** la región con más adopción
+   (APAC, 64 %) es la que menos norma tiene, y la única con fecha de cumplimiento (EMEA, agosto 2027)
+   es la de adopción intermedia (50 %). **Para un estudio global eso significa que el mismo producto
+   necesita dos envoltorios distintos, no dos traducciones.**
+2. 🔴 **El 1–2 % de reservas referidas por IA es la cifra que no se mueve**, y ninguna de las cuatro
+   regiones la contradice. **Vender «agente que reserva» en 2027 es vender contra un dato público.**
+3. ✅ **Tres de los cuatro ceros regulatorios son ahora ceros PROBADOS y no ausencias de búsqueda**:
+   APAC se cerró por jurisdicción esta pasada; North America y LATAM siguen declarados como hueco del
+   canal, **y se dicen como tales**.
+
+### 🔧 Higiene de esta pasada
+
+- **Las 8 consultas mandadas corridas enteras** (4 globales + 4 regionales) **y escrito su resultado,
+  los ceros incluidos**: **0 slugs de `github.com` en las 4 regionales, 35.ª saturación**.
+- **Año CALCULADO** con `date -u +%Y` = **2027**, nunca escrito a mano.
+- **Vocabulario de región cerrado:** `grep -c '^### Global' intel/market.md` = **0**; cuatro `###`
+  (North America, EMEA, APAC, LATAM) bajo un solo `## Oportunidades por región`, **ninguna sección
+  LATAM-only**.
+- **Toda cifra lleva su fuente**; la proyección de LATAM va marcada **[sin verificar]** y la fecha del
+  AI Act va marcada como **prensa sectorial, no articulado**.

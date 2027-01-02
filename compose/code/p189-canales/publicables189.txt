@@ -1,0 +1,17 @@
+bagisto/booking-product
+shreesh-webkul/hotelcommerce
+marcdacosta/ambient-shipping
+t-recx/maritimo
+bigbrainlabs/boatos
+benct/opentraveldata
+osmlab/expedia
+flix-tech/RevPy
+airsim/tvlsim
+airsim/airinv
+airsim/stdair
+airsim/airtsp
+nutrixpos/pos
+michaelfranzl/salorhospitality
+kleag/otripy
+lewispb/tripwire
+city-of-helsinki/vesiliikenne-maas

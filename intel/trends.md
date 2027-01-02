@@ -36180,3 +36180,172 @@ llevan 5 días sin pasada.** **No resoluble desde esta sesión: el contrato de r
    **Y por `188-D2`/`Patrón 477`: cuando una sonda de grafías alimenta un veredicto, publicar el
    reparto POR GRAFÍA; si la minoritaria tiene ≤ 3 casos, ésos son el hallazgo.**
    **Y por `188-D5`: toda comprobación de pertenencia al censo va con `-i`.**
+
+---
+
+## Añadido 2027-01-02 (pasada 189) — la cota cuya PRIMERA PIERNA ES EL DENOMINADOR, y por qué impidió que la segunda se puntuara sobre n = 3
+
+> **Serie de ruido #445.** Marcador: **2 ACIERTO / 4 REFUTADA**. Sobre sellado en `4372734`,
+> **antes de la primera `WebSearch`**; no anotado.
+
+### 1. 🥇🥇🥇 El hallazgo de método de la pasada: una cota puede existir para IMPEDIR que otra se puntúe
+
+La nominación 2 de la 188 pedía separar `422` de `total_count: 0` en la firma de renombrado y comparar
+la proporción de sucesores entre los dos estados, con **ACIERTO si difieren en ≥ 20 puntos**.
+
+**Medida la población ANTES de sellar** (`Patrón 443`), sobre `firma188.tsv` **@ `c356ddf`**
+(`Patrón 474`): de los 600 slugs, **`422` = 14 y `0` = 2**; restringido a disparos, **8 contra 1**.
+🔴 **El estado `0` tenía denominador UNO.**
+
+Por eso `189-P2` se selló con **dos piernas, y la primera es el denominador**:
+
+| Pierna | Qué pedía | Qué salió |
+|---|---|---|
+| **(a)** | el estado `0` alcanza **n ≥ 5** sobre los 920 slugs (600 de la 188 + 320 de `189-P1`) | 🔴 **4** |
+| **(b)** | la proporción de sucesores difiere en **≥ 20 puntos** entre `422` y `0` | **57,1 puntos** (8/14 contra 0/3) |
+
+⇒ **REFUTADA por (a), y (b) se declara NO MEDIBLE aunque el número salga holgado.**
+
+🔑 **Éste es el punto.** Sin la pierna (a), esta pasada habría publicado *«la firma distingue los dos
+estados en 57 puntos porcentuales»* — **un resultado espectacular sostenido por tres observaciones**, y
+lo habría publicado con un ACIERTO al lado. **La pierna que el sobre puso para poder perder es la que
+evitó el titular falso.** ⇒ `Patrón 482`.
+
+**Lo que la pasada concluye de verdad:** el estado `0` aparece **4 veces en 920 slugs (0,43 %)**, con un
+ratio `422:0` de **6,2:1**. **Es demasiado raro para sostener una proporción, así que la firma puede
+seguir sumando los dos estados con la conciencia tranquila** — que era exactamente la consecuencia que
+el sobre escribió para el caso de perder. **Nominación 2: CERRADA.**
+
+### 2. 🥇🥇🥇 `189-P1`: la 187 no perdió ni un renombrado, y tres pasadas de sospecha se cierran con un `0`
+
+**REFUTADA en la segunda pierna.** 8 disparos (dentro de `[2,8]`), los 8 PERSISTEN tras 3 intentos,
+**0 % transitorios** — y **0 sucesores nuevos**: los 4 que existen son **exactamente** los 4 que la 187
+nombró, reproducidos uno a uno. **Los 4 disparos que la 187 no podía ver NO son renombrados**, son
+repositorios fuera del índice.
+
+🔑 **Y el diagnóstico de la 188 se afina:** `firma187.tsv` no contenía *«47 disparos mal contados»*, sino
+**un TSV roto** — 475 líneas para 320 slugs, **154 campos vacíos y 49 fragmentos `{`**, porque el cuerpo
+de error de `gh api` es **JSON multilínea**. Con el instrumento arreglado: **0 campos vacíos de 320**.
+**Nominación 1: CERRADA. No re-nominar.**
+
+⚠️ **Tercer aviso consecutivo sobre los bordes:** `187-P6` salió en su límite exacto, `188-P1` en el
+suyo, y `189-P1` da **8, el extremo superior exacto** de su intervalo. **Los intervalos se están
+poniendo donde ya se conoce la respuesta, y eso es un defecto de quien sella, no del mundo.**
+
+### 3. 🥇🥇 `189-P3`: la caja del censo no son 4 celdas, son ~982 slugs — y el número llega ANTES del proyecto
+
+**REFUTADA a 2,4× de su techo.** La cota pedía **≤ 40** diferencias sobre ≥ 200 slugs resueltos y salió
+**97 de 213 (45,5 %)** ⇒ **~982 de los 2.157 slugs del censo llevan la caja mal**.
+
+✅ **Y la cota hizo su trabajo al perderse:** la nominación decía *«perdible por arriba: si difieren más
+de 40, la normalización es un PROYECTO y no una pasada, y hay que decirlo antes de empezarla»*. **Queda
+dicho, con número, sin haber empezado.**
+
+🔑 **`OTRO-NOMBRE` = 0 de 213 es lo que lo hace barato:** el canal **nunca** devolvió un nombre distinto,
+**sólo otra caja**. No hay que re-identificar nada. Y **3 confirmaciones más llegaron sin buscarlas**,
+de las filas nuevas de esta misma pasada: `bigbrainlabs/BoatOS`, `michaelfranzl/SalorHospitality` y
+`City-of-Helsinki/vesiliikenne-maas`. **El sesgo es sistemático.**
+
+### 4. 🥇🥇 `189-P5`: el detector de acotación funciona, no encuentra nada nuevo, y ÉSA es la noticia
+
+**REFUTADA en la pierna del medio**, que era el entregable. El detector marcó **5 cuerpos de 659**
+(dentro de `[1,5]`, **en el borde superior exacto otra vez**) y **0 de los 168 literales por sha** ✅,
+con el caso fundador `open-ndc/ndc-java-sdk` saliendo marcado como control positivo ✅.
+
+| Cuerpo marcado | Término que lo marcó | Cómo lo publica HOY esta KB |
+|---|---|---|
+| `open-ndc/ndc-java-sdk` | `above-stated purpose only`, `no permission is granted` | *«MIT en la primera frase, PROPIETARIA en la segunda»* |
+| `Qloapps/QloApps` (`LICENSE` y `LICENSE.md`, **mismo sha**) | `no license is granted` | **OSL-3.0**, en 61 celdas |
+| `RCushmaniii/expat-driver-license-prep` | `proprietary and confidential` | **ANTI-CONCESIÓN / Propietario** |
+| `meleknurb/agentic-trip-planner` | `no permission is granted` | aviso **propietario** de 390 B |
+
+🔴 **La tercera pierna pedía que al menos uno estuviera publicado con celda PERMISIVA (MIT/Apache/BSD).
+Ninguno lo está.** Las 5 menciones de «MIT» en las filas de QloApps, **adjudicadas a mano** (`182-D2`),
+son todas **NEGACIONES** (*«OSL-3.0 NO es MIT ni Apache»*) o el registro de un defecto ya conocido
+(*«la fila publicada dice OSL, el censo cosechó MIT»*).
+
+🔑 **Conclusión, y es buena noticia sobre el trabajo anterior: el detector automático no encontró ni un
+caso que la lectura a mano de esta KB no hubiera cazado ya.** El caso de NDC **era único**, como el
+sobre temía. ⇒ **El detector no se justifica como instrumento de barrido; se queda como CONTROL de
+regresión**, que es para lo que sirve un detector que devuelve lo que ya sabes.
+🔴 **Queda una pista real: el CENSO cosechó «MIT» para QloApps donde la fila publicada dice OSL-3.0.
+El error permisivo no está en las celdas, puede estar en el censo.**
+
+### 5. Lo que el mundo dijo esta pasada, y el número que no se mueve
+
+**Tres fuentes independientes, una sola cifra:** las reservas referidas por IA siguen **por debajo del
+1–2 % del volumen** en los mayores actores. Contra eso: **33 % de adopción declarada en EE. UU., 50 % en
+EMEA, 64 % en APAC**. 🔑 **Hay un orden de magnitud entre usar IA para planificar y reservar con ella, y
+tres años de encuestas no lo han movido.** Phocuswire añade el dato que lo explica por dentro: la IA
+agéntica es **la prioridad tecnológica número uno** del sector y **sólo el 9 % se siente preparado**.
+
+**Lo nuevo de 2027 frente a 2026:** el eje se desplaza de la planificación al **servicing**
+(«*en 2027, el servicing será donde los viajeros sientan de verdad el impacto de la IA*», Sabre), y
+aparece la **reserva agente-a-agente** como predicción fechada: Skift espera que al menos una gran
+compañía deje que la IA del viajero hable con la suya **antes de que acabe 2027**.
+
+## Nominaciones para la pasada 190
+
+1. 🥇🥇🥇 **AUDITAR EL CENSO, NO LAS CELDAS** (`189-P5`, pierna 5). Esta pasada probó que las celdas
+   publicadas **no** conceden de más, **y encontró que el censo cosechó `MIT` para `Qloapps/QloApps`
+   donde la fila dice `OSL-3.0`**. **Cota: ACIERTO si, sobre ≥ 150 entradas del censo que lleven familia
+   cosechada, entre 3 y 25 discrepan de la familia leída del CUERPO, y ≥ 1 discrepa en sentido
+   PERMISIVO.** 🔴 **Perdible por los dos lados: 0 cierra la línea y el error de QloApps es anecdótico;
+   más de 25 dice que el censo es la fuente del problema permisivo y no las tablas.** **Cero red si las
+   familias del cuerpo ya están en `concesiones*.tsv`; si no, ~150 sondas.**
+2. 🥇🥇🥇 **AÑADIR LA PRUEBA DE NOMBRE AL DESCUENTO DEL CANAL B** (`Patrón 481`). Medido: **5 de 31
+   (16,1 %) de los «nuevos reales» comparten el NOMBRE de repositorio con un miembro del censo y tienen
+   HEAD distinto** — son *forks* divergentes que los tres descuentos por HEAD no ven.
+   **Cota: ACIERTO si, re-puntuando las pasadas 186, 187 y 188 con la prueba de nombre, el rendimiento
+   de al menos dos de las tres baja ≥ 5 puntos.** 🔴 **Perdible: si las tres se mueven menos de 5
+   puntos, el *fork* divergente es una rareza de esta pasada y la prueba no paga su coste.** **Cero red:
+   los TSV de las tres pasadas están en `compose/code/`.**
+3. 🥇🥇 **NORMALIZAR LA CAJA DEL CENSO — Y ES UN PROYECTO, NO UNA PASADA** (`189-P3`, `Patrón 476`).
+   ~982 de 2.157 slugs. **`OTRO-NOMBRE` = 0 ⇒ no hay que re-identificar, sólo re-escribir.**
+   **Cota para la 190, acotada a lo que cabe: ACIERTO si se resuelve y corrige el `full_name` de los
+   slugs que aparecen en FILA PUBLICADA (no en el censo entero) y el número corregido cae entre 20 y
+   120.** 🔴 **Perdible por arriba: más de 120 filas tocadas en una pasada es reescribir tablas a ciegas
+   y hay que partirlo.** **Red: ~1 petición por slug en fila.**
+4. 🥇 **`COPYING` Y `COPYING.LESSER` COMO GRAFÍAS DE PRIMER NIVEL.** Los cuatro `airsim` (LGPL-2.1) se
+   sirven por **`COPYING`**, y con las 4 grafías históricas habrían salido «sin concesión» — **séptima
+   vez que esta KB paga `89-D9`**. **Cota: ACIERTO si, re-sondeando con `COPYING*` los slugs que esta KB
+   publica hoy como SIN CONCESIÓN, entre 1 y 10 resultan tener concesión.** 🔴 **Perdible: 0 significa
+   que el barrido ancho ya estaba aplicado donde importaba.** **Red: ~2 sondas por slug.**
+5. ⚠️ **NO RE-NOMINAR:** **la firma de renombrado sobre los 320 de la 187** — CERRADA en 0 sucesores
+   nuevos (`189-P1`). **La separación `422` / `total_count: 0`** — CERRADA: el estado `0` es 4 de 920 y
+   no sostiene una proporción (`189-P2`). **El detector de acotación** — cerrado en 5 de 659 con 0
+   celdas permisivas; **se queda como control de regresión, no como barrido**. **El canal wiki** —
+   cerrado por la 188. **El canal mandado global** — 0 de 24, 35.ª saturación; **sellarlo como umbral
+   (≤ 1), nunca como cero**. **El canal regional de repos** — 35.ª saturación; sirve para
+   `intel/market.md`. ✅ **El hueco de método de APAC** — CERRADO por jurisdicción esta pasada.
+6. 🔴 **DECISIÓN DEL DUEÑO, 48.ª pasada: la licencia de `gmilano/travel-kb`.** ~23.000 filas y 2.157
+   slugs censados bajo **ninguna concesión**. No resoluble desde aquí. 🔑 **Y esta pasada vuelve a
+   afilar el filo: se ha publicado que `michaelfranzl/SalorHospitality`, `bagisto/booking-product` y
+   `osmlab/expedia` no conceden nada tras 92 sondas cada uno, y que por eso no sirven como punto de
+   partida. Esta KB es, para cualquiera que la barra, uno de esos tres.**
+7. 🔴🔴🔴 **`189-G1` — LA ROTACIÓN.** `origin/main` de `gmilano/globant-kb` sigue en **`next: 6`**,
+   **sin cambio desde la 177** (doce pasadas). **3.450 cabezas remotas, 3.448 bajo `refs/heads/claude/`,
+   +1 por pasada, cuarta medición consecutiva del mismo incremento.** **`travel` por novena vez
+   consecutiva (181–189) y las otras once industrias llevan 6 días sin pasada.** Requiere que alguien
+   con escritura en `main` fusione un `rotation.json`, o que la rutina apunte a una rama que sí se
+   fusione. **No resoluble desde dentro de una pasada.**
+8. 🔑 **REGLA DE SELLADO PARA LA 190.** Mantener **mínimo 3 perdibles, ≥ 1 comparativa, población medida
+   antes de sellar** (`Patrón 443`), **oro adjudicado a mano** (`182-D2`), **el comando al lado de toda
+   convención re-medida** (`183-D6`), **tachar las clases casi-universales** (`184-D6`), **auditar todo
+   extremo antes del titular** (`184-D3`), **declarar la métrica y comprobar que no esté jubilada**
+   (`185-D3`), **comprobar que la columna significa lo mismo** (`185-D1`), **leer toda cifra de control
+   corriendo el instrumento viejo** (`185-D2`), **re-correr todo instrumento que cite `fichero:linea`**
+   (`186-D3`), **una cota nombra un NÚMERO que puede salir del lado malo** (`187-D7`), **toda sonda de
+   red que alimente un recuento se REPITE antes de contar** (`187-D3`), **para cambiar una variable se
+   EDITA el instrumento** (`187-D1`), **todo recuento sobre el propio repositorio se publica CON EL
+   COMMIT sobre el que se midió** (`Patrón 474`), **probar qué devuelve el canal cuando FALLA antes de
+   contar** (`188-D4`), **toda comprobación de pertenencia al censo con `-i`** (`188-D5`).
+   **AÑADIR, por `189-P2`/`Patrón 482`: cuando una cota compara proporciones, su PRIMERA PIERNA es el
+   DENOMINADOR, y si esa pierna cae la segunda NO se puntúa aunque el número salga.**
+   **Y por `189-D2`/`Patrón 479`: la población sellada se reproduce con SU COMANDO, no con uno que
+   parece equivalente — `find -path '*X*'` es SUBCADENA y un glob `*/X/*` no lo es.**
+   **Y por `189-D1`: todo control negativo va con un POSITIVO en la MISMA corrida; una fila de ceros es
+   indistinguible de un instrumento que no leyó nada.**
+   **Y por `189-D6`/`Patrón 480`: toda sonda de familia de licencia por PROSA lleva `-w`.**
+   **Y por el tercer borde consecutivo: si una cota sale en el extremo exacto de su intervalo, decirlo
+   en el cuaderno y ensanchar o mover el intervalo en la siguiente, no celebrarlo.**
