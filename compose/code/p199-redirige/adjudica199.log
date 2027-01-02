@@ -1,0 +1,66 @@
+== ADJUDICACION A MANO: para cada EXISTE, ¿la linea NIEGA A ESE SLUG o nombra otro? (190-P1) ==
+
+--- apache/ofbiz-framework  [EXISTE] ---
+  agents/trending.md:1901
+    **Control positivo `apache/ofbiz-framework` EXISTE; control negativo `qqzzyx/no-existe-161` NO EXISTE.**
+  repos/foundations.md:6958
+    | [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (11.906 B vía `master:LICENSE`) | 1.192 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso entra:** las ocho consultas confirman por e
+  verticals/solutions.md:5817
+    | **Apache OFBiz** | [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** ✅ (`LICENSE@master`) | 1.194 | 2026-12-26 | ERP/CRM de la ASF. **No es travel, y por eso sigue entrando:** las ocho consul
+
+--- odoo/odoo  [EXISTE] ---
+  intel/trends.md:37300
+    | **`196-D2`** | La regla de pertenencia de `196-P4` resolvía *«par declarado inexistente»* por **CO-OCURRENCIA DE LÍNEA**: todo slug citado en una línea que dijera «NO EXISTE» quedaba marcado | 🔴 **18 pares marcados, 1 correcto: 
+  verticals/solutions.md:20
+    | **Odoo** | [odoo/odoo](https://github.com/odoo/odoo) | **LGPL-3.0** (leído del `LICENSE`; GitHub reporta `NOASSERTION`) | 55999 | Python, PostgreSQL | Back-office de agencia de viajes y tour operador: CRM, facturación, contabili
+  verticals/solutions.md:6802
+    —*«no existe ERP/CRM de travel open source maduro»*— igual que [`odoo/odoo`](https://github.com/odoo/odoo).
+
+--- hellosafe/travel-insurance-mcp  [EXISTE] ---
+  agents/top.md:913
+    | `HelloSafe/travel-insurance-mcp` | ⚠️ **sin archivo de licencia** | 0★ / 2026-08-26 / 2026-08-26 | MCP **hosteado** sobre catálogo multi-aseguradora; **un solo tool: `get_quote`** | No existe tool de compra. Devuelve primas, tec
+  verticals/solutions.md:531
+    | `HelloSafe/travel-insurance-mcp`, `10Life/10life-travel-mcp` como «MCP open source de seguro» | **No tienen archivo de licencia y no son software**: son manuales de conexión a un endpoint remoto ajeno. El código abierto es de ce
+
+--- animadurkar/machine-learning-for-global-wildlife-trafficking  [EXISTE] ---
+  agents/top.md:2520
+    | Machine-Learning-for-Global-Wildlife-Trafficking | https://github.com/AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking | **Sin licencia** (verificado: NO existe fichero de licencia en la raíz; GitHub coincide) | 1 | 
+  repos/trending.md:10398
+    | `AniMadurkar/Machine-Learning-for-Global-Wildlife-Trafficking` | — | — | — | **No existe fichero de licencia en la raíz** |
+
+--- gaku1205/hakata-lost-found-auction  [EXISTE] ---
+  agents/top.md:3621
+    | **hakata-lost-found-auction** | [Gaku1205/hakata-lost-found-auction](https://github.com/Gaku1205/hakata-lost-found-auction) | ⛔ **SIN LICENCIA** (0 de 15 en **`master`**, no existe `main`) | **El lado de la DISPOSICIÓN**, que es
+  repos/trending.md:9170
+    | `Gaku1205/hakata-lost-found-auction` | **`master`** (no existe `main`) | ⛔ **0 de 15** |
+
+--- alibaba-flyai/flyai  [EXISTE] ---
+  agents/top.md:11653
+    | [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | Un *roundup* lo declara *«fully open source under the MIT license»*. **No hay concesión en 24 grafías × 2 ramas** (incluidas `licence`, `license.txt` en minúscula
+  agents/top.md:6849
+    | [alibaba-flyai/flyai](https://github.com/alibaba-flyai/flyai) | *«fully open source under the MIT license»* | ✅ **existe** (`ls-remote`, rama real `main` confirmada por `--symref`, no supuesta) · 🔴 **SIN fichero de concesión en 
+
+--- mapnificent/mapnificent  [EXISTE] ---
+  agents/top.md:8033
+    | Con fichero que NO resuelve a familia | 2 (`ipea/r5r`, `mapnificent/mapnificent`) |
+  agents/trending.md:4778
+    `mapnificent/mapnificent`, *«fichero que NO resuelve a familia»*). ⇒ `Patrón 206`.
+
+--- mainmatter/restations  [EXISTE] ---
+  agents/top.md:11786
+    | `agents/top.md:220` | `mainmatter/reStations` | `Apache-2.0 (LICENSE-MIT + Apache)` | ⚠️ **`(MIT AND Apache-2.0) AND ODbL-1.0`** | **No existe fichero `LICENSE`**; y el catálogo de estaciones de Trainline EU que empaqueta es **O
+  repos/foundations.md:537
+    | `osdm client implementation` | **0** | **El hallazgo central del plano.** El estándar de venta ferroviaria es Apache-2.0, está publicado en GitHub y tiene 95 estrellas — y **no existe una sola implementación cliente open source*
+
+--- desarrollador011/registronacionaldeturismo  [EXISTE] ---
+  agents/trending.md:6395
+    | [`desarrollador011/RegistroNacionaldeTurismo`](https://github.com/desarrollador011/RegistroNacionaldeTurismo) | — | 0 | ❌ **NO EXISTE** | 🔴 **El índice lo sirve con `push=2024-10-23` y `git ls-remote` dice que no está.** |
+  repos/trending.md:6172
+    | [`desarrollador011/RegistroNacionaldeTurismo`](https://github.com/desarrollador011/RegistroNacionaldeTurismo) | 🔴 **NO EXISTE** | — |
+
+--- apache/ofbiz  [EXISTE] ---
+  compose/patterns.md:18939
+    422**: no existe o no es visible) y recomendó `apache/ofbiz` —**último push el 2020-04-27**, con su
+  repos/trending.md:5701
+    defecto de `apache/ofbiz`**, donde suponer `main`/`master` habría dado «no existe»— ·
+

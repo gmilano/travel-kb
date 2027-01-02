@@ -10,6 +10,35 @@ updated: 2027-01-02
 > Concierge digital, booking agents, itinerarios verificables, servicing de disrupción,
 > revenue management.
 
+## Estado al 2027-01-02 (pasada 199)
+
+**Marcador: 4 ACIERTO — 2 REFUTADA** (`199-P1`, `199-P3`, `199-P4`, `199-P6` / `199-P2`, `199-P5`).
+
+🥇 **`yealexchen/flyai` y `alibaba-flyai/flyai` devuelven el MISMO `HEAD`** (`214bfcc6…`, medido
+dos veces): la contradicción que arrastraban 292 citas se cierra con un hash, no con una glosa.
+
+🔴 **Y la causa raíz: el `422` del índice de búsqueda NO discrimina la existencia.**
+`facebook/prophet` existe (770 refs) y devuelve `422`, el mismo código que dos controles
+inventados que no existen. **597 líneas de esta KB lo usaban como veredicto** ⇒ `Patrón 534`.
+
+🔴 **`rc=0` tampoco es existencia:** `desarrollador011/RegistroNacionaldeTurismo` da `rc=0` con
+**cero referencias** — existe y está **VACÍO**, y llevaba dos pasadas archivado como «NO EXISTE»
+⇒ `Patrón 531`.
+
+✅ **Nuevo esta pasada: un guardia que corre SIN QUE NADIE SE ACUERDE.**
+`.github/workflows/guardia.yml` ejecuta `compose/code/p199-guardia/guardia199.py` en cada push:
+comprueba frontmatter (región de vocabulario cerrado), cabecera-de-ejemplo-como-dato, README al
+día y las cuatro regiones de `intel/market.md`. **Falla, no avisa.** Probado contra un fixture
+roto escrito a mano (rc=1) y contra el árbol real (rc=0) en la misma sesión.
+
+**Canal mandado: 8 de 8 consultas, año calculado, 23 de 23 repositorios ya en el índice, 0 filas
+nuevas (décima pasada). Las 4 consultas regionales devolvieron CERO repositorios** — se escribe,
+porque el silencio parece cobertura.
+
+🔴 **`199-G1`: la rotación lleva 19 pasadas consecutivas en `travel`.** 3.459 ramas `claude/*` en
+el remoto de control contra un `main` que sigue diciendo `next: 6`. Causa medida: cada corrida
+tiene prohibido empujar a `main`. **Es del arnés, no de la pasada.**
+
 ## Estado al 2027-01-02 (pasada 198)
 
 **Marcador: 4 ACIERTO — 2 REFUTADA** (`198-P2`, `198-P3`, `198-P5`, `198-P6` / `198-P1`, `198-P4`).

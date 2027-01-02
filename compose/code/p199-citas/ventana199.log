@@ -1,0 +1,41 @@
+== CURVA: citas de las 112 cuyo token aparece dentro de +-w ==
+     w  halladas       %  ambiguas
+              +-5         1    0.9%         0
+             +-10         4    3.6%         1
+             +-20         6    5.4%         3
+             +-40        14   12.5%         5
+             +-80        17   15.2%         9
+            +-160        22   19.6%        13
+  todo el fichero        77   68.8%        40
+
+COTA 199-P6: ventana +-40 halla 14 de 112  (piernas selladas: 10 a 45)
+  de ellas AMBIGUAS (>1 linea candidata en la ventana): 5
+  y el techo absoluto (todo el fichero, sin ventana)  : 77 de 112
+
+== los 12 primeros hallados a +-40, para adjudicar a mano (190-P1) ==
+  agents/trending.md:322  ->  verticals/solutions.md:7566  desfase=+29  cand=1  token=['no es renombre sino escisión']
+      linea 7595: | `6860` | **Apache OFBiz** presentado como base con anexo de licencias, **sin marca de estado** | + 🔴 **ARCHI
+  agents/trending.md:2894  ->  agents/top.md:8870  desfase=+19  cand=3  token=['src/fetch.py']
+      linea 8889: Y en el código, leído de la cabecera de `src/fetch.py` y `src/generate-motis-config.py`:
+  repos/foundations.md:13894  ->  verticals/solutions.md:7566  desfase=+29  cand=2  token=['ls-remote']
+      linea 7595: | `6860` | **Apache OFBiz** presentado como base con anexo de licencias, **sin marca de estado** | + 🔴 **ARCHI
+  repos/foundations.md:14023  ->  repos/foundations.md:13972  desfase=+23  cand=1  token=['negocie']
+      linea 13995: | H1 | Skift: a finales de 2027 una gran compañía dejará que la IA del viajero negocie con la suya | `intel/ma
+  verticals/solutions.md:8517  ->  verticals/solutions.md:7566  desfase=-40  cand=1  token=['ls-remote']
+      linea 7526: | [`apache/ofbiz`](https://github.com/apache/ofbiz) | **Apache-2.0** | ⚠️ **lo más cercano**, pero es un frame
+  verticals/solutions.md:8653  ->  agents/top.md:12292  desfase=+3  cand=1  token=['git ls-remote']
+      linea 12295: `git ls-remote https://github.com/phptravels/phptravels HEAD` **no resuelve**; el nombre viene de
+  intel/market.md:219  ->  agents/top.md:911  desfase=-10  cand=3  token=['la contradice esta misma KB.**']
+      linea 901: 2026-08-22 y el 2026-11-08** — catorce semanas — y **ninguno pasa de 2★** (el único con 4★ es un
+  intel/market.md:219  ->  verticals/solutions.md:511  desfase=+22  cand=1  token=['la contradice esta misma KB.**']
+      linea 533: | Los DApps de *flight delay insurance* de blockchain (`FlightSurety`, `Degis-Core`, `archwing`, `dkhroad-bloc
+  intel/trends.md:16446  ->  compose/patterns.md:4013  desfase=+8  cand=8  token=['** (']
+      linea 4021: **Cómo se reconoce** (y se distingue de las otras cuatro barreras del catálogo de la flota):
+  intel/trends.md:16447  ->  intel/trends.md:2826  desfase=+6  cand=8  token=['** (']
+      linea 2832: El catálogo de barreras de la flota tenía cuatro: acreditación (DSA art. 40),
+  intel/trends.md:28639  ->  agents/top.md:8870  desfase=+19  cand=1  token=['src/fetch.py']
+      linea 8889: Y en el código, leído de la cabecera de `src/fetch.py` y `src/generate-motis-config.py`:
+  intel/trends.md:36995  ->  verticals/solutions.md:7566  desfase=+29  cand=1  token=['**no es renombre sino escisión** |']
+      linea 7595: | `6860` | **Apache OFBiz** presentado como base con anexo de licencias, **sin marca de estado** | + 🔴 **ARCHI
+
+FIN

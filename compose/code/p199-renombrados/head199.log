@@ -1,0 +1,33 @@
+== CONTROLES A MANO, MISMA CORRIDA (189-D1) ==
+  CTL+ valhalla/valhalla          -> lineas=1  head1=1a1a072e38e8
+  CTL- gmilano/este-repo-no-...   -> lineas=0  head1=''
+  los dos controles PASAN
+
+== LOS 22 PARES, CON EL ARREGLO APLICADO ==
+   1  amadeus4dev/amadeus-ruby               amadeus4dev-examples/amadeus-ruby          v=1   n=1   RENOMBRADO
+   2  osama-ata/awesome-aeco                 awesome-aeco/awesome-aeco                  v=1   n=1   RENOMBRADO
+   3  maicen/bim-guard                       bim-guard/bim-guard                        v=1   n=1   RENOMBRADO
+   4  ibm/cap                                ibm-labs/cap                               v=1   n=1   RENOMBRADO
+   5  ropensci/citesdb                       ropensci-archive/citesdb                   v=1   n=1   RENOMBRADO
+   6  yealexchen/flyai                       alibaba-flyai/flyai                        v=1   n=1   RENOMBRADO
+   7  telivity-otaip/haip                    telivityai/haip                            v=1   n=1   RENOMBRADO
+   8  geekan/metagpt                         foundationagents/metagpt                   v=1   n=1   RENOMBRADO
+   9  netex-cen/netex                        transmodelecosystem/netex                  v=1   n=1   RENOMBRADO
+  10  aryamantodkar/oneglanse                oneglanse/oneglanse                        v=1   n=1   RENOMBRADO
+  11  all-hands-ai/openhands                 openhands/openhands                        v=1   n=1   RENOMBRADO
+  12  telivity-otaip/otaip                   telivityai/otaip                           v=1   n=1   RENOMBRADO
+  13  nabeelio/phpvms                        phpvms/phpvms                              v=1   n=1   RENOMBRADO
+  14  facebook/prophet                       meta/prophet                               v=1   n=1   RENOMBRADO
+  15  eurocontrol/pybada                     eurocontrol-bada/pybada                    v=1   n=1   RENOMBRADO
+  16  aperturelabsltd/rfidler                adamlaurie/rfidler                         v=1   n=1   RENOMBRADO
+  17  caiofelipe04/roteiro-de-viagem         caiofreitas-lab/roteiro-de-viagem          v=1   n=1   RENOMBRADO
+  18  aleccaputo/ski-lift                    alanec0/ski-lift                           v=1   n=1   RENOMBRADO
+  19  fedeclavero/smn-apis                   erwin-rs/smn-apis                          v=1   n=1   RENOMBRADO
+  20  danatoku/travelcrm-suite               djay93/travelcrm-suite                     v=1   n=1   RENOMBRADO
+  21  szilrdmate/voyagio                     0xszilard/voyagio                          v=1   n=1   RENOMBRADO
+  22  windmar-nav/windmar-demo               sl-mar/windmar-demo                        v=1   n=1   RENOMBRADO
+
+== COMPARACION LINEA A LINEA CONTRA head198.tsv (192-D6) ==
+  pares idenicos: 22 de 22   difieren: 0
+  sondas: 46  (presupuesto sellado <= 50)
+FIN

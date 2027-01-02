@@ -8656,3 +8656,44 @@ propios, y nunca un vertical de viaje permisivo listo para usar, porque no lo ha
 `valhalla/valhalla` da `rc=0` con hash en la misma corrida. ⚖️ **El sitio `phptravels.com`
 sigue anunciando *«MIT, GPL, Apache-2.0 y similares»* sobre un repositorio que no existe: la
 declaración comercial y el árbol de código llevan nueve pasadas sin coincidir.**
+
+## 2027-01-02 — pasada 199: **El ERP/CRM de viaje permisivo no existe, DÉCIMA pasada, y esta vez la consulta lo dijo sola**
+
+> **Serie de ruido #523.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+
+La consulta mandada 3 (`open source platform travel ERP CRM MIT Apache`, año calculado) devolvió
+**cero plataformas verticales de viaje bajo licencia permisiva**, y lo devolvió con la forma que
+esta KB lleva nueve pasadas registrando: **lo permisivo es genérico y lo vertical es copyleft, de
+pago, o no declara.** Releído **del fichero** esta pasada:
+
+| candidato del canal | licencia LEÍDA | ¿es travel? | veredicto para un engagement |
+|---------------------|----------------|-------------|------------------------------|
+| [`apache/ofbiz-framework`](https://github.com/apache/ofbiz-framework) | **Apache-2.0** (`trunk:LICENSE`, 11.906 B) | ❌ genérico | ✅ **base permisiva, módulos de viaje propios** |
+| [`frappe/erpnext`](https://github.com/frappe/erpnext) | 🔴 **GPL-3.0** (`develop:license.txt`, 35.149 B) | ❌ genérico | ❌ **copyleft fuerte: descartado como base** |
+| [`odoo/odoo`](https://github.com/odoo/odoo) | **LGPL-3.0** (`master:LICENSE`, 43.529 B) | ❌ genérico | ✅ **recomendación por defecto de back-office** |
+| `travelcrm` (PyPI, Pyramid) | ⚠️ **no declara en el índice del paquete** | ✅ sí | ⚠️ sin concesión legible: no se adopta |
+| Travilo (SourceForge) | ⚠️ **ninguna** | ✅ sí | ❌ no hay concesión que leer |
+| `icaro` (SourceForge) | 🔴 **GPL-2.0** | ✅ sí | ❌ copyleft |
+
+⚖️ **La asimetría, medida por décima vez y ahora con el canal diciéndola en voz alta:** los tres
+candidatos permisivos-o-LGPL **no son de viaje**, y los tres de viaje **no son permisivos o no
+declaran nada**. **Para una ingeniería de Globant eso sigue significando que la capa de back-office
+de viaje SE COMPONE, NO SE ADOPTA**: Odoo (LGPL, módulos propietarios permitidos) u OFBiz
+(Apache-2.0) como base genérica, más los módulos de viaje propios — y **nunca** un vertical de
+viaje permisivo listo para usar, porque no lo hay.
+
+🔴 **`phptravels/phptravels`, DÉCIMA confirmación, y el sitio comercial sigue sin coincidir con el
+árbol.** La consulta 3 devolvió tres páginas de `phptravels.com` anunciando *«MIT, GPL, Apache-2.0
+y similares»*. Medido esta pasada junto a un control negativo escrito a mano: `ls-remote` sobre
+`phptravels/phptravels` da **`rc=128`** y el índice **422**, igual que
+`gmilano/este-repo-no-existe-199`, mientras `valhalla/valhalla` da `rc=0` con 3.819 refs en la
+misma corrida. ⚖️ **Diez pasadas con la declaración comercial y el árbol de código sin coincidir.**
+**No se recomienda, y se escribe por qué en vez de omitirlo.**
+
+🔑 **Y una distinción nueva que cambia la recomendación, no sólo el registro:**
+`desarrollador011/RegistroNacionaldeTurismo` llevaba dos pasadas archivado aquí y en
+`repos/trending.md` como **«NO EXISTE»**. Medido con el tercer eje (`199-D1`), **existe y está
+VACÍO**: `rc=0`, **0 referencias**, índice `total_count=1`. Para un estudio que evalúa sobre qué
+construir, *«no existe»* y *«existe y está vacío»* son **respuestas opuestas**: la primera cierra
+la vía y la segunda dice que hay un nombre reservado, un propietario localizable y nada de código.
+**Se corrige el registro sin añadir una fila nueva.**

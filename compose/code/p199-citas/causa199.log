@@ -1,0 +1,28 @@
+== comparacion LINEA A LINEA con la linea base sellada (192-D6) ==
+  PREPENDE  SOPORTADA=   0  NO_SOPORTADA=  74  NO_EVALUABLE=  45
+  APENDA    SOPORTADA= 439  NO_SOPORTADA= 112  NO_EVALUABLE= 309
+  APENDA NO_SOPORTADA medido=112  sellado=112  -> COINCIDE
+
+== causas sobre las 112 NO_SOPORTADA de APENDA ==
+  C2_FUERA_VENTANA           76   67.9%
+  C3_AUSENTE                 35   31.2%
+  C0_REPARABLE_EN_VENTANA     1    0.9%
+
+  suma de las 3 mayores : 112 de 112  (100.0%)
+  ¿cajon residual OTROS?: NO (ninguna causa es 'otros'; las 3/4 son ramas del codigo)
+
+== muestra adjudicable a mano, 4 por causa (190-P1) ==
+-- C2_FUERA_VENTANA --
+   agents/top.md:2577           -> intel/market.md:2367         token=['insolvencia del paquete turístico']
+   agents/top.md:6475           -> intel/market.md:6394         token=['schedina alloggiati', 'alloggiati']
+   agents/top.md:9616           -> agents/top.md:4256           token=[':5707', ':5794']
+   agents/top.md:9656           -> agents/top.md:1096           token=['**No es open source utilizable.**']
+-- C3_AUSENTE --
+   agents/top.md:2819           -> intel/trends.md:3140         token=[':3298', ':3455-3456']
+   agents/top.md:11024          -> repos/foundations.md:6636    token=[':6604', ':6685']
+   agents/top.md:11025          -> verticals/solutions.md:3922  token=['compose/code/p159-huella/corrige_huella.py']
+   agents/trending.md:2130      -> repos/foundations.md:11297   token=['No aparecen en NINGUNO de los 8 entregables | 18 | …']
+-- C0_REPARABLE_EN_VENTANA --
+   verticals/solutions.md:8653  -> agents/top.md:12292          token=['git ls-remote', '`git ls-remote` NO RESUELVE']
+
+FIN

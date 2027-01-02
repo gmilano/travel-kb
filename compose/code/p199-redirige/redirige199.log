@@ -1,0 +1,18 @@
+== pgrep -f git antes del barrido (191-D3) ==
+  limpio
+
+== CONTROLES ESCRITOS A MANO, en la MISMA corrida (189-D1 / 196-D1) ==
+compose/code/p199-redirige/redirige199.sh: line 30: column: command not found
+
+  CTL+ existe      : OK
+  CTL- no resuelve : OK
+  CTL~ redirige    : FALLA   (si FALLA, el canal NO distingue REDIRIGE y la cota NO se puntua)
+
+== LOS 18 DE LA POBLACION SELLADA ==
+compose/code/p199-redirige/redirige199.sh: line 44: column: command not found
+
+== RECUENTO ==
+  NO_RESUELVE  7
+  EXISTE       11
+  sondas totales: 21  (presupuesto sellado <= 40)
+FIN

@@ -38533,3 +38533,112 @@ reserva y el pago»; esta es la primera que puede decir **de quién es el cuello
   **termina con código 1 al contar 0**, `89-D1`).
 - **Contador ANCLADO declarado**: 3 por región, las cuatro iguales.
 - **Ninguna cifra nueva asciende de secundaria a primaria**; las dos europeas siguen marcadas.
+
+## Tamaño de mercado — addendum de la pasada 199: la brecha entre usar AI y reservar con AI, ahora con tres cifras regionales
+
+> **Serie de ruido #524.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+> **Convención de evidencia, sin cambios:** lo que sólo aparece en prensa sectorial o en informe
+> de proveedor va marcado **[sin verificar]**. **Ninguna cifra asciende de secundaria a primaria
+> esta pasada.**
+
+La cifra que ordena el año entrante no es de adopción, es de **conversión**: Skift sitúa las
+reservas referidas por AI **por debajo del 1–2 % del volumen en los mayores operadores**, mientras
+la adopción declarada por viajeros va del 33 % (EE.UU.) al 64 % (APAC) **[sin verificar, prensa
+sectorial]**. ⚖️ **La brecha entre «usa AI» y «reserva con AI» es de uno a treinta, y es el único
+número que un engagement necesita oír antes de prometer un agente que cierre la compra.**
+PhocusWire añade el lado de la oferta: la AI agéntica es **la prioridad tecnológica nº 1** del
+sector y **sólo el 9 % se siente plenamente preparado** **[sin verificar]**.
+
+## Opportunities by region — pasada 199 (2027-01-02): dónde está el cuello, por región
+
+**Contador ANCLADO declarado: 3 oportunidades por región, las cuatro iguales.** Cuatro `###` de
+región y **ningún `### Global`**, verificado en código por el guardia `G4` de esta pasada
+(`compose/code/p199-guardia/guardia199.py`), que **falla** si aparece uno.
+
+### North America
+
+1. **El cuello es SER ADMITIDO en la respuesta, no construir el agente.** Hyatt rehizo la búsqueda
+   del sitio para intención conversacional y publicó app de marca en ChatGPT; IHG **negocia con
+   Meta distribución agéntica y no ha concluido nada** **[sin verificar, prensa sectorial]**. La
+   pieza vendible es **la capa de visibilidad y de términos de distribución**, no el planificador.
+2. **Gestión del rechazo como producto.** Skift registra que los viajeros de EE.UU. adoptan AI y
+   **descubren sus fallos al mismo ritmo**, y prevé que en 2027 más compañías traten la
+   desconfianza pública como algo **que gestionar en cómo venden y dotan de personal**. Entrega
+   concreta: *human-in-the-loop* en el pago **documentado como característica**, no como límite.
+3. **Regulación: hueco medido, no silencio.** La consulta regional devolvió **cero normas de AI
+   específicas de viaje en EE.UU. o Canadá**; lo único regulatorio que aparece es la lista de
+   vigilancia de Deloitte (viaje internacional, supervisión tecnológica, clima) **[sin verificar]**.
+   🔴 **Quinta pasada sin regulación de AI específica de travel fuera de la UE.** **Oportunidad:
+   el cumplimiento se diseña contra la norma EUROPEA aunque el cliente sea norteamericano**, porque
+   es la única que existe y la que viajará.
+
+### EMEA
+
+1. **Cruzar fronteras es el producto.** Skift enmarca Europa como el sitio donde la AI de viaje
+   **tiene que demostrar que funciona entre jurisdicciones**, con el **Reino Unido en enfoque más
+   ligero que la UE** **[sin verificar]**. La pieza vendible es **la capa de conformidad
+   multi-jurisdicción**: un mismo itinerario servido bajo dos regímenes.
+2. **Visibilidad del hotel independiente.** La sesión de Skift Data + AI Summit Europe avisa de que
+   los independientes europeos **arriesgan ser invisibles en las respuestas de AI antes de competir
+   por una reserva** **[sin verificar]**. Entrega: *feeds* estructurados y datos de producto
+   legibles por agente — trabajo de datos, no de modelo.
+3. **La fecha que hay que confirmar antes de comprometerla.** Una fuente sectorial sitúa en el
+   **2 de agosto de 2027** el hito de sistemas de alto riesgo del Reglamento de AI, e incluye
+   *digital twins* de destino inteligente **[sin verificar, fuente secundaria]**. 🔴 **Límite del
+   entorno, declarado por novena vez: los dominios oficiales de la UE no son alcanzables desde este
+   entorno de ingesta. No se compromete esta fecha con un cliente sin confirmarla contra el texto
+   oficial.** Barreras declaradas por hoteleros: privacidad **46 %**, coste **42 %**, integración
+   con sistemas heredados **40 %** **[sin verificar]**.
+
+### APAC
+
+1. **Integrarse, no convencer.** La adopción ya está: **64 % de viajeros APAC usan AI** al
+   planificar o durante el viaje y **79 % de los profesionales dicen usarla, 97 % planea hacerlo**
+   **[sin verificar, Expedia/Booking/Skift]**. El cuello es **la integración en superficies
+   existentes** — superapps y plataformas regionales —, no la evangelización.
+2. **`flyai` es el caso de referencia, y ahora está verificado por hash.** Fliggy publicó una
+   *skill* de viaje que deja incrustar reserva en agentes de terceros; esta pasada se prueba que
+   **`yealexchen/flyai` y `alibaba-flyai/flyai` son la misma base de objetos** (`HEAD`
+   `214bfcc6…`). ⚖️ **Es el único ejemplo vivo en esta KB de un operador grande exponiendo reserva
+   a agentes ajenos, y sigue SIN fichero de concesión en 24 grafías × 2 ramas: se estudia como
+   patrón de arquitectura, no se incorpora como dependencia.**
+3. **Uso de validación, no de descubrimiento.** Dentsu mide que la región **lidera la adopción y la
+   usa sobre todo para validar opciones ya conocidas** **[sin verificar]**. Entrega: el agente más
+   vendible aquí **confirma y compara**, no propone.
+
+### LATAM
+
+1. **Cortar limpio en el pago.** La región concentra **las mayores preocupaciones por fraude en
+   pago online** **[sin verificar]** y el recorrido de planificación es **más abierto y menos
+   dominado por plataforma** que en otras regiones **[sin verificar, Skift]**. La pieza vendible
+   sigue siendo **el corte limpio en el pago** — *merchant of record*, reembolso, responsabilidad.
+2. **El sector público como comprador, y es el dato nuevo de LATAM esta pasada.** Perú describe su
+   herramienta como **el primer asistente conversacional oficial de viaje de Sudamérica integrado
+   en una plataforma nacional de turismo**, y Chile ha puesto asistencia AI en una app de viajero
+   **[sin verificar, prensa sectorial]**. ⚖️ **Es un canal de demanda distinto al de las otras tres
+   regiones: licitación pública, no distribución comercial.**
+3. **Tamaño pequeño y crecimiento rápido, dicho con su fuente.** Un informe de mercado sitúa la AI
+   en turismo de América Latina en **~93,7 M USD (2024)** con proyección a **~372,6 M USD (2029)**
+   **[sin verificar, informe de proveedor]**. 🔴 **La consulta regional devolvió CERO normas de AI
+   específicas de viaje en LATAM**; lo más cercano es material global sobre el Reglamento europeo.
+   **Es un hueco medido y se escribe: el silencio parece cobertura.**
+
+## Pasada 199 (2027-01-02) — lectura entre regiones
+
+⚖️ **El mismo agente de viaje se sigue entregando tres veces distinto** — North America/EMEA *ser
+admitido*, APAC *integrarse*, LATAM *cortar en el pago* — y esta pasada añade **una cuarta forma
+que no es regional sino de CANAL: en LATAM el comprador puede ser el Estado.** Ninguna otra región
+devolvió un comprador público en las consultas de esta pasada.
+
+🔴 **Y el hueco regulatorio, por quinta pasada: fuera de la UE no hay norma de AI específica de
+viaje en ninguna de las cuatro regiones.** Las consultas de North America, APAC y LATAM lo
+declararon explícitamente. **Eso no es falta de cobertura de esta KB: es el estado del mundo, y se
+escribe como tal.**
+
+### 🔧 Higiene de esta pasada
+
+- **Cuatro `###` de región, ninguno `### Global`**, comprobado por el guardia `G4` **que corre solo
+  en cada push** (`.github/workflows/guardia.yml`) y no por costumbre.
+- **Contador ANCLADO declarado**: 3 por región, las cuatro iguales.
+- **Ninguna cifra asciende de secundaria a primaria**; las europeas siguen marcadas, y el límite de
+  red de los dominios de la UE se repite en vez de omitirse.

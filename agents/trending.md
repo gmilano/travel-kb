@@ -14,6 +14,41 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 199: 🥇 **El `HEAD` de `yealexchen/flyai` y el de `alibaba-flyai/flyai` es el MISMO, y el `422` que esta KB usaba como prueba de «no existe» no distingue renombrado de borrado**
+
+> **Serie de ruido #520.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+
+**Marcador: 4 ACIERTO — 2 REFUTADA.** `199-P1` ACIERTO en el borde exacto (1 de [1,5]) · `199-P3`
+ACIERTO (22 de 22) · `199-P4` ACIERTO (guardia enganchado a CI, falla contra fixture roto) ·
+`199-P6` ACIERTO en el número (14 de [10,45]) **y NO en la pregunta** · `199-P2` **REFUTADA por una
+partición exhaustiva** · `199-P5` **REFUTADA: los dos canales están gastados, no sólo el regional**.
+
+**La contradicción que arrastraban 292 citas, cerrada con un hash.** `agents/top.md:13482` decía de
+`yealexchen/flyai` *«NO EXISTE; ninguna rama resuelve»* mientras `:4490` decía que
+`alibaba-flyai/flyai` *existe y está renombrado*. Los dos nombres devuelven
+**`HEAD = 214bfcc62740276aeb29a2f6e4df852c89694646`**, medido dos veces (`187-D3`): **no es una
+inferencia de redirección, es la misma base de objetos.** Y la búsqueda global de esta pasada lo
+confirma por un canal independiente: el primer resultado de la consulta 1 es la URL del nombre
+viejo, servida como viva.
+
+🔴 **La causa raíz, que vale más que el caso:** `facebook/prophet` **existe** (`ls-remote rc=0`,
+770 refs) y el índice de búsqueda devuelve **`422`** — el mismo código que dos controles inventados
+que no existen. El mensaje del canal lo dice literalmente: *«because the resources do not exist
+**or you do not have permission to view them**»*. **597 líneas de esta KB usan `422` como veredicto
+de existencia.** ⇒ `Patrón 534`, con la tabla del cruce de dos canales.
+
+🔑 **Y el aviso de método:** de los 18 slugs del censo, **9 salieron `EXISTE` y los 9 son
+CO-OCURRENCIAS** — la línea niega un FICHERO, una RAMA, un TOOL o un HUECO DE MERCADO, no el repo.
+**`intel/trends.md:37300` ya lo tenía escrito como `196-D2` con el mismo tamaño de muestra (18) y
+el mismo resultado (1 genuino).** El `grep` del `Patrón 508` se corrió **después** de medir en vez
+de antes ⇒ `199-D5`. **El control positivo cazó el canal roto; el `grep` habría cazado el
+re-descubrimiento, y hacen falta los dos.**
+
+**Canal mandado: 8 de 8 consultas, año calculado, 23 de 23 repos ya en el índice, 0 filas nuevas
+(décima pasada), 0 hechos nuevos. Las 4 consultas regionales devolvieron CERO repositorios.**
+
+---
+
 ## 2027-01-02 — pasada 198: 🥇 **196 de 306 citas rotas reparadas con una ventana de ±5 (APENDA: 56,5 % → 20,3 %), y la cota se refutó contra la aritmética de la cifra que la generó**
 
 > **Serie de ruido #512.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.

@@ -26749,3 +26749,107 @@ detector si alguien lo reutiliza). **Publicar sólo la primera invita a reutiliz
 compuerta, que es donde no funciona.**
 **Frontera derecha:** si la compuerta es parte inseparable del instrumento y queda escrita en
 él, la precisión de fuera es informativa y no descalifica la cota — que es el caso de `198-P2`.
+
+> **Serie de ruido #526.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+## Patrón 530 — Una cota puede acertar el número y aun así sostenerse sobre la lectura de su FALSADOR
+
+**Qué pasó.** `199-P1` selló *«ACIERTO si entre 1 y 5 de los 18 resultan `REDIRIGE`»*, con
+*«perdible por abajo: `0` ⇒ `flyai` es un caso único y la glosa se corrige en una línea»*. Salió
+**1**. La cota es ACIERTO — **y con 1, `flyai` ES el caso único, que es exactamente lo que decía la
+pierna perdible.** El número cayó dentro y el significado cayó fuera.
+
+**Por qué ocurre.** El borde de un intervalo **comparte el significado con lo que hay al otro
+lado**. `1` y `0` dicen la misma cosa del mundo (*el fenómeno no es sistémico*) y dicen cosas
+opuestas del marcador.
+
+**Regla.** 🔴 **Toda cota escribe, junto a cada pierna, QUÉ SE CREERÁ si cae ahí — y cuando el
+resultado cae en el borde, se publica la lectura del MUNDO antes que la del MARCADOR.**
+
+**Frontera derecha.** No invalida el marcador: `199-P1` se puntúa ACIERTO porque 1 ∈ [1,5] y el
+intervalo no se mueve a posteriori (`192-P1`). Lo que prohíbe es **narrar el hallazgo como si el
+fenómeno existiera** porque la cota salió a favor.
+
+## Patrón 531 — Un código de salida `0` no es existencia: el estado VACÍO no tiene código propio
+
+**Qué pasó.** `git ls-remote https://github.com/desarrollador011/RegistroNacionaldeTurismo`
+devuelve **`rc=0` y CERO líneas**, en dos grafías y dos repeticiones. El repositorio **existe y no
+tiene ni una referencia**. Un clasificador que lea sólo `rc` lo publica como `EXISTE`; esta KB,
+que leyó la salida vacía, lo publicó dos pasadas como **«NO EXISTE»**. **Las dos lecturas son
+falsas y son opuestas.**
+
+**Regla.** 🔴 **Todo canal de existencia se lee en DOS ejes: el código de salida Y el tamaño de la
+salida.** Un `rc=0` con salida vacía es un **tercer estado** y necesita **etiqueta propia**
+(`VACIO`), porque *«no hay nada»* y *«no hay nada sobre lo que construir»* se deciden distinto.
+
+**Frontera derecha.** El eje del tamaño no sustituye al del código: `rc≠0` con salida vacía sigue
+siendo `NO_RESUELVE`. Son **dos** preguntas, no una mejor.
+
+## Patrón 532 — Una partición EXHAUSTIVA garantiza la concentración igual que un cajón residual
+
+**Qué pasó.** `199-P2` selló *«ACIERTO si entre 60 y 95 de las 112 caen en ≤ 3 causas Y ninguna es
+residual»*, explícitamente blindada contra `89-P1` de `retail` (*un cajón residual garantiza la
+concentración*). Las tres causas salieron sin cajón residual — y dieron **112 de 112 = 100 %**,
+por encima de la pierna alta ⇒ **REFUTADA**. **Las tres causas eran una partición exhaustiva del
+espacio** (en la ventana / en el fichero fuera de la ventana / no en el fichero): **cualquier
+partición exhaustiva da 100 %.**
+
+**Por qué el blindaje de la 198 no lo vio.** `Patrón 526` obliga a comprobar que el **complemento
+aritmético** cae dentro del intervalo, y cayó (`112−60=52`, `112−95=17`, los dos en `[0,112]`).
+🔑 **`Patrón 526` audita la ARITMÉTICA de las piernas; esta avería está en la ESTRUCTURA del
+vocabulario, y la aritmética no la ve.**
+
+**Regla.** 🔴 **Antes de sellar una cota de concentración, preguntar si el vocabulario PUEDE dejar
+a un miembro fuera.** Si no puede, la cifra es `N/N` por construcción: **o se mide la
+concentración sobre un vocabulario con fuera declarado, o se mide otra cosa** (p. ej. la
+concentración de la causa MAYOR, que sí puede caer).
+
+**Frontera derecha.** Una partición exhaustiva **no es un defecto del clasificador** — `C2`/`C3`/
+`C0` son las ramas reales de `repara198.py` y las tres pueden salir falsas *para un miembro dado*
+(`Patrón 527` se cumple). El defecto está en **puntuar concentración** sobre ella.
+
+## Patrón 533 — Ensanchar la ventana de un reparador cambia recall por precisión, y hay que publicar las dos
+
+**Qué pasó.** `199-P6` midió la curva completa de la ventana de reparación de citas sobre las 112
+irreparables: **±5 → 1 · ±40 → 14 · sin ventana → 77 de 112 (68,8 %)**. Leído solo, el 68,8 %
+invita a quitar la ventana. Medido del todo: **40 de esas 77 (51,9 %) son AMBIGUAS** (más de una
+línea candidata), y la adjudicación a mano de las 14 de ±40 da **precisión 1 de 14 = 7,1 %**.
+
+**Por qué.** El token más específico de una línea identifica una línea **sólo mientras la ventana
+sea más pequeña que la distancia típica entre repeticiones de ese token**. Fuera de ese régimen el
+reparador no repara: **elige**. Y los tokens que más se repiten son los del vocabulario propio de
+la KB (`ls-remote`) y la **puntuación** que el extractor admite como token (`` `** (` ``).
+
+**Regla.** 🔴 **Todo ensanchamiento de ventana publica la curva CON la columna de ambigüedad y una
+precisión ADJUDICADA A MANO** (`Patrón 523`). **Un recall sin su precisión al lado es una
+invitación a romper lo que ya funcionaba.**
+
+**Frontera derecha.** La conclusión es de **este** extractor de tokens. Un extractor que excluyera
+puntuación y términos del vocabulario interno podría sostener una ventana mayor — y esa es la vía
+que queda abierta, no la de ensanchar la ventana tal cual.
+
+## Patrón 534 — El `422` de un índice de búsqueda y el `rc=0` de un protocolo responden preguntas DISTINTAS, y su diferencia es el hallazgo
+
+**Qué pasó.** `facebook/prophet` existe (`ls-remote rc=0`, 770 refs) y el índice de búsqueda
+devuelve **`422`**, el mismo código que dos controles inventados que no existen. Esta KB tiene
+**597 líneas** que usan `422` como prueba de *«no existe»*.
+
+**La receta, concreta.** No hay un canal que diga *«este nombre redirige a aquél»* desde este
+entorno (`git` 2.43 no avisa, el proxy resuelve la redirección, `curl` a `github.com` es **403
+para todo, incluido lo que existe**). **Pero el CRUCE de dos canales sí clasifica:**
+
+| `ls-remote` | refs | índice `repo:` | veredicto |
+|-------------|------|----------------|-----------|
+| `rc=0` | > 0 | `1` | **EXISTE** bajo su propio nombre |
+| `rc=0` | > 0 | **`422`** | **RENOMBRADO** — vivo, el nombre no es el canónico |
+| `rc=0` | **0** | `1` | **VACÍO** (`Patrón 531`) |
+| `rc≠0` | 0 | `422` | **NO RESUELVE** |
+
+**Controles obligatorios, en la MISMA corrida** (`189-D1`): un positivo que exista
+(`valhalla/valhalla`), un **positivo de redirección conocido** (`facebook/prophet` → `meta/prophet`)
+y un negativo escrito a mano. 🔴 **Sin el positivo de redirección el cruce no se puede validar, y
+la v1 de `199-P1` se paró justo ahí: el control falló y la cota quedó sin puntuar hasta arreglar el
+canal.**
+
+**Frontera derecha.** El cruce dice **que** el nombre no es canónico; **no dice cuál es el
+canónico**. Para eso hace falta comparar el `HEAD` con el del candidato — que es como se cerró
+`flyai` (`214bfcc6…` idéntico en los dos nombres) y requiere **tener** un candidato.

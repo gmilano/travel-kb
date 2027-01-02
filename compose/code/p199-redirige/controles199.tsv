@@ -1,0 +1,4 @@
+slug	veredicto	rc	destino	nota
+valhalla/valhalla	EXISTE	0	-	ref: refs/heads/master HEAD
+gmilano/este-repo-no-existe-199	NO_RESUELVE	128	-	fatal: could not read Username for 'https://github.com': ter
+facebook/prophet	EXISTE	0	-	ref: refs/heads/main HEAD

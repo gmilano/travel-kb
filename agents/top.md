@@ -13674,3 +13674,100 @@ glosa falsa como la evidencia que le permitió puntuar ACIERTO. ⇒ nominación 
 casi siempre, una sonda que mide otra cosa que las citas.* Aquí medía la **redirección**, no la
 **existencia del nombre**. **El control negativo demostró que la sonda era buena y el `grep`
 demostró que el hallazgo no era nuevo: hacen falta los dos, y ninguno sustituye al otro.**
+
+## 2027-01-02 — pasada 199: 🥇 **`yealexchen/flyai` y `alibaba-flyai/flyai` devuelven el MISMO hash de `HEAD`, y el `422` que 597 líneas de esta KB usan como prueba de «no existe» NO DISTINGUE un repositorio renombrado de uno borrado**
+
+> **Serie de ruido #519.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+> El campo `travel` de `rotation.json` dice **23** — **495 ids por debajo**. Decimocuarta pasada que
+> la trampa se evita por contar **por etiqueta** y no por el campo (`144-D6`).
+
+**Marcador: 4 ACIERTO — 2 REFUTADA.** Las dos refutadas son las que compran, y una de ellas
+refuta una cota que **no podía salir de otra manera**.
+
+### La contradicción de la nominación 1, cerrada con un hash y no con una glosa
+
+`agents/top.md:4490` decía que `alibaba-flyai/flyai` *existe, está renombrado y no tiene
+concesión*; `agents/top.md:13482` decía de `yealexchen/flyai` *«NO EXISTE. `search/repositories`
+→ `422`; **ninguna rama resuelve**»*. **Las dos frases convivían en el mismo fichero y la pasada
+198 usó la falsa como evidencia.** Medido ahora, con `--symref`, dos veces (`187-D3`):
+
+| slug | `ls-remote` rc | refs | `HEAD` | `search repo:` |
+|------|----------------|------|--------|----------------|
+| [`yealexchen/flyai`](https://github.com/yealexchen/flyai) | **0** | 4 | `214bfcc62740276aeb29a2f6e4df852c89694646` | **HTTP 422** |
+| [`alibaba-flyai/flyai`](https://github.com/alibaba-flyai/flyai) | **0** | 4 | `214bfcc62740276aeb29a2f6e4df852c89694646` | `1` |
+
+🔑 **El mismo hash de `HEAD` en los dos nombres. No es una inferencia de redirección: es la misma
+base de objetos.** La glosa *«ninguna rama resuelve»* queda **desmentida por medida**, y la
+búsqueda global de esta pasada la desmiente por un segundo canal independiente: el primer
+resultado de la consulta 1 es **la URL `github.com/yealexchen/flyai`**, servida como viva.
+
+### 🔴 Y el hallazgo que vale más que el caso: `422` no es un veredicto de existencia
+
+**Control positivo escrito a mano, en la misma corrida** (`189-D1`, `196-D1`): repositorios cuya
+existencia prueba `ls-remote rc=0` **en esa misma corrida**, consultados por `repo:` en el índice.
+
+| slug | existencia probada | `search repo:` | ¿discrimina? |
+|------|--------------------|----------------|--------------|
+| `valhalla/valhalla` | EXISTE (3.819 refs) | `1` | — |
+| `odoo/odoo` | EXISTE (312.394 refs) | `1` | — |
+| `apache/ofbiz` | EXISTE (239 refs) | `1` | — |
+| `graphhopper/graphhopper` | EXISTE | `1` | — |
+| **`facebook/prophet`** | **EXISTE (770 refs)** | 🔴 **HTTP 422** | 🔴 **NO** |
+| `gmilano/este-repo-no-existe-199` *(control negativo)* | NO EXISTE | HTTP 422 | — |
+| `zzz-noexiste/control-inventado-199` *(control negativo)* | NO EXISTE | HTTP 422 | — |
+
+**`facebook/prophet` existe, tiene 770 referencias, y el índice devuelve `422` — el mismo código
+que devuelven los dos controles inventados que no existen.** El mensaje del propio canal lo dice:
+*«cannot be searched either because the resources do not exist **or you do not have permission to
+view them**»*. ⚖️ **`422` es PROCEDENCIA, no VEREDICTO** (`Patrón 528`, comprado por la 198 y
+cobrado aquí) — y es exactamente la causa raíz de la contradicción `flyai`: el nombre viejo de un
+repositorio renombrado sale del índice, y esta KB escribió esa salida como «no existe».
+
+### El censo de negaciones, clasificado: 18 slugs, 83 loci
+
+**Población congelada antes de sellar** (`compose/code/p199-redirige/poblacion199.py`): de 103
+slugs a los que esta KB niega el NOMBRE (redacciones `no existe` / `ninguna rama resuelve` /
+`NO RESUELVE`, guarda anti-`89-D7`, **`422` excluido a propósito por lo de arriba**), **5 son
+controles inventados por pasadas anteriores** y quedan **18 con ≥ 2 loci**.
+
+| veredicto | n | qué significa |
+|-----------|---|----------------|
+| `EXISTE` (rc=0, refs>0, índice `1`) | **9** | vivo bajo su propio nombre |
+| `REDIRIGE` (rc=0, refs>0, índice `422`) | **1** | vivo, pero el nombre no es el canónico — **sólo `yealexchen/flyai`** |
+| **`VACIO`** (rc=0, **refs=0**) | **1** | `desarrollador011/RegistroNacionaldeTurismo` |
+| `NO_RESUELVE` (rc≠0) | **7** | el nombre no resuelve |
+
+`199-P1` sella *«ACIERTO si entre 1 y 5 resultan `REDIRIGE`»* y sale **1: ACIERTO en el borde
+exacto de la pierna baja.** 🔑 **Y la lectura honesta es la de la pierna que NO se cumplió:** el
+sobre escribió *«perdible por abajo: `0` ⇒ `flyai` es un caso único»*, y con **1** `flyai` **es**
+el caso único. **La cota acertó el número y la interpretación que sostiene el dato es la de su
+falsador.** ⇒ `Patrón 530`.
+
+🔴 **Las 9 `EXISTE` no son errores de esta KB: son CO-OCURRENCIAS, y la KB ya lo sabía.**
+Adjudicadas a mano una por una (`190-P1`), la línea que las cita **niega otra cosa**: un FICHERO
+(*«no existe fichero de licencia en la raíz»* — `AniMadurkar/...`, `mainmatter/reStations`,
+`alibaba-flyai/flyai`), una RAMA (*«no existe `main`»* — `Gaku1205/hakata-lost-found-auction`),
+un TOOL (*«No existe tool de compra»* — `HelloSafe/travel-insurance-mcp`), un HUECO DE MERCADO
+(*«no existe ERP/CRM de travel open source maduro»* — `odoo/odoo`), o es **un control positivo que
+afirma que el repo SÍ existe** (`apache/ofbiz-framework`). 🔑 **`intel/trends.md:37300` ya lo tenía
+escrito como `196-D2`: *«18 pares marcados, 1 correcto: precisión 5,6 %»*. Mi propia regla de
+población reprodujo la avería que la 196 documentó — 18 miembros otra vez, 1 genuino otra vez —
+y el `grep` del `Patrón 508` se hizo DESPUÉS de medir en vez de antes.** ⇒ `199-D5`.
+
+### 🔴 `199-D1` — `rc=0` NO es existencia: un repositorio VACÍO devuelve `rc=0` y CERO líneas
+
+`desarrollador011/RegistroNacionaldeTurismo` devuelve **`rc=0` con salida vacía** en las dos
+grafías y en las dos repeticiones, y el índice lo sirve con `total_count=1`. **El repositorio
+existe y no tiene ni una referencia.** La v2 del clasificador lo habría publicado como `EXISTE`
+porque leía sólo el código de salida. **`VACIO` es un estado real que el vocabulario de esta KB no
+tenía**, así que llevaba dos pasadas archivado como *«NO EXISTE»* (`agents/trending.md:6395`,
+`repos/trending.md:6172`) — y *«no existe»* y *«existe y está vacío»* son respuestas **opuestas**
+para un estudio que evalúa si hay algo sobre lo que construir. ⇒ `Patrón 531`.
+
+### Lo que NO se añade, y el denominador al lado
+
+**El canal mandado, DÉCIMA pasada: 8 de 8 consultas corridas, año CALCULADO (`2027`, `date -u +%Y`).
+23 repositorios devueltos por las consultas globales, 23 de 23 ya en el índice, 0 filas nuevas.**
+**Ni una fila de agente se añade esta pasada**, y es la décima seguida. 🔴 **Padding con licencia
+verificada sigue siendo padding.** Lo que sí se corrige son **glosas falsas sobre filas que ya
+existen**, que es donde estaba el daño.

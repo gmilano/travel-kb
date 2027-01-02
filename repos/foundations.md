@@ -14197,3 +14197,89 @@ predicado no puede salir falso no clasifica nada** ⇒ `Patrón 527`.
 🔴 **Frontera derecha declarada:** `Kamra-PMS_kamra-pms__develop` **sigue con sufijo de rama
 después del arreglo**, porque la prueba de hermana no encuentra canónica. **El método no
 canoniza cuando NINGUNA de las dos grafías es la canónica**, y el caso Kamra lo instancia.
+
+## 2027-01-02 — pasada 199: 🔴 **El arreglo latente de las 17 sondas, aplicado y probado inocuo; y las 112 citas irreparables NO están lejos, están ausentes**
+
+> **Serie de ruido #521.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+
+### `199-P3` — ACIERTO sin holgura: `| head -1` aplicado a las 17, los 22 pares intactos
+
+La nominación 3 de la 198 pedía aplicar el arreglo **aunque el defecto fuera latente**
+(`198-P4` salió 0). Hecho en `compose/code/p199-renombrados/head199.sh`, con control positivo
+(`valhalla/valhalla` → 1 línea, hash no vacío) y negativo (`gmilano/este-repo-no-existe-199` →
+0 líneas, hash vacío) **en la misma corrida** (`189-D1`):
+
+**22 de 22 pares devuelven `RENOMBRADO`, comparados LÍNEA A LÍNEA contra
+`compose/code/p198-renombrados/head198.tsv`** (`192-D6`). **0 difieren. 46 sondas, presupuesto
+sellado ≤ 50.** Los 22 pares devuelven **1 línea cada uno**, así que el recorte no cambia nada
+**hoy** — que es justo lo que la cota quería establecer: **el arreglo es inocuo y el mapa de
+renombres publicado no hay que re-auditarlo.** ⚖️ **Una cota que descarta trabajo vale tanto como
+una que lo encuentra**, segunda pasada seguida que este KB lo cobra.
+
+### `199-P2` — REFUTADA, y la refutación es estructural: la partición era EXHAUSTIVA
+
+El clasificador es **el de la línea base, replicado literal** de `soporte198.py:45-62` (`192-D6`,
+`193-D5`) y **reproduce la cifra sellada exacta**: `APENDA` = **439 SOPORTADA / 112 NO_SOPORTADA /
+309 NO_EVALUABLE**, y `PREPENDE` = **0 / 74 / 45**. 🔴 **De paso corrige la nominación que lo pedía:
+la nominación 2 de la 198 dice `110` y el instrumento dice `112`** — la cota se jugó sobre 112.
+
+🔴 **`199-D2`, cazado por el propio control:** la v1 de `causa199.py` agrupaba por fichero
+**CITANTE** y midió **154**; el grupo lo fija el fichero **DESTINO**. La cifra no cuadró con la
+línea base y por eso el `assert` paró la corrida **antes** de clasificar nada.
+
+Causas, derivadas del **control de flujo** de `repara198.py` y no de los cuerpos:
+
+| causa | n | % | qué es |
+|-------|---|---|--------|
+| `C2_FUERA_VENTANA` | **76** | 67,9 % | el token **sí** está en el fichero citado, fuera de ±5 |
+| `C3_AUSENTE` | **35** | 31,2 % | el token **no** está en ninguna línea del fichero citado |
+| `C0_REPARABLE_EN_VENTANA` | **1** | 0,9 % | reparable a ±5 y la 198 no lo reparó |
+
+**Suma de las 3: 112 de 112 = 100 %**, contra una pierna alta sellada en **95** ⇒ **REFUTADA**.
+🔑 **Y la refutación no es un dato sobre las citas, es un dato sobre la cota: las tres causas son
+una PARTICIÓN EXHAUSTIVA** — el token está en la ventana, o en el fichero fuera de la ventana, o
+no está. **Cualquier partición exhaustiva da 100 %, así que la pierna alta tenía que dispararse
+pasara lo que pasara.** Es el gemelo exacto de `89-P1` de `retail` (*un cajón residual garantiza
+la concentración*) por el otro extremo: **una partición sin residuo la garantiza igual.** ⇒
+`Patrón 532`. **El sobre comprobó el complemento aritmético (`Patrón 526`) y cerró — y aun así la
+cota era indecidible, porque `Patrón 526` mira la aritmética y no la ESTRUCTURA del vocabulario.**
+
+### `199-P6` — ACIERTO en el número y **NO** en la pregunta: ensanchar la ventana no repara, adivina
+
+| ventana | halladas de 112 | % | **ambiguas (>1 candidata)** |
+|---------|-----------------|---|------------------------------|
+| ±5 | 1 | 0,9 % | 0 |
+| ±10 | 4 | 3,6 % | 1 |
+| ±20 | 6 | 5,4 % | 3 |
+| **±40** | **14** | **12,5 %** | **5** |
+| ±80 | 17 | 15,2 % | 9 |
+| ±160 | 22 | 19,6 % | 13 |
+| *todo el fichero* | **77** | **68,8 %** | 🔴 **40 (51,9 %)** |
+
+**14 ∈ [10,45] ⇒ ACIERTO.** Y la precisión, **adjudicada a mano una por una antes de publicar el
+número** (`Patrón 523`, tabla completa en `compose/code/p199-citas/precision199.md`): **1 CORRECTO,
+4 PLAUSIBLES, 9 FALSOS — precisión puntual 1 de 14 = 7,1 %.** Los falsos lo son por dos motivos que
+se repiten: **el token es genérico** (`ls-remote` aparece en cientos de líneas de esta KB) o **el
+token no es un token** — `` `** (` `` es **puntuación**, y casa con 8 líneas candidatas.
+
+🔑 **Respuesta a la pregunta que generó la cota: NO.** Las 112 no están fuera por estar lejos. A
+±40 se ganan 13 candidatas de las que 9 son falsas, y sin ventana el 68,8 % aparente esconde que
+**la mitad son ambiguas**. **La ventana de ±5 de la 198 no era tímida: era el único régimen donde
+el token más específico de la línea todavía identifica UNA línea.** ⇒ `Patrón 533`.
+
+🔴 **El único reparable de verdad:** `verticals/solutions.md:8653` → `agents/top.md:12292`,
+desfase **+3**, una sola candidata, token `git ls-remote`, y la línea 12295 **es** literalmente la
+afirmación citada sobre `phptravels`. **La 198 lo dejó en la mesa; queda nombrado para la 200 con
+fichero y línea, no como narrativa.**
+
+### Licencias releídas del fichero esta pasada (no del badge)
+
+| repo | rama · fichero | bytes | familia leída | para Globant |
+|------|----------------|-------|----------------|--------------|
+| [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) | `trunk` · `LICENSE` | 11.906 | **Apache License 2.0** | ✅ base permisiva, **no es travel** |
+| [frappe/erpnext](https://github.com/frappe/erpnext) | `develop` · **`license.txt`** (minúscula) | 35.149 | 🔴 **GNU GPL** | ❌ copyleft fuerte — **no es base de Globant** |
+| [odoo/odoo](https://github.com/odoo/odoo) | `master` · `LICENSE` | 43.529 | **GNU LGPL** | ✅ módulos propietarios permitidos |
+
+⚠️ **`frappe/erpnext` confirma por tercera vía la lección de las grafías:** la concesión está en
+`license.txt` **en minúscula** y en la rama **`develop`**, no en `main`. Un sondeo de 4 grafías
+sobre `main` lo habría publicado como «sin licencia».

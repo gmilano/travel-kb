@@ -1,0 +1,39 @@
+199-D4: la v1 de `en_kb` aceptaba `owner in blob AND repo in blob` -- con `repo='travel'`
+eso casa en CUALQUIER fichero de esta KB.  Es la MISMA averia de co-ocurrencia de 196-D2,
+cometida por mi propio instrumento de canal.  Se re-mide con la cadena `owner/repo` ENTERA.
+
+slug                                           laxo   estricto 
+yealexchen/flyai                               True   True     
+nirbar1985/ai-travel-agent                     True   True     
+bytewiz3/TravelGPT                             True   True     
+Azure-Samples/azure-ai-travel-agents           True   True     
+tonykipkemboi/trip_planner_agent               True   True     
+sugeerth/agentic_data                          True   True     
+pakagronglb/ai-travel-agent                    True   True     
+ezahpizza/travel-agent-backend                 True   True     
+jongalloway/travel-booking-agents              True   True     
+Shubhamsaboo/awesome-llm-apps                  True   True     
+anyopensource/awesome-llm-apps                 True   True     
+michaelpersonal/trip-optimizer                 True   True     
+RajveerSingh-24/ai_travel_agent                True   True     
+zero-to-mastery/travel-guide                   True   True     
+JourniOne-ai/JourniOne-Planning-Skills         True   True     
+philipposk/Travel                              True   True     
+busrarafa/ai-travel-planner                    True   True     
+birajcoder/travel-guide-ai                     True   True     
+pydevcasts/travelai                            True   True     
+angelfire/traveling                            True   True     
+apache/ofbiz                                   True   True     
+frappe/erpnext                                 True   True     
+phptravels/phptravels                          True   True     
+
+  en el indice segun el test LAXO     : 23 de 23
+  en el indice segun el test ESTRICTO : 23 de 23
+  NUEVOS segun el ESTRICTO            : 0
+
+  Patron 529 -- LAS DOS precisiones: el test laxo declara 23/23 ya-en-indice;
+  el estricto 23/23.  La diferencia, 0, son FALSOS POSITIVOS del laxo.
+
+== los NUEVOS de verdad (cadena entera ausente de los 8 ficheros) ==
+
+FIN

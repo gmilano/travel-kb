@@ -1,0 +1,9 @@
+slug	ls_remote_rc	existencia_probada	search_repo_status	discrimina
+valhalla/valhalla	0	EXISTE	1	-
+facebook/prophet	0	EXISTE	HTTP 422	-
+odoo/odoo	0	EXISTE	1	-
+apache/ofbiz	0	EXISTE	1	-
+graphhopper/graphhopper	0	EXISTE	1	-
+gmilano/este-repo-no-existe-199	128	NO_EXISTE	HTTP 422	-
+zzz-noexiste/control-inventado-199	128	NO_EXISTE	HTTP 422	-
+FIN

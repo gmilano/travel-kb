@@ -1,0 +1,12 @@
+== DENOMINADOR PRIMERO (Patron 482) ==
+  consultas mandadas corridas      : 8 de 8  (4 globales + 4 regionales), año CALCULADO = 2027
+  repositorios devueltos GLOBAL    : 23
+  repositorios devueltos REGIONAL  : 0
+
+== YA EN EL INDICE vs NUEVOS ==
+  GLOBAL   : 23 de 23 ya en el indice  ->  0 NUEVOS
+  REGIONAL : 0 de 0 ya en el indice  ->  0 NUEVOS
+
+COTA 199-P5: |nuevos_global - nuevos_regional| = |0 - 0| = 0   (sellado: >= 2)
+
+FIN

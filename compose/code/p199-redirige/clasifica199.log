@@ -1,0 +1,33 @@
+== CONTROLES A MANO, MISMA CORRIDA (189-D1) ==
+  slug                               ls_rc  search    veredicto
+  valhalla/valhalla                  0      1         EXISTE
+  facebook/prophet                   0      HTTP 422  REDIRIGE
+  gmilano/este-repo-no-existe-199    128    HTTP 422  NO_RESUELVE
+  CTL+ EXISTE=1  CTL~ REDIRIGE=1  CTL- NO_RESUELVE=1
+
+== LOS 18 DE LA POBLACION SELLADA ==
+  slug                                                         ls_rc  search    veredicto
+  pydevcasts/travelai                                          128    HTTP 422  NO_RESUELVE
+  phptravels/phptravels                                        128    HTTP 422  NO_RESUELVE
+  yealexchen/flyai                                             0      HTTP 422  REDIRIGE
+  nirholas/x402-campsites                                      128    HTTP 422  NO_RESUELVE
+  gribadan/renttools                                           128    HTTP 422  NO_RESUELVE
+  apache/ofbiz-framework                                       0      1         EXISTE
+  odoo/odoo                                                    0      1         EXISTE
+  recreation-gov/allocation-engine                             128    HTTP 422  NO_RESUELVE
+  hellosafe/travel-insurance-mcp                               0      1         EXISTE
+  animadurkar/machine-learning-for-global-wildlife-trafficking 0      1         EXISTE
+  gaku1205/hakata-lost-found-auction                           0      1         EXISTE
+  alibaba-flyai/flyai                                          0      1         EXISTE
+  mapnificent/mapnificent                                      0      1         EXISTE
+  mainmatter/restations                                        0      1         EXISTE
+  desarrollador011/registronacionaldeturismo                   0      1         EXISTE
+  vims-coder/sootcase                                          128    HTTP 422  NO_RESUELVE
+  imorte/passport-index-dataset                                128    HTTP 422  NO_RESUELVE
+  apache/ofbiz                                                 0      1         EXISTE
+
+== RECUENTO SOBRE LOS 18 ==
+  NO_RESUELVE    7
+  REDIRIGE       1
+  EXISTE         10
+FIN

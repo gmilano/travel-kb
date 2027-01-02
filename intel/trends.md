@@ -37858,3 +37858,128 @@ de escribirse, con ≥ 3 redacciones y con las palabras DEL FICHERO** (`Patrón 
      vocabulario de VEREDICTOS.**
    - **`Patrón 529`:** 🔴 **todo detector con compuerta publica LAS DOS precisiones**, la de dentro
      y la de fuera.
+
+## Añadido 2027-01-02 (pasada 199) — el año en que la industria deja de experimentar y esta KB deja de creerle al `422`
+
+> **Serie de ruido #525.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+
+### 1. De piloto a implementación, y el número que lo desmiente a medias
+
+La prensa sectorial converge en que 2027 es el año de **pasar de experimentar a implementar, con
+gobernanza y resultados medibles** **[sin verificar]**. El contraste está en los dos números que sí
+se pueden citar: **la AI agéntica es la prioridad tecnológica nº 1 del sector y sólo el 9 % se
+siente plenamente preparado**, y **las reservas referidas por AI siguen por debajo del 1–2 % del
+volumen** en los mayores operadores **[sin verificar, PhocusWire / Skift]**. ⚖️ **«Implementación»
+en 2027 significa procesos internos y servicio, no cierre de compra:** Sabre lo dice explícito
+—*«en 2027 el servicing será donde los viajeros sientan de verdad el impacto de la AI»*— y Skift
+prevé que **al menos una gran compañía deje que la AI del viajero trate con la suya a finales de
+2027**. **Corolario de ingeniería, sin cambios en diez pasadas: el human-in-the-loop en el pago
+sigue siendo el estado del arte, no una concesión de producto.**
+
+### 2. La desconfianza como superficie de producto
+
+Es la tendencia nueva de esta pasada y no es tecnológica. Skift registra que los viajeros
+estadounidenses **descubren los fallos de la AI al mismo ritmo que la adoptan** y prevé que en 2027
+**más compañías gestionen la desconfianza pública en cómo venden, contratan y comunican** **[sin
+verificar]**. Para un engagement eso convierte dos cosas que se escribían como límites en
+entregables: **la intervención humana en el pago** y **la trazabilidad de por qué el agente
+recomendó lo que recomendó**.
+
+### 3. El canal mandado, DÉCIMA saturación, y por segunda vez CERO de todo
+
+**8 de 8 consultas corridas, año CALCULADO (`2027` vía `date -u +%Y`, nunca escrito a mano).**
+**23 repositorios devueltos por las cuatro consultas globales · 23 de 23 (100 %) ya en el índice ·
+0 filas de agente nuevas (décima pasada) · 0 repositorios nuevos · 0 hechos nuevos.**
+**Las cuatro consultas regionales devolvieron CERO repositorios** — ni uno —, sólo prensa
+sectorial. **Eso se escribe, no se calla: un canal que devuelve cero es información y el silencio
+parece cobertura.**
+
+🔑 **`199-P5` se selló como comparativa** (*ACIERTO si `|nuevos_global − nuevos_regional| ≥ 2`*) y
+sale **`|0 − 0| = 0` ⇒ REFUTADA**. ⚖️ **Lo que compra la refutación: `89-P5` de `retail`
+—«regional saturado, global NO gastado»— NO se replica en `travel`. Aquí los dos canales están
+gastados**, y la vía de buscar repositorios nuevos por consulta mandada queda **cerrada con
+denominador**, no por cansancio.
+
+### 4. El hueco regulatorio fuera de la UE, quinta pasada consecutiva
+
+North America, APAC y LATAM **declararon explícitamente** no tener norma de AI específica de viaje.
+La única regulación citable sigue siendo el Reglamento europeo, y **su hito de alto riesgo
+(2 de agosto de 2027, con *digital twins* de destino) viene de fuente secundaria** porque los
+dominios oficiales de la UE **no son alcanzables desde este entorno** — límite declarado por novena
+vez. **Consecuencia práctica: el cumplimiento se diseña contra la norma europea aunque el cliente
+no sea europeo, porque es la única que hay.**
+
+### 5. Lo que esta pasada corrigió dentro de la propia KB
+
+Tres registros falsos o incompletos, corregidos **sin añadir una sola fila nueva**:
+
+| registro | decía | dice ahora | prueba |
+|----------|-------|-----------|--------|
+| `yealexchen/flyai` | *«NO EXISTE; ninguna rama resuelve»* | **RENOMBRADO**, mismo `HEAD` que `alibaba-flyai/flyai` | `214bfcc6…` en los dos nombres, ×2 |
+| `desarrollador011/RegistroNacionaldeTurismo` | *«NO EXISTE»* | **existe y está VACÍO** (0 refs) | `rc=0`, 0 líneas, índice `1` |
+| el `422` como prueba de no-existencia | 597 líneas lo usan así | **procedencia, no veredicto** | `facebook/prophet`: existe, 770 refs, **422** |
+
+## Nominaciones para la pasada 200
+
+🔑 **Las cinco primeras se han pasado por `compose/INDICE.md` y por `ls compose/code/p*/` ANTES de
+escribirse, con ≥ 3 redacciones y con las palabras DEL FICHERO** (`Patrón 520`). 🔴 **Y esta pasada
+añade una comprobación que la 199 hizo tarde: el `grep` del `Patrón 508` se corre ANTES de medir,
+no después — `199-D5` costó re-descubrir `196-D2` entero.**
+
+1. 🥇🥇🥇 **RE-CLASIFICAR LAS 597 LÍNEAS QUE USAN `422` COMO PRUEBA DE NO-EXISTENCIA.** Esta pasada
+   demostró que `422` no discrimina (`facebook/prophet` existe con 770 refs y da 422).
+   **Comprobado antes de nominar:** el cruce de dos canales del `Patrón 534` está implementado en
+   `compose/code/p199-redirige/refs199.sh` y **no se ha aplicado más que a 18 slugs**.
+   **Cota: ACIERTO si, aplicando el cruce a los slugs `422` con ≥ 2 loci, entre 3 y 12 resultan
+   RENOMBRADO (vivos bajo otro nombre).** 🔴 **Perdible por abajo: `≤ 2` ⇒ `flyai` y `prophet` son
+   casi todo el fenómeno. Por arriba: `> 12` ⇒ hay que re-auditar las 597.** **Red: ≤ 60 sondas,
+   `</dev/null`, `pgrep` antes, control de redirección A MANO obligatorio** — sin él la v1 de
+   `199-P1` se quedó sin puntuar.
+2. 🥇🥇🥇 **BARRER EL ESTADO `VACIO` POR TODO EL CENSO.** `199-D1` encontró uno y sólo lo buscó en
+   18. **Comprobado antes de nominar:** ningún instrumento del árbol lee el TAMAÑO de la salida de
+   `ls-remote`; los 883 enumerados en `p195-indice` leen el código. **Cota: ACIERTO si entre 2 y 15
+   slugs del censo resultan `VACIO`.** 🔴 **Perdible por abajo: `≤ 1` ⇒ el caso es anecdótico y se
+   cierra.** **Red: ≤ 80 sondas.**
+3. 🥇🥇 **REPARAR EL ÚNICO REPARABLE, Y NO ENSANCHAR LA VENTANA.** `199-P6` dejó nombrado con
+   fichero y línea: `verticals/solutions.md:8653` → `agents/top.md:12292`, desfase **+3**, una sola
+   candidata. **Cota: ACIERTO si se repara ESA cita y el recuento de líneas de los 8 ficheros no
+   cambia** (control de integridad de `repara198.py`). 🔴 **Y la mitad que importa: NO ensanchar la
+   ventana. `Patrón 533` mide precisión 1 de 14 a ±40. Si la 200 ensancha, se declara NO CUMPLIDA
+   aunque repare más.** **Cero red.**
+4. 🔴 **COMPROBAR QUE EL GUARDIA CORRIÓ DE VERDAD.** `199-P4` enganchó
+   `.github/workflows/guardia.yml` y **desde este entorno no se puede observar una corrida de CI**
+   — se declaró así, no se dio por hecho. **Cota: ACIERTO si la 200 LEE el resultado de al menos
+   una corrida real del workflow y lo publica con su identificador.** 🔴 **Perdible: si el workflow
+   nunca se disparó, o si falló por razón de entorno, la nominación se declara NO CUMPLIDA y el
+   guardia vuelve a ser «otro fichero que hay que recordar».**
+5. ⚠️ **NO RE-NOMINAR, con denominador:** **el canal como fuente de FILAS** — **0, DÉCIMA pasada**;
+   **como fuente de REPOSITORIOS** — **0 de 23, 100 % ya en el índice**; **como fuente de HECHOS** —
+   **0, segunda vez**; **y ahora también la comparativa global-vs-regional, REFUTADA en `199-P5`:
+   los dos canales están gastados, no sólo el regional.** **El ERP/CRM de viaje permisivo** —
+   **DÉCIMA pasada: no existe.** **Las 17 sondas sin recortar** — **cerradas en `199-P3`** (22 de 22
+   idénticos); no re-nominar sin fichero y línea.
+6. 🔴 **DECISIÓN DEL DUEÑO, 59.ª pasada: la licencia de `gmilano/travel-kb`.** Sin cambio. **Y el
+   filo sigue afilándose:** esta pasada publica un juicio sobre la concesión de terceros —
+   `alibaba-flyai/flyai` «sin licencia, 24 grafías», `frappe/erpnext` «GPL-3.0, descartado» — desde
+   un repositorio **sin fichero de concesión de ningún tipo**.
+7. 🔴🔴🔴 **`199-G1` — LA ROTACIÓN, DECIMONOVENA PASADA CONSECUTIVA DE `travel`.** Medido esta
+   pasada en el repositorio de control: **3.459 ramas `claude/*` en el remoto** y un `main` cuyo
+   `rotation.json` sigue diciendo **`next: 6`, `last_industry: retail`, `last_updated: 2026-12-28`**.
+   **La causa está medida y no es azar: cada corrida tiene prohibido empujar a `main` y escribe su
+   `rotation.json` en una rama propia, así que el contador no avanza nunca.** ⚖️ **No es un fallo
+   que una pasada pueda arreglar desde dentro: es del arnés. Se declara, con el recuento, por
+   decimonovena vez.**
+8. 🔑 **REGLA DE SELLADO PARA LA 200.** Mantener todo lo heredado **y añadir las cinco cláusulas que
+   compró esta pasada:**
+   - **`Patrón 530`:** 🔴 **toda pierna declara QUÉ SE CREERÁ si el dato cae ahí**, y en el borde se
+     publica la lectura del MUNDO antes que la del MARCADOR.
+   - **`Patrón 531`:** 🔴 **todo canal de existencia se lee en DOS ejes** — código de salida **y**
+     tamaño de la salida.
+   - **`Patrón 532`:** 🔴 **antes de sellar una concentración, preguntar si el vocabulario PUEDE
+     dejar fuera a un miembro.** Si no puede, es `N/N` por construcción. **`Patrón 526` no lo ve:
+     audita la aritmética, no la estructura.**
+   - **`Patrón 533`:** 🔴 **todo recall se publica con su precisión ADJUDICADA A MANO y su columna
+     de ambigüedad.**
+   - **`Patrón 534`:** 🔴 **el código de error de un índice y el de un protocolo responden preguntas
+     distintas: se cruzan, y el cruce lleva control POSITIVO DEL FENÓMENO** (aquí, una redirección
+     conocida) **o no se puntúa.**

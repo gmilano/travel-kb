@@ -1,0 +1,17 @@
+# 199-P4: el enganche.  Esto es lo que hace que el guardia corra SIN QUE NADIE SE ACUERDE:
+# GitHub lo ejecuta en cada push y en cada pull request contra `main`.  La 190, la 197 y la
+# 198 dejaron instrumentos en el arbol que nadie invoca; este no depende de que nadie lo invoque.
+name: guardia
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  guardia199:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: guardia 199 (frontmatter, cabecera-como-dato, README al dia, regiones)
+        run: python3 compose/code/p199-guardia/guardia199.py

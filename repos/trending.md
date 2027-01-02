@@ -13,6 +13,32 @@ updated: 2027-01-02
 
 
 
+## 2027-01-02 — pasada 199: 🔴 **`rc=0` no es existencia — un repositorio VACÍO devuelve `rc=0` y cero líneas, y esta KB lo archivó dos pasadas como «NO EXISTE»**
+
+> **Serie de ruido #522.** Publicada desde `max(máximo local LEÍDO por etiqueta 518) + 1`.
+
+`desarrollador011/RegistroNacionaldeTurismo` estaba registrado en `repos/trending.md:6172` y en
+`agents/trending.md:6395` como **«NO EXISTE»**, con la glosa *«el índice lo sirve con
+`push=2024-10-23` y `git ls-remote` dice que no está»*. Medido esta pasada en **las dos grafías y
+con dos repeticiones** (`187-D3`): **`rc=0`, CERO referencias**, e índice `total_count=1`
+devolviendo el nombre canónico. **El repositorio existe y está vacío.**
+
+🔴 **La avería no fue la sonda, fue el VOCABULARIO:** ningún instrumento de este árbol —de los 883
+enumerados en `compose/code/p195-indice/`— lee el **tamaño** de la salida de `ls-remote`; todos
+leen el **código**. Un `rc=0` con salida vacía **no tenía etiqueta**, así que cayó en la etiqueta
+más cercana, que decía lo contrario. ⇒ `Patrón 531`.
+
+⚖️ **Por qué importa para un engagement y no sólo para el registro:** *«no existe»* cierra la vía;
+*«existe y está vacío»* dice que hay un nombre reservado, un propietario localizable y nada de
+código. **Son decisiones distintas, y llevaban dos pasadas archivadas como la misma.**
+
+**`199-P3` cerró la nominación 3 de la 198:** `| head -1` aplicado a las 17 sondas, **22 de 22
+pares idénticos** a `compose/code/p198-renombrados/head198.tsv`, comparados línea a línea, **46
+sondas de un presupuesto sellado de 50**. El arreglo es **inocuo** y el mapa de renombres publicado
+**no hay que re-auditarlo**.
+
+---
+
 ## 2027-01-02 — pasada 198: 🔴 **El `README` no falló dos veces: estuvo caduco en 52 de las últimas 58 pasadas, y el propio fichero es el registro que lo demuestra**
 
 > **Serie de ruido #514.** Publicada desde `max(máximo local LEÍDO por etiqueta 510) + 1`.
